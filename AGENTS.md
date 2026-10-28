@@ -4,7 +4,9 @@ The user chose this private GitHub repository as the shared home for opportunity
 
 ## Start work
 
-Read the account's INDEX.md and current context, then the relevant sources and recent transcripts. Fetch current GitHub state before editing when access is available. Cloud tasks have separate files: the existence of a file in a cloud chat does not mean it is on GitHub. Never replace an account's current facts with an older import without resolving dates and provenance.
+Synchronize current GitHub state before account work when access is available. On the configured Mac, run `python3 /Users/vinniesfolder/Documents/Codex/reducto-sales-project/scripts/workspace_sync.py` before reading the account and again after saving substantive changes. The script can run from an account subfolder and preserves existing local edits. In cloud tasks, retrieve the latest main files through authenticated Git or the GitHub connector.
+
+Then read the account's INDEX.md and current context, followed by relevant sources and recent transcripts. Cloud tasks have separate files: the existence of a file in a cloud chat does not mean it is on GitHub. Never replace an account's current facts with an older import without resolving dates and provenance.
 
 Use the relevant skills in `.agents/skills/`; the account research, lead research, cold-call and opportunity-persistence workflows travel with this repository. Dependencies and source connectors must also be available in the running environment.
 

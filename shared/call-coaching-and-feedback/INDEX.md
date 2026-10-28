@@ -6,8 +6,6 @@ This opportunity is part of the private Reducto sales workspace.
 
 - [Current context and recent conversations](CURRENT.md)
 
-- [Current context and recent conversations](CURRENT.md)
-
 The local project folder had no current brief. Review the imported conversation history and recover any isolated cloud files before stating current deal facts.
 
 ## Evidence and history
