@@ -1,5 +1,7 @@
 # FM Global
 
+[Recovered cloud work and original deliverables](RECOVERED-WORK.md)
+
 This opportunity is part of the private Reducto sales workspace.
 
 ## Current context

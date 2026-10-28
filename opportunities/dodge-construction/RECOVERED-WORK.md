@@ -2,6 +2,12 @@
 
 These files were recovered on October 28, 2026. Their facts and conclusions retain their original dates; read each recovery report for provenance and gaps. Existing maintained account briefs still take precedence when newer evidence supports them.
 
+## Recovery: Adapt eval email for Dodge
+
+[Recovery report and complete inventory](sources/cloud-recovery/01a17eaf-1e27-76de-a8bb-47b400d7d0d8/RECOVERY.md)
+
+- [2026-10-27-dodge-evaluation-guidance-email.md](sources/cloud-recovery/01a17eaf-1e27-76de-a8bb-47b400d7d0d8/files/deliverables/2026-10-27-dodge-evaluation-guidance-email.md)
+
 ## Recovery: Review Dodge Construction call
 
 [Recovery report and complete inventory](sources/cloud-recovery/01a1692e-2397-72f2-93c9-e437006d00eb/RECOVERY.md)

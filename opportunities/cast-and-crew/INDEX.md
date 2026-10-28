@@ -1,5 +1,7 @@
 # Cast and Crew
 
+[Original Google Doc text, recovered October 28](sources/google-drive/2026-10-28-original-pov.md) — historical August 11 POV; claims not reverified.
+
 This opportunity is part of the private Reducto sales workspace.
 
 ## Current context

@@ -1,5 +1,7 @@
 # Cast and Crew — workspace context
 
+[Original Google Doc text, recovered October 28](sources/google-drive/2026-10-28-original-pov.md) — historical August 11 POV; claims not reverified.
+
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
 
 ## Recent conversations
