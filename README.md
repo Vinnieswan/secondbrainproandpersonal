@@ -14,6 +14,8 @@ In Codex Cloud, select `vinnie-reducto/reducto-sales-project` and branch `main`,
 
 The root AGENTS.md instructs Codex to preserve deliverables, decisions, next steps, full available meeting transcripts, relevant email context and visible conversation history, then verify a GitHub commit. Skills in `.agents/skills/` travel with the repository. Connector access still depends on the environment.
 
+The [shared skill library](.agents/skills/README.md) includes the user's custom skills and supporting resources. The 30-minute desktop check also imports new and changed personal skills from the configured local authoring folders, preserving originals and alternate versions. Save new shared skills directly in `.agents/skills/<name>/` when working in this repository.
+
 Local synchronization runs with `python3 scripts/workspace_sync.py`. It preserves concurrent work and stops on conflicts. Recurring desktop checks require the Mac and Codex to be running; they cannot synchronize while the Mac is offline. Read `migration/STATUS.md` for current setup and recovery coverage.
 
 ## Opportunities

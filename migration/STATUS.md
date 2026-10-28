@@ -8,6 +8,7 @@ Updated October 28, 2026. The user selected GitHub / Codex Cloud and approved pr
 - 158 conversation coverage records, including 156 with recovered user-facing messages. The Conduent history has now been recovered through app pagination; two original histories remain empty. See transcript-index.json and the initial conversation-coverage.json.
 - Retrieved email/meeting/source context from 18 locally recorded chats, plus original evidence already saved in project folders.
 - Three custom sales skills and the opportunity-persistence skill under `.agents/skills/`.
+- The later skill audit also preserved `project-kickoff-research` and its three supporting files. Four custom skills plus the opportunity-persistence helper are now available in the repository. Alternate account-POV copies from the Claude and Reducto authoring folders are archived under `skill-variants/`. The configured personal skill folders are included in the recurring sync; see custom-skill-sources.json and custom-skill-manifest.json.
 - All 192 members of the excluded 491 MB archive verified against preserved expanded files. No archive member is missing.
 
 The exported conversation tool has a 20,000-character per-message limit. Meeting notes are not relabeled as full meeting transcripts. Attachments and inaccessible source records remain explicit coverage gaps until recovered.
