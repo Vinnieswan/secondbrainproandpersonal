@@ -1,12 +1,14 @@
 # Elevance Health
 
+[Recovered cloud work and original deliverables](RECOVERED-WORK.md)
+
 This opportunity is part of the private Reducto sales workspace.
 
 ## Current context
 
 - [Current context and recent conversations](CURRENT.md)
 
-The local project folder had no current brief. Review the imported conversation history and recover any isolated cloud files before stating current deal facts.
+The original local folder had no current brief. Recovered cloud deliverables are now linked above; use their dated evidence and handoffs before updating deal facts.
 
 ## Evidence and history
 

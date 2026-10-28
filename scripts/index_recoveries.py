@@ -32,6 +32,9 @@ for account,a in accounts.items():
   p=folder/name;s=p.read_text();link='[Recovered cloud work and original deliverables](RECOVERED-WORK.md)'
   if link not in s:
    first,rest=s.split('\n',1);s=first+'\n\n'+link+'\n'+rest;p.write_text(s)
+  old='The local project folder had no current brief. Review the imported conversation history and recover any isolated cloud files before stating current deal facts.'
+  if old in s:
+   s=s.replace(old,'The original local folder had no current brief. Recovered cloud deliverables are now linked above; use their dated evidence and handoffs before updating deal facts.');p.write_text(s)
  p=folder/'sources/cloud-recovery/README.md';p.write_text('# Cloud recovery\n\n'+'\n'.join('- ['+r['thread_id']+']('+r['thread_id']+'/RECOVERY.md) — '+str(r['verified_file_count'])+' files' for r in recovered)+'\n')
 (ROOT/'migration/cloud-recovery-status.json').write_text(json.dumps(rows,indent=2)+'\n')
 summary=['# Cloud recovery progress','',str(total)+' of '+str(len(rows))+' chat recoveries have files verified in the fetched GitHub main branch. The desktop sync check continues following remaining requests. A recovered folder may still contain explicit gaps; read its inventory before assuming a source is complete.','','| Opportunity | Recovery | Files | Status |','| --- | --- | --- | --- |']

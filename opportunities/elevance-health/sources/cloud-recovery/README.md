@@ -1,3 +1,3 @@
 # Cloud recovery
 
-Per-chat recovery folders are written here as existing cloud chats recover their saved work. Read each RECOVERY.md for its file inventory and coverage gaps. An empty folder does not establish that a cloud recovery completed.
+- [01a1643b-5637-7349-b413-3b2e91ec10df](01a1643b-5637-7349-b413-3b2e91ec10df/RECOVERY.md) — 80 files
