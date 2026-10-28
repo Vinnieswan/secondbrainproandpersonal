@@ -36,3 +36,7 @@ Read the latest dated account materials and evidence, reconcile changes, then ma
 - Prepared an [unsent nudge to Edward](deliverables/2026-10-28-edward-follow-up-nudge.md) asking whether testing has started, offering schema/output review with Ryan, and proposing a 30-minute discussion later this week.
 - Testing progress and whether prior guidance was sent remain unconfirmed. No customer communication sent.
 - [Dated session record](transcripts/codex/2026-10-28-follow-up-nudge-session.md).
+
+### Gmail draft saved and read back
+
+The user subsequently asked to put the email in Gmail Drafts. The account chat recorded creation at 2:16 PM Eastern; this sync independently read message `1a183b9fc0e8563b` and confirmed the DRAFT label, Edward's recipient address and the full body. [Exact saved draft body and provenance](sources/email/2026-10-28-edward-follow-up-draft-body.md); [creation receipt](sources/email/2026-10-28-edward-follow-up-draft-receipt.json). The Gmail wording differs slightly from the earlier repository draft; both versions are preserved. No email was sent by this sync, and the retrieved message remains a draft. Testing progress and a customer response remain unconfirmed.

@@ -1,5 +1,9 @@
 # Servus Credit Union — workspace context
 
+## October 28, 2026 — proposed CEO vision session
+
+Vinnie requested an [unsent email to Muhammad](outputs/2026-10-28-muhammad-ceo-vision-email.md) proposing a 30-minute session with Reducto's CEO about product vision, roadmap and broader document workflows at Servus. The draft positions Rajat's use case as a starting point and suggests business-logic-driven document review, lending support, memos and customer communications with human oversight. These are proposed possibilities, not confirmed implementation scope, product commitments or a booked meeting. The drafting chat relied on Vinnie's supplied context; no new customer email or meeting source was retrieved. [Conversation and coverage](transcripts/codex/01a183bb-4259-79d1-8b1a-1ad30bd253ee.md).
+
 ## October 28, 2026 — extraction schema and evaluation discussion
 
 Source: [Boyan / Ryan — Reducto Extraction Schema Sync, noon Eastern](transcripts/meetings/gong/3741759506428605608.md). The complete available saved Gong export is preserved with speakers and timestamps; full historical call discovery remains pending. Participants: Boyan Marinov, Yichuan Cao, Cuong (Gong label “Clieu”), Ryan Clymer and Vinnie Vaswani. The absent security reviewer was referred to as Gary near the end; his approval is not established.
@@ -22,6 +26,8 @@ Commercial terms, buyer/signing authority, approved success thresholds and a fir
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
 
 ## Recent conversations
+
+- [Refine Servus vision email](transcripts/codex/01a183bb-4259-79d1-8b1a-1ad30bd253ee.md)
 
 - [Check Gong MCP transcript access](transcripts/codex/01a183ac-1eb9-7d42-be49-dd4615401a1c.md)
 

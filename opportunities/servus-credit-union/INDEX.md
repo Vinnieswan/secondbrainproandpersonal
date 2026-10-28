@@ -5,6 +5,7 @@ This opportunity is part of the private Reducto sales workspace.
 ## Current context
 
 - [Current context and recent conversations](CURRENT.md)
+- [Unsent CEO vision-session email to Muhammad](outputs/2026-10-28-muhammad-ceo-vision-email.md)
 
 - [October 28 Gong call and full available transcript](transcripts/meetings/gong/INDEX.md) — schema, evaluation, security and architecture discussion. Dated findings are in CURRENT.md.
 
