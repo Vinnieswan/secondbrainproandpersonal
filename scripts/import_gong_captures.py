@@ -10,7 +10,9 @@ import hashlib
 import json
 import re
 from collections import defaultdict
+from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 from sync_personal_skills import sanitize
 
@@ -155,6 +157,7 @@ def main():
         return
     changed, grouped = [], defaultdict(list)
     snapshot_at = discovery['retrieved_at']
+    snapshot_date = datetime.fromisoformat(snapshot_at.replace('Z', '+00:00')).astimezone(ZoneInfo('America/New_York')).strftime('%B %-d, %Y')
     for raw, turns in captures:
         cid, slug, meta = raw['call_id'], raw['slug'], raw['metadata']
         directory = ROOT / accounts[slug]['path'] / 'transcripts/meetings/gong'
@@ -254,7 +257,7 @@ def main():
                         context += '\n'
             write(root / 'sources/GONG-CONTEXT.md', context, changed)
             latest = calls[0]
-            block = '## October 28, 2026 — Gong archive evidence added\n\n'
+            block = f'## {snapshot_date} — Gong archive evidence added\n\n'
             block += f"Preserved {len(calls)} verified matching call transcripts, dated {calls[-1]['started_at'][:10]} through {latest['started_at'][:10]}. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).\n\n"
             block += f"Latest source: [{latest['title']}](transcripts/meetings/gong/{latest['call_id']}.md), provider date {latest['started_at']}.\n\n"
             block += 'Gong-generated historical summary: ' + str(latest['provider_generated_summary'].get('brief') or 'No summary supplied.') + '\n\n'
@@ -295,7 +298,7 @@ def main():
                 'backfill_complete': True, 'backfill_scope': 'Verified matches in the custom archive snapshot only; inaccessible/unidentified records remain explicit gaps.',
                 'new_transcripts_imported': len(captures),
                 'total_transcripts_preserved': len(captures),
-                'initial_backfill_new_calls': 71,
+                'initial_backfill_new_calls': old.get('initial_backfill_new_calls', 71),
                 'connection_evidence': {'active_chat_tools_available': True, 'successful_source_reads': True,
                                         'verified_at': snapshot_at, 'tools_used': ['list_calls', 'sql', 'get_call', 'get_transcript']},
                 'discovery': {'snapshot_at': snapshot_at, 'archive_call_count': len(all_calls),
