@@ -1,0 +1,93 @@
+{
+  "export_schema_version": 1,
+  "classification": "Private Wiley opportunity recovery source",
+  "provenance": {
+    "provider": "Google Calendar",
+    "connector": "mcp__codex_apps__google_calendar_read_event",
+    "calendar_id_requested": "primary",
+    "event_id_requested": "7cvkki934cifb1rj7gqabtbhh9",
+    "retrieval_started_at": "2026-10-28T11:18:22-04:00",
+    "retrieval_completed_at": "2026-10-28T11:18:23-04:00",
+    "reporting_timezone": "America/New_York",
+    "source_url": "https://www.google.com/calendar/event?eid=N2N2a2tpOTM0Y2lmYjFyajdncWFidGJoaDkgdmlubmllQHJlZHVjdG8uYWk",
+    "source_view_url": "https://www.google.com/calendar/event?eid=N2N2a2tpOTM0Y2lmYjFyajdncWFidGJoaDkgdmlubmllQHJlZHVjdG8uYWk&ctz=America/New_York",
+    "retrieval_scope": "Exact known-event full detail retrieval only, for bounded recovery export. No calendar searches or writes performed.",
+    "completeness": "Selected event fields copied from an actually retrieved full connector response. This is a filtered export, not the unmodified provider response. The appended Zoom joining instructions and credential-bearing URL query strings are excluded.",
+    "raw_connector_response_persisted": false,
+    "original_stored_iana_timezone_available": false,
+    "provider_modification_timestamp_available": false,
+    "per_source_activity_checkpoint_advanced": false
+  },
+  "event": {
+    "id": "7cvkki934cifb1rj7gqabtbhh9",
+    "summary": "Wiley <> Reducto: Scientific document parsing review",
+    "status": "confirmed",
+    "start": "2026-10-16T15:00:00-04:00",
+    "end": "2026-10-16T15:30:00-04:00",
+    "start_utc_offset": "-04:00",
+    "end_utc_offset": "-04:00",
+    "reporting_timezone": "America/New_York",
+    "original_stored_iana_timezone": null,
+    "organizer": {
+      "is_self": true,
+      "email": "vinnie@reducto.ai",
+      "display_name": null
+    },
+    "attendees": [
+      {
+        "email": "sganhalaar@wiley.com",
+        "response_status": "needsAction",
+        "display_name": null,
+        "resource": null,
+        "optional": false,
+        "is_self": null
+      },
+      {
+        "email": "ryan.clymer@reducto.ai",
+        "response_status": "accepted",
+        "display_name": null,
+        "resource": null,
+        "optional": false,
+        "is_self": null
+      }
+    ],
+    "source_url": "https://www.google.com/calendar/event?eid=N2N2a2tpOTM0Y2lmYjFyajdncWFidGJoaDkgdmlubmllQHJlZHVjdG8uYWk",
+    "source_view_url": "https://www.google.com/calendar/event?eid=N2N2a2tpOTM0Y2lmYjFyajdncWFidGJoaDkgdmlubmllQHJlZHVjdG8uYWk&ctz=America/New_York",
+    "conference": {
+      "provider": "Zoom",
+      "meeting_id": "92484334500",
+      "noncredential_url": "https://zoom.us/j/92484334500",
+      "google_meet_link": null,
+      "original_join_url_omitted": true
+    },
+    "description_redacted": "Review Reducto’s parse-only results for Wiley’s scientific content.\n\n  \n\nExamples: <https://apps.reducto.ai/external/wiley/> — sign up or log in with\nyour @[wiley.com](http://wiley.com) email.\n\n  \n\nAgenda:  \n1\\. Inspect difficult tables, charts, figures, equations, and chemistry\nexamples.  \n2\\. Discuss representative Wiley samples, sharing requirements, and evaluation\nsuccess criteria.  \n3\\. Review volume assumptions, pricing, and trial next steps.\n\n  \n\nPublic example outputs are unedited and have not yet been reviewed for\naccuracy.\n\n[Recovery redaction: the appended Zoom joining-instructions block was omitted because it contains passcode-bearing or signed URLs, a passcode, and dial-in strings. The noncredential meeting identifier is retained in the filtered metadata.]\n",
+    "event_type": "default",
+    "transparency": "opaque",
+    "visibility": null,
+    "guests_can_modify": null,
+    "locked": null,
+    "attachments": null,
+    "reminders": {
+      "use_default": true,
+      "overrides": null
+    },
+    "recurrence": null,
+    "recurring_event_id": null,
+    "original_start_time": null,
+    "color_id": null,
+    "event_label_id": null
+  },
+  "interpretation_limits": [
+    "The confirmed event status describes calendar state; it does not establish that the meeting occurred.",
+    "The historical Wiley attendee response remains needsAction. Prior separately reviewed transcripts and a finished Attio recording establish attendance; that evidence was not refetched for this export.",
+    "This exact-event export establishes neither the existence nor the absence of subsequent meetings, customer replies, or new activity.",
+    "Only connector-exposed fields are preserved. Stored IANA timezone, modification timestamp and invitation delivery/audit history are not available in this response.",
+    "The original complete connector response and credential-bearing invitation instructions are intentionally not saved."
+  ],
+  "redactions": [
+    "Appended Zoom invitation block removed in full, including passcode, signed invitation URL, passcode-bearing joining URL and dial-in strings.",
+    "Zoom location query string removed. The bare meeting URL and meeting identifier are retained.",
+    "No authentication tokens, API credentials, signed URLs or Zoom passcodes are included in the exported files."
+  ]
+}
+

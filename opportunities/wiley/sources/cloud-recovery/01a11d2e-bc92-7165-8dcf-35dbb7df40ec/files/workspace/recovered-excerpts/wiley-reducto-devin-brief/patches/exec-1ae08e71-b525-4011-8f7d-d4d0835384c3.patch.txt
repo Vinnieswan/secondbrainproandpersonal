@@ -1,0 +1,66 @@
+@@ -19,2 +19,4 @@
+ 
++**Required visible story:** The landing page must explicitly state the research-backed **point of view** and **testable hypothesis** in Section 6D. Render that section immediately below the hero and before the example gallery/viewer. It is a required visitor-facing component, with visible Wiley initiative/source cards and links into relevant examples. Include it when updating an already-built page. Its presence in this Markdown, implementation notes, metadata, or an unopened accordion does not satisfy the requirement. Completion includes desktop/mobile screenshots showing the actual rendered section.
++
+ **Build priority:** Make the examples compelling and verifiable first; use company positioning, Wiley research, and customer stories to explain what the evaluator is seeing. The page should feel prepared for a technically knowledgeable scientific publisher, with precise language and restrained visual design.
+@@ -410,12 +412,46 @@
+ 
+-Use three or four short initiative cards, drawn from the research in Section 3. For each, pair a sourced Wiley initiative with the demonstrated document-level mechanism that could support it. Label the section **“Where stronger document inputs could help”** so the visitor understands this is a proposal.
++**Required placement:** Render this section immediately after the hero and before Sections B/C, regardless of its letter in this handoff. On an existing landing page, add this as a visible editorial section and connect it to the existing viewer. The visitor must encounter an explicit argument about Wiley's AI direction and an explicit hypothesis to evaluate. Research links alone do not communicate that argument.
++
++**Section heading:** “Why scientific detail matters for Wiley's AI strategy”
++
++Use the following visitor-facing copy, or a close editorial adaptation that preserves the argument, uncertainty, and distinction between Wiley facts and Reducto's proposal:
++
++**Our point of view: scientific AI depends on evidence surviving conversion.**
++
++“Wiley's AI Gateway emphasizes citation integrity and methodological context. Its AWS collaboration brings full methods and results into literature-search agents, while licensed knowledge feeds extend research into customers' AI workflows. That makes the details inside tables, equations, and figures consequential: a missing unit or detached definition can change what the evidence says.
++
++“Wiley already has structured-content and delivery infrastructure. We see specialized parsing adding value at the remaining gaps: difficult scientific source files whose usable structure is absent, incomplete, or not yet accepted for ingestion.”
++
++**Our hypothesis: stronger parsing can make more difficult scientific content usable.**
++
++“On an approved sample of the difficult documents discussed, we believe Reducto can preserve more usable scientific evidence while fitting Wiley's existing validation workflow. We would evaluate continued table headers and footnotes, mathematical notation and definitions, chemical diagrams and associated conditions, and figures connected to their captions and source locations.
++
++“The examples below make that hypothesis inspectable. Compare each original document with its actual formatted output and Parse JSON. Review what survives, what needs correction, and where specialist validation remains necessary. The next step is to measure whether those results make additional documents acceptable for Wiley's existing workflows.”
++
++Place the hypothesis in a clearly differentiated panel labeled **“A hypothesis to test”**. It is a proposed outcome, not an achieved Wiley result. Keep the original document/result viewer visually prominent immediately below this section.
++
++#### Required initiative-to-example cards
++
++Render the following four compact cards as part of the section. Each card needs a Wiley fact, a clearly labeled proposed contribution, a nearby source link, and a button that selects an appropriate real document in the viewer. If a relevant asset is pending, accurately show that state.
++
++| Visible card | Sourced Wiley context | Proposed Reducto contribution / example link |
++| --- | --- | --- |
++| **Scientific context for AI Gateway** | Wiley describes transformation that retains citations and methodological context. [Wiley announcement](https://newsroom.wiley.com/press-releases/press-release-details/2025/Wiley-Launches-Interoperable-Platform-to-Power-Scientific-Discovery-in-Worlds-Leading-AI-Technologies/default.aspx). | Evaluate whether table units, footnotes, equation definitions, and source locations survive conversion. Button: **Inspect a continued table**. |
++| **Evidence inside full-text research agents** | Wiley and AWS describe agent access to full articles, including methods and results. [AWS account](https://aws.amazon.com/blogs/industries/accelerating-life-sciences-innovation-with-agentic-ai-on-aws/). | Inspect difficult plots, captions, experimental conditions, and actual returned data. Button: **Inspect a difficult scientific figure**. |
++| **Usable content for licensed knowledge feeds** | Wiley describes AI-ready content products for developers and corporate R&D; its earnings discuss subscription knowledge feeds. [AI/data announcement](https://newsroom.wiley.com/press-releases/press-release-details/2026/Wiley-Appoints-Armughan-Rafat-as-Chief-AI-and-Data-Services-Officer/default.aspx), [knowledge-feed context](https://www.sec.gov/Archives/edgar/data/107140/000162828026060252/ex991earningsrelease.htm). | Test whether previously difficult eligible documents meet the existing pipeline's acceptance criteria. Button: **Inspect equation-heavy content**. |
++| **Preserving chemistry evidence** | Wiley's Spectral Analysis APIs show chemistry-related scientific data products. [Wiley announcement](https://newsroom.wiley.com/press-releases/press-release-details/2026/Wiley-Launches-Its-First-Spectral-Analysis-API-Portfolio-Giving-Labs-a-Faster-Path-from-Unknown-Substance-to-Validated-Answer/default.aspx). | Inspect chemical schemes, labels, conditions, and accompanying equations; identify specialist interpretation needs. Button: **Inspect a chemistry paper**. |
++
++Public initiatives establish context, not the evaluator's ownership or a completed Reducto integration. Preserve the distinction between parsing/preserving chemical evidence and scientifically validating it.
+ 
+-Suggested patterns:
++#### How the page makes the hypothesis testable
+ 
+-- “Richer context for scientific discovery” → retain figure context, table units, captions, and scientific details.
+-- “Reliable content for agent workflows” → make output usable by existing retrieval/agent systems with source references.
+-- “Content that researchers can verify” → connect evidence back to the page and region.
+-- “A focused addition to your existing pipeline” → evaluate the difficult subset before deciding how broadly to route content.
++Below the cards or in a short evaluation strip, render **“What we would measure”** with three plain-language items:
+ 
+-Keep public partnership/vendor names in explanatory sourced copy, not a logo wall that suggests Reducto integration with those systems is complete.
++1. **Evidence fidelity:** reviewed errors in table structure, values/units, mathematical notation, diagram/caption association, and source mapping, by content type.
++2. **Content usability:** the share of an approved difficult-document sample meeting Wiley-agreed ingestion criteria, including failed/partial outputs and correction time.
++3. **Operational fit:** processing cost and batch completion time at agreed settings, plus compatibility with Wiley's existing ingestion and downstream extraction.
++
++Use “Would measure” until an actual evaluation exists. Compare against Wiley's real, authorized baseline when supplied; otherwise identify the baseline as pending. No results, recovery percentages, or revenue projections may be invented.
++
++In each example, show a concise **“Why this matters to Wiley”** annotation connecting the exact document challenge to one of these initiative cards. The page's story should connect **Wiley initiative → scientific evidence at risk → specific example → outcome to evaluate**.
+ 
+@@ -800,2 +836,6 @@
+ 
++- [ ] A visible section immediately below the hero states the Wiley-specific point of view and an explicitly labeled hypothesis to test.
++- [ ] The four initiative-to-example cards render with nearby source links and working links into matching examples or truthful pending states.
++- [ ] The page visibly explains what would be measured; proposed outcomes remain distinct from completed results.
++- [ ] Desktop/mobile screenshots show the actual rendered point-of-view and hypothesis section on the updated page.
+ - [ ] Page explains Reducto in concrete terms and keeps parsing central.

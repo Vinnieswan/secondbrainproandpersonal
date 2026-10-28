@@ -1,0 +1,88 @@
+@@ -17,2 +17,4 @@
+ 
++**Explicit sourcing and viewer requirements:** Devin must also proactively find and prepare extremely challenging scientific papers: dense charts/graphs and multi-panel figures, chemistry papers combining reaction schemes and equations, and mathematics-heavy papers with many complex equations and derivations. Build the main showcase around these call-relevant difficulties. The main desktop viewer must keep the original document on the **left** and offer both **Formatted output** and **Parse JSON** on the **right**, with a swipeable document selector for moving through the papers the team uploads. Follow the Reducto Studio source/result interaction described in Section 6C.
++
+ **Build priority:** Make the examples compelling and verifiable first; use company positioning, Wiley research, and customer stories to explain what the evaluator is seeing. The page should feel prepared for a technically knowledgeable scientific publisher, with precise language and restrained visual design.
+@@ -378,15 +380,26 @@
+ 
+-On desktop, put **Original document** on the left and **Reducto output** on the right. Give both panels room to breathe; this is the focal interaction. On mobile, use clear “Original / Output” tabs rather than two unreadably narrow panes.
++This is a **required Reducto Studio-style inspection experience** and the focal interaction of the landing page. Use the screenshot supplied with the request as a composition reference: one clean, generously sized, rounded viewer; the real source document on the left; and inspectable results on the right with obvious view controls. Apply that arrangement to scientific papers and a parse-focused workflow.
++
++**Desktop layout:** Keep **Original document** on the left and **Reducto output** on the right, at roughly equal widths with an optional adjustable divider. Both panes must be usable simultaneously. Above the viewer, show the selected paper's title and a document-selection strip with real thumbnails, challenge tags, and an active state. Immediately above the right pane, provide two prominent, persistent tabs: **Formatted output** and **Parse JSON**. Default to Formatted output; the visitor must be able to switch to JSON in one click. Both views are required for every processed example.
++
++**Swipe through uploaded documents:** Support horizontal swipe gestures on the thumbnail/document strip, direct thumbnail selection, and clearly labeled previous/next **document** buttons. This must switch the selected paper and update both the source and result panes together. Include every uploaded example through the same manifest-driven selector. Document switching is distinct from turning pages within a paper: give the left PDF pane its own previous/next **page** controls and a “Page X of Y” indicator. Preserve each paper's last page and output-tab selection when the visitor returns to it. Use manual navigation without automatic advancement; avoid intercepting gestures needed to scroll or inspect a PDF.
++
++**Left pane — original source:** Show the actual uploaded PDF with page navigation, zoom, fit-to-width, keyboard operation, and relevant region highlights. Open the selected paper at a useful difficult page. Allow full-document browsing, including adjacent pages needed to inspect continued tables or mathematical derivations. The evaluator must be able to inspect the original figures, plots, chemical schemes, and notation clearly.
++
++**Right pane — Formatted output:** Render a readable visual representation of the actual Parse result, similar to Studio: correctly laid-out text/headings, HTML tables with their structure and units, returned figure/image crops with captions, and available mathematical representations. Where real numerical chart output exists, offer the corresponding data table and a source-faithful replot. Keep dense tables scrollable and equations legible. This view must be derived from the saved parser output through a documented presentation adapter. Show unavailable, partial, or unsupported elements honestly. Manually repaired/reference material must remain separately labeled.
++
++**Right pane — Parse JSON:** Show the genuine saved Parse JSON in a readable, syntax-highlighted, searchable viewer with collapsible objects/arrays, wrapping controls, copy, and download. Expose the content and source metadata actually returned, including chunks/blocks, page references, bounding boxes, and confidence when present. For large results, use lazy rendering or virtualization. A focused element/page view is useful, but keep an obvious route to the complete unmodified document result. Clearly label any selected-element filter. App-normalized metadata, reference annotations, and reviewer corrections must remain distinct from raw Parse JSON.
++
++The formatted representation and JSON must refer to the **same document and parsing run**. Switching tabs must preserve the selected page/element wherever there is a genuine source mapping. Selecting a mapped block, table, figure, or JSON source reference should navigate/highlight its original PDF location; selecting a source region should reveal its associated output where feasible. Preserve review/provenance information in both views. Use the tab labels **Formatted output** and **Parse JSON** for this parse-only showcase.
+ 
+-The viewer supports:
++Additional viewer requirements:
+ 
+-1. PDF page navigation, zoom, fit-to-width, and keyboard operation.
+-2. A list of highlighted table/figure/equation regions relevant to the example.
+-3. An output tab appropriate to the content: rendered table, readable content, chart data, source image/caption, or available mathematical representation.
+-4. Source linking: select an output element to navigate/highlight its PDF source anchor(s).
+-5. An **“What to inspect”** checklist with the exact failure mode and comparison points.
+-6. A short **“Why this matters for Wiley”** explanation specific to the example.
+-7. Optional **“Raw output”** and **“Download output”** controls for technical inspection, with the original result preserved.
+-8. A compact provenance line: processing date, model/configuration identity, source page(s), and review status. Detailed request data belongs in an expandable technical panel.
++1. A list of highlighted table/figure/equation regions relevant to the example.
++2. An **“What to inspect”** checklist with the exact failure mode and comparison points.
++3. A short **“Why this matters for Wiley”** explanation specific to the example.
++4. A compact provenance line: processing date, model/configuration identity, source page(s), and review status. Detailed request data belongs in an expandable technical panel.
++5. Loading/error/empty states that keep the selected source and output identity explicit; never leave a previous paper's results visible under a newly selected title.
+ 
++**Mobile layout:** Keep the same document strip with swipe and button navigation. Stack source and result or use clear “Original / Output” tabs; retain both **Formatted output / Parse JSON** choices inside Output. Avoid two unreadably narrow panes. Ensure keyboard controls and explicit buttons provide the same navigation as gestures.
++
+ An example can have multiple source anchors. A merged table across several pages must show all contributing pages, not a falsely precise single bounding box. Charts derived from images must remain identifiable as reconstructed/estimated data where appropriate.
+@@ -449,2 +462,13 @@
+ 
++### Difficulty is a sourcing requirement
++
++Find real, demanding papers that reflect the scientific-content problems described in the call. Prioritize documents where several difficulties occur together and where a small parsing error could change a scientific claim. The showcase should make the evaluator say, “These are the kinds of papers our pipeline struggles with.” Record the exact difficult pages and elements for each candidate.
++
++- **Scientific charts, graphs, and figures:** Dense overlapping series; tiny legends; logarithmic or mixed axes; error bars; insets; multi-panel plots; small scientific units; microscopy or technical illustrations tied to long captions. Include papers in which visual evidence is central to the result.
++- **Chemistry papers with mathematical content:** Reaction schemes, molecular structures, stereochemical notation, compound labels, experimental conditions, spectra, and equations in the same paper. Look for crowded multi-step schemes and relationships between diagram labels, captions, tables, and surrounding text.
++- **Very equation-heavy papers:** Theoretical physics, applied mathematics, computational chemistry, or related research with many display/inline equations, nested fractions, matrices, integrals, sums, Greek symbols, superscripts/subscripts, aligned derivations, and numbered equation references. Seek a confirmed derivation or equation continuation across a page break, with relevant definitions elsewhere on the page or adjoining page.
++- **Difficult tables and mixed layouts:** Continued tables, merged/grouped headers, landscape sections, footnotes, uncertainty notation, and multi-column pages where tables, equations, and figures compete for reading order.
++
++Use several examples with multiple interacting difficulty types. The six named candidates in Section 10 are a starting set; actively expand it with harder examples that meet these criteria. Preserve failed or partial results as useful evaluation cases and accurately describe the boundary they expose.
++
+ ### A. Multi-page scientific tables
+@@ -495,3 +519,3 @@
+ 
+-The contact raised chemical compounds directly. Include molecular diagrams, reaction schemes, labels, nearby experimental conditions, or spectroscopy charts if approved documents contain them. This is important enough to have its own lane, with stricter review.
++The contact raised chemical compounds directly. Proactively seek chemistry papers containing molecular diagrams, reaction schemes, labels, nearby experimental conditions, or spectroscopy charts **alongside equations and quantitative content**. This is important enough to have its own lane, with stricter review.
+ 
+@@ -631,2 +655,10 @@
+ 
++### Devin's proactive document-finding task
++
++Research and locate additional extremely challenging papers using publisher pages, open-access repositories, and author/institutional versions with documented reuse rights. Seek coverage across dense scientific charts/graphs/figures, chemistry with equations and reaction schemes, equation-heavy theory, and continued scientific tables. Favor call-relevant scientific complexity and inspect the actual PDFs before accepting a candidate.
++
++For each candidate, record title, authors, DOI/source link, reuse evidence, exact PDF page numbers, a concise difficulty rationale, and the specific table/figure/equation/scheme to inspect. Shortlist a varied set and select the strongest examples for the gallery after processing and review. The existing six candidates are a foundation to build on, and the cross-page mathematical-continuity gap identified below must receive an explicit sourcing attempt.
++
++Prepare authorized papers and genuine results for the showcase when assets and credentials are available, and make Vinnie's additional uploads appear in the same swipeable document selector. A paper is ready to inspect only when its original PDF and matching parsed result are present. Keep candidate documents, processing status, and review observations in the manifest so the gallery remains straightforward to extend.
++
+ Their relevant captions/page targets were checked against primary PDFs during research. This was not visual QA of every crop and not a parsing trial. During ingestion, Devin must visually confirm the page, element boundaries, legibility, and any third-party figure credits. Save the approved original, record a hash, and distinguish printed article page labels from PDF viewer indexes.
+@@ -778,4 +810,9 @@
+ 
++- [ ] Devin has actively sourced difficult scientific, chemistry-with-equations, and equation-heavy papers, with page-level difficulty and reuse evidence recorded.
+ - [ ] Each ready example uses a real authorized source and actual saved output.
+-- [ ] Original and parsed output can be inspected side by side on desktop.
++- [ ] The desktop viewer shows the original PDF on the left and parsed results on the right in the Studio-style arrangement.
++- [ ] Both **Formatted output** and **Parse JSON** are prominent, working right-pane tabs for every processed example.
++- [ ] Formatted output is derived from the matching real result; the full unmodified Parse JSON is inspectable, copyable, and downloadable.
++- [ ] The visitor can swipe/select thumbnails or use previous/next document buttons to browse every uploaded example, with both panes updating together.
++- [ ] Document switching is distinct from PDF page navigation and never shows stale results from another paper.
+ - [ ] Relevant table/chart/equation/figure regions are discoverable and legible.
+@@ -794,3 +831,3 @@
+ - [ ] Untrusted parsed HTML/output is safely rendered.
+-- [ ] PDF zoom, paging, highlights, mobile tabs, filters, and keyboard navigation work.
++- [ ] PDF zoom, paging, highlights, document swiping, formatted/JSON tabs, mobile views, filters, and keyboard navigation work.
+ - [ ] No expired output-image URLs or broken PDF workers remain.
