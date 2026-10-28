@@ -1,5 +1,7 @@
 # Hexaware — workspace context
 
+[Recovered cloud work and original deliverables](RECOVERED-WORK.md)
+
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
 
 | File | Purpose |
