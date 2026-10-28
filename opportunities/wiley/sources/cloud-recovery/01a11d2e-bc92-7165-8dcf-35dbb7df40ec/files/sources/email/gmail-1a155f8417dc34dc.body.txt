@@ -1,0 +1,60 @@
+Hi Sathindu,
+
+As promised, here are the developer docs, the parse examples, and our
+security and latency details. If you have any questions from ad-hoc testing
+before the POC, just let me know!
+
+*Developer documentation*
+
+   - Quickstart: https://docs.reducto.ai/quickstart
+   - For coding agents: https://docs.reducto.ai/llms.txt (an index of the
+   docs, built for LLMs and agents)
+
+*Parse examples on your sample papers*
+
+   - https://apps.reducto.ai/external/wiley-parse-examples/
+      - Click any output block or table cell to see exactly where it came
+      from on the page. Tables, equations and text are standard r-1
+Parse. Chart
+      data comes from an optional add-on that you don’t need for your use case
+      per our conversation Friday.
+
+*Security*
+
+   - All traffic is encrypted in transit with TLS 1.2 or higher, and data
+   at rest with AES-256. Our SOC 2 Type II report is available on request.
+   - On Growth and Enterprise plans, Parse runs under Zero Data Retention:
+   documents submitted via the API expire automatically within 24 hours, and
+   your data is never used to train models.
+      - To delete sooner, call *DELETE /job/{job_id}* once you’ve retrieved
+      the result. *GET /job/{job_id}* returns 410 Gone when cleanup is
+      complete.
+   - For full data isolation we also offer a Hybrid VPC deployment, where
+   your data stays in your own cloud account.
+   - *Policies:* https://docs.reducto.ai/security/policies · *Deletion:*
+   https://docs.reducto.ai/workflows/deletion
+
+*Latency and performance (r-1 Parse)*
+
+   - *Per document:* at about 2 million documents a month of 10–15 pages
+   each (roughly 20–30 million pages), each document typically finishes in
+   about 10 seconds, usually 8–15 depending on page density.
+   - *On your papers:* one 12-page paper took 9.4 seconds. Nine papers
+   submitted at the same time (126 pages) all finished within 14 seconds, with
+   no slowdown from running them together.
+   - *How it scales:* Reducto splits each document into small groups of
+   pages and processes them in parallel, and runs many documents side by side.
+   Your monthly volume works out to fewer than one new document per second, so
+   only around 10 documents would be in progress at once, or about 35 if
+   everything arrived during business hours. That’s well within standard
+   capacity, and anything above your allowance waits briefly in a queue rather
+   than failing.
+   - *Batch queue:* When batch processing works for you, we’d suggest our
+   batch queue. It costs 20% less and guarantees results within 12 hours,
+   which also suits the 20–30 million document backfill. We’d agree on a pace
+   for the backfill with you up front.
+   - These figures come from a small sample, so we’d confirm them on a
+   larger set during the trial.
+
+Best,
+Ryan

@@ -1,0 +1,12 @@
+@@ -577,3 +577,5 @@
+ type SourceAnchor = {
+-  page: number; // app convention: one-based; convert from actual API convention
++  // One-based page in the original stored PDF: use bbox.original_page.
++  // Fall back to bbox.page only when parsing the full original document.
++  page: number;
+   // app convention: normalized 0..1, using the displayed page's coordinate system
+@@ -719,2 +721,4 @@
+ 
++**Remaining sample gap:** The six-paper set does not yet include a verified single equation or derivation that continues across a page break. Example 4 contains equations on multiple pages, but that does not establish cross-page mathematical continuity. Obtain an approved Wiley failure case or another reusable source with a confirmed continuation; record both original page numbers and inspect grouping, equation identifiers, intervening page furniture, and surrounding definitions. Keep this evaluation target marked pending until a suitable source and genuine output are available.
++
+ 1. Start with the PRISMA continued table and one **single supported chart panel** from an approved source. These provide two clear, easy-to-explain inspection interactions.

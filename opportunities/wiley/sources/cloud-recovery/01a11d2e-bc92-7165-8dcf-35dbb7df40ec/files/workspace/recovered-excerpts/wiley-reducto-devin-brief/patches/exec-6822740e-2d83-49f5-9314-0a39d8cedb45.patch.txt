@@ -1,0 +1,154 @@
+@@ -627,4 +627,104 @@
+ 
+-<!-- EXAMPLE_RESEARCH_INSERT -->
++Use Wiley-supplied known failures when available and approved. The six public scholarly candidates below provide a concrete development/evaluation corpus. They are **candidate inputs**, not already uploaded files or demonstrated Reducto successes.
++
++Their relevant captions/page targets were checked against primary PDFs during research. This was not visual QA of every crop and not a parsing trial. During ingestion, Devin must visually confirm the page, element boundaries, legibility, and any third-party figure credits. Save the approved original, record a hash, and distinguish printed article page labels from PDF viewer indexes.
++
++Article-level Creative Commons Attribution evidence supports the proposed reuse route. Preserve authors/title/year/publisher/DOI/license attribution and indicate crops or changes. Check separately credited third-party material. An “open access” label alone does not establish that every embedded asset is reusable for this commercial presentation.
++
++### Example 1 — a real table continuing across pages
++
++**Paper:** Haddaway, Page, Pritchard and McGuinness (2022), *PRISMA2020: An R package and Shiny app for producing PRISMA 2020-compliant flow diagrams, with interactivity for optimised digital transparency and Open Synthesis.* Campbell Systematic Reviews, Wiley at publication.
++
++**Verified target:** **Table 1, PDF/printed pages 3–4**, including continued-table markers, repeated eight-column headers, multiline cells, filenames, and placeholder values. Figure 1 appears on page 5. This is a methodological/table-structure example, not evidence of chemistry performance.
++
++**Why it is a strong fit:** It directly exercises the page-break/header problem described in the call. The primary inspection task is whether one semantic table is represented without duplicated headers, missing rows, or page-furniture contamination.
++
++**Validation:** Verify row count/order, eight header-to-column associations, URLs/filenames, blank versus literal `NA`, and multiline cell boundaries. Also inspect the unmerged fragments. Do not treat a readable combined table as proof that every value survived.
++
++**Sources and rights:** [DOI](https://doi.org/10.1002/cl2.1230), [publisher PDF](https://onlinelibrary.wiley.com/doi/epdf/10.1002/cl2.1230), [Nottingham Trent repository](https://irep.ntu.ac.uk/id/eprint/45996/), [current journal article/license route](https://journals.sagepub.com/doi/10.1002/cl2.1230). The PDF's first page states Creative Commons Attribution; the current journal page identifies CC BY 4.0. Note the current journal host rather than implying the article's publication location has never changed.
++
++**Suggested card title:** “A scientific table across two pages.”
++
++### Example 2 — multi-panel materials-science charts
++
++**Paper:** Nodari et al. (2024), *Dark Current in Broadband Perovskite–Organic Heterojunction Photodetectors Controlled by Interfacial Energy Band Offset.* Advanced Materials, Wiley-VCH.
++
++**Verified targets:** Figure 2 at **PDF page 5 / printed article page 4**; Figure 3 at **PDF page 6 / printed page 5**. The repository PDF contains a cover page. Figure 2 combines current–voltage traces, chemical structures, box-chart content, and detectivity-related plots. Figure 3 covers dynamic range, spectral noise, and transient behavior.
++
++**Why it is a strong fit:** It offers genuinely heterogeneous scientific visuals. Treat each panel as its own content type; a whole multi-panel image is not automatically a supported numerical-chart input.
++
++**Validation:** Identify panel, series/legend, units, exponents, illumination/bias conditions, and line style. Visually confirm scales before attempting numerical reconstruction. Keep box statistics, traces, and molecular-image preservation distinct.
++
++**Sources and rights:** [Wiley article](https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.202401206), [Åbo Akademi published PDF](https://research.abo.fi/ws/portalfiles/portal/62783987/Advanced_Materials_-_2024_-_Nodari_-_Dark_Current_in_Broadband_Perovskite_Organic_Heterojunction_Photodetectors_Controlled.pdf), [Edinburgh repository/license record](https://www.research.ed.ac.uk/en/publications/dark-current-in-broadband-perovskiteorganic-heterojunction-photod/). PDF page 2 states Creative Commons Attribution; the Edinburgh record identifies CC BY.
++
++**Suggested card title:** “Dense plots, scientific units, and figure panels.”
++
++### Example 3 — reaction schemes and chemical labels
++
++**Paper:** Hampton, Simonetti and Leonori (2023), *Olefin Dihydroxylation Using Nitroarenes as Photoresponsive Oxidants.* Angewandte Chemie International Edition, Wiley-VCH.
++
++**Verified targets:** Scheme 1 on **page 1**; Scheme 2 on **page 2**; Scheme 3 on **page 4**. These offer reaction/mechanism context, optimization information, and dense substrate/product scope with notes.
++
++**Why it is a strong fit:** It turns the chemistry concern into a source-fidelity evaluation: drawings, compound identifiers, yields, conditions, and their association. Preserve the scheme before attempting any specialist semantic conversion.
++
++**Validation:** Check uncropped bonds/arrows, compound labels, yield-to-compound pairing, footnote association, reagent/temperature text, charges, and sub/superscripts. Expert review is required for a claim about chemically correct structured interpretation.
++
++**Sources and rights:** [DOI](https://doi.org/10.1002/anie.202214508), [publisher PDF](https://onlinelibrary.wiley.com/doi/epdf/10.1002/anie.202214508). The PDF's first page states Creative Commons Attribution. Confirm figure-specific credits during preparation.
++
++**Suggested card title:** “Chemical schemes with their source context.”
++
++### Example 4 — equations inside mathematical tables
++
++**Paper:** Scribner and Fathallah-Shaykh (2017), *Single Cell Mathematical Model Successfully Replicates Key Features of GBM: Go-Or-Grow Is Not Necessary.* PLOS ONE.
++
++**Verified targets:** Table 1 and equations (1)–(7) on **PDF page 3**; Table 2/Figure 1 on **page 4**; Table 3 and equations (8)–(17) on **page 5**.
++
++**Why it is a strong fit:** Mathematical notation appears in table cells with explanatory labels and parameter context. It tests whether a clean-looking table loses operator structure or detaches prose from an equation.
++
++**Validation:** Check numbering, derivatives, Greek characters, fractions, thresholds, underbrace-associated explanatory text, minus signs, scientific notation, ranges, and units. Use knowledgeable mathematical review; the article's scientific findings are not being evaluated here.
++
++**Sources and rights:** [Primary article and copyright](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0169434), [publisher PDF](https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0169434&type=printable). The article copyright section states Creative Commons Attribution.
++
++**Suggested card title:** “Mathematical notation embedded in tables.”
++
++### Example 5 — statistical panels and theory/data distinctions
++
++**Paper:** Morrison, Razo-Mejia and Phillips (2021), *Reconciling kinetic and thermodynamic models of bacterial transcription.* PLOS Computational Biology.
++
++**Verified targets:** Figure 1 on **page 4**; equations (3)–(4) on **page 6**; Figure 4 on **page 15**, combining posterior contours, rate comparisons, and theory/experiment distributions.
++
++**Why it is a strong fit:** It tests associations across different panels and representations rather than assuming a complex scientific figure is one simple chart.
++
++**Validation:** Check panel order, captions, labels, contour semantics, glyph/color associations, observed data versus theoretical curves, and sub/superscripts. Current advanced-chart limitations may make some panels image/description-only, which should be shown honestly.
++
++**Sources and rights:** [Primary article, copyright and data availability](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1008572), [publisher PDF](https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1008572&type=printable), [authors' data/figure repository](https://github.com/RPGroup-PBoC/bursty_transcription). The article states Creative Commons Attribution. Recheck the repository's separate licenses and exact matching data files before using them as quantitative ground truth.
++
++**Suggested card title:** “Scientific figures with several kinds of evidence.”
++
++### Example 6 — overlapping curves and logarithmic insets
++
++**Paper:** Kamp, Moslonka-Lefebvre and Alizon (2013), *Epidemic Spread on Weighted Networks.* PLOS Computational Biology.
++
++**Verified targets:** Figure 2 on **PDF page 6** and Table 2 on **page 7**. The Figure 2 caption explicitly identifies logarithmic insets and several differently styled simulation/analytical curves.
+ 
++**Why it is a strong fit:** It tests scale interpretation and series identity—two places a plausible numerical extraction can quietly change meaning.
++
++**Validation:** Distinguish main plot/inset scales, panels, legend associations, and line styles. Review log-space error where appropriate and document tolerance. Independently annotated points or matching author data are required for quantitative claims; do not assume a raster image yields exact original values.
++
++**Sources and rights:** [Primary article and copyright](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003352), [publisher PDF](https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1003352&type=printable). The article copyright section states Creative Commons Attribution.
++
++**Suggested card title:** “Logarithmic scales and overlapping scientific curves.”
++
++### Preparation order and practical first release
++
++1. Start with the PRISMA continued table and one **single supported chart panel** from an approved source. These provide two clear, easy-to-explain inspection interactions.
++2. Add the equation/table example and a figure/caption example.
++3. Add the chemical scheme as an expressly reviewed/limited scientific-image case.
++4. Add difficult/partial/unsupported cases to demonstrate the evaluation boundary, rather than featuring only easy successes.
++5. Replace or supplement these public candidates with Wiley's approved failure cases as they become available.
++
++For each example, store **original source**, **unaltered parser output**, **reference annotations**, and **human corrections** separately. A repaired result can be displayed as reviewed/corrected output, but must never silently replace the original under the label “Reducto output.”
++
++An attractive alternate Wiley continued-table paper, DOI `10.1002/ijch.202200057`, was excluded because its repository PDF carried **CC BY-NC-ND**. Do not automatically reuse it for a commercial sales page. The candidates above provide a more suitable starting route. Permissions for any separately credited image still need checking during ingestion.
++
+ ## 11. Visual design and usability requirements
+@@ -700,3 +800,62 @@
+ 
+-<!-- SOURCE_LEDGER_INSERT -->
++The table below records the core evidence used to inform this brief. The preceding sections link directly to the primary sources and explain what each supports. **“Full primary source”** means the source was opened during research; it does not mean the stated outcomes were independently reproduced. Undated/live documentation and license notices should be checked again when Devin prepares the assets and integrates the API.
++
++### Wiley strategy sources
++
++| ID | Date | Primary source | Evidence status / scope |
++| --- | --- | --- | --- |
++| W1 | Oct 14, 2025 | [Wiley AI Gateway](https://newsroom.wiley.com/press-releases/press-release-details/2025/Wiley-Launches-Interoperable-Platform-to-Power-Scientific-Discovery-in-Worlds-Leading-AI-Technologies/default.aspx) | Full primary source; interoperability, transformation, citation/methodological context. |
++| W2 | Jul 9, 2025 | [Wiley/Anthropic](https://newsroom.wiley.com/press-releases/press-release-details/2025/Wiley-Partners-with-Anthropic-to-Accelerate-Responsible-AI-Integration-Across-Scholarly-Research/default.aspx) | Full primary source; announced pilot/goals and original agreement qualification. |
++| W3 | Oct 20, 2025 | [Anthropic Life Sciences](https://www.anthropic.com/news/claude-for-life-sciences) | Full partner source; named Wiley-developed Scholar Gateway connector. |
++| W4 | May 5, 2025 | [Wiley/AWS scientific-content agent](https://newsroom.wiley.com/press-releases/press-release-details/2025/Wiley-Announces-Collaboration-With-Amazon-Web-Services-AWS-to-Integrate-Scientific-Content-Into-Life-Sciences-AI-Agents/) | Full primary source; full article methods/results, Creative Commons launch corpus. |
++| W5 | May 19, 2025 | [AWS agentic life-sciences toolkit](https://aws.amazon.com/blogs/industries/accelerating-life-sciences-innovation-with-agentic-ai-on-aws/) | Full partner source; architecture/toolkit context. |
++| W6 | Undated live listing | [Wiley Life Sciences knowledge base](https://aws.amazon.com/marketplace/pp/prodview-264vbui4jkfk2) | Wiley vendor description/API documentation; omit AWS-generated AI summaries and placeholder prices. |
++| W7 | May 8, 2025 | [Wiley/Perplexity](https://newsroom.wiley.com/press-releases/press-release-details/2025/Wiley-and-Perplexity-Announce-New-AI-Search-Partnership/default.aspx) | Full primary source; institutional licensed-content plan and attribution. |
++| W8 | Mar 3, 2026 | [Wiley/OpenEvidence](https://newsroom.wiley.com/press-releases/press-release-details/2026/Wiley-and-OpenEvidence-Partner-to-Deliver-Trusted-Research-to-Physicians-at-the-Point-of-Care/default.aspx) | Full primary source; clinical evidence licensing and verifiable citations. |
++| W9 | Jan 13, 2026 | [Wiley AI/data leadership](https://newsroom.wiley.com/press-releases/press-release-details/2026/Wiley-Appoints-Armughan-Rafat-as-Chief-AI-and-Data-Services-Officer/default.aspx) | Full primary source; AI content commercialization/developer/R&D direction. |
++| W10 | Jun 16, 2026 | [Wiley fiscal-2026 results](https://newsroom.wiley.com/press-releases/press-release-details/2026/Research-and-AI-Momentum-Record-Margins-and-Cash-Flow-Growth-Highlight-Wileys-Fourth-Quarter-and-Fiscal-2026-Results/default.aspx) | Full primary source; corporate financial context, not deal qualification. |
++| W11 | Sep 3, 2026 | [SEC earnings exhibit](https://www.sec.gov/Archives/edgar/data/107140/000162828026060252/ex991earningsrelease.htm) | Full current SEC exhibit; quarter ended Jul 31, 2026, AI licensing/feed pipeline. |
++| W12 | Aug 19, 2026 | [Spectral Analysis APIs](https://newsroom.wiley.com/press-releases/press-release-details/2026/Wiley-Launches-Its-First-Spectral-Analysis-API-Portfolio-Giving-Labs-a-Faster-Path-from-Unknown-Substance-to-Validated-Answer/default.aspx) | Full primary source; scientific-data API context, separate from PDF parsing. |
++| W13 | Jul 22, 2026 | [DOE Genesis consortium](https://newsroom.wiley.com/press-releases/press-release-details/2026/Wiley-Joins-U-S--Department-of-Energys-Genesis-Mission-Consortium-to-Advance-AI-Powered-Scientific-Discovery/default.aspx) | Full primary source; announced consortium participation/planned contributions. |
++| W14 | Jun 2, 2026 | [Emerald acquisition](https://newsroom.wiley.com/press-releases/press-release-details/2026/Wiley-Acquires-Emerald-Expanding-Research-Scale-and-Deepening-Proprietary-Content-Across-the-AI-Driven-Knowledge-Economy/default.aspx) | Full primary source; portfolio context, caller's corpus not identified. |
++| W15 | Oct 7, 2025 | [Researcher AI survey](https://newsroom.wiley.com/press-releases/press-release-details/2025/AI-Adoption-Jumps-to-84-Among-Researchers-as-Expectations-Undergo-Significant-Reality-Check/default.aspx) | Full primary source; respondent survey, not universal adoption or product accuracy. |
++| W16 | Feb 10, 2026 | [Wiley/Virtusa](https://newsroom.wiley.com/press-releases/press-release-details/2026/Virtusa-and-Wiley-Form-a-Multi-Year-Partnership-to-Accelerate-Wileys-Technology-Transformation/default.aspx) | Full primary source; technology-transformation context. |
++| W17 | Jun 15, 2026 | [Wiley/IQVIA report](https://newsroom.wiley.com/press-releases/press-release-details/2026/Wiley-and-IQVIA-Release-Cross-Sector-Report-on-AIs-Promise-and-Pressure-Points-Across-Healthcare-Value-Chain/default.aspx) | Full primary source; executive report themes, not evaluated product outcomes. |
++| W18 | Oct 8, 2026 | [ESA Earth Virtual Expert](https://www.esa.int/Applications/Observing_the_Earth/FutureEO/Introducing_ESA_s_Earth_Virtual_Expert) | Full partner source; present text/RAG access versus future multimodal work. |
++| WX1 | Undated indexed page | [Wiley AI solutions](https://www.wiley.com/en-us/solutions-partnerships/ai-solutions/) | Search-index evidence only; direct retrieval failed. Gateway/Nexus taxonomy is background pending recheck. |
++| WX2 | Undated indexed page | [Wiley AI licensing](https://www.wiley.com/en-us/research-intelligence/ai-solutions/licensing) | Search-index evidence only; direct retrieval failed. Existing XML/tag/table feeds. |
++| WX3 | Feb 24, 2026, indexed | [Cochrane content delivery](https://www.wiley.com/en-us/insights/building-better-healthcare-ai-with-cochrane-library) | Search-index evidence only; direct retrieval failed. XHTML/chunk descriptions pending recheck. |
++| WX4 | Jan 12, 2026, indexed | [Scholar Gateway usage](https://www.wiley.com/en-dk/publish/ai-insights/ai-research-discovery-scholar-gateway-insights/) | Search-index evidence only; optional background. Public article counts are separate from opportunity volume. |
++
++### Reducto technical and customer sources
++
++| Source | Date/status | Scope |
++| --- | --- | --- |
++| [Parse overview](https://docs.reducto.ai/parse/overview), [response format](https://docs.reducto.ai/parse/response-format) | Live docs, checked at cutoff | Actual parsing output/grounding contracts. |
++| [r-1](https://docs.reducto.ai/parse/r-1), [compatibility](https://docs.reducto.ai/configs/parse/r-1-configuration-compatibility) | Live docs | Preview/version selection and supported configurations. |
++| [Table formats](https://docs.reducto.ai/configs/parse/table-output-formats) | Live docs | Rendering/merge options and limitations. |
++| [Chart configuration](https://docs.reducto.ai/configs/parse/chart-extraction) | Live docs | Description versus numerical extraction and support boundaries. |
++| [Processing settings](https://docs.reducto.ai/configs/parse/ocr-settings) | Live docs | Images and persistence settings. |
++| [Async workflows](https://docs.reducto.ai/workflows/async-overview), [Svix webhooks](https://docs.reducto.ai/workflows/svix-webhooks) | Live docs | Background-job integration. |
++| [Rate limits](https://docs.reducto.ai/reference/rate-limits), [throttling](https://docs.reducto.ai/reference/throttling), [batch queue](https://docs.reducto.ai/workflows/batch-queue) | Live docs | Capacity and execution/billing terms to verify for account. |
++| [Data policies](https://docs.reducto.ai/security/policies), [image-result cookbook](https://docs.reducto.ai/cookbooks/multimodal-rag-image-results) | Live docs | Plan/workflow-sensitive retention and app storage. |
++| [Chart extraction research](https://reducto.ai/blog/reducto-chart-extraction) | Dec 3, 2025 | Vendor-published engineering explanation/examples. |
++| [micro1 LongExtractionBench](https://www.micro1.ai/benchmark/long-extraction), [Reducto announcement](https://reducto.ai/blog/reducto-leads-benchmark-complex-document-extraction) | Announcement Jun 30, 2026 | Sponsored, externally published structured-extraction evaluation. |
++| [RD-TableBench](https://reducto.ai/blog/rd-tablebench), [repository](https://github.com/reductoai/rd-tablebench) | Announcement Nov 4, 2024 | Vendor-created open complex-table research. |
++| [GDP.p
