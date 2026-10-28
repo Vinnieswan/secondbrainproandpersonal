@@ -1,5 +1,17 @@
 # DHL next steps
 
+## October 28, 2026 — actions after POD requirements delivery
+
+Supersedes earlier requests to confirm the initial POD identifier/split rules. [Customer email](sources/email/2026-10-28-filipe-pod-requirements.md).
+
+1. **Vinnie/Ryan:** configure/test separator-based variable-length packet splitting and first-page barcode ID extraction. Confirm one PDF per packet or an agreed page-range/PDF handoff, output schema and ID matching contract with DHL automation/TMS. Test missing/unreadable IDs and separator errors; decide exception handling. Harder/no-separator cases are a separate extension, not a confirmed requirement for this sample.
+2. **Filipe:** obtain warehouse delivery-note/invoice required fields, line representation and expected WMS output. Friday October 30 is a proposed deadline only.
+3. **Vinnie/Ryan:** validate warehouse row completeness, repeated products, quantities/units and annotations; configure extraction/normalization only as needed by expected output.
+4. **Filipe + Vinnie/Ryan:** collect volumes/page mix for both cases, share results and comparable pricing; agree accuracy/completeness/processing-time criteria, reviewers and follow-on decision. Include Antonella for the POD workflow and Alexandre/relevant WMS owner. Friday/early-next-week review is proposed, not booked.
+5. **Filipe/Vinnie:** confirm POC agreement/security status and identify first deployment, business decision owner and funding path. Samples and POD requirements are received; no new request for those completed actions.
+
+[Latest unsent email](outputs/2026-10-28-filipe-next-steps-pod-requirements.md).
+
 ## October 28, 2026 update — current DSC actions
 
 **Completed/evidenced:** October 27 working session occurred; Filipe sent Case 1.zip and Case 2.zip that afternoon. Vinnie reports initial Parse pipelines and favorable table results on October 28. File delivery is verified; output quality is not independently measured. Redline delivery on October 22 is evidenced in the quoted email chain. These supersede the older pending statuses below. [Email source](sources/email/2026-10-27-filipe-files-received.md).

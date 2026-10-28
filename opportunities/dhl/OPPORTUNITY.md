@@ -1,5 +1,13 @@
 # DHL opportunity brief
 
+## October 28, 2026 — POD requirements received (1:04 PM ET)
+
+Filipe forwarded Antonella's clarification: split the supplied multi-document PDF at separator pages into variable-length POD packets, then extract the barcode ID from the first page of each packet. The barcode is approximately bottom left, independent of document name/type. DHL automation will match the ID to DocID and other TMS metadata. [E-DHL-20261028-POD](sources/email/2026-10-28-filipe-pod-requirements.md).
+
+This resolves the initial sample's POD identifier and split-rule question. It does not establish completed splitting/extraction, a PDF-return mechanism or downstream integration. Broader no-separator cases remain a separate possible extension. Warehouse fields/output, acceptance criteria, volumes, comparable pricing, agreement/security status and the buying decision remain open.
+
+The [revised owner-based next-steps email](outputs/2026-10-28-filipe-next-steps-pod-requirements.md) acknowledges received requirements and assigns implementation to Vinnie/Ryan. It proposes Friday October 30 for warehouse requirements and Friday/early next week for review; neither is agreed. Draft only; no email, calendar or CRM change. Earlier dated sections below remain historical.
+
 ## Current assessment — October 28, 2026
 
 **DHL Supply Chain:** initial sample sets are now received. Filipe's October 27 email supplies Case 1.zip and Case 2.zip and commits to obtaining the missing pieces. His quoted October 22 thread also evidences Reducto's delivery of POC redlines; customer acceptance/signature is not established. [E-DHL-20261027-FILES](sources/email/2026-10-27-filipe-files-received.md).
