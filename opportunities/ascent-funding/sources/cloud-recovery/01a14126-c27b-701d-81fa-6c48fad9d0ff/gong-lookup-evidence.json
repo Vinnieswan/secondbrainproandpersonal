@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "recoveredOn": "2026-10-28",
+  "coverage": "Five pre-existing failed Gong lookup calls from October 15, 2026. Tool inputs and call IDs were recovered from the chat-history read; error bodies were retained in this session's already-visible tool outputs. No new Gong requests were made during recovery. No meeting transcript or email content is present.",
+  "calls": [
+    {
+      "sourceProvider": "Gong MCP via Codex",
+      "sourceChatId": "01a14126-c27b-701d-81fa-6c48fad9d0ff",
+      "sourceTurnId": "01a14127-0951-7657-b248-859a5d4bbb8a",
+      "sourceToolCallId": "exec-389a24fe-909b-451f-8941-85176deb901b",
+      "eventWindow": {
+        "turnStartedAt": "2026-10-15T20:00:39.000Z",
+        "turnCompletedAt": "2026-10-15T20:01:00.000Z"
+      },
+      "tool": "gong.gong_search_entities",
+      "arguments": {
+        "requests": [
+          {
+            "entityType": "ACCOUNT",
+            "limit": 10,
+            "query": "Ascent Funding"
+          },
+          {
+            "entityType": "WORKSPACE"
+          }
+        ]
+      },
+      "recordedStatus": "failed",
+      "responseCoverage": "Complete text error response and structured error fields retained from the already-visible historical tool result. No call content was returned.",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "This feature is not enabled for your account."
+          }
+        ],
+        "structuredContent": {
+          "error_code": "INVALID_ARGUMENT"
+        },
+        "isError": true
+      }
+    },
+    {
+      "sourceProvider": "Gong MCP via Codex",
+      "sourceChatId": "01a14126-c27b-701d-81fa-6c48fad9d0ff",
+      "sourceTurnId": "01a14127-0951-7657-b248-859a5d4bbb8a",
+      "sourceToolCallId": "exec-269aee1b-f45a-4777-b7e7-0990bc00e35d",
+      "eventWindow": {
+        "turnStartedAt": "2026-10-15T20:00:39.000Z",
+        "turnCompletedAt": "2026-10-15T20:01:00.000Z"
+      },
+      "tool": "gong.ask_account",
+      "arguments": {
+        "crmAccount": "Ascent Funding",
+        "fromDateTime": "2025-10-15T00:00:00-04:00",
+        "includeSources": true,
+        "question": "Recap the single most recent call with Ascent Funding. Identify its date and title, summarize the main discussion, decisions, objections or open questions, and agreed next steps with owners and dates if stated. Use only that latest call as evidence, not emails or older calls.",
+        "toDateTime": "2026-10-15T23:59:59-04:00"
+      },
+      "recordedStatus": "failed",
+      "responseCoverage": "Complete text error response and structured error fields retained from the already-visible historical tool result. No call content was returned.",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "CRM_ENTITY_NOT_FOUND: Couldn't find a CRM ACCOUNT with the given id = Ascent Funding"
+          }
+        ],
+        "structuredContent": {
+          "error_code": "INVALID_ARGUMENT"
+        },
+        "isError": true
+      }
+    },
+    {
+      "sourceProvider": "Gong MCP via Codex",
+      "sourceChatId": "01a14126-c27b-701d-81fa-6c48fad9d0ff",
+      "sourceTurnId": "01a14162-afb1-7096-9cef-cb7102e2c030",
+      "sourceToolCallId": "exec-0a1564bb-a674-4cc5-982b-a10ef6c0f97d",
+      "eventWindow": {
+        "turnStartedAt": "2026-10-15T21:05:49.000Z",
+        "turnCompletedAt": "2026-10-15T21:06:25.000Z"
+      },
+      "tool": "gong.gong_search_entities",
+      "arguments": {
+        "requests": [
+          {
+            "entityType": "ACCOUNT",
+            "limit": 10,
+            "query": "Ascent"
+          },
+          {
+            "entityType": "WORKSPACE"
+          }
+        ]
+      },
+      "recordedStatus": "failed",
+      "responseCoverage": "Complete text error response and structured error fields retained from the already-visible historical tool result. No call content was returned.",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "This feature is not enabled for your account."
+          }
+        ],
+        "structuredContent": {
+          "error_code": "INVALID_ARGUMENT"
+        },
+        "isError": true
+      }
+    },
+    {
+      "sourceProvider": "Gong MCP via Codex",
+      "sourceChatId": "01a14126-c27b-701d-81fa-6c48fad9d0ff",
+      "sourceTurnId": "01a14162-afb1-7096-9cef-cb7102e2c030",
+      "sourceToolCallId": "exec-c08e5f13-a629-4f4f-9be8-3c86c866aa0b",
+      "eventWindow": {
+        "turnStartedAt": "2026-10-15T21:05:49.000Z",
+        "turnCompletedAt": "2026-10-15T21:06:25.000Z"
+      },
+      "tool": "gong.ask_account",
+      "arguments": {
+        "crmAccount": "Ascent Funding",
+        "fromDateTime": "2025-10-15T00:00:00-04:00",
+        "includeSources": true,
+        "question": "Recap only the single most recent call with this account: give the call date and title, key discussion points, decisions, concerns or open questions, and agreed next steps with owners and deadlines when stated. Base the recap only on that call, excluding emails and older calls, and cite the source call.",
+        "toDateTime": "2026-10-15T23:59:59-04:00"
+      },
+      "recordedStatus": "failed",
+      "responseCoverage": "Complete text error response and structured error fields retained from the already-visible historical tool result. No call content was returned.",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "CRM_ENTITY_NOT_FOUND: Couldn't find a CRM ACCOUNT with the given id = Ascent Funding"
+          }
+        ],
+        "structuredContent": {
+          "error_code": "INVALID_ARGUMENT"
+        },
+        "isError": true
+      }
+    },
+    {
+      "sourceProvider": "Gong MCP via Codex",
+      "sourceChatId": "01a14126-c27b-701d-81fa-6c48fad9d0ff",
+      "sourceTurnId": "01a14162-afb1-7096-9cef-cb7102e2c030",
+      "sourceToolCallId": "exec-05be0cb7-b531-4ede-9a23-daac79495f29",
+      "eventWindow": {
+        "turnStartedAt": "2026-10-15T21:05:49.000Z",
+        "turnCompletedAt": "2026-10-15T21:06:25.000Z"
+      },
+      "tool": "gong.ask_account",
+      "arguments": {
+        "crmAccount": "Ascent",
+        "fromDateTime": "2025-10-15T00:00:00-04:00",
+        "includeSources": true,
+        "question": "Recap only the single most recent call with this account: give the call date and title, key discussion points, decisions, concerns or open questions, and agreed next steps with owners and deadlines when stated. Base the recap only on that call, excluding emails and older calls, and cite the source call.",
+        "toDateTime": "2026-10-15T23:59:59-04:00"
+      },
+      "recordedStatus": "failed",
+      "responseCoverage": "Complete text error response and structured error fields retained from the already-visible historical tool result. No call content was returned.",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "CRM_AMBIGUOUS_ENTITY: Multiple CRM accounts found matching 'Ascent': [{\"crmId\":\"001fn00000edyx2AAA\",\"name\":\"Ascent\",\"lastActivity\":\"2026-10-15T14:00:09Z\"},{\"crmId\":\"001fn00000edyx3AAA\",\"name\":\"Ascent Global Logistics\",\"lastActivity\":null},{\"crmId\":\"001fn00000edyx4AAA\",\"name\":\"Ascent Software Group\",\"lastActivity\":null},{\"crmId\":\"001fn00000ee3T6AAI\",\"name\":\"Ascentis\",\"lastActivity\":null},{\"crmId\":\"001fn00000edyx5AAA\",\"name\":\"Ascentra Credit Union\",\"lastActivity\":null},{\"crmId\":\"001fn00000ee3T7AAI\",\"name\":\"Ascentt\",\"lastActivity\":null},{\"crmId\":\"001fn00000ee4zoAAA\",\"name\":\"Gradient Ascent\",\"lastActivity\":null},{\"crmId\":\"001fn00000ee4zpAAA\",\"name\":\"Gradient Ascent Labs\",\"lastActivity\":null},{\"crmId\":\"001fn00000ee2P5AAI\",\"name\":\"The Ascent Group\",\"lastActivity\":null}]. Ask the user which one they mean, then re-call with the chosen crmId."
+          }
+        ],
+        "structuredContent": {
+          "error_code": "INVALID_ARGUMENT"
+        },
+        "isError": true
+      }
+    }
+  ],
+  "exportedAt": "2026-10-28T15:17:44.181Z"
+}

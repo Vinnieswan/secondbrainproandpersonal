@@ -1,0 +1,64 @@
+<!-- Provider: Granola get_meetings; retrieved 2026-10-28T15:16:15.799Z; meeting notes and AI-generated summary, NOT a transcript. Attachments excluded. Source: https://notes.granola.ai/d/83e8f054-4069-4064-ac7b-3d23edcea7f2 -->
+<meeting id="83e8f054-4069-4064-ac7b-3d23edcea7f2" title="Revantage &lt;&gt; Reducto" date="Sep 9, 2026 12:00 PM EDT" meeting_at="2026-09-09T12:00:00.000-04:00" created_at="2026-09-09T12:00:07.047-04:00" updated_at="2026-09-09T13:01:28.534-04:00" url="https://notes.granola.ai/d/83e8f054-4069-4064-ac7b-3d23edcea7f2">
+  <known_participants>
+  Vinnie Vaswani (note creator) from Reducto (vinnie@reducto.ai), Kimani Mbugua (kimani.mbugua@revantage.eu), James (james@reducto.ai), Edward Wiener from Revantage, A Blackstone Portfolio Company (ewiener@revantage.com), Tvigilante (tvigilante@revantage.com)
+  </known_participants>
+    <folders />
+  <private_notes>
+shared services for RE portfolio 
+
+Utility bills 
+
+second pass after it goes through openAI , some of databricks AI function
+
+time is not of the essence 
+
+on the databricks precision mode is the accuracy alleged quite high 
+
+just starting there is accuracy 
+
+there is extraction a goodl 10
+</private_notes>
+  <summary>
+# Revantage Background
+
+- Shared services provider for Blackstone’s real estate portfolio
+  - \~60 portfolio companies across the Blackstone real estate arm
+  - Primary cloud stack: Azure and Databricks; some AWS
+- Edward: Principal Engineer, 5 years at Revantage, leads AI engineering
+- Kimani: works across engineering, architecture, and AI with Edward
+
+# Document Extraction Use Cases
+
+- Utility bills are the primary use case, at scale across portfolio companies
+  - Bills can run up to 80 pages, covering entire communities (not residential-scale)
+  - Some bills in European languages (Danish, Dutch), currently handled via GPT-5
+- Current pipeline: PDFs converted to images, sent to Azure OpenAI, then a second LLM-as-judge pass
+  - \~10%+ error rate, hence the second pass
+  - Also evaluating Databricks ParseDocument and AIExtract (precision mode, accuracy “alleged” \~90-95%)
+- Batch processing used where possible (utility bills are monthly, latency not critical)
+  - Batch gives \~50% discount on GPT costs; time-sensitivity varies by use case
+- Downstream destination: primarily Databricks, feeding internal dashboards (e.g. Genie spaces) used by portfolio companies
+
+# Key Concerns and Questions
+
+- Data residency: top priority given UK/European operations
+  - Confirmed: zero data retention policy; deletion endpoint available for immediate post-processing deletion
+  - Hybrid VPC deployment supported on Azure (data stays in their infrastructure, inferencing via Reducto API)
+- Pricing: list price 1 cent/page (parse), 2 cents/page (extraction)
+  - GPT-5 estimated at 4-5 cents/page; batch pricing available on Reducto side too (\~20% reduction)
+- Build vs. buy framing from Kimani: would this eliminate undifferentiated work and free engineers for higher-value tasks?
+- Cost pressure: not a direct mandate, but clear directive to avoid overspending on AI tooling
+- Multilingual support confirmed (R1 model handles European languages, handwriting, images)
+
+# Next Steps
+
+- **Send recap email and attach NDA to Edward and Kimani** (Vinnie)
+
+  They need to check internally on compliance and data sensitivity before sharing sample documents.
+- **Reconvene next week once Revantage confirms NDA and document sharing approach**
+
+  Edward to check with sustainability team; goal is to share complex utility bills for a pre-POC pipeline build.
+</summary>
+</meeting>
+
