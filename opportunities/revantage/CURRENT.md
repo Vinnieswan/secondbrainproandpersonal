@@ -30,3 +30,9 @@ I’d be happy to compare notes on what we’re seeing work across our customers
 ## Next update
 
 Read the latest dated account materials and evidence, reconcile changes, then maintain the current status, decisions, open questions and next steps here. Preserve supporting emails and full available meeting transcripts separately.
+
+## October 28, 2026 — follow-up draft
+
+- Prepared an [unsent nudge to Edward](deliverables/2026-10-28-edward-follow-up-nudge.md) asking whether testing has started, offering schema/output review with Ryan, and proposing a 30-minute discussion later this week.
+- Testing progress and whether prior guidance was sent remain unconfirmed. No customer communication sent.
+- [Dated session record](transcripts/codex/2026-10-28-follow-up-nudge-session.md).
