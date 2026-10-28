@@ -1,0 +1,90 @@
+{
+  "provenance": {
+    "provider": "Circleback",
+    "source_id": "OTp66Iu3RJNRFioEsWLzg",
+    "original_path": null,
+    "original_location": "readmeetings",
+    "event_time": "2026-09-23T19:30:26.016Z",
+    "retrieved_at": "2026-10-28T15:10:39Z",
+    "coverage": "Full returned meeting notes and metadata, not a verbatim transcript; signed recording and meeting-access URLs excluded. Action-item statuses are provider snapshots and can be stale."
+  },
+  "meeting": {
+    "id": "OTp66Iu3RJNRFioEsWLzg",
+    "name": "Reducto<>Ascent Funding ",
+    "createdAt": "2026-09-23T19:30:26.016Z",
+    "duration": 1942.6,
+    "notes": "#### Overview\n* Reducto demoed transcript, bank statement, and W-2 extraction pipelines built from docs Ascent sent over — Chris thinks it looks good and wants to move forward\n* Transcripts are the internal business case hurdle at Ascent — there's been longstanding pushback that technology can't handle the variability, so getting transcripts right is the key to unlocking the broader deal\n* Chris's path to a decision: InfoSec review (meeting already scheduled for **September 24th**), budget review, and a separate conversation with Garrett on testing scope\n* Vinnie will draft success criteria (targeting **95%+** accuracy with exceptions routed to a human) for Chris to review\n* Atlas wasn't fully demoed due to time — Chris and Garrett will cover it in their Monday conversation\n\n#### How Ascent found Reducto\n* Garrett met Reducto's team (Nikhil) at the AI4 conference in Las Vegas, spent about an hour hands-on with the product, and brought it back to the org\n* Garrett passed the product evaluation to Chris, Ascent's VP of Operations, who owns underwriting and document flows\n\n#### Document authenticity and fraud flags\n* Chris wants the ability to flag potentially fraudulent or low-quality documents — e.g. screenshots vs. actual scans, off-brand fonts on social security cards\n* Josh confirmed Reducto has handled similar cases before, like detecting hidden white text in documents\n* Chris asked whether a predetermined list of bad-actor SSNs or known fraud signals could be fed into the system as rules — Josh said it's possible if the flags are predefined\n* Ascent currently rejects phone screenshots of documents, though Chris acknowledged this is a policy they haven't updated to match current technology\n\n#### Transcript extraction demo\n* Vinnie walked through pipelines built on Ascent's sample docs, pulling school, academic level, major, credit hours by term, and GPA across transcripts from multiple universities\n* The schema handled heterogeneous formats — including one transcript with no school name listed — without needing separate templates per institution\n* Vinnie noted this wasn't a particularly complex schema to build, and that the same pipeline handles all transcript formats\n\n#### Bank statement and W-2 extraction\n* The bank statement pipeline extracted statement dates, name, address, beginning and ending balance, deposits (**$2,553.87**), and withdrawals (**$2,114.21**) from a Chase checking statement\n* Chris wants deposit type broken out, not just the deposit total — the sample doc didn't include that detail, so it wasn't captured\n* W-2 extraction is straightforward given the structured format — Chris and Garrett aren't concerned about W-2s or pay stubs\n\n#### Document types in scope\n* Basic income docs (pay stubs, bank statements, W-2s) are the largest volume — Ascent reviewed **24,000–30,000+** of these in the prior academic year, all manually\n* Complex income docs include tax documents and 1099s\n* Identity docs include passports, permanent residence documents, and driver's licenses — Chris thinks these will take more time to get comfortable with\n* Transcripts are the smallest volume bucket but the biggest internal fight\n\n#### Transcripts as the internal business case hurdle\n* The core pushback internally is that no technology can reliably parse transcripts given how varied they are across institutions — this belief has blocked adoption before\n* Chris and Garrett's view: if Reducto can demonstrate strong accuracy on a meaningful sample of transcripts, it removes the main objection and makes the broader adoption conversation much easier\n* Garrett suggested sending the last **~1,000** transcripts Ascent processed to validate results at scale\n\n#### Testing plan and success criteria\n* Vinnie suggested narrowing the test to transcripts and identity documents rather than running **10** separate pipelines, to keep resource allocation manageable\n* Vinnie will draft success criteria — his starting point is **95%+** accuracy with exceptions automatically routed to a human reviewer\n* Chris's version of success: high accuracy, a clear exception-routing process so edge cases still go to a human, and a sampling process to validate the system over time\n* Chris and Garrett will align separately on what additional testing they need before coming back to Reducto\n\n#### Atlas underwriting workflow and InfoSec next steps\n* Vinnie briefly showed Atlas using a commercial loan underwriting workflow — ingesting a packet of documents, classifying them, extracting key values, running underwriting calculations, and drafting a cited credit memo — as a preview of what a student loan version could look like\n* Chris ran out of time before the full demo; he and Garrett will cover Atlas in their Monday conversation\n* Chris has already submitted Reducto through Ascent's InfoSec process and has a meeting on **September 24th** — he expects an update shortly after\n* After InfoSec clears, Chris will do a quick budget review to confirm what spend he's reallocating to bring Reducto in",
+    "attendees": [
+      {
+        "name": "Vinnie Vaswani",
+        "email": "vinnie@reducto.ai"
+      },
+      {
+        "name": "Josh Rosenblum",
+        "email": "josh.rosenblum@reducto.ai"
+      },
+      {
+        "name": "Garrett Galley",
+        "email": "ggalley@ascentfunding.com"
+      },
+      {
+        "name": "Landon Anderton",
+        "email": "landerton@ascentfunding.com"
+      },
+      {
+        "name": "Chris Boynton",
+        "email": "chris.boynton@ascentfunding.com"
+      },
+      {
+        "name": "Reducto",
+        "email": null
+      }
+    ],
+    "actionItems": [
+      {
+        "id": 28052257,
+        "title": "Connect with Garrett on Monday to align on testing plan",
+        "description": "Align on what additional transcript testing is needed to build the internal business case before re-engaging Reducto.",
+        "assignee": {
+          "name": "Chris Boynton",
+          "email": "chris.boynton@ascentfunding.com"
+        },
+        "status": "PENDING"
+      },
+      {
+        "id": 28052258,
+        "title": "Push InfoSec review forward and update Vinnie on outcome",
+        "description": "Has an InfoSec meeting on Thursday (Sep 24) and will update Vinnie after.",
+        "assignee": {
+          "name": "Chris Boynton",
+          "email": "chris.boynton@ascentfunding.com"
+        },
+        "status": "PENDING"
+      },
+      {
+        "id": 28052259,
+        "title": "Share transcript pipeline access with Ascent team",
+        "description": "Give Chris and Garrett access to the transcript pipelines built from the sample documents so they can run additional tests.",
+        "assignee": {
+          "name": "Vinnie Vaswani",
+          "email": "vinnie@reducto.ai"
+        },
+        "status": "PENDING"
+      },
+      {
+        "id": 28052260,
+        "title": "Draft success criteria doc for Ascent transcript testing",
+        "description": "Draft what 95%+ accuracy and exception routing would look like for Ascent's transcript use case, as a starting point for Chris to react to.",
+        "assignee": {
+          "name": "Vinnie Vaswani",
+          "email": "vinnie@reducto.ai"
+        },
+        "status": "PENDING"
+      }
+    ],
+    "insights": {},
+    "tags": [],
+    "url": "[signed or credential-bearing URL omitted]",
+    "icalUid": "1r05iefr7fu4ibodm9v02orooj@google.com"
+  }
+}
