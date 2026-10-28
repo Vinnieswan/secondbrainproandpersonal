@@ -1,5 +1,18 @@
 # DHL next steps
 
+## October 28, 2026 update — current DSC actions
+
+**Completed/evidenced:** October 27 working session occurred; Filipe sent Case 1.zip and Case 2.zip that afternoon. Vinnie reports initial Parse pipelines and favorable table results on October 28. File delivery is verified; output quality is not independently measured. Redline delivery on October 22 is evidenced in the quoted email chain. These supersede the older pending statuses below. [Email source](sources/email/2026-10-27-filipe-files-received.md).
+
+1. **Filipe/business:** forward the earlier must-have/good-to-have requirements and expected-output examples; confirm POD identifiers/naming conventions and warehouse fields, quantities/units and line representation. October 29/30 is proposed in the unsent draft, not an agreed deadline.
+2. **Vinnie/Ryan:** validate delivery-level Split separately from Parse quality; confirm every required warehouse row is preserved, including repeated products; evaluate output shape for WMS, normalization and exception handling. Use representative and harder/unseen samples when available.
+3. **Joint:** agree separate pass/fail criteria, reviewer/acceptance owners and a result-review date. Friday October 30 or early next week is proposed, not booked; retain Alexandre and Ryan on the thread and invite the operations/WMS owner if available.
+4. **Vinnie/Ryan + Filipe:** collect volume/page-mix assumptions and prepare a total-cost comparison for both cases. Avoid treating the all-in incumbent benchmark as a pure vendor API rate or promising irrelevant pages are free.
+5. **Vinnie/Filipe:** identify first deployment operation, budget/decision owner, funding path and next step after a successful evaluation.
+6. **Legal/security:** confirm POC redline acceptance/signature and questionnaire-review status; check whether the revised scope outline remains outstanding. Questionnaire/redlines were sent; do not request completed sample delivery again or resend documents blindly.
+
+[Suggested email and detailed internal checklist](outputs/2026-10-28-filipe-follow-up-draft.md). Draft only; no email, Gmail-draft, calendar or CRM change made. Older dated sections below remain historical; DGF actions are not refreshed here.
+
 **As of 22 October 2026.** Supersedes older pre-call/draft statuses. New source IDs resolve in [the October 22 register](research/2026-10-22/SOURCES.md); older IDs in [SOURCES.md](SOURCES.md). This research request authorizes no external actions.
 
 ## Completed or specifically evidenced

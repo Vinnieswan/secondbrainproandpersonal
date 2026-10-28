@@ -1,5 +1,13 @@
 # DHL — workspace context
 
+## October 28, 2026 — samples received; follow-up draft
+
+- **Confirmed:** Filipe sent Case 1.zip and Case 2.zip on October 27 at 12:55 PM ET and said missing details would follow. [Original email](sources/email/2026-10-27-filipe-files-received.md).
+- **User-reported progress:** Vinnie says initial parsing pipelines are built and table results look strong. This session did not inspect outputs or establish measured acceptance, completed POD splitting or WMS-ready integration.
+- **Next:** obtain POD identifiers/naming rules and warehouse must-have fields plus example outputs; validate splitting/row completeness; agree separate acceptance criteria and owners; prepare pricing with volume assumptions; confirm agreement/security status and the next buying decision.
+- [Suggested follow-up and internal action list](outputs/2026-10-28-filipe-follow-up-draft.md) is **unsent**. Proposed requirements deadline October 29/30 and proposed Friday/early-next-week meeting are not customer commitments.
+- DGF/iCAP remains distinct. This supersedes older DSC sample-delivery-pending statements, not unrelated historical facts.
+
 [Recovered cloud work and original deliverables](RECOVERED-WORK.md)
 
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.

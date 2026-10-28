@@ -1,5 +1,17 @@
 # DHL opportunity brief
 
+## Current assessment — October 28, 2026
+
+**DHL Supply Chain:** initial sample sets are now received. Filipe's October 27 email supplies Case 1.zip and Case 2.zip and commits to obtaining the missing pieces. His quoted October 22 thread also evidences Reducto's delivery of POC redlines; customer acceptance/signature is not established. [E-DHL-20261027-FILES](sources/email/2026-10-27-filipe-files-received.md).
+
+Vinnie reports on October 28 that parsing pipelines were created and initial table results look strong. This is seller-reported progress, not an independently scored benchmark, a validated Split result or a WMS integration result. Required identifiers, schema/expected output, row completeness, exception handling and measurable acceptance remain to be agreed for the two separate DSC workflows.
+
+The October 27 call establishes POD cost sensitivity and warehouse silent-row-omission concerns. Filipe needs tailored prices for both cases; 4–8 cents/page is an all-in comparison range with unconfirmed currency/scope. NDA was confirmed signed; agreement was with DHL legal. See [full preserved transcript](sources/cloud-recovery/01a17e78-8e9b-7305-a33d-e361e90ab0fd/files/transcripts/meetings/2026-10-27-dhl-pod-working-session.md).
+
+**Next decision:** align expected outputs and acceptance owners, validate representative/harder samples, present comparable pricing using volume assumptions, and identify the first deploying operation, budget approver and post-evaluation decision. [Draft follow-up and remaining actions](outputs/2026-10-28-filipe-follow-up-draft.md). Email remains unsent; no CRM or calendar mutation occurred in this drafting task.
+
+This dated update supersedes conflicting DSC sample-delivery, meeting-pending and redline-delivery statements below. Older sections retain their original dates; DGF/iCAP evidence and qualification remain separate.
+
 ## Current assessment — 22 October 2026
 
 **DSC:** customer-backed evaluation planning for POD splitting/indexing and complex inbound delivery-note/invoice extraction. Filipe coordinates; Alexandre executes; Kristin sponsors platform/configuration evaluation; Ryan supports Reducto. The current test is explicitly **composable APIs only**. Atlas's rules, review and broader workflow are a separate potential assessment, not agreed pilot scope. RFQ remains deferred. [N01–N03/N08](research/2026-10-22/SOURCES.md)
