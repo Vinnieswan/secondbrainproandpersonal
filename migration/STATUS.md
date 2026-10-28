@@ -5,7 +5,7 @@ Updated October 28, 2026. The user selected GitHub / Codex Cloud and approved pr
 ## Recovered locally
 
 - 1,254 source files across 56 opportunity and shared-work folders.
-- 157 conversation coverage records, including 154 with recovered user-facing messages. Three histories returned no readable messages; see conversation-coverage.json.
+- 158 conversation coverage records, including 156 with recovered user-facing messages. The Conduent history has now been recovered through app pagination; two original histories remain empty. See transcript-index.json and the initial conversation-coverage.json.
 - Retrieved email/meeting/source context from 18 locally recorded chats, plus original evidence already saved in project folders.
 - Three custom sales skills and the opportunity-persistence skill under `.agents/skills/`.
 - All 192 members of the excluded 491 MB archive verified against preserved expanded files. No archive member is missing.
@@ -22,10 +22,14 @@ The initial 1,881-file workspace commit `62e508d1ee7c16ceb3f52399f95a4535ad81b2a
 
 The active `Sync Reducto opportunity workspace` heartbeat checks every 30 minutes while this Mac and Codex are available. Root instructions request an immediate sync after substantive account work. The sync script passed isolated tests covering initial upload, preservation of independent concurrent edits, safe conflict handling and blocking public destinations.
 
-Recovery requests were accepted by 27 existing cloud opportunity chats. Their results are being collected in per-chat subfolders under each opportunity's `sources/cloud-recovery/`. An accepted request is not proof of recovered files; see [cloud recovery progress](CLOUD-RECOVERY.md) and cloud-recovery-status.json as results arrive. Recovered briefs and deliverables are linked from each account's INDEX.md and RECOVERED-WORK.md.
+All 27 accepted cloud recovery requests are complete and their uploaded paths are verified in per-chat subfolders under each opportunity's `sources/cloud-recovery/`. See [cloud recovery progress](CLOUD-RECOVERY.md) and cloud-recovery-status.json for the verified inventory. Recovered briefs and deliverables are linked from each account's INDEX.md and RECOVERED-WORK.md.
 
 Original folders are retained in backups when linked to the new workspace. Source and saved file hashes are recorded in file-manifest.json. Credential-like tokens were redacted from exported text while originals remained unchanged.
 
 ## Evidence handling
 
 Imports preserve provenance and may be stale or misfiled. A legacy Jane Street source folder contains Hexaware research. Resolve account identity and document dates before updating a current deal brief. Do not infer current opportunity facts from folder labels or an old conversation alone.
+
+## Oversized migration turns
+
+The first heartbeat captured newly completed histories and the Hexaware follow-up, preserving existing exports. Wiley (`01a11d2e-bc92-7165-8dcf-35dbb7df40ec`) and Elevance (`01a1643b-5637-7349-b413-3b2e91ec10df`) have migration turns too large for read_thread even with one turn requested. Their earlier recovery snapshots and final completion messages are retained; intervening migration commentary is not fully available. This does not invalidate the 27 verified file recoveries. Per-chat coverage and local checkpoints distinguish these partial histories from complete captures.

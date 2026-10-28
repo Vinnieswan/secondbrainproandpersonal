@@ -22,3 +22,11 @@ Please draft a follow‑up that expresses excitement, outlines our next steps, a
 ## Next update
 
 Read the latest dated account materials and evidence, reconcile changes, then maintain the current status, decisions, open questions and next steps here. Preserve supporting emails and full available meeting transcripts separately.
+
+## October 28, 2026 — Python workflow follow-up
+
+Abhi shared Python SDK support and mortgage workflow definitions in the October 27 email (October 28 UTC). Vinnie’s revised follow-up was sent October 28 at 11:23 a.m. Eastern, asking the team to test against expected mortgage-rule outcomes and reconnect Friday or next Tuesday. Customer validation, repeatability, setup confirmation, and a meeting time remain open. The seller’s confidence does not establish validated customer outcomes.
+
+- [Saved draft and open actions](outputs/2026-10-28-abhi-python-workflow-follow-up.md)
+- [Email bodies and provenance](sources/email/2026-10-28-atlas-feedback-thread.md)
+- [Draft Hexaware email follow-up — conversation](transcripts/codex/01a1830e-4206-71b5-b81f-357b5b4fb0c1.md)

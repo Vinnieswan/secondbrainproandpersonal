@@ -1,0 +1,359 @@
+{
+  "provider": "Gmail",
+  "thread_id": "1a161c2f5b11ff2a",
+  "source_url": "https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a161c2f5b11ff2a",
+  "retrieved_at": "2026-10-28T15:48:24.735Z",
+  "coverage": {
+    "requested_max_messages": 25,
+    "returned_messages": 7,
+    "description": "All messages returned by read_email_thread; complete returned plain-text bodies, with credential-sharing and signed access URLs redacted. Attachments and externally linked files were not downloaded. Draft and sent labels are preserved.",
+    "has_more_known": false
+  },
+  "messages": [
+    {
+      "id": "1a161c455d302167",
+      "thread_id": "1a161c2f5b11ff2a",
+      "labels": [
+        "SENT"
+      ],
+      "event_at": "2026-10-22T04:00:19.000Z",
+      "headers": [
+        {
+          "name": "Date",
+          "value": "Thu, 22 Oct 2026 00:00:19 -0400"
+        },
+        {
+          "name": "Message-ID",
+          "value": "<CALt5Qpo3D_TY31+45UOcHH5kiOceeO0n1wSTPtHbVrX7gUD0=g@mail.gmail.com>"
+        },
+        {
+          "name": "Subject",
+          "value": "Atlas feedback and next steps"
+        },
+        {
+          "name": "From",
+          "value": "Vinnie Vaswani <vinnie@reducto.ai>"
+        },
+        {
+          "name": "To",
+          "value": "Santhosh Viswanathan <santhoshv@hexaware.com>, Harshit Maurya <harshitm3@hexaware.com>, Deepika Dey <deepikad1@hexaware.com>"
+        },
+        {
+          "name": "Cc",
+          "value": "Abhi Arya <abhi@reducto.ai>, Ryan Clymer <ryan.clymer@reducto.ai>"
+        }
+      ],
+      "bodies": [
+        {
+          "mime_type": "text/plain",
+          "text": "Hi Santhosh and Harshit,\r\n\r\nThank you for the detailed testing and candid feedback. It’s encouraging to\r\nhear that extraction quality meets your standards. You also made the\r\npriorities clear: accurate business-rule outcomes, consistency across\r\nrepeated runs, and an easier way to review the results.\r\n\r\nI apologize for the delay in getting API access to you. Our engineering\r\nteam has been reworking the implementation to deliver a significantly\r\nimproved experience, and we’ve just completed the capability for headless\r\nworkflow creation. I’m excited about what this enables for your team.\r\n\r\nI met with Abhi, one of our FDEs, to coordinate the handoff, and he’ll\r\nprovide API access shortly.\r\n\r\nFrom here, our next steps are to:\r\n\r\n   - *Review the existing workflow:* Ryan and Abhi will investigate the\r\n   inconsistent outcomes using the five packages already uploaded to your\r\n   instance.\r\n   - *Validate the results:* compare the rule outputs against your expected\r\n   outcomes and repeat runs to check both accuracy and consistency.\r\n   - *Provide hands-on guidance:* arrange a working session covering\r\n   workflow configuration, prompting best practices, and accessing the\r\n   rule-level results you need.\r\n\r\nPlease share the expected rule outcomes when you’re able, and we’ll confirm\r\nreceipt.\r\n\r\nWe appreciate the time your team has invested and are excited to build on\r\nthis feedback together.\r\n\r\nBest,\r\nVinnie\r\n"
+        }
+      ],
+      "attachments": []
+    },
+    {
+      "id": "1a16268a7b74c1d0",
+      "thread_id": "1a161c2f5b11ff2a",
+      "labels": [
+        "IMPORTANT",
+        "CATEGORY_PERSONAL",
+        "INBOX"
+      ],
+      "event_at": "2026-10-22T06:59:36.000Z",
+      "headers": [
+        {
+          "name": "References",
+          "value": "<CALt5Qpo3D_TY31+45UOcHH5kiOceeO0n1wSTPtHbVrX7gUD0=g@mail.gmail.com>"
+        },
+        {
+          "name": "In-Reply-To",
+          "value": "<CALt5Qpo3D_TY31+45UOcHH5kiOceeO0n1wSTPtHbVrX7gUD0=g@mail.gmail.com>"
+        },
+        {
+          "name": "From",
+          "value": "Abhi Arya <abhi@reducto.ai>"
+        },
+        {
+          "name": "Date",
+          "value": "Wed, 21 Oct 2026 23:59:36 -0700"
+        },
+        {
+          "name": "Message-ID",
+          "value": "<CAEyGuVdRfvof3D7Cz1dFQ2ZtF8HMpeHF-JSMGdASiMg0TNpcwQ@mail.gmail.com>"
+        },
+        {
+          "name": "Subject",
+          "value": "Re: Atlas feedback and next steps"
+        },
+        {
+          "name": "To",
+          "value": "Vinnie Vaswani <vinnie@reducto.ai>"
+        },
+        {
+          "name": "Cc",
+          "value": "Santhosh Viswanathan <santhoshv@hexaware.com>, Harshit Maurya <harshitm3@hexaware.com>, Deepika Dey <deepikad1@hexaware.com>, Ryan Clymer <ryan.clymer@reducto.ai>"
+        }
+      ],
+      "bodies": [
+        {
+          "mime_type": "text/plain",
+          "text": "Hi Santhosh and Harshit,\r\n\r\nThank you for your patience while we improved the API experience.\r\n\r\nThe Atlas API lets you define and run document workflows from code. Using\r\nour TypeScript SDK, you can use code to define steps from Reducto\r\nendpoints, business logic, agents, and human review. You can then publish\r\nthe workflow, submit documents, and retrieve the results through the Atlas\r\nAPI.\r\n\r\nTo get started:\r\n\r\n   1.\r\n\r\n   *Open the docs\r\n   <https://a1f40b41.streak-link.com/DFfNhHHoqMXxPWTvngudoe3K/https%3A%2F%2Fatlas-api-internal.reducto.ai%2F>.*\r\n   You should sign in with your existing Reducto account and authorize with\r\n   the *Hexaware* organization.\r\n   2.\r\n\r\n   *Follow the SDK setup guide\r\n   <https://a1f40b41.streak-link.com/DFfNhHH5OWRFmmpqpQLBQRbx/https%3A%2F%2Fatlas-api-internal.reducto.ai%2Fdocs%2Fquickstart%23prerequisites>.*\r\n   The SDK is a private NPM package, and the installation token mentioned in\r\n   the docs can be found here at this secure link: Installation Token\r\n   <[REDACTED ACCESS LINK]>.\r\n   This link can be opened 10 times or up to 1 week from now, and the token\r\n   itself will expire after 30 days.\r\n   3.\r\n\r\n   *Create a Reducto API Key.* The API authenticates using your Reducto API\r\n   Key, and you can make a new one at: https://studio.reducto.ai/api-keys\r\n   4.\r\n\r\n   *View the examples\r\n   <https://a1f40b41.streak-link.com/DFfNhHLX1-QKQdPz4QZAAnv0/https%3A%2F%2Fatlas-api-internal.reducto.ai%2Fexamples>.*\r\n   Each example includes the workflow steps, SDK code, and a way to try it\r\n   with a document. These cover extraction, human review, and agent-based\r\n   processing. They should be a good starting point for building your own\r\n   workflows.\r\n\r\nOnce you've run a workflow, you can put the API Key from Step 3 into\r\nthe Results\r\nbrowser\r\n<https://a1f40b41.streak-link.com/DFfNhHLVFVGI6yBl6wQEwwFt/https%3A%2F%2Fatlas-api-internal.reducto.ai%2Fbrowse>\r\nto\r\nview outputs, inspect source citations, and complete pending reviews.\r\nPlease note that the *API is currently in beta*. We'll keep you notified of\r\nany changes, and please let us know if you run into any issues.\r\n\r\nLooking forward to hearing your feedback and am happy to answer any\r\nquestions here or on a call!\r\n\r\nBest regards,\r\nAbhi\r\n\r\nOn Wed, Oct 21, 2026 at 9:00 PM Vinnie Vaswani <vinnie@reducto.ai> wrote:\r\n\r\n> Hi Santhosh and Harshit,\r\n>\r\n> Thank you for the detailed testing and candid feedback. It’s encouraging\r\n> to hear that extraction quality meets your standards. You also made the\r\n> priorities clear: accurate business-rule outcomes, consistency across\r\n> repeated runs, and an easier way to review the results.\r\n>\r\n> I apologize for the delay in getting API access to you. Our engineering\r\n> team has been reworking the implementation to deliver a significantly\r\n> improved experience, and we’ve just completed the capability for headless\r\n> workflow creation. I’m excited about what this enables for your team.\r\n>\r\n> I met with Abhi, one of our FDEs, to coordinate the handoff, and he’ll\r\n> provide API access shortly.\r\n>\r\n> From here, our next steps are to:\r\n>\r\n>    - *Review the existing workflow:* Ryan and Abhi will investigate the\r\n>    inconsistent outcomes using the five packages already uploaded to your\r\n>    instance.\r\n>    - *Validate the results:* compare the rule outputs against your\r\n>    expected outcomes and repeat runs to check both accuracy and consistency.\r\n>    - *Provide hands-on guidance:* arrange a working session covering\r\n>    workflow configuration, prompting best practices, and accessing the\r\n>    rule-level results you need.\r\n>\r\n> Please share the expected rule outcomes when you’re able, and we’ll\r\n> confirm receipt.\r\n>\r\n> We appreciate the time your team has invested and are excited to build on\r\n> this feedback together.\r\n>\r\n> Best,\r\n> Vinnie\r\n>\r\n\r\n\r\n-- \r\nAbhi Arya\r\nEngineering @ Reducto\r\n<https://a1f40b41.streak-link.com/DFfNhHLWFvJj_UwiPAtzSTgL/https%3A%2F%2Freducto.ai>\r\n\r\nᐧ\r\n"
+        }
+      ],
+      "attachments": []
+    },
+    {
+      "id": "1a175ededb17d8dc",
+      "thread_id": "1a161c2f5b11ff2a",
+      "labels": [
+        "SENT"
+      ],
+      "event_at": "2026-10-26T01:58:09.000Z",
+      "headers": [
+        {
+          "name": "Date",
+          "value": "Sun, 25 Oct 2026 21:58:09 -0400"
+        },
+        {
+          "name": "References",
+          "value": "<CALt5Qpo3D_TY31+45UOcHH5kiOceeO0n1wSTPtHbVrX7gUD0=g@mail.gmail.com> <CAEyGuVdRfvof3D7Cz1dFQ2ZtF8HMpeHF-JSMGdASiMg0TNpcwQ@mail.gmail.com>"
+        },
+        {
+          "name": "In-Reply-To",
+          "value": "<CAEyGuVdRfvof3D7Cz1dFQ2ZtF8HMpeHF-JSMGdASiMg0TNpcwQ@mail.gmail.com>"
+        },
+        {
+          "name": "Message-ID",
+          "value": "<CALt5QprxiwAPFJJHuMY7b6Z87X8_26-6ptBS=ADYVX03MRN3ow@mail.gmail.com>"
+        },
+        {
+          "name": "Subject",
+          "value": "Re: Atlas feedback and next steps"
+        },
+        {
+          "name": "From",
+          "value": "Vinnie Vaswani <vinnie@reducto.ai>"
+        },
+        {
+          "name": "To",
+          "value": "Abhi Arya <abhi@reducto.ai>"
+        },
+        {
+          "name": "Cc",
+          "value": "Santhosh Viswanathan <santhoshv@hexaware.com>, Harshit Maurya <harshitm3@hexaware.com>, Deepika Dey <deepikad1@hexaware.com>, Ryan Clymer <ryan.clymer@reducto.ai>"
+        }
+      ],
+      "bodies": [
+        {
+          "mime_type": "text/plain",
+          "text": "Hi Santosh and Team,\r\n\r\nHave you had a chance to try the API? Please let us know if you’ve\r\nencountered any setup or integration blockers.\r\n\r\nAbhi has been testing your workflow, and we have some encouraging results\r\nto share. He’ll follow up with the results and code to create the workflow\r\nthrough the API.\r\n\r\nOnce you’ve had a chance to review those, let’s reconnect later next week\r\nfor a hands-on session with Abhi. We can walk through the code, review the\r\nrule outcomes against your expected results, and address any remaining\r\nquestions.\r\n\r\nI’m excited about the progress and looking forward to helping your team\r\nachieve the consistent results you need.\r\n\r\nBest,\r\nVinnie\r\n\r\nOn Thu, Oct 22, 2026 at 2:59 AM Abhi Arya <abhi@reducto.ai> wrote:\r\n\r\n> Hi Santhosh and Harshit,\r\n>\r\n> Thank you for your patience while we improved the API experience.\r\n>\r\n> The Atlas API lets you define and run document workflows from code. Using\r\n> our TypeScript SDK, you can use code to define steps from Reducto\r\n> endpoints, business logic, agents, and human review. You can then publish\r\n> the workflow, submit documents, and retrieve the results through the Atlas\r\n> API.\r\n>\r\n> To get started:\r\n>\r\n>    1.\r\n>\r\n>    *Open the docs\r\n>    <https://a1f40b41.streak-link.com/DFfNhHHoqMXxPWTvngudoe3K/https%3A%2F%2Fatlas-api-internal.reducto.ai%2F>.*\r\n>    You should sign in with your existing Reducto account and authorize with\r\n>    the *Hexaware* organization.\r\n>    2.\r\n>\r\n>    *Follow the SDK setup guide\r\n>    <https://a1f40b41.streak-link.com/DFfNhHH5OWRFmmpqpQLBQRbx/https%3A%2F%2Fatlas-api-internal.reducto.ai%2Fdocs%2Fquickstart%23prerequisites>.*\r\n>    The SDK is a private NPM package, and the installation token mentioned in\r\n>    the docs can be found here at this secure link: Installation Token\r\n>    <[REDACTED ACCESS LINK]>.\r\n>    This link can be opened 10 times or up to 1 week from now, and the token\r\n>    itself will expire after 30 days.\r\n>    3.\r\n>\r\n>    *Create a Reducto API Key.* The API authenticates using your Reducto\r\n>    API Key, and you can make a new one at:\r\n>    https://studio.reducto.ai/api-keys\r\n>    4.\r\n>\r\n>    *View the examples\r\n>    <https://a1f40b41.streak-link.com/DFfNhHLX1-QKQdPz4QZAAnv0/https%3A%2F%2Fatlas-api-internal.reducto.ai%2Fexamples>.*\r\n>    Each example includes the workflow steps, SDK code, and a way to try it\r\n>    with a document. These cover extraction, human review, and agent-based\r\n>    processing. They should be a good starting point for building your own\r\n>    workflows.\r\n>\r\n> Once you've run a workflow, you can put the API Key from Step 3 into the Results\r\n> browser\r\n> <https://a1f40b41.streak-link.com/DFfNhHLVFVGI6yBl6wQEwwFt/https%3A%2F%2Fatlas-api-internal.reducto.ai%2Fbrowse> to\r\n> view outputs, inspect source citations, and complete pending reviews.\r\n> Please note that the *API is currently in beta*. We'll keep you notified\r\n> of any changes, and please let us know if you run into any issues.\r\n>\r\n> Looking forward to hearing your feedback and am happy to answer any\r\n> questions here or on a call!\r\n>\r\n> Best regards,\r\n> Abhi\r\n>\r\n> On Wed, Oct 21, 2026 at 9:00 PM Vinnie Vaswani <vinnie@reducto.ai> wrote:\r\n>\r\n>> Hi Santhosh and Harshit,\r\n>>\r\n>> Thank you for the detailed testing and candid feedback. It’s encouraging\r\n>> to hear that extraction quality meets your standards. You also made the\r\n>> priorities clear: accurate business-rule outcomes, consistency across\r\n>> repeated runs, and an easier way to review the results.\r\n>>\r\n>> I apologize for the delay in getting API access to you. Our engineering\r\n>> team has been reworking the implementation to deliver a significantly\r\n>> improved experience, and we’ve just completed the capability for headless\r\n>> workflow creation. I’m excited about what this enables for your team.\r\n>>\r\n>> I met with Abhi, one of our FDEs, to coordinate the handoff, and he’ll\r\n>> provide API access shortly.\r\n>>\r\n>> From here, our next steps are to:\r\n>>\r\n>>    - *Review the existing workflow:* Ryan and Abhi will investigate the\r\n>>    inconsistent outcomes using the five packages already uploaded to your\r\n>>    instance.\r\n>>    - *Validate the results:* compare the rule outputs against your\r\n>>    expected outcomes and repeat runs to check both accuracy and consistency.\r\n>>    - *Provide hands-on guidance:* arrange a working session covering\r\n>>    workflow configuration, prompting best practices, and accessing the\r\n>>    rule-level results you need.\r\n>>\r\n>> Please share the expected rule outcomes when you’re able, and we’ll\r\n>> confirm receipt.\r\n>>\r\n>> We appreciate the time your team has invested and are excited to build on\r\n>> this feedback together.\r\n>>\r\n>> Best,\r\n>> Vinnie\r\n>>\r\n>\r\n>\r\n> --\r\n> Abhi Arya\r\n> Engineering @ Reducto\r\n> <https://a1f40b41.streak-link.com/DFfNhHLWFvJj_UwiPAtzSTgL/https%3A%2F%2Freducto.ai>\r\n>\r\n> ᐧ\r\n>\r\n\r\n\r\n-- \r\n\r\nR\r\nVinnie Vaswani\r\nGTM-Enterprise Account Executive\r\nvinnie@reducto.ai | 201.290.9680\r\n*reducto.ai <http://reducto.ai/>*\r\n"
+        }
+      ],
+      "attachments": []
+    },
+    {
+      "id": "1a177a7363742643",
+      "thread_id": "1a161c2f5b11ff2a",
+      "labels": [
+        "IMPORTANT",
+        "CATEGORY_PERSONAL",
+        "INBOX"
+      ],
+      "event_at": "2026-10-26T09:59:55.000Z",
+      "headers": [
+        {
+          "name": "From",
+          "value": "Harshit Maurya <HarshitM3@hexaware.com>"
+        },
+        {
+          "name": "To",
+          "value": "Vinnie Vaswani <vinnie@reducto.ai>, Abhi Arya <abhi@reducto.ai>"
+        },
+        {
+          "name": "CC",
+          "value": "Santhosh Viswanathan <santhoshv@hexaware.com>, Deepika Dey <deepikad1@hexaware.com>, Ryan Clymer <ryan.clymer@reducto.ai>"
+        },
+        {
+          "name": "Subject",
+          "value": "Re: Atlas feedback and next steps"
+        },
+        {
+          "name": "Date",
+          "value": "Mon, 26 Oct 2026 09:59:55 +0000"
+        },
+        {
+          "name": "Message-ID",
+          "value": "<SEZPR04MB7353E6D4FD9C27996DF5304383612@SEZPR04MB7353.apcprd04.prod.outlook.com>"
+        },
+        {
+          "name": "References",
+          "value": "<CALt5Qpo3D_TY31+45UOcHH5kiOceeO0n1wSTPtHbVrX7gUD0=g@mail.gmail.com> <CAEyGuVdRfvof3D7Cz1dFQ2ZtF8HMpeHF-JSMGdASiMg0TNpcwQ@mail.gmail.com> <CALt5QprxiwAPFJJHuMY7b6Z87X8_26-6ptBS=ADYVX03MRN3ow@mail.gmail.com>"
+        },
+        {
+          "name": "In-Reply-To",
+          "value": "<CALt5QprxiwAPFJJHuMY7b6Z87X8_26-6ptBS=ADYVX03MRN3ow@mail.gmail.com>"
+        }
+      ],
+      "bodies": [
+        {
+          "mime_type": "text/plain",
+          "text": "Hi Vinnie,\r\nWe are currently facing a network restriction on Hexaware's side that is preventing access to the Atlas file upload host (*.r2.cloudflarestorage.com). Additionally, the installation of Bun is also restricted. We are working with our network team to have the required hostname allowlisted.\r\nIn the meantime, while the allowlist request is being reviewed, could you please let us know if there is an alternative supported method for uploading documents?\r\nAlso, based on the documentation, it appears that workflow creation is currently supported only through TypeScript. If Python support is available, could you please share the relevant documentation or examples for building workflows using Python? That would be very helpful for our evaluation.\r\nLooking forward to your guidance.\r\nBest regards,\r\nHarshit\r\n\r\n________________________________\r\nFrom: Vinnie Vaswani <vinnie@reducto.ai>\r\nSent: Monday, October 26, 2026 7:28 AM\r\nTo: Abhi Arya <abhi@reducto.ai>\r\nCc: Santhosh Viswanathan <santhoshv@hexaware.com>; Harshit Maurya <harshitm3@hexaware.com>; Deepika Dey <deepikad1@hexaware.com>; Ryan Clymer <ryan.clymer@reducto.ai>\r\nSubject: Re: Atlas feedback and next steps\r\n\r\n\r\nCAUTION: This email originated from outside Hexaware. Do not click links or open attachments unless you recognize the sender and are sure the content is safe.\r\n\r\nHi Santosh and Team,\r\n\r\nHave you had a chance to try the API? Please let us know if you’ve encountered any setup or integration blockers.\r\n\r\nAbhi has been testing your workflow, and we have some encouraging results to share. He’ll follow up with the results and code to create the workflow through the API.\r\n\r\nOnce you’ve had a chance to review those, let’s reconnect later next week for a hands-on session with Abhi. We can walk through the code, review the rule outcomes against your expected results, and address any remaining questions.\r\n\r\nI’m excited about the progress and looking forward to helping your team achieve the consistent results you need.\r\n\r\nBest,\r\nVinnie\r\n\r\nOn Thu, Oct 22, 2026 at 2:59 AM Abhi Arya <abhi@reducto.ai<mailto:abhi@reducto.ai>> wrote:\r\n\r\nHi Santhosh and Harshit,\r\n\r\nThank you for your patience while we improved the API experience.\r\n\r\nThe Atlas API lets you define and run document workflows from code. Using our TypeScript SDK, you can use code to define steps from Reducto endpoints, business logic, agents, and human review. You can then publish the workflow, submit documents, and retrieve the results through the Atlas API.\r\n\r\nTo get started:\r\n\r\n  1.  Open the docs<https://a1f40b41.streak-link.com/DFfNhHHoqMXxPWTvngudoe3K/https%3A%2F%2Fatlas-api-internal.reducto.ai%2F>. You should sign in with your existing Reducto account and authorize with the Hexaware organization.\r\n\r\n  2.  Follow the SDK setup guide<https://a1f40b41.streak-link.com/DFfNhHH5OWRFmmpqpQLBQRbx/https%3A%2F%2Fatlas-api-internal.reducto.ai%2Fdocs%2Fquickstart%23prerequisites>. The SDK is a private NPM package, and the installation token mentioned in the docs can be found here at this secure link: Installation Token<[REDACTED ACCESS LINK]>. This link can be opened 10 times or up to 1 week from now, and the token itself will expire after 30 days.\r\n\r\n  3.  Create a Reducto API Key. The API authenticates using your Reducto API Key, and you can make a new one at: https://studio.reducto.ai/api-keys\r\n\r\n  4.  View the examples<https://a1f40b41.streak-link.com/DFfNhHLX1-QKQdPz4QZAAnv0/https%3A%2F%2Fatlas-api-internal.reducto.ai%2Fexamples>. Each example includes the workflow steps, SDK code, and a way to try it with a document. These cover extraction, human review, and agent-based processing. They should be a good starting point for building your own workflows.\r\n\r\nOnce you've run a workflow, you can put the API Key from Step 3 into the Results browser<https://a1f40b41.streak-link.com/DFfNhHLVFVGI6yBl6wQEwwFt/https%3A%2F%2Fatlas-api-internal.reducto.ai%2Fbrowse> to view outputs, inspect source citations, and complete pending reviews. Please note that the API is currently in beta. We'll keep you notified of any changes, and please let us know if you run into any issues.\r\n\r\nLooking forward to hearing your feedback and am happy to answer any questions here or on a call!\r\n\r\nBest regards,\r\nAbhi\r\n\r\nOn Wed, Oct 21, 2026 at 9:00 PM Vinnie Vaswani <vinnie@reducto.ai<mailto:vinnie@reducto.ai>> wrote:\r\n\r\nHi Santhosh and Harshit,\r\n\r\nThank you for the detailed testing and candid feedback. It’s encouraging to hear that extraction quality meets your standards. You also made the priorities clear: accurate business-rule outcomes, consistency across repeated runs, and an easier way to review the results.\r\n\r\nI apologize for the delay in getting API access to you. Our engineering team has been reworking the implementation to deliver a significantly improved experience, and we’ve just completed the capability for headless workflow creation. I’m excited about what this enables for your team.\r\n\r\nI met with Abhi, one of our FDEs, to coordinate the handoff, and he’ll provide API access shortly.\r\n\r\nFrom here, our next steps are to:\r\n\r\n  *   Review the existing workflow: Ryan and Abhi will investigate the inconsistent outcomes using the five packages already uploaded to your instance.\r\n  *   Validate the results: compare the rule outputs against your expected outcomes and repeat runs to check both accuracy and consistency.\r\n  *   Provide hands-on guidance: arrange a working session covering workflow configuration, prompting best practices, and accessing the rule-level results you need.\r\n\r\nPlease share the expected rule outcomes when you’re able, and we’ll confirm receipt.\r\n\r\nWe appreciate the time your team has invested and are excited to build on this feedback together.\r\n\r\nBest,\r\nVinnie\r\n\r\n\r\n--\r\nAbhi Arya\r\nEngineering @ Reducto<https://a1f40b41.streak-link.com/DFfNhHLWFvJj_UwiPAtzSTgL/https%3A%2F%2Freducto.ai>\r\n[https://mailfoogae.appspot.com/t?sender=aYWJoaUByZWR1Y3RvLmFp&type=zerocontent&guid=c0e4a626-a535-4431-9395-7b58779914c4]ᐧ\r\n\r\n\r\n--\r\n\r\nR\r\nVinnie Vaswani\r\nGTM-Enterprise Account Executive\r\nvinnie@reducto.ai<mailto:vinnie@reducto.ai> | 201.290.9680\r\nreducto.ai<http://reducto.ai/>\r\n\r\n\r\nThis e-mail communication and any attachments to it are confidential and privileged to Hexaware and are strictly intended only for the personal and confidential use of the designated recipient(s) named above. If you are not the intended recipient of this message, you are hereby notified that any review, dissemination, distribution or copying of this message is strictly prohibited and may be unlawful.\r\n\r\nPlease notify the sender immediately and destroy all copies of this message along with all attachments thereto.\r\n"
+        }
+      ],
+      "attachments": []
+    },
+    {
+      "id": "1a1783286bc27470",
+      "thread_id": "1a161c2f5b11ff2a",
+      "labels": [
+        "IMPORTANT",
+        "CATEGORY_PERSONAL",
+        "INBOX"
+      ],
+      "event_at": "2026-10-26T12:32:04.000Z",
+      "headers": [
+        {
+          "name": "References",
+          "value": "<CALt5Qpo3D_TY31+45UOcHH5kiOceeO0n1wSTPtHbVrX7gUD0=g@mail.gmail.com> <CAEyGuVdRfvof3D7Cz1dFQ2ZtF8HMpeHF-JSMGdASiMg0TNpcwQ@mail.gmail.com> <CALt5QprxiwAPFJJHuMY7b6Z87X8_26-6ptBS=ADYVX03MRN3ow@mail.gmail.com> <SEZPR04MB7353E6D4FD9C27996DF5304383612@SEZPR04MB7353.apcprd04.prod.outlook.com>"
+        },
+        {
+          "name": "In-Reply-To",
+          "value": "<SEZPR04MB7353E6D4FD9C27996DF5304383612@SEZPR04MB7353.apcprd04.prod.outlook.com>"
+        },
+        {
+          "name": "From",
+          "value": "Abhi Arya <abhi@reducto.ai>"
+        },
+        {
+          "name": "Date",
+          "value": "Mon, 26 Oct 2026 05:32:04 -0700"
+        },
+        {
+          "name": "Message-ID",
+          "value": "<CAEyGuVeZ7RpzfFqNZzEbcz8bb=sHG9B1CevoxCm+UoWTjY+1jw@mail.gmail.com>"
+        },
+        {
+          "name": "Subject",
+          "value": "Re: Atlas feedback and next steps"
+        },
+        {
+          "name": "To",
+          "value": "Harshit Maurya <HarshitM3@hexaware.com>"
+        },
+        {
+          "name": "Cc",
+          "value": "Vinnie Vaswani <vinnie@reducto.ai>, Santhosh Viswanathan <santhoshv@hexaware.com>, Deepika Dey <deepikad1@hexaware.com>, Ryan Clymer <ryan.clymer@reducto.ai>"
+        }
+      ],
+      "bodies": [
+        {
+          "mime_type": "text/plain",
+          "text": "Hi Harshit,\r\n\r\nThank you for sharing the details blocking the setup process.\r\n\r\nYou can work around the network restriction and skip the Atlas upload step\r\nby passing a direct document URL, such as a presigned URL from storage such\r\nas S3 or Google Cloud Storage. For example: *documents:\r\n[document.url(\"https://example.com/invoice.pdf\r\n<https://example.com/invoice.pdf>\")]*\r\n\r\nThe URL must allow direct file download without requiring a login and must\r\nremain valid while the workflow processes it.\r\n\r\nBun is also optional for installing the SDK. We currently support Node.js\r\n22 or later and allow installations from npm, pnpm, or Yarn using the same\r\ntoken and .npmrc configuration from the setup guide. For example: *npm\r\ninstall @reductoai/atlas-sdk*\r\n\r\nRegarding your last question: Workflow authoring currently requires\r\nTypeScript and we don’t have a Python SDK yet. Once a workflow is\r\npublished, however, you can submit documents, monitor progress, and\r\nretrieve results from Python through the HTTP API. I’ll check with our team\r\nabout supporting Python workflow authoring and follow up soon, along with\r\nTypeScript code tailored to the use case that Vinnie previously demoed to\r\ngive you a starting point.\r\n\r\nI hope this helps unblock your evaluation and let us know if you have any\r\nquestions!\r\n\r\nBest regrads,\r\nAbhi\r\n\r\n\r\nOn Mon, Oct 26, 2026 at 3:00 AM Harshit Maurya <HarshitM3@hexaware.com>\r\nwrote:\r\n>\r\n> Hi Vinnie,\r\n> We are currently facing a network restriction on Hexaware's side that is\r\npreventing access to the Atlas file upload host (*.r2.cloudflarestorage.com).\r\nAdditionally, the installation of Bun is also restricted. We are working\r\nwith our network team to have the required hostname allowlisted.\r\n> In the meantime, while the allowlist request is being reviewed, could you\r\nplease let us know if there is an alternative supported method for\r\nuploading documents?\r\n> Also, based on the documentation, it appears that workflow creation is\r\ncurrently supported only through TypeScript. If Python support is\r\navailable, could you please share the relevant documentation or examples\r\nfor building workflows using Python? That would be very helpful for our\r\nevaluation.\r\n> Looking forward to your guidance.\r\n> Best regards,\r\n> Harshit\r\n>\r\n> ________________________________\r\n> From: Vinnie Vaswani <vinnie@reducto.ai>\r\n> Sent: Monday, October 26, 2026 7:28 AM\r\n> To: Abhi Arya <abhi@reducto.ai>\r\n> Cc: Santhosh Viswanathan <santhoshv@hexaware.com>; Harshit Maurya <\r\nharshitm3@hexaware.com>; Deepika Dey <deepikad1@hexaware.com>; Ryan Clymer <\r\nryan.clymer@reducto.ai>\r\n> Subject: Re: Atlas feedback and next steps\r\n>\r\n>\r\n> CAUTION: This email originated from outside Hexaware. Do not click links\r\nor open attachments unless you recognize the sender and are sure the\r\ncontent is safe.\r\n>\r\n> Hi Santosh and Team,\r\n>\r\n> Have you had a chance to try the API? Please let us know if you’ve\r\nencountered any setup or integration blockers.\r\n>\r\n> Abhi has been testing your workflow, and we have some encouraging results\r\nto share. He’ll follow up with the results and code to create the workflow\r\nthrough the API.\r\n>\r\n> Once you’ve had a chance to review those, let’s reconnect later next week\r\nfor a hands-on session with Abhi. We can walk through the code, review the\r\nrule outcomes against your expected results, and address any remaining\r\nquestions.\r\n>\r\n> I’m excited about the progress and looking forward to helping your team\r\nachieve the consistent results you need.\r\n>\r\n> Best,\r\n> Vinnie\r\n>\r\n>\r\n> On Thu, Oct 22, 2026 at 2:59 AM Abhi Arya <abhi@reducto.ai> wrote:\r\n>\r\n> Hi Santhosh and Harshit,\r\n>\r\n> Thank you for your patience while we improved the API experience.\r\n>\r\n> The Atlas API lets you define and run document workflows from code. Using\r\nour TypeScript SDK, you can use code to define steps from Reducto\r\nendpoints, business logic, agents, and human review. You can then publish\r\nthe workflow, submit documents, and retrieve the results through the Atlas\r\nAPI.\r\n>\r\n> To get started:\r\n>\r\n> Open the docs. You should sign in with your existing Reducto account and\r\nauthorize with the Hexaware organization.\r\n>\r\n> Follow the SDK setup guide. The SDK is a private NPM package, and the\r\ninstallation token mentioned in the docs can be found here at this secure\r\nlink: Installation Token. This link can be opened 10 times or up to 1 week\r\nfrom now, and the token itself will expire after 30 days.\r\n>\r\n> Create a Reducto API Key. The API authenticates using your Reducto API\r\nKey, and you can make a new one at: https://studio.reducto.ai/api-keys\r\n>\r\n> View the examples. Each example includes the workflow steps, SDK code,\r\nand a way to try it with a document. These cover extraction, human review,\r\nand agent-based processing. They should be a good starting point for\r\nbuilding your own workflows.\r\n>\r\n> Once you've run a workflow, you can put the API Key from Step 3 into the\r\nResults browser to view outputs, inspect source citations, and complete\r\npending reviews. Please note that the API is currently in beta. We'll keep\r\nyou notified of any changes, and please let us know if you run into any\r\nissues.\r\n>\r\n> Looking forward to hearing your feedback and am happy to answer any\r\nquestions here or on a call!\r\n>\r\n> Best regards,\r\n> Abhi\r\n>\r\n>\r\n> On Wed, Oct 21, 2026 at 9:00 PM Vinnie Vaswani <vinnie@reducto.ai> wrote:\r\n>\r\n> Hi Santhosh and Harshit,\r\n>\r\n> Thank you for the detailed testing and candid feedback. It’s encouraging\r\nto hear that extraction quality meets your standards. You also made the\r\npriorities clear: accurate business-rule outcomes, consistency across\r\nrepeated runs, and an easier way to review the results.\r\n>\r\n> I apologize for the delay in getting API access to you. Our engineering\r\nteam has been reworking the implementation to deliver a significantly\r\nimproved experience, and we’ve just completed the capability for headless\r\nworkflow creation. I’m excited about what this enables for your team.\r\n>\r\n> I met with Abhi, one of our FDEs, to coordinate the handoff, and he’ll\r\nprovide API access shortly.\r\n>\r\n> From here, our next steps are to:\r\n>\r\n> Review the existing workflow: Ryan and Abhi will investigate the\r\ninconsistent outcomes using the five packages already uploaded to your\r\ninstance.\r\n> Validate the results: compare the rule outputs against your expected\r\noutcomes and repeat runs to check both accuracy and consistency.\r\n> Provide hands-on guidance: arrange a working session covering workflow\r\nconfiguration, prompting best practices, and accessing the rule-level\r\nresults you need.\r\n>\r\n> Please share the expected rule outcomes when you’re able, and we’ll\r\nconfirm receipt.\r\n>\r\n> We appreciate the time your team has invested and are excited to build on\r\nthis feedback together.\r\n>\r\n> Best,\r\n> Vinnie\r\n>\r\n>\r\n>\r\n> --\r\n> Abhi Arya\r\n> Engineering @ Reducto\r\n> ᐧ\r\n>\r\n>\r\n>\r\n> --\r\n>\r\n> R\r\n> Vinnie Vaswani\r\n> GTM-Enterprise Account Executive\r\n> vinnie@reducto.ai | 201.290.9680\r\n> reducto.ai\r\n>\r\n>\r\n> This e-mail communication and any attachments to it are confidential and\r\nprivileged to Hexaware and are strictly intended only for the personal and\r\nconfidential use of the designated recipient(s) named above. If you are not\r\nthe intended recipient of this message, you are hereby notified that any\r\nreview, dissemination, distribution or copying of this message is strictly\r\nprohibited and may be unlawful.\r\n>\r\n> Please notify the sender immediately and destroy all copies of this\r\nmessage along with all attachments thereto.\r\n\r\n\r\n\r\n-- \r\nAbhi Arya\r\nEngineering @ Reducto\r\nᐧ\r\n"
+        }
+      ],
+      "attachments": []
+    },
+    {
+      "id": "1a18061127d8caff",
+      "thread_id": "1a161c2f5b11ff2a",
+      "labels": [
+        "IMPORTANT",
+        "CATEGORY_PERSONAL",
+        "INBOX"
+      ],
+      "event_at": "2026-10-28T02:39:54.000Z",
+      "headers": [
+        {
+          "name": "References",
+          "value": "<CALt5Qpo3D_TY31+45UOcHH5kiOceeO0n1wSTPtHbVrX7gUD0=g@mail.gmail.com> <CAEyGuVdRfvof3D7Cz1dFQ2ZtF8HMpeHF-JSMGdASiMg0TNpcwQ@mail.gmail.com> <CALt5QprxiwAPFJJHuMY7b6Z87X8_26-6ptBS=ADYVX03MRN3ow@mail.gmail.com> <SEZPR04MB7353E6D4FD9C27996DF5304383612@SEZPR04MB7353.apcprd04.prod.outlook.com> <CAEyGuVeZ7RpzfFqNZzEbcz8bb=sHG9B1CevoxCm+UoWTjY+1jw@mail.gmail.com>"
+        },
+        {
+          "name": "In-Reply-To",
+          "value": "<CAEyGuVeZ7RpzfFqNZzEbcz8bb=sHG9B1CevoxCm+UoWTjY+1jw@mail.gmail.com>"
+        },
+        {
+          "name": "From",
+          "value": "Abhi Arya <abhi@reducto.ai>"
+        },
+        {
+          "name": "Date",
+          "value": "Tue, 27 Oct 2026 19:39:54 -0700"
+        },
+        {
+          "name": "Message-ID",
+          "value": "<CAEyGuVd3BhN48njJMzuummXkXRF8TYwYd6qFRyww-dKxDhxP-Q@mail.gmail.com>"
+        },
+        {
+          "name": "Subject",
+          "value": "Re: Atlas feedback and next steps"
+        },
+        {
+          "name": "To",
+          "value": "Harshit Maurya <HarshitM3@hexaware.com>"
+        },
+        {
+          "name": "Cc",
+          "value": "Vinnie Vaswani <vinnie@reducto.ai>, Santhosh Viswanathan <santhoshv@hexaware.com>, Deepika Dey <deepikad1@hexaware.com>, Ryan Clymer <ryan.clymer@reducto.ai>"
+        }
+      ],
+      "bodies": [
+        {
+          "mime_type": "text/plain",
+          "text": "Hi Harshit and team,\r\n\r\nI hope you all are well! I saw in our analytics that you tried some\r\nworkflows earlier today, and I hope everything went smoothly.\r\n\r\nI wanted to share two notes. Firstly, we've added a Python SDK to support\r\nyour team as you test. You can head to the quickstart\r\n<https://a1f40b41.streak-link.com/DF9Lna2YGFaP4Vy27gEIbmTP/https%3A%2F%2Fatlas-api-internal.reducto.ai%2Fdocs%2Fquickstart>\r\nto\r\nsee the installation instructions for Python. Here is a secure link\r\n<[REDACTED ACCESS LINK]>\r\nto the installation token for this new SDK. Note that this link can be\r\nopened 10 times or for up to 1 week, and the token itself will expire in 90\r\ndays.\r\n\r\nSecondly, I re-made the workflow that Vinnie previously demoed using the\r\nAtlas API. Here is a link to a zip containing the definition for the\r\nMortgage Loan Lending workflow in both TypeScript and Python:\r\nhttps://fileshare.reducto.ai/pNPuop4JcKRHVJizdN2HgLNPcne3OlPML8vQIrE991Q\r\n\r\nLet us know if you have any questions or feedback during the process!\r\n\r\nBest regards,\r\nAbhi\r\n\r\n\r\n\r\nᐧ\r\n\r\nOn Mon, Oct 26, 2026 at 5:32 AM Abhi Arya <abhi@reducto.ai> wrote:\r\n\r\n> Hi Harshit,\r\n>\r\n> Thank you for sharing the details blocking the setup process.\r\n>\r\n> You can work around the network restriction and skip the Atlas upload step\r\n> by passing a direct document URL, such as a presigned URL from storage such\r\n> as S3 or Google Cloud Storage. For example: *documents:\r\n> [document.url(\"https://example.com/invoice.pdf\r\n> <https://example.com/invoice.pdf>\")]*\r\n>\r\n> The URL must allow direct file download without requiring a login and must\r\n> remain valid while the workflow processes it.\r\n>\r\n> Bun is also optional for installing the SDK. We currently support Node.js\r\n> 22 or later and allow installations from npm, pnpm, or Yarn using the same\r\n> token and .npmrc configuration from the setup guide. For example: *npm\r\n> install @reductoai/atlas-sdk*\r\n>\r\n> Regarding your last question: Workflow authoring currently requires\r\n> TypeScript and we don’t have a Python SDK yet. Once a workflow is\r\n> published, however, you can submit documents, monitor progress, and\r\n> retrieve results from Python through the HTTP API. I’ll check with our team\r\n> about supporting Python workflow authoring and follow up soon, along with\r\n> TypeScript code tailored to the use case that Vinnie previously demoed to\r\n> give you a starting point.\r\n>\r\n> I hope this helps unblock your evaluation and let us know if you have any\r\n> questions!\r\n>\r\n> Best regrads,\r\n> Abhi\r\n>\r\n>\r\n> On Mon, Oct 26, 2026 at 3:00 AM Harshit Maurya <HarshitM3@hexaware.com>\r\n> wrote:\r\n> >\r\n> > Hi Vinnie,\r\n> > We are currently facing a network restriction on Hexaware's side that is\r\n> preventing access to the Atlas file upload host (*.\r\n> r2.cloudflarestorage.com). Additionally, the installation of Bun is also\r\n> restricted. We are working with our network team to have the required\r\n> hostname allowlisted.\r\n> > In the meantime, while the allowlist request is being reviewed, could\r\n> you please let us know if there is an alternative supported method for\r\n> uploading documents?\r\n> > Also, based on the documentation, it appears that workflow creation is\r\n> currently supported only through TypeScript. If Python support is\r\n> available, could you please share the relevant documentation or examples\r\n> for building workflows using Python? That would be very helpful for our\r\n> evaluation.\r\n> > Looking forward to your guidance.\r\n> > Best regards,\r\n> > Harshit\r\n> >\r\n> > ________________________________\r\n> > From: Vinnie Vaswani <vinnie@reducto.ai>\r\n> > Sent: Monday, October 26, 2026 7:28 AM\r\n> > To: Abhi Arya <abhi@reducto.ai>\r\n> > Cc: Santhosh Viswanathan <santhoshv@hexaware.com>; Harshit Maurya <\r\n> harshitm3@hexaware.com>; Deepika Dey <deepikad1@hexaware.com>; Ryan\r\n> Clymer <ryan.clymer@reducto.ai>\r\n> > Subject: Re: Atlas feedback and next steps\r\n> >\r\n> >\r\n> > CAUTION: This email originated from outside Hexaware. Do not click links\r\n> or open attachments unless you recognize the sender and are sure the\r\n> content is safe.\r\n> >\r\n> > Hi Santosh and Team,\r\n> >\r\n> > Have you had a chance to try the API? Please let us know if you’ve\r\n> encountered any setup or integration blockers.\r\n> >\r\n> > Abhi has been testing your workflow, and we have some encouraging\r\n> results to share. He’ll follow up with the results and code to create the\r\n> workflow through the API.\r\n> >\r\n> > Once you’ve had a chance to review those, let’s reconnect later next\r\n> week for a hands-on session with Abhi. We can walk through the code, review\r\n> the rule outcomes against your expected results, and address any remaining\r\n> questions.\r\n> >\r\n> > I’m excited about the progress and looking forward to helping your team\r\n> achieve the consistent results you need.\r\n> >\r\n> > Best,\r\n> > Vinnie\r\n> >\r\n> >\r\n> > On Thu, Oct 22, 2026 at 2:59 AM Abhi Arya <abhi@reducto.ai> wrote:\r\n> >\r\n> > Hi Santhosh and Harshit,\r\n> >\r\n> > Thank you for your patience while we improved the API experience.\r\n> >\r\n> > The Atlas API lets you define and run document workflows from code.\r\n> Using our TypeScript SDK, you can use code to define steps from Reducto\r\n> endpoints, business logic, agents, and human review. You can then publish\r\n> the workflow, submit documents, and retrieve the results through the Atlas\r\n> API.\r\n> >\r\n> > To get started:\r\n> >\r\n> > Open the docs. You should sign in with your existing Reducto account and\r\n> authorize with the Hexaware organization.\r\n> >\r\n> > Follow the SDK setup guide. The SDK is a private NPM package, and the\r\n> installation token mentioned in the docs can be found here at this secure\r\n> link: Installation Token. This link can be opened 10 times or up to 1 week\r\n> from now, and the token itself will expire after 30 days.\r\n> >\r\n> > Create a Reducto API Key. The API authenticates using your Reducto API\r\n> Key, and you can make a new one at: https://studio.reducto.ai/api-keys\r\n> >\r\n> > View the examples. Each example includes the workflow steps, SDK code,\r\n> and a way to try it with a document. These cover extraction, human review,\r\n> and agent-based processing. They should be a good starting point for\r\n> building your own workflows.\r\n> >\r\n> > Once you've run a workflow, you can put the API Key from Step 3 into the\r\n> Results browser to view outputs, inspect source citations, and complete\r\n> pending reviews. Please note that the API is currently in beta. We'll keep\r\n> you notified of any changes, and please let us know if you run into any\r\n> issues.\r\n> >\r\n> > Looking forward to hearing your feedback and am happy to answer any\r\n> questions here or on a call!\r\n> >\r\n> > Best regards,\r\n> > Abhi\r\n> >\r\n> >\r\n> > On Wed, Oct 21, 2026 at 9:00 PM Vinnie Vaswani <vinnie@reducto.ai>\r\n> wrote:\r\n> >\r\n> > Hi Santhosh and Harshit,\r\n> >\r\n> > Thank you for the detailed testing and candid feedback. It’s encouraging\r\n> to hear that extraction quality meets your standards. You also made the\r\n> priorities clear: accurate business-rule outcomes, consistency across\r\n> repeated runs, and an easier way to review the results.\r\n> >\r\n> > I apologize for the delay in getting API access to you. Our engineering\r\n> team has been reworking the implementation to deliver a significantly\r\n> improved experience, and we’ve just completed the capability for headless\r\n> workflow creation. I’m excited about what this enables for your team.\r\n> >\r\n> > I met with Abhi, one of our FDEs, to coordinate the handoff, and he’ll\r\n> provide API access shortly.\r\n> >\r\n> > From here, our next steps are to:\r\n> >\r\n> > Review the existing workflow: Ryan and Abhi will investigate the\r\n> inconsistent outcomes using the five packages already uploaded to your\r\n> instance.\r\n> > Validate the results: compare the rule outputs against your expected\r\n> outcomes and repeat runs to check both accuracy and consistency.\r\n> > Provide hands-on guidance: arrange a working session covering workflow\r\n> configuration, prompting best practices, and accessing the rule-level\r\n> results you need.\r\n> >\r\n> > Please share the expected rule outcomes when you’re able, and we’ll\r\n> confirm receipt.\r\n> >\r\n> > We appreciate the time your team has invested and are excited to build\r\n> on this feedback together.\r\n> >\r\n> > Best,\r\n> > Vinnie\r\n> >\r\n> >\r\n> >\r\n> > --\r\n> > Abhi Arya\r\n> > Engineering @ Reducto\r\n> > ᐧ\r\n> >\r\n> >\r\n> >\r\n> > --\r\n> >\r\n> > R\r\n> > Vinnie Vaswani\r\n> > GTM-Enterprise Account Executive\r\n> > vinnie@reducto.ai | 201.290.9680 <(201)%20290-9680>\r\n> > reducto.ai\r\n> >\r\n> >\r\n> > This e-mail communication and any attachments to it are confidential and\r\n> privileged to Hexaware and are strictly intended only for the personal and\r\n> confidential use of the designated recipient(s) named above. If you are not\r\n> the intended recipient of this message, you are hereby notified that any\r\n> review, dissemination, distribution or copying of this message is strictly\r\n> prohibited and may be unlawful.\r\n> >\r\n> > Please notify the sender immediately and destroy all copies of this\r\n> message along with all attachments thereto.\r\n>\r\n>\r\n>\r\n> --\r\n> Abhi Arya\r\n> Engineering @ Reducto\r\n> ᐧ\r\n>\r\n\r\n\r\n-- \r\nAbhi Arya\r\nEngineering @ Reducto <https://reducto.ai>\r\n"
+        }
+      ],
+      "attachments": []
+    },
+    {
+      "id": "1a1831bdd90a71c3",
+      "thread_id": "1a161c2f5b11ff2a",
+      "labels": [
+        "Label_2",
+        "SENT",
+        "Label_5"
+      ],
+      "event_at": "2026-10-28T15:23:23.000Z",
+      "headers": [
+        {
+          "name": "Date",
+          "value": "Wed, 28 Oct 2026 11:23:23 -0400"
+        },
+        {
+          "name": "References",
+          "value": "<CALt5Qpo3D_TY31+45UOcHH5kiOceeO0n1wSTPtHbVrX7gUD0=g@mail.gmail.com> <CAEyGuVdRfvof3D7Cz1dFQ2ZtF8HMpeHF-JSMGdASiMg0TNpcwQ@mail.gmail.com> <CALt5QprxiwAPFJJHuMY7b6Z87X8_26-6ptBS=ADYVX03MRN3ow@mail.gmail.com> <SEZPR04MB7353E6D4FD9C27996DF5304383612@SEZPR04MB7353.apcprd04.prod.outlook.com> <CAEyGuVeZ7RpzfFqNZzEbcz8bb=sHG9B1CevoxCm+UoWTjY+1jw@mail.gmail.com> <CAEyGuVd3BhN48njJMzuummXkXRF8TYwYd6qFRyww-dKxDhxP-Q@mail.gmail.com>"
+        },
+        {
+          "name": "In-Reply-To",
+          "value": "<CAEyGuVd3BhN48njJMzuummXkXRF8TYwYd6qFRyww-dKxDhxP-Q@mail.gmail.com>"
+        },
+        {
+          "name": "Message-ID",
+          "value": "<CALt5Qpqx8wCjVJcFCLwCqDHSOCg7ESB5-JrH-9-85utbuQxi1A@mail.gmail.com>"
+        },
+        {
+          "name": "Subject",
+          "value": "Re: Atlas feedback and next steps"
+        },
+        {
+          "name": "From",
+          "value": "Vinnie Vaswani <vinnie@reducto.ai>"
+        },
+        {
+          "name": "To",
+          "value": "Abhi Arya <abhi@reducto.ai>, Harshit Maurya <HarshitM3@hexaware.com>"
+        },
+        {
+          "name": "Cc",
+          "value": "Santhosh Viswanathan <santhoshv@hexaware.com>, Deepika Dey <deepikad1@hexaware.com>, Ryan Clymer <ryan.clymer@reducto.ai>"
+        }
+      ],
+      "bodies": [
+        {
+          "mime_type": "text/plain",
+          "text": "Thanks you Abhi, for all the work debugging and testing the workflow,\r\nsharing the API, and adding Python support to make it easier for the team\r\nto get started.\r\n\r\nHi Santhosh and Team,\r\n\r\nFollowing our testing, I’m confident the updated workflow will deliver the\r\noutcomes you’re looking for: consistently evaluating mortgage applications\r\nagainst your business rules and reliably determining whether they should be\r\napproved or declined.\r\n\r\nPlease try the Python workflow Abhi shared with your test packages and let\r\nus know how the results compare with your expected outcomes. Once you’ve\r\nhad a chance to review, let’s reconnect with Abhi to walk through the\r\nresults and address any remaining questions.\r\n\r\nDid you have time Friday or next Tuesday? I wanted to reconnect before\r\nDiwali if possible.\r\n\r\nWe appreciate your patience and the detailed feedback that helped us get\r\nhere. I’m excited for you to see the improvements firsthand.\r\n\r\nBest,\r\nVinnie\r\n\r\n\r\nOn Tue, 27 Oct 2026 19:39:54 -0700, Abhi Arya <abhi@reducto.ai> wrote:\r\n\r\nHi Harshit and team, I hope you all are well! I saw in our analytics that\r\nyou tried some workflows earlier today, and I hope everything went\r\nsmoothly. I wanted to share two notes. Firstly, we've added a Python SDK to\r\nsupport your team as you test. You can head to the quickstart <\r\nhttps://a1f40b41.streak-link.com/DF9Lna2YGFaP4Vy27gEIbmTP/https%3A%2F%2Fatlas-api-internal.reducto.ai%2Fdocs%2Fquickstart>\r\nto see the installation instructions for Python. Here is a secure link <\r\n[REDACTED ACCESS LINK]>\r\nto the installation token for this new SDK. Note that this link can be\r\nopened 10 times or for up to 1 week, and the token itself will expire in 90\r\ndays. Secondly, I re-made the workflow that Vinnie previously demoed using\r\nthe Atlas API. Here is a link to a zip containing the definition for the\r\nMortgage Loan Lending workflow in both TypeScript and Python:\r\nhttps://fileshare.reducto.ai/pNPuop4JcKRHVJizdN2HgLNPcne3OlPML8vQIrE991Q\r\nLet us know if you have any questions or feedback during the process! Best\r\nregards, Abhi ᐧ On Mon, Oct 26, 2026 at 5:32 AM Abhi Arya <abhi@reducto.ai>\r\nwrote: > Hi Harshit, > > Thank you for sharing the details blocking the\r\nsetup process. > > You can work around the network restriction and skip the\r\nAtlas upload step > by passing a direct document URL, such as a presigned\r\nURL from storage such > as S3 or Google Cloud Storage. For example:\r\n*documents: > [document.url(\"https://example.com/invoice.pdf > <\r\nhttps://example.com/invoice.pdf>\")]* > > The URL must allow direct file\r\ndownload without requiring a login and must > remain valid while the\r\nworkflow processes it. > > Bun is also optional for installing the SDK. We\r\ncurrently support Node.js > 22 or later and allow installations from npm,\r\npnpm, or Yarn using the same > token and .npmrc configuration from the\r\nsetup guide. For example: *npm > install @reductoai/atlas-sdk* > >\r\nRegarding your last question: Workflow authoring currently requires >\r\nTypeScript and we don’t have a Python SDK yet. Once a workflow is >\r\npublished, however, you can submit documents, monitor progress, and >\r\nretrieve results from Python through the HTTP API. I’ll check with our team\r\n> about supporting Python workflow authoring and follow up soon, along with\r\n> TypeScript code tailored to the use case that Vinnie previously demoed to\r\n> give you a starting point. > > I hope this helps unblock your evaluation\r\nand let us know if you have any > questions! > > Best regrads, > Abhi > > >\r\nOn Mon, Oct 26, 2026 at 3:00 AM Harshit Maurya <HarshitM3@hexaware.com> >\r\nwrote: > > > > Hi Vinnie, > > We are currently facing a network restriction\r\non Hexaware's side that is > preventing access to the Atlas file upload\r\nhost (*. > r2.cloudflarestorage.com). Additionally, the installation of Bun\r\nis also > restricted. We are working with our network team to have the\r\nrequired > hostname allowlisted. > > In the meantime, while the allowlist\r\nrequest is being reviewed, could > you please let us know if there is an\r\nalternative supported method for > uploading documents? > > Also, based on\r\nthe documentation, it appears that workflow creation is > currently\r\nsupported only through TypeScript. If Python support is > available, could\r\nyou please share the relevant documentation or examples > for building\r\nworkflows using Python? That would be very helpful for our > evaluation. >\r\n> Looking forward to your guidance. > > Best regards, > > Harshit > > > >\r\n________________________________ > > From: Vinnie Vaswani <vinnie@reducto.ai>\r\n> > Sent: Monday, October 26, 2026 7:28 AM > > To: Abhi Arya <\r\nabhi@reducto.ai> > > Cc: Santhosh Viswanathan <santhoshv@hexaware.com>;\r\nHarshit Maurya < > harshitm3@hexaware.com>; Deepika Dey <\r\ndeepikad1@hexaware.com>; Ryan > Clymer <ryan.clymer@reducto.ai> > >\r\nSubject: Re: Atlas feedback and next steps > > > > > > CAUTION: This email\r\noriginated from outside Hexaware. Do not click links > or open attachments\r\nunless you recognize the sender and are sure the > content is safe. > > > >\r\nHi Santosh and Team, > > > > Have you had a chance to try the API? Please\r\nlet us know if you’ve > encountered any setup or integration blockers. > >\r\n> > Abhi has been testing your workflow, and we have some encouraging >\r\nresults to share. He’ll follow up with the results and code to create the >\r\nworkflow through the API. > > > > Once you’ve had a chance to review those,\r\nlet’s reconnect later next > week for a hands-on session with Abhi. We can\r\nwalk through the code, review > the rule outcomes against your expected\r\nresults, and address any remaining > questions. > > > > I’m excited about\r\nthe progress and looking forward to helping your team > achieve the\r\nconsistent results you need. > > > > Best, > > Vinnie > > > > > > On Thu,\r\nOct 22, 2026 at 2:59 AM Abhi Arya <abhi@reducto.ai> wrote: > > > > Hi\r\nSanthosh and Harshit, > > > > Thank you for your patience while we improved\r\nthe API experience. > > > > The Atlas API lets you define and run document\r\nworkflows from code. > Using our TypeScript SDK, you can use code to define\r\nsteps from Reducto > endpoints, business logic, agents, and human review.\r\nYou can then publish > the workflow, submit documents, and retrieve the\r\nresults through the Atlas > API. > > > > To get started: > > > > Open the\r\ndocs. You should sign in with your existing Reducto account and > authorize\r\nwith the Hexaware organization. > > > > Follow the SDK setup guide. The SDK\r\nis a private NPM package, and the > installation token mentioned in the\r\ndocs can be found here at this secure > link: Installation Token. This link\r\ncan be opened 10 times or up to 1 week > from now, and the token itself\r\nwill expire after 30 days. > > > > Create a Reducto API Key. The API\r\nauthenticates using your Reducto API > Key, and you can make a new one at:\r\nhttps://studio.reducto.ai/api-keys > > > > View the examples. Each example\r\nincludes the workflow steps, SDK code, > and a way to try it with a\r\ndocument. These cover extraction, human review, > and agent-based\r\nprocessing. They should be a good starting point for > building your own\r\nworkflows. > > > > Once you've run a workflow, you can put the API Key from\r\nStep 3 into the > Results browser to view outputs, inspect source\r\ncitations, and complete > pending reviews. Please note that the API is\r\ncurrently in beta. We'll keep > you notified of any changes, and please let\r\nus know if you run into any > issues. > > > > Looking forward to hearing\r\nyour feedback and am happy to answer any > questions here or on a call! > >\r\n> > Best regards, > > Abhi > > > > > > On Wed, Oct 21, 2026 at 9:00 PM\r\nVinnie Vaswani <vinnie@reducto.ai> > wrote: > > > > Hi Santhosh and\r\nHarshit, > > > > Thank you for the detailed testing and candid feedback.\r\nIt’s encouraging > to hear that extraction quality meets your standards.\r\nYou also made the > priorities clear: accurate business-rule outcomes,\r\nconsistency across > repeated runs, and an easier way to review the\r\nresults. > > > > I apologize for the delay in getting API access to you.\r\nOur engineering > team has been reworking the implementation to deliver a\r\nsignificantly > improved experience, and we’ve just completed the\r\ncapability for headless > workflow creation. I’m excited about what this\r\nenables for your team. > > > > I met with Abhi, one of our FDEs, to\r\ncoordinate the handoff, and he’ll > provide API access shortly. > > > >\r\nFrom here, our next steps are to: > > > > Review the existing workflow:\r\nRyan and Abhi will investigate the > inconsistent outcomes using the five\r\npackages already uploaded to your > instance. > > Validate the results:\r\ncompare the rule outputs against your expected > outcomes and repeat runs\r\nto check both accuracy and consistency. > > Provide hands-on guidance:\r\narrange a working session covering workflow > configuration, prompting best\r\npractices, and accessing the rule-level > results you need. > > > > Please\r\nshare the expected rule outcomes when you’re able, and we’ll > confirm\r\nreceipt. > > > > We appreciate the time your team has invested and are\r\nexcited to build > on this feedback together. > > > > Best, > > Vinnie > >\r\n> > > > > > -- > > Abhi Arya > > Engineering @ Reducto > > ᐧ > > > > > > >\r\n> -- > > > > R > > Vinnie Vaswani > > GTM-Enterprise Account Executive > >\r\nvinnie@reducto.ai | 201.290.9680 <(201)%20290-9680> <(201)%20290-9680> > >\r\nreducto.ai > > > > > > This e-mail communication and any attachments to it\r\nare confidential and > privileged to Hexaware and are strictly intended\r\nonly for the personal and > confidential use of the designated recipient(s)\r\nnamed above. If you are not > the intended recipient of this message, you\r\nare hereby notified that any > review, dissemination, distribution or\r\ncopying of this message is strictly > prohibited and may be unlawful. > > >\r\n> Please notify the sender immediately and destroy all copies of this >\r\nmessage along with all attachments thereto. > > > > -- > Abhi Arya >\r\nEngineering @ Reducto > ᐧ > -- Abhi Arya Engineering @ Reducto <\r\nhttps://reducto.ai>\r\n"
+        }
+      ],
+      "attachments": []
+    }
+  ]
+}
