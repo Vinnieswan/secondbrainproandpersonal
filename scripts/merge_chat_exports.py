@@ -74,8 +74,11 @@ def main():
         base = ROOT / accounts[account]['path']
         path = base / 'transcripts/codex' / (tid + '.json')
         doc = json.loads(path.read_text()) if path.exists() else {'thread_id': tid, 'account': account, 'title': capture['thread']['title'], 'source': 'Codex app read_thread', 'messages': []}
+        # Execution views can have a null title, including after a partial import.
+        doc['title'] = doc.get('title') or capture['thread'].get('title') or tid
         existing = messages(doc)
         additions = []
+        repaired_markdown = False
         for turn in capture['turns']:
             for value in turn['messages']:
                 if value['role'] not in ('user', 'assistant'):
@@ -97,12 +100,24 @@ def main():
                 sections.append('### ' + message['role'].title() + (' — ' + message['phase'] if message.get('phase') else '') + '\n\n' + message['text'] + '\n')
             markdown.write_text(old_text.rstrip() + '\n' + '\n'.join(sections))
             changes.append({'thread_id': tid, 'account': account, 'added_messages': len(additions)})
+        elif not path.with_suffix('.md').exists():
+            # A prior interrupted write may have saved JSON before the Markdown.
+            # Rebuild only the missing view from the already-preserved messages.
+            dump(path, doc)
+            sections = ['# ' + doc['title'] + '\n',
+                        'Rebuilt from preserved user-facing conversation JSON. See the JSON export for source coverage.\n']
+            for message in existing:
+                sections.append('### ' + message['role'].title() + (' — ' + message['phase'] if message.get('phase') else '') + '\n\n' + message['text'] + '\n')
+            path.with_suffix('.md').write_text('\n'.join(sections))
+            repaired_markdown = True
+            changes.append({'thread_id': tid, 'account': account, 'added_messages': 0, 'repaired_markdown': True})
         record = indexed.get(tid)
         if record is None:
             record = {'account': account, 'thread_id': tid, 'title': capture['thread']['title'], 'path': str(path.with_suffix('.md').relative_to(ROOT))}
             index.append(record)
             indexed[tid] = record
-        if additions:
+        record['title'] = record.get('title') or doc['title']
+        if additions or repaired_markdown:
             record.update(messages=len(existing) + len(additions), last_captured_at=capture['retrieved_at'], latest_observed_updated_at=capture['thread'].get('updatedAt'), source_host=capture['thread'].get('hostId'), latest_capture_coverage=coverage)
         complete = not coverage.get('error') and (coverage.get('older_history_already_preserved') or not coverage.get('has_more_older_pages'))
         checkpoint = {'account': account, 'observed_updated_at': capture['thread'].get('updatedAt'), 'baseline_updated_at': coverage.get('baseline_updated_at'), 'captured_at': capture['retrieved_at'], 'status': 'captured' if complete else 'partial-with-documented-gap', 'coverage_error': coverage.get('error'), 'path': str(path.relative_to(ROOT))}

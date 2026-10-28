@@ -29,6 +29,10 @@ Original folders are retained in backups when linked to the new workspace. Sourc
 
 ## Evidence handling
 
+### New account research
+
+The October 28 19:12 UTC check preserved the new Healthfirst (NYC) prospect research in its own account folder, including all returned visible messages from the ChatGPT conversation and its Codex execution view. These are two views of one conversation. Unresolved job-posting citations and unverified workflow hypotheses remain explicit; no qualified opportunity or customer commitment is asserted. The account mapping and pending Gong discovery now include 55 prospect/opportunity folders.
+
 ### Gong historical transcript backfill
 
 The user requested full Gong transcript collection for every opportunity on October 28, 2026. The CTO's custom MCP worked in the newer “Check Gong MCP transcript access” chat. The heartbeat preserved its complete available Servus transcript export (call `3741759506428605608`, 194 utterances, 50,305 bytes), matched it to Servus, and updated that account's context with dated evidence and next steps. Original and saved source hashes match. The custom tools still are not loaded in the sync chat, so historical discovery for all 54 opportunities remains incomplete. The existing heartbeat includes discovery/backfill and incremental collection when the custom connection becomes available. See [Gong collection workflow](GONG-TRANSCRIPTS.md), [progress](gong-sync-status.json), and [unverified call references from existing files](gong-call-candidates.json). Full text transcripts are saved with their matching account in private GitHub, with source provenance and explicit coverage.

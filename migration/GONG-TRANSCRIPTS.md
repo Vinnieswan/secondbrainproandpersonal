@@ -10,7 +10,7 @@ The Mac has an enabled `gong_reducto_mcp` server configured at `https://calls.re
 
 Load the configured connection through the app's MCP server settings, using Restart and Authenticate if shown. The next run must verify actual tool availability and a successful source read before marking the connection ready. The ordinary Gong plugin exposes synthesized account/deal answers and briefs, which are insufficient for this full-transcript request.
 
-See [structured progress](gong-sync-status.json) and [existing call references](gong-call-candidates.json). Candidate references are leads from existing documents, not verified account assignments or newly retrieved transcripts. The initial scope is the 54 opportunity entries in accounts.json; read that mapping each run so new projects are included. Shared coaching and Salesforce folders are not individual customer accounts.
+See [structured progress](gong-sync-status.json) and [existing call references](gong-call-candidates.json). Candidate references are leads from existing documents, not verified account assignments or newly retrieved transcripts. The initial scope was 54 opportunity entries; Healthfirst (NYC) prospect research adds a 55th account to discovery coverage. Read accounts.json each run so new projects are included. Shared coaching and Salesforce folders are not individual customer accounts.
 
 ## Import and account matching
 
