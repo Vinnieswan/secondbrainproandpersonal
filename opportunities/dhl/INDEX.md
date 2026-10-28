@@ -6,8 +6,6 @@ This opportunity is part of the private Reducto sales workspace.
 
 - [Current context and recent conversations](CURRENT.md)
 
-- [Current context and recent conversations](CURRENT.md)
-
 - [ACCOUNT-POV](ACCOUNT-POV.md)
 - [DEVIN-DHL-POD-LANDING-PAGE-PROMPT](DEVIN-DHL-POD-LANDING-PAGE-PROMPT.md)
 - [MEETING-PREP-2026-10-07](MEETING-PREP-2026-10-07.md)
@@ -19,6 +17,7 @@ This opportunity is part of the private Reducto sales workspace.
 
 ## Evidence and history
 
+- [Cloud recovery reports](sources/cloud-recovery/)
 - [Conversation transcripts](transcripts/)
 - [Source material](sources/)
 - [Workspace migration status](../../migration/STATUS.md)

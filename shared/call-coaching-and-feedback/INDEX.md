@@ -12,6 +12,7 @@ The local project folder had no current brief. Review the imported conversation 
 
 ## Evidence and history
 
+- [Cloud recovery reports](sources/cloud-recovery/)
 - [Conversation transcripts](transcripts/)
 - [Source material](sources/)
 - [Workspace migration status](../../migration/STATUS.md)

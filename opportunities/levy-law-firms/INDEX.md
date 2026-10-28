@@ -6,12 +6,11 @@ This opportunity is part of the private Reducto sales workspace.
 
 - [Current context and recent conversations](CURRENT.md)
 
-- [Current context and recent conversations](CURRENT.md)
-
 - [Levy-Law-opportunity-memory](Levy-Law-opportunity-memory.md)
 
 ## Evidence and history
 
+- [Cloud recovery reports](sources/cloud-recovery/)
 - [Conversation transcripts](transcripts/)
 - [Source material](sources/)
 - [Workspace migration status](../../migration/STATUS.md)
