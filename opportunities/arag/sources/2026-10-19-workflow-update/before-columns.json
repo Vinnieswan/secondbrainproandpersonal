@@ -1,0 +1,539 @@
+[
+  {
+    "_id": "01a15490-8761-7193-a638-c2c2201e8768",
+    "workflowId": "01a15490-8729-7532-b471-d347e3b9252f",
+    "nodeId": "01a15490-8761-7193-a638-9996d64a18cc",
+    "tableId": "01a15490-8761-7193-a638-bb4defdb163d",
+    "name": "Classification",
+    "type": "text",
+    "config": {},
+    "meta": {},
+    "order": 0,
+    "createdAt": "2026-10-19T14:28:40.363Z"
+  },
+  {
+    "_id": "01a15490-8761-7193-a638-c4746fcb5393",
+    "workflowId": "01a15490-8729-7532-b471-d347e3b9252f",
+    "nodeId": "01a15490-8761-7193-a638-abd0425af59d",
+    "tableId": "01a15490-8761-7193-a638-bc6fe2f3a967",
+    "name": "Reconciliation packet",
+    "type": "text",
+    "config": {},
+    "meta": {
+      "kind": "aggregatePk",
+      "metadataField": "path"
+    },
+    "order": 0,
+    "createdAt": "2026-10-19T14:28:40.363Z"
+  },
+  {
+    "_id": "01a15490-8761-7193-a638-cb1c7f421ca0",
+    "workflowId": "01a15490-8729-7532-b471-d347e3b9252f",
+    "nodeId": "01a15490-8761-7193-a638-9cf17945b616",
+    "tableId": "01a15490-8761-7193-a638-bb4defdb163d",
+    "name": "Broker",
+    "type": "text",
+    "config": {
+      "description": "Broker or brokerage name stated in the sheet title or header block, as written. Information only; matching uses policy IDs."
+    },
+    "meta": {},
+    "order": 0,
+    "createdAt": "2026-10-19T14:28:40.363Z"
+  },
+  {
+    "_id": "01a15490-8761-7193-a638-cc730c317428",
+    "workflowId": "01a15490-8729-7532-b471-d347e3b9252f",
+    "nodeId": "01a15490-8761-7193-a638-a1700debf37d",
+    "tableId": "01a15490-8761-7193-a638-bb4defdb163d",
+    "name": "Broker",
+    "type": "text",
+    "config": {
+      "description": "Broker or brokerage name stated in the remittance title or header block, as written. Information only; matching uses policy IDs."
+    },
+    "meta": {},
+    "order": 0,
+    "createdAt": "2026-10-19T14:28:40.363Z"
+  },
+  {
+    "_id": "01a15490-8761-7193-a638-d17c37c82399",
+    "workflowId": "01a15490-8729-7532-b471-d347e3b9252f",
+    "nodeId": "01a15490-8761-7193-a638-ad21532a5cad",
+    "tableId": "01a15490-8761-7193-a638-bc6fe2f3a967",
+    "name": "Policy records",
+    "type": "array",
+    "config": {},
+    "meta": {
+      "kind": "computed",
+      "reasoning": "Flattens policy rows from all policy and AR documents in one aggregate group.",
+      "expression": "(@\"Group packet by folder\".docs ?? []).filter(d => d.__src_node__ === \"Extract policies and open items\").flatMap(d => (d.Policies ?? []).map(p => Object.assign({}, p, {\"Broker\": d.Broker ?? null, \"Source\": d.Classification ?? null, \"Key\": String(p[\"Policy ID\"] ?? \"\").toUpperCase().replaceAll(\" \", \"\").replaceAll(\"-\", \"\")})))",
+      "description": "Every policy owed to ARAG in this packet: this month's bordereau rows plus carried-forward AR open items, each with a normalized match key."
+    },
+    "order": 0,
+    "createdAt": "2026-10-19T14:28:40.363Z"
+  },
+  {
+    "_id": "01a15490-8761-7193-a638-d6a4d7736c1b",
+    "workflowId": "01a15490-8729-7532-b471-d347e3b9252f",
+    "nodeId": "01a15490-8761-7193-a638-a5795040779c",
+    "tableId": "01a15490-8761-7193-a638-bb4defdb163d",
+    "name": "Receipts",
+    "type": "array",
+    "config": {
+      "subfields": [
+        {
+          "name": "Receipt date",
+          "type": "date",
+          "config": {
+            "description": "Transaction date, YYYY-MM-DD."
+          }
+        },
+        {
+          "name": "Description",
+          "type": "text",
+          "config": {
+            "description": "Full bank transaction description exactly as written, e.g. EFT CREDIT LAKESHORE HOME INS BRK LHB-REM-2610-A."
+          }
+        },
+        {
+          "name": "Remittance reference",
+          "type": "text",
+          "config": {
+            "description": "Remittance or payment reference token inside the description, exactly as printed (e.g. LHB-REM-2610-A or LHBREM2610B). Null when the description has no reference."
+          }
+        },
+        {
+          "name": "Receipt amount",
+          "type": "number",
+          "config": {
+            "description": "Credited amount in currency units, from the Credit column. Never the running balance."
+          }
+        },
+        {
+          "name": "Currency",
+          "type": "text",
+          "config": {
+            "description": "Account or transaction currency code from the statement header, e.g. CAD."
+          }
+        }
+      ],
+      "description": "One entry per incoming credit transaction. Exclude debits, fees, opening and closing balance rows."
+    },
+    "meta": {},
+    "order": 0,
+    "createdAt": "2026-10-19T14:28:40.363Z"
+  },
+  {
+    "_id": "01a15490-8761-7193-a638-d979fb24b943",
+    "workflowId": "01a15490-8729-7532-b471-d347e3b9252f",
+    "nodeId": "01a15490-8761-7193-a638-b60b0a27f70a",
+    "tableId": "01a15490-8761-7193-a638-bc6fe2f3a967",
+    "name": "Reviewer",
+    "type": "enum",
+    "config": {
+      "enumValues": [
+        "a178912f-2092-43a6-ab14-e99280981199"
+      ]
+    },
+    "meta": {
+      "hitlRole": "assignee"
+    },
+    "order": 0,
+    "createdAt": "2026-10-19T14:28:40.363Z"
+  },
+  {
+    "_id": "01a15490-8761-7193-a638-dccb9f25bb34",
+    "workflowId": "01a15490-8729-7532-b471-d347e3b9252f",
+    "nodeId": "01a15490-8761-7193-a638-abd0425af59d",
+    "tableId": "01a15490-8761-7193-a638-bc6fe2f3a967",
+    "name": "uploads",
+    "type": "array",
+    "config": {},
+    "meta": {
+      "kind": "aggregateUploads"
+    },
+    "order": 1,
+    "createdAt": "2026-10-19T14:28:40.363Z"
+  },
+  {
+    "_id": "01a15490-8761-7193-a638-e193cdc5d640",
+    "workflowId": "01a15490-8729-7532-b471-d347e3b9252f",
+    "nodeId": "01a15490-8761-7193-a638-a1700debf37d",
+    "tableId": "01a15490-8761-7193-a638-bb4defdb163d",
+    "name": "Payments",
+    "type": "array",
+    "config": {
+      "subfields": [
+        {
+          "name": "Policy ID",
+          "type": "text",
+          "config": {
+            "description": "Policy or certificate number the payment is for, exactly as shown."
+          }
+        },
+        {
+          "name": "Insured name",
+          "type": "text",
+          "config": {
+            "description": "Insured name exactly as typed on the remittance; keep any typos."
+          }
+        },
+        {
+          "name": "Inception date",
+          "type": "date",
+          "config": {
+            "description": "Inception date as typed on the remittance, YYYY-MM-DD. Do not substitute the payment date."
+          }
+        },
+        {
+          "name": "Reporting period",
+          "type": "text",
+          "config": {
+            "description": "Bordereau month this payment covers, YYYY-MM, from the Bordereau Month or period cell."
+          }
+        },
+        {
+          "name": "Payment date",
+          "type": "date",
+          "config": {
+            "description": "Payment or remittance date, YYYY-MM-DD."
+          }
+        },
+        {
+          "name": "Payment amount",
+          "type": "number",
+          "config": {
+            "description": "Net amount remitted to ARAG for this policy line, in currency units."
+          }
+        },
+        {
+          "name": "Currency",
+          "type": "text",
+          "config": {
+            "description": "ISO currency code, e.g. CAD."
+          }
+        },
+        {
+          "name": "Remittance reference",
+          "type": "text",
+          "config": {
+            "description": "Remittance or batch reference exactly as shown, e.g. LHB-REM-2610-A."
+          }
+        }
+      ],
+      "description": "One entry per remitted policy line, in sheet order. Exclude title, header, blank and TOTAL rows."
+    },
+    "meta": {},
+    "order": 1,
+    "createdAt": "2026-10-19T14:28:40.363Z"
+  },
+  {
+    "_id": "01a15490-8761-7193-a638-e72d8c4c2f50",
+    "workflowId": "01a15490-8729-7532-b471-d347e3b9252f",
+    "nodeId": "01a15490-8761-7193-a638-9cf17945b616",
+    "tableId": "01a15490-8761-7193-a638-bb4defdb163d",
+    "name": "Policies",
+    "type": "array",
+    "config": {
+      "subfields": [
+        {
+          "name": "Policy ID",
+          "type": "text",
+          "config": {
+            "description": "Policy or certificate number exactly as shown, e.g. LHB-26-10-0001."
+          }
+        },
+        {
+          "name": "Insured name",
+          "type": "text",
+          "config": {
+            "description": "Insured person or entity name exactly as written; keep any typos."
+          }
+        },
+        {
+          "name": "Address",
+          "type": "text",
+          "config": {
+            "description": "Risk address joined from the street, city, province and postal code cells, e.g. 14 Birchwood Cres, Barrie, ON L4N 2K7. Null when the address cells are empty or the sheet has no address column."
+          }
+        },
+        {
+          "name": "Inception date",
+          "type": "date",
+          "config": {
+            "description": "Policy inception or start date, YYYY-MM-DD."
+          }
+        },
+        {
+          "name": "Reporting period",
+          "type": "text",
+          "config": {
+            "description": "Bordereau month this policy belongs to, YYYY-MM. Use the row's Bordereau Month cell when present; otherwise use the reporting period in the sheet title (e.g. October 2026 -> 2026-10)."
+          }
+        },
+        {
+          "name": "Amount due",
+          "type": "number",
+          "config": {
+            "description": "Amount ARAG expects for this policy, in currency units: the Net Due to ARAG cell on a bordereau, or the Open Balance cell on an AR open-items sheet. Not gross premium."
+          }
+        },
+        {
+          "name": "Currency",
+          "type": "text",
+          "config": {
+            "description": "ISO currency code from the row or sheet header, e.g. CAD."
+          }
+        }
+      ],
+      "description": "One entry per policy or certificate data row, in sheet order. Exclude title, header, blank and TOTAL rows."
+    },
+    "meta": {},
+    "order": 1,
+    "createdAt": "2026-10-19T14:28:40.363Z"
+  },
+  {
+    "_id": "01a15490-8761-7193-a638-e8ca058c1d66",
+    "workflowId": "01a15490-8729-7532-b471-d347e3b9252f",
+    "nodeId": "01a15490-8761-7193-a638-ad21532a5cad",
+    "tableId": "01a15490-8761-7193-a638-bc6fe2f3a967",
+    "name": "Payment records",
+    "type": "array",
+    "config": {},
+    "meta": {
+      "kind": "computed",
+      "reasoning": "Flattens remittance lines from all payment bordereaux in one aggregate group.",
+      "expression": "(@\"Group packet by folder\".docs ?? []).filter(d => d.__src_node__ === \"Extract broker remittances\").flatMap(d => (d.Payments ?? []).map(p => Object.assign({}, p, {\"Broker\": d.Broker ?? null, \"Key\": String(p[\"Policy ID\"] ?? \"\").toUpperCase().replaceAll(\" \", \"\").replaceAll(\"-\", \"\"), \"Ref key\": String(p[\"Remittance reference\"] ?? \"\").toUpperCase().replaceAll(\" \", \"\").replaceAll(\"-\", \"\")})))",
+      "description": "Every broker remittance line, with normalized policy key and remittance key."
+    },
+    "order": 1,
+    "createdAt": "2026-10-19T14:28:40.363Z"
+  },
+  {
+    "_id": "01a15490-8761-7193-a638-ecc2018368ff",
+    "workflowId": "01a15490-8729-7532-b471-d347e3b9252f",
+    "nodeId": "01a15490-8761-7193-a638-b60b0a27f70a",
+    "tableId": "01a15490-8761-7193-a638-bc6fe2f3a967",
+    "name": "Review status",
+    "type": "enum",
+    "config": {
+      "enumValues": [
+        "Unassigned",
+        "Assigned",
+        "Approved",
+        "Denied"
+      ]
+    },
+    "meta": {
+      "hitlRole": "state"
+    },
+    "order": 1,
+    "createdAt": "2026-10-19T14:28:40.363Z"
+  },
+  {
+    "_id": "01a15490-8761-7193-a638-f1dcd1a8532b",
+    "workflowId": "01a15490-8729-7532-b471-d347e3b9252f",
+    "nodeId": "01a15490-8761-7193-a638-abd0425af59d",
+    "tableId": "01a15490-8761-7193-a638-bc6fe2f3a967",
+    "name": "docs",
+    "type": "array",
+    "config": {},
+    "meta": {
+      "kind": "aggregateDocs"
+    },
+    "order": 2,
+    "createdAt": "2026-10-19T14:28:40.363Z"
+  },
+  {
+    "_id": "01a15490-8761-7193-a638-f78a50fb06cb",
+    "workflowId": "01a15490-8729-7532-b471-d347e3b9252f",
+    "nodeId": "01a15490-8761-7193-a638-ad21532a5cad",
+    "tableId": "01a15490-8761-7193-a638-bc6fe2f3a967",
+    "name": "Receipt records",
+    "type": "array",
+    "config": {},
+    "meta": {
+      "kind": "computed",
+      "reasoning": "Flattens bank credits from all bank documents in one aggregate group.",
+      "expression": "(@\"Group packet by folder\".docs ?? []).filter(d => d.__src_node__ === \"Extract bank receipts\").flatMap(d => (d.Receipts ?? []).filter(r => typeof r[\"Receipt amount\"] === \"number\" && r[\"Receipt amount\"] > 0).map(r => Object.assign({}, r, {\"Ref key\": String(r[\"Remittance reference\"] ?? \"\").toUpperCase().replaceAll(\" \", \"\").replaceAll(\"-\", \"\"), \"Desc key\": String(r.Description ?? \"\").toUpperCase().replaceAll(\" \", \"\").replaceAll(\"-\", \"\")})))",
+      "description": "Every bank credit, with normalized reference and description keys so a reference typed differently still matches."
+    },
+    "order": 2,
+    "createdAt": "2026-10-19T14:28:40.363Z"
+  },
+  {
+    "_id": "01a15490-8761-7193-a638-fb09e2f42c3f",
+    "workflowId": "01a15490-8729-7532-b471-d347e3b9252f",
+    "nodeId": "01a15490-8761-7193-a638-ad21532a5cad",
+    "tableId": "01a15490-8761-7193-a638-bc6fe2f3a967",
+    "name": "Payment matches",
+    "type": "array",
+    "config": {},
+    "meta": {
+      "kind": "computed",
+      "reasoning": "One entry per payment line within one aggregate packet.",
+      "expression": "const pols = @\"Reconcile packet\".\"Policy records\" ?? []; const pays = @\"Reconcile packet\".\"Payment records\" ?? []; const recs = @\"Reconcile packet\".\"Receipt records\" ?? []; const current = pols.filter(p => p.Source === \"Policy bordereaux\").map(p => p[\"Reporting period\"] ?? \"\").toSorted().at(-1) ?? \"\"; pays.map(m => Object.assign({}, m, {\"_hits\": pols.filter(p => p.Key !== \"\" && p.Key === m.Key), \"_recs\": recs.filter(r => m[\"Ref key\"] !== \"\" && (r[\"Ref key\"] === m[\"Ref key\"] || r[\"Desc key\"].includes(m[\"Ref key\"]))), \"_batch\": Math.round(pays.filter(x => x[\"Ref key\"] !== \"\" && x[\"Ref key\"] === m[\"Ref key\"]).reduce((s, x) => s + (x[\"Payment amount\"] ?? 0), 0) * 100) / 100, \"_dup\": pays.filter(x => x.Key === m.Key && x[\"Ref key\"] === m[\"Ref key\"] && x[\"Payment amount\"] === m[\"Payment amount\"]).length > 1})).map(m => Object.fromEntries([[\"Policy ID\", m[\"Policy ID\"]], [\"Insured name\", m[\"Insured name\"]], [\"Reporting period\", m[\"Reporting period\"]], [\"Payment date\", m[\"Payment date\"]], [\"Payment amount\", m[\"Payment amount\"]], [\"Currency\", m.Currency], [\"Remittance reference\", m[\"Remittance reference\"]], [\"Key\", m.Key], [\"Ref key\", m[\"Ref key\"]], [\"Policy match\", m._hits.length === 1 ? \"matched\" : m._hits.length === 0 ? \"unknown_policy\" : \"duplicate_policy_id\"], [\"Catch-up\", current !== \"\" && (m[\"Reporting period\"] ?? current) < current], [\"Receipt date\", m._recs.length === 1 ? m._recs[0][\"Receipt date\"] : null], [\"Cash status\", m._recs.length === 0 ? \"not_received\" : m._recs.length > 1 ? \"ambiguous_receipt\" : Math.round(m._recs[0][\"Receipt amount\"] * 100) >= Math.round(m._batch * 100) ? \"confirmed\" : \"short_paid\"], [\"Issues\", [m._hits.length === 0 ? \"Policy is not on any bordereau or AR open item\" : null, m._hits.length > 1 ? \"Policy ID appears more than once\" : null, m._hits.length === 1 && String(m._hits[0][\"Insured name\"] ?? \"\").toLowerCase().replaceAll(\" \", \"\").replaceAll(\".\", \"\").replaceAll(\"-\", \"\").replaceAll(\"'\", \"\") !== String(m[\"Insured name\"] ?? \"\").toLowerCase().replaceAll(\" \", \"\").replaceAll(\".\", \"\").replaceAll(\"-\", \"\").replaceAll(\"'\", \"\") ? \"Insured name differs: bordereau '\" + m._hits[0][\"Insured name\"] + \"', remittance '\" + m[\"Insured name\"] + \"'\" : null, m._hits.length === 1 && m._hits[0][\"Inception date\"] && m[\"Inception date\"] && m._hits[0][\"Inception date\"] !== m[\"Inception date\"] ? \"Inception date differs: bordereau \" + m._hits[0][\"Inception date\"] + \", remittance \" + m[\"Inception date\"] : null, m._hits.length === 1 && m._hits[0].Currency && m.Currency && m._hits[0].Currency !== m.Currency ? \"Currency differs\" : null, m._dup ? \"Possible duplicate remittance line\" : null, typeof m[\"Payment amount\"] !== \"number\" || m[\"Payment amount\"] <= 0 ? \"Missing or invalid payment amount\" : null].filter(x => x != null)]]))",
+      "description": "Each remittance line matched to its policy by normalized policy ID, checked for data-entry mismatches (name, inception date, currency, duplicates), flagged as a catch-up when it covers an earlier month, and checked against bank cash."
+    },
+    "order": 3,
+    "createdAt": "2026-10-19T14:28:40.363Z"
+  },
+  {
+    "_id": "01a15490-8761-7193-a638-fe5d0021683f",
+    "workflowId": "01a15490-8729-7532-b471-d347e3b9252f",
+    "nodeId": "01a15490-8761-7193-a638-ad21532a5cad",
+    "tableId": "01a15490-8761-7193-a638-bc6fe2f3a967",
+    "name": "Receipt results",
+    "type": "array",
+    "config": {},
+    "meta": {
+      "kind": "computed",
+      "reasoning": "One entry per bank credit within one aggregate packet.",
+      "expression": "const pols = @\"Reconcile packet\".\"Policy records\" ?? []; const pays = @\"Reconcile packet\".\"Payment records\" ?? []; const recs = @\"Reconcile packet\".\"Receipt records\" ?? []; recs.map(r => Object.assign({}, r, {\"_lines\": pays.filter(x => x[\"Ref key\"] !== \"\" && (r[\"Ref key\"] === x[\"Ref key\"] || r[\"Desc key\"].includes(x[\"Ref key\"])))})).map(r => Object.assign({}, r, {\"_batch\": Math.round(r._lines.reduce((s, x) => s + (x[\"Payment amount\"] ?? 0), 0) * 100) / 100, \"_known\": Math.round(r._lines.filter(x => pols.filter(p => p.Key === x.Key).length === 1).reduce((s, x) => s + (x[\"Payment amount\"] ?? 0), 0) * 100) / 100, \"_unknown\": r._lines.filter(x => pols.filter(p => p.Key === x.Key).length !== 1).map(x => x[\"Policy ID\"] ?? \"missing policy ID\")})).map(r => Object.fromEntries([[\"Receipt date\", r[\"Receipt date\"]], [\"Description\", r.Description], [\"Remittance reference\", r._lines.length > 0 ? r._lines[0][\"Remittance reference\"] : null], [\"Currency\", r.Currency], [\"Cash received\", r[\"Receipt amount\"]], [\"Remittance total\", r._lines.length > 0 ? r._batch : null], [\"Allocated to policies\", r._lines.length > 0 && r[\"Receipt amount\"] >= r._batch ? r._known : 0], [\"Unallocated amount\", r._lines.length > 0 && r[\"Receipt amount\"] >= r._batch ? Math.round((r[\"Receipt amount\"] - r._known) * 100) / 100 : r._lines.length === 0 ? r[\"Receipt amount\"] : null], [\"Status\", r._lines.length === 0 ? \"unallocated_cash\" : r[\"Receipt amount\"] < r._batch ? \"short_paid\" : Math.round((r[\"Receipt amount\"] - r._known) * 100) > 0 ? \"unallocated_cash\" : \"fully_allocated\"], [\"Reason\", r._lines.length === 0 ? \"No remittance advice references this deposit\" : r[\"Receipt amount\"] < r._batch ? \"Deposit is \" + (Math.round((r._batch - r[\"Receipt amount\"]) * 100) / 100).toFixed(2) + \" less than the remittance total\" : r._unknown.length > 0 ? \"Remittance includes policies not on any bordereau or AR open item: \" + r._unknown.join(\", \") : Math.round((r[\"Receipt amount\"] - r._batch) * 100) > 0 ? \"Deposit exceeds the remittance total\" : null], [\"Possible match\", r._lines.length === 0 ? pols.filter(p => Math.round((p[\"Amount due\"] ?? 0) * 100) === Math.round(r[\"Receipt amount\"] * 100) && pays.filter(x => x.Key === p.Key).length === 0 && String(r.Description ?? \"\").toUpperCase().includes(String(p[\"Insured name\"] ?? \"\").trim().split(\" \").at(-1).toUpperCase())).map(p => p[\"Policy ID\"] + \" (\" + p[\"Insured name\"] + \")\").join(\", \") || null : null]]))",
+      "description": "Each bank credit linked to its remittance batch by reference (dashes and spaces ignored), split into cash allocated to known policies and cash ARAG cannot yet allocate, with a suggested match for unreferenced deposits."
+    },
+    "order": 4,
+    "createdAt": "2026-10-19T14:28:40.363Z"
+  },
+  {
+    "_id": "01a15490-8761-7193-a639-026432435a31",
+    "workflowId": "01a15490-8729-7532-b471-d347e3b9252f",
+    "nodeId": "01a15490-8761-7193-a638-ad21532a5cad",
+    "tableId": "01a15490-8761-7193-a638-bc6fe2f3a967",
+    "name": "Policy results",
+    "type": "array",
+    "config": {},
+    "meta": {
+      "kind": "computed",
+      "reasoning": "One entry per policy record within one aggregate packet.",
+      "expression": "const pols = @\"Reconcile packet\".\"Policy records\" ?? []; const ms = @\"Reconcile packet\".\"Payment matches\" ?? []; pols.map(p => Object.assign({}, p, {\"_m\": ms.filter(m => m[\"Policy match\"] === \"matched\" && m.Key === p.Key)})).map(p => Object.assign({}, p, {\"_paid\": Math.round(p._m.filter(m => m[\"Cash status\"] === \"confirmed\").reduce((s, m) => s + (m[\"Payment amount\"] ?? 0), 0) * 100) / 100, \"_unconf\": p._m.filter(m => m[\"Cash status\"] !== \"confirmed\")})).map(p => Object.assign({}, p, {\"_cash\": p._unconf.length > 0 || typeof p[\"Amount due\"] !== \"number\" ? \"needs_review\" : Math.round(p._paid * 100) > Math.round(p[\"Amount due\"] * 100) ? \"overpaid\" : Math.round(p._paid * 100) === Math.round(p[\"Amount due\"] * 100) ? \"paid\" : p._paid > 0 ? \"partially_paid\" : \"outstanding\", \"_issues\": p._m.flatMap(m => m.Issues ?? []).concat(p.Source === \"Policy bordereaux\" && !p.Address ? [\"Address missing on bordereau\"] : []).concat(p._unconf.map(m => \"Remittance \" + (m[\"Remittance reference\"] ?? \"without reference\") + \" reported but bank cash is \" + m[\"Cash status\"].replaceAll(\"_\", \" \"))).concat(typeof p[\"Amount due\"] !== \"number\" ? [\"Amount due missing\"] : [])})).map(p => Object.fromEntries([[\"Row label\", (p[\"Policy ID\"] ?? \"No policy ID\") + \" · \" + (p[\"Insured name\"] ?? \"Unknown insured\")], [\"Policy ID\", p[\"Policy ID\"]], [\"Insured name\", p[\"Insured name\"]], [\"Broker\", p.Broker], [\"Reporting period\", p[\"Reporting period\"]], [\"Carried forward\", p.Source === \"AR open items\"], [\"Currency\", p.Currency], [\"Amount due\", p[\"Amount due\"]], [\"Paid amount\", p._paid], [\"Remaining balance\", typeof p[\"Amount due\"] === \"number\" ? Math.round((p[\"Amount due\"] - p._paid) * 100) / 100 : null], [\"Cash status\", p._cash], [\"Catch-up payment\", p._m.some(m => m[\"Catch-up\"])], [\"Remittance reference\", p._m.map(m => m[\"Remittance reference\"]).filter((r, i, a) => r && a.indexOf(r) === i).join(\", \") || null], [\"Receipt date\", p._m.map(m => m[\"Receipt date\"]).filter(d => d).at(0) ?? null], [\"Issues\", p._issues], [\"Payment status\", p._cash === \"needs_review\" || p._cash === \"overpaid\" ? \"Needs review\" : p._issues.length > 0 ? \"Data issue\" : p._cash === \"paid\" ? \"Paid\" : p._cash === \"partially_paid\" ? \"Partially paid\" : \"Outstanding\"]]))",
+      "description": "One result per policy owed (this month plus carried-forward AR items): bank-confirmed paid amount, remaining balance, payment status, catch-up flag and every data issue found."
+    },
+    "order": 5,
+    "createdAt": "2026-10-19T14:28:40.363Z"
+  },
+  {
+    "_id": "01a15490-8761-7193-a639-050bdc4561df",
+    "workflowId": "01a15490-8729-7532-b471-d347e3b9252f",
+    "nodeId": "01a15490-8761-7193-a638-ad21532a5cad",
+    "tableId": "01a15490-8761-7193-a638-bc6fe2f3a967",
+    "name": "Payment worklist",
+    "type": "array",
+    "config": {},
+    "meta": {
+      "kind": "computed",
+      "reasoning": "Deterministic projection of Policy results and Receipt results; one array per packet.",
+      "expression": "(@\"Reconcile packet\".\"Policy results\" ?? []).map(p => Object.fromEntries([[\"Row label\", p[\"Row label\"] ?? \"\"], [\"Record type\", \"policy\"], [\"Payment status\", p[\"Payment status\"]], [\"Policy ID\", p[\"Policy ID\"] ?? \"\"], [\"Insured or payer\", p[\"Insured name\"] ?? \"\"], [\"Reporting period\", p[\"Reporting period\"] ?? \"\"], [\"Carried forward\", p[\"Carried forward\"] === true], [\"Catch-up payment\", p[\"Catch-up payment\"] === true], [\"Currency\", p.Currency ?? \"\"], [\"Amount due\", p[\"Amount due\"] ?? 0], [\"Paid amount\", p[\"Paid amount\"] ?? 0], [\"Outstanding amount\", p[\"Remaining balance\"] ?? 0], [\"Unallocated cash amount\", 0], [\"Remittance reference\", p[\"Remittance reference\"] ?? \"\"], [\"Receipt date\", p[\"Receipt date\"] ?? \"\"], [\"Issues\", (p.Issues ?? []).join(\"; \")]])).concat((@\"Reconcile packet\".\"Receipt results\" ?? []).filter(r => r.Status !== \"fully_allocated\").map(r => Object.fromEntries([[\"Row label\", \"Bank \" + (r[\"Receipt date\"] ?? \"\") + \" · \" + (r.Description ?? \"\")], [\"Record type\", \"bank_receipt\"], [\"Payment status\", r.Status === \"short_paid\" ? \"Needs review\" : \"Unallocated cash\"], [\"Policy ID\", \"\"], [\"Insured or payer\", r.Description ?? \"\"], [\"Reporting period\", \"\"], [\"Carried forward\", false], [\"Catch-up payment\", false], [\"Currency\", r.Currency ?? \"\"], [\"Amount due\", 0], [\"Paid amount\", 0], [\"Outstanding amount\", 0], [\"Unallocated cash amount\", r[\"Unallocated amount\"] ?? 0], [\"Remittance reference\", r[\"Remittance reference\"] ?? \"\"], [\"Receipt date\", r[\"Receipt date\"] ?? \"\"], [\"Issues\", [r.Reason, r[\"Possible match\"] ? \"Possible match (suggestion only, not applied): \" + r[\"Possible match\"] : null].filter(x => x).join(\"; \")]])))",
+      "description": "The worklist ARAG's AR team scans: one row per policy owed plus one row per bank deposit that is not fully allocated, labelled 'Policy ID · Insured name'."
+    },
+    "order": 6,
+    "createdAt": "2026-10-19T14:28:40.363Z"
+  },
+  {
+    "_id": "01a15490-8761-7193-a639-0a6976ba1d65",
+    "workflowId": "01a15490-8729-7532-b471-d347e3b9252f",
+    "nodeId": "01a15490-8761-7193-a638-ad21532a5cad",
+    "tableId": "01a15490-8761-7193-a638-bc6fe2f3a967",
+    "name": "Totals by currency",
+    "type": "array",
+    "config": {},
+    "meta": {
+      "kind": "computed",
+      "reasoning": "One summary entry per currency within one aggregate packet.",
+      "expression": "const pr = @\"Reconcile packet\".\"Policy results\" ?? []; const rr = @\"Reconcile packet\".\"Receipt results\" ?? []; pr.map(p => p.Currency).concat(rr.map(r => r.Currency)).filter((c, i, a) => c && a.indexOf(c) === i).map(c => Object.fromEntries([[\"Currency\", c], [\"Policies\", pr.filter(p => p.Currency === c).length], [\"Expected\", Math.round(pr.filter(p => p.Currency === c).reduce((s, p) => s + (p[\"Amount due\"] ?? 0), 0) * 100) / 100], [\"Paid (bank-confirmed)\", Math.round(pr.filter(p => p.Currency === c).reduce((s, p) => s + (p[\"Paid amount\"] ?? 0), 0) * 100) / 100], [\"Outstanding\", Math.round(pr.filter(p => p.Currency === c && p[\"Cash status\"] !== \"needs_review\").reduce((s, p) => s + Math.max(p[\"Remaining balance\"] ?? 0, 0), 0) * 100) / 100], [\"Cash received\", Math.round(rr.filter(r => r.Currency === c).reduce((s, r) => s + (r[\"Cash received\"] ?? 0), 0) * 100) / 100], [\"Unallocated cash\", Math.round(rr.filter(r => r.Currency === c).reduce((s, r) => s + (r[\"Unallocated amount\"] ?? 0), 0) * 100) / 100]]))",
+      "description": "Per currency: expected, bank-confirmed paid, outstanding (including partial), cash received, and cash not yet allocated. Currencies are never combined."
+    },
+    "order": 7,
+    "createdAt": "2026-10-19T14:28:40.363Z"
+  },
+  {
+    "_id": "01a15490-8761-7193-a639-0ef48958f0ba",
+    "workflowId": "01a15490-8729-7532-b471-d347e3b9252f",
+    "nodeId": "01a15490-8761-7193-a638-ad21532a5cad",
+    "tableId": "01a15490-8761-7193-a638-bc6fe2f3a967",
+    "name": "Status counts",
+    "type": "object",
+    "config": {},
+    "meta": {
+      "kind": "computed",
+      "reasoning": "Counts over the packet's policy and receipt results.",
+      "expression": "const pr = @\"Reconcile packet\".\"Policy results\" ?? []; const rr = @\"Reconcile packet\".\"Receipt results\" ?? []; Object.fromEntries([[\"Policies\", pr.length], [\"Paid\", pr.filter(p => p[\"Payment status\"] === \"Paid\").length], [\"Data issue\", pr.filter(p => p[\"Payment status\"] === \"Data issue\").length], [\"Partially paid\", pr.filter(p => p[\"Payment status\"] === \"Partially paid\").length], [\"Outstanding\", pr.filter(p => p[\"Payment status\"] === \"Outstanding\").length], [\"Needs review\", pr.filter(p => p[\"Payment status\"] === \"Needs review\").length + rr.filter(r => r.Status === \"short_paid\").length], [\"Unallocated cash deposits\", rr.filter(r => r.Status === \"unallocated_cash\").length], [\"Catch-up payments\", pr.filter(p => p[\"Catch-up payment\"]).length], [\"Carried forward\", pr.filter(p => p[\"Carried forward\"]).length]])",
+      "description": "Number of worklist rows in each payment status, plus catch-up and carried-forward counts."
+    },
+    "order": 8,
+    "createdAt": "2026-10-19T14:28:40.363Z"
+  },
+  {
+    "_id": "01a15490-8761-7193-a639-11424ceae00d",
+    "workflowId": "01a15490-8729-7532-b471-d347e3b9252f",
+    "nodeId": "01a15490-8761-7193-a638-ad21532a5cad",
+    "tableId": "01a15490-8761-7193-a638-bc6fe2f3a967",
+    "name": "Exception rate",
+    "type": "number",
+    "config": {},
+    "meta": {
+      "kind": "computed",
+      "reasoning": "Percentage over the packet's policy results.",
+      "expression": "(@\"Reconcile packet\".\"Policy results\" ?? []).length === 0 ? null : Math.round((@\"Reconcile packet\".\"Policy results\" ?? []).filter(p => p[\"Payment status\"] === \"Data issue\" || p[\"Payment status\"] === \"Needs review\").length * 1000 / (@\"Reconcile packet\".\"Policy results\" ?? []).length) / 10",
+      "description": "Share of policies whose status is Data issue or Needs review, as a percentage. Peter quoted about 30% today."
+    },
+    "order": 9,
+    "createdAt": "2026-10-19T14:28:40.363Z"
+  },
+  {
+    "_id": "01a15490-8761-7193-a639-140bd90b05bb",
+    "workflowId": "01a15490-8729-7532-b471-d347e3b9252f",
+    "nodeId": "01a15490-8761-7193-a638-ad21532a5cad",
+    "tableId": "01a15490-8761-7193-a638-bc6fe2f3a967",
+    "name": "Reconciliation status",
+    "type": "enum",
+    "config": {
+      "enumValues": [
+        "needs_review",
+        "outstanding",
+        "reconciled"
+      ]
+    },
+    "meta": {
+      "kind": "computed",
+      "reasoning": "One label per aggregate packet.",
+      "expression": "const pr = @\"Reconcile packet\".\"Policy results\" ?? []; const rr = @\"Reconcile packet\".\"Receipt results\" ?? []; pr.length === 0 || pr.some(p => p[\"Payment status\"] === \"Needs review\" || p[\"Payment status\"] === \"Data issue\") || rr.some(r => r.Status !== \"fully_allocated\") ? \"needs_review\" : pr.some(p => p[\"Payment status\"] === \"Outstanding\" || p[\"Payment status\"] === \"Partially paid\") ? \"outstanding\" : \"reconciled\"",
+      "description": "Packet-level status: needs_review when any exception or unallocated cash exists, outstanding when only unpaid balances remain, else reconciled."
+    },
+    "order": 10,
+    "createdAt": "2026-10-19T14:28:40.363Z"
+  },
+  {
+    "_id": "01a15490-8761-7193-a639-1b301e214b08",
+    "workflowId": "01a15490-8729-7532-b471-d347e3b9252f",
+    "nodeId": "01a15490-8761-7193-a638-ad21532a5cad",
+    "tableId": "01a15490-8761-7193-a638-bc6fe2f3a967",
+    "name": "Action list",
+    "type": "array",
+    "config": {},
+    "meta": {
+      "kind": "computed",
+      "reasoning": "Filter and rank of the packet's worklist; one array per aggregate packet.",
+      "expression": "const rank = {\"Needs review\": 1, \"Unallocated cash\": 2, \"Data issue\": 3, \"Partially paid\": 4, \"Outstanding\": 5}; (@\"Reconcile packet\".\"Payment worklist\" ?? []).filter(w => w[\"Payment status\"] !== \"Paid\").map(w => Object.assign({}, w, {\"_amt\": w[\"Record type\"] === \"bank_receipt\" ? w[\"Unallocated cash amount\"] : w[\"Outstanding amount\"] > 0 ? w[\"Outstanding amount\"] : w[\"Amount due\"]})).toSorted((a, b) => (rank[a[\"Payment status\"]] ?? 9) - (rank[b[\"Payment status\"]] ?? 9)).map(w => Object.fromEntries([[\"Priority\", rank[w[\"Payment status\"]] ?? 9], [\"Status\", w[\"Payment status\"]], [\"Item\", w[\"Row label\"]], [\"Period\", w[\"Reporting period\"]], [\"Currency\", w.Currency], [\"Amount\", w._amt], [\"Problem\", w.Issues !== \"\" ? w.Issues : w[\"Payment status\"] === \"Partially paid\" ? \"Paid \" + w[\"Paid amount\"].toFixed(2) + \" of \" + w[\"Amount due\"].toFixed(2) : w[\"Carried forward\"] ? \"Still unpaid from \" + w[\"Reporting period\"] : \"No payment received\"], [\"Suggested action\", w[\"Payment status\"] === \"Unallocated cash\" ? (w.Issues.includes(\"Possible match\") ? \"Confirm the deposit is for the suggested policy, then allocate it\" : w.Issues.includes(\"not on any bordereau\") ? \"Ask the broker for the missing bordereau line, or return the cash\" : \"Ask the payer for remittance detail\") : w[\"Payment status\"] === \"Data issue\" ? \"Ask the broker to correct the bordereau\" : w[\"Payment status\"] === \"Needs review\" ? \"Compare the remittance with the bank deposit and confirm the amount\" : w[\"Payment status\"] === \"Partially paid\" ? \"Chase the broker for the remaining \" + w._amt.toFixed(2) + \" \" + w.Currency : \"Chase the broker for payment\"], [\"Remittance reference\", w[\"Remittance reference\"]]]))",
+      "description": "Every item that is not cleanly paid, most urgent first, with the problem and the action the reviewer should take. Paid policies are left out."
+    },
+    "order": 11,
+    "createdAt": "2026-10-19T14:28:40.363Z"
+  },
+  {
+    "_id": "01a15490-8761-7193-a639-1fda682c228e",
+    "workflowId": "01a15490-8729-7532-b471-d347e3b9252f",
+    "nodeId": "01a15490-8761-7193-a638-ad21532a5cad",
+    "tableId": "01a15490-8761-7193-a638-bc6fe2f3a967",
+    "name": "Review summary",
+    "type": "text",
+    "config": {},
+    "meta": {
+      "kind": "computed",
+      "reasoning": "Text summary of the packet's counts and totals; one value per aggregate packet.",
+      "expression": "const s = @\"Reconcile packet\".\"Status counts\" ?? {}; const t = @\"Reconcile packet\".\"Totals by currency\" ?? []; s.Policies + \" policies: \" + s.Paid + \" paid, \" + s[\"Data issue\"] + \" with data issues, \" + s[\"Partially paid\"] + \" partially paid, \" + s.Outstanding + \" outstanding, \" + s[\"Needs review\"] + \" needing a cash check. \" + s[\"Catch-up payments\"] + \" catch-up payments and \" + s[\"Carried forward\"] + \" carried-forward items. \" + s[\"Unallocated cash deposits\"] + \" deposits with unallocated cash. \" + t.map(x => x.Currency + \": expected \" + x.Expected.toFixed(2) + \", paid \" + x[\"Paid (bank-confirmed)\"].toFixed(2) + \", outstanding \" + x.Outstanding.toFixed(2) + \", cash received \" + x[\"Cash received\"].toFixed(2) + \", unallocated \" + x[\"Unallocated cash\"].toFixed(2) + \".\").join(\" \")",
+      "description": "One plain paragraph the reviewer reads first: policy counts by status, catch-ups, carried-forward items and money totals per currency."
+    },
+    "order": 12,
+    "createdAt": "2026-10-19T14:28:40.363Z"
+  }
+]

@@ -1,0 +1,87 @@
+{
+  "thread_id": "01a06270-00df-7720-bae8-71e279909120",
+  "account": "h-r-block",
+  "title": "Research H&R Block opportunity",
+  "source_host": "local",
+  "source": "Codex read_thread paginated user-facing export",
+  "exported_at": "2026-10-28",
+  "coverage": "all-returned-pages",
+  "page_count": 1,
+  "message_character_limit": 20000,
+  "potentially_truncated_messages": 0,
+  "error": null,
+  "messages": [
+    {
+      "role": "user",
+      "turn_started_at": 1788357929,
+      "phase": null,
+      "text": "build context on the opportunity with H&R Block using gmail, granola, circleback, calendar, etc and all connected sources\n"
+    },
+    {
+      "role": "assistant",
+      "turn_started_at": 1788357929,
+      "phase": "commentary",
+      "text": "I’ll assemble a concise opportunity brief by triangulating emails, meeting notes/transcripts, calendar activity, and the project’s synced sources. I’ll prioritize internal evidence, call out what’s confirmed versus inferred, and surface stakeholders, needs, objections, momentum, and next steps."
+    },
+    {
+      "role": "assistant",
+      "turn_started_at": 1788357929,
+      "phase": "commentary",
+      "text": "I’m starting with the broadest cross-source pass now. The first goal is to recover the full relationship history and locate the most substantive threads or meetings; then I’ll drill into those records instead of treating snippets as facts."
+    },
+    {
+      "role": "assistant",
+      "turn_started_at": 1788357929,
+      "phase": "commentary",
+      "text": "The evidence is already converging: H&R Block has a strong technical fit, but this is not an active evaluation today. Bob explicitly paused the process this morning because his team cannot give it sufficient attention. I’m checking internal deal reviews and notes now to determine whether that pause reflects seasonality, sponsorship weakness, or a broader priority shift."
+    },
+    {
+      "role": "assistant",
+      "turn_started_at": 1788357929,
+      "phase": "commentary",
+      "text": "I’ve confirmed the central tension: this is a strong technical fit with real prior engagement, but the live opportunity is now paused and the recorded October close is stale. I’m doing one last pass across Drive, the internal account pages, and stakeholder records so the final brief separates durable account fit from near-term deal reality."
+    },
+    {
+      "role": "assistant",
+      "turn_started_at": 1788357929,
+      "phase": "final_answer",
+      "text": "I pulled the opportunity history across Gmail, Attio, Granola, Circleback, Calendar, Slack, Notion, and Drive.\n\n## Bottom line\n\nH&R Block is a high-fit account, but the live opportunity is paused.\n\nCurrent CRM data—$400K, “Scope,” Best Case, October 17 close—is no longer credible. On September 2, Bob Crawford explicitly said the team cannot devote time to an evaluation and wants to pause. There is no next meeting on the calendar, no executive sponsor engaged, and no defined POC.\n\nMy read: **WARM account, RED opportunity**. Preserve the relationship, remove it from near-term forecast, and plan a deliberate re-entry.\n\n## What H&R Block is trying to accomplish\n\nTheir long-term “dream state” is:\n\n> A client uploads their complete tax document set, the system assembles a first-pass return, and the tax professional reviews and advises instead of entering data.\n\nThe practical first milestone is narrower:\n\n- Accept a packet containing common forms such as W-2s, 1099-Rs, 1098s, K-1s, interest forms, and brokerage statements.\n- Classify and extract each document.\n- Reconcile information across the packet.\n- Produce one consolidated structured payload through an API or webhook.\n- Identify missing information so the tax professional can request it from the client.\n- Leave tax-law validation and business-rule flagging inside H&R Block’s existing rules engine.\n\nThey do **not** currently want Reducto to generate a finished 1040 or replace their user experience. The structured payload is the product boundary. This is reflected in the [internal FDE page](https://app.notion.com/p/3b14a78a1c878015b066f20c6a9941e1?pvs=204) and the [July 30 workflow meeting](https://circleback.ai/meetings/B6AykyZGT4L0LLDM20I5n).\n\n## Current stack and Reducto’s wedge\n\nH&R Block uses Azure Document Intelligence and Azure Content Understanding. The system was built with direct Microsoft involvement, benefits from favorable pricing and escalation support, and performs well on standard forms.\n\nKnown operational details:\n\n- Approximately nine seconds average extraction time during tax season.\n- W-2 is the highest-volume form; 1099-R is second.\n- Standard W-2s and 1099s are not the core problem.\n- Brokerage consolidated statements are the clearest failure mode: multiple 1099 types combined into one document, dense tables, and inconsistent broker layouts.\n- Azure is stateless and document-by-document; it does not provide the cross-document assembly and gap-detection workflow H&R Block described.\n- DIY latency is sensitive—one or two minutes is unacceptable, while roughly 30 seconds may be tolerable.\n- Assisted workflows are asynchronous and can tolerate minutes.\n\nThe right positioning is therefore **hard-tail accuracy plus multi-document orchestration alongside Azure**, not a wholesale Azure replacement.\n\n## Stakeholder map\n\n| Person | Role in the opportunity | Status |\n|---|---|---|\n| Bob Crawford | Technology Manager for Document Processing; owns the extraction team | Technical champion/evaluator. Engaged in both calls, but explicitly paused the work September 2. |\n| Mike Brown | Bob’s director; described as caring about efficiency, execution time, and cost | Intended decision gate. Never actually joined a meeting. Contact information remains unverified. |\n| Nicole Chang | Director, AI Business Operations | Prior coordinator/champion. Helped initiate testing after the NDA in late 2025; not recently active. |\n| Chris Linderwell | VP/GM, Digital Consumer Tax Products | Best product-outcome sponsor. Adit reached out in July; no reply found. |\n| Kyle Donaldson | CTO, US Tax | Likely senior technical sponsor based on the internal account map | Not engaged. Should be considered for a future multithread, not contacted aggressively during Bob’s pause. |\n| Nathan Rigney | Director of Product Management | Involved in the original post-NDA testing conversation | No recent engagement. |\n\nThe internal prospecting list recommends Kyle, Chris, and the broader product/AI organization, but launching that sequence now would conflict with Bob’s request to pause. See the [August multithreading discussion](https://reductoai.slack.com/archives/D0BR0J27A4S/p1787881027195239) and [Drive org chart](https://docs.google.com/spreadsheets/d/1v5aSCnq2_EP8NE7BWJeXiTO0kMgPoXle/edit?usp=drivesdk&ouid=115270520483639021423&rtpof=true&sd=true).\n\n## Opportunity history\n\n- **Late 2025:** NDA completed. Nicole asked how to test Reducto and coordinated Bob and Nathan.\n- **March 2026:** Bob said the team was heads-down for tax season and suggested reconnecting in May.\n- **June 25:** Discovery with Bob. Azure incumbent, consolidated brokerage problem, and draft-return vision established.\n- **July 29:** Reducto built an internal multi-document workflow using W-2, 1098, 1099, 1099-R, and brokerage samples.\n- **July 30:** Live demo. Bob liked the incremental approach and specified the consolidated webhook payload as the initial milestone. [Calendar event](https://www.google.com/calendar/event?eid=MTd2N2NyY2dkMWU0OG84Z3Fxc2lhc2U2bGcgdmlubmllQHJlZHVjdG8uYWk&ctz=America/New_York)\n- **August 6:** Planned director meeting was cancelled; repeated rescheduling attempts did not produce a new meeting.\n- **August 21:** Deal moved to Q4 internally. [Forecast thread](https://reductoai.slack.com/archives/C0BMY7VU84X/p1787346876862019?thread_ts=1787343163.391329&cid=C0BMY7VU84X)\n- **August 27:** Internally recognized as single-threaded and dark; stakeholder list created.\n- **September 2:** Bob explicitly paused the evaluation. [Email thread](https://mail.google.com/mail/#all/19fce438343ca0ff)\n\nThe recurring pattern is important: H&R Block has now paused twice because of organizational capacity and tax-season planning, despite genuine technical interest.\n\n## Deal risks\n\n- No executive or economic buyer is engaged.\n- The proposed director meeting never happened.\n- No sample document set, success criteria, or POC scope was finalized.\n- No quantified volume, current cost per page/return, or manual-review baseline has been obtained.\n- Security review was discussed but not started.\n- Azure is a strong incumbent with favorable economics and a direct Microsoft relationship.\n- The original October/November production target is no longer achievable.\n- Internal artifacts conflict: the older org chart shows $250K/Discovery, while Attio now shows $400K/Scope. Both predate the pause.\n\n## Recommended action\n\n1. Acknowledge Bob’s pause without trying to save the meeting.\n2. Move the opportunity to **Paused/Nurture**, remove Best Case, and push the close date out of Q4.\n3. Do not activate the full SDR stakeholder sequence while Bob’s pause is fresh.\n4. Ask permission for a specific future reconnect—or default to late May/June 2027, after tax season.\n5. Re-enter with a lightweight, no-client-data evaluation:\n\n   - 20–50 anonymized hard documents, weighted toward consolidated brokerage statements.\n   - Field-level accuracy against agreed ground truth.\n   - Consolidated-payload and cross-document reconciliation accuracy.\n   - Missing-document/gap-detection recall.\n   - P95 latency measured separately for DIY and Assisted.\n   - Cost per page and per completed return.\n   - Estimated reduction in tax-pro review and client follow-up.\n\n6. Position Reducto as the hard-document and orchestration layer that complements their Azure investment. Make Azure displacement a later outcome, not the opening demand.\n\nThe strongest future business case is not “better OCR.” It is: **turn the current Azure output that gets dropped onto a tax professional’s desk into a reconciled, review-ready return payload—with fewer corrections and fewer trips back to the client.**"
+    },
+    {
+      "role": "user",
+      "turn_started_at": 1788359075,
+      "phase": null,
+      "text": "help me craft a response back to bob crawford&#x20;\n"
+    },
+    {
+      "role": "assistant",
+      "turn_started_at": 1788359075,
+      "phase": "final_answer",
+      "text": "A low-pressure response is best here: acknowledge the pause, show that restarting will be easy, and leave a sensible follow-up point.\n\n:::writing{variant=\"email\" id=\"48217\" subject=\"Re: H&R Block <> Reducto\"}\nHi Bob,\n\nTotally understand—thanks for letting me know. We’ll pause on our side and won’t add anything else to your team’s plate.\n\nWe have the workflow and requirements well documented, so whenever the timing is better, we can pick things back up without starting over. Unless you’d prefer otherwise, I’ll plan to reconnect after tax season.\n\nGood luck with everything you’re working through, and thanks again for the time you’ve spent with us.\n\nBest,  \nVinnie\n:::"
+    },
+    {
+      "role": "user",
+      "turn_started_at": 1788360734,
+      "phase": null,
+      "text": "i am trying to get him to change his mind but before I do so, I need to ask what changed? Also we targeted a date to complete testing by October it only takes 1 hour to get started with a workflow. emphasize how easy it is&#x20;\n"
+    },
+    {
+      "role": "assistant",
+      "turn_started_at": 1788360734,
+      "phase": "final_answer",
+      "text": ":::writing{variant=\"email\" id=\"48217\" subject=\"Re: H&R Block <> Reducto\"}\nHi Bob,\n\nThanks for being candid. Before we put this on hold, can I ask what changed since our July conversation? We had aligned on completing a lightweight evaluation by the end of October, so I’d like to understand whether the issue is bandwidth, a shift in priorities, or something about the proposed approach.\n\nIf bandwidth is the concern, we can make this extremely easy on your team. Getting started requires one hour to confirm the inputs, output payload, and success criteria. From there, we’ll build the workflow and run the evaluation in QA without client data.\n\nWould you be open to keeping a one-hour kickoff on the calendar and letting us carry the work from there? If the underlying priority has changed, I completely understand—I’d just appreciate the context.\n\nBest,  \nVinnie\n:::"
+    },
+    {
+      "role": "user",
+      "turn_started_at": 1788361188,
+      "phase": null,
+      "text": "lets use what he said during our calls and ask if that specific thing is not a priority anymore\n"
+    },
+    {
+      "role": "assistant",
+      "turn_started_at": 1788361188,
+      "phase": "final_answer",
+      "text": ":::writing{variant=\"email\" id=\"48217\" subject=\"Re: H&R Block <> Reducto\"}\nHi Bob,\n\nThanks for being candid. Before we pause, I want to make sure I understand what changed.\n\nIn our conversations, you described the goal as taking a filer’s full document set, producing one consolidated structured payload, and identifying missing information—so tax pros can spend less time entering data and going back to clients. Is that outcome no longer a priority, or is this primarily a bandwidth issue?\n\nWe had targeted completing the evaluation by the end of October, and getting started only requires a one-hour working session to confirm the inputs, payload, and success criteria. We can build the workflow and carry the evaluation from there in QA, without client data.\n\nIf the priority is still there, would you be open to keeping that one-hour session and letting us minimize the lift on your team?\n\nBest,  \nVinnie\n:::"
+    }
+  ]
+}

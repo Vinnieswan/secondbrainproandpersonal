@@ -1,0 +1,257 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Kroll Private Capital Markets - 10-K Core Extraction",
+  "description": "Extracts source-stated issuer, financial, debt, liquidity, segment, commitment, and risk facts from a Form 10-K or 10-K/A for a governed valuation semantic layer. Do not calculate or infer values.",
+  "type": "object",
+  "properties": {
+    "document_metadata": {
+      "type": "object",
+      "description": "Identity and reporting context for the filing.",
+      "properties": {
+        "form_type": {
+          "type": "string",
+          "description": "SEC form type exactly as stated, such as 10-K or 10-K/A."
+        },
+        "filing_date": {
+          "type": "string",
+          "description": "Date the filing was filed, formatted YYYY-MM-DD when explicitly available."
+        },
+        "fiscal_year_end": {
+          "type": "string",
+          "description": "Fiscal year-end date covered by the filing, formatted YYYY-MM-DD."
+        },
+        "accession_number": {
+          "type": "string",
+          "description": "SEC accession number if explicitly present."
+        },
+        "is_amendment": {
+          "type": "boolean",
+          "description": "True only when the document is explicitly a Form 10-K/A or amendment."
+        },
+        "reporting_currency": {
+          "type": "string",
+          "description": "Primary ISO currency code used in the consolidated financial statements, such as USD."
+        },
+        "default_scale": {
+          "type": "string",
+          "description": "Default scale stated for the financial statements, such as units, thousands, millions, or billions."
+        }
+      }
+    },
+    "issuer": {
+      "type": "object",
+      "description": "Canonical identity of the registrant.",
+      "properties": {
+        "legal_name": {
+          "type": "string",
+          "description": "Exact legal name of the SEC registrant."
+        },
+        "cik": {
+          "type": "string",
+          "description": "SEC Central Index Key as printed. Preserve leading zeros."
+        },
+        "ticker": {
+          "type": "string",
+          "description": "Primary trading symbol as stated."
+        },
+        "exchange": {
+          "type": "string",
+          "description": "Primary securities exchange as stated."
+        }
+      }
+    },
+    "financial_metrics": {
+      "type": "array",
+      "description": "Source-stated valuation and credit metrics. Return a separate item for each metric, reporting period, scope, and reported-versus-adjusted definition. Process all comparative periods shown. Do not compute missing metrics.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "canonical_metric": {
+            "type": "string",
+            "enum": [
+              "revenue",
+              "gross_profit",
+              "operating_income",
+              "reported_ebitda",
+              "adjusted_ebitda",
+              "net_income",
+              "cash_and_cash_equivalents",
+              "restricted_cash",
+              "total_debt",
+              "current_assets",
+              "current_liabilities",
+              "total_assets",
+              "total_liabilities",
+              "stockholders_equity",
+              "operating_cash_flow",
+              "capital_expenditures",
+              "reported_free_cash_flow",
+              "interest_expense",
+              "other"
+            ],
+            "description": "Closest canonical metric. Use other only when the fact is materially relevant to valuation or credit analysis and no listed metric applies."
+          },
+          "reported_label": {
+            "type": "string",
+            "description": "Metric label exactly as shown in the statement, table, footnote, or non-GAAP reconciliation."
+          },
+          "value": {
+            "type": "number",
+            "description": "Numeric value exactly as reported after removing commas and currency symbols. Preserve the source sign. Do not rescale."
+          },
+          "currency": {
+            "type": "string",
+            "description": "ISO currency code explicitly applicable to this value."
+          },
+          "scale": {
+            "type": "string",
+            "enum": ["units", "thousands", "millions", "billions", "percentage", "basis_points", "per_share", "other"],
+            "description": "Scale applicable to the numeric value exactly as indicated by the source."
+          },
+          "period_start": {
+            "type": "string",
+            "description": "Start date for duration metrics, YYYY-MM-DD when stated or unambiguously identified by the table."
+          },
+          "period_end": {
+            "type": "string",
+            "description": "End or as-of date applicable to this metric, YYYY-MM-DD."
+          },
+          "scope_and_basis": {
+            "type": "string",
+            "description": "Scope and accounting basis, such as consolidated, continuing operations, segment name, GAAP, non-GAAP, reported, adjusted, or restated."
+          }
+        }
+      }
+    },
+    "debt_instruments": {
+      "type": "array",
+      "description": "Material debt facilities, notes, revolvers, term loans, leases, securitizations, and other borrowings described in the filing. Return each instrument or tranche separately.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "instrument_name": {
+            "type": "string",
+            "description": "Exact or best source-stated name of the debt instrument or facility."
+          },
+          "instrument_type": {
+            "type": "string",
+            "description": "Source-stated type, such as revolving credit facility, term loan, senior notes, convertible notes, finance lease, or securitization."
+          },
+          "outstanding_principal": {
+            "type": "number",
+            "description": "Outstanding principal or carrying amount explicitly stated for the applicable date. Do not infer from commitments or availability."
+          },
+          "commitment_or_face_amount": {
+            "type": "number",
+            "description": "Total commitment, original principal, or face amount explicitly stated."
+          },
+          "currency_and_scale": {
+            "type": "string",
+            "description": "Currency and scale exactly applicable to the numeric debt amounts, such as USD millions."
+          },
+          "interest_rate_terms": {
+            "type": "string",
+            "description": "Exact stated fixed rate or floating-rate benchmark, margin, floor, and relevant pricing-grid language. Do not calculate an effective rate."
+          },
+          "maturity_date": {
+            "type": "string",
+            "description": "Contractual maturity date, YYYY-MM-DD when explicitly available."
+          },
+          "security_and_seniority": {
+            "type": "string",
+            "description": "Source-stated secured/unsecured status, lien priority, guarantee status, and seniority."
+          },
+          "covenant_or_default_status": {
+            "type": "string",
+            "description": "Explicit disclosure of covenant compliance, waiver, breach, default, or going-concern impact associated with this instrument. Do not infer compliance."
+          }
+        }
+      }
+    },
+    "business_segments": {
+      "type": "array",
+      "description": "Reportable business or geographic segments with source-stated performance information.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "segment_name": {
+            "type": "string",
+            "description": "Segment name exactly as reported."
+          },
+          "period_end": {
+            "type": "string",
+            "description": "Applicable fiscal period end, YYYY-MM-DD."
+          },
+          "revenue": {
+            "type": "number",
+            "description": "Segment revenue exactly as reported."
+          },
+          "profit_measure": {
+            "type": "string",
+            "description": "Reported segment profit metric including its label, numeric value, currency, and scale, such as Adjusted operating income: USD 125 million."
+          }
+        }
+      }
+    },
+    "liquidity_and_capital_resources": {
+      "type": "object",
+      "description": "Source-stated liquidity facts and management discussion relevant to near-term credit and valuation analysis.",
+      "properties": {
+        "cash_and_available_liquidity": {
+          "type": "string",
+          "description": "Exact source-stated cash, revolver availability, total liquidity, restrictions, currency, scale, and as-of date."
+        },
+        "material_cash_requirements": {
+          "type": "string",
+          "description": "Material near-term cash needs, debt maturities, capital commitments, and contractual obligations explicitly discussed."
+        },
+        "going_concern_or_liquidity_warning": {
+          "type": "string",
+          "description": "Exact disclosed substantial-doubt, liquidity-shortfall, refinancing, covenant, or capital-raising warning. Leave absent when none is disclosed."
+        }
+      }
+    },
+    "commitments_and_contingencies": {
+      "type": "array",
+      "description": "Material commitments, guarantees, litigation, regulatory exposures, purchase obligations, and contingencies that may affect value or credit risk.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "type": "string",
+            "description": "Category such as litigation, regulatory, guarantee, purchase obligation, lease, tax, environmental, or other."
+          },
+          "description": {
+            "type": "string",
+            "description": "Concise source-grounded description of the commitment or contingency."
+          },
+          "amount_and_timing": {
+            "type": "string",
+            "description": "Any explicitly stated amount, range, currency, scale, expected timing, or statement that loss cannot be reasonably estimated."
+          }
+        }
+      }
+    },
+    "valuation_relevant_events_and_risks": {
+      "type": "array",
+      "description": "Only company-specific events and risks with a plausible direct impact on forecasts, liquidity, capital structure, or valuation. Exclude generic boilerplate risk-factor language.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "type": "string",
+            "description": "Category such as acquisition, divestiture, restructuring, impairment, customer concentration, cyber incident, regulatory action, refinancing, bankruptcy risk, or subsequent event."
+          },
+          "event_or_risk": {
+            "type": "string",
+            "description": "Concise description using only facts stated in the filing."
+          },
+          "quantified_effect": {
+            "type": "string",
+            "description": "Explicitly disclosed financial effect, amount, currency, scale, timing, or affected reporting period. Do not estimate."
+          }
+        }
+      }
+    }
+  }
+}

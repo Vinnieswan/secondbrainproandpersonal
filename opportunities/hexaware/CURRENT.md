@@ -1,0 +1,22 @@
+# Hexaware — workspace context
+
+This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
+
+| File | Purpose |
+| --- | --- |
+| [HEXAWARE_MEMORY.md](HEXAWARE_MEMORY.md) | Existing account work; check its date and sources |
+| [hexaware_atlas_poc_devin_prompt.md](hexaware_atlas_poc_devin_prompt.md) | Existing account work; check its date and sources |
+
+## Recent conversations
+
+- [Draft exec notes for Rob and Jith](transcripts/codex/01a17e53-b150-7432-b3ee-0ef1e3eb10e0.md)
+- [Plan Carlyle endorsement email](transcripts/codex/01a1797f-7f52-7790-9056-062b3b30f0c2.md)
+- [](transcripts/codex/01a161b6-9f2d-7582-b98e-b88cb201d426.md)
+- [Evaluate the most recent call. I think it was a bit unstructured, but we got valuable feedback.
+
+Please draft a follow‑up that expresses excitement, outlines our next steps, and informs them that I will be meeting with Abby, who will provide API access shortly. Mention that we have just completed this feature, which enables headless workflow creation and offers a much better experience. Also apologize for the delay, noting that our engineering team has been revising it to deliver a significantly improved experience.](transcripts/codex/01a161b2-d635-7bf0-947b-ce1c49964cb3.md)
+- [Reevaluate Hexaware deal](transcripts/codex/01a15580-282f-71d0-a922-4ba7a5655dd9.md)
+
+## Next update
+
+Read the latest dated account materials and evidence, reconcile changes, then maintain the current status, decisions, open questions and next steps here. Preserve supporting emails and full available meeting transcripts separately.

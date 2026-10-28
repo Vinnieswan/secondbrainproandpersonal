@@ -1,0 +1,524 @@
+{
+  "pipelineId": "k97abyr7qpjj32jjwxp5fssv798f8e2p",
+  "name": "WPP IDP Invoices (Parse + Extract)",
+  "orgId": "25e89aa6-e156-462d-a016-10bb8171fa8e",
+  "createdAt": 1790614331973,
+  "updatedAt": 1790614395355,
+  "version": "v3",
+  "isDeployed": false,
+  "primaryProcessorType": "EXTRACT",
+  "processors": [
+    {
+      "id": "kh7eg8gv8bnr39sbd722persjh8f84wh",
+      "type": "PARSE",
+      "name": "Parse",
+      "workingConfigId": "kd7bf4j2m8tx8m81knhhy4g0dh8f8mhw",
+      "config": {
+        "enhance": {
+          "agentic": []
+        },
+        "formatting": {
+          "add_page_markers": false,
+          "include": [],
+          "merge_tables": false,
+          "table_output_format": "html"
+        },
+        "retrieval": {
+          "chunking": {
+            "chunk_mode": "disabled",
+            "chunk_size": null
+          },
+          "filter_blocks": []
+        },
+        "settings": {
+          "extraction_mode": "hybrid",
+          "ocr_system": "standard",
+          "persist_results": true,
+          "timeout": 900
+        },
+        "spreadsheet": {
+          "clustering": "accurate",
+          "exclude": [],
+          "include": [],
+          "split_large_tables": {
+            "enabled": true,
+            "size": 50
+          }
+        }
+      }
+    },
+    {
+      "id": "kh79gksdxe3gvaxmymrb7jmf198f8pwv",
+      "type": "EXTRACT",
+      "name": "Extract Invoice",
+      "workingConfigId": "kd75bdhhax8hjdwt57yy8r54tn8f9qn4",
+      "config": {
+        "instructions": {
+          "schema": [
+            {
+              "description": "Classification of the whole file. 'invoice' = a single invoice (possibly multi-page). 'credit_note' = a single credit note / credit memo. 'multiple_invoices' = several separate invoices or credit notes in one PDF. 'invoice_with_other_documents' = an invoice embedded among non-invoice pages (cover letters, notices, proofs, timesheets, T&Cs). 'statement_of_account' = AR/account statement listing several open items. Use the remaining values for documents that contain no invoice at all.",
+              "enum": [
+                "invoice",
+                "credit_note",
+                "multiple_invoices",
+                "invoice_with_other_documents",
+                "statement_of_account",
+                "remittance_advice",
+                "purchase_order_or_confirmation",
+                "other_not_an_invoice"
+              ],
+              "name": "document_type",
+              "required": false,
+              "type": "enum"
+            },
+            {
+              "description": "True if the file contains at least one supplier invoice or credit note that should be booked in accounts payable. False for statements, remittances, reminders, quotes, order confirmations, reports and other non-invoice documents (the US 'Not An Invoice' flag, inverted).",
+              "name": "is_invoice",
+              "required": false,
+              "type": "boolean"
+            },
+            {
+              "description": "If is_invoice is false, a short reason (e.g. 'account statement listing open items', 'insertion order confirmation'). Otherwise null.",
+              "name": "not_an_invoice_reason",
+              "required": false,
+              "type": "text"
+            },
+            {
+              "description": "One entry per distinct invoice or credit note found in the file, in page order. Skip non-invoice pages. Empty if the file contains no invoice.",
+              "name": "invoices",
+              "required": false,
+              "subfields": [
+                {
+                  "description": "'credit_note' for credit notes, credit memos, avoirs, notas de crédito, creditnota's; otherwise 'invoice'.",
+                  "enum": [
+                    "invoice",
+                    "credit_note"
+                  ],
+                  "name": "invoice_type",
+                  "required": false,
+                  "type": "enum"
+                },
+                {
+                  "description": "1-based page number in the PDF where this invoice starts.",
+                  "name": "start_page",
+                  "required": false,
+                  "type": "number"
+                },
+                {
+                  "description": "1-based page number in the PDF where this invoice ends.",
+                  "name": "end_page",
+                  "required": false,
+                  "type": "number"
+                },
+                {
+                  "description": "Supplier's invoice or credit note number exactly as printed (Invoice No., Facture n°, Factuurnummer, Número de factura, Krediet nota nr). Not the customer number, order number or document ID.",
+                  "name": "invoice_number",
+                  "required": false,
+                  "type": "text"
+                },
+                {
+                  "description": "Invoice issue date as YYYY-MM-DD. European documents (FR, NL, ES, UK, IE) use DD/MM/YYYY; only read MM/DD for US-issued invoices.",
+                  "format": "date",
+                  "name": "invoice_date",
+                  "required": false,
+                  "type": "date"
+                },
+                {
+                  "description": "Payment due date (échéance, vervaldatum, vencimiento) as YYYY-MM-DD.",
+                  "format": "date",
+                  "name": "due_date",
+                  "required": false,
+                  "type": "date"
+                },
+                {
+                  "description": "Payment terms as printed (e.g. 'NT60', '30 jours fin de mois', 'Net 30').",
+                  "name": "payment_terms",
+                  "required": false,
+                  "type": "text"
+                },
+                {
+                  "description": "For credit notes: the invoice number being credited/cancelled, if stated.",
+                  "name": "original_invoice_number",
+                  "required": false,
+                  "type": "text"
+                },
+                {
+                  "description": "Legal name of the supplier issuing the invoice (émetteur / leverancier / proveedor).",
+                  "name": "vendor_name",
+                  "required": false,
+                  "type": "text"
+                },
+                {
+                  "description": "Supplier's full postal address.",
+                  "name": "vendor_address",
+                  "required": false,
+                  "type": "text"
+                },
+                {
+                  "description": "Supplier VAT / tax registration number (TVA intracom, SIRET/SIREN, BTW-nummer, NIF/CIF, US Tax ID/EIN).",
+                  "name": "vendor_tax_id",
+                  "required": false,
+                  "type": "text"
+                },
+                {
+                  "description": "Supplier email address printed on the invoice.",
+                  "name": "vendor_email",
+                  "required": false,
+                  "type": "text"
+                },
+                {
+                  "description": "Supplier / vendor account number assigned by the customer, if printed.",
+                  "name": "vendor_supplier_number",
+                  "required": false,
+                  "type": "text"
+                },
+                {
+                  "description": "Remit-to / pay-to address if different from the vendor address.",
+                  "name": "remittance_address",
+                  "required": false,
+                  "type": "text"
+                },
+                {
+                  "description": "Supplier bank IBAN for payment, without spaces. Required for France (validated against the vendor master).",
+                  "name": "iban",
+                  "required": false,
+                  "type": "text"
+                },
+                {
+                  "description": "Supplier bank BIC / SWIFT code.",
+                  "name": "bic_swift",
+                  "required": false,
+                  "type": "text"
+                },
+                {
+                  "description": "Non-IBAN bank account / routing details (e.g. US ACH), if printed.",
+                  "name": "bank_account_number",
+                  "required": false,
+                  "type": "text"
+                },
+                {
+                  "description": "Name of the billed WPP entity / agency (e.g. 'GROUPM WORLDWIDE LLC', 'VML', 'AKQA B.V.').",
+                  "name": "bill_to_name",
+                  "required": false,
+                  "type": "text"
+                },
+                {
+                  "description": "Billed entity's postal address.",
+                  "name": "bill_to_address",
+                  "required": false,
+                  "type": "text"
+                },
+                {
+                  "description": "Billed entity's VAT / tax registration number.",
+                  "name": "bill_to_tax_id",
+                  "required": false,
+                  "type": "text"
+                },
+                {
+                  "description": "Customer / client number assigned by the supplier (Customer Number, Klantennummer, N° client).",
+                  "name": "customer_account_number",
+                  "required": false,
+                  "type": "text"
+                },
+                {
+                  "description": "End advertiser / brand client the work is for (e.g. 'Google Gemini', 'Pantène', 'Butagaz'), which may differ from the billed agency.",
+                  "name": "client_name",
+                  "required": false,
+                  "type": "text"
+                },
+                {
+                  "description": "Product or brand line referenced, if distinct from the client.",
+                  "name": "product_or_brand",
+                  "required": false,
+                  "type": "text"
+                },
+                {
+                  "description": "Customer purchase order number (PO, bon de commande, bestelbonnummer, pedido). Often a 10-digit number beginning with 24/25 for WPP France.",
+                  "name": "purchase_order_number",
+                  "required": false,
+                  "type": "text"
+                },
+                {
+                  "description": "Supplier order / reference / job number (Order Number, Ordernummer, Numéro de document, Reference).",
+                  "name": "order_number",
+                  "required": false,
+                  "type": "text"
+                },
+                {
+                  "description": "Media booking / estimate number (UK MediaOcean booking reference).",
+                  "name": "booking_number",
+                  "required": false,
+                  "type": "text"
+                },
+                {
+                  "description": "Insertion order (IO) number (US media).",
+                  "name": "insertion_order",
+                  "required": false,
+                  "type": "text"
+                },
+                {
+                  "description": "Client/Product/Estimate code (US media, e.g. 'ABC/XYZ/1234').",
+                  "name": "cpe",
+                  "required": false,
+                  "type": "text"
+                },
+                {
+                  "description": "Campaign ID / campaign code.",
+                  "name": "campaign_id",
+                  "required": false,
+                  "type": "text"
+                },
+                {
+                  "description": "Campaign name or description.",
+                  "name": "campaign_description",
+                  "required": false,
+                  "type": "text"
+                },
+                {
+                  "description": "Media / channel (e.g. search, social, TV, print, OOH, production, talent).",
+                  "name": "media_type",
+                  "required": false,
+                  "type": "text"
+                },
+                {
+                  "description": "Overall description / subject of the invoice (e.g. 'GOOGLE GEMINI Q3 2026').",
+                  "name": "invoice_description",
+                  "required": false,
+                  "type": "text"
+                },
+                {
+                  "description": "Start of the billing / service period as YYYY-MM-DD.",
+                  "format": "date",
+                  "name": "service_period_start",
+                  "required": false,
+                  "type": "date"
+                },
+                {
+                  "description": "End of the billing / service period as YYYY-MM-DD.",
+                  "format": "date",
+                  "name": "service_period_end",
+                  "required": false,
+                  "type": "date"
+                },
+                {
+                  "description": "Month of service / activity month as MMM-YYYY (e.g. 'AUG-2026'). Derive from the service period, otherwise from the invoice date.",
+                  "name": "month_of_service",
+                  "required": false,
+                  "type": "text"
+                },
+                {
+                  "description": "ISO 4217 currency code (EUR, USD, GBP, AED...). Convert symbols/words to the code.",
+                  "name": "currency",
+                  "required": false,
+                  "type": "text"
+                },
+                {
+                  "description": "Total before tax (net, HT, excl. BTW, base imponible).",
+                  "name": "subtotal_amount",
+                  "required": false,
+                  "type": "number"
+                },
+                {
+                  "description": "Total discount / agency commission deducted, if shown.",
+                  "name": "discount_amount",
+                  "required": false,
+                  "type": "number"
+                },
+                {
+                  "description": "Total tax amount (VAT / TVA / BTW / IVA / sales tax). 0 if explicitly zero-rated or reverse charge.",
+                  "name": "tax_amount",
+                  "required": false,
+                  "type": "number"
+                },
+                {
+                  "description": "Withholding tax deducted (e.g. Spanish IRPF retención), as a positive number.",
+                  "name": "withholding_tax_amount",
+                  "required": false,
+                  "type": "number"
+                },
+                {
+                  "description": "Invoice grand total including tax (TTC, incl. BTW, total factura).",
+                  "name": "total_amount",
+                  "required": false,
+                  "type": "number"
+                },
+                {
+                  "description": "Balance due / amount payable after prepayments or credits (Te betalen, Net à payer).",
+                  "name": "amount_due",
+                  "required": false,
+                  "type": "number"
+                },
+                {
+                  "description": "Credit amount shown on the invoice (US 'Credit' field), as a positive number. For a credit note this is the credited total.",
+                  "name": "credit_amount",
+                  "required": false,
+                  "type": "number"
+                },
+                {
+                  "description": "True if the invoice states reverse charge / autoliquidation / verlegd / inversión del sujeto pasivo.",
+                  "name": "reverse_charge",
+                  "required": false,
+                  "type": "boolean"
+                },
+                {
+                  "description": "Tax breakdown by rate as printed in the totals section.",
+                  "name": "tax_lines",
+                  "required": false,
+                  "subfields": [
+                    {
+                      "description": "Tax name as printed (VAT, TVA, BTW, IVA, IRPF, Sales Tax).",
+                      "name": "tax_type",
+                      "required": false,
+                      "type": "text"
+                    },
+                    {
+                      "description": "Rate as a percentage number (e.g. 20 for 20%).",
+                      "name": "tax_rate",
+                      "required": false,
+                      "type": "number"
+                    },
+                    {
+                      "description": "Net base the rate applies to.",
+                      "name": "taxable_amount",
+                      "required": false,
+                      "type": "number"
+                    },
+                    {
+                      "description": "Tax amount at this rate.",
+                      "name": "tax_amount",
+                      "required": false,
+                      "type": "number"
+                    }
+                  ],
+                  "type": "array"
+                },
+                {
+                  "description": "Every billable line on the invoice, across all pages, in order. Do not include subtotal, tax or total rows.",
+                  "name": "line_items",
+                  "required": false,
+                  "subfields": [
+                    {
+                      "description": "Line / item number as printed.",
+                      "name": "line_number",
+                      "required": false,
+                      "type": "text"
+                    },
+                    {
+                      "description": "Full line description, including campaign / placement / booking text.",
+                      "name": "description",
+                      "required": false,
+                      "type": "text"
+                    },
+                    {
+                      "description": "Quantity / units / impressions.",
+                      "name": "quantity",
+                      "required": false,
+                      "type": "number"
+                    },
+                    {
+                      "description": "Unit price (P.U. HT, eenheidsprijs, precio unitario).",
+                      "name": "unit_price",
+                      "required": false,
+                      "type": "number"
+                    },
+                    {
+                      "description": "Line amount before tax.",
+                      "name": "net_amount",
+                      "required": false,
+                      "type": "number"
+                    },
+                    {
+                      "description": "Tax rate for the line as a percentage number.",
+                      "name": "tax_rate",
+                      "required": false,
+                      "type": "number"
+                    },
+                    {
+                      "description": "Tax amount for the line, if shown.",
+                      "name": "tax_amount",
+                      "required": false,
+                      "type": "number"
+                    },
+                    {
+                      "description": "Line amount including tax, if shown.",
+                      "name": "gross_amount",
+                      "required": false,
+                      "type": "number"
+                    },
+                    {
+                      "description": "PO number specific to this line, if different per line.",
+                      "name": "purchase_order_number",
+                      "required": false,
+                      "type": "text"
+                    },
+                    {
+                      "description": "Booking / estimate / order reference specific to this line.",
+                      "name": "booking_number",
+                      "required": false,
+                      "type": "text"
+                    },
+                    {
+                      "description": "Campaign ID or IO specific to this line.",
+                      "name": "campaign_id",
+                      "required": false,
+                      "type": "text"
+                    },
+                    {
+                      "description": "Service period / flight dates for this line, as printed.",
+                      "name": "service_period",
+                      "required": false,
+                      "type": "text"
+                    }
+                  ],
+                  "type": "array"
+                },
+                {
+                  "description": "France tax rule: true if the invoice mentions car leasing (location de véhicule / LLD / 'Car Leasing') — drives Tax Code 1.",
+                  "name": "fr_car_leasing",
+                  "required": false,
+                  "type": "boolean"
+                },
+                {
+                  "description": "France tax rule (Tax Code 2): whether the invoice is for artist / talent services with an artist certificate (certificat d'artiste / Maison des Artistes / AGESSA), without one, or not an artist invoice.",
+                  "enum": [
+                    "artist_certificate",
+                    "artist_no_certificate",
+                    "not_applicable"
+                  ],
+                  "name": "fr_artist_certificate",
+                  "required": false,
+                  "type": "enum"
+                },
+                {
+                  "description": "France: true if the invoice states TVA is paid on receipts ('TVA acquittée sur les encaissements' / 'encaissement').",
+                  "name": "fr_tva_on_encaissement",
+                  "required": false,
+                  "type": "boolean"
+                },
+                {
+                  "description": "France: true if the invoice states the option for TVA on debits ('option pour le paiement de la TVA d'après les débits' / 'débit').",
+                  "name": "fr_tva_on_debit",
+                  "required": false,
+                  "type": "boolean"
+                }
+              ],
+              "type": "array"
+            }
+          ],
+          "system_prompt": "You are extracting supplier invoices for WPP's global Intelligent Document Processing (IDP) platform, which feeds accounts payable in the US (AP Digital / Xaxis), France (IDPFR / Maconomy), UK (MediaOcean), MENA (ITP), Netherlands (UBL) and Spain.\n\nRules:\n- A PDF may contain one invoice, several invoices, an invoice buried among non-invoice pages, or no invoice at all (statements, notices, order confirmations). Classify the file, then return one entry in `invoices` per distinct invoice or credit note, with its page range. Ignore non-invoice pages.\n- Documents may be in English, French, Dutch or Spanish. Map local labels to the schema fields (e.g. Facture/Factuur/Factura = invoice, HT/excl. BTW/base imponible = net, TTC/incl. BTW = gross, TVA/BTW/IVA = VAT, Avoir/Creditnota/Nota de crédito = credit note).\n- Dates: output YYYY-MM-DD. European documents are day-first. Month of service is MMM-YYYY.\n- Amounts: plain numbers without symbols or thousands separators; interpret the decimal comma used in FR/NL/ES. Report amounts as positive values; credit notes are identified by invoice_type. Currency must be an ISO 4217 code.\n- Extract every line item across all pages; line net amounts should sum to the invoice subtotal (MENA validation rule) — do not invent or drop lines.\n- Copy identifiers (invoice number, PO, IBAN, booking, IO, CPE, campaign ID) exactly; remove spaces from IBANs. Leave fields null when not present — never guess."
+        },
+        "settings": {
+          "alpha": {
+            "extract_model": "v4"
+          },
+          "citations": {
+            "enabled": true
+          },
+          "deep_extract": false,
+          "include_images": false,
+          "optimize_for_latency": false
+        }
+      }
+    }
+  ]
+}

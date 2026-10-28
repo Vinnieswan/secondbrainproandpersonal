@@ -1,0 +1,39 @@
+{
+  "thread_id": "01a11312-b609-7ae1-aec5-89557649d297",
+  "account": "wpp",
+  "title": "Find invoice document estimate",
+  "source_host": "local",
+  "source": "Codex read_thread paginated user-facing export",
+  "exported_at": "2026-10-28",
+  "coverage": "all-returned-pages",
+  "page_count": 1,
+  "message_character_limit": 20000,
+  "potentially_truncated_messages": 0,
+  "error": null,
+  "messages": [
+    {
+      "role": "user",
+      "turn_started_at": 1791321371,
+      "phase": null,
+      "text": "recap the last call, how many documents did you say they would need to process for the invoice use case? \n"
+    },
+    {
+      "role": "assistant",
+      "turn_started_at": 1791321371,
+      "phase": "commentary",
+      "text": "I’ll check the WPP notes and latest call record for the invoice volume we discussed."
+    },
+    {
+      "role": "assistant",
+      "turn_started_at": 1791321371,
+      "phase": "commentary",
+      "text": "I found today’s call with Tom. The notes put the invoice workload at 10–15 million PDFs per year across the top markets. I’m checking the transcript to confirm the scope of that estimate."
+    },
+    {
+      "role": "assistant",
+      "turn_started_at": 1791321371,
+      "phase": "final_answer",
+      "text": "**You said ~50,000 documents/month for the initial invoice use case.** On today’s **October 6 call**, Tom confirmed that covers only a couple of markets, then clarified the broader requirement: **10–15 million PDF invoices/year across the top markets**. He suggested using **10 million/year provisionally**, pending an exact count from his product manager. [Call record](https://notes.granola.ai/d/5baab404-37cb-4e08-8abf-65fb2df745ce)\n\nHe also corrected the **80 million** figure: that is total annual **invoice count**, including structured electronic invoices that don’t need Reducto—not 80 million documents for us to process.\n\nThe call recap:\n\n- Joseph demonstrated extraction pipelines built from WPP’s samples. Tom said they looked good so far; accuracy still needs validation.\n- **First-pass accuracy is the first gate**, with Azure Content Understanding in Foundry as the comparison. Commercials follow the accuracy evaluation.\n- Tom plans to send **2,500 representative invoices with reference data within 72 hours**. We’ll run the evaluation and explain how remaining errors could be addressed.\n- WPP wants a provider in place ahead of expansion into **at least 10 additional markets next year**. Finishing the evaluation before **November 26** was considered reasonable. [Call notes](https://notes.granola.ai/d/5baab404-37cb-4e08-8abf-65fb2df745ce)"
+    }
+  ]
+}

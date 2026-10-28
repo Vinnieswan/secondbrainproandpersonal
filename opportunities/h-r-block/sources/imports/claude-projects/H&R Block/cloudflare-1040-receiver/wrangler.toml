@@ -1,0 +1,15 @@
+name = "hrblock-1040-receiver"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+# KV stores the most recent (and a 24h history of) received webhook payloads.
+# Create it once with:  wrangler kv namespace create RECEIPTS
+# then paste the returned id below.
+[[kv_namespaces]]
+binding = "RECEIPTS"
+id = "PASTE_KV_NAMESPACE_ID_HERE"
+
+# WEBHOOK_SECRET (the Svix "whsec_..." signing secret from the Reducto webhook node)
+# is NOT stored here. Set it as an encrypted secret:
+#   wrangler secret put WEBHOOK_SECRET
+# If you skip it, the Worker still works but marks deliveries "not verified".

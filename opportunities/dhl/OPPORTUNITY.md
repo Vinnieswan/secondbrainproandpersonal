@@ -1,0 +1,154 @@
+# DHL opportunity brief
+
+## Current assessment — 22 October 2026
+
+**DSC:** customer-backed evaluation planning for POD splitting/indexing and complex inbound delivery-note/invoice extraction. Filipe coordinates; Alexandre executes; Kristin sponsors platform/configuration evaluation; Ryan supports Reducto. The current test is explicitly **composable APIs only**. Atlas's rules, review and broader workflow are a separate potential assessment, not agreed pilot scope. RFQ remains deferred. [N01–N03/N08](research/2026-10-22/SOURCES.md)
+
+Filipe's Oct 21 internal email recruits regional operations and reports NDA/data-use agreements, with a request for interested teams by Oct 22 and a planned next-week kickoff (extensions possible). Justin Chia's forwarded reply identifies Taiwan TrackingID/XML/PDF-ZIP/SFTP delivery, Malaysia's existing split/combine solution and Australia's new carrier-invoice/cost-reporting request. These are discovery routes, not three approved evaluations. Their formal roles, business owners and budgets remain unverified. [N02](research/2026-10-22/SOURCES.md)
+
+**Completed:** Oct 21 questionnaire attachment, docs and public-document walkthrough sent; customer confirms the two cases. Vinnie answered existing-stack/scope questions and described a demo access fix; Filipe acknowledged the explanation Oct 22. Internal legal supplied POC redlines Oct 21. **Still unverified:** redlines sent/accepted/signed, security acceptance, approved sample delivery, actual testing/results and revised legal scope slides delivered. Customer intent to do a POC is supported; approved formal execution is not yet established. [N01–N05](research/2026-10-22/SOURCES.md)
+
+**Next meeting:** Oct 27, 11–11:45 a.m. America/New_York. Filipe and Ryan accepted; Alexandre needsAction. Live agenda conditions document testing on samples/approvals. This supersedes prior internal-hold-only and all-responses-pending statements; it is not attendance evidence. [N04](research/2026-10-22/SOURCES.md)
+
+**DGF/iCAP:** separate early technical-discovery track with Emtiaz Ahamed Emon and manager Sandeep Biradar. Existing flow already automated; extraction quality/completeness and configuration are the problem. Customer's indicative 98–99% bar has no defined denominator; annual-page range remains conflicting. Sep 28 remains latest substantive customer reply found. NDA/sample completion and a new appointment remain unverified; DSC agreements do not resolve them. [C01/G01/E07; N07](SOURCES.md)
+
+**Commercial:** one CRM opportunity, DHL + Land, Scope / Best Case, US$100,000, Jan 15 2027, primary contact Sandeep (DGF). These are seller planning fields, not verified buyer budget/commitment, and do not establish a DSC opportunity amount or deadline. No customer-verified economic buyer, paid budget, commercial value or deployment date for either workstream. [N06](research/2026-10-22/SOURCES.md)
+
+**Recommended account motion:** prove H1 POD/API fit and H2 inbound/API fit first; discover the remaining rules/review/WMS burden for Atlas. H3 Australian carrier invoices is the best new lead; H4 RFQ is deferred; H5 DGF is a separate reactivation. [Executive POV](ACCOUNT-POV.md), [full hypotheses](research/2026-10-22/HYPOTHESES.md), [stakeholders](research/2026-10-22/STAKEHOLDERS.md), [next steps](NEXT-STEPS.md).
+
+## Historical detail through October 20
+
+The dated material below is preserved for context. The October 22 assessment above controls present status, scope, completion and scheduling wherever the older text differs. Original call observations retain their division and date.
+
+## October 20 post-call update (supersedes DSC preparation below)
+
+Granola's full transcript confirms the call took place with Kristin, Filipe and Alexandre speaking; Ryan introduced himself as supporting Reducto SE. Filipe says Alexandre will mostly run execution. Scope remains POD splitting/extraction first, RFQ deferred. Storage/indexing needs one or two identifiers; Filipe separately reiterated detailed delivery-note extraction with annotations and line-item completeness. Score these separately. Kristin wants Alexandre to demonstrate configuring the platform for customer variations. [G06]
+
+Accuracy remains undefined numerically. Their 100% language mixes final-workflow aspirations, descriptions of classical OCR and human review; it is not a verified incumbent benchmark. Filipe explicitly says his LLM splitting tests were not validated for accuracy. Vinnie's below-90%-confidence routing example is neither an agreed threshold nor demonstrated behavior. Filipe's 8-of-10-lines example concerns silent omission: returned values can be correct while the document is incomplete. A total-reconciliation rule is an example control, not proof of completeness. [G06; interpretation]
+
+Cost is per POD document/transaction, potentially by page-count bands, considering service/review effort. Filipe quotes 4–7 cents/page including service; currency and exact baseline coverage are unverified. Kristin recalls a potential Spain workflow of roughly 500–600 documents/day with 30–40 pages/document: candidate-team context requiring validation, not global DSC volume. Vinnie recommends thousands of documents; no fixed sample size agreed. [G06]
+
+Vinnie committed questionnaire/agreement by October 21 morning, revised POC slides for legal, documentation for Alexandre and next-session invite. Filipe will collect regional samples and align legal on scope/document provenance in parallel. October 27 discussed, Ryan to lead; exact time/customer attendance open. Calendar has only an internal 11–11:45 a.m. ET hold without attendees. No sample delivery, approved formal POC, completed paperwork, measured results or agreed two-week duration is established. [G06, K11]
+
+As of 20 October 2026. Internal Reducto working context. DGF's substantive evidence remains dated September 28 or earlier.
+
+## Opportunity assessment
+
+Pursue two parallel discovery conversations within the DHL account. Global Forwarding/iCAP has a specific, customer-described extraction problem and an engaged technical contact. Supply Chain has executive interest following Adit's meeting, with Extract, chart understanding and PowerPoint processing emerging as the relevant applications. The link through HappyRobot helped establish relevance, according to Adit. [C01, E03, E05, V01]
+
+**Commercial qualification:** early evaluation planning, not a confirmed procurement or launched pilot. No verified budget, deal value, economic buyer, close date, approved sample set or completed DHL-document benchmark was found. Kristin confirmed the DSC NDA is in place on October 14; this does not resolve DGF's separate approval process. DGF explicitly described exploration before formal vendor selection and rejected a year-end deadline. DSC selected an initial extraction focus on October 12, but measured criteria, dates, sample release and formal POC terms remain open. [C01 53:29–55:38; E02; C04, G04, E09]
+
+The prior public-research fit band was **WARM**: strong document-AI fit but unconfirmed purchasing timing. Retain that as historical scoring, while recognizing that the new customer conversations establish active engagement. Engagement alone does not establish buying readiness.
+
+## 1. DHL Supply Chain: executive-led discovery
+
+**October 20 preparation update:** Filipe's morning email requires additional AI/data-use and SaaS-minimum-requirements documentation before engaging in the POC. He attached `Proof_of_Concept_Template_All_FINAL(ISCOPv4).docx` and `dhl-saas-security-questionnaire.xlsx`. Vinnie replied he will complete this ASAP. Attachment names/presence are verified; their contents were not opened for this slide-prompt task. This strengthens the documented prerequisites, not POC approval. Filipe previously said he would try to obtain a few samples; this thread does not establish delivery. [E10]
+
+The October 20 evaluation-planning call is scheduled for 11–11:30 a.m. ET, accepted by Filipe, Vinnie and Ryan Clymer. Kristin is optional/unresponded. Filipe says he forwarded the invitation to Alexandre Toshio, a team member; Alexandre's attendance, responsibilities and sign-off authority are not established. Filipe requested no notes recorder. Reducto's named technical lead for the evaluation still needs confirmation; an accepted invitation alone does not establish someone's role. [E10, K10]
+
+**October 12–14 update:** DHL chose transport-document splitting and structured extraction as the starting scope; RFQ is deferred until Filipe identifies and aligns its broader stakeholders. Concrete examples are POD bundles without separator pages, grouped using an order number, and inbound delivery-note line items for comparison with the WMS. Diverse languages/layouts and interpretation of handwritten annotations matter. These examples narrow the October 7 candidates; no quantitative production volume or acceptance threshold was agreed. [C04, G04]
+
+Filipe confirmed he will own the evaluation. DHL suggested two stages: a few documents under NDA, then a formal POC requiring additional POC agreement/compliance discussion. Kristin sent the NDA October 12, Vinnie returned a signed revision October 13, and Kristin confirmed it is in place October 14. The attached agreements were not independently inspected during this review; the status is supported by the customer email. No sample delivery, account provisioning or formal POC approval is established. The next Filipe discussion should agree exact scope, expected outputs, measurement, owners and a feasible schedule. [G04, E09]
+
+Quality versus cost is central: the POD business case involves storage and document accessibility; inbound extraction involves human effort and avoiding errors during WMS entry/checking. DHL did not define a per-page cost ceiling. Transport automation is a 2027 initiative, but Kristin explicitly said a live January solution is not realistic given legal/compliance work, team availability and stakeholder alignment. A two-week evaluation remains a seller proposal, not a customer deadline. [G04, U01]
+
+**October 7 call:** Kristin Szekat and Filipe Macias Franco spoke with Adit and Vinnie. Christophe's inclusion in meeting metadata is not attendance evidence; today's transcript discusses his earlier Munich comments rather than establishing his participation. [C03, G03]
+
+Two tangible trial candidates emerged:
+
+- **Warehouse proof-of-delivery batches:** Filipe described an illustrative 300-page scan containing PODs, delivery notes, invoices and confirmations. One delivery may span several pages, including up to ten in his example. DHL needs correct document boundaries and grouping by delivery/shipment ID, plus selective field extraction for records or customer systems such as SAP. These are example batch dimensions, not annual volume estimates. [C03 07:56–13:45]
+- **RFP intake:** customers send PowerPoint, Excel, PDF or mixed files containing volumes, peak information, tables and charts. Kristin connected the parsing demo to converting these inputs into structured data for warehouse-offer design. RFP is a candidate, not the only possible process. [C03 10:01–10:44, 13:44–14:27; G03]
+
+**Current pain and platform context:** Filipe's automation-platform remit includes Power Platform, UiPath/RPA and AI/agentic tooling. For this warehouse workflow, he described free OCR plus LLMs and agent-based splitting experiments, with traditional IDP as a costly alternative. Low-cost approaches lack reliable confidence; reading every page raises cost. Exact vendors, production volumes and quantitative acceptance thresholds remain unconfirmed. [C03 03:40–04:55, 12:26–15:35]
+
+**Trial discussion:** Adit offered free credits, an account and solutions-engineering setup, describing a zero-data-retention account with EU or US processing. This is a proposed configuration, not an account already provisioned or DHL approval. Kristin flagged the difficulty of using customer data; Filipe suggested checking a data use agreement with an internal contact transcribed as “Caterini” (name unverified). Kristin wants to compare output with classical tools, involve business/solutions-design users, and investigate pricing, security and compliance in parallel. She discussed a couple of weeks to test, without agreeing exact dates or duration. [C03 28:38–32:12; G03]
+
+**Next step:** use the October 20 planning call to agree initial documents, outputs, success criteria, permitted data use, support and dates. Complete and review the newly requested POC and SaaS documentation. The October 12 discussion took place; formal evaluation has not been shown to start. K10 supersedes K09's absence of a later calendar event. [C04, G04, E10, K10]
+
+**October 9 deck proposal:** Vinnie's draft proposes RFQ intake, 90% accuracy, a 20% reduction in RFQ completion time and a two-week POC. These are seller proposals, not DHL-agreed criteria. The October 7 transcript records no numeric DSC acceptance threshold. Agree the measured workflow, critical fields, ground truth, baseline and timing before starting; distinguish intake preparation time from full proposal completion. [C03, G03; U01]
+
+**October 2 update:** Kristin's September 30 customer email requests the presentation and proposes a follow-up with Filipe. Vinnie sent the presentation that day. Filipe selected Wednesday; the October 7 event is accepted by Kristin, Filipe, Adit and Vinnie. Christophe remains invited/unresponded. Adit's email proposes challenging extraction workflows first and PPTX editing eventually. This establishes direct customer engagement, not an agreed evaluation. [E06, K06]
+
+**Filipe Macias Franco:** Continuous Improvement and Innovation Lead, per his September 30 signature. His indexed public profile describes intelligent automation and UiPath expertise; public CoE context associates him with Kristin and leadership planning. On October 12 he confirmed evaluation ownership. Direct reporting line and purchasing authority are not established. [E06, P02, P03, G04]
+
+See [October 7 meeting preparation](MEETING-PREP-2026-10-07.md) for the recommended agenda and evaluation charter.
+
+**People:** Kristin Szekat, Global Head of Intelligent Process Automation; Christophe Theys, Global Head of AI, Data & Analytics. Titles supplied by the user and named in the calendar prep. Prior research places both in Supply Chain. Their spend authority and ownership of individual workflows remain unconfirmed. [V01, K05, P01]
+
+**What Adit reported:**
+
+- DHL uses HappyRobot. HappyRobot is a Reducto pay-as-you-go customer sending a subset of its documents to Reducto. DHL's close relationship with HappyRobot made that connection particularly interesting.
+- **Extract is the larger immediate opportunity:** take RFP-like inputs and map them into a structured schema.
+- DHL also has projects to build an internal knowledge base.
+- **Charts matter:** Adit explicitly says chart agents piqued their interest and that he had not expected charts to be important.
+- **PowerPoint processing matters:** DHL has many internal PowerPoints. Adit distinguishes this from another use case, but the wording does not clearly identify which.
+- The supplied transcript says they are less excited about “generic and voice automation stuff.” Preserve that wording; do not silently change “and voice” to “invoice.” [V01]
+
+Vinnie's 24 September email reports Christophe was impressed and wanted next steps on **RFQs and PowerPoint presentations**. This is a seller's report of the executive meeting, not a direct written customer commitment. [E05]
+
+**Recommended positioning:** turn complex tender/RFP material and internal decks into schema-conformant, source-linked facts that DHL can use in existing AI and knowledge workflows. Show chart values, labels, units and slide context on representative material. Establish whether the tender extraction and knowledge-base projects have the same owner before proposing one evaluation.
+
+**Relationship boundaries:** HappyRobot is a credibility connection. The voice note does not establish that DHL's own documents already reach Reducto, that DHL is a direct Reducto customer, or that HappyRobot routes all documents to Reducto.
+
+**What remains unknown after October 14:** exact extraction test boundaries and participants beyond Filipe; required schema and approved samples; production volume; exact current vendors; baseline and acceptance thresholds; quantified business impact and cost ceiling; additional data/POC approvals; funding, procurement and dates. RFQ stakeholders and eventual deck/chart scope remain open. DSC's NDA is customer-confirmed in place; this is separate from sample release and formal POC approval. [C03, G03, C04, G04, E09]
+
+## 2. DHL Global Forwarding: iCAP extraction evaluation
+
+**Contact and origin:** Emtiaz Ahamed Emon (“Emon”) works in GPAM/iCAP, the intelligent capture team, and says he leads the small team alongside his manager. He initiated interest after following Reducto's blogs and leaders. Annabeth introduced Vinnie following Raunak's connection. Sandeep Biradar is Emon's manager, described as director-equivalent; he did not participate in the substantive August 31 conversation. [C01 13:18–17:43, 53:29, 60:14; E01]
+
+**The problem is core extraction quality inside an existing automated workflow.** Emon explicitly said the workflow is already automated and the extraction results do not meet their objectives. This is not an account starting from an entirely manual process. [C01 20:14–24:26]
+
+| Area | Customer evidence and implication |
+|---|---|
+| Documents | Complex commercial shipping invoices and shipper's letters of instruction; shipment/customs document fields and tables. Demo examples included customs declarations, delivery orders, air waybills and certificates of origin, but Emon said they were too simple to prove DHL fit. |
+| Layout and language variation | Hundreds of suppliers, changing formats, multilingual terminology and prompts that pass on 5–10 samples but fail in production. |
+| Long documents | Around 100-page PDFs and 500–600-row tables; models time out or omit information in the middle. Test row completeness, not just selected field accuracy. |
+| Accuracy | Indicative customer bar of 98–99%; metric, field weighting, denominator and formal acceptance criteria were not specified. This is a target, not a Reducto result. |
+| Business consequence | Missing shipment lines can produce incorrect customs declarations; Emon gave a hypothetical mismatch between declared and actual quantities. No actual DHL incident or quantified loss was disclosed. |
+| Integration | Ingest → classify → assign customer/user/process → extract → send structured output to CargoWise One. Emon described CW1 as roughly 90% of his use cases; Coupa, OMS/TMS and SFTP were secondary examples. |
+| Configuration | Global defaults with country/user-level subsets and occasional overrides. Avoid extracting 50 fields when a user needs five. Less ongoing prompt support is part of the value test. |
+| Scale | Large global footprint, approximately 150 countries/entities discussed. Annual page volume is unresolved: Circleback/email say 80–200m, Granola says 80–100m; raw wording is ambiguous. Do not quote a precise range as verified or use it for pricing. |
+| Existing approach | Internal team plus undisclosed vendors; historical Datacap/OCR, RPA and newer LLM use. Emon said the older ABBYY relationship was no longer in that capacity for his context. Do not generalize that to all DHL divisions. |
+
+Evidence: [C01 20:14–31:55, 39:32–47:49, 50:59–52:08, 58:33–59:42; G01; E02].
+
+**Buying process:** initial research and vendor validation, then an internal proposal and potentially formal RFI/RFQ. Emon is an engaged technical contact and potential advocate; champion status and economic buying authority are not proven. His manager must be involved. This is an ongoing initiative, not a committed year-end implementation. [C01 53:29–55:38]
+
+**Current blocker:** customer approval for NDA and sample documents. Emon confirmed on 8 September that both were being worked on. No documents had arrived before that day's missed meeting, per Granola. Vinnie followed up on 9 September and again on 24 September. No later approval or sample delivery appeared in the reviewed sources. [E03, E05, G02]
+
+**September 28 update:** Emon says progress will take time and that his team will reach out to D&AI if needed. Vinnie asked about timing that day; no later answer appeared in the October 2 search. No signed NDA, approved samples or committed DGF meeting is established. Emon's wording does not establish a joint evaluation or shared authority. [E07]
+
+**Recommended positioning:** improve extraction inside iCAP while preserving its routing and downstream orchestration. Demonstrate reliable line-item coverage and a global schema with field subsets on DHL's difficult documents. The customer's feedback makes another generic invoice demo a weak next step.
+
+## Stakeholder map
+
+| Person | Workstream / role | Evidence-backed relationship | Next role to establish |
+|---|---|---|---|
+| Emtiaz Ahamed Emon | DGF, GPAM/iCAP; technical lead alongside manager | Primary contact; initiated interest; coordinating approval and samples. emtiazahamed.emon@dhl.com | Evaluation owner, success metrics and internal proposal path |
+| Sandeep Biradar | DGF; Emon's manager, director-equivalent per Emon | Copied on intro and follow-ups; expected at demo but absent. sandeep.biradar@dhl.com | Manager sponsorship, NDA/sample approval and decision process |
+| Kristin Szekat | DSC; Global Head of IPA | Met with Adit per user-provided recap | Process owner, pilot sponsor and technical team |
+| Filipe Macias Franco | DSC; Continuous Improvement and Innovation Lead | Confirmed evaluation ownership October 12; RFQ stakeholder alignment remains his next internal step. [E06, P02, G04] | Agree test scope, samples, criteria, implementation support and dates |
+| Christophe Theys | DSC; Global Head of AI, Data & Analytics | Met with Adit; interest reported in Extract/RFQ/PowerPoints | AI/knowledge project ownership and evaluation sponsor |
+| Vinnie Vaswani | Reducto AE | Owns follow-up, opportunity context and commercial discovery | Coordinate distinct workstreams |
+| Josh Rosenblum | Reducto technical support | Participated in August 31 demo; discussed schema and sample tests | Technical evaluation design and implementation |
+| Adit Abraham | Reducto CEO | Executive discussion and voice-note source | Executive introduction and next-step handoff |
+| Annabeth Lin | Reducto initial coordination | Introduced and scheduled original discussion | Historical relationship context |
+| Raunak Chowdhuri | Reducto CTO | Initial connection referenced in Annabeth's introduction | Context only unless needed |
+
+Do not assume DSC executives are in Emon's reporting line. Emon explicitly identified Supply Chain as a separate organization from DGF on 18 September. [E04]
+
+## Prior research: useful, but scoped
+
+The 23 September research covers Supply Chain's publicly described RFQ work with BCG X, Oracle Fusion invoice recognition, UiPath and historical ABBYY evidence, plus other divisions' systems. These are reference points for discovery, not confirmed incumbents in the two new evaluations. Preserve the original 30-source register and division labels. On October 2, the DHL RFQ/BCG X announcement and Kristin's automation post were re-read; other historical claims were not freshly revalidated. [P01, P03, P04]
+
+The most important change from that research is the move from broad account hypotheses to specific reported needs: **DSC Extract/knowledge/charts/PowerPoint** and **DGF long-document extraction/CargoWise/global schema**.
+
+## Evidence cautions
+
+1. Executive meeting date: Vinnie's Sep 24 email says “yesterday,” implying Sep 23; the portfolio calendar entry is Sep 24. The voice note is undated. Record as September 2026, exact date unconfirmed.
+2. RFP versus RFQ: voice note says RFP-like use case; email says RFQs. Confirm the actual document/workflow with DSC.
+3. October meetings: DSC now has an accepted October 7 event. DGF's proposed week-of-October-5 reconnect remains unconfirmed. Cherrica's final DSC scheduling email says Tuesday, but Filipe requested Wednesday and the accepted event is Wednesday. [E06, E07, K06]
+4. No universal 90% automation claim: Emon corrected the broad document-share figure in the transcript. His ~90% CargoWise use-case statement is a separate estimate.
+5. Transcript and AI-note errors exist: Granola writes “GSE” where the transcript identifies Global Service Centers/GSC; scope and quantities require validation.
+
+Source IDs resolve in [SOURCES.md](SOURCES.md).

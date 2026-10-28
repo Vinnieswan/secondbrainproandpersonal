@@ -1,0 +1,91 @@
+HEXAWARE × REDUCTO EVALUATION KICKOFF
+Facilitator agenda for Vinnie
+October 13, 2026, 09:00–09:45 Eastern / 18:30–19:15 India
+Prepared October 12, 2026. Proposed agenda and assignments, awaiting agreement.
+
+Updated after the October 12 internal preparation call with Josh. This is an optional facilitator question bank for the discussion. The revised Claude Design brief uses five concise slides for roughly 5–7 minutes of framing. The time allocations below guide the conversation, not slide presentation time. Follow the useful discussion rather than reading every question.
+
+CALL OBJECTIVE
+Leave with a runnable evaluation, a representative test set, an agreed scoring method, named owners and dated milestones through a decision. Connect a technical pass to a specific business action.
+
+Suggested opening
+“We've reviewed the workflow and completed the trial agreement. Today I'd like us to agree exactly what your team will test, how we'll judge the results, and what happens once the evaluation succeeds. We should leave with owners and dates so the team can begin testing.”
+
+SOURCE CONTEXT FOR THE FACILITATOR
+- The trial agreement completed on October 8. Actual activation, trial dates, seats and credits remain unverified.
+- Harshit endorsed the broad workflow fit on October 5, subject to independent review. No measured validation result is established.
+- Santhosh stated a 90% extraction-accuracy target on October 8 and confirmed ground truth for limited datasets. The metric, coverage and separate business-rule threshold remain undefined. He promised further details on October 12, not necessarily delivery of the labels.
+- Deepika asked about the environment on October 9. Vinnie answered with the workflow link on October 12 at 09:40 Eastern. A successful customer run is still unverified.
+- The received materials comprise an eight-page representative sample and 91 unique active rules after removing nine deactivated rows and one active duplicate. They do not establish coverage of the entire evaluation.
+- Full customer bundles cannot be shared externally. Agree a permitted way to test realistic packets, including how Hexaware can retain restricted materials while supplying validation evidence.
+
+45-MINUTE AGENDA
+
+00:00–06:00  Business outcome and decision path
+Primary respondent: Santhosh. Vinnie facilitates.
+Ask: “If Reducto meets the agreed criteria, what specific action can Hexaware take next?”
+Uncover whether this supports a named BFS customer opportunity, an internal reference implementation, or broader partner enablement. Identify the first business owner, technical approver and commercial approver. Ask what current limitation prevents Hexaware from advancing and which benefit matters most: delivery effort, reviewer effort, turnaround or processing cost.
+Required output: one business objective, the next action after a pass, the owner of that action and the expected decision date. If the approver is absent, obtain the person's name and a date for their review.
+
+06:00–10:00  Evaluation readiness
+Primary respondents: Harshit and Josh, with Deepika for coordination.
+Ask: “Can Harshit open the correct workspace and run the workflow from his own account?”
+Confirm the workspace/account, access to the current workflow, credits, seats, the actual trial window and the first permitted input. Ideally verify login and one run. If that cannot happen within four minutes, assign the issue and resolution deadline and continue the scope discussion.
+Required output: a verified run, or an owner and date for removing the access blocker. Record who owns first execution and results collection.
+
+10:00–21:00  Evaluation scope, representative data and ground truth
+Primary respondents: Harshit and Santhosh.
+Ask: “Which packet types, fields and rules will determine whether this evaluation passes, and which of those already have validated expected outputs?”
+Confirm the loan/product, included document types and fields, full workflow boundaries, and the priority subset of the 91 unique active rules. Reconcile that subset with the previously described 200–400-rule library.
+Determine packet count and mix. Include normal packets, poor scans, unusual formats, missing documents, conflicting values and applicable signature/checkbox cases. Agree how to preserve realistic bundle boundaries when full packets cannot be shared externally.
+Ask who owns labels and what exists at each layer: document types and boundaries, expected fields, intermediate rule inputs/calculations, final rule outcomes and expected review routing. Confirm expected business-rule results reflect customer-approved interpretations.
+Required output: an agreed scope, packet/label inventory, coverage gaps and a delivery owner/date. Mark unexercised rules and unlabelled cases “not evaluated.” Keep a separate validation set that the team does not use while tuning, if feasible.
+
+21:00–31:00  Acceptance criteria and scoring
+Primary respondents: Santhosh for acceptance, Harshit and Josh for measurement.
+Ask: “For the 90% target, what counts as correct, what is the denominator, and which errors would still make the evaluation unacceptable?”
+Agree whether the score applies to fields, documents or complete packets, and whether it measures raw automated outputs or outputs after review. Establish normalization and tolerance rules for dates, names and amounts, handling of absent values and extractions that lack source support, and reporting by document type and critical field.
+Agree separate business-rule accuracy and exception-routing criteria. Ask how costly missed exceptions are relative to unnecessary flags. Distinguish extraction failures from rule-logic failures in the analysis while retaining upstream failures in the overall workflow result.
+Ask which classification/boundary, citation and signature/checkbox measures are required for acceptance. Establish how Hexaware adjudicates disputed labels and who signs off the final scorecard.
+Required output: an agreed scorecard with metric definitions, acceptance thresholds, critical failure conditions and a named evaluator. Keep 90% as a target until the measurement definition is agreed.
+
+31:00–37:00  Human review, operating needs and deployment gates
+Primary respondents: Harshit and Santhosh. Josh answers Reducto capability questions.
+Ask: “Who reviews exceptions today, what evidence must they see, and which operating or deployment requirements could prevent use after a technical pass?”
+Confirm what humans review, required citations/evidence, confidence and conflict triggers, and how to handle unknown document types or incomplete packets. Separate signature presence from any requested signature comparison or identity/authenticity judgement.
+Confirm the required batch window and volume with explicit units: packets, documents and pages. Obtain the current time, cost and review-effort baseline, or an owner/date to supply it. Historical scale anecdotes are not committed evaluation loads.
+Identify mandatory production hosting, data-location and security requirements. Separate the environment suitable for evaluation from the production requirement. Josh must verify Atlas support before the team commits to VPC, customer cloud, on-premises or dedicated deployment.
+Required output: reviewer/output requirements, operating thresholds or measurement owners, and a deployment gate with an owner/date for any unresolved capability answer.
+
+37:00–45:00  Mutual workplan and next decision
+Primary respondents: all. Vinnie reads back commitments.
+Ask: “Can we agree who owns each deliverable and the date we will review the final evidence and decide the next step?”
+Set absolute dates for first execution, scope/labels readiness, baseline scorecard, fixes, final validation and the decision review. Work backwards from the confirmed trial end date. Name a customer evaluator and technical signoff owner. Agree where issues and results will be recorded and how the teams will resolve blockers.
+Confirm the action following a pass, the person authorized to approve it, and any commercial or deployment discussion needed to make that action possible. Agree what failure or insufficient evidence would mean, including criteria for any extension.
+Required output: a dated workplan, evidence required for signoff, decision-review attendees and a specific next business action. “Continue testing” needs an owner, deliverable and deadline.
+
+MINIMUM READBACK BEFORE THE CALL ENDS
+1. Business objective and action after a pass: ______
+2. Workspace, first-run status and trial start/end: ______
+3. Included packets, fields and rules: ______
+4. Ground-truth coverage, owner and delivery date: ______
+5. Extraction metric, rule metric and critical errors: ______
+6. Reviewer needs and mandatory deployment requirements: ______
+7. First run, baseline, final validation and decision-review dates: ______
+8. Customer evaluator, technical approver and next-step approver: ______
+
+IF TIME GETS TIGHT
+Prioritize access, test scope/labels, acceptance criteria, owners/dates and the action after a pass. Give every deferred baseline or deployment answer an owner/date. Keep any workflow recap to the agreed scope and use the access check for a short run if feasible.
+
+BEFORE THE CUSTOMER CALL
+The October 12 internal preparation call with Josh is complete. Before the customer call, confirm access, the actual trial window/allowances, what the workflow currently implements and any deployment answers Josh can substantiate. Bring the workflow, an empty scorecard and this readback list.
+The preparation discussion is now confirmed by the October 12 Granola transcript. Bring a short optional workflow example showing extraction with citations, then ask for first customer testing by October 16 as a proposed target. The next meeting should review specific feedback, followed by revision, retest and a decision review. Josh intends to recruit an FDE, ideally for kickoff or otherwise the following call. Assignment is unconfirmed.
+
+SOURCES
+October 12 internal preparation call: https://notes.granola.ai/d/f3d22dcf-719a-455d-88dc-c535c90d5b02
+Standing project context: /Users/vinniesfolder/Documents/ChatGPT/Hexaware/HEXAWARE_MEMORY.md
+October 5 call: Attio meeting 88fc608a-4658-47bb-a062-33f7b629e7b0, recording fb2868b7-98c3-47e1-a6ed-e6f92b1e8584.
+October 8 target/ground-truth statement: direct Santhosh WhatsApp reply in the user-supplied screenshot. No source-system ID available.
+Trial completion: https://mail.google.com/mail/#all/1a11db1a7b67e1ea
+October 12 workflow reply: https://mail.google.com/mail/#all/1a130577bd0d3d59
+October 12 internal preparation invitation: https://mail.google.com/mail/#all/1a130c08265482b2

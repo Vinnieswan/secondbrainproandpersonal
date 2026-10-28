@@ -1,0 +1,237 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Kroll Private Capital Markets - Credit Agreement Core Extraction",
+  "description": "Extracts source-stated parties, facilities, pricing, covenants, definitions, collateral, reporting obligations, defaults, and amendment changes from credit agreements and related amendments for a governed valuation semantic layer. Do not infer current terms across separate documents.",
+  "type": "object",
+  "properties": {
+    "document_metadata": {
+      "type": "object",
+      "description": "Identity, date, and legal context for this specific document.",
+      "properties": {
+        "document_type": {
+          "type": "string",
+          "enum": ["credit_agreement", "amended_and_restated_credit_agreement", "amendment", "waiver", "consent", "joinder", "other"],
+          "description": "Best matching document type based only on the document title and operative language."
+        },
+        "document_title": {
+          "type": "string",
+          "description": "Full title exactly as stated on the cover or first page."
+        },
+        "execution_date": {
+          "type": "string",
+          "description": "Date the document was executed, YYYY-MM-DD when stated."
+        },
+        "effective_date": {
+          "type": "string",
+          "description": "Effective date if distinct from execution date, YYYY-MM-DD when stated."
+        },
+        "original_or_prior_agreement_reference": {
+          "type": "string",
+          "description": "Exact reference to the original or previously amended agreement, including its date, that this document amends, restates, waives, or supplements."
+        },
+        "governing_law": {
+          "type": "string",
+          "description": "Jurisdiction whose law governs the document, exactly as stated."
+        }
+      }
+    },
+    "parties": {
+      "type": "object",
+      "description": "Legal parties and their contractual roles.",
+      "properties": {
+        "borrowers": {
+          "type": "array",
+          "description": "All entities explicitly acting as borrower or co-borrower.",
+          "items": {"type": "string"}
+        },
+        "guarantors": {
+          "type": "array",
+          "description": "Entities explicitly providing guarantees in this document. Do not infer subsidiaries not listed.",
+          "items": {"type": "string"}
+        },
+        "administrative_agent": {
+          "type": "string",
+          "description": "Legal name of the administrative agent."
+        }
+      }
+    },
+    "facilities": {
+      "type": "array",
+      "description": "Each facility, tranche, class, or incremental facility described in this document. Keep economically distinct tranches separate.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "facility_name": {
+            "type": "string",
+            "description": "Contractual facility or tranche name exactly as used, such as Initial Term Loans or Revolving Credit Facility."
+          },
+          "facility_type": {
+            "type": "string",
+            "enum": ["revolver", "term_loan", "delayed_draw_term_loan", "letter_of_credit", "swingline", "incremental_facility", "other"],
+            "description": "Best matching facility type based on the document."
+          },
+          "currency": {
+            "type": "string",
+            "description": "ISO currency code applicable to this facility."
+          },
+          "commitment_or_original_principal": {
+            "type": "number",
+            "description": "Total commitment or original principal explicitly stated for this facility. Do not infer current outstanding balance."
+          },
+          "amount_scale": {
+            "type": "string",
+            "enum": ["units", "thousands", "millions", "billions"],
+            "description": "Scale applicable to facility amounts as stated or unambiguously indicated."
+          },
+          "maturity_date": {
+            "type": "string",
+            "description": "Contractual maturity date for this facility, YYYY-MM-DD when explicitly stated."
+          },
+          "seniority_and_security": {
+            "type": "string",
+            "description": "Exact seniority, secured/unsecured status, lien priority, and guarantee status applicable to this facility."
+          },
+          "base_rate_benchmark": {
+            "type": "string",
+            "description": "Benchmark or base-rate option exactly stated, such as Term SOFR, Daily Simple SOFR, EURIBOR, ABR, or Prime Rate."
+          },
+          "applicable_margin_bps": {
+            "type": "number",
+            "description": "Applicable margin in basis points only when a single operative margin is explicitly stated for this facility. If a pricing grid applies, leave absent and capture the grid in pricing_terms_exact_text."
+          },
+          "rate_floor_percent": {
+            "type": "number",
+            "description": "Explicit benchmark floor as a percentage, such as 1.00 for a 1.00% floor. Do not convert from an unstated convention."
+          },
+          "pik_rate_percent": {
+            "type": "number",
+            "description": "Explicit payment-in-kind interest rate percentage applicable to this facility, if any."
+          },
+          "pricing_terms_exact_text": {
+            "type": "string",
+            "description": "Source text or concise faithful transcription covering margins, pricing grids, step-ups, benchmark adjustments, default interest, and interest-election mechanics."
+          },
+          "amortization_terms": {
+            "type": "string",
+            "description": "Exact scheduled amortization percentages, payment dates, installment amounts, and bullet-payment terms."
+          },
+          "prepayment_and_call_protection": {
+            "type": "string",
+            "description": "Exact voluntary-prepayment provisions, soft-call protection, make-whole, premium, repricing protection, and applicable periods."
+          }
+        }
+      }
+    },
+    "financial_covenants": {
+      "type": "array",
+      "description": "Financial maintenance covenants, incurrence tests, springing covenants, and minimum-liquidity requirements. Do not calculate compliance.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "covenant_name": {
+            "type": "string",
+            "description": "Exact covenant or ratio name, such as First Lien Net Leverage Ratio."
+          },
+          "covenant_type": {
+            "type": "string",
+            "enum": ["maximum_ratio", "minimum_ratio", "minimum_amount", "maximum_amount", "incurrence_test", "springing_test", "other"],
+            "description": "Best matching structural type."
+          },
+          "threshold_or_formula": {
+            "type": "string",
+            "description": "Exact threshold, ratio, amount, step-down schedule, and calculation formula as stated."
+          },
+          "test_frequency_and_dates": {
+            "type": "string",
+            "description": "Testing frequency, first test date, quarter-end applicability, and any step-down dates."
+          },
+          "springing_trigger": {
+            "type": "string",
+            "description": "Usage, availability, or other trigger that causes a springing covenant to apply."
+          },
+          "cure_rights": {
+            "type": "string",
+            "description": "Equity cure, grace period, cure amount, limitations, and deemed application explicitly provided."
+          },
+          "section_reference": {
+            "type": "string",
+            "description": "Article, section, schedule, or exhibit reference containing the covenant."
+          }
+        }
+      }
+    },
+    "key_defined_terms": {
+      "type": "array",
+      "description": "Definitions that materially affect valuation, leverage, covenant calculations, borrowing capacity, or repayment priority. Prioritize Consolidated EBITDA, Adjusted EBITDA, Total Debt, Net Debt, First Lien Debt, Excess Cash Flow, Available Amount, Material Adverse Effect, and similar operative terms.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "defined_term": {
+            "type": "string",
+            "description": "Defined term exactly as capitalized in the agreement."
+          },
+          "definition_text": {
+            "type": "string",
+            "description": "Complete operative definition, preserving inclusions, exclusions, baskets, caps, add-backs, look-forward periods, and cross-references. Do not summarize away economic qualifiers."
+          },
+          "section_reference": {
+            "type": "string",
+            "description": "Section, schedule, or exhibit containing the definition."
+          }
+        }
+      }
+    },
+    "collateral_and_guarantees": {
+      "type": "object",
+      "description": "Credit support and priority structure stated in this document.",
+      "properties": {
+        "collateral_summary": {
+          "type": "string",
+          "description": "Assets subject to liens, lien priority, perfection language, excluded assets, and material exceptions."
+        },
+        "guarantee_summary": {
+          "type": "string",
+          "description": "Guarantee structure, guarantor coverage, excluded subsidiaries, release provisions, and limitations."
+        },
+        "intercreditor_or_subordination_summary": {
+          "type": "string",
+          "description": "Intercreditor, subordination, payment blockage, lien-priority, and turnover provisions explicitly described."
+        }
+      }
+    },
+    "fees_reporting_and_default_terms": {
+      "type": "string",
+      "description": "Concise source-grounded summary of recurring or transaction fees; required annual, quarterly, budget, compliance-certificate, and borrowing-base reporting with deadlines; and material events of default, thresholds, grace periods, cross-default mechanics, insolvency triggers, and principal remedies. Preserve exact rates and deadlines where stated."
+    },
+    "amendment_changes": {
+      "type": "array",
+      "description": "For an amendment, waiver, consent, or restatement, return each explicit modification separately. Leave empty for an original agreement. Do not infer the prior term unless the document states it.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "target_section_or_term": {
+            "type": "string",
+            "description": "Section, definition, facility, schedule, or provision being changed."
+          },
+          "change_type": {
+            "type": "string",
+            "enum": ["added", "replaced", "deleted", "waived", "consented", "extended", "increased", "decreased", "restated", "other"],
+            "description": "Best matching explicit legal action."
+          },
+          "prior_term_or_text": {
+            "type": "string",
+            "description": "Prior term only when quoted or explicitly described in this document. Do not reconstruct it from memory or another document."
+          },
+          "new_term_or_text": {
+            "type": "string",
+            "description": "New, replacement, waived, or restated operative language as provided."
+          },
+          "effective_date": {
+            "type": "string",
+            "description": "Effective date of this individual change, YYYY-MM-DD when stated."
+          }
+        }
+      }
+    }
+  }
+}

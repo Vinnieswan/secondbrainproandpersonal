@@ -1,0 +1,27 @@
+# DHL account and opportunity workspace
+
+**Updated 22 October 2026.** Ongoing account research, stakeholder mapping, Atlas POV, engagement planning and opportunity context. Start with [ACCOUNT-POV.md](ACCOUNT-POV.md).
+
+**Recommended focus:** DHL Supply Chain's existing POD/inbound-document evaluation is the practical entry. The current test is explicitly **API-only**; develop a separate Atlas case around remaining rules, reconciliation and human review if those gaps are real. DGF/iCAP is a distinct technical-discovery workstream. [N02–N03](research/2026-10-22/SOURCES.md)
+
+**DSC status:** Filipe confirms POD and delivery notes/invoices and has recruited regional operations. Questionnaire, documentation and public-document walkthrough were sent October 21; customer acknowledged the access explanation October 22. Kristin confirmed NDA in place October 14; Filipe reports data-use agreements October 21. Internal POC redlines were supplied October 21; customer delivery/signature, security acceptance, approved sample receipt and actual test execution are not established. October 27, 11–11:45 a.m. ET working session has Filipe and Ryan accepted; Alexandre remains invited/unresponded. Testing remains conditional on samples and approvals. [N01–N05](research/2026-10-22/SOURCES.md)
+
+**DGF status:** no later substantive customer update than Emon's September 28 “will take time” reply surfaced. NDA/sample completion and a new meeting remain unverified. Do not transfer DSC permissions, incumbent tools, metrics or funding into DGF. [N07](research/2026-10-22/SOURCES.md)
+
+**Commercial qualification:** no verified customer budget, economic buyer, paid amount or deployment deadline for either track. CRM has one DHL + Land record with Sandeep as primary contact, Scope / Best Case, $100k and January 15 2027 planning fields. Those are seller metadata, not DSC facts or customer commitments. [N06](research/2026-10-22/SOURCES.md)
+
+| Start here | Contents |
+|---|---|
+| [Executive account POV](ACCOUNT-POV.md) | Recommended entry, ranked workflows and why change/now/Atlas |
+| [Current research pack](research/2026-10-22/README.md) | Product/business research, five challenged hypotheses, stakeholders, engagement/gifting and questions |
+| [Opportunity brief](OPPORTUNITY.md) | Current state followed by dated prior evidence |
+| [Next steps](NEXT-STEPS.md) | Completed actions, open commitments and recommendations |
+| [Timeline](TIMELINE.md) | Dated activity and scheduling/attendance distinctions |
+| [Source register](SOURCES.md) | Current refresh plus historical provenance and conflicts |
+| [Evidence digest](sources/2026-10-22-evidence.md) | Curated customer/product evidence |
+| [Structured state](opportunity-state.json) | Division-specific status and separate CRM metadata |
+| [Adit's original voice note](sources/2026-09-24-adit-voice-note.md) | Preserved seller recap and transcription cautions |
+| [October 7 meeting preparation](MEETING-PREP-2026-10-07.md) | Historical preparation; current scope supersedes proposals |
+| [September 23 research](research/2026-09-23/README.md) | Preserved historical public research |
+
+Maintain this workspace as evidence arrives. Date/link changes, separate fact/inference/hypothesis, keep divisions distinct and never use invitation metadata as attendance. The local `reducto-account-pov` skill was found on Oct 22 after this research run; it was absent from the session catalog and was not applied to the initial pack. Gong discovery is blocked by feature availability; Circleback Oct 20 is partial and Granola supplies the full transcript. This research update made project-file changes only.

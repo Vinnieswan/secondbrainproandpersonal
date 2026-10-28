@@ -1,0 +1,255 @@
+[
+  {
+    "name": "broker",
+    "type": "text",
+    "config": {
+      "description": "Broker name(s) from Policy records and Payment records. Not available if missing."
+    }
+  },
+  {
+    "name": "packet",
+    "type": "text",
+    "config": {
+      "description": "Exact Reconciliation packet identifier."
+    }
+  },
+  {
+    "name": "summary",
+    "type": "text",
+    "config": {
+      "description": "Plain-language packet summary: payment states, cross-period payments and the most important exceptions with IDs. Monetary facts from supplied formulas only."
+    }
+  },
+  {
+    "name": "total",
+    "type": "number",
+    "config": {
+      "description": "Number of Policy results rows; policies only."
+    }
+  },
+  {
+    "name": "paid",
+    "type": "number",
+    "config": {
+      "description": "Count of Policy results with Cash status paid, including paid rows with data issues."
+    }
+  },
+  {
+    "name": "open",
+    "type": "number",
+    "config": {
+      "description": "Count of policies with a known positive Remaining balance, including needs_review. May overlap review."
+    }
+  },
+  {
+    "name": "review",
+    "type": "number",
+    "config": {
+      "description": "Count of distinct policy rows with Payment status Data issue or Needs review; exclude bank receipt exception counts."
+    }
+  },
+  {
+    "name": "due",
+    "type": "text",
+    "config": {
+      "description": "CAD Expected from Totals by currency, formatted with two decimals. Not available if absent."
+    }
+  },
+  {
+    "name": "received",
+    "type": "text",
+    "config": {
+      "description": "CAD Paid (bank-confirmed) from Totals by currency, two decimals. Not total bank credits."
+    }
+  },
+  {
+    "name": "balance",
+    "type": "text",
+    "config": {
+      "description": "CAD Outstanding from Totals by currency, two decimals; explain exclusions in review_note."
+    }
+  },
+  {
+    "name": "outstanding_note",
+    "type": "text",
+    "config": {
+      "description": "Explain open-policy balances and cash confirmation limits with IDs, including partial payments, unresolved remittances, carried-forward and catch-up cases. Say None when no rows, or Incomplete evidence when inputs missing."
+    }
+  },
+  {
+    "name": "cash_note",
+    "type": "text",
+    "config": {
+      "description": "Explain receipt exceptions, shortages, unmatched cash, unknown-policy remittances and suggested allocations (unconfirmed), with reference/date/amount; count bank receipt exceptions separately. Mention non-CAD currencies separately."
+    }
+  },
+  {
+    "name": "actions",
+    "type": "text",
+    "config": {
+      "description": "Prioritized proposed follow-ups covering every Action list item with policy/reference, issue, amount/currency and next action; no actions are completed. Cash returns require authorized human review."
+    }
+  },
+  {
+    "name": "review_note",
+    "type": "text",
+    "config": {
+      "description": "Report generated from supplied records before exception review; approval not established. Explain overlapping tiles, unresolved/unknown/overpaid balances, Outstanding excluding needs_review, data issues on paid rows, missing evidence and any currency limitations."
+    }
+  },
+  {
+    "name": "outstanding_policies",
+    "type": "array",
+    "config": {
+      "description": "Every policy with known positive Remaining balance; preserve all rows, do not truncate.",
+      "subfields": [
+        {
+          "name": "id",
+          "type": "text",
+          "config": {
+            "description": "Policy ID, exact."
+          }
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "config": {
+            "description": "Insured name, exact."
+          }
+        },
+        {
+          "name": "amount",
+          "type": "text",
+          "config": {
+            "description": "Amount due with currency and two decimals, or Not available."
+          }
+        },
+        {
+          "name": "open",
+          "type": "text",
+          "config": {
+            "description": "Remaining balance with currency and two decimals."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "paid_policies",
+    "type": "array",
+    "config": {
+      "description": "Every policy with Cash status paid, including data issues. Do not truncate.",
+      "subfields": [
+        {
+          "name": "id",
+          "type": "text",
+          "config": {
+            "description": "Policy ID."
+          }
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "config": {
+            "description": "Insured name."
+          }
+        },
+        {
+          "name": "amount",
+          "type": "text",
+          "config": {
+            "description": "Bank-confirmed Paid amount with currency and two decimals."
+          }
+        },
+        {
+          "name": "reference",
+          "type": "text",
+          "config": {
+            "description": "All remittance references; Not available if missing."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "cash_reconciliation",
+    "type": "array",
+    "config": {
+      "description": "One row per Receipt results bank credit; no duplication per policy.",
+      "subfields": [
+        {
+          "name": "reference",
+          "type": "text",
+          "config": {
+            "description": "Remittance reference or Unreferenced; include description when needed to identify."
+          }
+        },
+        {
+          "name": "date",
+          "type": "text",
+          "config": {
+            "description": "Receipt date as supplied, YYYY-MM-DD."
+          }
+        },
+        {
+          "name": "allocated",
+          "type": "text",
+          "config": {
+            "description": "Allocated to policies, currency and two decimals; Not available if unknown."
+          }
+        },
+        {
+          "name": "credit",
+          "type": "text",
+          "config": {
+            "description": "Cash received, currency and two decimals."
+          }
+        },
+        {
+          "name": "result",
+          "type": "text",
+          "config": {
+            "description": "Status and concise reason, including unallocated amount where known."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "policy_explanations",
+    "type": "array",
+    "config": {
+      "description": "One explanation for every Policy results row with factual support.",
+      "subfields": [
+        {
+          "name": "policy_id",
+          "type": "text",
+          "config": {
+            "description": "Exact Policy ID."
+          }
+        },
+        {
+          "name": "cash_status",
+          "type": "text",
+          "config": {
+            "description": "Exact upstream Cash status."
+          }
+        },
+        {
+          "name": "payment_status",
+          "type": "text",
+          "config": {
+            "description": "Exact upstream Payment status."
+          }
+        },
+        {
+          "name": "explanation",
+          "type": "text",
+          "config": {
+            "description": "Explain amount due, paid, balance, remittance/bank evidence, data issues and period; preserve uncertainty."
+          }
+        }
+      ]
+    }
+  }
+]

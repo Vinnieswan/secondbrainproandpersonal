@@ -1,0 +1,50 @@
+# DHL timeline
+
+## October 22 refresh — latest evidence
+
+| Date | Division | Event and evidence | Interpretation |
+|---|---|---|---|
+| Oct 20 | DSC | Evaluation-planning call, full Granola transcript [G06/N08] | Call occurred; POD first, two variations; Alexandre execution, Ryan supporting SE; not a benchmark |
+| Oct 21 | DSC | Recap/questionnaire/docs/public walkthrough sent; Filipe confirms POD + delivery notes/invoices [N01] | Supersedes prior unsent-draft status; acceptance of security review and approved samples unverified |
+| Oct 21 | DSC | Filipe recruits operations; Justin lists Taiwan/Malaysia/Australia cases [N02] | Internal customer intent/requests and reported data-use agreements; no sample-delivery inference |
+| Oct 21 | DSC | Vinnie sends existing-stack/scope answers, limiting current test to composable APIs [N03] | Atlas assessment separate |
+| Oct 21, 10:18 p.m. ET | DSC | Ambar supplies POC redlines internally [N05] | Prepared internally, customer delivery/acceptance/signature not established |
+| Oct 22 | DSC | Filipe says access explanation helpful [N01] | No explicit successful-login/test confirmation |
+| Oct 27, future | DSC | 11–11:45 a.m. ET working session; Filipe/Ryan accepted, Alexandre needsAction [N04] | Scheduled with customer acceptance; attendance/testing not yet established |
+| Sep 28, last substantive update found | DGF | Emon says progress will take time; seller asks timing [E07/N07] | No new reply surfaced in refreshed bounded search |
+
+New IDs resolve in [October 22 source register](research/2026-10-22/SOURCES.md). Dated history below is preserved; current scheduling and completion statements above supersede older statuses where different.
+
+All dates are 2026. Calendar times below are America/New_York. Calendar invitations establish scheduling only.
+
+| Date | Workstream | Event and outcome | Evidence |
+|---|---|---|---|
+| Aug 13 | DGF | Annabeth introduces Vinnie after Raunak relayed Emon's interest in document extraction. | E01 |
+| Aug 14–28 | DGF | Emon includes manager Sandeep; scheduling changes move the initial demo. Aug 28 invitation is not evidence of a completed discovery call. | E01, email search |
+| Aug 31, 1 p.m. | DGF | Discovery/demo with Emon, Vinnie, Josh and Annabeth. Existing automation, core extraction gaps, long documents, global schemas and NDA/sample next steps discussed. Sandeep absent despite invitation. | C01, G01, K01 |
+| Sep 1 | DGF | Vinnie sends recap with 80–200m annual-page estimate, 98–99% accuracy target and sample pipeline plan; reports recording sent separately. | E02 |
+| Sep 3 | DGF | Vinnie asks about NDA and confirms whether Sep 8 works. | E02 thread |
+| Sep 8, 2 p.m. | DGF | Follow-up hold; DHL does not join. No sample review completed. Emon later writes that NDA/sample approval is in progress and suggests reconnecting after materials are ready. | C02, G02, E03, K02 |
+| Sep 9 | DGF | Vinnie asks for approximate NDA timing. | E03 thread |
+| Sep 16 | Cross-account prep | Vinnie asks Emon for a short prep conversation before Adit meets Kristin and Christophe in Germany. | E03 thread |
+| Sep 18 | DGF / DSC boundary | Emon declines quick sync, is unavailable, and states Supply Chain is a separate organization from DGF. | E04; K04 was only a hold |
+| Sep 23 | Public research | Account POV and meeting research assembled, preserved in research/2026-09-23. | P01 |
+| Sep 23 or Sep 24, date unresolved | DSC | Adit meets Kristin and Christophe per voice-note context. Sep 24 seller email says “yesterday”; calendar shows Sep 24 portfolio presentation at 5:35–6 a.m. Do not merge these into a falsely precise date. | V01, E05, K05 |
+| Sep 24, 11:14 a.m. | DGF follow-up using DSC context | Vinnie reports Christophe's interest in RFQs/PowerPoints, asks for iCAP NDA update and proposes week of Oct 5. Emon later replies Sep 28. | E05, E07 |
+| Sep 24 | Project update | Voice note added; Circleback, Granola, email and calendar reconciled; two workstreams, next steps and source conflicts documented. | This project |
+| Week of Oct 5 | DGF | Proposed reconnect only. No confirmed event found in searched calendar. | E05, calendar coverage |
+| Sep 28 | DGF | Emon says progress will take time; his team may reach out to D&AI if needed. Vinnie asks about timing; later answer not found. | E07 |
+| Sep 30 | DSC | Adit proposes extraction testing and eventually PPTX editing. Kristin requests the presentation and includes Filipe in follow-up. Vinnie sends it; Filipe selects Wednesday. | E06 |
+| Oct 2 | Project preparation | Email/calendar refreshed and meeting brief prepared. Kristin and Filipe have accepted Oct 7; evaluation still unagreed. | E06, K06 |
+| Oct 7, 10:30 a.m., roughly 35 minutes | DSC | Completed call with Kristin, Filipe, Adit and Vinnie. POD batch splitting/extraction and RFP intake discussed; free supported trial offered, conditional on internal alignment and customer-data approval. Metadata does not establish Christophe attended. | C03, G03; K07 schedule |
+| Oct 7 | DSC next steps | Kristin/Filipe to discuss internally; Filipe suggests checking a DUA path. Vinnie says he will send a 15-minute Monday Oct 12 invite first, with Tuesday Oct 13 as an alternative. No next event or exact time confirmed in searched calendar. | C03 29:33, 32:12–35:13; K07 |
+| Oct 9 | DSC preparation | Re-read October 7 call evidence and refreshed email/calendar coverage for POC deck preparation. Verified the October 12, 10–10:30 a.m. POC discussion, accepted by Kristin and Filipe. RFQ scope, 90% accuracy, 20% time reduction and two weeks remain seller proposals to agree. | C03, G03, K08, E08, U01 |
+| Oct 12, 10–10:30 a.m. | DSC | Scheduled POC discussion: choose POD, RFP or both, agree documents/outputs/metrics, review data-use requirements and settle owners/support/timing. Future scheduled event, not a completed meeting or approved POC. | K08 |
+
+Source details and links: [SOURCES.md](SOURCES.md).
+
+| Date | Workstream | Event and outcome | Evidence |
+|---|---|---|---|
+| Oct 15 | DSC | Filipe selects Oct 20, 11 a.m. ET, says he will try to obtain samples and forwards the invitation to team member Alexandre Toshio. Requests Zoom without notes recorder. Sample delivery/attendance not established. | E10 |
+| Oct 20, morning | DSC | Filipe sends POC template and SaaS security questionnaire, requiring additional AI/data-use and SaaS documentation before POC engagement. Vinnie promises completion ASAP; completion/approval remains open. | E10 |
+| Oct 20, 11–11:30 a.m. | DSC | Scheduled evaluation-planning call. Filipe, Vinnie and Ryan accepted; Kristin optional/unresponded. Future invitation/RSVP evidence only in this preparation review. | K10 |

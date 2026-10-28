@@ -1,0 +1,222 @@
+Redesign the existing Hexaware evaluation kickoff deck into a polished, customer-facing Reducto presentation. Produce the finished designed slides with complete copy and editable elements.
+
+Use the REDUCTO DESIGN SYSTEM as the visual source of truth. This is a mandatory design requirement. Load the Reducto Design System available in this Claude Design project, its project instructions or attached brand reference before designing. Apply its actual typography, colour tokens, logo treatment, spacing, borders, iconography and diagram style consistently. Reuse the existing Reducto presentation template if available. Brand references take precedence over generic presentation defaults.
+
+This is a short discussion-opening deck for the Hexaware team on October 13, 2026. Create exactly FIVE slides, including the opening slide. Aim for roughly 5–7 minutes of introductory framing, with the remainder of the 45-minute meeting available for discussion. A richer prompt should result in better content and design, not more slides.
+
+THE STORY
+Hexaware has already seen a customized Atlas workflow for mortgage and loan-document processing. We now need to understand what successful validation enables for its business, how its team will evaluate the workflow, and what is required to move from the current demonstration to a workflow it can use.
+
+The narrative should feel specific to Hexaware:
+“We have a concrete workflow to test. Let's agree the outcome it needs to support, the evidence required to establish success, and the practical testing and revision plan.”
+
+The slides should explain enough context to stand on their own. Use informative statements, short supporting explanations and useful diagrams. Do not reduce the deck to a series of question-only slides. Keep the main discussion questions prominent, with detailed follow-ups in speaker notes.
+
+ACCOUNT CONTEXT
+Hexaware is a systems integrator evaluating document-processing workflows through its Center of Excellence. Potential next steps include an internal reference implementation and customer delivery, but the first intended use and commercial model still need qualification.
+
+The anchor use case is mixed mortgage/loan packets. Hexaware has described bundles of approximately 300–600 pages containing roughly 20–30 document types. Its current implementation uses custom classification, Azure Document Intelligence for extraction, Azure OpenAI for key/value mapping, and AWS-based business-rule execution.
+
+The problems discussed include difficult document boundaries, inconsistent formats, poor scans, signatures and checkboxes, cross-document reconciliation, reliable source evidence and exception review. We should confirm which of these are acceptance requirements for this evaluation.
+
+Hexaware supplied an eight-page representative example and a business-rule workbook with 91 unique active rules. That does not establish coverage of the broader rule library or a representative evaluation set.
+
+Santhosh stated a 90% extraction-accuracy target. The definition of accuracy, packet coverage and a separate acceptance threshold for final business-rule outputs remain open. Ground truth exists for limited datasets according to his message, but delivery and coverage remain unconfirmed.
+
+The current demonstration shows extraction with source citations on challenging scans. It is the starting point for evaluation. Independent customer testing and complete production readiness remain to be established.
+
+Vinnie and Josh's preparation call emphasized:
+- What are we actually measuring against, and why are we doing this?
+- If this worked perfectly tomorrow, what would Hexaware do next?
+- How does Hexaware handle the workflow without Atlas?
+- Desired business outcomes must be distinct from evaluation success criteria.
+- After the rules run, who uses the output, where does it go, and what must it look like?
+- What UI, database checks or integration needs to be demonstrated before Hexaware can move forward?
+- Hexaware should run the agreed documents, return specific feedback, and then retest the revised workflow.
+
+DESIGN DIRECTION
+Use the Reducto Design System throughout, rather than adding a Reducto logo to an otherwise generic deck. Carry the same type hierarchy, palette, alignment, spacing and visual treatment across all five slides.
+
+Use a presentation composition suited to each slide:
+1. A branded opening with a compact agenda.
+2. A clear workflow diagram with a concise description of the current process.
+3. A comparison of desired outcomes and the practical requirements for using the workflow.
+4. A readable acceptance-criteria table.
+5. A simple evaluation timeline.
+
+Use 16:9 slides. Keep the titles, supporting copy and labels readable at normal meeting screen-share size. Give the content breathing room, but include enough information to explain the account and evaluation. Do not impose an arbitrary tiny word limit or leave slides empty for the sake of minimalism.
+
+Keep titles short and direct. Use normal professional language and complete supporting thoughts. Avoid vague slogans, generic AI-benefit claims, stock photography, invented product screenshots, decorative illustrations and repeated card grids. Use native, editable text, tables, diagrams and timeline elements. Match authentic Reducto assets without distorting the logo or inventing a Hexaware logo.
+
+Preserve the meaning of the copy below. You may tighten wording slightly for fit, but keep the account context, distinction between outcomes and criteria, and all essential decision questions.
+
+SLIDE 1 — Hexaware × Reducto Evaluation Kickoff
+
+Purpose:
+Introduce a focused working session and tell the team what we need to agree.
+
+Visible copy:
+Title: Hexaware × Reducto Evaluation Kickoff
+Subtitle: Mortgage and loan-document workflows
+Date: October 13, 2026
+
+Opening statement:
+Agree what Hexaware needs to prove, how the team will evaluate it, and the next steps toward a usable workflow.
+
+Agenda:
+01  Business goal and current process
+02  Desired outcomes, success criteria and workflow fit
+03  Testing, feedback and next steps
+
+Layout:
+Use the Reducto opening-slide treatment. Make the title dominant, the subtitle secondary, and the agenda easy to scan. Keep the opening statement readable. Combine the title and agenda on this slide rather than adding a separate cover.
+
+Speaker note:
+“We have a working starting point. Today we'd like to align on what a successful evaluation enables for Hexaware, the evidence needed to judge it, and a clear testing plan.”
+
+SLIDE 2 — Loan-Document Workflow
+
+Purpose:
+Show that we understand the current process and the scope of the workflow. Use this as the bridge into business discovery.
+
+Visible copy:
+Current process
+Hexaware combines custom classification, Azure document extraction and mapping, and AWS-based rule execution.
+
+Workflow to evaluate
+Mixed loan packet
+Document classification and splitting
+Extraction with source citations
+Cross-document reconciliation and agreed rules
+QC results and exception review
+Downstream destination to agree
+
+Supporting line:
+The current demonstration shows extraction with citations on challenging scans. The evaluation will establish fit across the complete workflow.
+
+Discussion question:
+If this workflow worked exactly as you needed tomorrow, what would Hexaware do next?
+
+Layout:
+Use a small current-process description at the top or left and a larger editable workflow diagram as the main visual. Keep the stages concise and visually connected using the Reducto diagram treatment. Group reconciliation and rules if needed for readability. Visually distinguish the downstream destination as an open requirement. Give the discussion question a clear place beneath the diagram.
+
+Do not imply every stage has independently passed validation. Do not add an autonomous credit-approval stage.
+
+Speaker notes:
+- What specific customer opportunity or internal initiative does success unlock?
+- How do you apply these business rules today, and what prevents the current solution from advancing?
+- An optional short live demonstration can show an existing permitted extraction/citation example. The deck must work without an added screenshot or demo asset.
+
+SLIDE 3 — Business Outcomes and Production Fit
+
+Purpose:
+Describe the intended outcomes clearly, then identify what makes the output useful to real users. Keep numeric acceptance criteria for the next slide.
+
+Visible copy:
+Desired outcomes to confirm
+
+Usable evidence across a loan packet
+Capture the required information with clear references to the source documents.
+
+Rule results that support review
+Make agreed findings, conflicts and exceptions understandable to the people reviewing them.
+
+A workflow Hexaware can put to use
+Fit the intended customer or internal use case and the required handoff.
+
+Production fit to uncover
+Who uses and approves the output?
+Where must the information go?
+What interface or integration must the evaluation demonstrate?
+
+Layout:
+Use a balanced, flat two-column composition. Give the desired outcomes the larger share of the canvas, with one short explanation under each. Use a subtle brand divider to separate the practical fit questions. Keep these questions visibly open. Avoid generic benefit cards and invented savings.
+
+Speaker notes:
+- Are we enabling a customer deployment, a reusable COE implementation or another specific action?
+- After the rules run, does the output stay in Atlas, appear in an internal UI or get written to another system?
+- Does the workflow need to check values in an existing database? Which integration steps need proof in the POC?
+- Who must see the solution before Hexaware can approve the next step?
+Snowflake and an internal UI were examples in the preparation discussion. They are not confirmed Hexaware destinations.
+
+SLIDE 4 — Evaluation Success Criteria
+
+Purpose:
+Separate extraction quality from final business-rule correctness and agree the evidence for a technical pass.
+
+Visible editable table:
+Dimension | Validation focus | What we need to agree
+Parsing and extraction | Correct fields with traceable source evidence | Definition of the 90% target and representative test set
+Final business-rule output | Correct results against expected customer-defined rules | Expected intermediate/final results and a separate acceptance threshold
+Workflow fit | Output the intended users can use | Review needs, required UI/integration proof and signoff owner
+
+Supporting line:
+The test plan needs an agreed packet count, priority fields and rules, ground-truth coverage, and a named evaluator.
+
+Layout:
+Make the table the main content. Use clear column widths, generous row spacing and the Reducto table/header treatment. Bold the two accuracy dimensions enough to distinguish them. Keep “90% target” inside the extraction row, not as a large achieved-result graphic. The table must remain readable in a screen share.
+
+Speaker notes:
+- Does 90% refer to fields, documents or complete packets? What counts as a correct value?
+- How many packets and which difficult cases will we test? Which of the active rules can those packets exercise?
+- Which expected field values, intermediate calculations and final rule outcomes are available?
+- Which errors are unacceptable, and who will evaluate and approve the results?
+Score automated output separately from results after human correction. Cases without ground truth or a usable test example remain unevaluated.
+
+SLIDE 5 — Evaluation Plan and Next Steps
+
+Purpose:
+Set expectations for a focused testing and feedback cycle. Close with the customer action we want to agree today.
+
+Visible timeline:
+Kickoff: October 13
+Agree business outcomes, evaluation scope and success criteria.
+
+First testing: proposed by October 16
+Hexaware runs the agreed packets and captures results.
+
+Feedback and revision: date to agree
+Review what worked, identify priority gaps and revise the workflow.
+
+Retest and decision: date to agree
+Evaluate the revised output and confirm the next business action.
+
+Closing ask:
+Agree the testing owner, packet count, feedback deadline and next review date today.
+
+Layout:
+Use one simple horizontal timeline with four phases. Make dates and short phase labels easy to scan, with a concise description below each. Mark October 16 as a proposed target. Give the closing ask sufficient emphasis without adding a checklist panel.
+
+Speaker notes:
+- Verify that Harshit can open the correct workspace and run the workflow. Link delivery alone does not establish successful customer execution.
+- Ask for first testing by Friday, October 16, subject to confirming the trial window and data readiness.
+- The next meeting is for concrete feedback: what worked, what is missing and which changes are needed to reach the desired outcomes.
+- Reducto revises the workflow, Hexaware retests, and the teams assess the evidence for the next step. Do not imply a guaranteed purchase or a fixed number of revisions.
+- Confirm technical ownership and any FDE participation. Josh intends to recruit an FDE, but assignment and attendance are not confirmed.
+
+FACTUAL RULES
+Treat the business outcomes as desired outcomes to confirm, not measured customer results. Treat 90% as a customer-stated target whose metric remains to be defined. Treat October 16 as a proposed first-testing deadline.
+
+Do not invent ROI, volumes, successful customer runs, production integrations, deployment support, signed commercial commitments or new customer identities. Do not reproduce raw private sample data. Inconsistencies among the supplied examples can inform the discussion, but should not be shown as proof of correct final business-rule outputs.
+
+Use “current workflow,” “revision” and “retest” rather than constructing a V0/V1 version history from the internal discussion.
+
+REFERENCE MATERIAL
+Use the Reducto Design System already available to Claude Design as the primary visual reference. A Slack thread identifies an exported README and colors_and_type.css used for Claude Design:
+https://reductoai.slack.com/archives/C08U6KF4AGM/p1790953106426999
+
+The design-system export referenced there is located at:
+https://github.com/reductoai/api/blob/main/src/hacky/ur_review/static/_ds/reducto-design-system-6cd1f492-6254-4567-9267-08bdc75c45a4/README.md
+
+Additional original brand assets:
+https://drive.google.com/drive/folders/1rBkVrSxkt1Bl1lLXg8It-LFfT8QZpASz
+
+These references may require authenticated access. Use the design system already loaded in the Claude Design project or supplied files rather than guessing exact brand tokens. Keep brand-reference URLs out of visible slides.
+
+Content source for speaker notes:
+October 12 preparation call with Josh:
+https://notes.granola.ai/d/f3d22dcf-719a-455d-88dc-c535c90d5b02
+Standing Hexaware project context and prior customer workflow reviews.
+
+FINAL DELIVERABLE
+Return the actual finished five-slide presentation with complete copy and editable elements. The five slides should feel like one coherent Reducto deck. Do not return another outline. Do not add an appendix, extra cover, generic company overview, pricing page or content to occupy the full call.

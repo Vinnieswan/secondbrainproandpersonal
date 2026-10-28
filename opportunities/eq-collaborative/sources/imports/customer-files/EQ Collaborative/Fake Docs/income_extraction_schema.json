@@ -1,0 +1,39 @@
+{
+  "incomes": [
+    {
+      "person": "<string: household member this income belongs to>",
+      "employment": "<string: employer name, or description of informal work>",
+      "incomeDocuments": [
+        {
+          "sourceDocument": "<string: filename of the document>",
+          "frequency": "<string: Weekly, Every Other Week, Semi-Monthly, Monthly, Annually, One-Time, Varies>",
+          "amountPerPayPeriod": "<number: dollar figure for that pay period>",
+          "payPeriodMonth": "<string: YYYY-MM, the month this pay period falls in>",
+          "needsVerification": "<boolean: true if the system cannot be confident this document's information is valid>"
+        }
+      ],
+      "monthlyIncomeByMonth": [
+        {
+          "month": "<string: YYYY-MM>",
+          "monthlyIncome": "<number or null: total income for this source in this month>",
+          "canCalculateMonthlyIncome": "<boolean: false if any document for this source in this month has needsVerification: true>"
+        }
+      ]
+    }
+  ],
+  "personMonthlyIncomeByMonth": [
+    {
+      "person": "<string: household member>",
+      "month": "<string: YYYY-MM>",
+      "totalMonthlyIncome": "<number or null: sum of monthlyIncome across all this person's income sources for this month>",
+      "canCalculateMonthlyIncome": "<boolean: false if any of this person's income sources has canCalculateMonthlyIncome: false for this month>"
+    }
+  ],
+  "totalMonthlyHouseholdIncomeByMonth": [
+    {
+      "month": "<string: YYYY-MM>",
+      "totalMonthlyHouseholdIncome": "<number or null: sum of monthlyIncome across all income sources for this month>",
+      "canCalculateMonthlyIncome": "<boolean: false if any income source or person has canCalculateMonthlyIncome: false for this month>"
+    }
+  ]
+}

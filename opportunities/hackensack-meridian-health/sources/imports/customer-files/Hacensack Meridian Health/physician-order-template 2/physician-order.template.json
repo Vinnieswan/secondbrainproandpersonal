@@ -1,0 +1,574 @@
+{
+  "template_id": "reusable-clinical-study-physician-order",
+  "template_version": "1.0.0",
+  "purpose": "Use the source order as a reusable form structure; populate all clinical and visit values anew for each study.",
+  "source": {
+    "filename": "Physician Order parsed output.json",
+    "sha256": "418955d6963cb07d1e778b61a67552128058790494a67d37df2d62e7c06e56a0",
+    "pages": 3
+  },
+  "conventions": {
+    "unfilled_scalar": null,
+    "unfilled_collection": [],
+    "blank_is_not": "A negative answer, completed action, not-applicable determination or evidence of clinical necessity.",
+    "repeatable_rows": "Copy the appropriate row_templates entry for each new item; populate from the new study. Collections start empty.",
+    "template_data": "Blank payload below is also provided as physician-order.blank.json.",
+    "validation": "physician-order.data.schema.json validates data only, not the complete template package.",
+    "hospital_shell": "Optional source_site_boilerplate is separate from blank institution fields and is never implicitly applied.",
+    "patient_values": "Use separate authorized patient/visit context; study documents do not supply patient identity, actual timestamps, results or signatures."
+  },
+  "labels": {
+    "patient.name": "Patient Name :",
+    "patient.mrn": "MRN#:",
+    "patient.dsa_number": "DSA#",
+    "patient.date_of_birth": "DOB:",
+    "patient.diagnosis": "Dx:",
+    "order_entries[].date_of_order": "Date of Order",
+    "order_entries[].hour_of_order": "Hour of Order",
+    "order_entries[].nurse_signature": "Nurse’s Signature",
+    "order_entries[].physician_signature": "Physician’s Signature",
+    "procedure.due_date": "Due:",
+    "timed_procedure_grid.timepoint_column_label": "Timepoints"
+  },
+  "layout": {
+    "source_page_count": 3,
+    "pagination": "Three logical page groups; repeat/overflow pages as content requires. Compute Page {page_number} of {page_count}; do not hard-code three physical pages.",
+    "shared_header": {
+      "repeat_on": "every rendered page",
+      "regions": [
+        "automatic_stop_orders",
+        "safe_prescribing",
+        "patient_identifiers"
+      ],
+      "patient_bindings": [
+        "patient.name",
+        "patient.mrn",
+        "patient.dsa_number",
+        "patient.date_of_birth"
+      ]
+    },
+    "shared_order_columns": [
+      {
+        "label": "Date of Order",
+        "bind": "order_entries[].date_of_order"
+      },
+      {
+        "label": "Hour of Order",
+        "bind": "order_entries[].hour_of_order"
+      },
+      {
+        "label": "Nurse’s Signature",
+        "bind": "order_entries[].nurse_signature"
+      },
+      {
+        "label": "PHYSICIAN MUST ENTER DATE, HOUR, AND SIGN EACH SET OF ORDERS.",
+        "bind": "page_groups[].sections"
+      }
+    ],
+    "study_header": {
+      "repeat_on": "every rendered page",
+      "bindings": [
+        "study.protocol_number",
+        "study.study_title",
+        "study.sponsor",
+        "study.study_short_name",
+        "visit.cycle",
+        "visit.day",
+        "study.phase",
+        "study.treatment_arm",
+        "visit.treatment_description",
+        "patient.diagnosis"
+      ]
+    },
+    "page_groups": [
+      {
+        "id": "administration_and_procedures",
+        "source_page": 1,
+        "sections": [
+          {
+            "id": "administrative",
+            "heading": "Administrative:",
+            "bindings": [
+              "administrative.tasks",
+              "administrative.clinical_assessments",
+              "administrative.safety_and_adverse_event_rules"
+            ],
+            "display": "bullets and optional unchecked checklist rows"
+          },
+          {
+            "id": "treatment_recommendations",
+            "heading": "Treatment Recommendations:",
+            "bindings": [
+              "treatment_recommendations"
+            ],
+            "display": "repeatable checklist rows"
+          },
+          {
+            "id": "procedures_and_imaging",
+            "heading": "Procedures/Imaging:",
+            "bindings": [
+              "procedures_and_imaging"
+            ],
+            "display": "bullets with nested conditions, safety actions and blank due-date fields"
+          }
+        ]
+      },
+      {
+        "id": "labs_and_treatment",
+        "source_page": 2,
+        "sections": [
+          {
+            "id": "laboratories",
+            "heading": "Labs:",
+            "bindings": [
+              "laboratories.section_instructions",
+              "laboratories.tests",
+              "laboratories.research_samples"
+            ],
+            "display": "two-column list, retaining reading order; repeat rows as needed"
+          },
+          {
+            "id": "drug_administration",
+            "heading": "Drug Administration:",
+            "bindings": [
+              "drug_administration"
+            ],
+            "display": "one block per drug with regimen, observations and guidance references"
+          }
+        ]
+      },
+      {
+        "id": "procedure_sequence_and_timing",
+        "source_page": 3,
+        "sections": [
+          {
+            "id": "procedure_sequence",
+            "heading": "Order of Procedures:",
+            "bindings": [
+              "procedure_sequence"
+            ],
+            "display": "ordered display with explicitly sourced precedence and safety sub-items"
+          },
+          {
+            "id": "timed_procedure_grid",
+            "heading": null,
+            "bindings": [
+              "timed_procedure_grid"
+            ],
+            "display": "Timepoints column plus variable procedure columns; timepoint rows and optional full-width administration start/end rows"
+          }
+        ]
+      }
+    ],
+    "shared_footer": {
+      "repeat_on": "every rendered page",
+      "bindings": [
+        "institution.logo_asset",
+        "institution.chart_handling_notice",
+        "institution.name",
+        "institution.form_title"
+      ],
+      "page_counter": "Page {page_number} of {page_count}"
+    },
+    "source_regions": [
+      {
+        "region": "patient_identifiers",
+        "source_page": 1,
+        "bbox": {
+          "left": 0.611,
+          "top": 0.052,
+          "width": 0.33,
+          "height": 0.13599999999999998,
+          "page": 1,
+          "original_page": 1
+        }
+      },
+      {
+        "region": "page_1_order_body",
+        "source_page": 1,
+        "bbox": {
+          "left": 0.048,
+          "top": 0.231,
+          "width": 0.8979999999999999,
+          "height": 0.6529999999999999,
+          "page": 1,
+          "original_page": 1
+        }
+      },
+      {
+        "region": "page_2_order_body",
+        "source_page": 2,
+        "bbox": {
+          "left": 0.048,
+          "top": 0.227,
+          "width": 0.8979999999999999,
+          "height": 0.676,
+          "page": 2,
+          "original_page": 2
+        }
+      },
+      {
+        "region": "page_3_timed_grid",
+        "source_page": 3,
+        "bbox": {
+          "left": 0.27,
+          "top": 0.494,
+          "width": 0.6639999999999999,
+          "height": 0.30500000000000005,
+          "page": 3,
+          "original_page": 3
+        }
+      }
+    ],
+    "fidelity_limits": [
+      "Layout is semantic, with normalized source-region hints; no pixel-perfect rendering is claimed.",
+      "The parse does not encode the timing-grid shading/applicability. Every original timing row and procedure column has been generalized; no cell is inferred to be required.",
+      "Physician signature is an explicit completion slot derived from the printed completion notice; its precise drawn location is not recoverable from this parse."
+    ]
+  },
+  "source_site_boilerplate": {
+    "profile_name": "Source hospital form shell",
+    "scope": "Source-site reference text, separate from the generic clinical template. Select deliberately for the same site; replace with the receiving site's approved text for another institution.",
+    "institution_name": "HACKENSACK UNIVERSITY MEDICAL CENTER",
+    "form_title": "PHYSICIANS ORDERS AND TREATMENTS",
+    "logo_asset": null,
+    "logo_note": "Parse contains a logo description, not an image asset. No logo has been invented or reconstructed.",
+    "chart_handling_notice": "PLEASE DO NOT RETURN CHARTS WITH NEW ORDERS TO RACK-FLAG CHART",
+    "physician_completion_notice": "PHYSICIAN MUST ENTER DATE, HOUR, AND SIGN EACH SET OF ORDERS.",
+    "automatic_stop_orders_source_html": "<b>AUTOMATIC\nSTOP ORDERS</b>\n\nRequires renewal every 24\nhours:\n\n▪ Oral Anticoagulants\n\n▪ Albumin\n\n▪ Large Volume IV\nSolutions\n\nRequires renewal every 5\ndays:\n\n▪ Injectable\nAnticoagulants(sc)\n\n▪ Controlled Substances\n\n▪ Cortisone Product",
+    "safe_prescribing_source_html": "<b>SAFE PRESCRIBING</b>\n\n<u><b>Always write the order as follows</b></u>\n\n<b>1.0 MG-</b> Express as whole number only – <b>1 mg</b>\n<b>.5 MG-</b> Always use zero before decimal – <b>0.5 mg</b>\n<b>U-</b> Always write out the word – “<b>unit</b>”\n<b>MSO</b><b><sub>4</sub></b> Always write out the word – “<b>morphine</b>”\n<b>MgSO</b><b><sub>4</sub></b> Always write out the words – “<b>magnesium sulfate</b>”\n<b>IU-</b> Always write out the words – “<b>international unit</b>”\n<b>QD-</b> Always write out the word – “<b>daily</b>”\n<b>QOD-</b> Always write out the words – “<b>every other day</b>”\n\n<b>DO\nNOT\nUSE</b>",
+    "source_pages": [
+      1,
+      2,
+      3
+    ]
+  },
+  "data": {
+    "institution": {
+      "name": null,
+      "logo_asset": null,
+      "form_title": null,
+      "chart_handling_notice": null,
+      "automatic_stop_orders_text": null,
+      "safe_prescribing_text": null
+    },
+    "study": {
+      "protocol_number": null,
+      "study_title": null,
+      "sponsor": null,
+      "study_short_name": null,
+      "phase": null,
+      "treatment_arm": null,
+      "cohort": null,
+      "regimen": null,
+      "protocol_version": null,
+      "protocol_date": null
+    },
+    "visit": {
+      "cycle": null,
+      "day": null,
+      "visit_label": null,
+      "visit_date": null,
+      "treatment_description": null
+    },
+    "patient": {
+      "name": null,
+      "mrn": null,
+      "dsa_number": null,
+      "date_of_birth": null,
+      "diagnosis": null
+    },
+    "order_entries": [],
+    "administrative": {
+      "tasks": [],
+      "clinical_assessments": [],
+      "safety_and_adverse_event_rules": []
+    },
+    "treatment_recommendations": [],
+    "procedures_and_imaging": [],
+    "laboratories": {
+      "section_instructions": [],
+      "tests": [],
+      "research_samples": []
+    },
+    "drug_administration": [],
+    "procedure_sequence": [],
+    "timed_procedure_grid": {
+      "timepoint_column_label": null,
+      "procedure_columns": [],
+      "rows": []
+    },
+    "review_items": []
+  },
+  "row_templates": {
+    "source_reference": {
+      "document_id": null,
+      "document_title": null,
+      "section": null,
+      "table": null,
+      "footnote": null,
+      "supporting_text": null,
+      "page": null
+    },
+    "timing": {
+      "source_wording": null,
+      "anchor": null,
+      "relation": null,
+      "unit": null,
+      "recurrence": null,
+      "visit_label": null,
+      "offset": null,
+      "window_before": null,
+      "window_after": null,
+      "duration": null,
+      "conditions": []
+    },
+    "condition": {
+      "rule": null,
+      "population": null,
+      "inputs_needed": [],
+      "source_references": []
+    },
+    "safety_action": {
+      "trigger": null,
+      "action": null,
+      "timeframe": null,
+      "escalation_contact": null,
+      "source_references": []
+    },
+    "requirement": {
+      "id": null,
+      "name": null,
+      "order_text": null,
+      "requirement_strength": null,
+      "origin": null,
+      "population": null,
+      "conditions": [],
+      "timing": [],
+      "source_references": [],
+      "notes": []
+    },
+    "administrative_item": {
+      "id": null,
+      "name": null,
+      "order_text": null,
+      "requirement_strength": null,
+      "origin": null,
+      "population": null,
+      "conditions": [],
+      "timing": [],
+      "source_references": [],
+      "notes": [],
+      "display_as_checkbox": null,
+      "completed": null,
+      "responsible_party": null,
+      "system_or_vendor": null
+    },
+    "safety_rule": {
+      "id": null,
+      "name": null,
+      "order_text": null,
+      "requirement_strength": null,
+      "origin": null,
+      "population": null,
+      "conditions": [],
+      "timing": [],
+      "source_references": [],
+      "notes": [],
+      "reporting_period": null,
+      "actions": []
+    },
+    "treatment_recommendation": {
+      "id": null,
+      "name": null,
+      "order_text": null,
+      "requirement_strength": null,
+      "origin": null,
+      "population": null,
+      "conditions": [],
+      "timing": [],
+      "source_references": [],
+      "notes": [],
+      "medication_or_intervention": null,
+      "authorization_task": null,
+      "completed": null
+    },
+    "procedure": {
+      "id": null,
+      "name": null,
+      "order_text": null,
+      "requirement_strength": null,
+      "origin": null,
+      "population": null,
+      "conditions": [],
+      "timing": [],
+      "source_references": [],
+      "notes": [],
+      "modality": null,
+      "anatomical_site": null,
+      "performing_location": null,
+      "due_date": null,
+      "due_now": null,
+      "safety_actions": []
+    },
+    "analyte": {
+      "name": null,
+      "specimen": null,
+      "units": null,
+      "conditions": [],
+      "source_references": []
+    },
+    "laboratory_test": {
+      "id": null,
+      "name": null,
+      "order_text": null,
+      "requirement_strength": null,
+      "origin": null,
+      "population": null,
+      "conditions": [],
+      "timing": [],
+      "source_references": [],
+      "notes": [],
+      "local_panel_label": null,
+      "specimen": null,
+      "collection_location": null,
+      "analytes": [],
+      "reuse_conditions": []
+    },
+    "research_sample": {
+      "id": null,
+      "name": null,
+      "order_text": null,
+      "requirement_strength": null,
+      "origin": null,
+      "population": null,
+      "conditions": [],
+      "timing": [],
+      "source_references": [],
+      "notes": [],
+      "sample_type": null,
+      "kit_name": null,
+      "specimen": null,
+      "collection_handling": null,
+      "unscheduled_triggers": []
+    },
+    "guidance_reference": {
+      "topic": null,
+      "instruction": null,
+      "source_references": []
+    },
+    "drug_administration": {
+      "id": null,
+      "name": null,
+      "order_text": null,
+      "requirement_strength": null,
+      "origin": null,
+      "population": null,
+      "conditions": [],
+      "timing": [],
+      "source_references": [],
+      "notes": [],
+      "drug_name": null,
+      "route": null,
+      "administration_method": null,
+      "regimen": null,
+      "dose_basis": null,
+      "dose_units": null,
+      "preparation_instructions": null,
+      "assigned_dose": null,
+      "cycle_length": null,
+      "cycle_length_unit": null,
+      "administration_days": [],
+      "weight_assessment": [],
+      "observation_requirements": [],
+      "dose_modification_and_safety_references": [],
+      "actual_start": null,
+      "actual_end": null
+    },
+    "procedure_sequence_step": {
+      "id": null,
+      "display_number": null,
+      "procedure_id": null,
+      "procedure_name": null,
+      "must_follow_procedure_ids": [],
+      "must_precede_procedure_ids": [],
+      "proximity_instruction": null,
+      "conditions": [],
+      "safety_actions": [],
+      "source_references": []
+    },
+    "grid_column": {
+      "id": null,
+      "procedure_name": null
+    },
+    "grid_cell": {
+      "procedure_id": null,
+      "applicable": null,
+      "instruction": null,
+      "completed": null,
+      "actual_time": null,
+      "result_or_note": null
+    },
+    "grid_row": {
+      "id": null,
+      "row_kind": null,
+      "label": null,
+      "drug_administration_id": null,
+      "actual_time": null,
+      "timing": {
+        "source_wording": null,
+        "anchor": null,
+        "relation": null,
+        "unit": null,
+        "recurrence": null,
+        "visit_label": null,
+        "offset": null,
+        "window_before": null,
+        "window_after": null,
+        "duration": null,
+        "conditions": []
+      },
+      "cells": [],
+      "source_references": []
+    },
+    "order_entry": {
+      "id": null,
+      "date_of_order": null,
+      "hour_of_order": null,
+      "nurse_signature": null,
+      "physician_signature": null,
+      "section_ids": []
+    },
+    "review_item": {
+      "field_path": null,
+      "issue": null,
+      "needed_information": null
+    }
+  },
+  "removed_value_categories": [
+    "Protocol/study identity, title, sponsor, drug/product names and treatment arm",
+    "Fixed cycle/day, disease groups and eligibility/assignment instructions",
+    "Named vendors, systems, medications, local panel choices and study kits",
+    "All tests/analytes/procedures chosen for the original study",
+    "All clinical thresholds, dose bases, timing values, windows, recurring schedules and observation durations",
+    "All source section, appendix and table numbers",
+    "Original procedure sequence and the original timing-grid procedure columns/rows",
+    "Patient values, due dates, completion states, actual times, results and signatures"
+  ],
+  "extensions_not_printed_in_source": [
+    "study.protocol_version",
+    "study.protocol_date",
+    "study.cohort",
+    "visit.visit_date",
+    "Structured provenance/conditions/timing metadata within each row",
+    "review_items"
+  ],
+  "rendering_rules": [
+    "Render null values as blank fields, never the word null.",
+    "Leave checkboxes unmarked unless completed is explicitly true; a blank completion field conveys no clinical status.",
+    "Do not create default clinical rows or infer applicability from an empty collection.",
+    "Generate grid columns and rows from new study requirements; null applicability requires resolution before finalizing.",
+    "Do not invent additional source content or copy old protocol defaults.",
+    "Keep review_items outside the printed order unless a separate review sheet is requested."
+  ]
+}

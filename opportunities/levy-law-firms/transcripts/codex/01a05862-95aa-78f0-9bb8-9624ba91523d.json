@@ -1,0 +1,75 @@
+{
+  "thread_id": "01a05862-95aa-78f0-9bb8-9624ba91523d",
+  "account": "levy-law-firms",
+  "title": "Recap call and proposal use cases",
+  "source_host": "local",
+  "source": "Codex read_thread paginated user-facing export",
+  "exported_at": "2026-10-28",
+  "coverage": "all-returned-pages",
+  "page_count": 1,
+  "message_character_limit": 20000,
+  "potentially_truncated_messages": 0,
+  "error": null,
+  "messages": [
+    {
+      "role": "user",
+      "turn_started_at": 1788189323,
+      "phase": null,
+      "text": "recap the last call and tell me how many pages he intends to process per month. Also please describe the classify and split use case. I recall joseph asking a question? I am trying to create a proposal for him. One that is just for extraction and one that includes, classify and split + extract. Correct me if I am wrong about the second use case. He also expressed that it might cost more&#x20;\n"
+    },
+    {
+      "role": "assistant",
+      "turn_started_at": 1788189323,
+      "phase": "commentary",
+      "text": "I’ll look through the workspace for the latest call notes or transcript, then pull out the monthly page volume, Joseph’s question, and the two proposal scopes—flagging anything that sounds ambiguous or misremembered."
+    },
+    {
+      "role": "assistant",
+      "turn_started_at": 1788189323,
+      "phase": "commentary",
+      "text": "The local account file has the pre-call estimate—about 5,000 documents or 75,000 pages per month—but it explicitly says the Aug. 27 call outcome was not yet captured. I’m checking the connected meeting sources now so the proposal reflects what Thomas actually said on the latest call, especially the possible “classify and split” scope and Joseph’s question."
+    },
+    {
+      "role": "assistant",
+      "turn_started_at": 1788189323,
+      "phase": "final_answer",
+      "text": "The latest call was very positive: Thomas said Reducto’s redaction quality was “perfect” across roughly 75–100 test documents—no missed PII and no over-redaction—and he wants to move it into production quickly.\n\nThe key correction: the second proposal should be “classify + extract,” not necessarily “classify and split + extract.”\n\n### Monthly volume\n\nFor the redaction/extraction workflow, Thomas confirmed:\n\n- Approximately **5,000 documents per month**\n- Approximately **15 pages per document**\n- Therefore **75,000 pages per month**\n\nHe estimates that no more than **25% of those pages actually contain PII requiring redaction**. However, Joseph recommended processing all 75,000 pages through Deep Extract because trying to filter pages first creates a risk of missing PII.\n\nThe volume for the classification/extraction use case is **not yet known**. It is not the same 75,000 pages.\n\n### Proposal 1: Extraction for redaction\n\nA more precise label would be **PII extraction for redaction**.\n\nWorkflow:\n\n1. Process all 75,000 pages.\n2. Identify the required PII.\n3. Return the values and bounding boxes.\n4. Thomas’s application draws the redaction boxes.\n\nThomas does not need the general parsed output for this workflow—only the PII locations. Although only about 25% of pages are expected to contain PII, the current safe design runs every page through Deep Extract.\n\n### Proposal 2: Classification + extraction\n\nThis is a separate workflow intended to replace Nanonets:\n\n1. Receive inbound documents from outside parties.\n2. Classify what each document is—for example, an answer, statement, contract, or notice.\n3. Determine which internal client or case file it belongs to.\n4. Run a document-specific extraction schema.\n5. Eventually trigger the appropriate case coding or workflow action.\n\nThese documents generally **do not require redaction**. Thomas prefers using Reducto’s raw endpoints and maintaining the workflow logic in his own application, rather than buying the fuller Atlas workflow layer.\n\n### Where “split and classify” came up\n\nJoseph mentioned the **split and classify endpoint** during the discussion about reducing redaction costs. The idea was to identify pages likely to contain PII and send only those pages to Deep Extract.\n\nJoseph advised against that approach because a false negative could prevent a PII-containing page from ever reaching the redaction pipeline. His recommendation was to send every page directly through Deep Extract.\n\nSo splitting was discussed as a potential redaction-cost optimization—not as a clearly stated requirement for the Nanonets-replacement workflow. Unless Thomas sends multi-document packets that must be separated, the second proposal should currently say:\n\n> **Classify + document-specific extraction**\n\nYou could make splitting an optional add-on pending a workflow POC.\n\n### Joseph’s question\n\nAt the end, Joseph asked whether the **75,000 pages being redacted were the same 75,000 pages that would undergo classification and extraction**.\n\nThomas explicitly said **no**:\n\n- Redaction applies to client media being assembled into court filings.\n- Classification/extraction applies to inbound documents that need to be identified, matched to a file, and operationally actioned.\n\nThat means you should not price Proposal 2 at 75,000 pages without getting a separate volume estimate.\n\n### Cost concern\n\nThomas did expect the broader solution might cost more:\n\n- He understands Reducto may cost more than Textract alone.\n- He compares the platform fee primarily against his roughly **$25,000/year Nanonets spend**, not against Textract.\n- He assumed Atlas would cost more than using the raw classify/parse/extract endpoints.\n- He wants to start with redaction, then run a separate classification/extraction POC and add it later.\n- He requested monthly or quarterly platform-fee payments while he is still under contract with Nanonets.\n\nPricing mentioned on the call was **$0.01/page for parsing** and approximately **$0.03/page for Deep Extract**, but classification pricing was not confirmed. Vinnie suggested it might be another cent per page, while clearly noting that this needed verification."
+    },
+    {
+      "role": "user",
+      "turn_started_at": 1788192972,
+      "phase": null,
+      "text": "Can you tell me how many pages are going to be classified and extracted? Did he mention that?&#x20;\n"
+    },
+    {
+      "role": "assistant",
+      "turn_started_at": 1788192972,
+      "phase": "final_answer",
+      "text": "No—Thomas did **not** provide a page volume for classification and extraction.\n\nJoseph specifically asked whether it was the same **75,000 pages/month** as redaction, and Thomas said **no**. He explained that classification/extraction currently applies to only “a small portion” of inbound documents, with plans to expand eventually.\n\nSo:\n\n- **Redaction/PII extraction:** 75,000 pages/month\n- **Classification + extraction:** unknown; needs confirmation from Thomas\n- **Do not use 75,000 pages** for the second proposal without labeling it as an assumption\n\nThe follow-up question should be:\n\n> “Approximately how many inbound documents and pages per month do you expect to run through classification and extraction, both initially and once fully rolled out?”"
+    },
+    {
+      "role": "user",
+      "turn_started_at": 1788193940,
+      "phase": null,
+      "text": "So we don't know how many of those pages need to be classified&#x20;\n"
+    },
+    {
+      "role": "assistant",
+      "turn_started_at": 1788193940,
+      "phase": "final_answer",
+      "text": "Correct. We **do not know how many pages need classification and extraction**.\n\nThe confirmed **75,000 pages/month** applies only to the redaction workflow. Thomas explicitly said the classification workflow involves a different set of inbound documents and currently covers only “a small portion,” without giving a page count."
+    },
+    {
+      "role": "user",
+      "turn_started_at": 1788194001,
+      "phase": null,
+      "text": "Got it. Let's just make a proposal for 75,000 pages a month. I'm going to use Cloud Design. Essentially the number of pages is 75,000 pages per month. That equates to 900,000 pages a year. All of them using the deep extract endpoint, given the volume discount, the cost per page is 3.8 cents per page to use deep extract. That equates to $34,200 in an annual commitment of usage/credits plus the $25,000 annual platform fee&#x20;\n"
+    },
+    {
+      "role": "assistant",
+      "turn_started_at": 1788194001,
+      "phase": "final_answer",
+      "text": "Yes—the math is correct.\n\n### Proposal structure\n\n- **Monthly volume:** 75,000 pages\n- **Annual volume:** 900,000 pages\n- **Deep Extract rate:** $0.038 per page\n- **Annual usage commitment:** **$34,200**\n- **Annual platform fee:** **$25,000**\n- **Total annual commitment:** **$59,200**\n\nMonthly equivalent:\n\n- Usage: **$2,850/month**\n- Platform fee: **$2,083.33/month**\n- Total: **$4,933.33/month**\n\nSuggested proposal language:\n\n> Reducto will support Levy & Associates’ PII extraction and redaction workflow across 75,000 pages per month, equivalent to 900,000 pages annually. All pages will be processed through the Deep Extract endpoint to maximize recall and minimize the risk of missing pages containing PII.  \n>\n> At the volume-discounted rate of $0.038 per page, the annual usage commitment is $34,200. Combined with the $25,000 annual platform fee, the total annual commitment is **$59,200**.\n\nClassification and document-specific extraction should be positioned as a future expansion, with pricing determined after the separate volume and POC are established."
+    }
+  ]
+}

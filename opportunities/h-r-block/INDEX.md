@@ -1,0 +1,24 @@
+# H&R Block
+
+This opportunity is part of the private Reducto sales workspace.
+
+## Current context
+
+- [Current context and recent conversations](CURRENT.md)
+
+- [Current context and recent conversations](CURRENT.md)
+
+- [README](README.md)
+- [engagement-and-open-questions](engagement-and-open-questions.md)
+- [executive-brief](executive-brief.md)
+- [hypotheses](hypotheses.md)
+- [sources](sources.md)
+- [stakeholders](stakeholders.md)
+
+## Evidence and history
+
+- [Conversation transcripts](transcripts/)
+- [Source material](sources/)
+- [Workspace migration status](../../migration/STATUS.md)
+
+Keep meeting transcripts and email evidence dated and attributed. A conversation export is distinct from the original meeting transcript.

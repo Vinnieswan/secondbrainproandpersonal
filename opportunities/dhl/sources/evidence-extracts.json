@@ -1,0 +1,527 @@
+{
+  "retrieved_at": "2026-09-24",
+  "circleback": {
+    "source": "C01",
+    "meeting_id": "sA2iDSrgDd9Y4hY1Oykcj",
+    "scope": "Selected customer utterances; automatic transcript, errors possible. Timestamps in seconds from recording start. Examples are not verified named customer relationships.",
+    "excerpts": [
+      {
+        "speaker": "Emon DHL",
+        "text": "ICAP, that's uh intelligent capture iCAP.",
+        "timestamp": 1196.12
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "overall",
+        "timestamp": 1206
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Yeah. So for now we're just looking at the core technology. The workflow is automated as is. It's just that we're looking to um improve the tool itself. The results that we have been getting getting is just not enough to prove the um the objectives that we had in mind.",
+        "timestamp": 1214
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Yeah, it's just that the the core extraction. extension itself is not sufficient when it comes to our use case. It's just not so I've gone through your resources, your blogs, and everything. Um, our use case is not that straightforward. Um, I can give you a very uh good example. Let's say you you're from US, you work in DHL, you have Walmart, right? Walmart has hundreds of suppliers, hundreds of suppliers, different layouts, like oh, thousands and millions of cases that the layouts could alter, right? And then you trying to uh you know give some sort of a discount uh as a shipping provider for Walmart, uh telling them, okay, I'm gonna give you. you a 10% discount or 15% discount on the charges. So you contact the ICAP team, hey, um, a significant portion of my operational costs go to these um service centers where somebody is manually entering these um shipment line items on cargo as one. I want to automate this because this is taking a whole lot of time, and some items like perishable goods need to be uh cleared on the customs zone as soon as possible, right? And then they tell us okay, we look at these um PDFs, they uh supply us 510, the tool is fine, we prompted out the fields. But what happened? happens that we go to production and these the suppliers are changing right the same goods can be supplied by hundred different suppliers and the invoices are in different language because Walmart for example sources these items from uh South America maybe China some items okay we we you would never know so these layouts actually alters very significantly and uh to have a generic prompt that gives you a quantity does not really work in in cases like this where the layouts are changing even uh in some cases for example um south uh America, you know, terms like gross weight, it can be written in 50 different ways in different countries.",
+        "timestamp": 1246.16
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Yeah. So it's it's a big challenge because these LLMs the more um improvement you're expecting from the LLM, you try to specify this, like make it more niche. More niche you make it, more challenging it becomes to face all these cases. So it's just one example of Walmart is is is um basically it may not be the perfect example, but that's about it. So we need a tool that will basically understand two core uh things. things one is shipment commercial documents.",
+        "timestamp": 1388.32
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "and yes, and uh also um you know if it can do that, we can do customs declaration automation, what we call it. So uh DHL also does uh customs clearance for a lot of customers, so a lot of the shipments need to be like these are associated from those commercial documents. We are trying to get the the the key values,",
+        "timestamp": 1427.56
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "and the the tables, two things",
+        "timestamp": 1455.24
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "and on top of it, apart from the extraction, we are looking for uh small agents. that can do this that can do",
+        "timestamp": 1458.44
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "conflict tasks so these are like external um you know tasks that are separate and independent independent from sorry my bad independent from the core extraction itself",
+        "timestamp": 1466.24
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Yeah, so I would like to you know coordinate or like align this better. So the the things we do is ingestion of documents from customers. Okay. The second thing being document classification, being able to detect what documents, IDs, and that. And then the third thing being um you know feeding that uh um email and detecting which customer it belongs to, especially let's say users, okay? There will be hundreds of users. These are mostly business operators or business analysts or uh account managers. So they have their own processes. Each user has their own processes for their customers, each of their customers, or maybe some users have multiple customers on the same process on the platform. Once that is detected, assigned to a user, that the system actually understands that okay, I need to uh do this extraction in this user's way.",
+        "timestamp": 1532.28
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "are global prompts and global uh problems. project settings. So let's say we have a shipment project, Josh, you create a process under that shipment project for your own customers in your own country. So when I say users, they're technically from all the countries globe. So we're looking at what 150 countries that DHL is looking to automate. And 100 different countries, DHL has a lot of business with thousands of customers. how to connect to cargoise one, how the schema of the JSON looks like, yada yada yada. And then once it's done with the extraction, it connects and sends an API call to cargo as one. And that's mostly it. That's the whole gist of it. You would do cloud document classification, extraction, and then send out the extracted data to cargo as one.",
+        "timestamp": 1590.24
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Yeah, that's my that's my 90% use case, but 10% use cases could be other software. uh Coupa, you know Coupa, the accounting software. UFQ you guys know it, right? You have we call it external connections or uh integrations. So there could be many, and uh like a division, let's say digital e-commerce could come and then tell me, hey, I have this uh OMS or TMS I have on my tool. I need it automated also. Uh somebody from the warehousing, the warehouse uh TMS team could come and then okay, I need an API called here, SFTP files created here, yada yada yada.",
+        "timestamp": 1673.04
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "keep the discussion for uh cargo as one for now, because that's 90%.",
+        "timestamp": 1717.48
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "So major problems we're seeing with is uh latency when it comes to uh like long line and long line items I think you guys are already aware I think you have something called deep extract or",
+        "timestamp": 1762.4
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "yeah so what I'm trying to say is that when it comes to like PDFs with say 500 line items, 500 rows, 600 rules and you're sending this hundred page PDF into the system, right? But what happens is that it box down the system, our current system. And these agents are the LLMs should be specific, they they kind of lose it in the middle.",
+        "timestamp": 1775.64
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "They kind of get lost what what's going on and then they miss out a lot of key information. But what you know in our business business, missing out information is not something we can let go. So let's say you're declaring something, uh whole shipment from Apple, uh, there's iPods, laptops, and everything. And then the LLM uh did not uh maybe go through the middle pages, let's say 10 pages in the middle, it did not do well. And then we automated this, right? So nobody's watching this. And the the customs agency uh at the importing country will be like, Hey, you declared only 10 laptops, but I can see 1000. That is a major problem for DHRB. That's one thing. when we tried this out on the frontier models, we s we have seen them just basically timing out. They they just give up. That's a huge issue we have with um uh long page PDF. And um but accuracy, uh we are not uh someone we can say, hey, we need 80%, we're fine. This is not how it works. So if I'm expecting all the line items to be extracted, it needs to go there. When it comes to accuracy, the only thing we all understand is OCRs. We know OCRs can be a huge, you know, uh problem. So if there is an OCR issue, it's it's fine. Uh, you know, if you don't have the data to be fed to the LM, how is that LM going to get you the data? It's fine. But other than that, if if uh coming to extra accuracy, we're looking at like 98% or 99%. I will not give you the detail unless it is an RFI, but you can get the idea. But if there is an OCR issue like a zero getting detected as O, I mean, there's nothing much we could do, right? We're we're fine with it.",
+        "timestamp": 1799.08
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Yeah, it does, yeah. Yeah.",
+        "timestamp": 2104.88
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Yeah, we have our own um well, you know, developer guidelines. So if you can go can go to DHL uh API developer or go to Google and then search, you'd see them they are like open book. Basically, anybody who wants to develop a tool with the DHL, they can just go to our API documentations and then you know take a look of what fields are we looking at. If you can go now to maybe create a tab right now.",
+        "timestamp": 2275.6
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Your browser.",
+        "timestamp": 2305
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Yeah. DHL developer portal. Yeah. Can you open it up? Yeah.",
+        "timestamp": 2307.08
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "So you can open the shipping ones.",
+        "timestamp": 2317.96
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Let's see if there's something. Uh so we are from digital global forwarding. So on the division, check digital global forwarding. Yeah. So that's the parent company of everything else. Okay. DC shipment booking.",
+        "timestamp": 2324
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Yeah. Sorry opening it up. So you can take a look at it. Yeah. So it's uh it's a whole documentation regarding what fields we're looking for. Um there should be",
+        "timestamp": 2340.64
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Yeah. So there should be some sort of uh Y ML file of yeah. So this is yeah, you can take a look at it. So you can click on the floor. Oh",
+        "timestamp": 2357.52
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Yeah, so here's the deal. So this is just uh for shipment, right? But we want the platform to be you know agnostic of what features we're looking for. And we can maybe prompt something out. Let's say I'm looking for a date, particular date, right? Let's say date of birth. It doesn't exist, right? It doesn't exist because data has nothing to do with DHL or logistics. Well, let's say I want uh we want a platform that we can just prompt what data birth means and then assign a variable to it and then send it out to external subsystems like cargo as one or whatever. So but this is how the API call. looks to cargo as one. So this is technically for cargo as one, not DHL. But this is not built for us. This is just across the organization. And this is shipment. We have customs, we have hundreds of different use cases. All use cases differ, and the field names differ.",
+        "timestamp": 2372.84
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Oh, it's just we it's just a couple of boxes. We add the name. We on the global level, we just set some sort of prompt to some, you know. If they want to override it, they can override it.",
+        "timestamp": 2442.56
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Yeah, it you you're online. So basically what I'm trying to say is once for these fields or what um Vinnie's sharing. the global team we have set up global prompts right across the board and somebody's from Netherlands trying to use it um when they plug in their documents on this project of shipment uh almost let's say 70, 80 90 percent of the fields get extracted by default with the prompts that we set with the model. And let's say 10% Netherlands wants something different. They they they don't care or whatever field that's being extracted with the global prompts, they don't like it. They don't want it. So they can just also customize. So in an ideal world um basically Netherlands would not have to do anything. They will just say hey I just need this filled field and then then it it just gets extracted. But we all know that's not gonna happen because it's a it's a trade-off in between making more generic logistics uh customized model versus something uh like very niche so this this is the the problem we have currently we have hundreds of users hundreds of countries uh dependent on our global prompts and we are spending significant amount of time prompting these country specific fields that uh that the users prompt you and I we can spend hours but let uh let's uh expose the truth not all people are good with prompting especially truth like this this is this is no problem so they would spend hours after five ten samples then they will go live and then when actual real document comes the prompts fail right the the prompts uh are not generic enough so we're looking for the the unicorn solutions to be honest",
+        "timestamp": 2486.84
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "that doesn't exist",
+        "timestamp": 2607.68
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "yeah",
+        "timestamp": 2628.92
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "doesn't work in reality",
+        "timestamp": 2630.76
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "it's",
+        "timestamp": 2633.32
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Yeah, the configuration needs to be in a way that you know you know users only to remove stuff that they're they do don't don't need you know. So let's say on global level you have 50 fields prompted, right? If you push an invoice, 50 fields come up and the configuration users ideally would go just remove the ones that they're they don't need. That's it.",
+        "timestamp": 2714.92
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Yeah. But it's a cost question, right? Why would I be um extracting 50 fields if the user barely needs five, right? Uh extracting it anyway. So configuration configuration wise, once the user deletes these fields, the LLM really does not need to, or the system doesn't need to extract all of them. You have to understand the the scale of DHL. We're talking about hundreds of millions of uh these extractions every every year. So let's say we have 150 countries, we have 300 people using this tool across 20 different divisions building these configurations and prompting everything. It's not scalable, you know. Users will spend days and days, and uh, cannot have 20 people on my team to help users across the globe. That's not sustainable.",
+        "timestamp": 2743.88
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Yeah, correct. So the challenge is not on the tool itself, it's on DTL itself, because uh if 150 countries are doing this declaration on a same on the same software, the endpoint is the same, right? The schema should be the same. If it's cargo as I want to cross 150, I cannot care what country you're from, but invoice number is invoice number.",
+        "timestamp": 2807.8
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "So that's an organizational challenge because uh DHL I I don't know if you know DL is not one single company. companies. 150 companies bundled together into our group.",
+        "timestamp": 2832.28
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "team that services all those",
+        "timestamp": 2850.56
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "This is a this is a global tool. This is a global tool.",
+        "timestamp": 2852.48
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "the scale is uh I think um almost even conservatively speaking we're looking at uh like eighty two hundred million pages a year extra",
+        "timestamp": 2857.04
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "conservatively yes I mean even just for our global forwarding we have express we have oh okay I'll not go deep but these are the questions that are for out of uh out of I or RFQs. Uh I don't wanna spill the beans right now.",
+        "timestamp": 2869.84
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "This is a global thing. This is a global thing, but um because uh it's declarations and mostly uh freight forwarding. Uh so DHL e commerce for example only operates within a specific country like let's say US or let's say uh DHL other teams they are within the national boundaries but D global forwarding is intercountry intercountry shipment and then transportation of goods where commercial invoices like this actually uh originate, right?",
+        "timestamp": 2900.92
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "That's invoices. You would not see these invoices on DHL e-commerce because that's e-commerce. They have automated systems already. It's just, you know, they put the data manually.",
+        "timestamp": 2937.28
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "this is nowhere near so we're looking at commercial documents that are very very complex so you can go to Google and then search uh like commercial invoices, commercial packages, uh shipper letter of uh um uh instruction",
+        "timestamp": 3059.8
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "no no so this okay um this this is not a good example un until unless I give you some yeah yeah",
+        "timestamp": 3082.12
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Can you switch to the photos? Sorry my bad Oh,",
+        "timestamp": 3095.4
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "was it?",
+        "timestamp": 3098.4
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Yeah, yeah, yeah. So there was an SLI document, I think somewhere near.",
+        "timestamp": 3100.4
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "No, no. Anyway, but you get the idea. So the the these are more likely documents that we're gonna um look at, not not like invoices that are like straightforward. Very complex SA invoices that are complex. And they were never made to be automated. Let's put it that way.",
+        "timestamp": 3109.84
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "I don't that's why I reached out to you guys, right? It's not the other way. Normally yeah, teams reach out to you, but I I saw your vlogs and resources and I follow your leaders on uh LinkedIn. So I was uh pitched this to my boss the other day. Hey boss, um these guys are doing good. Let's uh maybe try to take a look. But my boss is very conservative, you know, because it's a huge organization, right? And it it's when it comes to buying enterprise tools, like buying make or buy decisions, they are like huge decisions. Like, oh my god. You have VP CIOs. And you know, uh if you take a look at DTL, to be honest, we have a lot of CIOs, which is different because it's almost 150 companies combined into one company. So 150 companies have their own CIOs. And global we are global teams, so we don't have that much bureaucracy, but it's not just just straightforward. Hey, okay, this team is doing good. Let's just get an RFI done, RFQ done, and just give them some tested samples and then see how they perform. It's not that that straightforward. So we have to first validate, do some initial research about potential vendors, maybe. And then once we are uh confident in on some of these metrics that the vendors give us, then we initiate the formal processes, RFI, RFQ, whatever. So we're in very, very much the exploration stage at this point of time.",
+        "timestamp": 3209.52
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "This is an ongoing, this has been ongoing from since of times uh since the start of time. So I mean this will be an ongoing this will this is not a year it's not practical at our scale.",
+        "timestamp": 3324.44
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Yeah.",
+        "timestamp": 3338.6
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Right. So cargo",
+        "timestamp": 3489
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "I would not say 90%, but you get the idea. It's uh",
+        "timestamp": 3490.76
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Um that's not uh entirely correct. I would just say um automated as in we already have vendors, we have solutions, uh like redactor.",
+        "timestamp": 3512.68
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Um no, no, no. We have like like others. Um I cannot name them because I'm not allowed to, but we have the",
+        "timestamp": 3525.72
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "we're going to do that. Oh that's that's well that's I think maybe four or five years ago we uh are no longer in that capacity with them. So we've had others uh other vendors and since I said there are two divisions that do the same or similar kind of things, the vendors are different. Uh we have vendors working with D GSC. We have uh build team, that is us, the internal team that builds tools. We have vendors also, and we have other vendors that are also pitching us ideas. So Redacta is one of the companies that we reached out like independently and uh we're trying to explore. And once we have some traction, maybe I'll put a proposal to my leadership. Hey,",
+        "timestamp": 3536.64
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Yeah, you're um you're good. So let me talk with my boss uh since he was supposed to be here and uh he was aware of he's aware of what we're doing. So he's he's our uh like uh in other organization he'd be a director of this",
+        "timestamp": 3614.8
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "yeah",
+        "timestamp": 3628.96
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Yeah yeah so I'll talk to him about getting some samples to you guys we might have to sign some NDAs but let's see how how what he has",
+        "timestamp": 3642.4
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Uh we we should have our own We should have our own.",
+        "timestamp": 3655.6
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "But if you have your NDA to assign it to us.",
+        "timestamp": 3658.52
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Yes, I'm in Vegas.",
+        "timestamp": 3671.88
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Uh my boss is in Dubai right now. Um I'll go talk to him, but it should work on the same time. Yeah, he should just wake up.",
+        "timestamp": 3678.76
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Maybe some use cases related to our industry. I I tried to look at your resources, but did not really find um anything related to logistics. Maybe I did not look properly. But if you have use cases in logistics or shipping or similar industries, just send me out some PDFs. I'll just read through.",
+        "timestamp": 3704.4
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Yeah, yeah. I I I I get the idea um what you're doing. Um it's pretty much uh standard. But um if you can give me the recording, I'll send it out to my boss also you can record it. If it's fine to if it's fine to",
+        "timestamp": 3734.08
+      },
+      {
+        "speaker": "Emon DHL",
+        "text": "Yes, correct, correct. That's awesome. So",
+        "timestamp": 3780.36
+      }
+    ]
+  },
+  "email_threads": [
+    {
+      "id": "1a05d82a03802d9c",
+      "messages": [
+        {
+          "id": "1a05d9688f0280eb",
+          "date": "Tue, 1 Sep 2026 11:29:01 -0400",
+          "from": "Vinnie Vaswani <vinnie@reducto.ai>",
+          "subject": "DHL next steps",
+          "text": "Hi Emon,\r\n\r\nThank you again for yesterday's conversation. It was helpful to understand\r\nthe scale and complexity the ICAP team is addressing across DHL.\r\n\r\nOur main takeaway is that DHL needs an end-to-end document pipeline that\r\ncan:\r\n\r\n- Process 80 to 200 million pages annually\r\n- Handle multilingual shipping documents with highly variable layouts\r\n- Reliably extract hundreds of line items from documents exceeding 100 pages\r\n- Meet the 98 to 99 percent accuracy bar required for customs workflows\r\n- Map extracted data into CargoWise One and other downstream systems\r\n- Scale across roughly 150 operating entities without requiring each\r\ncountry to maintain its own prompts\r\n\r\nReducto can help by automatically classifying each incoming document,\r\nvisually parsing scanned and nonstandard layouts, extracting the required\r\nfields and line items into structured JSON, and mapping that output to\r\nDHL's CargoWise API schema. We can also support a global default schema\r\nthat individual countries or users can narrow to the fields they need,\r\nhelping control cost without creating 150 separate configurations.\r\n\r\nAs far as accuracy is concerned, I would urge you to take the time to read\r\nan independent study (not conducted by Reducto) that descrbes the accuracy\r\nof DeepExtract: https://www.micro1.ai/benchmark/long-extraction\r\n\r\nThe best way to validate this is against DHL's most difficult documents.\r\nOnce we receive the samples, we will build a working pipeline that\r\ndemonstrates classification, extraction, and CargoWise-ready output using\r\nthe actual formats your team encounters.\r\n\r\n*Proposed next steps:*\r\n\r\n- DHL will confirm whether to use its NDA or Reducto's.\r\n- Emon will share representative sample documents once the NDA is in place\r\n(If needed) .\r\n- Reducto will provide relevant logistics and shipping use cases.\r\n- Reducto will build the sample pipelines before the next discussion.\r\n- We will reconvene on Tuesday, September 8 at 11:00 AM PT / 2:00 PM ET.\r\n\r\nPlease let me know if the proposed time works for everyone. I have sent the\r\nrecording sepreate from this email.\r\n\r\nBest,\r\nVinnie\r\n",
+          "url": "https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a05d9688f0280eb"
+        },
+        {
+          "id": "1a068cec79c1d749",
+          "date": "Thu, 3 Sep 2026 15:46:16 -0400",
+          "from": "Vinnie Vaswani <vinnie@reducto.ai>",
+          "subject": "Re: DHL next steps",
+          "text": "Hi Emtiaz,\r\n\r\nJust wanted to confirm 2 things:\r\n\r\n1. Did you confirm if we need and NDA for you to send over documents?\r\n2. Does Tuesday, September 8th at 2PM ET/11AM PT still work for us to\r\nreconnect?\r\n\r\nLastly, did you get a chance to the release of our new model r1? It's\r\nincredibly fast!. See it for yourself here where our CEO Adit shows a 500+\r\nbook get parsed in a few seconds: https://lnkd.in/p/gWeXvC2h\r\n\r\nMore information can also be found here:\r\nhttps://reducto.ai/blog/parse-r-1-model\r\n\r\n-Vinnie\r\n",
+          "url": "https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a068cec79c1d749"
+        },
+        {
+          "id": "1a0d3fba069df8da",
+          "date": "Thu, 24 Sep 2026 11:14:38 -0400",
+          "from": "Vinnie Vaswani <vinnie@reducto.ai>",
+          "subject": "Re: DHL next steps",
+          "text": "Hi Emitaz,\r\n\r\nMy CEO met with Chriophe Theys, the Global Head of AI, Data & Analytics for\r\nDHL Supply Chain in Munich yesterday.\r\n\r\nHe mentioned that Chrisophe was incredibly impressed with our extraction\r\ncapabilities and wants to move forward with next steps. Specifically\r\nregarding RFQs and PowerPoint presentations.\r\n\r\nI know that we discussed getting and NDA in place for you to see if this\r\nwould be a good fit for the iCAP team. Is there an update on your end? Can\r\nwe reconnect sometime during the week of October 5th?\r\n-Vinnie\r\n",
+          "url": "https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a0d3fba069df8da"
+        }
+      ]
+    },
+    {
+      "id": "1a0822e57d3fba57",
+      "messages": [
+        {
+          "id": "1a0822e57d3fba57",
+          "date": "Tue, 08 Sep 2026 18:01:09 +0000",
+          "from": "Vinnie Vaswani <vinnie@reducto.ai>",
+          "subject": "DHL<>Reducto Reconnect on Test Docs and Next Steps",
+          "text": "Hello Emtiaz, On the zoom bridge ready when you are. -Vinnie",
+          "url": "https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a0822e57d3fba57"
+        },
+        {
+          "id": "1a0824ee8636371c",
+          "date": "Tue, 8 Sep 2026 18:36:40 +0000",
+          "from": "\"Emtiaz Ahamed Emon (DHL US)\" <emtiazahamed.emon@dhl.com>",
+          "subject": "RE: DHL<>Reducto Reconnect on Test Docs and Next Steps",
+          "text": "Hi Vinnie,\r\n\r\nI am out of office due to an urgentcy. We are working on getting the approval for NDAs and some samples.\r\n\r\nI will inform you all about the updates afterwards and then probably when we have the materials ready, we can reconnect after scheduling a call.\r\n",
+          "url": "https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a0824ee8636371c"
+        },
+        {
+          "id": "1a087f57b0e3af13",
+          "date": "Wed, 9 Sep 2026 16:56:46 -0400",
+          "from": "Vinnie Vaswani <vinnie@reducto.ai>",
+          "subject": "Re: DHL<>Reducto Reconnect on Test Docs and Next Steps",
+          "text": "Hi Emtiaz,\r\n\r\nHope all is well and that the urgent matter wasn't too serious.\r\n\r\nDo you have an approxiante ETA one when we can get a signed NDA in place?\r\n\r\nI ask because it might make sense to tentatively schedule a meeting.\r\n\r\n-Vinnie\r\n",
+          "url": "https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a087f57b0e3af13"
+        },
+        {
+          "id": "1a0ab36a90d67988",
+          "date": "Wed, 16 Sep 2026 13:14:40 -0400",
+          "from": "Vinnie Vaswani <vinnie@reducto.ai>",
+          "subject": "Re: DHL<>Reducto Reconnect on Test Docs and Next Steps",
+          "text": "Hi Emtiaz- do you have 15 mins to connect tomorrow?\r\n\r\nI wanted to pick your brain for a few minutes because my CEO and Co-Founder\r\nAdit Abraham, is flying to Germany on Monday to meet with Kristin Szekat\r\n<https://www.linkedin.com/in/kristin-szekat-25354467/> the Global CoE\r\nIntelligent Process Automation and Christophe Theys\r\n<https://www.linkedin.com/in/ctheys/> the Global Head of AI, Data &\r\nAnalytics.\r\n\r\nI would like to ask a few questions to better prepare for that meeting and\r\nalso ensure you are positioned favorably in the organization.\r\n\r\nDo you have time tomorrow at 9AM PT?\r\n\r\n-Vinnie\r\n\r\n\r\n",
+          "url": "https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a0ab36a90d67988"
+        }
+      ]
+    },
+    {
+      "id": "1a0b559d7eb691c3",
+      "messages": [
+        {
+          "id": "1a0b559d7eb691c3",
+          "date": "Fri, 18 Sep 2026 16:29:09 +0000",
+          "from": "\"Emtiaz Ahamed Emon (DHL US)\" <emtiazahamed.emon@dhl.com>",
+          "subject": "Re: Quick Sync with Vinnie from Reducto",
+          "text": "Hey Vinnie,\r\n\r\nOOO today. The group is from DHL Supply chain. Separate organization from DGF.\r\n\r\nGet Outlook for iOS<https://aka.ms/o0ukef>\r\n________________________________",
+          "url": "https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a0b559d7eb691c3"
+        },
+        {
+          "id": "1a0b55aa8129656d",
+          "date": "Fri, 18 Sep 2026 12:30:12 -0400",
+          "from": "Vinnie Vaswani <vinnie@reducto.ai>",
+          "subject": "Re: Quick Sync with Vinnie from Reducto",
+          "text": "Ok, thanks for letting me know.\r\n\r\nWhen are you back? Would love to reconnect quickly for 5 mins next week if\r\nyou have time\r\n\r\nR\r\nVinnie Vaswani\r\nGTM-Enterprise Account Executive\r\nvinnie@reducto.ai | 201.290.9680\r\n*reducto.ai <http://reducto.ai/>*\r\n",
+          "url": "https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a0b55aa8129656d"
+        }
+      ]
+    },
+    {
+      "id": "19ffcb56870b364e",
+      "messages": [
+        {
+          "id": "19ffcb56870b364e",
+          "date": "Thu, 13 Aug 2026 19:59:31 +0000",
+          "from": "Annabeth Lin <annabeth@reducto.ai>",
+          "subject": "Emtiaz <> Reducto Connect",
+          "text": "Hi Emtiaz,\r\n\r\nGreat to e-meet you.\r\n\r\nRaunak (CTO) had mentioned that you were interested in understanding Reducto's capabilities in document data extraction.\r\n\r\nI'm here to set up some time between you and one of our technical leads for a live demo and answer any Qs you might have.\r\n\r\nSharing a few time slots to meet next week (PDT):\r\n\r\n- tomorrow ( Aug 14 ): 11:00 am–12:00 pm\r\n\r\n- Mon Aug 17 : 8:30–11:00 am\r\n\r\n- Tue Aug 18 : 8:00–9:30 am, 11:00 am–2:00 pm\r\n\r\n- Wed Aug 19 : 7:30–8:30 am, 10:00–11:00 am\r\n\r\n- Thu Aug 20 : 7:30–9:30 am, 11:30 am–1:00 pm\r\n\r\n- Aug 21 : 7:30–9:30 am\r\n\r\nLet me know which of these time slots work.\r\n\r\nAnnabeth\r\n\r\n*Annabeth*\r\nAI Solutions @ Reducto ( http://reducto.ai )\r\n510-381-1001 | annabeth@reducto.ai\r\nSchedule time *here* ( https://calendar.app.google/TvNdUQDjXonHMwVN6 )",
+          "url": "https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/19ffcb56870b364e"
+        },
+        {
+          "id": "19fff130d1775499",
+          "date": "Fri, 14 Aug 2026 07:00:59 +0000",
+          "from": "\"Emtiaz Ahamed Emon (DHL US)\" <emtiazahamed.emon@dhl.com>",
+          "subject": "RE: Emtiaz <> Reducto Connect",
+          "text": "Hi Anna,\r\n\r\nI will postpone this meeting until next week. End of next week sounds like a good time.\r\n\r\nI will go onto your calender and book something.\r\n\r\nCC’ng my manager, @Sandeep BIRADAR (DHL AE)<mailto:sandeep.biradar@dhl.com>.\r\n",
+          "url": "https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/19fff130d1775499"
+        },
+        {
+          "id": "1a00117b7eb46c9f",
+          "date": "Fri, 14 Aug 2026 16:25:22 +0000",
+          "from": "Annabeth Lin <annabeth@reducto.ai>",
+          "subject": "RE: Emtiaz <> Reducto Connect",
+          "text": "Hi Emtiaz and Sandeep,\r\n\r\nSounds like a plan. I've attached Vinnie and I's calendar to this link: https://calendar.app.google/23mJ8RwoDuF6Prmp9\r\n\r\nFeel free to grab time there directly.\r\n\r\nFor this session, we'll keep it educational and exploratory - show DHL our approach to data extraction, how we don't rely on template training to get 99+% accuracy, and how you can get started on testing (if applicable).\r\n\r\nChat soon,\r\n\r\nAnnabeth & Vinnie\r\n\r\n*Annabeth*\r\nAI Solutions @ Reducto ( http://reducto.ai )\r\n510-381-1001 | annabeth@reducto.ai\r\nSchedule time *here* ( https://calendar.app.google/TvNdUQDjXonHMwVN6 )\r\n",
+          "url": "https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a00117b7eb46c9f"
+        },
+        {
+          "id": "1a0108f1680881f8",
+          "date": "Mon, 17 Aug 2026 16:30:02 +0000",
+          "from": "Annabeth Lin <annabeth@reducto.ai>",
+          "subject": "RE: Emtiaz <> Reducto Connect",
+          "text": "Hi Emtiaz, Sandeep,\r\n\r\nHope you had a good weekend.\r\n\r\nChecking in here - is the group available this Thurs / Friday to meet with Vinnie and I? Feel free to share a few time slots that work.\r\n\r\nAdditionally, here are a few case studies for your reference:\r\n\r\n* Vanta: https://reducto.ai/blog/vanta-reducto-case-study\r\n\r\n* ScaleAI: https://reducto.ai/blog/scale-ai-reducto-case-study\r\n\r\nFor some context, Reducto *does not require pre-training on your templates* and can handle any formats. We'll chat more live on how you can extract data from PDFs one-shot.\r\n\r\nLooking forward to it,\r\nAnnabeth\r\n\r\n*Annabeth*\r\nAI Solutions @ Reducto ( http://reducto.ai )\r\n\r\n510-381-1001 | annabeth@reducto.ai\r\n\r\nSchedule time *here* ( https://calendar.app.google/TvNdUQDjXonHMwVN6 )\r\n",
+          "url": "https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a0108f1680881f8"
+        },
+        {
+          "id": "1a010908b764e6c7",
+          "date": "Mon, 17 Aug 2026 16:31:40 +0000",
+          "from": "\"Sandeep BIRADAR (DHL AE)\" <sandeep.biradar@dhl.com>",
+          "subject": "RE: Emtiaz <> Reducto Connect",
+          "text": "\r\nCould you book this into next week please.\r\n\r\nThanks with regards,\r\nSandeep BIRADAR\r\n",
+          "url": "https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a010908b764e6c7"
+        },
+        {
+          "id": "1a0109f3b4ef2d77",
+          "date": "Mon, 17 Aug 2026 09:47:32 -0700",
+          "from": "Annabeth Lin <annabeth@reducto.ai>",
+          "subject": "Re: Emtiaz <> Reducto Connect",
+          "text": "Hi Sandeep,\r\n\r\nSure thing - I’ve dropped an invite for next Friday (Aug 28) 11 AM PT.\r\n\r\nFeel free to shift this around if needed. I’ve attached a one-pager on the\r\ncalendar invite for your reference.\r\n\r\nAnnabeth\r\n\r\n",
+          "url": "https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a0109f3b4ef2d77"
+        },
+        {
+          "id": "1a04836b13e4f5a7",
+          "date": "Fri, 28 Aug 2026 11:52:14 +0000",
+          "from": "Annabeth Lin <annabeth@reducto.ai>",
+          "subject": "Re: Emtiaz <> Reducto Connect",
+          "text": "Hi Sandeep and Emtiaz - happy Friday !\r\n\r\nWe have our chat scheduled for today 11 AM PT. Looking forward to it. Vinnie and Josh from our team will be happy to answer any questions you might have on the line.\r\n\r\nThanks,\r\n\r\nAnnabeth\r\n\r\n*Annabeth*\r\nAI Solutions @ Reducto ( http://reducto.ai )\r\n510-381-1001 | annabeth@reducto.ai\r\nSchedule time *here* ( https://calendar.app.google/TvNdUQDjXonHMwVN6 )\r\n",
+          "url": "https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a04836b13e4f5a7"
+        }
+      ]
+    }
+  ],
+  "calendar_events": [
+    {
+      "id": "0rdp6ieifmlpitl869lrtimh3o",
+      "title": "Reducto <> DHL",
+      "start": "2026-08-31T13:00:00-04:00",
+      "end": "2026-08-31T13:30:00-04:00",
+      "url": "https://www.google.com/calendar/event?eid=MHJkcDZpZWlmbWxwaXRsODY5bHJ0aW1oM28gdmlubmllQHJlZHVjdG8uYWk&ctz=America/New_York",
+      "source_type": "schedule_not_attendance"
+    },
+    {
+      "id": "6ncm3pnatag2aghlvki171foqo",
+      "title": "DHL<>Reducto Reconnect on Test Docs and Next Steps ",
+      "start": "2026-09-08T14:00:00-04:00",
+      "end": "2026-09-08T14:30:00-04:00",
+      "url": "https://www.google.com/calendar/event?eid=Nm5jbTNwbmF0YWcyYWdobHZraTE3MWZvcW8gdmlubmllQHJlZHVjdG8uYWk&ctz=America/New_York",
+      "source_type": "schedule_not_attendance"
+    },
+    {
+      "id": "1qurngav69ml6f300o4phi6qlb",
+      "title": "prep DHL for Adit",
+      "start": "2026-09-18T11:00:00-04:00",
+      "end": "2026-09-18T12:00:00-04:00",
+      "url": "https://www.google.com/calendar/event?eid=MXF1cm5nYXY2OW1sNmYzMDBvNHBoaTZxbGIgdmlubmllQHJlZHVjdG8uYWk&ctz=America/New_York",
+      "source_type": "schedule_not_attendance"
+    },
+    {
+      "id": "5ernl894tli7k528euau2od5jo",
+      "title": "Quick Sync with Vinnie from Reducto ",
+      "start": "2026-09-18T13:00:00-04:00",
+      "end": "2026-09-18T13:15:00-04:00",
+      "url": "https://www.google.com/calendar/event?eid=NWVybmw4OTR0bGk3azUyOGV1YXUyb2Q1am8gdmlubmllQHJlZHVjdG8uYWk&ctz=America/New_York",
+      "source_type": "schedule_not_attendance"
+    },
+    {
+      "id": "7u03aivnmm0tus8h7c7q0iu57q",
+      "title": "DHL | Reducto Portfolio Presentation",
+      "start": "2026-09-24T05:35:00-04:00",
+      "end": "2026-09-24T06:00:00-04:00",
+      "url": "https://www.google.com/calendar/event?eid=N3UwM2Fpdm5tbTB0dXM4aDdjN3EwaXU1N3EgdmlubmllQHJlZHVjdG8uYWk&ctz=America/New_York",
+      "source_type": "schedule_not_attendance"
+    }
+  ]
+}

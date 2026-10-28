@@ -1,0 +1,52 @@
+{
+  "target_order": {
+    "phase": "Phase 1a",
+    "arm": "BG-C0979 monotherapy",
+    "regimen": "Q3W (every 3 weeks; 21-day cycle)",
+    "cycle": 1,
+    "day": 1
+  },
+  "documents": [
+    {
+      "document_id": "protocol",
+      "role": "clinical_protocol",
+      "filename": "Protocal Hacensack parsed output.json",
+      "availability": "supplied"
+    },
+    {
+      "document_id": "order_example",
+      "role": "hospital_template_and_comparison_example",
+      "filename": "Physician Order parsed output.json",
+      "availability": "supplied"
+    },
+    {
+      "document_id": "pharmacy_manual",
+      "role": "pharmacy_manual",
+      "filename": null,
+      "availability": "not_supplied"
+    }
+  ],
+  "template_policy": {
+    "retain_existing_hospital_branding": true,
+    "retain_existing_safe_prescribing_and_auto_stop_sidebar": true,
+    "retain_signature_and_patient_field_layout": true,
+    "include_future_visit_reminders": true
+  },
+  "patient_and_visit_fields_to_leave_blank": [
+    "patient_name",
+    "mrn",
+    "dsa_number",
+    "date_of_birth",
+    "diagnosis",
+    "order_date",
+    "order_time",
+    "nurse_signature",
+    "physician_signature",
+    "actual_infusion_start",
+    "actual_infusion_end",
+    "measured_results",
+    "actual_imaging_due_dates"
+  ],
+  "local_mappings": [],
+  "instruction": "This is caller configuration, not extraction output. The order example shows presentation and local wording; use the protocol as evidence for protocol requirements. Do not treat all content of the example as universally reusable boilerplate."
+}

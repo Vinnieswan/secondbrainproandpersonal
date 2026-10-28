@@ -1,0 +1,167 @@
+{
+  "document": "IDP / IDPFR invoice schemas by market",
+  "generated": "2026-09-25",
+  "owner": "Tom Kelshaw — Automation & AI, WPP Media",
+  "explainer": "There is no single global invoice schema today. Each market deployment of Intelligent Document Processing (IDP) carries its own field set, shaped by the local finance system, tax regime and media taxonomy. USA AP Digital is SQL-backed with a flat 15-field extraction model; France (IDPFR) is a Dataverse entity model with IBAN and tax-code logic posting to Maconomy; UK is HARP/MX Explorer-mapped with six-way booking matching; MENA (IDP-Lite) has no intermediate IDP schema at all and hands Excel to ITP; Netherlands wants UBL XML output. The new IDP Platform SDD ('Central Brain') defines the canonical idp_invoice / idp_invoiceline model intended to replace this divergence, pushing market difference into overlay tables.",
+  "terminology": {
+    "IDP": "Intelligent Document Processing — AI-powered AP invoice platform (Power Platform + Azure Document Intelligence), delivered in Lite / Medium / Heavy tiers.",
+    "IDPFR": "The France Shared Service Centre deployment. Solution IDPSSCFranceCore, publisher WPP Automation, prefix wppauto / crcc9_fridp. Invoice records are identified as IDPFR-INV-nnnnn.",
+    "IDP Platform (target state)": "Multi-tenant Central Brain described in the IDP Platform Solution Design Document. One canonical invoice model, market overlays for US / UK / FR / MY."
+  },
+  "markets": {
+    "USA_AP_Digital": {
+      "solution": "GMUSAAPDigitalV2 (GMUSA-APDigital-V2), publisher prefix apdig",
+      "data_store": "SQL Server (dbo.Digital_*) — not Dataverse",
+      "extraction": "Custom Azure Document Intelligence model, 15 fields, via flow 'USA-DIG | CHILD 002 | Get FormRec Data'",
+      "explainer": "Flat field model. MOS (month of service), CPE, Campaign ID and Insertion Order are US media-specific and have no equivalent in FR or MENA. Sanitisation happens in CHILD 005 before write.",
+      "fields": [
+        {"model_field": "Invoice Number", "flow_output": "invoicenumber", "sanitised": true, "persisted_as": "InvNum (log + master)"},
+        {"model_field": "Invoice Amount", "flow_output": "invoiceamount", "sanitised": true, "persisted_as": "InvAmount (log + master)"},
+        {"model_field": "Invoice Date", "flow_output": "invoicedate", "sanitised": true, "persisted_as": "InvInvoiceDate / InvDate"},
+        {"model_field": "Tax Amount", "flow_output": "taxamount", "sanitised": true, "persisted_as": "InvTaxAmount"},
+        {"model_field": "Vendor", "flow_output": "vendorname", "sanitised": true, "persisted_as": "InvFormRecVendorName"},
+        {"model_field": "Remittance", "flow_output": "remittanceaddress", "sanitised": false, "persisted_as": "InvRemittanceAddress"},
+        {"model_field": "Email", "flow_output": "emailoninvoice", "sanitised": false, "persisted_as": "not persisted"},
+        {"model_field": "Credit", "flow_output": "creditoninvoice", "sanitised": false, "persisted_as": "drives not-an-invoice classification only"},
+        {"model_field": "MOS", "flow_output": "invoicemos", "sanitised": true, "persisted_as": "InvMOS"},
+        {"model_field": "Client", "flow_output": "clientname", "sanitised": false, "persisted_as": "InvClientName"},
+        {"model_field": "Insertion Order", "flow_output": "insertionorder", "sanitised": null, "persisted_as": "passed through"},
+        {"model_field": "CPE", "flow_output": "cpe", "sanitised": null, "persisted_as": "passed through"},
+        {"model_field": "Campaign ID", "flow_output": "campaignid", "sanitised": null, "persisted_as": "passed through"},
+        {"model_field": "Campaign Description", "flow_output": "campaigndescription", "sanitised": null, "persisted_as": "passed through"},
+        {"model_field": "PDF Text", "flow_output": "pdftext", "sanitised": null, "persisted_as": "working value"},
+        {"model_field": "Not An Invoice", "flow_output": "notaninvoice", "sanitised": null, "persisted_as": "classification flag"}
+      ],
+      "tables": [
+        "dbo.Digital_Mail_Txn — one row per inbound mail",
+        "dbo.Digital_FA_Master — finance administrator lookup",
+        "dbo.Digital_Vendor_Master — vendor master, supplies Vendor_Rep_Code",
+        "dbo.Digital_Invoice_Master — invoice register, duplicate detection",
+        "dbo.Digital_FormRec_ModelTraining_Master — model registry"
+      ]
+    },
+    "USA_NMS_Xaxis": {
+      "solution": "NMS USA Invoice Automation (AI Builder IDP)",
+      "explainer": "Narrower field set than AP Digital. Ingests from FinanceNA@xaxis.com and pulls from Google Payment Centre. Target extraction accuracy 90%, confidence threshold 90%. Validated against Radia / Media Ocean.",
+      "fields": ["Invoice Number", "Invoice Date", "Amount", "Month of Service", "Campaign ID", "Insertion Order"]
+    },
+    "France_IDPFR": {
+      "solution": "IDP SSC France Core (IDPSSCFranceCore), unmanaged, prefix wppauto",
+      "finance_system": "Deltek / WPP Maconomy (custom connectors)",
+      "explainer": "Entity model rather than a flat field list. France-specific additions are IBAN validation against vendor IBAN, and two tax codes driven by search terms on the invoice.",
+      "entities": {
+        "crcc9_fridpinvoice": "Central invoice header record",
+        "crcc9_fridplineitem": "Line item details",
+        "crcc9_fridporder": "Order details linked to invoices",
+        "crcc9_fridppoline": "Purchase order line details",
+        "crcc9_fridpvendor": "Vendor information",
+        "crcc9_fridpagency": "Agency data",
+        "crcc9_fridpclient": "Client information",
+        "crcc9_fridptax": "Tax information",
+        "crcc9_fridpmatch": "Invoice-to-PO matching records",
+        "crcc9_fridpmetadata": "Ingestion metadata",
+        "wppauto_fridpcountry": "Country-specific localisation data",
+        "wppauto_fridpemail": "Email templates / logs",
+        "wppauto_fridplog": "Process logging",
+        "wppauto_fridptrackerlabel": "Tracker labels",
+        "wppauto_auditaction": "Audit trail actions"
+      },
+      "sanitised_fields": ["Invoice Number", "Amount", "IBAN", "Order"],
+      "market_specific_rules": [
+        "IBAN on invoice validated against vendor IBAN; mismatch routes to manual review queue",
+        "Tax Code 1 applied when 'Car Leasing' search term found",
+        "Tax Code 2 applied on 'Artist Certificate' / 'Artist No Certificate' search terms",
+        "Search terms 'encaissement', 'debit' scanned on every invoice",
+        "Invoice Tracker Label = alphabet + agency code + last two digits of year + agency invoice count",
+        "Duplicate check via Maconomy API on Invoice Number + Invoice Date year + Supplier Number",
+        "Registration scenarios: NoPO Register, LineRegistered, RegisteredInsufficient, Registration Issue"
+      ],
+      "known_data_quality_issues": [
+        "Vendor-specific date parsing defect: LinkedIn Ireland invoices read as US MM/DD instead of European DD/MM (~23 invoices, IDPFR-INV-18262 to 18331 range)",
+        "Multi-year invoice date errors requiring correction (e.g. IDPFR-INV-18437, 18360, 18163)"
+      ]
+    },
+    "UK_IDPUK": {
+      "finance_system": "MediaOcean / MX Explorer via SOAP API; HARP SQL",
+      "explainer": "No IBAN or tax-code layer. Matching is the defining feature: six-way match is the default regardless of whether a booking number is quoted, because suppliers frequently supply incorrect booking references.",
+      "match_keys": ["client", "media", "campaign", "product", "supplier", "description", "booking number"],
+      "field_handling": [
+        "Activity Month derived as MMM-YYYY from service period or invoice date",
+        "Currency Code derived from currency text where length > 3",
+        "Currency bookings with VAT handled in matched-bookings screen",
+        "Line-item extraction handled by Azure Function rather than LLM prompt",
+        "Multi-line invoices with differing bookings and discount rates; segmented buys ported from the US market",
+        "Matched bookings screen displays gross cost, dates, match quality"
+      ]
+    },
+    "MENA_IDP_Lite": {
+      "explainer": "No intermediate IDP schema exists in MENA. ITP is already the system of review, so extraction output goes straight to it. There is no IDP exception queue and no Power Apps review queue in Phase 1.",
+      "output": "Excel outputs plus source invoice PDFs placed in SharePoint; ITP fetches on a schedule",
+      "validation": "Sum of line items must equal invoice total on every invoice; variance raises an alert to AOC Support, who re-run the bot and correct the capture before re-issuing the report",
+      "out_of_scope_phase_1": [
+        "Exception queue with reason codes",
+        "Reconciliation to ITP or Visual Dolphin master data",
+        "Tolerance-based reconciliation"
+      ]
+    },
+    "Netherlands": {
+      "explainer": "Requirement is structured XML output, not a WPP-internal schema. NL currently runs ReadSoft; Google and Meta invoices are the problem case (up to 171 orders on a single PDF invoice, so only totals are extracted today).",
+      "target_format": "UBL 2.1 (inbound today); UBL 2.0 XML generation requested for the IDP flow",
+      "not_used": "EU EN 16931 — an export template exists but NL does not use it",
+      "scope": "IDP Lite — Google Payment Centre and Meta portal download, SharePoint/Dataverse storage, duplicate detection, consolidated Excel/XML for ERP import"
+    }
+  },
+  "target_state_canonical_model": {
+    "source": "IDP Platform Solution Design Document",
+    "explainer": "One canonical invoice model for all tenants and markets. Structured e-invoices skip extraction and map directly at confidence 1.0; everything from the duplicate check onward is identical to the PDF path. Market difference lives in overlay tables, not in code.",
+    "conventions": [
+      "Publisher prefix idp_",
+      "Every business table carries idp_tenantid and idp_marketid (denormalised for RLS and defensive filtering)",
+      "Amounts are decimals with an explicit ISO currency",
+      "Status changes only through the API or orchestrator",
+      "Sizing: approx 20–25 rows per invoice; approx 0.5M rows/month at 20,000 invoices"
+    ],
+    "tables": {
+      "idp_tenant / idp_market": "Tenant: code, isolation tier, default extraction profile, data region. Market: country, currency, timezone, languages, tax regime, adapter, approval threshold, status",
+      "idp_adapter / idp_postingprofile": "Finance-system catalogue with default tolerance and capabilities; market posting method, target and idempotency strategy",
+      "idp_extractionprofile / idp_decisionversion": "Provider, schema version, compiled-profile and analyzer references; rule versions with JDM reference, author and approver",
+      "idp_document": "Blob reference, hash, channel (email, upload, api, einvoice-fr-pa, einvoice-my-myinvois, einvoice-peppol), e-invoice format, platform document ID, MyInvois UIN, validation time and status",
+      "idp_extractionrun / idp_invoice / idp_invoiceline": "Run metadata and quality score; canonical header with fingerprint, duplicate flag and version stamp; lines",
+      "idp_fieldcorrection / idp_match / idp_decisionevent": "Corrections with feedback text; auto and manual matches with required reason and comment; review, clear, reject and approval events with maker-checker enforced on write",
+      "idp_posting / idp_postingtaxline": "Method, target, amounts, status, external document number, idempotency key; tax lines per posting",
+      "idp_instructable / idp_instructablevalidation / idp_goldendoc": "Learning-loop records and validation evidence; golden-set entries owned by Platform Ops",
+      "idp_auditevent": "Business-readable event log keyed by tenant, market and entity; column auditing on sensitive columns"
+    },
+    "tax_regimes_under_one_DP5_contract": {
+      "US": "Sales & use tax",
+      "UK": "VAT",
+      "FR": "TVA",
+      "MY": "SST"
+    },
+    "market_gates": {
+      "MY": "DP3 overlay for aicoe/MY — where the invoice came from MyInvois and was validated less than 72 hours ago, re-check MyInvois status immediately before posting. Added as data, no code change."
+    },
+    "security_roles": [
+      "IDP Platform Admin (Organization)",
+      "IDP Tenant Admin (Business Unit)",
+      "IDP Market User (User/Team)",
+      "IDP Tenant Background (Business Unit, per-tenant application user)",
+      "IDP Report Reader (BU read)"
+    ]
+  },
+  "gap": "A standardised schema aligning AI extraction with ERP entry fields is still listed as a development requirement on the AAI Product Roadshow deck, alongside regional golden sets, SME availability, regulatory framework and ERP connectivity. It is not a delivered asset.",
+  "sources": [
+    "GMUSAAPDigitalV2 - Technical Solution Documentation v1.0.docx",
+    "IDP FR PDD.docx",
+    "IDP-Platform-Solution-Design-Document.docx",
+    "Process_Definition_Document_NMS_USA_Invoice_Automation_v1.1.docx",
+    "2_MENA_IDP-Lite_BRD_v0_2.docx",
+    "3_MENA_IDP-Lite_PDD_v0_4.docx",
+    "Autonomy Improvement Analysis.docx",
+    "2026 AAI Product Roadshow-NTAM.pptx",
+    "Email: Re: Google and Meta invoice data",
+    "Email: Re: IDP Lite",
+    "Email: FW: IDP UK - Application Demo - 1",
+    "Teams: UK IDP Standup"
+  ]
+}

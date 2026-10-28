@@ -1,0 +1,63 @@
+{
+  "thread_id": "01a1692e-2397-72f2-93c9-e437006d00eb",
+  "account": "dodge-construction",
+  "title": "Review Dodge Construction call",
+  "source_host": "durable",
+  "source": "Codex read_thread paginated user-facing export",
+  "exported_at": "2026-10-28",
+  "coverage": "all-returned-pages",
+  "page_count": 1,
+  "message_character_limit": 20000,
+  "potentially_truncated_messages": 0,
+  "error": null,
+  "messages": [
+    {
+      "role": "user",
+      "turn_started_at": 1792766006,
+      "phase": null,
+      "text": "what could i have done better on the last call i just had with dodge construction? \n"
+    },
+    {
+      "role": "assistant",
+      "turn_started_at": 1792766006,
+      "phase": "commentary",
+      "text": "I’ll look for the latest Dodge Construction call and review where you could have made the conversation more effective.\n"
+    },
+    {
+      "role": "assistant",
+      "turn_started_at": 1792766006,
+      "phase": "commentary",
+      "text": "I found the kickoff and the continuation immediately afterward. The clearest coaching opportunity is how you handled their request to test independently: they explained that preference several times, while you kept steering toward a formal evaluation. I’m checking the surrounding discussion to separate useful qualification from where it created friction.\n"
+    },
+    {
+      "role": "assistant",
+      "turn_started_at": 1792766006,
+      "phase": "final_answer",
+      "text": "**The biggest improvement: accept their preferred buying process sooner.** They were interested in the product, but you spent several minutes trying to persuade them to evaluate it your way.\n\nI reviewed today’s [kickoff](https://notes.granola.ai/d/fa3a9628-0089-4a89-8430-e077fb913522) and [continuation](https://notes.granola.ai/d/c1d81974-0383-4218-8d45-ff8cbcde0e83). Here’s my candid feedback, in priority order. Timestamps below refer to the continuation unless noted.\n\n1. **You made them defend their technical competence.**  \n   At **10:09**, they explained they needed hands-on testing before involving more stakeholders. At **11:15**, you challenged whether that made sense; at **12:38**, you warned they might configure things incorrectly and waste time. Sujit responded: “That’s not going to happen, Vinnie … we are completely hands-on.”\n\n   Your concern about a fair comparison was valid. But once they explained their process, a better response was:  \n   > “Makes sense—you need your own evidence before sponsoring a formal evaluation. We can share the starter pipeline and recommended settings, and you can adapt them privately. What would you need to see to take this to the content team?”\n\n2. **Make their actual success metric the center of the conversation.**  \n   Their problem was **more pages automatically accepted without increasing incorrect outputs reaching production**. At **36:22–36:50 in the kickoff**, you initially reversed their 55–60% auto-acceptance baseline. In the continuation, your proposed “20% reduction” also needed clarification.\n\n   A stronger playback would have been:  \n   > “Today, 55–60% bypass review. You want above 80%, while keeping errors among accepted outputs at or below today’s level. Is that measured across all three fields together, and what error rate is acceptable?”\n\n   That would also avoid treating higher confidence scores as proof of better outcomes. The evaluation needs to establish that the scores reliably distinguish correct from incorrect results.\n\n3. **Explore the decision process before pushing for a decision date.**  \n   Between **6:13 and 8:33**, you asked about year-end timing, a decision within 30 days, and then year-end again. They explicitly said it was too early and raised switching cost, operating cost, and migration effort.\n\n   You did uncover the CTO and SVP as approvers. The better next question was:  \n   > “What evidence would those leaders need to justify switching, and what migration work would your team have to take on?”\n\n   Their “five people handling 50 projects instead of 20” example was a strong opening to quantify value and build their internal case.\n\n4. **Remove language that can sound dismissive or defensive.**  \n   “Every head of AI I speak to doesn’t know anything about AI” (**13:47**) was especially risky immediately after they defended their expertise. “For your own edification” and “spinning our wheels and wasting time” also made a reasonable recommendation feel more forceful than necessary.\n\n   A cleaner line:  \n   > “You know your workflow best. We know the product’s configuration options. We’re available whenever that context would help.”\n\n5. **Close on a small, mutually useful commitment.**  \n   You tried to schedule a follow-up, which was good. But they couldn’t promise bandwidth, so a full review meeting was premature. A lighter close could have been:  \n   > “I’ll send the setup guidance and clarify the data-retention options. Would a brief email check-in next week work to see whether you’ve had time to test?”\n\n   Their final ZDR question also deserved one more discovery question: **“Is zero data retention required for the documents you intend to test?”** That could determine whether self-serve testing is feasible.\n\nYou did get meaningful traction: they liked the outputs, expressed interest in granular confidence scoring, and identified another potential pipeline use case. **Your next move should make it easier for them to become internal advocates: support their initial test, agree on the measurement, and let the results earn the formal evaluation.**"
+    },
+    {
+      "role": "user",
+      "turn_started_at": 1793039405,
+      "phase": null,
+      "text": "whats the biggest risk to this deal? \n"
+    },
+    {
+      "role": "assistant",
+      "turn_started_at": 1793039405,
+      "phase": "final_answer",
+      "text": "**The biggest risk is that they like Reducto but never build enough of a business case to prioritize switching from Landing AI.**\n\nBased on Friday’s call, they already have two systems in production, competing production issues, and no committed evaluation schedule. Sujit and Satya own the technical work, but the CTO and SVP control the budget. Better extraction alone won’t overcome migration effort and operating costs.\n\nThe likely failure mode is **“interesting product—we’ll get back to testing it,” followed by no decision.** Pushing harder for a formal evaluation could compound that risk by making their preferred first step feel difficult.\n\nYour best move is to help them prove one narrow outcome: **raise auto-acceptance from 55–60% to above 80% without increasing errors reaching production.** Then connect that improvement to their stated goal of five people handling 50 projects instead of 20.\n\nThe key question for the next conversation:\n> “If your testing shows that improvement, what would the CTO and SVP need to see to make switching worth the effort?”"
+    },
+    {
+      "role": "user",
+      "turn_started_at": 1793039459,
+      "phase": null,
+      "text": "answer these questions: \n\nWhy do anything? \n\nWhy now? \n\nWhy Reducto? \n\n\n"
+    },
+    {
+      "role": "assistant",
+      "turn_started_at": 1793039459,
+      "phase": "final_answer",
+      "text": "**Why do anything?**  \nDodge’s current workflow auto-accepts only **55–60% of outputs**, leaving substantial manual review—including correctly extracted values rejected by their confidence model. That limits capacity. They want the same **five people to handle 50 projects instead of 20**, without increasing errors reaching production.\n\n**Why now?**  \n**Not firmly established.** They want to improve scale, but already have two systems in production, competing engineering priorities, and no committed decision date. A year-end decision was only a possibility. We still need a business deadline or measurable cost of delaying.\n\n**Why Reducto?**  \nGranular confidence scoring could help them reach **above 80% auto-acceptance while maintaining accuracy**. They liked the initial extraction and parsing outputs, and smart splitting sparked interest in simplifying their full-document pipeline. **The differentiation is promising, but unproven:** their testing must establish an improvement over Landing AI large enough to justify switching costs."
+    }
+  ]
+}

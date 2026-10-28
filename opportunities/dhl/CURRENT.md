@@ -1,0 +1,31 @@
+# DHL — workspace context
+
+This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
+
+| File | Purpose |
+| --- | --- |
+| [ACCOUNT-POV.md](ACCOUNT-POV.md) | Existing account work; check its date and sources |
+| [DEVIN-DHL-POD-LANDING-PAGE-PROMPT.md](DEVIN-DHL-POD-LANDING-PAGE-PROMPT.md) | Existing account work; check its date and sources |
+| [MEETING-PREP-2026-10-07.md](MEETING-PREP-2026-10-07.md) | Existing account work; check its date and sources |
+| [NEXT-STEPS.md](NEXT-STEPS.md) | Existing account work; check its date and sources |
+| [OPPORTUNITY.md](OPPORTUNITY.md) | Existing account work; check its date and sources |
+| [README.md](README.md) | Existing account work; check its date and sources |
+| [SOURCES.md](SOURCES.md) | Existing account work; check its date and sources |
+| [TIMELINE.md](TIMELINE.md) | Existing account work; check its date and sources |
+
+## Recent conversations
+
+- [Update opportunity and recap call](transcripts/codex/01a17e78-8e9b-7305-a33d-e361e90ab0fd.md)
+- [Find meeting objectives](transcripts/codex/01a17dd0-be3d-7685-873f-24731ee370f9.md)
+- [Map DHL’s business structure](transcripts/codex/01a17a01-180c-771d-8df9-9476363d30df.md)
+- [&#x20;Filiped received these questions from a Junio Solutions Architect. Please help me answer them\
+\
+Thanks for this. Questions:
+
+- about tech stack, has Reducto been compared against existing tech stack to see what more it can offer? (e.g Image2PDF, XBU Document AI, etc.)
+- What is the expected scope / features provided of Reducto? (Other then extraction from e2e document processing perspective there is a need for approval workflows, metadata storage, file storage, retrieval, dashboard / reporting functions)](transcripts/codex/01a16135-ce76-7211-bacf-4e7a92feab5e.md)
+- [Review Filipe call and accuracy](transcripts/codex/01a15b04-ebf1-7721-8424-380b094e5d7f.md)
+
+## Next update
+
+Read the latest dated account materials and evidence, reconcile changes, then maintain the current status, decisions, open questions and next steps here. Preserve supporting emails and full available meeting transcripts separately.

@@ -1,0 +1,1870 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Reusable clinical-study physician-order data",
+  "type": "object",
+  "properties": {
+    "institution": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "logo_asset": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "form_title": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "chart_handling_notice": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "automatic_stop_orders_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "safe_prescribing_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "name",
+        "logo_asset",
+        "form_title",
+        "chart_handling_notice",
+        "automatic_stop_orders_text",
+        "safe_prescribing_text"
+      ],
+      "additionalProperties": false,
+      "description": "Hospital settings are independently supplied. A source-site boilerplate snapshot is provided separately in the template package."
+    },
+    "study": {
+      "type": "object",
+      "properties": {
+        "protocol_number": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "study_title": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sponsor": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "study_short_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "phase": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "treatment_arm": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "cohort": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "regimen": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "protocol_version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "protocol_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "protocol_number",
+        "study_title",
+        "sponsor",
+        "study_short_name",
+        "phase",
+        "treatment_arm",
+        "cohort",
+        "regimen",
+        "protocol_version",
+        "protocol_date"
+      ],
+      "additionalProperties": false,
+      "description": "Study header repeated across pages. Version/date/cohort are optional contextual extensions, left null."
+    },
+    "visit": {
+      "type": "object",
+      "properties": {
+        "cycle": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "day": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "visit_label": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "visit_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "treatment_description": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "cycle",
+        "day",
+        "visit_label",
+        "visit_date",
+        "treatment_description"
+      ],
+      "additionalProperties": false
+    },
+    "patient": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "mrn": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "dsa_number": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "date_of_birth": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "diagnosis": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "name",
+        "mrn",
+        "dsa_number",
+        "date_of_birth",
+        "diagnosis"
+      ],
+      "additionalProperties": false
+    },
+    "order_entries": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/order_entry"
+      }
+    },
+    "administrative": {
+      "type": "object",
+      "properties": {
+        "tasks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/administrative_item"
+          }
+        },
+        "clinical_assessments": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/requirement"
+          }
+        },
+        "safety_and_adverse_event_rules": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/safety_rule"
+          }
+        }
+      },
+      "required": [
+        "tasks",
+        "clinical_assessments",
+        "safety_and_adverse_event_rules"
+      ],
+      "additionalProperties": false
+    },
+    "treatment_recommendations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/treatment_recommendation"
+      }
+    },
+    "procedures_and_imaging": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/procedure"
+      }
+    },
+    "laboratories": {
+      "type": "object",
+      "properties": {
+        "section_instructions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "tests": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/laboratory_test"
+          }
+        },
+        "research_samples": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/research_sample"
+          }
+        }
+      },
+      "required": [
+        "section_instructions",
+        "tests",
+        "research_samples"
+      ],
+      "additionalProperties": false
+    },
+    "drug_administration": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/drug_administration"
+      }
+    },
+    "procedure_sequence": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/procedure_sequence_step"
+      }
+    },
+    "timed_procedure_grid": {
+      "type": "object",
+      "properties": {
+        "timepoint_column_label": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "procedure_columns": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/grid_column"
+          }
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/grid_row"
+          }
+        }
+      },
+      "required": [
+        "timepoint_column_label",
+        "procedure_columns",
+        "rows"
+      ],
+      "additionalProperties": false
+    },
+    "review_items": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/review_item"
+      }
+    }
+  },
+  "required": [
+    "institution",
+    "study",
+    "visit",
+    "patient",
+    "order_entries",
+    "administrative",
+    "treatment_recommendations",
+    "procedures_and_imaging",
+    "laboratories",
+    "drug_administration",
+    "procedure_sequence",
+    "timed_procedure_grid",
+    "review_items"
+  ],
+  "additionalProperties": false,
+  "description": "Generic blank physician-order data model derived from the supplied three-page order. This validates shape only, not completeness or clinical validity. Null is an unfilled scalar; [] is an unfilled collection.",
+  "$defs": {
+    "source_reference": {
+      "type": "object",
+      "properties": {
+        "document_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "document_title": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "section": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "table": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "footnote": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "supporting_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "page": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "document_id",
+        "document_title",
+        "section",
+        "table",
+        "footnote",
+        "supporting_text",
+        "page"
+      ],
+      "additionalProperties": false,
+      "description": "References must be populated from the new study sources; old study references have been removed."
+    },
+    "timing": {
+      "type": "object",
+      "properties": {
+        "source_wording": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "anchor": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "relation": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "unit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "recurrence": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "visit_label": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "offset": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "window_before": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "window_after": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "duration": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "source_wording",
+        "anchor",
+        "relation",
+        "unit",
+        "recurrence",
+        "visit_label",
+        "offset",
+        "window_before",
+        "window_after",
+        "duration",
+        "conditions"
+      ],
+      "additionalProperties": false,
+      "description": "No default anchor, interval, recurrence or duration. Preserve source wording when not safely normalizable."
+    },
+    "condition": {
+      "type": "object",
+      "properties": {
+        "rule": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "population": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "inputs_needed": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "source_references": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source_reference"
+          }
+        }
+      },
+      "required": [
+        "rule",
+        "population",
+        "inputs_needed",
+        "source_references"
+      ],
+      "additionalProperties": false
+    },
+    "safety_action": {
+      "type": "object",
+      "properties": {
+        "trigger": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "action": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "timeframe": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "escalation_contact": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_references": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source_reference"
+          }
+        }
+      },
+      "required": [
+        "trigger",
+        "action",
+        "timeframe",
+        "escalation_contact",
+        "source_references"
+      ],
+      "additionalProperties": false
+    },
+    "requirement": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "order_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "requirement_strength": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "origin": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "population": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/condition"
+          }
+        },
+        "timing": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/timing"
+          }
+        },
+        "source_references": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source_reference"
+          }
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "order_text",
+        "requirement_strength",
+        "origin",
+        "population",
+        "conditions",
+        "timing",
+        "source_references",
+        "notes"
+      ],
+      "additionalProperties": false,
+      "description": "Repeatable clinical or administrative order line. Do not prefill with requirements from the reference study."
+    },
+    "administrative_item": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "order_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "requirement_strength": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "origin": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "population": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/condition"
+          }
+        },
+        "timing": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/timing"
+          }
+        },
+        "source_references": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source_reference"
+          }
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "display_as_checkbox": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "completed": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "responsible_party": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "system_or_vendor": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "order_text",
+        "requirement_strength",
+        "origin",
+        "population",
+        "conditions",
+        "timing",
+        "source_references",
+        "notes",
+        "display_as_checkbox",
+        "completed",
+        "responsible_party",
+        "system_or_vendor"
+      ],
+      "additionalProperties": false
+    },
+    "safety_rule": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "order_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "requirement_strength": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "origin": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "population": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/condition"
+          }
+        },
+        "timing": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/timing"
+          }
+        },
+        "source_references": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source_reference"
+          }
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "reporting_period": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "actions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/safety_action"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "order_text",
+        "requirement_strength",
+        "origin",
+        "population",
+        "conditions",
+        "timing",
+        "source_references",
+        "notes",
+        "reporting_period",
+        "actions"
+      ],
+      "additionalProperties": false
+    },
+    "treatment_recommendation": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "order_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "requirement_strength": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "origin": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "population": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/condition"
+          }
+        },
+        "timing": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/timing"
+          }
+        },
+        "source_references": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source_reference"
+          }
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "medication_or_intervention": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "authorization_task": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "completed": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "order_text",
+        "requirement_strength",
+        "origin",
+        "population",
+        "conditions",
+        "timing",
+        "source_references",
+        "notes",
+        "medication_or_intervention",
+        "authorization_task",
+        "completed"
+      ],
+      "additionalProperties": false
+    },
+    "procedure": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "order_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "requirement_strength": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "origin": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "population": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/condition"
+          }
+        },
+        "timing": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/timing"
+          }
+        },
+        "source_references": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source_reference"
+          }
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "modality": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "anatomical_site": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "performing_location": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "due_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "due_now": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "safety_actions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/safety_action"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "order_text",
+        "requirement_strength",
+        "origin",
+        "population",
+        "conditions",
+        "timing",
+        "source_references",
+        "notes",
+        "modality",
+        "anatomical_site",
+        "performing_location",
+        "due_date",
+        "due_now",
+        "safety_actions"
+      ],
+      "additionalProperties": false,
+      "description": "Procedure and imaging rows are repeatable; no fixed test or disease subgroup is inherited."
+    },
+    "analyte": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "specimen": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "units": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/condition"
+          }
+        },
+        "source_references": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source_reference"
+          }
+        }
+      },
+      "required": [
+        "name",
+        "specimen",
+        "units",
+        "conditions",
+        "source_references"
+      ],
+      "additionalProperties": false
+    },
+    "laboratory_test": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "order_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "requirement_strength": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "origin": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "population": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/condition"
+          }
+        },
+        "timing": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/timing"
+          }
+        },
+        "source_references": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source_reference"
+          }
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "local_panel_label": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "specimen": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "collection_location": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "analytes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/analyte"
+          }
+        },
+        "reuse_conditions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/condition"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "order_text",
+        "requirement_strength",
+        "origin",
+        "population",
+        "conditions",
+        "timing",
+        "source_references",
+        "notes",
+        "local_panel_label",
+        "specimen",
+        "collection_location",
+        "analytes",
+        "reuse_conditions"
+      ],
+      "additionalProperties": false
+    },
+    "research_sample": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "order_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "requirement_strength": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "origin": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "population": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/condition"
+          }
+        },
+        "timing": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/timing"
+          }
+        },
+        "source_references": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source_reference"
+          }
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "sample_type": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "kit_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "specimen": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "collection_handling": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "unscheduled_triggers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/condition"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "order_text",
+        "requirement_strength",
+        "origin",
+        "population",
+        "conditions",
+        "timing",
+        "source_references",
+        "notes",
+        "sample_type",
+        "kit_name",
+        "specimen",
+        "collection_handling",
+        "unscheduled_triggers"
+      ],
+      "additionalProperties": false
+    },
+    "guidance_reference": {
+      "type": "object",
+      "properties": {
+        "topic": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "instruction": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_references": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source_reference"
+          }
+        }
+      },
+      "required": [
+        "topic",
+        "instruction",
+        "source_references"
+      ],
+      "additionalProperties": false
+    },
+    "drug_administration": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "order_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "requirement_strength": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "origin": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "population": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/condition"
+          }
+        },
+        "timing": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/timing"
+          }
+        },
+        "source_references": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source_reference"
+          }
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "drug_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "route": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "administration_method": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "regimen": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "dose_basis": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "dose_units": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "preparation_instructions": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "assigned_dose": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "cycle_length": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "cycle_length_unit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "administration_days": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "weight_assessment": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/requirement"
+          }
+        },
+        "observation_requirements": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/requirement"
+          }
+        },
+        "dose_modification_and_safety_references": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/guidance_reference"
+          }
+        },
+        "actual_start": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "actual_end": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "order_text",
+        "requirement_strength",
+        "origin",
+        "population",
+        "conditions",
+        "timing",
+        "source_references",
+        "notes",
+        "drug_name",
+        "route",
+        "administration_method",
+        "regimen",
+        "dose_basis",
+        "dose_units",
+        "preparation_instructions",
+        "assigned_dose",
+        "cycle_length",
+        "cycle_length_unit",
+        "administration_days",
+        "weight_assessment",
+        "observation_requirements",
+        "dose_modification_and_safety_references",
+        "actual_start",
+        "actual_end"
+      ],
+      "additionalProperties": false,
+      "description": "One row per drug; no fixed drug, route, dosing basis, cycle length, duration or observation period."
+    },
+    "procedure_sequence_step": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "display_number": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "procedure_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "procedure_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "must_follow_procedure_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "must_precede_procedure_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "proximity_instruction": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/condition"
+          }
+        },
+        "safety_actions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/safety_action"
+          }
+        },
+        "source_references": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source_reference"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "display_number",
+        "procedure_id",
+        "procedure_name",
+        "must_follow_procedure_ids",
+        "must_precede_procedure_ids",
+        "proximity_instruction",
+        "conditions",
+        "safety_actions",
+        "source_references"
+      ],
+      "additionalProperties": false,
+      "description": "Sequence and proximity are supplied by each study. Display numbers alone must not create a clinical precedence rule."
+    },
+    "grid_column": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "procedure_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "procedure_name"
+      ],
+      "additionalProperties": false,
+      "description": "Create the procedure columns required by the new study; original procedure names are not defaults."
+    },
+    "grid_cell": {
+      "type": "object",
+      "properties": {
+        "procedure_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "applicable": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "instruction": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "completed": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "actual_time": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "result_or_note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "procedure_id",
+        "applicable",
+        "instruction",
+        "completed",
+        "actual_time",
+        "result_or_note"
+      ],
+      "additionalProperties": false,
+      "description": "Null applicability means unknown, not required or not applicable. Blank parsed cells do not encode positive applicability."
+    },
+    "grid_row": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "row_kind": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "label": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "drug_administration_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "actual_time": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "timing": {
+          "$ref": "#/$defs/timing"
+        },
+        "cells": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/grid_cell"
+          }
+        },
+        "source_references": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source_reference"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "row_kind",
+        "label",
+        "drug_administration_id",
+        "actual_time",
+        "timing",
+        "cells",
+        "source_references"
+      ],
+      "additionalProperties": false,
+      "description": "row_kind may describe a timepoint, administration_start, administration_end, or another sourced event. All rows are generated per study."
+    },
+    "order_entry": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "date_of_order": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "hour_of_order": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "nurse_signature": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "physician_signature": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "section_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "date_of_order",
+        "hour_of_order",
+        "nurse_signature",
+        "physician_signature",
+        "section_ids"
+      ],
+      "additionalProperties": false,
+      "description": "Reserved for authorized human/patient-visit workflow; never synthesize signatures."
+    },
+    "review_item": {
+      "type": "object",
+      "properties": {
+        "field_path": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "issue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "needed_information": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "field_path",
+        "issue",
+        "needed_information"
+      ],
+      "additionalProperties": false,
+      "description": "Optional implementation addition for missing information; not a printed section in the source order."
+    }
+  }
+}

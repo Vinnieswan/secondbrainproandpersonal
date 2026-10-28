@@ -1,0 +1,71 @@
+[
+  {
+    "company": "Kroll",
+    "domain": "kroll.com",
+    "vertical": "Risk & Financial Advisory / Investigations / eDiscovery / Valuation",
+    "headcount": "6,500+",
+    "buyer_type": "INTERNAL",
+    "fit": "HOT",
+    "fit_reason": "HOT: document AI on eDiscovery and contract review (DataminerAI, Relativity aiR for Review, Relativity Contracts) observed, high document volume observed (tens of millions of records in one matter, 15,000+ legacy contracts in another), compliance and regulatory stakes observed, and two dated AI-strategy events in the last 6 months (Economics and Decision Intelligence practice launch in January, Greenboard compliance partnership in March); nothing material missing.",
+    "overview": "Kroll (formerly Duff & Phelps) is a global risk and financial advisory firm, ~6,500 experts across 30+ countries, spanning valuation, transaction advisory, cyber risk, eDiscovery, investigations, and compliance.",
+    "documents": "legacy paper contracts, forensic records and internal communications collected in investigations, financial statements, CIMs and deal documents, litigation productions and ESI, background screening and due diligence reports, KYC/AML files",
+    "edge_cases": "scanned legacy contracts that predate digital originals, multi-format forensic collections pulled from many source systems, multilingual documents given 30+ country footprint, financial statements and CIMs with nested footnoted tables",
+    "volume": "tens of millions of internal records and communications forensically collected and reviewed in a single regulatory matter; 15,000+ legacy contracts reviewed in one Relativity Contracts engagement (both cited on kroll.com)",
+    "ai_use_case": "DataminerAI (LLM-based sensitive-data mining, built with Dauntless Discovery), Relativity aiR for Review and Relativity Contracts (AI-assisted document and contract review), a Databricks-based Enterprise Data Group, and a new Economics and Decision Intelligence practice combining data science and AI for advisory work",
+    "current_approach": "RelativityOne ecosystem (aiR for Review, Relativity Contracts with custom AI prompts) for eDiscovery and contract review, layered on top of whatever ingestion pipeline gets source documents into Relativity; DataminerAI for sensitive-data classification; Databricks for enterprise data. The AI review layer is well invested; the OCR/ingestion layer under it (scanned legacy paper, messy forensic collections) is not described anywhere as a distinct, hardened capability.",
+    "consequences": "in litigation and regulatory productions, bad ingestion text quietly increases privilege-review risk and missed responsive documents; in valuation and transaction advisory work, a misread figure in a financial statement or CIM flows into a valuation opinion Kroll puts its name behind, which is the trust the firm is hired for",
+    "top_signals": [
+      "ai_ml_on_documents: DataminerAI and Relativity aiR for Review / Relativity Contracts (observed, kroll.com/en/about-us/news/kroll-launches-ai-powered-document-review-fixed-fee-cost and kroll.com/en/publications/cyber/case-studies/accelerating-contract-review-from-months-to-weeks)",
+      "complex_documents: 15,000+ legacy contracts and tens of millions of forensic records/communications (observed, same sources)",
+      "high_document_volume: tens of millions of records in one matter (observed)",
+      "ai_ml_usage_general: dedicated AI/data science hiring including a Director of AI Strategy and Data Scientist roles on an Enterprise Data Group, plus a Databricks case study (observed, careers.kroll.com and databricks.com/customers/kroll)",
+      "compliance_audit: regulatory submissions, AML/KYC, litigation and investigations work across 30+ countries (observed)",
+      "accuracy_requirements: valuation opinions and regulatory submissions carry material financial/legal consequence (observed/inferred)"
+    ],
+    "situational_events": [
+      "2026-01-29: launched Kroll Economics and Decision Intelligence practices, combining financial expertise with data science and AI (kroll.com/en/newsroom/kroll-launches-new-practices-leveraging-technology-and-ai)",
+      "2026-03-25: Kroll and Greenboard launch a partnership for a unified AI-driven compliance platform for financial institutions (prnewswire.com)"
+    ],
+    "biggest_pain": "the AI review layer Kroll has invested in (Relativity aiR, Relativity Contracts, DataminerAI) sits on top of whatever ingestion pipeline feeds it, and the ingestion layer itself, scanned legacy contracts, messy multi-source forensic collections, financial statements with nested tables, is the accuracy ceiling nobody has publicly hardened",
+    "where_it_breaks": "contract review and financial due diligence engagements where source documents are scanned paper contracts, forensic records pulled from dozens of disparate systems, or CIMs and financial statements with nested footnoted tables; garbage text in means the AI review layer is coding against noise",
+    "consequence_if_unfixed": "a wrong clause slipping through a production risks privilege exposure and regulatory findings; a misread figure in a financial statement or CIM lands in a valuation opinion, which is Kroll's core credibility with clients and regulators",
+    "why_reducto": "Reducto's layout-aware Agentic OCR is built for exactly the tail Relativity's AI-review layer assumes is already clean text, scanned legacy contracts, multi-column filings, nested-table financials, at RD-TableBench-leading accuracy (90.2% vs. Azure Document Intelligence 82.7%, AWS Textract 80.9%, Google Document AI 64.6%), with sentence-level citations for the defensibility litigation and regulatory work demands. Positioned as the ingestion layer under Relativity and DataminerAI, not a replacement for either.",
+    "recommended_angle": "lead with the doer, an engineer or data scientist on the Enterprise Data Group or eDiscovery technology team who owns ingestion, over email, hooked on the 15,000-legacy-contracts case study and what happens to the ones that don't scan cleanly; a leader opener works too given the January AI-practice launch and the new Director of AI Strategy role",
+    "use_cases": [
+      "Accurately extract data from legacy contracts and forensic records.",
+      "Feed Relativity aiR and DataminerAI clean text, not raw OCR.",
+      "Parse CIMs and financial statements with nested footnoted tables."
+    ],
+    "use_case_why": [
+      "parsing quality gates every downstream AI review decision",
+      "their AI review layer is only as good as the ingestion beneath it",
+      "a misread figure flows straight into a valuation opinion"
+    ],
+    "leader_opener": "When aiR for Review flags something wrong, how often does it trace back to a scanned contract that didn't OCR cleanly? Asking because that tends to be the quiet ceiling under any AI review layer.",
+    "doer_opener": "How much of your week goes to legacy contracts and forensic files that don't scan cleanly? Asking because that tail tends to eat more review time than the aiR layer on top ever shows.",
+    "trigger_event": "You launched the Economics and Decision Intelligence practice in January and the Greenboard compliance partnership in March, both leaning on AI and data. As that AI footprint grows, how is the ingestion layer underneath holding up on the messiest source documents?",
+    "peer_proof": "Teams doing similar scanned and multilingual document work, like August in legal AI, hit the same wall on the last 10 to 15 percent of hard documents before solving it at the parsing layer.",
+    "insight_line": "An AI review layer is only as trustworthy as the OCR underneath it, and most teams have invested in the top of that stack, not the bottom.",
+    "value_hypothesis": "If aiR for Review and DataminerAI are trusted, the parsing layer under them is your real accuracy ceiling.",
+    "subject_lines": [
+      "the legacy contracts aiR doesn't see cleanly",
+      "ingestion under Relativity",
+      "nested tables in the CIMs"
+    ],
+    "linkedin_example": "Hi {first}, nice to connect. Saw the Relativity Contracts case study, 15,000 legacy contracts in weeks. Curious how the ones that don't scan cleanly get handled underneath aiR. Open to comparing notes on the parsing layer under it?",
+    "email_example": "Subject: the legacy contracts aiR doesn't see cleanly\n\nHi {first},\n\nHow much of the team's time goes to the legacy contracts and forensic records that don't scan cleanly before they ever reach aiR for Review? Asking because that tail tends to eat more time than the volume suggests, and it's usually where a wrong clause or figure sneaks into a production or a valuation file.\n\nMost parsing setups handle the clean majority and plateau on the rest. We took a different approach, layout-aware models plus vision-language review, that holds accuracy on exactly those hard documents.\n\nWorth a short walkthrough with the engineer behind it, or a test on a few of your trickiest contracts? Not a pitch, and you'd keep the comparison either way.",
+    "sources": [
+      "https://www.kroll.com/en",
+      "https://www.kroll.com/en/about-us/news/kroll-launches-ai-powered-document-review-fixed-fee-cost",
+      "https://www.kroll.com/en/publications/cyber/case-studies/accelerating-contract-review-from-months-to-weeks",
+      "https://www.kroll.com/en/newsroom/kroll-launches-new-practices-leveraging-technology-and-ai",
+      "https://www.prnewswire.com/news-releases/kroll-and-greenboard-launch-partnership-to-deliver-unified-compliance-platform-for-financial-institutions-302724316.html",
+      "https://www.databricks.com/customers/kroll",
+      "https://careers.kroll.com/en/job/india/data-scientist/21014104",
+      "https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21013813",
+      "https://www.kroll.com/en/services/valuation-services",
+      "https://www.kroll.com/en/services/transaction-advisory-services/financial-due-diligence",
+      "https://www.kroll.com/en/services/background-screening-market-intelligence-investigative-due-diligence/investigative-due-diligence"
+    ]
+  }
+]
