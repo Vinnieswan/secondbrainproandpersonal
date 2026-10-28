@@ -62,8 +62,16 @@ def main():
     git('merge','--abort',check=False)
     raise RuntimeError('Concurrent changes conflict. Local commits are preserved; no push attempted. Review account changes before merging.')
   head=git('rev-parse','HEAD').stdout.strip()
-  pushed=git('push','-u','origin','main',check=False)
-  if pushed.returncode:raise RuntimeError('Push failed; local commit '+head+' is preserved. '+pushed.stderr.strip())
+  for attempt in range(3):
+   pushed=git('push','-u','origin','main',check=False)
+   if not pushed.returncode:break
+   if attempt==2:raise RuntimeError('Push failed; local commit '+head+' is preserved. '+pushed.stderr.strip())
+   git('fetch','origin','main')
+   merged=git('merge','--no-edit','origin/main',check=False)
+   if merged.returncode:
+    git('merge','--abort',check=False)
+    raise RuntimeError('Concurrent changes conflict. Local commits are preserved; no further push attempted.')
+   head=git('rev-parse','HEAD').stdout.strip()
   actual=git('ls-remote','origin','refs/heads/main').stdout.split()[0]
   if actual!=head:raise RuntimeError('Remote head changed during verification; reread shared state before reporting success')
   result={'status':'synced','commit':head,'changed_files':len(changes),'verified_at':datetime.datetime.now(datetime.timezone.utc).isoformat()}
