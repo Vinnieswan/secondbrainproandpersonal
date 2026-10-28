@@ -1,0 +1,16 @@
+Assuming the same 12 opportunities. Blank cells mean the available evidence doesn’t establish a clear reason to act now.
+
+| Opportunity | What is the problem we are solving? | Why solve this problem now? |
+|---|---|---|
+| **Hexaware Land** | Automate document extraction and business-rule checks for mortgage underwriting, with a potential second use case powering Hexaware’s client-facing DocAI offering. | |
+| **Ascent Funding Land** | Reduce manual extraction and review of transcripts, income, and identity documents used in student-loan underwriting. Transcripts are the initial focus because of their variability. | |
+| **zeomega.com** | Turn incoming clinical documents into structured, FHIR-compatible data with traceable source citations, reducing manual processing and making information searchable. | |
+| **Revantage** | Improve utility-bill extraction accuracy for real-estate portfolio reporting in Databricks. Their existing process produces errors that require additional review and processing. | |
+| **WPP Land** | Extract invoice data accurately across languages and markets without lengthy market-specific model training. Existing Azure Document Intelligence performance starts around 40% accuracy in new markets. | WPP is re-platforming document processing ahead of expansion into approximately 10 additional markets. It targeted completing the evaluation before November 26. |
+| **ARAG Canada Land** | Reconcile broker bordereaux, policy records, payments, and bank deposits into a reliable report for finance. Approximately 30% of records require manual review today. | |
+| **DHL + Land** | Split mixed delivery-document scans, extract line items across varied formats and handwritten annotations, and match the results against warehouse-management records. | DHL is preparing for its 2027 transport-automation initiative. The immediate need is to validate the approach and clear compliance requirements; a firm purchase deadline is unconfirmed. |
+| **hmhn.org — Hackensack Meridian Health** | Convert lengthy oncology protocols and pharmacy manuals into nursing orders, reducing the reported 3–4 hours of manual work per protocol and rework when amendments arrive. | |
+| **Servus Credit Union Land** | Extract and standardize credit-risk information from 50,000–75,000 unstructured files so reliable client financial data can feed capital models. | Servus has a July 31, 2027 operational-readiness target ahead of a November 1, 2027 regulatory deadline. Legal review, evaluation, and implementation need to fit before those milestones. |
+| **spinsci.com** | Automate extraction from handwritten referral faxes into structured data for Epic. Existing handwriting processing reportedly fails almost entirely, leaving hospital staff to process referrals manually. | |
+| **TPG Land** | Identify and automate costly document workflows at portfolio companies—initial candidates include difficult utility bills at Conservice and financial-document onboarding at Creative Planning. A single buying use case remains unconfirmed. | |
+| **Wiley Online Library** | Reliably parse equations and complex scientific content that Wiley’s internal pipeline cannot handle, increasing the usable content available to its AI licensing and search products. | |

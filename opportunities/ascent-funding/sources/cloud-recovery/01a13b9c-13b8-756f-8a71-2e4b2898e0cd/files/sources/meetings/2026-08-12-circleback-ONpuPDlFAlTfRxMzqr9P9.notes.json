@@ -1,0 +1,78 @@
+{
+  "provenance": {
+    "provider": "Circleback",
+    "source_id": "ONpuPDlFAlTfRxMzqr9P9",
+    "original_path": null,
+    "original_location": "readmeetings",
+    "event_time": "2026-08-12T17:01:30.233Z",
+    "retrieved_at": "2026-10-28T15:10:39Z",
+    "coverage": "Full returned meeting notes and metadata, not a verbatim transcript; signed recording and meeting-access URLs excluded. Action-item statuses are provider snapshots and can be stale."
+  },
+  "meeting": {
+    "id": "ONpuPDlFAlTfRxMzqr9P9",
+    "name": "Chat with Reducto (ggalley@ascentfunding.com)",
+    "createdAt": "2026-08-12T17:01:30.233Z",
+    "duration": 1978.68,
+    "notes": "#### Overview\n* Ascent's underwriters manually review the majority of loan docs — the goal is to automate extraction and reduce or eliminate that manual review\n* Reducto demoed parse, extract, and Atlas workflows against driver's licenses, pay stubs, and transcripts; Ascent is interested in the API-first path given their complex, bank-partner-specific loan origination logic\n* Volume is roughly **40,000–50,000** docs/year; Chris wants to parse and extract ~**30,000** and parse-only the remaining ~**20,000**\n* Rough pricing landed around **$25,000** platform fee/year plus per-credit usage — Landon estimated just under **$30,000** total annually at ~**40,000** docs\n* Vinnie committed to sending a deck by end of day **August 12th**; Ascent will circle back on sharing sample hard docs for a tailored follow-up demo\n\n#### Ascent's current doc review process\n* Underwriters manually review the vast majority of incoming loan docs — only ~**15–20%** of applicants don't require doc collection\n* The three main doc buckets are basic income docs (W-2s, bank statements — over half of volume), transcripts (a few thousand/year), and KYC docs (driver's licenses, passports)\n* Most income docs and all driver's licenses come in as photos or photos converted to PDFs, not clean scans\n* Chris thinks Ascent is only verifying a minimum threshold (e.g. borrower makes X) rather than capturing the full data available — employer name, actual income, and other fields aren't being pulled\n* Seasonal volume is heavily skewed — roughly **70%** of annual work happens in August\n\n#### Reducto parse & extract demo\n* Vinnie walked through Studio as a visual layer on top of the API endpoints, showing parse and extract pipelines for a driver's license, pay stub, and a Chinese academic transcript\n* Parse reads a document the way a human would — decomposing it into regions (title, key-value, table, figure) and routing each to a dedicated vision language model for that region type\n* Extract uses a schema on top of parse output to pull only the fields that matter; schemas can be built via JSON upload, natural language, or auto-inferred from the document\n* Tables are handled with a three-pass approach (rows, columns, merge cells) that keeps structure intact and outputs bounding boxes and confidence scores\n* Reducto supports **100+** languages — the Chinese transcript demo showed subject names and grades extracted correctly with confidence scores\n* Chris asked whether foreign-language docs could be flagged as such (e.g. \"this document contains non-English characters\") — Vinnie confirmed that's supported\n* Confidence scores can gate automation — Chris noted a threshold like **90%** to auto-approve and flag below that for human review is exactly the kind of logic they'd want\n\n#### Document integrity and fraud signals\n* Ascent's underwriting team has manual rules around doc integrity — checking fonts on social security cards, flagging \"picture of a picture\" submissions — which Chris thinks may be excessive but acknowledges they have low fraud as a result\n* Landon raised whether Reducto can surface metadata about what surrounds a document image — whether it's a screenshot vs. a photo, whether a hand or table is visible in the background — as a fraud signal\n* Garrett explained the rationale: AI-generated or synthetic IDs typically appear as a clean image with no background, whereas a real photo usually has a surface or hand visible\n* Vinnie said he'd follow up on this — he thinks it's doable but wants to confirm the right config rather than commit on the spot\n\n#### API vs. end-to-end workflow\n* Garrett's preference is to start with the API endpoints rather than Atlas, because Ascent's loan origination logic is complex — routing rules vary by bank partner and tasks are dynamically generated based on where a loan is headed\n* Vinnie confirmed the API and Atlas are closely related and both paths are available\n\n#### Atlas workflow demo\n* Vinnie demoed Atlas using a financial statement spreading workflow — source docs feed into an extract step, ratios are calculated, and an if/else routing rule sends flagged cases for human review (e.g. revenue below **60%** of operating income, or missing key fields)\n* Output is a populated spreadsheet with one row per borrower/entity, showing extracted financials with confidence indicators and citations back to the source doc\n* Garrett asked whether the workflow is triggered via API — Vinnie confirmed docs can be fed in via file upload, Google Drive, S3/webhook, or email\n* Customers who don't need the spreadsheet view can receive output via webhook directly to their database or dashboard\n\n#### Pricing\n* Reducto is usage-based, priced per credit: parse = **1** credit, extract = **2** credits, each credit = **$0.0175**\n* At Ascent's estimated volume — **30,000** docs parsed and extracted (**3** credits each = **90,000** credits) plus **20,000** parse-only (**1** credit each = **20,000** credits) — total credits would be ~**110,000**\n* Zero data retention (required given Ascent's business) qualifies for the Growth plan, which carries a **$25,000** annual platform fee\n* Landon estimated total annual cost at just under **$30,000** based on ~**40,000** docs at **80,000** credits plus the platform fee\n\n#### Next steps\n* Vinnie committed to sending a deck to Garrett and Chris by end of day **August 12th** so Chris can pass it to the analyst building the business case\n* Ascent will circle back on providing sample difficult docs for Reducto to build pipelines against and demo results\n* Vinnie offered to give Ascent access to run those pipelines internally once they're ready\n* Vinnie will follow up separately on the document background/metadata question for fraud detection",
+    "attendees": [
+      {
+        "name": "Vinnie Vaswani",
+        "email": "vinnie@reducto.ai"
+      },
+      {
+        "name": "Garrett Galley",
+        "email": "ggalley@ascentfunding.com"
+      },
+      {
+        "name": "Landon Anderton",
+        "email": "landerton@ascentfunding.com"
+      },
+      {
+        "name": "Reducto",
+        "email": null
+      },
+      {
+        "name": "Chris Boynton",
+        "email": null
+      }
+    ],
+    "actionItems": [
+      {
+        "id": 24287318,
+        "title": "Send Reducto deck to Garrett",
+        "description": "Garrett requested a deck to pass to an analyst building the business case.",
+        "assignee": {
+          "name": "Vinnie Vaswani",
+          "email": "vinnie@reducto.ai"
+        },
+        "status": "PENDING"
+      },
+      {
+        "id": 24287319,
+        "title": "Follow up on document background/metadata detection for fraud use case",
+        "description": "Landon and Garrett asked about detecting document context/background metadata (e.g., screenshot vs. photo, what's in the background) for fraud detection purposes — Vinnie said he'd look into what configs are needed.",
+        "assignee": {
+          "name": "Vinnie Vaswani",
+          "email": "vinnie@reducto.ai"
+        },
+        "status": "PENDING"
+      },
+      {
+        "id": 24287320,
+        "title": "Send sample difficult documents to Vinnie for a tailored demo",
+        "description": "Vinnie offered to build sample pipelines using Ascent's hard/edge-case documents and let them run internally. Garrett said they'd circle back on this.",
+        "assignee": {
+          "name": "Garrett Galley",
+          "email": "ggalley@ascentfunding.com"
+        },
+        "status": "PENDING"
+      }
+    ],
+    "insights": {},
+    "tags": [
+      "Customer Success"
+    ],
+    "url": "https://meet.google.com/sro-dzzf-tij",
+    "icalUid": "91t590pu1abdsas4viqsd4nd2g@google.com"
+  }
+}
