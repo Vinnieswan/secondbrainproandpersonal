@@ -24,6 +24,12 @@ When full chat history is available through the app's read-thread tool, export i
 
 Put deliverables in the account folder, not only in a chat's temporary directory. Store email evidence under `sources/email/`, meeting transcripts under `transcripts/meetings/`, and source registries in `sources/`. A summary never replaces the original evidence. Keep unsupported assertions and stale facts explicitly identified.
 
+## Gong transcript collection
+
+The user requested a full historical Gong transcript backfill for every opportunity on October 28, 2026, and ongoing collection of new calls. Use the CTO's `gong_reducto_mcp` connection at `https://calls.reducto.ai/mcp` when its tools are available. Read `migration/GONG-TRANSCRIPTS.md` and `migration/gong-sync-status.json` for the workflow, coverage and pending work. This is authorized read-only source access and private repository persistence; it does not authorize changes to Gong or sending messages.
+
+Save full available text transcripts and provenance in each verified account's `transcripts/meetings/gong/`, then link the call index from INDEX.md and reconcile dated findings into CURRENT.md. Text belongs in this private GitHub repository. Do not fetch recording media merely to archive transcripts. Do not label the ordinary Gong plugin's synthesized answers as full transcripts, assume historical snippets are complete, or claim all calls were imported without exhausting the source's accessible pagination. Keep unavailable calls and ambiguous account matches explicit. An unavailable MCP connection must remain pending, not be reported as a successful import.
+
 ## Sync and verify
 
 On the user's Mac, run `python3 scripts/workspace_sync.py --message "Update <account>: <result>"` from the repository root after saving. It checks privacy, fetches, stages changed workspace files, commits, merges the shared branch without discarding either side, pushes and verifies the remote head. Report the returned commit ID only after verification succeeds. If authentication, network, file size or conflicts prevent syncing, state that the files are saved locally and name the blocker.
