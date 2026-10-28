@@ -1,6 +1,6 @@
 # Hackensack Meridian Health source register
 
-Checked October 28, 2026 during the morning refresh, America/New_York. IDs enable precise future refreshes. Source links do not imply public sharing. The brief uses S1–S23 references below.
+Checked October 28, 2026 during the afternoon refresh, America/New_York. IDs enable precise future refreshes. Source links do not imply public sharing. The brief uses S1–S24 references below.
 
 Subsequent October 6 meeting-preparation checks and direct-transcript evidence are recorded in S16 below.
 
@@ -399,3 +399,17 @@ The $117,000 projection is an internal estimate of unknown basis/denominator, co
 ### S23 afternoon update — Product FDE assigned in tracker
 
 The October 26 afternoon direct page read returns Product FDE `user://2c3d872b-594c-811a-82d6-0002ca429322`, absent from the morning response. Exact Notion user lookup returns Alina Kim, `alina@reducto.ai`. Page last edited `2026-10-26T18:20:47.319Z` (14:20:47 EDT); all other properties match the morning read. Native verification remains unverified and narrative body empty. This supersedes the earlier lack of a named FDE in reviewed evidence, establishing an internal tracker assignment only. No capacity, start date, agreed deliverable or completed work is documented. The unchanged $117,000 projection remains unreconciled with the $50,000 forecast.
+
+
+## October 28 afternoon Eastern — coverage and persistence
+
+- Window: October 21–28, with Gmail/Slack after October 20 boundary; weekly September 26–October 26 scan remains the latest weekly backfill. Primary Calendar scanned through December 27 (December 28 midnight Eastern exclusive), eight aliases, no matches/pagination. S5 re-read with same October 6 timing and accepted RSVPs; not attendance evidence.
+- Gmail search returned three known October 23/26 messages, no next page. Five active threads re-read, same 15 message IDs and 6/2/4/2/1 counts. Original text/plain bodies plus selected headers saved under sources/email; no attachments exported and meeting-access credentials redacted. No new customer reply or input receipt.
+- Granola query found no new or later-edited account notes; S2/S19 get-meetings retains October 16 update times. Circleback hmhn.org searches empty across all three connected links, with S2/S19 notes/actions re-read on the original link; missing inputs remain pending.
+- Eight public Slack alias searches completed, returning one deduplicated new bot report (S24); its full thread read has three replies, exhausted. Known SE/Atlas/template threads unchanged at 12/9/12 replies, with latest timestamps 1789758176.194569 / 1791230234.981459 / 1791222949.727609. No errors this refresh.
+- Ordinary Gong request `613klvqmxoyu5r3bvy3`: zero calls/zero emails, NO_ACTIVITY_FOUND for October 21–28. Successful query, indexed coverage only. CTO gong_reducto_mcp SQL queried verified account `001fn00000ee0L6AAI`, spelling/title matches and hmhn.org/Lane participant matches without a date restriction; two rows, truncated=false: `3371443049402793811`, `824481690409894375`. These are already preserved full available transcripts, not two newly discovered meetings. [Archive index](transcripts/meetings/gong/INDEX.md). Historical upstream completeness is not proved by this query.
+- S23 direct read unchanged: last edit 2026-10-26T18:20:47.319Z, Alina Kim assignment, $117,000 internal estimate, no new scope/start/delivery or estimate reconciliation.
+
+### S24 — October 28 inbound retrospective
+
+[Source excerpt and provenance](sources/2026-10-28-inbound-retrospective.md). Public Slack C0B6AQH4BG9, parent `1793205242.215879`, bot reply `1793205335.211229` at 12:35:35 EDT. Historical September 7 lead-list entry for Lane Glenn/hmhn.org; not a new customer contact or replacement meeting. CSV not downloaded. Bot role label does not supersede verified signature.

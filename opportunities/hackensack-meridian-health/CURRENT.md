@@ -1,6 +1,14 @@
 # Hackensack Meridian Health — workspace context
 
-This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
+Refreshed October 28, 2026, afternoon Eastern. This private repository is the canonical home; [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) retains the detailed evidence and qualifications.
+
+HMH remains in evaluation without a verified funded purchase, agreed pilot or production-ready workflow. The latest substantive customer email is September 23; October 6 was a Lane no-show. Seller follow-ups on October 13 and 19 have no newly observed reply. No replacement meeting was found through December 27 on the primary calendar.
+
+Alina Kim is assigned as Product FDE in the internal Atlas tracker, without a confirmed start, capacity or delivered scope. Its $117,000 projection remains unreconciled with the October 23 seller forecast of $50,000 in Q1 2027. Neither establishes customer budget or agreement.
+
+Open next steps: re-engage Lane and confirm current priority; obtain the authoritative blank order template, paired amendment examples, volumes and budget cutoff; align the output with Lane before involving Mike; confirm FDE scope and measurable acceptance criteria. Human review and provider sign-off remain required. The illustrative 3–4 hours has no validated daily/per-protocol denominator. S17/S18 formatting, citation, review and unrun-change limitations remain open.
+
+Today's new Slack mention is an internal retrospective of a September 7 inbound lead, not new customer activity ([S24](sources/2026-10-28-inbound-retrospective.md)). The custom Gong archive returned only the same two already preserved call IDs; its accessible account query is exhausted, but source ingestion completeness remains unverified. [Original email evidence](sources/email/) now preserves the five active threads (15 messages), with meeting access credentials redacted.
 
 | File | Purpose |
 | --- | --- |
@@ -28,7 +36,7 @@ Preserved 2 verified matching call transcripts, dated 2026-09-17 through 2026-10
 
 Latest source: [Reducto <> Hackensack Meridian Health | Nursing Order Workflow Review](transcripts/meetings/gong/824481690409894375.md), provider date 2026-10-06T13:01:45-07:00.
 
-Gong-generated historical summary: Vinnie and Josh from Reducto discussed Vinnie's strategy for engaging Mike, a key nurse influencer, by focusing on workflow efficiency and pain points to secure her presentation of a new protocol. Vinnie also updated Josh on the Intrigue deal, expressing confidence in closing it within the next week despite recent issues, and briefly mentioned a no-show for a meeting.
+Reconciled against full source text: September 17 is the substantive customer review. October 6 is Vinnie/Josh preparation and Lane's no-show; discussion of Intrigue concerns another account and is excluded from HMH deal conclusions. Generated pronouns, speaker attribution and later ambient transcript fragments are unreliable; they do not establish customer attendance or acceptance.
 
 The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
 <!-- gong-archive:end -->
