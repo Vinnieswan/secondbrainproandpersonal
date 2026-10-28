@@ -1,0 +1,32 @@
+@@ -68,2 +68,25 @@
+         paragraph.add_run(original[match.end():])
++    outcomes = row.get("initiative_outcomes")
++    if outcomes:
++        doc.add_page_break()
++        doc.add_heading("Initiative-linked business and buyer outcomes", level=1)
++        doc.add_paragraph(outcomes["metric_policy"])
++        for case in outcomes["use_cases"]:
++            doc.add_heading(f'{case["id"]}: {case["name"]}', level=2)
++            for label, key in [
++                ("Initiative", "initiative"), ("Buyer route", "buyer"),
++                ("Workflow hypothesis", "hypothesis"), ("Atlas workflow", "workflow"),
++                ("Business outcome", "business_outcome"), ("Business metric", "business_metric"),
++                ("Business metric definition", "business_metric_definition"),
++                ("Buyer outcome", "buyer_outcome"), ("Buyer metric", "buyer_metric"),
++                ("Buyer metric definition", "buyer_metric_definition"),
++                ("Quality conditions", "quality_guardrails"), ("Reject when", "rejection"),
++            ]:
++                paragraph = doc.add_paragraph()
++                paragraph.add_run(label + ": ").bold = True
++                paragraph.add_run(case[key])
++        doc.add_paragraph(outcomes["production_status"])
++        markdown_path = run_dir / "source/Elevance Health - Reducto POV.md"
++        with markdown_path.open("a") as handle:
++            handle.write("\n\n" + (ACCOUNT / "initiative-linked-hypotheses.md").read_text())
+     doc.save(word_path)
+@@ -75,2 +98,5 @@
+         assert "63/75" in xml and "PHI" in xml and "Example messages" in xml
++        if outcomes:
++            assert "Initiative-linked business and buyer outcomes" in xml
++            assert "Fully loaded administrative cost" in xml
+     with (run_dir / "Elevance Health - Reducto POV.csv").open(newline="") as handle:

@@ -1,0 +1,178 @@
+    "Rank1 H1. https://files.providernews.anthem.com/7735/CO-BCBS-CM-005972-26-GRP1995_DISTRO-Med-Rcrds-High-Dllr-Clms_v2_FINAL.pdf ; https://www.elevancehealth.com/our-approach-to-health/care-provider-partnership/claims-efficiency-saving-time-and-effort\nCurrent queue, manual burden and owner unverified. Synthetic first; PHI gate https://reductoai.slack.com/archives/C09UM59D9DY/p1792605190792549\nConfigured checks are proposed; Atlas does not make clinical/payment decisions.",
+    "Rank2 H2. https://providers.anthem.com/california-provider/our-network/join ; https://advancinghealth.elevancehealth.com/our-experts\nCAQH and provider-data automation are incumbents. Authoritative credential verification and approval remain outside Atlas. Provider materials may contain sensitive identity/health data; not automatically PHI-free.",
+    "Rank3 H3. Existing AI sourceApril13 https://www.elevancehealth.com/our-approach-to-health/digitally-enabled-healthcare/how-ai-helps-fight-fraud-waste-and-abuse\nRequire an owner-confirmed remaining task and measured incremental value. Carelon PI is not assumed owner of the Health Benefits attachment queue; client data and deployment approval required."
+  ],
+  "contacts": [
+    {
+      "name_role": "Blake Main | Chief Claims Officer",
+      "linkedin": "",
+      "email": "",
+      "lob": "Health Benefits",
+      "use_case": "Claims attachment completeness and case reconciliation",
+      "why": "Executive route to the manager of one received-record exception queue.",
+      "atlas_owner": "Candidate",
+      "exec_tier": "Yes",
+      "comments": "Cold in reviewed records. Ask for the queue owner and one residual task; spend authority unconfirmed.",
+      "note": "Role verified company directory / claims article, read October 22: https://advancinghealth.elevancehealth.com/our-experts ; https://www.elevancehealth.com/our-approach-to-health/care-provider-partnership/claims-efficiency-saving-time-and-effort"
+    },
+    {
+      "name_role": "Juan Miraz | Claims Director II (reverify)",
+      "linkedin": "http://www.linkedin.com/in/albertomiraz",
+      "email": "juan.miraz@elevancehealth.com",
+      "lob": "Anthem claims; line/state unconfirmed",
+      "use_case": "Claims attachment completeness and case reconciliation",
+      "why": "Potential operating contact for attachment handling, if the current remit matches.",
+      "atlas_owner": "Candidate",
+      "exec_tier": "No",
+      "comments": "October 20 enrichment only; exact role/queue not confirmed. Verify identity and scope before personalization.",
+      "note": "https://docs.google.com/spreadsheets/d/1kxE_SScxysSaOSME7SpVv2rqdRHYbKSbdj4z4HczpeE/edit row111, October 20 enrichment; email verification is not current-role verification."
+    },
+    {
+      "name_role": "Marla Wilson | VP, Provider Data Solutions",
+      "linkedin": "http://www.linkedin.com/in/marlakwilson",
+      "email": "marla.wilson@elevancehealth.com",
+      "lob": "Provider Data Solutions",
+      "use_case": "Provider credentialing and enrollment discrepancies",
+      "why": "Leads provider-data work; strongest primary-verified operating target in our enriched list.",
+      "atlas_owner": "Candidate",
+    ],
+    "source_records": [
+      {
+        "purpose": "H1 document dependency",
+        "url": "https://files.providernews.anthem.com/7735/CO-BCBS-CM-005972-26-GRP1995_DISTRO-Med-Rcrds-High-Dllr-Clms_v2_FINAL.pdf",
+        "date": "Stated effective May 1, 2025; letter February 1, 2025; revised footer March 2026",
+        "scope": "Specified Colorado Commercial inpatient claims; no inferred nationwide scope or backlog"
+      },
+      {
+        "purpose": "H2 existing credentialing channel",
+        "url": "https://providers.anthem.com/california-provider/our-network/join",
+        "date": "Undated; accessed October 22, 2026",
+        "scope": "California provider enrollment/credentialing; does not prove an exception backlog"
+      },
+      {
+        "purpose": "H3 incumbent AI",
+        "url": "https://www.elevancehealth.com/our-approach-to-health/digitally-enabled-healthcare/how-ai-helps-fight-fraud-waste-and-abuse",
+        "date": "April 13, 2026",
+        "scope": "Existing Carelon AI capabilities; not an Atlas result"
+      },
+      {
+        "purpose": "Trigger and email evidence",
+        "url": "https://www.elevancehealth.com/newsroom/elevance-health-makes-clinical-review-faster-more-connected-with-health-os",
+        "date": "June 23, 2026",
+        "scope": "Connected clinical review and electronic authorization; does not establish universal document coverage"
+      },
+      {
+        "purpose": "Peer proof",
+        "url": "https://reducto.ai/blog/anterior-case-study",
+        "date": "June 5, 2025",
+        "scope": "Component/API healthcare evidence; not an Atlas reference or Elevance evaluation"
+      },
+      {
+        "purpose": "Atlas workflow capabilities",
+        "url": "https://app.notion.com/p/3ab4a78a1c87810db1a5ec9e98ad71a9",
+        "date": "Last edited September 6, 2026",
+        "scope": "Internal guide; proposed configuration still requires testing"
+      },
+      {
+        "purpose": "Atlas data-handling limitation",
+        "url": "https://reductoai.slack.com/archives/C09UM59D9DY/p1792605190792549",
+        "date": "October 21, 2026",
+        "scope": "Internal engineering list of unresolved PHI paths"
+      },
+      {
+        "purpose": "H2 explicit onboarding initiative",
+        "url": "https://www.elevancehealth.com/our-approach-to-health/care-provider-partnership/onboarding-that-works-at-the-speed-of-care",
+        "date": "Undated; January 2026 enrollment dashboard; full primary content inspected via search October 26, 2026; direct fetch timed out",
+        "scope": "Existing onboarding improvement; residual exception burden and Atlas benefit unverified"
+      }
+    ],
+    "assessment_baseline": "2026-10-22",
+    "refresh_scope": "October 26: initiative-linked workflow, business and buyer outcomes; provider-onboarding source added; Atlas PHI threads rechecked. Existing fit signals and relationship baseline are retained, not represented as new customer validation.",
+    "initiative_outcomes": {
+      "as_of": "2026-10-26",
+      "assessment_baseline": "2026-10-22",
+#!/usr/bin/env python3
+"""Render the maintained Elevance JSON with the original user-provided POV skill.
+
+The source skill renderer remains unchanged. This wrapper adds an internal-use
+header and clickable source URLs to its Word output, then checks export parity.
+Run from any directory: python3 elevance-health/scripts/render-pov.py
+"""
+import csv
+import json
+from pathlib import Path
+import re
+import subprocess
+import sys
+import zipfile
+
+from docx import Document
+from docx.oxml import OxmlElement
+from docx.oxml.ns import qn
+from docx.opc.constants import RELATIONSHIP_TYPE as RT
+from docx.shared import Pt
+
+ACCOUNT = Path(__file__).resolve().parents[1]
+PROJECT = ACCOUNT.parent
+SOURCE = ACCOUNT / "source/results.json"
+RENDERER = PROJECT / ".agents/skills/reducto-account-pov/scripts/render_outputs.py"
+
+
+def main():
+    data = json.loads(SOURCE.read_text())
+    assert len(data) == 1
+    row = data[0]
+    date = row["as_of"]
+    run_dir = ACCOUNT / "Reducto Account POVs" / f"Elevance Health ({date})"
+    subprocess.run([
+        sys.executable, str(RENDERER), str(SOURCE), "--label", "Elevance Health",
+        "--date", date, "--out-dir", str(run_dir),
+    ], check=True)
+
+    word_path = run_dir / "Elevance Health - Reducto POV.docx"
+    doc = Document(word_path)
+    header = doc.sections[0].header.paragraphs[0]
+    header.text = f"INTERNAL ACCOUNT RESEARCH | {date} | Atlas PHI eligibility unresolved"
+    for run in header.runs:
+        run.font.size = Pt(8)
+    # Keep sources clickable without changing the original source renderer.
+    for paragraph in doc.paragraphs:
+        if not re.match(r"S\d{2} \|", paragraph.text):
+            continue
+        original = paragraph.text
+        match = re.search(r"https://\S+", original)
+        if not match:
+            continue
+        paragraph.clear()
+        paragraph.add_run(original[:match.start()])
+        link = OxmlElement("w:hyperlink")
+        link.set(qn("r:id"), paragraph.part.relate_to(match.group(), RT.HYPERLINK, is_external=True))
+        run = OxmlElement("w:r")
+        props = OxmlElement("w:rPr")
+        color = OxmlElement("w:color")
+        color.set(qn("w:val"), "0563C1")
+        props.append(color)
+        run.append(props)
+        text = OxmlElement("w:t")
+        text.text = match.group()
+        run.append(text)
+        link.append(run)
+        paragraph._p.append(link)
+        paragraph.add_run(original[match.end():])
+    outcomes = row.get("initiative_outcomes")
+    if outcomes:
+        doc.add_page_break()
+        doc.add_heading("Initiative-linked business and buyer outcomes", level=1)
+        doc.add_paragraph(outcomes["metric_policy"])
+        doc.add_paragraph("Account hypothesis: " + outcomes["account_hypothesis"])
+        financial = outcomes.get("financial_translation")
+        if financial:
+            doc.add_paragraph("Financial metric: " + financial["metric"])
+            doc.add_paragraph("Illustrative sensitivity: " + financial["sensitivity"])
+            doc.add_paragraph("Formula: " + financial["formula"])
+            doc.add_paragraph(financial["conditions"])
+        for case in outcomes["use_cases"]:
+            doc.add_heading(f'{case["id"]}: {case["name"]}', level=2)
+            for label, key in [
+                ("Initiative", "initiative"), ("Buyer route", "buyer"),
+                ("Workflow hypothesis", "hypothesis"), ("Atlas workflow", "workflow"),

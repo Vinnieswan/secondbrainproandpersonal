@@ -1,0 +1,31 @@
+| Payment integrity | Claims analytics/edits → selected case → provider record request/receipt → clinical/coding/SIU reviewer → provider education, adjustment or recovery/dispute | Evidence-to-claim reconciliation and source tracing may remain even where summarization exists. Errors can cause false flags, inappropriate recovery and provider friction. | Compare records, itemized bills and case metadata for clerical consistency; generate source-linked evidence inventory; reviewer owns all clinical/coding/FWA decisions. Benchmark against existing AI. | Internal AI has equivalent quality/cost; required expertise exceeds extraction/review; target outcome is automated denial/fraud finding; no incremental benchmark advantage. |
+
+## Provisional hypothesis order for discovery
+
+These are workflow research priorities, not qualified opportunities. Final ranking depends on Atlas capabilities and internal relationship evidence.
+
+1. **Claims attachment / correspondence completeness in one health-plan queue.** Best combination of concrete documentary evidence and bounded administrative scope. Buying reason requires measured rework, preventable pend time, an owner with authority, and an approved Atlas route. Ask how many received packets require human reconciliation, what the portal already checks, and which downstream outcome matters.
+2. **Appeal packet preparation and routing under human supervision.** Multiple documented routes and rights make administrative precision valuable, but consequences of classification error raise the threshold. Ask for misroute/rework categories and authoritative rules, not total enterprise appeal volume.
+3. **Credentialing supplemental-document exceptions.** Potentially easier than clinical workflows, but CAQH is a strong incumbent and external dependencies may swamp value. Ask what staff actually read outside CAQH and why.
+4. **Payment-integrity evidence preparation for an uncovered record type.** High strategic relevance and visible sponsor roles; strong incumbent AI means weaker initial wedge. Ask for the unsupported document/problem segment and an agreed comparison against current tooling.
+5. **PA documentation exceptions outside mature electronic paths.** High business importance but least convincing broad entry point given Carelon and Health OS progress. Ask whether the current Q4 API rollout leaves a clearly owned administrative exception problem.
+
+Medical-record intake is a common step inside hypotheses 1, 4 and 5; treating it as an independent platform replacement would overstate the evidence.
+
+## Deployment and evaluation questions
+
+- Which legal entity and line of business controls the queue, and which entity would contract? Is Carelon a delegated operator, external-service seller, or neither for this workflow?
+- Is the proposed data permitted in Atlas specifically, including subprocessors, model processing, retention, training use and support access? Confirm BAA scope and security review rather than borrowing API certifications.
+- What source systems own case identity, receipt timestamp, permissions and retention? Are audit events, extraction provenance, reviewer edits and output versions available at the required granularity?
+- Which outbound formats and connections are actually supported by Atlas? Are Availity/Health OS/FHIR/X12 connections implemented, custom work, or absent? Who maintains mapping and retries?
+- How are wrong-member packets, mixed encounters, unreadable pages, missing attachments, conflicting identifiers and duplicate submissions held for human resolution?
+- Who approves routing rules, required-document checklists and updates? Can an administrative reviewer distinguish a present document from a clinically sufficient document without changing clinical policy?
+- What share of work is already handled by existing automation? Measure manual touches and handling time **within the proposed queue**, not across all claims or authorizations.
+- Compare field accuracy and case-match errors, missed required documents, review minutes, repeat requests, audit traceability, and end-to-end elapsed time. Use stratified hard cases and unseen documents. Agree acceptance thresholds with the owner before testing; none is invented here.
+- Stop if improved extraction does not improve the owner's business outcome, if reviewer burden rises, if current tools are equivalent, or if security/integration costs exceed a validated business case.
+
+## Evidence gaps and maintenance
+
+No public source establishes an Elevance backlog, attainable Atlas savings, available budget, current procurement sponsor, or Atlas integration. Provider instructions describe intended process, not observed staff behavior. Company AI outcomes are scoped self-reports and should be used as incumbent evidence. Undated web pages and legacy manuals need revalidation with the selected operational owner.
+
+On new evidence: preserve the source date and unit scope; update the affected hypothesis; record whether it increases or decreases fit; keep superseded claims in a dated change log rather than silently treating targets as completed deployments. The nearest temporal check is Carelon's Q4 2026 API target; the most consequential product check is Atlas's authorized handling of the proposed sensitive data.

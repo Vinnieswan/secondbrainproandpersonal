@@ -1,0 +1,20 @@
+@@ -98,2 +98,19 @@
+             handle.write("\n\n" + (ACCOUNT / "initiative-linked-hypotheses.md").read_text())
++    audit = row.get("stakeholder_audit")
++    if audit:
++        doc.add_page_break()
++        doc.add_heading("Contact verification and pursuit priorities", level=1)
++        doc.add_paragraph(audit["scope"])
++        doc.add_paragraph(audit["method"])
++        doc.add_paragraph(audit["conclusion"])
++        for person in audit["contacts"]:
++            doc.add_heading(person["name"] + ": " + person["decision"], level=2)
++            doc.add_paragraph(person["title"] + ". " + person["evidence"] + ".")
++            doc.add_paragraph(person["why"] + " " + person["comment"])
++        doc.add_heading("Additional research leads", level=2)
++        for person in audit["additional_candidates"]:
++            doc.add_paragraph(person["name"] + ": " + person["title"] + ". " + person["decision"] + ". Last title evidence: " + person["last_title_evidence"] + ".")
++        markdown_path = run_dir / "source/Elevance Health - Reducto POV.md"
++        with markdown_path.open("a") as handle:
++            handle.write("\n\n" + (ACCOUNT / "stakeholder-map.md").read_text())
+     doc.save(word_path)

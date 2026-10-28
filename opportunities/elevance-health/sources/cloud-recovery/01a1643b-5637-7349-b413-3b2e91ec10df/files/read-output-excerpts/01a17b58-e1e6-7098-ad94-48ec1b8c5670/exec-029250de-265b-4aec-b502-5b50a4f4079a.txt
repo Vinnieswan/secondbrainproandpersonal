@@ -1,0 +1,118 @@
+#!/usr/bin/env python3
+"""Render the maintained Elevance JSON with the original user-provided POV skill.
+
+The source skill renderer remains unchanged. This wrapper adds an internal-use
+header and clickable source URLs to its Word output, then checks export parity.
+Run from any directory: python3 elevance-health/scripts/render-pov.py
+"""
+import csv
+import json
+from pathlib import Path
+import re
+import subprocess
+import sys
+import zipfile
+
+from docx import Document
+from docx.oxml import OxmlElement
+from docx.oxml.ns import qn
+from docx.opc.constants import RELATIONSHIP_TYPE as RT
+from docx.shared import Pt
+
+ACCOUNT = Path(__file__).resolve().parents[1]
+PROJECT = ACCOUNT.parent
+SOURCE = ACCOUNT / "source/results.json"
+RENDERER = PROJECT / ".agents/skills/reducto-account-pov/scripts/render_outputs.py"
+
+
+def main():
+    data = json.loads(SOURCE.read_text())
+    assert len(data) == 1
+    row = data[0]
+    date = row["as_of"]
+    run_dir = ACCOUNT / "Reducto Account POVs" / f"Elevance Health ({date})"
+    subprocess.run([
+        sys.executable, str(RENDERER), str(SOURCE), "--label", "Elevance Health",
+        "--date", date, "--out-dir", str(run_dir),
+    ], check=True)
+
+    word_path = run_dir / "Elevance Health - Reducto POV.docx"
+    doc = Document(word_path)
+    header = doc.sections[0].header.paragraphs[0]
+    header.text = f"INTERNAL ACCOUNT RESEARCH | {date} | Atlas PHI eligibility unresolved"
+    for run in header.runs:
+        run.font.size = Pt(8)
+    # Keep sources clickable without changing the original source renderer.
+    for paragraph in doc.paragraphs:
+        if not re.match(r"S\d{2} \|", paragraph.text):
+            continue
+        original = paragraph.text
+        match = re.search(r"https://\S+", original)
+        if not match:
+            continue
+        paragraph.clear()
+        paragraph.add_run(original[:match.start()])
+        link = OxmlElement("w:hyperlink")
+        link.set(qn("r:id"), paragraph.part.relate_to(match.group(), RT.HYPERLINK, is_external=True))
+        run = OxmlElement("w:r")
+        props = OxmlElement("w:rPr")
+        color = OxmlElement("w:color")
+        color.set(qn("w:val"), "0563C1")
+        props.append(color)
+        run.append(props)
+        text = OxmlElement("w:t")
+        text.text = match.group()
+        run.append(text)
+        link.append(run)
+        paragraph._p.append(link)
+        paragraph.add_run(original[match.end():])
+    doc.save(word_path)
+
+    # Validate content and the generated schema, not a simulation of layout.
+    with zipfile.ZipFile(word_path) as archive:
+        assert archive.testzip() is None
+        xml = archive.read("word/document.xml").decode()
+        assert "63/75" in xml and "PHI" in xml and "Example messages" in xml
+    with (run_dir / "Elevance Health - Reducto POV.csv").open(newline="") as handle:
+        csv_rows = list(csv.DictReader(handle))
+    assert len(csv_rows) == 1 and len(csv_rows[0]) == 27
+    assert csv_rows[0]["fit"] == row["fit"]
+    assert csv_rows[0]["fit_reason"] == row["fit_reason"]
+    assert json.loads((run_dir / "source/results.json").read_text()) == data
+    for value in row["use_cases"]:
+        assert len(value.split()) <= 12
+    for key in ("leader_opener", "doer_opener"):
+        assert len(row[key].split()) <= 35 and "Asking because" in row[key]
+    assert len(row["linkedin_example"]) <= 300
+    assert len(row["email_example"].split()) <= 120
+    print("Verified: 27-column CSV, complete DOCX package, source parity and snippet limits.")
+
+
+if __name__ == "__main__":
+    main()
+FIELDS: ['company', 'domain', 'vertical', 'headcount', 'classification', 'buyer_type', 'data_quality', 'as_of', 'fit', 'fit_score', 'substance_band', 'timing_band', 'timing_event_count', 'fit_reason', 'overview', 'documents', 'edge_cases', 'volume', 'ai_use_case', 'current_approach', 'consequences', 'top_signals', 'situational_events', 'biggest_pain', 'where_it_breaks', 'consequence_if_unfixed', 'why_reducto', 'recommended_angle', 'atlas_production_status', 'primary_hypothesis', 'ranked_hypotheses', 'qualification_criteria', 'sources', 'use_cases', 'use_case_why', 'leader_opener', 'doer_opener', 'trigger_event', 'peer_proof', 'insight_line', 'value_hypothesis', 'subject_lines', 'linkedin_example', 'email_example', 'example_label', 'application_notes', 'source_records']
+AS OF: 2026-10-22
+SOURCES: S01 | Elevance 2025 Form 10-K, year ended December 31, 2025, published 2026; pp9-10 business map, p19 HIPAA, p20 workforce. https://s202.q4cdn.com/665319960/files/doc_financials/2026/ELEVANCE-HEALTH-INC-_10K_BOOKMARK_2026_VFINAL.pdf
+S02 | Elevance Health OS/Epic clinical-review update, June 23, 2026; figures scoped to stated participants and January-April period. https://www.elevancehealth.com/newsroom/elevance-health-makes-clinical-review-faster-more-connected-with-health-os
+S03 | Elevance, How AI Helps Fight Fraud, Waste and Abuse, April 13, 2026; incumbent AI and one audit-program denominator. https://www.elevancehealth.com/our-approach-to-health/digitally-enabled-healthcare/how-ai-helps-fight-fraud-waste-and-abuse
+S04 | Anthem Colorado Commercial record requirement, stated effective May 1, 2025; letter February 1, 2025 and footer March 2026. Defined inpatient claims, not national scope. https://files.providernews.anthem.com/7735/CO-BCBS-CM-005972-26-GRP1995_DISTRO-Med-Rcrds-High-Dllr-Clms_v2_FINAL.pdf
+S05 | Availity Claim Attachment API, updated October 31, 2025. Transport and matching do not establish Atlas integration. https://developer.availity.com/blog/2025/2/28/claim-attachment-api
+S06 | Anthem California Join Our Network, undated, accessed October 22, 2026. CAQH and credentialing workflow. https://providers.anthem.com/california-provider/our-network/join
+S07 | Elevance Claims Efficiency, undated, citing 2025 analyses; accessed October 22, 2026. Existing claims/provider-data automation. https://www.elevancehealth.com/our-approach-to-health/care-provider-partnership/claims-efficiency-saving-time-and-effort
+S08 | Elevance Q3 results, October 21, 2026. https://www.elevancehealth.com/newsroom/elv-quarterly-earnings-q3-2026
+S09 | Jeff Park appointment, announced October 21, effective December 1, 2026. https://www.elevancehealth.com/newsroom/elevance-health-names-jeff-park-president-of-carelon
+S10 | CMS claims attachment final-rule fact sheet, March 20, 2026; compliance May 26, 2028; distinct from PA. https://www.cms.gov/newsroom/fact-sheets/administrative-simplification-adoption-standards-health-care-claims-attachments-transactions
+S11 | Elevance expert directory, undated, verified October 22, 2026; Blake Main and Marla Wilson roles. Other stale roles require dated overrides in stakeholder map. https://advancinghealth.elevancehealth.com/our-experts
+S12 | INTERNAL: Guide to Atlas, last edited September 6, 2026. https://app.notion.com/p/3ab4a78a1c87810db1a5ec9e98ad71a9
+S13 | INTERNAL: Atlas PHI engineering paths, October 21, 2026; unresolved vendors/model/egress routes. https://reductoai.slack.com/archives/C09UM59D9DY/p1792605190792549
+S14 | INTERNAL: Atlas commercial PHI restriction in another customer's negotiation, October 19, 2026; not an Elevance contract. https://reductoai.slack.com/archives/C0B8QJ7796D/p1792467760637589
+S15 | Reducto Anterior case study, June 5, 2025; component/API reference, not Atlas deployment evidence. https://reducto.ai/blog/anterior-case-study
+S16 | INTERNAL: Elevance Attio account, retrieved October 22, 2026; Vinnie ownership and CRM HOT tier, not qualification. https://app.attio.com/reducto/custom/accounts/record/aa1fd6b0-77c3-5a28-aa98-a5ec8d8a549c
+S17 | INTERNAL: Anthem Attio account, retrieved October 22, 2026; separate Annabeth coverage. https://app.attio.com/reducto/custom/accounts/record/6b69a8b1-7a6c-5196-bf62-deae5716c8ae
+S18 | Carelon PA reform progress, July 6, 2026; reported automation and future Q4 API target. https://www.carelon.com/perspectives/prior-authorization-reform-progress
+S19 | Anthem New York Medicaid 2026 provider manual, pp16-20 and 209-214; accessed October 22, 2026. https://providers.anthem.com/docs/gpp/NY_ABC_CAID_ProviderManual.pdf?v=202411141955
+S20 | Wellpoint Medicare 2026 provider manual, pp97-110; accessed October 22, 2026. Conflicting reconsideration passages require owner validation. https://www.provider.wellpoint.com/docs/gpp/ALL_WLP_CARE_ProviderManual.pdf?v=202312311719
+S21 | Elevance Distinguished Engineer, AI Adoption, September 28, 2026, JR208555. Vacancy, not a completed hire. https://careers.elevancehealth.com/distinguished-engineer-ai-adoption/job/229CA90F2170AB55BA8D1244A5BE0032
+S22 | INTERNAL: Atlas API roadmap, edited October 16, 2026; staged future capabilities, not general availability. https://app.notion.com/p/3fa4a78a1c87806a8e74d174570203c1
+S23 | CMS-0057-F fact sheet, January 17, 2024; defined payer classes, operational provisions generally 2026 and APIs 2027, drug PA excluded. https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f
+All sources accessed October 22, 2026. Full source registers, five detailed workflows, stakeholder map and open questions are maintained in the adjacent Elevance project. No outreach or CRM mutations performed.

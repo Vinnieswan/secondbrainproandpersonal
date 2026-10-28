@@ -1,0 +1,116 @@
+{
+  "as_of": "2026-10-26",
+  "assessment_baseline": "2026-10-22",
+  "account_hypothesis": "Elevance could advance its claims-efficiency and provider-experience initiatives by using Atlas to prepare the document exceptions that still require repeated human checks after existing digital intake.",
+  "business_outcome_hypothesis": "For one Anthem Commercial claims-attachment exception queue, Atlas could lower fully loaded administrative cost per packet accepted by the next reviewer by reducing repeat completeness and consistency checks, freeing operating capacity while maintaining quality.",
+  "buyer_outcome_hypothesis": "Blake Main's claims operations organization could make document-dependent claim handling more predictable by reducing the 90th-percentile receipt-to-review-ready time and avoidable repeat document requests per 100 eligible claims, helping deliver its stated simpler, faster claims experience.",
+  "metric_policy": "Measures and desired directions are proposed; baselines, numeric improvement targets, volume, budget and economic-buyer authority remain unverified. Compare with the whole incumbent workflow, including review, rework, software and integration costs.",
+  "use_cases": [
+    {
+      "id": "H1",
+      "rank": 1,
+      "name": "Claims-attachment completeness and consistency exceptions",
+      "unit": "Health Benefits; one Anthem Commercial inpatient-claims queue",
+      "buyer": "Blake Main, Chief Claims Officer, is a verified sponsor candidate; identify the actual queue owner and funding authority.",
+      "initiative": "Claims Efficiency explicitly prioritizes less manual rework, shorter claim-processing time and more accurate provider data.",
+      "sources": [
+        {
+          "url": "https://www.elevancehealth.com/our-approach-to-health/care-provider-partnership/claims-efficiency-saving-time-and-effort",
+          "date": "Undated; cites 2025 analyses; inspected October 26, 2026"
+        },
+        {
+          "url": "https://files.providernews.anthem.com/7735/CO-BCBS-CM-005972-26-GRP1995_DISTRO-Med-Rcrds-High-Dllr-Clms_v2_FINAL.pdf",
+          "date": "Letter February 1, 2025; stated effective May 1, 2025; footer March 2026; scoped Colorado Commercial inpatient claims"
+        },
+        {
+          "url": "https://advancinghealth.elevancehealth.com/our-experts",
+          "date": "Undated; Blake Main role reverified October 26, 2026"
+        }
+      ],
+      "hypothesis": "If received claim packets still need repeated manual checks, Atlas could prepare an evidence-linked completeness and consistency review so staff resolve exceptions with fewer touches.",
+      "workflow": "Input the claim/request manifest, required-document checklist and received medical-record packet. Extract document types, identifiers and dates; compare with approved references; flag absent requested documents or conflicts. A reviewer resolves exceptions using source citations, then approves a packet index and status for the existing claims workflow. Actual case joins, checklists, integrations and acceptance rules must be configured and tested; qualified teams retain clinical, coverage and payment decisions.",
+      "business_outcome": "Reduce the cost of preparing an accepted packet, creating operating capacity and supporting administrative efficiency.",
+      "business_metric": "Fully loaded administrative cost per packet accepted by the downstream reviewer.",
+      "business_metric_definition": "All preparation, review and rework labor costs plus allocated Atlas, integration and operating costs for the eligible cohort, divided by accepted packets. Include effort on failures; do not exclude difficult cases after assignment.",
+      "buyer_outcome": "Help the claims owner deliver more predictable turnaround and fewer avoidable provider follow-ups.",
+      "buyer_metric": "90th-percentile receipt-to-review-ready elapsed time; avoidable repeat document requests per 100 eligible claims.",
+      "buyer_metric_definition": "Track packet arrival, acceptance and provider-wait intervals separately. Independently classify repeat requests caused by avoidable internal handling; do not count necessary requests for genuinely absent records as a preventable Atlas failure.",
+      "quality_guardrails": "Wrong-member/case associations, missed required documents, false-complete packets, citation errors and downstream rejection rate must meet owner-approved thresholds; investigate any wrong-person match.",
+      "rejection": "Reject if existing Availity/Health OS/claims tools handle the task, provider response or clinical decisions dominate delay, no consequential residual queue exists, or Atlas adds more work than it removes.",
+      "discovery": "After digital delivery, which checks still require staff to reopen a packet or contact the provider again, and what share of handling effort do they consume?"
+    },
+    {
+      "id": "H2",
+      "rank": 2,
+      "name": "Provider-onboarding document and roster discrepancies",
+      "unit": "Enterprise Provider Data Solutions; one supplemental-document or roster exception queue",
+      "buyer": "Marla Wilson, VP Provider Data Solutions, is a verified route; credentialing queue ownership and budget remain unconfirmed.",
+      "initiative": "Onboarding That Works at the Speed of Care describes redesigned onboarding, simplified intake/documentation and faster roster updates. The page cites a January 2026 dashboard; it is not a newly dated October launch.",
+      "sources": [
+        {
+          "url": "https://www.elevancehealth.com/our-approach-to-health/care-provider-partnership/onboarding-that-works-at-the-speed-of-care",
+          "date": "Undated; January 2026 enrollment dashboard; full primary content inspected via search October 26, 2026; direct fetch timed out"
+        },
+        {
+          "url": "https://providers.anthem.com/california-provider/our-network/join",
+          "date": "Undated; inspected October 26, 2026 by delegated researcher"
+        },
+        {
+          "url": "https://advancinghealth.elevancehealth.com/our-experts",
+          "date": "Undated; Marla Wilson role reverified October 26, 2026"
+        }
+      ],
+      "hypothesis": "If supplementary provider documents still conflict with authorized roster/reference data, Atlas could prepare a cited discrepancy report so analysts resolve the exception in fewer correction cycles.",
+      "workflow": "Input authorized provider reference exports and permitted licenses, liability evidence, work-history or supplemental forms. Extract specified identifiers, dates and fields; compare with configured requirements; flag missing, conflicting or expired evidence. An analyst approves a correction proposal for existing provider-data systems. CAQH access remains authorized; primary-source verification, contracting, committee decisions and publication remain in their authoritative processes.",
+      "business_outcome": "Lower the administrative cost of maintaining accurate provider records and remove document-caused delay from onboarding.",
+      "business_metric": "Fully loaded administrative cost per resolved eligible provider-data exception.",
+      "business_metric_definition": "Total assigned-cohort labor, review, rework and allocated software/integration costs divided by corrections accepted by the provider-data process.",
+      "buyer_outcome": "Give the Provider Data Solutions owner a more predictable queue with fewer correction cycles and additional analyst capacity.",
+      "buyer_metric": "First-pass acceptance rate of corrected packets; resolved eligible exceptions per staffed hour.",
+      "buyer_metric_definition": "Percentage of submitted corrections accepted without another correction cycle; measure output per staffed hour across comparable case mix, with escaped data errors monitored.",
+      "quality_guardrails": "Wrong-provider associations, invalid accepted dates and incorrect/unauthorized record updates; a document alone does not prove a credential is valid.",
+      "rejection": "Reject if CAQH/warehouse/onboarding automation covers the gap, or most delay comes from primary-source verification, contracting, committees or external enrollment.",
+      "discovery": "Which provider documents still need comparison outside CAQH and warehouse checks, and why are corrections returned?"
+    },
+    {
+      "id": "H3",
+      "rank": 3,
+      "name": "Payment-integrity evidence-packet preparation",
+      "unit": "Carelon Payment Integrity; one uncovered audit-preparation task",
+      "buyer": "Matt Glynos, VP Carelon Payment Integrity in the April 13 article, is a sponsor candidate; reverify current role and identify the actual operations/QA owner.",
+      "initiative": "Carelon's payment-integrity AI initiative seeks more efficient review and healthcare cost control while retaining human interpretation. Existing tools already summarize medical records and align claims/contract data.",
+      "sources": [
+        {
+          "url": "https://www.elevancehealth.com/our-approach-to-health/digitally-enabled-healthcare/how-ai-helps-fight-fraud-waste-and-abuse",
+          "date": "April 13, 2026; inspected October 26, 2026"
+        }
+      ],
+      "hypothesis": "If an audit record type remains outside current AI preparation, Atlas could produce a reviewer-approved evidence inventory and discrepancy list so auditors spend less time locating and re-requesting documents.",
+      "workflow": "Input an audit request, medical records, itemized bills and case metadata, with contract excerpts only where authorized and needed. Inventory evidence, extract encounter references, compare received material with the request and flag missing or ambiguous items. A preparation analyst approves a source-linked index for the incumbent audit system. Auditors retain coding, clinical interpretation, fraud findings and recovery decisions.",
+      "business_outcome": "Increase usable audit-preparation capacity at lower cost per accepted packet.",
+      "business_metric": "Fully loaded preparation cost per packet accepted by the auditor.",
+      "business_metric_definition": "Preparation/retrieval, review and rework labor plus allocated software/integration costs divided by accepted packets in the defined cohort; separate from clinical-review cost.",
+      "buyer_outcome": "Help the payment-integrity operations owner protect specialist time for substantive review and reduce evidence-related returns.",
+      "buyer_metric": "Administrative preparation/retrieval minutes per accepted case; packets returned for missing evidence per 100 submitted.",
+      "buyer_metric_definition": "Measure active preparation and retrieval work separately from clinical judgment and provider wait; independently code the reason for returned packets.",
+      "quality_guardrails": "False-complete packets, incorrect encounter associations, omitted relevant evidence and inaccurate citations.",
+      "rejection": "Reject if Carelon's current AI already performs equivalent preparation, the bottleneck is clinical judgment, a required embedded workflow is unsupported, or client/PHI data rights are unresolved.",
+      "discovery": "Which preparation steps does your existing AI still leave to staff, and which of those cause auditors to return a case?"
+    }
+  ],
+  "production_status": "October 26 targeted recheck of the full engineering/commercial threads and public Slack found no explicit superseding Atlas PHI approval. Latest substantive evidence remains October 19-21. Begin with synthetic examples; require a current approved Atlas configuration and customer data path before live PHI.",
+  "product_sources": [
+    {
+      "url": "https://app.notion.com/p/3ab4a78a1c87810db1a5ec9e98ad71a9",
+      "date": "September 6, 2026; rechecked October 26"
+    },
+    {
+      "url": "https://reductoai.slack.com/archives/C09UM59D9DY/p1792605190792549",
+      "date": "October 21, 2026; full thread rechecked October 26"
+    },
+    {
+      "url": "https://reductoai.slack.com/archives/C0B8QJ7796D/p1792467760637589",
+      "date": "October 19-20, 2026; full thread rechecked October 26"
+    }
+  ]
+}

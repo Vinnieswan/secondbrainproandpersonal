@@ -1,0 +1,71 @@
+                ("Workflow hypothesis", "hypothesis"), ("Atlas workflow", "workflow"),
+                ("Business outcome", "business_outcome"), ("Business metric", "business_metric"),
+                ("Business metric definition", "business_metric_definition"),
+                ("Buyer outcome", "buyer_outcome"), ("Buyer metric", "buyer_metric"),
+                ("Buyer metric definition", "buyer_metric_definition"),
+                ("Quality conditions", "quality_guardrails"), ("Reject when", "rejection"),
+            ]:
+                paragraph = doc.add_paragraph()
+                paragraph.add_run(label + ": ").bold = True
+                paragraph.add_run(case[key])
+        doc.add_paragraph(outcomes["production_status"])
+        markdown_path = run_dir / "source/Elevance Health - Reducto POV.md"
+        with markdown_path.open("a") as handle:
+            handle.write("\n\n" + (ACCOUNT / "initiative-linked-hypotheses.md").read_text())
+    doc.save(word_path)
+
+    # Validate content and the generated schema, not a simulation of layout.
+    with zipfile.ZipFile(word_path) as archive:
+        assert archive.testzip() is None
+        xml = archive.read("word/document.xml").decode()
+        assert "63/75" in xml and "PHI" in xml and "Example messages" in xml
+        if outcomes:
+            assert "Initiative-linked business and buyer outcomes" in xml
+            assert "Fully loaded administrative cost" in xml
+    with (run_dir / "Elevance Health - Reducto POV.csv").open(newline="") as handle:
+        csv_rows = list(csv.DictReader(handle))
+    assert len(csv_rows) == 1 and len(csv_rows[0]) == 27
+    assert csv_rows[0]["fit"] == row["fit"]
+    assert csv_rows[0]["fit_reason"] == row["fit_reason"]
+    assert json.loads((run_dir / "source/results.json").read_text()) == data
+    for value in row["use_cases"]:
+        assert len(value.split()) <= 12
+    for key in ("leader_opener", "doer_opener"):
+        assert len(row[key].split()) <= 35 and "Asking because" in row[key]
+    assert len(row["linkedin_example"]) <= 300
+    assert len(row["email_example"].split()) <= 120
+    print("Verified: 27-column CSV, complete DOCX package, source parity and snippet limits.")
+
+
+if __name__ == "__main__":
+    main()
+
+This task populated **Elevance Health, FM and DHL Group**, following the reference's concise account overview, three prioritized workflows, named contacts, operating outcomes and marketing guardrails. Sources and dates are in native cell notes. Elevance uses the completed October 22 account research, with the first three of H1–H5 represented in the template.
+
+| Tab | Result of this task | Contacts in final workbook check |
+| --- | --- | ---: |
+| Elevance Health | Written and verified | 15 |
+| FM | Written and verified | 11 |
+| DHL Group | Written and verified | 10 |
+| Marsh (formerly Marsh McLennan) | Concurrent updates detected before writing; preserved | 12 |
+| Conduent — US government operations | Concurrent updates detected before writing; preserved | 10 |
+| H&R Block | Concurrent updates detected before writing; preserved | 15 |
+
+All six live tabs had their eight overview anchors, three workflow names and four marketing anchors populated at final inspection. **Do not blindly apply `marsh.json`, `conduent.json` or `hrblock.json`: these are unused drafts and differ from the live concurrent work.** The live Conduent ranking starts with Commercial ADS even though its tab retains a Government title; that is part of the concurrent content, not a scope change made by this task.
+
+## Files and maintenance
+
+- `input-snapshot.json`: initial other-account cells and the reference's visible content.
+- `elevance.json`, `fm.json`, `dhl.json`: content written by this task, including dated source notes.
+- `marsh.json`, `conduent.json`, `hrblock.json`: researched drafts retained for comparison; not applied.
+- `write-plan.json` and `hrblock-write-plan.json`: proposed request manifests. Some plans were deliberately not executed; consult verification.json before reuse. The recorded auto-resize requests were followed by explicit row-height corrections.
+- [Verification record](verification.json): actual written scope, concurrent-content preservation, native readback and visual-check limitations.
+
+Native readback matched all written values and notes. Dropdown rules, column widths, colors, frozen headers and cells outside the intended content ranges were preserved; business-line text areas were merged only where needed to match the existing template pattern. Row sizing was corrected after native automatic sizing collapsed the rows. Exported previews were inspected with artifact_tool_v2; empty-string import artifacts were cross-checked against native cells and openpyxl. No maps, person locations, outreach, CRM records or gifts were changed.
+
+Future updates should read live target cells immediately before writing, preserve newer work, and carry customer relationship state and Atlas-versus-API scope into the account plan. A source note or a research score does not establish a champion, approved data path or production deployment.
+
+
+## October 26 Elevance hypothesis and financial-metric update
+
+Updated B5, B9, A15/B15 and C23/E23/F23, with source notes and a clearly labeled financial sensitivity. $1 net realized saving per eligible claim × 100,000 eligible annual claims = $100,000 pre-tax operating-profit improvement is an illustrative normalization, not an Elevance forecast. Native readback verified all intended cells and preservation of other inspected cells. See [update record](elevance-metrics-2026-10-26.json).
