@@ -20,7 +20,7 @@ The initial 1,881-file workspace commit `62e508d1ee7c16ceb3f52399f95a4535ad81b2a
 
 The active `Sync Reducto opportunity workspace` heartbeat checks every 30 minutes while this Mac and Codex are available. Root instructions request an immediate sync after substantive account work. The sync script passed isolated tests covering initial upload, preservation of independent concurrent edits, safe conflict handling and blocking public destinations.
 
-Recovery requests were accepted by 27 existing cloud opportunity chats. Their results are being collected in per-chat subfolders under each opportunity's `sources/cloud-recovery/`. An accepted request is not proof of recovered files; see cloud-recovery-status.json as results arrive.
+Recovery requests were accepted by 27 existing cloud opportunity chats. Their results are being collected in per-chat subfolders under each opportunity's `sources/cloud-recovery/`. An accepted request is not proof of recovered files; see [cloud recovery progress](CLOUD-RECOVERY.md) and cloud-recovery-status.json as results arrive. Recovered briefs and deliverables are linked from each account's INDEX.md and RECOVERED-WORK.md.
 
 Original folders are retained in backups when linked to the new workspace. Source and saved file hashes are recorded in file-manifest.json. Credential-like tokens were redacted from exported text while originals remained unchanged.
 

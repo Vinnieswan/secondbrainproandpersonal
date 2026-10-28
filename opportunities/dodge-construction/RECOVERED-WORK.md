@@ -26,3 +26,10 @@ These files were recovered on October 28, 2026. Their facts and conclusions reta
 
 - [2026-10-21-answers-for-ryan.md](sources/cloud-recovery/01a15f86-e32d-7137-b7c5-1391df25f0f6/files/deliverables/2026-10-21-answers-for-ryan.md)
 
+## Build Dodge Construction opportunity
+
+[Recovery report and complete inventory](sources/cloud-recovery/01a13d4a-2111-7480-9be1-868206ba80cc/RECOVERY.md)
+
+- [2026-10-14-call-review-and-follow-up.md](sources/cloud-recovery/01a13d4a-2111-7480-9be1-868206ba80cc/files/deliverables/2026-10-14-call-review-and-follow-up.md)
+- [Dodge Construction Opportunity Brief and Deal Tracker.md](sources/cloud-recovery/01a13d4a-2111-7480-9be1-868206ba80cc/files/pages/page_1fd6125fc2f88191adb1f36f74b4f679/Dodge%20Construction%20Opportunity%20Brief%20and%20Deal%20Tracker.md)
+

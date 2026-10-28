@@ -20,6 +20,11 @@ These files were recovered on October 28, 2026. Their facts and conclusions reta
 
 - [2026-10-16-top-five-opportunities.md](sources/cloud-recovery/01a144e2-f3f3-7619-a97d-b54a8c4110f2/files/deliverables/2026-10-16-top-five-opportunities.md)
 
+## Ascent Funding cloud recovery
+
+[Recovery report and complete inventory](sources/cloud-recovery/01a14126-c27b-701d-81fa-6c48fad9d0ff/RECOVERY.md)
+
+
 ## Recovery — Draft Garrett follow-up email
 
 [Recovery report and complete inventory](sources/cloud-recovery/01a13d42-0500-71f3-a930-1e35aab4d0c2/RECOVERY.md)

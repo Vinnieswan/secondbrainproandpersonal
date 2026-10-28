@@ -34,4 +34,10 @@ for account,a in accounts.items():
    first,rest=s.split('\n',1);s=first+'\n\n'+link+'\n'+rest;p.write_text(s)
  p=folder/'sources/cloud-recovery/README.md';p.write_text('# Cloud recovery\n\n'+'\n'.join('- ['+r['thread_id']+']('+r['thread_id']+'/RECOVERY.md) — '+str(r['verified_file_count'])+' files' for r in recovered)+'\n')
 (ROOT/'migration/cloud-recovery-status.json').write_text(json.dumps(rows,indent=2)+'\n')
+summary=['# Cloud recovery progress','',str(total)+' of '+str(len(rows))+' chat recoveries have files verified in the fetched GitHub main branch. The desktop sync check continues following remaining requests. A recovered folder may still contain explicit gaps; read its inventory before assuming a source is complete.','','| Opportunity | Recovery | Files | Status |','| --- | --- | --- | --- |']
+for row in rows:
+ name=accounts[row['account']]['name'];done=row.get('remote_files_verified',False)
+ link='[Inventory](../'+row['recovery_path']+'/RECOVERY.md)' if done else '`'+row['thread_id']+'`'
+ summary.append('| '+name+' | '+link+' | '+str(row.get('verified_file_count',0))+' | '+('Recovered; see coverage' if done else 'Pending cloud recovery')+' |')
+(ROOT/'migration/CLOUD-RECOVERY.md').write_text('\n'.join(summary)+'\n')
 print(json.dumps({'verified_recoveries':total,'recovered_files':sum(r.get('verified_file_count',0) for r in rows if r.get('remote_files_verified')),'pending':len(rows)-total}))

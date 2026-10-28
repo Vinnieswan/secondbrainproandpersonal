@@ -79,6 +79,7 @@ Local synchronization runs with `python3 scripts/workspace_sync.py`. It preserve
 
 ## Recovery records
 
+- [Cloud recovery progress and inventories](migration/CLOUD-RECOVERY.md)
 - [Migration status](migration/STATUS.md)
 - [File manifest](migration/file-manifest.json)
 - [Conversation coverage](migration/conversation-coverage.json)
