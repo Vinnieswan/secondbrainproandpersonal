@@ -24,3 +24,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 
 - [October 28 Python workflow follow-up and next steps](outputs/2026-10-28-abhi-python-workflow-follow-up.md)
 - [October 22–28 Atlas email thread](sources/email/2026-10-28-atlas-feedback-thread.md)
+
+- [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)

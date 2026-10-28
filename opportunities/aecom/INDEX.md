@@ -17,3 +17,5 @@ This opportunity is part of the private Reducto sales workspace.
 - [Workspace migration status](../../migration/STATUS.md)
 
 Keep meeting transcripts and email evidence dated and attributed. A conversation export is distinct from the original meeting transcript.
+
+- [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)

@@ -1,0 +1,832 @@
+{
+  "schema_version": 2,
+  "provider": "Gong",
+  "call_id": "4055203844550914436",
+  "account": "intriq-ai",
+  "title": "Intriq AI <> Reducto",
+  "started_at": "2026-09-22T13:30:00-07:00",
+  "source_url": "https://us02-20917.app.gong.io/call?id=4055203844550914436",
+  "source_tool": "mcp__gong_reducto_mcp__get_transcript",
+  "source_request": {
+    "call_id": "4055203844550914436"
+  },
+  "retrieved_at": "2026-10-28T19:52:49.778Z",
+  "provider_synced_at": 1793139092386,
+  "account_match": {
+    "type": "salesforce-account-id-and-company-identity",
+    "salesforce_account_id": "001fn00000edyK4AAI",
+    "source_account_name": "Intriq AI",
+    "source_website": "intriq.ai",
+    "participant_domains": "intriq.ai"
+  },
+  "source_account": {
+    "id": "001fn00000edyK4AAI",
+    "name": "Intriq AI",
+    "website": "intriq.ai"
+  },
+  "participants": [
+    {
+      "name": "Jess Liew",
+      "email": "jess@intriq.ai",
+      "title": null,
+      "affiliation": "External"
+    },
+    {
+      "name": "Vinnie Vaswani",
+      "email": "vinnie@reducto.ai",
+      "title": "Enterprise Account Executive",
+      "affiliation": "Internal"
+    },
+    {
+      "name": "Josh",
+      "email": null,
+      "title": null,
+      "affiliation": "Unknown"
+    },
+    {
+      "name": "Dana Echazu",
+      "email": "dana@intriq.ai",
+      "title": null,
+      "affiliation": "External"
+    },
+    {
+      "name": "Jeremias Romero",
+      "email": "jeremias@intriq.ai",
+      "title": null,
+      "affiliation": "External"
+    }
+  ],
+  "coverage": {
+    "type": "complete-available-archive-transcript",
+    "full_get_transcript_request": true,
+    "all_source_chunks_verified": true,
+    "chunk_count": 15,
+    "source_chunk_characters": 26064,
+    "original_response_body_characters": 26078,
+    "source_chunk_sequence_contiguous": true,
+    "recording_explicitly_partial": false,
+    "meeting_completeness": "not independently established",
+    "first_utterance": "00:00",
+    "last_utterance": "31:10",
+    "utterance_count": 60,
+    "recorded_duration_seconds": 1872,
+    "redaction_count": 0,
+    "limitation": "All text exposed by this custom archive is preserved; this does not prove the recording covers the entire meeting or the archive contains every historical Gong call."
+  },
+  "original_transcript_sha256": "3773062b0e890f8cb1d66a6c54b3a9110d4888280b57e35dbceb13c1490841c5",
+  "saved_transcript_sha256": "3773062b0e890f8cb1d66a6c54b3a9110d4888280b57e35dbceb13c1490841c5",
+  "speakers": [
+    "Jeremias Romero",
+    "Vinnie Vaswani",
+    "Jess Liew",
+    "Josh",
+    "Dana Echazu"
+  ],
+  "segments": [
+    {
+      "timestamp": "00:00",
+      "start_seconds": 0,
+      "speaker": "Jeremias Romero",
+      "text": "Hello?"
+    },
+    {
+      "timestamp": "00:03",
+      "start_seconds": 3,
+      "speaker": "Vinnie Vaswani",
+      "text": "Hello? How are you?"
+    },
+    {
+      "timestamp": "00:05",
+      "start_seconds": 5,
+      "speaker": "Jeremias Romero",
+      "text": "All good. How's it going guys?"
+    },
+    {
+      "timestamp": "00:07",
+      "start_seconds": 7,
+      "speaker": "Vinnie Vaswani",
+      "text": "Good, good. Do we have everybody on the Intriq side?"
+    },
+    {
+      "timestamp": "00:14",
+      "start_seconds": 14,
+      "speaker": "Jess Liew",
+      "text": "We are missing Donna, but she, She's going to try and join. I think she had a last minute clash, but here and I can go ahead and get started on things."
+    },
+    {
+      "timestamp": "00:27",
+      "start_seconds": 27,
+      "speaker": "Vinnie Vaswani",
+      "text": "OK. Well, thank you so much for taking the time and just, thank you so much for bringing this to my attention. I want to take the time today to resolve some of the issues that you're experiencing. So it sounds like That is the accuracy specifically as it pertains to the extraction, is only being met 70 percent of the time. Am I hearing that correctly?"
+    },
+    {
+      "timestamp": "00:52",
+      "start_seconds": 52,
+      "speaker": "Jess Liew",
+      "text": "Yeah, yeah. I think that's about the accuracy that's being reported from the engineering team."
+    },
+    {
+      "timestamp": "01:01",
+      "start_seconds": 61,
+      "speaker": "Vinnie Vaswani",
+      "text": "OK, got it. And I think Dana had sent a specific example. So it looks like The transactions totals don't line up to what was expected in conjunction with that. It also looks like the second issue is timeouts. So why don't? We focus on the first issue and then go on to the next one. So what would be, and also on this call, by the way, I have, Josh is a solutions engineer that I work with on a number of client engagement engagements. I guess Josh wants to quickly."
+    },
+    {
+      "timestamp": "01:37",
+      "start_seconds": 97,
+      "speaker": "Josh",
+      "text": "Yeah, very quick. Hello. But nice to meet you all. I've been here for Azure Deco for over a year and so just got a little bit of context from our support team and convening on what you guys are facing. I just want to understand a little bit more before I give any recommendations or fixes or to replicate things. Yeah."
+    },
+    {
+      "timestamp": "01:59",
+      "start_seconds": 119,
+      "speaker": "Jess Liew",
+      "text": "Sounds good. And Vinny, maybe it helps for me just to set the scene a bit just in terms of where we're coming from and maybe for Josh's benefit like the market, we're serving Sure, But ultimately, so we serve Finance, M, A advisors. So it's very difficult for us to have a solution that doesn't just hit 100 percent accuracy. So if a bank statement or a bank sweep statement is being ingested, our users expect, you know, everything that's relevant that needs to be picked up to be picked up. And it's not good enough to come in even at the 99 percent mark. So we're exploring various. So there's a part of our solution that is very much focused on this OCR technology and extracting out figures from a variety of different statements that come from the bank, 100 percent accuracy. And so we're exploring a few different solutions. You know, we actually received your solution as a recommendation from someone who's very technical in the AIML side and had spoken of you very highly. But we're just, we've been working with you all for a while now and we're just struggling to hit that 100 percent accuracy mark. So we're that we're going to be able to use that solution. So we're looking at other solutions as well. We'd love for you guys to come up out on the top and to be able to use your solution going forward, We just need to figure out how we're going to get there with you all. Because at the moment, with what's been built into our system, you know, the timeout issues, the accuracy issues, It's not quite hitting the mark where it stands right now."
+    },
+    {
+      "timestamp": "03:36",
+      "start_seconds": 216,
+      "speaker": "Vinnie Vaswani",
+      "text": "OK. I appreciate the candor. So yeah, let's, I want to solve that problem for you and get to the bottom of it. And I appreciate Dana sending me the specific use cases. So, Jeremias, it would be helpful if you maybe could share your screen if you have like the studio open by any chance and just kind of walk us through like exactly where it fell short. I."
+    },
+    {
+      "timestamp": "04:04",
+      "start_seconds": 244,
+      "speaker": "Jeremias Romero",
+      "text": "Don't have it actually at the moment that I was the one on top of the benchmarking, but I can say basically since I was working side by side with her, but yeah, that was one of the issues. The timeouts was one of those and we have to start doing a workaround and start changing the infrastructure because Redacto wasn't basically allowing us to process the documents and giving basically… the whole idea was to process it asynchronously and changing the infrastructure just to adapt and then do a cheap workaround of it. And also again, we have a reconciliation where we can… Basically to spot any inconsistencies in the extraction. So, for example, a bank statement, if the numbers don't add up to the grand totals, then we can label it and see that the extraction went wrong immediately. That's why we realized that the extraction was as just said 70 percent. Yeah, those were the main issues, the timeouts and the accuracy not hitting the mark."
+    },
+    {
+      "timestamp": "05:15",
+      "start_seconds": 315,
+      "speaker": "Jess Liew",
+      "text": "Vinny, if you, I don't know if you looked at the attachment that Donna had sent, yeah."
+    },
+    {
+      "timestamp": "05:21",
+      "start_seconds": 321,
+      "speaker": "Josh",
+      "text": "Yeah, I'm looking at it right now, okay?"
+    },
+    {
+      "timestamp": "05:22",
+      "start_seconds": 322,
+      "speaker": "Jess Liew",
+      "text": "So, yeah. Sorry, her and I haven't been as involved as Donna has with being able to pull up those specific examples. But if you look in her handout, like for the timeout issues which she has listed under issue number two, there are specific files. I don't know if you guys can access our environment and see those specific file names, but, you can see where she's listed, exactly where those timeouts occurred."
+    },
+    {
+      "timestamp": "05:50",
+      "start_seconds": 350,
+      "speaker": "Josh",
+      "text": "Just, do you still have those files on your end? The only reason I ask is we try to be pretty mindful, of security across of all of our kind of like customers. And we have like a policy of like deleting things after 12 hours. There's still job ids that we keep in launch, but the actual files thereof, if they were full or like ran, how?"
+    },
+    {
+      "timestamp": "06:19",
+      "start_seconds": 379,
+      "speaker": "Jess Liew",
+      "text": "About statement ids? Is that yours or is that from our end statement id? I?"
+    },
+    {
+      "timestamp": "06:25",
+      "start_seconds": 385,
+      "speaker": "Josh",
+      "text": "Think statement ids might be from your end. Okay? Within each of the reducto responses that we send you on an API side especially for Both parse and extract. Usually include like a job ID in there that should be useful for any sorts of bugging purposes. I can try and see if there are any job ids that align on those dates of what we are sending. If you give me any stats like the number of pages that were sent, for each of these documents. But, what I think that would be like the most useful thing for me to just double check on the accuracy side of making sure we're seeing exactly what you're seeing currently?"
+    },
+    {
+      "timestamp": "07:19",
+      "start_seconds": 439,
+      "speaker": "Jess Liew",
+      "text": "Yeah, I can search while we're on the phone. Cool."
+    },
+    {
+      "timestamp": "07:26",
+      "start_seconds": 446,
+      "speaker": "Josh",
+      "text": "Other thing Jeremias, you mentioned the, that you guys wanted to run acing, I do see from my end from the read up and also just discussing with our support team that you guys are using our extract run functionality, that is our synchronous endpoint. Have you guys seen any documentation on our asynchronous endpoints and how though that might help as well? Yeah."
+    },
+    {
+      "timestamp": "08:02",
+      "start_seconds": 482,
+      "speaker": "Jeremias Romero",
+      "text": "I was the one looking at it though. I was mostly in charge of the infra changes, but the thing is the thing is wasn't like we don't have an issue with that, but, well, yeah, we do have an issue but we had to do a work around in the infrastructure that we have. We, we were working with serverless architecture. Initially, you guys time out at 40 minutes and then, we essentially have to change the infrastructure just because of the timeouts. That was the whole problem. I was the one looking, at the dogs and."
+    },
+    {
+      "timestamp": "08:38",
+      "start_seconds": 518,
+      "speaker": "Josh",
+      "text": "And you're basically awaiting the response on that service architecture, right? So, yeah, you're not getting anything. I think one of the things that we can also look at is immediately switching to that run job functionality where we give you back immediately the job id so that you can either one pull things which on a serverless architecture might not be or like on a prod architecture might not be very conducive to fixing things because you would have to pull over and over again until you get a job back. We also support direct and also fix webhooks as well. So if you want us to post a result to a webhook when we're finished as well as when we're still processing things on that job ID, that is something that we offer out of the box for async processing And that will allow you to in parallel have threads that are open with reducto without having to await a response that is still in progress and risk dropping the response entirely. I think there was also some like empty extracts that came back where you would get back a response over time but, or sorry, I think I cut off for a little bit where you would get… some responses over time, but the things would come back empty. I think it should also hopefully cut down on that. But maybe I get you the actual documentation for the async portion of things as well as if you guys would like to test out the polling or webhooks. I find on my end that usually, that eliminates any sorts of worries, on timeouts. Got it. Yeah. Hey, Dana, how's it going? We were just talking about the timeouts that we experienced."
+    },
+    {
+      "timestamp": "10:48",
+      "start_seconds": 648,
+      "speaker": "Dana Echazu",
+      "text": "Hello. How are you doing? I hope that you can hear me well?"
+    },
+    {
+      "timestamp": "10:54",
+      "start_seconds": 654,
+      "speaker": "Josh",
+      "text": "Yeah, absolutely. Come coming."
+    },
+    {
+      "timestamp": "10:59",
+      "start_seconds": 659,
+      "speaker": "Jess Liew",
+      "text": "Back. So Donna, they were asking for the job ids. I don't think we have that based on your write up, but let me know. Otherwise, we don't."
+    },
+    {
+      "timestamp": "11:06",
+      "start_seconds": 666,
+      "speaker": "Dana Echazu",
+      "text": "have them. Yeah."
+    },
+    {
+      "timestamp": "11:08",
+      "start_seconds": 668,
+      "speaker": "Jess Liew",
+      "text": "Guys, I do have some of the examples from Donna's sheet though, like sure."
+    },
+    {
+      "timestamp": "11:15",
+      "start_seconds": 675,
+      "speaker": "Josh",
+      "text": "If you look, yeah."
+    },
+    {
+      "timestamp": "11:17",
+      "start_seconds": 677,
+      "speaker": "Jess Liew",
+      "text": "If you look at her first one Production samples to investigate, I don't know if anyone has that PDF that she put together open under issue number one. So the first two documents, the… two checking accounts. Obviously, this is quite sensitive data. It's bank statements, But I've managed to find those two. If we wanted to start with that. I mean the first one is that only Only 17 out of 26 months. Donna, what does that comment mean? 17 out of 26 months were red or red? Yeah?"
+    },
+    {
+      "timestamp": "11:54",
+      "start_seconds": 714,
+      "speaker": "Dana Echazu",
+      "text": "Red. So I want to be clear and then I'll pull all the documents. Let me just file for them. So the issue, I mean we are the system works well for the extraction of small PDF and that. But besides that, we are having like really specific issues with the strong statements As I can say, I don't know, one time we tested a PAN statement that contained again 140… and the system was not picking things correctly and everything. So I believe I sent you over like a couple of emails and asking you about how we can solve for this. And we also tested with the deep extract which was one of the recommendations that you sent over. And also We tested with, I don't know an approach that we find in the documentation and everything. But still like the biggest issue that we have at the moment is with big files where the Reducto is like we tried to implement all the things that you asked us for, but it wasn't like still being completely extracted, The extraction wasn't completely OK, Got it."
+    },
+    {
+      "timestamp": "13:10",
+      "start_seconds": 790,
+      "speaker": "Josh",
+      "text": "Yeah. We were talking through some of the more immediate fixes we can do on the processing side of getting you guys using our proper async endpoints to avoid timeouts. I think there are a couple of other things that we can take a look at that might not be particular quick fixes for you guys, but should be, We have tooling on our end to kind of take a look at things. First of all, I want to make sure that we're not kind of like asking for too much here of just like getting… either hands on your documents or having you guys rerun all of these documents through Reducto to get the same sorts of errors with job IDs on them so that we can take a look at the exact logs from our side. I'll try and do as much as I can to search down some of that information especially if you could just give me all those page numbers. I know Jess, you pulled a couple of the files that you have there just to avoid like the case, We take your guys' security just as seriously as you guys do. So we don't want to keep any of your sensitive files on there unless we have like an NDA which we sent you guys up with. But I think on top of that, what we find as well for longer documents, especially longer documents that I would set people up with is that Deep extract should be able to handle this only when we have a really clear schema. That kind of like makes sense. And also bakes in a lot… of, the reasoning that you would like to see in a very clean, What we can do on our side is if we have a job or a schema, as well as a document, we can actually go through and have one of our tools, optimize that schema for more accuracy because we find often that a lot of times because Reducto is so drivable on the prompting side of things. A lot of the accuracy issues that we tend to find come down from FEMA specificity."
+    },
+    {
+      "timestamp": "15:37",
+      "start_seconds": 937,
+      "speaker": "Josh",
+      "text": "Of course, we don't want to overfit on these example documents, but we want to make sure that it still works on the documents that work well, But we find that adding a little bit more specificity in both the value descriptions and the system prompt can help out there. And I would love to help you help streamline that work given you guys are busy with a lot of other things as well and give you something that actually get to that 100 percent accuracy. Does that seem like a good plan? Yeah."
+    },
+    {
+      "timestamp": "16:18",
+      "start_seconds": 978,
+      "speaker": "Dana Echazu",
+      "text": "Like for the issue that we got is that we, I mean we tested like a few times to do the ingestion and all the schemas. But the issue is that we have like so many different type of bank statements. So the one that works the best. And as you were saying, like the ones that have like a pretty defined schema, and it's like the most common one for the bank statement where you have like the ending closing on the arrive, the right side and the other transactions and everything around the left side. They are working well. But the issue is that whenever that specific schema changes, the accuracy of the extraction is being lost. And also, we are not only using for rejection of specific bank statements, we use it for other sort of file which are pretty similar to be honest. But whereas in, for sweeps, we're looking for reconciliation and for most of them, it's the same issue. I mean the schema are always the same. But like the issue that we constantly have is that based on that conversation, we are still having issues if the schema is not being correctly, And the idea to ask your help is like we can get the full extraction of everything, at least like the extraction of all the files. So I don't know like should we pull and see some documents and differences or because I need you to understand for us like we are using your solution because it works well, but we are still like for pretty defined things and we still need to hit the point with the other stuff."
+    },
+    {
+      "timestamp": "17:55",
+      "start_seconds": 1075,
+      "speaker": "Josh",
+      "text": "Yeah. This is exactly what we're here for What, and usually in our… growth and enterprise tiers where people are walking through and helping you build these things out. What we want to do is give you exactly that where you give us a bunch of stuff that you need especially to benchmark on to get you from your current like 70 percent performance all the way to 100 percent. The way that we would do that is working off your examples of places that we've missed. So exactly these examples that you've given of like, hey, there's a balance gap. The actual balance is this number. And when we sum out the values that we're getting the transaction values that we're getting here, we're short this amount That would be useful for me to make sure that we're putting in that schema and also the current schema that you're using. We're putting in that schema, all of the instructions that our model needs to make sure it's thinking about the space correctly. The good news is this doesn't work shouldn't take any sort of retraining or fine tuning on our side. Rather I would be giving you back a schema that should be able to understand the context of what you guys at Intriq are doing on a day to day basis. So should be instructions where if you gave the same instructions to human, regardless of the document and the way that it would look like regardless of if there's a template or not, we should be able to extract the values semantically where they appear with the understanding of the document. So I think the best things that I would need Agudi and I would need for that would just be on top of like the examples that we have here as well. Just like the schema that you're using over these particular types. And then we should be able to give you back some settings that should be doing much better."
+    },
+    {
+      "timestamp": "20:09",
+      "start_seconds": 1209,
+      "speaker": "Dana Echazu",
+      "text": "Okay. Got it. Bye."
+    },
+    {
+      "timestamp": "20:12",
+      "start_seconds": 1212,
+      "speaker": "Josh",
+      "text": "I also heard Dana, you were saying that you were processing different types of documents, not just kind of like transaction sheets or bank statements, but also different types of documents through the same pipeline. Do I have that correct? Or could?"
+    },
+    {
+      "timestamp": "20:34",
+      "start_seconds": 1234,
+      "speaker": "Dana Echazu",
+      "text": "You explain, Yeah, It's still have transactions because they're reconciliation files, Got it. But the schemas are pretty different between the reconciliation type of files and the strips and the bank statements. Like for the bank statements, as I told you before, like the issue is when we got like a file that contains, I don't know, like multiple transactions like 140. I'm just seeing an example of that. Yeah, like it's pretty defined for the swips and reconciliation is a pretty defined one. But it still can change between different type of banks Since like most of the testing we've been doing were like on some similar things. But whenever we change to, I don't know like a new project that one of our customers is using it's a completely different schema and it just fails on the extraction or over extracts or those kind of things. And."
+    },
+    {
+      "timestamp": "21:40",
+      "start_seconds": 1300,
+      "speaker": "Josh",
+      "text": "Are you using the same Reducto call for these different types of things? So, if I had a traditional like bank statements or for like a checking account, and also like a swift statement from a bank, would that be going through the same Reducto crawl Or do you have some routing internally on?"
+    },
+    {
+      "timestamp": "22:00",
+      "start_seconds": 1320,
+      "speaker": "Dana Echazu",
+      "text": "No, no. We have different extraction. Correct me if I'm wrong, Jeremias, but we have different extraction. So we use one specific one for the bank statements. We use another thing for the swips and we use another thing for the reconciliation sort of files."
+    },
+    {
+      "timestamp": "22:18",
+      "start_seconds": 1338,
+      "speaker": "Josh",
+      "text": "Got it. And how are you deciding through? How are you deciding like upstream from us? Which one is a swift? Which one is a bank statement? Is it pretty easy for you guys to tell? Or do you find as well that some upstream documents are going through the wrong extract to Reducto?"
+    },
+    {
+      "timestamp": "22:42",
+      "start_seconds": 1362,
+      "speaker": "Jeremias Romero",
+      "text": "No, Yeah."
+    },
+    {
+      "timestamp": "22:44",
+      "start_seconds": 1364,
+      "speaker": "Dana Echazu",
+      "text": "Go ahead. I."
+    },
+    {
+      "timestamp": "22:45",
+      "start_seconds": 1365,
+      "speaker": "Jeremias Romero",
+      "text": "Mean, we have multiple pipelines As Dana said, we have sweeps, we have reconciliation files and bank statements, but we use LLMs and we have accountants Since they are financial statements. We have an accountant which help us with the definition of prompts and how to identify them. At least, I have a hard time looking at those files and telling this is a sweep or this is a checking account. For me, it's a bit. It's a bit hard, but our system classifies them and then routes them to the correct pipeline. And for each pipeline, we extract different stuff. It's not the same. We are not running the same schema. We don't want the same output from a bank statement than from a sweep statement from a reconciliation file, They have different content. Got it. So."
+    },
+    {
+      "timestamp": "23:35",
+      "start_seconds": 1415,
+      "speaker": "Josh",
+      "text": "I think here we just need to make sure that on each of the schemas that we're seeing, we have 100 percent accuracy. Is there, is there like one particular pipeline that is worse than the others? Or are you seeing that 70 percent accuracy uniformly through all three of those types?"
+    },
+    {
+      "timestamp": "23:58",
+      "start_seconds": 1438,
+      "speaker": "Dana Echazu",
+      "text": "No, it's the same for, the three pipelines. Okay? As you told me, like the issue with the bank statement is a bit, it's a bit messier as I was saying because the sweeps and reconciliation are more defined alongside, all the banks. So we don't have like too many issues with them. But for the bank statement, yeah, we do like if we go and analyze, I don't know another bank statement from an outside a bank. And it just like I don't know, have things, on the left side and not on the right side. And the transactions are like a list and not like a list of transaction. It just like goes crazy basically. Got."
+    },
+    {
+      "timestamp": "24:40",
+      "start_seconds": 1480,
+      "speaker": "Jeremias Romero",
+      "text": "It. And, and another thing we have those three pipelines if, If I'm not wrong. But there are issues in the sense of we have combinations of those. For example, one PDF could contain at the bottom, the sweep or could contain the reconciliation file or even the three. And we have to parse it basically. And that's another issue basically Where one PDF could contain multiple."
+    },
+    {
+      "timestamp": "25:09",
+      "start_seconds": 1509,
+      "speaker": "Josh",
+      "text": "Yeah, that's along the lines of what I was asking because I think… upstream from just the extract, there's a lot that we can do to make sure that you are routing the right document as a whole or, and also the right split of a document into the right pipeline. So we can do classification for, on a whole document level that is pretty accurate as well as within the document to return the right page ranges that should go through things. So for example, if you have a big checking account statement that also has a swift on the last page and then a different document where the swift comes first and then a checking account, we should be able to semantically split those out and they've used some credits on the downstream to where like maybe for a longer account portion where you have a lot of information density over 100 pages or so, you would want something like a deep extract and then optimize schema. But for Swift like statements that are usually shorter, you would want just like a very targeted extract on a smaller schema, those are things that I've set up with other similar customers such as yours to very high accuracy. So what I want to do is use some of those learnings on example files that you can give me as well as the three schemas for each of those pipelines. And then I think I can give you back something that should be able to perform at a higher flip. I think the next stuff that should help me the best would be just getting those schemas over with the example files. And then… I think just like if you have just the code, a code snippet of how you're calling Reducto today of just like how you're pulling in this schema calling the document and then how you're like saving the result and things like that. That would be super useful for just like mapping exactly to what you guys are doing today, so that I can give you back a code snippet with all of the goodies like async processing and such that should be much more accurate on the speeds."
+    },
+    {
+      "timestamp": "27:34",
+      "start_seconds": 1654,
+      "speaker": "Josh",
+      "text": "Does that sound like a good place to start for you guys? And I want to do as much work for you guys as possible because I know you guys have like 50,000,000 things going on as well. We want to be your ingestion team. So you have the backing of not just me but our entire product and engineering team for this process as well."
+    },
+    {
+      "timestamp": "27:58",
+      "start_seconds": 1678,
+      "speaker": "Dana Echazu",
+      "text": "Yes, from us, I believe that would be like really helpful if we can just find a way to get through it and just find a way that we can or where we can like get the 100 percent accuracy that we are basically searching for. Because for us like the most important part for the ingestion, that's why we're like asking so much about the credit side because we needed them for keep testing. Because I don't know like we may, as I told you earlier, we can, we made all the changes that were required. Now, we're still like having issues. So that's why. And we also tested with the deep extract and all the forms that you were using to parse the files, but we were still having issues. So what we really want is that the ingestion works well. And at the moment, like we are a pretty block to, with that side because we need to figure how we can like achieve this part specifically. Okay?"
+    },
+    {
+      "timestamp": "28:52",
+      "start_seconds": 1732,
+      "speaker": "Josh",
+      "text": "If you don't mind sending me, I'll send a follow up email of what I would need. But if you guys can get me as immediately as you guys can get me the zip file of like all of the files that were failing before, maybe even a couple that work well on each of those pipelines like Swift's bank accounts, things like that. And then the code snippet that you guys use on how you call Reducto, you could zip that up for me and get it to me as immediately as possible."
+    },
+    {
+      "timestamp": "29:23",
+      "start_seconds": 1763,
+      "speaker": "Josh",
+      "text": "I can work pretty quickly in optimizing things and making sure that you guys get settings within this week, of things that should be working better for you. And then we can hopefully timeline a follow up call on like Thursday or Friday to kind of review results and see if there are any other further questions because I want to get this result as quick, as quick as possible for you guys, Josh."
+    },
+    {
+      "timestamp": "29:50",
+      "start_seconds": 1790,
+      "speaker": "Jess Liew",
+      "text": "If we, if, are you based on Pacific Time by chance? If we get you something in the next hour, could we even have us initial solutions as soon as today or tomorrow by chance?"
+    },
+    {
+      "timestamp": "30:03",
+      "start_seconds": 1803,
+      "speaker": "Josh",
+      "text": "Yeah, I could do tomorrow for sure. Okay?"
+    },
+    {
+      "timestamp": "30:05",
+      "start_seconds": 1805,
+      "speaker": "Jess Liew",
+      "text": "Okay. Sounds good. And then because I think our accounts out of credits, I mean, in terms of re, running things and being able to test things on our end, would you guys be able to top things up for us? So we can see the results on our end as well with the new approach, I think."
+    },
+    {
+      "timestamp": "30:21",
+      "start_seconds": 1821,
+      "speaker": "Josh",
+      "text": "We should be able to do so, right? Vinnie. Yeah, let me check internally. Okay. Thanks. No problem. Alright. I'll follow up soon, but thank you guys so much Also apologies that you haven't had the experience that you expected out of Reducto. We want to make sure that you get that accuracy that you guys were looking for. I'll make sure I'll follow up tomorrow with progress on everything, and hopefully you should have a solution that should work for you guys by that time. Okay? Yeah."
+    },
+    {
+      "timestamp": "30:59",
+      "start_seconds": 1859,
+      "speaker": "Dana Echazu",
+      "text": "Sure. Like this is really helpful for us. So, I really appreciate your."
+    },
+    {
+      "timestamp": "31:03",
+      "start_seconds": 1863,
+      "speaker": "Josh",
+      "text": "Time. Yes."
+    },
+    {
+      "timestamp": "31:05",
+      "start_seconds": 1865,
+      "speaker": "Jess Liew",
+      "text": "Yeah, thanks, guys. Appreciate it. Absolutely."
+    },
+    {
+      "timestamp": "31:08",
+      "start_seconds": 1868,
+      "speaker": "Josh",
+      "text": "Thank you guys. Bye."
+    },
+    {
+      "timestamp": "31:10",
+      "start_seconds": 1870,
+      "speaker": "Dana Echazu",
+      "text": "Bye."
+    }
+  ],
+  "source_export_text": "# Intriq AI <> Reducto\nStarted: 2026-09-22T13:30:00-07:00\nGong: https://us02-20917.app.gong.io/call?id=4055203844550914436\n\n[00:00] Jeremias Romero: Hello?\n[00:03] Vinnie Vaswani: Hello? How are you?\n[00:05] Jeremias Romero: All good. How's it going guys?\n[00:07] Vinnie Vaswani: Good, good. Do we have everybody on the Intriq side?\n[00:14] Jess Liew: We are missing Donna, but she, She's going to try and join. I think she had a last minute clash, but here and I can go ahead and get started on things.\n[00:27] Vinnie Vaswani: OK. Well, thank you so much for taking the time and just, thank you so much for bringing this to my attention. I want to take the time today to resolve some of the issues that you're experiencing. So it sounds like That is the accuracy specifically as it pertains to the extraction, is only being met 70 percent of the time. Am I hearing that correctly?\n[00:52] Jess Liew: Yeah, yeah. I think that's about the accuracy that's being reported from the engineering team.\n[01:01] Vinnie Vaswani: OK, got it. And I think Dana had sent a specific example. So it looks like The transactions totals don't line up to what was expected in conjunction with that. It also looks like the second issue is timeouts. So why don't? We focus on the first issue and then go on to the next one. So what would be, and also on this call, by the way, I have, Josh is a solutions engineer that I work with on a number of client engagement engagements. I guess Josh wants to quickly.\n[01:37] Josh: Yeah, very quick. Hello. But nice to meet you all. I've been here for Azure Deco for over a year and so just got a little bit of context from our support team and convening on what you guys are facing. I just want to understand a little bit more before I give any recommendations or fixes or to replicate things. Yeah.\n[01:59] Jess Liew: Sounds good. And Vinny, maybe it helps for me just to set the scene a bit just in terms of where we're coming from and maybe for Josh's benefit like the market, we're serving Sure, But ultimately, so we serve Finance, M, A advisors. So it's very difficult for us to have a solution that doesn't just hit 100 percent accuracy. So if a bank statement or a bank sweep statement is being ingested, our users expect, you know, everything that's relevant that needs to be picked up to be picked up. And it's not good enough to come in even at the 99 percent mark. So we're exploring various. So there's a part of our solution that is very much focused on this OCR technology and extracting out figures from a variety of different statements that come from the bank, 100 percent accuracy. And so we're exploring a few different solutions. You know, we actually received your solution as a recommendation from someone who's very technical in the AIML side and had spoken of you very highly. But we're just, we've been working with you all for a while now and we're just struggling to hit that 100 percent accuracy mark. So we're that we're going to be able to use that solution. So we're looking at other solutions as well. We'd love for you guys to come up out on the top and to be able to use your solution going forward, We just need to figure out how we're going to get there with you all. Because at the moment, with what's been built into our system, you know, the timeout issues, the accuracy issues, It's not quite hitting the mark where it stands right now.\n[03:36] Vinnie Vaswani: OK. I appreciate the candor. So yeah, let's, I want to solve that problem for you and get to the bottom of it. And I appreciate Dana sending me the specific use cases. So, Jeremias, it would be helpful if you maybe could share your screen if you have like the studio open by any chance and just kind of walk us through like exactly where it fell short. I.\n[04:04] Jeremias Romero: Don't have it actually at the moment that I was the one on top of the benchmarking, but I can say basically since I was working side by side with her, but yeah, that was one of the issues. The timeouts was one of those and we have to start doing a workaround and start changing the infrastructure because Redacto wasn't basically allowing us to process the documents and giving basically… the whole idea was to process it asynchronously and changing the infrastructure just to adapt and then do a cheap workaround of it. And also again, we have a reconciliation where we can… Basically to spot any inconsistencies in the extraction. So, for example, a bank statement, if the numbers don't add up to the grand totals, then we can label it and see that the extraction went wrong immediately. That's why we realized that the extraction was as just said 70 percent. Yeah, those were the main issues, the timeouts and the accuracy not hitting the mark.\n[05:15] Jess Liew: Vinny, if you, I don't know if you looked at the attachment that Donna had sent, yeah.\n[05:21] Josh: Yeah, I'm looking at it right now, okay?\n[05:22] Jess Liew: So, yeah. Sorry, her and I haven't been as involved as Donna has with being able to pull up those specific examples. But if you look in her handout, like for the timeout issues which she has listed under issue number two, there are specific files. I don't know if you guys can access our environment and see those specific file names, but, you can see where she's listed, exactly where those timeouts occurred.\n[05:50] Josh: Just, do you still have those files on your end? The only reason I ask is we try to be pretty mindful, of security across of all of our kind of like customers. And we have like a policy of like deleting things after 12 hours. There's still job ids that we keep in launch, but the actual files thereof, if they were full or like ran, how?\n[06:19] Jess Liew: About statement ids? Is that yours or is that from our end statement id? I?\n[06:25] Josh: Think statement ids might be from your end. Okay? Within each of the reducto responses that we send you on an API side especially for Both parse and extract. Usually include like a job ID in there that should be useful for any sorts of bugging purposes. I can try and see if there are any job ids that align on those dates of what we are sending. If you give me any stats like the number of pages that were sent, for each of these documents. But, what I think that would be like the most useful thing for me to just double check on the accuracy side of making sure we're seeing exactly what you're seeing currently?\n[07:19] Jess Liew: Yeah, I can search while we're on the phone. Cool.\n[07:26] Josh: Other thing Jeremias, you mentioned the, that you guys wanted to run acing, I do see from my end from the read up and also just discussing with our support team that you guys are using our extract run functionality, that is our synchronous endpoint. Have you guys seen any documentation on our asynchronous endpoints and how though that might help as well? Yeah.\n[08:02] Jeremias Romero: I was the one looking at it though. I was mostly in charge of the infra changes, but the thing is the thing is wasn't like we don't have an issue with that, but, well, yeah, we do have an issue but we had to do a work around in the infrastructure that we have. We, we were working with serverless architecture. Initially, you guys time out at 40 minutes and then, we essentially have to change the infrastructure just because of the timeouts. That was the whole problem. I was the one looking, at the dogs and.\n[08:38] Josh: And you're basically awaiting the response on that service architecture, right? So, yeah, you're not getting anything. I think one of the things that we can also look at is immediately switching to that run job functionality where we give you back immediately the job id so that you can either one pull things which on a serverless architecture might not be or like on a prod architecture might not be very conducive to fixing things because you would have to pull over and over again until you get a job back. We also support direct and also fix webhooks as well. So if you want us to post a result to a webhook when we're finished as well as when we're still processing things on that job ID, that is something that we offer out of the box for async processing And that will allow you to in parallel have threads that are open with reducto without having to await a response that is still in progress and risk dropping the response entirely. I think there was also some like empty extracts that came back where you would get back a response over time but, or sorry, I think I cut off for a little bit where you would get… some responses over time, but the things would come back empty. I think it should also hopefully cut down on that. But maybe I get you the actual documentation for the async portion of things as well as if you guys would like to test out the polling or webhooks. I find on my end that usually, that eliminates any sorts of worries, on timeouts. Got it. Yeah. Hey, Dana, how's it going? We were just talking about the timeouts that we experienced.\n[10:48] Dana Echazu: Hello. How are you doing? I hope that you can hear me well?\n[10:54] Josh: Yeah, absolutely. Come coming.\n[10:59] Jess Liew: Back. So Donna, they were asking for the job ids. I don't think we have that based on your write up, but let me know. Otherwise, we don't.\n[11:06] Dana Echazu: have them. Yeah.\n[11:08] Jess Liew: Guys, I do have some of the examples from Donna's sheet though, like sure.\n[11:15] Josh: If you look, yeah.\n[11:17] Jess Liew: If you look at her first one Production samples to investigate, I don't know if anyone has that PDF that she put together open under issue number one. So the first two documents, the… two checking accounts. Obviously, this is quite sensitive data. It's bank statements, But I've managed to find those two. If we wanted to start with that. I mean the first one is that only Only 17 out of 26 months. Donna, what does that comment mean? 17 out of 26 months were red or red? Yeah?\n[11:54] Dana Echazu: Red. So I want to be clear and then I'll pull all the documents. Let me just file for them. So the issue, I mean we are the system works well for the extraction of small PDF and that. But besides that, we are having like really specific issues with the strong statements As I can say, I don't know, one time we tested a PAN statement that contained again 140… and the system was not picking things correctly and everything. So I believe I sent you over like a couple of emails and asking you about how we can solve for this. And we also tested with the deep extract which was one of the recommendations that you sent over. And also We tested with, I don't know an approach that we find in the documentation and everything. But still like the biggest issue that we have at the moment is with big files where the Reducto is like we tried to implement all the things that you asked us for, but it wasn't like still being completely extracted, The extraction wasn't completely OK, Got it.\n[13:10] Josh: Yeah. We were talking through some of the more immediate fixes we can do on the processing side of getting you guys using our proper async endpoints to avoid timeouts. I think there are a couple of other things that we can take a look at that might not be particular quick fixes for you guys, but should be, We have tooling on our end to kind of take a look at things. First of all, I want to make sure that we're not kind of like asking for too much here of just like getting… either hands on your documents or having you guys rerun all of these documents through Reducto to get the same sorts of errors with job IDs on them so that we can take a look at the exact logs from our side. I'll try and do as much as I can to search down some of that information especially if you could just give me all those page numbers. I know Jess, you pulled a couple of the files that you have there just to avoid like the case, We take your guys' security just as seriously as you guys do. So we don't want to keep any of your sensitive files on there unless we have like an NDA which we sent you guys up with. But I think on top of that, what we find as well for longer documents, especially longer documents that I would set people up with is that Deep extract should be able to handle this only when we have a really clear schema. That kind of like makes sense. And also bakes in a lot… of, the reasoning that you would like to see in a very clean, What we can do on our side is if we have a job or a schema, as well as a document, we can actually go through and have one of our tools, optimize that schema for more accuracy because we find often that a lot of times because Reducto is so drivable on the prompting side of things. A lot of the accuracy issues that we tend to find come down from FEMA specificity.\n[15:37] Josh: Of course, we don't want to overfit on these example documents, but we want to make sure that it still works on the documents that work well, But we find that adding a little bit more specificity in both the value descriptions and the system prompt can help out there. And I would love to help you help streamline that work given you guys are busy with a lot of other things as well and give you something that actually get to that 100 percent accuracy. Does that seem like a good plan? Yeah.\n[16:18] Dana Echazu: Like for the issue that we got is that we, I mean we tested like a few times to do the ingestion and all the schemas. But the issue is that we have like so many different type of bank statements. So the one that works the best. And as you were saying, like the ones that have like a pretty defined schema, and it's like the most common one for the bank statement where you have like the ending closing on the arrive, the right side and the other transactions and everything around the left side. They are working well. But the issue is that whenever that specific schema changes, the accuracy of the extraction is being lost. And also, we are not only using for rejection of specific bank statements, we use it for other sort of file which are pretty similar to be honest. But whereas in, for sweeps, we're looking for reconciliation and for most of them, it's the same issue. I mean the schema are always the same. But like the issue that we constantly have is that based on that conversation, we are still having issues if the schema is not being correctly, And the idea to ask your help is like we can get the full extraction of everything, at least like the extraction of all the files. So I don't know like should we pull and see some documents and differences or because I need you to understand for us like we are using your solution because it works well, but we are still like for pretty defined things and we still need to hit the point with the other stuff.\n[17:55] Josh: Yeah. This is exactly what we're here for What, and usually in our… growth and enterprise tiers where people are walking through and helping you build these things out. What we want to do is give you exactly that where you give us a bunch of stuff that you need especially to benchmark on to get you from your current like 70 percent performance all the way to 100 percent. The way that we would do that is working off your examples of places that we've missed. So exactly these examples that you've given of like, hey, there's a balance gap. The actual balance is this number. And when we sum out the values that we're getting the transaction values that we're getting here, we're short this amount That would be useful for me to make sure that we're putting in that schema and also the current schema that you're using. We're putting in that schema, all of the instructions that our model needs to make sure it's thinking about the space correctly. The good news is this doesn't work shouldn't take any sort of retraining or fine tuning on our side. Rather I would be giving you back a schema that should be able to understand the context of what you guys at Intriq are doing on a day to day basis. So should be instructions where if you gave the same instructions to human, regardless of the document and the way that it would look like regardless of if there's a template or not, we should be able to extract the values semantically where they appear with the understanding of the document. So I think the best things that I would need Agudi and I would need for that would just be on top of like the examples that we have here as well. Just like the schema that you're using over these particular types. And then we should be able to give you back some settings that should be doing much better.\n[20:09] Dana Echazu: Okay. Got it. Bye.\n[20:12] Josh: I also heard Dana, you were saying that you were processing different types of documents, not just kind of like transaction sheets or bank statements, but also different types of documents through the same pipeline. Do I have that correct? Or could?\n[20:34] Dana Echazu: You explain, Yeah, It's still have transactions because they're reconciliation files, Got it. But the schemas are pretty different between the reconciliation type of files and the strips and the bank statements. Like for the bank statements, as I told you before, like the issue is when we got like a file that contains, I don't know, like multiple transactions like 140. I'm just seeing an example of that. Yeah, like it's pretty defined for the swips and reconciliation is a pretty defined one. But it still can change between different type of banks Since like most of the testing we've been doing were like on some similar things. But whenever we change to, I don't know like a new project that one of our customers is using it's a completely different schema and it just fails on the extraction or over extracts or those kind of things. And.\n[21:40] Josh: Are you using the same Reducto call for these different types of things? So, if I had a traditional like bank statements or for like a checking account, and also like a swift statement from a bank, would that be going through the same Reducto crawl Or do you have some routing internally on?\n[22:00] Dana Echazu: No, no. We have different extraction. Correct me if I'm wrong, Jeremias, but we have different extraction. So we use one specific one for the bank statements. We use another thing for the swips and we use another thing for the reconciliation sort of files.\n[22:18] Josh: Got it. And how are you deciding through? How are you deciding like upstream from us? Which one is a swift? Which one is a bank statement? Is it pretty easy for you guys to tell? Or do you find as well that some upstream documents are going through the wrong extract to Reducto?\n[22:42] Jeremias Romero: No, Yeah.\n[22:44] Dana Echazu: Go ahead. I.\n[22:45] Jeremias Romero: Mean, we have multiple pipelines As Dana said, we have sweeps, we have reconciliation files and bank statements, but we use LLMs and we have accountants Since they are financial statements. We have an accountant which help us with the definition of prompts and how to identify them. At least, I have a hard time looking at those files and telling this is a sweep or this is a checking account. For me, it's a bit. It's a bit hard, but our system classifies them and then routes them to the correct pipeline. And for each pipeline, we extract different stuff. It's not the same. We are not running the same schema. We don't want the same output from a bank statement than from a sweep statement from a reconciliation file, They have different content. Got it. So.\n[23:35] Josh: I think here we just need to make sure that on each of the schemas that we're seeing, we have 100 percent accuracy. Is there, is there like one particular pipeline that is worse than the others? Or are you seeing that 70 percent accuracy uniformly through all three of those types?\n[23:58] Dana Echazu: No, it's the same for, the three pipelines. Okay? As you told me, like the issue with the bank statement is a bit, it's a bit messier as I was saying because the sweeps and reconciliation are more defined alongside, all the banks. So we don't have like too many issues with them. But for the bank statement, yeah, we do like if we go and analyze, I don't know another bank statement from an outside a bank. And it just like I don't know, have things, on the left side and not on the right side. And the transactions are like a list and not like a list of transaction. It just like goes crazy basically. Got.\n[24:40] Jeremias Romero: It. And, and another thing we have those three pipelines if, If I'm not wrong. But there are issues in the sense of we have combinations of those. For example, one PDF could contain at the bottom, the sweep or could contain the reconciliation file or even the three. And we have to parse it basically. And that's another issue basically Where one PDF could contain multiple.\n[25:09] Josh: Yeah, that's along the lines of what I was asking because I think… upstream from just the extract, there's a lot that we can do to make sure that you are routing the right document as a whole or, and also the right split of a document into the right pipeline. So we can do classification for, on a whole document level that is pretty accurate as well as within the document to return the right page ranges that should go through things. So for example, if you have a big checking account statement that also has a swift on the last page and then a different document where the swift comes first and then a checking account, we should be able to semantically split those out and they've used some credits on the downstream to where like maybe for a longer account portion where you have a lot of information density over 100 pages or so, you would want something like a deep extract and then optimize schema. But for Swift like statements that are usually shorter, you would want just like a very targeted extract on a smaller schema, those are things that I've set up with other similar customers such as yours to very high accuracy. So what I want to do is use some of those learnings on example files that you can give me as well as the three schemas for each of those pipelines. And then I think I can give you back something that should be able to perform at a higher flip. I think the next stuff that should help me the best would be just getting those schemas over with the example files. And then… I think just like if you have just the code, a code snippet of how you're calling Reducto today of just like how you're pulling in this schema calling the document and then how you're like saving the result and things like that. That would be super useful for just like mapping exactly to what you guys are doing today, so that I can give you back a code snippet with all of the goodies like async processing and such that should be much more accurate on the speeds.\n[27:34] Josh: Does that sound like a good place to start for you guys? And I want to do as much work for you guys as possible because I know you guys have like 50,000,000 things going on as well. We want to be your ingestion team. So you have the backing of not just me but our entire product and engineering team for this process as well.\n[27:58] Dana Echazu: Yes, from us, I believe that would be like really helpful if we can just find a way to get through it and just find a way that we can or where we can like get the 100 percent accuracy that we are basically searching for. Because for us like the most important part for the ingestion, that's why we're like asking so much about the credit side because we needed them for keep testing. Because I don't know like we may, as I told you earlier, we can, we made all the changes that were required. Now, we're still like having issues. So that's why. And we also tested with the deep extract and all the forms that you were using to parse the files, but we were still having issues. So what we really want is that the ingestion works well. And at the moment, like we are a pretty block to, with that side because we need to figure how we can like achieve this part specifically. Okay?\n[28:52] Josh: If you don't mind sending me, I'll send a follow up email of what I would need. But if you guys can get me as immediately as you guys can get me the zip file of like all of the files that were failing before, maybe even a couple that work well on each of those pipelines like Swift's bank accounts, things like that. And then the code snippet that you guys use on how you call Reducto, you could zip that up for me and get it to me as immediately as possible.\n[29:23] Josh: I can work pretty quickly in optimizing things and making sure that you guys get settings within this week, of things that should be working better for you. And then we can hopefully timeline a follow up call on like Thursday or Friday to kind of review results and see if there are any other further questions because I want to get this result as quick, as quick as possible for you guys, Josh.\n[29:50] Jess Liew: If we, if, are you based on Pacific Time by chance? If we get you something in the next hour, could we even have us initial solutions as soon as today or tomorrow by chance?\n[30:03] Josh: Yeah, I could do tomorrow for sure. Okay?\n[30:05] Jess Liew: Okay. Sounds good. And then because I think our accounts out of credits, I mean, in terms of re, running things and being able to test things on our end, would you guys be able to top things up for us? So we can see the results on our end as well with the new approach, I think.\n[30:21] Josh: We should be able to do so, right? Vinnie. Yeah, let me check internally. Okay. Thanks. No problem. Alright. I'll follow up soon, but thank you guys so much Also apologies that you haven't had the experience that you expected out of Reducto. We want to make sure that you get that accuracy that you guys were looking for. I'll make sure I'll follow up tomorrow with progress on everything, and hopefully you should have a solution that should work for you guys by that time. Okay? Yeah.\n[30:59] Dana Echazu: Sure. Like this is really helpful for us. So, I really appreciate your.\n[31:03] Josh: Time. Yes.\n[31:05] Jess Liew: Yeah, thanks, guys. Appreciate it. Absolutely.\n[31:08] Josh: Thank you guys. Bye.\n[31:10] Dana Echazu: Bye.",
+  "provider_generated_summary": {
+    "brief": "Vinnie from Reducto, along with Dana, Jess and Jeremias from Intriq AI, discussed Intriq AI's critical need for 100% data extraction accuracy from various financial documents, which Reducto's current solution is failing to provide, operating at only 70% accuracy and experiencing significant timeouts. Josh, a Reducto solutions engineer, proposed immediate technical adjustments like asynchronous processing and schema optimization, requesting specific files and code snippets from Intriq AI to deliver a working solution and credit top-up by tomorrow. The goal is to achieve the required 100% accuracy for Intriq AI's diverse document processing needs.",
+    "key_points": [
+      "Core Issues: Intriq AI is experiencing 70% accuracy in document extraction and frequent timeouts with Reducto's solution.",
+      "Accuracy Requirement: Intriq AI requires 100% accuracy for financial document extraction (e.g., bank statements) for their M&A advisor clients, stating 99% is insufficient.",
+      "Timeout Cause & Solution: Intriq AI's serverless architecture times out at 40 minutes using Reducto's synchronous endpoint; Josh recommends switching to Reducto's asynchronous `run job` functionality with polling or webhooks to prevent this.",
+      "Data for Investigation: Reducto needs job IDs and specific failing files to investigate logs, but Intriq AI only has statement IDs and examples from Donna's write-up.",
+      "Schema Optimization: Josh suggests that accuracy issues often arise from schema specificity and offers to optimize Intriq AI's schemas by adding more detail to value descriptions and system prompts.",
+      "Diverse Document Handling: Intriq AI uses separate pipelines and schemas for different document types (bank statements, sweeps, reconciliation files), but accuracy suffers with schema changes or large, complex files.",
+      "Document Splitting: Josh proposes using Reducto's classification and splitting capabilities to route different parts of a single document (e.g., checking account + swift) to the correct pipeline and schema.",
+      "Action Plan - Data Submission: Intriq AI needs to provide Reducto with a zip file containing failing and working example files for each pipeline, their current schemas, and code snippets of how they call Reducto.",
+      "Reducto's Commitment: Josh commits to optimizing settings and providing a solution within the week, aiming for a follow-up call by Thursday or Friday, and offers Reducto's full product and engineering support.",
+      "Credit Top-Up: Intriq AI's account is out of credits, and they request a top-up to test the new approach, which Vinnie will check internally."
+    ],
+    "highlights": [
+      {
+        "title": "Next steps",
+        "items": [
+          {
+            "text": "Dana, Jess, and Jeremias will send a zip file containing failing and working document samples, the schemas for each pipeline, and a code snippet of their current Reducto implementation to Josh.",
+            "startTimes": [
+              1573.612060546875,
+              1732.4720458984375
+            ]
+          },
+          {
+            "text": "Josh will send a follow-up email detailing the requested materials and provide optimized settings and solutions for the pipelines by tomorrow.",
+            "startTimes": [
+              1732.4720458984375,
+              1803.33203125,
+              1821.4720458984375
+            ]
+          },
+          {
+            "text": "Vinnie and Josh will check internally regarding the request to top up Intriq's account credits to facilitate further testing.",
+            "startTimes": [
+              1805.612060546875
+            ]
+          },
+          {
+            "text": "Josh and the Intriq team will schedule a follow-up call for Thursday or Friday to review the results of the optimized settings.",
+            "startTimes": [
+              1732.4720458984375
+            ]
+          }
+        ]
+      }
+    ],
+    "outline": [
+      {
+        "section": "Introductions & Absences",
+        "startTime": 0.3019999861717224,
+        "duration": 27.209999084472656,
+        "items": [
+          {
+            "text": "Jeremias and Vinnie exchanged greetings, with Vinnie inquiring if all Intriq representatives were present.",
+            "startTime": 0.3019999861717224
+          },
+          {
+            "text": "Jess confirmed that Donna was absent due to a last-minute conflict but would attempt to join, suggesting that the meeting proceed.",
+            "startTime": 14.772000312805176
+          }
+        ]
+      },
+      {
+        "section": "Acknowledging Issues",
+        "startTime": 27.511999130249023,
+        "duration": 91.5199966430664,
+        "items": [
+          {
+            "text": "Vinnie acknowledged the situation and expressed gratitude for the team bringing the issues to his attention, stating his intention to resolve them. He then confirmed his understanding that the accuracy of data extraction was only 70%, which Jess affirmed as the reported accuracy from the engineering team.",
+            "startTime": 27.511999130249023
+          },
+          {
+            "text": "Vinnie noted that Dana had provided a specific example where transaction totals did not align with expectations, and identified timeouts as a second issue. He proposed focusing on the accuracy issue first and introduced Josh, a solutions engineer from Reducto, who works with him on client engagements.",
+            "startTime": 61.051998138427734
+          },
+          {
+            "text": "Josh briefly introduced himself, mentioning his year-long tenure at Reducto and his desire to understand the context of the issues before offering recommendations.",
+            "startTime": 61.051998138427734
+          }
+        ]
+      },
+      {
+        "section": "Intriq's Requirements",
+        "startTime": 119.03199768066406,
+        "duration": 97.74000549316406,
+        "items": [
+          {
+            "text": "Jess offered to provide context, explaining that Intriq serves finance and M&A advisors, for whom 100% accuracy in solutions is critical. She emphasized that for ingesting bank statements or bank sweep statements, users expect all relevant data to be captured, and even 99% accuracy is insufficient.",
+            "startTime": 119.03199768066406
+          },
+          {
+            "text": "Jess explained that Intriq's solution relies heavily on OCR technology for extracting figures from various bank statements with 100% accuracy. She mentioned that Reducto's solution was recommended by a highly technical individual in AIML, but despite working with Reducto for some time, Intriq has struggled to achieve 100% accuracy.",
+            "startTime": 119.03199768066406
+          },
+          {
+            "text": "Consequently, they are exploring other solutions, though they hope Reducto's solution will ultimately meet their needs. Jess highlighted that the current system's timeout and accuracy issues are not meeting their requirements.",
+            "startTime": 119.03199768066406
+          }
+        ]
+      },
+      {
+        "section": "Demonstrating Shortcomings",
+        "startTime": 216.77200317382812,
+        "duration": 133.39999389648438,
+        "items": [
+          {
+            "text": "Vinnie expressed appreciation for the candor and committed to resolving the problem, acknowledging Dana's specific use cases. He then asked Jeremias if he could share his screen to demonstrate where the solution fell short.",
+            "startTime": 216.77200317382812
+          },
+          {
+            "text": "Jeremias stated he did not have the studio open but confirmed that he was involved in the benchmarking. He explained that timeouts were a significant issue, forcing them to implement workarounds and change their infrastructure because Reducto was not allowing asynchronous document processing.",
+            "startTime": 216.77200317382812
+          },
+          {
+            "text": "Jeremias also mentioned that they have a reconciliation process to identify inconsistencies, such as bank statement numbers not adding up to grand totals, which immediately flags incorrect extractions. This process confirmed the 70% accuracy rate, reinforcing that timeouts and accuracy were the main problems.",
+            "startTime": 216.77200317382812
+          },
+          {
+            "text": "Jess asked Vinny if he had reviewed the attachment sent by Donna, which contained specific examples of timeout issues listed under issue number two in her handout. She noted that she and Vinny had not been as involved as Donna in pulling up these examples, but the handout included specific file names where timeouts occurred, and she inquired if they could access their environment to view these files.",
+            "startTime": 315.9119873046875
+          }
+        ]
+      },
+      {
+        "section": "File Access & Job IDs",
+        "startTime": 350.1719970703125,
+        "duration": 96.64999389648438,
+        "items": [
+          {
+            "text": "Josh asked Jess if they still had those files on their end, explaining that Reducto has a policy of deleting files after 12 hours for security reasons, though job IDs are retained.",
+            "startTime": 350.1719970703125
+          },
+          {
+            "text": "Jess inquired about \"statement IDs,\" asking if they were from Reducto's end or theirs. Josh clarified that statement IDs might be from their end, but Reducto's API responses for both \"parse\" and \"extract\" typically include a job ID, which is useful for debugging.",
+            "startTime": 379.56201171875
+          },
+          {
+            "text": "He offered to check for job IDs aligning with the dates of the issues if Jess could provide statistics like the number of pages sent for each document, as this would help confirm if Reducto was seeing the same issues.",
+            "startTime": 379.56201171875
+          },
+          {
+            "text": "Jess confirmed she could search for the information while on the call.",
+            "startTime": 439.9020080566406
+          }
+        ]
+      },
+      {
+        "section": "Asynchronous Processing",
+        "startTime": 446.8219909667969,
+        "duration": 207.37002563476562,
+        "items": [
+          {
+            "text": "Josh then addressed Jeremias, noting that Intriq AI was using Reducto's \"extract run\" functionality, which is a synchronous endpoint, and asked if they had reviewed documentation on asynchronous endpoints and how they might help.",
+            "startTime": 446.8219909667969
+          },
+          {
+            "text": "Jeremias explained that he had been looking at the documentation, primarily in charge of infrastructure changes. He stated that while they didn't have an issue with the functionality itself, they had to implement a workaround in their serverless architecture due to Reducto's 40-minute timeout, which was the core problem.",
+            "startTime": 482.4320068359375
+          },
+          {
+            "text": "Josh acknowledged that Jeremias was awaiting a response on their serverless architecture and suggested switching to Reducto's \"run job\" functionality, which immediately returns a job ID. He explained that this would allow them to either poll for results (though this might not be ideal for a production serverless architecture) or use Reducto's direct and fixed webhooks.",
+            "startTime": 518.5919799804688
+          },
+          {
+            "text": "He elaborated that Reducto offers out-of-the-box asynchronous processing, allowing them to post results to a webhook upon completion or during processing, thus enabling parallel threads with Reducto without awaiting a response and risking dropped responses.",
+            "startTime": 518.5919799804688
+          },
+          {
+            "text": "Josh also mentioned that this approach should help reduce instances of empty extracts being returned. He offered to provide the documentation for the asynchronous portion, including polling and webhooks, as he finds this typically eliminates timeout concerns.",
+            "startTime": 590.9019775390625
+          },
+          {
+            "text": "He then greeted Dana, explaining they were discussing the experienced timeouts.",
+            "startTime": 590.9019775390625
+          },
+          {
+            "text": "Dana responded, greeting Josh and confirming her audio.",
+            "startTime": 648.9719848632812
+          }
+        ]
+      },
+      {
+        "section": "Specific Examples",
+        "startTime": 654.1920166015625,
+        "duration": 136.17999267578125,
+        "items": [
+          {
+            "text": "Jess informed Dana that Josh was asking for job IDs, and she didn't believe they had them based on Donna's write-up, but asked Dana to confirm.",
+            "startTime": 654.1920166015625
+          },
+          {
+            "text": "Jess mentioned having examples from Dana's sheet, specifically referring to the first issue, \"Production samples to investigate.\" She noted that the first two documents, which were bank statements for two checking accounts, contained sensitive data.",
+            "startTime": 666.9420166015625
+          },
+          {
+            "text": "Jess asked Dana for clarification on a comment related to these documents: \"17 out of 26 months were red.\"",
+            "startTime": 666.9420166015625
+          },
+          {
+            "text": "Dana clarified that while the system works well for extracting small PDFs, they are experiencing specific issues with \"strong statements.\" She cited an example of a PAN statement with 140 items where the system failed to pick up information correctly.",
+            "startTime": 714.27197265625
+          },
+          {
+            "text": "Dana recalled sending emails to Josh about these issues and mentioned testing with \"Deep extract,\" a recommendation from Josh, and another approach found in the documentation. She stated that the biggest current issue is with large files where Reducto struggles, despite their efforts to implement all suggested solutions, resulting in incomplete extraction.",
+            "startTime": 714.27197265625
+          }
+        ]
+      },
+      {
+        "section": "Addressing Issues",
+        "startTime": 790.3720092773438,
+        "duration": 187.6300048828125,
+        "items": [
+          {
+            "text": "Josh acknowledged the issues and discussed immediate fixes on the processing side, such as using proper async endpoints to avoid timeouts. He also mentioned other potential solutions that might not be quick fixes but could be addressed with their internal tooling.",
+            "startTime": 790.3720092773438
+          },
+          {
+            "text": "Josh emphasized the importance of not over-requesting information and suggested that Dana and Jess rerun the documents through Reducto to obtain job IDs for their team to examine the exact logs. He offered to help search for information if provided with page numbers.",
+            "startTime": 790.3720092773438
+          },
+          {
+            "text": "Josh noted that Jess had already pulled some files, and he reiterated their commitment to security, stating they do not keep sensitive files without an NDA. He explained that for longer documents, Deep extract should be effective, provided there is a clear and well-defined schema.",
+            "startTime": 853.27197265625
+          },
+          {
+            "text": "Josh offered that their team could optimize schemas for greater accuracy, especially since Reducto's prompting-driven nature often leads to accuracy issues related to schema specificity.",
+            "startTime": 853.27197265625
+          },
+          {
+            "text": "Josh explained that while they aim to avoid overfitting on example documents, adding more specificity to value descriptions and the system prompt can improve accuracy. He offered to help streamline this process, acknowledging Dana and Jess's busy schedules, to achieve 100% accuracy.",
+            "startTime": 930.531982421875
+          }
+        ]
+      },
+      {
+        "section": "Schema Challenges",
+        "startTime": 978.0020141601562,
+        "duration": 322.59002685546875,
+        "items": [
+          {
+            "text": "Dana explained that Intriq AI has encountered issues with ingesting bank statements and schemas due to the variety of bank statement types. While statements with a defined schema (ending closing on the right, transactions on the left) work well, accuracy is lost when the schema changes.",
+            "startTime": 978.0020141601562
+          },
+          {
+            "text": "Intriq AI also uses the solution for other similar file types.",
+            "startTime": 978.0020141601562
+          },
+          {
+            "text": "Dana further elaborated that for sweeps, Intriq AI is looking for reconciliation, and while schemas are generally consistent, issues arise if the schema is not correctly interpreted. Dana sought Josh's help to achieve full extraction of all files, suggesting a review of documents and differences to understand how Reducto's solution can better address these challenges, especially for less defined scenarios.",
+            "startTime": 1027.7120361328125
+          },
+          {
+            "text": "Josh acknowledged that this is precisely what Reducto's growth and enterprise tiers are designed for, aiming to help clients achieve 100% performance from their current 70%. He explained that this would involve working with Intriq AI's examples of missed extractions, such as balance gaps where the sum of extracted transaction values does not match the actual balance.",
+            "startTime": 1075.81201171875
+          },
+          {
+            "text": "This information would help Reducto ensure the schema and instructions provided to their model correctly interpret the data.",
+            "startTime": 1075.81201171875
+          },
+          {
+            "text": "Josh assured Dana that this process would not require retraining or fine-tuning on Reducto's side. Instead, he would provide Intriq AI with a schema designed to understand the context of their day-to-day operations.",
+            "startTime": 1149.4420166015625
+          },
+          {
+            "text": "This schema would contain instructions that, if given to a human, would enable semantic extraction of values regardless of document template. Josh requested the schema Intriq AI is currently using for these particular types of documents, in addition to the provided examples, to deliver improved settings.",
+            "startTime": 1149.4420166015625
+          },
+          {
+            "text": "Josh clarified with Dana if Intriq AI was processing different types of documents, not just transaction sheets or bank statements, through the same pipeline. Dana confirmed that they are processing reconciliation files, which also contain transactions, but the schemas differ significantly between reconciliation files, sweeps, and bank statements.",
+            "startTime": 1212.531982421875
+          },
+          {
+            "text": "She reiterated that for bank statements, issues arise with files containing numerous transactions (e.g., 140). While sweeps and reconciliation files have defined schemas, these can still vary between different banks.",
+            "startTime": 1212.531982421875
+          },
+          {
+            "text": "Dana noted that when Intriq AI switches to a new project with a customer using a completely different schema, the extraction often fails or over-extracts.",
+            "startTime": 1212.531982421875
+          }
+        ]
+      },
+      {
+        "section": "Document Routing",
+        "startTime": 1300.592041015625,
+        "duration": 273.02001953125,
+        "items": [
+          {
+            "text": "Josh inquired if the same Reducto call is used for different types of financial documents, such as traditional bank statements for checking accounts and SWIFT statements from banks, or if there is internal routing.",
+            "startTime": 1300.592041015625
+          },
+          {
+            "text": "Dana clarified that they use different extraction methods for each document type, with specific ones for bank statements, SWIFT statements, and reconciliation files.",
+            "startTime": 1320.9320068359375
+          },
+          {
+            "text": "Josh then asked how they decide upstream which document is a SWIFT statement versus a bank statement, and if it's easy to differentiate or if documents sometimes go through the wrong Reducto extractor.",
+            "startTime": 1338.4219970703125
+          },
+          {
+            "text": "Jeremias explained that they have multiple pipelines for SWIFT statements, reconciliation files, and bank statements. They use LLMs and have accountants who help define prompts for identification, as distinguishing between these files can be challenging.",
+            "startTime": 1362.4019775390625
+          },
+          {
+            "text": "Their system classifies and routes documents to the correct pipeline, and each pipeline extracts different information based on distinct schemas.",
+            "startTime": 1362.4019775390625
+          },
+          {
+            "text": "Josh emphasized the need for 100% accuracy on each schema and asked if one particular pipeline performs worse than others, or if the 70% accuracy is uniform across all three types.",
+            "startTime": 1415.4219970703125
+          },
+          {
+            "text": "Dana confirmed that the accuracy is similar across all three pipelines. She noted that bank statements are messier due to variations across banks, whereas SWIFT and reconciliation files are more standardized, leading to fewer issues with them.",
+            "startTime": 1438.5419921875
+          },
+          {
+            "text": "Jeremias added that a single PDF could contain combinations of these documents, such as a SWIFT statement or reconciliation file at the bottom, or even all three, which presents an additional parsing challenge.",
+            "startTime": 1480.112060546875
+          },
+          {
+            "text": "Josh acknowledged this point, stating that there's much that can be done upstream to ensure correct routing of entire documents or splits of documents into the right pipelines. He suggested using classification for whole documents and within documents to return correct page ranges.",
+            "startTime": 1509.4219970703125
+          },
+          {
+            "text": "For example, a large checking account statement with a SWIFT on the last page, or a document where the SWIFT comes first, could be semantically split. He proposed using a deep extract and optimized schema for longer account portions with high information density (e.g., over 100 pages) and a targeted extract on a smaller schema for shorter SWIFT statements.",
+            "startTime": 1509.4219970703125
+          },
+          {
+            "text": "He mentioned having set up similar solutions for other customers with high accuracy.",
+            "startTime": 1509.4219970703125
+          }
+        ]
+      },
+      {
+        "section": "Next Steps",
+        "startTime": 1573.612060546875,
+        "duration": 217.0098876953125,
+        "items": [
+          {
+            "text": "Josh outlined the next steps: providing example files and the three schemas for each pipeline, along with a code snippet of how Reducto is currently being called, including how schemas are pulled, documents are called, and results are saved. This information would help him provide a solution with higher performance.",
+            "startTime": 1573.612060546875
+          },
+          {
+            "text": "Josh offered to provide a code snippet with features like async processing to accurately reflect Intriq AI's current operations, aiming to optimize speeds. He emphasized Reducto's commitment to assisting Intriq AI, offering the support of their entire product and engineering team.",
+            "startTime": 1637.491943359375
+          },
+          {
+            "text": "Dana expressed that this assistance would be highly beneficial for Intriq AI to achieve 100% accuracy in their ingestion process. She highlighted the critical need for credits for continued testing, as they were still encountering issues despite implementing all required changes and testing with Deep Extract and other parsing forms.",
+            "startTime": 1678.531982421875
+          },
+          {
+            "text": "Josh requested that Intriq AI send him a zip file containing all previously failing files, a few successful files for each pipeline (Swift's bank accounts), and the code snippet used to call Reducto. He committed to optimizing settings and providing solutions within the week, proposing a follow-up call on Thursday or Friday to review results.",
+            "startTime": 1732.4720458984375
+          }
+        ]
+      },
+      {
+        "section": "Timeline & Credits",
+        "startTime": 1790.6219482421875,
+        "duration": 80.4901123046875,
+        "items": [
+          {
+            "text": "Jess inquired if Josh was on Pacific Time and if an initial solution could be provided by today or tomorrow if they sent the requested files within the next hour. Josh confirmed that he could provide a solution by tomorrow.",
+            "startTime": 1790.6219482421875
+          },
+          {
+            "text": "Jess also asked if Reducto could top up Intriq AI's account credits to allow them to test the new approach on their end.",
+            "startTime": 1805.612060546875
+          },
+          {
+            "text": "Josh confirmed that Reducto should be able to top up the credits, stating he would check internally with Vinnie. He apologized for Intriq AI's unsatisfactory experience with Reducto and assured them that he would follow up tomorrow with progress and a working solution.",
+            "startTime": 1821.4720458984375
+          },
+          {
+            "text": "Dana and Jess expressed their appreciation for Josh's help, and the call concluded.",
+            "startTime": 1859.572021484375
+          }
+        ]
+      }
+    ]
+  },
+  "summary_caution": "Provider-generated summaries may contain errors. The full timestamped transcript is preserved separately below and is the primary call evidence."
+}

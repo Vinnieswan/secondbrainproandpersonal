@@ -27,3 +27,15 @@ Let me know your thoughts.](transcripts/codex/01a17eab-fa63-7c00-b90f-516f46b75
 ## Next update
 
 Read the latest dated account materials and evidence, reconcile changes, then maintain the current status, decisions, open questions and next steps here. Preserve supporting emails and full available meeting transcripts separately.
+
+<!-- gong-archive:begin -->
+## October 28, 2026 — Gong archive evidence added
+
+Preserved 2 verified matching call transcripts, dated 2026-06-29 through 2026-07-01. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Latest source: [Reducto <> EQ Collab Workflows Discussion ](transcripts/meetings/gong/4890682029391940312.md), provider date 2026-07-01T11:00:41-07:00.
+
+Gong-generated historical summary: Adit and Vinnie from Reducto, along with Julia and Mai from Equilibrium Collaborative, discussed Reducto's intelligent document processing platform, focusing on its application to CalFresh and Medi-Cal compliance workflows. Reducto demonstrated its platform's ability to classify, extract, and process documents with high accuracy, emphasizing its "secret sauce" in computer vision and data fidelity, and proposed a Proof of Concept (POC) for Equilibrium Collaborative to evaluate its effectiveness with their own data. The conversation also covered Reducto's market positioning, customer base (including through government contractors), and commitment to security and compliance.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+<!-- gong-archive:end -->

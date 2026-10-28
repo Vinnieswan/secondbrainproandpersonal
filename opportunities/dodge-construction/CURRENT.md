@@ -15,3 +15,15 @@ This index was assembled on 2026-10-28. It locates preserved work; it does not a
 ## Next update
 
 Read the latest dated account materials and evidence, reconcile changes, then maintain the current status, decisions, open questions and next steps here. Preserve supporting emails and full available meeting transcripts separately.
+
+<!-- gong-archive:begin -->
+## October 28, 2026 — Gong archive evidence added
+
+Preserved 1 verified matching call transcripts, dated 2026-10-24 through 2026-10-24. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Latest source: [Dodge Construction - Reducto Eval Kickoff - 2026-10-23 - Vinnie Vaswani - partial recording](transcripts/meetings/gong/7639354024900308988.md), provider date 2026-10-24T13:56:34.814825-07:00.
+
+Gong-generated historical summary: Reducto team members discussed technical requirements for a potential partnership, with the callers opting to independently test the API using self-serve credits before committing to a formal 14-day evaluation. Vinnie and the callers agreed to reconvene next week to provide an update on their progress and availability, while confirming that zero data retention policies are reserved for enterprise-level engagements.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+<!-- gong-archive:end -->

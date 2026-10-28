@@ -19,3 +19,15 @@ This index was assembled on 2026-10-28. It locates preserved work; it does not a
 ## Next update
 
 Read the latest dated account materials and evidence, reconcile changes, then maintain the current status, decisions, open questions and next steps here. Preserve supporting emails and full available meeting transcripts separately.
+
+<!-- gong-archive:begin -->
+## October 28, 2026 — Gong archive evidence added
+
+Preserved 2 verified matching call transcripts, dated 2026-10-13 through 2026-10-19. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Latest source: [ARAG Canada<>Reducto Connect on bordereaux reconciliation](transcripts/meetings/gong/3110270666868922670.md), provider date 2026-10-19T07:59:44-07:00.
+
+Gong-generated historical summary: Vinnie from Reducto discussed his preference for handwritten notes and exchanged pizza recommendations with the participant. Due to technical issues, the participant requested to reschedule for later in the week, and Vinnie agreed to include a Microsoft Teams link in the calendar invite if the participant provides one. The participant also confirmed he will send Vinnie his presentation deck.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+<!-- gong-archive:end -->

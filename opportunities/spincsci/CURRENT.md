@@ -9,3 +9,15 @@ This index was assembled on 2026-10-28. It locates preserved work; it does not a
 ## Next update
 
 Read the latest dated account materials and evidence, reconcile changes, then maintain the current status, decisions, open questions and next steps here. Preserve supporting emails and full available meeting transcripts separately.
+
+<!-- gong-archive:begin -->
+## October 28, 2026 — Gong archive evidence added
+
+Preserved 1 verified matching call transcripts, dated 2026-08-10 through 2026-08-10. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Latest source: [Reducto<>SpinSci Testing Plan](transcripts/meetings/gong/1692284775156623862.md), provider date 2026-08-10T13:30:51-07:00.
+
+Gong-generated historical summary: Reducto team members discussed their solution for extracting key values from handwritten notes and medical forms with Karthik and his team from SpinSci, demonstrating their pipeline's ability to process unstructured documents without templating. The discussion highlighted the solution's potential to address the high failure rate of existing systems for handwritten documents in healthcare, with SpinSci expressing interest in integrating Reducto's capabilities into their middleware product to enhance referral processing and other workflows. While acknowledging it's an early-stage opportunity, both teams recognized the significant problem Reducto's solution could solve for healthcare systems, particularly concerning data integrity and the need for human review for low-confidence extractions.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+<!-- gong-archive:end -->

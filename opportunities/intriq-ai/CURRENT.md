@@ -19,3 +19,15 @@ This index was assembled on 2026-10-28. It locates preserved work; it does not a
 ## Next update
 
 Read the latest dated account materials and evidence, reconcile changes, then maintain the current status, decisions, open questions and next steps here. Preserve supporting emails and full available meeting transcripts separately.
+
+<!-- gong-archive:begin -->
+## October 28, 2026 — Gong archive evidence added
+
+Preserved 5 verified matching call transcripts, dated 2026-08-10 through 2026-10-08. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Latest source: [Intriq<>Reducto Next Steps](transcripts/meetings/gong/5964497304178485234.md), provider date 2026-10-08T12:00:54-07:00.
+
+Gong-generated historical summary: Vinnie and Josh from Reducto discussed the progress of their document processing solution, Reducto, with Jeremias, focusing on achieving a production-ready state by addressing remaining issues with transaction labels and information not printed on documents. They emphasized the need for semantic clarity in value extraction to handle diverse document layouts and agreed on next steps, including Jeremias providing specific rules and more files, with a projected next meeting in two weeks. Jeremias confirmed Reducto is "one of the best solutions" they've encountered for processing approximately 36,000 pages per month.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+<!-- gong-archive:end -->

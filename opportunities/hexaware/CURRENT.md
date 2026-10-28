@@ -30,3 +30,15 @@ Abhi shared Python SDK support and mortgage workflow definitions in the October 
 - [Saved draft and open actions](outputs/2026-10-28-abhi-python-workflow-follow-up.md)
 - [Email bodies and provenance](sources/email/2026-10-28-atlas-feedback-thread.md)
 - [Draft Hexaware email follow-up — conversation](transcripts/codex/01a1830e-4206-71b5-b81f-357b5b4fb0c1.md)
+
+<!-- gong-archive:begin -->
+## October 28, 2026 — Gong archive evidence added
+
+Preserved 7 verified matching call transcripts, dated 2026-07-16 through 2026-10-21. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Latest source: [Hexaware<>Reducto Atlas Workflow Feedback](transcripts/meetings/gong/754443148833359841.md), provider date 2026-10-21T06:05:31-07:00.
+
+Gong-generated historical summary: Ryan, Vinnie and Josh from Reducto, along with Santhosh from Hexaware, discussed resolving workflow inconsistencies and business rule execution challenges for a mortgage use case. Santhosh agreed to provide ground truth data to help the team refine prompts and validate performance. Vinnie proposed running procurement and technical tracks in parallel to prepare the workflow for a JIT review.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+<!-- gong-archive:end -->

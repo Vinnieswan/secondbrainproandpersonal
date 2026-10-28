@@ -1,0 +1,6 @@
+# benchmarck international — Gong call archive
+
+Checked 2026-10-28T19:58:20.039779+00:00. 0 verified matching calls. Full text is stored in this private repository.
+
+No verified match is not proof no calls exist. Unlinked records with insufficient identity and calls absent from the source archive cannot be assigned.
+

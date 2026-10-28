@@ -1,0 +1,968 @@
+{
+  "schema_version": 2,
+  "provider": "Gong",
+  "call_id": "7544601841404699853",
+  "account": "nextera-energy",
+  "title": "Reducto & Nextera",
+  "started_at": "2026-07-09T11:00:00-07:00",
+  "source_url": "https://us02-20917.app.gong.io/call?id=7544601841404699853",
+  "source_tool": "mcp__gong_reducto_mcp__get_transcript",
+  "source_request": {
+    "call_id": "7544601841404699853"
+  },
+  "retrieved_at": "2026-10-28T19:55:58.185Z",
+  "provider_synced_at": 1793138649439,
+  "account_match": {
+    "type": "salesforce-account-id-and-company-identity",
+    "salesforce_account_id": "001fn00000ee6LQAAY",
+    "source_account_name": "Nexteraenergy",
+    "source_website": "nexteraenergy.com",
+    "participant_domains": "nexteraenergy.com"
+  },
+  "source_account": {
+    "id": "001fn00000ee6LQAAY",
+    "name": "Nexteraenergy",
+    "website": "nexteraenergy.com"
+  },
+  "participants": [
+    {
+      "name": "Nikhil Kumar",
+      "email": null,
+      "title": null,
+      "affiliation": "Unknown"
+    },
+    {
+      "name": "Josh",
+      "email": null,
+      "title": null,
+      "affiliation": "Unknown"
+    },
+    {
+      "name": "Oguzhan Karaca",
+      "email": "oguzhan.karaca@nexteraenergy.com",
+      "title": null,
+      "affiliation": "External"
+    },
+    {
+      "name": "Vinnie Vaswani",
+      "email": "vinnie@reducto.ai",
+      "title": "Enterprise Account Executive",
+      "affiliation": "Internal"
+    },
+    {
+      "name": "Phone Caller #1",
+      "email": null,
+      "title": null,
+      "affiliation": "Unknown"
+    }
+  ],
+  "coverage": {
+    "type": "complete-available-archive-transcript",
+    "full_get_transcript_request": true,
+    "all_source_chunks_verified": true,
+    "chunk_count": 13,
+    "source_chunk_characters": 22436,
+    "original_response_body_characters": 22448,
+    "source_chunk_sequence_contiguous": true,
+    "recording_explicitly_partial": false,
+    "meeting_completeness": "not independently established",
+    "first_utterance": "00:00",
+    "last_utterance": "24:34",
+    "utterance_count": 85,
+    "recorded_duration_seconds": 1478,
+    "redaction_count": 0,
+    "limitation": "All text exposed by this custom archive is preserved; this does not prove the recording covers the entire meeting or the archive contains every historical Gong call."
+  },
+  "original_transcript_sha256": "ee5a24805b22dced14294e9e2f02c4b24ca106bdc12aef4c74000dd341fec3d2",
+  "saved_transcript_sha256": "ee5a24805b22dced14294e9e2f02c4b24ca106bdc12aef4c74000dd341fec3d2",
+  "speakers": [
+    "Vinnie Vaswani",
+    "Nikhil Kumar",
+    "Oguzhan Karaca",
+    "Josh",
+    "Phone Caller #1"
+  ],
+  "segments": [
+    {
+      "timestamp": "00:00",
+      "start_seconds": 0,
+      "speaker": "Vinnie Vaswani",
+      "text": "It looks very promising. Honestly. I think the scheme has helped and we were able to extract some of the items you had mentioned from the boring log. So excited to dive a little deeper here."
+    },
+    {
+      "timestamp": "00:37",
+      "start_seconds": 37,
+      "speaker": "Vinnie Vaswani",
+      "text": "Thank you."
+    },
+    {
+      "timestamp": "00:45",
+      "start_seconds": 45,
+      "speaker": "Vinnie Vaswani",
+      "text": "Nico, are you in the office by the way?"
+    },
+    {
+      "timestamp": "00:48",
+      "start_seconds": 48,
+      "speaker": "Nikhil Kumar",
+      "text": "I am, yes. So."
+    },
+    {
+      "timestamp": "00:50",
+      "start_seconds": 50,
+      "speaker": "Vinnie Vaswani",
+      "text": "The internet's choppy for you as well."
+    },
+    {
+      "timestamp": "00:53",
+      "start_seconds": 53,
+      "speaker": "Nikhil Kumar",
+      "text": "Yeah, unfortunately."
+    },
+    {
+      "timestamp": "00:56",
+      "start_seconds": 56,
+      "speaker": "Vinnie Vaswani",
+      "text": "We can process docs but we can't get good internet… That's funny. All right. Should we wait for Josh or should we proceed as such?"
+    },
+    {
+      "timestamp": "01:06",
+      "start_seconds": 66,
+      "speaker": "Nikhil Kumar",
+      "text": "He's about to join. Cool. But we can also proceed though and get started. Yeah."
+    },
+    {
+      "timestamp": "01:12",
+      "start_seconds": 72,
+      "speaker": "Vinnie Vaswani",
+      "text": "So, Ozzy as I was mentioning earlier, by the way, this is Nikhil Kumar, Nikhil is a solutions engineer and we're waiting for Josh also a solutions engineer that'll be joining. He just joined. So on our previous call, Ozzy, you had described in great detail some of the challenges with regards to extracting certain fields and data points from boring logs. More specifically, you wanted to understand, you know, where The tests were taken at what depth and specifically extracting those small little black boxes to identify the depth in which they get placed. And if I'm not mistaken, the accuracy is of the utmost importance because if, for example, you're off by one foot or two feet, that can cost tens of millions of dollars. Did I hear everything correctly or recap correctly? Got it. So, I think for today's call, I think it's best for Josh and Nikhil here to just showcase what we were able to do. The pipelines we've created, describe what took place and you can let us know if this is, you know, something you were looking for. And then in conjunction with that just kind of contextualize how this might look within your environment in general next steps. But besides that, is there anything specific Ozzy you wanted to talk about over here?"
+    },
+    {
+      "timestamp": "02:34",
+      "start_seconds": 154,
+      "speaker": "Oguzhan Karaca",
+      "text": "No, actually we can start go over all details."
+    },
+    {
+      "timestamp": "02:38",
+      "start_seconds": 158,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay, cool. And let's make this a collaborative discussion. I don't want to just like start, you know, saying things at you, but we wanted you, of course, get your take on this. But I guess Josh and Nick, which one of you will be presenting the pipeline?"
+    },
+    {
+      "timestamp": "02:50",
+      "start_seconds": 170,
+      "speaker": "Nikhil Kumar",
+      "text": "I could share it on my end. Let's see here. Can you see my screen?"
+    },
+    {
+      "timestamp": "03:00",
+      "start_seconds": 180,
+      "speaker": "Vinnie Vaswani",
+      "text": "I can, Okay."
+    },
+    {
+      "timestamp": "03:02",
+      "start_seconds": 182,
+      "speaker": "Nikhil Kumar",
+      "text": "Solid. Yeah. So we took some of the examples of the boring logs that you sent over to see if we can extract what you wanted. I know you had mentioned that some of the figures that were in here and one of the key extraction points was making sure we can really capture these intervals as well. So obviously with the parse step, one of the main things we needed to turn on was our advanced chart agent as well as enabling some of our agentic features with the figures and tables to capture all of these. And as you can see here, these such tables when it comes to the intervals and what exactly elevation you captured, We should be able to get it as accurately as possible here to really map out all of these different specific blocks as well as the material description based on the mapping from this classification chart that you had initially here. From this, we took into account your extraction schema pretty much almost exactly as you had set it up on your end and then structured it to fit within our, So our extraction schema and one of the things we wanted to turn on as well here with the length of this was to enable deep extract as well. Given the complexity of what we wanted to extract from here. And from that, you can see that we're then able to, you know, validate being able to extract each of the different values that are here in this as well as, you know, which pages have the chart items As well as, you know, the top depth and bottom depth. And so descriptions for each of those charts as well. Yeah, I would love to know your feedback or any other questions you have as well?"
+    },
+    {
+      "timestamp": "04:56",
+      "start_seconds": 296,
+      "speaker": "Oguzhan Karaca",
+      "text": "So this looks promising as you guys mentioned. Actually I should see some accuracy wise like, you know, like I'm trying to kind of like verify the results. So like I'm trying to read it."
+    },
+    {
+      "timestamp": "05:14",
+      "start_seconds": 314,
+      "speaker": "Nikhil Kumar",
+      "text": "Yeah. Is there something you're looking for specifically?"
+    },
+    {
+      "timestamp": "05:20",
+      "start_seconds": 320,
+      "speaker": "Oguzhan Karaca",
+      "text": "Like I'm now currently checking the soil descriptions and their depth ranges. Like, my question would be. So this one, the sample is like nicely separated from each other. So this is easy to read. But like if you think that like those are merged those… black boxes, like they're not sometimes fully black but they're black and white And half of it is black and half of it is white sometimes Like different shapes and etc. So of course, I don't know if I provide those examples or more examples. I think there should be more examples in the emails I sent Like here for example. Yeah. So I wonder how can we describe that and the agent extraction can handle that part?"
+    },
+    {
+      "timestamp": "06:17",
+      "start_seconds": 377,
+      "speaker": "Nikhil Kumar",
+      "text": "Josh, you were saying something earlier. Yeah."
+    },
+    {
+      "timestamp": "06:21",
+      "start_seconds": 381,
+      "speaker": "Josh",
+      "text": "No, it was just mostly in general, What we will want to do is just like extrapolate or like expand these results to kind of like the entire document set that you tested. But I would assume feel free to correct me if I'm wrong, but I would assume the same sort of semantic relationships and performance that we're seeing on the simple cases we would see in the complex ones. And if we aren't all we would have to do is just Hone the schema a little bit, moving some prompt engineering in a completely semantic way to get that behavior. But,"
+    },
+    {
+      "timestamp": "07:04",
+      "start_seconds": 424,
+      "speaker": "Vinnie Vaswani",
+      "text": "I guess Ozzy, quick question for you, right? Based on just the results here with the few boring log examples that you sent over. Does this kind of align with your expectations on how you wanted the outputs to look like? And is this, you know, I guess how does this compare with how you're doing things today?"
+    },
+    {
+      "timestamp": "07:23",
+      "start_seconds": 443,
+      "speaker": "Oguzhan Karaca",
+      "text": "Yes, it is, This is what I expect. But the results wise again like the crucial part is the accuracy. So like when I check the results now, I see that, you know, like instead of like zero to two, say it's like zero to two and elf. So like this is acceptable instead of like, you know, half of the script is acceptable for us. But how often is accuracy? You know, like, so, So that's why I'm saying like I should see every sample and I should see that, you know, I should check every sample and their extractions and their data points. Then I can say, okay, this is good or bad Because our current solution is extracting everything. But for us, it's not just good enough, you know, So this is what I see here. Yes, it extracts everything what I expect. Of course, I need to check the descriptions and everything. But yeah, this is more promising than I expected to be honest."
+    },
+    {
+      "timestamp": "08:34",
+      "start_seconds": 514,
+      "speaker": "Nikhil Kumar",
+      "text": "One question or one suggestion as well, that would be very helpful for us. If you have, I know you have some sort of ground truth or things you're validating against If you would like to send that over to us as well. We can like in, as we kind of iterate more and more on this. Give you also like pretty like accurate metrics of how high of a percentage accuracy we have on when we're pulling out this data, Maybe that could help make that process of reviewing it for you as well."
+    },
+    {
+      "timestamp": "09:01",
+      "start_seconds": 541,
+      "speaker": "Oguzhan Karaca",
+      "text": "Yeah. So the main problem is there like cannot share like internal data And that's why, like I'm trying to find like an example on internet of those documents and so I can share. So that's why, like I couldn't send whatever I have currently. I know like it could be easier for me as well And it would be better for you guys And I have those already. But I think before NDA, I cannot share those. Okay? But like if you guys share these results with me, I have a team member that is checking this manually. He's looking at the boring logs and verifying… the results. Curious."
+    },
+    {
+      "timestamp": "09:45",
+      "start_seconds": 585,
+      "speaker": "Vinnie Vaswani",
+      "text": "Who is that team member? You're referencing? It sounds like there's another person that is also involved in the project."
+    },
+    {
+      "timestamp": "09:51",
+      "start_seconds": 591,
+      "speaker": "Oguzhan Karaca",
+      "text": "Yes, but he's just only responsible for, you know, like whatever we extract, he's just checking the results."
+    },
+    {
+      "timestamp": "09:58",
+      "start_seconds": 598,
+      "speaker": "Vinnie Vaswani",
+      "text": "Got it. He's like the human in the loop. Yeah."
+    },
+    {
+      "timestamp": "10:01",
+      "start_seconds": 601,
+      "speaker": "Oguzhan Karaca",
+      "text": "Yeah. He's only checking the results if it's good enough or not. Got."
+    },
+    {
+      "timestamp": "10:04",
+      "start_seconds": 604,
+      "speaker": "Vinnie Vaswani",
+      "text": "It. And out of curiosity, how many hours would you say that individual spends just manually reviewing the results? A?"
+    },
+    {
+      "timestamp": "10:13",
+      "start_seconds": 613,
+      "speaker": "Oguzhan Karaca",
+      "text": "Lot. This is not something we want, you know, That's why, like we want something good enough that we can say, okay, this is good. We don't we checked, we verified at first and then everything is good to go And it doesn't hallucinate after 20 borings, or, you know, it's in the same file after 50 pages. It starts hallucinating, You know, those are things that we are checking even currently still And it's like kind of a full time job for him because there are a 1,000 PDFS. So, at this point, you know, manually extracting everything would most likely would take the same amount of time like verifying those. You. But yeah. Okay. That's why I'm looking for another solution for this."
+    },
+    {
+      "timestamp": "10:59",
+      "start_seconds": 659,
+      "speaker": "Vinnie Vaswani",
+      "text": "Got it. So now, it sounds like he spends maybe like six, seven hours, You said full time. So 40 hours a week, he's spending."
+    },
+    {
+      "timestamp": "11:08",
+      "start_seconds": 668,
+      "speaker": "Oguzhan Karaca",
+      "text": "Yeah. I mean, if there is another."
+    },
+    {
+      "timestamp": "11:14",
+      "start_seconds": 674,
+      "speaker": "Oguzhan Karaca",
+      "text": "I can get off those stuff. But if he has time, then he's just like working on this, Got."
+    },
+    {
+      "timestamp": "11:20",
+      "start_seconds": 680,
+      "speaker": "Vinnie Vaswani",
+      "text": "It Understood. All right. And he could be spending time doing other things Fair enough. Okay? So it sounds like to get to a point Ozzy where you're confident with the accuracy, it sounds like we'd have to use something like some ground truth with your own documents that would require an NDA in place. Am I fair to assume that Yep? Okay. So let's do this, right? I think that it probably makes sense. Let's just get an NDA in place. I can send you ours or you can send yours whatever you're most comfortable with. And then secondly, right, I guess, let me stop here quickly Based on what Nicola just showed. Are you confident that we could get the results and the accuracy utilizing your documents and aligning with your ground truths?"
+    },
+    {
+      "timestamp": "12:12",
+      "start_seconds": 732,
+      "speaker": "Oguzhan Karaca",
+      "text": "So, like we only checked the boring logs, I don't know if you guys worked on those like graphs etc, But like I remember, the results were really good for other documents. I remember. Like you showed that. Yeah."
+    },
+    {
+      "timestamp": "12:24",
+      "start_seconds": 744,
+      "speaker": "Vinnie Vaswani",
+      "text": "Yeah, That's what you can absolutely do."
+    },
+    {
+      "timestamp": "12:27",
+      "start_seconds": 747,
+      "speaker": "Oguzhan Karaca",
+      "text": "And in a week, I can tell, You know, I don't know how much you guys can edit those agents. You know, like, okay, you showed everything on UI. So like it was just, you know, like simple, Not simple but like it was just, you know, adjustment on UI, like your prompt like giving different system prompt and everything. I don't know how much power you guys own, how those agents on backend that you can change the behavior or like, you know, customize those for our solution. But in a week, it's like I would say perfect in a week. Okay? You know, that's what I can tell because the other team like spent a year to get that point."
+    },
+    {
+      "timestamp": "13:09",
+      "start_seconds": 789,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. No, no. And to be Frank with you, like we spent maybe like a day or two where of course, we have tons of other customers and whatnot, but yes, like the intention of this Ozzy is that you have a pipeline, the pipeline is created for any document and then output, it gets the output you're looking for instantaneously, right? As fast as possible. You know, depending on the features that you intend to use, right? Of course, deep extract might take a little longer, but it's not taking, you know, an engineer's time for an entire month, right? Versus it's going to take maybe an hour or two, maybe even less depending on the complexity of the document. So that being said, right? I think. And then Nikhil and Josh tell me if you think this is a great idea, but I think we should do like a scoping session in conjunction with getting NDA placed so that we understand what we're looking for, what we're trying to measure against so that Ozzy feels comfortable with the output at the end of the testing phase. Would you recommend that's a good step here?"
+    },
+    {
+      "timestamp": "14:07",
+      "start_seconds": 847,
+      "speaker": "Josh",
+      "text": "Yeah, absolutely. And Nick, feel free to chime in as well. What you'll also get in the meantime is from us, You mentioned being able to tune models and things like that to be able to do exactly what you need Even though most of our models are pretty flexible and there's no real fine tuning required."
+    },
+    {
+      "timestamp": "14:32",
+      "start_seconds": 872,
+      "speaker": "Josh",
+      "text": "There's. Still, It's prompt engineering that we can do on the semantic end That's exactly our job to help you out. So you won't be alone in that case If there's anything that you see that is not accurate, feel free to let us know and let us know what a gold example or ground truth would be. And essentially, we just want to push you as close to 100 percent if not getting there as possible."
+    },
+    {
+      "timestamp": "15:02",
+      "start_seconds": 902,
+      "speaker": "Oguzhan Karaca",
+      "text": "Yeah, I agree."
+    },
+    {
+      "timestamp": "15:03",
+      "start_seconds": 903,
+      "speaker": "Josh",
+      "text": "With."
+    },
+    {
+      "timestamp": "15:03",
+      "start_seconds": 903,
+      "speaker": "Oguzhan Karaca",
+      "text": "what?"
+    },
+    {
+      "timestamp": "15:03",
+      "start_seconds": 903,
+      "speaker": "Josh",
+      "text": "Josh mentioned?"
+    },
+    {
+      "timestamp": "15:04",
+      "start_seconds": 904,
+      "speaker": "Vinnie Vaswani",
+      "text": "For sure. So."
+    },
+    {
+      "timestamp": "15:06",
+      "start_seconds": 906,
+      "speaker": "Oguzhan Karaca",
+      "text": "I have a question about like financial wise, So I was seeing those like credits about those features, you know, enabling features for using more credits and everything. So how much would it cost? Maybe like I don't know, page wise. Yeah, Like we were checking like boring loads, but I need to understand like how much it's going to cost me to every PDF for."
+    },
+    {
+      "timestamp": "15:30",
+      "start_seconds": 930,
+      "speaker": "Vinnie Vaswani",
+      "text": "Example, Yeah, And so, yes, and you're absolutely, it's credit based. You're absolutely correct. So it's you know, one credit for parsing, and then I believe it's six credits for deep extract. And then, you know, based on the number of pages and documents, you know, we provide obviously volume discounts so that the unit cost per credit goes down. But for me to give you like a definitive price or just a ballpark, I would need to understand, you know, how many documents that you intend to process on a monthly basis. And then from there, Josh, Nikhil and I can start scoping out what this might look like depending on how many of those endpoints you'll actually intend to use. But it sounds like from our last conversation, I look back at my old notes, I think you had mentioned there was what like 60,000 or 6,000 of these packets that you want to process every single year. Did I hear that correctly?"
+    },
+    {
+      "timestamp": "16:22",
+      "start_seconds": 982,
+      "speaker": "Oguzhan Karaca",
+      "text": "No. Actually currently, we have around like 3,000 files, 3,000 PDFS, and Averagely they're all like around like 200, 300 pages, but maybe 10 percent or 15 percent of those boring logs and The other parts are graphs or, you know, text based And every month roughly like we get like 20 new PDFS. So you,"
+    },
+    {
+      "timestamp": "16:52",
+      "start_seconds": 1012,
+      "speaker": "Vinnie Vaswani",
+      "text": "have you have 3,000 in backlog? You have 20 PDFS that are coming in every month. Each PDF file has about 200 pages. And of those 200 pages, 10 to 15 percent are actually pages you'd want to extract."
+    },
+    {
+      "timestamp": "17:05",
+      "start_seconds": 1025,
+      "speaker": "Oguzhan Karaca",
+      "text": "I want to extract everything. I want to extract everything. But, you know, like I explained like graphs requires different solution… And text base, you know, requires chunking and everything. Yes… Boring logs needs to like custom solution."
+    },
+    {
+      "timestamp": "17:24",
+      "start_seconds": 1044,
+      "speaker": "Vinnie Vaswani",
+      "text": "Nikhil and Josh, this might be a better question for you. Is there a situation in which like certain pages in a file only utilize deep extract and the other remaining pages do not use deep extract. Is that something we can enable?"
+    },
+    {
+      "timestamp": "17:38",
+      "start_seconds": 1058,
+      "speaker": "Nikhil Kumar",
+      "text": "So, I guess the best way to enable that would be then to include our split endpoint between the parse and extract, Right? Where there, we can separate this such that like the chart, we can split it based on sections where if there's a chart, we'll send those pages to a specific schema which could just use regular extract versus the boring logs because they're more complex Can be sent to deep extract directly. So that would be the only way to kind of route it such that certain areas are just using regular extract versus deep extract. But then there are obvious cases to consider with credits, usage and cost and those kind of things as well. But we can definitely test that out on our end to see accuracy and all the latency and all those things, how it affects it. And I."
+    },
+    {
+      "timestamp": "18:23",
+      "start_seconds": 1103,
+      "speaker": "Vinnie Vaswani",
+      "text": "guess Ozzy question for you, right? When you speak about this project with your team, right? Has this been budgeted for? And if so, is there like an approximate budget you had in mind for a solution like this?"
+    },
+    {
+      "timestamp": "18:37",
+      "start_seconds": 1117,
+      "speaker": "Oguzhan Karaca",
+      "text": "I mean, They paid something before me that I would never pay. So, you know, I don't think that like it extraction job should cost that much. So, I don't know, I don't have any number currently, but I involved this project to reduce that cost. So they definitely expect less amount of money than what we pay. They."
+    },
+    {
+      "timestamp": "19:06",
+      "start_seconds": 1146,
+      "speaker": "Vinnie Vaswani",
+      "text": "Have a solution."
+    },
+    {
+      "timestamp": "19:07",
+      "start_seconds": 1147,
+      "speaker": "Vinnie Vaswani",
+      "text": "I'm curious, what was the solution you guys are using currently? I think it was doc link. Was that correct? No?"
+    },
+    {
+      "timestamp": "19:12",
+      "start_seconds": 1152,
+      "speaker": "Oguzhan Karaca",
+      "text": "It is raw AI. It's a raw."
+    },
+    {
+      "timestamp": "19:15",
+      "start_seconds": 1155,
+      "speaker": "Vinnie Vaswani",
+      "text": "Raw AI. It's like."
+    },
+    {
+      "timestamp": "19:16",
+      "start_seconds": 1156,
+      "speaker": "Oguzhan Karaca",
+      "text": "Roe."
+    },
+    {
+      "timestamp": "19:19",
+      "start_seconds": 1159,
+      "speaker": "Vinnie Vaswani",
+      "text": "Have you guys heard of ROE, AI, Nikhil and Josh?"
+    },
+    {
+      "timestamp": "19:24",
+      "start_seconds": 1164,
+      "speaker": "Nikhil Kumar",
+      "text": "No, not actually. It seems it's just for like, yeah, risking complaints."
+    },
+    {
+      "timestamp": "19:32",
+      "start_seconds": 1172,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. And I guess how much are you guys paying for ROE? AI?"
+    },
+    {
+      "timestamp": "19:40",
+      "start_seconds": 1180,
+      "speaker": "Oguzhan Karaca",
+      "text": "That is information I cannot share, but the initial, you know, thoughts are there like, we are like this is just our team and this is just one project we are doing like, you know, this is just geotech reports and we have thousands PDFS in our company wise. And again, this is just, you know, 60 people Is using this and when it comes to company wise, it's like more. So the initial thoughts on raw AI was okay, If they are successful enough, we can acquire them, We can, you know, there was a goal and it looks like it didn't work and that's why? Like I'm trying to find someone like company that already specialized in extracting things that we can company wise like work with and this is just initial projects. Yeah. And yeah."
+    },
+    {
+      "timestamp": "20:30",
+      "start_seconds": 1230,
+      "speaker": "Nikhil Kumar",
+      "text": "Okay."
+    },
+    {
+      "timestamp": "20:31",
+      "start_seconds": 1231,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. So I think we need to get NDA so we could speak more freely here, but I can assure you that, you know, the value you'll get because of the complexities of this and, you know, the ability to just remove the manual overhead for one engineer. Would, you know, give you the Roi you're looking for? So let's do this. Would you like me to send you our NDA or did you want to send me yours, What would work best?"
+    },
+    {
+      "timestamp": "20:58",
+      "start_seconds": 1258,
+      "speaker": "Oguzhan Karaca",
+      "text": "You can send yours and I can send the right people to you And."
+    },
+    {
+      "timestamp": "21:05",
+      "start_seconds": 1265,
+      "speaker": "Vinnie Vaswani",
+      "text": "Then in parallel, I think we should yeah get a scoping session. So by the time you know, we have the NDA signed, we can, you know, speak freely decide what we're looking for from a testing perspective. And then Ozzy, right? Is there anybody else on your team that would be included or you'd want to include on that scoping call?"
+    },
+    {
+      "timestamp": "21:25",
+      "start_seconds": 1285,
+      "speaker": "Oguzhan Karaca",
+      "text": "So, this project was, I had all technical requirements and that's why? Like I don't think that I should include someone else. But when it comes to more, you know, like further process like I will include some other people as well. Yeah."
+    },
+    {
+      "timestamp": "21:42",
+      "start_seconds": 1302,
+      "speaker": "Vinnie Vaswani",
+      "text": "That's fine. The only reason I'm asking is, you know, I don't want to get to a point where you are satisfied with the solution, It works out and hits all the criteria from a technical perspective. And then, You know, somebody in the organization is like, I don't even know what the hell Reducto is. This is not aligned with what I'm looking at, right? So that, that's my fear. And I just don't want to have you waste your time. Yeah."
+    },
+    {
+      "timestamp": "22:07",
+      "start_seconds": 1327,
+      "speaker": "Oguzhan Karaca",
+      "text": "I understand that. But again, this is, this project is up to me Like I need to find a solution. So whatever I bring is a solution that's going to be accepted."
+    },
+    {
+      "timestamp": "22:18",
+      "start_seconds": 1338,
+      "speaker": "Vinnie Vaswani",
+      "text": "That's fair. Now, let's say we do, for example, get The thumbs up from you and it works out Like who would you need to bring this to? Is that like Matt?"
+    },
+    {
+      "timestamp": "22:29",
+      "start_seconds": 1349,
+      "speaker": "Oguzhan Karaca",
+      "text": "No… I don't think that we need him. It's just going to be my manager. He is my manager's manager. So he doesn't have to be part of this conversation."
+    },
+    {
+      "timestamp": "22:39",
+      "start_seconds": 1359,
+      "speaker": "Vinnie Vaswani",
+      "text": "Got it. All right. Who's your manager Out of curiosity?"
+    },
+    {
+      "timestamp": "22:44",
+      "start_seconds": 1364,
+      "speaker": "Oguzhan Karaca",
+      "text": "Tristan? Yeah."
+    },
+    {
+      "timestamp": "22:46",
+      "start_seconds": 1366,
+      "speaker": "Vinnie Vaswani",
+      "text": "All right. Okay, cool. Great. So let's do this. I will send you ours. I'm sure there's someone illegal that would need to review it. So if you want to go ahead and forward it to them, that would be helpful In your experience. What is the turnaround time to get an NDA signed? Does it take a few days, one day, 24?"
+    },
+    {
+      "timestamp": "23:05",
+      "start_seconds": 1385,
+      "speaker": "Oguzhan Karaca",
+      "text": "Hours? Sometimes it takes months, sometimes three months. Yeah, unfortunately, Unfortunately, I'm not happy to say this, but this is our main blocker actually, But I will see what we can do best, you know, I will reach out to people to see how it goes, But also like if I can get, you know, numbers on the financial side, so I can call these people more and easily. So at least I should give some numbers, you know, before I take next steps. Yeah?"
+    },
+    {
+      "timestamp": "23:41",
+      "start_seconds": 1421,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. Let's I can give you kind of a ballpark via email. And then in the meantime, if you want to reconnect next Wednesday or Thursday, I'm hoping we can get that NDA sign. If not, we can go ahead and move that call to a point where we are both comfortable speaking freely. Does that sound like the correct step?"
+    },
+    {
+      "timestamp": "24:00",
+      "start_seconds": 1440,
+      "speaker": "Oguzhan Karaca",
+      "text": "Yep. All right. Cool. So."
+    },
+    {
+      "timestamp": "24:02",
+      "start_seconds": 1442,
+      "speaker": "Vinnie Vaswani",
+      "text": "Let's shoot for like Wednesday at two PM, ET. Does that work for you?"
+    },
+    {
+      "timestamp": "24:05",
+      "start_seconds": 1445,
+      "speaker": "Oguzhan Karaca",
+      "text": "Ozzy. Let me see you."
+    },
+    {
+      "timestamp": "24:14",
+      "start_seconds": 1454,
+      "speaker": "Phone Caller #1",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "24:17",
+      "start_seconds": 1457,
+      "speaker": "Oguzhan Karaca",
+      "text": "That works."
+    },
+    {
+      "timestamp": "24:18",
+      "start_seconds": 1458,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay, cool. I'll send out the invite, Josh, Nikhil, anything you wanted to add on today's? Discussion?"
+    },
+    {
+      "timestamp": "24:25",
+      "start_seconds": 1465,
+      "speaker": "Nikhil Kumar",
+      "text": "Oh, nothing more. From my end. Looking forward to helping you out more."
+    },
+    {
+      "timestamp": "24:30",
+      "start_seconds": 1470,
+      "speaker": "Vinnie Vaswani",
+      "text": "Cool. Excellent. Thank you so much for your time, Ozzy. I'm glad today was productive."
+    },
+    {
+      "timestamp": "24:34",
+      "start_seconds": 1474,
+      "speaker": "Oguzhan Karaca",
+      "text": "Thanks so much, guys. Take care. Thank you. See ya."
+    }
+  ],
+  "source_export_text": "# Reducto & Nextera\nStarted: 2026-07-09T11:00:00-07:00\nGong: https://us02-20917.app.gong.io/call?id=7544601841404699853\n\n[00:00] Vinnie Vaswani: It looks very promising. Honestly. I think the scheme has helped and we were able to extract some of the items you had mentioned from the boring log. So excited to dive a little deeper here.\n[00:37] Vinnie Vaswani: Thank you.\n[00:45] Vinnie Vaswani: Nico, are you in the office by the way?\n[00:48] Nikhil Kumar: I am, yes. So.\n[00:50] Vinnie Vaswani: The internet's choppy for you as well.\n[00:53] Nikhil Kumar: Yeah, unfortunately.\n[00:56] Vinnie Vaswani: We can process docs but we can't get good internet… That's funny. All right. Should we wait for Josh or should we proceed as such?\n[01:06] Nikhil Kumar: He's about to join. Cool. But we can also proceed though and get started. Yeah.\n[01:12] Vinnie Vaswani: So, Ozzy as I was mentioning earlier, by the way, this is Nikhil Kumar, Nikhil is a solutions engineer and we're waiting for Josh also a solutions engineer that'll be joining. He just joined. So on our previous call, Ozzy, you had described in great detail some of the challenges with regards to extracting certain fields and data points from boring logs. More specifically, you wanted to understand, you know, where The tests were taken at what depth and specifically extracting those small little black boxes to identify the depth in which they get placed. And if I'm not mistaken, the accuracy is of the utmost importance because if, for example, you're off by one foot or two feet, that can cost tens of millions of dollars. Did I hear everything correctly or recap correctly? Got it. So, I think for today's call, I think it's best for Josh and Nikhil here to just showcase what we were able to do. The pipelines we've created, describe what took place and you can let us know if this is, you know, something you were looking for. And then in conjunction with that just kind of contextualize how this might look within your environment in general next steps. But besides that, is there anything specific Ozzy you wanted to talk about over here?\n[02:34] Oguzhan Karaca: No, actually we can start go over all details.\n[02:38] Vinnie Vaswani: Okay, cool. And let's make this a collaborative discussion. I don't want to just like start, you know, saying things at you, but we wanted you, of course, get your take on this. But I guess Josh and Nick, which one of you will be presenting the pipeline?\n[02:50] Nikhil Kumar: I could share it on my end. Let's see here. Can you see my screen?\n[03:00] Vinnie Vaswani: I can, Okay.\n[03:02] Nikhil Kumar: Solid. Yeah. So we took some of the examples of the boring logs that you sent over to see if we can extract what you wanted. I know you had mentioned that some of the figures that were in here and one of the key extraction points was making sure we can really capture these intervals as well. So obviously with the parse step, one of the main things we needed to turn on was our advanced chart agent as well as enabling some of our agentic features with the figures and tables to capture all of these. And as you can see here, these such tables when it comes to the intervals and what exactly elevation you captured, We should be able to get it as accurately as possible here to really map out all of these different specific blocks as well as the material description based on the mapping from this classification chart that you had initially here. From this, we took into account your extraction schema pretty much almost exactly as you had set it up on your end and then structured it to fit within our, So our extraction schema and one of the things we wanted to turn on as well here with the length of this was to enable deep extract as well. Given the complexity of what we wanted to extract from here. And from that, you can see that we're then able to, you know, validate being able to extract each of the different values that are here in this as well as, you know, which pages have the chart items As well as, you know, the top depth and bottom depth. And so descriptions for each of those charts as well. Yeah, I would love to know your feedback or any other questions you have as well?\n[04:56] Oguzhan Karaca: So this looks promising as you guys mentioned. Actually I should see some accuracy wise like, you know, like I'm trying to kind of like verify the results. So like I'm trying to read it.\n[05:14] Nikhil Kumar: Yeah. Is there something you're looking for specifically?\n[05:20] Oguzhan Karaca: Like I'm now currently checking the soil descriptions and their depth ranges. Like, my question would be. So this one, the sample is like nicely separated from each other. So this is easy to read. But like if you think that like those are merged those… black boxes, like they're not sometimes fully black but they're black and white And half of it is black and half of it is white sometimes Like different shapes and etc. So of course, I don't know if I provide those examples or more examples. I think there should be more examples in the emails I sent Like here for example. Yeah. So I wonder how can we describe that and the agent extraction can handle that part?\n[06:17] Nikhil Kumar: Josh, you were saying something earlier. Yeah.\n[06:21] Josh: No, it was just mostly in general, What we will want to do is just like extrapolate or like expand these results to kind of like the entire document set that you tested. But I would assume feel free to correct me if I'm wrong, but I would assume the same sort of semantic relationships and performance that we're seeing on the simple cases we would see in the complex ones. And if we aren't all we would have to do is just Hone the schema a little bit, moving some prompt engineering in a completely semantic way to get that behavior. But,\n[07:04] Vinnie Vaswani: I guess Ozzy, quick question for you, right? Based on just the results here with the few boring log examples that you sent over. Does this kind of align with your expectations on how you wanted the outputs to look like? And is this, you know, I guess how does this compare with how you're doing things today?\n[07:23] Oguzhan Karaca: Yes, it is, This is what I expect. But the results wise again like the crucial part is the accuracy. So like when I check the results now, I see that, you know, like instead of like zero to two, say it's like zero to two and elf. So like this is acceptable instead of like, you know, half of the script is acceptable for us. But how often is accuracy? You know, like, so, So that's why I'm saying like I should see every sample and I should see that, you know, I should check every sample and their extractions and their data points. Then I can say, okay, this is good or bad Because our current solution is extracting everything. But for us, it's not just good enough, you know, So this is what I see here. Yes, it extracts everything what I expect. Of course, I need to check the descriptions and everything. But yeah, this is more promising than I expected to be honest.\n[08:34] Nikhil Kumar: One question or one suggestion as well, that would be very helpful for us. If you have, I know you have some sort of ground truth or things you're validating against If you would like to send that over to us as well. We can like in, as we kind of iterate more and more on this. Give you also like pretty like accurate metrics of how high of a percentage accuracy we have on when we're pulling out this data, Maybe that could help make that process of reviewing it for you as well.\n[09:01] Oguzhan Karaca: Yeah. So the main problem is there like cannot share like internal data And that's why, like I'm trying to find like an example on internet of those documents and so I can share. So that's why, like I couldn't send whatever I have currently. I know like it could be easier for me as well And it would be better for you guys And I have those already. But I think before NDA, I cannot share those. Okay? But like if you guys share these results with me, I have a team member that is checking this manually. He's looking at the boring logs and verifying… the results. Curious.\n[09:45] Vinnie Vaswani: Who is that team member? You're referencing? It sounds like there's another person that is also involved in the project.\n[09:51] Oguzhan Karaca: Yes, but he's just only responsible for, you know, like whatever we extract, he's just checking the results.\n[09:58] Vinnie Vaswani: Got it. He's like the human in the loop. Yeah.\n[10:01] Oguzhan Karaca: Yeah. He's only checking the results if it's good enough or not. Got.\n[10:04] Vinnie Vaswani: It. And out of curiosity, how many hours would you say that individual spends just manually reviewing the results? A?\n[10:13] Oguzhan Karaca: Lot. This is not something we want, you know, That's why, like we want something good enough that we can say, okay, this is good. We don't we checked, we verified at first and then everything is good to go And it doesn't hallucinate after 20 borings, or, you know, it's in the same file after 50 pages. It starts hallucinating, You know, those are things that we are checking even currently still And it's like kind of a full time job for him because there are a 1,000 PDFS. So, at this point, you know, manually extracting everything would most likely would take the same amount of time like verifying those. You. But yeah. Okay. That's why I'm looking for another solution for this.\n[10:59] Vinnie Vaswani: Got it. So now, it sounds like he spends maybe like six, seven hours, You said full time. So 40 hours a week, he's spending.\n[11:08] Oguzhan Karaca: Yeah. I mean, if there is another.\n[11:14] Oguzhan Karaca: I can get off those stuff. But if he has time, then he's just like working on this, Got.\n[11:20] Vinnie Vaswani: It Understood. All right. And he could be spending time doing other things Fair enough. Okay? So it sounds like to get to a point Ozzy where you're confident with the accuracy, it sounds like we'd have to use something like some ground truth with your own documents that would require an NDA in place. Am I fair to assume that Yep? Okay. So let's do this, right? I think that it probably makes sense. Let's just get an NDA in place. I can send you ours or you can send yours whatever you're most comfortable with. And then secondly, right, I guess, let me stop here quickly Based on what Nicola just showed. Are you confident that we could get the results and the accuracy utilizing your documents and aligning with your ground truths?\n[12:12] Oguzhan Karaca: So, like we only checked the boring logs, I don't know if you guys worked on those like graphs etc, But like I remember, the results were really good for other documents. I remember. Like you showed that. Yeah.\n[12:24] Vinnie Vaswani: Yeah, That's what you can absolutely do.\n[12:27] Oguzhan Karaca: And in a week, I can tell, You know, I don't know how much you guys can edit those agents. You know, like, okay, you showed everything on UI. So like it was just, you know, like simple, Not simple but like it was just, you know, adjustment on UI, like your prompt like giving different system prompt and everything. I don't know how much power you guys own, how those agents on backend that you can change the behavior or like, you know, customize those for our solution. But in a week, it's like I would say perfect in a week. Okay? You know, that's what I can tell because the other team like spent a year to get that point.\n[13:09] Vinnie Vaswani: Okay. No, no. And to be Frank with you, like we spent maybe like a day or two where of course, we have tons of other customers and whatnot, but yes, like the intention of this Ozzy is that you have a pipeline, the pipeline is created for any document and then output, it gets the output you're looking for instantaneously, right? As fast as possible. You know, depending on the features that you intend to use, right? Of course, deep extract might take a little longer, but it's not taking, you know, an engineer's time for an entire month, right? Versus it's going to take maybe an hour or two, maybe even less depending on the complexity of the document. So that being said, right? I think. And then Nikhil and Josh tell me if you think this is a great idea, but I think we should do like a scoping session in conjunction with getting NDA placed so that we understand what we're looking for, what we're trying to measure against so that Ozzy feels comfortable with the output at the end of the testing phase. Would you recommend that's a good step here?\n[14:07] Josh: Yeah, absolutely. And Nick, feel free to chime in as well. What you'll also get in the meantime is from us, You mentioned being able to tune models and things like that to be able to do exactly what you need Even though most of our models are pretty flexible and there's no real fine tuning required.\n[14:32] Josh: There's. Still, It's prompt engineering that we can do on the semantic end That's exactly our job to help you out. So you won't be alone in that case If there's anything that you see that is not accurate, feel free to let us know and let us know what a gold example or ground truth would be. And essentially, we just want to push you as close to 100 percent if not getting there as possible.\n[15:02] Oguzhan Karaca: Yeah, I agree.\n[15:03] Josh: With.\n[15:03] Oguzhan Karaca: what?\n[15:03] Josh: Josh mentioned?\n[15:04] Vinnie Vaswani: For sure. So.\n[15:06] Oguzhan Karaca: I have a question about like financial wise, So I was seeing those like credits about those features, you know, enabling features for using more credits and everything. So how much would it cost? Maybe like I don't know, page wise. Yeah, Like we were checking like boring loads, but I need to understand like how much it's going to cost me to every PDF for.\n[15:30] Vinnie Vaswani: Example, Yeah, And so, yes, and you're absolutely, it's credit based. You're absolutely correct. So it's you know, one credit for parsing, and then I believe it's six credits for deep extract. And then, you know, based on the number of pages and documents, you know, we provide obviously volume discounts so that the unit cost per credit goes down. But for me to give you like a definitive price or just a ballpark, I would need to understand, you know, how many documents that you intend to process on a monthly basis. And then from there, Josh, Nikhil and I can start scoping out what this might look like depending on how many of those endpoints you'll actually intend to use. But it sounds like from our last conversation, I look back at my old notes, I think you had mentioned there was what like 60,000 or 6,000 of these packets that you want to process every single year. Did I hear that correctly?\n[16:22] Oguzhan Karaca: No. Actually currently, we have around like 3,000 files, 3,000 PDFS, and Averagely they're all like around like 200, 300 pages, but maybe 10 percent or 15 percent of those boring logs and The other parts are graphs or, you know, text based And every month roughly like we get like 20 new PDFS. So you,\n[16:52] Vinnie Vaswani: have you have 3,000 in backlog? You have 20 PDFS that are coming in every month. Each PDF file has about 200 pages. And of those 200 pages, 10 to 15 percent are actually pages you'd want to extract.\n[17:05] Oguzhan Karaca: I want to extract everything. I want to extract everything. But, you know, like I explained like graphs requires different solution… And text base, you know, requires chunking and everything. Yes… Boring logs needs to like custom solution.\n[17:24] Vinnie Vaswani: Nikhil and Josh, this might be a better question for you. Is there a situation in which like certain pages in a file only utilize deep extract and the other remaining pages do not use deep extract. Is that something we can enable?\n[17:38] Nikhil Kumar: So, I guess the best way to enable that would be then to include our split endpoint between the parse and extract, Right? Where there, we can separate this such that like the chart, we can split it based on sections where if there's a chart, we'll send those pages to a specific schema which could just use regular extract versus the boring logs because they're more complex Can be sent to deep extract directly. So that would be the only way to kind of route it such that certain areas are just using regular extract versus deep extract. But then there are obvious cases to consider with credits, usage and cost and those kind of things as well. But we can definitely test that out on our end to see accuracy and all the latency and all those things, how it affects it. And I.\n[18:23] Vinnie Vaswani: guess Ozzy question for you, right? When you speak about this project with your team, right? Has this been budgeted for? And if so, is there like an approximate budget you had in mind for a solution like this?\n[18:37] Oguzhan Karaca: I mean, They paid something before me that I would never pay. So, you know, I don't think that like it extraction job should cost that much. So, I don't know, I don't have any number currently, but I involved this project to reduce that cost. So they definitely expect less amount of money than what we pay. They.\n[19:06] Vinnie Vaswani: Have a solution.\n[19:07] Vinnie Vaswani: I'm curious, what was the solution you guys are using currently? I think it was doc link. Was that correct? No?\n[19:12] Oguzhan Karaca: It is raw AI. It's a raw.\n[19:15] Vinnie Vaswani: Raw AI. It's like.\n[19:16] Oguzhan Karaca: Roe.\n[19:19] Vinnie Vaswani: Have you guys heard of ROE, AI, Nikhil and Josh?\n[19:24] Nikhil Kumar: No, not actually. It seems it's just for like, yeah, risking complaints.\n[19:32] Vinnie Vaswani: Okay. And I guess how much are you guys paying for ROE? AI?\n[19:40] Oguzhan Karaca: That is information I cannot share, but the initial, you know, thoughts are there like, we are like this is just our team and this is just one project we are doing like, you know, this is just geotech reports and we have thousands PDFS in our company wise. And again, this is just, you know, 60 people Is using this and when it comes to company wise, it's like more. So the initial thoughts on raw AI was okay, If they are successful enough, we can acquire them, We can, you know, there was a goal and it looks like it didn't work and that's why? Like I'm trying to find someone like company that already specialized in extracting things that we can company wise like work with and this is just initial projects. Yeah. And yeah.\n[20:30] Nikhil Kumar: Okay.\n[20:31] Vinnie Vaswani: Okay. So I think we need to get NDA so we could speak more freely here, but I can assure you that, you know, the value you'll get because of the complexities of this and, you know, the ability to just remove the manual overhead for one engineer. Would, you know, give you the Roi you're looking for? So let's do this. Would you like me to send you our NDA or did you want to send me yours, What would work best?\n[20:58] Oguzhan Karaca: You can send yours and I can send the right people to you And.\n[21:05] Vinnie Vaswani: Then in parallel, I think we should yeah get a scoping session. So by the time you know, we have the NDA signed, we can, you know, speak freely decide what we're looking for from a testing perspective. And then Ozzy, right? Is there anybody else on your team that would be included or you'd want to include on that scoping call?\n[21:25] Oguzhan Karaca: So, this project was, I had all technical requirements and that's why? Like I don't think that I should include someone else. But when it comes to more, you know, like further process like I will include some other people as well. Yeah.\n[21:42] Vinnie Vaswani: That's fine. The only reason I'm asking is, you know, I don't want to get to a point where you are satisfied with the solution, It works out and hits all the criteria from a technical perspective. And then, You know, somebody in the organization is like, I don't even know what the hell Reducto is. This is not aligned with what I'm looking at, right? So that, that's my fear. And I just don't want to have you waste your time. Yeah.\n[22:07] Oguzhan Karaca: I understand that. But again, this is, this project is up to me Like I need to find a solution. So whatever I bring is a solution that's going to be accepted.\n[22:18] Vinnie Vaswani: That's fair. Now, let's say we do, for example, get The thumbs up from you and it works out Like who would you need to bring this to? Is that like Matt?\n[22:29] Oguzhan Karaca: No… I don't think that we need him. It's just going to be my manager. He is my manager's manager. So he doesn't have to be part of this conversation.\n[22:39] Vinnie Vaswani: Got it. All right. Who's your manager Out of curiosity?\n[22:44] Oguzhan Karaca: Tristan? Yeah.\n[22:46] Vinnie Vaswani: All right. Okay, cool. Great. So let's do this. I will send you ours. I'm sure there's someone illegal that would need to review it. So if you want to go ahead and forward it to them, that would be helpful In your experience. What is the turnaround time to get an NDA signed? Does it take a few days, one day, 24?\n[23:05] Oguzhan Karaca: Hours? Sometimes it takes months, sometimes three months. Yeah, unfortunately, Unfortunately, I'm not happy to say this, but this is our main blocker actually, But I will see what we can do best, you know, I will reach out to people to see how it goes, But also like if I can get, you know, numbers on the financial side, so I can call these people more and easily. So at least I should give some numbers, you know, before I take next steps. Yeah?\n[23:41] Vinnie Vaswani: Okay. Let's I can give you kind of a ballpark via email. And then in the meantime, if you want to reconnect next Wednesday or Thursday, I'm hoping we can get that NDA sign. If not, we can go ahead and move that call to a point where we are both comfortable speaking freely. Does that sound like the correct step?\n[24:00] Oguzhan Karaca: Yep. All right. Cool. So.\n[24:02] Vinnie Vaswani: Let's shoot for like Wednesday at two PM, ET. Does that work for you?\n[24:05] Oguzhan Karaca: Ozzy. Let me see you.\n[24:14] Phone Caller #1: Yeah.\n[24:17] Oguzhan Karaca: That works.\n[24:18] Vinnie Vaswani: Okay, cool. I'll send out the invite, Josh, Nikhil, anything you wanted to add on today's? Discussion?\n[24:25] Nikhil Kumar: Oh, nothing more. From my end. Looking forward to helping you out more.\n[24:30] Vinnie Vaswani: Cool. Excellent. Thank you so much for your time, Ozzy. I'm glad today was productive.\n[24:34] Oguzhan Karaca: Thanks so much, guys. Take care. Thank you. See ya.",
+  "provider_generated_summary": {
+    "brief": "Vinnie from Reducto, along with Oguzhan from Nexteraenergy, discussed Reducto's solution for extracting data from boring logs, with Oguzhan expressing satisfaction with the initial results but emphasizing the critical need for accuracy and a cost-effective solution to replace their current manual verification process. They agreed to pursue an NDA to facilitate sharing Nexteraenergy's proprietary data for more accurate testing and to discuss pricing, with a follow-up call scheduled to advance these steps.",
+    "key_points": [
+      "Demo Feedback: Vinnie and Ozzy found the initial demo results for extracting data from boring logs promising and aligned with Ozzy's expectations.",
+      "Accuracy is Key: Ozzy stressed that accuracy is paramount, especially for depth ranges and soil descriptions, as even minor inaccuracies can lead to significant costs.",
+      "Handling Complexity: Ozzy questioned if the extraction agent could handle more complex or merged \"black boxes\" in boring logs, beyond the simple examples shown.",
+      "Ground Truth Needed: Nikhil requested ground truth data from Ozzy to provide precise accuracy metrics, which would aid in the review process.",
+      "Data Sharing Blockers: Ozzy explained he cannot share internal company data without an NDA, which is why he's limited to public examples.",
+      "Manual Review Burden: Ozzy revealed that a team member spends a significant amount of time (full-time, 40 hours/week) manually verifying extracted data, indicating a strong need for automation.",
+      "NDA and Scoping: Vinnie proposed getting an NDA in place to facilitate sharing internal documents and then conducting a scoping session to define testing parameters and ensure satisfaction with the output.",
+      "Cost Inquiry: Ozzy asked about the financial cost, specifically credit usage for features like parsing and deep extract, and page-wise pricing.",
+      "Document Volume: Ozzy clarified their current data volume: 3,000 PDF files in backlog (averaging 200-300 pages each, with 10-15% being boring logs) and approximately 20 new PDFs monthly.",
+      "Current Solution & Budget: Ozzy mentioned they are currently using \"Raw AI\" but are looking for a more specialized and cost-effective solution, as the current one is expensive and not meeting expectations."
+    ],
+    "highlights": [
+      {
+        "title": "Next steps",
+        "items": [
+          {
+            "text": "Vinnie will send the NDA to Oguzhan, who will then forward it to his legal team for review.",
+            "startTimes": [
+              680.0900268554688,
+              1231.8900146484375,
+              1366.1600341796875
+            ]
+          },
+          {
+            "text": "Vinnie will provide a ballpark financial estimate via email to assist with internal budgeting.",
+            "startTimes": [
+              930.1799926757812
+            ]
+          },
+          {
+            "text": "Vinnie will send a calendar invite for a follow-up meeting on Wednesday at 2 PM ET to conduct a scoping session and review progress.",
+            "startTimes": [
+              1421.260009765625,
+              1442.31005859375
+            ]
+          },
+          {
+            "text": "Josh and Nikhil will assist with prompt engineering and semantic tuning to ensure high accuracy once the NDA is signed and ground truth data is provided.",
+            "startTimes": [
+              847.1699829101562
+            ]
+          }
+        ]
+      }
+    ],
+    "outline": [
+      {
+        "section": "Introduction & Recap",
+        "startTime": 0.30000001192092896,
+        "duration": 180.239990234375,
+        "items": [
+          {
+            "text": "Vinnie expressed optimism about the scheme's effectiveness in extracting items from the boring log.",
+            "startTime": 0.30000001192092896
+          },
+          {
+            "text": "Vinnie inquired if Nikhil was in the office, noting that the internet connection was choppy for Nikhil as well.",
+            "startTime": 45.93000030517578
+          },
+          {
+            "text": "Vinnie asked if they should wait for Josh or proceed, to which Nikhil responded that Josh was about to join but they could start. Vinnie then introduced Nikhil Kumar, a solutions engineer, and mentioned that Josh, also a solutions engineer, had just joined.",
+            "startTime": 56.790000915527344
+          },
+          {
+            "text": "Vinnie recapped Oguzhan's previous detailed description of challenges in extracting specific fields and data points from boring logs, particularly regarding test depths and the extraction of small black boxes to identify depth, emphasizing the critical importance of accuracy, as even a one or two-foot error could cost tens of millions of dollars.",
+            "startTime": 56.790000915527344
+          },
+          {
+            "text": "Vinnie confirmed with Oguzhan that the recap was accurate and proposed that Josh and Nikhil showcase their work, including the created pipelines, and explain the process, asking Oguzhan for feedback on whether it met his expectations and how it might integrate into his environment. Vinnie also asked if Oguzhan had any specific topics to discuss.",
+            "startTime": 125.5199966430664
+          },
+          {
+            "text": "Oguzhan indicated that they could proceed with the detailed discussion.",
+            "startTime": 154.24000549316406
+          },
+          {
+            "text": "Vinnie encouraged a collaborative discussion and asked Josh or Nikhil who would be presenting the pipeline.",
+            "startTime": 158.13999938964844
+          }
+        ]
+      },
+      {
+        "section": "Demo & Feedback",
+        "startTime": 180.5399932861328,
+        "duration": 197.13999938964844,
+        "items": [
+          {
+            "text": "Nikhil offered to share his screen, and Vinnie confirmed visibility.",
+            "startTime": 180.5399932861328
+          },
+          {
+            "text": "Nikhil explained that they used the provided boring log examples to extract the requested information, specifically focusing on capturing intervals. He noted that they enabled the advanced chart agent and agentic features for figures and tables to accurately capture tables related to intervals and elevation, aiming to map specific blocks and material descriptions based on the classification chart.",
+            "startTime": 182.86000061035156
+          },
+          {
+            "text": "Nikhil further elaborated that they adopted Oguzhan's extraction schema almost exactly and structured it to fit their system, enabling deep extract due to the complexity of the required extraction. He then showed that they could validate the extraction of various values, chart items, top and bottom depths, and descriptions for each chart, inviting feedback and questions.",
+            "startTime": 243.30999755859375
+          },
+          {
+            "text": "Oguzhan found the results promising and was in the process of verifying the accuracy, specifically checking soil descriptions and depth ranges. He then raised a concern about the sample's clear separation of black boxes, questioning how the agent extraction would handle cases where these black boxes are merged, not fully black, or have different shapes, suggesting that he might have provided more complex examples in previous emails.",
+            "startTime": 296.9599914550781
+          }
+        ]
+      },
+      {
+        "section": "Addressing Concerns",
+        "startTime": 377.67999267578125,
+        "duration": 137.10003662109375,
+        "items": [
+          {
+            "text": "Josh explained that the team would want to expand the results to the entire document set that was tested. He assumed that the semantic relationships and performance observed in simple cases would also apply to complex ones.",
+            "startTime": 377.67999267578125
+          },
+          {
+            "text": "If not, he suggested refining the schema and using prompt engineering to achieve the desired behavior.",
+            "startTime": 377.67999267578125
+          },
+          {
+            "text": "Vinnie asked Oguzhan if the results from the boring log examples aligned with his expectations for the output and how they compared to current methods.",
+            "startTime": 424
+          },
+          {
+            "text": "Oguzhan confirmed that the results met his expectations, but emphasized that accuracy was crucial. He noted that some minor discrepancies, like \"zero to two and elf\" instead of \"zero to two,\" were acceptable.",
+            "startTime": 443.8699951171875
+          },
+          {
+            "text": "However, he stressed the need to review every sample and its extractions to determine overall accuracy, as their current solution extracts everything but isn't sufficient. He found the current results more promising than anticipated, pending a review of descriptions.",
+            "startTime": 443.8699951171875
+          }
+        ]
+      },
+      {
+        "section": "Ground Truth & NDA",
+        "startTime": 514.780029296875,
+        "duration": 389.75994873046875,
+        "items": [
+          {
+            "text": "Nikhil suggested that providing ground truth data would be very helpful for Reducto. This would allow them to iterate and provide accurate metrics on extraction accuracy, simplifying Oguzhan's review process.",
+            "startTime": 514.780029296875
+          },
+          {
+            "text": "Oguzhan explained that he could not share internal data due to NDA restrictions and was trying to find public examples of documents to share instead. He mentioned that he has a team member who manually checks the results by reviewing boring logs and verifying extractions.",
+            "startTime": 541.7000122070312
+          },
+          {
+            "text": "Vinnie inquired about the team member Oguzhan referenced, clarifying that this person acts as a \"human in the loop\" solely responsible for checking the extracted results for quality.",
+            "startTime": 585.5900268554688
+          },
+          {
+            "text": "Vinnie asked how many hours the individual spends on manual review. Oguzhan responded that it's \"a lot,\" describing it as a full-time job due to the 1,000 PDFs that need to be checked.",
+            "startTime": 604.780029296875
+          },
+          {
+            "text": "He explained that they are looking for a solution that is reliable enough to avoid constant manual verification, especially since their current process involves checking for hallucination after 20 borings or 50 pages within a file. He noted that manually extracting everything would likely take the same amount of time as verifying it, which is why he is seeking an alternative solution.",
+            "startTime": 604.780029296875
+          },
+          {
+            "text": "Vinnie clarified that the individual spends approximately 40 hours a week on this task.",
+            "startTime": 659.9400024414062
+          },
+          {
+            "text": "Oguzhan explained that if there were other tasks, he could delegate them, but if the individual had time, they would continue working on the current project.",
+            "startTime": 668.9400024414062
+          },
+          {
+            "text": "Vinnie understood and acknowledged that the individual could be spending time on other tasks. He then proposed that to achieve confidence in accuracy, they would need to use ground truth with Oguzhan's documents, which would require an NDA.",
+            "startTime": 680.0900268554688
+          },
+          {
+            "text": "He asked for confirmation, which Oguzhan provided. Vinnie suggested getting an NDA in place, offering to send Reducto's or use Nexteraenergy's.",
+            "startTime": 680.0900268554688
+          },
+          {
+            "text": "He then asked Oguzhan if he was confident, based on what Nikhil had shown, that they could achieve the desired results and accuracy using Nexteraenergy's documents and aligning with their ground truths.",
+            "startTime": 680.0900268554688
+          },
+          {
+            "text": "Oguzhan noted that they had only checked the boring logs and was unsure if Reducto had worked on graphs, etc., but recalled that the results for other documents were very good. He mentioned that he could provide an update in a week, expressing uncertainty about the extent to which Reducto could edit agents on the backend to change their behavior or customize them for Nexteraenergy's solution, given that everything was shown on the UI as simple adjustments.",
+            "startTime": 732.1199951171875
+          },
+          {
+            "text": "He emphasized that achieving perfection in a week would be significant, as another team had spent a year to reach that point.",
+            "startTime": 732.1199951171875
+          },
+          {
+            "text": "Vinnie clarified that Reducto had spent only a day or two on this, despite having many other customers. He explained that the intention was to create a pipeline for any document to instantaneously produce the desired output.",
+            "startTime": 789.5
+          },
+          {
+            "text": "He noted that while deep extract might take longer, it would only take an hour or two, or even less, depending on document complexity, rather than an engineer's entire month. Vinnie then suggested, and asked Nikhil and Josh for their opinion, that they should conduct a scoping session in conjunction with getting the NDA in place.",
+            "startTime": 789.5
+          },
+          {
+            "text": "This would help them understand what they were looking for and what they were measuring against, ensuring Oguzhan's comfort with the output at the end of the testing phase.",
+            "startTime": 789.5
+          },
+          {
+            "text": "Josh agreed with Vinnie's suggestion and added that Nexteraenergy would also receive support for tuning models and other aspects to meet their specific needs. He explained that while most of Reducto's models are flexible and do not require extensive fine-tuning, prompt engineering on the semantic end is a service Reducto provides.",
+            "startTime": 847.1699829101562
+          },
+          {
+            "text": "He assured Oguzhan that Reducto would assist if any inaccuracies were found, asking for a \"gold example\" or \"ground truth\" to help them achieve close to 100% accuracy.",
+            "startTime": 847.1699829101562
+          },
+          {
+            "text": "Oguzhan agreed with Josh's points.",
+            "startTime": 902.0599975585938
+          }
+        ]
+      },
+      {
+        "section": "Pricing & Volume",
+        "startTime": 904.5399780273438,
+        "duration": 199.37005615234375,
+        "items": [
+          {
+            "text": "Oguzhan then inquired about the financial aspects, specifically regarding the cost of using features that consume credits. He asked for an estimate of the cost per page, mentioning that they had been checking boring logs and needed to understand the cost for each PDF.",
+            "startTime": 904.5399780273438
+          },
+          {
+            "text": "Vinnie explained that Reducto's pricing is credit-based, with one credit for parsing and six credits for deep extract. He noted that volume discounts are available, but to provide a definitive price, he would need to know the monthly document processing volume.",
+            "startTime": 930.1799926757812
+          },
+          {
+            "text": "He recalled from previous notes that Oguzhan had mentioned processing 60,000 or 6,000 packets annually and sought clarification.",
+            "startTime": 930.1799926757812
+          },
+          {
+            "text": "Oguzhan clarified that they currently have approximately 3,000 PDF files, each averaging 200-300 pages. He noted that 10-15% of these pages are \"boring logs,\" while others are graphs or text-based.",
+            "startTime": 982.9099731445312
+          },
+          {
+            "text": "They receive about 20 new PDFs monthly. Vinnie summarized this as 3,000 files in backlog, 20 new PDFs monthly, each with 200 pages, and 10-15% of those pages being targeted for extraction.",
+            "startTime": 982.9099731445312
+          },
+          {
+            "text": "Oguzhan corrected Vinnie, stating he wants to extract everything, but acknowledged that graphs, text-based content (requiring chunking), and \"boring logs\" each need different solutions. Vinnie then asked Nikhil and Josh if it's possible to selectively apply deep extract to only certain pages within a file.",
+            "startTime": 1025.8699951171875
+          },
+          {
+            "text": "Nikhil suggested that the best approach would be to use Reducto's split endpoint between parsing and extraction. This would allow for separating sections, sending chart pages to a schema using regular extract, and more complex \"boring logs\" directly to deep extract.",
+            "startTime": 1058.2900390625
+          },
+          {
+            "text": "He acknowledged that this would require considering credit usage and cost, but confirmed they could test its accuracy, latency, and other effects.",
+            "startTime": 1058.2900390625
+          }
+        ]
+      },
+      {
+        "section": "Budget & Competition",
+        "startTime": 1103.9100341796875,
+        "duration": 126.8699951171875,
+        "items": [
+          {
+            "text": "Vinnie inquired if the project had been budgeted for and if Oguzhan had an approximate budget in mind. Oguzhan responded that he was brought into the project to reduce costs, as the previous solution was deemed too expensive.",
+            "startTime": 1103.9100341796875
+          },
+          {
+            "text": "He did not have a specific number but emphasized the expectation for a lower cost.",
+            "startTime": 1103.9100341796875
+          },
+          {
+            "text": "Vinnie asked about their current solution, recalling \"DocLink,\" but Oguzhan corrected him, stating it was \"Raw AI.\"",
+            "startTime": 1146.969970703125
+          },
+          {
+            "text": "Vinnie asked Nikhil and Josh if they had heard of \"ROE AI,\" to which Nikhil replied negatively, noting it seemed to be focused on risk and compliance.",
+            "startTime": 1155.1099853515625
+          },
+          {
+            "text": "Vinnie asked about the cost of ROE AI, but Oguzhan stated he could not share that information. He explained that the initial thought behind using Raw AI was a potential acquisition if successful, as their team of 60 people uses it for geotech reports, and the company has thousands of PDFs.",
+            "startTime": 1172.1400146484375
+          },
+          {
+            "text": "Since that didn't work out, Oguzhan is now seeking a specialized company for extraction that can work company-wide, with this being an initial project.",
+            "startTime": 1172.1400146484375
+          }
+        ]
+      },
+      {
+        "section": "NDA & Scoping",
+        "startTime": 1230.780029296875,
+        "duration": 96.68994140625,
+        "items": [
+          {
+            "text": "Vinnie from Reducto suggested that an NDA was necessary for a more open discussion, emphasizing the value proposition of Reducto's solution in addressing complexities and reducing manual overhead for engineers, which would provide the desired ROI. Vinnie then offered to send Reducto's NDA or asked if Oguzhan preferred to send Nexteraenergy's.",
+            "startTime": 1230.780029296875
+          },
+          {
+            "text": "Oguzhan requested Vinnie to send Reducto's NDA and stated that he would forward it to the appropriate personnel. Vinnie then proposed a parallel scoping session to be held once the NDA was signed, allowing for a free discussion about testing requirements.",
+            "startTime": 1258.8599853515625
+          },
+          {
+            "text": "Vinnie also inquired if anyone else from Oguzhan's team, besides Oguzhan, should be included in the scoping call.",
+            "startTime": 1258.8599853515625
+          },
+          {
+            "text": "Oguzhan explained that he had all the technical requirements for the project and did not believe anyone else needed to be included at this stage, though he would involve others in later processes. Vinnie expressed concern about potential misalignment within Oguzhan's organization if other stakeholders were not informed about Reducto's solution, fearing a waste of time if the solution was not accepted by others.",
+            "startTime": 1285
+          }
+        ]
+      },
+      {
+        "section": "Internal Approval",
+        "startTime": 1327.469970703125,
+        "duration": 38.6900634765625,
+        "items": [
+          {
+            "text": "Oguzhan clarified that this project was his responsibility, and any solution he brought forward would be accepted. Vinnie then asked who would need to approve the solution if Oguzhan gave his approval, specifically asking if Matt would be involved.",
+            "startTime": 1327.469970703125
+          },
+          {
+            "text": "Oguzhan responded that Matt, who is his manager's manager, would not need to be part of the conversation, only his direct manager.",
+            "startTime": 1327.469970703125
+          },
+          {
+            "text": "Vinnie asked for the name of Oguzhan's manager out of curiosity. Oguzhan replied that his manager's name is Tristan.",
+            "startTime": 1359.9300537109375
+          }
+        ]
+      },
+      {
+        "section": "NDA Logistics",
+        "startTime": 1366.1600341796875,
+        "duration": 92.739990234375,
+        "items": [
+          {
+            "text": "Vinnie confirmed he would send Reducto's NDA and asked Oguzhan to forward it to the legal team for review. Vinnie then inquired about the typical turnaround time for an NDA to be signed at Nexteraenergy, asking if it usually takes a few days, one day, or 24 hours.",
+            "startTime": 1366.1600341796875
+          },
+          {
+            "text": "Oguzhan responded that it sometimes takes months, even three months, and identified this as a significant blocker. He added that having financial numbers would help him expedite the process by providing concrete information to the relevant people.",
+            "startTime": 1366.1600341796875
+          },
+          {
+            "text": "Vinnie offered to provide a ballpark figure via email and suggested a follow-up call next Wednesday or Thursday, hoping the NDA would be signed by then. If not, he proposed rescheduling the call to a time when both parties could speak freely, asking if this sounded like the correct next step.",
+            "startTime": 1421.260009765625
+          },
+          {
+            "text": "Oguzhan agreed.",
+            "startTime": 1421.260009765625
+          },
+          {
+            "text": "Vinnie suggested aiming for Wednesday at 2 PM ET for the next call. Oguzhan confirmed that this time works for him.",
+            "startTime": 1442.31005859375
+          }
+        ]
+      },
+      {
+        "section": "Next Steps & Wrap-up",
+        "startTime": 1458.9000244140625,
+        "duration": 18.3599853515625,
+        "items": [
+          {
+            "text": "Vinnie stated he would send out the invite and asked Nikhil and Josh if they had anything to add to the discussion. Nikhil responded that he had nothing further to add and looked forward to assisting more.",
+            "startTime": 1458.9000244140625
+          },
+          {
+            "text": "Vinnie thanked Oguzhan for his time, expressing that the meeting was productive. Oguzhan thanked everyone and said goodbye.",
+            "startTime": 1470.43994140625
+          }
+        ]
+      }
+    ]
+  },
+  "summary_caution": "Provider-generated summaries may contain errors. The full timestamped transcript is preserved separately below and is the primary call evidence."
+}

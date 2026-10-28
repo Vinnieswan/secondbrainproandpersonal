@@ -9,3 +9,15 @@ This index was assembled on 2026-10-28. It locates preserved work; it does not a
 ## Next update
 
 Read the latest dated account materials and evidence, reconcile changes, then maintain the current status, decisions, open questions and next steps here. Preserve supporting emails and full available meeting transcripts separately.
+
+<!-- gong-archive:begin -->
+## October 28, 2026 — Gong archive evidence added
+
+Preserved 3 verified matching call transcripts, dated 2026-08-04 through 2026-10-20. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Latest source: [Equifax <> Reducto](transcripts/meetings/gong/7405371036281738919.md), provider date 2026-10-20T09:30:39-07:00.
+
+Gong-generated historical summary: Nikhil, Sahila and Ryan from Reducto, along with Jerald from Equifax, discussed operational challenges including manual credit dispute processing, income data gaps, and form entry. Jerald prioritized these areas and agreed to facilitate an introduction between Ryan and Sundeep Mehrotra to explore potential technology-driven solutions for Equifax, while also expressing interest in future collaboration with Reducto for his own upcoming professional ventures.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+<!-- gong-archive:end -->

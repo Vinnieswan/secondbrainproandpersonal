@@ -1,0 +1,622 @@
+{
+  "schema_version": 2,
+  "provider": "Gong",
+  "call_id": "6320842884750901249",
+  "account": "stewart-title",
+  "title": "Reducto Demo Discovery call",
+  "started_at": "2026-07-13T08:00:00-07:00",
+  "source_url": "https://us02-20917.app.gong.io/call?id=6320842884750901249",
+  "source_tool": "mcp__gong_reducto_mcp__get_transcript",
+  "source_request": {
+    "call_id": "6320842884750901249"
+  },
+  "retrieved_at": "2026-10-28T19:54:30.052Z",
+  "provider_synced_at": 1793138654192,
+  "account_match": {
+    "type": "salesforce-account-id-and-company-identity",
+    "salesforce_account_id": "001fn00000ee2GJAAY",
+    "source_account_name": "Stewart Information Services Corporation",
+    "source_website": "stewart.com",
+    "participant_domains": "stewart.com"
+  },
+  "source_account": {
+    "id": "001fn00000ee2GJAAY",
+    "name": "Stewart Information Services Corporation",
+    "website": "stewart.com"
+  },
+  "participants": [
+    {
+      "name": "Participant 1",
+      "email": null,
+      "title": null,
+      "affiliation": "Unknown"
+    },
+    {
+      "name": "Kevin Wang",
+      "email": "kevin.wang@stewart.com",
+      "title": null,
+      "affiliation": "External"
+    },
+    {
+      "name": "Vinnie Vaswani",
+      "email": "vinnie@reducto.ai",
+      "title": "Enterprise Account Executive",
+      "affiliation": "Internal"
+    },
+    {
+      "name": "Jen Yosef",
+      "email": "jen.yosef@stewart.com",
+      "title": null,
+      "affiliation": "External"
+    },
+    {
+      "name": "Aditya Panwar",
+      "email": "aditya.panwar@stewart.com",
+      "title": null,
+      "affiliation": "External"
+    },
+    {
+      "name": "Participant 3",
+      "email": null,
+      "title": null,
+      "affiliation": "Unknown"
+    },
+    {
+      "name": "Charles Murray",
+      "email": "charles.murray@stewart.com",
+      "title": null,
+      "affiliation": "External"
+    },
+    {
+      "name": "Participant 4",
+      "email": null,
+      "title": null,
+      "affiliation": "Unknown"
+    },
+    {
+      "name": "Sam Kenney",
+      "email": "sam@reducto.ai",
+      "title": "Enterprise Account Executive",
+      "affiliation": "Internal"
+    }
+  ],
+  "coverage": {
+    "type": "complete-available-archive-transcript",
+    "full_get_transcript_request": true,
+    "all_source_chunks_verified": true,
+    "chunk_count": 12,
+    "source_chunk_characters": 19085,
+    "original_response_body_characters": 19096,
+    "source_chunk_sequence_contiguous": true,
+    "recording_explicitly_partial": false,
+    "meeting_completeness": "not independently established",
+    "first_utterance": "00:00",
+    "last_utterance": "22:49",
+    "utterance_count": 46,
+    "recorded_duration_seconds": 1372,
+    "redaction_count": 0,
+    "limitation": "All text exposed by this custom archive is preserved; this does not prove the recording covers the entire meeting or the archive contains every historical Gong call."
+  },
+  "original_transcript_sha256": "5fc56d5a54f3dcd48ab5965e7b4734ca3995b69bd8f7dc7f5d630afdfdf3ead2",
+  "saved_transcript_sha256": "5fc56d5a54f3dcd48ab5965e7b4734ca3995b69bd8f7dc7f5d630afdfdf3ead2",
+  "speakers": [
+    "Charles Murray",
+    "Vinnie Vaswani",
+    "Sam Kenney",
+    "Kevin Wang",
+    "Jen Yosef"
+  ],
+  "segments": [
+    {
+      "timestamp": "00:00",
+      "start_seconds": 0,
+      "speaker": "Charles Murray",
+      "text": "I think so. Not yet. From my perspective. Okay?"
+    },
+    {
+      "timestamp": "00:04",
+      "start_seconds": 4,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. Josh, any other questions you want to ask that I may be missing here?"
+    },
+    {
+      "timestamp": "00:10",
+      "start_seconds": 10,
+      "speaker": "Sam Kenney",
+      "text": "Yeah, no, not really. I think the only things that I would want to know from my end are just how we can kind of… move to best evaluate us. I think my job here would just be making sure that we're always keeping sight of any downstream tasks that you'd be plugging into any data structures that already currently exist and translating that into reducto space. Are there any common gotchas that you've found with reducto, the current idp providers, or previous idp providers that you've kind of tested out, that would be kind of good to know before we get deep in the weeds of something that would meaningfully move the needle?"
+    },
+    {
+      "timestamp": "01:07",
+      "start_seconds": 67,
+      "speaker": "Charles Murray",
+      "text": "From my perspective, I'll say a lot of the things that we've looked at, you know, challenges and just tasks to try, you know, problems to solve are again, from my perspective less specialized from an industry and use case perspective and just more so general… you know, software system processing concerns, right? Because as Jen said, we have a lot of documents, we have a number of different types of documents that we're processing. And I think that part of it, I have to assume I think that you guys are probably used to dealing with different documents, different formats, processing at scale. Some of the biggest things that we would be looking at is how… you know, how you guys solve some of those individual problems just to understand, what your system brings to the table as a part of the larger solution, right? As we, you know, as this ultimate solution for us would have multiple inputs and outputs, right? Multiple lines of business, multiple document streams on our internal side, and potentially different vendors processing the different types of documents, you know, going outside, it's just a matter of how does everything play into the larger picture in terms of overall scale overall accuracy? Right? Those are the metrics that we really need to focus on. I mean, again, we're concerned with each individual vendor, but that's got to all come together and give us one series of overall metrics. So, you know, load that can be processed, you know, speed of processing, you know, waiting on the individual throughput, right? And processing time of documents. Because the initial workflows that we're looking at are they're not exactly real time but it's best to think of it that way, right?"
+    },
+    {
+      "timestamp": "03:25",
+      "start_seconds": 205,
+      "speaker": "Charles Murray",
+      "text": "As I've explained this before, there's you know, once whether a user actively submits a document, you know, something is happening within a user's, workflow within their work experience that submits that document for them and they're doing some task where they're waiting on that result, right? Most of our workflows are not, you know, batch oriented and things like that. So as we try to build these integrations, we have to take that into account, right? So again, a lot of that stuff, I assume you guys have dealt with a lot of that before and we want to dig into, you know, without listing 15 different questions here, right? I think you get where I'm going, you know, how do you do this and how you do this? And how does that play together in a larger sense? Got it. Got."
+    },
+    {
+      "timestamp": "04:11",
+      "start_seconds": 251,
+      "speaker": "Sam Kenney",
+      "text": "It, yeah, no, just to kind of repeat what I heard essentially if I were the tldr, it doesn't matter how we kind of like plug and play. We'll make sure to kind of meet you where you're at. And there's not really any sort of concern there. But mostly the main concerns that we'll be looking at are making sure we're driving up accuracy as much as possible. I'm doing so in a reasonable latency period, that allows for kind of like, you know, like really fast responses since it's kind of on demand processing these documents or these workflows. Is that correct?"
+    },
+    {
+      "timestamp": "04:51",
+      "start_seconds": 291,
+      "speaker": "Charles Murray",
+      "text": "Yes, I think, that's a pretty good summation. All right, awesome. Cool."
+    },
+    {
+      "timestamp": "04:58",
+      "start_seconds": 298,
+      "speaker": "Vinnie Vaswani",
+      "text": "So, josh, I'll kind of share a few slides and go into the demonstration and then I'd like to make this a lot more collaborative because I'm sure, Charles, Jen, Kevin and Aditya, I'm sure you might have more questions along the way, but I think that's a good use of time for the next few minutes. But I do appreciate the transparency. Charles. Let me go ahead and share my window here. Can you guys see my screener? Yes. Okay. Got it. So, at a very high level, right? Reducto is an agentic document platform, right? For world class AI teams. And what does that mean? Right? That means ultimately, right? You know, we have built a platform for customers of all shapes and sizes, whether that's the largest hedge funds in the world to the fastest growing AI natives in the world, allowing them to process any document with high accuracy, lower latency, without having to do any sort of retooling or reconfiguration for each document, right? And I think it's worth noting like what the fundamental problems are very quickly, right? It's it's you know, a lot of customers today may be using models, right? Whether that's gemini chat, gpt, claw to, you know, run document processing, right? Or in some cases, right? Even legacy idp, and it's not that neither these legacy idps are even LMS are really good. It's that when they start to interact with a lot of the data found in documents that are maybe less homogeneous, more heterogeneous that's when it tends to break. So at the fundamental core, right? What we're finding is that bad inputs lead to bad outputs. And in your case, specifically, right? As some company who's already using legacy OCR, it sounds like, the gap is not necessarily, you know, documents that you see time and again. But to your point, Jen, right? There's so many different document types, some from like the 18 hundreds that are handwritten. So we're trying what we've done, you know, successfully is create like kind of an ingestion solution, right?"
+    },
+    {
+      "timestamp": "07:10",
+      "start_seconds": 430,
+      "speaker": "Vinnie Vaswani",
+      "text": "To solve this ingestion problem. So that you're able to get the outcomes and get the structure, the unstructured data out of those documents in a structured format for any downstream application. So that could be a rag that could be agents and co pilots that could be simple data extraction. And that's kind of the reason why I was asking, where does this, you know, data ultimately go, right? Because, the framing of this conversation will be slightly different, but nevertheless, like, the messaging is still the same, right? There are heterogeneous document types that legacy solutions and loms have a lot of difficulty processing. And simply because you know, a one is templatized and there are so many different variations of that document or different types of documents. And B and LMS, right? They are probabilistic. And as humans, like when we look at a document, we're looking at it in hopes to get a deterministic output, right? So the question is like, how do we do this? How do we create a solution? A situation in which any document regardless of what it looks like, whether it's handwritten whether it's tables or long contracts, and packets, are able to get it in a structured format for your downstream applications. We are essentially parsing the documents the same way humans do, right? The way that you and I can read a document and understand very quickly that this is a table. This is a header. This is a title and I'll showcase how this works. That's ultimately, you know, the solution we have built in place so that you are not finding yourself in a situation where you're you know, sacrificing accuracy in the hopes of supporting all these document types as well as sacrificing latency. So I'll stop you. Any thoughts, questions from the team before I dive a little deeper?"
+    },
+    {
+      "timestamp": "08:58",
+      "start_seconds": 538,
+      "speaker": "Vinnie Vaswani",
+      "text": "No. Okay. Fair enough. Okay. So this is a really good use case, I think for your industry. But what you're looking at right now is studio is a visual representation of our API endpoints, right? This gives you the opportunity to test out the platform, but also understand, you know, behind the scenes what is actually happening when you start deploying our API endpoints. So the first thing that, you know, our platform does leveraging the parse endpoint which is essentially the foundation for all of the other endpoints to work. And I'll describe that in a little bit. Is that a layout model gets deployed onto this document and immediately it decomposes the document into specific regions. So for example, it will understand this is a title, right? This is a figure, this is a key value, right? There are other key values and titles. It immediately parsed this document in. Sorry, after that, every region will be automatically orchestrated to a dedicated vision language model for that region. Josh, did you want to say something quickly? Yeah."
+    },
+    {
+      "timestamp": "10:07",
+      "start_seconds": 607,
+      "speaker": "Sam Kenney",
+      "text": "No, not too much. You, you kind of hit on the nail on the head here. We like to take."
+    },
+    {
+      "timestamp": "10:13",
+      "start_seconds": 613,
+      "speaker": "Vinnie Vaswani",
+      "text": "a decomposition."
+    },
+    {
+      "timestamp": "10:15",
+      "start_seconds": 615,
+      "speaker": "Sam Kenney",
+      "text": "First approach and essentially what that allows for is very accurate like very accurate carcinogen scale. So whether this is one page or 100,000 pages, we're going page by page and breaking down specific regions into regions that we've seen before models that are trained for those specific regions. Be it tables, section, headers, key value, regions, all of that sort. And that allows us to parallelize things at a really high scale without losing any sort of accuracy or taking too long in terms of latency."
+    },
+    {
+      "timestamp": "10:58",
+      "start_seconds": 658,
+      "speaker": "Kevin Wang",
+      "text": "Correct. And I."
+    },
+    {
+      "timestamp": "11:00",
+      "start_seconds": 660,
+      "speaker": "Vinnie Vaswani",
+      "text": "also like to highlight too, this isn't you're creating individual pipelines for each document, but rather having a dedicated pipeline for each document type, meaning, regardless if that document comes in a different format, whether it's handwritten whether it looks completely different from county a to county B, this will automatically identify that it's this type of document. And then when it comes to the world of extraction, right? Extraction is another key value. Sorry, another key. Sorry, it's right here. You can then have schemas built, right? To extract the relevant data points and key values that you want from that document. So as new documents come in with similar characteristics, but despite looking a little different, you'll be able to extract those key values from that document. All right. So this is schema schemas can be built in one of three ways, right? It is in the format of, so you can upload or paste an existing Json, you can create one using natural language or have a defaultless schema, where essentially it's kind of a default schema that is pre baked for any sort of extraction. I guess a question from the team here when you think about looking at different idp vendors and what you have currently today, I guess, how does this kind of compare?"
+    },
+    {
+      "timestamp": "12:24",
+      "start_seconds": 744,
+      "speaker": "Vinnie Vaswani",
+      "text": "Go?"
+    },
+    {
+      "timestamp": "12:25",
+      "start_seconds": 745,
+      "speaker": "Sam Kenney",
+      "text": "Ahead, Kevin."
+    },
+    {
+      "timestamp": "12:27",
+      "start_seconds": 747,
+      "speaker": "Kevin Wang",
+      "text": "I'm sorry, we have all kinds of… documentation, all kind of type and all kind of quality. So some, you know, we can have some documentation older than like, you know, 50 years, 100 years ago. Scan picture quality can be very poor. I'm wondering about the fall is a poor scan, the quality of the image, how your pipeline can handle that? The second question, you know, some wonders, you know, our dog communication volume can range from one megabyte to 100 megabytes. A lot of them have this volume limit. Is there some volume limit from your pipeline? Like a 25 megabyte or 100 megabytes? Yeah, that's."
+    },
+    {
+      "timestamp": "13:15",
+      "start_seconds": 795,
+      "speaker": "Vinnie Vaswani",
+      "text": "that's it got it. So the first question was like how does it handle improperly scanned documents? And the second question was, is there a limit to the size of the document? Did I hear that correctly? Yeah, yes, I guess, josh you want to answer that. Yeah."
+    },
+    {
+      "timestamp": "13:30",
+      "start_seconds": 810,
+      "speaker": "Sam Kenney",
+      "text": "Absolutely. To that first question, I think what we can expect for our product is as things get the resolution and handwriting quality and scan quality become a little bit more essentially with all of these boxes that, we're returning confidence. So we're not only just giving you back text and things like that, but if you actually go into the Json response for everything, you'll see that each of those boxes get a confidence score that not only gives you back a metric of how correct things are, but also how hard it was to parse it. So you'll see here that the confidence scores are in the seventies and sixties and eightieth percentile and things like that because we're orchestrating and… having models evaluate work in that sense and say how hard it, what was it to kind of like get to this? That allows you to do a couple of things. One, if you want to do like automating or human view of really hard parses or extracts that unlocks the ability for you to do so in that sense. And then two, it also allows you to kind of like we're very conservative with our scoring. So we won't give you back percent if we don't mean it in that sense, rather we try to tend to accurately reflect like the resolution and the difficulty of the task with. So I think that's going to be the main way that we evaluate, the hardness. So we're… at a stop here… before I move on to the second question. Does that kind of like elucidate what's going on here with the handwriting case?"
+    },
+    {
+      "timestamp": "15:34",
+      "start_seconds": 934,
+      "speaker": "Kevin Wang",
+      "text": "Yes, very good. Okay. Awesome."
+    },
+    {
+      "timestamp": "15:37",
+      "start_seconds": 937,
+      "speaker": "Sam Kenney",
+      "text": "Yeah. And then the second question is mostly just file limits. We have a really high file limit right out of the box, I think it's megabytes that's usually due to issues, but there are ways that we provide like that where essentially we can take even larger files, I think religiously as well or just like really often we take documents big and small. So we have some clients that have brought."
+    },
+    {
+      "timestamp": "16:10",
+      "start_seconds": 970,
+      "speaker": "Vinnie Vaswani",
+      "text": "10."
+    },
+    {
+      "timestamp": "16:11",
+      "start_seconds": 971,
+      "speaker": "Sam Kenney",
+      "text": "100,000 page documents on us very regularly. And I think one of the best parts about our product is compared to a lot of other people's space. Our infrastructure is, very, readily handles documents without."
+    },
+    {
+      "timestamp": "16:35",
+      "start_seconds": 995,
+      "speaker": "Vinnie Vaswani",
+      "text": "yeah, Chen, Charles, any questions on your end? By the way, I know we have a few minutes left here?"
+    },
+    {
+      "timestamp": "16:44",
+      "start_seconds": 1004,
+      "speaker": "Jen Yosef",
+      "text": "No, nothing on my end right now."
+    },
+    {
+      "timestamp": "16:48",
+      "start_seconds": 1008,
+      "speaker": "Kevin Wang",
+      "text": "So, I have the final question. We talk about this model, but we more care about the software version repeatability and reliability. It's like if you make some update for your product or your pipeline, are you, were you just implementing this change at one time or you let us choose to go back to the old version of a more reliable pipeline? I mean, what about the reliability and repeatability for these models? Yeah."
+    },
+    {
+      "timestamp": "17:25",
+      "start_seconds": 1045,
+      "speaker": "Sam Kenney",
+      "text": "Great question. We have some out of the box model versioning that we provide as well. So, if you have a model stack through reducto that works for you because most of our models, I would say even percent of them are trained in house. We go through cycles of retraining every couple of months or so."
+    },
+    {
+      "timestamp": "17:51",
+      "start_seconds": 1071,
+      "speaker": "Sam Kenney",
+      "text": "We're able to kind of expose those as V1 V2 V3. So if you have something that you're setting up that works very well. If we release a new model, we don't automatically upgrade you to that model and potentially risk sort of a difference… response in that sense, rather you'll be able to lock those model versions and upgrade as soon as you need after testing internally and so on and so forth. So we have some pretty aggressive model version."
+    },
+    {
+      "timestamp": "18:27",
+      "start_seconds": 1107,
+      "speaker": "Kevin Wang",
+      "text": "Okay. Thank you very much. Yeah."
+    },
+    {
+      "timestamp": "18:30",
+      "start_seconds": 1110,
+      "speaker": "Vinnie Vaswani",
+      "text": "And I'm curious from the team here. It sounds like this is a relatively new project. Is there kind of a timeline on which you wanted to, you know, finalize a selection of a new idp vendor?"
+    },
+    {
+      "timestamp": "18:44",
+      "start_seconds": 1124,
+      "speaker": "Jen Yosef",
+      "text": "Yeah. So on our end, I mean, it's a pretty, I would say probably… like the next six… weeks to eight weeks. Okay. Yeah. Got it. Yeah. So this is definitely something that is not, you know, it's not in a sense like a discovery where we're going to be, you know, spending months trying to decide, we certainly want to continue to identify the right vendor."
+    },
+    {
+      "timestamp": "19:24",
+      "start_seconds": 1164,
+      "speaker": "Jen Yosef",
+      "text": "So, I know we are at time, but gentlemen, what we're going to do on our end is just do a quick debrief kind of see, you know, so how our team is feeling in terms of, you know, any follow up questions and then come back to you guys with some next steps if that works."
+    },
+    {
+      "timestamp": "19:44",
+      "start_seconds": 1184,
+      "speaker": "Vinnie Vaswani",
+      "text": "Yeah. And just for your reference, Jen, I know we have a time here, typically, at this point, right? You know, most customers will give us a set of some of their harder documents or any documents they think would be something difficult for them to process on their own. So if you want to go ahead and share those with me, I can come back with dedicated pipelines for you. At the very least. You can understand like, you know, what this might look like, what the parsing output looks like, any sort of, you know, schemas you have built. We can extract those fields because despite, you know, showing you great pipelines we've built, I think it's always best to show something with something you interact with on a day to day basis. If that's something you're open to. I'm more than happy to do that. And then we can reconvene sometime next week."
+    },
+    {
+      "timestamp": "20:29",
+      "start_seconds": 1229,
+      "speaker": "Jen Yosef",
+      "text": "Yes, I, but the only thing is I do have to figure out some NDA stuff as well. Oh, yeah, absolutely."
+    },
+    {
+      "timestamp": "20:36",
+      "start_seconds": 1236,
+      "speaker": "Vinnie Vaswani",
+      "text": "So."
+    },
+    {
+      "timestamp": "20:36",
+      "start_seconds": 1236,
+      "speaker": "Jen Yosef",
+      "text": "Let me, let me just chat with the team real quick. Okay. And then I will, I'll be in touch here very shortly. Yeah."
+    },
+    {
+      "timestamp": "20:46",
+      "start_seconds": 1246,
+      "speaker": "Charles Murray",
+      "text": "And I'll add one more piece to that, Vinny. I mean, typically, we do like to do some of that in a more collaborative fashion because it helps the right people on our side really evaluate the complexities of that process, right? I mean, I could ship you a 1,000 documents and then you come back and go, you know, hey, you know, you come back a week later, look at what we did, and what I can't see is that you took, you know, 200 people and had them working 50 hours a day. Yep. You know what I mean?"
+    },
+    {
+      "timestamp": "21:21",
+      "start_seconds": 1281,
+      "speaker": "Vinnie Vaswani",
+      "text": "I 100 percent agree. And that was, and then I guess to give you some context too like step two after that would be to actually give you access to the pipeline and give you access to the platform, so you can start running the same test on your end and of course, make this more structured. So, we all have an understanding of the criteria and KPIs, we're looking for, but absolutely Charles, yes. So I hear you loud and clear. So why don't, I'll I guess I'll follow up with you via email, Jen, and I'm sure you want to debrief with the team. Sounds like an NDA needs to be signed. So, happy to send you mine or you can send me yours whatever works best."
+    },
+    {
+      "timestamp": "21:55",
+      "start_seconds": 1315,
+      "speaker": "Jen Yosef",
+      "text": "Yes, yes, I will loop procurement in for that piece."
+    },
+    {
+      "timestamp": "21:59",
+      "start_seconds": 1319,
+      "speaker": "Vinnie Vaswani",
+      "text": "Awesome. Absolutely. Thank you. Thank."
+    },
+    {
+      "timestamp": "22:01",
+      "start_seconds": 1321,
+      "speaker": "Jen Yosef",
+      "text": "You guys appreciate it bye."
+    },
+    {
+      "timestamp": "22:03",
+      "start_seconds": 1323,
+      "speaker": "Kevin Wang",
+      "text": "Guys."
+    },
+    {
+      "timestamp": "22:04",
+      "start_seconds": 1324,
+      "speaker": "Sam Kenney",
+      "text": "Thank y'all."
+    },
+    {
+      "timestamp": "22:35",
+      "start_seconds": 1355,
+      "speaker": "Vinnie Vaswani",
+      "text": "Very… yeah. Yeah. Ah."
+    },
+    {
+      "timestamp": "22:49",
+      "start_seconds": 1369,
+      "speaker": "Sam Kenney",
+      "text": "Ugh."
+    }
+  ],
+  "source_export_text": "# Reducto Demo Discovery call\nStarted: 2026-07-13T08:00:00-07:00\nGong: https://us02-20917.app.gong.io/call?id=6320842884750901249\n\n[00:00] Charles Murray: I think so. Not yet. From my perspective. Okay?\n[00:04] Vinnie Vaswani: Okay. Josh, any other questions you want to ask that I may be missing here?\n[00:10] Sam Kenney: Yeah, no, not really. I think the only things that I would want to know from my end are just how we can kind of… move to best evaluate us. I think my job here would just be making sure that we're always keeping sight of any downstream tasks that you'd be plugging into any data structures that already currently exist and translating that into reducto space. Are there any common gotchas that you've found with reducto, the current idp providers, or previous idp providers that you've kind of tested out, that would be kind of good to know before we get deep in the weeds of something that would meaningfully move the needle?\n[01:07] Charles Murray: From my perspective, I'll say a lot of the things that we've looked at, you know, challenges and just tasks to try, you know, problems to solve are again, from my perspective less specialized from an industry and use case perspective and just more so general… you know, software system processing concerns, right? Because as Jen said, we have a lot of documents, we have a number of different types of documents that we're processing. And I think that part of it, I have to assume I think that you guys are probably used to dealing with different documents, different formats, processing at scale. Some of the biggest things that we would be looking at is how… you know, how you guys solve some of those individual problems just to understand, what your system brings to the table as a part of the larger solution, right? As we, you know, as this ultimate solution for us would have multiple inputs and outputs, right? Multiple lines of business, multiple document streams on our internal side, and potentially different vendors processing the different types of documents, you know, going outside, it's just a matter of how does everything play into the larger picture in terms of overall scale overall accuracy? Right? Those are the metrics that we really need to focus on. I mean, again, we're concerned with each individual vendor, but that's got to all come together and give us one series of overall metrics. So, you know, load that can be processed, you know, speed of processing, you know, waiting on the individual throughput, right? And processing time of documents. Because the initial workflows that we're looking at are they're not exactly real time but it's best to think of it that way, right?\n[03:25] Charles Murray: As I've explained this before, there's you know, once whether a user actively submits a document, you know, something is happening within a user's, workflow within their work experience that submits that document for them and they're doing some task where they're waiting on that result, right? Most of our workflows are not, you know, batch oriented and things like that. So as we try to build these integrations, we have to take that into account, right? So again, a lot of that stuff, I assume you guys have dealt with a lot of that before and we want to dig into, you know, without listing 15 different questions here, right? I think you get where I'm going, you know, how do you do this and how you do this? And how does that play together in a larger sense? Got it. Got.\n[04:11] Sam Kenney: It, yeah, no, just to kind of repeat what I heard essentially if I were the tldr, it doesn't matter how we kind of like plug and play. We'll make sure to kind of meet you where you're at. And there's not really any sort of concern there. But mostly the main concerns that we'll be looking at are making sure we're driving up accuracy as much as possible. I'm doing so in a reasonable latency period, that allows for kind of like, you know, like really fast responses since it's kind of on demand processing these documents or these workflows. Is that correct?\n[04:51] Charles Murray: Yes, I think, that's a pretty good summation. All right, awesome. Cool.\n[04:58] Vinnie Vaswani: So, josh, I'll kind of share a few slides and go into the demonstration and then I'd like to make this a lot more collaborative because I'm sure, Charles, Jen, Kevin and Aditya, I'm sure you might have more questions along the way, but I think that's a good use of time for the next few minutes. But I do appreciate the transparency. Charles. Let me go ahead and share my window here. Can you guys see my screener? Yes. Okay. Got it. So, at a very high level, right? Reducto is an agentic document platform, right? For world class AI teams. And what does that mean? Right? That means ultimately, right? You know, we have built a platform for customers of all shapes and sizes, whether that's the largest hedge funds in the world to the fastest growing AI natives in the world, allowing them to process any document with high accuracy, lower latency, without having to do any sort of retooling or reconfiguration for each document, right? And I think it's worth noting like what the fundamental problems are very quickly, right? It's it's you know, a lot of customers today may be using models, right? Whether that's gemini chat, gpt, claw to, you know, run document processing, right? Or in some cases, right? Even legacy idp, and it's not that neither these legacy idps are even LMS are really good. It's that when they start to interact with a lot of the data found in documents that are maybe less homogeneous, more heterogeneous that's when it tends to break. So at the fundamental core, right? What we're finding is that bad inputs lead to bad outputs. And in your case, specifically, right? As some company who's already using legacy OCR, it sounds like, the gap is not necessarily, you know, documents that you see time and again. But to your point, Jen, right? There's so many different document types, some from like the 18 hundreds that are handwritten. So we're trying what we've done, you know, successfully is create like kind of an ingestion solution, right?\n[07:10] Vinnie Vaswani: To solve this ingestion problem. So that you're able to get the outcomes and get the structure, the unstructured data out of those documents in a structured format for any downstream application. So that could be a rag that could be agents and co pilots that could be simple data extraction. And that's kind of the reason why I was asking, where does this, you know, data ultimately go, right? Because, the framing of this conversation will be slightly different, but nevertheless, like, the messaging is still the same, right? There are heterogeneous document types that legacy solutions and loms have a lot of difficulty processing. And simply because you know, a one is templatized and there are so many different variations of that document or different types of documents. And B and LMS, right? They are probabilistic. And as humans, like when we look at a document, we're looking at it in hopes to get a deterministic output, right? So the question is like, how do we do this? How do we create a solution? A situation in which any document regardless of what it looks like, whether it's handwritten whether it's tables or long contracts, and packets, are able to get it in a structured format for your downstream applications. We are essentially parsing the documents the same way humans do, right? The way that you and I can read a document and understand very quickly that this is a table. This is a header. This is a title and I'll showcase how this works. That's ultimately, you know, the solution we have built in place so that you are not finding yourself in a situation where you're you know, sacrificing accuracy in the hopes of supporting all these document types as well as sacrificing latency. So I'll stop you. Any thoughts, questions from the team before I dive a little deeper?\n[08:58] Vinnie Vaswani: No. Okay. Fair enough. Okay. So this is a really good use case, I think for your industry. But what you're looking at right now is studio is a visual representation of our API endpoints, right? This gives you the opportunity to test out the platform, but also understand, you know, behind the scenes what is actually happening when you start deploying our API endpoints. So the first thing that, you know, our platform does leveraging the parse endpoint which is essentially the foundation for all of the other endpoints to work. And I'll describe that in a little bit. Is that a layout model gets deployed onto this document and immediately it decomposes the document into specific regions. So for example, it will understand this is a title, right? This is a figure, this is a key value, right? There are other key values and titles. It immediately parsed this document in. Sorry, after that, every region will be automatically orchestrated to a dedicated vision language model for that region. Josh, did you want to say something quickly? Yeah.\n[10:07] Sam Kenney: No, not too much. You, you kind of hit on the nail on the head here. We like to take.\n[10:13] Vinnie Vaswani: a decomposition.\n[10:15] Sam Kenney: First approach and essentially what that allows for is very accurate like very accurate carcinogen scale. So whether this is one page or 100,000 pages, we're going page by page and breaking down specific regions into regions that we've seen before models that are trained for those specific regions. Be it tables, section, headers, key value, regions, all of that sort. And that allows us to parallelize things at a really high scale without losing any sort of accuracy or taking too long in terms of latency.\n[10:58] Kevin Wang: Correct. And I.\n[11:00] Vinnie Vaswani: also like to highlight too, this isn't you're creating individual pipelines for each document, but rather having a dedicated pipeline for each document type, meaning, regardless if that document comes in a different format, whether it's handwritten whether it looks completely different from county a to county B, this will automatically identify that it's this type of document. And then when it comes to the world of extraction, right? Extraction is another key value. Sorry, another key. Sorry, it's right here. You can then have schemas built, right? To extract the relevant data points and key values that you want from that document. So as new documents come in with similar characteristics, but despite looking a little different, you'll be able to extract those key values from that document. All right. So this is schema schemas can be built in one of three ways, right? It is in the format of, so you can upload or paste an existing Json, you can create one using natural language or have a defaultless schema, where essentially it's kind of a default schema that is pre baked for any sort of extraction. I guess a question from the team here when you think about looking at different idp vendors and what you have currently today, I guess, how does this kind of compare?\n[12:24] Vinnie Vaswani: Go?\n[12:25] Sam Kenney: Ahead, Kevin.\n[12:27] Kevin Wang: I'm sorry, we have all kinds of… documentation, all kind of type and all kind of quality. So some, you know, we can have some documentation older than like, you know, 50 years, 100 years ago. Scan picture quality can be very poor. I'm wondering about the fall is a poor scan, the quality of the image, how your pipeline can handle that? The second question, you know, some wonders, you know, our dog communication volume can range from one megabyte to 100 megabytes. A lot of them have this volume limit. Is there some volume limit from your pipeline? Like a 25 megabyte or 100 megabytes? Yeah, that's.\n[13:15] Vinnie Vaswani: that's it got it. So the first question was like how does it handle improperly scanned documents? And the second question was, is there a limit to the size of the document? Did I hear that correctly? Yeah, yes, I guess, josh you want to answer that. Yeah.\n[13:30] Sam Kenney: Absolutely. To that first question, I think what we can expect for our product is as things get the resolution and handwriting quality and scan quality become a little bit more essentially with all of these boxes that, we're returning confidence. So we're not only just giving you back text and things like that, but if you actually go into the Json response for everything, you'll see that each of those boxes get a confidence score that not only gives you back a metric of how correct things are, but also how hard it was to parse it. So you'll see here that the confidence scores are in the seventies and sixties and eightieth percentile and things like that because we're orchestrating and… having models evaluate work in that sense and say how hard it, what was it to kind of like get to this? That allows you to do a couple of things. One, if you want to do like automating or human view of really hard parses or extracts that unlocks the ability for you to do so in that sense. And then two, it also allows you to kind of like we're very conservative with our scoring. So we won't give you back percent if we don't mean it in that sense, rather we try to tend to accurately reflect like the resolution and the difficulty of the task with. So I think that's going to be the main way that we evaluate, the hardness. So we're… at a stop here… before I move on to the second question. Does that kind of like elucidate what's going on here with the handwriting case?\n[15:34] Kevin Wang: Yes, very good. Okay. Awesome.\n[15:37] Sam Kenney: Yeah. And then the second question is mostly just file limits. We have a really high file limit right out of the box, I think it's megabytes that's usually due to issues, but there are ways that we provide like that where essentially we can take even larger files, I think religiously as well or just like really often we take documents big and small. So we have some clients that have brought.\n[16:10] Vinnie Vaswani: 10.\n[16:11] Sam Kenney: 100,000 page documents on us very regularly. And I think one of the best parts about our product is compared to a lot of other people's space. Our infrastructure is, very, readily handles documents without.\n[16:35] Vinnie Vaswani: yeah, Chen, Charles, any questions on your end? By the way, I know we have a few minutes left here?\n[16:44] Jen Yosef: No, nothing on my end right now.\n[16:48] Kevin Wang: So, I have the final question. We talk about this model, but we more care about the software version repeatability and reliability. It's like if you make some update for your product or your pipeline, are you, were you just implementing this change at one time or you let us choose to go back to the old version of a more reliable pipeline? I mean, what about the reliability and repeatability for these models? Yeah.\n[17:25] Sam Kenney: Great question. We have some out of the box model versioning that we provide as well. So, if you have a model stack through reducto that works for you because most of our models, I would say even percent of them are trained in house. We go through cycles of retraining every couple of months or so.\n[17:51] Sam Kenney: We're able to kind of expose those as V1 V2 V3. So if you have something that you're setting up that works very well. If we release a new model, we don't automatically upgrade you to that model and potentially risk sort of a difference… response in that sense, rather you'll be able to lock those model versions and upgrade as soon as you need after testing internally and so on and so forth. So we have some pretty aggressive model version.\n[18:27] Kevin Wang: Okay. Thank you very much. Yeah.\n[18:30] Vinnie Vaswani: And I'm curious from the team here. It sounds like this is a relatively new project. Is there kind of a timeline on which you wanted to, you know, finalize a selection of a new idp vendor?\n[18:44] Jen Yosef: Yeah. So on our end, I mean, it's a pretty, I would say probably… like the next six… weeks to eight weeks. Okay. Yeah. Got it. Yeah. So this is definitely something that is not, you know, it's not in a sense like a discovery where we're going to be, you know, spending months trying to decide, we certainly want to continue to identify the right vendor.\n[19:24] Jen Yosef: So, I know we are at time, but gentlemen, what we're going to do on our end is just do a quick debrief kind of see, you know, so how our team is feeling in terms of, you know, any follow up questions and then come back to you guys with some next steps if that works.\n[19:44] Vinnie Vaswani: Yeah. And just for your reference, Jen, I know we have a time here, typically, at this point, right? You know, most customers will give us a set of some of their harder documents or any documents they think would be something difficult for them to process on their own. So if you want to go ahead and share those with me, I can come back with dedicated pipelines for you. At the very least. You can understand like, you know, what this might look like, what the parsing output looks like, any sort of, you know, schemas you have built. We can extract those fields because despite, you know, showing you great pipelines we've built, I think it's always best to show something with something you interact with on a day to day basis. If that's something you're open to. I'm more than happy to do that. And then we can reconvene sometime next week.\n[20:29] Jen Yosef: Yes, I, but the only thing is I do have to figure out some NDA stuff as well. Oh, yeah, absolutely.\n[20:36] Vinnie Vaswani: So.\n[20:36] Jen Yosef: Let me, let me just chat with the team real quick. Okay. And then I will, I'll be in touch here very shortly. Yeah.\n[20:46] Charles Murray: And I'll add one more piece to that, Vinny. I mean, typically, we do like to do some of that in a more collaborative fashion because it helps the right people on our side really evaluate the complexities of that process, right? I mean, I could ship you a 1,000 documents and then you come back and go, you know, hey, you know, you come back a week later, look at what we did, and what I can't see is that you took, you know, 200 people and had them working 50 hours a day. Yep. You know what I mean?\n[21:21] Vinnie Vaswani: I 100 percent agree. And that was, and then I guess to give you some context too like step two after that would be to actually give you access to the pipeline and give you access to the platform, so you can start running the same test on your end and of course, make this more structured. So, we all have an understanding of the criteria and KPIs, we're looking for, but absolutely Charles, yes. So I hear you loud and clear. So why don't, I'll I guess I'll follow up with you via email, Jen, and I'm sure you want to debrief with the team. Sounds like an NDA needs to be signed. So, happy to send you mine or you can send me yours whatever works best.\n[21:55] Jen Yosef: Yes, yes, I will loop procurement in for that piece.\n[21:59] Vinnie Vaswani: Awesome. Absolutely. Thank you. Thank.\n[22:01] Jen Yosef: You guys appreciate it bye.\n[22:03] Kevin Wang: Guys.\n[22:04] Sam Kenney: Thank y'all.\n[22:35] Vinnie Vaswani: Very… yeah. Yeah. Ah.\n[22:49] Sam Kenney: Ugh.",
+  "provider_generated_summary": {
+    "brief": "Sam and Vinnie from Reducto discussed their \"agentic document platform\" designed to process diverse and challenging document types with high accuracy and low latency, emphasizing its ability to handle heterogeneous documents, including old and poorly scanned ones, without retooling. They highlighted Reducto's \"decomposition first approach\" and model versioning for reliability, addressing concerns about document quality, volume limits, and model stability. The conversation concluded with a proposed next step of Reducto processing the client's difficult documents under an NDA to demonstrate capabilities, with a vendor selection timeline of six to eight weeks.",
+    "key_points": [
+      "Evaluation Criteria: Client wants to know how to best evaluate Reducto, focusing on downstream tasks, existing data structures, and common pitfalls with IDP providers.",
+      "Client Challenges: Charles highlights general software processing concerns, handling diverse document types, and processing at scale, rather than industry-specific issues.",
+      "Key Metrics: The client's ultimate solution requires multiple inputs/outputs, focusing on overall scale, accuracy, load processing, speed, and real-time document processing for user workflows.",
+      "Reducto's Core Offering: Reducto is an agentic document platform designed for high accuracy, low latency processing of any document type without retooling, addressing limitations of LMs and legacy IDPs.",
+      "Ingestion Solution: Reducto provides an ingestion solution to extract structured data from heterogeneous documents, including old handwritten ones, for various downstream applications.",
+      "Technical Approach: Reducto's platform uses a layout model to decompose documents into specific regions, orchestrating each to a dedicated vision language model for accurate and scalable processing.",
+      "Schema-Based Extraction: The platform allows for building schemas (JSON, natural language, or default) to extract relevant data points and key values from documents, even if formats vary.",
+      "Handling Poor Quality/Size: Reducto addresses poor scan quality by returning confidence scores for parsed elements and handles large document sizes (up to 100,000 pages) with high file limits.",
+      "Model Versioning: Reducto offers out-of-the-box model versioning, allowing clients to lock into specific model stacks and upgrade only after internal testing, ensuring reliability and repeatability.",
+      "Next Steps: The client team needs to debrief, and Jen will arrange an NDA to share sample documents for Reducto to demonstrate its capabilities with collaborative testing."
+    ],
+    "highlights": [
+      {
+        "title": "Next steps",
+        "items": [
+          {
+            "text": "Jen will loop in procurement to handle the NDA, and Vinnie will follow up via email to coordinate the NDA process.",
+            "startTimes": [
+              1229.6500244140625,
+              1281.22998046875
+            ]
+          },
+          {
+            "text": "Jen will debrief with her team to determine next steps and coordinate the sharing of difficult documents with Vinnie for testing and pipeline development.",
+            "startTimes": [
+              1124.6400146484375,
+              1236.72998046875
+            ]
+          }
+        ]
+      }
+    ],
+    "outline": [
+      {
+        "section": "Initial Questions",
+        "startTime": 0.12999999523162842,
+        "duration": 298.0899963378906,
+        "items": [
+          {
+            "text": "Charles indicated that he had no further questions from his perspective, and Vinnie then asked Josh if he had any additional questions.",
+            "startTime": 0.12999999523162842
+          },
+          {
+            "text": "Sam stated that his main interest was understanding how Reducto could best be evaluated. He emphasized the importance of ensuring that any downstream tasks and existing data structures could be seamlessly integrated into Reducto space.",
+            "startTime": 10.710000038146973
+          },
+          {
+            "text": "He also inquired about common \"gotchas\" or challenges encountered with Reducto, current IDP providers, or previous IDP providers that would be beneficial to know before delving deeper into the project.",
+            "startTime": 10.710000038146973
+          },
+          {
+            "text": "Charles explained that many of the challenges and problems they face are less about industry-specific use cases and more about general software system processing concerns, given the large volume and variety of documents they process. He assumed that Reducto was accustomed to handling diverse document types and formats at scale.",
+            "startTime": 67.31999969482422
+          },
+          {
+            "text": "He highlighted that they would be looking to understand how Reducto solves these individual problems and what its system brings to the larger solution.",
+            "startTime": 67.31999969482422
+          },
+          {
+            "text": "Charles elaborated that their ultimate solution would involve multiple inputs and outputs, including various lines of business, internal document streams, and potentially different vendors processing different document types. He stressed the importance of understanding how everything integrates into the larger picture in terms of overall scale and accuracy, which are their key metrics.",
+            "startTime": 133.74000549316406
+          },
+          {
+            "text": "He mentioned that while individual vendor performance is important, it must contribute to overall metrics such as load capacity, processing speed, individual throughput, and document processing time. He noted that their initial workflows, while not strictly real-time, require fast responses because users are often waiting for results after submitting documents.",
+            "startTime": 133.74000549316406
+          },
+          {
+            "text": "He concluded by stating that he assumed Reducto had experience with these types of challenges and that they wanted to explore how Reducto addresses these issues and how its solutions fit into the broader context.",
+            "startTime": 133.74000549316406
+          },
+          {
+            "text": "Sam summarized his understanding, stating that Reducto would adapt to their needs (\"plug and play\") and that the main concerns would be maximizing accuracy and achieving reasonable latency for on-demand document processing.",
+            "startTime": 251.13999938964844
+          },
+          {
+            "text": "Charles confirmed that Sam's summation was accurate.",
+            "startTime": 291.6099853515625
+          }
+        ]
+      },
+      {
+        "section": "Reducto Introduction",
+        "startTime": 298.2200012207031,
+        "duration": 446.5799865722656,
+        "items": [
+          {
+            "text": "Vinnie then proposed sharing a few slides and proceeding with a demonstration, encouraging Charles, Jen, Kevin, and Aditya to ask questions throughout. He then began to describe Reducto as an \"agentic document platform for world-class AI teams,\" explaining that it allows customers of all sizes, from large hedge funds to fast-growing AI natives, to process any document with high accuracy and low latency without needing retooling or reconfiguration for each document.",
+            "startTime": 298.2200012207031
+          },
+          {
+            "text": "Vinnie explained that current models like Gemini, ChatGPT, and Claude, or even legacy IDP systems, struggle with heterogeneous document processing, leading to \"bad inputs lead to bad outputs.\" He noted that for companies already using legacy OCR, the challenge isn't repetitive documents but the vast variety of document types, some dating back to the 1800s and handwritten.",
+            "startTime": 361.7799987792969
+          },
+          {
+            "text": "To address this, Reducto has developed an ingestion solution to extract structured data from unstructured documents for downstream applications such as RAG, agents, copilots, or simple data extraction. He emphasized that legacy solutions and LLMs have difficulty with heterogeneous document types because they are often templatized or probabilistic, whereas humans seek deterministic outputs.",
+            "startTime": 361.7799987792969
+          },
+          {
+            "text": "Reducto's solution parses documents similarly to how humans do, identifying tables, headers, and titles, to ensure accuracy and low latency across all document types, including handwritten ones, tables, long contracts, and packets.",
+            "startTime": 361.7799987792969
+          },
+          {
+            "text": "Vinnie then introduced Reducto's Studio, a visual representation of their API endpoints, which allows users to test the platform and understand its underlying processes. He explained that the platform's \"parse endpoint\" is foundational, deploying a layout model that decomposes documents into specific regions like titles, figures, and key values.",
+            "startTime": 538.260009765625
+          },
+          {
+            "text": "Each region is then orchestrated to a dedicated vision language model.",
+            "startTime": 538.260009765625
+          },
+          {
+            "text": "Sam elaborated on Reducto's \"decomposition first approach,\" which ensures accurate and scalable processing. He explained that the system processes documents page by page, breaking down specific regions into categories like tables, section headers, and key-value regions.",
+            "startTime": 607.9299926757812
+          },
+          {
+            "text": "This approach allows for parallelization at a high scale without sacrificing accuracy or increasing latency, whether processing one page or 100,000 pages.",
+            "startTime": 607.9299926757812
+          },
+          {
+            "text": "Vinnie explained that the system creates dedicated pipelines for each document type, rather than individual pipelines for each document. This allows for automatic identification of document types, regardless of format (e.g., handwritten, different county variations).",
+            "startTime": 660.510009765625
+          },
+          {
+            "text": "He highlighted that the system can then build schemas to extract relevant data points and key values from these documents, even if they look slightly different. Vinnie also detailed that schemas can be built in three ways: by uploading or pasting an existing JSON, by creating one using natural language, or by using a default pre-baked schema for extraction.",
+            "startTime": 660.510009765625
+          },
+          {
+            "text": "He then asked the team how this compares to their current IDP vendors.",
+            "startTime": 660.510009765625
+          }
+        ]
+      },
+      {
+        "section": "Document Processing Concerns",
+        "startTime": 744.7999877929688,
+        "duration": 250.84002685546875,
+        "items": [
+          {
+            "text": "Sam prompted Kevin to speak. Kevin raised concerns about the quality of their documentation, noting that some documents are over 50 or 100 years old, with very poor scan picture quality.",
+            "startTime": 744.7999877929688
+          },
+          {
+            "text": "He asked how the pipeline handles poorly scanned images. Kevin's second question addressed document volume, stating that their document sizes range from one megabyte to 100 megabytes, and inquired if there are any volume limits, such as 25 megabytes or 100 megabytes, within the pipeline.",
+            "startTime": 744.7999877929688
+          },
+          {
+            "text": "Vinnie confirmed his understanding of Kevin's two questions: how the system handles improperly scanned documents and whether there is a limit to document size. He then asked Josh to answer.",
+            "startTime": 795.469970703125
+          },
+          {
+            "text": "Sam addressed the first question regarding resolution, handwriting quality, and scan quality. He explained that the product returns confidence scores for each extracted box in the JSON response, indicating not only the correctness of the text but also the difficulty of parsing it.",
+            "startTime": 810.7899780273438
+          },
+          {
+            "text": "He noted that confidence scores typically range in the seventies, sixties, and eighties percentile. Sam clarified that this allows for automating or human review of difficult parses or extracts and that their scoring is conservative, accurately reflecting the resolution and task difficulty.",
+            "startTime": 810.7899780273438
+          },
+          {
+            "text": "He paused to ask if this explanation clarified the handling of handwriting cases.",
+            "startTime": 810.7899780273438
+          },
+          {
+            "text": "Kevin confirmed that the explanation was very good.",
+            "startTime": 934.02001953125
+          },
+          {
+            "text": "Sam then addressed the second question about file limits. He stated that the system has a high out-of-the-box file limit, which he believes is 10 megabytes, but there are ways to handle even larger files.",
+            "startTime": 937.52001953125
+          },
+          {
+            "text": "He mentioned that they regularly process documents of varying sizes, with some clients bringing 100,000-page documents. Sam emphasized that their infrastructure readily handles documents without issues, unlike many other solutions.",
+            "startTime": 937.52001953125
+          }
+        ]
+      },
+      {
+        "section": "Model Reliability",
+        "startTime": 995.6400146484375,
+        "duration": 129,
+        "items": [
+          {
+            "text": "Vinnie asked Jen and Charles if they had any questions, noting that only a few minutes remained. Jen responded that she had no questions at that moment.",
+            "startTime": 995.6400146484375
+          },
+          {
+            "text": "Kevin posed a final question regarding the reliability and repeatability of the models. He asked whether updates to the product or pipeline are implemented as a one-time change or if clients can choose to revert to an older, more reliable version of the pipeline.",
+            "startTime": 1008.6099853515625
+          },
+          {
+            "text": "Sam from Reducto explained that their platform offers out-of-the-box model versioning, with most models (90%) being trained in-house and retrained every couple of months. These models are exposed as V1, V2, V3, allowing users to lock into specific versions and upgrade after internal testing, preventing automatic upgrades that could alter response behavior.",
+            "startTime": 1045.719970703125
+          },
+          {
+            "text": "Kevin thanked Sam. Vinnie inquired about the timeline for selecting a new IDP vendor, noting that it seemed to be a relatively new project.",
+            "startTime": 1107.4200439453125
+          }
+        ]
+      },
+      {
+        "section": "Next Steps",
+        "startTime": 1124.6400146484375,
+        "duration": 245.1400146484375,
+        "items": [
+          {
+            "text": "Jen stated that their timeline for selecting a new IDP vendor is approximately six to eight weeks, indicating that this is not a lengthy discovery process. She also mentioned that the team would conduct a quick debrief to gather feedback and follow-up questions before providing next steps.",
+            "startTime": 1124.6400146484375
+          },
+          {
+            "text": "Vinnie suggested that customers typically provide harder or difficult-to-process documents for Reducto to create dedicated pipelines, allowing them to understand parsing output and schema extraction. He offered to do this for Jen's team, emphasizing that showing results with their own documents would be more effective than generic examples.",
+            "startTime": 1184.699951171875
+          },
+          {
+            "text": "Jen acknowledged Vinnie's suggestion but noted that she would need to address NDA requirements first. She planned to discuss this with her team and get back to Vinnie shortly.",
+            "startTime": 1229.6500244140625
+          },
+          {
+            "text": "Charles added that Reducto prefers a collaborative approach for evaluating document complexities, as simply receiving a large number of documents without insight into the effort involved (e.g., 200 people working 50 hours a day) would not accurately reflect the process.",
+            "startTime": 1246.68994140625
+          },
+          {
+            "text": "Vinnie agreed with Charles, explaining that the next step after receiving documents would be to grant access to the pipeline and platform, enabling Jen's team to run their own tests and establish structured criteria and KPIs. He confirmed he would follow up with Jen via email regarding the NDA, offering to send Reducto's or accept theirs.",
+            "startTime": 1281.22998046875
+          },
+          {
+            "text": "Jen confirmed she would involve procurement for the NDA. Vinnie thanked her, and the call concluded with goodbyes from Jen, Kevin, and Sam.",
+            "startTime": 1315.5699462890625
+          }
+        ]
+      }
+    ]
+  },
+  "summary_caution": "Provider-generated summaries may contain errors. The full timestamped transcript is preserved separately below and is the primary call evidence."
+}

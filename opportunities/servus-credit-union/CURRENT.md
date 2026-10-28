@@ -6,7 +6,7 @@ Vinnie requested an [unsent email to Muhammad](outputs/2026-10-28-muhammad-ceo-v
 
 ## October 28, 2026 — extraction schema and evaluation discussion
 
-Source: [Boyan / Ryan — Reducto Extraction Schema Sync, noon Eastern](transcripts/meetings/gong/3741759506428605608.md). The complete available saved Gong export is preserved with speakers and timestamps; full historical call discovery remains pending. Participants: Boyan Marinov, Yichuan Cao, Cuong (Gong label “Clieu”), Ryan Clymer and Vinnie Vaswani. The absent security reviewer was referred to as Gary near the end; his approval is not established.
+Source: [Boyan / Ryan — Reducto Extraction Schema Sync, noon Eastern](transcripts/meetings/gong/3741759506428605608.md). The complete available Gong text is preserved with speakers and timestamps. The October 28 archive backfill independently refetched this call and found three verified Servus calls; the earlier export remains archived. Participants: Boyan Marinov, Yichuan Cao, Cuong (Gong label “Clieu”), Ryan Clymer and Vinnie Vaswani. The absent security reviewer was referred to as Gary near the end; his approval is not established.
 
 - **Evaluation scope:** Boyan described samples for 10 members: 11 credit applications and 19 financial statements (11:22–11:50). Ryan described two reusable schemas and no document-specific tuning; that is a seller statement, not measured validation (13:29). Boyan wants hands-on configuration access and development effort included in evaluation (07:30).
 - **Proposed benchmark:** Boyan proposed ground truth for the initial 10 member examples and a separate 10-example holdout, comparing Reducto with Azure Document Intelligence (45:17–49:53). He explicitly said the process still needs internal technical-team agreement. Security is a gate; if both tools pass, he identified accuracy, time to output, functionality and product capability as comparison factors (48:17). No winner, approved POC start date or acceptance threshold was agreed on this call.
@@ -44,3 +44,15 @@ Please recap the opportunity so I can have bullet points to talk about and then 
 ## Next update
 
 Read the latest dated account materials and evidence, reconcile changes, then maintain the current status, decisions, open questions and next steps here. Preserve supporting emails and full available meeting transcripts separately.
+
+<!-- gong-archive:begin -->
+## October 28, 2026 — Gong archive evidence added
+
+Preserved 3 verified matching call transcripts, dated 2026-09-24 through 2026-10-28. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Latest source: [Boyan / Ryan - Reducto Extraction Schema Sync](transcripts/meetings/gong/3741759506428605608.md), provider date 2026-10-28T09:00:51-07:00.
+
+Gong-generated historical summary: Vinnie and Ryan from Reducto, along with Boyan from Servus, discussed a potential proof of concept for document extraction. The parties agreed to conduct a comparative evaluation against Azure Document Intelligence once security requirements are met. Boyan committed to providing ground truth data for 20 files to facilitate this assessment, while Vinnie agreed to share Reducto’s Trust Center documentation.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+<!-- gong-archive:end -->

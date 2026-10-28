@@ -14,3 +14,15 @@ This index was assembled on 2026-10-28. It locates preserved work; it does not a
 ## Next update
 
 Read the latest dated account materials and evidence, reconcile changes, then maintain the current status, decisions, open questions and next steps here. Preserve supporting emails and full available meeting transcripts separately.
+
+<!-- gong-archive:begin -->
+## October 28, 2026 — Gong archive evidence added
+
+Preserved 2 verified matching call transcripts, dated 2026-10-08 through 2026-10-16. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Latest source: [Wiley <> Reducto: Scientific document parsing review](transcripts/meetings/gong/7089395308571403946.md), provider date 2026-10-16T12:02:09-07:00.
+
+Gong-generated historical summary: Vinnie from Reducto, along with Sathindu from Wiley, discussed Reducto's parsing capabilities for complex scientific documents, particularly focusing on equations and document structure, which Wiley's current solutions struggle with. Sathindu expressed interest in Reducto's ability to handle large volumes of documents and requested a cost estimation for processing millions of documents, emphasizing the need for a cost-benefit analysis against their internal solutions. The next steps involve Reducto providing a pricing estimate and Sathindu conducting an asynchronous evaluation of Reducto's parsing accuracy and performance against Wiley's internal benchmarks.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+<!-- gong-archive:end -->

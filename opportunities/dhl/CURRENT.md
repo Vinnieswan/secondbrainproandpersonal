@@ -51,3 +51,15 @@ Read the latest dated account materials and evidence, reconcile changes, then ma
 ## October 28, 2026 — follow-up format preference
 
 Vinnie requested a shorter next-steps checklist instead of the prose email. [Preferred checklist draft](outputs/2026-10-28-filipe-next-steps-checklist.md) retains owners, output requirements, splitting/schema validation, WMS fit, acceptance criteria, pricing and legal status. It omits the earlier-email-forwarding sentence. This is an unsent draft; no mailbox, CRM, calendar or deal-status change was made. The prior prose draft remains historical.
+
+<!-- gong-archive:begin -->
+## October 28, 2026 — Gong archive evidence added
+
+Preserved 3 verified matching call transcripts, dated 2026-08-31 through 2026-10-12. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Latest source: [Reducto <> DHL POC Discussion](transcripts/meetings/gong/886163057532245826.md), provider date 2026-10-12T06:59:46.1-07:00.
+
+Gong-generated historical summary: Vinnie and Nikhil from Reducto discussed potential use cases for their platform with Kristin and Filipe from DHL. They agreed to prioritize intelligent document extraction as a starting point, with RFQ evaluation to follow. The meeting was abruptly ended and moved to a new link due to concerns about external note-takers and the absence of an NDA.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+<!-- gong-archive:end -->

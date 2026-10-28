@@ -1,0 +1,78 @@
+# Servus Credit Union — historical Gong source context
+
+Imported 2026-10-28T19:58:20.039779+00:00. These are Gong-generated summaries, not newly verified deal status. Later customer evidence takes precedence. Seller product/pricing claims are historical statements, not validated commitments. Follow the full transcripts for speaker attribution and timestamps. An action mentioned on a call is not evidence it was completed.
+
+## 2026-10-28T09:00:51-07:00 — Boyan / Ryan - Reducto Extraction Schema Sync
+
+[Full available transcript](../transcripts/meetings/gong/3741759506428605608.md) · [Original Gong call](https://us02-20917.app.gong.io/call?id=3741759506428605608)
+
+Gong-generated summary: Vinnie and Ryan from Reducto, along with Boyan from Servus, discussed a potential proof of concept for document extraction. The parties agreed to conduct a comparative evaluation against Azure Document Intelligence once security requirements are met. Boyan committed to providing ground truth data for 20 files to facilitate this assessment, while Vinnie agreed to share Reducto’s Trust Center documentation.
+
+- Recording Access: The customer requested recordings of the session to share with internal technical and security teams for evaluation purposes.
+- Document Extraction Demo: The Reducto team provided a viewer link containing preliminary extraction results for 19 financial statements and 11 credit applications to demonstrate the platform's capabilities.
+- API Workflow: The extraction process involves a two-step API pipeline: parsing the document followed by extraction, with options for synchronous or asynchronous processing.
+- Data Mapping: The customer discussed using a mapping table for financial statements; Reducto can perform basic lookups, but complex approval workflows may require the "Atlas" product or custom in-house development.
+- Security and Data: The Reducto team confirmed a zero-data-retention policy and offered to provide documentation from their Trust Center, including SOC2 compliance details, for the customer's security review.
+- Benchmarking Plan: The customer plans to conduct a "bake-off" evaluation comparing Reducto against Azure Document Intelligence, using a set of 20 documents with established ground truth.
+- Ground Truth Requirements: To optimize schema accuracy, the customer agreed to create an Excel-based "ground truth" answer key for a subset of documents to validate performance.
+- Integration Support: The Reducto team committed to providing architectural diagrams to assist the customer's technical team in integrating the extracted data into their Databricks platform.
+- Platform Access: The customer's technical team members will gain access to the Reducto studio environment by signing up via the provided link to facilitate their own testing.
+- Project Timeline: The customer intends to finalize the evaluation process and next steps internally this week, with the goal of moving to a proof-of-concept (POC) phase as soon as possible.
+
+Gong-indexed next steps (historical; completion unverified):
+
+- Vinnie will share the meeting recording and a link to the Reducto trust center regarding SOC2 and data retention policies. — source seconds [19.33799934387207, 27.077999114990234, 3100.097900390625, 3123.718017578125]
+- Boyan will forward the studio access link to Yichuan and Clieu. — source seconds [3012.60791015625, 3074.157958984375]
+- Boyan will create ground truth Excel files for 20 documents, using 10 for training and 10 for evaluation. — source seconds [1885.22802734375, 1918.8280029296875, 2698.76806640625, 2979.278076171875]
+- Boyan will provide an ETA for the POC kickoff to Vinnie and Ryan. — source seconds [3012.60791015625]
+- Ryan will create and share 2-3 diagrams illustrating the architectural flow for the POC. — source seconds [2626.447998046875]
+- Ryan will send a follow-up email containing the list of questions from the meeting agenda. — source seconds [1833.1180419921875]
+- Boyan and the team will review the extraction results and coordinate with the security team for the upcoming evaluation. — source seconds [2664.738037109375, 2756.60791015625, 2850.447998046875, 2870.927978515625]
+
+## 2026-10-20T12:00:22-07:00 — Servus Credit Union<>Reducto Pipeline Review and Testing Plan
+
+[Full available transcript](../transcripts/meetings/gong/9047781438166323676.md) · [Original Gong call](https://us02-20917.app.gong.io/call?id=9047781438166323676)
+
+Gong-generated summary: Vinnie and Ryan from Reducto, along with Muhammad, Boyan, Thomas and Rajat from Servus Credit Union, discussed a 14-day proof of concept to automate document extraction for Databricks integration. The parties agreed to target 95% accuracy and reconvene on Friday to deploy schemas and begin testing, with Rajat and Boyan serving as the primary stakeholders for the evaluation process.
+
+- Meeting Goal: The primary goal for Servus Credit Union is to see Reducto's product in action with their documents, especially for new attendees like Rajesh.
+- Product Capabilities: Vinnie demonstrates Reducto's ability to accurately parse various document types, including complex layouts, tables, handwritten text, and checkboxes from Servus Credit Union's provided files.
+- Data Extraction & Schema: Reducto can parse documents, but a schema is needed to extract specific values. Reducto will collaborate with Servus Credit Union to build and refine schemas (V1 and V2) to ensure accurate and relevant data extraction for Databricks.
+- Covenant Breach Monitoring: Rajesh and Rajat discuss using the extracted data to perform calculations (e.g., current ratio, debt service coverage) and trigger alerts for covenant breaches or offside conditions, prompting manual review.
+- Live Schema Test: Boyan requests a live demonstration of creating a simple schema to extract "annual sales" from a financial statement to observe the process and output.
+- Accuracy Metrics: Rajesh asks about data conversion accuracy, particularly for handwritten text. Vinnie explains that Reducto provides a confidence score (0-1) for every output and shares an independent benchmark showing 99.6% accuracy and 99% recall.
+- Target Accuracy: Rajat indicates a desired accuracy level of 95-99% for their regulated industry, acknowledging that 100% is not feasible.
+- Processing Speed: Rajat inquires about the real-time turnaround for parsing and extraction. Vinnie demonstrates a live upload and states that processing is generally less than a second per page, varying with document complexity.
+- Evaluation Ownership: Rajat confirms that he and Boyan, in conjunction with their credit risk management group, will be the primary stakeholders for the 14-day evaluation and schema definition.
+- Next Steps: Vinnie proposes a follow-up meeting for Friday to deploy schemas and run tests, with Boyan and Rajat working on the schema definition internally and sharing it with the group.
+
+Gong-indexed next steps (historical; completion unverified):
+
+- Rajat and Boyan will finalize and send the data fields and schema documentation to Vinnie and Ryan, ensuring the rest of the group is CC'd on the correspondence. — source seconds [575.8699951171875, 1044.3900146484375, 2055.580078125, 2126.60009765625]
+- Vinnie will send the independent benchmark and accuracy data to the Servus team. — source seconds [1222.43994140625]
+- Vinnie will send follow-up questions to the Servus team regarding reconciliation and folder processing requirements. — source seconds [1081.699951171875, 1343.6400146484375]
+- Vinnie will send a meeting invite for Friday at 9:00 AM Mountain Time, and Rajat and Boyan will attend to deploy the schemas and run tests. — source seconds [2038.280029296875, 2066.97998046875]
+
+## 2026-09-24T12:00:14-07:00 — Servus Credit Union / Reducto Introdution
+
+[Full available transcript](../transcripts/meetings/gong/639533194666058916.md) · [Original Gong call](https://us02-20917.app.gong.io/call?id=639533194666058916)
+
+Gong-generated summary: Josh and Vinnie from Reducto, along with Boyan, Rajat, Robert and Muhammad from Servus Credit Union, discussed Servus Credit Union's urgent need to extract and structure data from 50,000-75,000 unstructured documents, including financial statements, commitment letters, and credit applications, to meet new regulatory guidelines by November 1st. Reducto demonstrated its AI-powered platform's ability to deterministically extract and standardize data from diverse document types, including handling inconsistencies and providing confidence scores, with a proposed proof-of-concept to validate its capabilities. The conversation concluded with an agreement to move forward with an NDA and a proof-of-concept using Servus Credit Union's documents, aiming for data processing completion by July of next year.
+
+- Core Problem: Servus Credit Union faces a challenge with a new modernized regulatory capital model requiring extraction of data from 50,000-75,000 unstructured files, primarily credit risk-related, which are currently handled manually.
+- Solution Goal: The extracted data needs to be put into a structured format, housed in a database or data warehouse, for internal purposes and regulatory compliance.
+- Broader Application: Beyond the immediate regulatory need, Servus seeks to operationalize the solution for ongoing document processing across various departments and integrate it into multiple manual documentation processes.
+- Document Heterogeneity: The documents include commitment letters, credit applications, and financial analysis files (Excel), all of which vary in format, structure, and freeform text input, making consistent data extraction difficult.
+- Key Priority: Converting client financials from varied Excel formats into a standardized database format is identified as the most immediate and impactful need for downstream credit risk models.
+- Regulatory Deadline: The urgency stems from a new regulatory guideline released this summer, with an implementation date of November 1st, creating a time-sensitive project.
+- Reducto's Approach: Reducto's platform uses an "agentic" approach to take unstructured data from any document type and put it into a structured format, emphasizing deterministic outputs over probabilistic LLM outputs for enterprise data.
+- Schema Definition: Schemas for data extraction can be uploaded, created using natural language, or inferred by the platform, with Reducto assisting in defining production-ready schemas.
+- Handling Incongruencies: The system can handle incongruent data by applying business logic (e.g., selecting the most recent information) and provides confidence scores for extracted data, allowing for post-run compliance and exception reporting.
+- Next Steps & Timeline: The proposed next step is for Servus to provide sample documents for Reducto to run through its Studio, review outputs, and then potentially move to a formal validation phase, with an internal target for data processing completion by July next year.
+
+Gong-indexed next steps (historical; completion unverified):
+
+- Vinnie will send the NDA to Servus, and Muhammad and Thomas will facilitate the legal review and signing process. — source seconds [2256.256103515625, 2276.416015625]
+- Servus will provide a set of sample documents to Reducto to enable the creation of pipelines and the review of extraction outputs. — source seconds [2195.716064453125, 2440.31591796875]
+- Thomas and the Servus team will conduct a full security review regarding how data is moved, stored, and processed by Reducto. — source seconds [2114.115966796875]
+

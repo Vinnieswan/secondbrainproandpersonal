@@ -40,3 +40,15 @@ Read the latest dated account materials and evidence, reconcile changes, then ma
 ### Gmail draft saved and read back
 
 The user subsequently asked to put the email in Gmail Drafts. The account chat recorded creation at 2:16 PM Eastern; this sync independently read message `1a183b9fc0e8563b` and confirmed the DRAFT label, Edward's recipient address and the full body. [Exact saved draft body and provenance](sources/email/2026-10-28-edward-follow-up-draft-body.md); [creation receipt](sources/email/2026-10-28-edward-follow-up-draft-receipt.json). The Gmail wording differs slightly from the earlier repository draft; both versions are preserved. No email was sent by this sync, and the retrieved message remains a draft. Testing progress and a customer response remain unconfirmed.
+
+<!-- gong-archive:begin -->
+## October 28, 2026 — Gong archive evidence added
+
+Preserved 2 verified matching call transcripts, dated 2026-09-09 through 2026-10-23. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Latest source: [Reducto<>Revantage Evaluation Kickoff and Next Steps](transcripts/meetings/gong/4170325094302780535.md), provider date 2026-10-23T10:59:59-07:00.
+
+Gong-generated historical summary: Melanie and Vinnie from Reducto, along with Karan and E. from Revantage, discussed initiating a Proof of Concept to improve document extraction accuracy for utility bills. The parties decided that Reducto will provide API access and setup instructions to allow the Revantage team to test raw performance independently, with a follow-up call scheduled for the following week to review results and implementation feasibility.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+<!-- gong-archive:end -->

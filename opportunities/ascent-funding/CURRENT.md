@@ -20,3 +20,15 @@ This index was assembled on 2026-10-28. It locates preserved work; it does not a
 ## Next update
 
 Read the latest dated account materials and evidence, reconcile changes, then maintain the current status, decisions, open questions and next steps here. Preserve supporting emails and full available meeting transcripts separately.
+
+<!-- gong-archive:begin -->
+## October 28, 2026 — Gong archive evidence added
+
+Preserved 3 verified matching call transcripts, dated 2026-08-12 through 2026-10-14. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Latest source: [Reducto + Ascent | Transcript testing and next steps](transcripts/meetings/gong/5160569518111985614.md), provider date 2026-10-14T13:01:20-07:00.
+
+Gong-generated historical summary: Josh and Vinnie from Reducto discussed Garrett's proposal to move forward with a contract for 50,000 backloaded documents, primarily transcripts, for a one-year term, aiming for 90% accuracy despite Garrett's initial 30% expectation. Vinnie committed to providing a quote and necessary security documentation, including SOC 2, to facilitate the internal approval process. The goal is to prove the technology's effectiveness during this initial phase, with potential for a multi-year extension if successful.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+<!-- gong-archive:end -->

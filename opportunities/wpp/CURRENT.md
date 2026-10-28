@@ -26,3 +26,15 @@ Out of curiosity, is this required to conduct a POC or is this being reviewed t
 ## Next update
 
 Read the latest dated account materials and evidence, reconcile changes, then maintain the current status, decisions, open questions and next steps here. Preserve supporting emails and full available meeting transcripts separately.
+
+<!-- gong-archive:begin -->
+## October 28, 2026 — Gong archive evidence added
+
+Preserved 3 verified matching call transcripts, dated 2026-08-05 through 2026-10-06. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Latest source: [Vinnie Vaswani - 30 mins](transcripts/meetings/gong/4031456031821092924.md), provider date 2026-10-06T09:00:00-07:00.
+
+Gong-generated historical summary: Vinnie from Reducto, along with Tom from WPP, discussed Reducto's capabilities for processing invoices, particularly focusing on achieving high accuracy for diverse, market-specific data to reduce manual intervention and retooling. Tom emphasized the need for a "one-shot success percentage" and a feedback loop for continuous improvement, aiming for 90% accuracy to support WPP's expansion into new markets and integrate Reducto into their new architecture. They agreed on a plan for Reducto to evaluate 2,500 representative invoices from WPP to demonstrate accuracy and discuss pricing, with a goal to complete this before Thanksgiving.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+<!-- gong-archive:end -->

@@ -1,0 +1,1521 @@
+{
+  "schema_version": 2,
+  "provider": "Gong",
+  "call_id": "7089395308571403946",
+  "account": "wiley",
+  "title": "Wiley <> Reducto: Scientific document parsing review",
+  "started_at": "2026-10-16T12:02:09-07:00",
+  "source_url": "https://us02-20917.app.gong.io/call?id=7089395308571403946",
+  "source_tool": "mcp__gong_reducto_mcp__get_transcript",
+  "source_request": {
+    "call_id": "7089395308571403946"
+  },
+  "retrieved_at": "2026-10-28T19:54:34.867Z",
+  "provider_synced_at": 1793139300049,
+  "account_match": {
+    "type": "salesforce-account-id-and-company-identity",
+    "salesforce_account_id": "001fn00000ee2tHAAQ",
+    "source_account_name": "Wiley",
+    "source_website": "wiley.com",
+    "participant_domains": "wiley.com"
+  },
+  "source_account": {
+    "id": "001fn00000ee2tHAAQ",
+    "name": "Wiley",
+    "website": "wiley.com"
+  },
+  "participants": [
+    {
+      "name": "Ryan Clymer",
+      "email": "ryan.clymer@reducto.ai",
+      "title": "Sales Engineer",
+      "affiliation": "Internal"
+    },
+    {
+      "name": "Vinnie Vaswani",
+      "email": "vinnie@reducto.ai",
+      "title": "Enterprise Account Executive",
+      "affiliation": "Internal"
+    },
+    {
+      "name": "Sathindu G",
+      "email": "sganhalaar@wiley.com",
+      "title": null,
+      "affiliation": "External"
+    },
+    {
+      "name": "Reducto",
+      "email": null,
+      "title": null,
+      "affiliation": "Internal"
+    }
+  ],
+  "coverage": {
+    "type": "complete-available-archive-transcript",
+    "full_get_transcript_request": true,
+    "all_source_chunks_verified": true,
+    "chunk_count": 22,
+    "source_chunk_characters": 38477,
+    "original_response_body_characters": 38498,
+    "source_chunk_sequence_contiguous": true,
+    "recording_explicitly_partial": false,
+    "meeting_completeness": "not independently established",
+    "first_utterance": "00:00",
+    "last_utterance": "41:53",
+    "utterance_count": 138,
+    "recorded_duration_seconds": 2517,
+    "redaction_count": 0,
+    "limitation": "All text exposed by this custom archive is preserved; this does not prove the recording covers the entire meeting or the archive contains every historical Gong call."
+  },
+  "original_transcript_sha256": "ceed72d946884ef4635c80ecf5e8ef327cc55fcccfafd210ec05a95f6d153b59",
+  "saved_transcript_sha256": "ceed72d946884ef4635c80ecf5e8ef327cc55fcccfafd210ec05a95f6d153b59",
+  "speakers": [
+    "Vinnie Vaswani",
+    "Sathindu G"
+  ],
+  "segments": [
+    {
+      "timestamp": "00:00",
+      "start_seconds": 0,
+      "speaker": "Vinnie Vaswani",
+      "text": "Hey, Hello, Sathindu. How are you?"
+    },
+    {
+      "timestamp": "00:03",
+      "start_seconds": 3,
+      "speaker": "Sathindu G",
+      "text": "Hey, hey."
+    },
+    {
+      "timestamp": "00:05",
+      "start_seconds": 5,
+      "speaker": "Vinnie Vaswani",
+      "text": "How is everything? How was your week?"
+    },
+    {
+      "timestamp": "00:09",
+      "start_seconds": 9,
+      "speaker": "Sathindu G",
+      "text": "I had a pretty busy week This week. I mean, a couple of releases… new product launches, and yeah, Cool. You."
+    },
+    {
+      "timestamp": "00:21",
+      "start_seconds": 21,
+      "speaker": "Vinnie Vaswani",
+      "text": "Working on anything particularly interesting."
+    },
+    {
+      "timestamp": "00:25",
+      "start_seconds": 25,
+      "speaker": "Sathindu G",
+      "text": "A lot of things. I mean, while we had a demo of our newest product in BiotechX in Europe, in that conference, one of our newest product. So we've been busy developing that and trying to figure out the infrastructure and everything."
+    },
+    {
+      "timestamp": "00:48",
+      "start_seconds": 48,
+      "speaker": "Vinnie Vaswani",
+      "text": "All right, Cool. Yeah, I'd love to learn a little bit more at some point On this call, I invited my colleague Ryan Clymer. He's a solutions engineer that I work with on a variety of client engagements. So as far as an agenda is concerned, I was thinking, I know you sent over those papers. Thank you. I'm going to have Ryan kind of walk you through the parsed output. And the intention of that is to simply get a sense of feedback What exactly we parsed how we parsed it. And then the second half of the call, just get a sense of like, you know, how do these outputs align with some of the initiatives you're working on and general next steps? But Sathindu, anything specific you wanted to discuss while we're here?"
+    },
+    {
+      "timestamp": "01:33",
+      "start_seconds": 93,
+      "speaker": "Sathindu G",
+      "text": "No, from my end as well. I think you have shared a couple of, I don't know kind of a workspace thing to try out a couple of PDFS. So I have tried by myself. I only got today itself to try out those PDFS. So… The side by side output seems pretty nice, but I need to dig into the specifics We can."
+    },
+    {
+      "timestamp": "01:59",
+      "start_seconds": 119,
+      "speaker": "Vinnie Vaswani",
+      "text": "Talk about what the evaluation will look like on this call. That's also part of the intention, But I think it's best to showcase some of the outputs that we have with the examples you provided. I guess Ryan, do you want to quickly showcase some of the things? Yeah, Thank you for sharing here. Pleasure to meet you, Sathindu. So as I kind of take over, sharing my screen, we kind of hop into Reducto Studio first. We'd love to hear maybe briefly about, you know, why these three documents for these, you know, files that were held back during validation or there's particular complexity you wanted to cover with us today? Like why this three set of test files?"
+    },
+    {
+      "timestamp": "02:40",
+      "start_seconds": 160,
+      "speaker": "Sathindu G",
+      "text": "Basically, okay. I mentioned this to Vinny last time as well. I mean the complex part is getting the equations and the scientific documents in a correct way. Specifically, what we want is for some of the equations, we need to get the… latex type of equation representation. For example, I don't know whether you have, I mean you're supporting to the markdown format and for the equation you're supporting for the latex or these kind of formatings, but yeah, basically trying to get into the inline equations, the blocky equations. And these are a couple of samples that I mentioned like the… pretty big equations or the spreaded equations kind of situation that we are a little bit of behind passing on them. So, yeah."
+    },
+    {
+      "timestamp": "03:40",
+      "start_seconds": 220,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. So just to clarify these examples are representative of some of the, Why these documents that you described in our last call that have the equations and some of the charts and figures that are preventing you from being able to successfully parse to ultimately, you know, deliver back to your customers. Is that correct? Yeah."
+    },
+    {
+      "timestamp": "04:03",
+      "start_seconds": 243,
+      "speaker": "Sathindu G",
+      "text": "These are only a couple of samples. I mean, we have many more but they're licensing, AI licensing and different kind of things there. Got."
+    },
+    {
+      "timestamp": "04:12",
+      "start_seconds": 252,
+      "speaker": "Vinnie Vaswani",
+      "text": "It. Great. All right. So first thing to just showcase here and you'll be able to test this for yourself Sathindu, but our unified full page model R, One operates at a pretty high, you know, latency rate Like it returns results very quickly. So I just wanted to kind of showcase the speed here by running against this first document, right? Live. And you can kind of just showcase on the right, some of the information we're parsing including some of those complex, you know, scientific or mathematical… Essentially outputs, right? And if we were to like drill in any of these like this particular section here, you mentioned latex right? Like this is just a visual representation. But if we were to hop into the output that you'd be able to ingest downstream, we will be tying conceptually this to latex format, right? So you're able to like parse this live obviously, Like it's a little complex to read the content here. But For anything that we return to you without requiring like setup or configuration, you will be able to get that in LaTeX format immediately."
+    },
+    {
+      "timestamp": "05:12",
+      "start_seconds": 312,
+      "speaker": "Sathindu G",
+      "text": "Okay. Got it. And so maybe today, what we can discuss when you are trying to pass the document, there are different set of configuration that I can see in this side panel. I mean in the right hand side, if I'm not mistaken… That I came across. So maybe if you can give me a very quick introduction and whether we can do this in the API and the latencies, when you're doing like maybe larger batch or I mean, I just want to have a very brief idea on like if you are going with a pretty large batches, how you are processing it like one by one or like You have the scalability to support the entire thing within a couple of hours maybe. And the next thing I asked Vinny last time the pricing. So that's one of the other important thing. Assuming, I mean, yes, initially we have millions… of documents, but for the purpose of this call, let's assume 2,000,000. Yeah… so."
+    },
+    {
+      "timestamp": "06:22",
+      "start_seconds": 382,
+      "speaker": "Vinnie Vaswani",
+      "text": "To answer that first, Nvidi, I'm sure you can layer any gaps here."
+    },
+    {
+      "timestamp": "06:26",
+      "start_seconds": 386,
+      "speaker": "Vinnie Vaswani",
+      "text": "Not at all. Concerned about that number. We have customers who process well in excess of like 100,000,000 documents, right? So like no major concerns about 2,000,000 per month. After this call, we can maybe come back with some specific numbers or like recommendations around, you know, whether you should go with batch processing in some instances or The latency. We would expect. One question. I maybe have for you. I'm sure the file length varies, right? Like the test cases you gave us for like one to 16 pages, But I'd imagine like that, there's a significant amount of variance there, Sathindu, Like they could be like 100 pages in some instances, maybe up to like a 1,000, Like do you have any kind of like ranges we should be operating with when we maybe give you some estimates?"
+    },
+    {
+      "timestamp": "07:08",
+      "start_seconds": 428,
+      "speaker": "Sathindu G",
+      "text": "Are you asking for the price instance or just to get an understanding about our latency?"
+    },
+    {
+      "timestamp": "07:12",
+      "start_seconds": 432,
+      "speaker": "Vinnie Vaswani",
+      "text": "Standpoint Purely on what I can get back to you as a rough estimate on latency On."
+    },
+    {
+      "timestamp": "07:19",
+      "start_seconds": 439,
+      "speaker": "Sathindu G",
+      "text": "Rough estimate, maybe let's take a 10 page document on average. I mean, yes, we have documents more than 100 pageants. Even we came across like around 506 100 range as well in some instances. But yeah, on average, let's say 10 15."
+    },
+    {
+      "timestamp": "07:41",
+      "start_seconds": 461,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. Yeah, that makes sense. I'll run some numbers, right? And after this call, we can ship you like a rough estimate on what average latency would be, But no worries there. And in terms of like size, like we again have had customers test like 2000 page documents, right? And there shouldn't be any issues with scalability here. I just want to make sure that we give you very accurate numbers for what your average use case will be."
+    },
+    {
+      "timestamp": "08:04",
+      "start_seconds": 484,
+      "speaker": "Sathindu G",
+      "text": "Okay."
+    },
+    {
+      "timestamp": "08:05",
+      "start_seconds": 485,
+      "speaker": "Sathindu G",
+      "text": "Yeah. 10 would be fine. And yeah… Mainly what you're focusing on, not the PDF types of documents. I mean, Vinny… showed me last time the presentations, those kind of things. We are mainly focusing on scientific documents. So maybe research papers, sometimes books or journals. Those are like our main focus here."
+    },
+    {
+      "timestamp": "08:34",
+      "start_seconds": 514,
+      "speaker": "Vinnie Vaswani",
+      "text": "Yeah. You want to show them the charts? Yeah, yeah, absolutely. And a couple other things we love kind of providing, I guess websites or example workspaces to our, You know, prospective customers or folks who are using us here at Reducto, So we can turn this over to you if you're interested after this Sathindu, But I created a page that kind of drills into maybe more complex examples in these documents, like gives you a walkthrough kind of step by step. And there's a couple interesting examples here. I don't know how important this is to you, but we do have the ability to essentially recreate somewhat complex concepts like charts or tables if that's useful. Is that like something you consider important? Or are you just more worried about parsing, maybe like complex tables, reliably, Like what's kind of the, what's kind of your thought process there, Safindu, Like what do you need to be successful?"
+    },
+    {
+      "timestamp": "09:23",
+      "start_seconds": 563,
+      "speaker": "Sathindu G",
+      "text": "Okay. So right now, our main focus is like from the parsing standpoint, the table equations, and the document structure and the content. And when it comes to the figure Right now, we only focusing on capturing the, I mean extracting the image itself and having a kind of a generic description about the image itself. Not any other expectations right now. Wait."
+    },
+    {
+      "timestamp": "09:52",
+      "start_seconds": 592,
+      "speaker": "Vinnie Vaswani",
+      "text": "See if I'm hearing you correctly. Just let's double click on it. You want to extract Right now. You're only giving a description of the image, but you want more detail from the image. Did I hear that correctly?"
+    },
+    {
+      "timestamp": "10:01",
+      "start_seconds": 601,
+      "speaker": "Sathindu G",
+      "text": "No, no. Let's say if you have a figure or chart or any kind of thing, we need to capture the exact boundaries and capture the image itself and save it in the whatever Let's say S Tree for example. So we have the image and pretty basic description of image, what that image is representing. So kind of a."
+    },
+    {
+      "timestamp": "10:23",
+      "start_seconds": 623,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. Today, you don't have the bounding boxes? No?"
+    },
+    {
+      "timestamp": "10:26",
+      "start_seconds": 626,
+      "speaker": "Sathindu G",
+      "text": "No, today, we have today, that part, I mean that's the only extraction or the, it's a passing part that we are focusing on right now. We don't need to go any deep level into the image extraction. I don't know what are the others? I think what."
+    },
+    {
+      "timestamp": "10:46",
+      "start_seconds": 646,
+      "speaker": "Vinnie Vaswani",
+      "text": "Ryan's trying to ask is like and he just wants to clarify some of the discussions we had like is it really comes down to just equations and that's it that's kind of a missing piece of the puzzle as far as parsing is concerned?"
+    },
+    {
+      "timestamp": "11:03",
+      "start_seconds": 663,
+      "speaker": "Sathindu G",
+      "text": "Yeah, mostly. Yes. Okay."
+    },
+    {
+      "timestamp": "11:06",
+      "start_seconds": 666,
+      "speaker": "Vinnie Vaswani",
+      "text": "So something like what he's showing right now is something that your current in house solution cannot parse successfully."
+    },
+    {
+      "timestamp": "11:14",
+      "start_seconds": 674,
+      "speaker": "Sathindu G",
+      "text": "I mean, yes, but, the thing is what we, what the major issues that we are having right now is mainly when you have the equations and for example, equation is in the, in this particular example equation within the charts and the flow of the equations, when we have the entire page full of equations. So those are the main things."
+    },
+    {
+      "timestamp": "11:38",
+      "start_seconds": 698,
+      "speaker": "Vinnie Vaswani",
+      "text": "Got it. So I guess for the purpose of the discussion, it might just make sense to just focus on equations and charts and."
+    },
+    {
+      "timestamp": "11:45",
+      "start_seconds": 705,
+      "speaker": "Sathindu G",
+      "text": "Yes, apart from that, I just want to, I mean, I'm maybe let's focus on since you mentioned about the new model, any benchmarking, and the hallucination part that you have done? Any evaluations. I mean, we, what we have tried and what we have seen if it is a VLM models and those kind of things, it tends to be hallucinated, I mean, it introduced things which is not on the PDF document itself. So any benchmarking on, yeah."
+    },
+    {
+      "timestamp": "12:20",
+      "start_seconds": 740,
+      "speaker": "Vinnie Vaswani",
+      "text": "So, this is what I would propose, right? Part of like today's call is to showcase like here's, what we can parse here's, what the output would look like. What I would recommend Sathindu is actually running an evaluation. Because, yes, as I think I told you in our last call, I can tell you that we're the best we don't hallucinate, but at the end of the day, it's really important for you to feel confident with that. And that would include just doing one of like three things, right? Like understanding like what accuracy and success criteria is really important for you to determine like this is a solution that can successfully parse these equations that you're describing that are very challenging for you and B, how does that like relate to the ground truth that you're measuring against? And of course, right, in your case, hallucination? And, you know, you'd see very quickly like we do not hallucinate because the output is essentially read like a human would. So, in the past, when you have tried other solutions, how did you run that evaluation? And what things did you measure in the past?"
+    },
+    {
+      "timestamp": "13:32",
+      "start_seconds": 812,
+      "speaker": "Sathindu G",
+      "text": "So, we have some kind of automated way of, with AI agents, we have a couple of automated ways of doing the evaluations, and we have a set of ground truths that we already used a couple of human annotators to do, the kind of creating a whole data set. So, we, from our side, we have those data. So, yeah, so."
+    },
+    {
+      "timestamp": "13:56",
+      "start_seconds": 836,
+      "speaker": "Vinnie Vaswani",
+      "text": "You have an evaluation, you have benchmarks you've built to determine whether or not a solution is satisfactory or not."
+    },
+    {
+      "timestamp": "14:01",
+      "start_seconds": 841,
+      "speaker": "Sathindu G",
+      "text": "Yes, kind of it is not a public data set, but for our own purpose, we have, I mean we did a couple of evaluations. Okay?"
+    },
+    {
+      "timestamp": "14:11",
+      "start_seconds": 851,
+      "speaker": "Vinnie Vaswani",
+      "text": "Got it. Now, I recall in our last call like parsing the scientific literature is essentially kind of like losing credibility for some of the customers, I guess. And I was doing some research. How does this pertain to like the spectral analysis API? Is this serving that initiative? I guess what is driving you to solve this problem today? As far as it pertains to, you know, unique business initiatives at Wiley, so."
+    },
+    {
+      "timestamp": "14:39",
+      "start_seconds": 879,
+      "speaker": "Sathindu G",
+      "text": "It is not a single product or business that is, I mean, And then the other thing I want to make a correction. It's losing credibility means we are not, we have validations and we are not putting anything in front of customer. If we are not satisfied with the passing and the right? We don't have the level of confusion. We, we are not putting anything in our vector database or any kind of thing. So that's okay. And the other thing is it is not a single product. So that's one of our framework internal framework that we, I mean, so we have different deals, for example, yes, we have deals with AI providers to sell these AI licensable content to train their models that's one part. And the other thing is we are providing APIs to different companies, like kind of doing vector search to get there, get the for let's say, even Microsoft and a lot of pharma companies, they're paying Wiley to get the peer reviewed content. They're not just, they're depending on the peer reviewed content for Wiley to, for the agents to surface, then the medical journals, or, the approaches, for example. So, it is, not a one particular, it's kind of a road."
+    },
+    {
+      "timestamp": "16:16",
+      "start_seconds": 976,
+      "speaker": "Vinnie Vaswani",
+      "text": "But the bottom line is, if it can't be parsed, it's not given to the customer. Yeah. Okay. And when it does not get delivered to the customer, what downstream impact does that have? If any?"
+    },
+    {
+      "timestamp": "16:33",
+      "start_seconds": 993,
+      "speaker": "Sathindu G",
+      "text": "So basically, the limit it's the content limitation that we have. So, for example, if you can put all the content in there that would be much beneficial customers. And we have a broad collection of documents or the content. So that's just limiting our content, right?"
+    },
+    {
+      "timestamp": "16:51",
+      "start_seconds": 1011,
+      "speaker": "Vinnie Vaswani",
+      "text": "Does that, does that limitation content impact revenue at all? Like are you charging like per journal or per piece of paper or literature or is it kind of a designated way?"
+    },
+    {
+      "timestamp": "17:05",
+      "start_seconds": 1025,
+      "speaker": "Sathindu G",
+      "text": "So, we have like business to business kind of a subscription model. Yep. So they subscribe the customers are subscribed to our let's… say, domain specific collections. For example, company can subscribe to life science. So I don't know. Okay, chemistry or engineering. Yeah, that kind of that kind of level. So I wouldn't say it is like it… is directly affecting our subscription. It is basically related to our content availability understood."
+    },
+    {
+      "timestamp": "17:46",
+      "start_seconds": 1066,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. And that's very important to the leadership, if you meant, I think you recall that if I recall correctly, you mentioned that on our last call?"
+    },
+    {
+      "timestamp": "17:55",
+      "start_seconds": 1075,
+      "speaker": "Sathindu G",
+      "text": "Yes. I mean, if it is AI licensable, we are happy to put it into the, I mean, our vector databases and any of our content storages. So. Yeah."
+    },
+    {
+      "timestamp": "18:07",
+      "start_seconds": 1087,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. Understood. That makes sense. Okay. I think I have a general sense of the problem and how it impacts the business in short, right? There's, just a lot of content sitting idle if you will, that is not being delivered to your customers especially as it pertains to some of these AI initiatives broad, broadly speaking across all of your customers. If I, if, am I correct? And did I hear that correctly? Okay. Got it. So based on what you saw today, and Ryan's more than happy to show more, is there anything that you think we would, we have not covered today that you wanted to see specifically to the documents as far as the output is concerned?"
+    },
+    {
+      "timestamp": "18:52",
+      "start_seconds": 1132,
+      "speaker": "Sathindu G",
+      "text": "Just a couple of introduction to, the pipeline option that's the one thing I was wondering about like I haven't gone through the documentation of any of these things. But if you can very quickly, like maybe I don't know two two minutes kind of."
+    },
+    {
+      "timestamp": "19:10",
+      "start_seconds": 1150,
+      "speaker": "Vinnie Vaswani",
+      "text": "Thing. Yeah, we have time. Yeah, just to confirm the question here. The ask is to kind of talk about our pipeline and how it's set up essentially. Is that, is that fair? Safindo?"
+    },
+    {
+      "timestamp": "19:20",
+      "start_seconds": 1160,
+      "speaker": "Sathindu G",
+      "text": "Yeah. So if you click the passing part, in the, okay, I can."
+    },
+    {
+      "timestamp": "19:25",
+      "start_seconds": 1165,
+      "speaker": "Vinnie Vaswani",
+      "text": "Share my screen as well. Okay. Yeah."
+    },
+    {
+      "timestamp": "19:27",
+      "start_seconds": 1167,
+      "speaker": "Sathindu G",
+      "text": "That would be much better."
+    },
+    {
+      "timestamp": "19:31",
+      "start_seconds": 1171,
+      "speaker": "Vinnie Vaswani",
+      "text": "But, yeah, we're talking about like how our pipelines are set up, right?"
+    },
+    {
+      "timestamp": "19:35",
+      "start_seconds": 1175,
+      "speaker": "Sathindu G",
+      "text": "Yeah. And the configuration part, yeah."
+    },
+    {
+      "timestamp": "19:39",
+      "start_seconds": 1179,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay, great. So yeah, reducto is set up. So ideally you could make if you wanted to one API call, right? And then it could run through like our pipeline. There's multiple steps that you could have, right? Parse. From what I understand is the bulk of your use case. So essentially, you might just have a pipeline with just parser, you just be calling our parse endpoint. If you have interest in some of reducto's, other capabilities, we also have the ability to set up things like schemas to extract particular answers or summarize sections of documents, or pull out maybe authors of papers, right? If you have documents that have potentially mult like one PDF file as an example that has multiple papers within it, or it has multiple documents within that one, you know, file itself. We could split those so you can run, you know, extraction or parsing on like smaller subsections of documents, right? So again, not something that we necessarily heard you might need today, but that would be an option that you could set up inside of our pipeline. Does any of that sound of interest before I dig into like parse configuration?"
+    },
+    {
+      "timestamp": "20:44",
+      "start_seconds": 1244,
+      "speaker": "Sathindu G",
+      "text": "Not particularly at this moment. So we only, yeah, we only interested out about passing part. Okay?"
+    },
+    {
+      "timestamp": "20:51",
+      "start_seconds": 1251,
+      "speaker": "Vinnie Vaswani",
+      "text": "Great. All right. So if you look at configuration here, safindu, and you could, you know, technically just call our API with these flags on or off. And we can send you our developer documentation if that's of interest after this call as well. R, one is our latest unified proprietary model. I don't see any reason why you wouldn't be using that. So that almost always be on here As far as like features that maybe would be of interest for you. We do have agentic capabilities that can append on top of our one. For instance, if you find some of the figures that we're pulling from inside of your documents, aren't performing exactly how you like or you'd like to add additional prompting to make the response a little bit unique. Or distinct. And when I say figure, I don't necessarily mean like These formulas, Right? I mean, like an actual figure. I'm not sure if there's one of us Here. We go, Right? Like this would be a figure. You can see how that was categorized If the description of that like this result here wasn't to your preference. That prompt could help with that. The other thing we provide here that might be relevant to you is tables, right? If there's any issues with table extraction, although again, your results seemed good to me, you might flag that on or advanced chart agent That's the one that we kind of said maybe isn't relevant to you today That allows us to essentially recreate the data On these figures. It is more expensive because it's more compute intensive to try and break apart these like conflicting lines. Like there's a lot of overlap here, right? They can be complicated to produce. But if there's a subset of Wiley's documents where you feel that you want to parse at a very granular level, these figures or these charts. That is also something that we can offer to you."
+    },
+    {
+      "timestamp": "22:33",
+      "start_seconds": 1353,
+      "speaker": "Sathindu G",
+      "text": "OK. So just to understand like these are a couple of features that, it is let's say disabled by default. But if you have, if you are, if we… If it seems to like we have a problem in particular area, then we could go and enable these features, right? Is that the OK?"
+    },
+    {
+      "timestamp": "22:55",
+      "start_seconds": 1375,
+      "speaker": "Vinnie Vaswani",
+      "text": "Essentially, yes. And as far as what I have seen, at least testing these three files, I saw no reason to flag any of these necessarily on. But, you know, if there's ever anything that comes up, we do want to give some flexibility to potentially add additional prompting or suit, you know, your design better. Yeah. And I think that's part of like why I think doing a structured eval and having you know, Ryan and some other folks on the team just like work with you on creating these pipelines so that when you're testing on your hardest documents and we can configure these pipelines to ensure that despite what the document is that you're getting the accurate output that you actually need. And, yeah, so that's why we don't really typically recommend just letting customers run loose. We try to give you a bespoke white glove experience with this. Yeah, This one Sathindu might be relevant for you, right? When you're kind of converting the results into embeddings, you might want to have differentiated chunking depending on how you do that, right? So we do offer a few options here. You can kind of see on the screen, but that is something that's pretty common depending on how our customers are ingesting this data. OK, Sathindu, this problem regarding all this content sitting around just idle. I'm trying to remember from a previous call, it sounded like a pretty urgent problem. Imagine that it's January first and you didn't solve this problem. What would happen? Is that even something of concern to you and the rest of the business? I?"
+    },
+    {
+      "timestamp": "24:28",
+      "start_seconds": 1468,
+      "speaker": "Sathindu G",
+      "text": "Mean, it is just about the coverage of our content, as I was saying, I mean by January first, if we don't sort out this thing, There's no particular thing like, OK, we lose our business or something like that, but it is just about our content coverage. And yeah, trying to improve that part. So."
+    },
+    {
+      "timestamp": "24:50",
+      "start_seconds": 1490,
+      "speaker": "Vinnie Vaswani",
+      "text": "Far I."
+    },
+    {
+      "timestamp": "24:51",
+      "start_seconds": 1491,
+      "speaker": "Sathindu G",
+      "text": "Mean, so far we have all, I mean we have pipelines and even for the extractions and parsing, and we have a differential… of pipelines are there. But it is, this is about basically what that those pipelines cannot process basically. So."
+    },
+    {
+      "timestamp": "25:10",
+      "start_seconds": 1510,
+      "speaker": "Vinnie Vaswani",
+      "text": "Is this worth solving for in the short term in your opinion?"
+    },
+    {
+      "timestamp": "25:15",
+      "start_seconds": 1515,
+      "speaker": "Sathindu G",
+      "text": "Yes. I mean, so far we are trying to figure out, I mean that's why one of the things I'm repeatedly saying the cost is also important. So we have our own infrastructure and doing these things. So, And for the infrastructure and, you know, these days GPUs and everything, we are running it on a couple of models on the GPUs. And then, so there's a cost allocated for that particular thing. So."
+    },
+    {
+      "timestamp": "25:44",
+      "start_seconds": 1544,
+      "speaker": "Vinnie Vaswani",
+      "text": "Wait, hold on. Just something sparked in my head. Did I hear that there's a limited amount of GPU capacity and that's somewhat preventing you from parsing this content?"
+    },
+    {
+      "timestamp": "25:54",
+      "start_seconds": 1554,
+      "speaker": "Sathindu G",
+      "text": "Not preventing, Let's say, I mean we could always OK, Yeah… Think about like spot capacities."
+    },
+    {
+      "timestamp": "26:03",
+      "start_seconds": 1563,
+      "speaker": "Vinnie Vaswani",
+      "text": "Those kind."
+    },
+    {
+      "timestamp": "26:04",
+      "start_seconds": 1564,
+      "speaker": "Sathindu G",
+      "text": "Of things. I mean, I'm just measuring a couple of things related to the infrastructure."
+    },
+    {
+      "timestamp": "26:10",
+      "start_seconds": 1570,
+      "speaker": "Vinnie Vaswani",
+      "text": "Under the goddess, OK, Makes sense With."
+    },
+    {
+      "timestamp": "26:13",
+      "start_seconds": 1573,
+      "speaker": "Sathindu G",
+      "text": "Everything, what I'm trying to say is OK. So there's a cost right now that we are spending. There's a Yeah Amount that we are spending right now and the quality and the level of performance that we are getting and what we are trying to do. And I'm trying to do is understand your quality and the accuracy and everything and the cost associated with that part and trying to do a kind of a cost benefit analysis. So if it is, Yeah, That's my target here. Okay? So."
+    },
+    {
+      "timestamp": "26:51",
+      "start_seconds": 1611,
+      "speaker": "Vinnie Vaswani",
+      "text": "Assuming that the output is 100 percent like it is perfect and it meets everything that you would like to see as it pertains to your evaluation, right? Is there an allocated budget for this? And how much did your team want to actually spend to solve?"
+    },
+    {
+      "timestamp": "27:10",
+      "start_seconds": 1630,
+      "speaker": "Sathindu G",
+      "text": "This problem. So talking about number in this call, maybe I'm not prepared or I'm not allowed to talk about these numbers yet. That's maybe something we can talk about once you… give us some kind of estimation. So then we can."
+    },
+    {
+      "timestamp": "27:32",
+      "start_seconds": 1652,
+      "speaker": "Vinnie Vaswani",
+      "text": "Yeah. I can come back with an estimation That's not an issue at all. I also just don't want to embark on this evaluation and then come to a point where like this is, This is not even like within the realms of your budget. And given that you had mentioned that this is a problem but maybe not an urgent problem to solve for necessarily. And it's not really impacting anything else perhaps. And I'm just putting myself in the shoes of your leadership, This would not be a worthwhile endeavor That's why I'm asking these questions?"
+    },
+    {
+      "timestamp": "28:05",
+      "start_seconds": 1685,
+      "speaker": "Sathindu G",
+      "text": "Yes, That's Yeah, I mean, That's what I'm trying to figure out before talking with a larger audience, It is worth to pursue in this direction. And I mean, yes, of course, we value the accuracy and the performance and everything. But if it is going to cost us a fortune, So that's one thing. So, yeah."
+    },
+    {
+      "timestamp": "28:27",
+      "start_seconds": 1707,
+      "speaker": "Vinnie Vaswani",
+      "text": "Because what I expect Because you mentioned to me, right On our last call, right? Like it would be about a 1,000,000 pages per month, approximately at 10, Sorry, a 1,000,000 documents per month, 10 pages per document. So that's 10,000,000 pages per month, Which would roughly equate to around 120,000,000 pages per year. If that's what I heard."
+    },
+    {
+      "timestamp": "28:48",
+      "start_seconds": 1728,
+      "speaker": "Sathindu G",
+      "text": "Okay. So the numbers, what I'm trying to propose is just to set up a baseline, Yes, 2,000,000 documents per month. Because right now, in actual, scenarios, Maybe even we are processing 50,000,000 documents per month just because we are starting on different things here, Right? Okay. Let's say recently we are getting into the health science or in that particular domain. So we have processed the initial batch of the documents and everything that Wiley has. I mean, Wiley has for past, maybe I don't know, 200 years. Even we are getting the documents from maybe 118, Like pretty old documents. I say, Yep. So for the first couple of months or the first, maybe one first year, maybe it could be many millions, But after that, it could be, Yeah, So."
+    },
+    {
+      "timestamp": "29:47",
+      "start_seconds": 1787,
+      "speaker": "Vinnie Vaswani",
+      "text": "You want like a baseline? So like ultimately, it'd be a big, I think you mentioned a big batch and then like a monthly average if you."
+    },
+    {
+      "timestamp": "29:54",
+      "start_seconds": 1794,
+      "speaker": "Sathindu G",
+      "text": "Will. So, yes, that's why I just want to get an estimation, on the, on that particular baseline. And then I can calculate, okay, for the same kind of processing, One of the numbers that we have to spend. And then we can compare on the cost from both sides and the accuracy levels and everything. And then we can decide to move on from there. So that's what I'm trying to do here."
+    },
+    {
+      "timestamp": "30:15",
+      "start_seconds": 1815,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. Got it. I can do that for you. I will do that for you. I will create that for you. I think in parallel, we should run an evaluation. Is that something you're open to? Yes?"
+    },
+    {
+      "timestamp": "30:27",
+      "start_seconds": 1827,
+      "speaker": "Sathindu G",
+      "text": "But from your side, the first thing I mean, I need is some kind of, I mean at least some kind of a vague estimation for that numbers. And meanwhile from my end, I will try to evaluate these documents. I mean, the, If, and even maybe if you have the, I haven't dig into the API part yet. But if I can work with the API, try to do a couple of more conversions and try to evaluate with our benchmarking and everything. So then we, I can have a kind of understanding on the accuracy levels and everything. So from my side, I will proceed with that one. And, and then from your side, the cost estimation plus any, this particular R1 model, any open benchmarking or any, I don't know, white papers or anything that you have right now that would be helpful for me to understand the, how… the model is behaving."
+    },
+    {
+      "timestamp": "31:30",
+      "start_seconds": 1890,
+      "speaker": "Vinnie Vaswani",
+      "text": "Sure. I can even create a benchmark That's fine Out of curiosity, this R1 benchmark, what would you want to see a benchmark against Dock intelligence? Like another solution? I'm just curious."
+    },
+    {
+      "timestamp": "31:46",
+      "start_seconds": 1906,
+      "speaker": "Sathindu G",
+      "text": "Only the passing part. I mean, the passing and I don't know what are the benchmarking… the metrics that you have right now, for example, Okay, Accuracy and the hallucinations, and recall, I don't know. And for example, if you are, if you have you done any comparison with the open source or publicly available benchmarking datasets… it's a pass bench or something like that Pass bench."
+    },
+    {
+      "timestamp": "32:18",
+      "start_seconds": 1938,
+      "speaker": "Vinnie Vaswani",
+      "text": "We can do that. I'm."
+    },
+    {
+      "timestamp": "32:21",
+      "start_seconds": 1941,
+      "speaker": "Sathindu G",
+      "text": "Not pursuing you to do the benchmarking, I'm just asking what benchmark that you want The."
+    },
+    {
+      "timestamp": "32:27",
+      "start_seconds": 1947,
+      "speaker": "Vinnie Vaswani",
+      "text": "Reason I'm asking this is when customers ask for a benchmark, it's usually against something If there is another solution or something you want to see a benchmark against sure. But the best benchmark, if there is nothing we're benchmarking against is something that you own that's your content, your data, your documents, so that you can see how this pertains and how the accuracy and the outputs would actually yield. So that's why I'm suggesting an eval, but happy to give you a benchmark against parse bench and showcase what the output would be and a side by side comparison as it pertains to. Yes. Okay. We already have, Okay."
+    },
+    {
+      "timestamp": "33:10",
+      "start_seconds": 1990,
+      "speaker": "Sathindu G",
+      "text": "I just link in the chat as well. I mean, the thing I was referring, So."
+    },
+    {
+      "timestamp": "33:17",
+      "start_seconds": 1997,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. Yeah. Got it. It."
+    },
+    {
+      "timestamp": "33:19",
+      "start_seconds": 1999,
+      "speaker": "Sathindu G",
+      "text": "Doesn't need to be the exact same benchmarking. So, I mean, I'm just asking just to get an idea about the, I mean the output seems pretty good but it's better to always have some kind of numbers. Is that?"
+    },
+    {
+      "timestamp": "33:34",
+      "start_seconds": 2014,
+      "speaker": "Vinnie Vaswani",
+      "text": "What you're evaluating this against ParseBench?"
+    },
+    {
+      "timestamp": "33:36",
+      "start_seconds": 2016,
+      "speaker": "Sathindu G",
+      "text": "No, For our internal documents, we have our own datasets. I'm just pointing to the open benchmarks that I came across?"
+    },
+    {
+      "timestamp": "33:47",
+      "start_seconds": 2027,
+      "speaker": "Vinnie Vaswani",
+      "text": "Understood, We can do that. I can create pricing for you. And then is there any way you could share that eval so that Ryan here can create some pipelines for you?"
+    },
+    {
+      "timestamp": "34:03",
+      "start_seconds": 2043,
+      "speaker": "Sathindu G",
+      "text": "So that's one issue right now we have, I mean, our evals, and the benchmarking datasets are like internal and it contains a couple of proprietary datasets without the licensing, which Wiley. I'm not sure that I, if."
+    },
+    {
+      "timestamp": "34:19",
+      "start_seconds": 2059,
+      "speaker": "Vinnie Vaswani",
+      "text": "I were to buy a Wiley license, I can get access to this."
+    },
+    {
+      "timestamp": "34:23",
+      "start_seconds": 2063,
+      "speaker": "Sathindu G",
+      "text": "So, I mean, so these are proprietary documents I'm talking about. So if you can, if you know that there are scientific documents, they're open access documents as well as like the documents that are behind paywall. So there are more documents in the behind the paywall. So, that is the difficulty sharing the exact Because."
+    },
+    {
+      "timestamp": "34:46",
+      "start_seconds": 2086,
+      "speaker": "Vinnie Vaswani",
+      "text": "You're effectively giving me free product. If you share that with me, That's what you're saying?"
+    },
+    {
+      "timestamp": "34:51",
+      "start_seconds": 2091,
+      "speaker": "Sathindu G",
+      "text": "Not a product Data itself. I mean, I'm not sure that I'm allowed to do that sharing that those appropriate."
+    },
+    {
+      "timestamp": "35:00",
+      "start_seconds": 2100,
+      "speaker": "Vinnie Vaswani",
+      "text": "Even if we have like an NDA in place."
+    },
+    {
+      "timestamp": "35:03",
+      "start_seconds": 2103,
+      "speaker": "Sathindu G",
+      "text": "That I have to check with maybe legal or someone else. But right now, I mean, but the best thing I could do is maybe, And what is your data retention policy on the?"
+    },
+    {
+      "timestamp": "35:16",
+      "start_seconds": 2116,
+      "speaker": "Vinnie Vaswani",
+      "text": "Zero data retention?"
+    },
+    {
+      "timestamp": "35:18",
+      "start_seconds": 2118,
+      "speaker": "Sathindu G",
+      "text": "Yeah, data, I mean, the endpoint that you already created… You?"
+    },
+    {
+      "timestamp": "35:24",
+      "start_seconds": 2124,
+      "speaker": "Vinnie Vaswani",
+      "text": "Mean, like the API endpoint we just created?"
+    },
+    {
+      "timestamp": "35:26",
+      "start_seconds": 2126,
+      "speaker": "Sathindu G",
+      "text": "Yes, we."
+    },
+    {
+      "timestamp": "35:28",
+      "start_seconds": 2128,
+      "speaker": "Vinnie Vaswani",
+      "text": "Can follow up with like our security documentation, There's also a few like deployment options we can talk through. I know like well over time, but I can kind of formulate a set of documents for you Sathindu?"
+    },
+    {
+      "timestamp": "35:40",
+      "start_seconds": 2140,
+      "speaker": "Sathindu G",
+      "text": "Okay."
+    },
+    {
+      "timestamp": "35:41",
+      "start_seconds": 2141,
+      "speaker": "Vinnie Vaswani",
+      "text": "Got it. All right. I know we're out of time here. As far as next steps is concerned. Did you want to kick off this evaluation sometime Tuesday or Wednesday?"
+    },
+    {
+      "timestamp": "35:53",
+      "start_seconds": 2153,
+      "speaker": "Sathindu G",
+      "text": "Let's see. I mean, before scheduling anything, any other meeting, I would suggest to, I mean, from my end, I will do a couple of violations and from your end, let's do this asynchronously And then maybe after coming to some kind of conclusion and then it would be better to schedule something, a meeting or something. Yeah, I guess."
+    },
+    {
+      "timestamp": "36:17",
+      "start_seconds": 2177,
+      "speaker": "Vinnie Vaswani",
+      "text": "I'm sorry, I didn't follow. Could you repeat that?"
+    },
+    {
+      "timestamp": "36:20",
+      "start_seconds": 2180,
+      "speaker": "Sathindu G",
+      "text": "So for now, if you're asking about what's the next step? And if you're asking about scheduling a meeting next week, Yes, For the evaluation, I would say let's hold on to that part and asynchronously… do, I mean, I don't know You can provide the estimation. And from my end, I will work on the evaluation part. And then once we have those two things, then maybe we could set up something, okay?"
+    },
+    {
+      "timestamp": "36:54",
+      "start_seconds": 2214,
+      "speaker": "Vinnie Vaswani",
+      "text": "So, what you're saying is you don't want to embark on an evaluation without an understanding of what price would entail correct? Yeah."
+    },
+    {
+      "timestamp": "37:00",
+      "start_seconds": 2220,
+      "speaker": "Sathindu G",
+      "text": "Maybe."
+    },
+    {
+      "timestamp": "37:03",
+      "start_seconds": 2223,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. And that would be for what? 2,000,000 or 1,000,000 documents? Yeah."
+    },
+    {
+      "timestamp": "37:07",
+      "start_seconds": 2227,
+      "speaker": "Sathindu G",
+      "text": "Let's say 2,000,000?"
+    },
+    {
+      "timestamp": "37:08",
+      "start_seconds": 2228,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. And now, in your opinion, what would be an absolute no brainer?"
+    },
+    {
+      "timestamp": "37:15",
+      "start_seconds": 2235,
+      "speaker": "Sathindu G",
+      "text": "Okay. Yeah. Again, I'm not sure I'm allowed to talk to the exact numbers right here, But I will try to talk to the leadership about that part, the exact number that, because even right now we… don't have any particular, I mean, we have some kind of idea about what we should spend, but since this is the initial stage, we are spending way more than that."
+    },
+    {
+      "timestamp": "37:48",
+      "start_seconds": 2268,
+      "speaker": "Vinnie Vaswani",
+      "text": "You're spending way more than that. I'm sorry?"
+    },
+    {
+      "timestamp": "37:50",
+      "start_seconds": 2270,
+      "speaker": "Sathindu G",
+      "text": "Way more means like initially we are processing a lot more documents. So that's what I'm telling you."
+    },
+    {
+      "timestamp": "37:55",
+      "start_seconds": 2275,
+      "speaker": "Vinnie Vaswani",
+      "text": "Understood. So, I guess, okay here's a good question for you, right? Do you know how much it costs per page to currently parse a page with your existing solution? What is the cost per page?"
+    },
+    {
+      "timestamp": "38:07",
+      "start_seconds": 2287,
+      "speaker": "Sathindu G",
+      "text": "It's less than a cent point. So."
+    },
+    {
+      "timestamp": "38:11",
+      "start_seconds": 2291,
+      "speaker": "Vinnie Vaswani",
+      "text": "If we were in the ballpark of that cost per page, would that be meaningful for you to consider proceeding with evaluation?"
+    },
+    {
+      "timestamp": "38:22",
+      "start_seconds": 2302,
+      "speaker": "Sathindu G",
+      "text": "Yes. Okay. It is less than a cent. Let me try to quickly."
+    },
+    {
+      "timestamp": "38:27",
+      "start_seconds": 2307,
+      "speaker": "Vinnie Vaswani",
+      "text": "If you can give me the exact number, and I can give you an understanding of what 2,000,000 docs I think."
+    },
+    {
+      "timestamp": "38:32",
+      "start_seconds": 2312,
+      "speaker": "Sathindu G",
+      "text": "You're talking about per document or per page?"
+    },
+    {
+      "timestamp": "38:35",
+      "start_seconds": 2315,
+      "speaker": "Vinnie Vaswani",
+      "text": "Per page?"
+    },
+    {
+      "timestamp": "38:37",
+      "start_seconds": 2317,
+      "speaker": "Sathindu G",
+      "text": "Per page? Okay. Because on top of my mind, the latest calculation we have done, it was less than a cent from our end, less than a cent per document. But of course, we know that if you're going for external solution, we cannot expect the same numbers from the outside as well. So there's a space in there. But yeah… Yeah, right now, that is the number that we have. Yeah."
+    },
+    {
+      "timestamp": "39:09",
+      "start_seconds": 2349,
+      "speaker": "Vinnie Vaswani",
+      "text": "I guess the question if we were less than a cent, would that be worthwhile for your leadership to consider an external provider? Because it sounds like that's where you guys want to land at, but I don't want to make assumptions here."
+    },
+    {
+      "timestamp": "39:20",
+      "start_seconds": 2360,
+      "speaker": "Sathindu G",
+      "text": "Less than a cent. Okay. Yeah, I'll try to, I mean, if it is less than a cent, that means again, let's say tens, 10 cents per document. Okay? Again, it will be like maybe 10 X on what we're expanding. But… yeah. Okay. I mean Just come up with your numbers Right now. I don't have any particular good answer to give it to you. So to be honest, I don't know what would be the leadership will be agreed to and what are the numbers that they will be agreeing. So, yeah, I don't have an answer for that one."
+    },
+    {
+      "timestamp": "40:04",
+      "start_seconds": 2404,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. Understood. So I will give you some pricing. I'm more than happy to send you a general price range for like what these pages would cost. And if we're in the ballpark right Then I'm thinking an evaluation makes sense sometime next week and I can get you some numbers latest today, earliest Monday morning. Is that a fair timeline?"
+    },
+    {
+      "timestamp": "40:29",
+      "start_seconds": 2429,
+      "speaker": "Sathindu G",
+      "text": "Oh, yeah. Okay."
+    },
+    {
+      "timestamp": "40:31",
+      "start_seconds": 2431,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. Got it. Cool. Great. And then we can reconnect over sometime next week and kick off this evaluation."
+    },
+    {
+      "timestamp": "40:40",
+      "start_seconds": 2440,
+      "speaker": "Sathindu G",
+      "text": "Yes. Yeah. But for now, let's not go ahead and schedule something in the next week Once I get the numbers. And once I do that particular comparison, let's go from there. So that's what I want to do."
+    },
+    {
+      "timestamp": "40:55",
+      "start_seconds": 2455,
+      "speaker": "Vinnie Vaswani",
+      "text": "The comparison Comparison to?"
+    },
+    {
+      "timestamp": "40:58",
+      "start_seconds": 2458,
+      "speaker": "Sathindu G",
+      "text": "What From my end From my end?"
+    },
+    {
+      "timestamp": "41:01",
+      "start_seconds": 2461,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. And what are you comparing against?"
+    },
+    {
+      "timestamp": "41:04",
+      "start_seconds": 2464,
+      "speaker": "Sathindu G",
+      "text": "I mean, the internal documents and the benchmarking, and I mean, I didn't got time to go through these parsing and try to evaluate all the things. So there are a couple of specific points that we're looking. So once I do that, we can go ahead from there."
+    },
+    {
+      "timestamp": "41:21",
+      "start_seconds": 2481,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. Sounds good. We could do that. I think we have some fair next steps. Anything else, Ryan, you want to add? No, I'll also come up with some rough latency estimates. I'll send you over the developer documentations. Vinny's email Sathindu, And I mean if you're going to be testing around in studio, if you have any like one off questions, right? Like we would dig in further during an actual like proof of concept, But like feel free to send those to us via email. I'm happy to answer those ad hoc as well."
+    },
+    {
+      "timestamp": "41:50",
+      "start_seconds": 2510,
+      "speaker": "Sathindu G",
+      "text": "Okay. Yeah, sure. Thanks for that."
+    },
+    {
+      "timestamp": "41:52",
+      "start_seconds": 2512,
+      "speaker": "Vinnie Vaswani",
+      "text": "Thank you very much. Have a good day."
+    },
+    {
+      "timestamp": "41:53",
+      "start_seconds": 2513,
+      "speaker": "Sathindu G",
+      "text": "Okay, you too. Bye."
+    }
+  ],
+  "source_export_text": "# Wiley <> Reducto: Scientific document parsing review\nStarted: 2026-10-16T12:02:09-07:00\nGong: https://us02-20917.app.gong.io/call?id=7089395308571403946\n\n[00:00] Vinnie Vaswani: Hey, Hello, Sathindu. How are you?\n[00:03] Sathindu G: Hey, hey.\n[00:05] Vinnie Vaswani: How is everything? How was your week?\n[00:09] Sathindu G: I had a pretty busy week This week. I mean, a couple of releases… new product launches, and yeah, Cool. You.\n[00:21] Vinnie Vaswani: Working on anything particularly interesting.\n[00:25] Sathindu G: A lot of things. I mean, while we had a demo of our newest product in BiotechX in Europe, in that conference, one of our newest product. So we've been busy developing that and trying to figure out the infrastructure and everything.\n[00:48] Vinnie Vaswani: All right, Cool. Yeah, I'd love to learn a little bit more at some point On this call, I invited my colleague Ryan Clymer. He's a solutions engineer that I work with on a variety of client engagements. So as far as an agenda is concerned, I was thinking, I know you sent over those papers. Thank you. I'm going to have Ryan kind of walk you through the parsed output. And the intention of that is to simply get a sense of feedback What exactly we parsed how we parsed it. And then the second half of the call, just get a sense of like, you know, how do these outputs align with some of the initiatives you're working on and general next steps? But Sathindu, anything specific you wanted to discuss while we're here?\n[01:33] Sathindu G: No, from my end as well. I think you have shared a couple of, I don't know kind of a workspace thing to try out a couple of PDFS. So I have tried by myself. I only got today itself to try out those PDFS. So… The side by side output seems pretty nice, but I need to dig into the specifics We can.\n[01:59] Vinnie Vaswani: Talk about what the evaluation will look like on this call. That's also part of the intention, But I think it's best to showcase some of the outputs that we have with the examples you provided. I guess Ryan, do you want to quickly showcase some of the things? Yeah, Thank you for sharing here. Pleasure to meet you, Sathindu. So as I kind of take over, sharing my screen, we kind of hop into Reducto Studio first. We'd love to hear maybe briefly about, you know, why these three documents for these, you know, files that were held back during validation or there's particular complexity you wanted to cover with us today? Like why this three set of test files?\n[02:40] Sathindu G: Basically, okay. I mentioned this to Vinny last time as well. I mean the complex part is getting the equations and the scientific documents in a correct way. Specifically, what we want is for some of the equations, we need to get the… latex type of equation representation. For example, I don't know whether you have, I mean you're supporting to the markdown format and for the equation you're supporting for the latex or these kind of formatings, but yeah, basically trying to get into the inline equations, the blocky equations. And these are a couple of samples that I mentioned like the… pretty big equations or the spreaded equations kind of situation that we are a little bit of behind passing on them. So, yeah.\n[03:40] Vinnie Vaswani: Okay. So just to clarify these examples are representative of some of the, Why these documents that you described in our last call that have the equations and some of the charts and figures that are preventing you from being able to successfully parse to ultimately, you know, deliver back to your customers. Is that correct? Yeah.\n[04:03] Sathindu G: These are only a couple of samples. I mean, we have many more but they're licensing, AI licensing and different kind of things there. Got.\n[04:12] Vinnie Vaswani: It. Great. All right. So first thing to just showcase here and you'll be able to test this for yourself Sathindu, but our unified full page model R, One operates at a pretty high, you know, latency rate Like it returns results very quickly. So I just wanted to kind of showcase the speed here by running against this first document, right? Live. And you can kind of just showcase on the right, some of the information we're parsing including some of those complex, you know, scientific or mathematical… Essentially outputs, right? And if we were to like drill in any of these like this particular section here, you mentioned latex right? Like this is just a visual representation. But if we were to hop into the output that you'd be able to ingest downstream, we will be tying conceptually this to latex format, right? So you're able to like parse this live obviously, Like it's a little complex to read the content here. But For anything that we return to you without requiring like setup or configuration, you will be able to get that in LaTeX format immediately.\n[05:12] Sathindu G: Okay. Got it. And so maybe today, what we can discuss when you are trying to pass the document, there are different set of configuration that I can see in this side panel. I mean in the right hand side, if I'm not mistaken… That I came across. So maybe if you can give me a very quick introduction and whether we can do this in the API and the latencies, when you're doing like maybe larger batch or I mean, I just want to have a very brief idea on like if you are going with a pretty large batches, how you are processing it like one by one or like You have the scalability to support the entire thing within a couple of hours maybe. And the next thing I asked Vinny last time the pricing. So that's one of the other important thing. Assuming, I mean, yes, initially we have millions… of documents, but for the purpose of this call, let's assume 2,000,000. Yeah… so.\n[06:22] Vinnie Vaswani: To answer that first, Nvidi, I'm sure you can layer any gaps here.\n[06:26] Vinnie Vaswani: Not at all. Concerned about that number. We have customers who process well in excess of like 100,000,000 documents, right? So like no major concerns about 2,000,000 per month. After this call, we can maybe come back with some specific numbers or like recommendations around, you know, whether you should go with batch processing in some instances or The latency. We would expect. One question. I maybe have for you. I'm sure the file length varies, right? Like the test cases you gave us for like one to 16 pages, But I'd imagine like that, there's a significant amount of variance there, Sathindu, Like they could be like 100 pages in some instances, maybe up to like a 1,000, Like do you have any kind of like ranges we should be operating with when we maybe give you some estimates?\n[07:08] Sathindu G: Are you asking for the price instance or just to get an understanding about our latency?\n[07:12] Vinnie Vaswani: Standpoint Purely on what I can get back to you as a rough estimate on latency On.\n[07:19] Sathindu G: Rough estimate, maybe let's take a 10 page document on average. I mean, yes, we have documents more than 100 pageants. Even we came across like around 506 100 range as well in some instances. But yeah, on average, let's say 10 15.\n[07:41] Vinnie Vaswani: Okay. Yeah, that makes sense. I'll run some numbers, right? And after this call, we can ship you like a rough estimate on what average latency would be, But no worries there. And in terms of like size, like we again have had customers test like 2000 page documents, right? And there shouldn't be any issues with scalability here. I just want to make sure that we give you very accurate numbers for what your average use case will be.\n[08:04] Sathindu G: Okay.\n[08:05] Sathindu G: Yeah. 10 would be fine. And yeah… Mainly what you're focusing on, not the PDF types of documents. I mean, Vinny… showed me last time the presentations, those kind of things. We are mainly focusing on scientific documents. So maybe research papers, sometimes books or journals. Those are like our main focus here.\n[08:34] Vinnie Vaswani: Yeah. You want to show them the charts? Yeah, yeah, absolutely. And a couple other things we love kind of providing, I guess websites or example workspaces to our, You know, prospective customers or folks who are using us here at Reducto, So we can turn this over to you if you're interested after this Sathindu, But I created a page that kind of drills into maybe more complex examples in these documents, like gives you a walkthrough kind of step by step. And there's a couple interesting examples here. I don't know how important this is to you, but we do have the ability to essentially recreate somewhat complex concepts like charts or tables if that's useful. Is that like something you consider important? Or are you just more worried about parsing, maybe like complex tables, reliably, Like what's kind of the, what's kind of your thought process there, Safindu, Like what do you need to be successful?\n[09:23] Sathindu G: Okay. So right now, our main focus is like from the parsing standpoint, the table equations, and the document structure and the content. And when it comes to the figure Right now, we only focusing on capturing the, I mean extracting the image itself and having a kind of a generic description about the image itself. Not any other expectations right now. Wait.\n[09:52] Vinnie Vaswani: See if I'm hearing you correctly. Just let's double click on it. You want to extract Right now. You're only giving a description of the image, but you want more detail from the image. Did I hear that correctly?\n[10:01] Sathindu G: No, no. Let's say if you have a figure or chart or any kind of thing, we need to capture the exact boundaries and capture the image itself and save it in the whatever Let's say S Tree for example. So we have the image and pretty basic description of image, what that image is representing. So kind of a.\n[10:23] Vinnie Vaswani: Okay. Today, you don't have the bounding boxes? No?\n[10:26] Sathindu G: No, today, we have today, that part, I mean that's the only extraction or the, it's a passing part that we are focusing on right now. We don't need to go any deep level into the image extraction. I don't know what are the others? I think what.\n[10:46] Vinnie Vaswani: Ryan's trying to ask is like and he just wants to clarify some of the discussions we had like is it really comes down to just equations and that's it that's kind of a missing piece of the puzzle as far as parsing is concerned?\n[11:03] Sathindu G: Yeah, mostly. Yes. Okay.\n[11:06] Vinnie Vaswani: So something like what he's showing right now is something that your current in house solution cannot parse successfully.\n[11:14] Sathindu G: I mean, yes, but, the thing is what we, what the major issues that we are having right now is mainly when you have the equations and for example, equation is in the, in this particular example equation within the charts and the flow of the equations, when we have the entire page full of equations. So those are the main things.\n[11:38] Vinnie Vaswani: Got it. So I guess for the purpose of the discussion, it might just make sense to just focus on equations and charts and.\n[11:45] Sathindu G: Yes, apart from that, I just want to, I mean, I'm maybe let's focus on since you mentioned about the new model, any benchmarking, and the hallucination part that you have done? Any evaluations. I mean, we, what we have tried and what we have seen if it is a VLM models and those kind of things, it tends to be hallucinated, I mean, it introduced things which is not on the PDF document itself. So any benchmarking on, yeah.\n[12:20] Vinnie Vaswani: So, this is what I would propose, right? Part of like today's call is to showcase like here's, what we can parse here's, what the output would look like. What I would recommend Sathindu is actually running an evaluation. Because, yes, as I think I told you in our last call, I can tell you that we're the best we don't hallucinate, but at the end of the day, it's really important for you to feel confident with that. And that would include just doing one of like three things, right? Like understanding like what accuracy and success criteria is really important for you to determine like this is a solution that can successfully parse these equations that you're describing that are very challenging for you and B, how does that like relate to the ground truth that you're measuring against? And of course, right, in your case, hallucination? And, you know, you'd see very quickly like we do not hallucinate because the output is essentially read like a human would. So, in the past, when you have tried other solutions, how did you run that evaluation? And what things did you measure in the past?\n[13:32] Sathindu G: So, we have some kind of automated way of, with AI agents, we have a couple of automated ways of doing the evaluations, and we have a set of ground truths that we already used a couple of human annotators to do, the kind of creating a whole data set. So, we, from our side, we have those data. So, yeah, so.\n[13:56] Vinnie Vaswani: You have an evaluation, you have benchmarks you've built to determine whether or not a solution is satisfactory or not.\n[14:01] Sathindu G: Yes, kind of it is not a public data set, but for our own purpose, we have, I mean we did a couple of evaluations. Okay?\n[14:11] Vinnie Vaswani: Got it. Now, I recall in our last call like parsing the scientific literature is essentially kind of like losing credibility for some of the customers, I guess. And I was doing some research. How does this pertain to like the spectral analysis API? Is this serving that initiative? I guess what is driving you to solve this problem today? As far as it pertains to, you know, unique business initiatives at Wiley, so.\n[14:39] Sathindu G: It is not a single product or business that is, I mean, And then the other thing I want to make a correction. It's losing credibility means we are not, we have validations and we are not putting anything in front of customer. If we are not satisfied with the passing and the right? We don't have the level of confusion. We, we are not putting anything in our vector database or any kind of thing. So that's okay. And the other thing is it is not a single product. So that's one of our framework internal framework that we, I mean, so we have different deals, for example, yes, we have deals with AI providers to sell these AI licensable content to train their models that's one part. And the other thing is we are providing APIs to different companies, like kind of doing vector search to get there, get the for let's say, even Microsoft and a lot of pharma companies, they're paying Wiley to get the peer reviewed content. They're not just, they're depending on the peer reviewed content for Wiley to, for the agents to surface, then the medical journals, or, the approaches, for example. So, it is, not a one particular, it's kind of a road.\n[16:16] Vinnie Vaswani: But the bottom line is, if it can't be parsed, it's not given to the customer. Yeah. Okay. And when it does not get delivered to the customer, what downstream impact does that have? If any?\n[16:33] Sathindu G: So basically, the limit it's the content limitation that we have. So, for example, if you can put all the content in there that would be much beneficial customers. And we have a broad collection of documents or the content. So that's just limiting our content, right?\n[16:51] Vinnie Vaswani: Does that, does that limitation content impact revenue at all? Like are you charging like per journal or per piece of paper or literature or is it kind of a designated way?\n[17:05] Sathindu G: So, we have like business to business kind of a subscription model. Yep. So they subscribe the customers are subscribed to our let's… say, domain specific collections. For example, company can subscribe to life science. So I don't know. Okay, chemistry or engineering. Yeah, that kind of that kind of level. So I wouldn't say it is like it… is directly affecting our subscription. It is basically related to our content availability understood.\n[17:46] Vinnie Vaswani: Okay. And that's very important to the leadership, if you meant, I think you recall that if I recall correctly, you mentioned that on our last call?\n[17:55] Sathindu G: Yes. I mean, if it is AI licensable, we are happy to put it into the, I mean, our vector databases and any of our content storages. So. Yeah.\n[18:07] Vinnie Vaswani: Okay. Understood. That makes sense. Okay. I think I have a general sense of the problem and how it impacts the business in short, right? There's, just a lot of content sitting idle if you will, that is not being delivered to your customers especially as it pertains to some of these AI initiatives broad, broadly speaking across all of your customers. If I, if, am I correct? And did I hear that correctly? Okay. Got it. So based on what you saw today, and Ryan's more than happy to show more, is there anything that you think we would, we have not covered today that you wanted to see specifically to the documents as far as the output is concerned?\n[18:52] Sathindu G: Just a couple of introduction to, the pipeline option that's the one thing I was wondering about like I haven't gone through the documentation of any of these things. But if you can very quickly, like maybe I don't know two two minutes kind of.\n[19:10] Vinnie Vaswani: Thing. Yeah, we have time. Yeah, just to confirm the question here. The ask is to kind of talk about our pipeline and how it's set up essentially. Is that, is that fair? Safindo?\n[19:20] Sathindu G: Yeah. So if you click the passing part, in the, okay, I can.\n[19:25] Vinnie Vaswani: Share my screen as well. Okay. Yeah.\n[19:27] Sathindu G: That would be much better.\n[19:31] Vinnie Vaswani: But, yeah, we're talking about like how our pipelines are set up, right?\n[19:35] Sathindu G: Yeah. And the configuration part, yeah.\n[19:39] Vinnie Vaswani: Okay, great. So yeah, reducto is set up. So ideally you could make if you wanted to one API call, right? And then it could run through like our pipeline. There's multiple steps that you could have, right? Parse. From what I understand is the bulk of your use case. So essentially, you might just have a pipeline with just parser, you just be calling our parse endpoint. If you have interest in some of reducto's, other capabilities, we also have the ability to set up things like schemas to extract particular answers or summarize sections of documents, or pull out maybe authors of papers, right? If you have documents that have potentially mult like one PDF file as an example that has multiple papers within it, or it has multiple documents within that one, you know, file itself. We could split those so you can run, you know, extraction or parsing on like smaller subsections of documents, right? So again, not something that we necessarily heard you might need today, but that would be an option that you could set up inside of our pipeline. Does any of that sound of interest before I dig into like parse configuration?\n[20:44] Sathindu G: Not particularly at this moment. So we only, yeah, we only interested out about passing part. Okay?\n[20:51] Vinnie Vaswani: Great. All right. So if you look at configuration here, safindu, and you could, you know, technically just call our API with these flags on or off. And we can send you our developer documentation if that's of interest after this call as well. R, one is our latest unified proprietary model. I don't see any reason why you wouldn't be using that. So that almost always be on here As far as like features that maybe would be of interest for you. We do have agentic capabilities that can append on top of our one. For instance, if you find some of the figures that we're pulling from inside of your documents, aren't performing exactly how you like or you'd like to add additional prompting to make the response a little bit unique. Or distinct. And when I say figure, I don't necessarily mean like These formulas, Right? I mean, like an actual figure. I'm not sure if there's one of us Here. We go, Right? Like this would be a figure. You can see how that was categorized If the description of that like this result here wasn't to your preference. That prompt could help with that. The other thing we provide here that might be relevant to you is tables, right? If there's any issues with table extraction, although again, your results seemed good to me, you might flag that on or advanced chart agent That's the one that we kind of said maybe isn't relevant to you today That allows us to essentially recreate the data On these figures. It is more expensive because it's more compute intensive to try and break apart these like conflicting lines. Like there's a lot of overlap here, right? They can be complicated to produce. But if there's a subset of Wiley's documents where you feel that you want to parse at a very granular level, these figures or these charts. That is also something that we can offer to you.\n[22:33] Sathindu G: OK. So just to understand like these are a couple of features that, it is let's say disabled by default. But if you have, if you are, if we… If it seems to like we have a problem in particular area, then we could go and enable these features, right? Is that the OK?\n[22:55] Vinnie Vaswani: Essentially, yes. And as far as what I have seen, at least testing these three files, I saw no reason to flag any of these necessarily on. But, you know, if there's ever anything that comes up, we do want to give some flexibility to potentially add additional prompting or suit, you know, your design better. Yeah. And I think that's part of like why I think doing a structured eval and having you know, Ryan and some other folks on the team just like work with you on creating these pipelines so that when you're testing on your hardest documents and we can configure these pipelines to ensure that despite what the document is that you're getting the accurate output that you actually need. And, yeah, so that's why we don't really typically recommend just letting customers run loose. We try to give you a bespoke white glove experience with this. Yeah, This one Sathindu might be relevant for you, right? When you're kind of converting the results into embeddings, you might want to have differentiated chunking depending on how you do that, right? So we do offer a few options here. You can kind of see on the screen, but that is something that's pretty common depending on how our customers are ingesting this data. OK, Sathindu, this problem regarding all this content sitting around just idle. I'm trying to remember from a previous call, it sounded like a pretty urgent problem. Imagine that it's January first and you didn't solve this problem. What would happen? Is that even something of concern to you and the rest of the business? I?\n[24:28] Sathindu G: Mean, it is just about the coverage of our content, as I was saying, I mean by January first, if we don't sort out this thing, There's no particular thing like, OK, we lose our business or something like that, but it is just about our content coverage. And yeah, trying to improve that part. So.\n[24:50] Vinnie Vaswani: Far I.\n[24:51] Sathindu G: Mean, so far we have all, I mean we have pipelines and even for the extractions and parsing, and we have a differential… of pipelines are there. But it is, this is about basically what that those pipelines cannot process basically. So.\n[25:10] Vinnie Vaswani: Is this worth solving for in the short term in your opinion?\n[25:15] Sathindu G: Yes. I mean, so far we are trying to figure out, I mean that's why one of the things I'm repeatedly saying the cost is also important. So we have our own infrastructure and doing these things. So, And for the infrastructure and, you know, these days GPUs and everything, we are running it on a couple of models on the GPUs. And then, so there's a cost allocated for that particular thing. So.\n[25:44] Vinnie Vaswani: Wait, hold on. Just something sparked in my head. Did I hear that there's a limited amount of GPU capacity and that's somewhat preventing you from parsing this content?\n[25:54] Sathindu G: Not preventing, Let's say, I mean we could always OK, Yeah… Think about like spot capacities.\n[26:03] Vinnie Vaswani: Those kind.\n[26:04] Sathindu G: Of things. I mean, I'm just measuring a couple of things related to the infrastructure.\n[26:10] Vinnie Vaswani: Under the goddess, OK, Makes sense With.\n[26:13] Sathindu G: Everything, what I'm trying to say is OK. So there's a cost right now that we are spending. There's a Yeah Amount that we are spending right now and the quality and the level of performance that we are getting and what we are trying to do. And I'm trying to do is understand your quality and the accuracy and everything and the cost associated with that part and trying to do a kind of a cost benefit analysis. So if it is, Yeah, That's my target here. Okay? So.\n[26:51] Vinnie Vaswani: Assuming that the output is 100 percent like it is perfect and it meets everything that you would like to see as it pertains to your evaluation, right? Is there an allocated budget for this? And how much did your team want to actually spend to solve?\n[27:10] Sathindu G: This problem. So talking about number in this call, maybe I'm not prepared or I'm not allowed to talk about these numbers yet. That's maybe something we can talk about once you… give us some kind of estimation. So then we can.\n[27:32] Vinnie Vaswani: Yeah. I can come back with an estimation That's not an issue at all. I also just don't want to embark on this evaluation and then come to a point where like this is, This is not even like within the realms of your budget. And given that you had mentioned that this is a problem but maybe not an urgent problem to solve for necessarily. And it's not really impacting anything else perhaps. And I'm just putting myself in the shoes of your leadership, This would not be a worthwhile endeavor That's why I'm asking these questions?\n[28:05] Sathindu G: Yes, That's Yeah, I mean, That's what I'm trying to figure out before talking with a larger audience, It is worth to pursue in this direction. And I mean, yes, of course, we value the accuracy and the performance and everything. But if it is going to cost us a fortune, So that's one thing. So, yeah.\n[28:27] Vinnie Vaswani: Because what I expect Because you mentioned to me, right On our last call, right? Like it would be about a 1,000,000 pages per month, approximately at 10, Sorry, a 1,000,000 documents per month, 10 pages per document. So that's 10,000,000 pages per month, Which would roughly equate to around 120,000,000 pages per year. If that's what I heard.\n[28:48] Sathindu G: Okay. So the numbers, what I'm trying to propose is just to set up a baseline, Yes, 2,000,000 documents per month. Because right now, in actual, scenarios, Maybe even we are processing 50,000,000 documents per month just because we are starting on different things here, Right? Okay. Let's say recently we are getting into the health science or in that particular domain. So we have processed the initial batch of the documents and everything that Wiley has. I mean, Wiley has for past, maybe I don't know, 200 years. Even we are getting the documents from maybe 118, Like pretty old documents. I say, Yep. So for the first couple of months or the first, maybe one first year, maybe it could be many millions, But after that, it could be, Yeah, So.\n[29:47] Vinnie Vaswani: You want like a baseline? So like ultimately, it'd be a big, I think you mentioned a big batch and then like a monthly average if you.\n[29:54] Sathindu G: Will. So, yes, that's why I just want to get an estimation, on the, on that particular baseline. And then I can calculate, okay, for the same kind of processing, One of the numbers that we have to spend. And then we can compare on the cost from both sides and the accuracy levels and everything. And then we can decide to move on from there. So that's what I'm trying to do here.\n[30:15] Vinnie Vaswani: Okay. Got it. I can do that for you. I will do that for you. I will create that for you. I think in parallel, we should run an evaluation. Is that something you're open to? Yes?\n[30:27] Sathindu G: But from your side, the first thing I mean, I need is some kind of, I mean at least some kind of a vague estimation for that numbers. And meanwhile from my end, I will try to evaluate these documents. I mean, the, If, and even maybe if you have the, I haven't dig into the API part yet. But if I can work with the API, try to do a couple of more conversions and try to evaluate with our benchmarking and everything. So then we, I can have a kind of understanding on the accuracy levels and everything. So from my side, I will proceed with that one. And, and then from your side, the cost estimation plus any, this particular R1 model, any open benchmarking or any, I don't know, white papers or anything that you have right now that would be helpful for me to understand the, how… the model is behaving.\n[31:30] Vinnie Vaswani: Sure. I can even create a benchmark That's fine Out of curiosity, this R1 benchmark, what would you want to see a benchmark against Dock intelligence? Like another solution? I'm just curious.\n[31:46] Sathindu G: Only the passing part. I mean, the passing and I don't know what are the benchmarking… the metrics that you have right now, for example, Okay, Accuracy and the hallucinations, and recall, I don't know. And for example, if you are, if you have you done any comparison with the open source or publicly available benchmarking datasets… it's a pass bench or something like that Pass bench.\n[32:18] Vinnie Vaswani: We can do that. I'm.\n[32:21] Sathindu G: Not pursuing you to do the benchmarking, I'm just asking what benchmark that you want The.\n[32:27] Vinnie Vaswani: Reason I'm asking this is when customers ask for a benchmark, it's usually against something If there is another solution or something you want to see a benchmark against sure. But the best benchmark, if there is nothing we're benchmarking against is something that you own that's your content, your data, your documents, so that you can see how this pertains and how the accuracy and the outputs would actually yield. So that's why I'm suggesting an eval, but happy to give you a benchmark against parse bench and showcase what the output would be and a side by side comparison as it pertains to. Yes. Okay. We already have, Okay.\n[33:10] Sathindu G: I just link in the chat as well. I mean, the thing I was referring, So.\n[33:17] Vinnie Vaswani: Okay. Yeah. Got it. It.\n[33:19] Sathindu G: Doesn't need to be the exact same benchmarking. So, I mean, I'm just asking just to get an idea about the, I mean the output seems pretty good but it's better to always have some kind of numbers. Is that?\n[33:34] Vinnie Vaswani: What you're evaluating this against ParseBench?\n[33:36] Sathindu G: No, For our internal documents, we have our own datasets. I'm just pointing to the open benchmarks that I came across?\n[33:47] Vinnie Vaswani: Understood, We can do that. I can create pricing for you. And then is there any way you could share that eval so that Ryan here can create some pipelines for you?\n[34:03] Sathindu G: So that's one issue right now we have, I mean, our evals, and the benchmarking datasets are like internal and it contains a couple of proprietary datasets without the licensing, which Wiley. I'm not sure that I, if.\n[34:19] Vinnie Vaswani: I were to buy a Wiley license, I can get access to this.\n[34:23] Sathindu G: So, I mean, so these are proprietary documents I'm talking about. So if you can, if you know that there are scientific documents, they're open access documents as well as like the documents that are behind paywall. So there are more documents in the behind the paywall. So, that is the difficulty sharing the exact Because.\n[34:46] Vinnie Vaswani: You're effectively giving me free product. If you share that with me, That's what you're saying?\n[34:51] Sathindu G: Not a product Data itself. I mean, I'm not sure that I'm allowed to do that sharing that those appropriate.\n[35:00] Vinnie Vaswani: Even if we have like an NDA in place.\n[35:03] Sathindu G: That I have to check with maybe legal or someone else. But right now, I mean, but the best thing I could do is maybe, And what is your data retention policy on the?\n[35:16] Vinnie Vaswani: Zero data retention?\n[35:18] Sathindu G: Yeah, data, I mean, the endpoint that you already created… You?\n[35:24] Vinnie Vaswani: Mean, like the API endpoint we just created?\n[35:26] Sathindu G: Yes, we.\n[35:28] Vinnie Vaswani: Can follow up with like our security documentation, There's also a few like deployment options we can talk through. I know like well over time, but I can kind of formulate a set of documents for you Sathindu?\n[35:40] Sathindu G: Okay.\n[35:41] Vinnie Vaswani: Got it. All right. I know we're out of time here. As far as next steps is concerned. Did you want to kick off this evaluation sometime Tuesday or Wednesday?\n[35:53] Sathindu G: Let's see. I mean, before scheduling anything, any other meeting, I would suggest to, I mean, from my end, I will do a couple of violations and from your end, let's do this asynchronously And then maybe after coming to some kind of conclusion and then it would be better to schedule something, a meeting or something. Yeah, I guess.\n[36:17] Vinnie Vaswani: I'm sorry, I didn't follow. Could you repeat that?\n[36:20] Sathindu G: So for now, if you're asking about what's the next step? And if you're asking about scheduling a meeting next week, Yes, For the evaluation, I would say let's hold on to that part and asynchronously… do, I mean, I don't know You can provide the estimation. And from my end, I will work on the evaluation part. And then once we have those two things, then maybe we could set up something, okay?\n[36:54] Vinnie Vaswani: So, what you're saying is you don't want to embark on an evaluation without an understanding of what price would entail correct? Yeah.\n[37:00] Sathindu G: Maybe.\n[37:03] Vinnie Vaswani: Okay. And that would be for what? 2,000,000 or 1,000,000 documents? Yeah.\n[37:07] Sathindu G: Let's say 2,000,000?\n[37:08] Vinnie Vaswani: Okay. And now, in your opinion, what would be an absolute no brainer?\n[37:15] Sathindu G: Okay. Yeah. Again, I'm not sure I'm allowed to talk to the exact numbers right here, But I will try to talk to the leadership about that part, the exact number that, because even right now we… don't have any particular, I mean, we have some kind of idea about what we should spend, but since this is the initial stage, we are spending way more than that.\n[37:48] Vinnie Vaswani: You're spending way more than that. I'm sorry?\n[37:50] Sathindu G: Way more means like initially we are processing a lot more documents. So that's what I'm telling you.\n[37:55] Vinnie Vaswani: Understood. So, I guess, okay here's a good question for you, right? Do you know how much it costs per page to currently parse a page with your existing solution? What is the cost per page?\n[38:07] Sathindu G: It's less than a cent point. So.\n[38:11] Vinnie Vaswani: If we were in the ballpark of that cost per page, would that be meaningful for you to consider proceeding with evaluation?\n[38:22] Sathindu G: Yes. Okay. It is less than a cent. Let me try to quickly.\n[38:27] Vinnie Vaswani: If you can give me the exact number, and I can give you an understanding of what 2,000,000 docs I think.\n[38:32] Sathindu G: You're talking about per document or per page?\n[38:35] Vinnie Vaswani: Per page?\n[38:37] Sathindu G: Per page? Okay. Because on top of my mind, the latest calculation we have done, it was less than a cent from our end, less than a cent per document. But of course, we know that if you're going for external solution, we cannot expect the same numbers from the outside as well. So there's a space in there. But yeah… Yeah, right now, that is the number that we have. Yeah.\n[39:09] Vinnie Vaswani: I guess the question if we were less than a cent, would that be worthwhile for your leadership to consider an external provider? Because it sounds like that's where you guys want to land at, but I don't want to make assumptions here.\n[39:20] Sathindu G: Less than a cent. Okay. Yeah, I'll try to, I mean, if it is less than a cent, that means again, let's say tens, 10 cents per document. Okay? Again, it will be like maybe 10 X on what we're expanding. But… yeah. Okay. I mean Just come up with your numbers Right now. I don't have any particular good answer to give it to you. So to be honest, I don't know what would be the leadership will be agreed to and what are the numbers that they will be agreeing. So, yeah, I don't have an answer for that one.\n[40:04] Vinnie Vaswani: Okay. Understood. So I will give you some pricing. I'm more than happy to send you a general price range for like what these pages would cost. And if we're in the ballpark right Then I'm thinking an evaluation makes sense sometime next week and I can get you some numbers latest today, earliest Monday morning. Is that a fair timeline?\n[40:29] Sathindu G: Oh, yeah. Okay.\n[40:31] Vinnie Vaswani: Okay. Got it. Cool. Great. And then we can reconnect over sometime next week and kick off this evaluation.\n[40:40] Sathindu G: Yes. Yeah. But for now, let's not go ahead and schedule something in the next week Once I get the numbers. And once I do that particular comparison, let's go from there. So that's what I want to do.\n[40:55] Vinnie Vaswani: The comparison Comparison to?\n[40:58] Sathindu G: What From my end From my end?\n[41:01] Vinnie Vaswani: Okay. And what are you comparing against?\n[41:04] Sathindu G: I mean, the internal documents and the benchmarking, and I mean, I didn't got time to go through these parsing and try to evaluate all the things. So there are a couple of specific points that we're looking. So once I do that, we can go ahead from there.\n[41:21] Vinnie Vaswani: Okay. Sounds good. We could do that. I think we have some fair next steps. Anything else, Ryan, you want to add? No, I'll also come up with some rough latency estimates. I'll send you over the developer documentations. Vinny's email Sathindu, And I mean if you're going to be testing around in studio, if you have any like one off questions, right? Like we would dig in further during an actual like proof of concept, But like feel free to send those to us via email. I'm happy to answer those ad hoc as well.\n[41:50] Sathindu G: Okay. Yeah, sure. Thanks for that.\n[41:52] Vinnie Vaswani: Thank you very much. Have a good day.\n[41:53] Sathindu G: Okay, you too. Bye.",
+  "provider_generated_summary": {
+    "brief": "Vinnie from Reducto, along with Sathindu from Wiley, discussed Reducto's parsing capabilities for complex scientific documents, particularly focusing on equations and document structure, which Wiley's current solutions struggle with. Sathindu expressed interest in Reducto's ability to handle large volumes of documents and requested a cost estimation for processing millions of documents, emphasizing the need for a cost-benefit analysis against their internal solutions. The next steps involve Reducto providing a pricing estimate and Sathindu conducting an asynchronous evaluation of Reducto's parsing accuracy and performance against Wiley's internal benchmarks.",
+    "key_points": [
+      "Core Challenge: Wiley's main challenge is accurately parsing complex equations and scientific documents, specifically needing LaTeX representation for inline and blocky equations, which their current in-house solution struggles with.",
+      "Reducto's Solution Demo: Reducto demonstrated their R1 unified full-page model, highlighting its speed and ability to parse complex scientific/mathematical outputs, including providing LaTeX format for equations.",
+      "Wiley's Requirements: Sathindu inquired about Reducto's API, latency for large batches (2 million documents/month), scalability, and pricing, noting their focus is on scientific documents like research papers, books, and journals.",
+      "Figure/Chart Extraction: Wiley currently focuses on extracting the image itself with basic descriptions and bounding boxes for figures, not deep-level image extraction, but complex tables and charts are important.",
+      "Hallucination Concern: Sathindu raised concerns about hallucination in VLM models and asked about Reducto's benchmarking and evaluations regarding accuracy and hallucination.",
+      "Evaluation Process: Wiley has internal automated evaluation methods with AI agents and ground truth datasets created by human annotators, which they use to benchmark solutions.",
+      "Business Impact: The inability to parse certain content limits Wiley's content availability for customers, impacting their content coverage, though not directly affecting subscription revenue.",
+      "Pipeline Configuration: Vinnie explained Reducto's pipeline capabilities, including the parse endpoint, and configuration flags for features like agentic capabilities for figures, table extraction, and advanced chart agents.",
+      "Cost-Benefit Analysis: Sathindu emphasized that cost is a critical factor for Wiley, as they have their own infrastructure and GPU costs, and they need to perform a cost-benefit analysis against Reducto's solution.",
+      "Next Steps: Sathindu requested a price estimation for 2 million documents/month from Reducto and proposed an asynchronous evaluation of Reducto's solution against their internal benchmarks before scheduling further meetings."
+    ],
+    "highlights": [
+      {
+        "title": "Next steps",
+        "items": [
+          {
+            "text": "Vinnie and Ryan will provide a cost estimation for processing 2,000,000 documents and rough latency estimates by Monday morning.",
+            "startTimes": [
+              382.32000732421875,
+              461.05999755859375,
+              1827.27001953125,
+              2404.449951171875,
+              2481.219970703125
+            ]
+          },
+          {
+            "text": "Vinnie and Ryan will send developer documentation and security documentation to Sathindu.",
+            "startTimes": [
+              1251.1500244140625,
+              2128.06005859375,
+              2481.219970703125
+            ]
+          },
+          {
+            "text": "Vinnie and Ryan will provide open benchmarking, white papers, or information regarding the R1 model's behavior.",
+            "startTimes": [
+              1827.27001953125,
+              1947.3299560546875
+            ]
+          },
+          {
+            "text": "Sathindu will perform internal evaluations on the documents using his own benchmarking and datasets.",
+            "startTimes": [
+              1827.27001953125,
+              2464.02001953125
+            ]
+          }
+        ]
+      }
+    ],
+    "outline": [
+      {
+        "section": "Introductions & Updates",
+        "startTime": 0.30000001192092896,
+        "duration": 47.970001220703125,
+        "items": [
+          {
+            "text": "Vinnie greeted Sathindu and inquired about his week.",
+            "startTime": 0.30000001192092896
+          },
+          {
+            "text": "Sathindu mentioned having a busy week with several new product launches.",
+            "startTime": 9.4399995803833
+          },
+          {
+            "text": "Vinnie asked if Sathindu was working on anything particularly interesting, to which Sathindu replied that they had a demo of their newest product in BiotechX in Europe, and they have been busy developing it and figuring out the infrastructure.",
+            "startTime": 21.479999542236328
+          }
+        ]
+      },
+      {
+        "section": "Meeting Agenda & Goals",
+        "startTime": 48.27000045776367,
+        "duration": 111.83000183105469,
+        "items": [
+          {
+            "text": "Vinnie introduced his colleague, Ryan Clymer, a solutions engineer, who would walk Sathindu through the parsed output of the papers Sathindu had sent. The intention was to gather feedback on the parsing.",
+            "startTime": 48.27000045776367
+          },
+          {
+            "text": "The second half of the call would focus on how these outputs align with Sathindu's initiatives and general next steps. Vinnie then asked Sathindu if there was anything specific he wanted to discuss.",
+            "startTime": 48.27000045776367
+          },
+          {
+            "text": "Sathindu mentioned that he had tried out the PDFs in the workspace Vinnie shared, noting that the side-by-side output seemed good, but he needed to delve into the specifics.",
+            "startTime": 93.9800033569336
+          },
+          {
+            "text": "Vinnie stated that the call would also cover the evaluation process and suggested showcasing the outputs with the provided examples. Ryan then took over, sharing his screen to demonstrate Reducto Studio and asked Sathindu to explain why those three specific documents were chosen, particularly if they represented files held back during validation or presented specific complexities.",
+            "startTime": 119.33000183105469
+          }
+        ]
+      },
+      {
+        "section": "Document Complexity",
+        "startTime": 160.10000610351562,
+        "duration": 152.5,
+        "items": [
+          {
+            "text": "Sathindu explained that the complex part was accurately extracting equations and scientific documents, specifically requiring LaTeX-type equation representation for some equations, including inline and blocky equations. He mentioned that the provided samples contained large or spread-out equations that were challenging to parse.",
+            "startTime": 160.10000610351562
+          },
+          {
+            "text": "Vinnie clarified if these examples were representative of the documents with equations, charts, and figures that were preventing successful parsing and delivery to customers.",
+            "startTime": 220.22999572753906
+          },
+          {
+            "text": "Sathindu confirmed that these were just a couple of samples, and they had many more, but they involved AI licensing and other complexities.",
+            "startTime": 243.22000122070312
+          },
+          {
+            "text": "Ryan showcased Reducto's unified full-page model R, highlighting its high latency rate and quick return of results by running it live against the first document. He demonstrated the parsing of complex scientific or mathematical outputs, explaining that while the visual representation was shown, the output ingested downstream would conceptually tie to LaTeX format, allowing for immediate parsing in LaTeX without requiring setup or configuration.",
+            "startTime": 252.75999450683594
+          }
+        ]
+      },
+      {
+        "section": "API & Latency Queries",
+        "startTime": 312.6000061035156,
+        "duration": 201.70999145507812,
+        "items": [
+          {
+            "text": "Sathindu inquired about the configuration options available in the side panel when passing documents, asking if these functionalities could be accessed via API and about the latency for processing large batches of documents. He also reiterated his previous query to Vinnie regarding pricing, specifically for an initial volume of 2 million documents.",
+            "startTime": 312.6000061035156
+          },
+          {
+            "text": "Vinnie assured Sathindu that Reducto is capable of handling such volumes, noting that some customers process over 100 million documents. He offered to provide specific numbers and recommendations for batch processing and expected latency after the call.",
+            "startTime": 382.32000732421875
+          },
+          {
+            "text": "Vinnie then asked Sathindu about the typical length of their documents, noting that the provided test cases ranged from 1 to 16 pages, but anticipating a wider variance, potentially up to 1,000 pages.",
+            "startTime": 382.32000732421875
+          },
+          {
+            "text": "Sathindu clarified whether Vinnie's question about document length was for pricing or latency estimation, to which Vinnie confirmed it was purely for a rough latency estimate.",
+            "startTime": 428.42999267578125
+          },
+          {
+            "text": "Sathindu suggested an average document length of 10 pages for estimation purposes, acknowledging that some documents could be over 100 pages, with some even reaching 500-600 pages. Vinnie confirmed he would run the numbers and provide a rough estimate for average latency, reiterating that Reducto has experience with documents up to 2,000 pages and scalability would not be an issue.",
+            "startTime": 439.1300048828125
+          },
+          {
+            "text": "Sathindu confirmed that 10 pages would be a suitable average for the estimate and specified that their primary focus is on scientific documents such as research papers, books, and journals, rather than general PDF types.",
+            "startTime": 484.3599853515625
+          }
+        ]
+      },
+      {
+        "section": "Figure & Table Parsing",
+        "startTime": 514.3099975585938,
+        "duration": 225.97003173828125,
+        "items": [
+          {
+            "text": "Vinnie offered to share example workspaces and a walkthrough page with Sathindu, highlighting Reducto's ability to recreate complex concepts like charts and tables. He asked Sathindu if this capability was important or if their main concern was reliably parsing complex tables.",
+            "startTime": 514.3099975585938
+          },
+          {
+            "text": "Sathindu explained that their current focus is on parsing tables, equations, document structure, and content. For figures, they are primarily interested in extracting the image itself and a generic description, without further expectations at this time.",
+            "startTime": 563.72998046875
+          },
+          {
+            "text": "Vinnie sought clarification, asking if Sathindu desired more detail from the images beyond a generic description. Sathindu clarified that they need to capture the exact boundaries of figures, charts, or any similar elements, extract the image, save it (e.g., in S3), and have a basic description of what the image represents.",
+            "startTime": 592.77001953125
+          },
+          {
+            "text": "Vinnie inquired if bounding boxes were available today, to which Sathindu responded that the current focus is solely on the extraction and parsing of equations, without delving deeper into image extraction.",
+            "startTime": 623.9500122070312
+          },
+          {
+            "text": "Vinnie sought clarification on whether equations were the primary missing piece in the parsing puzzle, and Sathindu largely confirmed this.",
+            "startTime": 646.530029296875
+          },
+          {
+            "text": "Vinnie asked if Wiley's current in-house solution struggled to parse the example shown, and Sathindu confirmed that major issues arise when equations are within charts or when an entire page is filled with equations.",
+            "startTime": 666.52001953125
+          },
+          {
+            "text": "Vinnie suggested focusing the discussion on equations and charts. Sathindu then shifted the conversation to inquire about any benchmarking or hallucination evaluations performed on Reducto's new model, noting that VLM models tend to hallucinate by introducing content not present in the PDF document.",
+            "startTime": 698.2999877929688
+          }
+        ]
+      },
+      {
+        "section": "Model Evaluation",
+        "startTime": 740.280029296875,
+        "duration": 111.7099609375,
+        "items": [
+          {
+            "text": "Vinnie proposed running an evaluation to build Sathindu's confidence, explaining that while he could claim Reducto's solution is superior and does not hallucinate, a direct evaluation would be more convincing. He outlined three key aspects for this evaluation: defining accuracy and success criteria for parsing challenging equations, comparing results against ground truth, and observing the absence of hallucination, as the output would read like human-generated text.",
+            "startTime": 740.280029296875
+          },
+          {
+            "text": "Vinnie then asked about Wiley's past evaluation methods and metrics for other solutions.",
+            "startTime": 740.280029296875
+          },
+          {
+            "text": "Sathindu explained that Wiley uses automated evaluation methods with AI agents and possesses a set of ground truths created by human annotators, forming a proprietary dataset for internal evaluations.",
+            "startTime": 812
+          }
+        ]
+      },
+      {
+        "section": "Business Impact",
+        "startTime": 851.989990234375,
+        "duration": 280.0999755859375,
+        "items": [
+          {
+            "text": "Vinnie recalled from their previous call that issues with parsing scientific literature were causing a loss of credibility with some customers. He then asked how this problem relates to the spectral analysis API and what specific business initiatives at Wiley are driving the need to solve this problem.",
+            "startTime": 851.989990234375
+          },
+          {
+            "text": "Sathindu clarified that the issue of \"losing credibility\" meant Wiley does not present unvalidated or unsatisfactory parsing results to customers, nor do they input such data into their vector database. He further explained that the problem is not tied to a single product but is part of an internal framework.",
+            "startTime": 879.2100219726562
+          },
+          {
+            "text": "Wiley has various deals, including licensing AI-trainable content to AI providers and offering APIs to companies like Microsoft and pharmaceutical firms for vector searches, allowing them to access peer-reviewed content for their agents, particularly for medical journals and approaches.",
+            "startTime": 879.2100219726562
+          },
+          {
+            "text": "Vinnie inquired about the downstream impact if content cannot be parsed and delivered to the customer.",
+            "startTime": 976
+          },
+          {
+            "text": "Sathindu explained that the limitation is due to content parsing capabilities, which restricts the amount of content that can be made available to customers, despite having a broad collection of documents.",
+            "startTime": 993.5700073242188
+          },
+          {
+            "text": "Vinnie asked if this content limitation impacts revenue, specifically whether charging is per journal or per piece of literature.",
+            "startTime": 1011.5900268554688
+          },
+          {
+            "text": "Sathindu clarified that Wiley operates on a business-to-business subscription model where customers subscribe to domain-specific collections (e.g., life science, chemistry, engineering). He stated that the limitation does not directly affect subscriptions but is related to content availability.",
+            "startTime": 1025.1099853515625
+          },
+          {
+            "text": "Vinnie noted that content availability is very important to leadership, recalling Sathindu mentioning this in their previous call.",
+            "startTime": 1066.8499755859375
+          },
+          {
+            "text": "Sathindu confirmed that if content is AI-licensable, they are willing to integrate it into their vector databases and other content storage systems.",
+            "startTime": 1075.0699462890625
+          },
+          {
+            "text": "Vinnie summarized his understanding of the problem: a significant amount of content remains idle and is not being delivered to customers, particularly in the context of AI initiatives. He sought confirmation from Sathindu.",
+            "startTime": 1087.3699951171875
+          }
+        ]
+      },
+      {
+        "section": "Reducto Pipeline Overview",
+        "startTime": 1132.0899658203125,
+        "duration": 47.6500244140625,
+        "items": [
+          {
+            "text": "Sathindu requested a brief introduction to Reducto's pipeline options, specifically mentioning that he had not reviewed the documentation and asked for a quick overview, perhaps two minutes long.",
+            "startTime": 1132.0899658203125
+          },
+          {
+            "text": "Vinnie confirmed the request was to discuss Reducto's pipeline setup and offered to share his screen, which Sathindu agreed would be helpful.",
+            "startTime": 1150.030029296875
+          },
+          {
+            "text": "Vinnie reiterated that they would be discussing how Reducto's pipelines are set up, including the configuration part.",
+            "startTime": 1165.6600341796875
+          },
+          {
+            "text": "Vinnie explained that Reducto allows for a single API call to run through a pipeline with multiple steps. He noted that parsing is the bulk of Wiley's use case, suggesting a pipeline might only include the parser.",
+            "startTime": 1171.5799560546875
+          },
+          {
+            "text": "He also mentioned other Reducto capabilities, such as setting up schemas for extracting specific answers, summarizing sections, pulling out authors, or splitting PDF files containing multiple papers. He asked if any of these additional features were of interest before delving into parse configuration.",
+            "startTime": 1171.5799560546875
+          },
+          {
+            "text": "Sathindu stated that at this moment, they are only interested in the parsing part.",
+            "startTime": 1175.1400146484375
+          }
+        ]
+      },
+      {
+        "section": "Configuration & Features",
+        "startTime": 1179.739990234375,
+        "duration": 174.050048828125,
+        "items": [
+          {
+            "text": "Vinnie then began discussing the configuration, noting that Wiley could technically call Reducto's API with specific flags. He offered to send their developer documentation after the call.",
+            "startTime": 1179.739990234375
+          },
+          {
+            "text": "He highlighted that R1 is Reducto's latest unified proprietary model and should almost always be used. He also mentioned agentic capabilities that can be appended to R1, for instance, to improve the performance of figures extracted from documents or to add additional prompting for unique responses, clarifying that \"figure\" refers to actual images rather than formulas.",
+            "startTime": 1179.739990234375
+          },
+          {
+            "text": "Vinnie explained that the prompt could help categorize figures if the description was not to the user's preference. He also mentioned that Reducto provides tables, and if there are issues with table extraction, users could flag it or use the advanced chart agent.",
+            "startTime": 1298.989990234375
+          },
+          {
+            "text": "He clarified that the advanced chart agent, while more expensive due to its compute-intensive nature, allows for recreating data on figures and could be useful for parsing Wiley's documents at a granular level.",
+            "startTime": 1298.989990234375
+          }
+        ]
+      },
+      {
+        "section": "Feature Clarification",
+        "startTime": 1353.7900390625,
+        "duration": 115.14990234375,
+        "items": [
+          {
+            "text": "Sathindu sought clarification, asking if these features are disabled by default and can be enabled if a problem arises in a particular area.",
+            "startTime": 1353.7900390625
+          },
+          {
+            "text": "Vinnie confirmed Sathindu's understanding, stating that based on his testing of three files, he saw no immediate need to enable these features. He emphasized the flexibility to add additional prompting or customize the design, highlighting the importance of a structured evaluation with Ryan and other team members to create pipelines that ensure accurate output even for the most challenging documents.",
+            "startTime": 1375.6700439453125
+          },
+          {
+            "text": "He added that this approach is why Reducto typically offers a bespoke, white-glove experience rather than letting customers run loose.",
+            "startTime": 1375.6700439453125
+          },
+          {
+            "text": "Vinnie suggested that differentiated chunking might be relevant for Sathindu when converting results into embeddings, as Reducto offers several options depending on how customers ingest data. He then shifted the conversation to a previous call, recalling that the problem of idle content seemed urgent and asked Sathindu about the consequences if the problem remained unsolved by January 1st.",
+            "startTime": 1423.6400146484375
+          }
+        ]
+      },
+      {
+        "section": "Urgency of Problem",
+        "startTime": 1468.93994140625,
+        "duration": 75.4200439453125,
+        "items": [
+          {
+            "text": "Sathindu clarified that while not solving the problem by January 1st would not lead to a loss of business, it would impact their content coverage, which they are trying to improve.",
+            "startTime": 1468.93994140625
+          },
+          {
+            "text": "Vinnie acknowledged this, and Sathindu explained that they already have pipelines for extractions and parsing, but the current discussion is about content that those existing pipelines cannot process.",
+            "startTime": 1490.0400390625
+          },
+          {
+            "text": "Vinnie asked if solving this problem was a short-term priority for Sathindu.",
+            "startTime": 1510.27001953125
+          },
+          {
+            "text": "Sathindu confirmed it was, explaining that they are currently trying to figure out the cost, as they have their own infrastructure and run models on GPUs, incurring associated costs.",
+            "startTime": 1515.6099853515625
+          }
+        ]
+      },
+      {
+        "section": "GPU Capacity",
+        "startTime": 1544.3599853515625,
+        "duration": 67.56005859375,
+        "items": [
+          {
+            "text": "Vinnie, having heard this, asked if a limited GPU capacity was preventing them from parsing content.",
+            "startTime": 1544.3599853515625
+          },
+          {
+            "text": "Sathindu clarified that it was not preventing them, but rather he was considering factors like spot capacities and other infrastructure-related aspects.",
+            "startTime": 1554.52001953125
+          },
+          {
+            "text": "Vinnie acknowledged this, and Sathindu explained that he is trying to conduct a cost-benefit analysis, comparing their current spending, quality, and performance with Reducto's quality, accuracy, and associated costs.",
+            "startTime": 1570.3900146484375
+          }
+        ]
+      },
+      {
+        "section": "Budget & Cost Analysis",
+        "startTime": 1611.9200439453125,
+        "duration": 95.8099365234375,
+        "items": [
+          {
+            "text": "Vinnie inquired about the allocated budget and the amount Sathindu's team was willing to spend to solve the problem, assuming the output was 100% perfect and met all evaluation criteria. Sathindu responded that he was not prepared or allowed to discuss specific numbers yet and suggested they could discuss it after Vinnie provided an estimation.",
+            "startTime": 1611.9200439453125
+          },
+          {
+            "text": "Vinnie expressed concern about embarking on an evaluation without understanding the budget, especially since Sathindu had previously mentioned the problem was not urgent and might not be impacting other areas. Sathindu confirmed that he was trying to determine if pursuing this direction was worthwhile before involving a larger audience, acknowledging that while accuracy and performance are valued, the cost is a significant factor.",
+            "startTime": 1652.1600341796875
+          }
+        ]
+      },
+      {
+        "section": "Document Volume",
+        "startTime": 1707.72998046875,
+        "duration": 108.1400146484375,
+        "items": [
+          {
+            "text": "Vinnie recalled Sathindu mentioning a processing volume of approximately 1,000,000 documents per month, with 10 pages per document, equating to 10,000,000 pages per month or 120,000,000 pages per year. Sathindu clarified that the proposed numbers were for setting up a baseline, and in actual scenarios, they might process up to 50,000,000 documents per month, especially as they are expanding into health science and processing initial batches of historical documents from Wiley, some dating back 118 to 200 years.",
+            "startTime": 1707.72998046875
+          },
+          {
+            "text": "He noted that the first few months or the first year could involve many millions of documents, after which the volume might stabilize.",
+            "startTime": 1707.72998046875
+          },
+          {
+            "text": "Vinnie understood that Sathindu was looking for a baseline estimation, involving a large initial batch followed by a monthly average. Sathindu confirmed this, stating that he wanted an estimation for that baseline to calculate the spending required for similar processing, compare costs from both sides, and evaluate accuracy levels before making a decision.",
+            "startTime": 1787.8499755859375
+          }
+        ]
+      },
+      {
+        "section": "Cost Estimation & Evaluation",
+        "startTime": 1815.8699951171875,
+        "duration": 122.4000244140625,
+        "items": [
+          {
+            "text": "Vinnie agreed to provide the cost estimation and suggested running an evaluation in parallel. Sathindu agreed but emphasized that he first needed a vague cost estimation from Vinnie.",
+            "startTime": 1815.8699951171875
+          },
+          {
+            "text": "Meanwhile, Sathindu would evaluate the documents, potentially using the API for conversions and benchmarking against their internal standards to understand accuracy levels.",
+            "startTime": 1815.8699951171875
+          },
+          {
+            "text": "Sathindu also requested cost estimation, any open benchmarking, white papers, or information about the R1 model's behavior. Vinnie offered to create a benchmark and asked what Sathindu would want to see benchmarked against Doc intelligence or another solution.",
+            "startTime": 1827.27001953125
+          },
+          {
+            "text": "Sathindu specified that he was interested in the parsing part, including metrics like accuracy, hallucinations, and recall, and inquired if any comparisons had been done with open-source or publicly available benchmarking datasets like Passbench.",
+            "startTime": 1827.27001953125
+          }
+        ]
+      },
+      {
+        "section": "Benchmarking",
+        "startTime": 1938.27001953125,
+        "duration": 89.679931640625,
+        "items": [
+          {
+            "text": "Vinnie stated that Reducto can provide a benchmark, but clarified that when customers request a benchmark, it is usually against an existing solution or a specific requirement. He suggested that the best benchmark, if there is no specific comparison, would be against the client's own content, data, and documents to assess accuracy and output.",
+            "startTime": 1938.27001953125
+          },
+          {
+            "text": "He offered to provide a benchmark against ParseBench and showcase a side-by-side comparison.",
+            "startTime": 1938.27001953125
+          },
+          {
+            "text": "Sathindu shared a link in the chat, referring to an open benchmark he had come across. He clarified that it doesn't need to be the exact same benchmarking, but he was seeking some numbers to get an idea of the output, which he found to be pretty good.",
+            "startTime": 1990.9599609375
+          },
+          {
+            "text": "Vinnie asked if Sathindu was evaluating Reducto against ParseBench, to which Sathindu replied that for their internal documents, they have their own datasets, and he was merely pointing to open benchmarks he had encountered.",
+            "startTime": 2014.75
+          }
+        ]
+      },
+      {
+        "section": "Data Sharing",
+        "startTime": 2027.949951171875,
+        "duration": 75.18994140625,
+        "items": [
+          {
+            "text": "Vinnie confirmed that Reducto could accommodate this and offered to create pricing. He then asked if Sathindu could share the evaluation data so that Ryan could create pipelines.",
+            "startTime": 2027.949951171875
+          },
+          {
+            "text": "Sathindu explained that their evaluation and benchmarking datasets are internal and contain proprietary datasets without the necessary licensing, specifically mentioning Wiley. He expressed uncertainty about sharing these due to licensing restrictions.",
+            "startTime": 2043.1199951171875
+          },
+          {
+            "text": "Vinnie inquired if purchasing a Wiley license would grant access to these documents.",
+            "startTime": 2059.800048828125
+          },
+          {
+            "text": "Sathindu clarified that these are proprietary documents, some of which are behind a paywall, making it difficult to share them. He further explained that sharing such data would effectively be giving away free product.",
+            "startTime": 2063.360107421875
+          },
+          {
+            "text": "Vinnie asked if sharing would be possible with an NDA in place, to which Sathindu responded that he would need to check with legal or another relevant party.",
+            "startTime": 2100.080078125
+          }
+        ]
+      },
+      {
+        "section": "Data Retention",
+        "startTime": 2103.139892578125,
+        "duration": 24.920166015625,
+        "items": [
+          {
+            "text": "Sathindu then inquired about Reducto's data retention policy, and Vinnie confirmed it is zero data retention.",
+            "startTime": 2103.139892578125
+          },
+          {
+            "text": "Sathindu asked about the data retention policy on the API endpoint they had created, and Vinnie offered to follow up with their security documentation and discuss deployment options.",
+            "startTime": 2118.139892578125
+          }
+        ]
+      },
+      {
+        "section": "Next Steps & Async Work",
+        "startTime": 2128.06005859375,
+        "duration": 100.919921875,
+        "items": [
+          {
+            "text": "Vinnie asked Sathindu if he wanted to kick off the evaluation on Tuesday or Wednesday.",
+            "startTime": 2128.06005859375
+          },
+          {
+            "text": "Sathindu suggested that before scheduling another meeting, he would conduct some evaluations on his end, and Reducto could work asynchronously. He proposed that once they both had some conclusions, it would be better to schedule a meeting.",
+            "startTime": 2153.47998046875
+          },
+          {
+            "text": "Vinnie asked Sathindu to repeat his suggestion for clarification.",
+            "startTime": 2177.860107421875
+          },
+          {
+            "text": "Sathindu reiterated that for the next steps, regarding scheduling a meeting for the evaluation, he preferred to hold off and work asynchronously. He suggested that Reducto could provide an estimation, and he would work on the evaluation part.",
+            "startTime": 2180.89990234375
+          },
+          {
+            "text": "Once both tasks were completed, they could then set up a meeting.",
+            "startTime": 2180.89990234375
+          },
+          {
+            "text": "Vinnie confirmed his understanding that Sathindu did not want to proceed with an evaluation without understanding the pricing implications.",
+            "startTime": 2214.139892578125
+          },
+          {
+            "text": "Vinnie asked if the pricing would be for 2,000,000 or 1,000,000 documents, and Sathindu suggested 2,000,000.",
+            "startTime": 2223.1201171875
+          }
+        ]
+      },
+      {
+        "section": "Pricing Expectations",
+        "startTime": 2228.97998046875,
+        "duration": 46.550048828125,
+        "items": [
+          {
+            "text": "Vinnie then asked Sathindu what he considered an \"absolute no-brainer\" in terms of pricing.",
+            "startTime": 2228.97998046875
+          },
+          {
+            "text": "Sathindu stated that he was not authorized to discuss exact numbers but would speak with leadership about it. He mentioned that while they have an idea of what they should spend, they are currently processing significantly more documents than initially anticipated.",
+            "startTime": 2235.010009765625
+          },
+          {
+            "text": "Vinnie sought clarification on Sathindu's statement about spending \"way more than that.\"",
+            "startTime": 2268.25
+          },
+          {
+            "text": "Sathindu clarified that \"way more\" meant they are initially processing a lot more documents.",
+            "startTime": 2270.530029296875
+          }
+        ]
+      },
+      {
+        "section": "Current Cost Analysis",
+        "startTime": 2275.530029296875,
+        "duration": 128.919921875,
+        "items": [
+          {
+            "text": "Vinnie inquired about the current cost per page for parsing documents using Wiley's existing solution, to which Sathindu responded that it is less than a cent.",
+            "startTime": 2275.530029296875
+          },
+          {
+            "text": "Vinnie asked if a similar cost per page would be meaningful for Sathindu to consider proceeding with an evaluation, and Sathindu confirmed that it would.",
+            "startTime": 2291.159912109375
+          },
+          {
+            "text": "Vinnie requested the exact cost per page, mentioning a potential volume of 2,000,000 documents. Sathindu clarified that their internal calculation of less than a cent was per document, not per page, and acknowledged that external solutions might not match internal numbers but that there was still room for consideration.",
+            "startTime": 2307.0400390625
+          },
+          {
+            "text": "Vinnie rephrased the question, asking if a cost of less than a cent per page would be sufficient for Wiley's leadership to consider an external provider. Sathindu stated that if it were less than a cent per page, it would still be about 10 times what they are currently spending per document, and admitted he couldn't definitively say what numbers leadership would agree to without more information.",
+            "startTime": 2349.159912109375
+          }
+        ]
+      },
+      {
+        "section": "Pricing & Follow-up",
+        "startTime": 2404.449951171875,
+        "duration": 76.77001953125,
+        "items": [
+          {
+            "text": "Vinnie offered to provide some pricing, including a general price range for the pages, and suggested that if the numbers were in the ballpark, an evaluation could make sense the following week. He proposed sending the numbers by the end of the day or Monday morning, which Sathindu agreed was a fair timeline.",
+            "startTime": 2404.449951171875
+          },
+          {
+            "text": "Vinnie suggested reconnecting the following week to kick off the evaluation, but Sathindu preferred to receive the numbers first, conduct a comparison, and then schedule further discussions.",
+            "startTime": 2431.050048828125
+          },
+          {
+            "text": "Vinnie asked what Sathindu would be comparing the numbers against. Sathindu explained he needed to compare them against internal documents, benchmarking, and specific points they were looking for, as he hadn't had time to fully evaluate the parsing process.",
+            "startTime": 2455.919921875
+          }
+        ]
+      },
+      {
+        "section": "Next Steps & Wrap-up",
+        "startTime": 2481.219970703125,
+        "duration": 33.81005859375,
+        "items": [
+          {
+            "text": "Vinnie agreed to the proposed next steps. Ryan, also from Reducto, offered to provide rough latency estimates and send developer documentation to Sathindu via Vinnie's email.",
+            "startTime": 2481.219970703125
+          },
+          {
+            "text": "Ryan also encouraged Sathindu to send any ad hoc questions via email if he was testing in the studio. Sathindu thanked them for the information.",
+            "startTime": 2481.219970703125
+          },
+          {
+            "text": "Vinnie thanked Sathindu and wished him a good day, to which Sathindu reciprocated.",
+            "startTime": 2512.070068359375
+          }
+        ]
+      }
+    ]
+  },
+  "summary_caution": "Provider-generated summaries may contain errors. The full timestamped transcript is preserved separately below and is the primary call evidence."
+}

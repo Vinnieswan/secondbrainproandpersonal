@@ -1,15 +1,633 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "requested_at": "2026-10-28",
-  "updated_at": "2026-10-28T19:14:57.387579+00:00",
-  "status": "partial-backfill-pending-mcp-availability",
+  "updated_at": "2026-10-28T19:58:20.039779+00:00",
+  "status": "complete-accessible-verified-archive-with-gaps",
   "server_name": "gong_reducto_mcp",
   "server_url": "https://calls.reducto.ai/mcp",
   "source_mode": "read-only",
   "destination": "private-github",
-  "backfill_complete": false,
-  "new_transcripts_imported": 1,
+  "backfill_complete": true,
+  "new_transcripts_imported": 72,
   "connection_evidence": {
+    "active_chat_tools_available": true,
+    "successful_source_reads": true,
+    "verified_at": "2026-10-28T19:58:20.039779+00:00",
+    "tools_used": [
+      "list_calls",
+      "sql",
+      "get_call",
+      "get_transcript"
+    ]
+  },
+  "next_action": "Discover new or changed calls using provider synced_at, recheck new account mappings, retry unresolved identity gaps when evidence changes; stage full captures and run import_gong_captures.py then workspace_sync.py.",
+  "accounts": {
+    "benchmark-international": {
+      "path": "opportunities/benchmark-international",
+      "status": "no-verified-matches-in-accessible-archive",
+      "discovery_complete": true,
+      "matched_calls": 0,
+      "imported_call_ids": [],
+      "source_account_ids": []
+    },
+    "careabout": {
+      "path": "opportunities/careabout",
+      "status": "no-verified-matches-in-accessible-archive",
+      "discovery_complete": true,
+      "matched_calls": 0,
+      "imported_call_ids": [],
+      "source_account_ids": []
+    },
+    "crunchafi": {
+      "path": "opportunities/crunchafi",
+      "status": "no-verified-matches-in-accessible-archive",
+      "discovery_complete": true,
+      "matched_calls": 0,
+      "imported_call_ids": [],
+      "source_account_ids": []
+    },
+    "jane-street": {
+      "path": "opportunities/jane-street",
+      "status": "no-verified-matches-in-accessible-archive",
+      "discovery_complete": true,
+      "matched_calls": 0,
+      "imported_call_ids": [],
+      "source_account_ids": []
+    },
+    "nextera-energy": {
+      "path": "opportunities/nextera-energy",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 3,
+      "imported_call_ids": [
+        "3537185010269865276",
+        "7544601841404699853",
+        "7281315811690246428"
+      ],
+      "source_account_ids": [
+        "001fn00000ee6LQAAY"
+      ]
+    },
+    "questrade": {
+      "path": "opportunities/questrade",
+      "status": "no-verified-matches-in-accessible-archive",
+      "discovery_complete": true,
+      "matched_calls": 0,
+      "imported_call_ids": [],
+      "source_account_ids": []
+    },
+    "revantage": {
+      "path": "opportunities/revantage",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 2,
+      "imported_call_ids": [
+        "4170325094302780535",
+        "5814860624738927061"
+      ],
+      "source_account_ids": [
+        "001fn00000ee1ngAAA",
+        "001fn00000emAjGAAU"
+      ]
+    },
+    "h-r-block": {
+      "path": "opportunities/h-r-block",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 2,
+      "imported_call_ids": [
+        "1812761287263813682",
+        "3312688240686789926"
+      ],
+      "source_account_ids": [
+        "001fn00000ee0K1AAI"
+      ]
+    },
+    "conduent": {
+      "path": "opportunities/conduent",
+      "status": "no-verified-matches-in-accessible-archive",
+      "discovery_complete": true,
+      "matched_calls": 0,
+      "imported_call_ids": [],
+      "source_account_ids": []
+    },
+    "elevance-health": {
+      "path": "opportunities/elevance-health",
+      "status": "no-verified-matches-in-accessible-archive",
+      "discovery_complete": true,
+      "matched_calls": 0,
+      "imported_call_ids": [],
+      "source_account_ids": []
+    },
+    "marsh": {
+      "path": "opportunities/marsh",
+      "status": "no-verified-matches-in-accessible-archive",
+      "discovery_complete": true,
+      "matched_calls": 0,
+      "imported_call_ids": [],
+      "source_account_ids": []
+    },
+    "fm-global": {
+      "path": "opportunities/fm-global",
+      "status": "no-verified-matches-in-accessible-archive",
+      "discovery_complete": true,
+      "matched_calls": 0,
+      "imported_call_ids": [],
+      "source_account_ids": []
+    },
+    "dodge-construction": {
+      "path": "opportunities/dodge-construction",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 1,
+      "imported_call_ids": [
+        "7639354024900308988"
+      ],
+      "source_account_ids": []
+    },
+    "sensiba": {
+      "path": "opportunities/sensiba",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 1,
+      "imported_call_ids": [
+        "745889385915703744"
+      ],
+      "source_account_ids": [
+        "001fn00000ee7EYAAY"
+      ]
+    },
+    "wiley": {
+      "path": "opportunities/wiley",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 2,
+      "imported_call_ids": [
+        "7089395308571403946",
+        "1341812171404981232"
+      ],
+      "source_account_ids": [
+        "001fn00000ee2tHAAQ"
+      ]
+    },
+    "justworks": {
+      "path": "opportunities/justworks",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 1,
+      "imported_call_ids": [
+        "7287640347411777841"
+      ],
+      "source_account_ids": [
+        "001fn00000edyKGAAY"
+      ]
+    },
+    "intriq-ai": {
+      "path": "opportunities/intriq-ai",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 5,
+      "imported_call_ids": [
+        "5964497304178485234",
+        "2985868106619235494",
+        "4055203844550914436",
+        "925621729771653428",
+        "350402601853907983"
+      ],
+      "source_account_ids": [
+        "001fn00000edyK4AAI"
+      ]
+    },
+    "hackensack-meridian-health": {
+      "path": "opportunities/hackensack-meridian-health",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 2,
+      "imported_call_ids": [
+        "824481690409894375",
+        "3371443049402793811"
+      ],
+      "source_account_ids": [
+        "001fn00000ee0L6AAI"
+      ]
+    },
+    "wpp": {
+      "path": "opportunities/wpp",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 3,
+      "imported_call_ids": [
+        "4031456031821092924",
+        "824988540856904451",
+        "2682186531056615828"
+      ],
+      "source_account_ids": [
+        "001fn00000ee89JAAQ"
+      ]
+    },
+    "spincsci": {
+      "path": "opportunities/spincsci",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 1,
+      "imported_call_ids": [
+        "1692284775156623862"
+      ],
+      "source_account_ids": [
+        "001fn00000ee7LPAAY"
+      ]
+    },
+    "dhl": {
+      "path": "opportunities/dhl",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 3,
+      "imported_call_ids": [
+        "886163057532245826",
+        "1531977778111858892",
+        "7358347227238969902"
+      ],
+      "source_account_ids": [
+        "001fn00000ee4M9AAI"
+      ]
+    },
+    "amerihealth": {
+      "path": "opportunities/amerihealth",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 1,
+      "imported_call_ids": [
+        "2197235628312453269"
+      ],
+      "source_account_ids": [
+        "001fn00000edyoQAAQ"
+      ]
+    },
+    "ascent-funding": {
+      "path": "opportunities/ascent-funding",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 3,
+      "imported_call_ids": [
+        "5160569518111985614",
+        "6093558126733178923",
+        "2388602532505101023"
+      ],
+      "source_account_ids": [
+        "001fn00000edyx2AAA"
+      ]
+    },
+    "aecom": {
+      "path": "opportunities/aecom",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 1,
+      "imported_call_ids": [
+        "2336091244393162219"
+      ],
+      "source_account_ids": [
+        "001fn00000edyZ1AAI"
+      ]
+    },
+    "amtrust": {
+      "path": "opportunities/amtrust",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 1,
+      "imported_call_ids": [
+        "7483708757484328884"
+      ],
+      "source_account_ids": [
+        "001fn00000elqJTAAY"
+      ]
+    },
+    "servus-credit-union": {
+      "path": "opportunities/servus-credit-union",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 3,
+      "imported_call_ids": [
+        "3741759506428605608",
+        "9047781438166323676",
+        "639533194666058916"
+      ],
+      "source_account_ids": [
+        "001fn00000ee24aAAA"
+      ]
+    },
+    "arag": {
+      "path": "opportunities/arag",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 2,
+      "imported_call_ids": [
+        "3110270666868922670",
+        "2086339814176462871"
+      ],
+      "source_account_ids": [
+        "001fn00000edyaRAAQ"
+      ]
+    },
+    "instead": {
+      "path": "opportunities/instead",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 5,
+      "imported_call_ids": [
+        "1222352567107009603",
+        "7781724222939418163",
+        "1596558912191299080",
+        "5871164267554096488",
+        "4215862547850288674"
+      ],
+      "source_account_ids": [
+        "001fn00000edyJzAAI"
+      ]
+    },
+    "eq-collaborative": {
+      "path": "opportunities/eq-collaborative",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 2,
+      "imported_call_ids": [
+        "4890682029391940312",
+        "3189501747449849283"
+      ],
+      "source_account_ids": [
+        "001fn00000edzzpAAA"
+      ]
+    },
+    "levy-law-firms": {
+      "path": "opportunities/levy-law-firms",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 5,
+      "imported_call_ids": [
+        "9034724588872959070",
+        "1269042019261343995",
+        "5280555043388121478",
+        "5962385967585353383",
+        "8784412688900559524"
+      ],
+      "source_account_ids": [
+        "001fn00000edyKwAAI"
+      ]
+    },
+    "hexaware": {
+      "path": "opportunities/hexaware",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 7,
+      "imported_call_ids": [
+        "754443148833359841",
+        "3830337385808490028",
+        "8124274783266109340",
+        "7400158184426570159",
+        "1907468757127393801",
+        "2611327295691537677",
+        "5997408119468247981"
+      ],
+      "source_account_ids": [
+        "001fn00000ee5AGAAY"
+      ]
+    },
+    "tpg": {
+      "path": "opportunities/tpg",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 1,
+      "imported_call_ids": [
+        "2899789971690689287"
+      ],
+      "source_account_ids": [
+        "001fn00000ee2LMAAY"
+      ]
+    },
+    "zeomega": {
+      "path": "opportunities/zeomega",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 4,
+      "imported_call_ids": [
+        "7404775354762942614",
+        "8891897629894838475",
+        "73250228623892217",
+        "8013889931986531161"
+      ],
+      "source_account_ids": [
+        "001fn00000ee8IeAAI"
+      ]
+    },
+    "finstra": {
+      "path": "opportunities/finstra",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 1,
+      "imported_call_ids": [
+        "4802230158398717974"
+      ],
+      "source_account_ids": [
+        "001fn00000ee06FAAQ"
+      ]
+    },
+    "commenda": {
+      "path": "opportunities/commenda",
+      "status": "no-verified-matches-in-accessible-archive",
+      "discovery_complete": true,
+      "matched_calls": 0,
+      "imported_call_ids": [],
+      "source_account_ids": []
+    },
+    "baylor-university": {
+      "path": "opportunities/baylor-university",
+      "status": "no-verified-matches-in-accessible-archive",
+      "discovery_complete": true,
+      "matched_calls": 0,
+      "imported_call_ids": [],
+      "source_account_ids": []
+    },
+    "cast-and-crew": {
+      "path": "opportunities/cast-and-crew",
+      "status": "no-verified-matches-in-accessible-archive",
+      "discovery_complete": true,
+      "matched_calls": 0,
+      "imported_call_ids": [],
+      "source_account_ids": []
+    },
+    "cerberus-capital-management": {
+      "path": "opportunities/cerberus-capital-management",
+      "status": "no-verified-matches-in-accessible-archive",
+      "discovery_complete": true,
+      "matched_calls": 0,
+      "imported_call_ids": [],
+      "source_account_ids": []
+    },
+    "conservice": {
+      "path": "opportunities/conservice",
+      "status": "no-verified-matches-in-accessible-archive",
+      "discovery_complete": true,
+      "matched_calls": 0,
+      "imported_call_ids": [],
+      "source_account_ids": []
+    },
+    "d-e-shaw": {
+      "path": "opportunities/d-e-shaw",
+      "status": "no-verified-matches-in-accessible-archive",
+      "discovery_complete": true,
+      "matched_calls": 0,
+      "imported_call_ids": [],
+      "source_account_ids": []
+    },
+    "equifax": {
+      "path": "opportunities/equifax",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 3,
+      "imported_call_ids": [
+        "7405371036281738919",
+        "1410367334421171741",
+        "8558199411246816191"
+      ],
+      "source_account_ids": [
+        "001fn00000edzzlAAA"
+      ]
+    },
+    "guggenheim-partners": {
+      "path": "opportunities/guggenheim-partners",
+      "status": "no-verified-matches-in-accessible-archive",
+      "discovery_complete": true,
+      "matched_calls": 0,
+      "imported_call_ids": [],
+      "source_account_ids": []
+    },
+    "jeppesen-foreflight": {
+      "path": "opportunities/jeppesen-foreflight",
+      "status": "no-verified-matches-in-accessible-archive",
+      "discovery_complete": true,
+      "matched_calls": 0,
+      "imported_call_ids": [],
+      "source_account_ids": []
+    },
+    "kroll": {
+      "path": "opportunities/kroll",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 1,
+      "imported_call_ids": [
+        "6873849631352340561"
+      ],
+      "source_account_ids": [
+        "001fn00000ee5iIAAQ"
+      ]
+    },
+    "majesco": {
+      "path": "opportunities/majesco",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 1,
+      "imported_call_ids": [
+        "7946190173847449620"
+      ],
+      "source_account_ids": [
+        "001fn00000ee12KAAQ"
+      ]
+    },
+    "morningstar": {
+      "path": "opportunities/morningstar",
+      "status": "no-verified-matches-in-accessible-archive",
+      "discovery_complete": true,
+      "matched_calls": 0,
+      "imported_call_ids": [],
+      "source_account_ids": []
+    },
+    "oetker-group": {
+      "path": "opportunities/oetker-group",
+      "status": "no-verified-matches-in-accessible-archive",
+      "discovery_complete": true,
+      "matched_calls": 0,
+      "imported_call_ids": [],
+      "source_account_ids": []
+    },
+    "otto-group": {
+      "path": "opportunities/otto-group",
+      "status": "no-verified-matches-in-accessible-archive",
+      "discovery_complete": true,
+      "matched_calls": 0,
+      "imported_call_ids": [],
+      "source_account_ids": []
+    },
+    "rakuten-and-chime": {
+      "path": "opportunities/rakuten-and-chime",
+      "status": "no-verified-matches-in-accessible-archive",
+      "discovery_complete": true,
+      "matched_calls": 0,
+      "imported_call_ids": [],
+      "source_account_ids": []
+    },
+    "snapsheet": {
+      "path": "opportunities/snapsheet",
+      "status": "no-verified-matches-in-accessible-archive",
+      "discovery_complete": true,
+      "matched_calls": 0,
+      "imported_call_ids": [],
+      "source_account_ids": []
+    },
+    "stewart-title": {
+      "path": "opportunities/stewart-title",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 1,
+      "imported_call_ids": [
+        "6320842884750901249"
+      ],
+      "source_account_ids": [
+        "001fn00000ee2GJAAY"
+      ]
+    },
+    "sycomp": {
+      "path": "opportunities/sycomp",
+      "status": "no-verified-matches-in-accessible-archive",
+      "discovery_complete": true,
+      "matched_calls": 0,
+      "imported_call_ids": [],
+      "source_account_ids": []
+    },
+    "tn-kidney": {
+      "path": "opportunities/tn-kidney",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 1,
+      "imported_call_ids": [
+        "790529837341942605"
+      ],
+      "source_account_ids": [
+        "001fn00000ee1GSAAY"
+      ]
+    },
+    "truemedlis": {
+      "path": "opportunities/truemedlis",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 3,
+      "imported_call_ids": [
+        "2355912259611475257",
+        "9104727988998566600",
+        "4051324873012341920"
+      ],
+      "source_account_ids": [
+        "001fn00000edyTMAAY"
+      ]
+    },
+    "healthfirst-nyc": {
+      "path": "opportunities/healthfirst-nyc",
+      "status": "no-verified-matches-in-accessible-archive",
+      "discovery_complete": true,
+      "matched_calls": 0,
+      "imported_call_ids": [],
+      "source_account_ids": []
+    }
+  },
+  "previous_connection_evidence": {
     "configured_enabled": true,
     "cli_auth_label": "OAuth",
     "active_chat_tools_available": false,
@@ -28,351 +646,78 @@
       "source": "Codex read_thread shows successful calls; saved transcript verified locally. These tools remain absent from this sync chat."
     }
   },
-  "next_action": "Load the configured MCP in the app using Restart; Authenticate if requested. Then discover tool schemas and begin full historical pagination.",
-  "accounts": {
-    "benchmark-international": {
-      "path": "opportunities/benchmark-international",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
+  "backfill_scope": "Verified matches in the custom archive snapshot only; inaccessible/unidentified records remain explicit gaps.",
+  "total_transcripts_preserved": 72,
+  "initial_backfill_new_calls": 71,
+  "discovery": {
+    "snapshot_at": "2026-10-28T19:58:20.039779+00:00",
+    "archive_call_count": 1647,
+    "archive_linked_account_count": 751,
+    "archive_first_call": "2025-03-06T09:30:02-08:00",
+    "archive_latest_call": "2026-10-28T11:31:56-07:00",
+    "account_page_sizes": [
+      500,
+      251
+    ],
+    "call_page_sizes": [
+      500,
+      500,
+      500,
+      147
+    ],
+    "pagination_exhausted": true,
+    "project_count": 55,
+    "projects_with_verified_calls": 31,
+    "projects_without_verified_calls": [
+      "benchmark-international",
+      "careabout",
+      "crunchafi",
+      "jane-street",
+      "questrade",
+      "conduent",
+      "elevance-health",
+      "marsh",
+      "fm-global",
+      "commenda",
+      "baylor-university",
+      "cast-and-crew",
+      "cerberus-capital-management",
+      "conservice",
+      "d-e-shaw",
+      "guggenheim-partners",
+      "jeppesen-foreflight",
+      "morningstar",
+      "oetker-group",
+      "otto-group",
+      "rakuten-and-chime",
+      "snapsheet",
+      "sycomp",
+      "healthfirst-nyc"
+    ],
+    "unlinked_metadata_rows_reviewed": 42
+  },
+  "unassigned_records": [
+    {
+      "call_id": "1197230388313043083",
+      "title": "Zoom-Meeting-2026-10-20-1332-Morris-Milton",
+      "status": "unassigned-insufficient-account-evidence"
     },
-    "careabout": {
-      "path": "opportunities/careabout",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
+    {
+      "call_id": "6507102561495156991",
+      "title": "GMT20261027-171741 Recording 1946x1080",
+      "status": "unassigned-insufficient-account-evidence"
     },
-    "crunchafi": {
-      "path": "opportunities/crunchafi",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "jane-street": {
-      "path": "opportunities/jane-street",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "nextera-energy": {
-      "path": "opportunities/nextera-energy",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "questrade": {
-      "path": "opportunities/questrade",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "revantage": {
-      "path": "opportunities/revantage",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "h-r-block": {
-      "path": "opportunities/h-r-block",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "conduent": {
-      "path": "opportunities/conduent",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "elevance-health": {
-      "path": "opportunities/elevance-health",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "marsh": {
-      "path": "opportunities/marsh",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "fm-global": {
-      "path": "opportunities/fm-global",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "dodge-construction": {
-      "path": "opportunities/dodge-construction",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "sensiba": {
-      "path": "opportunities/sensiba",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "wiley": {
-      "path": "opportunities/wiley",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "justworks": {
-      "path": "opportunities/justworks",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "intriq-ai": {
-      "path": "opportunities/intriq-ai",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "hackensack-meridian-health": {
-      "path": "opportunities/hackensack-meridian-health",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "wpp": {
-      "path": "opportunities/wpp",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "spincsci": {
-      "path": "opportunities/spincsci",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "dhl": {
-      "path": "opportunities/dhl",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "amerihealth": {
-      "path": "opportunities/amerihealth",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "ascent-funding": {
-      "path": "opportunities/ascent-funding",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "aecom": {
-      "path": "opportunities/aecom",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "amtrust": {
-      "path": "opportunities/amtrust",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "servus-credit-union": {
-      "path": "opportunities/servus-credit-union",
-      "status": "one-export-preserved-discovery-pending",
-      "discovery_complete": false,
-      "imported_call_ids": [
-        "3741759506428605608"
-      ],
-      "coverage": {
-        "type": "complete-available-local-export",
-        "source_chat_reports_full_gong_transcript": true,
-        "local_export_preserved_in_full": true,
-        "independently_refetched_from_provider_in_this_chat": false,
-        "first_utterance": "00:00",
-        "last_utterance": "52:09",
-        "recorded_duration_seconds": 3134,
-        "utterance_count": 194,
-        "redaction_count": 0,
-        "limitation": "Imported the complete saved export from a successful custom Gong MCP call in the source chat. This sync chat has no access to the custom server tools and has not independently re-fetched or compared the provider response. This single call does not establish account-wide historical coverage."
-      }
-    },
-    "arag": {
-      "path": "opportunities/arag",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "instead": {
-      "path": "opportunities/instead",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "eq-collaborative": {
-      "path": "opportunities/eq-collaborative",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "levy-law-firms": {
-      "path": "opportunities/levy-law-firms",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "hexaware": {
-      "path": "opportunities/hexaware",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "tpg": {
-      "path": "opportunities/tpg",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "zeomega": {
-      "path": "opportunities/zeomega",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "finstra": {
-      "path": "opportunities/finstra",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "commenda": {
-      "path": "opportunities/commenda",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "baylor-university": {
-      "path": "opportunities/baylor-university",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "cast-and-crew": {
-      "path": "opportunities/cast-and-crew",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "cerberus-capital-management": {
-      "path": "opportunities/cerberus-capital-management",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "conservice": {
-      "path": "opportunities/conservice",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "d-e-shaw": {
-      "path": "opportunities/d-e-shaw",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "equifax": {
-      "path": "opportunities/equifax",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "guggenheim-partners": {
-      "path": "opportunities/guggenheim-partners",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "jeppesen-foreflight": {
-      "path": "opportunities/jeppesen-foreflight",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "kroll": {
-      "path": "opportunities/kroll",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "majesco": {
-      "path": "opportunities/majesco",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "morningstar": {
-      "path": "opportunities/morningstar",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "oetker-group": {
-      "path": "opportunities/oetker-group",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "otto-group": {
-      "path": "opportunities/otto-group",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "rakuten-and-chime": {
-      "path": "opportunities/rakuten-and-chime",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "snapsheet": {
-      "path": "opportunities/snapsheet",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "stewart-title": {
-      "path": "opportunities/stewart-title",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "sycomp": {
-      "path": "opportunities/sycomp",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "tn-kidney": {
-      "path": "opportunities/tn-kidney",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "truemedlis": {
-      "path": "opportunities/truemedlis",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
-    },
-    "healthfirst-nyc": {
-      "path": "opportunities/healthfirst-nyc",
-      "status": "pending-source-access",
-      "discovery_complete": false,
-      "imported_call_ids": []
+    {
+      "call_id": "7860822625054396586",
+      "title": "Coffe with David",
+      "status": "unassigned-insufficient-account-evidence"
     }
-  }
+  ],
+  "limitations": [
+    "This custom archive is not proof of complete Gong-company history.",
+    "24 project folders have no verified matching calls in this snapshot; preserve their existing non-Gong evidence.",
+    "Unnamed unlinked uploads with insufficient identity remain unassigned.",
+    "Dodge call 7639354024900308988 is a partial recording; event title and upload date differ.",
+    "Provider summaries may misidentify speakers or companies; full source text is authoritative."
+  ]
 }

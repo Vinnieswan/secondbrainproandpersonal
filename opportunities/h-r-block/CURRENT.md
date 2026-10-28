@@ -22,3 +22,15 @@ This index was assembled on 2026-10-28. It locates preserved work; it does not a
 ## Next update
 
 Read the latest dated account materials and evidence, reconcile changes, then maintain the current status, decisions, open questions and next steps here. Preserve supporting emails and full available meeting transcripts separately.
+
+<!-- gong-archive:begin -->
+## October 28, 2026 — Gong archive evidence added
+
+Preserved 2 verified matching call transcripts, dated 2026-06-25 through 2026-07-30. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Latest source: [H&R Block<>Reducto Reconnect on Workflows](transcripts/meetings/gong/1812761287263813682.md), provider date 2026-07-30T12:00:34-07:00.
+
+Gong-generated historical summary: Abhi, Adit and Vinnie from Reducto, along with Bob from H&R Block, discussed Reducto's proposed workflow for automating tax return preparation, aiming for an 85-90% complete draft from messy documents. Bob expressed interest in customizing workflows via APIs and integrating the data into H&R Block's existing systems, emphasizing the need for security reviews and a joint call with his director, Mike Brown, to discuss efficiency and cost. The next steps involve Reducto providing security information and scheduling a follow-up call with Mike Brown to define a successful outcome and business case.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+<!-- gong-archive:end -->

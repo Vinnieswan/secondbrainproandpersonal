@@ -9,3 +9,15 @@ This index was assembled on 2026-10-28. It locates preserved work; it does not a
 ## Next update
 
 Read the latest dated account materials and evidence, reconcile changes, then maintain the current status, decisions, open questions and next steps here. Preserve supporting emails and full available meeting transcripts separately.
+
+<!-- gong-archive:begin -->
+## October 28, 2026 — Gong archive evidence added
+
+Preserved 3 verified matching call transcripts, dated 2026-08-10 through 2026-08-18. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Latest source: [Reducto<> TrueMedlis Reconnect on Pricing and Next Steps](transcripts/meetings/gong/2355912259611475257.md), provider date 2026-08-18T12:31:48-07:00.
+
+Gong-generated historical summary: Vinnie from Reducto, along with Bahir from Truemedlis, discussed pricing for Reducto's document parsing and extraction services, with Bahir expressing his team's reluctance to commit to the $25,000 annual platform fee due to their current experimental phase and the availability of a cheaper, no-upfront-cost alternative. Vinnie explored a startup program to offer concessions on the platform fee, and Bahir enthusiastically indicated that a complete removal of the platform fee, or a significantly reduced per-page cost, would secure their commitment, leading Vinnie to promise a follow-up on potential concessions.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+<!-- gong-archive:end -->
