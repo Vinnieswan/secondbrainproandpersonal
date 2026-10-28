@@ -1,0 +1,53 @@
+{
+  "as_of": "2026-10-26",
+  "timezone": "America/New_York",
+  "account": "FM",
+  "purpose": "Reassess Atlas hypothesis after first-principles business-model discussion and verify equipment-drawing review.",
+  "recommendation": {
+    "status": "Research recommendation; no qualified demand or customer validation.",
+    "lead": "Engineering plan-review submission completeness and revision consistency",
+    "one_liner": "FM could use Atlas to check that engineering submissions contain the required documents and consistent revision information, so engineers can begin risk assessments with less preparation and back-and-forth.",
+    "secondary": "Claims evidence reconciliation remains plausible if a process owner identifies an unmet recurring problem.",
+    "economic_reasoning": "Helping customers prevent disruption is part of the service FM sells. Better information reaching engineers earlier could support timely loss-prevention advice, with potential customer and insurance-economics benefits. Document preparation is not yet established as the bottleneck; loss reduction, premium growth and ROI must not be promised.",
+    "change_from_prior": "Promote engineering packet readiness above original claims-first hypothesis in research POV; refine the already-discussed engineering direction. This is a prioritization change, not higher confidence in purchase intent."
+  },
+  "verified_facts": [
+    {
+      "fact": "FM requests plans for new production or utility equipment, fire pumps and other construction/modification projects. Its project-services page says existing installations not planned for change do not need review under that process.",
+      "source": "https://www.fm.com/solutions/services-we-provide/project-services",
+      "date": "Undated; checked 2026-10-26"
+    },
+    {
+      "fact": "Plan-review checklist explicitly requests electrical single-line diagrams, fuel-train piping diagrams, shop drawings for pumps and boilers, and sprinkler detail drawings; supporting documents include cut sheets, pump curves, calculations and selected control diagrams.",
+      "source": "https://www.fm.com/solutions/services-we-provide/project-services/plan-review-checklist",
+      "date": "Undated; checked 2026-10-26"
+    },
+    {
+      "fact": "FM describes existing claims automation and fast-track document upload with human checks.",
+      "source": "https://www.fm.com/insights/podcast-ai-automation-claims",
+      "date": "2026-04-19"
+    },
+    {
+      "fact": "FM has an Azure-based engineering standards search solution built with Microsoft and Spyglass MTG. This establishes internal AI capability, not coverage of customer submission readiness.",
+      "source": "https://www.microsoft.com/en/customers/story/26503-fm-azure",
+      "date": "2026-05-28"
+    }
+  ],
+  "proposed_atlas_test": {
+    "inputs": "A real project submission and its revisions, including drawings, equipment specifications, supporting calculations and clarification history; intake through an FM-controlled supported handoff.",
+    "processing": "Classify and index documents, extract readable identifiers and revision metadata with citations, apply FM-defined required-item rules, flag missing evidence and inconsistent structured fields.",
+    "human_review": "Engineer/coordinator verifies exceptions and corrections. Engineer retains interpretation, calculations, risk assessment and design judgment.",
+    "outputs": "Cited completeness and discrepancy report with links to supporting pages; reviewed handoff through an agreed supported export.",
+    "boundaries": [
+      "No evidence Atlas can reliably interpret equipment geometry, connectivity, control logic or engineering adequacy.",
+      "Presence of a diagram does not establish that it is correct, sufficient or current; authoritative revision status may require external records.",
+      "Do not promise CAD/BIM handling or automated design approval.",
+      "Public submission evidence does not establish volume, preparation burden, budget or buying timeline.",
+      "API parsing ability and customer results do not establish Atlas end-to-end capabilities or FM deployment permission."
+    ],
+    "validation": "Walk through one recently delayed review with a Plan Review owner, then test representative submissions if preparation is material. Compare total preparation plus correction effort, missed required items, false flags, clarification rounds and time until ready for engineering review.",
+    "rejection_conditions": "Deprioritize if delays mainly involve calculations, site inspections, customer decisions, contractors producing missing information, or an adequate incumbent solution; reconsider Atlas versus API if FM requires embedding in its existing application."
+  },
+  "workspace_scope": "Research update only; live Google Sheet ranking unchanged. Read current live sheet before any future edits.",
+  "product_reference": "accounts/atlas-proof.md"
+}
