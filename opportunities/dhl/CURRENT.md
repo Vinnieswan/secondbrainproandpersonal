@@ -39,3 +39,7 @@ Thanks for this. Questions:
 ## Next update
 
 Read the latest dated account materials and evidence, reconcile changes, then maintain the current status, decisions, open questions and next steps here. Preserve supporting emails and full available meeting transcripts separately.
+
+## October 28, 2026 — follow-up format preference
+
+Vinnie requested a shorter next-steps checklist instead of the prose email. [Preferred checklist draft](outputs/2026-10-28-filipe-next-steps-checklist.md) retains owners, output requirements, splitting/schema validation, WMS fit, acceptance criteria, pricing and legal status. It omits the earlier-email-forwarding sentence. This is an unsent draft; no mailbox, CRM, calendar or deal-status change was made. The prior prose draft remains historical.
