@@ -1,0 +1,93 @@
+# Marsh stakeholder map
+
+Updated 26 October 2026 with user-supplied contact enrichment; independently researched role and relationship evidence remains a 22 October snapshot. Internal account planning. **Roles do not establish a relationship, buying authority or ownership of an Atlas use case.** The enrichment below is attributed to the supplied CSV and was not independently rechecked. Priority and potential deal roles are our inferences. No outreach has been sent.
+
+## First route to pursue
+
+Coordinate Reducto account ownership, then seek the **Marsh Risk Claims Solutions / Forensic Accounting and Claims Services (FACS) owner of a recurring claim-cost-to-evidence reconciliation task**, together with a frontline reviewer and a Business and Client Services (BCS) platform representative. The exact practice, geography and day-to-day owner are still unknown.
+
+The 26 October user-supplied enrichment identifies **Edward (Ed) McKenna (US), Adrian Sargent (UK), and Stephen Lucas (Pacific)** as potential FACS operational routes; Kerri Owens is a potential practitioner route and Stephen McKay a UK leadership route. Confirm the appropriate region and actual ownership of the recurring task with the selected team. Chetna Gulati-Kapoor remains a relevant routing contact, not a verified FACS workflow owner. Ask who handles matching a prepared claim cost schedule to invoices, purchase orders and timesheets, and which current tools already support that task. A substantive business sponsor must emerge from discovery; titles and an introduction alone do not qualify a buying case.
+
+## User-supplied enrichment — 26 October 2026
+
+Source: [archived marsh_contacts_enriched.csv](research/imports/2026-10-26_marsh_contacts_enriched.csv), supplied by the user and imported into the Marsh sheet. The file's “verified” labels reflect its enrichment process; we did not independently reopen its sources, validate employment, or test email deliverability during import. The following is the latest **supplied** role information, not a newly verified primary-source roster.
+
+| Person | CSV-reported role | LinkedIn supplied | Material status or qualification |
+|---|---|---|---|
+| Chetna Gulati-Kapoor | Global Chief Claims Officer, Marsh Risk (since Sept 1 2026) | [Profile](https://www.linkedin.com/in/chetna-gulati-kapoor-a3b7929) | CSV reports promotion effective 1 September 2026; older advocacy title below is historical. |
+| Sian French | Managing Director, Global Head of Coverage, Global Placement | [Profile](https://www.linkedin.com/in/si%c3%a2n-french-8270ba85) | CSV reports role confirmed; buying authority and workflow ownership remain unconfirmed. |
+| Adrian Sargent | Managing Director - UK Claims Preparation Leader (FACS UK) | [Profile](https://www.linkedin.com/in/adrian-sargent-45b32076) | CSV reports move to UK FACS in March 2026; supersedes the prior multinational-only targeting assumption pending verification. |
+| Puneet Satyawadi | Global Chief Operating Officer, Marsh Risk | [Profile](https://www.linkedin.com/in/puneetsatyawadi) | CSV reports role confirmed; buying authority and workflow ownership remain unconfirmed. |
+| Paul Beswick | SVP, Chief Information and Operations Officer | [Profile](https://www.linkedin.com/in/paul-beswick) | CSV reports role confirmed; buying authority and workflow ownership remain unconfirmed. |
+| Michael Rouse | Managing Director, Co-Global Placement Leader, US & Canada | [Profile](https://www.linkedin.com/in/michael-rouse-a90b9794) | CSV reports placement role since November 2024; older US Property title below should not be used as current. |
+| Jeff Borre | US Property Leader, Marsh Advisory | [Profile](https://www.linkedin.com/in/jeffreymborre) | CSV explicitly labels the email as an unverified pattern; do not treat it as verified contact data. |
+| Nick Studer | President & CEO, Marsh Risk; Vice Chair, Marsh | [Profile](https://www.linkedin.com/in/nickstuder) | CSV reports role confirmed; buying authority and workflow ownership remain unconfirmed. |
+| Peter Barton | Chief Data Officer, Pacific (LinkedIn headline: Regional Data Leader - Pacific) | [Profile](https://www.linkedin.com/in/peter-barton-49bbb63) | CSV identifies the Pacific data leader, distinguishing a different Peter Barton at Marsh Chile; identity/role not independently rechecked here. |
+| David Hirschfeld | Chief Data Transformation Officer (per Apollo/ZoomInfo) | [Profile](https://www.linkedin.com/in/davidhirschfeld) | CSV reports retirement from full-time work around September 2026; provider title may be stale. Current availability and email remain uncertain. |
+| Giulio Carassai | Senior Consultant | [Profile](https://www.linkedin.com/in/gvcarassai) | CSV reports promotion to Senior Consultant; Oliver Wyman introduction route, not a Marsh Risk workflow owner. |
+| Edward (Ed) McKenna | Managing Director, US Leader - Forensic Accounting & Claims Services (FACS) | [Profile](https://www.linkedin.com/in/edward-b-mckenna-cpa-cff-39709a13) | Potential US operational route; exact task ownership, buyer role and budget unconfirmed. |
+| Kerri Owens | SVP, Marsh Forensic Accounting & Claims Services | [Profile](https://www.linkedin.com/in/kerri-owens-16a3466) | Potential FACS practitioner route; task ownership and relationship unconfirmed. |
+| Stephen McKay | UK Leader, Risk Consulting (UK FACS sits under him) | [Profile](https://www.linkedin.com/in/stephen-g-mckay) | Potential UK leadership route; task ownership and relationship unconfirmed. |
+| Stephen Lucas | Head of Forensic Accounting & Claims Services, Pacific | [Profile](https://www.linkedin.com/in/stephen-lucas-b27a0a56) | Potential Pacific operational route; exact task ownership, buyer role and budget unconfirmed. |
+
+No imported contact is a confirmed champion, Atlas owner or economic buyer. The supplied enrichment improves possible routes into the account; it does not establish a customer project or change the evidence for unmet workflow pain.
+
+## Seller coordination and relationship evidence — historical 22 October snapshot
+
+| Person or record | Verified evidence | Required next step |
+|---|---|---|
+| Vinnie Vaswani | Owner of [Marsh McLennan / marshmclennan.com](https://app.attio.com/reducto/custom/accounts/record/d4f786cb-4784-554b-a1a8-162b8a588482). [22 September 2026 Slack ownership change](https://reductoai.slack.com/archives/C0ASP0E4REX/p1790109172688969) records Sam Kenney → Vinnie. His October ABM plan uses this record. | Confirm whether Vinnie leads Atlas across the parent and Marsh Risk, or one defined business scope. |
+| Justin Francesconi | Owner of [Marsh McLennan / marsh.com](https://app.attio.com/reducto/custom/accounts/record/85fa061f-3d2b-5211-9003-142ef2696467). [6 October 2026 Slack ownership change](https://reductoai.slack.com/archives/C0ASP0E4REX/p1791344108933769) records Sam Kenney → Justin. | Resolve the two-record allocation with Vinnie before outreach. It may be intentional coverage or duplication; do not merge automatically. |
+| Sam Kenney | Historical sender to Peter Barton and David Hirschfeld on 20 February 2026; accessible messages are API-oriented outbound pitches, with no reply returned. Sam also met Oliver Wyman's Giulio Carassai. [Internal evidence and message provenance](/workspace/reducto-sales-project/accounts/marsh/research/internal_account_history.md) | Ask about offline responses, attendance, evaluation activity and appropriate introductions. Do not treat event invitations as warm relationships. |
+| Giulio Carassai, Oliver Wyman | Two-way adjacent-business relationship: meeting on 24 February 2026, reply on 25 February saying he would involve developers, subsequent Sam follow-up in March. CRM title Consultant is unverified as current. [Oliver Wyman account](https://app.attio.com/reducto/custom/accounts/record/1a6f51ee-a905-4286-a96d-22689f7e6006) | Sam and current OW account owner Troy Wheeler should clarify outcome and whether an introduction is appropriate. No Marsh Risk influence or Atlas mandate is established. |
+| Peter Barton and David Hirschfeld | February outbound contacts in the [Marsh brokerage-domain account](https://app.attio.com/reducto/custom/accounts/record/85fa061f-3d2b-5211-9003-142ef2696467). Current roles and decision authority were not verified. | Keep as historical leads until role, geography, scope and actual engagement are checked. |
+
+**Relationship status:** No active Marsh Atlas evaluation or opportunity was verified in accessible records. Exact-linked custom-opportunity queries returned none; this does not exclude unlinked, private or offline activity. No confirmed Marsh Risk champion, economic buyer or budget owner has been identified. See [full internal account history](/workspace/reducto-sales-project/accounts/marsh/research/internal_account_history.md) for search coverage and limits.
+
+## Named public stakeholders — historical 22 October snapshot
+
+The table below preserves what the cited sources showed at the original research cutoff. It is not a current-title roster. Where the 26 October supplied enrichment conflicts, retain both provenance records and recheck before outreach; in particular, do not reuse the older Chetna or Michael titles as current.
+
+Priority means relevance to this research direction: **P1** initial discovery route, **P2** technical or executive support after a team-level gap emerges, **P3** alternative workflow/business. It does not rank willingness to meet. No direct Reducto relationship with the people in this table was verified.
+
+| Person | Verified role and source date | Inferred relevance and priority |
+|---|---|---|
+| **Chetna Gulati Kapoor** | Global Claims Advocacy Leader, UK. [Claims Management](https://www.marsh.com/en/services/claims-management.html), undated live page checked 22 October 2026. | **P1 routing:** identify the relevant claims-preparation/FACS team and operational owner. Do not assume she owns FACS, its budget or cost reconciliation. |
+| **Sian French** | Managing Director, Global Head of Coverage, Marsh, UK. [Claims Management](https://www.marsh.com/en/services/claims-management.html), checked 22 October 2026. | **P2 subject-matter stakeholder:** source interpretation, wording and review quality if coverage evidence becomes relevant. Not the assumed owner of financial-loss calculations. |
+| **Puneet Satyawadi** | COO, Marsh Risk; biography assigns Business and Client Service capabilities, efficiency, digitisation and innovation. [Biography](https://www.marsh.com/en-gb/about/leadership/puneet-satyawadi.html), undated, checked 22 October 2026. | **P1/P2 operations route:** identify the operating team and BCS delegate, qualify service-capacity consequences and fit with current work. Potential sponsor; buying authority unknown. |
+| **Paul Beswick** | SVP and Chief Information and Operations Officer, Marsh; oversees BCS Operations, Technology, Innovation and Data. [Corporate leadership](https://www.marsh.com/content/mmc-web/mmc-v2/en/about/leadership.html), checked 22 October 2026. | **P2 enterprise stakeholder:** platform reuse, AI/data architecture and build-versus-buy; seek an appropriate delegate. Not a substitute for a business owner. |
+| **Nick Studer** | President and CEO, Marsh Risk, effective 1 April 2026. [Appointment announcement](https://www.marsh.com/en/corp/about/news/marsh-appoints-nick-studer-president-and-ceo-of-marsh-risk-and-martin-south-chief-client-officer-of-marsh.html), 10 March 2026. | **P2 eventual executive sponsor:** relevant after a demonstrable business outcome exists. Economic-buyer role not established. Martin South moved to parent Chief Client Officer on the same effective date. |
+| **Michael Rouse** | Listed as US Property Practice Leader on [Market Readiness Assessment](https://www.marsh.com/en/services/property-risk-management/expertise/market-readiness-assessment.html), live page rechecked 22 October 2026. Page body still discusses 2022 conditions. | **P3 property route:** identify the present property evidence-review owner. Role is publicly listed but lacks a recent appointment date; revalidate before personalization. |
+| **Jeff Borre** | Listed as US Property Risk Advisory leader on the same [Market Readiness Assessment page](https://www.marsh.com/en/services/property-risk-management/expertise/market-readiness-assessment.html), rechecked 22 October 2026. | **P3 property advisory route:** SOV, engineering and recommendation evidence. Same age caveat; current team remit and systems need confirmation. |
+| **Andrew George** | President, Specialty, Marsh Risk in the [Broker WorkBench launch](https://www.marsh.com/en/corp/about/news/marsh-launches-broker-workbench.html), 22 September 2026. | **P3 specialty sponsor:** investigate a demonstrated exception beyond current placement capabilities. |
+| **Dominic Samengo-Turner** | Leader of the Marsh Risk UK Specialty team that developed WorkBench, per the [22 September 2026 launch](https://www.marsh.com/en/corp/about/news/marsh-launches-broker-workbench.html). | **P3 specialty route:** test residual workflow gaps and ownership. Do not infer engineering-product ownership or procurement authority from the launch. |
+| **John Donnelly** | President, Global Placement; continuing key initiatives and transition, with retirement announced for early 2027. [14 September 2026 announcement](https://www.marsh.com/en-gb/about/media/marsh-appoints-christos-adamantiadis-global-head-of-placement-and-market-solutions.html). | **P3 current placement stakeholder:** relevant to strategy and existing-platform overlap. Still in role at cutoff. |
+| **Christos Adamantiadis** | At announcement: CEO, Marsh Europe and President, Marsh Risk Europe. Incoming Global Head of Placement and Market Solutions, Marsh Risk, **effective 1 November 2026**, reporting to Nick Studer. [14 September 2026 announcement](https://www.marsh.com/en-gb/about/media/marsh-appoints-christos-adamantiadis-global-head-of-placement-and-market-solutions.html). | **P3 incoming placement stakeholder:** future strategy conversation. Do not address him as already holding the new role on 22 October. |
+| **Carrie Lonze** | MMA Chief Information and Digital Officer, effective 3 March 2026; reports to Luke Solomou. [Appointment announcement](https://www.marshmma.com/us/insights/details/mma-names-chief-information-and-digital-officer.html), 3 March 2026. | **P3 separate Marsh Agency route:** architecture and existing digital/AI capabilities. Do not carry Marsh Risk assumptions into Agency. |
+| **Luke Solomou** | MMA Chief Operations Officer in the [3 March 2026 announcement](https://www.marshmma.com/us/insights/details/mma-names-chief-information-and-digital-officer.html). | **P3 Agency operations sponsor:** pair with a specific regional commercial-lines team if Agency becomes the entry point. Budget authority unverified. |
+
+## Essential roles to confirm
+
+These roles are required to qualify and evaluate the hypothesis; their existence in the buying process and exact owners must be confirmed.
+
+| Role to identify | What they must establish |
+|---|---|
+| **FACS / claims-preparation practice or regional lead** | Business ownership of the proposed cost-schedule-to-evidence task; case types, urgency, client commitments and financial value. CSV candidates are Ed McKenna (US), Adrian Sargent (UK) and Stephen Lucas (Pacific). Specific workflow ownership remains the primary unresolved question. |
+| **Day-to-day claims preparer or forensic accountant, plus reviewer** | Real documents, existing steps, exception handling, definition of a correct reconciliation and human-review effort. Distinguish clerical matching from professional causation, allocation and quantum judgments. |
+| **BCS platform/product owner for the relevant claims workflow** | Which applications and records are authoritative; current roadmap; accepted outputs; whether Atlas upload/export is viable or an API integration is actually needed. |
+| **Insurants/AntWorks relationship owner or document-processing CoE** | Actual current deployment, comparison/reference-verification coverage, confidence and exception handling, contractual scope and cost of extending the incumbent. “CoE” is a role to locate, not a verified organization name. |
+| **Claims IQ, LenAI or other internal AI product owner, where applicable** | Confirm availability and use in this team. Compare existing functionality with the proposed task before treating it as a gap. |
+| **Data/document-management owner** | Approved source corpus, client permissions, versions, retention, location, output destination and downstream system of record. |
+| **Security, privacy/legal and AI-governance reviewers** | The actual data and review requirements for the selected workflow, including confidentiality and any privileged material. Use an existing approved process where available. |
+| **Procurement/vendor-management owner** | Vendor onboarding path, existing agreements and commercial process. No buying timetable has been established. |
+| **Budget owner / economic buyer** | Who can fund this precise workflow, what decision criteria apply and how a measured benefit becomes a funded priority. Could sit in the business, operations or BCS; currently unknown. |
+
+## Next steps and maintenance
+
+1. Vinnie and Justin agree the account scope and lead seller; Sam provides historical context. Record the resolution without altering CRM ownership automatically.
+2. Recheck the supplied regional FACS candidates, then seek a routing conversation through an actual relationship or a researched business contact. Ask the selected regional lead to identify the accountable workflow owner and a current reviewer.
+3. Qualify the residual task jointly with the business owner and incumbent-platform/BCS owner. Request an example and baseline only through the team's authorized process.
+4. Add each new contact with source, verification date, business/geography, relationship evidence, stated role in the decision and next action. Mark a champion only after observed advocacy; mark a buyer only after authority is confirmed.
+5. Recheck role changes before outreach, particularly property contacts on older pages and the 1 November placement transition. Re-rank the map when a business owner or warm route is found.
+
+Supporting evidence: [business structure and strategy](/workspace/reducto-sales-project/accounts/marsh/research/business_strategy.md), [workflows and incumbent systems](/workspace/reducto-sales-project/accounts/marsh/research/workflows.md), and [internal account history](/workspace/reducto-sales-project/accounts/marsh/research/internal_account_history.md).
