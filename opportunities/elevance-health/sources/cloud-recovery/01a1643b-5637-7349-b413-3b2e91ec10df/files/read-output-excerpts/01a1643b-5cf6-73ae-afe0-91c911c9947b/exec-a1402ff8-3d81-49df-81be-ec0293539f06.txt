@@ -1,0 +1,149 @@
+# Elevance document workflow evidence
+
+Research cut off: October 22, 2026. Public primary sources inspected on that date. This file covers workflow evidence and disconfirming evidence; proposed operating models below are hypotheses, not observations of Elevance's internal queues. Publication dates, effective dates, and access dates are distinguished.
+
+## Decision implications
+
+1. **The account already has substantial automation.** Health OS, Epic Payer Platform, Availity, CAQH, Carelon portals, and internal AI establish a strong incumbent baseline. A broad “digitize your PDFs” pitch is poorly supported. The question is whether a named operations owner has a consequential residual queue that current systems do not handle well.
+2. **The strongest documented administrative direction is attachment and correspondence completeness.** There are specific rules requiring supporting records, established electronic transport, and separate dispute routes. The research does not establish a backlog or error rate in those routes.
+3. **Prior authorization has business importance but a difficult entry point.** Carelon explicitly reports advanced electronic submission and real-time processing. A new vendor must complement that strategy, with evidence that it improves exceptions rather than adds another intake surface.
+4. **All patient-linked versions of these workflows involve PHI.** Nonclinical processing does not make patient identifiers, claim IDs, records, or appeal packages non-PHI. Atlas's product/security clearance must be established separately. Until then, workflow design and authorized synthetic or appropriately deidentified evaluation are the only proposed next steps.
+
+## Verified source evidence
+
+### W01 Health OS clinical review and electronic prior authorization
+
+[Elevance Health press release](https://www.elevancehealth.com/newsroom/elevance-health-makes-clinical-review-faster-more-connected-with-health-os), June 23, 2026; full page inspected.
+
+Elevance describes Health OS connecting EHRs, labs and health information exchanges, including Epic Payer Platform. Inpatient concurrent review is an established focus. Company-reported early results include fewer insufficient-information denials and pending cases. More than 30 health systems participated in its medical ePA program; more than 250,000 requests were processed in January–April 2026, and more than 42% of decisions took one minute or less. These are scoped, company-reported results, not Atlas outcomes or enterprise-wide baselines. Ashok Chennuru is identified as Chief Data and Digital Transformation Officer.
+
+**Implication:** Ask which sources, provider segments and exception types remain outside these connections; do not assume manual document intake is universal.
+
+### W02 Existing clinical document retrieval
+
+[Elevance Health clinical interoperability page](https://www.elevancehealth.com/our-approach-to-health/care-provider-partnership/clinical-interoperability-connected-data-connected-care), undated page; underlying cited internal reports September 2025 and January 2026; full page inspected.
+
+The company says Health OS/Epic Payer Platform automates Additional Documentation Requests and improves claims-data matching. It reports clinical-document retrieval falling from 5–7 days to as little as 24 hours, citing a September 2025 internal report. The page describes multiple connected data sources and Availity delivery of care alerts. The best observed retrieval result is not a general service-level commitment.
+
+**Implication:** Document retrieval is an existing investment area. An Atlas workflow would need a measurable role after receipt, or on sources these tools cannot cover.
+
+### W03 Carelon prior authorization reform
+
+[Carelon perspective by Matt Patton, MD](https://www.carelon.com/perspectives/prior-authorization-reform-progress), July 6, 2026; full page inspected.
+
+Carelon identifies Patton as Chief Medical Officer, Medical Benefits Management. It reports 95% of requests through its online portal and 80% closed in real time. It is participating in documentation standardization to improve initial submissions and reduce follow-up. A FHIR-based PA API aligned with Da Vinci implementation guides was targeted for Q4 2026. A target is not evidence of completed deployment. The article explicitly separates documentation standardization from medical necessity criteria and clinical review.
+
+**Implication:** Discovery should test the remaining unstructured documentation problems and API rollout dependencies. Do not present the 5% nonportal share or 20% not closed in real time as Atlas-addressable volume: their overlap, composition, and unit coverage are unknown.
+
+### W04 Carelon MBM provider operations
+
+[Carelon MBM provider page](https://providers.carelon.com/medical-benefits-management), undated, accessed October 22, 2026; full page inspected.
+
+Separate specialty and post-acute portals support authorization requests and case status. Existing payer-portal users are directed to retain that route. Fax instructions vary by health plan, service and clinical solution. Insufficient information during an initial call can trigger additional clinical review. Required information includes member, ordering and servicing provider identifiers; service; diagnosis; and relevant history, test results or prior treatment. Criteria and covered services vary by plan. Clinical experts develop guidelines and perform peer consultation.
+
+**Implication:** The system of record and delegated reviewer differ by program. “Carelon” is not one universal intake workflow.
+
+### W05 Claims attachments and current administrative channels
+
+[2026 New York Anthem Medicaid provider manual](https://providers.anthem.com/docs/gpp/NY_ABC_CAID_ProviderManual.pdf?v=202411141955), 2026 edition; inspected PDF pp.16–20 and 209–214 (printed page numbers). The URL query contains an older timestamp and is not the publication date.
+
+The manual supports X12 275/HL7 claim attachments, Availity claim-linked uploads and Digital RFAI notifications. It describes electronic provider enrollment and demographic roster submission. It distinguishes requests for information to finalize a claim from disputes over finalized payments and medical-necessity appeals. Correspondence examples include records, itemized bills, consent forms and coordination-of-benefits information. Its dispute route has reconsideration then appeal and requires identifiers, disputed claims and support. Requests needing clinical expertise go to clinical professionals. These are New York Medicaid instructions, not enterprise-wide rules.
+
+**Implication:** Classification and routing must preserve plan, line of business, case state and original receipt time. Distinct routes cannot be collapsed into a generic “appeals” workflow.
+
+### W06 Specific requirement for full inpatient records
+
+[Anthem Colorado commercial provider notice](https://files.providernews.anthem.com/7735/CO-BCBS-CM-005972-26-GRP1995_DISTRO-Med-Rcrds-High-Dllr-Clms_v2_FINAL.pdf), letter dated February 1, 2025; stated effective date May 1, 2025; footer March 2026; one-page PDF inspected.
+
+The notice requires full records with inpatient claims above $100,000 in billed charges when reimbursement is partly or fully a percentage of charges. Missing records prevent reimbursement until documentation is supplied. Review may occur before payment or as a later audit. Electronic attachment submission is supported. Erica Kloehn signs as Regional Vice President, Provider Solutions. The dates conflict in presentation; treat this as evidence of a stated requirement, not a new 2026 policy or proof of current nationwide scope. Confirm the governing reimbursement policy and contract before an operational proposal.
+
+**Implication:** This is a concrete packet-completeness discovery example. The threshold describes claims in this policy; it is not estimated Atlas deal size, savings, or addressable volume.
+
+### W07 Availity attachment transport
+
+[Availity Claim Attachments API documentation](https://developer.availity.com/blog/2025/2/28/claim-attachment-api), updated October 31, 2025; full page inspected.
+
+Availity documents both unsolicited attachments delivered with claims and solicited responses to a health plan's 277RFAI. It matches responses to requests and forwards them to the payer. Required fields include member/patient, payer and provider information; encounter dates; and attachment control numbers. Solicited responses require a claim number. Payloads include document content and LOINC reason codes. Status can be checked through the API.
+
+**Implication:** Reliable document transport and claim matching already exist. Any Atlas integration is unverified; this documentation does not establish direct connector access or permission to write into Availity.
+
+### W08 Payment integrity already uses AI
+
+[Elevance Health AI and fraud, waste and abuse article](https://www.elevancehealth.com/our-approach-to-health/digitally-enabled-healthcare/how-ai-helps-fight-fraud-waste-and-abuse), April 13, 2026; full page inspected.
+
+Carelon payment-integrity teams use AI for record summarization and aligning claims/contract data; investigators apply context and decide follow-up. One clinical-auditing program reportedly reduced average record review from 40 to 20 minutes across nearly 23,000 annualized reviews. This is existing internal-program evidence, not a forecast for Reducto. The article identifies Matt Glynos as Vice President, Carelon Payment Integrity, and Beth Franke as Staff Vice President of the Special Investigations Unit.
+
+**Implication:** Competing on generic summarization is weak. First locate a specific ingestion, reconciliation, provenance or exception gap in an existing program.
+
+### W09 Carelon payment-integrity services
+
+[Carelon payment-integrity capability page](https://www.carelon.com/capabilities/payment-integrity), undated, accessed October 22, 2026; full page inspected.
+
+Carelon markets prepayment and postpayment capabilities spanning claim editing, clinical review, subrogation, coordination of benefits and FWA. It explicitly emphasizes false-positive reduction and provider relationships as well as financial results.
+
+**Implication:** A benchmark must measure false positives and provider burden, not just recovery opportunity. No public source establishes procurement authority or budget for a new document product.
+
+### W10 Behavioral-health records and documentation controls
+
+[Carelon Behavioral Health documentation standards](https://www.carelonbehavioralhealth.com/content/dam/digital/carelon/cbh-assets/documents/global/billing-and-claims/payment-integrity-provider-documentation-standards-and-requirements.pdf), publication date not printed in inspected text; older resource with residual Beacon wording; accessed October 22, 2026.
+
+The resource describes progressive record/claim samples, escalation of findings, and separate investigative review. Documentation requirements include secure individual charts, consents/releases, signed and dated amendments, legibility, encounter notes, and patient identifiers on each page. It identifies insufficient documentation among recovery reasons. Treat it as directional operational evidence and validate current contract/state requirements before relying on it.
+
+**Implication:** Missing-document detection must not infer fraud or medical necessity. Behavioral-health records introduce consent and segregation questions that may make this a poor first Atlas workflow.
+
+### W11 Credentialing and CAQH
+
+[Anthem California network enrollment page](https://providers.anthem.com/california-provider/our-network/join), undated, accessed October 22, 2026; full page inspected.
+
+Anthem uses CAQH ProView. Required material includes licensure, training, privileges, DEA/CDS, work history, insurance and applicant responses. Providers authorize data access. Recredentialing occurs every three years; current complete applications may require no additional provider effort. Missing information prompts follow-up and nonresponse can result in administrative termination. The quoted typical 45-day processing period begins with a completed application and is not evidence of avoidable delay.
+
+**Implication:** A viable hypothesis addresses exceptions or supplemental documents; replacing routine CAQH collection would duplicate an established channel. Credentialing decisions and primary-source verification remain with authorized staff.
+
+### W12 State enrollment is a separate dependency
+
+[Anthem HealthKeepers Plus Virginia enrollment page](https://providers.anthem.com/virginia-provider/join-our-network), undated, accessed October 22, 2026; full page inspected.
+
+Providers must first enroll with Virginia DMAS through MES/PRSS. The page separates LTSS support, Availity provider enrollment, and CAQH credentialing.
+
+**Implication:** Enrollment turnaround may depend on external state approval, contracting or network loading rather than document extraction. Discovery must isolate the actual bottleneck.
+
+### W13 Distinct Medicare appeals and grievance routes
+
+[2026 Wellpoint Medicare provider manual](https://www.provider.wellpoint.com/docs/gpp/ALL_WLP_CARE_ProviderManual.pdf?v=202312311719), 2026 edition; PDF pp.97–110 inspected.
+
+Member liability drives routing into Medicare Complaints, Appeals and Grievances; provider disputes without member adverse determination/liability use different routes. Records may be needed rapidly for expedited cases. The manual differentiates grievances from appeals and identifies supporting records, original claims, remittance notices and (for specified nonparticipating-provider appeals) waiver-of-liability forms. Online Availity and written channels exist. Two adjacent passages appear inconsistent on whether reconsideration is mandatory before provider appeal; validate current rules with the owner rather than automate that assumption.
+
+**Implication:** An administrative triage assistant needs supervised routing, receipt-time preservation and a plan-specific ruleset. Deadline assignment errors can harm appeal rights.
+
+### W14 Provider claim dispute portal
+
+[Anthem New York claims submissions and disputes page](https://providers.anthem.com/new-york-provider/claims/claims-submissions-and-disputes), undated, accessed October 22, 2026; full page inspected.
+
+The public instructions take a provider from Availity claim status to a dispute option for denied/final claims and then to the payer site. It provides a discrete transaction flow rather than a generic inbox.
+
+**Implication:** Before proposing intake routing, establish what metadata is already supplied by the originating portal and what is lost during internal handoffs.
+
+## Regulatory timing and boundaries
+
+### W15 CMS prior authorization final rule
+
+[CMS-0057-F fact sheet](https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f), January 17, 2024; full page inspected.
+
+Impacted payer classes include MA, state Medicaid/CHIP FFS, Medicaid/CHIP managed care and QHP issuers on federally facilitated exchanges. Operational requirements generally began in 2026; API compliance generally begins in 2027, with payer-specific dates. The 72-hour expedited and seven-calendar-day standard decision rule excludes FFE QHP issuers. The rule's PA provisions exclude drugs. Required specific denial reasons and public PA metrics are separate from API delivery. Atlas document processing would not itself constitute a compliant FHIR API or clinical decision engine.
+
+### W16 Claims attachment standards are a separate rule
+
+[CMS-0053-F fact sheet](https://www.cms.gov/newsroom/fact-sheets/administrative-simplification-adoption-standards-health-care-claims-attachments-transactions), March 20, 2026; full page inspected.
+
+CMS finalized X12N 275/277 Version 6020, specified HL7 C-CDA/attachments implementation guides, and electronic-signature requirements for healthcare claims attachments. Prior-authorization attachment standards were not finalized in this rule. Effective May 26, 2026; compliance is 24 months later, May 26, 2028. This supports planning interest now, not a fabricated January 2027 claims-attachment deadline. Covered-entity applicability and implementation details need the customer's compliance team.
+
+## Workflow map and testable inferences
+
+The “likely internal work” and consequences below are **inferences to validate**, not observed Elevance pain points. Named systems and external requirements are supported above. All proposed Atlas outputs require confirmed product support and appropriate data approval.
+
+| Direction | Document and actor path | Likely internal work and difficult exceptions | Administrative Atlas hypothesis | Reject or deprioritize if |
+|---|---|---|---|---|
+| Claims attachments / correspondence | Provider billing or HIM → Availity/EDI or allowed correspondence channel → health plan claims → clinical/coding reviewer when needed → payment/EOP or RFAI | Packet-to-case association; missing requested sections; mixed members; repeated records; unreadable scans; matching dates across bills/notes; resubmissions. Error could delay claim completion or expose wrong-member data. | For one residual queue, classify packet, extract predefined identifiers and document inventory, compare with owner-approved checklist, show source evidence to reviewer, export validated fields and exception reasons to existing workflow. Preserve original record. | Availity/Health OS already handles the issue; documents arrive structured and complete; remaining delay is policy/clinical review; no approved integration or PHI pathway. |
+| Prior authorization intake | Member/provider → provider EHR/payer portal or Carelon specialty/post-acute portal → intake → clinician where needed → decision/notice → provider/member | Check requested service, applicable plan, documentation presence and version; chase missing items. Difficulty includes temporal clinical evidence, conflicting data and changing criteria. Error can route or delay a time-sensitive request. | Extract administrative fields and requested-document presence only; expose uncertainty; human confirms case match and completeness; send verified intake package to the existing PA system. No medical-necessity determination. | Carelon's standardization/API effort covers the gap; problem is judgment or unavailable records; process needs real-time embedded API infrastructure beyond Atlas; incremental queue too small. |
+| Appeals and grievances | Member/representative/provider → online/mail/fax/phone channels → intake → member appeals, provider dispute, grievance, or clinical appeal teams → notice/external review | Establish submitter authority, prior decision, case type, receipt date, supporting documents and correct queue. A single packet may express both dissatisfaction and a request to reverse a decision. | Reviewer-assisted packet inventory and proposed category; distinguish member from provider rights; check for applicable forms; flag ambiguity for staff; export verified case metadata. Existing system controls clocks and notices. | Low tolerance for routing error cannot be met; intake classification already automated; governing rule versions cannot be maintained; value depends on generating clinical/legal conclusions. |
+| Provider enrollment / credentialing | Practitioner/group → CAQH + Availity + state Medicaid systems → credentialing/network operations → committee/contracting → provider database | Supplemental certificates, explanations, roster conflicts, dates and entity matching may need review. External enrollment, contract negotiation and primary-source verification may dominate elapsed time. | A narrow supplemental-document completeness queue; compare owner-approved requirements to documents; identify absent/expired evidence for staff; structured export. Do not substitute for primary-source verification. | CAQH already supplies clean data; delays are external approval or cont

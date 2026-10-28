@@ -1,0 +1,10 @@
+@@ -73,2 +73,9 @@
+         doc.add_paragraph(outcomes["metric_policy"])
++        doc.add_paragraph("Account hypothesis: " + outcomes["account_hypothesis"])
++        financial = outcomes.get("financial_translation")
++        if financial:
++            doc.add_paragraph("Financial metric: " + financial["metric"])
++            doc.add_paragraph("Illustrative sensitivity: " + financial["sensitivity"])
++            doc.add_paragraph("Formula: " + financial["formula"])
++            doc.add_paragraph(financial["conditions"])
+         for case in outcomes["use_cases"]:
