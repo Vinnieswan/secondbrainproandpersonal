@@ -1,0 +1,82 @@
+Source: Gmail / Circleback notifications@circleback.ai
+Subject: Notes for Wiley <> Reducto: Scientific document parsing review
+Message ID: 1a146400e81fde4d
+Email time: 2026-10-16T19:46:05Z
+Meeting date: 2026-10-16
+Recovered: 2026-10-28 from the historical tool output visible in this chat.
+Coverage: Substantive action items and notes text from the original email. Tracking/action/share/settings URLs, decorative initials, and email boilerplate removed. Formatting normalized. These are notes and summaries, NOT a full meeting transcript.
+
+WILEY <> REDUCTO: SCIENTIFIC DOCUMENT PARSING REVIEW
+
+ACTION ITEMS
+
+Send Sathindu R1 benchmark info, including ParseBench
+Sathindu asked for benchmarks, white papers, or metrics like accuracy and hallucination. Vinnie offered a ParseBench comparison with side-by-side output.
+Owner: Vinnie Vaswani
+
+Send Sathindu pricing for the 2M docs/month baseline
+Based on about 10 pages per document. Sathindu wants a rough estimate before agreeing to an evaluation. Vinnie said he'd have it by Monday morning at the latest.
+Owner: Vinnie Vaswani
+
+Send Sathindu the developer docs and security documentation
+Security docs should cover data retention policy and deployment options. Sathindu asked about retention for the API endpoint.
+Owner: Ryan Clymer
+
+Send Sathindu rough latency estimates
+Based on an average 10-page document at 2M documents per month, including whether to use batch processing.
+Owner: Ryan Clymer
+
+Test Reducto output against Wiley's internal documents and benchmarks
+Sathindu will use Studio and possibly the API to check accuracy on his own. The next call and the formal evaluation depend on this plus the pricing numbers.
+Owner as rendered in original notes: SK GA / SK
+
+OVERVIEW
+
+* Wiley is weighing whether an external parser like Reducto is worth the cost, and SK wants a price estimate before committing to an evaluation
+* Reducto's R1 parse output on SK's 3 sample papers looked good to SK, who hasn't dug into the specifics yet
+* Vinnie committed to send pricing by Monday morning, and SK will run his own comparison against Wiley's internal documents and benchmarks in the meantime
+* SK doesn't want to schedule an evaluation meeting until both are done
+* Wiley's current cost is under a cent, and SK said 10x that would be a concern, with no budget number or leadership view available yet
+
+EQUATION PARSING GAPS
+
+* Wiley's in-house parsing struggles with equations, especially equations inside charts and pages full of equations, and SK wants them returned as LaTeX
+* Reducto returns equations in LaTeX format with no setup or configuration
+* For figures and charts, Wiley only needs the exact boundaries captured, the image saved (for example to S3), and a basic description
+* Tables, equations, and document structure are Wiley's main parsing focus, and Wiley is only interested in parsing, not extraction or splitting
+
+VOLUME AND LATENCY
+
+* SK asked for a baseline of 2 million documents per month, though Wiley is currently processing up to 50 million per month because of an initial backlog that includes documents going back to around 1800s
+* Reducto has customers processing well over 100 million documents and has seen 2,000-page documents tested, so Ryan sees no scalability concern
+* Typical Wiley documents run about 10 to 15 pages, with some over 100 and a few at 500 to 600
+* Wiley's focus is scientific content, meaning research papers, books, and journals
+
+PIPELINE SETTINGS AND ADD-ONS
+
+* Reducto can run Parse alone as a pipeline or a direct API call, and Ryan saw no reason to turn on any add-ons based on the 3 test files
+* Optional add-ons are agentic prompting for figures, table extraction fixes, and an advanced chart agent that recreates chart data at a higher compute cost
+* Vinnie recommends a structured eval where Reducto helps configure pipelines against Wiley's hardest documents, rather than letting customers run on their own
+* Chunking options are also available for embedding workflows
+
+WHY CONTENT SITS IDLE
+
+* Wiley doesn't put anything in front of customers or into its vector database unless it's confident in the parsing, so documents its pipelines can't process are left out
+* The impact is content coverage rather than direct revenue, since B2B customers subscribe to domain collections such as life science, chemistry, or engineering
+* Wiley sells AI-licensable content and supplies peer-reviewed content via APIs to customers including Microsoft and pharma companies
+* Missing the January 1st mark wouldn't cost Wiley business, according to SK, who is trying to judge whether this is worth pursuing before involving a larger group
+
+HALLUCINATION, BENCHMARKS, AND EVALS
+
+* SK's concern is that VLM-based models hallucinate content that isn't in the PDF, and he asked for benchmarks and any white papers on R1
+* Vinnie says an eval on Wiley's own documents is the best proof, and offered to run Reducto against ParseBench with a side-by-side output comparison
+* Wiley has an automated AI-agent evaluation and a human-annotated ground-truth set, but they're internal and include proprietary content
+* SK can't share the eval data without checking with legal, even under an NDA, and asked about Reducto's data retention policy
+
+PRICING VS. CURRENT COST
+
+* Wiley's current cost is under a cent per document, per SK's latest calculation, and he expects outside pricing to be higher
+* SK said 10 cents per document would be about 10x what Wiley spends now, and he doesn't know what leadership would accept
+* SK isn't able to share a budget yet, and wants a rough price estimate before talking with a larger group
+* Wiley runs its own GPU infrastructure for a few models, which is part of the cost SK wants to compare against Reducto
+* Vinnie said he'd price the 2 million per month baseline and that an evaluation makes sense if pricing is in the ballpark
