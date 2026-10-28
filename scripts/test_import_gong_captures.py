@@ -76,6 +76,28 @@ class CaptureGuards(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'omit previously imported'):
             self.check()
 
+    def test_reconciled_context_survives_unchanged_import(self):
+        path = self.root / 'opportunities/example/CURRENT.md'
+        original = 'Customer did not attend. Manually reconciled from full transcript.\n'
+        path.write_text(original)
+        changed = []
+        importer.append_evidence(path, 'Uncorrected provider summary', changed, 'same-source', False)
+        self.assertEqual(path.read_text(), original)
+        self.assertEqual(changed, [])
+
+    def test_changed_source_appends_without_replacing_context(self):
+        path = self.root / 'opportunities/example/CURRENT.md'
+        original = 'Existing dated correction.\n'
+        path.write_text(original)
+        changed = []
+        importer.append_evidence(path, 'New dated evidence', changed, 'new-source', True)
+        once = path.read_text()
+        self.assertTrue(once.startswith(original))
+        self.assertIn('New dated evidence', once)
+        importer.append_evidence(path, 'New dated evidence', changed, 'new-source', True)
+        self.assertEqual(path.read_text(), once)
+        self.assertEqual(len(changed), 1)
+
 
 if __name__ == '__main__':
     unittest.main()

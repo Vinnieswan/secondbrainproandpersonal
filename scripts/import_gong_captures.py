@@ -129,17 +129,16 @@ def preserve_old(target, changed):
             write(backup, old.read_text(), changed)
 
 
-def replace_block(path, block, changed):
-    text = path.read_text()
-    start, end = '<!-- gong-archive:begin -->', '<!-- gong-archive:end -->'
-    wrapped = start + '\n' + block.rstrip() + '\n' + end
-    if start in text:
-        if end not in text:
-            raise ValueError('Incomplete managed Gong block: ' + str(path))
-        text = re.sub(re.escape(start) + r'.*?' + re.escape(end), lambda _: wrapped, text, flags=re.S)
-    else:
-        text = text.rstrip() + '\n\n' + wrapped + '\n'
-    write(path, text, changed)
+def append_evidence(path, block, changed, revision, source_changed):
+    """Keep human/agent reconciliations intact; append only new source evidence."""
+    text = path.read_text() if path.exists() else ''
+    if text and not source_changed:
+        return
+    marker = '<!-- gong-archive-revision:' + revision + ' -->'
+    if marker in text:
+        return
+    addition = marker + '\n' + block.rstrip() + '\n'
+    write(path, (text.rstrip() + '\n\n' if text else '') + addition, changed)
 
 
 def main():
@@ -225,11 +224,15 @@ def main():
         ids = [x['call_id'] for x in calls]
         registry_calls = [{k: c[k] for k in ('call_id', 'title', 'started_at', 'source_url', 'retrieved_at', 'provider_synced_at', 'saved_transcript_sha256', 'coverage')} |
                           {'path': account['path'] + '/transcripts/meetings/gong/' + c['call_id'] + '.json'} for c in calls]
+        registry_path = root / 'sources/gong-index.json'
+        previous_calls = {c['call_id']: c for c in read(registry_path).get('calls', [])} if registry_path.exists() else {}
+        changed_ids = {c['call_id'] for c in registry_calls if c != previous_calls.get(c['call_id'])}
+        revision = digest(encoded(registry_calls))
         registry = {'schema_version': 2, 'account': slug, 'snapshot_at': snapshot_at,
                     'discovery_complete': True, 'discovery_scope': 'Entire currently exposed custom archive metadata; verified account and domain matches only.',
                     'calls': registry_calls,
                     'limitation': 'No verified match is not proof no calls exist. Unlinked records with insufficient identity and calls absent from the source archive cannot be assigned.'}
-        write(root / 'sources/gong-index.json', encoded(registry), changed)
+        write(registry_path, encoded(registry), changed)
         index = f"# {account['name']} — Gong call archive\n\nChecked {snapshot_at}. {len(calls)} verified matching calls. Full text is stored in this private repository.\n\n"
         index += registry['limitation'] + '\n\n'
         if calls:
@@ -241,7 +244,9 @@ def main():
         write(root / 'transcripts/meetings/gong/INDEX.md', index, changed)
         if calls:
             context = f"# {account['name']} — historical Gong source context\n\nImported {snapshot_at}. These are Gong-generated summaries, not newly verified deal status. Later customer evidence takes precedence. Seller product/pricing claims are historical statements, not validated commitments. Follow the full transcripts for speaker attribution and timestamps. An action mentioned on a call is not evidence it was completed.\n\n"
-            for c in calls:
+            context_path = root / 'sources/GONG-CONTEXT.md'
+            updates = [c for c in calls if c['call_id'] in changed_ids]
+            for c in (updates if context_path.exists() else calls):
                 rel = '../transcripts/meetings/gong/' + c['call_id'] + '.md'
                 context += f"## {c['started_at']} — {c['title']}\n\n[Full available transcript]({rel}) · [Original Gong call]({c['source_url']})\n\n"
                 summary = c['provider_generated_summary']
@@ -255,14 +260,14 @@ def main():
                         for item in highlight.get('items', []):
                             context += '- ' + str(item.get('text', '')) + ' — source seconds ' + str(item.get('startTimes', [])) + '\n'
                         context += '\n'
-            write(root / 'sources/GONG-CONTEXT.md', context, changed)
-            latest = calls[0]
+            append_evidence(context_path, context, changed, revision, bool(changed_ids))
+            latest = (updates or calls)[0]
             block = f'## {snapshot_date} — Gong archive evidence added\n\n'
-            block += f"Preserved {len(calls)} verified matching call transcripts, dated {calls[-1]['started_at'][:10]} through {latest['started_at'][:10]}. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).\n\n"
-            block += f"Latest source: [{latest['title']}](transcripts/meetings/gong/{latest['call_id']}.md), provider date {latest['started_at']}.\n\n"
+            block += f"Preserved {len(calls)} verified matching call transcripts, dated {calls[-1]['started_at'][:10]} through {calls[0]['started_at'][:10]}. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).\n\n"
+            block += f"Newly preserved or updated source: [{latest['title']}](transcripts/meetings/gong/{latest['call_id']}.md), provider date {latest['started_at']}.\n\n"
             block += 'Gong-generated historical summary: ' + str(latest['provider_generated_summary'].get('brief') or 'No summary supplied.') + '\n\n'
             block += 'The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.'
-            replace_block(root / 'CURRENT.md', block, changed)
+            append_evidence(root / 'CURRENT.md', block, changed, revision, bool(changed_ids))
         link = '[Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)'
         if link not in (root / 'INDEX.md').read_text():
             write(root / 'INDEX.md', (root / 'INDEX.md').read_text().rstrip() + '\n\n- ' + link + '\n', changed)
@@ -319,10 +324,15 @@ def main():
                 'next_action': 'Discover new or changed calls using provider synced_at, recheck new account mappings, retry unresolved identity gaps when evidence changes; stage full captures and run import_gong_captures.py then workspace_sync.py.',
                 'accounts': status_accounts})
     write(ROOT / 'migration/gong-sync-status.json', encoded(old), changed)
-    checkpoint = {'schema_version': 1, 'snapshot_at': snapshot_at,
-                  'call_versions': {cid: c.get('synced_at') for cid,c in all_calls.items()},
-                  'imported_call_ids': list(verified), 'account_slugs': sorted(accounts),
-                  'pagination_exhausted': True}
+    checkpoint_path = ROOT / '.sync/gong-checkpoint.json'
+    checkpoint = read(checkpoint_path) if checkpoint_path.exists() else {}
+    versions = checkpoint.get('call_versions', {}).copy()
+    for cid, c in all_calls.items():
+        versions[cid] = max(versions.get(cid) or 0, c.get('synced_at') or 0)
+    checkpoint.update({'schema_version': 1, 'snapshot_at': snapshot_at,
+                       'call_versions': versions,
+                       'imported_call_ids': list(verified), 'account_slugs': sorted(accounts),
+                       'pagination_exhausted': True})
     write(ROOT / '.sync/gong-checkpoint.json', encoded(checkpoint), changed)
     print(encoded({'transcripts': len(captures), 'accounts_with_calls': sum(bool(v) for v in grouped.values()),
                    'accounts_checked': len(accounts), 'changed_files': len(changed)}).strip())
