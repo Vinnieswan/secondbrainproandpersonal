@@ -1,0 +1,53 @@
+I have provided guidance and best practices for running your own internal evaluation below. Prior to getting started, please use this link to sign up for an account with Reducto. Additionally, I am adding a link to our documentation here for your reference. 
+
+Getting Started
+
+1. Use a realistic sample, and save some bills for the final test.
+Start with around 30 real bills, including hard ones such as long bills, scans, and Danish and Dutch documents. Set a few aside while you tune the extraction instructions. Test on those last to see how the setup handles bills it hasn't seen.
+
+2. Check the expected answers against the actual bills.
+Build an answer key with the values you expect Reducto to extract. If you start from your current system's output, check each value against the original bill so its existing errors don't skew the results.
+
+3. Agree on what each field means before scoring.
+For example, does "total due" mean the original charge or the balance left after prepayments? Which billing period should be extracted when a bill shows several? Settling this upfront separates extraction mistakes from differences in interpretation.
+
+4. Write deterministic tests to compare results with your expected answers.
+The tests should apply the same fixed rules every time. Compare identifiers exactly, treat equivalent number and date formats as equal, and match line items by content or identifier rather than row number. For free-text fields such as supplier names, addresses and descriptions, normalize case, whitespace and accents (or use a fuzzy match) before comparing. That way formatting differences aren't counted as errors.
+
+5. Measure accuracy and check consistency across runs.
+Agree on which fields are essential to your workflow, then measure how many bills have all of them correct. Record the first score, and a corrected score after fixing any answer-key or scoring errors. Run the same setup three times to check consistency.
+
+To improve the schema, you can adjust it by hand, or we can turn on our schema optimizer for your organization. It's currently in private beta. It runs from a coding agent such as Claude Code, Codex or Cursor, and you sign in with your Reducto Studio account. You give it representative bills (and, optionally, your answer key), and it suggests an improved schema and system prompt along with a report of any open assumptions. Only give it bills from your tuning set, not the ones you saved for the final test. Docs: Contextual Schema Optimization overview and connecting it to your coding agent (reducto-beta MCP).
+
+6. Use citations to investigate every mismatch.
+Turn on Reducto's extraction citations by setting settings.citations.enabled: true. Each extracted value then links to where it appears in the bill. When a value differs from your answer key, the source will tell you whether it's an extraction error, an answer-key error, or a field definition that needs clarifying.
+
+Getting good results from Reducto
+
+1. Clearly describe what you want to extract.
+Your schema is the list of fields you want Reducto to return, with instructions for each. Explain what each field means and what it might be called on the bill. For example: "Extract the final amount payable, usually labeled 'Amount due' or 'Balance due.' Do not confuse this with the subtotal or tax amount." Use descriptions that work across different layouts. See Extract best practices.
+
+2. Specify allowed values when the options are known.
+For example, if your bills only use euros and Danish kroner, use an enum in your schema to limit the currency field to EUR and DKK. This keeps the output consistent.
+
+3. Extract the values shown on the bill, and do calculations in your own code.
+Ask Reducto to extract the printed total and the individual line items. Use your code to add up the items and check that they match the total.
+
+4. Turn on Deep Extract where standard extraction misses values.
+For example, long bills with many line items. Set settings.deep_extract: true. It costs more and takes longer, so compare it with standard extraction on a few bills first. See Deep Extract.
+
+Common mistakes to avoid
+Using unchecked answers from your existing system. Check the expected answers against the original bills before using them to score Reducto.
+Comparing the full response instead of the extracted values. With citations on, each field comes back as { "value": ..., "citations": [...] }. Your scoring script should compare only value with your answer key.
+Matching line items by row number. Match them by content or identifier, so one missing row doesn't make every row after it look wrong.
+Assuming a setting took effect. If you turn on Deep Extract, check that usage.extract_mode in the response is super_agent.
+Setting chunking options with citations turned on. The request will fail with "Citations and chunking cannot be enabled at the same time." Extraction doesn't need chunking, so leave it unset.
+Using the same bills for tuning and the final test. Keep a few bills out of your schema changes, including any you give the schema optimizer, then use them to see how the setup handles new examples.
+Not saving job IDs. Every response includes a job_id. Store it with each result so you can trace any value later.
+
+If you want a second pair of eyes
+You can send us your schema and results from five sample bills before the full run, and we'll suggest adjustments.
+We can go through mismatches with you, using citations to check each answer against the original bill.
+If a job fails or a result looks wrong, send us the job ID and we'll look into it.
+
+Would you have 30 minutes later this week or early next week to review your initial results together and work through any questions?
