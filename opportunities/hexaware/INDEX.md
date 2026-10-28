@@ -26,3 +26,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [October 22–28 Atlas email thread](sources/email/2026-10-28-atlas-feedback-thread.md)
 
 - [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)
+
+- [October 28 evening planner report](sources/slack/2026-10-28-evening-planner-report.md) — attributed secondary evidence.

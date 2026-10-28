@@ -33,6 +33,10 @@ Original folders are retained in backups when linked to the new workspace. Sourc
 
 The October 28 19:12 UTC check preserved the new Healthfirst (NYC) prospect research in its own account folder, including all returned visible messages from the ChatGPT conversation and its Codex execution view. These are two views of one conversation. Unresolved job-posting citations and unverified workflow hypotheses remain explicit; no qualified opportunity or customer commitment is asserted. The account mapping and pending Gong discovery now include 55 prospect/opportunity folders.
 
+### Cross-account daily planning
+
+The October 28 evening recap and checkpoint are preserved in shared/daily-planning, with attributed excerpts linked into nine existing opportunity folders. The full available planning history was exported from 57 Codex pages and one ChatGPT page (223 visible messages across two views of the same workflow). Runtime/system instructions and tool internals were excluded. Underlying email, calendar and CRM claims in the planner's recap are labelled secondary evidence until their original records are checked; this sync did not perform the reported actions or change source systems.
+
 ### Gong historical transcript backfill
 
 The custom MCP became available in this sync chat on October 28. The initial import of verified matches in its accessible archive now preserves **72 full available transcript texts across 31 account folders**, after reviewing all 1,647 exposed call records and 751 linked accounts. All 55 opportunity folders were checked; 24 had no verified match. All 72 responses passed source chunk-length and sequence checks. The prior Servus export remains preserved alongside its independently refetched source.

@@ -42,3 +42,8 @@ Gong-generated historical summary: Ryan, Vinnie and Josh from Reducto, along wit
 
 The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
 <!-- gong-archive:end -->
+
+<!-- planner-report:2026-10-28-evening -->
+## October 28, 2026 — evening planner report (secondary evidence)
+
+The planner reports the customer-facing Python/TypeScript/API handoff was sent and testing is with Santhosh’s team. Overnight code artifacts were separated from today’s accomplishments. The handoff email and technical artifacts were not independently retrieved by this sync. [Preserved report and source excerpts](sources/slack/2026-10-28-evening-planner-report.md). The full recap is archived in shared daily planning; these reports do not replace independently verified account evidence.

@@ -22,6 +22,7 @@ Local synchronization runs with `python3 scripts/workspace_sync.py`. It preserve
 
 | Opportunity | Workspace | Conversations |
 | --- | --- | --- |
+| Daily planning | [Open](shared/daily-planning/INDEX.md) | 2 |
 | AECOM | [Open](opportunities/aecom/INDEX.md) | 1 |
 | Amerihealth | [Open](opportunities/amerihealth/INDEX.md) | 1 |
 | Amtrust | [Open](opportunities/amtrust/INDEX.md) | 1 |

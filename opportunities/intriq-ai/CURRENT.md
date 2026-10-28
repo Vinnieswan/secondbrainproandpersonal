@@ -31,3 +31,8 @@ Gong-generated historical summary: Vinnie and Josh from Reducto discussed the pr
 
 The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
 <!-- gong-archive:end -->
+
+<!-- planner-report:2026-10-28-evening -->
+## October 28, 2026 — evening planner report (secondary evidence)
+
+The planner labels this post-close recovery, reports Jess says accuracy is still unacceptable, and says Josh replied at 4:17 PM. It proposes one recovery owner and a bounded validation/exit plan. This sync did not independently re-query CRM status or read that customer exchange. [Preserved report and source excerpts](sources/slack/2026-10-28-evening-planner-report.md). The full recap is archived in shared daily planning; these reports do not replace independently verified account evidence.

@@ -32,3 +32,8 @@ Gong-generated historical summary: Josh and Vinnie from Reducto discussed Garret
 
 The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
 <!-- gong-archive:end -->
+
+<!-- planner-report:2026-10-28-evening -->
+## October 28, 2026 — evening planner report (secondary evidence)
+
+The planner lists Thursday October 29, 9–10 AM for defining workflow, owners, inputs and first-week success criteria, and Friday October 30, 11 AM for kickoff with an 11:30 AM Pipeline Review overlap. It reports Attio Negotiation/Commit. These schedule/status statements remain attributed to the planner; this sync did not re-read Calendar or Attio. [Preserved report and source excerpts](sources/slack/2026-10-28-evening-planner-report.md). The full recap is archived in shared daily planning; these reports do not replace independently verified account evidence.

@@ -20,3 +20,5 @@ The original local folder had no current brief. Recovered cloud deliverables are
 Keep meeting transcripts and email evidence dated and attributed. A conversation export is distinct from the original meeting transcript.
 
 - [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)
+
+- [October 28 evening planner report](sources/slack/2026-10-28-evening-planner-report.md) — attributed secondary evidence.
