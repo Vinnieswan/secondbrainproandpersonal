@@ -6,12 +6,13 @@ This opportunity is part of the private Reducto sales workspace.
 
 - [Current context and recent conversations](CURRENT.md)
 
-The local project folder had no current brief. Review the imported conversation history and recover any isolated cloud files before stating current deal facts.
+- [October 28 Gong call and full available transcript](transcripts/meetings/gong/INDEX.md) — schema, evaluation, security and architecture discussion. Dated findings are in CURRENT.md.
 
 ## Evidence and history
 
 - [Cloud recovery reports](sources/cloud-recovery/)
 - [Conversation transcripts](transcripts/)
+- [Gong source registry and coverage](sources/gong-index.json)
 - [Source material](sources/)
 - [Workspace migration status](../../migration/STATUS.md)
 

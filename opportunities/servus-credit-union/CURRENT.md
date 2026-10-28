@@ -1,8 +1,29 @@
 # Servus Credit Union — workspace context
 
+## October 28, 2026 — extraction schema and evaluation discussion
+
+Source: [Boyan / Ryan — Reducto Extraction Schema Sync, noon Eastern](transcripts/meetings/gong/3741759506428605608.md). The complete available saved Gong export is preserved with speakers and timestamps; full historical call discovery remains pending. Participants: Boyan Marinov, Yichuan Cao, Cuong (Gong label “Clieu”), Ryan Clymer and Vinnie Vaswani. The absent security reviewer was referred to as Gary near the end; his approval is not established.
+
+- **Evaluation scope:** Boyan described samples for 10 members: 11 credit applications and 19 financial statements (11:22–11:50). Ryan described two reusable schemas and no document-specific tuning; that is a seller statement, not measured validation (13:29). Boyan wants hands-on configuration access and development effort included in evaluation (07:30).
+- **Proposed benchmark:** Boyan proposed ground truth for the initial 10 member examples and a separate 10-example holdout, comparing Reducto with Azure Document Intelligence (45:17–49:53). He explicitly said the process still needs internal technical-team agreement. Security is a gate; if both tools pass, he identified accuracy, time to output, functionality and product capability as comparison factors (48:17). No winner, approved POC start date or acceptance threshold was agreed on this call.
+- **Mapping and architecture:** Servus wants existing financial-statement labels mapped to standard labels, with new labels flagged for review and approval (34:34–35:35). Ryan said the base API can use static mappings and flag new values; downstream approvals and schema updates require Servus logic or a separate Atlas design (39:21). Boyan proposed separate core API and Atlas evaluations (40:38). Atlas scope, cost and data handling remain open.
+- **Volume and integration:** Boyan used approximately 50,000 existing documents as a planning example, followed by a live ingestion service feeding a database (41:23–43:46). This is not a contracted volume or forecast of recurring monthly usage. Databricks ingestion logic was described as Servus-owned for the API approach (26:31–27:14).
+- **Security questions remain open:** The team asked about subprocessors, frontier-model use and future model changes (27:20–30:21). Ryan described feature-dependent subprocessors; Vinnie's later general retention/data-sharing statement did not resolve those specifics. Obtain written, feature-specific clarification for the security reviewer rather than treating the call as security approval. Atlas data retention/residency was explicitly identified as a separate consideration (38:13).
+
+### Owners and next actions from the call
+
+- **Boyan:** Review current outputs, prepare ground-truth Excel linked to source filenames, clarify mapping examples, align the internal evaluation plan, and return with a rough next-step timeline that week (44:24–45:17, 47:30, 50:12). No later completion is established here.
+- **Ryan:** Provide two or three illustrative architecture diagrams; Boyan and Cuong accepted the offer (43:46–44:18). Send remaining schema questions and refine the schema after feedback (44:24).
+- **Vinnie:** Share this and requested earlier recordings, plus the trust-center link, for the technical/security team (00:13–00:36, 51:40–52:03). These are recorded commitments; this sync did not send anything.
+- **Servus technical team:** Review API versus Atlas architecture, confirm the evaluation method, obtain security review, and establish timing. Boyan planned to forward the Studio access email to Cuong and Yichuan (50:12–51:14).
+
+Commercial terms, buyer/signing authority, approved success thresholds and a firm evaluation date remain unconfirmed by this call. Preserve the older business-driver and deadline evidence in the historical conversations below; this update does not replace it.
+
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
 
 ## Recent conversations
+
+- [Check Gong MCP transcript access](transcripts/codex/01a183ac-1eb9-7d42-be49-dd4615401a1c.md)
 
 - [why is Servus considering Reducto in the first place?](transcripts/codex/01a17974-c75f-7831-9336-c1b9ffcced0a.md)
 - [meetign with Rajat and Boyan today to kickoff the POC, they gave us a rough understanding of what they want the schema to look like. what do I need to find out to progress this deal? 

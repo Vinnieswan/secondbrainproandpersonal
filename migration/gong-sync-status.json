@@ -1,21 +1,32 @@
 {
   "schema_version": 1,
   "requested_at": "2026-10-28",
-  "updated_at": "2026-10-28T18:11:48.146467+00:00",
-  "status": "pending-mcp-availability",
+  "updated_at": "2026-10-28T18:19:00.719880+00:00",
+  "status": "partial-backfill-pending-mcp-availability",
   "server_name": "gong_reducto_mcp",
   "server_url": "https://calls.reducto.ai/mcp",
   "source_mode": "read-only",
   "destination": "private-github",
   "backfill_complete": false,
-  "new_transcripts_imported": 0,
+  "new_transcripts_imported": 1,
   "connection_evidence": {
     "configured_enabled": true,
     "cli_auth_label": "OAuth",
     "active_chat_tools_available": false,
     "resource_discovery_error": "unknown MCP server 'gong_reducto_mcp'",
     "unauthenticated_probe_http_status": 401,
-    "saved_oauth_validity": "not tested"
+    "saved_oauth_validity": "not tested",
+    "successful_other_chat": {
+      "thread_id": "01a183ac-1eb9-7d42-be49-dd4615401a1c",
+      "completed_at": "2026-10-28T18:02:22+00:00",
+      "call_id": "3741759506428605608",
+      "observed_tools": [
+        "list_calls",
+        "get_call",
+        "get_transcript"
+      ],
+      "source": "Codex read_thread shows successful calls; saved transcript verified locally. These tools remain absent from this sync chat."
+    }
   },
   "next_action": "Load the configured MCP in the app using Restart; Authenticate if requested. Then discover tool schemas and begin full historical pagination.",
   "accounts": {
@@ -171,9 +182,23 @@
     },
     "servus-credit-union": {
       "path": "opportunities/servus-credit-union",
-      "status": "pending-source-access",
+      "status": "one-export-preserved-discovery-pending",
       "discovery_complete": false,
-      "imported_call_ids": []
+      "imported_call_ids": [
+        "3741759506428605608"
+      ],
+      "coverage": {
+        "type": "complete-available-local-export",
+        "source_chat_reports_full_gong_transcript": true,
+        "local_export_preserved_in_full": true,
+        "independently_refetched_from_provider_in_this_chat": false,
+        "first_utterance": "00:00",
+        "last_utterance": "52:09",
+        "recorded_duration_seconds": 3134,
+        "utterance_count": 194,
+        "redaction_count": 0,
+        "limitation": "Imported the complete saved export from a successful custom Gong MCP call in the source chat. This sync chat has no access to the custom server tools and has not independently re-fetched or compared the provider response. This single call does not establish account-wide historical coverage."
+      }
     },
     "arag": {
       "path": "opportunities/arag",

@@ -26,7 +26,9 @@ def messages(document):
     for turn in document.get('turns', []):
         result.extend(dict(m, turn_id=turn.get('id', turn.get('turn_id')), turn_started_at=turn.get('startedAt', turn.get('started_at'))) for m in turn.get('messages', []))
     for update in document.get('incremental_updates', []):
-        result.extend(update['messages'])
+        # Cloud captures may retain turn-shaped updates instead of flat messages.
+        # Read both forms without rewriting either source representation.
+        result.extend(messages(update))
     return result
 
 

@@ -4,7 +4,9 @@ Requested October 28, 2026: retrieve all accessible Gong call transcripts for th
 
 ## Current status
 
-The initial backfill is **pending**. No new Gong transcripts were retrieved during this setup. The Mac has an enabled `gong_reducto_mcp` server configured at `https://calls.reducto.ai/mcp`, and `codex mcp list` reports OAuth. Its tools are absent from the active chat, and the host reports `unknown MCP server 'gong_reducto_mcp'`. An unauthenticated HTTPS probe returned HTTP 401, as expected for a protected endpoint; this does not establish whether the host's saved OAuth credentials are valid. Do not inspect or copy credential stores to work around missing tools.
+The initial backfill is **incomplete**. The October 28 heartbeat preserved [one Servus call's complete available saved transcript](../opportunities/servus-credit-union/transcripts/meetings/gong/3741759506428605608.md), retrieved successfully through the custom MCP in another chat. All 50,305 bytes of that exported source were preserved, containing 194 timestamped utterances. The source chat's successful calls verify that the connection worked there; this sync chat still cannot call the custom server or establish historical coverage for any account.
+
+The Mac has an enabled `gong_reducto_mcp` server configured at `https://calls.reducto.ai/mcp`, and `codex mcp list` reports OAuth. Its tools are absent from the sync chat, and the host reports `unknown MCP server 'gong_reducto_mcp'`. An unauthenticated HTTPS probe returned HTTP 401, as expected for a protected endpoint; that probe does not establish whether saved OAuth credentials are valid. Do not inspect or copy credential stores to work around missing tools.
 
 Load the configured connection through the app's MCP server settings, using Restart and Authenticate if shown. The next run must verify actual tool availability and a successful source read before marking the connection ready. The ordinary Gong plugin exposes synthesized account/deal answers and briefs, which are insufficient for this full-transcript request.
 
