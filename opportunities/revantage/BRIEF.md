@@ -1,0 +1,43 @@
+# Revantage — consolidated account brief
+
+Assembled October 29, 2026 from preserved account evidence through October 28. This organization pass did not retrieve new customer activity. Use [CURRENT.md](CURRENT.md) for subsequent dated updates and [FILES.md](FILES.md) to find all preserved material.
+
+## Business and initial use case
+
+Revantage provides shared corporate services to Blackstone real estate investments. The initial evaluation concerns extracting reliable data from utility bills into a downstream data environment, with Databricks discussed as the destination. Discovery included varied provider layouts, long bills, and Danish/Dutch examples. The September discussion described PDFs converted to images, Azure OpenAI extraction and an automated LLM-as-judge pass. Edward estimated at least 10% of results were unsatisfactory; this was an estimate, not a measured evaluation baseline. [September call](transcripts/meetings/gong/5814860624738927061.md) · [POC source handoff](sources/cloud-recovery/01a15f23-262a-77d0-9d54-c90f9a1e20ec/RECOVERY.md).
+
+The October kickoff discussed utility-bill scale, review effort, accuracy, cost, ground truth, onboarding new providers, security and deployment. Human double review described in the kickoff and the automated judge described earlier should not be conflated into a verified architecture. Exact production volume, review effort and cost baseline remain to be agreed. [October 23 kickoff](transcripts/meetings/gong/4170325094302780535.md).
+
+## People and roles mentioned
+
+- **Edward Wiener:** principal engineer in AI engineering and key evaluation contact.
+- **Kimani:** participant in initial discovery; exact role should be confirmed.
+- **Karin/Karan Singh:** data-team/document-extraction contact in the kickoff; provider summaries vary on spelling.
+- **Jack Power:** product manager mentioned in the kickoff.
+- **Reducto:** Vinnie Vaswani, Ryan Clymer (solutions engineering), and Melanie Geltz (sales lead).
+
+Roles are drawn from the preserved call records, not a fresh contact verification. Purchasing authority and the final decision owner remain open. [Call source context](sources/GONG-CONTEXT.md).
+
+## Evaluation direction and latest known status
+
+The October 23 call ended with Revantage preferring direct API access to test its own utility bills first. Reducto offered setup guidance and help reviewing results and improving schemas. Earlier deck proposals described a supported 14-day POC, with scoping before Day 1, a Day 7 check-in and Day 14 readout; the archive does not establish a customer-approved start date or schedule. Customer-defined success measures should supersede earlier seller-proposed thresholds. [Kickoff transcript](transcripts/meetings/gong/4170325094302780535.md) · [Deck/coaching recovery](sources/cloud-recovery/01a15f23-262a-77d0-9d54-c90f9a1e20ec/RECOVERY.md).
+
+The October 26 drafting work covers a reproducible test set, schema refinement, citations for mismatch review, support and a proposed 30-minute discussion. These are drafted recommendations, not evidence of testing. [Email handoff](sources/cloud-recovery/01a178d5-cc6b-747c-9549-068dc2ff70c3/files/handoff/2026-10-28-current-context.md).
+
+On October 28, a follow-up to Edward was saved and read back as a Gmail draft. A later planner report says a testing-status follow-up was sent, but the preserved account record has no independently verified SENT message or customer reply. Testing progress, results and the next confirmed meeting remain unknown. [Draft and provenance](sources/email/2026-10-28-edward-follow-up-draft-body.md) · [Later planner report](sources/slack/2026-10-28-evening-planner-report.md).
+
+## Questions and next steps
+
+1. Confirm access, whether testing has started, and the next review with Edward and Ryan.
+2. Agree representative documents, fields, ground truth and an evaluator. Distinguish field, document and workflow success measures.
+3. Quantify current accuracy, review effort, cost and throughput using customer evidence.
+4. Agree success criteria and the decision that follows a successful test, including the build-versus-buy comparison with Azure/Databricks.
+5. Confirm security/residency requirements, integration acceptance, business owner, urgency, budget and purchasing authority.
+
+These are proposed follow-ups derived from the preserved discovery gaps. No outreach or source-system changes were made in this organization pass.
+
+## Evidence and completeness
+
+The archive contains two Gong and three Granola transcript records, seven exported chats, email evidence and drafts, POC/deck deliverables, the earlier deck PDF with six slide renders, and later parsed deck content. The Granola set includes an internal 1:1 covering multiple accounts, an internal POC discussion, and a September customer call also represented in Gong. Transcript formats and repeated snapshots are not additional meetings.
+
+The later native editable deck is unavailable; the saved PDF and parsed revision are different versions. The Slack screenshot is preserved as an excerpt, with its original image unavailable. Sample bills, final schemas, test outputs and completed evaluation results are not established by the recovered materials. Broader strategic hypotheses and seller product/performance claims remain historical proposals rather than customer commitments or verified guarantees. The [recovery reports](RECOVERED-WORK.md) retain detailed provenance and gaps.

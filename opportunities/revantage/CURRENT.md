@@ -57,3 +57,7 @@ The full transcript is the primary evidence. This historical import does not sup
 ## October 28, 2026 — evening planner report (secondary evidence)
 
 The planner reports a testing-status follow-up was sent and the outcome is pending. This is later secondary evidence than the earlier saved Gmail draft; this sync did not independently verify a SENT message or customer reply. [Preserved report and source excerpts](sources/slack/2026-10-28-evening-planner-report.md). The full recap is archived in shared daily planning; these reports do not replace independently verified account evidence.
+
+## October 29, 2026 — account folder organization
+
+The user asked to place all available Revantage context and files in a named folder in the shared GitHub repository. A [Revantage entry folder](../../Revantage/) now opens onto this maintained account archive. The [consolidated brief](BRIEF.md), [starting page](README.md), and [complete baseline file index](FILES.md) bring together the existing 88 files and their coverage. Original evidence and prior histories remain in place. This organization pass adds no new customer activity or testing results. [Session record](transcripts/codex/2026-10-29-folder-consolidation-session.md).
