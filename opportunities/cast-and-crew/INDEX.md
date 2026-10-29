@@ -25,3 +25,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [September 9 internal residuals demo source](sources/slack/2026-09-09-residuals-demo.md)
 
 - [Latest shorter Reducto outreach revisions](outputs/2026-10-29-katarina-residuals-email-revisions.md) — both requested revisions preserved; unsent.
+
+- [October 29 evening planner report](sources/slack/2026-10-29-evening-planner-report.md) — attributed secondary evidence.

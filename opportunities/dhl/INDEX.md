@@ -51,3 +51,7 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 
 - [October 29 Mel sync: DHL details, discovery gaps and action items](outputs/2026-10-29-mel-sync-dhl-recap-and-actions.md)
 - [Full Mel<>Vinnie call transcript](transcripts/meetings/granola/2026-10-29-mel-vinnie-quick-sync.md) — DHL section 16:53–24:24; internal coaching.
+
+- [Update DHL project context — complete available conversation](transcripts/codex/01a18978-462f-7344-8126-7550801fa0c2.md) — seven visible messages; the original full Mel transcript remains unchanged.
+
+- [October 29 evening planner report](sources/slack/2026-10-29-evening-planner-report.md) — attributed secondary evidence.

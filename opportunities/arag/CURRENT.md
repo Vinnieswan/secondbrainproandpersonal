@@ -41,3 +41,8 @@ The planner lists Thursday October 29, 2–2:30 PM and proposes preparation on t
 ## October 29, 2026 — morning planner report (secondary evidence)
 
 The October 29 planner reports a 2:00 PM meeting and $50K Best Case. It proposes defining the bordereau document flow, exceptions, required fields, downstream system, success measure and a concrete pilot commitment. Calendar, amount and stage remain attributed to the planner, not independently verified by this sync. [Preserved report](sources/slack/2026-10-29-morning-planner-report.md).
+
+<!-- planner-report:2026-10-29-evening -->
+## October 29, 2026 — evening planner report (secondary evidence)
+
+The planner reports both attendees reached the bridge, a 19:45 recording was generated and Ryan started Atlas-only testing. It explicitly reports no substantive customer outcome or documented commitment and asks for Ryan’s results and a written recap. This sync did not retrieve the recording or verify the claimed test; no new pilot agreement or customer decision is asserted. [Preserved report](sources/slack/2026-10-29-evening-planner-report.md).

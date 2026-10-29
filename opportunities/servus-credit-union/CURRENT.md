@@ -92,3 +92,8 @@ Both three-page chat views are preserved: six visible ChatGPT messages and seven
 ## October 29, 2026 — recording links requested for external sharing
 
 Vinnie requested all Servus Gong recordings with meeting titles and dates in a single customer-shareable link. A fresh archive account lookup and untruncated cross-check by account, title and participant email returned the same three calls: September 24, October 20 and October 28. [Verified list and sharing status](outputs/2026-10-29-gong-recordings.md). These are internal Gong URLs; external customer access remains unverified and no external collection was created. Gong connectors are read-only, and browser sharing controls were unavailable in this session. No email was sent and no Gong sharing settings changed. The next step is to generate and verify Gong external-share URLs, then package them in one customer-facing link. Existing complete available transcripts remain preserved.
+
+<!-- planner-report:2026-10-29-evening -->
+## October 29, 2026 — evening planner report (secondary evidence)
+
+The planner reports strategy-session options sent and security, recordings and commercial follow-through still open. The already preserved sent scheduling thread separately supports the proposed options; it does not establish slot acceptance. Trust Center delivery, external recording access, security approval and pricing/Atlas/Harvey completion remain unverified. [Preserved report](sources/slack/2026-10-29-evening-planner-report.md).

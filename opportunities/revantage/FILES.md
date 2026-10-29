@@ -110,3 +110,11 @@ For the account summary, start with [BRIEF.md](BRIEF.md). The [Revantage entry f
 
 - [Folder-selection and consolidation conversation](transcripts/codex/01a1895e-6853-74c9-8e02-8e16af7cb0e7.md) — ten visible messages across two exhausted pages.
 - [Desktop archive and folder-link verification](sources/sync/2026-10-29-folder-archive-verification.json) — all 88 baseline paths retained; project working-folder setting unchanged.
+
+## October 29 later additions
+
+- [Internal Mel call and actions](outputs/2026-10-29-mel-sync-context-and-actions.md)
+- [Full meeting transcript](transcripts/meetings/granola/2026-10-29-mel-vinnie-quick-sync.md)
+- [Source registry](sources/2026-10-29-granola-mel-evidence.json)
+- [New context conversation](transcripts/codex/01a18977-d30d-7639-b063-77bba532d0d3.md)
+- [Folder selector follow-up](transcripts/codex/01a1895e-6853-74c9-8e02-8e16af7cb0e7.md)

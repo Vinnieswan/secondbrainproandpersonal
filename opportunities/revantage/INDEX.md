@@ -1,6 +1,6 @@
 # Revantage
 
-[Start here](README.md) · [Consolidated brief](BRIEF.md) · [Complete file index](FILES.md) · [Selectable Revantage folder](../../Revantage/)
+[Start here](README.md) · [Consolidated brief](BRIEF.md) · [Complete file index](FILES.md) · [Revantage entry folder](../../Revantage/)
 
 [Recovered cloud work and original deliverables](RECOVERED-WORK.md)
 
@@ -26,5 +26,9 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 
 - [October 28 evening planner report](sources/slack/2026-10-28-evening-planner-report.md) — attributed secondary evidence.
 
-- [Folder-selection and consolidation conversation](transcripts/codex/01a1895e-6853-74c9-8e02-8e16af7cb0e7.md) — ten visible messages across two exhausted pages.
+- [Folder-selection and consolidation conversation](transcripts/codex/01a1895e-6853-74c9-8e02-8e16af7cb0e7.md) — thirteen visible messages through the later project-selector correction; screenshot pixels unavailable in the text export.
 - [Desktop archive and folder-link verification](sources/sync/2026-10-29-folder-archive-verification.json) — all 88 baseline paths retained; project working-folder setting unchanged.
+
+- [October 29 Mel call: context and actions](outputs/2026-10-29-mel-sync-context-and-actions.md)
+- [Full available Mel/Vinnie internal transcript](transcripts/meetings/granola/2026-10-29-mel-vinnie-quick-sync.md)
+- [Add Revantage call details](transcripts/codex/01a18977-d30d-7639-b063-77bba532d0d3.md) — six visible messages, including the clarification to save in the project folder.

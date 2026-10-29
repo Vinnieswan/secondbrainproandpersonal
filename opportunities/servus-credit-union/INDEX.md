@@ -33,3 +33,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [MST scheduling draft and conversation links](outputs/2026-10-29-muhammad-mst-options.md)
 
 - [October 29 verified Gong recording links](outputs/2026-10-29-gong-recordings.md) — three calls; external customer-sharing link remains pending.
+
+- [October 29 evening planner report](sources/slack/2026-10-29-evening-planner-report.md) — attributed secondary evidence.

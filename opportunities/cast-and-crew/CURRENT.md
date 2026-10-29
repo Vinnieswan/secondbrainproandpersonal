@@ -23,3 +23,8 @@ The user then challenged the draft’s length for an SVP reading on mobile. That
 ## October 29, 2026 — shorter outreach revisions recovered
 
 Both requested shorter responses are now available in the [revision archive](outputs/2026-10-29-katarina-residuals-email-revisions.md), resolving the earlier capture gap. The latest version removes “Atlas,” uses “Reducto,” highlights complex contracts, scans, handwriting, dense tables and source links, and mentions Harvey and Newfront. These claims remain attributed to the drafting chat; its public-source citation cannot be resolved from the visible export alone. No claim about Cast & Crew’s measured savings or current systems is newly verified. All six available chat messages and the original draft remain preserved. No email was sent by this sync.
+
+<!-- planner-report:2026-10-29-evening -->
+## October 29, 2026 — evening planner report (secondary evidence)
+
+The planner reports an external account page was published and revised while Attio remains Closed Lost. Page contents and live CRM status were not independently retrieved by this sync. Treat this as reported account work, not a reopened opportunity or customer engagement; the outreach drafts remain separately archived. [Preserved report](sources/slack/2026-10-29-evening-planner-report.md).

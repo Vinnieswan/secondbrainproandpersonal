@@ -46,3 +46,8 @@ The full transcript is the primary evidence. This historical import does not sup
 ## October 29, 2026 — PDF converted with Reducto Office
 
 At the user’s request, converted the supplied Cycle 1, Day 1 Phase 1a BG-C0979-101 PDF to a three-page Word document. [Deliverable and verification](deliverables/pdf-to-word-2026-10-29/README.md). Preserved the original PDF, corrected conversion-induced pagination and missing form/list formatting, and verified body text against the source. Fixed header retained as an image; main text/tables editable. This does not change the evaluated workflow status, constitute clinical validation or establish receipt of Lane’s promised blank template.
+
+<!-- planner-report:2026-10-29-evening -->
+## October 29, 2026 — evening planner report (secondary evidence)
+
+The planner reports renewed HMHN engagement and a Monday 3:30 PM meeting with Lane and Ryan accepted. Existing direct October 29 email and Calendar evidence already supports the November 2 reconnect. The recap adds no purchase commitment, approved workflow or completed customer meeting. [Preserved report](sources/slack/2026-10-29-evening-planner-report.md).

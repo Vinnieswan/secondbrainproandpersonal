@@ -22,3 +22,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)
 
 - [October 28 evening planner report](sources/slack/2026-10-28-evening-planner-report.md) — attributed secondary evidence.
+
+- [October 29 evening planner report](sources/slack/2026-10-29-evening-planner-report.md) — attributed secondary evidence.

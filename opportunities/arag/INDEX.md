@@ -24,3 +24,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [October 28 evening planner report](sources/slack/2026-10-28-evening-planner-report.md) — attributed secondary evidence.
 
 - [October 29 morning planner report](sources/slack/2026-10-29-morning-planner-report.md) — attributed secondary evidence.
+
+- [October 29 evening planner report](sources/slack/2026-10-29-evening-planner-report.md) — attributed secondary evidence.

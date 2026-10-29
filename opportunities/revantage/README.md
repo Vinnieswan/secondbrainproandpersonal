@@ -1,6 +1,6 @@
 # Revantage
 
-This is the maintained account folder in the private Reducto sales repository. The selectable [Revantage folder at the repository root](../../Revantage/) opens onto this archive.
+This is the maintained account folder in the private Reducto sales repository. The [Revantage entry folder at the repository root](../../Revantage/) opens onto this archive.
 
 | Material | Start here |
 | --- | --- |
@@ -18,3 +18,7 @@ This is the maintained account folder in the private Reducto sales repository. T
 The archive held 88 files before this organization pass. Original evidence is preserved in place. The [inventory with hashes](sources/2026-10-29-workspace-inventory.json) records that baseline, provenance and coverage. The two latest listed Revantage chats had no updates beyond their existing export checkpoints.
 
 Use the root and account `AGENTS.md` for future persistence. Source availability and historical proposals must not be represented as completed customer activity.
+
+## Project-selector clarification — October 29
+
+The app selector searches registered projects; creating the repository's Revantage folder does not register or relink an app project. The [later conversation](transcripts/codex/01a1895e-6853-74c9-8e02-8e16af7cb0e7.md) corrects the earlier folder-selection explanation. The existing registration still points to its older location according to that chat. This sync preserves the repository folder and does not claim that the app registration was changed. The user's screenshot attachment is unavailable in the text export; its expiring URL was excluded.

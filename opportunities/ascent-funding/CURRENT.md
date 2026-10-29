@@ -47,3 +47,8 @@ The October 29 planner reports a 9:00 AM design block, $27K Commit, and Friday's
 ## October 29, 2026 — dated meeting preparation preserved
 
 The October 28 preparation packet preserves attendee-specific hypotheses and the transcript-schema summary for Friday’s proposed kickoff. It explicitly leaves Pam Hughes’s role unresolved, distinguishes her from Pam Lysaght, and reports no verified completed public academic transcript. Treat these as dated preparation hypotheses and source gaps, not proof of customer approval, production readiness or measured accuracy. [Preserved account section](sources/meeting-prep/2026-10-28-preparation-report.md).
+
+<!-- planner-report:2026-10-29-evening -->
+## October 29, 2026 — evening planner report (secondary evidence)
+
+The planner reports internal alignment with Josh on a 4–5-field starting schema and sample-only baseline, with Friday’s Pipeline Review moved to 12:30 PM. It lists the October 30 kickoff at 11:00 AM and asks to finalize owners, first-week work and success criteria. These remain planner-reported updates; no customer-approved scorecard, production result or calendar change is independently verified here. [Preserved report](sources/slack/2026-10-29-evening-planner-report.md).

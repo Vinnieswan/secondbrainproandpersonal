@@ -43,3 +43,8 @@ Vinnie's pricing follow-up is verified sent; pricing acceptance and buyer evalua
 
 Attio remains **2. Scope / Pipeline**, **$500,000 value/incremental ARR**, **January 15, 2027 close**, annual term. No CRM fields or saved CRM source boundaries were changed on this run. Human sales fields remain authoritative; budget/economic buyer/security/procurement approval remain unknown.
 <!-- living-context-refresh:end -->
+
+<!-- planner-report:2026-10-29-evening -->
+## October 29, 2026 — evening planner report (secondary evidence)
+
+The planner repeats a planning-season pause and estimates an update around November 11. The later saved direct October 27 customer email says likely within two weeks, approximately November 10, rather than a fixed deadline. That primary evidence takes precedence; the planner does not establish evaluation results or a new commitment. [Preserved report](sources/slack/2026-10-29-evening-planner-report.md).

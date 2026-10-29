@@ -34,3 +34,7 @@ In this cloud checkout the corresponding paths start with `/workspace/reducto-sa
 Organized October 29, 2026 from the 88 files already preserved in the shared repository, plus this session's navigation, synthesis and inventory records. This includes seven exported chat histories, two Gong transcript records, three Granola transcript records, email drafts and evidence, POC/deck deliverables, a deck PDF, six rendered slides, and uploaded parsed deck text. Some meetings overlap across providers; these are not five distinct customer calls.
 
 Original source text remains alongside summaries. Coverage gaps include the later editable deck, unavailable original screenshot binary, and unconfirmed customer test results. See the [brief](../opportunities/revantage/BRIEF.md) and [recovery reports](../opportunities/revantage/RECOVERED-WORK.md).
+
+## Project-selector clarification — October 29
+
+The app selector searches registered projects; creating the repository's Revantage folder does not register or relink an app project. The [later conversation](../opportunities/revantage/transcripts/codex/01a1895e-6853-74c9-8e02-8e16af7cb0e7.md) corrects the earlier folder-selection explanation. The existing registration still points to its older location according to that chat. This sync preserves the repository folder and does not claim that the app registration was changed. The user's screenshot attachment is unavailable in the text export; its expiring URL was excluded.

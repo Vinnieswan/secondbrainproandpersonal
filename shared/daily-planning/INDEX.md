@@ -8,3 +8,5 @@ Cross-account plans and recaps are archived here. Each report remains dated seco
 - [ChatGPT visible result history](transcripts/codex/6ab3f355-dabc-83ea-bf0c-956d45e5cae8.md)
 
 - [October 29 morning plan and checkpoint](sources/slack/2026-10-29-morning-plan.md)
+
+- [October 29 evening recap and checkpoint](sources/slack/2026-10-29-evening-recap.md)
