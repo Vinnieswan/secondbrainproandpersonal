@@ -4,6 +4,9 @@
 
 This opportunity is part of the private Reducto sales workspace.
 
+- [Internal platform code package](outputs/marsh-workspace.zip)
+- [App source](app/)
+
 ## Current context
 
 - [Current context and recent conversations](CURRENT.md)
