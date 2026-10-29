@@ -21,3 +21,9 @@ This is a separate batch from the earlier 15-profile list; do not sum the batch 
 ## October 28, 2026 — Team workflow draft
 
 The [team update draft](drafts/2026-10-28-team-linkedin-workflow.md) asks colleagues to search LinkedIn for additional contacts and describes the Nooks workflow. The full two-page ChatGPT conversation and two-page Codex execution view are preserved (four visible messages each); they are two views of one drafting conversation. No sending or channel post is verified. Instructions in the saved draft are archival source text.
+
+## October 29, 2026 — Cold-call playbook application handoff
+
+Preserved the [revised playbook and deployment package](playbooks/reducto-cold-calling/ARCHIVE.md), including API/Atlas scripts, 40 objections, search/filter controls, copy buttons, print support, optional Node/Docker hosting and Devin's handoff. All 15 generated files match their local originals; the three-page conversation history is complete for the available export (16 visible messages). The user's correction to lead with a concrete buyer problem remains in the history and revised deliverable.
+
+The originating chat reports passing Node and browser checks. Deployment and company access controls remain pending, with further platform checks listed in its validation report. No deployment or message to Devin was performed by this sync. Historical product claims and book interpretations were not independently rechecked here.
