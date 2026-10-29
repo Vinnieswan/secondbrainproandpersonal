@@ -108,3 +108,7 @@ Five referenced Drive Markdown copies exactly match preserved local sources, inc
 ## October 29, 2026 — Azure scope clarification
 
 The [latest clarification for Mel](outputs/2026-10-29-mel-dhl-economics.md) preserves Filipe's October 27 statement at 19:29 that they are not exploring Azure tools much for these automation use cases. He did not explain why. Microsoft AI Builder is among the tools discussed, so this does not establish a broader Microsoft objection or a company-wide Azure rejection. Cost, complexity and security are not established reasons. The complete conversation now has ten visible messages; no delivery to Mel is verified.
+
+## October 29, 2026 — desktop publication verified
+
+The authorized desktop sync published all 12 locally saved DHL import files and merged concurrent repository updates without discarding either side. Remote head 3d89d06718cb6d2eab2470e39aaadfc47cc4e512 was verified at 20:56:59 UTC. The originating session’s upload blocker is resolved for these files. The full available Granola text remains 24,492 characters, with its final source utterance explicitly incomplete. Both [ChatGPT conversation](transcripts/codex/6ae3ad82-b884-83e8-be5f-7a2aa956b067.md) and [Codex execution history](transcripts/codex/01a1895d-cf09-70ca-9f8a-1663ff4d40eb.md) are preserved; they are two views of the same task, not separate meetings. Technical and commercial qualifications above remain unchanged.

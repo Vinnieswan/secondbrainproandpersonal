@@ -105,3 +105,8 @@ For the account summary, start with [BRIEF.md](BRIEF.md). The [Revantage entry f
 - [Visible session record](transcripts/codex/2026-10-29-folder-consolidation-session.md)
 - [Session record JSON](transcripts/codex/2026-10-29-folder-consolidation-session.json)
 - [Named Revantage entry folder](../../Revantage/)
+
+## Later conversation archive
+
+- [Folder-selection and consolidation conversation](transcripts/codex/01a1895e-6853-74c9-8e02-8e16af7cb0e7.md) — ten visible messages across two exhausted pages.
+- [Desktop archive and folder-link verification](sources/sync/2026-10-29-folder-archive-verification.json) — all 88 baseline paths retained; project working-folder setting unchanged.

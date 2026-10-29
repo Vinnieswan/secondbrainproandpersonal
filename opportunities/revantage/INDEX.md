@@ -25,3 +25,6 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)
 
 - [October 28 evening planner report](sources/slack/2026-10-28-evening-planner-report.md) — attributed secondary evidence.
+
+- [Folder-selection and consolidation conversation](transcripts/codex/01a1895e-6853-74c9-8e02-8e16af7cb0e7.md) — ten visible messages across two exhausted pages.
+- [Desktop archive and folder-link verification](sources/sync/2026-10-29-folder-archive-verification.json) — all 88 baseline paths retained; project working-folder setting unchanged.

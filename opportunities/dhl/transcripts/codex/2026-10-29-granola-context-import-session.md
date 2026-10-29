@@ -17,3 +17,7 @@ Qualified 37/39 as SE-reported results requiring validation, highlighted the wro
 ## Persistence coverage
 
 Initial and final workspace_sync.py attempts failed on repository-level .sync write permissions. Latest main and target files were retrieved through GitHub; privacy was verified and local target hashes matched main before editing. Personal-skill importer reported no changed skill files/errors; manifest inspected. GitHub create_tree was blocked because the write requires approval and approval is unavailable in this session. No remote commit or ref update succeeded. All 12 task files are saved locally; synchronization remains pending. Transcript character count, JSON parsing, new source links and git diff whitespace checks passed.
+
+## Subsequent desktop publication
+
+The desktop heartbeat resolved this historical upload failure at 20:56:59 UTC on October 29. All 12 files reached private GitHub in verified merge commit 3d89d06718cb6d2eab2470e39aaadfc47cc4e512. Full conversation and execution histories are now linked in the [source registry](../../sources/2026-10-29-granola-ryan-evidence.json). The failed attempts above remain part of the original session record.

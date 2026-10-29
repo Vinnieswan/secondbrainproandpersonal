@@ -39,7 +39,7 @@ Local synchronization runs with `python3 scripts/workspace_sync.py`. It preserve
 | Conservice | [Open](opportunities/conservice/INDEX.md) | 0 |
 | crunchafi | [Open](opportunities/crunchafi/INDEX.md) | 1 |
 | D.E. Shaw (2026-07-07) | [Open](opportunities/d-e-shaw/INDEX.md) | 0 |
-| DHL | [Open](opportunities/dhl/INDEX.md) | 17 |
+| DHL | [Open](opportunities/dhl/INDEX.md) | 19 |
 | Dodge Construction | [Open](opportunities/dodge-construction/INDEX.md) | 5 |
 | Elevance Health | [Open](opportunities/elevance-health/INDEX.md) | 1 |
 | EQ Colloborative | [Open](opportunities/eq-collaborative/INDEX.md) | 5 |
@@ -66,7 +66,7 @@ Local synchronization runs with `python3 scripts/workspace_sync.py`. It preserve
 | Otto Group (2026-06-15) | [Open](opportunities/otto-group/INDEX.md) | 0 |
 | Questrade | [Open](opportunities/questrade/INDEX.md) | 0 |
 | Rakuten and Chime (2026-07-06) | [Open](opportunities/rakuten-and-chime/INDEX.md) | 0 |
-| Revantage | [Open](opportunities/revantage/INDEX.md) | 7 |
+| Revantage | [Open](opportunities/revantage/INDEX.md) | 8 |
 | Meeting preparation | [Open](shared/meeting-preparation/INDEX.md) | 2 |
 | Sales prospecting | [Open](shared/sales-prospecting/INDEX.md) | 4 |
 | Salesforce Updates | [Open](shared/salesforce-updates/INDEX.md) | 1 |

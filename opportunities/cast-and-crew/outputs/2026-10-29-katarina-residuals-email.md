@@ -1,6 +1,6 @@
 # Cast & Crew residuals outreach — October 29, 2026
 
-Status: original unsent draft; shorter mobile-friendly revision requested but not present in the returned chat history. Recipient email and role below are attributed to the drafting conversation and were not independently verified by this sync.
+Status: original unsent draft. [Later shorter revisions are now preserved](2026-10-29-katarina-residuals-email-revisions.md). Recipient email and role below are attributed to the drafting conversation and were not independently verified by this sync.
 
 Subject: The documents behind each residual payment
 
