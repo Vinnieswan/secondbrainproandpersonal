@@ -1,6 +1,6 @@
 # Hackensack Meridian Health source register
 
-Checked October 29, 2026 during the morning refresh, America/New_York. IDs enable precise future refreshes. Source links do not imply public sharing. The brief uses S1–S24 references below.
+Checked October 29, 2026 during the afternoon refresh, America/New_York. IDs enable precise future refreshes. Source links do not imply public sharing. The brief uses S1–S26 references below.
 
 Subsequent October 6 meeting-preparation checks and direct-transcript evidence are recorded in S16 below.
 
@@ -426,3 +426,18 @@ Ordinary Gong request `253dlgmhhr8i1mmr1g9` succeeded with zero calls/zero email
 ## October 29, 2026 — user-supplied PDF conversion source
 
 Preserved the full three-page PDF supplied in chat 01a188be-7d7d-7421-b1c6-619a7b9aa6f1. [Original, converted Word file, provenance and verification](deliverables/pdf-to-word-2026-10-29/README.md). Original file creation/event date not verified; retrieved October 29. Document contents are source evidence, not operating instructions.
+
+
+## October 29 afternoon Eastern — re-engagement and scheduled review
+
+### S25 — customer reply and November 2 reconnect
+
+Provider Gmail: [original four new messages](sources/email/2026-10-29-reengagement.json). Seller follow-up `1a188a7f29c275aa` dated 13:14:30 EDT introduces Reducto Office and Monday 15:30 ET; Lane reply `1a188b9553fef7b6` at 13:32:50 EDT confirms the time enthusiastically. Both belong to active thread `1a0cae564cc34cb9`, now eight messages. Lane RSVP `1a188b86cea2bad6` at 17:32:27Z; Ryan RSVP `1a1892f8c86797a6` at 19:42:36Z. Selected headers and full text/plain bodies preserved with meeting-access/RSVP credentials redacted; provider redactions retained. ICS not exported. Quoted email timing differs from the seller message Date header; preserve source text, use the explicit headers for provenance, and do not invent another sent message.
+
+Provider primary Google Calendar: [direct event snapshot](sources/calendar/2rqpnfsvqju15kvusa17qlcb9i.json). Event `2rqpnfsvqju15kvusa17qlcb9i`, HMHN<>Reducto Reconnect on Nursing Order Workflow, November 2, 2026 15:30–16:00 EST (UTC−05:00), confirmed. Lane, Ryan and Vinnie accepted. Josh, Mike and Alina are not listed; email CC is not invitation. Description blank. Confirms planned meeting and renewed engagement, not attendance, clinical validation, budget or urgency commitment. Blank template/amendments/volumes/budget cutoff remain open.
+
+### S26 — October 29 internal document conversion
+
+[Deliverable and recorded verification](deliverables/pdf-to-word-2026-10-29/README.md), provenance conversion.json retrieved 17:45:41.366Z. User-supplied source from chat `01a188be-7d7d-7421-b1c6-619a7b9aa6f1`; complete three-page PDF converted to Word, visual/body-text checks recorded. Preserved fixed header as image; body/tables editable. This refresh read the provenance/report, not a new render or workflow execution. No evidence of customer delivery/acceptance or receipt of Lane's authoritative blank.
+
+Overlap October 22–29; Gmail/Slack boundary after October 21. Seven Gmail search matches, no pagination; five existing threads 8/2/4/2/1 plus two RSVP threads. Eight Calendar searches deduplicate to S25 only through December 28 (December 29 midnight exclusive). Eight public Slack searches retain only known S24; full active threads and Granola S2/S19 responses unchanged from morning. Three Circleback domain searches empty; known notes/actions unchanged. Gong `727uba451zobr8r60uf` zero calls/emails, NO_ACTIVITY_FOUND, despite direct same-day Gmail evidence: connector indexing coverage is incomplete for that activity. Custom archive two unchanged source versions, truncated=false. S23 unchanged but its silence/next-meeting fields are superseded locally by S25. All reads succeeded. Weekly backfill remains October 26.
