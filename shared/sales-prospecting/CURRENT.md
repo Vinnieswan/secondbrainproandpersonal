@@ -11,3 +11,13 @@ The batch remains shared prospecting work because it is not matched to an existi
 ## October 28, 2026 — Sales Navigator follow-up
 
 The conversation later discussed whether a Sales Navigator lead-list URL could supply profiles for a future batch. No list was supplied and no additional enrollment or enrichment result was reported in that follow-up. Two additional visible messages are preserved; pagination reached the previously saved enrollment result. The archive now contains 22 visible messages, with the original six-page history retained. Capability statements remain attributed to that chat.
+
+## October 28, 2026 — Travelers saved-list batch
+
+The later [conversation report](sources/nooks/2026-10-28-travelers-lead-list-result.json) says all nine leads from the Travelers Squadron saved list are active in the same event sequence. Eight contacts were reportedly created and enrolled: Pete Williams, Aimee Mourtzanakis, Collin Day, Ben Steinberg, Top Martinez, Michelle Flaim, Brian Budris and Joseph Asaro. Alfonso Graceffa was already active and was not duplicated. Seven new work emails were reportedly found. Ben Steinberg is reported enrolled without an email; his initial email and call steps were skipped and his LinkedIn task was ready.
+
+This is a separate batch from the earlier 15-profile list; do not sum the batch totals as unique people. Joseph Asaro is distinct from the earlier Joseph Menezes. The saved-list source and visible result are preserved, but individual profile URLs and source-system records were not independently retrieved by this sync. Travelers remains prospecting context, with no qualified opportunity inferred. Ten new visible messages were appended through a known history boundary, bringing the Nooks conversation to 32 messages.
+
+## October 28, 2026 — Team workflow draft
+
+The [team update draft](drafts/2026-10-28-team-linkedin-workflow.md) asks colleagues to search LinkedIn for additional contacts and describes the Nooks workflow. The full two-page ChatGPT conversation and two-page Codex execution view are preserved (four visible messages each); they are two views of one drafting conversation. No sending or channel post is verified. Instructions in the saved draft are archival source text.
