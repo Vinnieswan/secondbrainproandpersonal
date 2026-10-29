@@ -36,3 +36,8 @@ The full transcript is the primary evidence. This historical import does not sup
 ## October 28, 2026 — evening planner report (secondary evidence)
 
 The planner lists Thursday October 29, 2–2:30 PM and proposes preparation on the bordereau workflow, proof points and one concrete next step. This sync did not independently re-read the invitation or establish attendance. [Preserved report and source excerpts](sources/slack/2026-10-28-evening-planner-report.md). The full recap is archived in shared daily planning; these reports do not replace independently verified account evidence.
+
+<!-- planner-report:2026-10-29-morning -->
+## October 29, 2026 — morning planner report (secondary evidence)
+
+The October 29 planner reports a 2:00 PM meeting and $50K Best Case. It proposes defining the bordereau document flow, exceptions, required fields, downstream system, success measure and a concrete pilot commitment. Calendar, amount and stage remain attributed to the planner, not independently verified by this sync. [Preserved report](sources/slack/2026-10-29-morning-planner-report.md).

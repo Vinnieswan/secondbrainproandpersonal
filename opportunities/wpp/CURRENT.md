@@ -43,3 +43,8 @@ The full transcript is the primary evidence. This historical import does not sup
 ## October 28, 2026 — evening planner report (secondary evidence)
 
 The planner reports a legal-timing follow-up was sent and the outcome is waiting on WPP. Original sent mail and any legal response were not independently re-read in this sync. [Preserved report and source excerpts](sources/slack/2026-10-28-evening-planner-report.md). The full recap is archived in shared daily planning; these reports do not replace independently verified account evidence.
+
+<!-- meeting-prep-archive:2026-10-29 -->
+## October 29, 2026 — dated meeting preparation preserved
+
+The October 29 preparation packet reports a Monday November 2 noon Eastern meeting with Tom Kelshaw, discusses a claimed new WPP Q3 release, and proposes invoice-review KPI questions. These research and CRM/Calendar claims are attributed to the packet and have not been independently revalidated here. Its public invoice packet is an industry example; the reused Studio draft is reported configuration-verified and extraction-untested, not measured customer performance. [Preserved account section](sources/meeting-prep/2026-10-29-preparation-report.md).

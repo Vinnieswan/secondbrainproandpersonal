@@ -41,6 +41,12 @@ The October 28 evening recap and checkpoint are preserved in shared/daily-planni
 
 The October 28 evening Nooks event-sequence batch is preserved in shared/sales-prospecting, with all six returned conversation pages (20 visible messages). The conversation reports 13 of 15 contacts active and three remaining email gaps. Nooks, CRM and enrichment outcomes are attributed to that conversation and were not independently rechecked or executed by this sync. No individual opportunity is inferred from the shared batch.
 
+### Recurring meeting preparation
+
+The October 29 archive preserves the recurring meeting-prep history from 31 Codex pages and four ChatGPT pages: 148 and 10 visible messages, with 17 runtime instruction messages excluded. Both streams exhausted available pagination. The October 28 and 29 preparation emails were read from Gmail with full returned text bodies and SENT labels. WPP, Ascent and Servus have linked dated excerpts; unassigned account research remains shared. Pipeline claims remain configuration reports, not successful extraction tests or recovered full cloud schemas.
+
+The October 29 morning planner parent and checkpoint were also read from Slack, with five account excerpts and six newly visible conversation messages preserved. Ryan’s Servus mapping email supplies separate direct evidence; its attachment bytes remain uncollected. Source reports and historical hypotheses do not overwrite later verified facts.
+
 ### Gong historical transcript backfill
 
 The custom MCP became available in this sync chat on October 28. The initial import of verified matches in its accessible archive now preserves **72 full available transcript texts across 31 account folders**, after reviewing all 1,647 exposed call records and 751 linked accounts. All 55 opportunity folders were checked; 24 had no verified match. All 72 responses passed source chunk-length and sequence checks. The prior Servus export remains preserved alongside its independently refetched source.

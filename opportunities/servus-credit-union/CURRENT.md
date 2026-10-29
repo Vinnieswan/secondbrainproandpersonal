@@ -61,3 +61,20 @@ The full transcript is the primary evidence. This historical import does not sup
 ## October 28, 2026 — evening planner report (secondary evidence)
 
 The planner reports the noon meeting occurred and that security gates the technical evaluation. Boyan is to provide ground truth and timing; Trust Center/recordings and pricing/Atlas/Harvey follow-through were still listed as open. [Preserved report and source excerpts](sources/slack/2026-10-28-evening-planner-report.md). The full recap is archived in shared daily planning; these reports do not replace independently verified account evidence.
+
+<!-- planner-report:2026-10-29-morning -->
+## October 29, 2026 — morning planner report (secondary evidence)
+
+The planner reports security and commercial follow-through still open, and directs open security reviews to Ibra following Palis's departure. This routing statement is secondary evidence. Ryan's separately preserved email directly confirms he sent the mapping-architecture follow-up and requested ground truth; it does not establish security approval, agreed commercial terms or an accepted accuracy threshold. [Preserved report](sources/slack/2026-10-29-morning-planner-report.md).
+
+<!-- meeting-prep-archive:2026-10-28 -->
+## October 29, 2026 — dated meeting preparation preserved
+
+The October 28 preparation packet preserves pre-meeting discovery questions and a historical capital-reporting demo. It explicitly says that demo does not implement the borrower-specific changes in the meeting agenda. The later full Gong transcript and Ryan’s follow-up email provide more recent direct evidence. [Preserved account section](sources/meeting-prep/2026-10-28-preparation-report.md).
+
+<!-- direct-email:1a18520d16844a39 -->
+## October 29, 2026 — Ryan’s mapping follow-up verified
+
+[Ryan’s email to Boyan, Cuong and Yichuan, October 28 at 8:47 PM Eastern](sources/email/1a18520d16844a39.md) directly confirms the follow-up message and an architecture PDF attachment. Its text describes an Azure-to-Databricks flow with cited bronze output, silver mapping-table resolution and reviewer-approved labels. This is Ryan’s proposed architecture; the attachment contents and implemented system were not inspected.
+
+He asks whether the proposed 95% target measures extracted values alone or mapping too, and whether the reference should be the printed statement or analyst spreads. He requests the standard-item hierarchy and approval owner, regulatory-capital collateral categories, and confirmation of consolidated annual-sales scope. Ground truth should use one row per statement or application, with required fields as columns, plus unseen held-out files. His email describes the prior 30 files as tuned on; retain that seller description without treating it as independent verification of tuning methodology. No customer response, accepted threshold, security approval or evaluation start date is established by this one-message thread. Full returned plain-text and HTML bodies are preserved; PDF attachment metadata is retained and attachment bytes remain a coverage gap.

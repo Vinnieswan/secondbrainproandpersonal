@@ -37,3 +37,13 @@ The full transcript is the primary evidence. This historical import does not sup
 ## October 28, 2026 — evening planner report (secondary evidence)
 
 The planner lists Thursday October 29, 9–10 AM for defining workflow, owners, inputs and first-week success criteria, and Friday October 30, 11 AM for kickoff with an 11:30 AM Pipeline Review overlap. It reports Attio Negotiation/Commit. These schedule/status statements remain attributed to the planner; this sync did not re-read Calendar or Attio. [Preserved report and source excerpts](sources/slack/2026-10-28-evening-planner-report.md). The full recap is archived in shared daily planning; these reports do not replace independently verified account evidence.
+
+<!-- planner-report:2026-10-29-morning -->
+## October 29, 2026 — morning planner report (secondary evidence)
+
+The October 29 planner reports a 9:00 AM design block, $27K Commit, and Friday's 11:00 AM kickoff overlapping Pipeline Review at 11:30 AM. It proposes defining workflow, owners, inputs, first-week deliverables and success criteria. These are planner-reported schedule and CRM details, not independently rechecked here; a kickoff title does not establish a completed sale. [Preserved report](sources/slack/2026-10-29-morning-planner-report.md).
+
+<!-- meeting-prep-archive:2026-10-28 -->
+## October 29, 2026 — dated meeting preparation preserved
+
+The October 28 preparation packet preserves attendee-specific hypotheses and the transcript-schema summary for Friday’s proposed kickoff. It explicitly leaves Pam Hughes’s role unresolved, distinguishes her from Pam Lysaght, and reports no verified completed public academic transcript. Treat these as dated preparation hypotheses and source gaps, not proof of customer approval, production readiness or measured accuracy. [Preserved account section](sources/meeting-prep/2026-10-28-preparation-report.md).

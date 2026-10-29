@@ -1,0 +1,52 @@
+{
+  "provider": "Gmail",
+  "thread_id": "1a18520d16844a39",
+  "retrieved_at": "2026-10-29T11:57:20.644Z",
+  "source_url": "https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a18520d16844a39",
+  "coverage": {
+    "requested_max_messages": 100,
+    "returned_messages": 1,
+    "bodies": "All returned text/plain and text/html MIME bodies; attachment metadata retained without downloading attachment bytes."
+  },
+  "messages": [
+    {
+      "id": "1a18520d16844a39",
+      "labels": [
+        "UNREAD",
+        "CATEGORY_PERSONAL",
+        "INBOX"
+      ],
+      "internal_date": "1793234868000",
+      "headers": {
+        "From": "Ryan Clymer <ryan.clymer@reducto.ai>",
+        "Date": "Wed, 28 Oct 2026 17:47:48 -0700",
+        "Message-ID": "<CAGdOrL6XCOTBU+tETuEv4Q20swZs2nifi1sGxwtgg52Hjx-cTA@mail.gmail.com>",
+        "Subject": "Reducto + Servus: mapping architecture, ground truth and next steps",
+        "To": "Boyan Marinov <Boyan.Marinov@servus.ca>, Cuong.Lieu@servus.ca, Yichuan.Cao@servus.ca, Vinnie Vaswani <vinnie@reducto.ai>"
+      },
+      "parts": [
+        {
+          "mime_type": "text/plain",
+          "part_id": "0.0",
+          "text": "Hi Boyan, Cuong and Yichuan,\r\n\r\nThanks for the time today. Attached is the mapping architecture we\r\ndiscussed. It follows one statement from Azure into your Databricks tables:\r\nReducto’s cited output lands in bronze, labels resolve against your mapping\r\ntable in silver, and once a reviewer approves a mapping, that label always\r\nmaps the same way.\r\n\r\n*Questions before the next run*:\r\n\r\n   1. *The 95% target:* does it cover the extracted values only, or the\r\n   label mapping too? And should it be measured against the statement as\r\n   printed, or against your analysts’ spreads?\r\n   2. *Standard item list:* can you send your hierarchy’s item names, or\r\n   should we use your Financials spread as the base list? Who approves new\r\n   items?\r\n   3. *Collateral categories:* which categories do you report for\r\n   regulatory capital?\r\n   4. *Annual sales:* should consolidated annual sales come from the\r\n   printed total revenue line, using 12-month periods only?\r\n\r\n*Ground truth*\r\nAs we mentioned on the call, ground truth is the most important piece for\r\nthe next step. It’s your team’s own answer for each file: the values\r\nexactly as they should land in your Databricks tables. It’s what we measure\r\nagainst, so it’s what turns “the output looks right” into an accuracy\r\nnumber you can trust against the 95% target.\r\n\r\nWhat we’re asking for:\r\n\r\n   - *One row per statement or application,* with your fields as columns.\r\n   - *A few extra files we haven’t seen,* held back. The 30 files so far\r\n   are what we’ve tuned on, so a fair accuracy number has to come from new\r\n   documents.\r\n\r\nYour answer to question 1 decides what goes in it. For example, if mapping\r\ncounts toward the 95%, each line also needs the standard item it should map\r\nto.\r\n\r\nWe’ll score every field against it, show you each difference with its\r\nsource, and tune from there.\r\n\r\nThanks,\r\nRyan\r\n",
+          "sha256": "ffcc9876104c10aeffa62cccd0aa058a335f99c64faf702229399878a2a92869"
+        },
+        {
+          "mime_type": "text/html",
+          "part_id": "0.1",
+          "text": "<div dir=\"ltr\"><div dir=\"ltr\"><p dir=\"ltr\">Hi Boyan, Cuong and Yichuan,</p><p dir=\"ltr\">Thanks for the time today. Attached is the mapping architecture we discussed. It follows one statement from Azure into your Databricks tables: Reducto’s cited output lands in bronze, labels resolve against your mapping table in silver, and once a reviewer approves a mapping, that label always maps the same way.</p><p dir=\"ltr\"><strong>Questions before the next run</strong>:</p><ol dir=\"ltr\" start=\"1\"><li><strong>The 95% target:</strong> does it cover the extracted values only, or the label mapping too? And should it be measured against the statement as printed, or against your analysts’ spreads?</li><li><strong>Standard item list:</strong> can you send your hierarchy’s item names, or should we use your Financials spread as the base list? Who approves new items?</li><li><strong>Collateral categories:</strong> which categories do you report for regulatory capital?</li><li><strong>Annual sales:</strong> should consolidated annual sales come from the printed total revenue line, using 12-month periods only?</li></ol><p dir=\"ltr\"><strong>Ground truth</strong><br>As we mentioned on the call, ground truth is the most important piece for the next step. It’s your team’s own answer for each file: the values exactly as they should land in your Databricks tables. It’s what we measure against, so it’s what turns “the output looks right” into an accuracy number you can trust against the 95% target.</p><p dir=\"ltr\">What we’re asking for:</p><ul dir=\"ltr\"><li><strong style=\"background-color:transparent\">One row per statement or application,</strong><span style=\"background-color:transparent\"> with your fields as columns.</span></li><li><strong>A few extra files we haven’t seen,</strong> held back. The 30 files so far are what we’ve tuned on, so a fair accuracy number has to come from new documents.</li></ul><p dir=\"ltr\">Your answer to question 1 decides what goes in it. For example, if mapping counts toward the 95%, each line also needs the standard item it should map to.</p><p dir=\"ltr\">We’ll score every field against it, show you each difference with its source, and tune from there.</p><p dir=\"ltr\">Thanks,<br>Ryan</p></div>\r\n</div>\r\n",
+          "sha256": "fcae9edc4677e53a5ee3891abbf23818bb38f2f6bb5a1e2d032466e252664535"
+        }
+      ],
+      "attachments": [
+        {
+          "filename": "Servus statement mapping.pdf",
+          "mime_type": "application/pdf",
+          "size": 2176469,
+          "coverage": "Metadata only; attachment bytes not retrieved."
+        }
+      ]
+    }
+  ],
+  "redaction_count": 0
+}

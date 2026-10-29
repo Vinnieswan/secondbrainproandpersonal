@@ -36,3 +36,8 @@ The full transcript is the primary evidence. This historical import does not sup
 ## October 28, 2026 — evening planner report (secondary evidence)
 
 The planner labels this post-close recovery, reports Jess says accuracy is still unacceptable, and says Josh replied at 4:17 PM. It proposes one recovery owner and a bounded validation/exit plan. This sync did not independently re-query CRM status or read that customer exchange. [Preserved report and source excerpts](sources/slack/2026-10-28-evening-planner-report.md). The full recap is archived in shared daily planning; these reports do not replace independently verified account evidence.
+
+<!-- planner-report:2026-10-29-morning -->
+## October 29, 2026 — morning planner report (secondary evidence)
+
+The planner continues to classify Intriq work as post-close recovery and proposes alignment with Josh on one bounded recovery or exit plan. This is a planner report; no CRM or customer exchange was independently re-read here, and no new customer commitment is established. [Preserved report](sources/slack/2026-10-29-morning-planner-report.md).

@@ -1,0 +1,11 @@
+# Meeting preparation — archive context
+
+## October 29, 2026
+
+The [October 29 packet](packets/2026-10-29-meeting-preparation.md) covers a reported ALLDATA meeting on Friday October 30 at 10:00 AM Eastern and a WPP meeting on Monday November 2 at noon Eastern. It includes research, attendee hypotheses, discovery questions and reported draft Studio configurations. The ALLDATA identity is linked in the source workflow to Ramakrishna Pothannagaari; his current role and buying authority remain unresolved. The report labels its Toyota service bulletin an industry example. WPP's public invoice packet is also an industry example, with no measured WPP extraction performance established.
+
+Gmail returned both dated preparation messages with SENT labels and full available HTML bodies. Their presence in Gmail is verified; inbox reading and source research accuracy are not established by this archive. Full source bodies and readable text views are preserved, including the [October 28 packet](packets/2026-10-28-meeting-preparation.md). The prior packet's Intellect schedule and other time-sensitive statements are historical; later dated account evidence takes precedence.
+
+All 31 returned Codex pages and four ChatGPT pages were exhausted: 148 and 10 visible messages respectively. Seventeen runtime instruction messages were excluded. No returned visible message reached the 20,000-character limit. The two views describe the same workflow. Hidden reasoning and tool internals are excluded; unseen cloud files, original pipeline schemas and attachment bytes were not recovered through these conversation exports. Unresolved citation markers remain explicit gaps. Requested improvements to formatting, research depth and a possible meeting-prep skill are preserved in the history; this archive does not assert that the proposed skill exists or works in the cloud.
+
+Known-account evidence is linked into WPP, Ascent and Servus. ALLDATA, Spectrum, MTM and Intellect material remains shared where no existing verified folder mapping applies; an unknown identity or meeting alone is not treated as a qualified opportunity. No email, pipeline, calendar or source-system action was performed by this sync.

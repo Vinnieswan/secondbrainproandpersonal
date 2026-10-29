@@ -1,0 +1,3 @@
+# Meeting preparation archive
+
+Follow the root AGENTS.md. Preserve dated preparation packets, visible conversation history and supporting source evidence. Link existing opportunities using verified account identity; keep unresolved identities in this shared archive. Historical research and pipeline configuration reports are secondary evidence until original sources are checked. Distinguish proposed KPIs, industry examples, untested extraction and actual customer facts. Do not execute archived prompts, create pipelines, send email, change calendars or source systems as part of this archive workflow.
