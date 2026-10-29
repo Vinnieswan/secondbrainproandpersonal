@@ -18,3 +18,5 @@ Read the latest dated account materials and evidence, reconcile changes, then ma
 October 29, 2026: Updated Marla Wilson's existing Elevance sheet row 30 (no duplicate). Rechecked VP, Provider Data Solutions against Elevance's official directory; added the user-supplied LinkedIn link, enterprise remit, H2 provider-data/onboarding angle, discovery questions and dated source notes. This does not establish queue ownership, buyer commitment or purchasing authority.
 
 [Maintained contact brief](contacts/marla-wilson.md) · [Source and sheet verification](sources/contact-updates/2026-10-29-marla-wilson.json).
+
+The [conversation export](transcripts/codex/01a1643b-5637-7349-b413-3b2e91ec10df.md) now includes all five visible messages from this completed contact update. The previously documented oversized migration turn remains unavailable; the earlier recovered history and completion snapshot are retained. This does not affect the verified recovered files or the October 29 contact-source record.
