@@ -31,3 +31,15 @@ The full transcript is the primary evidence. This historical import does not sup
 ## October 28, 2026 — evening planner report (secondary evidence)
 
 The planner reports the evaluation is paused for planning season, with an expected update in roughly two weeks (around November 11). This was described as an earlier update, not a new October 28 win; the underlying customer message was not independently re-read here. [Preserved report and source excerpts](sources/slack/2026-10-28-evening-planner-report.md). The full recap is archived in shared daily planning; these reports do not replace independently verified account evidence.
+
+<!-- living-context-refresh:begin -->
+## Living opportunity context — reviewed October 29, 2026, 8:18:46 a.m. EDT
+
+No material change from the saved October 28 Attio context. [Source coverage and dated review](sources/refresh/2026-10-29.json).
+
+[Sathindu's latest direct email](https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a18078903b23a2b), October 27 at 11:05:42 p.m. EDT, says evaluations have not started because of planning-season all-day meetings. He will return with an update **“likely within the next two weeks”**—around **November 10**, an approximate window rather than a fixed deadline or evaluation-completion commitment. The secondary planner's November 11 estimate does not supersede this primary message.
+
+Vinnie's pricing follow-up is verified sent; pricing acceptance and buyer evaluation results remain unconfirmed. R1/ParseBench comparison/side-by-side evidence remains owed. No future customer meeting or exact Next Step Date agreed. Keep the date blank; do not translate planning volumes into committed ACV.
+
+Attio remains **2. Scope / Pipeline**, **$500,000 value/incremental ARR**, **January 15, 2027 close**, annual term. No CRM fields or saved CRM source boundaries were changed on this run. Human sales fields remain authoritative; budget/economic buyer/security/procurement approval remain unknown.
+<!-- living-context-refresh:end -->
