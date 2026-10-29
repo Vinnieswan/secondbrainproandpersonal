@@ -37,6 +37,10 @@ The October 28 19:12 UTC check preserved the new Healthfirst (NYC) prospect rese
 
 The October 28 evening recap and checkpoint are preserved in shared/daily-planning, with attributed excerpts linked into nine existing opportunity folders. The full available planning history was exported from 57 Codex pages and one ChatGPT page (223 visible messages across two views of the same workflow). Runtime/system instructions and tool internals were excluded. Underlying email, calendar and CRM claims in the planner's recap are labelled secondary evidence until their original records are checked; this sync did not perform the reported actions or change source systems.
 
+### Cross-account sales prospecting
+
+The October 28 evening Nooks event-sequence batch is preserved in shared/sales-prospecting, with all six returned conversation pages (20 visible messages). The conversation reports 13 of 15 contacts active and three remaining email gaps. Nooks, CRM and enrichment outcomes are attributed to that conversation and were not independently rechecked or executed by this sync. No individual opportunity is inferred from the shared batch.
+
 ### Gong historical transcript backfill
 
 The custom MCP became available in this sync chat on October 28. The initial import of verified matches in its accessible archive now preserves **72 full available transcript texts across 31 account folders**, after reviewing all 1,647 exposed call records and 751 linked accounts. All 55 opportunity folders were checked; 24 had no verified match. All 72 responses passed source chunk-length and sequence checks. The prior Servus export remains preserved alongside its independently refetched source.

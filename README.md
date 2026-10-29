@@ -67,6 +67,7 @@ Local synchronization runs with `python3 scripts/workspace_sync.py`. It preserve
 | Questrade | [Open](opportunities/questrade/INDEX.md) | 0 |
 | Rakuten and Chime (2026-07-06) | [Open](opportunities/rakuten-and-chime/INDEX.md) | 0 |
 | Revantage | [Open](opportunities/revantage/INDEX.md) | 7 |
+| Sales prospecting | [Open](shared/sales-prospecting/INDEX.md) | 1 |
 | Salesforce Updates | [Open](shared/salesforce-updates/INDEX.md) | 1 |
 | Sensiba | [Open](opportunities/sensiba/INDEX.md) | 1 |
 | Servus Credit Union | [Open](opportunities/servus-credit-union/INDEX.md) | 7 |
