@@ -59,7 +59,7 @@ Local synchronization runs with `python3 scripts/workspace_sync.py`. It preserve
 | Kroll (2026-07-07) | [Open](opportunities/kroll/INDEX.md) | 0 |
 | LevyLaw Firms | [Open](opportunities/levy-law-firms/INDEX.md) | 5 |
 | Majesco (2026-06-23) | [Open](opportunities/majesco/INDEX.md) | 0 |
-| Marsh | [Open](opportunities/marsh/INDEX.md) | 1 |
+| Marsh | [Open](opportunities/marsh/INDEX.md) | 2 |
 | Morningstar (2026-06-11) | [Open](opportunities/morningstar/INDEX.md) | 0 |
 | next energy | [Open](opportunities/nextera-energy/INDEX.md) | 4 |
 | Oetker Group (2026-06-15) | [Open](opportunities/oetker-group/INDEX.md) | 0 |

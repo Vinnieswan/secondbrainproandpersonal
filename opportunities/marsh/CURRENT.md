@@ -29,3 +29,9 @@ The [dated contact update and source record](sources/contact-updates/2026-10-29-
 ## October 29, 2026 — Joe Hayes identity correction
 
 The user identified the jmh1766 LinkedIn profile as Joe Hayes. Row 47 already contained user-entered name/title (Senior Vice President, COO Private Client Service), Private Client Services, and high-net-worth insurance scope when read. Those edits were preserved; the stale unresolved-identity comment was removed and readback verified. Current title and specific workflow ownership remain independently unverified. This supersedes the earlier identity gap; see the [correction record](sources/contact-updates/2026-10-29-joe-hayes-correction.json).
+
+## October 29, 2026 — Archive coverage and package snapshot
+
+The [workspace lookup and package conversation](transcripts/codex/01a18823-3cd3-76d8-8bcb-8f81a323d0fb.md) now includes all three available pages and 15 visible messages, including the completed handoff. Nine new visible messages from the [account POV chat](transcripts/codex/01a16418-2d3d-767a-9d40-951ceb2fc0f2.md) preserve the five-profile request and Joe Hayes correction; its earlier history is retained.
+
+The [archive integrity check](sources/sync/2026-10-29-package-archive-verification.json) verified all 47 ZIP members against the expanded app and all 29 bundled originals against their recovered source files. The code package remains the October 22–27 content snapshot with 15 contacts. The later 20-row ABM spreadsheet state and Joe Hayes correction are separate dated source records above; they have not been incorporated into that package. Application test results remain attributed to the originating chat. No deployment or message to Devin was performed by this sync.

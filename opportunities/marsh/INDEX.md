@@ -23,3 +23,5 @@ The original local folder had no current brief. Recovered cloud deliverables are
 Keep meeting transcripts and email evidence dated and attributed. A conversation export is distinct from the original meeting transcript.
 
 - [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)
+
+- [Workspace lookup and code package conversation](transcripts/codex/01a18823-3cd3-76d8-8bcb-8f81a323d0fb.md)
