@@ -1,5 +1,26 @@
 # DHL next steps
 
+## October 29, 2026 — current actions after Mel sync
+
+Source: [G-DHL-20261029-MEL](transcripts/meetings/granola/2026-10-29-mel-vinnie-quick-sync.md), especially 22:34–24:16. [Detailed recap and discovery checklist](outputs/2026-10-29-mel-sync-dhl-recap-and-actions.md). Prior dated sections retain their historical status.
+
+### Vinnie's call commitments / agreed preparation
+
+- [ ] **Confirm the customer review and include Mel.** Filipe mentioned next Tuesday, November 3; not booked at the time of the call. Confirm time, required DHL participants and readiness of the pending use case. Vinnie offered to calendar it; Mel agreed to attend (24:04–24:16).
+- [ ] **Research the relevant operating-cost baseline before the review.** Look for DHL Supply Chain/MySupplyChain function-level operating spend in public reports; if unavailable, mark the gap and ask the operations/finance owner. Group/division expense is context, not the workflow's own baseline (22:54–23:12).
+- [ ] **Prepare the ROI discussion with comparable customer examples.** Quantify processing plus staff time, review/rework, productivity and implementation/support; validate the baseline before claiming savings. Mel recommended this and Vinnie offered to come prepared (21:34–24:04). No numeric reduction or prep deadline beyond the prospective call was agreed.
+
+### Information to obtain — open questions, not new customer commitments
+
+- Monthly documents/pages and deliveries by workflow/region, typical pages per POD, in-scope page share and first deployment volume. No actual DSC volume was supplied; 10 million pages was an example.
+- Incumbent cost breakdown and currency, vendor/IT-service scope, human-review and maintenance effort, total workflow spend, and how costs/savings are divided between DHL and its clients. Reconcile 4–8¢ customer evidence with the seller's uncertain 12¢ recollection.
+- Measurable cost/productivity target, timing/urgency, who owns the baseline and budget, which operation starts, and the approval/rollout decision after a successful evaluation. These are recommended qualification questions derived from Mel's coaching.
+- Warehouse required fields/WMS output, measurable acceptance and reviewers, remaining legal/security approvals; these are existing dependencies, not new asks to resupply the received samples/POD rules.
+
+### Carry forward the technical review
+
+Vinnie/Ryan should validate the reported 37/39 IDs against ground truth and the wrong-digit example, establish barcode-decoder/exception ownership and final packet handoff, and verify rates/billable pages before quoting. Ryan offered a visual walkthrough; delivery remains unverified. See the prior dated Ryan review below.
+
 ## October 29, 2026 — actions after Ryan's internal results review
 
 Source: [G-DHL-20261029-RYAN](transcripts/meetings/granola/2026-10-29-ryan-pod-split-barcode.md). Earlier sections remain dated history.

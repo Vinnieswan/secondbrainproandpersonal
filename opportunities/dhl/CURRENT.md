@@ -1,5 +1,18 @@
 # DHL — workspace context
 
+## October 29, 2026 — commercial coaching with Mel (3:30 PM ET)
+
+[Call recap and actions](outputs/2026-10-29-mel-sync-dhl-recap-and-actions.md) · [Full available transcript](transcripts/meetings/granola/2026-10-29-mel-vinnie-quick-sync.md) · [Source coverage](sources/2026-10-29-granola-mel-evidence.json). **G-DHL-20261029-MEL** is an internal seller/coaching conversation, not a customer call.
+
+- **Momentum and expansion:** Vinnie reports Filipe is gathering use cases from regional colleagues in Japan, Malaysia and Italy; standardizing fragmented regional solutions is a potential expansion rationale (17:08; 21:00). Regional engagement does not establish a global rollout commitment.
+- **Business outcome:** Vinnie describes document/barcode IDs supporting customer shipment visibility in MySupplyChain (18:16–20:00). Filipe's perceived priority is delivering the same capability at lower operating cost. Do not presume direct margin uplift, revenue leakage or a verified KPI/target; these were seller interpretations and coaching prompts.
+- **Business-case direction:** Mel recommends quantifying processing, people, time and productivity; compare the total cost with UiPath/other approaches, use substantiated comparable customer examples, and prove one operation before considering wider DHL rollout (21:34–23:57). Operating spend, volume, savings target and deadline remain unknown; 10 million pages was hypothetical.
+- **Price conflict retained:** Vinnie's uncertain ~12¢/page recollection at 17:50 does not supersede Filipe's direct October 27 **4–8¢/page across vendors including IT services**; standalone UiPath price and currency remain undisclosed/unconfirmed. No measured savings claim is established.
+- **Next meeting:** Vinnie says Filipe mentioned next Tuesday while waiting for another use case. Mel agrees to join; Vinnie is to put it on the calendar (24:04–24:16). This means **November 3, 2026**, not the generated notes' “Tuesday, October 29.” Time, attendees and booking remain unconfirmed.
+- **Vinnie's follow-through:** arrange the review and include Mel; investigate public operating-cost evidence for the relevant function; prepare a quantified cost-reduction case with comparable customer examples; fill the missing economics with Filipe or the relevant operations/finance owner.
+
+The earlier Ryan sample-results review remains in force with its technical qualifications. Samples and initial POD split/ID requirements are already received; warehouse output, acceptance, volumes, legal/security and buying-decision gaps persist. This call adds no DGF/iCAP facts.
+
 ## October 29, 2026 — internal POD results review with Ryan (2:54 PM ET)
 
 [Full available transcript](transcripts/meetings/granola/2026-10-29-ryan-pod-split-barcode.md) · [Original generated notes](sources/meetings/2026-10-29-ryan-pod-split-barcode-notes.md) · [Evidence and coverage](sources/2026-10-29-granola-ryan-evidence.json). **G-DHL-20261029-RYAN** is internal Reducto discussion about DSC, not a new customer agreement.

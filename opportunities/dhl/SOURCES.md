@@ -165,3 +165,9 @@ Coverage: Circleback first connection searched “DHL” October 12–20, one re
 - [Original AI notes](sources/meetings/2026-10-29-ryan-pod-split-barcode-notes.md), [source record](sources/meetings/2026-10-29-ryan-pod-split-barcode-notes.json), [registry](sources/2026-10-29-granola-ryan-evidence.json). Private notes empty. Eight screenshot descriptions preserved; images, recording media and live Studio outputs not fetched.
 - Results/pricing are internal reports. Generated notes overstate certainty: reconcile the wrong-digit example with 37/39 and verify the tentative agent-sourced rate. Decoder recovery and customer acceptance are not established.
 - Targeted import of the supplied meeting; Gmail, Calendar, Gong, Circleback and CRM not refreshed. App `list_threads` failed, so a [limited session record](transcripts/codex/2026-10-29-granola-context-import-session.md) records the visible request and decisions instead of an unavailable full chat export.
+
+## October 29, 2026 — Mel<>Vinnie Quick Sync
+
+**G-DHL-20261029-MEL:** [Granola source](https://notes.granola.ai/t/9ef8cca2-c529-49ba-9fd9-0a7b3a6a6c65-008umkv4), scheduled October 29 at 3:30 PM EDT. Full available generated notes and 36,271-character timestamped transcript retrieved; DHL section 16:53–24:24. [Transcript](transcripts/meetings/granola/2026-10-29-mel-vinnie-quick-sync.md), [original generated notes](sources/meetings/2026-10-29-mel-vinnie-quick-sync-notes.md), [coverage/conflicts](sources/2026-10-29-granola-mel-evidence.json).
+
+Internal seller/coaching evidence. The uncertain 12¢ recollection does not override the October 27 customer 4–8¢ all-in quote. November 3 is the calendar interpretation of “next Tuesday”; booking remains unconfirmed. 10m pages is hypothetical. Only DHL findings are incorporated; entire source transcript is retained. No live email/calendar/CRM or public-filings refresh was performed.

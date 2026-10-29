@@ -52,3 +52,7 @@ Source details and links: [SOURCES.md](SOURCES.md).
 ## October 29, 2026 — internal POD result review
 
 At 2:54 PM ET, Vinnie and Ryan discussed DSC separator-based splitting and first-page barcode ID extraction. Ryan reported splitting worked and 37/39 IDs extracted, with two unreadable; the transcript also contains a wrong-digit example requiring reconciliation. Decoder fallback proposed; pricing tentative. Vinnie intends a customer review next week and Ryan offers a visual walkthrough; neither booked/delivered here. [Full available source](transcripts/meetings/granola/2026-10-29-ryan-pod-split-barcode.md). Context imported October 29; no customer acceptance or production readiness established.
+
+## October 29, 2026 — commercial coaching
+
+At 3:30 PM EDT, Vinnie and Melanie discussed DSC economics, regional standardization and the need to quantify total operating costs. Melanie agreed to join the prospective next-Tuesday review (November 3); no booking is established. Vinnie is to calendar it and prepare operating-cost research plus comparable customer ROI evidence. [G-DHL-20261029-MEL](transcripts/meetings/granola/2026-10-29-mel-vinnie-quick-sync.md) · [Recap](outputs/2026-10-29-mel-sync-dhl-recap-and-actions.md).
