@@ -11,3 +11,10 @@ This index was assembled on 2026-10-28. It locates preserved work; it does not a
 ## Next update
 
 Read the latest dated account materials and evidence, reconcile changes, then maintain the current status, decisions, open questions and next steps here. Preserve supporting emails and full available meeting transcripts separately.
+
+
+## October 29, 2026 — Marla Wilson contact update
+
+October 29, 2026: Updated Marla Wilson's existing Elevance sheet row 30 (no duplicate). Rechecked VP, Provider Data Solutions against Elevance's official directory; added the user-supplied LinkedIn link, enterprise remit, H2 provider-data/onboarding angle, discovery questions and dated source notes. This does not establish queue ownership, buyer commitment or purchasing authority.
+
+[Maintained contact brief](contacts/marla-wilson.md) · [Source and sheet verification](sources/contact-updates/2026-10-29-marla-wilson.json).

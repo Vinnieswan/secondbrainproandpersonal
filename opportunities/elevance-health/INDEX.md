@@ -20,3 +20,7 @@ The original local folder had no current brief. Recovered cloud deliverables are
 Keep meeting transcripts and email evidence dated and attributed. A conversation export is distinct from the original meeting transcript.
 
 - [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)
+
+## Maintained contacts
+
+- [Marla Wilson — Provider Data Solutions](contacts/marla-wilson.md), verified and sheet details updated October 29, 2026.
