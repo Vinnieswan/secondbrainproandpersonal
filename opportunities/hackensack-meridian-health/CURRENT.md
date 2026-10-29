@@ -40,3 +40,7 @@ Reconciled against full source text: September 17 is the substantive customer re
 
 The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
 <!-- gong-archive:end -->
+
+## October 29, 2026 — PDF converted with Reducto Office
+
+At the user’s request, converted the supplied Cycle 1, Day 1 Phase 1a BG-C0979-101 PDF to a three-page Word document. [Deliverable and verification](deliverables/pdf-to-word-2026-10-29/README.md). Preserved the original PDF, corrected conversion-induced pagination and missing form/list formatting, and verified body text against the source. Fixed header retained as an image; main text/tables editable. This does not change the evaluated workflow status, constitute clinical validation or establish receipt of Lane’s promised blank template.

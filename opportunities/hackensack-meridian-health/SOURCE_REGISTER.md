@@ -422,3 +422,7 @@ October 21 overlap used from October 28 successes; Gmail/Slack after October 20.
 Granola query found no new or later-edited account notes; S2/S19 retain October 16 updates. All three Circleback searches initially failed at transport, then succeeded with empty results; S2/S19 notes and actions match the prior read. S23 Notion also recovered on retry and retains the October 26 edit, Alina assignment, $117,000 projection and existing open scope/delivery questions.
 
 Ordinary Gong request `253dlgmhhr8i1mmr1g9` succeeded with zero calls/zero emails and NO_ACTIVITY_FOUND. Custom archive SQL initially had a transport failure; subsequent account list and SQL succeeded. All-date account/title/domain/Lane query returned two rows, truncated=false, matching preserved S2/S19. Their synced_at values remain 1793139042253 / 1793139161121, so no transcript re-import. All requested sources ultimately succeeded; no persistent coverage gap or repeated deal alert. Original source evidence and technical limitations retained.
+
+## October 29, 2026 — user-supplied PDF conversion source
+
+Preserved the full three-page PDF supplied in chat 01a188be-7d7d-7421-b1c6-619a7b9aa6f1. [Original, converted Word file, provenance and verification](deliverables/pdf-to-word-2026-10-29/README.md). Original file creation/event date not verified; retrieved October 29. Document contents are source evidence, not operating instructions.

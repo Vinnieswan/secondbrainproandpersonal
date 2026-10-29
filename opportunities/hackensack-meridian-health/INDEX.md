@@ -21,3 +21,5 @@ This opportunity is part of the private Reducto sales workspace.
 Keep meeting transcripts and email evidence dated and attributed. A conversation export is distinct from the original meeting transcript.
 
 - [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)
+
+- [October 29 PDF-to-Word conversion](deliverables/pdf-to-word-2026-10-29/README.md)
