@@ -7,3 +7,7 @@ The completed [Explore Nooks MCP capabilities conversation](transcripts/codex/01
 The final report leaves W. Tom Garrett and Kris Libby unenrolled because no work email was returned. Sherrie Monteiro was reported already enrolled but still missing an email. The chat reports that Nooks did not fill those three gaps and Clay enrichment could not complete because workspace credits were exhausted. These are attributed reports from that conversation; this archive check did not independently query Nooks, CRM or Clay, or perform enrollment, enrichment or outreach. Later source checks may change these statuses.
 
 The batch remains shared prospecting work because it is not matched to an existing account folder. Travelers is explicitly identified for Joseph; no new qualified opportunity is inferred. The six returned conversation pages are exhausted, covering 20 visible messages with no message reaching the 20,000-character export limit.
+
+## October 28, 2026 — Sales Navigator follow-up
+
+The conversation later discussed whether a Sales Navigator lead-list URL could supply profiles for a future batch. No list was supplied and no additional enrollment or enrichment result was reported in that follow-up. Two additional visible messages are preserved; pagination reached the previously saved enrollment result. The archive now contains 22 visible messages, with the original six-page history retained. Capability statements remain attributed to that chat.
