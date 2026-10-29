@@ -28,3 +28,6 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [2026-10-28 meeting preparation report](sources/meeting-prep/2026-10-28-preparation-report.md) — dated research and hypothesis coverage.
 
 - [Ryan’s mapping architecture and ground-truth follow-up](sources/email/1a18520d16844a39.md) — direct email source; attachment metadata only.
+
+- [Muhammad’s reply and sent scheduling options](sources/email/1a183be91069b22e.md)
+- [MST scheduling draft and conversation links](outputs/2026-10-29-muhammad-mst-options.md)

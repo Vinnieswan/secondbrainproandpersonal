@@ -71,7 +71,7 @@ Local synchronization runs with `python3 scripts/workspace_sync.py`. It preserve
 | Sales prospecting | [Open](shared/sales-prospecting/INDEX.md) | 4 |
 | Salesforce Updates | [Open](shared/salesforce-updates/INDEX.md) | 1 |
 | Sensiba | [Open](opportunities/sensiba/INDEX.md) | 1 |
-| Servus Credit Union | [Open](opportunities/servus-credit-union/INDEX.md) | 7 |
+| Servus Credit Union | [Open](opportunities/servus-credit-union/INDEX.md) | 11 |
 | Snapsheet (2026-06-23) | [Open](opportunities/snapsheet/INDEX.md) | 0 |
 | SpincSci | [Open](opportunities/spincsci/INDEX.md) | 0 |
 | Stewart Title (2026-07-10) | [Open](opportunities/stewart-title/INDEX.md) | 0 |

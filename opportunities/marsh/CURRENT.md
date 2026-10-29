@@ -51,3 +51,7 @@ The [workspace lookup history](transcripts/codex/01a18823-3cd3-76d8-8bcb-8f81a32
 ## October 29, 2026 — Ciprian Porutiu added as AI change management contact
 
 Added Ciprian Porutiu and the supplied LinkedIn profile in row 49 of the Marsh ABM tab. The user identified him as an AI change management leader and explicitly excluded him as an Atlas owner; the Atlas owner cell is No. Adoption and training relevance is exploratory, with business-unit scope and formal title unverified. Readback verified name, URL target and owner flag. The contact table now has 22 entries. See the [dated update record](sources/contact-updates/2026-10-29-ciprian-porutiu-addition.json).
+
+## October 29, 2026 — Ciprian conversation preserved
+
+The [account conversation](transcripts/codex/01a16418-2d3d-767a-9d40-951ceb2fc0f2.md) now contains 130 visible messages, including the user's AI change management classification and explicit exclusion of Ciprian as an Atlas owner. The saved row-49 update is linked above; formal title and business-unit scope remain unverified. No outreach or change to the earlier code-package snapshot was performed by this sync.
