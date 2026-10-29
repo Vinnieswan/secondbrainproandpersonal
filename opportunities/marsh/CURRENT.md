@@ -17,3 +17,10 @@ Created a self-contained [Marsh workspace app](app/) and [code ZIP](outputs/mars
 ## Next update
 
 Read the latest dated account materials and evidence, reconcile changes, then maintain the current status, decisions, open questions and next steps here. Preserve supporting emails and full available meeting transcripts separately.
+
+
+## October 29, 2026 — Five LinkedIn contacts added to ABM sheet
+
+Added William Liebler (Marsh Risk claims), Queena Cheung (Captive Solutions), Jeff Elliott (Mercer), Neil Mayer (Marsh Re), and the supplied jmh1766 profile to rows 43–47 of the Marsh tab. The fifth identity remains unresolved and is labeled accordingly. Relevant use cases are exploratory; no buyer or workflow ownership was confirmed. Mercer and Marsh Re are distinguished from Marsh Risk. Names, supplied URL targets, native formatting and surrounding content were verified after the update.
+
+The [dated contact update and source record](sources/contact-updates/2026-10-29-linkedin-additions.json) preserves the user-supplied profiles, public role evidence, cell values and verification gaps. Next: identify jmh1766 and confirm the specific workflow owner before outreach. The spreadsheet contains 20 contact rows; prior contacts remain intact.
