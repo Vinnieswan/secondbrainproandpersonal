@@ -1,6 +1,6 @@
 # Hackensack Meridian Health source register
 
-Checked October 28, 2026 during the afternoon refresh, America/New_York. IDs enable precise future refreshes. Source links do not imply public sharing. The brief uses S1–S24 references below.
+Checked October 29, 2026 during the morning refresh, America/New_York. IDs enable precise future refreshes. Source links do not imply public sharing. The brief uses S1–S24 references below.
 
 Subsequent October 6 meeting-preparation checks and direct-transcript evidence are recorded in S16 below.
 
@@ -413,3 +413,12 @@ The October 26 afternoon direct page read returns Product FDE `user://2c3d872b-5
 ### S24 — October 28 inbound retrospective
 
 [Source excerpt and provenance](sources/2026-10-28-inbound-retrospective.md). Public Slack C0B6AQH4BG9, parent `1793205242.215879`, bot reply `1793205335.211229` at 12:35:35 EDT. Historical September 7 lead-list entry for Lane Glenn/hmhn.org; not a new customer contact or replacement meeting. CSV not downloaded. Bot role label does not supersede verified signature.
+
+
+## October 29 morning Eastern — refresh coverage
+
+October 21 overlap used from October 28 successes; Gmail/Slack after October 20. Weekly backfill remains October 26. Gmail returned three known messages, no pagination; all 15 original plain-text bodies across the five active threads match the prior read. Eight Slack searches found only known S24 (deduplicated across aliases); the three active threads match the previous full responses at 12/9/12 replies, no more pages. Eight primary Calendar searches empty through December 28 (December 29 midnight Eastern exclusive); S5 timing/RSVPs unchanged.
+
+Granola query found no new or later-edited account notes; S2/S19 retain October 16 updates. All three Circleback searches initially failed at transport, then succeeded with empty results; S2/S19 notes and actions match the prior read. S23 Notion also recovered on retry and retains the October 26 edit, Alina assignment, $117,000 projection and existing open scope/delivery questions.
+
+Ordinary Gong request `253dlgmhhr8i1mmr1g9` succeeded with zero calls/zero emails and NO_ACTIVITY_FOUND. Custom archive SQL initially had a transport failure; subsequent account list and SQL succeeded. All-date account/title/domain/Lane query returned two rows, truncated=false, matching preserved S2/S19. Their synced_at values remain 1793139042253 / 1793139161121, so no transcript re-import. All requested sources ultimately succeeded; no persistent coverage gap or repeated deal alert. Original source evidence and technical limitations retained.
