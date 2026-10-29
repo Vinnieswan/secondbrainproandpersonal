@@ -39,3 +39,10 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Economics conversation and wording revision](transcripts/codex/01a1884d-5aaf-71a7-ba69-cbffd5a030d3.md)
 - [October 28 sent customer follow-up](sources/email/2026-10-28-vinnie-sent-poc-follow-up.md)
 - [Economics source registry and coverage](sources/2026-10-29-economics-evidence.json)
+
+## October 29 internal POD review
+
+- [Full available Ryan meeting transcript](transcripts/meetings/granola/2026-10-29-ryan-pod-split-barcode.md)
+- [Original Granola generated notes](sources/meetings/2026-10-29-ryan-pod-split-barcode-notes.md)
+- [Source registry and coverage](sources/2026-10-29-granola-ryan-evidence.json)
+- [Context-import session record](transcripts/codex/2026-10-29-granola-context-import-session.md)

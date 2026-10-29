@@ -48,3 +48,7 @@ Source details and links: [SOURCES.md](SOURCES.md).
 | Oct 15 | DSC | Filipe selects Oct 20, 11 a.m. ET, says he will try to obtain samples and forwards the invitation to team member Alexandre Toshio. Requests Zoom without notes recorder. Sample delivery/attendance not established. | E10 |
 | Oct 20, morning | DSC | Filipe sends POC template and SaaS security questionnaire, requiring additional AI/data-use and SaaS documentation before POC engagement. Vinnie promises completion ASAP; completion/approval remains open. | E10 |
 | Oct 20, 11–11:30 a.m. | DSC | Scheduled evaluation-planning call. Filipe, Vinnie and Ryan accepted; Kristin optional/unresponded. Future invitation/RSVP evidence only in this preparation review. | K10 |
+
+## October 29, 2026 — internal POD result review
+
+At 2:54 PM ET, Vinnie and Ryan discussed DSC separator-based splitting and first-page barcode ID extraction. Ryan reported splitting worked and 37/39 IDs extracted, with two unreadable; the transcript also contains a wrong-digit example requiring reconciliation. Decoder fallback proposed; pricing tentative. Vinnie intends a customer review next week and Ryan offers a visual walkthrough; neither booked/delivered here. [Full available source](transcripts/meetings/granola/2026-10-29-ryan-pod-split-barcode.md). Context imported October 29; no customer acceptance or production readiness established.

@@ -1,5 +1,20 @@
 # DHL opportunity brief
 
+## October 29, 2026 — internal POD results review with Ryan (2:54 PM ET)
+
+[Full available transcript](transcripts/meetings/granola/2026-10-29-ryan-pod-split-barcode.md) · [Original generated notes](sources/meetings/2026-10-29-ryan-pod-split-barcode-notes.md) · [Evidence and coverage](sources/2026-10-29-granola-ryan-evidence.json). **G-DHL-20261029-RYAN** is internal Reducto discussion about DSC, not a new customer agreement.
+
+- **Scope:** split at separator pages into variable-length POD packets, then extract the barcode ID from each packet's first page (0:48–1:30; 8:21–8:44). The October 28 customer email remains authoritative; an image alone does not satisfy the required ID output.
+- **Ryan-reported progress:** splitting worked and 37 of 39 numbers were extracted; two returned an unreadable value (8:59–9:20; 10:31; 15:05–15:34). This is not independently validated ground-truth accuracy or customer acceptance. Ryan also identifies a wrong digit in a displayed example (4:10–4:30); reconcile that with the count before claiming an accuracy percentage.
+- **Proposed fallback:** provide barcode image regions/bounding boxes for a conventional decoder, on exceptions or all barcodes. Implementation, recovery rate, final PDF handoff and downstream integration are unverified. Ryan cautions that more expensive extraction cannot reliably recover illegible printed digits.
+- **Commercial direction:** emphasize consistent handling of varied scans and cost per POD/transaction using representative packet sizes and comparable total costs (17:46–18:39). Ryan prefers presenting Split; Parse plus customer-side rules was discussed, not selected or validated.
+- **Tentative pricing:** 2.5¢ and 2.7¢ per page discussed; generated notes map these to Split V2 (split) and V3 (split + extract). Ryan attributes the V3 figure to his agent and defers pricing to Vinnie (16:54–17:08). Verify currency, included stages and billed pages before quoting. Ryan thinks Extract charges for all pages supplied, not automatically only the first page (16:05). No approved quote or measured saving against the customer's all-in 4–8¢ baseline is established.
+- **Next:** Vinnie intends to arrange a customer review next week; Monday/Tuesday means November 2–3, but date and attendees are unconfirmed. Ryan offers a visual walkthrough (11:32–11:39; 18:44–18:50); delivery is unverified. “Felice”/“Philippe” transcript variants should not create new contacts or prove two attendees.
+- **Still open:** warehouse fields/output, acceptance criteria, volumes/page mix, legal/security approval and buying decision. Azure Functions was hypothetical; the speculative Azure-stack comment does not override Filipe's October 27 statement that they were not exploring Azure much for these use cases. DGF/iCAP remains separate.
+
+This advances the prior status to **SE-reported sample results** only. Earlier dated evidence is preserved. No email, calendar, CRM or source-system change was made.
+
+
 ## October 28, 2026 — POD requirements received (1:04 PM ET)
 
 Filipe forwarded Antonella's clarification: split the supplied multi-document PDF at separator pages into variable-length POD packets, then extract the barcode ID from the first page of each packet. The barcode is approximately bottom left, independent of document name/type. DHL automation will match the ID to DocID and other TMS metadata. [E-DHL-20261028-POD](sources/email/2026-10-28-filipe-pod-requirements.md).

@@ -1,5 +1,16 @@
 # DHL next steps
 
+## October 29, 2026 — actions after Ryan's internal results review
+
+Source: [G-DHL-20261029-RYAN](transcripts/meetings/granola/2026-10-29-ryan-pod-split-barcode.md). Earlier sections remain dated history.
+
+1. **Vinnie — stated intent:** arrange the customer results review in the week of November 2. November 2–3 was floated, not booked; confirm contact/attendees.
+2. **Ryan — offer, delivery unverified:** prepare a visual walkthrough of split results, extracted IDs and unreadable cases.
+3. **Vinnie/Ryan — recommended validation:** reconcile 37/39 against expected IDs and the wrong-digit example at 4:10–4:30; verify packet boundaries, PDF/page-range handoff, leading-zero preservation and exception behavior. Agree and test decoder ownership/output before presenting a complete solution.
+4. **Vinnie with Ryan/Filipe — recommended commercial follow-through:** verify tentative rates, currency, included stages and billable-page rules; obtain representative page counts/volumes and compare cost per POD including implementation/review costs. Do not assume first-page-only Extract billing or validated savings.
+5. **Existing dependencies:** obtain warehouse fields/WMS output, agree acceptance criteria/reviewers and next decision, and confirm legal/security status. Samples and the initial POD rule are already received.
+
+
 ## October 28, 2026 — actions after POD requirements delivery
 
 Supersedes earlier requests to confirm the initial POD identifier/split rules. [Customer email](sources/email/2026-10-28-filipe-pod-requirements.md).
