@@ -31,3 +31,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 
 - [Muhammad’s reply and sent scheduling options](sources/email/1a183be91069b22e.md)
 - [MST scheduling draft and conversation links](outputs/2026-10-29-muhammad-mst-options.md)
+
+- [October 29 verified Gong recording links](outputs/2026-10-29-gong-recordings.md) — three calls; external customer-sharing link remains pending.

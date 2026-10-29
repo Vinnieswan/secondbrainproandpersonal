@@ -1,0 +1,47 @@
+{
+  "provider": "gong_reducto_mcp",
+  "retrieved_at": "2026-10-29T17:09:59.392Z",
+  "queries": [
+    {
+      "tool": "list_calls",
+      "account": "Servus",
+      "limit": 100
+    },
+    {
+      "tool": "sql",
+      "query": "SELECT DISTINCT c.id,c.title,c.started,c.url,c.scope,c.account_name FROM calls c LEFT JOIN parties p ON p.call_id=c.id WHERE lower(c.account_name) LIKE '%servus%' OR lower(c.title) LIKE '%servus%' OR lower(p.email) LIKE '%servus%' ORDER BY c.started DESC",
+      "truncated": false
+    }
+  ],
+  "calls": [
+    {
+      "id": "3741759506428605608",
+      "title": "Boyan / Ryan - Reducto Extraction Schema Sync",
+      "started": "2026-10-28T09:00:51-07:00",
+      "url": "https://us02-20917.app.gong.io/call?id=3741759506428605608",
+      "duration_s": 3134,
+      "scope": "External",
+      "account_name": "Servus"
+    },
+    {
+      "id": "9047781438166323676",
+      "title": "Servus Credit Union<>Reducto Pipeline Review and Testing Plan",
+      "started": "2026-10-20T12:00:22-07:00",
+      "url": "https://us02-20917.app.gong.io/call?id=9047781438166323676",
+      "duration_s": 2148,
+      "scope": "External",
+      "account_name": "Servus"
+    },
+    {
+      "id": "639533194666058916",
+      "title": "Servus Credit Union / Reducto Introdution",
+      "started": "2026-09-24T12:00:14-07:00",
+      "url": "https://us02-20917.app.gong.io/call?id=639533194666058916",
+      "duration_s": 2536,
+      "scope": "External",
+      "account_name": "Servus"
+    }
+  ],
+  "coverage": "Three matches across account, title and participant-email search. External denotes meeting scope, not public recording access. These are internal call URLs; customer access was not verified. Full available transcripts already exist in transcripts/meetings/gong/. No recording media fetched.",
+  "sharing_status": "Pending. Gong connectors are read-only; CUA failed on configured symlinked writable roots; Chrome Apple Events JavaScript disabled; osascript lacked Accessibility access. No sharing changes or messages sent."
+}
