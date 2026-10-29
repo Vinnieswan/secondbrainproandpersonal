@@ -20,3 +20,6 @@ The local project folder had no current brief. Review the imported conversation 
 Keep meeting transcripts and email evidence dated and attributed. A conversation export is distinct from the original meeting transcript.
 
 - [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)
+
+- [October 29 residuals outreach draft and revision request](outputs/2026-10-29-katarina-residuals-email.md)
+- [September 9 internal residuals demo source](sources/slack/2026-09-09-residuals-demo.md)

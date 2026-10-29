@@ -32,7 +32,7 @@ Local synchronization runs with `python3 scripts/workspace_sync.py`. It preserve
 | benchmarck international | [Open](opportunities/benchmark-international/INDEX.md) | 1 |
 | Call Coaching and Feedback | [Open](shared/call-coaching-and-feedback/INDEX.md) | 4 |
 | careabout.com | [Open](opportunities/careabout/INDEX.md) | 1 |
-| Cast and Crew | [Open](opportunities/cast-and-crew/INDEX.md) | 0 |
+| Cast and Crew | [Open](opportunities/cast-and-crew/INDEX.md) | 1 |
 | Cerberus Capital Management (2026-08-10) | [Open](opportunities/cerberus-capital-management/INDEX.md) | 0 |
 | Commenda.io | [Open](opportunities/commenda/INDEX.md) | 0 |
 | Conduent | [Open](opportunities/conduent/INDEX.md) | 0 |

@@ -11,3 +11,11 @@ This index was assembled on 2026-10-28. It locates preserved work; it does not a
 ## Next update
 
 Read the latest dated account materials and evidence, reconcile changes, then maintain the current status, decisions, open questions and next steps here. Preserve supporting emails and full available meeting transcripts separately.
+
+## October 29, 2026 — residuals outreach draft
+
+The user requested tailored outreach to Katarina, described by the user as Cast & Crew’s SVP of Payroll Operations. The [initial draft](outputs/2026-10-29-katarina-residuals-email.md) proposes reconciling talent agreements, amendments, performer/episode identifiers, guild terms, distribution activity and payment history before residual payment approval. These are a proposed discovery angle and seller workflow, not newly confirmed customer requirements or a purchase commitment. The generated recipient email and exact current remit remain unverified.
+
+The [September 9 internal Slack demo discussion](sources/slack/2026-09-09-residuals-demo.md) was retrieved in full with one colleague reply. It documents Vinnie’s residuals-preflight example and Adit’s positive talk-track feedback. Its volume, handling-time and ROI figures are illustrative seller assumptions, not measured Cast & Crew outcomes or customer acceptance.
+
+The user then challenged the draft’s length for an SVP reading on mobile. That request is preserved in the [available conversation](transcripts/codex/6ae3a944-121c-83e8-b1d9-f07752a9618a.md); no shorter answer appears in the returned history yet. The draft remains unsent, and this sync did not create or send any email. Next work in the drafting chat is the concise revision, with role, workflow and scale assumptions kept explicit.
