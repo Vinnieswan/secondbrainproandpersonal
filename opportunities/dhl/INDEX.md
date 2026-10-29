@@ -34,3 +34,8 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 
 - [October 29 CEO update draft](outputs/2026-10-29-ceo-update.md) — delivery not verified; source claims attributed to the drafting conversation.
 - [CEO update conversation and account correction](transcripts/codex/01a1880d-7b59-7414-9a84-38bcf3e780f4.md)
+
+- [DHL economics and win criteria — draft for Mel](outputs/2026-10-29-mel-dhl-economics.md)
+- [Economics conversation and wording revision](transcripts/codex/01a1884d-5aaf-71a7-ba69-cbffd5a030d3.md)
+- [October 28 sent customer follow-up](sources/email/2026-10-28-vinnie-sent-poc-follow-up.md)
+- [Economics source registry and coverage](sources/2026-10-29-economics-evidence.json)

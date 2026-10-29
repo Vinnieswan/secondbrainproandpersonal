@@ -40,3 +40,9 @@ The [archive integrity check](sources/sync/2026-10-29-package-archive-verificati
 ## October 29, 2026 — Beth Dupre added; gift Yes
 
 Added Beth Dupre and her supplied LinkedIn profile in row 48 of the Marsh ABM tab. Marked Exec / gift tier Yes as explicitly requested and verified readback. Marsh lists her as Casualty Consulting Leader, US. Relevant claims-file review use case is exploratory; no FACS ownership or budget established. The table now has 21 contacts. See the [dated update and source record](sources/contact-updates/2026-10-29-beth-dupre-addition.json).
+
+## October 29, 2026 — Latest conversation coverage
+
+The [account POV history](transcripts/codex/01a16418-2d3d-767a-9d40-951ceb2fc0f2.md) now includes the Beth Dupre request and reported row-48 update (127 visible messages total); the [source record](sources/contact-updates/2026-10-29-beth-dupre-addition.json) preserves the gift flag, public role source and unresolved workflow ownership. The sheet now reports 21 contact rows. This is a spreadsheet flag; gift fulfillment is not established.
+
+The [workspace lookup history](transcripts/codex/01a18823-3cd3-76d8-8bcb-8f81a323d0fb.md) now has 18 visible messages, including the user's GitHub request and verified package links. The existing code ZIP remains the earlier 15-contact snapshot; no package regeneration or deployment occurred during this sync.
