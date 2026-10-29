@@ -24,3 +24,8 @@ Read the latest dated account materials and evidence, reconcile changes, then ma
 Added William Liebler (Marsh Risk claims), Queena Cheung (Captive Solutions), Jeff Elliott (Mercer), Neil Mayer (Marsh Re), and the supplied jmh1766 profile to rows 43–47 of the Marsh tab. The fifth identity remains unresolved and is labeled accordingly. Relevant use cases are exploratory; no buyer or workflow ownership was confirmed. Mercer and Marsh Re are distinguished from Marsh Risk. Names, supplied URL targets, native formatting and surrounding content were verified after the update.
 
 The [dated contact update and source record](sources/contact-updates/2026-10-29-linkedin-additions.json) preserves the user-supplied profiles, public role evidence, cell values and verification gaps. Next: identify jmh1766 and confirm the specific workflow owner before outreach. The spreadsheet contains 20 contact rows; prior contacts remain intact.
+
+
+## October 29, 2026 — Joe Hayes identity correction
+
+The user identified the jmh1766 LinkedIn profile as Joe Hayes. Row 47 already contained user-entered name/title (Senior Vice President, COO Private Client Service), Private Client Services, and high-net-worth insurance scope when read. Those edits were preserved; the stale unresolved-identity comment was removed and readback verified. Current title and specific workflow ownership remain independently unverified. This supersedes the earlier identity gap; see the [correction record](sources/contact-updates/2026-10-29-joe-hayes-correction.json).
