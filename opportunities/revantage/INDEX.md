@@ -35,3 +35,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Add Revantage call details](transcripts/codex/01a18977-d30d-7639-b063-77bba532d0d3.md) — six visible messages, including the clarification to save in the project folder.
 
 - [October 30 verified Salesforce MEDDPICC refresh](updates/2026-10-30-medpicc-refresh.md) — refreshed next steps, qualification gaps and source links.
+
+- [October 30 timing review conversation](../dhl/transcripts/codex/01a18a3d-6cc2-72dc-afb2-51283a0dd0e8.md) — full visible history of the shared DHL/Revantage coaching chat; latest follow-up concerns Revantage.
