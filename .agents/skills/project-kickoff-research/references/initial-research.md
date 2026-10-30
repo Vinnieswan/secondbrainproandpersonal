@@ -153,7 +153,7 @@ For each document workflow / use case from Step 6, work out who at the company o
 - **Economic buyer** — owns the budget (COO, CIO, Chief Data Officer, business-unit head).
 - **Technical / AI champion** — would evaluate and sponsor Reducto (Head of AI/ML, Data Science, Technology & Innovation).
 
-**Enrich and map individual KPIs.** Read [contacts-and-kpis.md](contacts-and-kpis.md) for required evidence standards and the per-contact output. Target 5–6 supported KPIs for every retained named contact, including concrete improvement levers, recent earnings/announcement checks and only supported revenue, cost or reputation links. Never pad a contact's metrics from their title. Use the seller's connected sources, with explicit coverage gaps when unavailable.
+**Discover, enrich and map KPIs.** Apply [contact-discovery.md](contact-discovery.md), which composes the lead-hunting skill for API and Atlas prospect discovery. Then apply [contacts-and-kpis.md](contacts-and-kpis.md): provide 5–6 likely KPIs per retained contact, label confirmed versus inferred ownership, and explain improvement, company-priority alignment and proposed Reducto contribution.
 
 - **Deepline** — use alongside Clay and Apollo for the identity/contact/research fields its current connected tools support. Discover the actual schema; record unavailable access instead of claiming enrichment occurred.
 - **Clay** — preferred for comprehensive enrichment (email + work history + thought leadership). Use the connected Clay tools supported in this environment for the named committee.
@@ -244,7 +244,7 @@ One consolidated committee for the account — each person listed once, tagged w
 Coverage note: which workflows have a named owner vs. role-only; which contacts are enriched through Deepline / Clay / Apollo vs. public sources. Record unavailable or failed providers.
 
 ### Individual contact KPIs
-For every named contact above, include the per-contact table from contacts-and-kpis.md: target 5–6 KPIs with evidence of that person's ownership or stated concern, definitions and known values, specific supported improvement levers, explicit/related/not-found/unavailable earnings or announcement matches, and only evidenced revenue, cost or reputation mechanisms. Show fewer rows when evidence is insufficient and state the gap. Company-wide metrics without individual attribution stay separate and unassigned. Cite the latest earnings call/release and relevant announcements checked, with dates, reporting periods and source locations.
+For every named contact above, include the table from contacts-and-kpis.md with 5–6 confirmed or inferred likely KPIs, concrete improvements, company-goal/earnings linkage and product-specific Reducto hypotheses. Missing personal attribution must not produce an empty KPI section. Cite factual company statements separately from inferred personal relevance.
 
 ## 9. Reducto Business Case
 - **Capability mapping** — their hardest document problems → specific Reducto capabilities.
@@ -261,7 +261,7 @@ For every named contact above, include the per-contact table from contacts-and-k
 
 ## Quality checks before saving
 
-- Verify account identity and contact ownership; role-only entries are better than invented people. KPI ownership and business-outcome links need direct evidence; omit unsupported reputation benefits and do not fabricate metrics to reach 5–6.
+- Verify account identity and CRM ownership; never invent people. Provide role-based KPI hypotheses with clear labels, while reserving confirmed personal ownership for direct evidence. Omit forced reputation benefits and invented numeric targets.
 - Prioritize document workflows supported by evidence; a weak fit should remain a weak fit.
 - Label business-case inputs as confirmed, estimated or assumed and expose the range of outcomes.
 - Keep current deal facts ahead of older research and distinguish customer statements from seller claims.

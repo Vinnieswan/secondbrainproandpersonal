@@ -69,3 +69,7 @@ Every fact carries a `source` (URL, or a first-hand reference like "9/9 call, Jo
 - **use_cases.status** maps to the landing page chips: `tested_public_docs` → "Tested on public docs", `evaluated` → "Evaluated", `strong_fit` → "Strong fit", `available` → "Available". The tense rules in the landing skill's claims.md apply.
 - **do_not_use**: anything internal that must never reach a forwardable page.
 - Leave arrays empty rather than padding them. An empty `proof_pages` tells the landing skill to fall back to the illustrative figure.
+
+## KPI hypotheses
+
+Role-based KPI guesses, proposed company alignment and inferred product benefits are internal sales analysis. Do not place them in hero_facts, customer quotes, benchmarks or verified proof. If retained in the handoff, keep them in a separate internal hypotheses section with inference labels, assumptions and validation questions; preserve all private and do_not_use restrictions.

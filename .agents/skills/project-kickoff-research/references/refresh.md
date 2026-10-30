@@ -30,7 +30,7 @@ Capture customer asks, delivered versus outstanding work, stakeholder changes, o
 
 ### Contacts, KPIs and earnings evidence
 
-For new contacts or changes in ownership, statements, earnings calls or announcements, read [contacts-and-kpis.md](contacts-and-kpis.md). Update the affected contact's evidenced KPI table and improvement levers, retaining citations and dates. Target 5–6 supported KPIs per contact; do not invent missing metrics or infer personal responsibility from a title. Check whether each metric is explicitly mentioned in the latest available earnings materials or relevant recent announcements. Where it is not, include only evidenced revenue, cost or reputation connections and omit unsupported categories.
+For new contacts or changes in ownership, statements, earnings or announcements, read [contacts-and-kpis.md](contacts-and-kpis.md) and [contact-discovery.md](contact-discovery.md). Maintain 5–6 confirmed or inferred role-based KPIs per contact, improvement levers, company-priority alignment and Reducto API/Atlas contribution hypotheses. Replace legacy empty verified-only KPI sections on the next refresh. Distinguish personal attribution, company statements and inferred alignment. Rerun targeted lead discovery for new accounts or meaningful gaps/role changes; reuse unchanged verified identities.
 
 Use Deepline alongside Clay and Apollo for missing or changed contact fields when their tools are available, with provider-specific provenance. Do not re-enrich unchanged contacts or broaden the authorized source scope. Failed enrichment or unavailable session history stays an explicit gap, not a completed check.
 
@@ -40,7 +40,7 @@ Record each source as checked, partial, unavailable or not requested. Follow pag
 
 ## 3. Decide what matters
 
-For each candidate, compare it with the baseline before updating anything. Save a finding when it changes the opportunity thesis, evidence for a priority workflow, stakeholder map, individually supported KPI or earnings linkage, business-case input, competitive context, timing, risk or next discovery action. A new source that only repeats a known fact generally needs no seller alert.
+For each candidate, compare it with the baseline before updating anything. Save a finding when it changes the opportunity thesis, evidence for a priority workflow, stakeholder map, confirmed or inferred KPI analysis or earnings linkage, business-case input, competitive context, timing, risk or next discovery action. A new source that only repeats a known fact generally needs no seller alert.
 
 A useful finding contains:
 
@@ -60,7 +60,7 @@ For material changes:
 
 1. Preserve source evidence under the account's existing conventions, with identity, dates and coverage. Reuse IDs and hashes to avoid duplicate transcripts, email bodies or public-source entries.
 2. Save an append-only report under `updates/dossier/<UTC-run-id>.md`, for example `2026-10-30T090000Z.md`. Use a unique ID for a genuinely new run; retrying the same run reuses its ID and preserves previously saved findings. Include the comparison window, findings table, changed dossier sections, source gaps and proposed actions.
-3. Update only supported sections of the dossier and CURRENT.md. Preserve the dossier's original generation date and add an updated date. Record any correction or superseded conclusion with its source; retain prior versions through Git history or a dated copy if version control is unavailable.
+3. Update factual findings and explicitly labeled hypotheses in the dossier and CURRENT.md. Preserve the dossier's original generation date and add an updated date. Record any correction or superseded conclusion with its source; retain prior versions through Git history or a dated copy if version control is unavailable.
 4. Re-render `dossier.html` using the bundled `scripts/render_dossier.py` when its Markdown changed. A changed research finding must not leave an out-of-date HTML view.
 5. Update `landing-inputs.json` only where supported facts changed. Preserve sources, private flags, excluded facts and candid benchmark limitations. Never drop privacy restrictions, insert unverified proof, or regenerate/publish a landing page automatically. If the handoff does not exist, create it only when the available evidence supports the required structure; record gaps.
 6. Link the report and dossier from the account landing page and persist the refresh state. Validate JSON, relative links and source dates; inspect relevant diff sections for accidental removal of newer context.

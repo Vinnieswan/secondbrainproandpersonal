@@ -10,61 +10,43 @@ Match the person to the company/domain and a reliable profile or CRM ID, not a n
 
 Record enrichment coverage by provider: used, available but unnecessary, unavailable, or failed, with the reason. If Deepline is unavailable, proceed with accessible sources and explicitly state that it was not used. Provider contact/title data alone does not establish the person's KPIs.
 
-## Establish which KPIs this person actually cares about
+## Propose 5–6 likely KPIs for each contact
 
-**Target 5–6 evidenced KPIs per contact. Never invent or infer KPIs to reach the count.** If only two are supported, show two and state the gap. If none are supported, say "No person-specific KPI evidence found in the reviewed sources" and give a precise discovery question. Do not fill the table with generic metrics for the person's job title.
+The user explicitly wants informed guesses, not just verified personal metrics. For every retained named contact, produce 5–6 distinct, role-relevant KPIs using the verified title/remit, business model, company priorities and workflow context. Do not stop at “0 verified personal KPIs.” If the remit is vague, state the assumed remit and lower confidence; for an unnamed stakeholder, give a role-level hypothesis without inventing a person.
 
-Accept evidence such as:
+Label each row **Confirmed personal KPI**, **Inferred likely KPI**, or **Role-level hypothesis**. A CFO, CTO, credit-risk leader, product owner and data engineer should have meaningfully different metric sets. Use professional judgment; no citation is required to prove that a hypothesis is the person's actual KPI. Explain why it is plausible and what would confirm or reject it. Do not invent personal quotations, measured baselines, targets, reporting lines, budget authority or sponsorship. Unknown numeric values remain unknown.
 
-- The person's own statements in accessible calls, email, interviews, posts, presentations or earnings discussions.
-- A company document that explicitly assigns that person a measurable objective or responsibility for the named metric.
-- A sourced internal account record documenting that person's stated success criteria; retain its attribution and validate against the original when available.
+Define the metric, unit or denominator, and desired direction. Prioritize relevant metrics even when Reducto has limited influence; do not force every KPI into a sales claim. Separate a company's reported metric from the hypothesis that this individual cares about it.
 
-A title, presumed departmental responsibility, job description for a different employee or company-wide earnings metric does **not** establish individual ownership or concern. Company/business-unit metrics can be listed separately as unassigned context; do not silently turn them into the person's KPIs. A quote describing a broad goal is not a KPI until its measurement is identified in evidence.
+## Link to company priorities and public statements
 
-For each supported KPI capture its exact definition, unit, denominator, reporting period and desired direction when known. Preserve distinctions such as gross versus net revenue, cost per document versus cost per page, and processing time versus end-to-end turnaround. Baselines and targets need sources; unknown values remain unknown. Do not promote a directional account ROI scenario into an individual performance target.
+Review the latest available earnings call/release and relevant official announcements in the trailing 90 days, unless another window is requested. Record dates and fiscal period. For each KPI distinguish:
 
-## Check recent earnings calls and announcements
+- **Explicit metric mention:** cite the actual metric, speaker, date and source location. A company mention does not confirm personal ownership.
+- **Related stated initiative:** cite the initiative, then explain the inferred connection to this KPI.
+- **Inferred company-goal alignment:** explain the business rationale without implying leadership said it.
+- **Not found / unable to check:** identify reviewed materials or the missing source. Still provide the role-based hypothesis and label its limits.
 
-Review the latest available earnings call/transcript and release plus relevant official announcements in the trailing 90 days, unless the user specified a different window. If the latest call is older, show its actual date and fiscal period. For a private company without public earnings calls, say so and use accessible official announcements; do not fabricate an earnings source.
+## Explain improvement and Reducto fit
 
-For every KPI, record one of:
+For each KPI, propose a specific operational change, then explain how Reducto API endpoints and/or Reducto Atlas could contribute. Use this chain: document/workflow → verified product capability → operational change → KPI → company priority. Verify current product capabilities using reducto-grounding.md. Account needs and applicability may be inferred, but product functionality must not be invented. Mark unobserved workflow constraints as assumptions.
 
-- **Explicitly mentioned:** the same metric is named or defined. Cite the exact call/announcement, date, speaker where available, and page/section/timestamp or a short permitted excerpt. Include the reported value/target only if actually stated.
-- **Related objective only:** the source discusses a relevant initiative but does not state this KPI. Do not label it an earnings-call KPI.
-- **Not found in reviewed materials:** list the specific calls/releases and dates checked. This is a scoped search result, not a claim that the company has never discussed it.
-- **Unable to check:** identify the missing source or access limitation.
+Include dependencies and a validation measure: representative documents, accuracy/error taxonomy, review effort, throughput or latency, for example. Distinguish direct effects on extraction/review metrics from indirect contributions to portfolio performance, revenue or enterprise costs. Never promise a numeric uplift or claim that extraction alone determines credit losses, conversion or operating margin. State weak/no defensible fit when appropriate.
 
-An earnings mention verifies the company's statement; it does not establish the contact's personal responsibility. Both links require their own evidence.
-
-## Explain how the KPI could improve
-
-Tie each supported KPI to a concrete, evidenced workflow constraint and an operational lever. Explain what would change in that workflow, what metric would measure the change and how to validate it. Separate the customer's stated improvement plan from an evidence-grounded recommendation.
-
-A recommended Reducto lever needs both an evidenced account problem and a verified capability that addresses it. Do not assert that the customer has an unobserved problem, promise an untested uplift, or invent a baseline, owner, process or numerical target. If the causal mechanism cannot be supported, state "Improvement lever not established" and specify the missing evidence/discovery question. No generic "AI improves efficiency" filler.
-
-## Connect it to a business outcome only when supported
-
-When a KPI was not explicitly mentioned in recent earnings/announcements, explain any supported connection to **making money, saving money or protecting reputation**. These are optional categories, not three boxes to fill. The same evidence discipline applies when the KPI was mentioned publicly.
-
-- **Making money:** identify the documented mechanism and affected revenue line, such as an evidenced link between a measured bottleneck and billable throughput, conversion or retained revenue. Do not equate faster processing with new revenue without support.
-- **Saving money:** identify the actual cost driver, such as paid review time, rework, vendor spend or loss cost, and show sourced units/calculation where available. Theoretical time saved is not automatically realized cost reduction.
-- **Protecting reputation:** include only a documented connection to trust or reputation, such as cited customer complaints, public quality incidents, confidence measures or an explicit company statement. Generic accuracy, compliance or security relevance alone is insufficient evidence of reputation impact.
-
-Cite the mechanism as well as the KPI. Omit unsupported categories entirely. If no category has a defensible link, say "Business-outcome link not established from reviewed evidence" instead of adding a speculative story. Proposed validation questions are useful; unsupported causal claims are not.
+Explain plausible **revenue**, **cost** or **reputation** mechanisms where they make sense; label inferred mechanisms. Do not force all three categories. Reputation requires a specific credible pathway to customer trust or public harm; omit generic reputation claims based only on the words accuracy, compliance or security. Time savings do not automatically equal realized expense reductions.
 
 ## Output for each contact
 
-Use a short subsection under Buying Committee & Workflow Owners with the person's verified title, relevant remit and enrichment coverage. Include the table below, then list evidence gaps and the next discovery question. Aim for 5–6 rows; show the supported count when fewer.
+Show verified identity/title, proposed API and Atlas relevance, enrichment coverage and the assumed remit if needed. Then provide 5–6 rows:
 
-| KPI, definition and known baseline/target | Evidence this person owns or values it | Concrete improvement lever and validation | Earnings/announcement mention | Supported business outcome | Sources and dates |
+| KPI and desired direction | Confirmed or inferred; role rationale and confidence | How to improve it | Company initiative / earnings linkage and evidence status | Reducto API / Atlas contribution, assumptions and limits | Validation question or test |
 | --- | --- | --- | --- | --- | --- |
-| Actual supported metric; unknown values labeled | Direct attribution or explicit responsibility | Customer plan or supported recommendation; no invented uplift | Explicit / related objective only / not found / unable to check | Only evidenced revenue, cost or reputation mechanisms | Person evidence + KPI + public mention + causal link |
+| Metric definition; unknown baseline/target | Personal evidence if confirmed; otherwise reasoned hypothesis | Concrete process change | Cite statements; clearly label inferred alignment | Product-specific causal chain; direct/indirect/no fit | What would confirm ownership and measure impact |
 
-Use direct links or stable internal source IDs, and retain source privacy labels. Keep private email/call statements out of publishable landing-page inputs unless the seller has authorized that use. No new marketing permission is implied by adding a KPI.
+Attach source links and dates to factual claims. Keep private evidence private. Inferred KPIs and proposed benefits remain internal sales hypotheses, not customer quotes, verified targets or landing-page proof.
+
+Example behavior: a lending-products contact with no stated targets still receives likely metrics such as application completion, decision turnaround, manual-review rate, document resubmission rate, cost per completed application and funded conversion, provided the assumed remit is stated. These are hypotheses, not facts about any named person. A risk executive's metric set should reflect the risk remit instead of copying the product list. Explain that document quality may contribute to a risk outcome without claiming it controls that outcome.
 
 ## Refresh behavior
 
-On a new relevant earnings release, announcement, person statement or role change, recheck the affected contacts and metrics. Preserve prior dates and evidence, document actual revisions and distinguish changed reported performance from changed ownership. Flag stale contact information; do not transfer a departed person's KPIs to a successor without evidence. Fetch only missing or changed enrichment and report material deltas rather than repeating every contact table.
-
-Keep source coverage and checkpoints separate for earnings/announcements, Deepline, Clay, Apollo and relevant session/email/meeting sources when those are in scope. An unavailable provider does not advance its successful checkpoint. Do not broaden a company-news-only schedule into private email or CRM reads.
+Revisit affected KPI hypotheses when roles, initiatives, earnings or deal evidence change. Promote a hypothesis to confirmed only with personal attribution; revise or retire contradicted hypotheses. On the next refresh of a dossier using the old verified-only rule, replace empty KPI sections with the requested 5–6 hypotheses even if no new public news arrived. Preserve prior evidence and do not re-enrich unchanged identities. Keep per-source checkpoints; unavailable sources do not advance their successful checkpoint. Do not broaden a company-news-only schedule into private email or CRM reads.
