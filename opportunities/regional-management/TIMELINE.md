@@ -1,6 +1,6 @@
 # Regional Management timeline
 
-- **October30, 11:55 a.m. EDT:** Condensed the existing master dossier into high-level business-model, initiative and discovery-question bullets at the top of the meeting brief. No new dossier or customer commitment created.
+- **October 30, 11:55 a.m. EDT:** Condensed the existing master dossier into high-level business-model, initiative and discovery-question bullets at the top of the meeting brief. No new dossier or customer commitment created.
 
 - **October 13–21, 2026:** Salesforce logged Chibuzo’s outbound follow-ups about an earlier Reducto test. Prior-test outcomes are not documented in the returned records. [CRM email evidence](sources/email/2026-10-29-salesforce-email-history.json)
 - **October 28:** Public company earnings/leadership update reviewed for meeting context. See [dossier](outputs/dossier/dossier.md) for event dates and sources.
@@ -16,3 +16,6 @@
 - **October 29, 11:51 p.m. EDT:** Corrected the handoff after the user clarified that the requested Markdown file is the full existing master dossier. Removed the unnecessary condensed version and updated the prompt and account links to use the master. [Prompt](outputs/atlas/Devin-prompt.md) · [Master dossier](outputs/dossier/dossier.md)
 
 - October 30: full Gong discovery transcript preserved; manual intake, contextual verification requirements and Monday 2 PM Eastern technical follow-up recorded. See CURRENT.md for source timestamps and unverified invitation status.
+
+
+- **October 30, post-discovery dossier refresh:** integrated the full call findings across the existing master, current context, next steps, contact/KPI analysis and private handoff. Confirmed manual intake, category-specific uploads, retained underwriting, December architecture target and verbally agreed November 2 2 p.m. EST technical follow-up. Flagged volume reconciliation, missing invite and limited-release agent validation. Preserved Granola transcript and automated emails; retained existing Gong import. Public-web refresh failed, prior public baseline retained. [Report](updates/dossier/2026-10-30T175345Z.md)

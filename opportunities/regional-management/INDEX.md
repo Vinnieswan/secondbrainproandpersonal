@@ -1,13 +1,13 @@
 # Regional Management
 
-One running account record for Regional Management Corp. and its Regional Finance consumer brand. Updated October 29, 2026 Eastern.
+One running account record for Regional Management Corp. and its Regional Finance consumer brand. Updated October 30, 2026 Eastern, after discovery.
 
-Start with [current opportunity context](CURRENT.md) and the [October 30 meeting brief](outputs/2026-10-30-discovery-brief.md).
+Start with [current opportunity context](CURRENT.md), the [master dossier](outputs/dossier/dossier.md) and [next steps for the agreed November 2 follow-up](NEXT-STEPS.md). The [October 30 pre-meeting brief](outputs/2026-10-30-discovery-brief.md) is historical preparation.
 
-Current preparation: [simple Atlas Devin prompt](outputs/atlas/Devin-prompt.md), using the existing [master Markdown dossier](outputs/dossier/dossier.md) as background. Scope is Source → Extract on individual documents, with no classification, splitting or demo execution requested now.
+Earlier seller preparation: [simple Atlas Devin prompt](outputs/atlas/Devin-prompt.md), using the existing [master Markdown dossier](outputs/dossier/dossier.md) as background. Scope is Source → Extract on individual documents, with no classification, splitting or demo execution requested now.
 
 - [Account dossier](outputs/dossier/dossier.md) · [Rendered dossier](outputs/dossier/dossier.html)
-- [Latest dossier refresh](updates/dossier/2026-10-30T032027Z.md) · [Contact CSV](outputs/dossier/contacts.csv) · [Discovery master state](outputs/dossier/contact-master-state.json)
+- [Latest dossier refresh](updates/dossier/2026-10-30T175345Z.md) · [Contact CSV](outputs/dossier/contacts.csv) · [Discovery master state](outputs/dossier/contact-master-state.json)
 - [Next steps and open questions](NEXT-STEPS.md)
 - [Dated opportunity history](TIMELINE.md)
 - [Sources and coverage](sources/SOURCES.md)
@@ -20,3 +20,6 @@ Current preparation: [simple Atlas Devin prompt](outputs/atlas/Devin-prompt.md),
 The existing app project is Regional Management, project ID 4a1a4580-7ace-4308-9f36-ece7b5523b7e. This shared repository folder is the durable account home. A second dossier/project is not needed. No new automation was scheduled.
 
 - [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)
+
+
+- [October 30 Granola transcript](transcripts/meetings/granola/12d2b2c5-4217-45b5-b179-90900fd993fb.md) · [Meeting email notifications](sources/email/2026-10-30-meeting-notifications.json)

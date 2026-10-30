@@ -1,28 +1,26 @@
 # Regional Management next steps
 
-## October 30 call actions
+Updated October 30, 2026 after discovery. Agreed actions below come from the call; recommendations are explicitly marked.
 
-- Vinnie: send the agreed Monday November 2, 2 PM Eastern hold and bring a prepared technical resource. Invitation and attendee confirmation unverified; this sync sends nothing.
-- Technical follow-up: separate native capture, category/quality checks, authenticity vendor coverage, extraction and contextual discrepancy review; validate capability boundaries with examples.
-- Prabhash: architecture/vendor direction around December 1; launch target late Q1/early Q2 depends on underwriting-engine changes. Not a purchase commitment.
-- Reconcile loan/document counts with monthly page estimate; agree samples, latency targets, test criteria, owners and review process.
-- Completed: discovery occurred and full available Gong transcript archived. Earlier rows below are retained as preparation history.
+| Status | Action | Owner | Timing / completion condition |
+| --- | --- | --- | --- |
+| Completed | Discovery and preservation of full available Gong/Granola transcripts | Vinnie / project record | October 30; master dossier refreshed |
+| Agreed, delivery unverified | Send the November 2 2 p.m. EST hold and confirm attendance | Vinnie | Before Monday; calendar invitation not found in current bounded searches |
+| Agreed, completion unverified | Bring a technical resource and send them the recap | Vinnie | Before follow-up; technical attendee not yet identified; no message sent in this task |
+| Customer plan | Define requirements/vendor direction and architecture | Prabhash | About a month; architecture by December, roughly December 1; not a purchase commitment |
+| Customer target | Launch revised experience | Regional; implementation owner not named | Late Q1/early Q2 2027 inferred from call date; depends on underwriting-engine change |
+| Proposed | Agree capture, category/quality, extraction, policy and authenticity boundaries | Prabhash / technical resource | Follow-up; confirm supported product surface and ownership |
+| Proposed | Reconcile 700k annual loans and 5–6 docs/loan with 50–150k monthly pages | Prabhash / business owner to confirm | Before pricing, throughput sizing or ROI |
+| Proposed | Obtain acceptance policy and labeled sample set | Customer owner to be named | Agree owner/date on follow-up; no samples received or delivery committed |
+| Proposed | Confirm latency, false accept/reject, field accuracy and review thresholds | Customer product/risk/integration owners + Reducto technical resource | Before evaluation starts |
+| Proposed | Identify budget/procurement, capture, underwriting-engine and fraud/risk owners | Vinnie / Prabhash | Validate roles directly; researched contacts are not confirmed committee members |
 
-As of October 29, 2026 Eastern. Dates and owners below are proposed internal actions unless stated otherwise.
+## Technical follow-up agenda
 
-| Status | Action | Owner | Timing | Evidence or completion condition |
-| --- | --- | --- | --- | --- |
-| Confirmed | Discovery with Prabhash | Vinnie and Prabhash | October 30, noon EDT | Both accepted calendar event |
-| Proposed | Ask about prior test, documents and failure/success | Vinnie | Start of discovery | Customer account of test recorded |
-| Proposed | Identify primary workflow, 50–150k-page scope and document mix | Vinnie / Prabhash | Discovery | Monthly volume, channels and per-type split established |
-| Proposed | Separate fraud and capture requirements from extraction | Vinnie; SE to be assigned | Discovery / technical follow-up | Must-haves and capability gaps documented |
-| Proposed | Validate discovered product/engineering/data/operations contacts with Prabhash; identify risk, reviewer and budget owners | Vinnie / Prabhash | Discovery | Actual responsibilities and approval path confirmed; do not presume shortlist members are involved |
-| Proposed | Choose API integration versus an Atlas reviewer workflow | Vinnie / Prabhash; SE unassigned | Discovery / technical follow-up | UI ownership, retention, case keys, output contract and supported capabilities agreed |
-| Proposed | Select 2–3 relevant KPI hypotheses and establish baselines | Vinnie / customer process owner | Discovery / pilot scoping | Customer confirms metric ownership, denominator, current result and acceptance thresholds |
-| Proposed | Agree sample set, target fields, baseline and pass criteria | Customer technical owner and Reducto SE, both unassigned | After workflow selection | Customer agrees scope and due date |
-| Proposed | Record meeting notes/transcript and next commitment | Vinnie / assistant | After meeting evidence exists | CURRENT, TIMELINE and NEXT-STEPS reconciled |
-| Pending source access | Historical custom Gong archive check | Future authorized source collection | When connector is available | Verified account match and full text or exhausted empty result |
+1. Walk through one category-specific mobile upload and the exact point feedback must appear. Distinguish pre-shutter/on-device needs from post-upload APIs.
+2. Compare accepted address proof with a mailer. Obtain policy, allowed variants and expected rejection explanations; separately test blur/glare or unreadability.
+3. Confirm required JSON, null behavior, citations/confidence and application-data inputs. Regional retains underwriting; determine where exact comparisons run.
+4. Have the technical resource qualify document-agent availability, latency and policy reasoning. Keep authenticity/AI-generated-document detection with a separately qualified provider. Do not treat future expiry dates alone as fraud.
+5. End with named owners, reconciled sizing, samples/date, test thresholds and a review date supporting the December architecture target.
 
-Historical pre-call state: no sample delivery or pilot start was customer-committed; see October 30 follow-up agreement above. The December 29 CRM close date is not a verified deadline. Keep source refresh checkpoints in sources/dossier-refresh-state.json; no new schedule is implied.
-
-Current seller preparation: use the [Devin prompt](outputs/atlas/Devin-prompt.md) with the existing full [master Markdown dossier](outputs/dossier/dossier.md) for a simple Atlas Source → Extract draft. Configuration only at this stage; no classification, splitting or demonstration run. Delivering the prompt does not mean a workflow was created. Vinnie owns the seller handoff; no execution date is committed.
+The earlier [Devin prompt](outputs/atlas/Devin-prompt.md) remains simple Source → Extract preparation using the [master dossier](outputs/dossier/dossier.md). No classification, splitting or demonstration run was authorized for that task. The discovery call supplies broader customer context; it does not authorize execution here.

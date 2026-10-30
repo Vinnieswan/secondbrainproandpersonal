@@ -48,3 +48,11 @@ Run ID: 2026-10-30T032027Z; compared against initial dossier at 2026-10-30T03:02
 | [Canonical visible chat export](../transcripts/codex/01a18abe-c674-74c8-a994-880adfd250f4.json) | Completed first turn plus returned visible user/assistant messages of ongoing rerun. All returned pages exhausted; current turn completion remains pending. Tool content, hidden reasoning and instructions excluded |
 
 Provider status: Deepline unavailable; Clay used for discovery; Apollo available but unused because no additional paid contact fields were needed. Identity conflict: the partially named CFO profile remains audit-only, and the primary-source CFO identity is retained separately. Current-risk provider data is superseded for future-committee planning by the dated successor announcement. Prasanna's profile slug differs from displayed provider name; validate identity before outreach.
+
+## October 30 post-discovery refresh — 2026-10-30T175345Z
+
+- [Existing Gong archive](../transcripts/meetings/gong/2371253645130633764.md), call 2371253645130633764; October 30 12:01 p.m. EDT; retrieved by archive sync17:06 UTC, reused from GitHub6ffc120. Full available18 chunks; not a newly performed archive query.
+- [Granola transcript](../transcripts/meetings/granola/12d2b2c5-4217-45b5-b179-90900fd993fb.md) and [notes](meetings/2026-10-30-granola-notes.json), event noon EDT; retrieved during refresh starting2026-10-30T17:53:45Z. Full returned 37,827-character transcript, truncated=false. Same meeting as Gong; summaries not independent proof.
+- [Gmail notifications](email/2026-10-30-meeting-notifications.json), IDs1a18dbaebd133379 and1a18dae2bc3d804e; sent16:53 and16:39 UTC. Full text MIME bodies with URL redactions, no attachments.
+- [CRM/calendar/Slack coverage](2026-10-30T175345Z-refresh-evidence.json): unchanged core CRM fields; no matching November 2 invite in two bounded searches; public Slack overlap empty.
+- [Live Atlas guide](product/atlas-guide-2026-10-30.json), fetchedOctober 30, last editOctober 21; Agent limited release. Public news/API-doc search failed; no successful checkpoint advance.

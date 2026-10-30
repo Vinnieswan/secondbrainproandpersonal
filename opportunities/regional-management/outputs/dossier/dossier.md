@@ -9,50 +9,54 @@
 - **Requirements (02:55–04:04, 08:18, 18:53–24:35):** correct-document and image-quality feedback at capture time, ideally immediate and otherwise within seconds; normalized JSON; contextual exception flags, expiry checks, cross-document/application comparisons, confidence and citations. The allowed list contains many document variants. He questioned the need for splitting when uploads are constrained by category (13:40–14:05). This is not an agreed packet-first architecture.
 - **Scope boundary:** Regional retains underwriting decisions and its internal engine (09:09, 18:53). Fraud/authenticity and native camera requirements remain separate capability questions; Vinnie explicitly said security-based authenticity verification is outside Reducto's scope (15:42). Seller suggestions about Atlas/document agents are proposals requiring technical validation, not tested delivery commitments.
 - **Timing (27:46–28:22):** requirements/vendor direction in about a month; Prabhash accepted roughly December 1 for an architecture/recommendation. Intended market launch is late Q1/early Q2, with a dependency on a changing underwriting engine (next-year timing inferred from this October call). This does not confirm budget, purchase approval or the CRM close date.
-- **Agreed follow-up (28:30–29:13):** Monday November 2 at 2 PM Eastern, with Vinnie to send a hold and bring a technical resource prepared on document agents/architecture. Agreement is on the call; invitation delivery/acceptance and technical attendee remain unverified.
+- **Agreed follow-up (28:30–29:13):** Monday November 2 at 2 PM Eastern, with Vinnie to send a hold and bring a technical resource prepared on document agents/architecture. Agreement is on the call; two October 30 calendar searches found no matching follow-up. Invitation delivery/acceptance and technical attendee remain unverified. November 2 is EST (UTC−5).
 
 No customer samples, approved pilot, named economic buyer, numerical success thresholds or measured ROI were established. Preserve the earlier simple Source → Extract seller-preparation instruction as historical; this call does not authorize execution or a new workflow.
 
-Generated October 29, 2026, Eastern time. Updated October 29, 2026 at 11:29 p.m. EDT (2026-10-30 03:29 UTC). Public research window: July 31–October 29, 2026. Identity: Regional Management Corp. (NYSE: RM), regionalmanagement.com; consumer brand Regional Finance, regionalfinance.com. Internal seller research.
+Generated October 29, 2026, Eastern time. Updated October 30, 2026 after discovery; refresh started 1:53 p.m. EDT (17:53 UTC). Public baseline: July 31–October 29; October 30 public-web refresh failed, so no newer-news claim is made. Identity: Regional Management Corp. (NYSE: RM), regionalmanagement.com; consumer brand Regional Finance, regionalfinance.com. Internal seller research.
 
 ## 0. Deal state
 
-**Current seller preparation, October 29 at 11:51 p.m. EDT:** the user chose a simple Atlas Source → Extract workflow for individual borrower documents. No classification, splitting or demo execution is requested now. The [Devin prompt](../atlas/Devin-prompt.md) uses this full master dossier as background. The broader prospect asks and research below remain context; no workflow has been built or customer architecture agreed.
+**Keep this master dossier as the single account baseline.** Regional Management Corp. and its Regional Finance brand belong in this project. No parallel dossier or project is needed.
 
-**Keep one dedicated Regional Management dossier in this project.** A separate account record is warranted by the live opportunity, named contact and concrete volume; another parallel dossier or project is unnecessary. Regional Finance belongs in this same account record. No existing dedicated dossier was found in the current shared repository, relevant Drive folder or returned Pages results. The similarly named `oct5_regional_research.md` covers accounting firms and was excluded.
-
-| Item | Verified position |
+| Item | Current evidence |
 | --- | --- |
-| Meeting | Friday October 30, 2026, noon–12:30 p.m. EDT; both Vinnie and Prabhash accepted |
-| Contact | Prabhash Verma; Salesforce title “Lending Products”; pverma@regionalmanagement.com |
-| Opportunity | Regional Management, New Business, Q4 2026; stage 0. Meeting Set; owner Vinnie Vaswani |
-| Commercial fields | $100,000 amount; December 29, 2026 close date. These are CRM entries, not an agreed price, budget or customer deadline |
-| Prospect form | Estimated monthly volume 50–150k **pages**; classification, fraud detection, extraction and SDK-based image capture; referral source “Friend” |
-| Prior use | Account usage field reports 205 lifetime pages; October seller emails reference a prior Reducto test. Test date, inputs, result and reason for returning remain unknown |
-| Qualification gaps | Customer problem, current solution, use case, next step/date, notes and annual page volume fields returned blank |
+| Completed discovery | October 30, noon EDT; Prabhash and Vinnie; full available Gong and Granola transcripts preserved |
+| Next conversation | Monday November 2, 2 p.m. EST agreed verbally; Vinnie to send a hold and bring a prepared technical resource. Invitation/attendee not verified |
+| Contact | Prabhash Verma, Lending Products, pverma@regionalmanagement.com; actively tests classification/extraction APIs and is defining architecture/vendor requirements |
+| Opportunity | Regional Management, New Business, Q4 2026; Salesforce still stage 0. Meeting Set; owner Vinnie Vaswani |
+| Commercial fields | $100,000 amount and December 29 close date remain unqualified CRM values |
+| Customer timing | Architecture by December, requirements/vendor direction in about a month; late Q1/early Q2 launch, interpreted as 2027 from call date, dependent on an underwriting-engine change |
+| Volume | Original form: 50–150k pages/month. Call: almost 700k loans/year; customer agreed to seller estimate of 5–6 documents/loan. Different units and scope; unresolved |
+| Prior use | Prabhash confirms sandbox classification/extraction testing and referral by a friend at Harvey. Unreadable response shown; configuration may be incomplete, but root cause and measured quality are unknown |
+| Qualification gaps | No approved pilot, received sample set, named economic buyer, budget, success thresholds or technical owner. CRM NextStep/problem/solution/use-case/notes/annual-page-volume fields remain blank |
 
-Sources: [meeting and submitted form](https://www.google.com/calendar/event?eid=bXYwZ281b2ZrcDIzbXVkdTU1MThjazl1dnMgdmlubmllQHJlZHVjdG8uYWk), [opportunity](https://reducto.my.salesforce.com/006an00000zI5PVAA0), [account](https://reducto.my.salesforce.com/001fn00000ee6wLAAQ), [contact](https://reducto.my.salesforce.com/003fn00000G0TPEAA3); retrieved October 29 Eastern.
+Sources: [October 30 call](../../transcripts/meetings/gong/2371253645130633764.md) (01:03–09:47, 27:46–29:13), [current CRM/calendar evidence](../../sources/2026-10-30T175345Z-refresh-evidence.json), [original meeting form](../../sources/calendar/2026-10-30-discovery.json). CRM read October 30; no CRM writes performed.
 
 ### Engagement history
 
 | Date | Evidence | Implication |
 | --- | --- | --- |
-| October 13–21 | Chibuzo Nwokocha sent logged follow-ups asking about Prabhash’s Reducto test and offering help resuming | Recognize prior engagement; ask what was tested. Seller outreach does not prove success or failure |
-| October 29 | Prabhash accepted the discovery invitation; Vinnie sent the agenda | Warm inbound discovery, with customer requirements already supplied |
-| October 30 | Confirmed first-meeting date in the opportunity and calendar | Leave with a scoped evaluation and named owners, if the customer agrees |
+| October 13–21 | Logged seller follow-ups about an earlier test | Prior engagement preserved; emails alone did not establish test results |
+| October 29 | Accepted discovery invitation and seller agenda | Warm inbound conversation |
+| October 30 | Discovery completed; customer explained manual intake, API testing, scope and timing | Move to a technical fit review with representative documents and policy examples |
+| November 2 | 2 p.m. Eastern follow-up agreed on the call | Seller still needs to verify invitation and technical attendee |
 
-The [preserved CRM email history](../../sources/email/2026-10-29-salesforce-email-history.json) contains six logged emails. [Vinnie’s agenda](https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a18962523d79b49) covers motivation, relevant examples and Reducto capabilities. There is no verified promised benchmark or technical deliverable outstanding. Vinnie owns the account, opportunity and contact; Chibuzo’s prior activity is a coordination point, not a current ownership conflict.
+**Deal in one line:** Regional is designing a borrower-upload experience that flags unacceptable documents early and delivers normalized, traceable data to its own underwriting engine; architecture is needed by December, with capture, authenticity and policy-checking boundaries still to resolve.
 
-**Deal in one line:** A previously testing lender has requested a discovery meeting around a 50–150k-page monthly workflow; extraction and classification fit is strong, while fraud scope, capture requirements and economics still need qualification.
+**Seller preparation history:** the [simple Atlas Source → Extract Devin prompt](../atlas/Devin-prompt.md) remains a preparation artifact using this master dossier. The user requested no classification, splitting or demo execution for that preparation task. Customer discovery is broader; it does not authorize building or running a new workflow here. The call records seller demonstrations, distinct from work performed in this project.
 
 ## 1. Executive summary
 
-- Regional is a consumer installment lender. Its own operations are the buyer context.
-- Start with the earlier Reducto test, then establish which of the four submitted requirements drives the project.
-- The leading hypothesis is borrower-document intake: classify uploads, extract decision-relevant fields and preserve evidence for exceptions.
-- Prioritize API integration if the workflow must sit inside their lending application. Evaluate Atlas alongside it if the operating team needs configurable cross-document checks and a cited review queue; confirm who owns that work and whether a separate workspace fits.
-- Greenlite/Bretton is the strongest internal analogue for heterogeneous identity and financial-crime documents; Basis adds financial/tax-document similarity. Neither establishes fraud-detection performance at Regional.
-- **Value proposition:** “Turn borrower documents into classified, traceable data for your lending workflow, and test whether that reduces review effort without weakening your fraud controls.”
+- Regional earns interest and fees from consumer installment lending, insurance income and bank-partnership fees. Its own lending operations are the opportunity.
+- **Confirmed problem:** photos/documents are reviewed manually. Prabhash wants wrong-category or unusable uploads flagged before they reach an underwriter, ideally during capture and otherwise within seconds.
+- **Confirmed architecture boundary:** deliver normalized JSON per document type into Regional's existing/changing underwriting engine. Regional retains underwriting and income-calculation decisions and vendors.
+- **Technical questions:** guided camera capture, policy-based document acceptance, contextual exception flags, confidence/citations and separate fraud authenticity checks. A mailer containing an address must not automatically count as acceptable address proof.
+- **Recommended path:** API-led intake and extraction evaluation. Discuss document agents for scoped policy judgment only after confirming availability and testing examples. Atlas was shown by the seller; it is not a customer-selected underwriting platform.
+- **Next milestone:** technical follow-up agreed for November 2 at 2 p.m. EST; invitation and technical attendee still unverified. Obtain policies, representative samples and measurable acceptance criteria.
+- **Value proposition:** turn borrower uploads into usable, cited data and actionable document exceptions before underwriting, then measure reduced rework and faster feedback.
+
+Evidence: [October 30 call](../../transcripts/meetings/gong/2371253645130633764.md); [corroborating Granola transcript](../../transcripts/meetings/granola/12d2b2c5-4217-45b5-b179-90900fd993fb.md). Product promises and ROI remain subject to validation.
 
 ## 2. Business and revenue lines
 
@@ -64,6 +68,8 @@ The latest quarter ended September 30, 2026: revenue was $178.8 million, receiva
 
 ## 3. Recent developments and meeting relevance
 
+**October 30 refresh:** the public-web search and direct opens failed. The following public facts retain their October 29 verification dates. The customer confirmed a changing underwriting engine and December architecture target, but did not establish that this is the same program as the publicly announced Q4 branch rollout. Validate that connection.
+
 **October 28 earnings update.** Regional reported expansion of its Column N.A. partnership, a Q4 rollout of its new branch origination platform, and AI-enabled collections tools. It also discussed scaling the digital lending channel launched in July. These make document handoffs and integration timing useful discovery topics; they do not establish Reducto budget. [Q3 release, Strategic Highlights](https://www.nasdaq.com/press-release/regional-management-corp-announces-third-quarter-2026-results-2026-10-28)
 
 **Fraud-control context.** On the October 28 call, management described controls introduced in June: third-party fraud scores, step-up identity verification and a central fraud operations team. The announcement is recent; the control initiative began before this research window. Ask whether Prabhash’s request extends those controls or addresses a separate workflow. [Earnings-call transcript, CEO remarks](https://www.fool.com/earnings/call-transcripts/2026/10/28/regional-management-rm-q3-2026-earnings-call-transcript/)
@@ -74,78 +80,69 @@ The latest quarter ended September 30, 2026: revenue was $178.8 million, receiva
 
 ## 4. Where Reducto can help
 
-Lead with classification and extraction on their actual borrower documents, with a path back to the supporting source. Reducto documents Classify, Split, Parse and schema-based Extract, and supports PDFs and images. API SDKs exist for backend integration. [Platform overview](https://docs.reducto.ai/overview)
+The strongest supported fit is embedded classification and schema-based extraction with source evidence. Existing [API documentation](https://docs.reducto.ai/overview) was verified October 29; October 30 revalidation failed. The [live Atlas guide](https://app.notion.com/p/3ab4a78a1c8780a383aaf889fd181b65) was successfully fetched again and remains last edited October 21. Customer requirements are not evidence that every requested capability is available.
 
-| Prospect requirement | Proposed response | What must be validated |
+| Requirement from discovery | Proposed contribution | Boundary and validation |
 | --- | --- | --- |
-| Document classification | Route document types to the right extraction schema; split mixed packets where needed | Taxonomy, mixed-document behavior, unknown classes and misrouting cost |
-| Data extraction | Extract their chosen fields into structured JSON | Critical-field accuracy, missing values, source quality, latency and integration contract |
-| Fraud detection | Supply structured evidence to their fraud process; evaluate defined document-consistency checks with their rules and reviewers | Whether they mean tampering, synthetic documents, identity matching, liveness, duplicates or cross-document inconsistencies |
-| SDK-based image capture | Integrate captured images into the document pipeline | Mobile/web platforms, camera UX, blur/glare checks, cropping, offline needs and capture vendor |
+| Reject wrong-category submissions | Test Classify against the customer's accepted-document taxonomy and negative examples | Acceptability depends on policy, not merely whether an address or ID field is present. Measure false acceptance and false rejection |
+| Return usable lending inputs | Extract agreed fields into normalized JSON with source citations | Establish schemas, null behavior, confidence semantics, critical-field accuracy and integration contract |
+| Immediate capture feedback | Evaluate post-upload API response time separately from the mobile capture experience | On-device/pre-shutter classification, edge alignment, auto-cropping and native camera SDK remain unverified; no latency guarantee |
+| Explain suspicious or inconsistent content | Extract relevant facts and test scoped policy checks; compare DOB/application values where defined | Exact field equality is deterministic. Open-ended anomaly spotting needs a labeled test set and human escalation; an ordinary future expiry date is not itself proof of fraud |
+| Reject fabricated/AI-generated documents | Supply evidence to a separately qualified authenticity provider | Vinnie explicitly said Reducto cannot provide authenticity verification; Socure was a seller suggestion, not a selected vendor or verified integration |
+| Preserve current underwriting | Deliver structured evidence and exceptions to Regional's engine | Prabhash explicitly excludes Reducto from making underwriting decisions; existing income-calculation vendors stay in the architecture |
 
-[Classify documentation](https://docs.reducto.ai/classify/overview) and [Extract documentation](https://docs.reducto.ai/extract/overview) establish the first two capabilities. **The reviewed documentation does not establish a native camera-capture SDK or a complete fraud/identity-authentication product.** Do not equate a Python/Node SDK with guided mobile capture, or extracted ID fields with identity verification. Bring an SE into those requirements before committing scope.
+Evidence: [October 30 call](../../transcripts/meetings/gong/2371253645130633764.md) (02:55–09:47, 13:40–24:35). [Classify](https://docs.reducto.ai/classify/overview), [Extract](https://docs.reducto.ai/extract/overview) and [classification response semantics](https://docs.reducto.ai/classify/response-format) remain the prior verified API references. Classification scores are not calibrated authenticity probabilities. Validate extraction confidence separately; a displayed score is not a measured error guarantee.
 
-Classification scores describe the fraction of matching criteria; they are not a calibrated probability that a document is authentic or a field is correct. Establish review thresholds empirically. [Response format](https://docs.reducto.ai/classify/response-format)
+### API, Atlas and document agents
 
-No named incumbent parser or fraud/capture vendor is verified. Ask for the current architecture and failure examples before positioning a replacement.
+**API path — leading recommendation:** category-specific upload → classification/acceptability evaluation → schema extraction with citations → Regional's application and underwriting engine. Keep capture guidance and independent authenticity checks as explicit adjacent components. Prabhash does not currently see a splitting use case because customers upload into designated categories. Do not make packet splitting a prerequisite.
 
-### API and Atlas: choose the operating model
+**Atlas — optional process/review surface:** the current guide documents extraction, deterministic Formula/Conditional steps, grouping and Review with source evidence. It can illustrate field comparisons and review, but the customer has not selected a separate workspace or moved underwriting into Atlas. Confirm integration, retention, reviewer ownership and tenant availability before proposing production architecture.
 
-**API path:** classify/split borrower uploads and extract schema-defined fields into Regional's application. Their engineers own the surrounding application, policy checks and reviewer experience. The capture requirement makes this the leading discovery path, not a committed architecture.
+**Document agents — technical validation required:** the seller proposed them for policy-based judgment across many document variants. The live guide says the Agent node is in **limited release**, with scoped judgments across documents/fields. This does not establish a generally available embedded API, availability in Regional's tenant, authentication capability, acceptable latency or tested performance. Have the technical resource distinguish the actual available product surface from the seller's proposal. [Guide snapshot](../../sources/product/atlas-guide-2026-10-30.json)
 
-**Atlas path:** a process team configures document classes, extracted facts, deterministic comparisons, case grouping and exception review, then hands reviewed outputs to its system. The live internal [Guide to Atlas](https://app.notion.com/p/3ab4a78a1c8780a383aaf889fd181b65), last edited October 21 and retrieved October 29 Eastern, documents Formula, Conditional, Aggregate and Review nodes, citations, recorded overrides, versioned runs and CSV/Google Sheets/webhook output. Its lender example is product guidance, not evidence of a Regional deployment or an achieved review-time reduction. [Preserved guide](../../sources/product/atlas-guide-2026-10-29.json)
-
-**Proposed Atlas test:** group income, identity and residence evidence by an authoritative application ID; compare customer-specified fields; route disagreement or missing required evidence to a reviewer; export the reviewed result. This assumes the customer provides an expected-document list, rules, labels and owners. It is not a credit-decision or fraud-authentication system.
-
-Atlas retains documents and run history for review. API deletion terms must not be transferred to Atlas. Confirm retention, access, throughput, integration and tenant availability for the selected workflow. The October 21 guide supports current UI workflows and scoped file ingest/webhooks. The former [Atlas API Roadmap](https://app.notion.com/p/3fa4a78a1c87806a8e74d174570203c1) now returns a deleted, blank page, last edited October 28; archived rollout dates are not current availability evidence. Fully embedded review and any broader API surface remain unverified. [Live roadmap status](../../sources/product/atlas-roadmap-status-2026-10-29.json)
+Atlas retains documents and run history; API deletion terms cannot be assumed for Atlas. The prior API roadmap was deleted/blank on October 29 and was not rechecked here. No named incumbent OCR, camera SDK or authentication vendor was confirmed by the customer.
 
 ## 5. Document sources ranked by volume and consequence
 
-Regional’s current FAQ requires government photo ID, residence evidence such as a utility bill or signed lease, and income evidence such as paystubs or tax returns. Additional documents depend on the loan. [Regional Finance FAQ](https://regionalfinance.com/support/frequently-asked-questions)
+The call confirms identity, address, income and auto-collateral evidence. The priorities below are evaluation recommendations; per-type volumes and error rates remain unknown. Prabhash described many acceptable variants, including 15–20 possible address-proof types. Obtain the actual policy list rather than treating an approximate count as the complete taxonomy.
 
-The ranking below is a discovery hypothesis. The 50–150k-page monthly estimate is **aggregate**; per-type volume, page overlap and review rates are unknown. Do not multiply that volume by every row.
-
-| Priority | Document source | Why investigate it | Candidate output | Volume confidence |
-| --- | --- | --- | --- | --- |
-| 1 | Income evidence | Amount/period errors could affect the income inputs used in lending review | Applicant, employer, pay period, gross/net/YTD amounts with source references | Required documents confirmed; share unknown |
-| 2 | Identity and residence evidence | Misread identity/address fields could misroute verification or require resubmission | Names, dates, address and document identifiers, limited to needed fields | Required documents confirmed; share unknown |
-| 3 | Mixed application uploads | Wrong document boundaries or labels can apply the wrong schema | Component type, page span, completeness status | Classification request confirmed; actual packet composition unknown |
-| 4 | Auto-collateral support | Candidate lien/vehicle/insurance-document handoffs merit validation | Vehicle identifiers, owner and policy fields | Document composition and volume unverified |
-| 5 | Servicing or exception correspondence | Potential later expansion into document-heavy exceptions | Case type, relevant dates and cited evidence | Workflow hypothesis; not part of a validated scope |
-
-### Input anatomy for the first evaluation
-
-| Component | Structure | Hard cases to request, not observed failures | Reducto evaluation |
+| Priority | Customer examples | Why evaluate | Candidate output / test |
 | --- | --- | --- | --- |
-| Paystub | Semi-structured with tabular earnings | Employer variation, current vs YTD columns, photo quality | Schema extraction with exact period and amount labels |
-| Tax return | Fixed forms plus schedules | Multi-page packages, tax-year differences, missing schedules | Splitting and selected-field extraction |
-| Photo ID | Fixed-layout image | Glare, rotation, obscured fields | Extract visible fields; assess authentication separately |
-| Utility bill | Semi-structured | Service vs mailing address, stale dates | Address/date extraction and customer-owned checks |
-| Signed lease | Free text plus structured fields | Multiple parties/addresses, amendments | Extract the relevant party/address/term with evidence |
+| 1 | Address proof: utility bill, bank statement, lease; negative example: SoFi mailer | The clearest customer pain is accepting the right evidence rather than any page with an address | Document category, relevant address/date, policy reason and citation; mailer must not pass solely for containing an address |
+| 2 | Driver's license, state ID, passport | Wrong category, image quality, expiry and mismatch flags | Visible identity fields with citations; DOB/application comparison; authenticity assessed separately |
+| 3 | W-2, paystub, 1099; bank statement for downstream income calculation | Structured inputs feed Regional's engine and existing vendors | Agreed amounts, periods and identifiers; distinguish current/YTD values and missing evidence |
+| 4 | Title, registration, proof of insurance, state inspection | Confirmed auto-collateral document scope | Vehicle/owner/policy fields, subject to sample and schema validation |
+| 5 | Vehicle, odometer and VIN-plate photos | Customer explicitly wants image capture and potentially damage context | Validate whether visual interpretation is supported; do not equate OCR/parsing with damage assessment |
 
-These five document types are company-confirmed examples. The challenges and proposed outputs are evaluation design, not customer-reported defects. Auto-collateral packet components remain industry hypotheses until samples establish them.
+Source: [October 30 call](../../transcripts/meetings/gong/2371253645130633764.md) (01:40–05:11, 09:09–09:47, 14:05–15:29, 24:22–24:35). The [borrower FAQ](https://regionalfinance.com/support/frequently-asked-questions) remains public context, last checked October 29. Tax-return/schedule and servicing workflows remain possible later extensions, not agreed pilot scope.
 
-## 6. Document-dependent automation hypotheses
+### Representative test set to request
 
-- **Intake routing:** supported by Prabhash’s classification request. A proposed workflow labels incoming files, identifies packet components and routes them to extraction.
-- **Verification review:** proposed comparison of extracted income/identity/residence fields against application data; mismatch handling remains a customer policy and fraud-control decision.
-- **Fraud investigation assistant:** plausible given the explicit fraud request and company fraud program. Its document dependency is reliable evidence and source traceability. A production document-fraud agent is not verified.
-- **Collections document assistant:** possible future extension. Public AI-enabled collections investment does not prove that those tools read documents or use Reducto.
+Include valid variants and near misses: mailer versus accepted address proof; unrelated image versus ID; blur/glare/cropped ID; expired versus legitimately future-dated ID; missing critical field; DOB mismatch against supplied application data; income-document column ambiguity; and an auto document/photo if prioritized. These are proposed test cases, not established failure rates. Separate deliberate authenticity attacks into a qualified fraud-provider test.
 
-No company-specific document agent, internal AI platform name or live document-AI vacancy was verified. Do not label these proposals as deployed systems.
+## 6. Document-dependent automation opportunities
+
+- **Confirmed customer goal:** automate currently manual upload checks and extraction, returning an explainable result early enough for the customer to correct the submission.
+- **Confirmed handoff:** normalized JSON by document type into Regional's underwriting engine. Underwriting logic and third-party income/fraud data remain Regional's responsibility.
+- **Proposed document-policy evaluation:** use the supplied acceptance policy to assess variants without writing a separate if/else branch for every layout. Document-agent availability and behavior need technical validation.
+- **Optional comparison expansion:** Prabhash originally expected the underwriting engine to compare fields across documents/application data; he was receptive to Reducto assisting if supported. This is exploratory, not committed scope.
+- **Deferred opportunities:** mixed-packet splitting and collections assistants lack a current customer priority. Public collections investment alone does not prove a document-AI use case.
+
+Source: [October 30 call](../../transcripts/meetings/gong/2371253645130633764.md). No production Reducto deployment, approved pilot or measured customer benchmark exists in the retrieved evidence.
 
 ## 7. Workflow business case
 
-| Workflow | Current evidence | Proposed Reducto contribution | Failure or cost to measure |
+| Workflow | Current customer evidence | Proposed contribution | Measure before claiming value |
 | --- | --- | --- | --- |
-| Customer capture and upload | SDK capture explicitly requested; current approach unknown | Ingest images after capture | Resubmission rate; unusable-image rate; capture completion |
-| Intake and classification | Explicit request; taxonomy unknown | Classify and route; split when needed | Misroute rate by type; manual triage minutes |
-| Borrower field extraction | Explicit request plus required document examples | Structured fields and source-grounded review | Exact-match accuracy on critical fields; correction minutes |
-| Fraud/verification handoff | Explicit request; company controls described publicly | Supply extracted evidence and test agreed checks | False positives/negatives on a separately labeled test set |
-| Lending-system handoff | Integration requirement inferred from product/capture scope | API output into their application or review system | End-to-end latency, failed jobs and retry behavior |
-| Collateral, servicing and audit review | Expansion hypotheses | Reuse parsing/extraction if new documents justify it | New volume and economics, established independently |
+| Capture/upload | Phone photos reviewed manually; wants feedback during capture or within seconds | Clear feedback after supported checks; qualify capture provider separately | Upload-to-feedback p50/p95 latency, repeat-upload rate and unusable-image rate |
+| Category and policy acceptance | Wrong documents should not reach underwriting; many acceptable variants | Classify and evaluate acceptance against a defined policy | False accept/reject rates by class; reviewer agreement; reason correctness |
+| Extraction | Existing sandbox testing; normalized JSON required | Schema extraction and field/source linkage | Critical-field exact match, missingness, citation localization and correction time |
+| Contextual exceptions | Expiry anomalies and DOB/application mismatches requested | Deterministic comparisons where specified; scoped judgment evaluation where needed | Flag precision/recall against reviewed labels; escalation load |
+| Underwriting handoff | Customer's engine is changing; remains system for decisions | Stable data contract and evidence delivery | End-to-end latency, failed jobs/retries and integration readiness |
+| Operating effort | Manual baseline confirmed, effort unmeasured | Reduce reading, keying and avoidable resubmissions | Minutes per application/document, review rate and fully loaded unit cost |
 
-Greenlite/Bretton is the closer analogue for verification-document inputs; Basis is relevant to financial and tax-document variety. Other rows lack a verified close customer analogue in the reviewed sheet. [Internal Customer Analysis](https://docs.google.com/spreadsheets/d/1bjMuf_xCi4sFBL_T1aTYECqlYCsX93arnh8-dHOVbWM/edit)
+All outcome measures above are proposed. The call established neither numeric baselines nor acceptance thresholds. Greenlite/Bretton and Basis remain internal input analogues from the prior customer-sheet review, not proof of authentication or Regional outcomes.
 
 ## 8. Buying committee and contact KPI hypotheses
 
@@ -161,7 +158,7 @@ Ranks below are separate product relevance ranks within this shortlist, not auth
 
 | Person, title and source | Proposed workflow and role | API relevance | Atlas relevance | Confidence and relationship | Next validation |
 | --- | --- | --- | --- | --- | --- |
-| [Prabhash Verma](https://reducto.my.salesforce.com/003fn00000G0TPEAA3), Lending Products; CRM and [Clay profile](https://www.linkedin.com/in/prabhashverma/) | Borrower intake; potential champion/product evaluator | #4, high: classification/extraction directly requested | #2, medium-high: file checks and reviewer work if his team owns them | Identity high, remit medium-low. Vinnie owns known account/contact/opportunity | Which outcome and part of the journey do you own? |
+| [Prabhash Verma](https://reducto.my.salesforce.com/003fn00000G0TPEAA3), Lending Products; CRM and [Clay profile](https://www.linkedin.com/in/prabhashverma/) | Borrower intake; confirmed active API evaluator and requirements/architecture lead | #4 discovery-fit rank, high: active API evaluator; first deal contact | #2 prior discovery rank, conditional: separate Atlas workflow not selected | Identity high; requirements/architecture remit now supported by the call, budget authority unknown. Vinnie owns known account/contact/opportunity | Who owns capture, underwriting integration and approval of your architecture recommendation? |
 | [Dave Cinti](https://www.linkedin.com/in/davidacinti/), Principal Product Manager, Digital Originations & Lending Platform; Clay | Digital intake and lending handoff; product evaluator | #2, high: embedded document pipeline | #3, medium: back-office exception flow if a separate UI is acceptable | Provider identity/title medium; no account Contact or relationship found | Does your platform own capture through decision, and where is review performed? |
 | [Sundhar Venkataraman](https://www.linkedin.com/in/sundhar-venkataraman-3b6a964/), Director of Software Engineering; Clay | Production integration; potential builder manager | #1, high: Classify/Extract integration, retries and latency | #7, low-medium: integration evaluator, not established process owner | Provider identity/title medium; no account Contact or relationship found | Who owns the lending integration and its latency/error budget? |
 | [Prasanna Vasudevan](https://www.linkedin.com/in/nageshvasudevan/), Director, Data Engineering; Clay | Data contracts, case keys and lineage; data evaluator | #3, high: structured extraction into governed pipelines | #6, medium: intake/output and reviewed-data handoff | Provider identity/title medium; profile slug differs from displayed name, preserve provider ID 917593393 and verify introduction | What ID and data contract link documents, reviewed values and systems? |
@@ -185,16 +182,16 @@ The account Contact read returned only Prabhash; this does not rule out relation
 
 ### Prabhash Verma — six likely KPIs
 
-Assumed remit: lending-product intake and application outcomes. The vague CRM title lowers ownership confidence. His four submitted requirements support relevance but do not confirm any metric.
+**Updated remit:** Prabhash is actively testing the APIs and defining requirements/vendor direction and an architecture by December. This is direct customer evidence of evaluation responsibility, not budget authority. His personal numeric targets and metric ownership remain unconfirmed. Source: [October 30 call](../../transcripts/meetings/gong/2371253645130633764.md) (01:03–01:36, 27:46–28:22). The six hypotheses below prioritize the newly confirmed workflow.
 
 | KPI and desired direction | Confirmed or inferred; role rationale and confidence | How to improve it | Company initiative / earnings linkage and evidence status | Reducto API / Atlas contribution, assumptions and limits | Validation question or test |
 | --- | --- | --- | --- | --- | --- |
-| Application completion: submitted complete applications / started applications; increase | Inferred likely KPI; product journey owner, medium | Find abandonment at document steps; simplify required-document guidance | Related initiative E1: origination modernization; completion metric not found | P1 classification/extraction can make evidence available sooner; P2 can expose exceptions. Conversion effect indirect; capture UI/customer follow-up remain elsewhere | What event defines a start and completion? Compare document-step cohorts without changing credit policy |
-| Decision turnaround: median and p95 hours from complete file to decision; decrease | Inferred likely KPI; lending workflow speed, medium | Remove document queue delay and repeated keying | Related initiative E1: platform rollout; SLA not stated | P1 produces structured fields; P2 applies checks and routes exceptions. Direct document time, indirect total decision time; lending decision engine remains separate | Which stages dominate elapsed time? Time-stamp each before and during pilot |
-| Manual review rate: applications needing document review / processed applications; reduce subject to error guardrails | Inferred likely KPI; scale of product operations, medium | Route agreed low-risk cases and concentrate review on exceptions | Inferred alignment with efficiency; E1 related technology initiative, no personal metric | P1 supports customer-built gates; P2 Conditional/Review implements configured gates. Needs labeled holdout and calibrated thresholds | What is the current review rate and acceptable false-clear rate? |
-| Document resubmission: applications requiring another upload / applications with uploads; decrease | Inferred likely KPI; friction in requested capture flow, medium | Separate missing/wrong documents from extraction and image-quality failures | Inferred company-goal alignment; no explicit resubmission metric in reviewed earnings | P1 class/type/field checks and P2 rules may reduce avoidable rework. Native camera quality checks not established | Why are files resubmitted today? Measure reasons and repeat contacts per case |
-| Cost per completed application: attributable processing cost / completed applications; decrease | Inferred likely KPI; product unit economics, medium-low | Reduce handling and rework; include vendor and integration costs | E2 explicit company expense ratio; personal cost/application ownership inferred | P1/P2 can reduce document effort directly. Cash savings need redeployment or avoided spend; this is not company-wide cost coverage | Which costs are avoidable and who owns the ledger baseline? |
-| Approved-to-funded conversion: funded loans / approved applications; increase within risk policy | Inferred likely KPI; lending-product commercial outcome, medium | Identify post-approval document delays and remove unnecessary handoffs | Inferred alignment with growth; E1 partnership expansion is related, no conversion target found | API/Atlas only influence document-related delay; pricing, demand and credit decisions dominate. Revenue mechanism indirect | How much fallout is caused by documents rather than price or borrower choice? |
+| Upload-to-feedback latency: p50/p95 seconds from image submission to actionable result; decrease | Inferred likely KPI, high relevance; customer requests immediate or seconds-level feedback, without a numeric SLA | Separate capture, upload, classification and extraction timing | E1 digital/origination modernization; exact program linkage unconfirmed | API integration is leading fit. Atlas/Agent timing unbenchmarked; pre-shutter on-device capability unverified | What p95 deadline applies on representative mobile networks, and can extraction finish asynchronously? |
+| Wrong-document acceptance and valid-document rejection: errors / labeled submissions in each group; decrease both | Inferred likely KPI, high relevance to mailer/ID examples | Agree policy labels and test valid variants plus near misses | E1 fraud controls and modernization, inferred relationship | Classify and scoped policy checks may help. Agent availability/performance and reviewer fallback must be verified; not authenticity proof | Who labels acceptable evidence and what error limits apply by class? |
+| Manual document-review rate: applications requiring manual document checks / processed applications; decrease safely | Inferred likely KPI, high workflow relevance; all-manual baseline is qualitative | Automate validated cases and explain exceptions | Inferred efficiency alignment, no personal target | API evidence/citations support customer reviewers; Atlas Review optional. Underwriting remains separate | What is current effort and review coverage, and which mistakes require mandatory review? |
+| Repeat-upload rate: applications needing another upload / applications with uploads; decrease | Inferred likely KPI, high relevance to capture feedback | Explain wrong type, unreadable image and missing evidence distinctly | Inferred digital-experience alignment, no reported rate | APIs can supply document results; camera guidance/native SDK unverified | What triggers resubmission today and how often does a second upload succeed? |
+| Critical-field handoff quality: correct required values / labeled required values, with missingness reported separately; increase | Inferred likely KPI, high relevance to normalized JSON | Use representative schemas, explicit nulls and cited review | E1 platform modernization; customer confirms engine dependency | Extract supplies evidence; exact comparisons may run in customer engine. Fraud judgments and lending decisions excluded | Which fields are critical, what is the JSON contract, and who owns integration testing? |
+| Cost per completed application: attributable document-processing cost / completed applications; decrease | Inferred likely KPI, medium relevance; cost responsibility unknown | Measure labor, retries, capture/fraud vendor costs and integration overhead | E2 operating-expense ratio is company-level; personal ownership inferred | API/Atlas document effort is a direct cost lever; cash realization depends on avoided spend/redeployment | Who owns the baseline and what costs are actually avoidable? |
 
 ### Dave Cinti — six likely KPIs
 
@@ -292,6 +289,8 @@ These are internal reference points. The sheet supplies no comparable Regional a
 
 ### Directional economics
 
+**October 30 sizing gate:** retain the earlier scenarios only as illustrations. Almost 700k annual loans × 5–6 documents implies roughly 3.5–4.2m documents/year if the counts share a population; it does not establish pages, applications in pilot, or Reducto volume. Do not overwrite the 50–150k monthly page estimate or rerun pricing/ROI until Prabhash reconciles channels, population, pages/document and adoption scope. Granola renders “$700K,” but the question and Gong transcript establish a loan-count discussion.
+
 The form’s 50–150k monthly pages imply **600k–1.8m annual pages only if volume persists for twelve months**. Model gross review capacity as:
 
 Annual pages × addressable share × reduction in handling time × minutes per addressable page ÷ 60 × loaded hourly cost.
@@ -312,37 +311,35 @@ Annual pages × addressable share × reduction in handling time × minutes per a
 
 This is illustrative capacity, not forecast cash savings or a price justification. It excludes software, implementation, capture/fraud vendors and ongoing review costs. The base case alone does not support a $100k annual purchase; the CRM amount must be qualified. Do not count avoided fraud losses, increased approvals or conversion uplift without customer evidence and controlled measurement.
 
-**Tighten in discovery:** actual pages by document type and channel; pages per application and review unit; baseline manual effort/exception rate; loaded cost and displaced vendor spend. Then add verified latency, critical-field and fraud-test criteria.
+**Resolve in technical follow-up:** actual pages by document type and channel; pages per application and review unit; baseline manual effort/exception rate; loaded cost and displaced vendor spend. Then add verified latency, critical-field and fraud-test criteria.
 
-### Proposed pilot
+### Proposed technical evaluation
 
-1. Choose one workflow and two or three document classes with Prabhash. Suggested starting point: income/residence intake, subject to his priority.
-2. Request a representative, appropriately handled sample set including difficult images, missing pages and unknown classes. Obtain labeled expected values.
-3. Separate classification/extraction acceptance from capture and fraud acceptance. Benchmark against the current workflow.
-4. Measure critical-field exact match, classification errors, exception/review rate, processing time and unit cost. Set thresholds jointly before testing.
-5. End discovery with a named technical owner, agreed sample delivery date and evaluation review date. These are proposed next steps, not commitments already made.
+1. Use the agreed November 2 conversation to confirm the capture/API/engine architecture and identify the technical owner. No pilot has been approved.
+2. Start with the customer's clearest acceptability example: valid address proof versus a mailer, plus one identity and one income type if agreed. Request policy text, labeled samples and expected JSON.
+3. Separate category/quality checks, extraction, explicit field comparisons, open-ended policy judgment and authenticity into individually testable requirements. Do not make splitting a default step.
+4. Set error and latency thresholds before testing. Measure false acceptance/rejection, critical-field accuracy, missing values, citation quality, review effort and full unit cost. Assess agent and camera capabilities with the technical resource.
+5. Confirm sample owner/date, integration and risk owners, architecture milestones and a review date. The December architecture target is a customer plan; budget, procurement and purchasing date remain unknown.
 
 ## 10. Sources and coverage
 
-Public sources were reviewed on October 29, 2026 Eastern; machine retrieval timestamp is recorded in the [source registry](../../sources/SOURCES.md). The company IR Q3 URL was unavailable to the web reader, so the issuer’s Business Wire release carried by Nasdaq was used. The call transcript is a third-party reproduction of management remarks. No public financial statement was used as proof of borrower-document extraction quality.
+This refresh started October 30 at 1:53 p.m. EDT. It incorporates the already-synced Gong discovery record, a newly retrieved full available Granola transcript and notes, and two new automated meeting emails. These describe **one meeting**, not independent opportunities or additional calls.
 
-| Source | Coverage and result |
+| Source | Current coverage |
 | --- | --- |
-| Salesforce | Account, one linked opportunity, one account Contact, six completed logged emails |
-| Gmail | Company-name and domain searches; two messages in the accepted-meeting/agenda thread |
-| Calendar | Full event readback, accepted attendees and submitted form |
-| Slack | Exact company-name search across accessible channels; daily recap references and an empty older inbound result |
-| Granola | July 1 onward, company/contact keyword search; no matching metadata/notes results; not a full transcript search |
-| Gong | Account summary query July 1–October 29; zero calls/emails searched. Custom archive tools unavailable in this session; historical transcript discovery remains pending |
-| Claude history | Available repository exports searched; no dedicated account match. No live Claude-history connector |
-| Codex and ChatGPT history | Available exports and bounded recent app listing checked; no dedicated prior dossier. Full historical coverage unverified |
-| Google Drive and Pages | Relevant Drive folder contained only .git; no relevant dossier in returned Pages matches. Search coverage is bounded |
-| Public web | Latest earnings release and call, 2025 filing, appointment release, current borrower FAQ |
-| Reducto | API documentation rechecked; live Atlas guide fetched. Former roadmap is deleted/blank. Customer-sheet rows reused from same-day baseline |
-| Contact discovery | Three Clay title searches, four pages, 40 distinct profiles; seven-person shortlist including two public identities. Technical query capped at 25. Deepline unavailable; Apollo available but unused; no paid contact reveal |
+| Gong | Full available October 30 transcript already preserved by the archive sync at 17:06 UTC; 18 source chunks verified there. Reused from latest private GitHub state; custom archive tools not callable in this session |
+| Granola | October 28–30 company/contact search exhausted; one meeting found. Full notes and 37,827-character transcript returned, truncated=false; original labels preserved |
+| Gmail | October 28 onward company/domain/name search exhausted: four messages, including two previously saved and new Gong/Circleback notifications. New full text MIME bodies retained with tracking/access URLs redacted |
+| Salesforce | Exact opportunity and all account Contacts refreshed: one Contact; stage 0 and $100k/December 29 fields unchanged; key qualification fields blank. Broader account/activity data reused |
+| Calendar | Domain search October 30–November7 and Regional search November 2 exhausted; only original discovery found, no matching follow-up invitation verified |
+| Slack | Public exact company-name overlap after October 28: zero results, exhausted. Earlier private-channel baseline retained, not rechecked |
+| Public web | Search and direct IR/API-doc opens failed with empty error responses. Prior October 29 public evidence retained; no successful checkpoint advance or claim of no new news |
+| Reducto product | Live Atlas guide re-fetched, unchanged October 21 edit date. Agent node limited release. Prior API docs/customer analogues reused; no tenant test |
+| Contacts | Prior 40-profile, seven-person shortlist reused. Prabhash's remit/KPI hypotheses updated from direct call. No new named stakeholder or role change required re-enrichment. Deepline unavailable; Clay/Apollo available but unused this run; no paid lookup |
+| Codex / ChatGPT | Current verified thread's six returned turns read, pagination exhausted; app snapshot stops before this request. Bounded recent 50-thread listing found the same account thread; repository exports retained. Current visible request saved separately; older cross-platform coverage remains partial |
+| Claude | No live history connector; prior repository coverage retained. No claim of an exhaustive search |
+| Drive / Pages | Earlier lookup reused; no new page or account dossier created |
 
-No full customer meeting transcript was found or imported. The current chat has a [visible-message export](../../transcripts/codex/01a18abe-c674-74c8-a994-880adfd250f4.md): completed first turn plus returned messages from this ongoing rerun. Older cross-platform history remains partial; hidden reasoning and tool content are excluded.
+Sources: [Gong transcript](../../transcripts/meetings/gong/2371253645130633764.md), [Granola transcript](../../transcripts/meetings/granola/12d2b2c5-4217-45b5-b179-90900fd993fb.md), [meeting emails](../../sources/email/2026-10-30-meeting-notifications.json), [refresh evidence](../../sources/2026-10-30T175345Z-refresh-evidence.json), [source registry](../../sources/SOURCES.md), [change report](../../updates/dossier/2026-10-30T175345Z.md).
 
-**Refresh coverage:** opportunity/contact records are unchanged; Gmail returned the same two message IDs. Updated Granola notes search and the Gong summary window returned no activity. A public-only Slack overlap search returned no results and does not supersede the earlier broader-channel evidence. Calendar, earlier email bodies and customer analogues were reused. Public research remains targeted rather than exhaustive. See the [dated change report](../../updates/dossier/2026-10-30T032027Z.md) for windows and gaps.
-
-**Running record:** update CURRENT.md, append TIMELINE.md, track owners/dates in NEXT-STEPS.md, and preserve new customer evidence under sources/ or transcripts/. Keep this dossier as the single account baseline. No new refresh schedule is created by this request.
+**Running record:** CURRENT.md, TIMELINE.md and NEXT-STEPS.md carry the latest context and commitments. This master remains the single dossier. No outreach, CRM change, workflow execution or new refresh schedule is implied.
