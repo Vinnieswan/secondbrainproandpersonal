@@ -1,7 +1,7 @@
 # Regional Management October 30 discovery brief
 Friday October 30, 2026 · noon–12:30 p.m. EDT · Prabhash Verma, Salesforce title “Lending Products” · Vinnie Vaswani
 
-**Latest seller preparation:** a simple Atlas Source → Extract draft for individually supplied borrower documents. The [Devin prompt](atlas/Devin-prompt.md) and [Markdown dossier](atlas/Regional-Management-dossier.md) request configuration only, without classification, splitting or demo execution now. Broader prospect requirements below remain discovery topics.
+**Latest seller preparation:** a simple Atlas Source → Extract draft for individually supplied borrower documents. The [Devin prompt](atlas/Devin-prompt.md) uses the existing full [master Markdown dossier](dossier/dossier.md) as context and requests configuration only, without classification, splitting or demo execution now. Broader prospect requirements below remain discovery topics.
 
 **Go in as a warm product conversation.** Prabhash has apparently tested Reducto before. The account has 205 lifetime pages recorded and Chibuzo followed up in October. His new form specifies 50–150k pages/month across classification, fraud detection, extraction and SDK image capture. The $100k opportunity is at Meeting Set; budget and evaluation terms are unconfirmed. [CRM](https://reducto.my.salesforce.com/006an00000zI5PVAA0) · [Form](https://www.google.com/calendar/event?eid=bXYwZ281b2ZrcDIzbXVkdTU1MThjazl1dnMgdmlubmllQHJlZHVjdG8uYWk) · [Prior emails](../sources/email/2026-10-29-salesforce-email-history.json)
 

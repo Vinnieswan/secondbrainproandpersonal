@@ -1,7 +1,7 @@
 # Regional Management current opportunity
 Updated October 29, 2026, 11:29 p.m. EDT; revised dossier skill applied.
 
-**Latest preparation direction — October 29, 11:44 p.m. EDT:** the user selected a simple Atlas workflow that parses and extracts individual borrower documents. Prepare Source → Extract only, without classification, splitting or demo execution now. [Devin prompt](outputs/atlas/Devin-prompt.md) and [focused Markdown dossier](outputs/atlas/Regional-Management-dossier.md) are saved. This changes the meeting preparation scope, not the customer's original requirements or the unconfirmed architecture. No workflow has been created or run in this task.
+**Latest preparation direction — October 29, 11:51 p.m. EDT:** use the existing [master Markdown dossier](outputs/dossier/dossier.md) with the [Devin prompt](outputs/atlas/Devin-prompt.md). The user clarified that the requested Markdown file is the full master dossier, not a separate summary for the prompt; the unnecessary summary was removed. The prompt remains scoped to a simple Atlas Source → Extract workflow for individual borrower documents, without classification, splitting or demo execution now. No workflow has been created or run in this task.
 
 **Next event:** [Discovery with Prabhash Verma](https://www.google.com/calendar/event?eid=bXYwZ281b2ZrcDIzbXVkdTU1MThjazl1dnMgdmlubmllQHJlZHVjdG8uYWk), Friday October 30, noon–12:30 p.m. EDT; both attendees accepted. Salesforce title: Lending Products.
 
