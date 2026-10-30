@@ -27,3 +27,7 @@ Updated October 30, 2026 after discovery. [Master dossier](outputs/dossier/dossi
 ## October 30 — later CRM date change reported
 
 The [Find my Stage 0 opportunities conversation](../../shared/salesforce-updates/transcripts/codex/01a18e09-331d-700c-b218-b04c3b30f0c1.md) records Vinnie asking to move all five listed Stage 0 close dates to March 1. Its assistant reports a verified Salesforce update to March 1, 2027, including Regional opportunity 006an00000zI5PVAA0, whose name reportedly changed from Q4 2026 to Q1 2027. This is attributed execution evidence; the sync did not independently query or change CRM. The earlier December 29 read above is historical. The user-directed CRM date is not a customer purchase commitment and does not change the discovery-call launch timeline.
+
+## October 30 — later user-directed forecast update
+
+The [Find my Stage 0 opportunities conversation](../../shared/salesforce-updates/transcripts/codex/01a18e09-331d-700c-b218-b04c3b30f0c1.md) records Vinnie requesting Regional Management at December 15, 2026 and Best Case. The originating assistant reports verification in Salesforce with Stage 2 — Scope. This is attributed execution evidence; this archive sync did not query or modify CRM. Forecast and date are seller-directed fields, not customer purchase commitments. This supersedes the earlier March 1, 2027 CRM change report and earlier Stage 0 read; customer launch and architecture timelines remain as recorded on the discovery call.

@@ -27,3 +27,7 @@ Gong-generated historical summary: Reducto team members discussed technical requ
 
 The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
 <!-- gong-archive:end -->
+
+## October 30 — later user-directed forecast update
+
+The [Find my Stage 0 opportunities conversation](../../shared/salesforce-updates/transcripts/codex/01a18e09-331d-700c-b218-b04c3b30f0c1.md) records Vinnie requesting Dodge Construction at December 15, 2026 and Best Case. The originating assistant reports verification in Salesforce with Stage 2 — Scope. This is attributed execution evidence; this archive sync did not query or modify CRM. Forecast and date are seller-directed fields, not customer purchase commitments.

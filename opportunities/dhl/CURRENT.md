@@ -134,3 +134,7 @@ The authorized desktop sync published all 12 locally saved DHL import files and 
 ## October 29, 2026 — evening planner report (secondary evidence)
 
 The planner reports Filipe expects inbound-process detail Friday October 30 and case-1 volume detail Monday November 2, and advises waiting for inputs. The underlying customer message was not retrieved by this sync, so these dates remain secondary reporting. Preserve the direct POD requirements, earlier sent request and qualified internal sample/economics reviews; no confirmed review booking or acceptance is newly established. [Preserved report](sources/slack/2026-10-29-evening-planner-report.md).
+
+## October 30 — later user-directed forecast update
+
+The [Find my Stage 0 opportunities conversation](../../shared/salesforce-updates/transcripts/codex/01a18e09-331d-700c-b218-b04c3b30f0c1.md) records Vinnie requesting DHL Land at December 15, 2026 and Best Case. The originating assistant reports verification in Salesforce with Stage 2 — Scope. This is attributed execution evidence; this archive sync did not query or modify CRM. Forecast and date are seller-directed fields, not customer purchase commitments.
