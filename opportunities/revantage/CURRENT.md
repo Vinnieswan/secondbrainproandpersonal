@@ -1,5 +1,11 @@
 # Revantage — workspace context
 
+## October 30, 2026 — Blackstone strategic alignment researched
+
+[Research memo and discovery actions](outputs/2026-10-30-blackstone-strategic-alignment.md) · [Source register](sources/research/2026-10-30-blackstone-alignment.json). Public evidence supports connections to production AI, portfolio intelligence and operating efficiency. These are strategic hypotheses for this evaluation; no new customer mandate, budget or deadline was established.
+
+Karan's October 23 North Star is independent, reusable automation with less human work. He explicitly named leases after utilities. Proposed next discovery: confirm the next workflow and business owner, identify the remaining gap in existing data systems, and agree review-effort, unseen-document and total-cost measures. Insurance is an additional evidence-backed discovery angle. Existing PRODA use is relevant architecture context to validate with Edward. The utility API baseline remains the current evaluation direction; expansion is not an agreed change of scope. Research now completes the Blackstone-research action suggested in the October 29 coaching. Testing status remains unconfirmed.
+
 ## October 30, 2026 — timing verified against earlier calls and Edward's emails
 
 [Timeline and urgency review](outputs/2026-10-30-timeline-and-urgency-review.md). Edward did express near-term kickoff intent: September 9 “give us till next week”; September 14 quoted email “PoC as soon as possible”; October 15 direct email “Can we meet next week and start the PoC?” On October 19 he selected October 23 at 2 PM ET, and the kickoff occurred. Mel also proposed a follow-up “maybe next week” at the October 23 call, with a positive general response from Edward; no specific review appointment or results deadline was fixed.
