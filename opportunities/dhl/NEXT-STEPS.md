@@ -17,6 +17,10 @@ Source: [G-DHL-20261029-MEL](transcripts/meetings/granola/2026-10-29-mel-vinnie-
 - Measurable cost/productivity target, timing/urgency, who owns the baseline and budget, which operation starts, and the approval/rollout decision after a successful evaluation. These are recommended qualification questions derived from Mel's coaching.
 - Warehouse required fields/WMS output, measurable acceptance and reviewers, remaining legal/security approvals; these are existing dependencies, not new asks to resupply the received samples/POD rules.
 
+### Apply Mel's evaluation and communication feedback
+
+For the next DHL discussion, recap Filipe's goals first; agree a realistic test/review timeline, measurable success, business value, decision owners and sign-offs while supporting the team's independent testing. Use concise follow-ups, linked technical instructions and the promised technical sender. Keep sensitive progress checks one-to-one where appropriate. These recommendations come from the Revantage coaching at 0:35–16:50, not a new DHL commitment. [Revantage questions and Vinnie's separate call actions](outputs/2026-10-29-mel-sync-dhl-recap-and-actions.md#what-you-need-to-find-out-for-revantage) include Edward outreach and Blackstone research; they are not DHL tasks.
+
 ### Carry forward the technical review
 
 Vinnie/Ryan should validate the reported 37/39 IDs against ground truth and the wrong-digit example, establish barcode-decoder/exception ownership and final packet handoff, and verify rates/billable pages before quoting. Ryan offered a visual walkthrough; delivery remains unverified. See the prior dated Ryan review below.

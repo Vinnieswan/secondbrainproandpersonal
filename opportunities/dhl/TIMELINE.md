@@ -56,3 +56,5 @@ At 2:54 PM ET, Vinnie and Ryan discussed DSC separator-based splitting and first
 ## October 29, 2026 — commercial coaching
 
 At 3:30 PM EDT, Vinnie and Melanie discussed DSC economics, regional standardization and the need to quantify total operating costs. Melanie agreed to join the prospective next-Tuesday review (November 3); no booking is established. Vinnie is to calendar it and prepare operating-cost research plus comparable customer ROI evidence. [G-DHL-20261029-MEL](transcripts/meetings/granola/2026-10-29-mel-vinnie-quick-sync.md) · [Recap](outputs/2026-10-29-mel-sync-dhl-recap-and-actions.md).
+
+Later October 29 context update: at the user's explicit request, expanded this same recap with the Revantage discussion, direct communication feedback, unanswered qualification questions and Vinnie's account-specific actions. Linked it from current context and next steps, with transferable DHL lessons distinguished from Revantage facts. Re-read the full available source; preserved the existing transcript. This is a context update, not a new meeting or proof that outreach, research or scheduling happened.
