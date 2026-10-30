@@ -1,0 +1,2550 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-10-30T032027Z",
+  "private": true,
+  "account": "Regional Management Corp.",
+  "domains": [
+    "regionalmanagement.com",
+    "regionalfinance.com"
+  ],
+  "scope": "Two-track dossier stakeholder discovery; no outreach or paid contact reveal.",
+  "provider_coverage": {
+    "deepline": "unavailable; no exposed tools",
+    "clay": "used: three current-employer title searches, four pages, each get_task_context inspected",
+    "apollo": "available but not invoked; paid contact reveal unnecessary and not authorized",
+    "spend": {
+      "reported_credits": null,
+      "note": "No paid email/mobile reveal called; Clay did not report search credits."
+    },
+    "full_profile_keywords": "not searched; title-based discovery only",
+    "cap_note": "Technical query reached 25-person configured cap; provider hasMore=false after page2 does not prove full company coverage."
+  },
+  "searches": [
+    {
+      "track": "API owners",
+      "dsl": "select from people where experiences.any(is_current = true and job_title is_similar_to (\"Chief Information Officer\", \"Chief Technology Officer\", \"Vice President Engineering\", \"Director Engineering\", \"Enterprise Architect\", \"Head of Data\", \"Machine Learning Engineer\", \"AI Engineer\", \"Technology Product Manager\")) limit 25 by clay_company_id",
+      "cap_per_company": 25,
+      "tasks": [
+        {
+          "task_id": "mcp-task_0tnpamyBF2898cAoowh",
+          "page": 0,
+          "returned": 3,
+          "has_more": false
+        }
+      ]
+    },
+    {
+      "track": "Atlas business owners",
+      "dsl": "select from people where experiences.any(is_current = true and job_title is_similar_to (\"Chief Operating Officer\", \"Chief Credit Risk Officer\", \"Head of Lending\", \"Lending Products\", \"Vice President Operations\", \"Head of Fraud\", \"Chief Financial Officer\", \"Director Underwriting\")) limit 25 by clay_company_id",
+      "cap_per_company": 25,
+      "tasks": [
+        {
+          "task_id": "mcp-task_0tnpan0zXwKus5eFoFe",
+          "page": 0,
+          "returned": 12,
+          "has_more": false
+        }
+      ]
+    },
+    {
+      "track": "API technical follow-up",
+      "dsl": "select from people where experiences.any(is_current = true and job_title is_similar_to (\"Information Technology\", \"Software Engineering\", \"Application Development\", \"Data Engineering\", \"Data Science\", \"Information Officer\", \"Technology Officer\", \"Solutions Architect\")) limit 25 by clay_company_id",
+      "cap_per_company": 25,
+      "tasks": [
+        {
+          "task_id": "mcp-task_0tnpaqmh7hzmvQk384F",
+          "page": 0,
+          "returned": 20,
+          "has_more": true
+        },
+        {
+          "task_id": "mcp-task_0tnpaqmuueXJphFvnJT",
+          "page": 1,
+          "returned": 5,
+          "has_more": false
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "clay_rows": 40,
+    "unique_clay_profiles": 40,
+    "public_identity_records_added": 2,
+    "master_records": 42,
+    "shortlist": 7,
+    "bench": 33,
+    "audit": 1,
+    "excluded": 1,
+    "known_emails": 1,
+    "known_mobiles": 0,
+    "both": 0
+  },
+  "identity_caveats": [
+    "Provider titles are current-employer assertions, not customer-confirmed responsibility.",
+    "Masked Harp R. record not merged; shortlist Harpreet Rana independently sourced from call.",
+    "Canini not yet in role on as-of date.",
+    "Technical title search reached configured cap; title searches not exhaustive."
+  ],
+  "spend": {
+    "reported_credits": null,
+    "note": "No paid email/mobile reveal called; Clay did not report search credits."
+  },
+  "contacts": [
+    {
+      "contact_id": "clay:459585940",
+      "provider_ids": {
+        "clay": "459585940"
+      },
+      "name": "Dathan Verzani",
+      "first_name": "Dathan",
+      "last_name": "Verzani",
+      "title": "Senior Digital Product Manager",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Johnston, Iowa, United States",
+      "linkedin_url": "https://www.linkedin.com/in/dathan-verzani/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/dathan-verzani/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 459585940",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2022-11",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:621792824",
+      "provider_ids": {
+        "clay": "621792824"
+      },
+      "name": "Dave Cinti",
+      "first_name": "Dave",
+      "last_name": "Cinti",
+      "title": "Principal Product Manager, Digital Originations & Lending Platform",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "New York, New York, United States",
+      "linkedin_url": "https://www.linkedin.com/in/davidacinti/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/davidacinti/"
+      ],
+      "icp_rank": 2,
+      "icp_reasoning": "High: digital origination and lending-platform product remit fits embedded intake.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "shortlist",
+      "rank": 2,
+      "api_rank": 2,
+      "atlas_rank": 3,
+      "api_fit": "High: digital origination and lending-platform product remit fits embedded intake.",
+      "atlas_fit": "Medium: could configure or sponsor back-office exception workflow if a separate review UI is acceptable.",
+      "role": "Product evaluator/potential internal champion, not a verified engineer or buyer.",
+      "remit": "Assume digital origination backlog and lending-platform workflow outcomes; account project involvement unverified.",
+      "confidence": "Medium: provider current-employer title; not independently confirmed by customer.",
+      "question": "Does your platform own the capture-to-decision document handoff, and where does manual review happen?",
+      "status": "shortlist",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 621792824",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2026-06",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 6,
+      "kpi_evidence_status": "Inferred likely KPI; private internal analysis; personal targets unknown"
+    },
+    {
+      "contact_id": "clay:643319978",
+      "provider_ids": {
+        "clay": "643319978"
+      },
+      "name": "Monica Crossman",
+      "first_name": "Monica",
+      "last_name": "Crossman",
+      "title": "Senior Digital Product Manager",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Chattanooga, Tennessee, United States",
+      "linkedin_url": "https://www.linkedin.com/in/monica-crossman-57b668186/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/monica-crossman-57b668186/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 643319978",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2025-04",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:121121465",
+      "provider_ids": {
+        "clay": "121121465"
+      },
+      "name": "Javier Sagardia",
+      "first_name": "Javier",
+      "last_name": "Sagardia",
+      "title": "Associate Vice President of Operations",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "United States",
+      "linkedin_url": "https://www.linkedin.com/in/javier-sagardia-746673227/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/javier-sagardia-746673227/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 121121465",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2023-10",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:265248596",
+      "provider_ids": {
+        "clay": "265248596"
+      },
+      "name": "Prabhash Verma",
+      "first_name": "Prabhash",
+      "last_name": "Verma",
+      "title": "Lending Products",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Washington DC-Baltimore Area",
+      "linkedin_url": "https://www.linkedin.com/in/prabhashverma/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/prabhashverma/"
+      ],
+      "icp_rank": 1,
+      "icp_reasoning": "High: confirmed classification/extraction request; embedded lending workflow plausible.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": "pverma@regionalmanagement.com",
+      "email_source": "Salesforce Contact 003fn00000G0TPEAA3 and accepted invitation",
+      "email_status": "observed_work_address",
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "shortlist",
+      "rank": 1,
+      "api_rank": 4,
+      "atlas_rank": 2,
+      "api_fit": "High: confirmed classification/extraction request; embedded lending workflow plausible.",
+      "atlas_fit": "Medium-high: lending-file checks and review if his team owns the work.",
+      "role": "Potential champion/product evaluator; authority unconfirmed.",
+      "remit": "Assume accountability for lending-product intake and application outcomes; exact portfolio and seniority unknown.",
+      "confidence": "High identity; medium-low remit.",
+      "question": "Which outcome and part of the application journey do you own, and who owns engineering and operations?",
+      "status": "shortlist",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 265248596",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2026-04",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": "003fn00000G0TPEAA3",
+      "crm_relationship": "Known contact; account/contact/opportunity owner Vinnie Vaswani.",
+      "relationship_owner": "Vinnie Vaswani",
+      "kpi_count": 6,
+      "kpi_evidence_status": "Inferred likely KPI; private internal analysis; personal targets unknown"
+    },
+    {
+      "contact_id": "clay:28218791",
+      "provider_ids": {
+        "clay": "28218791"
+      },
+      "name": "Eric Bowers",
+      "first_name": "Eric",
+      "last_name": "Bowers",
+      "title": "Senior Vice President Operations",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Greenville, South Carolina, United States",
+      "linkedin_url": "https://www.linkedin.com/in/eric-bowers-7a140282/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/eric-bowers-7a140282/"
+      ],
+      "icp_rank": 5,
+      "icp_reasoning": "Medium: operations requirements and pilot acceptance; engineering must build the application.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "shortlist",
+      "rank": 5,
+      "api_rank": 5,
+      "atlas_rank": 1,
+      "api_fit": "Medium: operations requirements and pilot acceptance; engineering must build the application.",
+      "atlas_fit": "High: document review, exception queues and operating workload are plausible operations responsibilities.",
+      "role": "Potential process owner/sponsor; day-to-day reviewers unnamed.",
+      "remit": "Assume branch or central operations scope; exact regions, lending stages and fraud-team relationship unknown.",
+      "confidence": "Medium: provider title; low-medium workflow ownership.",
+      "question": "Which team owns document rework and review capacity, and would it work in Atlas?",
+      "status": "shortlist",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 28218791",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2021-11",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 6,
+      "kpi_evidence_status": "Inferred likely KPI; private internal analysis; personal targets unknown"
+    },
+    {
+      "contact_id": "clay:32830029",
+      "provider_ids": {
+        "clay": "32830029"
+      },
+      "name": "Daniel Olson",
+      "first_name": "Daniel",
+      "last_name": "Olson",
+      "title": "Vice President of Operations",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Indianapolis, Indiana, United States",
+      "linkedin_url": "https://www.linkedin.com/in/daniel-olson-11930210/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/daniel-olson-11930210/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 32830029",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2018-05",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:329954493",
+      "provider_ids": {
+        "clay": "329954493"
+      },
+      "name": "Pedro Mariscal",
+      "first_name": "Pedro",
+      "last_name": "Mariscal",
+      "title": "Vice President of Operations",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Albuquerque, New Mexico, United States",
+      "linkedin_url": "https://www.linkedin.com/in/pedro-mariscal-1949a049/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/pedro-mariscal-1949a049/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 329954493",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2018-04",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:368901739",
+      "provider_ids": {
+        "clay": "368901739"
+      },
+      "name": "Harp R.",
+      "first_name": "Harp",
+      "last_name": "R.",
+      "title": "EVP and Chief Financial Officer",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "New York, New York, United States",
+      "linkedin_url": "https://www.linkedin.com/in/harp-r-0b99b642/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/harp-r-0b99b642/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": "Masked provider name Harp R.; probable match to public Harpreet Rana but not merged solely on partial name and title. Audit only; primary-source Harpreet Rana record used for shortlist.",
+      "classification": "audit",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 368901739",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2020-11",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:405847322",
+      "provider_ids": {
+        "clay": "405847322"
+      },
+      "name": "Mike Matthews",
+      "first_name": "Mike",
+      "last_name": "Matthews",
+      "title": "Vice President of Operations",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Gilbert, South Carolina, United States",
+      "linkedin_url": "https://www.linkedin.com/in/mike-matthews-1723b0265/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/mike-matthews-1723b0265/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 405847322",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": null,
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:422257168",
+      "provider_ids": {
+        "clay": "422257168"
+      },
+      "name": "Manish Parmar",
+      "first_name": "Manish",
+      "last_name": "Parmar",
+      "title": "EVP and Chief Credit Risk Officer (C-Suite)",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Dallas-Fort Worth Metroplex",
+      "linkedin_url": "https://www.linkedin.com/in/manishparmar/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": null,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": true,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/manishparmar/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": "Provider still lists incumbent; Oct28 issuer announcement names successor effective Nov2. Excluded from proposed active committee pending transition clarification. Provider domain transunion.com conflicts with employer field.",
+      "classification": "excluded",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 422257168",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2023-08",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:46830243",
+      "provider_ids": {
+        "clay": "46830243"
+      },
+      "name": "Mitch Wettschurack",
+      "first_name": "Mitch",
+      "last_name": "Wettschurack",
+      "title": "Vice President Operations",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Greenville, South Carolina, United States",
+      "linkedin_url": "https://www.linkedin.com/in/mitch-wettschurack-69aa6b5/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/mitch-wettschurack-69aa6b5/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 46830243",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2021-07",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:589882244",
+      "provider_ids": {
+        "clay": "589882244"
+      },
+      "name": "Michael S. Dymski, CPA",
+      "first_name": "Michael",
+      "last_name": "S. Dymski, CPA",
+      "title": "SVP, Deputy Chief Financial Officer & Treasurer",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Greenville, South Carolina, United States",
+      "linkedin_url": "https://www.linkedin.com/in/mikedymski/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/mikedymski/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 589882244",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2023-08",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:77580893",
+      "provider_ids": {
+        "clay": "77580893"
+      },
+      "name": "Kenny Haynes",
+      "first_name": "Kenny",
+      "last_name": "Haynes",
+      "title": "VP of Operations NC/TN",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Concord, North Carolina, United States",
+      "linkedin_url": "https://www.linkedin.com/in/kenny-haynes-84a13763/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/kenny-haynes-84a13763/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 77580893",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "1994-04",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:787814650",
+      "provider_ids": {
+        "clay": "787814650"
+      },
+      "name": "John Kendrick",
+      "first_name": "John",
+      "last_name": "Kendrick",
+      "title": "Vice President Operations",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Athens, Alabama, United States",
+      "linkedin_url": "https://www.linkedin.com/in/john-kendrick-70435b116/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/john-kendrick-70435b116/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 787814650",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2023-10",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:104999579",
+      "provider_ids": {
+        "clay": "104999579"
+      },
+      "name": "Brandon Elmy, MBA",
+      "first_name": "Brandon",
+      "last_name": "Elmy, MBA",
+      "title": "Manager, Enterprise Reporting",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Greenville, South Carolina, United States",
+      "linkedin_url": "https://www.linkedin.com/in/brandonelmy/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/brandonelmy/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 104999579",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2026-08",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:158387372",
+      "provider_ids": {
+        "clay": "158387372"
+      },
+      "name": "Sidharth Naik, MBA, MS",
+      "first_name": "Sidharth",
+      "last_name": "Naik, MBA, MS",
+      "title": "Vice President Data Science",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Greater Chicago Area",
+      "linkedin_url": "https://www.linkedin.com/in/sidnaik85/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/sidnaik85/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 158387372",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2026-10",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:204165894",
+      "provider_ids": {
+        "clay": "204165894"
+      },
+      "name": "Tyler Markle",
+      "first_name": "Tyler",
+      "last_name": "Markle",
+      "title": "Senior Information Technology Auditor",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Helena, Montana, United States",
+      "linkedin_url": "https://www.linkedin.com/in/tyler-markle-556bb895/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/tyler-markle-556bb895/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 204165894",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2026-06",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:237862833",
+      "provider_ids": {
+        "clay": "237862833"
+      },
+      "name": "Joshua Harkness",
+      "first_name": "Joshua",
+      "last_name": "Harkness",
+      "title": "Data Science Manager",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Titusville, Florida, United States",
+      "linkedin_url": "https://www.linkedin.com/in/joshua-harkness-ds/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/joshua-harkness-ds/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 237862833",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2025-04",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:250409485",
+      "provider_ids": {
+        "clay": "250409485"
+      },
+      "name": "Matthias Bitterman",
+      "first_name": "Matthias",
+      "last_name": "Bitterman",
+      "title": "IT Security Analyst II",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Greenville-Spartanburg-Anderson, South Carolina Area",
+      "linkedin_url": "https://www.linkedin.com/in/matthias-bitterman-588a5019/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/matthias-bitterman-588a5019/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 250409485",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2023-04",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:317440392",
+      "provider_ids": {
+        "clay": "317440392"
+      },
+      "name": "Grace L.",
+      "first_name": "Grace",
+      "last_name": "L.",
+      "title": "Data Analyst",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Allen, Texas, United States",
+      "linkedin_url": "https://www.linkedin.com/in/hongbograceli/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/hongbograceli/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 317440392",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2023-07",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:349925436",
+      "provider_ids": {
+        "clay": "349925436"
+      },
+      "name": "Christopher Smith",
+      "first_name": "Christopher",
+      "last_name": "Smith",
+      "title": "Senior Data Analyst",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Greenville-Spartanburg-Anderson, South Carolina Area",
+      "linkedin_url": "https://www.linkedin.com/in/christopher-smith-42021a95/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/christopher-smith-42021a95/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 349925436",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2022-10",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:397735729",
+      "provider_ids": {
+        "clay": "397735729"
+      },
+      "name": "Oksana Kot",
+      "first_name": "Oksana",
+      "last_name": "Kot",
+      "title": "Software Engineer",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Plano, Texas, United States",
+      "linkedin_url": "https://www.linkedin.com/in/oksanakot/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/oksanakot/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 397735729",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2025-11",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:403968110",
+      "provider_ids": {
+        "clay": "403968110"
+      },
+      "name": "Christopher Bjorgolfsson",
+      "first_name": "Christopher",
+      "last_name": "Bjorgolfsson",
+      "title": "Vice President of Data Science",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Greater Richmond Region",
+      "linkedin_url": "https://www.linkedin.com/in/cbjorgol/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/cbjorgol/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 403968110",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2022-03",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:40671862",
+      "provider_ids": {
+        "clay": "40671862"
+      },
+      "name": "Sundhar Venkataraman",
+      "first_name": "Sundhar",
+      "last_name": "Venkataraman",
+      "title": "Director of Software Engineering",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Ellicott City, Maryland, United States",
+      "linkedin_url": "https://www.linkedin.com/in/sundhar-venkataraman-3b6a964/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/sundhar-venkataraman-3b6a964/"
+      ],
+      "icp_rank": 3,
+      "icp_reasoning": "High: software engineering leadership is relevant to Classify/Extract integration and production operation.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "shortlist",
+      "rank": 3,
+      "api_rank": 1,
+      "atlas_rank": 7,
+      "api_fit": "High: software engineering leadership is relevant to Classify/Extract integration and production operation.",
+      "atlas_fit": "Low-medium: integration/security evaluator; no evidence he owns reviewer operations.",
+      "role": "Potential technical evaluator/builder manager.",
+      "remit": "Assume responsibility for production software delivery and reliability; lending-platform ownership not established.",
+      "confidence": "Medium: provider identity/title, low account-project remit.",
+      "question": "Who owns the production lending integration, error handling and latency budget?",
+      "status": "shortlist",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 40671862",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2020-03",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 6,
+      "kpi_evidence_status": "Inferred likely KPI; private internal analysis; personal targets unknown"
+    },
+    {
+      "contact_id": "clay:416709589",
+      "provider_ids": {
+        "clay": "416709589"
+      },
+      "name": "Michael Rushing",
+      "first_name": "Michael",
+      "last_name": "Rushing",
+      "title": "Information Technology Infrastructure Manager",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Spartanburg, South Carolina, United States",
+      "linkedin_url": "https://www.linkedin.com/in/michael-rushing-1920b461/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/michael-rushing-1920b461/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 416709589",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2021-11",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:46159811",
+      "provider_ids": {
+        "clay": "46159811"
+      },
+      "name": "Pramod Garikapati",
+      "first_name": "Pramod",
+      "last_name": "Garikapati",
+      "title": "Software development engineer",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Greenville-Spartanburg-Anderson, South Carolina Area",
+      "linkedin_url": "https://www.linkedin.com/in/pramod-garikapati/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/pramod-garikapati/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 46159811",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2025-07",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:495097390",
+      "provider_ids": {
+        "clay": "495097390"
+      },
+      "name": "Abhishek Khilnani",
+      "first_name": "Abhishek",
+      "last_name": "Khilnani",
+      "title": "Leader in Software engineering",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Redmond, Washington, United States",
+      "linkedin_url": "https://www.linkedin.com/in/abhishek-khilnani/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/abhishek-khilnani/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 495097390",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2023-08",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:649381513",
+      "provider_ids": {
+        "clay": "649381513"
+      },
+      "name": "Doreen Niemann",
+      "first_name": "Doreen",
+      "last_name": "Niemann",
+      "title": "Senior IT Project Manager",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Orlando, Florida, United States",
+      "linkedin_url": "https://www.linkedin.com/in/doreen-niemann/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/doreen-niemann/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 649381513",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2022-02",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:663951145",
+      "provider_ids": {
+        "clay": "663951145"
+      },
+      "name": "Justin Crumley",
+      "first_name": "Justin",
+      "last_name": "Crumley",
+      "title": "Associate Data Scientist",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Liberty, South Carolina, United States",
+      "linkedin_url": "https://www.linkedin.com/in/justin-crumley/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/justin-crumley/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 663951145",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2023-06",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:735136543",
+      "provider_ids": {
+        "clay": "735136543"
+      },
+      "name": "Harsh Nandan",
+      "first_name": "Harsh",
+      "last_name": "Nandan",
+      "title": "Data Scientist",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Dallas-Fort Worth Metroplex",
+      "linkedin_url": "https://www.linkedin.com/in/harsh-nandan/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/harsh-nandan/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 735136543",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2021-02",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:774031172",
+      "provider_ids": {
+        "clay": "774031172"
+      },
+      "name": "Jeff Dion",
+      "first_name": "Jeff",
+      "last_name": "Dion",
+      "title": "Sr IT Auditor",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Winston-Salem, North Carolina, United States",
+      "linkedin_url": "https://www.linkedin.com/in/jeff-dion/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/jeff-dion/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 774031172",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2023-07",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:779797721",
+      "provider_ids": {
+        "clay": "779797721"
+      },
+      "name": "Anvita A.",
+      "first_name": "Anvita",
+      "last_name": "A.",
+      "title": "Data Scientist",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Dallas, Texas, United States",
+      "linkedin_url": "https://www.linkedin.com/in/anvita-ajgaonkar/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/anvita-ajgaonkar/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 779797721",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2025-04",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:788794067",
+      "provider_ids": {
+        "clay": "788794067"
+      },
+      "name": "Nakshatra Yalagach",
+      "first_name": "Nakshatra",
+      "last_name": "Yalagach",
+      "title": "Software Engineer",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Seattle, Washington, United States",
+      "linkedin_url": "https://www.linkedin.com/in/nakshatra-yalagach/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/nakshatra-yalagach/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 788794067",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2026-06",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:917593393",
+      "provider_ids": {
+        "clay": "917593393"
+      },
+      "name": "Prasanna Vasudevan",
+      "first_name": "Prasanna",
+      "last_name": "Vasudevan",
+      "title": "Director, Data Engineering",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Ellicott City, Maryland, United States",
+      "linkedin_url": "https://www.linkedin.com/in/nageshvasudevan/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/nageshvasudevan/"
+      ],
+      "icp_rank": 4,
+      "icp_reasoning": "High: extraction data contracts, source lineage and downstream delivery.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": "Provider displayed name differs from profile slug; preserve provider ID 917593393. Validate identity and actual remit through Prabhash before outreach.",
+      "classification": "shortlist",
+      "rank": 4,
+      "api_rank": 3,
+      "atlas_rank": 6,
+      "api_fit": "High: extraction data contracts, source lineage and downstream delivery.",
+      "atlas_fit": "Medium: case keys, ingestion/output and governed review data; not presumed business owner.",
+      "role": "Potential data/integration evaluator.",
+      "remit": "Assume data pipeline reliability, quality and lineage; borrower-document pipeline ownership unknown.",
+      "confidence": "Medium provider title; identity needs confirmation because profile slug differs; remit inferred.",
+      "question": "Which application ID and data contract link documents, reviewed values and downstream systems?",
+      "status": "shortlist",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 917593393",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2021-10",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 6,
+      "kpi_evidence_status": "Inferred likely KPI; private internal analysis; personal targets unknown"
+    },
+    {
+      "contact_id": "clay:532123307",
+      "provider_ids": {
+        "clay": "532123307"
+      },
+      "name": "Phillip Eudy",
+      "first_name": "Phillip",
+      "last_name": "Eudy",
+      "title": "Software Engineer",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Dallas, Texas, United States",
+      "linkedin_url": "https://www.linkedin.com/in/phillip-eudy/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/phillip-eudy/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 532123307",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2025-09",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:541820378",
+      "provider_ids": {
+        "clay": "541820378"
+      },
+      "name": "Courtney Smith",
+      "first_name": "Courtney",
+      "last_name": "Smith",
+      "title": "IT Technician",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Mauldin, South Carolina, United States",
+      "linkedin_url": "https://www.linkedin.com/in/courtney-smith-7584b771/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/courtney-smith-7584b771/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 541820378",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2015-01",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:584795952",
+      "provider_ids": {
+        "clay": "584795952"
+      },
+      "name": "Avery Jones",
+      "first_name": "Avery",
+      "last_name": "Jones",
+      "title": "Data Analyst",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Spartanburg, South Carolina, United States",
+      "linkedin_url": "https://www.linkedin.com/in/avery-jones-772017230/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/avery-jones-772017230/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 584795952",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2025-08",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:746382327",
+      "provider_ids": {
+        "clay": "746382327"
+      },
+      "name": "Gowtham Elaprolu",
+      "first_name": "Gowtham",
+      "last_name": "Elaprolu",
+      "title": "Senior Software Engineer Technical Lead",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Greenville, South Carolina, United States",
+      "linkedin_url": "https://www.linkedin.com/in/gowtham-elaprolu-33383618/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/gowtham-elaprolu-33383618/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 746382327",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2021-09",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "contact_id": "clay:778742999",
+      "provider_ids": {
+        "clay": "778742999"
+      },
+      "name": "Jeff Stephens",
+      "first_name": "Jeff",
+      "last_name": "Stephens",
+      "title": "Sr. IT and Analytics Auditor",
+      "company": "Regional Finance (Regional Management Corp.)",
+      "domain": "regionalmanagement.com",
+      "location": "Spartanburg, South Carolina, United States",
+      "linkedin_url": "https://www.linkedin.com/in/jeff-stephens-14421b13a/",
+      "discovery_sources": [
+        "Clay current-employer title search"
+      ],
+      "search_mode": "title",
+      "currently_at_company": true,
+      "current_employer_evidence": "Provider reported; not independent confirmation",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "evidence_urls": [
+        "https://www.linkedin.com/in/jeff-stephens-14421b13a/"
+      ],
+      "icp_rank": null,
+      "icp_reasoning": "Not prioritized above the seven-person shortlist; title alone does not establish document workflow ownership.",
+      "enrichment_state": "discovery_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": null,
+      "classification": "bench",
+      "field_provenance": {
+        "name": {
+          "source": "Clay profile 778742999",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        },
+        "title": {
+          "source": "Clay current experience",
+          "start_date": "2021-09",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "kpi_count": 0,
+      "kpi_evidence_status": null
+    },
+    {
+      "provider_ids": {},
+      "company": "Regional Management Corp.",
+      "domain": "regionalmanagement.com",
+      "location": null,
+      "linkedin_url": null,
+      "discovery_sources": [
+        "Public issuer announcement or earnings call"
+      ],
+      "search_mode": "public leadership",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "icp_rank": 6,
+      "icp_reasoning": "Medium: risk acceptance and source-data quality, not presumed builder.",
+      "enrichment_state": "public_identity_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": "As-of Oct29: appointment announced, not yet in role.",
+      "classification": "shortlist",
+      "status": "shortlist",
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "field_provenance": {
+        "identity_title": {
+          "source": "https://thnews.marketminute.com/article/bizwire-2026-10-28-regional-management-corp-appoints-elizabeth-canini-as-chief-credit-risk-officer",
+          "event_date": "2026-10-28",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "contact_id": "public:elizabeth-canini",
+      "name": "Elizabeth Canini",
+      "first_name": "Elizabeth",
+      "last_name": "Canini",
+      "title": "Incoming Chief Credit Risk Officer, effective November 2, 2026",
+      "evidence_urls": [
+        "https://thnews.marketminute.com/article/bizwire-2026-10-28-regional-management-corp-appoints-elizabeth-canini-as-chief-credit-risk-officer"
+      ],
+      "currently_at_company": false,
+      "rank": 6,
+      "api_rank": 6,
+      "atlas_rank": 4,
+      "api_fit": "Medium: risk acceptance and source-data quality, not presumed builder.",
+      "atlas_fit": "Medium-high: credit/fraud exception policy and evidence review if within delegated remit.",
+      "role": "Potential risk sponsor/approver after transition; no relationship established.",
+      "remit": "Incoming credit policy, analytics and portfolio-management remit from appointment; project responsibility unconfirmed.",
+      "confidence": "High appointment identity/date; medium future remit; low deal involvement.",
+      "question": "Who owns risk acceptance through the transition, and which controls must a pilot preserve?",
+      "kpi_count": 6,
+      "kpi_evidence_status": "Inferred likely KPI; private internal analysis; personal targets unknown"
+    },
+    {
+      "provider_ids": {},
+      "company": "Regional Management Corp.",
+      "domain": "regionalmanagement.com",
+      "location": null,
+      "linkedin_url": null,
+      "discovery_sources": [
+        "Public issuer announcement or earnings call"
+      ],
+      "search_mode": "public leadership",
+      "title_match": true,
+      "excluded": false,
+      "keyword_status": "not_checked",
+      "keyword_matches": [],
+      "icp_rank": 7,
+      "icp_reasoning": "Low-medium: economic evaluation; no technical ownership established.",
+      "enrichment_state": "public_identity_complete; email/mobile reveal not_requested",
+      "email": null,
+      "email_source": null,
+      "email_status": null,
+      "email_validation_source": null,
+      "mobile": null,
+      "mobile_source": null,
+      "phone_type": null,
+      "phone_confidence": null,
+      "alternate_phones": [],
+      "notes": "Identity/title from CEO introduction at call transcript line219; not a paid-provider name expansion. Provider partial-name record kept audit-only.",
+      "classification": "shortlist",
+      "status": "shortlist",
+      "crm_contact_id": null,
+      "crm_relationship": "No matching Contact among the account's one returned Contact; other-account/global CRM relationships not searched.",
+      "relationship_owner": null,
+      "field_provenance": {
+        "identity_title": {
+          "source": "https://www.fool.com/earnings/call-transcripts/2026/10/28/regional-management-rm-q3-2026-earnings-call-transcript/",
+          "event_date": "2026-10-28",
+          "retrieved_at": "2026-10-30T03:29:02Z"
+        }
+      },
+      "contact_id": "public:harpreet-rana",
+      "name": "Harpreet (Harp) Rana",
+      "first_name": "Harpreet",
+      "last_name": "Rana",
+      "title": "Chief Financial and Administrative Officer",
+      "evidence_urls": [
+        "https://www.fool.com/earnings/call-transcripts/2026/10/28/regional-management-rm-q3-2026-earnings-call-transcript/"
+      ],
+      "currently_at_company": true,
+      "rank": 7,
+      "api_rank": 7,
+      "atlas_rank": 5,
+      "api_fit": "Low-medium: economic evaluation; no technical ownership established.",
+      "atlas_fit": "Medium: operating economics sponsor, or finance-workflow owner only if a separate process is confirmed.",
+      "role": "Possible economic stakeholder; budget approval authority for this opportunity not established.",
+      "remit": "Assume enterprise financial performance and investment discipline; no procurement reporting line inferred.",
+      "confidence": "High identity/title from Oct28 CEO introduction; medium role-level KPI inference; low deal involvement.",
+      "question": "What hurdle and realizable cost benefit would finance require, and who owns the business case?",
+      "kpi_count": 6,
+      "kpi_evidence_status": "Inferred likely KPI; private internal analysis; personal targets unknown"
+    }
+  ],
+  "output_paths": [
+    "outputs/dossier/contacts.csv",
+    "outputs/dossier/dossier.md"
+  ],
+  "run_started_at": "2026-10-30T03:20:27Z",
+  "captured_at": "2026-10-30T03:29:02Z"
+}

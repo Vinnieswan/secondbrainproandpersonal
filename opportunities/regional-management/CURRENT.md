@@ -1,5 +1,5 @@
 # Regional Management current opportunity
-Updated October 29, 2026 Eastern.
+Updated October 29, 2026, 11:29 p.m. EDT; revised dossier skill applied.
 
 **Next event:** [Discovery with Prabhash Verma](https://www.google.com/calendar/event?eid=bXYwZ281b2ZrcDIzbXVkdTU1MThjazl1dnMgdmlubmllQHJlZHVjdG8uYWk), Friday October 30, noon–12:30 p.m. EDT; both attendees accepted. Salesforce title: Lending Products.
 
@@ -17,3 +17,9 @@ See the [dossier](outputs/dossier/dossier.md) for cited company developments, wo
 
 Current blockers: no customer sample documents, evaluation outcome, confirmed budget, deadline, procurement route, technical owner or success criteria. Blank CRM NextStep and annual-volume fields were observed; CRM has not been edited. Full historical Gong/Claude/ChatGPT coverage remains incomplete.
 
+
+**Stakeholder discovery:** seven candidates prioritized with independent API/Atlas ranks and six KPI hypotheses each: Prabhash Verma, Dave Cinti, Sundhar Venkataraman, Prasanna Vasudevan, Eric Bowers, incoming Elizabeth Canini and Harpreet Rana. Only Prabhash is a confirmed deal participant. Ask him to validate the product, engineering, data, operations and risk owners. Provider identities/titles are not confirmed project ownership. [Shortlist and KPIs](outputs/dossier/dossier.md) · [CSV](outputs/dossier/contacts.csv)
+
+**Product choice:** API remains the leading hypothesis for embedded lending intake. Atlas is credible for a team-owned packet-checking and review process; confirm separate-workspace fit, retention and integration requirements. The live Atlas guide supports current workflow/review capabilities; the former API roadmap is deleted/blank, so its older delivery targets are not current proof.
+
+**Latest check:** no new customer commitment in refreshed opportunity/contact records or the same two Gmail messages. Granola updated-notes and Gong summary overlap searches returned no matches. Historical archive coverage remains partial. [Refresh report](updates/dossier/2026-10-30T032027Z.md)

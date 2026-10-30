@@ -6,3 +6,5 @@
 - **October 29:** Created the dedicated account dossier and running opportunity files, mapped the existing app project, preserved evidence and proposed an evaluation. Decision: one Regional Management/Regional Finance dossier in this project. No customer meeting result or pilot commitment yet.
 - **October 30, upcoming:** Confirmed noon–12:30 p.m. EDT discovery. Append actual outcome after evidence is available.
 
+
+- **October 29, 11:29 p.m. EDT:** Reran the revised dossier skill in refresh mode. Completed missing API/Atlas stakeholder discovery, retained seven leading contacts and added 42 private KPI hypotheses. Rechecked current deal evidence, recorded the risk-leadership transition and deleted Atlas-roadmap gap, updated the meeting brief and preserved provider/search evidence. No customer commitment, stage or CRM data changed. [Report](updates/dossier/2026-10-30T032027Z.md)

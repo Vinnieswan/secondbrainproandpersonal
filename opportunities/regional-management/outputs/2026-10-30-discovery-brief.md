@@ -39,9 +39,16 @@ Backend SDK support does not establish guided mobile capture. Document extractio
 
 For relevant examples, the internal customer sheet supports Greenlite/Bretton for varied KYC/financial-crime inputs and Basis for tax/financial records. Use the document similarities without claiming they validate Regional’s fraud use case. [Internal sheet](https://docs.google.com/spreadsheets/d/1bjMuf_xCi4sFBL_T1aTYECqlYCsX93arnh8-dHOVbWM/edit)
 
+## Added by the updated dossier skill
+
+Use the hypotheses as prompts, not claims about Prabhash's scorecard. His six likely outcomes are application completion, decision turnaround, manual-review rate, document resubmission, processing cost per completed application and approved-to-funded conversion. Ask which two or three he actually owns and how they are measured today. [Full contact KPI tables](dossier/dossier.md)
+
+Ask whether this needs to run inside their lending application (API) or whether an operations team needs a workspace for cross-document checks and cited exception review (Atlas). Both require representative documents; neither establishes mobile camera capture or fraud authentication. Atlas retention and broader embedded-review availability need separate validation.
+
+Possible introductions to validate: Dave Cinti (digital originations product), Sundhar Venkataraman (software engineering), Prasanna Vasudevan (data engineering) and Eric Bowers (operations), all from provider title data. Canini starts November 2; ask who owns risk criteria during the transition. Harpreet Rana is a possible economic stakeholder, not an established budget approver. No outreach has been sent.
+
 ## Desired close
 
 Agree one workflow, two or three document classes, representative samples, exact output fields, a customer technical owner and an evaluation review date. Measure field correctness, routing errors, reviewer effort, latency and cost; keep fraud/capture criteria separate. These are proposed outcomes, not existing commitments.
 
 After the call, add the actual evidence and decisions to [CURRENT](../CURRENT.md), [TIMELINE](../TIMELINE.md) and [NEXT-STEPS](../NEXT-STEPS.md).
-

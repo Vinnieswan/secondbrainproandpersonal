@@ -57,7 +57,7 @@ footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
 </style></head>
 <body><div class="wrap">
 <h1>Regional Management opportunity dossier</h1>
-<p>Updated October 29, 2026, Eastern time. Public research window: July 31–October 29, 2026. Identity: Regional Management Corp. (NYSE: RM), regionalmanagement.com; consumer brand Regional Finance, regionalfinance.com. Internal seller research.</p>
+<p>Generated October 29, 2026, Eastern time. Updated October 29, 2026 at 11:29 p.m. EDT (2026-10-30 03:29 UTC). Public research window: July 31–October 29, 2026. Identity: Regional Management Corp. (NYSE: RM), regionalmanagement.com; consumer brand Regional Finance, regionalfinance.com. Internal seller research.</p>
 <h2>0. Deal state</h2>
 <p><strong>Keep one dedicated Regional Management dossier in this project.</strong> A separate account record is warranted by the live opportunity, named contact and concrete volume; another parallel dossier or project is unnecessary. Regional Finance belongs in this same account record. No existing dedicated dossier was found in the current shared repository, relevant Drive folder or returned Pages results. The similarly named <code>oct5_regional_research.md</code> covers accounting firms and was excluded.</p>
 <div class="table-wrap"><table><thead><tr>
@@ -123,7 +123,7 @@ footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
 <li>Regional is a consumer installment lender. Its own operations are the buyer context.</li>
 <li>Start with the earlier Reducto test, then establish which of the four submitted requirements drives the project.</li>
 <li>The leading hypothesis is borrower-document intake: classify uploads, extract decision-relevant fields and preserve evidence for exceptions.</li>
-<li>Prioritize an embedded API evaluation if the workflow must sit inside their lending application. An analyst workspace is a secondary option only if discovery establishes that need.</li>
+<li>Prioritize API integration if the workflow must sit inside their lending application. Evaluate Atlas alongside it if the operating team needs configurable cross-document checks and a cited review queue; confirm who owns that work and whether a separate workspace fits.</li>
 <li>Greenlite/Bretton is the strongest internal analogue for heterogeneous identity and financial-crime documents; Basis adds financial/tax-document similarity. Neither establishes fraud-detection performance at Regional.</li>
 <li><strong>Value proposition:</strong> “Turn borrower documents into classified, traceable data for your lending workflow, and test whether that reduces review effort without weakening your fraud controls.”</li>
 </ul>
@@ -167,6 +167,11 @@ footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
 <p><a href="https://docs.reducto.ai/classify/overview" target="_blank" rel="noopener">Classify documentation</a> and <a href="https://docs.reducto.ai/extract/overview" target="_blank" rel="noopener">Extract documentation</a> establish the first two capabilities. <strong>The reviewed documentation does not establish a native camera-capture SDK or a complete fraud/identity-authentication product.</strong> Do not equate a Python/Node SDK with guided mobile capture, or extracted ID fields with identity verification. Bring an SE into those requirements before committing scope.</p>
 <p>Classification scores describe the fraction of matching criteria; they are not a calibrated probability that a document is authentic or a field is correct. Establish review thresholds empirically. <a href="https://docs.reducto.ai/classify/response-format" target="_blank" rel="noopener">Response format</a></p>
 <p>No named incumbent parser or fraud/capture vendor is verified. Ask for the current architecture and failure examples before positioning a replacement.</p>
+<h3>API and Atlas: choose the operating model</h3>
+<p><strong>API path:</strong> classify/split borrower uploads and extract schema-defined fields into Regional's application. Their engineers own the surrounding application, policy checks and reviewer experience. The capture requirement makes this the leading discovery path, not a committed architecture.</p>
+<p><strong>Atlas path:</strong> a process team configures document classes, extracted facts, deterministic comparisons, case grouping and exception review, then hands reviewed outputs to its system. The live internal <a href="https://app.notion.com/p/3ab4a78a1c8780a383aaf889fd181b65" target="_blank" rel="noopener">Guide to Atlas</a>, last edited October 21 and retrieved October 29 Eastern, documents Formula, Conditional, Aggregate and Review nodes, citations, recorded overrides, versioned runs and CSV/Google Sheets/webhook output. Its lender example is product guidance, not evidence of a Regional deployment or an achieved review-time reduction. <a href="../../sources/product/atlas-guide-2026-10-29.json" target="_blank" rel="noopener">Preserved guide</a></p>
+<p><strong>Proposed Atlas test:</strong> group income, identity and residence evidence by an authoritative application ID; compare customer-specified fields; route disagreement or missing required evidence to a reviewer; export the reviewed result. This assumes the customer provides an expected-document list, rules, labels and owners. It is not a credit-decision or fraud-authentication system.</p>
+<p>Atlas retains documents and run history for review. API deletion terms must not be transferred to Atlas. Confirm retention, access, throughput, integration and tenant availability for the selected workflow. The October 21 guide supports current UI workflows and scoped file ingest/webhooks. The former <a href="https://app.notion.com/p/3fa4a78a1c87806a8e74d174570203c1" target="_blank" rel="noopener">Atlas API Roadmap</a> now returns a deleted, blank page, last edited October 28; archived rollout dates are not current availability evidence. Fully embedded review and any broader API surface remain unverified. <a href="../../sources/product/atlas-roadmap-status-2026-10-29.json" target="_blank" rel="noopener">Live roadmap status</a></p>
 <h2>5. Document sources ranked by volume and consequence</h2>
 <p>Regional’s current FAQ requires government photo ID, residence evidence such as a utility bill or signed lease, and income evidence such as paystubs or tax returns. Additional documents depend on the loan. <a href="https://regionalfinance.com/support/frequently-asked-questions" target="_blank" rel="noopener">Regional Finance FAQ</a></p>
 <p>The ranking below is a discovery hypothesis. The 50–150k-page monthly estimate is <strong>aggregate</strong>; per-type volume, page overlap and review rates are unknown. Do not multiply that volume by every row.</p>
@@ -305,56 +310,503 @@ footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
 </tr>
 </tbody></table></div>
 <p>Greenlite/Bretton is the closer analogue for verification-document inputs; Basis is relevant to financial and tax-document variety. Other rows lack a verified close customer analogue in the reviewed sheet. <a href="https://docs.google.com/spreadsheets/d/1bjMuf_xCi4sFBL_T1aTYECqlYCsX93arnh8-dHOVbWM/edit" target="_blank" rel="noopener">Internal Customer Analysis</a></p>
-<h2>8. Buying committee and contact evidence</h2>
+<h2>8. Buying committee and contact KPI hypotheses</h2>
+<p><strong>Seven leading contacts; only Prabhash is a verified opportunity participant.</strong> The others are candidates to validate with him, not a confirmed committee. All hypotheses below are private seller analysis. No personal numeric target or budget authority was found. Current-employer titles from Clay are provider assertions; role and project ownership still need customer confirmation.</p>
+<h3>Discovery coverage and ranked shortlist</h3>
+<p>Three Clay current-employer searches returned 40 distinct profiles: initial API/product search 3, Atlas/business search 12, and a technical follow-up 25 over two pages. Each task's context was retrieved; no enrichment remained pending. The technical search reached its configured 25-person cap, so this is bounded coverage. Public sources added the incoming risk executive and independently identified the CFO. The partially named provider CFO record remains audit-only, without an unsupported identity merge. Deepline was unavailable. Apollo was available but unnecessary for this scope; no email/mobile reveal was requested or performed. Clay did not report credit consumption.</p>
+<p><a href="../../sources/contacts/2026-10-30T032027Z-clay.json" target="_blank" rel="noopener">Discovery evidence and queries</a> · <a href="contact-master-state.json" target="_blank" rel="noopener">Master state</a> · <a href="contacts.csv" target="_blank" rel="noopener">Contact CSV</a>. The CSV contains 7 shortlist, 33 bench, 1 excluded and 1 identity-audit record; the only known work email is the existing CRM contact's. Full-profile keyword matching was not performed.</p>
+<p>Ranks below are separate product relevance ranks within this shortlist, not authority rankings.</p>
 <div class="table-wrap"><table><thead><tr>
-<th>Person or role</th>
-<th>Established facts</th>
-<th>Proposed relevance</th>
-<th>Relationship status</th>
+<th>Person, title and source</th>
+<th>Proposed workflow and role</th>
+<th>API relevance</th>
+<th>Atlas relevance</th>
+<th>Confidence and relationship</th>
+<th>Next validation</th>
 </tr></thead><tbody>
 <tr>
-<td>Prabhash Verma</td>
-<td>CRM title “Lending Products”; submitted requirements and accepted meeting</td>
-<td>Discovery contact; potential evaluator, authority unconfirmed</td>
-<td>Account/contact/opportunity owned by Vinnie</td>
+<td><a href="https://reducto.my.salesforce.com/003fn00000G0TPEAA3" target="_blank" rel="noopener">Prabhash Verma</a>, Lending Products; CRM and <a href="https://www.linkedin.com/in/prabhashverma/" target="_blank" rel="noopener">Clay profile</a></td>
+<td>Borrower intake; potential champion/product evaluator</td>
+<td>#4, high: classification/extraction directly requested</td>
+<td>#2, medium-high: file checks and reviewer work if his team owns them</td>
+<td>Identity high, remit medium-low. Vinnie owns known account/contact/opportunity</td>
+<td>Which outcome and part of the journey do you own?</td>
 </tr>
 <tr>
-<td>Elizabeth Canini</td>
-<td>Incoming Chief Credit Risk Officer, effective November 2</td>
-<td>Potential risk stakeholder if this project touches credit/fraud controls</td>
-<td>No record among the returned account Contacts; no relationship established</td>
+<td><a href="https://www.linkedin.com/in/davidacinti/" target="_blank" rel="noopener">Dave Cinti</a>, Principal Product Manager, Digital Originations &amp; Lending Platform; Clay</td>
+<td>Digital intake and lending handoff; product evaluator</td>
+<td>#2, high: embedded document pipeline</td>
+<td>#3, medium: back-office exception flow if a separate UI is acceptable</td>
+<td>Provider identity/title medium; no account Contact or relationship found</td>
+<td>Does your platform own capture through decision, and where is review performed?</td>
 </tr>
 <tr>
-<td>Lending engineering or architecture owner</td>
-<td>Name unknown</td>
-<td>Integration, latency, production ownership</td>
-<td>Ask Prabhash to identify</td>
+<td><a href="https://www.linkedin.com/in/sundhar-venkataraman-3b6a964/" target="_blank" rel="noopener">Sundhar Venkataraman</a>, Director of Software Engineering; Clay</td>
+<td>Production integration; potential builder manager</td>
+<td>#1, high: Classify/Extract integration, retries and latency</td>
+<td>#7, low-medium: integration evaluator, not established process owner</td>
+<td>Provider identity/title medium; no account Contact or relationship found</td>
+<td>Who owns the lending integration and its latency/error budget?</td>
 </tr>
 <tr>
-<td>Central fraud operations owner</td>
-<td>Function publicly described; name unknown</td>
-<td>Fraud definitions, labeled samples and escalation</td>
-<td>Ask Prabhash to identify</td>
+<td><a href="https://www.linkedin.com/in/nageshvasudevan/" target="_blank" rel="noopener">Prasanna Vasudevan</a>, Director, Data Engineering; Clay</td>
+<td>Data contracts, case keys and lineage; data evaluator</td>
+<td>#3, high: structured extraction into governed pipelines</td>
+<td>#6, medium: intake/output and reviewed-data handoff</td>
+<td>Provider identity/title medium; profile slug differs from displayed name, preserve provider ID 917593393 and verify introduction</td>
+<td>What ID and data contract link documents, reviewed values and systems?</td>
 </tr>
 <tr>
-<td>Branch/digital operations owner</td>
-<td>Project-specific owner unknown</td>
-<td>Review workload, adoption and workflow metrics</td>
-<td>Ask Prabhash to identify</td>
+<td><a href="https://www.linkedin.com/in/eric-bowers-7a140282/" target="_blank" rel="noopener">Eric Bowers</a>, Senior Vice President Operations; Clay</td>
+<td>Document review and rework; possible process owner/sponsor</td>
+<td>#5, medium: acceptance criteria and operating requirements</td>
+<td>#1, high: rules, exception queues and cited review</td>
+<td>Provider identity/title medium; exact operating remit and relationship unknown</td>
+<td>Which team owns review capacity, and would it work in Atlas?</td>
 </tr>
 <tr>
-<td>Security, procurement and budget owner</td>
-<td>Project-specific owners unknown</td>
-<td>Deployment requirements and purchase process</td>
-<td>Ask for the actual approval path</td>
+<td><a href="https://thnews.marketminute.com/article/bizwire-2026-10-28-regional-management-corp-appoints-elizabeth-canini-as-chief-credit-risk-officer" target="_blank" rel="noopener">Elizabeth Canini</a>, incoming Chief Credit Risk Officer, effective November 2</td>
+<td>Risk policy and evidence; possible future risk sponsor</td>
+<td>#6, medium: acceptance of source-data quality</td>
+<td>#4, medium-high: risk exceptions and documented review</td>
+<td>Appointment/date high; not yet in role on October 29; no relationship established</td>
+<td>Who approves risk criteria during the transition?</td>
+</tr>
+<tr>
+<td><a href="https://www.fool.com/earnings/call-transcripts/2026/10/28/regional-management-rm-q3-2026-earnings-call-transcript/" target="_blank" rel="noopener">Harpreet (Harp) Rana</a>, Chief Financial and Administrative Officer; CEO introduction, October 28 call</td>
+<td>Investment economics; possible economic stakeholder</td>
+<td>#7, low-medium: business case, no builder remit</td>
+<td>#5, medium: operating economics; separate finance workflow unconfirmed</td>
+<td>Public identity/title high; no account Contact or deal authority established</td>
+<td>Which finance hurdle and realizable benefit would justify the investment?</td>
 </tr>
 </tbody></table></div>
-<p>Sources: <a href="https://reducto.my.salesforce.com/003fn00000G0TPEAA3" target="_blank" rel="noopener">CRM contact</a>, <a href="https://www.google.com/calendar/event?eid=bXYwZ281b2ZrcDIzbXVkdTU1MThjazl1dnMgdmlubmllQHJlZHVjdG8uYWk" target="_blank" rel="noopener">calendar form</a>, <a href="https://thnews.marketminute.com/article/bizwire-2026-10-28-regional-management-corp-appoints-elizabeth-canini-as-chief-credit-risk-officer" target="_blank" rel="noopener">appointment</a>, <a href="https://www.fool.com/earnings/call-transcripts/2026/10/28/regional-management-rm-q3-2026-earnings-call-transcript/" target="_blank" rel="noopener">earnings call</a>. Public executive roles do not establish deal sponsorship.</p>
-<h3>Individual KPI evidence</h3>
-<p><strong>Prabhash: 0 verified personal KPIs.</strong> The page-volume estimate is workload context, not a performance target. His four functional requirements do not state baseline accuracy, fraud loss, conversion, cost or latency targets. Discovery question: “Which measurable outcome are you personally accountable for here, what is its baseline, and who agrees that an evaluation has succeeded?”</p>
-<p><strong>Canini: 0 verified personal KPIs for this opportunity.</strong> Her appointment establishes a remit in credit risk, not a Reducto-specific objective or numeric target. No person-specific improvement lever or business-outcome link is established. Ask which risk leader will define acceptance criteria; do not presume access to the incoming executive.</p>
-<p>Company context is separate: the CEO’s October 28 remarks discuss a 10.9% net credit loss rate, 7.5% 30-plus-day delinquency and a 12.6% operating expense ratio. These are company portfolio/expense measures, not Prabhash’s KPIs and not addressable Reducto outcomes without a causal test. <a href="https://www.fool.com/earnings/call-transcripts/2026/10/28/regional-management-rm-q3-2026-earnings-call-transcript/" target="_blank" rel="noopener">Earnings call</a></p>
-<p>Identity coverage: Salesforce and first-party engagement verify Prabhash’s work contact. Deepline tools were unavailable. Clay was available but unnecessary for that established identity. Apollo enrichment was not run; no new paid contact data was needed. Exact seniority, reporting line and budget authority remain open.</p>
+<p>The account Contact read returned only Prabhash; this does not rule out relationships stored elsewhere in CRM. Vinnie remains account owner, not the presumed relationship owner for every discovered person. Do not infer reporting lines between these contacts.</p>
+<p><strong>Transition conflict:</strong> Clay still lists Manish Parmar as Chief Credit Risk Officer and returns a conflicting domain. The October 28 issuer announcement names Canini as successor effective November 2 and thanks Parmar. Keep his provider record for audit, exclude him from the proposed future committee, and ask who owns near-term decisions rather than claiming an exact departure date.</p>
+<h3>Evidence key for the KPI tables</h3>
+<ul>
+<li><strong>E1 — Related stated initiatives:</strong> <a href="https://www.nasdaq.com/press-release/regional-management-corp-announces-third-quarter-2026-results-2026-10-28" target="_blank" rel="noopener">October 28 Q3 release, Strategic Highlights</a>: origination-platform rollout, bank-partnership expansion, credit scorecard and enhanced fraud controls. Connections to individual responsibilities below are inferred.</li>
+<li><strong>E2 — Explicit company metrics:</strong> <a href="https://www.fool.com/earnings/call-transcripts/2026/10/28/regional-management-rm-q3-2026-earnings-call-transcript/" target="_blank" rel="noopener">October 28 earnings call, CEO opening and CFO financial review</a>, Q3 ended September 30. CEO Lakhbir Lamba discusses 10.9% annualized net credit loss, 7.5% 30-plus-day delinquency and 12.6% operating expense ratio. CFO Harpreet Rana discusses expenses and funding costs; these are company results, not personal targets.</li>
+<li><strong>E3 — Role evidence:</strong> <a href="https://thnews.marketminute.com/article/bizwire-2026-10-28-regional-management-corp-appoints-elizabeth-canini-as-chief-credit-risk-officer" target="_blank" rel="noopener">Canini appointment, October 28</a> establishes incoming credit-policy, analytics and portfolio-management relevance.</li>
+<li><strong>P1 — Verified API capabilities:</strong> <a href="https://docs.reducto.ai/overview" target="_blank" rel="noopener">Reducto overview</a>, <a href="https://docs.reducto.ai/classify/overview" target="_blank" rel="noopener">Classify</a>, <a href="https://docs.reducto.ai/extract/overview" target="_blank" rel="noopener">Extract</a>.</li>
+<li><strong>P2 — Documented Atlas capabilities:</strong> <a href="https://app.notion.com/p/3ab4a78a1c8780a383aaf889fd181b65" target="_blank" rel="noopener">Guide to Atlas</a>, last edited October 21, fetched October 29 Eastern: Extract, Formula, Conditional, Aggregate, Review, citations/overrides and output handoffs. These establish product functionality, not Regional readiness.</li>
+</ul>
+<p><strong>Reading the tables:</strong> every row is an <strong>Inferred likely KPI</strong> unless explicitly marked otherwise. Personal baselines, numeric targets and reporting ownership are unknown for all 42 rows. Company observations in E2 remain separate. “High/medium/low” describes plausibility for the assumed role, not certainty that the person owns the metric. Improvements are proposed tests; no uplift is promised. “Direct” means a document-process measure; enterprise revenue, loss and expense outcomes are indirect and depend on other systems and decisions.</p>
+<h3>Prabhash Verma — six likely KPIs</h3>
+<p>Assumed remit: lending-product intake and application outcomes. The vague CRM title lowers ownership confidence. His four submitted requirements support relevance but do not confirm any metric.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>KPI and desired direction</th>
+<th>Confirmed or inferred; role rationale and confidence</th>
+<th>How to improve it</th>
+<th>Company initiative / earnings linkage and evidence status</th>
+<th>Reducto API / Atlas contribution, assumptions and limits</th>
+<th>Validation question or test</th>
+</tr></thead><tbody>
+<tr>
+<td>Application completion: submitted complete applications / started applications; increase</td>
+<td>Inferred likely KPI; product journey owner, medium</td>
+<td>Find abandonment at document steps; simplify required-document guidance</td>
+<td>Related initiative E1: origination modernization; completion metric not found</td>
+<td>P1 classification/extraction can make evidence available sooner; P2 can expose exceptions. Conversion effect indirect; capture UI/customer follow-up remain elsewhere</td>
+<td>What event defines a start and completion? Compare document-step cohorts without changing credit policy</td>
+</tr>
+<tr>
+<td>Decision turnaround: median and p95 hours from complete file to decision; decrease</td>
+<td>Inferred likely KPI; lending workflow speed, medium</td>
+<td>Remove document queue delay and repeated keying</td>
+<td>Related initiative E1: platform rollout; SLA not stated</td>
+<td>P1 produces structured fields; P2 applies checks and routes exceptions. Direct document time, indirect total decision time; lending decision engine remains separate</td>
+<td>Which stages dominate elapsed time? Time-stamp each before and during pilot</td>
+</tr>
+<tr>
+<td>Manual review rate: applications needing document review / processed applications; reduce subject to error guardrails</td>
+<td>Inferred likely KPI; scale of product operations, medium</td>
+<td>Route agreed low-risk cases and concentrate review on exceptions</td>
+<td>Inferred alignment with efficiency; E1 related technology initiative, no personal metric</td>
+<td>P1 supports customer-built gates; P2 Conditional/Review implements configured gates. Needs labeled holdout and calibrated thresholds</td>
+<td>What is the current review rate and acceptable false-clear rate?</td>
+</tr>
+<tr>
+<td>Document resubmission: applications requiring another upload / applications with uploads; decrease</td>
+<td>Inferred likely KPI; friction in requested capture flow, medium</td>
+<td>Separate missing/wrong documents from extraction and image-quality failures</td>
+<td>Inferred company-goal alignment; no explicit resubmission metric in reviewed earnings</td>
+<td>P1 class/type/field checks and P2 rules may reduce avoidable rework. Native camera quality checks not established</td>
+<td>Why are files resubmitted today? Measure reasons and repeat contacts per case</td>
+</tr>
+<tr>
+<td>Cost per completed application: attributable processing cost / completed applications; decrease</td>
+<td>Inferred likely KPI; product unit economics, medium-low</td>
+<td>Reduce handling and rework; include vendor and integration costs</td>
+<td>E2 explicit company expense ratio; personal cost/application ownership inferred</td>
+<td>P1/P2 can reduce document effort directly. Cash savings need redeployment or avoided spend; this is not company-wide cost coverage</td>
+<td>Which costs are avoidable and who owns the ledger baseline?</td>
+</tr>
+<tr>
+<td>Approved-to-funded conversion: funded loans / approved applications; increase within risk policy</td>
+<td>Inferred likely KPI; lending-product commercial outcome, medium</td>
+<td>Identify post-approval document delays and remove unnecessary handoffs</td>
+<td>Inferred alignment with growth; E1 partnership expansion is related, no conversion target found</td>
+<td>API/Atlas only influence document-related delay; pricing, demand and credit decisions dominate. Revenue mechanism indirect</td>
+<td>How much fallout is caused by documents rather than price or borrower choice?</td>
+</tr>
+</tbody></table></div>
+<h3>Dave Cinti — six likely KPIs</h3>
+<p>Assumed remit: the digital origination and lending-platform product backlog. Clay's title is specific; responsibility for this Reducto initiative is still unconfirmed.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>KPI and desired direction</th>
+<th>Confirmed or inferred; role rationale and confidence</th>
+<th>How to improve it</th>
+<th>Company initiative / earnings linkage and evidence status</th>
+<th>Reducto API / Atlas contribution, assumptions and limits</th>
+<th>Validation question or test</th>
+</tr></thead><tbody>
+<tr>
+<td>Digital document-step completion: completed upload steps / initiated upload steps; increase</td>
+<td>Inferred likely KPI; digital journey title, high plausibility</td>
+<td>Instrument capture/upload failures by device and document class</td>
+<td>Related E1 origination technology; no personal funnel target</td>
+<td>P1 handles uploaded images and classifies them; P2 can handle resulting exceptions. Capture UI remains external; completion lift indirect</td>
+<td>Which devices and upload errors drive abandonment?</td>
+</tr>
+<tr>
+<td>Document-ready rate: applications with usable required evidence at first handoff / applications handed off; increase</td>
+<td>Inferred likely KPI; platform intake quality, high</td>
+<td>Define an expected-document list and correct field/type checks</td>
+<td>Related E1 platform rollout; readiness definition inferred</td>
+<td>P1 returns facts; P2 Aggregate/Formula can check them against requirements. Requires reliable case ID and expected list; cannot find unseen files</td>
+<td>What constitutes a complete file, and how often is a falsely ready file passed?</td>
+</tr>
+<tr>
+<td>Document automation coverage: eligible document workflows processed without manual data entry / eligible workflows; increase safely</td>
+<td>Inferred likely KPI; platform product adoption, medium</td>
+<td>Prioritize frequent document classes and unknown-class fallback</td>
+<td>Related E1 modernization; automation coverage not reported</td>
+<td>P1 embedded pipeline; P2 configured review workflow. Eligibility denominator and critical-error guardrails must be fixed</td>
+<td>Which volume is actually in scope for the 50–150k-page estimate?</td>
+</tr>
+<tr>
+<td>Workflow change lead time: days from approved document requirement to validated release; decrease</td>
+<td>Inferred likely KPI; backlog delivery, medium</td>
+<td>Version schemas/rules and regression-test representative packets</td>
+<td>Inferred company-goal alignment; no release-velocity statement found</td>
+<td>API schemas support controlled changes; Atlas builder/versioned runs may reduce configuration effort. Customer testing and deployment remain</td>
+<td>Who can change requirements, and what is today's release path?</td>
+</tr>
+<tr>
+<td>Document-related support contacts: relevant tickets / 1,000 applications; decrease</td>
+<td>Inferred likely KPI; digital customer experience, medium</td>
+<td>Remove repeat requests caused by wrong type, field ambiguity or case mismatch</td>
+<td>Inferred alignment, no support-contact metric found in E1/E2</td>
+<td>Cited outputs and clear exceptions may reduce mistaken requests. Specific trust mechanism: fewer requests to resend already supplied evidence; indirect, unmeasured</td>
+<td>Which complaints are caused by document handling, and can we track those separately?</td>
+</tr>
+<tr>
+<td>Successful platform handoff: complete acknowledged document-result deliveries / attempted deliveries; increase</td>
+<td>Inferred likely KPI; end-to-end platform experience, medium</td>
+<td>Define output contract, retries, idempotency and freshness</td>
+<td>Related E1 platform rollout; handoff KPI inferred</td>
+<td>API JSON or Atlas completed-row webhook supplies output; consuming system must deduplicate and reconcile revisions. Not proof of LOS integration</td>
+<td>What is the receiving system and how is acceptance acknowledged?</td>
+</tr>
+</tbody></table></div>
+<h3>Sundhar Venkataraman — six likely KPIs</h3>
+<p>Assumed remit: production engineering delivery and reliability. His ownership of lending software must be validated before treating him as a technical evaluator.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>KPI and desired direction</th>
+<th>Confirmed or inferred; role rationale and confidence</th>
+<th>How to improve it</th>
+<th>Company initiative / earnings linkage and evidence status</th>
+<th>Reducto API / Atlas contribution, assumptions and limits</th>
+<th>Validation question or test</th>
+</tr></thead><tbody>
+<tr>
+<td>Processing latency: p95 seconds from accepted file to usable output; decrease</td>
+<td>Inferred likely KPI; engineering service performance, high</td>
+<td>Profile stage latency, concurrency and retries on peak batches</td>
+<td>Related E1 platform rollout; no latency target reported</td>
+<td>P1 asynchronous processing/pipelines can be tested; P2 workflow runs include more steps. No Regional latency or SLA established</td>
+<td>What latency budget and peak workload does the app require?</td>
+</tr>
+<tr>
+<td>Successful job delivery: usable completed outputs / accepted jobs; increase</td>
+<td>Inferred likely KPI; production reliability, high</td>
+<td>Separate hard errors from syntactically successful but unusable output</td>
+<td>Related E1 modernization; service-level metric not found</td>
+<td>API/Atlas provides outputs, but customer integration must detect soft failures and retry safely. Measure usable output, not HTTP success</td>
+<td>Which failure categories count against the service objective?</td>
+</tr>
+<tr>
+<td>Change failure rate: document-pipeline deployments causing rollback or incident / deployments; decrease</td>
+<td>Inferred likely KPI; safe delivery, high</td>
+<td>Pin versions and run a document regression set before rollout</td>
+<td>Inferred company-goal alignment; no engineering delivery metric reported</td>
+<td>API version/schema controls or Atlas versioned runs support repeatability; customer deployment controls remain necessary</td>
+<td>Can the pilot reproduce prior outputs and roll back a bad change?</td>
+</tr>
+<tr>
+<td>Integration lead time: engineer-days from agreed contract to validated connection; decrease</td>
+<td>Inferred likely KPI; delivery capacity, medium</td>
+<td>Start with one schema and clear ingest/output contracts</td>
+<td>Related E1 origination rollout; implementation timing unconfirmed</td>
+<td>P1 backend SDKs reduce plumbing; P2 ingestion/webhook paths may reduce workflow UI work. Broader embedded Atlas surface unverified</td>
+<td>Which platform components must your team build even with Reducto?</td>
+</tr>
+<tr>
+<td>Mean time to restore: hours to recover document-processing service after incident; decrease</td>
+<td>Inferred likely KPI; operational resilience, high</td>
+<td>Preserve failed-job identifiers, replay safely and document incident paths</td>
+<td>Inferred alignment; no resilience KPI found</td>
+<td>API job status/errors and Atlas run records aid diagnosis; not a promised recovery time or managed incident process</td>
+<td>Can we simulate timeout/retry/duplicate events and recover without loss?</td>
+</tr>
+<tr>
+<td>Processing infrastructure cost: combined compute/vendor cost / 1,000 usable pages; decrease at required quality</td>
+<td>Inferred likely KPI; efficient platform operation, medium</td>
+<td>Measure all passes, retries and human fallbacks; avoid unnecessary processing</td>
+<td>E2 expense metric is company-level; linkage to engineering cost is inferred</td>
+<td>Direct API/Atlas usage economics can be benchmarked. No price, credit/page rate or cost advantage established</td>
+<td>What is the current full cost at normal and peak load?</td>
+</tr>
+</tbody></table></div>
+<h3>Prasanna Vasudevan — six likely KPIs</h3>
+<p>Assumed remit: data quality, delivery and lineage. The provider record links displayed name Prasanna Vasudevan to a differently named profile slug; keep the provider ID and verify identity through Prabhash before outreach.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>KPI and desired direction</th>
+<th>Confirmed or inferred; role rationale and confidence</th>
+<th>How to improve it</th>
+<th>Company initiative / earnings linkage and evidence status</th>
+<th>Reducto API / Atlas contribution, assumptions and limits</th>
+<th>Validation question or test</th>
+</tr></thead><tbody>
+<tr>
+<td>Critical-field correctness: correct labeled values / evaluated required field instances; increase</td>
+<td>Inferred likely KPI; data quality, high</td>
+<td>Define field semantics, not-found handling and stratified holdout labels</td>
+<td>Related E1 scorecard/platform initiatives; no extraction benchmark reported</td>
+<td>P1 schema Extract and P2 cited extraction can be measured directly; not proof of lending-model quality</td>
+<td>Which fields can change a downstream decision and how are labels adjudicated?</td>
+</tr>
+<tr>
+<td>Required-field completeness: valid present values / fields expected from available evidence; increase without fabrication</td>
+<td>Inferred likely KPI; usable datasets, high</td>
+<td>Separate absent source evidence, unreadable values and true extraction misses</td>
+<td>Related E1 platform inputs; completeness metric inferred</td>
+<td>API/Atlas extracts visible facts and preserves missing values. Expected-fields contract must not force guessed answers</td>
+<td>What must be null, unknown or escalated when source evidence is absent?</td>
+</tr>
+<tr>
+<td>Lineage coverage: critical outputs with resolvable source/version provenance / critical outputs; increase</td>
+<td>Inferred likely KPI; governed data, high</td>
+<td>Store citation, source ID, schema/run version and correction history</td>
+<td>Inferred company-goal alignment; no lineage target in E1/E2</td>
+<td>P1 citations and P2 versions/overrides support lineage. Customer downstream stores must retain links and respect retention</td>
+<td>Can an analyst reproduce a sampled value after a reviewer changes it?</td>
+</tr>
+<tr>
+<td>Cross-case contamination: results assigned to wrong application / processed applications; decrease</td>
+<td>Inferred likely KPI; reliable identity joins, high</td>
+<td>Use authoritative case IDs; quarantine mismatched keys</td>
+<td>Related E1 origination handoffs; no contamination metric reported</td>
+<td>P1 metadata/output and P2 Aggregate by stable key can support joins. Never group only on borrower name</td>
+<td>Test repeated names, resubmissions and mixed-case packets; can any value cross cases?</td>
+</tr>
+<tr>
+<td>Data freshness: p95 minutes from source receipt to available validated record; decrease</td>
+<td>Inferred likely KPI; timely downstream data, medium</td>
+<td>Measure ingestion lag, review delay and export acknowledgement separately</td>
+<td>Related E1 platform modernization; freshness target not stated</td>
+<td>API asynchronous outputs or Atlas webhooks can feed pipelines; human review and consumer lag remain</td>
+<td>Which consumers need real-time versus batch data and what latency is acceptable?</td>
+</tr>
+<tr>
+<td>Schema drift escape rate: changed-layout batches causing undetected critical errors / evaluated batches; decrease</td>
+<td>Inferred likely KPI; reliable data operations, high</td>
+<td>Monitor document cohorts and run new layouts through regression review</td>
+<td>Inferred alignment; no drift KPI in reviewed earnings</td>
+<td>P1 schema extraction and P2 run versions aid evaluation; neither establishes automatic drift detection for Regional</td>
+<td>How will new employers/forms and model changes trigger a labeled recheck?</td>
+</tr>
+</tbody></table></div>
+<h3>Eric Bowers — six likely KPIs</h3>
+<p>Assumed remit: branch or central operations. Geographic scope, central fraud-team ownership and the actual reviewer team are unknown. Atlas relevance depends on his team owning a recurring document process.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>KPI and desired direction</th>
+<th>Confirmed or inferred; role rationale and confidence</th>
+<th>How to improve it</th>
+<th>Company initiative / earnings linkage and evidence status</th>
+<th>Reducto API / Atlas contribution, assumptions and limits</th>
+<th>Validation question or test</th>
+</tr></thead><tbody>
+<tr>
+<td>Handling effort: active reviewer minutes / completed application file; decrease at fixed quality</td>
+<td>Inferred likely KPI; operating productivity, high</td>
+<td>Remove repeated reading/keying and surface only decision-relevant exceptions</td>
+<td>E2 company expense ratio; individual workload link inferred</td>
+<td>API reduces keying in a built application; Atlas Review/citations may reduce navigation directly. Time saved is capacity, not automatic cash savings</td>
+<td>Time a representative sample, including corrections and context switching</td>
+</tr>
+<tr>
+<td>Backlog age: p95 business hours of open document-review cases; decrease</td>
+<td>Inferred likely KPI; queue delivery, high</td>
+<td>Separate blocked/missing cases from actionable work and route by rule</td>
+<td>Related E1 platform/efficiency initiatives; no queue SLA stated</td>
+<td>P2 Conditional/Review supports routing; P1 requires a customer queue. Staffing and customer response remain dependencies</td>
+<td>What proportion is waiting on reviewers versus borrowers or another team?</td>
+</tr>
+<tr>
+<td>First-pass quality: files passing QA without rework / completed files; increase</td>
+<td>Inferred likely KPI; operational quality, high</td>
+<td>Standardize checks and retain evidence for each critical value</td>
+<td>Related E1 credit/fraud controls; QA metric inferred</td>
+<td>API source references or Atlas cited review can reduce avoidable rework directly; test false approvals separately</td>
+<td>Which QA defects matter most, and how are reviewers calibrated?</td>
+</tr>
+<tr>
+<td>Productive throughput: completed acceptable files / paid reviewer hour; increase</td>
+<td>Inferred likely KPI; staffing efficiency, high</td>
+<td>Combine classification, extraction and exception-only review</td>
+<td>E2 expense discipline; throughput ownership inferred</td>
+<td>API/Atlas can reduce document work. Include training, exception burden and peak mix; avoid double-counting handling-time savings</td>
+<td>Does higher throughput persist on difficult files and peak days?</td>
+</tr>
+<tr>
+<td>Repeat borrower contacts: additional document requests / applications; decrease</td>
+<td>Inferred likely KPI; service consistency, medium</td>
+<td>Show existing evidence and precise reasons for an additional request</td>
+<td>Inferred company-goal alignment; no contact-rate target found</td>
+<td>Atlas citations/overrides or API-backed case view may prevent requesting the same valid evidence twice. Customer messaging remains external; trust benefit is a hypothesis</td>
+<td>How often do borrowers complain about repeated or contradictory document requests?</td>
+</tr>
+<tr>
+<td>Policy-check exception rate: completed files with missed required document checks / audited files; decrease</td>
+<td>Inferred likely KPI; execution consistency, high</td>
+<td>Encode agreed checks and audit both automatic and reviewed paths</td>
+<td>Related E1 fraud controls; process metric not explicitly reported</td>
+<td>P2 Formula/Conditional/Review implements configured checks; API supplies facts to customer rules. Not a compliance guarantee or fraud authenticator</td>
+<td>Test missing, conflicting and unreadable files; which must never pass automatically?</td>
+</tr>
+</tbody></table></div>
+<h3>Elizabeth Canini — six likely KPIs</h3>
+<p>Assumed remit after November 2: credit policy, analytics and portfolio management (E3). No contact or current project responsibility is established. Portfolio KPIs matter even where Reducto's causal influence is weak.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>KPI and desired direction</th>
+<th>Confirmed or inferred; role rationale and confidence</th>
+<th>How to improve it</th>
+<th>Company initiative / earnings linkage and evidence status</th>
+<th>Reducto API / Atlas contribution, assumptions and limits</th>
+<th>Validation question or test</th>
+</tr></thead><tbody>
+<tr>
+<td>Net credit loss rate: annualized net charge-offs / average net finance receivables; decrease at agreed risk/return</td>
+<td>Inferred likely KPI; incoming credit-risk remit, high</td>
+<td>Diagnose vintage/channel drivers and adjust underwriting using validated evidence</td>
+<td>E2 explicit company metric, CEO opening, 10.9% Q3; personal target unknown</td>
+<td>API/Atlas may improve document-derived inputs. Weak indirect link: macroeconomics, selection, pricing and servicing dominate; no loss-reduction promise</td>
+<td>What share of losses is attributable to incorrect/missing document evidence?</td>
+</tr>
+<tr>
+<td>30-plus-day delinquency: 30+ delinquent receivables / ending receivables; decrease</td>
+<td>Inferred likely KPI; portfolio monitoring remit, high</td>
+<td>Monitor early stress by cohort and review policy/servicing interventions</td>
+<td>E2 explicit company metric, CEO opening, 7.5%; personal ownership inferred</td>
+<td>Document tools have weak indirect influence through origination evidence or a separately proven servicing workflow</td>
+<td>Is there evidence document errors predict delinquency after controlling for cohort risk?</td>
+</tr>
+<tr>
+<td>Confirmed document-fraud loss: net loss attributed to document fraud / relevant originations; decrease</td>
+<td>Inferred likely KPI; credit/fraud exposure, medium</td>
+<td>Define fraud taxonomy and combine fraud tools with evidence-led investigation</td>
+<td>Related E1 enhanced fraud controls; no document-fraud loss rate reported</td>
+<td>API supplies extracted evidence; Atlas can compare fields and route review. Neither is verified as authentication, tamper detection or liveness</td>
+<td>Which fraud categories are in scope and is a labeled, adjudicated set available?</td>
+</tr>
+<tr>
+<td>Legitimate-case escalation rate: legitimate files flagged by document checks / legitimate files; decrease at fixed detection sensitivity</td>
+<td>Inferred likely KPI; risk/friction balance, medium</td>
+<td>Calibrate check thresholds and compare reviewer outcomes</td>
+<td>Related E1 step-up verification; no false-positive target found</td>
+<td>API/Atlas enables explicit checks and source review, not a fraud score. Needs independent fraud labels and policy-controlled thresholds</td>
+<td>What tradeoff between missed fraud and false escalation is acceptable?</td>
+</tr>
+<tr>
+<td>Credit-input defect rate: audited decisions with materially wrong document-derived inputs / audited decisions; decrease</td>
+<td>Inferred likely KPI; credit-policy evidence quality, high</td>
+<td>Validate income/period/entity fields and retain the basis for exceptions</td>
+<td>Related E1 scorecard and E3 credit-policy remit; input defect metric inferred</td>
+<td>Direct document correctness via P1/P2; indirect decision impact. Customer owns affordability logic and policy</td>
+<td>Which extraction errors materially change affordability or loan terms?</td>
+</tr>
+<tr>
+<td>Risk-policy adherence: reviewed cases following required check/exception rules / sampled cases; increase</td>
+<td>Inferred likely KPI; risk governance remit, high</td>
+<td>Version approved rules and sample bypasses/overrides</td>
+<td>Related E3 remit and E1 controls; personal scorecard not available</td>
+<td>Atlas rule/review history or API plus customer audit store supports evidence. Complete audit coverage and retention require validation</td>
+<td>Who approves rules and overrides, and can the pilot reconstruct a decision's evidence?</td>
+</tr>
+</tbody></table></div>
+<h3>Harpreet (Harp) Rana — six likely KPIs</h3>
+<p>The CEO identifies him as Chief Financial and Administrative Officer in the October 28 call. Assume enterprise economics and investment discipline; this does not establish opportunity budget authority. The partial Clay name “Harp R.” is not needed to establish this identity.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>KPI and desired direction</th>
+<th>Confirmed or inferred; role rationale and confidence</th>
+<th>How to improve it</th>
+<th>Company initiative / earnings linkage and evidence status</th>
+<th>Reducto API / Atlas contribution, assumptions and limits</th>
+<th>Validation question or test</th>
+</tr></thead><tbody>
+<tr>
+<td>Operating expense ratio: annualized G&amp;A / average net finance receivables; decrease sustainably</td>
+<td>Inferred likely KPI; finance remit, high</td>
+<td>Separate structural expense, growth costs and avoidable document-handling spend</td>
+<td>E2 explicit company metric, CFO financial review, 12.6% Q3; no personal target</td>
+<td>API/Atlas may reduce one cost component. Indirect; denominator growth and accounting timing can move ratio without process savings</td>
+<td>What expense pool is addressable, and which savings would appear in the P&amp;L?</td>
+</tr>
+<tr>
+<td>Fully loaded document unit cost: vendor, labor and integration run cost / acceptable completed files; decrease</td>
+<td>Inferred likely KPI; investment economics, medium</td>
+<td>Establish activity-based baseline and measure all recurring/rework costs</td>
+<td>Inferred alignment with E2 expense discipline; unit cost not reported</td>
+<td>Direct pilot cost accounting for either product; unknown volumes and exception mix constrain extrapolation</td>
+<td>Can finance approve the cost allocation and distinguish pages from files?</td>
+</tr>
+<tr>
+<td>Automation payback: implementation plus ongoing investment / realized periodic net benefit; shorten</td>
+<td>Inferred likely KPI; capital allocation, medium</td>
+<td>Scope a narrow pilot, track adoption and realized avoided spend</td>
+<td>Inferred company-goal alignment; no project hurdle found</td>
+<td>API/Atlas benefits require demonstrated handling reduction, adoption and integration cost. No price or payback committed</td>
+<td>What hurdle, time horizon and evidence would finance accept?</td>
+</tr>
+<tr>
+<td>Net income: quarterly net earnings in dollars; increase within risk appetite</td>
+<td>Inferred likely KPI; CFO remit, high</td>
+<td>Balance operating efficiency with funding and credit costs</td>
+<td>E2 explicit company earnings discussion; personal target unconfirmed</td>
+<td>Very indirect cost/revenue mechanism; document tooling is a small potential contributor, not an earnings forecast</td>
+<td>Would benefits be cost avoidance, capacity for growth, or measurable funded-volume change?</td>
+</tr>
+<tr>
+<td>Return on equity: annualized net income / average equity; increase sustainably</td>
+<td>Inferred likely KPI; enterprise financial returns, high</td>
+<td>Compare investments on risk-adjusted returns and capital use</td>
+<td>E2 CEO discussion of returns; individual accountability inferred</td>
+<td>Weak indirect fit via realized profits. Neither API nor Atlas sets leverage, capital allocation or credit policy</td>
+<td>Is this initiative evaluated at project ROI, unit economics or enterprise return level?</td>
+</tr>
+<tr>
+<td>Cost of funds: annualized interest expense / average debt; reduce subject to tenor and risk</td>
+<td>Inferred likely KPI; finance remit, high</td>
+<td>Optimize financing mix, maturity and liquidity</td>
+<td>E2 CFO funding discussion; personal target unconfirmed</td>
+<td>No defensible direct Reducto fit. A finance-document workflow would need separate evidence; do not invent a funding-cost benefit</td>
+<td>Is financing-document review a real bottleneck? If not, exclude this from the Reducto case</td>
+</tr>
+</tbody></table></div>
+<h3>Unfilled committee roles</h3>
+<p>The central fraud-operations owner, actual reviewer lead, capture/mobile owner, security evaluator, procurement owner and budget approver remain unnamed. Do not replace those gaps with a convenient executive name. Role-level hypotheses: fraud operations needs independently labeled false-positive/false-negative tests; security needs an agreed retention/access/deployment scope; the reviewer lead needs measured effort and defect rates. Ask Prabhash to identify these owners and confirm which shortlisted people are relevant before any outreach.</p>
 <h2>9. Reducto business case and evaluation plan</h2>
 <h3>Relevant customer examples</h3>
 <p>The live internal Customer Analysis sheet describes:</p>
@@ -474,14 +926,15 @@ footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
 </tr>
 <tr>
 <td>Reducto</td>
-<td>Current overview, classification/response and extraction docs; live customer sheet</td>
+<td>API documentation rechecked; live Atlas guide fetched. Former roadmap is deleted/blank. Customer-sheet rows reused from same-day baseline</td>
 </tr>
 <tr>
-<td>Contact enrichment</td>
-<td>Verified CRM contact reused; Deepline unavailable; Clay/Apollo not used</td>
+<td>Contact discovery</td>
+<td>Three Clay title searches, four pages, 40 distinct profiles; seven-person shortlist including two public identities. Technical query capped at 25. Deepline unavailable; Apollo available but unused; no paid contact reveal</td>
 </tr>
 </tbody></table></div>
-<p>No full customer meeting transcript was found or imported. The current chat has a <a href="../../transcripts/codex/2026-10-29-dossier-session.md" target="_blank" rel="noopener">visible-session record</a>, not a claimed full app export.</p>
+<p>No full customer meeting transcript was found or imported. The current chat has a <a href="../../transcripts/codex/01a18abe-c674-74c8-a994-880adfd250f4.md" target="_blank" rel="noopener">visible-message export</a>: completed first turn plus returned messages from this ongoing rerun. Older cross-platform history remains partial; hidden reasoning and tool content are excluded.</p>
+<p><strong>Refresh coverage:</strong> opportunity/contact records are unchanged; Gmail returned the same two message IDs. Updated Granola notes search and the Gong summary window returned no activity. A public-only Slack overlap search returned no results and does not supersede the earlier broader-channel evidence. Calendar, earlier email bodies and customer analogues were reused. Public research remains targeted rather than exhaustive. See the <a href="../../updates/dossier/2026-10-30T032027Z.md" target="_blank" rel="noopener">dated change report</a> for windows and gaps.</p>
 <p><strong>Running record:</strong> update CURRENT.md, append TIMELINE.md, track owners/dates in NEXT-STEPS.md, and preserve new customer evidence under sources/ or transcripts/. Keep this dossier as the single account baseline. No new refresh schedule is created by this request.</p>
-<footer>Generated by <code>/project-kickoff-research</code> · 2026-10-30 03:08</footer>
+<footer>Generated by <code>/project-kickoff-research</code> · 2026-10-30 03:32</footer>
 </div></body></html>
