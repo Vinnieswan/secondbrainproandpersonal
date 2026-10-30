@@ -6,6 +6,7 @@ This is the durable home for the ALLDATA opportunity. Use CURRENT.md for the lat
 - [Full ALLDATA dossier](outputs/dossier/dossier.md) · [HTML view](outputs/dossier/dossier.html)
 - [AutoZone parent dossier](../autozone/outputs/dossier/dossier.md) · [HTML view](../autozone/outputs/dossier/dossier.html)
 - [Friday meeting brief](outputs/2026-10-30-meeting-brief.md)
+- [High-level meeting bullets: revenue, initiatives and questions](outputs/2026-10-30-pre-meeting-bullets.md)
 - [Markdown dossier for Devin](outputs/studio/ALLDATA-dossier.md) · [Simple prompt for a brand-new Studio pipeline](outputs/studio/Devin-prompt.md)
 - [Next steps and open questions](NEXT-STEPS.md)
 - [Timeline and decisions](TIMELINE.md)
@@ -14,4 +15,4 @@ This is the durable home for the ALLDATA opportunity. Use CURRENT.md for the lat
 - [Landing-page handoff](outputs/dossier/landing-inputs.json) — research inputs only; private exclusions apply
 - [Session record](transcripts/codex/2026-10-29-dossier-session.md)
 
-Last substantive update: October 29, 2026. No dedicated recurring refresh was scheduled by this task. New meeting notes, emails and decisions should be reconciled here with original evidence and dated changes.
+Last substantive update: October 30, 2026. No dedicated recurring refresh was scheduled by this task. New meeting notes, emails and decisions should be reconciled here with original evidence and dated changes.

@@ -1,6 +1,6 @@
 # ALLDATA current opportunity
 
-Updated October 29, 2026. Full research: [dossier](outputs/dossier/dossier.md).
+Updated October 30, 2026 for meeting preparation; CRM/calendar facts below remain the October 29 source observations. Full research: [dossier](outputs/dossier/dossier.md).
 
 **Next meeting:** Friday, October 30, 10:00–10:30 AM EDT with Ramakrishna Pothannagaari, James Gashi and Vinnie Vaswani; all accepted. [Calendar](https://www.google.com/calendar/event?eid=M2lhcmFlM2FtYmQ4dGg1aW5sajJlNXRpaGMgdmlubmllQHJlZHVjdG8uYWk)
 
@@ -19,6 +19,8 @@ Updated October 29, 2026. Full research: [dossier](outputs/dossier/dossier.md).
 **Material corrections:** a prior preparation found no Attio opportunity; direct Salesforce now verifies the live opportunity. CRM’s low-fit description assumes mostly structured intake; discovery must test that assumption. Personal KPI suggestions from the earlier prep remain hypotheses; none of the three priority ALLDATA contacts has an evidenced personal KPI baseline.
 
 **Next success condition:** identify one real workflow, a named owner, rights-cleared examples, current volume/review cost and a dated technical next step. [Action list](NEXT-STEPS.md)
+
+**October 30 meeting prep:** [High-level bullets](outputs/2026-10-30-pre-meeting-bullets.md) summarize revenue, AI diagnostics, repair planning and OEM content ingestion hypotheses, with seven discovery questions. Priority is to establish input formats and desired downstream output before prescribing Parse, Extract or both. No new customer evidence or demo result was added.
 
 **Studio handoff — October 29:** user requested a brand-new pipeline and a short Devin prompt, then asked to showcase a parsed and extracted manual. [Portable dossier](outputs/studio/ALLDATA-dossier.md) and [prompt](outputs/studio/Devin-prompt.md) now center on a representative OEM repair/service manual chapter. Show original pages, full Parse output and Extract fields with citations, including vehicle applicability, parts, tools, torque/units, warnings and conditions. Input formats and requirements remain unconfirmed. This handoff creates no pipeline and establishes no test result.
 
