@@ -34,3 +34,6 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Draft text to bring Santosh back — complete conversation](transcripts/codex/01a18a24-205b-7748-b1f0-a9d0255150f5.md)
 
 - [October 30 verified Salesforce MEDDPICC refresh](updates/2026-10-30-medpicc-refresh.md) — refreshed next steps, qualification gaps and source links.
+
+- [October 30 reply draft for Monday’s walkthrough](outputs/2026-10-30-harshit-monday-walkthrough-reply.md)
+- [October 30 customer walkthrough request and confirmed calendar hold](sources/email/2026-10-30-harshit-walkthrough-request.md)

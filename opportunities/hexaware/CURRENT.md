@@ -60,3 +60,14 @@ The [unsent text draft](outputs/2026-10-29-santhosh-reengagement-text.md) propos
 Read back in Salesforce: 2. Scope, $100,000, Most Likely, close 2026-10-17. Next step: 11/2: Vinnie confirm Harshit's requested walkthrough (10am ET proposed, not booked). Ryan verify 5-packet results; Abhi lead SDK/rule setup. Agree repeatability/ground truth and Jith commercial review; reset overdue close-date plan. Next-step date 2026-11-02 is the planned action date; see evidence for confirmed versus proposed meetings.
 
 All eight MEDDPICC narrative fields and source notes were refreshed; buyer/champion contact lookups remain blank where qualification is unverified. This dated refresh supersedes older current-status statements in this file while preserving their history. [Full updated fields and sources](updates/2026-10-30-medpicc-refresh.md). [Shared forecast handoff](../../shared/salesforce-updates/updates/2026-10-30-medpicc-forecast/forecast.md): Gong submission remains blocked because this session has no Gong write/browser capability.
+
+## October 30, 2026 — Monday walkthrough invited; reply saved in Gmail Drafts
+
+Harshit’s October 30 email confirms attempted testing and asks for an end-to-end walkthrough because the team may not be using Atlas correctly; he specifically wants help navigating results and identifying key outputs to validate. Calendar now shows **Monday, November 2, 10:00–10:45 a.m. Eastern** for “Hexaware<>Reducto Atlas Session and Testing,” superseding the earlier “proposed, not booked” status. Customer RSVP is not verified.
+
+Saved an **unsent reply draft** to Harshit, copying Abhi, Santhosh, Deepika and Ryan in the existing “Atlas feedback and next steps” thread. Draft `r8810545979890040730`, message `1a18eba66d27d298`, thread `1a161c2f5b11ff2a`; Gmail DRAFT label and thread placement independently verified. No email sent.
+
+Proposed agenda: Atlas API/Python SDK and setup, rule-level outputs/citations and expected-outcome validation, repeatability/reporting, integration/deployment gaps, and clear owners/next steps. These are agenda proposals, not agreed acceptance criteria or proof of production readiness. Ask Harshit to bring unclear/unexpected examples and available expected rule outcomes. Remaining work: use the walkthrough to validate an end-to-end run, establish scored repeated-run results and a concrete plan for remaining gaps.
+
+- [Exact email draft](outputs/2026-10-30-harshit-monday-walkthrough-reply.md)
+- [Customer email and calendar evidence](sources/email/2026-10-30-harshit-walkthrough-request.md)

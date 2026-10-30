@@ -1,12 +1,14 @@
 # Hexaware opportunity memory
 
-Last refreshed: **2026-10-29 (America/New_York)**  
-Last substantive review: **2026-10-28** — Abhi’s October 27 email confirms Python SDK instructions and rebuilt workflow links sent; customer success remains unverified.
+Last refreshed: **2026-10-30 (America/New_York)**  
+Last substantive review: **2026-10-30** — customer walkthrough request, November 2 calendar hold and unsent reply draft verified; production readiness remains unverified.
 Last source check: **2026-10-29, 08:59 Eastern** — Gmail/Attio/Gong overlap from October 27 exhausted. Two already preserved emails; no new customer response, call or meeting. October 28 sent follow-up reconciled from CURRENT.md and preserved email evidence; no new source access failure.  
 Opportunity owner: **Vinnie Vaswani**  
 Purpose: durable operating context for the Reducto × Hexaware opportunity.
 
 ## Executive snapshot
+
+**October 30 update:** Harshit requested hands-on end-to-end and results-navigation guidance after attempted testing. The November 2, 10:00–10:45 a.m. Eastern calendar hold is verified; customer RSVP is unknown. An unsent reply with API/Python, validation and production-gap agenda is saved. Technical acceptance and production readiness remain unverified. [Source](sources/email/2026-10-30-harshit-walkthrough-request.md).
 
 **October 21 completed-call assessment:** Hexaware tested five packages in a duplicate workflow. Harshit says extraction meets their standards and is slightly better than their prior approach, but rule outcomes fall short of ground truth and identical inputs produce inconsistent results across runs. CSV export does not give the usable rule-status report they need. Santhosh explicitly expected engineering guidance, indicating an agenda mismatch. Ryan is the new SE point of contact; Josh remains available. Abhi's later internal transcript confirms he missed the morning call. These are qualitative customer observations, not a scored accuracy pass. Source: [customer call, 2026-10-21 09:05 Eastern](https://notes.granola.ai/d/d2bcfc10-2503-49bf-a8b8-b7aa774f1817).
 
@@ -242,7 +244,7 @@ Recommended minimum scorecard:
 4. Can API/results-browser output satisfy the specific rule-status, citation and export requirements? API delivery does not itself resolve CSV usability.
 5. What finite scoring criteria apply to five packages and 91 rules, including critical errors, SME adjudication and repeatability? The extraction endorsement is qualitative; the earlier 90% target is not a measured pass.
 6. When do the proposed three weeks start/end and what decision review follows? Reconcile the October 21 proposal with earlier four weeks and trial allowances. The broader 50–60-package set lacks ground truth and must not silently expand the POC.
-7. Has Hexaware reviewed the Python/TypeScript mortgage definitions and compared outputs with expected outcomes? When can Abhi/Ryan review scored results and provide hands-on workflow/prompt/tracing guidance? Vinnie’s sent October 28 follow-up proposes October 30 or November 3; no agreed time or future hold found before November 12 00:00 UTC.
+7. Has Hexaware reviewed the Python/TypeScript mortgage definitions and compared outputs with expected outcomes? When can Abhi/Ryan review scored results and provide hands-on workflow/prompt/tracing guidance? The October 30 calendar check now confirms a November 2, 10:00–10:45 a.m. Eastern hold, superseding the earlier proposed dates; customer RSVP is unverified.
 8. What must the live Jith demonstration establish, and can buyer/procurement discussion begin in parallel? Santhosh declined to assure a December contract; budget, signer, procurement start and dates remain unconfirmed.
 9. Is this funded Hexaware operational use, COE demos or a named client/SOW? Confirm owner, business impact, actual volume, spend, commercial model and white-label scope.
 10. Which first-use deployment requirements are mandatory? EU GA/private deployment remain unresolved; beta onboarding does not resolve them.
@@ -580,3 +582,14 @@ Recommended minimum scorecard:
 ## October 29 evening source log
 
 Archived three visible messages from the text-drafting conversation and re-read Gmail thread 1a161c2f5b11ff2a. All seven previously archived message IDs remain present, ending with Vinnie’s SENT message 1a1831bdd90a71c3 on October 28. Full available HTML is additionally preserved in the dated recheck; secure installation/download links are redacted. No code, customer samples, private ZIP contents or source-system edits were performed. The broader 08:59 source check remains a separate dated review.
+
+## October 30, 2026 — Monday walkthrough invited; reply saved in Gmail Drafts
+
+Harshit’s October 30 email confirms attempted testing and asks for an end-to-end walkthrough because the team may not be using Atlas correctly; he specifically wants help navigating results and identifying key outputs to validate. Calendar now shows **Monday, November 2, 10:00–10:45 a.m. Eastern** for “Hexaware<>Reducto Atlas Session and Testing,” superseding the earlier “proposed, not booked” status. Customer RSVP is not verified.
+
+Saved an **unsent reply draft** to Harshit, copying Abhi, Santhosh, Deepika and Ryan in the existing “Atlas feedback and next steps” thread. Draft `r8810545979890040730`, message `1a18eba66d27d298`, thread `1a161c2f5b11ff2a`; Gmail DRAFT label and thread placement independently verified. No email sent.
+
+Proposed agenda: Atlas API/Python SDK and setup, rule-level outputs/citations and expected-outcome validation, repeatability/reporting, integration/deployment gaps, and clear owners/next steps. These are agenda proposals, not agreed acceptance criteria or proof of production readiness. Ask Harshit to bring unclear/unexpected examples and available expected rule outcomes. Remaining work: use the walkthrough to validate an end-to-end run, establish scored repeated-run results and a concrete plan for remaining gaps.
+
+- [Exact email draft](outputs/2026-10-30-harshit-monday-walkthrough-reply.md)
+- [Customer email and calendar evidence](sources/email/2026-10-30-harshit-walkthrough-request.md)
