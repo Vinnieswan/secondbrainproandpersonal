@@ -1,0 +1,19 @@
+# Regional Management current opportunity
+Updated October 29, 2026 Eastern.
+
+**Next event:** [Discovery with Prabhash Verma](https://www.google.com/calendar/event?eid=bXYwZ281b2ZrcDIzbXVkdTU1MThjazl1dnMgdmlubmllQHJlZHVjdG8uYWk), Friday October 30, noon–12:30 p.m. EDT; both attendees accepted. Salesforce title: Lending Products.
+
+**Current deal:** [Regional Management | New Business | Q4 2026](https://reducto.my.salesforce.com/006an00000zI5PVAA0), stage 0. Meeting Set, Vinnie Vaswani owns the account/contact/opportunity. CRM amount $100,000 and close date December 29, 2026 are unqualified commercial fields.
+
+**Customer-submitted scope:** 50–150k pages/month estimated; document classification, fraud detection, data extraction and SDK-based image capture. Annualized steady-volume equivalent: 600k–1.8m pages. Referral source: Friend.
+
+**Prior engagement:** Salesforce reports 205 lifetime pages; Chibuzo sent October 13–21 follow-ups about an earlier Reducto test. Outcome is unknown. Open the meeting by asking what they tested and what drove the new conversation.
+
+**Working recommendation:** lead with classification and extraction inside the lending workflow. Clarify the meaning of fraud detection and SDK capture before promising coverage. Validate document types with samples, current provider, critical fields, exception rate, latency, evaluation owner and decision process. Older automated account scoring favored Atlas; current inbound requirements justify revisiting API fit rather than treating that score as a qualification decision.
+
+**Dossier decision:** a dedicated Regional account dossier is warranted and now lives in this account folder. Regional Finance is the same operating brand for this research, not a separate opportunity dossier. Keep subsequent meetings and updates in this record.
+
+See the [dossier](outputs/dossier/dossier.md) for cited company developments, workflow hypotheses, stakeholders and economics, and the [meeting brief](outputs/2026-10-30-discovery-brief.md) for the call plan.
+
+Current blockers: no customer sample documents, evaluation outcome, confirmed budget, deadline, procurement route, technical owner or success criteria. Blank CRM NextStep and annual-volume fields were observed; CRM has not been edited. Full historical Gong/Claude/ChatGPT coverage remains incomplete.
+

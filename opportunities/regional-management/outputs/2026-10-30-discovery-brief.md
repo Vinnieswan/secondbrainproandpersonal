@@ -1,0 +1,47 @@
+# Regional Management October 30 discovery brief
+Friday October 30, 2026 · noon–12:30 p.m. EDT · Prabhash Verma, Salesforce title “Lending Products” · Vinnie Vaswani
+
+**Go in as a warm product conversation.** Prabhash has apparently tested Reducto before. The account has 205 lifetime pages recorded and Chibuzo followed up in October. His new form specifies 50–150k pages/month across classification, fraud detection, extraction and SDK image capture. The $100k opportunity is at Meeting Set; budget and evaluation terms are unconfirmed. [CRM](https://reducto.my.salesforce.com/006an00000zI5PVAA0) · [Form](https://www.google.com/calendar/event?eid=bXYwZ281b2ZrcDIzbXVkdTU1MThjazl1dnMgdmlubmllQHJlZHVjdG8uYWk) · [Prior emails](../sources/email/2026-10-29-salesforce-email-history.json)
+
+**What they do:** consumer installment lending through Regional Finance. The likely starting workflow is borrower-document intake. Their published document examples include ID, income and residence evidence. [Borrower requirements](https://regionalfinance.com/support/frequently-asked-questions)
+
+**Timely hook:** the October 28 earnings materials discuss stronger fraud controls and origination technology. Ask how this initiative relates; public news does not prove why Prabhash booked the meeting. [Company release](https://www.nasdaq.com/press-release/regional-management-corp-announces-third-quarter-2026-results-2026-10-28)
+
+## Suggested opening
+
+“Before we jump into a demo, I saw that you had tried Reducto previously. What did you test, what worked or didn’t, and what brought you back now? Your form mentions classification, fraud detection, extraction and image capture. Which one is driving this project?”
+
+## Thirty minute flow
+
+| Minutes | Goal |
+| --- | --- |
+| 0–5 | Prior test and reason for meeting; confirm Prabhash’s role |
+| 5–13 | Walk one actual document from capture to final lending-system use |
+| 13–21 | Show only relevant classification/extraction behavior; discuss fraud/capture boundaries |
+| 21–27 | Baseline effort, volume, integration and acceptance criteria |
+| 27–30 | Agree the sample owner, technical participants and next date |
+
+## Questions that decide fit
+
+1. Does 50–150k mean all pages arriving monthly, pages currently reviewed, or the part you want automated? How many applications, document types and pages per application?
+2. Where does the workflow lose time today: capture, misclassification, extraction, verification or review? What system/vendor handles each step?
+3. Which fields must be correct, and what happens if one is wrong? Who reviews exceptions?
+4. Does fraud mean altered income documents, forged identity documents, liveness, duplicate submissions or contradictory information? How do you label and measure that today?
+5. Does “SDK capture” mean a mobile camera UI with quality checks, or sending existing images through an API? Which platforms and latency constraints?
+6. Who owns the technical evaluation, fraud acceptance, operating results and purchase? Is the origination-system rollout a dependency?
+7. What did the earlier test prove or fail to prove? Can we evaluate the same difficult examples against agreed expected outputs?
+
+## How to position Reducto
+
+Propose a classified, traceable extraction pipeline embedded in their application. Verify real samples before choosing endpoints or thresholds. [Classification](https://docs.reducto.ai/classify/overview) · [Extraction](https://docs.reducto.ai/extract/overview)
+
+Backend SDK support does not establish guided mobile capture. Document extraction does not establish fraud authentication. Those two requirements need an explicit SE review.
+
+For relevant examples, the internal customer sheet supports Greenlite/Bretton for varied KYC/financial-crime inputs and Basis for tax/financial records. Use the document similarities without claiming they validate Regional’s fraud use case. [Internal sheet](https://docs.google.com/spreadsheets/d/1bjMuf_xCi4sFBL_T1aTYECqlYCsX93arnh8-dHOVbWM/edit)
+
+## Desired close
+
+Agree one workflow, two or three document classes, representative samples, exact output fields, a customer technical owner and an evaluation review date. Measure field correctness, routing errors, reviewer effort, latency and cost; keep fraud/capture criteria separate. These are proposed outcomes, not existing commitments.
+
+After the call, add the actual evidence and decisions to [CURRENT](../CURRENT.md), [TIMELINE](../TIMELINE.md) and [NEXT-STEPS](../NEXT-STEPS.md).
+

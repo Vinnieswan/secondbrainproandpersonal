@@ -66,6 +66,7 @@ Local synchronization runs with `python3 scripts/workspace_sync.py`. It preserve
 | Otto Group (2026-06-15) | [Open](opportunities/otto-group/INDEX.md) | 0 |
 | Questrade | [Open](opportunities/questrade/INDEX.md) | 0 |
 | Rakuten and Chime (2026-07-06) | [Open](opportunities/rakuten-and-chime/INDEX.md) | 0 |
+| Regional Management | [Open](opportunities/regional-management/INDEX.md) | Initial dossier and session record |
 | Revantage | [Open](opportunities/revantage/INDEX.md) | 9 |
 | Meeting preparation | [Open](shared/meeting-preparation/INDEX.md) | 2 |
 | Sales prospecting | [Open](shared/sales-prospecting/INDEX.md) | 4 |
