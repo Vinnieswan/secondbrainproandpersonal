@@ -2,6 +2,8 @@
 
 ## October 30, 2026 — direct Edward email prepared
 
+Revision after user feedback: the initial draft omitted Mel's explicit advice to acknowledge that Edward may have a lot on his plate (10:38–11:22). The email now opens with that acknowledgment, asks whether help or a later check-in would be useful, and replaces the next-week meeting ask with an open offer of support. The revised draft supersedes the earlier wording below; no message was sent.
+
 [Proposed email](deliverables/2026-10-30-edward-goals-and-timing-email.md) applies Mel's coaching and the Blackstone research: light individual check-in, independent testing support, Karan's reuse/manual-effort goal, and a question about the desired business outcome and reporting/rollout timing. A short discussion next week and Ryan's support are offered, not booked. Saved for Vinnie to send; no email sent, Gmail draft changed, or customer commitment inferred. [Session record](transcripts/codex/2026-10-30-edward-email-session.md).
 
 ## October 30, 2026 — Blackstone strategic alignment researched
