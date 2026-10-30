@@ -20,4 +20,6 @@ Updated October 29, 2026. Full research: [dossier](outputs/dossier/dossier.md).
 
 **Next success condition:** identify one real workflow, a named owner, rights-cleared examples, current volume/review cost and a dated technical next step. [Action list](NEXT-STEPS.md)
 
+**Studio handoff — October 29:** user requested a brand-new pipeline and a short Devin prompt. [Portable dossier](outputs/studio/ALLDATA-dossier.md) and [prompt](outputs/studio/Devin-prompt.md) are prepared. Lead with Parse for full OEM content; add Extract for defined fields. Input formats and requirements remain unconfirmed. This handoff creates no pipeline and establishes no test result.
+
 Coverage gaps: no full historical Gong archive; parent Gong lookup failed; deeper Clay enrichment failed; Deepline unavailable; cross-platform session coverage partial; no customer sample or measured ROI.

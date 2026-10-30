@@ -6,6 +6,7 @@ This is the durable home for the ALLDATA opportunity. Use CURRENT.md for the lat
 - [Full ALLDATA dossier](outputs/dossier/dossier.md) · [HTML view](outputs/dossier/dossier.html)
 - [AutoZone parent dossier](../autozone/outputs/dossier/dossier.md) · [HTML view](../autozone/outputs/dossier/dossier.html)
 - [Friday meeting brief](outputs/2026-10-30-meeting-brief.md)
+- [Markdown dossier for Devin](outputs/studio/ALLDATA-dossier.md) · [Simple prompt for a brand-new Studio pipeline](outputs/studio/Devin-prompt.md)
 - [Next steps and open questions](NEXT-STEPS.md)
 - [Timeline and decisions](TIMELINE.md)
 - [Source registry and coverage](SOURCES.md)
