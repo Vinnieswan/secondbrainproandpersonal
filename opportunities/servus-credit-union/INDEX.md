@@ -35,3 +35,6 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [October 29 verified Gong recording links](outputs/2026-10-29-gong-recordings.md) — three calls; external customer-sharing link remains pending.
 
 - [October 29 evening planner report](sources/slack/2026-10-29-evening-planner-report.md) — attributed secondary evidence.
+
+- [October 30 Boyan technical follow-up](sources/email/1a18d95358c38c0e.md) — full available email text; inline images not retrieved.
+- [Proposed Ryan reply](outputs/2026-10-30-ryan-reply-draft.md) — unsent, technical assertions need verification.

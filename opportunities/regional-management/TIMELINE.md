@@ -19,3 +19,7 @@
 
 
 - **October 30, post-discovery dossier refresh:** integrated the full call findings across the existing master, current context, next steps, contact/KPI analysis and private handoff. Confirmed manual intake, category-specific uploads, retained underwriting, December architecture target and verbally agreed November 2 2 p.m. EST technical follow-up. Flagged volume reconciliation, missing invite and limited-release agent validation. Preserved Granola transcript and automated emails; retained existing Gong import. Public-web refresh failed, prior public baseline retained. [Report](updates/dossier/2026-10-30T175345Z.md)
+
+## October 30 — later CRM date change reported
+
+The [Find my Stage 0 opportunities conversation](../../shared/salesforce-updates/transcripts/codex/01a18e09-331d-700c-b218-b04c3b30f0c1.md) records Vinnie asking to move all five listed Stage 0 close dates to March 1. Its assistant reports a verified Salesforce update to March 1, 2027, including Regional opportunity 006an00000zI5PVAA0, whose name reportedly changed from Q4 2026 to Q1 2027. This is attributed execution evidence; the sync did not independently query or change CRM. The earlier December 29 read above is historical. The user-directed CRM date is not a customer purchase commitment and does not change the discovery-call launch timeline.

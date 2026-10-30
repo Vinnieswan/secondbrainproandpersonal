@@ -101,3 +101,9 @@ The planner reports strategy-session options sent and security, recordings and c
 ## October 30 — Muhammad scheduling reply
 
 [Full email](sources/email/2026-10-30-muhammad-scheduling.md): Muhammad requested Tuesday 12:30–1:00 PM, wrote “MST,” and flagged Alberta timezone changes. The archived scheduling chat interprets this as November 3, 1:30–2:00 PM New York time; this sync has not independently verified the timezone guidance or a sent/accepted invitation. Quoted October 29 reply asks to advance the existing use case before a broader meeting. No calendar or email changes made.
+
+## October 30 — Boyan technical follow-up received
+
+[Direct email, 12:11 PM Eastern](sources/email/1a18d95358c38c0e.md) clarifies that Servus owns approvals in Databricks and annual-sales business rules. Current scope is feasibility and architecture discussion, not building the full approval process. Boyan asks whether existing files can seed a proposed hierarchy, how contextual debt classification and standard_item_id/match_type/mapping_note are configured, and to see the actual configuration. Collateral priorities are value, type, collateral–facility relationships (including many-to-many), total lending secured by each collateral item and LTV. Label scoring may need flexibility unless Servus supplies an explicit mapping table; this does not establish tolerance for incorrect extracted values.
+
+Boyan promises a ground-truth progress update in the first half of next week, not a completed dataset. Inline example images remain uncollected. The [proposed Ryan response](outputs/2026-10-30-ryan-reply-draft.md) is an unsent draft; implementation/configuration claims remain for Ryan to validate. No security approval, accepted scoring threshold or completed configuration delivery is established.

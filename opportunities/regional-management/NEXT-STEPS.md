@@ -24,3 +24,5 @@ Updated October 30, 2026 after discovery. Agreed actions below come from the cal
 5. End with named owners, reconciled sizing, samples/date, test thresholds and a review date supporting the December architecture target.
 
 The earlier [Devin prompt](outputs/atlas/Devin-prompt.md) remains simple Source → Extract preparation using the [master dossier](outputs/dossier/dossier.md). No classification, splitting or demonstration run was authorized for that task. The discovery call supplies broader customer context; it does not authorize execution here.
+
+October 30 CRM housekeeping: later archived salesforce-updates chat reports a user-directed March 1, 2027 close date. Validate customer purchase timing separately; no customer deadline was established by that edit. See CURRENT.md for provenance.
