@@ -1,6 +1,39 @@
 # Regional Management October 30 discovery brief
 Friday October 30, 2026 · noon–12:30 p.m. EDT · Prabhash Verma, Salesforce title “Lending Products” · Vinnie Vaswani
 
+## Quick pre-meeting bullets — October 30
+
+**Context:** Prabhash Verma works in Lending Products, has apparently tested Reducto before, and submitted an estimate of 50–150k pages/month. His actual responsibilities and the earlier test outcome are still unknown.
+
+**How they make money**
+
+- Regional Finance makes consumer installment loans and earns interest and fees. Insurance-related income and fees from its Column bank partnership add revenue.
+- Profit depends on balancing loan growth with funding costs, credit losses and operating expense.
+- Reducto's likely contribution is less manual reading/keying of income, identity and residence documents, with traceable extracted values.
+
+**Key initiatives to align to**
+
+- **Q4 origination-platform rollout:** ask where borrower-document data enters the new system and which handoffs remain manual.
+- **Digital lending growth:** explore extraction from uploaded paystubs, IDs and address evidence, including poor-quality images.
+- **Stronger fraud controls:** their program includes third-party scores, step-up verification and central fraud operations. Position extraction as evidence feeding those controls; authentication is a separate requirement.
+- **Bank-partnership expansion and operating efficiency:** test whether document processing can support more volume with less rework.
+
+These are company initiatives from October28 earnings materials, not confirmed drivers of this opportunity.
+
+**Questions to ask**
+
+1. What did you test with Reducto previously, and what brought you back now?
+2. What part of lending do you own, and which outcome are you trying to improve?
+3. Walk me through one application: which documents arrive, who reads them, and where do extracted values go?
+4. Where is the biggest pain today—manual effort, wrong fields, repeat uploads or turnaround time? What is the baseline?
+5. Does 50–150k pages/month cover all incoming documents or only the portion you want automated? Which document types and fields matter most?
+6. What does fraud detection mean here, and does SDK capture mean a camera interface or processing images you already have?
+7. Is this tied to the Q4 platform rollout? Who owns technical evaluation and risk acceptance, and can we agree representative samples and a follow-up date?
+
+**Meeting goal:** identify one document workflow, its owner, the important fields and a measurable success criterion. Keep current preparation to the simple Atlas parsing/extraction scope.
+
+Source: existing [master dossier](dossier/dossier.md), researched October29, including the [October28 issuer release](https://www.nasdaq.com/press-release/regional-management-corp-announces-third-quarter-2026-results-2026-10-28) and private CRM/calendar evidence. No new customer commitments or fresh deal-source check are claimed.
+
 **Latest seller preparation:** a simple Atlas Source → Extract draft for individually supplied borrower documents. The [Devin prompt](atlas/Devin-prompt.md) uses the existing full [master Markdown dossier](dossier/dossier.md) as context and requests configuration only, without classification, splitting or demo execution now. Broader prospect requirements below remain discovery topics.
 
 **Go in as a warm product conversation.** Prabhash has apparently tested Reducto before. The account has 205 lifetime pages recorded and Chibuzo followed up in October. His new form specifies 50–150k pages/month across classification, fraud detection, extraction and SDK image capture. The $100k opportunity is at Meeting Set; budget and evaluation terms are unconfirmed. [CRM](https://reducto.my.salesforce.com/006an00000zI5PVAA0) · [Form](https://www.google.com/calendar/event?eid=bXYwZ281b2ZrcDIzbXVkdTU1MThjazl1dnMgdmlubmllQHJlZHVjdG8uYWk) · [Prior emails](../sources/email/2026-10-29-salesforce-email-history.json)

@@ -1,4 +1,6 @@
 # Regional Management current opportunity
+
+October30 pre-meeting summary: [high-level business model, initiatives and discovery questions](outputs/2026-10-30-discovery-brief.md) condensed from the existing master dossier. No new customer evidence or commitments added.
 Updated October 29, 2026, 11:29 p.m. EDT; revised dossier skill applied.
 
 **Latest preparation direction — October 29, 11:51 p.m. EDT:** use the existing [master Markdown dossier](outputs/dossier/dossier.md) with the [Devin prompt](outputs/atlas/Devin-prompt.md). The user clarified that the requested Markdown file is the full master dossier, not a separate summary for the prompt; the unnecessary summary was removed. The prompt remains scoped to a simple Atlas Source → Extract workflow for individual borrower documents, without classification, splitting or demo execution now. No workflow has been created or run in this task.

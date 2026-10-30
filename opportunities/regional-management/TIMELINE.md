@@ -1,5 +1,7 @@
 # Regional Management timeline
 
+- **October30, 11:55 a.m. EDT:** Condensed the existing master dossier into high-level business-model, initiative and discovery-question bullets at the top of the meeting brief. No new dossier or customer commitment created.
+
 - **October 13–21, 2026:** Salesforce logged Chibuzo’s outbound follow-ups about an earlier Reducto test. Prior-test outcomes are not documented in the returned records. [CRM email evidence](sources/email/2026-10-29-salesforce-email-history.json)
 - **October 28:** Public company earnings/leadership update reviewed for meeting context. See [dossier](outputs/dossier/dossier.md) for event dates and sources.
 - **October 29:** Prabhash accepted the October 30 meeting; Vinnie sent the agenda. Calendar form states 50–150k monthly pages and the four requirements. [Calendar](sources/calendar/2026-10-30-discovery.json) · [Email](sources/email/2026-10-29-meeting-thread.json)
