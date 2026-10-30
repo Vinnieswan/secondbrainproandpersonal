@@ -71,3 +71,7 @@ Proposed agenda: Atlas API/Python SDK and setup, rule-level outputs/citations an
 
 - [Exact email draft](outputs/2026-10-30-harshit-monday-walkthrough-reply.md)
 - [Customer email and calendar evidence](sources/email/2026-10-30-harshit-walkthrough-request.md)
+
+## October 30 — draft visibility follow-up
+
+Vinnie later reported he could not see the reply in Gmail Drafts and requested copy/paste text. Both chat views preserve the response. This does not establish deletion or sending; the prior verification is historical, and current Gmail draft visibility was not rechecked by this sync.

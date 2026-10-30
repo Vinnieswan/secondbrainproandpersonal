@@ -28,3 +28,5 @@ The earlier [Devin prompt](outputs/atlas/Devin-prompt.md) remains simple Source 
 October 30 CRM housekeeping: later archived salesforce-updates chat reports a user-directed March 1, 2027 close date. Validate customer purchase timing separately; no customer deadline was established by that edit. See CURRENT.md for provenance.
 
 Later October 30 forecast update supersedes the March 1 housekeeping note: chat reports Stage 2 — Scope, December 15, 2026, Best Case. Validate customer purchase timing separately. See CURRENT.md for provenance.
+
+Latest scheduling evidence: October 30 sent email proposes November 3, 2 p.m. ET. Confirm invitation and customer acceptance; earlier Monday notes are historical. Confirm Arth received/reviewed the user-reported intake form and brief the technical owner.

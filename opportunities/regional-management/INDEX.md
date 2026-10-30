@@ -27,3 +27,6 @@ The existing app project is Regional Management, project ID 4a1a4580-7ace-4308-9
 - [Internal document-agent intake draft — not submitted](outputs/2026-10-30-document-agent-intake-draft.md)
 
 - [October 30 verified Salesforce MEDDPICC refresh](updates/2026-10-30-medpicc-refresh.md) — refreshed next steps, qualification gaps and source links.
+
+- [October 30 sent follow-up](sources/email/2026-10-30-sent-follow-up.md) — Tuesday proposed; invite/acceptance unverified.
+- [SE handoff conversation](transcripts/codex/01a18eba-fbf3-73ff-be03-37858df710ef.md) — draft and user-reported form completion.

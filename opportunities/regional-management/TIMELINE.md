@@ -27,3 +27,9 @@ The [Find my Stage 0 opportunities conversation](../../shared/salesforce-updates
 ## October 30 — later user-directed forecast update
 
 The [Find my Stage 0 opportunities conversation](../../shared/salesforce-updates/transcripts/codex/01a18e09-331d-700c-b218-b04c3b30f0c1.md) records Vinnie requesting Regional Management at December 15, 2026 and Best Case. The originating assistant reports verification in Salesforce with Stage 2 — Scope. This is attributed execution evidence; this archive sync did not query or modify CRM. Forecast and date are seller-directed fields, not customer purchase commitments. This supersedes the earlier March 1, 2027 CRM change report and earlier Stage 0 read; customer launch and architecture timelines remain as recorded on the discovery call.
+
+## October 30, 5:21 PM Eastern — sent follow-up proposes Tuesday
+
+[Direct sent email](sources/email/2026-10-30-sent-follow-up.md) verifies Vinnie sent the recap to Prabhash and proposed Tuesday, November 3 at 2 p.m. ET, saying an invite would follow shortly. This later seller email supersedes the earlier Monday scheduling proposal; customer acceptance and a sent invitation remain unverified. Product statements are seller positioning, with document-agent fit, response time and capture experience explicitly for validation.
+
+The [SE handoff drafting conversation](transcripts/codex/01a18eba-fbf3-73ff-be03-37858df710ef.md) records Vinnie saying he filled out the form for Arth to review. Submission/review is not independently verified. The handoff is a draft, not evidence that an SE was contacted. Loan counts remain distinct from page volumes and committed usage.
