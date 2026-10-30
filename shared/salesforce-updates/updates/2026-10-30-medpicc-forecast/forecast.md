@@ -57,6 +57,7 @@ Next week's focus is WPP's Monday legal/data-release decision and DHL's Tuesday 
 
 ## Evidence and execution
 
+- [Thorough per-category Gong Details notes](gong-details.md), prepared after the user's explicit browser authorization; not yet entered in Gong.
 - [Salesforce read-back and verification](salesforce-after.json) / [exact field payloads](salesforce-field-updates-final.json).
 - [Research coverage and source registry](research-coverage.json).
 - [Full readable forecast policy](forecast-policy-source.txt).
