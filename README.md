@@ -39,7 +39,7 @@ Local synchronization runs with `python3 scripts/workspace_sync.py`. It preserve
 | Conservice | [Open](opportunities/conservice/INDEX.md) | 0 |
 | crunchafi | [Open](opportunities/crunchafi/INDEX.md) | 1 |
 | D.E. Shaw (2026-07-07) | [Open](opportunities/d-e-shaw/INDEX.md) | 0 |
-| DHL | [Open](opportunities/dhl/INDEX.md) | 20 |
+| DHL | [Open](opportunities/dhl/INDEX.md) | 21 |
 | Dodge Construction | [Open](opportunities/dodge-construction/INDEX.md) | 5 |
 | Elevance Health | [Open](opportunities/elevance-health/INDEX.md) | 1 |
 | EQ Colloborative | [Open](opportunities/eq-collaborative/INDEX.md) | 5 |

@@ -55,3 +55,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Update DHL project context — complete available conversation](transcripts/codex/01a18978-462f-7344-8126-7550801fa0c2.md) — seven visible messages; the original full Mel transcript remains unchanged.
 
 - [October 29 evening planner report](sources/slack/2026-10-29-evening-planner-report.md) — attributed secondary evidence.
+
+- [Summarize Revantage call for DHL — complete available conversation](transcripts/codex/01a18a3d-6cc2-72dc-afb2-51283a0dd0e8.md) — seven visible messages; Revantage facts remain labeled separately from DHL evidence.
