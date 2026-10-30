@@ -3,6 +3,8 @@ Generated October 29, 2026, Eastern time. Updated October 29, 2026 at 11:29 p.m.
 
 ## 0. Deal state
 
+**Current seller preparation, October 29 at 11:44 p.m. EDT:** the user chose a simple Atlas Source → Extract workflow for individual borrower documents. No classification, splitting or demo execution is requested now. The [Devin prompt](../atlas/Devin-prompt.md) and [focused Markdown handoff](../atlas/Regional-Management-dossier.md) reflect that scope. The broader prospect asks and research below remain context; no workflow has been built or customer architecture agreed.
+
 **Keep one dedicated Regional Management dossier in this project.** A separate account record is warranted by the live opportunity, named contact and concrete volume; another parallel dossier or project is unnecessary. Regional Finance belongs in this same account record. No existing dedicated dossier was found in the current shared repository, relevant Drive folder or returned Pages results. The similarly named `oct5_regional_research.md` covers accounting firms and was excluded.
 
 | Item | Verified position |

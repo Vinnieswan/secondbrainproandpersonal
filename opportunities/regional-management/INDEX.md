@@ -4,6 +4,8 @@ One running account record for Regional Management Corp. and its Regional Financ
 
 Start with [current opportunity context](CURRENT.md) and the [October 30 meeting brief](outputs/2026-10-30-discovery-brief.md).
 
+Current preparation: [simple Atlas Devin prompt](outputs/atlas/Devin-prompt.md) and [Markdown dossier for the handoff](outputs/atlas/Regional-Management-dossier.md). Scope is Source → Extract on individual documents, with no classification, splitting or demo execution requested now.
+
 - [Account dossier](outputs/dossier/dossier.md) · [Rendered dossier](outputs/dossier/dossier.html)
 - [Latest dossier refresh](updates/dossier/2026-10-30T032027Z.md) · [Contact CSV](outputs/dossier/contacts.csv) · [Discovery master state](outputs/dossier/contact-master-state.json)
 - [Next steps and open questions](NEXT-STEPS.md)

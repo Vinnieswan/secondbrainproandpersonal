@@ -15,3 +15,5 @@ As of October 29, 2026 Eastern. Dates and owners below are proposed internal act
 | Pending source access | Historical custom Gong archive check | Future authorized source collection | When connector is available | Verified account match and full text or exhausted empty result |
 
 No sample delivery, pilot start or follow-up date is yet customer-committed. The December 29 CRM close date is not a verified deadline. Keep source refresh checkpoints in sources/dossier-refresh-state.json; no new schedule is implied.
+
+Current seller preparation: use the [Devin prompt](outputs/atlas/Devin-prompt.md) with the [Markdown dossier](outputs/atlas/Regional-Management-dossier.md) for a simple Atlas Source → Extract draft. Configuration only at this stage; no classification, splitting or demonstration run. Delivering the prompt does not mean a workflow was created. Vinnie owns the seller handoff; no execution date is committed.

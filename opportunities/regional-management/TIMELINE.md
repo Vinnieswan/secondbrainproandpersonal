@@ -8,3 +8,5 @@
 
 
 - **October 29, 11:29 p.m. EDT:** Reran the revised dossier skill in refresh mode. Completed missing API/Atlas stakeholder discovery, retained seven leading contacts and added 42 private KPI hypotheses. Rechecked current deal evidence, recorded the risk-leadership transition and deleted Atlas-roadmap gap, updated the meeting brief and preserved provider/search evidence. No customer commitment, stage or CRM data changed. [Report](updates/dossier/2026-10-30T032027Z.md)
+
+- **October 29, 11:44 p.m. EDT:** Prepared a simple Devin prompt and standalone Markdown handoff dossier. The user changed the preparation scope to Atlas parsing/extraction of individual documents and removed classification, splitting and showing/running a demo at this stage. Final handoff uses Source → Extract only. No workflow was created or executed. [Prompt](outputs/atlas/Devin-prompt.md) · [Markdown dossier](outputs/atlas/Regional-Management-dossier.md)

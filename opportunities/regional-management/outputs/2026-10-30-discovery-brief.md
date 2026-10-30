@@ -1,6 +1,8 @@
 # Regional Management October 30 discovery brief
 Friday October 30, 2026 · noon–12:30 p.m. EDT · Prabhash Verma, Salesforce title “Lending Products” · Vinnie Vaswani
 
+**Latest seller preparation:** a simple Atlas Source → Extract draft for individually supplied borrower documents. The [Devin prompt](atlas/Devin-prompt.md) and [Markdown dossier](atlas/Regional-Management-dossier.md) request configuration only, without classification, splitting or demo execution now. Broader prospect requirements below remain discovery topics.
+
 **Go in as a warm product conversation.** Prabhash has apparently tested Reducto before. The account has 205 lifetime pages recorded and Chibuzo followed up in October. His new form specifies 50–150k pages/month across classification, fraud detection, extraction and SDK image capture. The $100k opportunity is at Meeting Set; budget and evaluation terms are unconfirmed. [CRM](https://reducto.my.salesforce.com/006an00000zI5PVAA0) · [Form](https://www.google.com/calendar/event?eid=bXYwZ281b2ZrcDIzbXVkdTU1MThjazl1dnMgdmlubmllQHJlZHVjdG8uYWk) · [Prior emails](../sources/email/2026-10-29-salesforce-email-history.json)
 
 **What they do:** consumer installment lending through Regional Finance. The likely starting workflow is borrower-document intake. Their published document examples include ID, income and residence evidence. [Borrower requirements](https://regionalfinance.com/support/frequently-asked-questions)
@@ -17,7 +19,7 @@ Friday October 30, 2026 · noon–12:30 p.m. EDT · Prabhash Verma, Salesforce t
 | --- | --- |
 | 0–5 | Prior test and reason for meeting; confirm Prabhash’s role |
 | 5–13 | Walk one actual document from capture to final lending-system use |
-| 13–21 | Show only relevant classification/extraction behavior; discuss fraud/capture boundaries |
+| 13–21 | Discuss parsing/extraction on the relevant individual documents and clarify fraud/capture boundaries |
 | 21–27 | Baseline effort, volume, integration and acceptance criteria |
 | 27–30 | Agree the sample owner, technical participants and next date |
 
@@ -33,7 +35,7 @@ Friday October 30, 2026 · noon–12:30 p.m. EDT · Prabhash Verma, Salesforce t
 
 ## How to position Reducto
 
-Propose a classified, traceable extraction pipeline embedded in their application. Verify real samples before choosing endpoints or thresholds. [Classification](https://docs.reducto.ai/classify/overview) · [Extraction](https://docs.reducto.ai/extract/overview)
+Use the simple Atlas extraction handoff for current preparation. Verify real samples and desired fields before an evaluation. Production integration and the broader classification request remain to be qualified separately. [Atlas guide](https://app.notion.com/p/3ab4a78a1c8780a383aaf889fd181b65) · [Extraction](https://docs.reducto.ai/extract/overview)
 
 Backend SDK support does not establish guided mobile capture. Document extraction does not establish fraud authentication. Those two requirements need an explicit SE review.
 

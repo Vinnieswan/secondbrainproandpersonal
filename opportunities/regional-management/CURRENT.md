@@ -1,6 +1,8 @@
 # Regional Management current opportunity
 Updated October 29, 2026, 11:29 p.m. EDT; revised dossier skill applied.
 
+**Latest preparation direction — October 29, 11:44 p.m. EDT:** the user selected a simple Atlas workflow that parses and extracts individual borrower documents. Prepare Source → Extract only, without classification, splitting or demo execution now. [Devin prompt](outputs/atlas/Devin-prompt.md) and [focused Markdown dossier](outputs/atlas/Regional-Management-dossier.md) are saved. This changes the meeting preparation scope, not the customer's original requirements or the unconfirmed architecture. No workflow has been created or run in this task.
+
 **Next event:** [Discovery with Prabhash Verma](https://www.google.com/calendar/event?eid=bXYwZ281b2ZrcDIzbXVkdTU1MThjazl1dnMgdmlubmllQHJlZHVjdG8uYWk), Friday October 30, noon–12:30 p.m. EDT; both attendees accepted. Salesforce title: Lending Products.
 
 **Current deal:** [Regional Management | New Business | Q4 2026](https://reducto.my.salesforce.com/006an00000zI5PVAA0), stage 0. Meeting Set, Vinnie Vaswani owns the account/contact/opportunity. CRM amount $100,000 and close date December 29, 2026 are unqualified commercial fields.
