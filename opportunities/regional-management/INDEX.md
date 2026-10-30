@@ -23,3 +23,5 @@ The existing app project is Regional Management, project ID 4a1a4580-7ace-4308-9
 
 
 - [October 30 Granola transcript](transcripts/meetings/granola/12d2b2c5-4217-45b5-b179-90900fd993fb.md) · [Meeting email notifications](sources/email/2026-10-30-meeting-notifications.json)
+
+- [Internal document-agent intake draft — not submitted](outputs/2026-10-30-document-agent-intake-draft.md)
