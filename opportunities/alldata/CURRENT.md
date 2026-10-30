@@ -2,7 +2,7 @@
 
 Updated October 30, 2026 for meeting preparation; CRM/calendar facts below remain the October 29 source observations. Full research: [dossier](outputs/dossier/dossier.md).
 
-**Next meeting:** Friday, October 30, 10:00–10:30 AM EDT with Ramakrishna Pothannagaari, James Gashi and Vinnie Vaswani; all accepted. [Calendar](https://www.google.com/calendar/event?eid=M2lhcmFlM2FtYmQ4dGg1aW5sajJlNXRpaGMgdmlubmllQHJlZHVjdG8uYWk)
+**Completed meeting (original invitation):** Friday, October 30, 10:00–10:30 AM EDT with Ramakrishna Pothannagaari, James Gashi and Vinnie Vaswani; all accepted. [Calendar](https://www.google.com/calendar/event?eid=M2lhcmFlM2FtYmQ4dGg1aW5sajJlNXRpaGMgdmlubmllQHJlZHVjdG8uYWk)
 
 **CRM:** [ALLDATA New Business Q4 2026](https://reducto.lightning.force.com/lightning/r/Opportunity/006an00000z4FJtAAM/view), Stage 0 Meeting Set, amount $50,000, close date December 27, forecast Omitted. James Gashi owns account, opportunity and contacts. Amount/date are CRM entries, not confirmed customer budget/timing. NextStep, Champion, Champion Notes and Decision Process were blank on the read. No source-system changes made.
 
@@ -24,4 +24,14 @@ Updated October 30, 2026 for meeting preparation; CRM/calendar facts below remai
 
 **Studio handoff — October 29:** user requested a brand-new pipeline and a short Devin prompt, then asked to showcase a parsed and extracted manual. [Portable dossier](outputs/studio/ALLDATA-dossier.md) and [prompt](outputs/studio/Devin-prompt.md) now center on a representative OEM repair/service manual chapter. Show original pages, full Parse output and Extract fields with citations, including vehicle applicability, parts, tools, torque/units, warnings and conditions. Input formats and requirements remain unconfirmed. This handoff creates no pipeline and establishes no test result.
 
-Coverage gaps: no full historical Gong archive; parent Gong lookup failed; deeper Clay enrichment failed; Deepline unavailable; cross-platform session coverage partial; no customer sample or measured ROI.
+Coverage gaps: one full available October 30 Gong transcript now preserved; no proof of complete historical Gong coverage; parent Gong lookup failed; deeper Clay enrichment failed; Deepline unavailable; cross-platform session coverage partial; no customer sample or measured ROI.
+
+## October 30 — completed Gong call evidence
+
+[Full transcript](transcripts/meetings/gong/2689063642788053580.md) is primary evidence; earlier preparation remains historical.
+
+- **Authority and intent (00:55–04:26, 06:12):** Rama explicitly attended for personal learning, said he was not speaking for ALLDATA, and declined internal discussion because of corporate rules. Do not treat him as a sponsor or this as an authorized company evaluation.
+- **Current approach (02:09–03:27, 14:39–14:59):** he described data-team work, in-house methods/agents, GCP, MySQL and BigQuery, with parsing and extraction. These are participant statements under his disclaimer, not independently verified enterprise architecture.
+- **Qualification/competitive evidence (23:14, 24:41, 27:42):** he reported no current issues, said their process captures more detail than the demonstrated image output, and mentioned similar capabilities already under development/POC. No quantified pain, budget, buyer, volume or acceptance criteria was established.
+- **Next steps (26:23–28:02):** Vinnie offered to send information; Rama would share it with technical managers but did not commit to timing or a manager meeting. Sending and introductions remain unverified. No customer sample or agreed Reducto pilot.
+- Seller accuracy/deployment claims and demonstrated outputs are call statements, not independently tested benchmarks or commitments.

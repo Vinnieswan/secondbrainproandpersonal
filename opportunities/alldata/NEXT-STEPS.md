@@ -25,3 +25,7 @@ Updated October 29, 2026. These are recommended actions, not customer commitment
 ## Suggested pilot measurements
 
 Critical-field correctness; vehicle/revision/condition preservation; source evidence coverage; reviewer minutes per accepted record; end-to-end ingestion time; cost per accepted record. These are proposed measurements, not confirmed contact KPIs or negotiated thresholds.
+
+## October 30 call reconciliation
+
+Transcript archived. Earlier discovery actions remain historical unless confirmed above. Vinnie offered to send product information (delivery unverified). Rama offered to share with technical managers; timing and introduction uncommitted. Ask for an authorized owner and a specific unmet need before proposing a customer evaluation. No outreach performed by this sync.

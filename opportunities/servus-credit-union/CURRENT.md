@@ -97,3 +97,7 @@ Vinnie requested all Servus Gong recordings with meeting titles and dates in a s
 ## October 29, 2026 — evening planner report (secondary evidence)
 
 The planner reports strategy-session options sent and security, recordings and commercial follow-through still open. The already preserved sent scheduling thread separately supports the proposed options; it does not establish slot acceptance. Trust Center delivery, external recording access, security approval and pricing/Atlas/Harvey completion remain unverified. [Preserved report](sources/slack/2026-10-29-evening-planner-report.md).
+
+## October 30 — Muhammad scheduling reply
+
+[Full email](sources/email/2026-10-30-muhammad-scheduling.md): Muhammad requested Tuesday 12:30–1:00 PM, wrote “MST,” and flagged Alberta timezone changes. The archived scheduling chat interprets this as November 3, 1:30–2:00 PM New York time; this sync has not independently verified the timezone guidance or a sent/accepted invitation. Quoted October 29 reply asks to advance the existing use case before a broader meeting. No calendar or email changes made.
