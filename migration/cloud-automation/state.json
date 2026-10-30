@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "status": "partial_cloud_migration",
+  "status": "hybrid_desktop_gong_cloud_dossiers",
   "timezone": "America/New_York",
-  "cutover_complete": false,
+  "cutover_complete": true,
   "jobs": {
     "gong-and-context": {
       "enabled": false,
-      "status": "paused_pending_workspace_admin_mcp_permission",
+      "status": "retired_cloud_schedules_remain_paused",
       "automation_ids": [
         "6ae4047e7f4081908a3621df7a44d2e7",
         "6ae404bf7200819081a6a50bac4dbed9"
       ],
-      "schedule": "Hourly at :00 and :30; user approved two staggered schedules",
-      "desktop_fallback": "sync-reducto-opportunity-workspace"
+      "schedule": "Desktop every 30 minutes",
+      "execution_environment": "desktop",
+      "desktop_automation_id": "sync-reducto-opportunity-workspace"
     },
     "daily-dossiers": {
       "enabled": true,
@@ -21,7 +22,7 @@
       "validation_path": "migration/cloud-automation/validation/daily-dossiers.json",
       "schedule": "Daily 09:00 America/New_York",
       "limitations": [
-        "Live CTO Gong MCP blocked by workspace permission; use archived transcripts",
+        "Gong collection deliberately runs on desktop; consume full transcripts published to GitHub. New transcripts depend on Mac and Codex availability.",
         "Deepline unavailable",
         "Live session histories unavailable; use approved saved exports",
         "Apollo profile probe failed; do not claim enrichment"
@@ -32,11 +33,17 @@
     },
     "hexaware": {
       "enabled": false,
-      "status": "desktop_active_until_cloud_source_validation"
+      "status": "covered_by_shared_cloud_daily_dossiers",
+      "standalone_desktop_schedule": "deleted",
+      "replacement_job": "daily-dossiers",
+      "schedule": "Daily 09:00 America/New_York"
     },
     "hackensack": {
       "enabled": false,
-      "status": "desktop_active_until_cloud_source_validation"
+      "status": "covered_by_shared_cloud_daily_dossiers",
+      "standalone_desktop_schedule": "deleted",
+      "replacement_job": "daily-dossiers",
+      "schedule": "Daily 09:00 America/New_York"
     },
     "intriq": {
       "enabled": false,
@@ -49,12 +56,14 @@
   ],
   "drive_status": "private_destination_and_20_large_binary_copies_verified",
   "drive_manifest": "migration/drive-storage.json",
-  "blocking_issue": {
+  "cutover_scope": "User revised routing: desktop Gong/sync retained; Hexaware and Hackensack standalone schedules removed in favor of shared daily cloud dossier refresh. Source gaps remain explicit.",
+  "historical_cloud_gong_block": {
     "code": "workspace_mcp_plugin_forbidden",
     "message": "You do not have permission to use plugins with MCPs. Contact your workspace admin for access",
     "plugin_created": false,
     "server": "https://calls.reducto.ai/mcp",
     "authentication": "Existing Reducto OAuth; no credentials copied",
-    "required_action": "Workspace admin enables custom MCP plugins, then user completes Reducto OAuth connection and cloud transcript validation."
-  }
+    "required_action": "None for the chosen hybrid arrangement."
+  },
+  "cloud_gong_cleanup": "Automatic approval review rejected deletion of the :00 cloud schedule; both remain paused and must not be activated."
 }
