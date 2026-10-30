@@ -28,3 +28,7 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)
 
 - [October 28 evening planner report](sources/slack/2026-10-28-evening-planner-report.md) — attributed secondary evidence.
+
+- [October 29 unsent Santhosh text draft](outputs/2026-10-29-santhosh-reengagement-text.md)
+- [Atlas email thread recheck with full available plain-text/HTML bodies](sources/email/2026-10-29-atlas-thread-recheck.md)
+- [Draft text to bring Santosh back — complete conversation](transcripts/codex/01a18a24-205b-7748-b1f0-a9d0255150f5.md)

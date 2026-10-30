@@ -32,6 +32,10 @@ The technical anchor remains mixed 300–600-page mortgage/loan bundles: classif
 
 ## Current state
 
+### October 29 evening — proposed re-engagement text
+
+The [unsent text draft](outputs/2026-10-29-santhosh-reengagement-text.md) proposes a 20-minute November 3 review with Santhosh, Harshit and Abhi, without requiring testing to be finished first. No text was sent and no appointment is established. The [source email recheck](sources/email/2026-10-29-atlas-thread-recheck.md) returns the same seven messages through October 28, now preserved with all 14 available plain-text/HTML bodies and access/download links redacted. Abhi reports the rebuild and Python SDK handoff; installation, successful execution, rule correctness, repeatability and customer acceptance remain unverified. No later reply appears in this returned thread; this is not an account-wide activity search. The earlier plain-text archive remains unchanged.
+
 ### Current state as of 2026-10-28
 
 - **Python SDK and rebuilt workflow shared, October 27 at 22:39 Eastern:** Abhi sends Python SDK setup instructions and secure installation handoff, and a ZIP link with Mortgage Loan Lending workflow definitions in Python and TypeScript, saying he rebuilt the demo via the Atlas API (Gmail `1a18061127d8caff`). Supersedes October 26 no-Python-SDK/pending-code status. Contents, customer receipt/download and successful installation/execution remain unverified; no credential or download links retained.
@@ -571,3 +575,8 @@ Recommended minimum scorecard:
 - Attio deal-field writes were denied on 2026-10-05; do not repeatedly retry unchanged permissions. The field-limitation note is `f878c52a-f795-4acd-b334-178f8c5d73fa`.
 - Daily refresh never sends customer messages or creates customer meetings. It observed a sent follow-up on 2026-10-05 at 17:02 Eastern and an existing October 13 meeting on 2026-10-06. Earlier draft-only/no-hold status is superseded.
 - Last meaningful notification: **2026-10-28** — Python SDK setup and rebuilt Python/TypeScript mortgage-workflow links sent by Abhi; internally reported workflow attempts still lack customer-confirmed success and measured validation. Memory/Attio updated; next verify installation/execution and rule results. No outbound messages or calendar changes. Do not repeat unchanged alerts.
+
+
+## October 29 evening source log
+
+Archived three visible messages from the text-drafting conversation and re-read Gmail thread 1a161c2f5b11ff2a. All seven previously archived message IDs remain present, ending with Vinnie’s SENT message 1a1831bdd90a71c3 on October 28. Full available HTML is additionally preserved in the dated recheck; secure installation/download links are redacted. No code, customer samples, private ZIP contents or source-system edits were performed. The broader 08:59 source check remains a separate dated review.

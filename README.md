@@ -50,7 +50,7 @@ Local synchronization runs with `python3 scripts/workspace_sync.py`. It preserve
 | H&R Block | [Open](opportunities/h-r-block/INDEX.md) | 19 |
 | Hackensack Meridian Health | [Open](opportunities/hackensack-meridian-health/INDEX.md) | 6 |
 | Healthfirst (NYC) — prospect research | [Open](opportunities/healthfirst-nyc/INDEX.md) | 1 conversation, 2 export views |
-| Hexaware | [Open](opportunities/hexaware/INDEX.md) | 22 |
+| Hexaware | [Open](opportunities/hexaware/INDEX.md) | 25 |
 | Instead | [Open](opportunities/instead/INDEX.md) | 4 |
 | Intriq AI | [Open](opportunities/intriq-ai/INDEX.md) | 4 |
 | Jane Street | [Open](opportunities/jane-street/INDEX.md) | 5 |
