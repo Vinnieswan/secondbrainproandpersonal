@@ -28,6 +28,8 @@ On October 28, a follow-up to Edward was saved and read back as a Gmail draft. A
 
 ## Questions and next steps
 
+October 30 timing clarification: Edward asked on October 15 to meet the following week and start the POC, then selected October 23. The kickoff included a tentative next-week follow-up, but no customer-committed test completion, purchase or production date was found. Qualify the remaining dates rather than treating the two-week process or December 12 forecast as buyer commitments. [Source-backed timing review](outputs/2026-10-30-timeline-and-urgency-review.md).
+
 1. Confirm access, whether testing has started, and the next review with Edward and Ryan.
 2. Agree representative documents, fields, ground truth and an evaluator. Distinguish field, document and workflow success measures.
 3. Quantify current accuracy, review effort, cost and throughput using customer evidence.

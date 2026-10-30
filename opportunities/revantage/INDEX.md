@@ -9,6 +9,7 @@ This opportunity is part of the private Reducto sales workspace.
 ## Current context
 
 - [Current context and recent conversations](CURRENT.md)
+- [October 30 timeline review: Edward's kickoff intent versus unconfirmed project deadline](outputs/2026-10-30-timeline-and-urgency-review.md)
 - [Follow-up to Edward saved in Gmail Drafts](sources/email/2026-10-28-edward-follow-up-draft-body.md)
 
 The original local folder had no current brief. Recovered cloud deliverables are now linked above; use their dated evidence and handoffs before updating deal facts.

@@ -1,5 +1,11 @@
 # Revantage — workspace context
 
+## October 30, 2026 — timing verified against earlier calls and Edward's emails
+
+[Timeline and urgency review](outputs/2026-10-30-timeline-and-urgency-review.md). Edward did express near-term kickoff intent: September 9 “give us till next week”; September 14 quoted email “PoC as soon as possible”; October 15 direct email “Can we meet next week and start the PoC?” On October 19 he selected October 23 at 2 PM ET, and the kickoff occurred. Mel also proposed a follow-up “maybe next week” at the October 23 call, with a positive general response from Edward; no specific review appointment or results deadline was fixed.
+
+No customer-committed evaluation completion, purchase, go-live or reporting deadline was found in the reviewed history. Two weeks was Reducto's flexible proposal; December 12 is seller forecasting, not a verified buyer deadline. September's “time is not of the essence” concerns batch-processing latency only. Broad rollout is constrained by accuracy, but an annual-report deadline remains Mel's internal hypothesis. Next discovery: confirm current test start, desired decision date and any reporting/rollout milestone. This refines the earlier timing-gap statement without establishing that testing started. Original sources and coverage are linked in the review; no outreach or source-system edits.
+
 [Recovered cloud work and original deliverables](RECOVERED-WORK.md)
 
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
