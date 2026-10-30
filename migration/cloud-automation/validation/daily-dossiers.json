@@ -4,7 +4,7 @@
   "mode": "capability_preflight",
   "observed_at_utc": "2026-10-30T02:41:12.702Z",
   "display_timezone": "America/New_York",
-  "status": "preflight_partial_pending_write_verification",
+  "status": "preflight_complete_with_gaps",
   "gate": {
     "enabled": false,
     "cutover_complete": false,
@@ -17,7 +17,7 @@
     "branch": "main",
     "visibility": "private",
     "read": "verified",
-    "write": "pending_remote_verification",
+    "write": "verified",
     "permissions_reported": {
       "pull": true,
       "push": true
@@ -25,7 +25,8 @@
     "base_commit": "837bbb236b2ea56428e5bd0932f3b261bf9f87a5",
     "base_tree": "c36ba3fb914fa65ba06e8e417ed2019014916958",
     "write_method": "GitHub connector Git data API; complete base tree preserved; single intended path; non-forced ref update with expected_sha",
-    "receipt_path": "migration/cloud-automation/validation/daily-dossiers.json"
+    "receipt_path": "migration/cloud-automation/validation/daily-dossiers.json",
+    "write_proof_commit": "14b40b4854016a103dcb22418b42085c39530d1e"
   },
   "instructions_read": [
     {
@@ -277,9 +278,16 @@
     "mac_access_used": false
   },
   "remote_verification": {
-    "status": "pending",
-    "verified_commit": null,
-    "verified_at_utc": null
+    "status": "verified",
+    "verified_commit": "14b40b4854016a103dcb22418b42085c39530d1e",
+    "verified_receipt_blob": "6ab6aa41c7e7d2df79809081a4a7bb3f2dc3a5f3",
+    "verified_at_utc": "2026-10-30T02:41:44.985Z",
+    "checks": [
+      "Remote main head matched the non-forced commit",
+      "Receipt fetched from main exactly matched submitted UTF-8 content",
+      "Remote comparison contained only migration/cloud-automation/validation/daily-dossiers.json"
+    ],
+    "scope": "This is the verified initial receipt write. This finalized receipt references that independently verified proof commit; the runner must also read back and compare the finalized receipt after its own commit."
   },
   "notification": {
     "fingerprint": "apollo_profile_unknown_tool|cto_gong_mcp_not_exposed|deepline_not_exposed|drive_routing_not_configured|live_session_history_unavailable",
