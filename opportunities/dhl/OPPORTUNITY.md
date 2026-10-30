@@ -2,6 +2,8 @@
 
 ## October 29, 2026 — cost-reduction case and next review
 
+The [expanded internal-call recap](outputs/2026-10-29-mel-sync-dhl-recap-and-actions.md) also preserves the user-requested Revantage discussion and Mel's direct feedback. The applicable DHL lesson is to support independent testing while agreeing timing, success criteria, business value and approvals, and to keep follow-ups concise and considerate of the customer's pace. Revantage-specific facts remain labeled separately.
+
 Mel's internal coaching reframes the DSC evaluation around verified total operating savings, staff time and productivity, with one initial business case and potential regional standardization. Vinnie reports regional engagement and a prospective November 3 review; Mel agreed to attend. Quantified volume/spend and buying authority remain open. The uncertain internal 12¢ recollection does not replace the customer's 4–8¢ all-in cross-vendor benchmark. Existing Ryan technical results below retain their qualifications. [Commercial context](CURRENT.md) · [Call details and owners](outputs/2026-10-29-mel-sync-dhl-recap-and-actions.md) · [Full source](transcripts/meetings/granola/2026-10-29-mel-vinnie-quick-sync.md).
 
 ## October 29, 2026 — internal POD results review with Ryan (2:54 PM ET)

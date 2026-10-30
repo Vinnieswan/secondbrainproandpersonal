@@ -1,6 +1,8 @@
-# DHL discussion from Mel<>Vinnie Quick Sync — October 29, 2026
+# Mel<>Vinnie Quick Sync — DHL context, Revantage lessons and actions
 
 Source: [Granola call](https://notes.granola.ai/t/9ef8cca2-c529-49ba-9fd9-0a7b3a6a6c65-008umkv4), scheduled 3:30 PM EDT. The DHL portion is 16:53–24:24. This is internal Reducto discussion. [Full available source transcript](../transcripts/meetings/granola/2026-10-29-mel-vinnie-quick-sync.md) is retained separately.
+
+The user requested the Revantage details and Melanie's feedback be added to this DHL project's context. The Revantage discussion (0:35–16:50) is included below as a separate account example with transferable sales lessons. Revantage facts are not DHL customer evidence. The [existing Revantage account record](../../revantage/outputs/2026-10-29-mel-sync-context-and-actions.md) remains the account-specific reference. All actions below describe the October 29 discussion; their subsequent completion was not checked in this review.
 
 ## Details discussed
 
@@ -33,6 +35,48 @@ No firm numeric ROI target, customer deadline or completion of these actions was
 - **Existing execution gaps:** warehouse fields/WMS output, success thresholds/reviewers, legal/security status, and the buying decision. Samples and initial POD split/barcode rules are already supplied. Ryan's newer internal results remain SE-reported and need ground-truth/exception validation.
 
 Suggested question: “For the first operation, how much do you process, what is the total cost today—including review and support—and what improvement would justify switching? Who can help us validate those numbers and approve the next step?”
+
+## Revantage details discussed
+
+- **Edward's response and testing:** you had not heard back from Edward Wiener and had no observed testing signal (0:35–1:18). That supports a visibility gap; it does not independently prove no tests ran. Mel's bigger concern was the lack of reply, not the testing delay by itself (6:19–6:57).
+- **Missing urgency:** neither an ideal start date nor a time-bound, measurable business issue had been established. Mel did not interpret the delay alone as evidence the deal was lost and acknowledged her part in missing the timing question (2:35–4:27).
+- **Strategic objective:** you recalled Karan's “hands-off-the-wheel automation” North Star. Its timeline, measurable outcome and connection to Blackstone's broader priorities remain unknown (4:42–5:29).
+- **Intended evaluation:** an apples-to-apples comparison with Databricks, inside Revantage's systems without Reducto intervention, with confidence they can extend beyond utility bills/the first use case without bespoke tuning (8:30–9:26). These are internal recollections of buyer goals, not newly agreed acceptance criteria or proven results.
+- **Trust:** Mel connected Revantage's independent-evaluation preference with a similar ModMed situation. Buyers want evidence that results are reproducible without vendor intervention and that later use cases will not require expensive services (12:35–15:21). ModMed is an analogy, not Revantage or DHL evidence.
+
+## Melanie's feedback to you
+
+1. **Slow down and match the customer's pace.** “You move too fast and then you get frustrated when the person doesn't move as fast as you're moving” (11:02–11:16). Do not infer urgency from your own desired pace; first establish their timing and business reason to act.
+2. **Protect Edward's standing with his colleagues.** A direct progress check to roughly 16 people puts him on the spot. “The way you're talking to him is like he reports to you” (11:36–12:07). Move that conversation to a light one-to-one check-in: assume he is busy, offer help, ask whether timing shifted and when testing would ideally start.
+3. **Start a clean, clear email thread.** Use a subject such as “Revantage x Reducto: Next Steps,” rather than replying to the calendar invitation (7:17–7:45).
+4. **Show that you listened before giving instructions.** Lead with their comparison, independence and scalability goals. Put the long technical guidance in a linked Google Doc, keep the email easy to scan, offer support and three specific optional review times, and ask what timeframe is realistic (8:12–10:36).
+5. **Keep promised senders consistent.** If Ryan is named as the person sending technical setup details, have Ryan send them; otherwise say “we will send” (7:47–8:12). This was feedback on the earlier handoff, not evidence of a new Ryan commitment.
+6. **Support self-directed evaluations while qualifying the deal.** Ask what makes the evaluation a win, what they measure, how decisions happen and who signs off. You can get those answers without controlling each test run. Mel's broader point was to combine business value with a technical win (13:27–16:50).
+
+## What you need to find out for Revantage
+
+| Question to resolve | Why it matters / source |
+|---|---|
+| When does Edward ideally want to start, has timing shifted, and is anything blocking him? | Establish an actual schedule and useful support; 3:51–4:27, 10:38–10:51. |
+| What business result and deadline sit behind hands-off-the-wheel automation? What happens if it slips? | The goal exists in your recollection; measurable urgency does not. The delay-impact question is a recommended follow-up; 4:42–5:29. |
+| What exactly will they measure against Databricks, what is a passing result, and how will they keep the comparison consistent? | “Apples-to-apples” alone is too vague for qualification; 13:27–16:28. Confirm criteria with them rather than treating Reducto's testing tips as accepted requirements. |
+| Who evaluates, who owns the business case, who decides and who signs off? What comes after a successful test? | Decision process and approvals remain open; 15:40–16:28. Confirm Edward, Karan and Jack's roles. |
+| Is there a documented Blackstone priority or deadline relevant to Revantage's initiative? | Research hypothesis raised by you at 5:11–5:29; validate it with Edward before using it as deal urgency. |
+
+## Your remaining call action items, beyond the DHL list above
+
+| Owner | Action discussed | Basis / status |
+|---|---|---|
+| Vinnie | Contact Edward one-to-one with a light check-in about help, changed timing and an ideal testing start. | 5:32–6:57; 10:38–12:07. Agreed follow-through; no send or response verified here. |
+| Vinnie | Review the earlier customer call for any already-stated reason to test now, then fill the timing/business-case gaps with Edward. | Mel explicitly suggested checking the call/Gong at 3:00–3:16. The earlier call was not newly retrieved in this review. |
+| Vinnie | Research Blackstone/Revantage's public automation priorities and timing. | Your proposed next step at 4:42–5:29; no research finding established by this call. |
+| Vinnie | Arrange customer meetings for Mel and Elliot's New York visit; WPP was suggested. | 25:40–26:04. Separate from either deal. November 16 was discussed; Mel also mentioned the 17th, so confirm her availability before scheduling. No bookings verified. |
+
+Mel's email-format and evaluation advice are ongoing recommendations, not evidence that new emails, documents or meetings were completed. Mel agreed to join the prospective DHL review; research and ROI preparation remained yours.
+
+## How these lessons apply to DHL
+
+Use a concise recap of Filipe's goals, give technical guidance a clear owner, and agree feasible dates instead of assuming urgency. Preserve the ability for Alexandre/the DHL team to test independently while jointly defining success criteria, cost impact, reviewers and the decision after the test. Pair technical results with the operating-cost case described above. These are recommended applications of Mel's coaching, not new DHL requirements; Revantage's Databricks comparison and Blackstone initiative do not belong in DHL's opportunity facts.
 
 ## Corrections and evidence limits
 

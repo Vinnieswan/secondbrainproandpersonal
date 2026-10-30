@@ -11,6 +11,10 @@
 - **Next meeting:** Vinnie says Filipe mentioned next Tuesday while waiting for another use case. Mel agrees to join; Vinnie is to put it on the calendar (24:04–24:16). This means **November 3, 2026**, not the generated notes' “Tuesday, October 29.” Time, attendees and booking remain unconfirmed.
 - **Vinnie's follow-through:** arrange the review and include Mel; investigate public operating-cost evidence for the relevant function; prepare a quantified cost-reduction case with comparable customer examples; fill the missing economics with Filipe or the relevant operations/finance owner.
 
+**Revantage context added at the user's request:** the same call's 0:35–16:50 discussion is now captured in the [expanded recap](outputs/2026-10-29-mel-sync-dhl-recap-and-actions.md#revantage-details-discussed). Vinnie reported no reply/testing signal from Edward; an ideal start date and measurable urgency had not been agreed. The intended comparison with Databricks and Karan's “hands-off-the-wheel automation” goal belong to Revantage. Next steps were a light one-to-one check-in, checking the earlier call for urgency and researching the possible Blackstone connection. Completion remains unverified; the [Revantage account record](../revantage/outputs/2026-10-29-mel-sync-context-and-actions.md) remains separate.
+
+**Coaching to carry into DHL:** slow down to an agreed customer pace, summarize goals before instructions, use concise follow-ups with linked technical detail and clear sender ownership, and handle sensitive progress checks individually. Support independent evaluation while establishing success measures, business value, decision-makers and sign-offs. These are internal recommendations, not new DHL customer commitments.
+
 The earlier Ryan sample-results review remains in force with its technical qualifications. Samples and initial POD split/ID requirements are already received; warehouse output, acceptance, volumes, legal/security and buying-decision gaps persist. This call adds no DGF/iCAP facts.
 
 ## October 29, 2026 — internal POD results review with Ryan (2:54 PM ET)
