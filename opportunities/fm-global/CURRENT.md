@@ -21,3 +21,11 @@ Added **Jeevan Pendli** to FM row41 in the account workbook and set gift candida
 ## October 29, 2026 — Contact update conversation preserved
 
 The [FM account conversation](transcripts/codex/01a16410-ee86-744a-a026-b8bb4be1f0d5.md) now includes the completed Jeevan Pendli result, with 92 visible messages total. The originating chat's workbook snapshots, written values, source qualifications and verification remain in the [contact-update folder](sources/contact-updates/2026-10-29-jeevan-pendli/README.md). The reported role and proposed technical-evaluator relevance do not establish purchasing authority or workflow ownership. No gift purchase or outreach is established.
+
+## 2026-10-30 — Internal website handoff
+
+Built a self-contained static FM website for colleagues, with four ranked hypotheses, 14 contacts read from the live FM tab, 58 source links, an engagement plan, a clearly illustrative financial calculator, and 12 downloadable files including the unchanged public podcast transcript. The included conversation archive preserves 92 visible messages through the prior recorded coverage boundary; this authoring task is retained separately in the canonical conversation history.
+
+[Website source and local preview instructions](internal-site/README.md) · [Devin deployment handoff](internal-site/DEVIN_HANDOFF.md) · [Validation](internal-site/VALIDATION.md).
+
+The user selected a static app. The supplied code is ready for internal hosting; it is not deployed and does not include the organization's sign-in system. All data and document paths must sit behind platform access controls. Content is a shared read-only snapshot, with no automatic Google Sheet/CRM sync. Research dates and missing-source/skill-usage gaps remain explicit; this does not change account qualification.

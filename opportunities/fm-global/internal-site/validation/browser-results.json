@@ -1,0 +1,126 @@
+{
+  "checks": [
+    {
+      "name": "Initial data load and overview render",
+      "passed": true
+    },
+    {
+      "name": "Financial scenario defaults, arithmetic and assumptions disclaimer",
+      "passed": true
+    },
+    {
+      "name": "All six navigation views and active indicators",
+      "passed": true
+    },
+    {
+      "name": "Workflow detail dialogs and Escape behavior",
+      "passed": true,
+      "workflows": 4
+    },
+    {
+      "name": "Contact search, function/gift filters, no-result state, Jeevan qualifications and dialog focus restoration",
+      "passed": true
+    },
+    {
+      "name": "Engagement plan, expandable questions and AI timeline",
+      "passed": true
+    },
+    {
+      "name": "Source search and source-type filtering",
+      "passed": true,
+      "sources": 58,
+      "claims_matches": 3
+    },
+    {
+      "name": "All downloadable document files return 200",
+      "passed": true,
+      "documents": 12
+    },
+    {
+      "name": "Full transcript search/next/previous/empty search and byte-identical file download",
+      "passed": true,
+      "engineering_matches": 3
+    },
+    {
+      "name": "Keyboard skip link focuses main content",
+      "passed": true
+    },
+    {
+      "name": "All six mobile views fit viewport; intentional table/nav scroll stays contained",
+      "passed": true,
+      "widths": [
+        {
+          "view": "overview",
+          "scroll": 390,
+          "client": 390
+        },
+        {
+          "view": "workflows",
+          "scroll": 390,
+          "client": 390
+        },
+        {
+          "view": "stakeholders",
+          "scroll": 390,
+          "client": 390
+        },
+        {
+          "view": "engagement",
+          "scroll": 390,
+          "client": 390
+        },
+        {
+          "view": "evidence",
+          "scroll": 390,
+          "client": 390
+        },
+        {
+          "view": "transcript",
+          "scroll": 390,
+          "client": 390
+        }
+      ]
+    },
+    {
+      "name": "No runtime JS errors, failed responses or unsolicited external network requests",
+      "passed": true
+    }
+  ],
+  "pageErrors": [],
+  "externalRequests": [],
+  "failedResponses": [],
+  "screenshots": [
+    "overview-desktop.png",
+    "jeevan-dialog.png",
+    "transcript-desktop.png",
+    "overview-mobile.png"
+  ],
+  "issues": [],
+  "deploymentChecks": [
+    {
+      "deployment": "nginx-production",
+      "status": 200,
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; form-action 'none'",
+      "jsOrConsoleErrors": [],
+      "failedResponses": [],
+      "allViewsPassed": true,
+      "transcriptLoaded": true
+    },
+    {
+      "deployment": "subpath",
+      "status": 200,
+      "csp": null,
+      "jsOrConsoleErrors": [],
+      "failedResponses": [],
+      "allViewsPassed": true,
+      "transcriptLoaded": true
+    }
+  ],
+  "testedFilesSha256": {
+    "index.html": "32cd5bfbfe8525d02446547b62c0c75ea9be309c14757c279103896e1d703e14",
+    "app.js": "1a4ecb2ce4ced4c21cfc8fbeaa560cb03fbd71b0fbbd78843661f4a24a2938a8",
+    "styles.css": "cba6b3ebcbd73432c8880fa549a05f810f2edd558f351425bae648fb897a4d73"
+  },
+  "date": "2026-10-30",
+  "testScope": "Final source tree browser checks. Nginx image CSP smoke test and subpath preview smoke test additionally passed. No internal platform deployment or auth claim."
+}
