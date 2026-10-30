@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "job_key": "daily-dossiers",
+  "mode": "capability_preflight",
+  "observed_at_utc": "2026-10-30T02:41:12.702Z",
+  "display_timezone": "America/New_York",
+  "status": "preflight_complete_with_gaps",
+  "gate": {
+    "enabled": false,
+    "cutover_complete": false,
+    "source": "migration/cloud-automation/state.json",
+    "sha": "cebddda364e824ec9591966788f8d68543050c7f",
+    "changed": false
+  },
+  "repository": {
+    "full_name": "vinnie-reducto/reducto-sales-project",
+    "branch": "main",
+    "visibility": "private",
+    "read": "verified",
+    "write": "verified",
+    "permissions_reported": {
+      "pull": true,
+      "push": true
+    },
+    "base_commit": "837bbb236b2ea56428e5bd0932f3b261bf9f87a5",
+    "base_tree": "c36ba3fb914fa65ba06e8e417ed2019014916958",
+    "write_method": "GitHub connector Git data API; complete base tree preserved; single intended path; non-forced ref update with expected_sha",
+    "receipt_path": "migration/cloud-automation/validation/daily-dossiers.json",
+    "write_proof_commit": "14b40b4854016a103dcb22418b42085c39530d1e"
+  },
+  "instructions_read": [
+    {
+      "path": "AGENTS.md",
+      "blob_sha": "600e175f1be9a0ad3aad3c0f3356d9ec5ed7eff4"
+    },
+    {
+      "path": "migration/cloud-automation/README.md",
+      "blob_sha": "eeeb6d6f1061ca7e6229b0191ea916f8799400e9"
+    },
+    {
+      "path": "migration/cloud-automation/state.json",
+      "blob_sha": "cebddda364e824ec9591966788f8d68543050c7f"
+    },
+    {
+      "path": "migration/accounts.json",
+      "blob_sha": "6ef61ef8241f5f54c6196c11d77ad8a34097093c"
+    },
+    {
+      "path": ".agents/skills/project-kickoff-research/SKILL.md",
+      "blob_sha": "fd2f317d0dd6b4afc193210c1d7699d6e132191d"
+    },
+    {
+      "path": ".agents/skills/project-kickoff-research/references/refresh.md",
+      "blob_sha": "3c8f297a4ef3e083ebf88e6a376b88e1bb82e7e7"
+    },
+    {
+      "path": ".agents/skills/project-kickoff-research/references/contacts-and-kpis.md",
+      "blob_sha": "6f171565ee576d4dcdf27c9318b41a2fc7426386"
+    },
+    {
+      "path": ".agents/skills/project-kickoff-research/references/reducto-grounding.md",
+      "blob_sha": "6f09fb29a90291092410464eee240f9a861fd6da"
+    },
+    {
+      "path": ".agents/skills/project-kickoff-research/references/landing-inputs-schema.md",
+      "blob_sha": "8c72ee7c659cd04b74e24cd644687425dc1c1867"
+    }
+  ],
+  "account_mapping": {
+    "entries": 60,
+    "opportunity_accounts": 55,
+    "shared_entries_excluded": 5,
+    "account_slugs": [
+      "benchmark-international",
+      "careabout",
+      "crunchafi",
+      "jane-street",
+      "nextera-energy",
+      "questrade",
+      "revantage",
+      "h-r-block",
+      "conduent",
+      "elevance-health",
+      "marsh",
+      "fm-global",
+      "dodge-construction",
+      "sensiba",
+      "wiley",
+      "justworks",
+      "intriq-ai",
+      "hackensack-meridian-health",
+      "wpp",
+      "spincsci",
+      "dhl",
+      "amerihealth",
+      "ascent-funding",
+      "aecom",
+      "amtrust",
+      "servus-credit-union",
+      "arag",
+      "instead",
+      "eq-collaborative",
+      "levy-law-firms",
+      "hexaware",
+      "tpg",
+      "zeomega",
+      "finstra",
+      "commenda",
+      "baylor-university",
+      "cast-and-crew",
+      "cerberus-capital-management",
+      "conservice",
+      "d-e-shaw",
+      "equifax",
+      "guggenheim-partners",
+      "jeppesen-foreflight",
+      "kroll",
+      "majesco",
+      "morningstar",
+      "oetker-group",
+      "otto-group",
+      "rakuten-and-chime",
+      "snapsheet",
+      "stewart-title",
+      "sycomp",
+      "tn-kidney",
+      "truemedlis",
+      "healthfirst-nyc"
+    ],
+    "scope_rule": "Re-read migration/accounts.json on every enabled run and include all opportunity paths, including additions.",
+    "baseline_assessment": "not_performed_while_disabled"
+  },
+  "capabilities": {
+    "web_research": {
+      "status": "verified",
+      "evidence": "Search succeeded and https://reducto.ai/about/ was opened through web tools.",
+      "scope": "Neutral capability probe only; no opportunity news research."
+    },
+    "gmail": {
+      "status": "verified_read",
+      "identity": "vinnie@reducto.ai",
+      "evidence": "Profile, bounded account-related message-ID search and one full message read succeeded.",
+      "scope": "One recent Wiley search result only; pagination not exhausted; message content not persisted or used for an account refresh.",
+      "writes": "not_attempted"
+    },
+    "cto_gong_mcp": {
+      "status": "unavailable",
+      "live_transcripts_verified": false,
+      "saved_transcripts": "accessible_in_repository",
+      "evidence": "Read migration/GONG-TRANSCRIPTS.md and a saved AECOM transcript header plus lines 1–40; saved coverage/provenance present.",
+      "sample_path": "opportunities/aecom/transcripts/meetings/gong/2336091244393162219.md",
+      "sample_blob_sha": "1d5397e8bec4b0087df6a341bdff55ac30fa1a4a",
+      "limitation": "Historical saved source completeness is reported by its existing manifest, not revalidated against live Gong in this run."
+    },
+    "ordinary_gong": {
+      "status": "tools_advertised_not_invoked",
+      "tools": [
+        "ask_account",
+        "ask_deal",
+        "generate_brief"
+      ],
+      "limitation": "Generated answers are not full transcripts."
+    },
+    "google_drive": {
+      "status": "verified_read",
+      "identity": "vinnie@reducto.ai",
+      "evidence": "Profile, search, canonical customer-analysis spreadsheet metadata and Customer Analysis!A1:G1 values read succeeded.",
+      "read_probe_file_id": "1bjMuf_xCi4sFBL_T1aTYECqlYCsX93arnh8-dHOVbWM",
+      "routing": "not_configured",
+      "destination_id": null,
+      "writes": "not_attempted"
+    },
+    "deepline": {
+      "status": "unavailable",
+      "evidence": "No matching provider tool exposed.",
+      "enrichment_performed": false
+    },
+    "clay": {
+      "status": "connection_verified_enrichment_untested",
+      "workspace_id": 272067,
+      "workspace_name": "reducto.ai",
+      "evidence": "get_current_workspace succeeded.",
+      "enrichment_performed": false,
+      "cost_confirmation_approved": false
+    },
+    "apollo": {
+      "status": "failed",
+      "error_code": -32001,
+      "error": "Unknown tool: apollo_io.apollo_users_api_profile",
+      "enrichment_performed": false,
+      "cost_confirmation_approved": false
+    },
+    "claude_history": {
+      "live_access": "unavailable",
+      "saved_access": "partial",
+      "evidence": "Imported Claude project artifacts are present and one Markdown artifact excerpt was read.",
+      "sample_path": "opportunities/commenda/sources/imports/claude-projects/Commenda.io/Commenda_MEDDPICC.md",
+      "limitation": "Artifacts are not full conversation transcripts; no full Claude history coverage established."
+    },
+    "codex_history": {
+      "live_access": "unavailable",
+      "saved_access": "verified_sample",
+      "index_path": "migration/transcript-index.json",
+      "index_entries": 185,
+      "coverage_registry_path": "migration/conversation-coverage.json",
+      "coverage_registry_entries": 120,
+      "sample_path": "opportunities/aecom/transcripts/codex/01a0d451-f969-77f0-bced-e3750328c2bf.md",
+      "sample_blob_sha": "8b7329d88145e14c00051634f4cff97ddc076452",
+      "limitation": "Read one complete saved Markdown export. Its header says all-returned-pages with a 20,000-character per-message export limit and attachments/tool outputs separate. Index counts are not completeness claims."
+    },
+    "chatgpt_history": {
+      "live_access": "unavailable",
+      "saved_access": "unverified_platform_attribution",
+      "evidence": "Project mappings and some recovered conversation artifacts exist, but the canonical transcript index paths use codex; no separate complete ChatGPT transcript collection was verified.",
+      "limitation": "Current chat and supplied summaries do not establish full historical ChatGPT access."
+    },
+    "cloud_runtime": {
+      "execution": "cloud_connectors_only",
+      "mac_access_used": false,
+      "local_credentials_used": false,
+      "local_only_dependency_used": false,
+      "environment_status_tool": "not_exposed",
+      "network_policy_snapshot": "/etc/codex/network-policy.json absent; no shell network calls made; connector calls independently succeeded."
+    }
+  },
+  "scheduler": {
+    "matching_existing_task_id": "6ae4028981e881908fedb03351c11629",
+    "observed_enabled": true,
+    "observed_schedule": "BEGIN:VEVENT\nRRULE:FREQ=DAILY;INTERVAL=1;BYHOUR=9;BYMINUTE=0\nEND:VEVENT",
+    "timezone": "America/New_York",
+    "next_run_time_reported": null,
+    "changed": false,
+    "note": "Scheduler existence/enabled status does not enable repository work or establish cutover. Repository gate remains false."
+  },
+  "gaps": [
+    {
+      "code": "cto_gong_mcp_not_exposed",
+      "severity": "coverage_gap",
+      "detail": "gong_reducto_mcp at https://calls.reducto.ai/mcp is not exposed in this runtime. Ordinary Gong tools only offer synthesized account/deal answers and briefs; no live full-transcript access was verified.",
+      "action": "Expose the approved CTO Gong MCP to this cloud job before claiming new Gong coverage."
+    },
+    {
+      "code": "deepline_not_exposed",
+      "severity": "coverage_gap",
+      "detail": "No Deepline tool is available in the runtime inventory; no enrichment performed.",
+      "action": "Expose Deepline if required; until then preserve provider-specific unavailable status."
+    },
+    {
+      "code": "apollo_profile_unknown_tool",
+      "severity": "coverage_gap",
+      "detail": "Advertised apollo_io.apollo_users_api_profile returned MCP -32001 Unknown tool. Authentication and enrichment availability are unverified.",
+      "action": "Repair Apollo tool routing and rerun a read-only check. No feedback/source-system write was made."
+    },
+    {
+      "code": "live_session_history_unavailable",
+      "severity": "coverage_gap",
+      "detail": "No native Claude, Codex or ChatGPT conversation search/read-thread tool is exposed. Repository exports are readable, but they do not prove live or exhaustive history access.",
+      "action": "Provide approved cloud-accessible exports or read tools for new sessions; local-only content remains an upload dependency."
+    },
+    {
+      "code": "drive_routing_not_configured",
+      "severity": "storage_gap",
+      "detail": "state.json reports drive_status not_configured; README confirms no verified large-file route. No Drive routing manifest was found in the non-truncated repository tree.",
+      "action": "Configure and verify account-specific Drive routing before storing large supporting files. Retain originals."
+    }
+  ],
+  "ready_for_full_requested_coverage": false,
+  "safety": {
+    "account_refresh_performed": false,
+    "source_checkpoints_advanced": false,
+    "account_files_changed": [],
+    "source_system_writes_performed": false,
+    "outreach_sent": false,
+    "landing_pages_published": false,
+    "customer_workloads_run": false,
+    "provider_cost_confirmations_approved": false,
+    "original_sources_removed": false,
+    "mac_access_used": false
+  },
+  "remote_verification": {
+    "status": "verified",
+    "verified_commit": "14b40b4854016a103dcb22418b42085c39530d1e",
+    "verified_receipt_blob": "6ab6aa41c7e7d2df79809081a4a7bb3f2dc3a5f3",
+    "verified_at_utc": "2026-10-30T02:41:44.985Z",
+    "checks": [
+      "Remote main head matched the non-forced commit",
+      "Receipt fetched from main exactly matched submitted UTF-8 content",
+      "Remote comparison contained only migration/cloud-automation/validation/daily-dossiers.json"
+    ],
+    "scope": "This is the verified initial receipt write. This finalized receipt references that independently verified proof commit; the runner must also read back and compare the finalized receipt after its own commit."
+  },
+  "notification": {
+    "fingerprint": "apollo_profile_unknown_tool|cto_gong_mcp_not_exposed|deepline_not_exposed|drive_routing_not_configured|live_session_history_unavailable",
+    "prior_receipt_present": false,
+    "reason": "first_preflight_with_capability_gaps",
+    "delivery": "run_result",
+    "delivery_status": "pending_runner_delivery",
+    "repeat_policy": "Suppress unchanged capability-gap fingerprint after prior run-result delivery is confirmed."
+  }
+}
