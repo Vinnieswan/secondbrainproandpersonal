@@ -10,7 +10,7 @@ Updated October 29, 2026. These are recommended actions, not customer commitment
 | Get actual volume, review share, review minutes/cost and current tool spend | Content operations owner, to be named | Discovery/follow-up | Unknown |
 | Confirm rights to process OEM material and subsidiary/parent security-procurement boundary | Licensing/security owner, to be named | Before sample evaluation | Unknown |
 | Agree critical-field/evidence criteria and baseline comparison | Ramakrishna plus domain SME, if confirmed | Technical follow-up | Proposed |
-| Build a brand-new Studio demonstration from the Devin handoff and obtain representative samples | Devin after user sends the prompt; technical evaluator to be named | After handoff | Prompt prepared; no new pipeline created or run |
+| Build a brand-new Studio demonstration using a representative OEM repair/service manual chapter; compare original pages, Parse output and Extract fields | Devin after user sends the prompt; technical evaluator to be named | After handoff | Prompt updated for a manual; sample selection and execution pending |
 | Record meeting notes/transcript and update current state, source coverage and actions | Running opportunity workflow | After meeting evidence becomes available | Pending |
 
 ## Questions that decide whether this is a deal

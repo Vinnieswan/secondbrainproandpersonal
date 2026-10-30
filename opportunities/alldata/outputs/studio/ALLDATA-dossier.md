@@ -4,6 +4,8 @@ Prepared October 29, 2026 Eastern for a **brand-new Reducto Studio demonstration
 
 **Product recommendation:** lead with Parse for full-document knowledge ingestion. Add Extract when the output must contain specific fields such as vehicle applicability, revision dates and parts. For the demonstration, use Parse → Extract and inspect both outputs. ALLDATA's input formats and downstream requirements remain unconfirmed; clean structured feeds may not need either document endpoint.
 
+**Demo direction:** showcase a representative chapter of an OEM repair/service manual with procedures, parts tables, specifications, warnings and diagrams. Show the original pages, full parsed content and selected extracted fields side by side. Preserve units, conditions and citations; retaining a diagram is not proof of interpreting all its connections. Use a publicly available or supplied authorized sample and label the chapter/page scope. This is a proposed demonstration, not a completed run or a confirmed customer requirement.
+
 References: [Parse overview](https://docs.reducto.ai/parse/overview) · [Extract overview](https://docs.reducto.ai/extract/overview). Extract uses parsing internally; the two stages do not imply that the same document must be parsed twice.
 
 ---
