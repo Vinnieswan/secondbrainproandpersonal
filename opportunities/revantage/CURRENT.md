@@ -1,5 +1,9 @@
 # Revantage — workspace context
 
+## October 30, 2026 — direct Edward email prepared
+
+[Proposed email](deliverables/2026-10-30-edward-goals-and-timing-email.md) applies Mel's coaching and the Blackstone research: light individual check-in, independent testing support, Karan's reuse/manual-effort goal, and a question about the desired business outcome and reporting/rollout timing. A short discussion next week and Ryan's support are offered, not booked. Saved for Vinnie to send; no email sent, Gmail draft changed, or customer commitment inferred. [Session record](transcripts/codex/2026-10-30-edward-email-session.md).
+
 ## October 30, 2026 — Blackstone strategic alignment researched
 
 [Research memo and discovery actions](outputs/2026-10-30-blackstone-strategic-alignment.md) · [Source register](sources/research/2026-10-30-blackstone-alignment.json). Public evidence supports connections to production AI, portfolio intelligence and operating efficiency. These are strategic hypotheses for this evaluation; no new customer mandate, budget or deadline was established.

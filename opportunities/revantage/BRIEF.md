@@ -28,6 +28,8 @@ On October 28, a follow-up to Edward was saved and read back as a Gmail draft. A
 
 ## Questions and next steps
 
+October 30 follow-up: a [direct email to Edward](deliverables/2026-10-30-edward-goals-and-timing-email.md) is prepared for Vinnie to send, asking about the business outcome and reporting/rollout milestone while offering testing support. This is an unsent proposal; customer status remains unchanged.
+
 October 30 strategic research: [Blackstone alignment beyond utility bills](outputs/2026-10-30-blackstone-strategic-alignment.md) maps public priorities to candidate lease, reporting, insurance and debt workflows. Karan explicitly named leases and independent reuse; the other expansion paths need customer validation. Agree the downstream owner, remaining system gap, human effort and cost measures. Public initiatives do not establish a local deadline or authorized expansion.
 
 October 30 timing clarification: Edward asked on October 15 to meet the following week and start the POC, then selected October 23. The kickoff included a tentative next-week follow-up, but no customer-committed test completion, purchase or production date was found. Qualify the remaining dates rather than treating the two-week process or December 12 forecast as buyer commitments. [Source-backed timing review](outputs/2026-10-30-timeline-and-urgency-review.md).
