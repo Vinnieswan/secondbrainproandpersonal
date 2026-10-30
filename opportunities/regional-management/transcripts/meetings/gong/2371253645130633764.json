@@ -1,0 +1,1055 @@
+{
+  "schema_version": 2,
+  "provider": "Gong",
+  "call_id": "2371253645130633764",
+  "account": "regional-management",
+  "title": "Chat with Reducto (pverma@regionalmanagement.com)",
+  "started_at": "2026-10-30T09:01:22-07:00",
+  "source_url": "https://us02-20917.app.gong.io/call?id=2371253645130633764",
+  "retrieved_at": "2026-10-30T17:06:52.196407+00:00",
+  "source_tool": "gong_reducto_mcp.get_transcript",
+  "source_request": {
+    "call_id": "2371253645130633764"
+  },
+  "provider_synced_at": 1793379203438,
+  "account_match": {
+    "type": "salesforce-account-id-and-company-identity",
+    "salesforce_account_id": "001fn00000ee6wLAAQ",
+    "source_account_name": "Regional Management",
+    "participant_domains": "regionalmanagement.com",
+    "evidence": "Account AGENTS.md explicitly maps this Salesforce account; call participant Prabhash Verma matches existing contact."
+  },
+  "participants": [
+    {
+      "name": "Vinnie Vaswani",
+      "email": "vinnie@reducto.ai",
+      "title": "Enterprise Account Executive",
+      "affiliation": "Internal"
+    },
+    {
+      "name": "Prabhash Verma",
+      "email": "pverma@regionalmanagement.com",
+      "title": "Lending Products",
+      "affiliation": "External"
+    }
+  ],
+  "coverage": {
+    "type": "complete-available-archive-transcript",
+    "chunk_count": 18,
+    "source_chunk_characters": 29920,
+    "all_source_chunks_verified": true,
+    "recording_explicitly_partial": false,
+    "utterance_count": 111,
+    "first_utterance": "00:00",
+    "last_utterance": "29:13",
+    "limitation": "All available archive text preserved; entire meeting completeness not independently established."
+  },
+  "original_transcript_sha256": "2f2a0799e56b25103e66990b2645c18e0ee61a22d54fc34805c769eeb5f3ead6",
+  "saved_transcript_sha256": "2f2a0799e56b25103e66990b2645c18e0ee61a22d54fc34805c769eeb5f3ead6",
+  "segments": [
+    {
+      "timestamp": "00:00",
+      "start_seconds": 0,
+      "speaker": "Vinnie Vaswani",
+      "text": "Hello. How are you?"
+    },
+    {
+      "timestamp": "00:03",
+      "start_seconds": 3,
+      "speaker": "Prabhash Verma",
+      "text": "Hey, Vinay. I'm good. How are you?"
+    },
+    {
+      "timestamp": "00:05",
+      "start_seconds": 5,
+      "speaker": "Vinnie Vaswani",
+      "text": "I'm good. Thanks for connecting. Is now still a good time to connect?"
+    },
+    {
+      "timestamp": "00:10",
+      "start_seconds": 10,
+      "speaker": "Prabhash Verma",
+      "text": "Absolutely. It is."
+    },
+    {
+      "timestamp": "00:11",
+      "start_seconds": 11,
+      "speaker": "Vinnie Vaswani",
+      "text": "Yes, yes. Hold on one second. Do you mind if I just grab a notepad quickly to take notes? Sure, sure I'll be back in one second."
+    },
+    {
+      "timestamp": "00:30",
+      "start_seconds": 30,
+      "speaker": "Vinnie Vaswani",
+      "text": "All right. Sorry about that. Yes. Thank you for taking the time to connect. As far as an agenda is concerned. I was thinking, you know, I'd love to understand your, you know, what compelled you to reach out, you know, what Reducto is, some pipelines that I think would be relevant to showcase and how the product works. And if it makes sense, we can decide if we should proceed with further discussions at the end of the call, But Prabhash, is there anything specific you wanted to discuss while we're here?"
+    },
+    {
+      "timestamp": "01:03",
+      "start_seconds": 63,
+      "speaker": "Prabhash Verma",
+      "text": "Yeah. So first of all, I have access to Reducto. So I am using the sandbox version. I'm using the API just to see what it can do. I'm using a classification API that you have the extraction API just to see whether it's working or not One of my friends works at Harvey. He has told me good things about Reducto. I think the concerns about the extraction piece of it. The question I really have is about a very particular use case that I'm trying to solve for, To provide some background. I work for a financial institution. We are a lender Right now. We get tons of documents from our customers as part of lending. So what we are getting is identity documentation, address verification, documentation, a lot of auto steps, title registration, right? We need some photos as well. That says is car damaged, not damaged. So what I'm looking for really is if I want to create an experience where customer is taking a picture using his phone, right? And then at that time, I want to make sure that the document classification happens properly, so that they upload the right document. And then I want to be able to do some fraud checks. Is it AI generated image versus a\u2026 fraudulent document, Some kind of fraud check?"
+    },
+    {
+      "timestamp": "02:32",
+      "start_seconds": 152,
+      "speaker": "Vinnie Vaswani",
+      "text": "Verification?"
+    },
+    {
+      "timestamp": "02:33",
+      "start_seconds": 153,
+      "speaker": "Prabhash Verma",
+      "text": "Yes. So that's not my use case. I think I'll go into the details of it\u2026 But You tell me how it can fit in If you want to share the screen that I have here as well, that can make it more."
+    },
+    {
+      "timestamp": "02:47",
+      "start_seconds": 167,
+      "speaker": "Vinnie Vaswani",
+      "text": "Powerful, Why don't you share the screen? I can help understand the problem a little bit better. Yeah, absolutely. But I have a general sense of what you're looking to accomplish."
+    },
+    {
+      "timestamp": "02:55",
+      "start_seconds": 175,
+      "speaker": "Prabhash Verma",
+      "text": "Yeah, The more detailed, the better. So, the idea is that, hey, I open my camera. I try to scan it. When I try to scan it, can you tell me right away without really taking a picture and sending it to the back and getting the response back? Like, hey, this is the right document, not the right document, right? Can you help me maybe capture the right document As in like Clear the document a bit, right? Like align the edges and whatnot, Something similar to what happened in the check, right? That's the piece of it, And then the fraud checks of it."
+    },
+    {
+      "timestamp": "03:25",
+      "start_seconds": 205,
+      "speaker": "Vinnie Vaswani",
+      "text": "When you say right document, are you asking like, is this the right piece of information that I need to proceed with the next step, which is the loan underwriting if you will, Or is this picture not\u2026 Satisfactory? Like it's a blurry image or whatnot?"
+    },
+    {
+      "timestamp": "03:46",
+      "start_seconds": 226,
+      "speaker": "Prabhash Verma",
+      "text": "I think I'm looking for both. Okay. Is it the right identity document, right? Like for example?"
+    },
+    {
+      "timestamp": "03:54",
+      "start_seconds": 234,
+      "speaker": "Vinnie Vaswani",
+      "text": "You."
+    },
+    {
+      "timestamp": "03:54",
+      "start_seconds": 234,
+      "speaker": "Prabhash Verma",
+      "text": "said, if."
+    },
+    {
+      "timestamp": "03:54",
+      "start_seconds": 234,
+      "speaker": "Vinnie Vaswani",
+      "text": "someone's taking a picture of their car, but they give you a picture of their dog, Exactly? Is it the right?"
+    },
+    {
+      "timestamp": "03:59",
+      "start_seconds": 239,
+      "speaker": "Prabhash Verma",
+      "text": "Category Exactly? Is it the right category?"
+    },
+    {
+      "timestamp": "04:02",
+      "start_seconds": 242,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. Got it. Yeah."
+    },
+    {
+      "timestamp": "04:04",
+      "start_seconds": 244,
+      "speaker": "Prabhash Verma",
+      "text": "And I think when I used Reducto in the sandbox, it kind of does, it Says that, hey, this picture is not an identity document. It's something else. It kind of tells me right now And again, I'm not doing all the research here, But let me walk you through the experience, right? So customer would see something like this, Hey, who are you? They might be requesting a photo of driver's license, or state ID And all the 50 IDs which are possible, right? Passport here, passport there, whatnot, right? Where do you live? And again, it can be a bill. It can be a bank statement. It can be something else. So that 50 items that we have in our list of allowed documents here, right? Income, it could be again, W\u2026 to pay stub, one, zero nine nine whatnot, right? So those are some of the things that I have. And then again, when it comes to the car, it has other pieces. So I think the car will have a few things like this, right Title, registration, proof of insurance, state inspection, and then the picture itself, right? Of the car, odometer, wind plate. So this is more on the image side of the house, but still something that I want to be able to kind of take the picture, right? So that's kind of the problem statement I have. And I think this is what's coming back from Reducto right now, right? Your driver's license, your state ID is what was requested. You could not read this document. So this is coming back Like this is using Reducto by the way. So this is the level of information I have. But what else is possible here is what I want to understand."
+    },
+    {
+      "timestamp": "05:37",
+      "start_seconds": 337,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. Yeah, I understand. So you're already using Reducto, This is the information you get back from Reducto, that is unreadable."
+    },
+    {
+      "timestamp": "05:44",
+      "start_seconds": 344,
+      "speaker": "Prabhash Verma",
+      "text": "Yeah. And it's probably because I've not done anything there, right? I've not considered\u2026 it or provided more context for it."
+    },
+    {
+      "timestamp": "05:54",
+      "start_seconds": 354,
+      "speaker": "Vinnie Vaswani",
+      "text": "Now, these values. So, yeah. So you want to classify, Basically, when a customer uploads these docs, you want to basically split them On the classify and split like what is it? Are you extracting values from those documents?"
+    },
+    {
+      "timestamp": "06:11",
+      "start_seconds": 371,
+      "speaker": "Prabhash Verma",
+      "text": "Yes."
+    },
+    {
+      "timestamp": "06:13",
+      "start_seconds": 373,
+      "speaker": "Vinnie Vaswani",
+      "text": "Oh, you are Got it. All right. Makes sense. And then those extracted values I would suspect are going through some underwriting engine that determines whether or not. Okay, Now is the fundamental problem that you can't you're having a hard time or you want to accelerate the time to understand the doc, or you want to accelerate the entire process of underwriting this loan in the first place?"
+    },
+    {
+      "timestamp": "06:42",
+      "start_seconds": 402,
+      "speaker": "Prabhash Verma",
+      "text": "So, it is, it's\u2026 both of them. I mean, the one thing is that if The document is not the right document, It should not even come to the underwriter. It should be flagged as soon as possible\u2026 Possibly at the time of taking the picture itself, so that customer can upload the right document That's number one And number two. When it's going to the, underwriter should see why It has been flat, right? And I think that's happening right now is what I see."
+    },
+    {
+      "timestamp": "07:13",
+      "start_seconds": 433,
+      "speaker": "Vinnie Vaswani",
+      "text": "Got it. So, in an ideal world, it wouldn't even be considered to enter your underwriting engine if the document was either missing or it's a picture of a dog for example."
+    },
+    {
+      "timestamp": "07:25",
+      "start_seconds": 445,
+      "speaker": "Prabhash Verma",
+      "text": "Exactly. Yes."
+    },
+    {
+      "timestamp": "07:27",
+      "start_seconds": 447,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. I completely understand this. I understand completely. So now, Prior to using Reducto, how have you guys been doing this? Is it manual? It's."
+    },
+    {
+      "timestamp": "07:38",
+      "start_seconds": 458,
+      "speaker": "Prabhash Verma",
+      "text": "all manual. So we are trying to automate it Right now. People who send the photos, they look at it manually. But since we are automating it, why not kind of do it the right way? That's where we are?"
+    },
+    {
+      "timestamp": "07:50",
+      "start_seconds": 470,
+      "speaker": "Vinnie Vaswani",
+      "text": "Yeah. Okay. Good. And how many loans do you typically underwrite in a given year out of curiosity?"
+    },
+    {
+      "timestamp": "07:55",
+      "start_seconds": 475,
+      "speaker": "Prabhash Verma",
+      "text": "Almost a 700 K."
+    },
+    {
+      "timestamp": "07:58",
+      "start_seconds": 478,
+      "speaker": "Vinnie Vaswani",
+      "text": "700 K. And each loan I would imagine has about five, six documents."
+    },
+    {
+      "timestamp": "08:03",
+      "start_seconds": 483,
+      "speaker": "Prabhash Verma",
+      "text": "Fair. Yes."
+    },
+    {
+      "timestamp": "08:05",
+      "start_seconds": 485,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. Five to six documents per. Okay. Understood Now. Okay. Now, let me just got to walk you. So I don't need to give you the sales pitch on what Reducto is. Obviously, you know what it is, right? Yeah."
+    },
+    {
+      "timestamp": "08:18",
+      "start_seconds": 498,
+      "speaker": "Prabhash Verma",
+      "text": "It's more about, hey, help me work through the solution. How would experience look like? What can I expect, right? All those things Because ideally, You provide the first feedback to customer right then and there, If it can happen instantaneously. We're taking the picture That's the best thing, right? If it can't happen then maybe like in a few seconds, you say there's not the right document which I think Reducto can do right now. And then, yeah\u2026 And essentially, if you provide that context to the underwriter then provide all the information so that he can make the right decision. So that's how I'm thinking about it. Yeah."
+    },
+    {
+      "timestamp": "08:50",
+      "start_seconds": 530,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. I completely understand Now, this automation piece that you're describing, are you trying to automate obviously the extraction piece, right? What values, what documents it is? But are you also trying to automate the underwriting piece? Or do you want that still to be?"
+    },
+    {
+      "timestamp": "09:09",
+      "start_seconds": 549,
+      "speaker": "Prabhash Verma",
+      "text": "So that would be on us. So the way I see it happening really is that we would extract the data from different types of document, right? And then for each type of document, we'll have normalized data coming to us in Json format and whatnot, And then our underwriting engine would essentially take that in and then kind of figure out what to do. So, for example, income calculation from bank statement, right? Yeah. So, we know how to do it Like we have other vendors who can do it. So, I think I see Reducto's role more in terms of drop, classification, fraud, checks and data extraction."
+    },
+    {
+      "timestamp": "09:46",
+      "start_seconds": 586,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. All right, Cool."
+    },
+    {
+      "timestamp": "09:47",
+      "start_seconds": 587,
+      "speaker": "Prabhash Verma",
+      "text": "And you tell me if that's not the right case, like, hey, you can also do XYZ."
+    },
+    {
+      "timestamp": "09:50",
+      "start_seconds": 590,
+      "speaker": "Vinnie Vaswani",
+      "text": "The reason I'm asking these questions is like there's different ways to like use Reducto, right? Like I know we advertise composable APIs, but we have, I think one of the things that Reducto more recently created something called Atlas is taking all the intelligence of our document APIs, like using and then a lot of customers like, okay, you give me the structured output, but can you calculate, can you use my logic to figure out what the deterministic output would be? Because there's downstream work, right? Data is good, but there's something that people are using the data with, right? So we can talk about that. Because the reason I asked the question, it's like, hey, do you want to understand whether or not this is a picture of a dog or whether the document was even submitted properly? Or if the right document was submitted? I don't even want it to be considered for underwriting in the first place. I wanted to spit back saying, no, don't, proceed. We can, we can do that. Yes, That's very much doable. So, I'm going to kind of show you some examples here and we could walk through, you know, what I have built here. So, and I'll keep this. So here's can you see the screen?"
+    },
+    {
+      "timestamp": "10:58",
+      "start_seconds": 658,
+      "speaker": "Prabhash Verma",
+      "text": "Yes."
+    },
+    {
+      "timestamp": "10:58",
+      "start_seconds": 658,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. So this is like a mock example, right? What I've done is I parsed everything and this is essentially parsing and splitting, right? So as you could see, there's a extraction schema for photo ID, pay stub, utility bill, tax return, right? But we're not on the right one here but there's like a variety of documents here, right? From W tos, to utility bills, et cetera, right? So what's happening here? Is that like, yes, immediately, it's being parsed, and the parsing with the new R1 model is like almost instantaneous. Like I've been able to parse like a 700 page book in about a few seconds. So out, you know, the output would tell you that this is a Georgia's driver's license, right? Portrait, photograph of a woman, Right? And like forget about the values for exactly for a second. Like, yes, like Immediately you'll be able to get some sort of output of what the document is, right? So, my suggestion here is to parse this because ultimately, right? You're going to you're getting a packet of documents, right? Even if the customer submits one or two at a time, you should parse it because that will give you contextual understanding because our APIs are built to read a document like a human would. So imagine like Forget about API endpoints, You're receiving the documents. Somebody is like Prabhash here's, a picture of a dog. And here's my bank statement. It's like, well, I can't proceed because I can't do anything with the dog, Right? So here is what is happening in this pipeline? I built, it's a mock pipeline that I think would serve the use case you're describing. Of course, there's different documents set. But nevertheless, I think it, you know, lends to the point. And then immediately then it's splitting, right? And what it's doing here, it's splitting it relevant to what type of document it is. And then after that, it automatically gets routed to a dedicated schema for that document type."
+    },
+    {
+      "timestamp": "12:56",
+      "start_seconds": 776,
+      "speaker": "Vinnie Vaswani",
+      "text": "So as you can see, I have schemas built for photo ID, one for pay stubs, one's for W tos one for lease agreements, right? And I guess, is there even a lease agreement in this one here? There should be. But yeah, here you go, Right? And it's able to extract like all the values, Right? But the first step is before classifying anything like I think you should parse it, Classification is like if I'm not mistaken the classification, it only classifies like the first five document types. But when you have a packet, I usually recommend trying to split it because the split piece could understand what it is based on the parsed output. Does that make sense?"
+    },
+    {
+      "timestamp": "13:40",
+      "start_seconds": 820,
+      "speaker": "Prabhash Verma",
+      "text": "Yeah, it does. And I just say one thing, right? In our case, yes, we can get a package a packet, But my thinking is that similar to how you saw it, right? I would force customer to upload the right document for the right category. So that should not really be happening. So, I don't see the use case for the split yet, but I hear what you're saying."
+    },
+    {
+      "timestamp": "13:58",
+      "start_seconds": 838,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. So now you're thinking, okay, if this is not the appropriate document I want to reject."
+    },
+    {
+      "timestamp": "14:04",
+      "start_seconds": 844,
+      "speaker": "Prabhash Verma",
+      "text": "For example, look at this one, right? Yeah. So I just kind of tested, I just tested Reducto\u2026 with this, right? This is Sofi's, mailer, It has my address on it, right? Yes, One of the requirements I had was that, hey, if I get this mailer, Reducto should say, no, this is a mailer. It's not even though it has my address, it's not an address document."
+    },
+    {
+      "timestamp": "14:32",
+      "start_seconds": 872,
+      "speaker": "Vinnie Vaswani",
+      "text": "Yes, correct. Like a driver's license."
+    },
+    {
+      "timestamp": "14:36",
+      "start_seconds": 876,
+      "speaker": "Prabhash Verma",
+      "text": "A driver's license or other verified, you know, other set of document that we accept, right? And obviously, I don't have the, I kind of have the policy. I don't have the list of it, right? It could be address, you know, I mean, you kind of get the point of it, but so that's what my kind of the pain point right now, is that splitting\u2026 is not a pain point. I think it's more about, hey, is this leave the right lease document Even if you know, it has all information that you want to extract. Can I trust that it's the right lease document? Yep. Got."
+    },
+    {
+      "timestamp": "15:05",
+      "start_seconds": 905,
+      "speaker": "Vinnie Vaswani",
+      "text": "It The right lease document?"
+    },
+    {
+      "timestamp": "15:08",
+      "start_seconds": 908,
+      "speaker": "Prabhash Verma",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "15:09",
+      "start_seconds": 909,
+      "speaker": "Vinnie Vaswani",
+      "text": "When you say right meaning, is it authentic? Or is it just a lease? I mean."
+    },
+    {
+      "timestamp": "15:13",
+      "start_seconds": 913,
+      "speaker": "Prabhash Verma",
+      "text": "Both both, right? Like don't expect my mailer as the proof of address and don't expect and don't accept an AI generated document, you know, that might have some discrepancies, right? It might have a future date, for example, there?"
+    },
+    {
+      "timestamp": "15:30",
+      "start_seconds": 930,
+      "speaker": "Vinnie Vaswani",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "15:31",
+      "start_seconds": 931,
+      "speaker": "Prabhash Verma",
+      "text": "So, in that case, I'm not looking to just extract, you know, set up piece of information. I'm like, hey, look into this as a whole and then tell me what?"
+    },
+    {
+      "timestamp": "15:38",
+      "start_seconds": 938,
+      "speaker": "Vinnie Vaswani",
+      "text": "A human?"
+    },
+    {
+      "timestamp": "15:40",
+      "start_seconds": 940,
+      "speaker": "Prabhash Verma",
+      "text": "Would look kind of thing?"
+    },
+    {
+      "timestamp": "15:42",
+      "start_seconds": 942,
+      "speaker": "Vinnie Vaswani",
+      "text": "So the AI generated piece, like, so what you're describing is verification, authenticity, right? That."
+    },
+    {
+      "timestamp": "15:49",
+      "start_seconds": 949,
+      "speaker": "Prabhash Verma",
+      "text": "Reducto."
+    },
+    {
+      "timestamp": "15:50",
+      "start_seconds": 950,
+      "speaker": "Vinnie Vaswani",
+      "text": "Can't provide simply because that's more of like a security concern, right? Like what I recommend is then like looking at a provider like SoCure, right? Are you familiar with SoCure?"
+    },
+    {
+      "timestamp": "16:01",
+      "start_seconds": 961,
+      "speaker": "Prabhash Verma",
+      "text": "Yep."
+    },
+    {
+      "timestamp": "16:01",
+      "start_seconds": 961,
+      "speaker": "Vinnie Vaswani",
+      "text": "Yeah. And like what I envision is like, okay, you receive the documents, you go through the approval process, or the underwriting process, excuse me?"
+    },
+    {
+      "timestamp": "16:13",
+      "start_seconds": 973,
+      "speaker": "Prabhash Verma",
+      "text": "And."
+    },
+    {
+      "timestamp": "16:14",
+      "start_seconds": 974,
+      "speaker": "Vinnie Vaswani",
+      "text": "then at the end, you can verify if the docs were submitted, Are they authentic docs or they're fabricated docs, right? So that's how I envision this because it's a common use case, right? But like I can't tell you if this is real or not right? But I could read the document. If it's like poorly scanned, if it's faxed\u2026 doesn't really matter, right? But to answer your other portion of it, like the other part of the problem is like, could I then reject the customer to say, no, this is not the right doc, you haven't submitted it Like, let me explain like this thing called Atlas for you. So you understand the API piece, you understand, like we could read the parse and extract and split the documents, right? So this is Atlas and Atlas is essentially allowing you to take those outputs and, you know, deliver an end result based on a deterministic output And underwriting is a beautiful example of this. This is like a synthetic demo of like a loan, a commercial loan being underwritten. So like I would look at this as like a three parts, right? You have the packet of documents that gets submitted, it gets source, split, classified and based on like what type of doc? But then like you can then send it to a dedicated extraction schema. And then downstream, right? It's going to assemble all of the structured extracted outputs. This is where the calculating logic gets embedded. And then you can draft like a memo and review package and deterministic outputs and citations. And what this looks like in practice, is essentially like you'd be able to split the loan packet, go back, cite the actual value of where that came from the doc, right? It doesn't really matter what the document looks like. And then you can aggregate based on like needs more documents, route for approval, needs more documents, et cetera. And this is really interesting too because you can also like give, like, you can also have like an output for example, where there's a Word document or a memo."
+    },
+    {
+      "timestamp": "18:22",
+      "start_seconds": 1102,
+      "speaker": "Vinnie Vaswani",
+      "text": "But what I'm describing here is like imagine a scenario where somebody uploads a document and you can effectively put a step here saying, did all of the documents meet my requirements? Like is this like a full package If not route to human or route back to the customer saying this does not get approved? Because downstream, right? What you have here is you can add like if and then statements. Does that make sense here?"
+    },
+    {
+      "timestamp": "18:53",
+      "start_seconds": 1133,
+      "speaker": "Prabhash Verma",
+      "text": "Yeah, it does. And this is very similar to like the different workflows we have, right? The only point I'm trying to make is that for us to make a decision underwriting decision, obviously, we won't be using Reducto for it. I mean, I know that's for a fact. And the reason is that will be, you know, we have complex workflows for the customers, not customer, for the team members for the underwriters. We have third party data that we kind of collect, right? Fraud data and this and that, So that's more complex, right? I think the way I see it is help me extract the data that I need for the underwriting That's one piece of it Number two. But also let me know what else I did not extract that should be flat. And what I mean is let's say, if I use my driver's license for my address verification, right? So you extract my address, which is great, but also look into my expiration date to kind of tell me that even if I don't define it, look into that and say, hey, by the way expiration date seems to be off, you know, just have a look at it, right?"
+    },
+    {
+      "timestamp": "20:01",
+      "start_seconds": 1201,
+      "speaker": "Vinnie Vaswani",
+      "text": "The expiration date seems."
+    },
+    {
+      "timestamp": "20:03",
+      "start_seconds": 1203,
+      "speaker": "Prabhash Verma",
+      "text": "In the driver's license? Yeah. So even though that may not be a requirement kind of I'm using driver's license for the address proof, which is great. But it has other pieces that a human would kind of monitor and look for, right? Help me kind of identify that for."
+    },
+    {
+      "timestamp": "20:17",
+      "start_seconds": 1217,
+      "speaker": "Vinnie Vaswani",
+      "text": "Me as."
+    },
+    {
+      "timestamp": "20:18",
+      "start_seconds": 1218,
+      "speaker": "Prabhash Verma",
+      "text": "Well."
+    },
+    {
+      "timestamp": "20:19",
+      "start_seconds": 1219,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. I get it. You want to be able to extract all of the associated values from the document type for what is needed to underwrite the loan, right? Yes. Okay. But."
+    },
+    {
+      "timestamp": "20:33",
+      "start_seconds": 1233,
+      "speaker": "Prabhash Verma",
+      "text": "Don't stop there, but also kind of look into like extract everything and then look at it and say, what else is kind of looking off?"
+    },
+    {
+      "timestamp": "20:39",
+      "start_seconds": 1239,
+      "speaker": "Vinnie Vaswani",
+      "text": "What is looking off? So that's the piece that I'm trying to understand Like what is off to you? Like is it just a confidence score or authentic That's the question, right? Because like what you're describing, we can do, It doesn't matter. Extraction is very easy. Not easy. I would just say it's we built models to make extraction really easy for customers. We spend a lot of time doing it, right? Not easy because we have hours and hours of research that goes into this every single week. But for you, it's easy. What I'm saying is like, do you want a confidence score Or do you want me to tell you that this is a fake bullshit document That's the question?"
+    },
+    {
+      "timestamp": "21:17",
+      "start_seconds": 1277,
+      "speaker": "Prabhash Verma",
+      "text": "I think I want both, right? Like the confidence score, I mean, the other piece could really be that, hey, by the way, this has\u2026 a lower confidence score and then help. So what you were showing me was very interesting early on because you had a driver's license and then you could kind of extract and say this is red, this is green. So, like other pieces."
+    },
+    {
+      "timestamp": "21:38",
+      "start_seconds": 1298,
+      "speaker": "Vinnie Vaswani",
+      "text": "There's something like that, right? Exactly."
+    },
+    {
+      "timestamp": "21:39",
+      "start_seconds": 1299,
+      "speaker": "Prabhash Verma",
+      "text": "So, let's say you read all of it, right? Take driver's license, for example, This is a great example, right? Yeah\u2026 If data birth does not match, you would want to say that, hey, data birth does not match with the application, right? Yeah. And then will I be able to also see in the image where the data birth is Like, is that possible?"
+    },
+    {
+      "timestamp": "22:02",
+      "start_seconds": 1322,
+      "speaker": "Vinnie Vaswani",
+      "text": "Because you have a bounding box, right? You have citation, right? So you can see that We can give you a confidence score too, right? So this extraction confidence is between zero and one. So it's almost 100 percent. But then you want to identify, right? That this specific expiration matches or the data bird, sorry, matches the application. So this is where you're embedding some logic, right? And I want to just be clear like we're not trying to replace your underwriting, What we're trying to describe with Atlas here is that you can build a workflow that takes that like determination and send that output to your underwriting engine That's all I want to be clear Like what you're asking?"
+    },
+    {
+      "timestamp": "22:51",
+      "start_seconds": 1371,
+      "speaker": "Prabhash Verma",
+      "text": "For."
+    },
+    {
+      "timestamp": "22:52",
+      "start_seconds": 1372,
+      "speaker": "Vinnie Vaswani",
+      "text": "I just want another calculate because you're describing a calculation, right? You're just saying, does X equal X or does X equal Y That's where this would be built in?"
+    },
+    {
+      "timestamp": "23:05",
+      "start_seconds": 1385,
+      "speaker": "Prabhash Verma",
+      "text": "Yeah. And I'm describing the calculation where I have the rules, but I don't want to write the rules in if and else statement."
+    },
+    {
+      "timestamp": "23:13",
+      "start_seconds": 1393,
+      "speaker": "Vinnie Vaswani",
+      "text": "Yeah, That's totally fine. See. Yes, we can do that. I guess the question is hold on one second. Yes, we can offer you something like that too, That's not an issue. I guess the question is underwriting seems like it's a very deterministic thing, right? You have parameters into why you would issue out a loan and there's obviously identity authenticity that needs to be considered. I guess why would you not want to put some sort of embedded logic That's like, very No, so."
+    },
+    {
+      "timestamp": "23:42",
+      "start_seconds": 1422,
+      "speaker": "Prabhash Verma",
+      "text": "In the case of."
+    },
+    {
+      "timestamp": "23:49",
+      "start_seconds": 1429,
+      "speaker": "Prabhash Verma",
+      "text": "So, that's a good question In the underwriting absolutely, right? But when it comes to, I think the document verification, this is more, it\u2026 is, you can put deterministic rules as well. I just worry that the deterministic rule that we have would be like so many because document types are so many."
+    },
+    {
+      "timestamp": "24:06",
+      "start_seconds": 1446,
+      "speaker": "Vinnie Vaswani",
+      "text": "Yeah. Okay."
+    },
+    {
+      "timestamp": "24:08",
+      "start_seconds": 1448,
+      "speaker": "Prabhash Verma",
+      "text": "Does that make sense? So?"
+    },
+    {
+      "timestamp": "24:11",
+      "start_seconds": 1451,
+      "speaker": "Vinnie Vaswani",
+      "text": "When you say document types meaning like, is it the document looks different? Or there's like literally a different document type that I would need to consider to underwrite a loan Because you had mentioned there was like four or five things, but it sounds like there's more."
+    },
+    {
+      "timestamp": "24:24",
+      "start_seconds": 1464,
+      "speaker": "Prabhash Verma",
+      "text": "I mean, those four and five things, for example, again, address proof, right? You can get the address proof from 15, 20 different types of documents."
+    },
+    {
+      "timestamp": "24:31",
+      "start_seconds": 1471,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. So you accept like these agreements, Yes."
+    },
+    {
+      "timestamp": "24:35",
+      "start_seconds": 1475,
+      "speaker": "Prabhash Verma",
+      "text": "Yes, And human can say yes to it and, you know, no two others, right? So, the same example of Miller versus bank statement versus, you know, a mail that you got with your passport, right? Yes. So I can put the policy, but I don't want to define the rules if it makes sense."
+    },
+    {
+      "timestamp": "24:53",
+      "start_seconds": 1493,
+      "speaker": "Vinnie Vaswani",
+      "text": "Yeah. Okay. Yes. We could do that because Atlas is more of a deterministic thing. Yeah, We created something called document agents, which supports your use case. I mean, I still."
+    },
+    {
+      "timestamp": "25:05",
+      "start_seconds": 1505,
+      "speaker": "Prabhash Verma",
+      "text": "Wanted a deterministic rule that says in the case of driver's license, make sure that date of birth. Is this? I mean, I can still put some, but I don't want to limit myself with that because humans kind of, you know, go beyond that usually."
+    },
+    {
+      "timestamp": "25:16",
+      "start_seconds": 1516,
+      "speaker": "Vinnie Vaswani",
+      "text": "Yeah. Okay. The answer to your question is, yes, We have something called document agents that could support this. It's more for less deterministic things. But think of it as a scenario where it's like In the example you're describing, right? A human would look that this license says date of birth, March eighteenth, 1991, but the application says March thirtieth, There's a discrepancy, right? That is technically\u2026 less deterministic because you're trying to infer like some difference, right? It's not like if this equals that, it's like what is the delta, right? So to answer your question, yes, Yeah."
+    },
+    {
+      "timestamp": "25:58",
+      "start_seconds": 1558,
+      "speaker": "Prabhash Verma",
+      "text": "That's fair. I mean, you can say that, hey, even though that's a great example, right? Because the."
+    },
+    {
+      "timestamp": "26:02",
+      "start_seconds": 1562,
+      "speaker": "Vinnie Vaswani",
+      "text": "output is not like."
+    },
+    {
+      "timestamp": "26:03",
+      "start_seconds": 1563,
+      "speaker": "Prabhash Verma",
+      "text": "Well, this?"
+    },
+    {
+      "timestamp": "26:04",
+      "start_seconds": 1564,
+      "speaker": "Vinnie Vaswani",
+      "text": "Is just rubbish. This doesn't make sense. Yeah. All right. I completely understand. Prabhash, Totally understand."
+    },
+    {
+      "timestamp": "26:13",
+      "start_seconds": 1573,
+      "speaker": "Prabhash Verma",
+      "text": "I'm just brainstorming with you here."
+    },
+    {
+      "timestamp": "26:15",
+      "start_seconds": 1575,
+      "speaker": "Vinnie Vaswani",
+      "text": "I'm thinking about this because here's the thing that the beautiful thing about working at Reducto is the technology is so good but we release stuff so quickly to the point where like every day it's something new. So it's always like I'm thinking about 10 different ways to help customers, right? So yes, we can support this use case with the use of document agents. I know we're close to time here, but just to recap, like you wanted to split the documents, You want to be able to understand like whether the document is legitimate or even like something that you could use to underwrite the loan and then understand like, okay, if values don't match from one document to the other, then disapprove it or send it back to the customer, correct?"
+    },
+    {
+      "timestamp": "26:58",
+      "start_seconds": 1618,
+      "speaker": "Prabhash Verma",
+      "text": "Yeah. And for the third piece, my assumption was that whatever pricing engine that underwriting engine that we use, that would be able to do it because that would be also some part of agentics. So, for third piece, I had not even thought about US, but yes, if that can be done then that's better."
+    },
+    {
+      "timestamp": "27:12",
+      "start_seconds": 1632,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. So, I know we discussed a lot of different things here. So what I recommend is I can bring a more technical resource on the call to discuss document agents and what that look like and like understand your use case. I'll recap the notes too so that he or she is well prepared for this conversation. But for, in short, I think we could absolutely help you. You had mentioned that the business is interested in automating the solution is like automating the process. Is there like a, A timeline or I guess when did you want to solve this problem by? And I asked this so that I can match your level of urgency here."
+    },
+    {
+      "timestamp": "27:46",
+      "start_seconds": 1666,
+      "speaker": "Prabhash Verma",
+      "text": "Yeah. So I'm trying to define the requirements in a month or so, right? Define the vendors in a month or so. Okay. Then solution itself might take some time because we have a dependency on our underwriting engine which is also getting changed. But our plan is to get this in the market, you know, early late Q1, early Q2 in that timeframe?"
+    },
+    {
+      "timestamp": "28:07",
+      "start_seconds": 1687,
+      "speaker": "Vinnie Vaswani",
+      "text": "Late Q on early And your fiscal year is a calendar year, correct?"
+    },
+    {
+      "timestamp": "28:13",
+      "start_seconds": 1693,
+      "speaker": "Prabhash Verma",
+      "text": "Yes."
+    },
+    {
+      "timestamp": "28:14",
+      "start_seconds": 1694,
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. Got it. And you've been asked to determine the path forward and requirements, let's say by December first give or take?"
+    },
+    {
+      "timestamp": "28:22",
+      "start_seconds": 1702,
+      "speaker": "Prabhash Verma",
+      "text": "Oh, yeah. That's fair. I mean, I would rather have a architecture of how it will work. Okay?"
+    },
+    {
+      "timestamp": "28:30",
+      "start_seconds": 1710,
+      "speaker": "Vinnie Vaswani",
+      "text": "So, why don't we reconnect sometime next week then? Did you have time? Let's say Monday or Tuesday of next week?"
+    },
+    {
+      "timestamp": "28:37",
+      "start_seconds": 1717,
+      "speaker": "Prabhash Verma",
+      "text": "Sure. Give me one sec, Monday. I can do two to four."
+    },
+    {
+      "timestamp": "28:41",
+      "start_seconds": 1721,
+      "speaker": "Vinnie Vaswani",
+      "text": "Yeah, Eastern two to four. Okay. Yeah, let's do one second. Yeah, let's do two P. M. Does that work?"
+    },
+    {
+      "timestamp": "28:55",
+      "start_seconds": 1735,
+      "speaker": "Prabhash Verma",
+      "text": "Sounds good."
+    },
+    {
+      "timestamp": "28:56",
+      "start_seconds": 1736,
+      "speaker": "Vinnie Vaswani",
+      "text": "All right. I'm going to put a hold on the calendar and then I'll bring a resource in the call, But, yeah, I'm really excited. This is really cool stuff. Thank you for sharing what you're working on, And I think we get to a point where you are in a position to make a recommendation to the business."
+    },
+    {
+      "timestamp": "29:12",
+      "start_seconds": 1752,
+      "speaker": "Prabhash Verma",
+      "text": "Sounds good. Thank."
+    },
+    {
+      "timestamp": "29:13",
+      "start_seconds": 1753,
+      "speaker": "Vinnie Vaswani",
+      "text": "You. Enjoy your weekend. Take care."
+    }
+  ],
+  "source_export_text": "[00:00] Vinnie Vaswani: Hello. How are you?\n[00:03] Prabhash Verma: Hey, Vinay. I'm good. How are you?\n[00:05] Vinnie Vaswani: I'm good. Thanks for connecting. Is now still a good time to connect?\n[00:10] Prabhash Verma: Absolutely. It is.\n[00:11] Vinnie Vaswani: Yes, yes. Hold on one second. Do you mind if I just grab a notepad quickly to take notes? Sure, sure I'll be back in one second.\n[00:30] Vinnie Vaswani: All right. Sorry about that. Yes. Thank you for taking the time to connect. As far as an agenda is concerned. I was thinking, you know, I'd love to understand your, you know, what compelled you to reach out, you know, what Reducto is, some pipelines that I think would be relevant to showcase and how the product works. And if it makes sense, we can decide if we should proceed with further discussions at the end of the call, But Prabhash, is there anything specific you wanted to discuss while we're here?\n[01:03] Prabhash Verma: Yeah. So first of all, I have access to Reducto. So I am using the sandbox version. I'm using the API just to see what it can do. I'm using a classification API that you have the extraction API just to see whether it's working or not One of my friends works at Harvey. He has told me good things about Reducto. I think the concerns about the extraction piece of it. The question I really have is about a very particular use case that I'm trying to solve for, To provide some background. I work for a financial institution. We are a lender Right now. We get tons of documents from our customers as part of lending. So what we are getting is identity documentation, address verification, documentation, a lot of auto steps, title registration, right? We need some photos as well. That says is car damaged, not damaged. So what I'm looking for really is if I want to create an experience where customer is taking a picture using his phone, right? And then at that time, I want to make sure that the document classification happens properly, so that they upload the right document. And then I want to be able to do some fraud checks. Is it AI generated image versus a\u2026 fraudulent document, Some kind of fraud check?\n[02:32] Vinnie Vaswani: Verification?\n[02:33] Prabhash Verma: Yes. So that's not my use case. I think I'll go into the details of it\u2026 But You tell me how it can fit in If you want to share the screen that I have here as well, that can make it more.\n[02:47] Vinnie Vaswani: Powerful, Why don't you share the screen? I can help understand the problem a little bit better. Yeah, absolutely. But I have a general sense of what you're looking to accomplish.\n[02:55] Prabhash Verma: Yeah, The more detailed, the better. So, the idea is that, hey, I open my camera. I try to scan it. When I try to scan it, can you tell me right away without really taking a picture and sending it to the back and getting the response back? Like, hey, this is the right document, not the right document, right? Can you help me maybe capture the right document As in like Clear the document a bit, right? Like align the edges and whatnot, Something similar to what happened in the check, right? That's the piece of it, And then the fraud checks of it.\n[03:25] Vinnie Vaswani: When you say right document, are you asking like, is this the right piece of information that I need to proceed with the next step, which is the loan underwriting if you will, Or is this picture not\u2026 Satisfactory? Like it's a blurry image or whatnot?\n[03:46] Prabhash Verma: I think I'm looking for both. Okay. Is it the right identity document, right? Like for example?\n[03:54] Vinnie Vaswani: You.\n[03:54] Prabhash Verma: said, if.\n[03:54] Vinnie Vaswani: someone's taking a picture of their car, but they give you a picture of their dog, Exactly? Is it the right?\n[03:59] Prabhash Verma: Category Exactly? Is it the right category?\n[04:02] Vinnie Vaswani: Okay. Got it. Yeah.\n[04:04] Prabhash Verma: And I think when I used Reducto in the sandbox, it kind of does, it Says that, hey, this picture is not an identity document. It's something else. It kind of tells me right now And again, I'm not doing all the research here, But let me walk you through the experience, right? So customer would see something like this, Hey, who are you? They might be requesting a photo of driver's license, or state ID And all the 50 IDs which are possible, right? Passport here, passport there, whatnot, right? Where do you live? And again, it can be a bill. It can be a bank statement. It can be something else. So that 50 items that we have in our list of allowed documents here, right? Income, it could be again, W\u2026 to pay stub, one, zero nine nine whatnot, right? So those are some of the things that I have. And then again, when it comes to the car, it has other pieces. So I think the car will have a few things like this, right Title, registration, proof of insurance, state inspection, and then the picture itself, right? Of the car, odometer, wind plate. So this is more on the image side of the house, but still something that I want to be able to kind of take the picture, right? So that's kind of the problem statement I have. And I think this is what's coming back from Reducto right now, right? Your driver's license, your state ID is what was requested. You could not read this document. So this is coming back Like this is using Reducto by the way. So this is the level of information I have. But what else is possible here is what I want to understand.\n[05:37] Vinnie Vaswani: Okay. Yeah, I understand. So you're already using Reducto, This is the information you get back from Reducto, that is unreadable.\n[05:44] Prabhash Verma: Yeah. And it's probably because I've not done anything there, right? I've not considered\u2026 it or provided more context for it.\n[05:54] Vinnie Vaswani: Now, these values. So, yeah. So you want to classify, Basically, when a customer uploads these docs, you want to basically split them On the classify and split like what is it? Are you extracting values from those documents?\n[06:11] Prabhash Verma: Yes.\n[06:13] Vinnie Vaswani: Oh, you are Got it. All right. Makes sense. And then those extracted values I would suspect are going through some underwriting engine that determines whether or not. Okay, Now is the fundamental problem that you can't you're having a hard time or you want to accelerate the time to understand the doc, or you want to accelerate the entire process of underwriting this loan in the first place?\n[06:42] Prabhash Verma: So, it is, it's\u2026 both of them. I mean, the one thing is that if The document is not the right document, It should not even come to the underwriter. It should be flagged as soon as possible\u2026 Possibly at the time of taking the picture itself, so that customer can upload the right document That's number one And number two. When it's going to the, underwriter should see why It has been flat, right? And I think that's happening right now is what I see.\n[07:13] Vinnie Vaswani: Got it. So, in an ideal world, it wouldn't even be considered to enter your underwriting engine if the document was either missing or it's a picture of a dog for example.\n[07:25] Prabhash Verma: Exactly. Yes.\n[07:27] Vinnie Vaswani: Okay. I completely understand this. I understand completely. So now, Prior to using Reducto, how have you guys been doing this? Is it manual? It's.\n[07:38] Prabhash Verma: all manual. So we are trying to automate it Right now. People who send the photos, they look at it manually. But since we are automating it, why not kind of do it the right way? That's where we are?\n[07:50] Vinnie Vaswani: Yeah. Okay. Good. And how many loans do you typically underwrite in a given year out of curiosity?\n[07:55] Prabhash Verma: Almost a 700 K.\n[07:58] Vinnie Vaswani: 700 K. And each loan I would imagine has about five, six documents.\n[08:03] Prabhash Verma: Fair. Yes.\n[08:05] Vinnie Vaswani: Okay. Five to six documents per. Okay. Understood Now. Okay. Now, let me just got to walk you. So I don't need to give you the sales pitch on what Reducto is. Obviously, you know what it is, right? Yeah.\n[08:18] Prabhash Verma: It's more about, hey, help me work through the solution. How would experience look like? What can I expect, right? All those things Because ideally, You provide the first feedback to customer right then and there, If it can happen instantaneously. We're taking the picture That's the best thing, right? If it can't happen then maybe like in a few seconds, you say there's not the right document which I think Reducto can do right now. And then, yeah\u2026 And essentially, if you provide that context to the underwriter then provide all the information so that he can make the right decision. So that's how I'm thinking about it. Yeah.\n[08:50] Vinnie Vaswani: Okay. I completely understand Now, this automation piece that you're describing, are you trying to automate obviously the extraction piece, right? What values, what documents it is? But are you also trying to automate the underwriting piece? Or do you want that still to be?\n[09:09] Prabhash Verma: So that would be on us. So the way I see it happening really is that we would extract the data from different types of document, right? And then for each type of document, we'll have normalized data coming to us in Json format and whatnot, And then our underwriting engine would essentially take that in and then kind of figure out what to do. So, for example, income calculation from bank statement, right? Yeah. So, we know how to do it Like we have other vendors who can do it. So, I think I see Reducto's role more in terms of drop, classification, fraud, checks and data extraction.\n[09:46] Vinnie Vaswani: Okay. All right, Cool.\n[09:47] Prabhash Verma: And you tell me if that's not the right case, like, hey, you can also do XYZ.\n[09:50] Vinnie Vaswani: The reason I'm asking these questions is like there's different ways to like use Reducto, right? Like I know we advertise composable APIs, but we have, I think one of the things that Reducto more recently created something called Atlas is taking all the intelligence of our document APIs, like using and then a lot of customers like, okay, you give me the structured output, but can you calculate, can you use my logic to figure out what the deterministic output would be? Because there's downstream work, right? Data is good, but there's something that people are using the data with, right? So we can talk about that. Because the reason I asked the question, it's like, hey, do you want to understand whether or not this is a picture of a dog or whether the document was even submitted properly? Or if the right document was submitted? I don't even want it to be considered for underwriting in the first place. I wanted to spit back saying, no, don't, proceed. We can, we can do that. Yes, That's very much doable. So, I'm going to kind of show you some examples here and we could walk through, you know, what I have built here. So, and I'll keep this. So here's can you see the screen?\n[10:58] Prabhash Verma: Yes.\n[10:58] Vinnie Vaswani: Okay. So this is like a mock example, right? What I've done is I parsed everything and this is essentially parsing and splitting, right? So as you could see, there's a extraction schema for photo ID, pay stub, utility bill, tax return, right? But we're not on the right one here but there's like a variety of documents here, right? From W tos, to utility bills, et cetera, right? So what's happening here? Is that like, yes, immediately, it's being parsed, and the parsing with the new R1 model is like almost instantaneous. Like I've been able to parse like a 700 page book in about a few seconds. So out, you know, the output would tell you that this is a Georgia's driver's license, right? Portrait, photograph of a woman, Right? And like forget about the values for exactly for a second. Like, yes, like Immediately you'll be able to get some sort of output of what the document is, right? So, my suggestion here is to parse this because ultimately, right? You're going to you're getting a packet of documents, right? Even if the customer submits one or two at a time, you should parse it because that will give you contextual understanding because our APIs are built to read a document like a human would. So imagine like Forget about API endpoints, You're receiving the documents. Somebody is like Prabhash here's, a picture of a dog. And here's my bank statement. It's like, well, I can't proceed because I can't do anything with the dog, Right? So here is what is happening in this pipeline? I built, it's a mock pipeline that I think would serve the use case you're describing. Of course, there's different documents set. But nevertheless, I think it, you know, lends to the point. And then immediately then it's splitting, right? And what it's doing here, it's splitting it relevant to what type of document it is. And then after that, it automatically gets routed to a dedicated schema for that document type.\n[12:56] Vinnie Vaswani: So as you can see, I have schemas built for photo ID, one for pay stubs, one's for W tos one for lease agreements, right? And I guess, is there even a lease agreement in this one here? There should be. But yeah, here you go, Right? And it's able to extract like all the values, Right? But the first step is before classifying anything like I think you should parse it, Classification is like if I'm not mistaken the classification, it only classifies like the first five document types. But when you have a packet, I usually recommend trying to split it because the split piece could understand what it is based on the parsed output. Does that make sense?\n[13:40] Prabhash Verma: Yeah, it does. And I just say one thing, right? In our case, yes, we can get a package a packet, But my thinking is that similar to how you saw it, right? I would force customer to upload the right document for the right category. So that should not really be happening. So, I don't see the use case for the split yet, but I hear what you're saying.\n[13:58] Vinnie Vaswani: Okay. So now you're thinking, okay, if this is not the appropriate document I want to reject.\n[14:04] Prabhash Verma: For example, look at this one, right? Yeah. So I just kind of tested, I just tested Reducto\u2026 with this, right? This is Sofi's, mailer, It has my address on it, right? Yes, One of the requirements I had was that, hey, if I get this mailer, Reducto should say, no, this is a mailer. It's not even though it has my address, it's not an address document.\n[14:32] Vinnie Vaswani: Yes, correct. Like a driver's license.\n[14:36] Prabhash Verma: A driver's license or other verified, you know, other set of document that we accept, right? And obviously, I don't have the, I kind of have the policy. I don't have the list of it, right? It could be address, you know, I mean, you kind of get the point of it, but so that's what my kind of the pain point right now, is that splitting\u2026 is not a pain point. I think it's more about, hey, is this leave the right lease document Even if you know, it has all information that you want to extract. Can I trust that it's the right lease document? Yep. Got.\n[15:05] Vinnie Vaswani: It The right lease document?\n[15:08] Prabhash Verma: Yeah.\n[15:09] Vinnie Vaswani: When you say right meaning, is it authentic? Or is it just a lease? I mean.\n[15:13] Prabhash Verma: Both both, right? Like don't expect my mailer as the proof of address and don't expect and don't accept an AI generated document, you know, that might have some discrepancies, right? It might have a future date, for example, there?\n[15:30] Vinnie Vaswani: Yeah.\n[15:31] Prabhash Verma: So, in that case, I'm not looking to just extract, you know, set up piece of information. I'm like, hey, look into this as a whole and then tell me what?\n[15:38] Vinnie Vaswani: A human?\n[15:40] Prabhash Verma: Would look kind of thing?\n[15:42] Vinnie Vaswani: So the AI generated piece, like, so what you're describing is verification, authenticity, right? That.\n[15:49] Prabhash Verma: Reducto.\n[15:50] Vinnie Vaswani: Can't provide simply because that's more of like a security concern, right? Like what I recommend is then like looking at a provider like SoCure, right? Are you familiar with SoCure?\n[16:01] Prabhash Verma: Yep.\n[16:01] Vinnie Vaswani: Yeah. And like what I envision is like, okay, you receive the documents, you go through the approval process, or the underwriting process, excuse me?\n[16:13] Prabhash Verma: And.\n[16:14] Vinnie Vaswani: then at the end, you can verify if the docs were submitted, Are they authentic docs or they're fabricated docs, right? So that's how I envision this because it's a common use case, right? But like I can't tell you if this is real or not right? But I could read the document. If it's like poorly scanned, if it's faxed\u2026 doesn't really matter, right? But to answer your other portion of it, like the other part of the problem is like, could I then reject the customer to say, no, this is not the right doc, you haven't submitted it Like, let me explain like this thing called Atlas for you. So you understand the API piece, you understand, like we could read the parse and extract and split the documents, right? So this is Atlas and Atlas is essentially allowing you to take those outputs and, you know, deliver an end result based on a deterministic output And underwriting is a beautiful example of this. This is like a synthetic demo of like a loan, a commercial loan being underwritten. So like I would look at this as like a three parts, right? You have the packet of documents that gets submitted, it gets source, split, classified and based on like what type of doc? But then like you can then send it to a dedicated extraction schema. And then downstream, right? It's going to assemble all of the structured extracted outputs. This is where the calculating logic gets embedded. And then you can draft like a memo and review package and deterministic outputs and citations. And what this looks like in practice, is essentially like you'd be able to split the loan packet, go back, cite the actual value of where that came from the doc, right? It doesn't really matter what the document looks like. And then you can aggregate based on like needs more documents, route for approval, needs more documents, et cetera. And this is really interesting too because you can also like give, like, you can also have like an output for example, where there's a Word document or a memo.\n[18:22] Vinnie Vaswani: But what I'm describing here is like imagine a scenario where somebody uploads a document and you can effectively put a step here saying, did all of the documents meet my requirements? Like is this like a full package If not route to human or route back to the customer saying this does not get approved? Because downstream, right? What you have here is you can add like if and then statements. Does that make sense here?\n[18:53] Prabhash Verma: Yeah, it does. And this is very similar to like the different workflows we have, right? The only point I'm trying to make is that for us to make a decision underwriting decision, obviously, we won't be using Reducto for it. I mean, I know that's for a fact. And the reason is that will be, you know, we have complex workflows for the customers, not customer, for the team members for the underwriters. We have third party data that we kind of collect, right? Fraud data and this and that, So that's more complex, right? I think the way I see it is help me extract the data that I need for the underwriting That's one piece of it Number two. But also let me know what else I did not extract that should be flat. And what I mean is let's say, if I use my driver's license for my address verification, right? So you extract my address, which is great, but also look into my expiration date to kind of tell me that even if I don't define it, look into that and say, hey, by the way expiration date seems to be off, you know, just have a look at it, right?\n[20:01] Vinnie Vaswani: The expiration date seems.\n[20:03] Prabhash Verma: In the driver's license? Yeah. So even though that may not be a requirement kind of I'm using driver's license for the address proof, which is great. But it has other pieces that a human would kind of monitor and look for, right? Help me kind of identify that for.\n[20:17] Vinnie Vaswani: Me as.\n[20:18] Prabhash Verma: Well.\n[20:19] Vinnie Vaswani: Okay. I get it. You want to be able to extract all of the associated values from the document type for what is needed to underwrite the loan, right? Yes. Okay. But.\n[20:33] Prabhash Verma: Don't stop there, but also kind of look into like extract everything and then look at it and say, what else is kind of looking off?\n[20:39] Vinnie Vaswani: What is looking off? So that's the piece that I'm trying to understand Like what is off to you? Like is it just a confidence score or authentic That's the question, right? Because like what you're describing, we can do, It doesn't matter. Extraction is very easy. Not easy. I would just say it's we built models to make extraction really easy for customers. We spend a lot of time doing it, right? Not easy because we have hours and hours of research that goes into this every single week. But for you, it's easy. What I'm saying is like, do you want a confidence score Or do you want me to tell you that this is a fake bullshit document That's the question?\n[21:17] Prabhash Verma: I think I want both, right? Like the confidence score, I mean, the other piece could really be that, hey, by the way, this has\u2026 a lower confidence score and then help. So what you were showing me was very interesting early on because you had a driver's license and then you could kind of extract and say this is red, this is green. So, like other pieces.\n[21:38] Vinnie Vaswani: There's something like that, right? Exactly.\n[21:39] Prabhash Verma: So, let's say you read all of it, right? Take driver's license, for example, This is a great example, right? Yeah\u2026 If data birth does not match, you would want to say that, hey, data birth does not match with the application, right? Yeah. And then will I be able to also see in the image where the data birth is Like, is that possible?\n[22:02] Vinnie Vaswani: Because you have a bounding box, right? You have citation, right? So you can see that We can give you a confidence score too, right? So this extraction confidence is between zero and one. So it's almost 100 percent. But then you want to identify, right? That this specific expiration matches or the data bird, sorry, matches the application. So this is where you're embedding some logic, right? And I want to just be clear like we're not trying to replace your underwriting, What we're trying to describe with Atlas here is that you can build a workflow that takes that like determination and send that output to your underwriting engine That's all I want to be clear Like what you're asking?\n[22:51] Prabhash Verma: For.\n[22:52] Vinnie Vaswani: I just want another calculate because you're describing a calculation, right? You're just saying, does X equal X or does X equal Y That's where this would be built in?\n[23:05] Prabhash Verma: Yeah. And I'm describing the calculation where I have the rules, but I don't want to write the rules in if and else statement.\n[23:13] Vinnie Vaswani: Yeah, That's totally fine. See. Yes, we can do that. I guess the question is hold on one second. Yes, we can offer you something like that too, That's not an issue. I guess the question is underwriting seems like it's a very deterministic thing, right? You have parameters into why you would issue out a loan and there's obviously identity authenticity that needs to be considered. I guess why would you not want to put some sort of embedded logic That's like, very No, so.\n[23:42] Prabhash Verma: In the case of.\n[23:49] Prabhash Verma: So, that's a good question In the underwriting absolutely, right? But when it comes to, I think the document verification, this is more, it\u2026 is, you can put deterministic rules as well. I just worry that the deterministic rule that we have would be like so many because document types are so many.\n[24:06] Vinnie Vaswani: Yeah. Okay.\n[24:08] Prabhash Verma: Does that make sense? So?\n[24:11] Vinnie Vaswani: When you say document types meaning like, is it the document looks different? Or there's like literally a different document type that I would need to consider to underwrite a loan Because you had mentioned there was like four or five things, but it sounds like there's more.\n[24:24] Prabhash Verma: I mean, those four and five things, for example, again, address proof, right? You can get the address proof from 15, 20 different types of documents.\n[24:31] Vinnie Vaswani: Okay. So you accept like these agreements, Yes.\n[24:35] Prabhash Verma: Yes, And human can say yes to it and, you know, no two others, right? So, the same example of Miller versus bank statement versus, you know, a mail that you got with your passport, right? Yes. So I can put the policy, but I don't want to define the rules if it makes sense.\n[24:53] Vinnie Vaswani: Yeah. Okay. Yes. We could do that because Atlas is more of a deterministic thing. Yeah, We created something called document agents, which supports your use case. I mean, I still.\n[25:05] Prabhash Verma: Wanted a deterministic rule that says in the case of driver's license, make sure that date of birth. Is this? I mean, I can still put some, but I don't want to limit myself with that because humans kind of, you know, go beyond that usually.\n[25:16] Vinnie Vaswani: Yeah. Okay. The answer to your question is, yes, We have something called document agents that could support this. It's more for less deterministic things. But think of it as a scenario where it's like In the example you're describing, right? A human would look that this license says date of birth, March eighteenth, 1991, but the application says March thirtieth, There's a discrepancy, right? That is technically\u2026 less deterministic because you're trying to infer like some difference, right? It's not like if this equals that, it's like what is the delta, right? So to answer your question, yes, Yeah.\n[25:58] Prabhash Verma: That's fair. I mean, you can say that, hey, even though that's a great example, right? Because the.\n[26:02] Vinnie Vaswani: output is not like.\n[26:03] Prabhash Verma: Well, this?\n[26:04] Vinnie Vaswani: Is just rubbish. This doesn't make sense. Yeah. All right. I completely understand. Prabhash, Totally understand.\n[26:13] Prabhash Verma: I'm just brainstorming with you here.\n[26:15] Vinnie Vaswani: I'm thinking about this because here's the thing that the beautiful thing about working at Reducto is the technology is so good but we release stuff so quickly to the point where like every day it's something new. So it's always like I'm thinking about 10 different ways to help customers, right? So yes, we can support this use case with the use of document agents. I know we're close to time here, but just to recap, like you wanted to split the documents, You want to be able to understand like whether the document is legitimate or even like something that you could use to underwrite the loan and then understand like, okay, if values don't match from one document to the other, then disapprove it or send it back to the customer, correct?\n[26:58] Prabhash Verma: Yeah. And for the third piece, my assumption was that whatever pricing engine that underwriting engine that we use, that would be able to do it because that would be also some part of agentics. So, for third piece, I had not even thought about US, but yes, if that can be done then that's better.\n[27:12] Vinnie Vaswani: Okay. So, I know we discussed a lot of different things here. So what I recommend is I can bring a more technical resource on the call to discuss document agents and what that look like and like understand your use case. I'll recap the notes too so that he or she is well prepared for this conversation. But for, in short, I think we could absolutely help you. You had mentioned that the business is interested in automating the solution is like automating the process. Is there like a, A timeline or I guess when did you want to solve this problem by? And I asked this so that I can match your level of urgency here.\n[27:46] Prabhash Verma: Yeah. So I'm trying to define the requirements in a month or so, right? Define the vendors in a month or so. Okay. Then solution itself might take some time because we have a dependency on our underwriting engine which is also getting changed. But our plan is to get this in the market, you know, early late Q1, early Q2 in that timeframe?\n[28:07] Vinnie Vaswani: Late Q on early And your fiscal year is a calendar year, correct?\n[28:13] Prabhash Verma: Yes.\n[28:14] Vinnie Vaswani: Okay. Got it. And you've been asked to determine the path forward and requirements, let's say by December first give or take?\n[28:22] Prabhash Verma: Oh, yeah. That's fair. I mean, I would rather have a architecture of how it will work. Okay?\n[28:30] Vinnie Vaswani: So, why don't we reconnect sometime next week then? Did you have time? Let's say Monday or Tuesday of next week?\n[28:37] Prabhash Verma: Sure. Give me one sec, Monday. I can do two to four.\n[28:41] Vinnie Vaswani: Yeah, Eastern two to four. Okay. Yeah, let's do one second. Yeah, let's do two P. M. Does that work?\n[28:55] Prabhash Verma: Sounds good.\n[28:56] Vinnie Vaswani: All right. I'm going to put a hold on the calendar and then I'll bring a resource in the call, But, yeah, I'm really excited. This is really cool stuff. Thank you for sharing what you're working on, And I think we get to a point where you are in a position to make a recommendation to the business.\n[29:12] Prabhash Verma: Sounds good. Thank.\n[29:13] Vinnie Vaswani: You. Enjoy your weekend. Take care.",
+  "provider_generated_summary": {
+    "brief": "Vinnie from Reducto, along with Prabhash from Regional Management, discussed utilizing Reducto\u2019s document agents and Atlas platform to automate data extraction, classification, and discrepancy flagging for loan underwriting. The parties agreed to hold a follow-up meeting next Monday at 2:00 PM Eastern Time to review the technical architecture, with Prabhash aiming to finalize his vendor recommendation by December 1st.",
+    "key_points": [
+      "Project Objective: The customer, a financial institution, is seeking to automate their loan underwriting process by implementing an intelligent system to handle document classification, data extraction, and validation.",
+      "Real-time Validation: The customer aims to implement a mobile-based capture experience that provides immediate feedback to users, ensuring only correct and valid documents are submitted for underwriting.",
+      "Current Workflow: The customer currently relies on manual review for approximately 700,000 loans annually, each containing five to six documents, and is looking to replace this with an automated pipeline.",
+      "Document Variety: The system must support a wide range of document types, including identity verification, address proof, and vehicle-related documentation, while filtering out irrelevant items like mailers or incorrect photos.",
+      "Fraud and Authenticity: The customer expressed a need for fraud detection, such as identifying AI-generated images or document discrepancies, acknowledging that Reducto's core strength is extraction rather than security-based authenticity verification.",
+      "Reducto's Solution: Vinnie proposed using Reducto\u2019s parsing and splitting capabilities alongside the \"Atlas\" platform to create structured outputs and deterministic logic for downstream underwriting workflows.",
+      "Handling Discrepancies: The customer requires the system to flag data inconsistencies, such as date of birth mismatches between the document and the application, rather than just performing basic data extraction.",
+      "Document Agents: Vinnie introduced \"document agents\" as a solution for handling complex, non-deterministic verification tasks that require a human-like ability to identify anomalies or context-specific issues.",
+      "Project Timeline: The customer plans to finalize requirements and vendor selection within a month, with a target to launch the new solution in the market by late Q1 or early Q2 of the next year.",
+      "Follow-up Planning: The parties agreed to reconvene next week, at which time Vinnie will bring a technical resource to discuss the architecture and the application of document agents to the customer's specific use case."
+    ],
+    "highlights": [
+      {
+        "title": "Next steps",
+        "items": [
+          {
+            "text": "Vinnie will summarize the meeting notes for a technical resource and invite them to the next call to discuss document agents.",
+            "startTimes": [
+              1632.510009765625
+            ]
+          },
+          {
+            "text": "Vinnie will send a calendar invitation for a follow-up meeting on Monday at 2 PM ET to discuss the solution architecture.",
+            "startTimes": [
+              1710.5400390625
+            ]
+          }
+        ]
+      }
+    ],
+    "outline": [
+      {
+        "section": "Meeting Introduction",
+        "startTime": 0.30000001192092896,
+        "duration": 63.540000915527344,
+        "items": [
+          {
+            "text": "Vinnie and Prabhash exchanged greetings and confirmed that the timing for their meeting was convenient.",
+            "startTime": 0.30000001192092896
+          },
+          {
+            "text": "Vinnie excused himself briefly to retrieve a notepad for taking notes. Upon returning, Vinnie outlined the meeting agenda: understanding Prabhash\u2019s motivation for reaching out, explaining Reducto\u2019s capabilities and relevant pipelines, demonstrating the product, and determining if further discussions are warranted.",
+            "startTime": 11.520000457763672
+          },
+          {
+            "text": "Vinnie invited Prabhash to share any specific topics he wished to cover.",
+            "startTime": 11.520000457763672
+          }
+        ]
+      },
+      {
+        "section": "Current Use Case",
+        "startTime": 63.84000015258789,
+        "duration": 180.19000244140625,
+        "items": [
+          {
+            "text": "Prabhash noted that he is currently using the Reducto sandbox and API, specifically testing the classification and extraction APIs. He mentioned that a contact at Harvey recommended Reducto.",
+            "startTime": 63.84000015258789
+          },
+          {
+            "text": "Prabhash explained his role at a financial institution that handles high volumes of lending documents, including identity verification, address proof, auto title registrations, and vehicle damage photos. He expressed a need for a mobile-based customer experience that performs real-time document classification and fraud detection, such as identifying AI-generated images versus fraudulent documents.",
+            "startTime": 63.84000015258789
+          },
+          {
+            "text": "Vinnie sought clarification on the verification process. Prabhash elaborated that he wants a mobile camera experience that provides immediate feedback to the user\u2014without requiring a backend round-trip\u2014to ensure the correct document is captured, aligned, and clear.",
+            "startTime": 152.02000427246094
+          },
+          {
+            "text": "He also reiterated his interest in fraud detection capabilities. Vinnie agreed to let Prabhash share his screen to better understand the workflow.",
+            "startTime": 152.02000427246094
+          },
+          {
+            "text": "Vinnie asked if Prabhash\u2019s requirement for the \"right document\" referred to the document's relevance for loan underwriting or the quality of the image (e.g., blurriness). Prabhash confirmed he needs both, including verification that the document belongs to the correct category (e.g., ensuring a user does not upload a photo of a dog when a driver's license is requested).",
+            "startTime": 205.13999938964844
+          }
+        ]
+      },
+      {
+        "section": "Document Requirements",
+        "startTime": 244.02999877929688,
+        "duration": 110.72000122070312,
+        "items": [
+          {
+            "text": "Prabhash detailed the user experience, noting that the system must handle a list of 50 different allowed document types, including various state IDs, passports, proof of residency (bills or bank statements), and income verification documents like W-2s, pay stubs, and 1099 forms. He noted that his initial testing in the Reducto sandbox successfully identified when an image was not an identity document.",
+            "startTime": 244.02999877929688
+          },
+          {
+            "text": "Prabhash explains that his company needs to process various car-related documents, including titles, registrations, proof of insurance, state inspections, and images of the vehicle (odometer and VIN plate). He notes that he is currently using Reducto to process documents like driver's licenses and state IDs, but he is experiencing issues where the system returns unreadable results, which he attributes to a lack of provided context or configuration.",
+            "startTime": 290.1099853515625
+          }
+        ]
+      },
+      {
+        "section": "Underwriting Goals",
+        "startTime": 354.75,
+        "duration": 236.22998046875,
+        "items": [
+          {
+            "text": "Vinnie clarifies that Prabhash\u2019s goal is to classify and split uploaded documents while extracting specific values from them. Prabhash confirms this, noting that the extracted data is intended for an underwriting engine.",
+            "startTime": 354.75
+          },
+          {
+            "text": "Vinnie inquires whether the primary objective is to accelerate document understanding or the overall loan underwriting process.",
+            "startTime": 354.75
+          },
+          {
+            "text": "Prabhash states that he aims to achieve both goals. He wants to implement a system that flags incorrect documents immediately\u2014ideally at the point of image capture\u2014to prevent them from reaching the underwriter.",
+            "startTime": 402.6700134277344
+          },
+          {
+            "text": "He also wants the underwriter to receive clear context regarding why a document was flagged. Vinnie summarizes this as a desire to prevent invalid submissions, such as a picture of a dog, from entering the underwriting engine.",
+            "startTime": 402.6700134277344
+          },
+          {
+            "text": "Prabhash explains that the current process is entirely manual, and they are seeking to automate it to improve efficiency. He mentions that the company underwrites approximately 700,000 loans annually.",
+            "startTime": 447.510009765625
+          },
+          {
+            "text": "Vinnie notes that each loan typically involves five to six documents. Prabhash emphasizes that he is looking for guidance on the ideal user experience, specifically aiming for instantaneous feedback to the customer during the photo-capture process.",
+            "startTime": 478.05999755859375
+          },
+          {
+            "text": "He reiterates that if immediate feedback is not possible, the system should at least provide a response within seconds and supply the underwriter with sufficient context to make informed decisions.",
+            "startTime": 478.05999755859375
+          },
+          {
+            "text": "Vinnie asks if Prabhash intends to automate the underwriting process itself. Prabhash clarifies that his team will handle the underwriting logic; they intend to use Reducto specifically for document classification, fraud checks, and data extraction.",
+            "startTime": 530.760009765625
+          },
+          {
+            "text": "He expects Reducto to provide normalized data in a JSON format for their internal engine to process, such as calculating income from bank statements, and invites Vinnie to suggest any additional capabilities Reducto might offer.",
+            "startTime": 530.760009765625
+          }
+        ]
+      },
+      {
+        "section": "Platform Capabilities",
+        "startTime": 590.97998046875,
+        "duration": 229.4000244140625,
+        "items": [
+          {
+            "text": "Vinnie from Reducto explains that while the company advertises composable APIs, they have recently introduced a product called Atlas. This tool leverages the intelligence of their document APIs to provide structured output and apply custom logic to determine deterministic results for downstream workflows.",
+            "startTime": 590.97998046875
+          },
+          {
+            "text": "Vinnie emphasizes that Reducto can help determine if a document was submitted correctly or if it is an invalid file (such as a picture of a dog) before it reaches the underwriting stage. Vinnie offers to demonstrate a mock pipeline to illustrate these capabilities.",
+            "startTime": 590.97998046875
+          },
+          {
+            "text": "Prabhash acknowledges the screen share. Vinnie demonstrates a mock pipeline that parses and splits various document types, including photo IDs, pay stubs, utility bills, and tax returns.",
+            "startTime": 658.1099853515625
+          },
+          {
+            "text": "Vinnie highlights the speed of the new R1 model, noting it can parse a 700-page book in a few seconds, and demonstrates how the system identifies a Georgia driver's license and a portrait of a woman regardless of the specific values extracted.",
+            "startTime": 658.1099853515625
+          },
+          {
+            "text": "Vinnie suggests that Prabhash should parse document packets to gain contextual understanding, comparing the API's reading capability to that of a human. Vinnie explains that the pipeline is designed to split documents based on their type and route them to dedicated schemas for photo IDs, pay stubs, W-2s, and lease agreements.",
+            "startTime": 716.989990234375
+          },
+          {
+            "text": "Vinnie advises that parsing is a critical first step, as it allows the system to identify document types more effectively than standard classification, which is currently limited to the first five document types.",
+            "startTime": 716.989990234375
+          }
+        ]
+      },
+      {
+        "section": "Workflow Clarification",
+        "startTime": 820.3800048828125,
+        "duration": 121.739990234375,
+        "items": [
+          {
+            "text": "Prabhash notes that while he receives document packets, his current strategy is to force customers to upload the correct document for each specific category, leading him to question the necessity of the splitting feature. Vinnie clarifies that if the goal is to reject inappropriate documents, the system can be configured to identify and flag them accordingly.",
+            "startTime": 820.3800048828125
+          },
+          {
+            "text": "Prabhash shares a test case involving a SoFi mailer that contains his address, explaining that he requires Reducto to identify it as a mailer rather than a valid address document. Vinnie confirms that Reducto can handle this requirement and distinguish such documents from valid ones like a driver's license.",
+            "startTime": 844.7999877929688
+          },
+          {
+            "text": "Prabhash explains that his current pain point is not document splitting, but rather verifying the authenticity and validity of documents (such as lease agreements or proof of address) submitted by customers. He expresses a need to ensure that the documents provided are the correct type and contain accurate information, rather than being AI-generated or containing discrepancies like future dates.",
+            "startTime": 876.6500244140625
+          },
+          {
+            "text": "Vinnie asks for clarification on whether Prabhash is concerned with document authenticity or simply ensuring the correct document type is provided. Prabhash confirms both are concerns, noting that he wants the system to evaluate the document as a whole, similar to how a human underwriter would, rather than just extracting specific data points.",
+            "startTime": 909.989990234375
+          }
+        ]
+      },
+      {
+        "section": "Security and Atlas",
+        "startTime": 942.1199951171875,
+        "duration": 229.199951171875,
+        "items": [
+          {
+            "text": "Vinnie clarifies that Reducto cannot provide security-based authenticity verification for documents. He suggests that Prabhash look into a specialized provider like SoCure to handle the detection of fabricated documents, while Reducto focuses on the extraction and parsing of the submitted files.",
+            "startTime": 942.1199951171875
+          },
+          {
+            "text": "Vinnie outlines a workflow where documents are first submitted and processed through an underwriting pipeline, with SoCure used at the end to verify authenticity. He explains that Reducto can handle the extraction and parsing of poorly scanned or faxed documents, and introduces \"Atlas\" as a tool that allows for deterministic outputs based on extracted data.",
+            "startTime": 961.8400268554688
+          },
+          {
+            "text": "Vinnie provides a detailed overview of the Atlas platform, describing it as a three-part system that splits, classifies, and extracts data from loan packets. He explains that the system can embed calculation logic, draft memos, and provide citations for extracted values.",
+            "startTime": 1034.530029296875
+          },
+          {
+            "text": "He further suggests that users can implement \"if-then\" logic to automatically route incomplete document packages back to the customer or to a human reviewer.",
+            "startTime": 1034.530029296875
+          },
+          {
+            "text": "Prabhash acknowledges the utility of the workflow but emphasizes that Reducto will not be used for the final underwriting decision itself. He notes that his team utilizes complex internal workflows and third-party fraud data for underwriting.",
+            "startTime": 1133.2900390625
+          },
+          {
+            "text": "He concludes by reiterating that his primary goal for Reducto is to assist in the extraction of necessary data for the underwriting process.",
+            "startTime": 1133.2900390625
+          }
+        ]
+      },
+      {
+        "section": "Extraction Scope",
+        "startTime": 1171.3199462890625,
+        "duration": 128.6199951171875,
+        "items": [
+          {
+            "text": "Prabhash, representing Regional Management, requests that Vinnie, from Reducto, expand the document extraction capabilities beyond basic requirements. He suggests that when a driver's license is used for address verification, the system should also monitor secondary data points, such as the expiration date, and flag any anomalies or expired information, even if it is not a primary requirement for the specific task.",
+            "startTime": 1171.3199462890625
+          },
+          {
+            "text": "Vinnie acknowledges the request, confirming that Prabhash wants to extract all relevant values from various document types necessary for loan underwriting. Vinnie seeks to clarify the scope of the desired functionality.",
+            "startTime": 1217.72998046875
+          },
+          {
+            "text": "Prabhash clarifies that he wants the system to extract all available data and perform an analysis to identify anything that appears \"off.\" Vinnie questions whether Prabhash is looking for a confidence score or a determination of document authenticity (i.e., identifying \"fake\" documents), noting that while Reducto has built models to make extraction easy, the latter requires more complex analysis.",
+            "startTime": 1233.2099609375
+          },
+          {
+            "text": "Prabhash expresses a desire for both a confidence score and an authenticity check. He references a previous demonstration where Vinnie showed a driver's license extraction with color-coded indicators (red/green) and suggests that similar visual feedback for other data points would be beneficial.",
+            "startTime": 1277.0400390625
+          }
+        ]
+      },
+      {
+        "section": "Data Comparison",
+        "startTime": 1299.93994140625,
+        "duration": 146.4600830078125,
+        "items": [
+          {
+            "text": "Prabhash asks if the system can compare extracted data, such as a date of birth, against the loan application and provide a visual reference (bounding box) to show where that data is located on the original image. Vinnie confirms that bounding boxes and citation are available, and that the system provides an extraction confidence score between 0 and 1.",
+            "startTime": 1299.93994140625
+          },
+          {
+            "text": "Vinnie clarifies that while Reducto can provide the data, the logic to compare values (e.g., checking if the date of birth matches the application) is a workflow step that should be sent to the client's underwriting engine, as Reducto is not intended to replace the underwriting process.",
+            "startTime": 1299.93994140625
+          },
+          {
+            "text": "Vinnie asks if Prabhash is describing a calculation where one value is compared to another. Prabhash confirms this, noting that he has the necessary rules but wants to avoid manually writing them out as \"if-else\" statements.",
+            "startTime": 1371.93994140625
+          },
+          {
+            "text": "Vinnie confirms that Reducto can accommodate this request. He questions why Prabhash would want to avoid embedding deterministic logic, given that underwriting is inherently deterministic.",
+            "startTime": 1393.97998046875
+          },
+          {
+            "text": "Prabhash explains that his concern is the sheer volume of different document types, which would lead to an unmanageable number of deterministic rules if handled manually.",
+            "startTime": 1393.97998046875
+          }
+        ]
+      },
+      {
+        "section": "Verification Challenges",
+        "startTime": 1446.4000244140625,
+        "duration": 127.4000244140625,
+        "items": [
+          {
+            "text": "Vinnie asks for clarification on whether the challenge stems from the visual variety of the documents or the sheer number of distinct document types required for loan underwriting, noting that Prabhash previously mentioned only four or five types but now implies there are many more.",
+            "startTime": 1446.4000244140625
+          },
+          {
+            "text": "Prabhash discussed the challenge of verifying address proof, noting that there are 15 to 20 different types of acceptable documents. He expressed a desire to avoid rigid, deterministic rules for document validation, as human reviewers often exercise judgment beyond simple binary checks when comparing documents like bank statements, passports, or mail.",
+            "startTime": 1464.2099609375
+          },
+          {
+            "text": "Vinnie explained that Reducto offers a solution called \"document agents\" designed for less deterministic scenarios. He provided an example where a human reviewer must identify a discrepancy between a date of birth on a driver's license and an application, noting that this requires inferring a \"delta\" rather than a simple \"if-this-equals-that\" logic.",
+            "startTime": 1493.93994140625
+          },
+          {
+            "text": "Prabhash and Vinnie agreed that the document agent approach is suitable for handling complex, non-binary document verification tasks. Vinnie acknowledged the complexity of the use case and expressed his understanding of the need for flexible, intelligent document processing.",
+            "startTime": 1558.6500244140625
+          }
+        ]
+      },
+      {
+        "section": "Project Summary",
+        "startTime": 1573.800048828125,
+        "duration": 136.739990234375,
+        "items": [
+          {
+            "text": "Prabhash clarified that he was brainstorming potential solutions. Vinnie highlighted that Reducto\u2019s technology evolves rapidly, allowing for constant innovation in customer support.",
+            "startTime": 1573.800048828125
+          },
+          {
+            "text": "Vinnie recapped the requirements: splitting documents, verifying legitimacy for loan underwriting, and flagging discrepancies between documents for rejection or manual review. Prabhash noted that he expects the underwriting engine to handle the final decision-making, which he considers part of the \"agentics\" process.",
+            "startTime": 1573.800048828125
+          },
+          {
+            "text": "Vinnie proposed bringing a technical resource to the next meeting to discuss the implementation of document agents. Prabhash outlined his timeline: he aims to define requirements and select vendors within a month, with a goal to launch the solution by late Q1 or early Q2 of the upcoming calendar year, contingent on updates to their underwriting engine.",
+            "startTime": 1632.510009765625
+          },
+          {
+            "text": "Vinnie confirmed that the client\u2019s fiscal year aligns with the calendar year. Prabhash stated that he needs to have a clear architectural plan by December 1st to make a formal recommendation to his business stakeholders.",
+            "startTime": 1687.56005859375
+          }
+        ]
+      },
+      {
+        "section": "Closing Logistics",
+        "startTime": 1710.5400390625,
+        "duration": 45.1300048828125,
+        "items": [
+          {
+            "text": "Vinnie and Prabhash agreed to schedule a follow-up meeting for the following Monday at 2:00 PM Eastern Time to further discuss the technical architecture.",
+            "startTime": 1710.5400390625
+          },
+          {
+            "text": "Vinnie expressed enthusiasm for the project and committed to preparing a technical resource for the next call. The meeting concluded with both parties exchanging pleasantries.",
+            "startTime": 1736.8299560546875
+          }
+        ]
+      }
+    ]
+  },
+  "summary_caution": "Provider summaries and seller claims are not independently verified."
+}

@@ -1,4 +1,18 @@
 # Regional Management opportunity dossier
+
+## October 30 discovery — primary call evidence
+
+[Full available Gong transcript](../../transcripts/meetings/gong/2371253645130633764.md), 12:01 PM EDT, supersedes the pre-meeting unknowns below where noted.
+
+- **Existing test (01:03–05:44):** Prabhash is using the sandbox classification/extraction APIs following a Harvey referral. He showed an unreadable-document response; no measured evaluation result or root cause was established.
+- **Workflow and volume (06:42–09:47):** current photo/document review is manual. He stated almost 700,000 loans annually and agreed with the seller's estimate of 5–6 documents per loan. These are loan/document counts, not pages or committed Reducto volume; reconcile with the earlier 50–150k pages/month estimate before sizing or pricing.
+- **Requirements (02:55–04:04, 08:18, 18:53–24:35):** correct-document and image-quality feedback at capture time, ideally immediate and otherwise within seconds; normalized JSON; contextual exception flags, expiry checks, cross-document/application comparisons, confidence and citations. The allowed list contains many document variants. He questioned the need for splitting when uploads are constrained by category (13:40–14:05). This is not an agreed packet-first architecture.
+- **Scope boundary:** Regional retains underwriting decisions and its internal engine (09:09, 18:53). Fraud/authenticity and native camera requirements remain separate capability questions; Vinnie explicitly said security-based authenticity verification is outside Reducto's scope (15:42). Seller suggestions about Atlas/document agents are proposals requiring technical validation, not tested delivery commitments.
+- **Timing (27:46–28:22):** requirements/vendor direction in about a month; Prabhash accepted roughly December 1 for an architecture/recommendation. Intended market launch is late Q1/early Q2, with a dependency on a changing underwriting engine (next-year timing inferred from this October call). This does not confirm budget, purchase approval or the CRM close date.
+- **Agreed follow-up (28:30–29:13):** Monday November 2 at 2 PM Eastern, with Vinnie to send a hold and bring a technical resource prepared on document agents/architecture. Agreement is on the call; invitation delivery/acceptance and technical attendee remain unverified.
+
+No customer samples, approved pilot, named economic buyer, numerical success thresholds or measured ROI were established. Preserve the earlier simple Source → Extract seller-preparation instruction as historical; this call does not authorize execution or a new workflow.
+
 Generated October 29, 2026, Eastern time. Updated October 29, 2026 at 11:29 p.m. EDT (2026-10-30 03:29 UTC). Public research window: July 31–October 29, 2026. Identity: Regional Management Corp. (NYSE: RM), regionalmanagement.com; consumer brand Regional Finance, regionalfinance.com. Internal seller research.
 
 ## 0. Deal state

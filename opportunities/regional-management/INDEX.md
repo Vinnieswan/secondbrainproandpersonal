@@ -18,3 +18,5 @@ Current preparation: [simple Atlas Devin prompt](outputs/atlas/Devin-prompt.md),
 [Salesforce opportunity](https://reducto.my.salesforce.com/006an00000zI5PVAA0) · [Account](https://reducto.my.salesforce.com/001fn00000ee6wLAAQ) · [Meeting](https://www.google.com/calendar/event?eid=bXYwZ281b2ZrcDIzbXVkdTU1MThjazl1dnMgdmlubmllQHJlZHVjdG8uYWk)
 
 The existing app project is Regional Management, project ID 4a1a4580-7ace-4308-9f36-ece7b5523b7e. This shared repository folder is the durable account home. A second dossier/project is not needed. No new automation was scheduled.
+
+- [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)

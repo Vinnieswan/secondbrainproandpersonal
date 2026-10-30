@@ -14,3 +14,5 @@
 - **October 29, 11:44 p.m. EDT:** Prepared a simple Devin prompt and mistakenly created a separate condensed dossier. The user changed the preparation scope to Atlas parsing/extraction of individual documents and removed classification, splitting and showing/running a demo at this stage. No workflow was created or executed. The condensed dossier was subsequently removed; see the correction below.
 
 - **October 29, 11:51 p.m. EDT:** Corrected the handoff after the user clarified that the requested Markdown file is the full existing master dossier. Removed the unnecessary condensed version and updated the prompt and account links to use the master. [Prompt](outputs/atlas/Devin-prompt.md) · [Master dossier](outputs/dossier/dossier.md)
+
+- October 30: full Gong discovery transcript preserved; manual intake, contextual verification requirements and Monday 2 PM Eastern technical follow-up recorded. See CURRENT.md for source timestamps and unverified invitation status.
