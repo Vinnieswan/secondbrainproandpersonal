@@ -7,7 +7,7 @@ These skills and supporting files travel with the private sales repository.
 | [reducto-account-pov](reducto-account-pov/SKILL.md) | Account research and supported sales points of view |
 | [cold-call-scripts](cold-call-scripts/SKILL.md) | Account-specific cold-call scripts and objections |
 | [reducto-lead-hunting](reducto-lead-hunting/SKILL.md) | Prospect and contact research |
-| [project-kickoff-research](project-kickoff-research/SKILL.md) | Research dossiers when starting an opportunity project |
+| [project-kickoff-research](project-kickoff-research/SKILL.md) | Initial opportunity dossiers and daily/weekly refreshes with contact KPI evidence, enrichment and source checkpoints |
 | [opportunity-persistence](opportunity-persistence/SKILL.md) | Preserve account results, sources, and conversation context |
 
 ## New skills and updates
