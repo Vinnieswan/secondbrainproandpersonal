@@ -1,0 +1,62 @@
+<!-- Provider: Granola. Retrieved 2026-10-30. Coverage: complete returned meeting metadata, notes and AI summary; NOT a verbatim transcript. -->
+<meeting id="fa3a9628-0089-4a89-8430-e077fb913522" title="Dodge Construction &lt;&gt; Reducto Eval Kickoff" date="Oct 23, 2026 9:00 AM EDT" meeting_at="2026-10-23T09:00:00.000-04:00" created_at="2026-10-23T09:02:04.669-04:00" updated_at="2026-10-26T17:18:46.523-04:00" url="https://notes.granola.ai/d/fa3a9628-0089-4a89-8430-e077fb913522">
+  <known_participants>
+  Vinnie Vaswani (note creator) from Reducto (vinnie@reducto.ai), Satyavrat Bondre (satyavrat.bondre@construction.com), Ryan Clymer from Reducto (ryan.clymer@reducto.ai), Sujit Kumar (sujit.kumar@construction.com)
+  </known_participants>
+    <folders>
+    <folder id="8d7e8c07-8654-4f56-aa46-76a036ffb9f4" title="Customer calls" visibility="workspace" audience="everyone in the workspace" role="collaborator" />
+    </folders>
+  <private_notes status="empty" />
+  <summary>
+# Drawing-Sheet Indexing
+
+- Dodge indexes each plan page by discipline, then sheet title and sheet number
+  - Contractors use those fields to find relevant pages for bids and other work
+  - 100-page set can span 7 disciplines; plumbing might account for 10 pages
+- Pages arrive in random order after Dodge splits documents of roughly 100 pages
+  - Project number printed on a plan page is not Dodge’s project identifier
+  - Scope today is 3 attributes; Dodge expects to extract more later
+- Sheet-number prefixes do not always determine discipline
+  - Dodge has business rules for ambiguous prefixes
+  - Sujit needs approval before sharing those rules externally
+
+# Auto-Acceptance and Confidence Scores
+
+- Sujit’s business metric: correct extraction with confidence above the attribute’s production threshold
+  - Discipline: 90%; sheet number: 75%; sheet title: 80%
+  - About 55-60% of outputs auto-accepted today; the rest go to human review
+- Dodge’s custom confidence model uses derived Boolean features and often scores correct values too low
+  - False rejections add human review, estimated at 30% extra effort
+  - Higher auto-acceptance must not increase errors that pass straight into production
+- Reducto’s initial extraction looked good to Sujit and Satyavrat; granular confidence scores drew interest
+  - FD131 came back as discipline “Other,” showing why Dodge’s rules matter in a fair comparison
+
+# Index Tables and Figure Parsing
+
+- Satyavrat sent 3 index pages during the call; for these pages, table parsing matters more than extraction
+  - One index page per document; its sheet list can help with at least 60% of extractions for the first 3 fields
+  - Structural table parse looked good, though some entries had gaps
+- Sujit also wants usable descriptions of room layouts and diagram symbols
+  - Agentic figure run produced separate, more detailed layout descriptions; Sujit said the output looked good
+  - More specific prompts are needed for further experiments
+  - Agentic parsing adds roughly 1-2 cents per page and takes longer
+
+# Full-Document Pipeline
+
+- Satyavrat wants to test feeding an entire document through a custom pipeline, with different extraction by page type
+  - Smart splitting sparked an additional use case beyond the current engineering plan
+  - Details need further internal conversations and likely an NDA
+
+# Next Steps
+
+- **Test the index pages with an API key** (Satyavrat)
+
+  Check the table parse firsthand this weekend
+- **Explore the full-document custom pipeline** (Satyavrat)
+
+  Test smart splitting and page-type-specific extraction, then report back
+- **Compare Reducto OCR parse and extraction outputs with Landing AI locally** (Sujit)
+
+  Include confidence scores in the comparison
+</summary>
+</meeting>

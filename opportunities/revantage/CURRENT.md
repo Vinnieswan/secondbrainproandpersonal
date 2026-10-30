@@ -75,3 +75,9 @@ Proposed next steps are a light one-to-one check-in with Edward, business-goal a
 ## Project-selector clarification — October 29
 
 The app selector searches registered projects; creating the repository's Revantage folder does not register or relink an app project. The [later conversation](transcripts/codex/01a1895e-6853-74c9-8e02-8e16af7cb0e7.md) corrects the earlier folder-selection explanation. The existing registration still points to its older location according to that chat. This sync preserves the repository folder and does not claim that the app registration was changed. The user's screenshot attachment is unavailable in the text export; its expiring URL was excluded.
+
+## October 30 — verified Salesforce MEDDPICC and next-step refresh
+
+Read back in Salesforce: 2. Scope, $85,000, Best Case, close 2026-12-12. Next step: 11/2: Vinnie follow up with Edward/Karan on untuned API baseline; request initial outputs/errors and book a 30-minute Ryan review. Agree corpus, metric/acceptance, paid workload, budget owner and buying timeline. Next-step date 2026-11-02 is the planned action date; see evidence for confirmed versus proposed meetings.
+
+All eight MEDDPICC narrative fields and source notes were refreshed; buyer/champion contact lookups remain blank where qualification is unverified. This dated refresh supersedes older current-status statements in this file while preserving their history. [Full updated fields and sources](updates/2026-10-30-medpicc-refresh.md). [Shared forecast handoff](../../shared/salesforce-updates/updates/2026-10-30-medpicc-forecast/forecast.md): Gong submission remains blocked because this session has no Gong write/browser capability.

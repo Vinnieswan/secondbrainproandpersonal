@@ -23,3 +23,9 @@ Gong-generated historical summary: Vinnie and Joseph from Reducto, along with Ni
 
 The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
 <!-- gong-archive:end -->
+
+## October 30 — verified Salesforce MEDDPICC and next-step refresh
+
+Read back in Salesforce: 2. Scope, $40,000, Best Case, close 2027-03-31. Vinnie requested Q1; March 31, 2027 is an administrative placeholder pending a customer buying milestone. This supersedes the November 21 Q4 date. Next step: 11/2: Vinnie requalify with Nitin and seek CTO/business-owner session: confirm priority, demo outcome and citation fix; define funded FHIR POC, acceptance, BAA path and Q1 buying plan. Next-step date 2026-11-02 is the planned action date; see evidence for confirmed versus proposed meetings.
+
+All eight MEDDPICC narrative fields and source notes were refreshed; buyer/champion contact lookups remain blank where qualification is unverified. This dated refresh supersedes older current-status statements in this file while preserving their history. [Full updated fields and sources](updates/2026-10-30-medpicc-refresh.md). [Shared forecast handoff](../../shared/salesforce-updates/updates/2026-10-30-medpicc-forecast/forecast.md): Gong submission remains blocked because this session has no Gong write/browser capability.

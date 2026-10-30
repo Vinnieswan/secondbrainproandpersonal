@@ -1,0 +1,41 @@
+{
+  "provider": "Circleback",
+  "retrievedAt": "2026-10-30",
+  "coverage": "Meeting notes, metadata and action items only, not transcript or recording media. Access links excluded.",
+  "id": "iNEM2ENsCpA9xQQjHjoMX",
+  "title": "Chat with Reducto (pverma@regionalmanagement.com)",
+  "eventTime": "2026-10-30T15:59:55.151Z",
+  "notes": "#### Overview\n* Prabhash's lender wants Reducto for document classification, data extraction, and flagging bad or mismatched documents before they reach underwriting, and Vinnie said document agents can support that\n* Reducto can't verify whether a document is authentic, so Vinnie suggested a provider like Socure at the end of the underwriting process\n* Prabhash's team plans to define requirements and vendors within about a month, wants an architecture by December, and aims to launch in late Q1 or early Q2\n* Vinnie and Prabhash will reconnect Monday, **November 2nd** at **2:00 pm** Eastern, with a technical resource joining\n\n#### Loan document intake problem\n* Prabhash works at a lender that underwrites almost **700k** loans a year, with about **5-6** documents each, all reviewed manually today\n* Customers would photograph documents on their phone, and the app should say right away, ideally while they're taking the picture, whether it's the right document type and whether the image is usable\n* Wrong documents, like a picture of a dog or a mailer with the customer's address, should be flagged before reaching an underwriter, who should also see why\n* Documents include IDs, proof of address, income docs (W-2, pay stub, 1099), and auto docs (title, registration, insurance, inspection, car photos), with about **50** allowed document types\n* Prabhash already uses Reducto's sandbox classification and extraction APIs, and it currently returns that a driver's license couldn't be read since he hasn't configured anything yet\n\n#### Parse, split, and extract demo\n* Vinnie recommended parsing first and splitting packets, since parsing gives context about what each document is before it goes to a dedicated extraction schema\n* The demo pipeline parses, splits, and routes each document to its own schema, such as photo ID, pay stub, W-2, and lease agreement\n* Vinnie said the new R1 model parses almost instantly, and he parsed a 700-page book in a few seconds\n* Prabhash doesn't see a use for splitting, since he'd force customers to upload the right document for each category\n\n#### Fraud and authenticity checks\n* Prabhash wants to reject documents that are the wrong type or AI generated, such as a lease with a future date\n* Reducto can read poorly scanned or faxed documents but can't judge whether a document is real, so Vinnie recommended a provider like Socure after underwriting\n* Extraction returns a confidence score between **0** and **1** and bounding-box citations showing where each value came from, and Prabhash wants both\n\n#### Atlas workflows and underwriting logic\n* Atlas lets a workflow take extracted outputs and apply logic, such as checking whether a packet is complete and routing it to a human or back to the customer\n* Prabhash's team won't use Reducto for underwriting decisions since it has complex workflows, third-party fraud data, and other vendors for things like income calculation from bank statements\n* Prabhash wants Reducto for classification, fraud checks, and extraction, with normalized JSON passed to his underwriting engine\n* Vinnie clarified that Atlas isn't meant to replace underwriting, only to send its determinations to the underwriting engine\n\n#### Flagging mismatches with document agents\n* Prabhash wants extraction plus a flag for anything else that looks off, like an expiration date on a driver's license used for address proof, without writing a rule for each case\n* Document agents can do this less deterministic checking, such as catching that a license shows a different date of birth than the application\n* Prabhash still wants some deterministic rules, but doesn't want to be limited to them because address proof alone can come from **15-20** document types\n* Prabhash had assumed his underwriting engine would catch cross-document mismatches, but would prefer Reducto do it if it can\n\n#### Project timeline\n* Prabhash is defining requirements and vendors in about a month and wants an architecture by December\n* The solution depends on his team's underwriting engine, which is also changing, and the target launch is late Q1 or early Q2\n* Their fiscal year is the calendar year\n* Vinnie will bring a technical resource to a follow-up on Monday, **November 2nd** at **2:00 pm** Eastern, which Prabhash accepted",
+  "attendees": [
+    {
+      "name": "Vinnie Vaswani",
+      "email": "vinnie@reducto.ai"
+    },
+    {
+      "name": "Prabhash Verma",
+      "email": "pverma@regionalmanagement.com"
+    }
+  ],
+  "actionItems": [
+    {
+      "id": 31456987,
+      "title": "Bring a technical resource to the Monday call with Prabhash and send them the notes",
+      "description": "To cover document agents and Prabhash's use case (classification, fraud checks, extraction). Vinnie will recap the notes so they're prepared.",
+      "assignee": {
+        "name": "Vinnie Vaswani",
+        "email": "vinnie@reducto.ai"
+      },
+      "status": "PENDING"
+    },
+    {
+      "id": 31456988,
+      "title": "Put a calendar hold for Monday at 2 p.m. with Prabhash",
+      "description": "Follow-up call on Monday, November 2.",
+      "assignee": {
+        "name": "Vinnie Vaswani",
+        "email": "vinnie@reducto.ai"
+      },
+      "status": "PENDING"
+    }
+  ]
+}

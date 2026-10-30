@@ -48,3 +48,9 @@ The planner reports a legal-timing follow-up was sent and the outcome is waiting
 ## October 29, 2026 — dated meeting preparation preserved
 
 The October 29 preparation packet reports a Monday November 2 noon Eastern meeting with Tom Kelshaw, discusses a claimed new WPP Q3 release, and proposes invoice-review KPI questions. These research and CRM/Calendar claims are attributed to the packet and have not been independently revalidated here. Its public invoice packet is an industry example; the reused Studio draft is reported configuration-verified and extraction-untested, not measured customer performance. [Preserved account section](sources/meeting-prep/2026-10-29-preparation-report.md).
+
+## October 30 — verified Salesforce MEDDPICC and next-step refresh
+
+Read back in Salesforce: 2. Scope, $150,000, Most Likely, close 2026-12-17. Next step: 11/2 noon ET: Vinnie/Tom confirm legal/DDQ/MSA clearance and delivery of 2,500 invoices + ground truth; agree fair Azure comparison, review before Nov 26, initial paid volume, budget owner and procurement plan. Next-step date 2026-11-02 is the planned action date; see evidence for confirmed versus proposed meetings.
+
+All eight MEDDPICC narrative fields and source notes were refreshed; buyer/champion contact lookups remain blank where qualification is unverified. This dated refresh supersedes older current-status statements in this file while preserving their history. [Full updated fields and sources](updates/2026-10-30-medpicc-refresh.md). [Shared forecast handoff](../../shared/salesforce-updates/updates/2026-10-30-medpicc-forecast/forecast.md): Gong submission remains blocked because this session has no Gong write/browser capability.

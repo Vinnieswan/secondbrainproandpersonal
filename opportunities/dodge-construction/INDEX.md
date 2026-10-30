@@ -20,3 +20,5 @@ The original local folder had no current brief. Recovered cloud deliverables are
 Keep meeting transcripts and email evidence dated and attributed. A conversation export is distinct from the original meeting transcript.
 
 - [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)
+
+- [October 30 verified Salesforce MEDDPICC refresh](updates/2026-10-30-medpicc-refresh.md) — refreshed next steps, qualification gaps and source links.

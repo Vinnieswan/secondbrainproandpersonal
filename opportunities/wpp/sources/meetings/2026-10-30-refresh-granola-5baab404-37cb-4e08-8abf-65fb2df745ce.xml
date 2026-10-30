@@ -1,0 +1,58 @@
+<!-- Provider: Granola. Retrieved 2026-10-30. Coverage: complete returned meeting metadata, notes and AI summary; NOT a verbatim transcript. -->
+<meeting id="5baab404-37cb-4e08-8abf-65fb2df745ce" title="Vinnie Vaswani - 30 mins" date="Oct 6, 2026 12:00 PM EDT" meeting_at="2026-10-06T12:00:00.000-04:00" created_at="2026-10-06T11:59:25.827-04:00" updated_at="2026-10-16T08:04:08.978-04:00" url="https://notes.granola.ai/d/5baab404-37cb-4e08-8abf-65fb2df745ce">
+  <known_participants>
+  Vinnie Vaswani (note creator) from Reducto (vinnie@reducto.ai), Tom Kelshaw (tom.kelshaw@wpp.com)
+  </known_participants>
+    <folders>
+    <folder id="8d7e8c07-8654-4f56-aa46-76a036ffb9f4" title="Customer calls" visibility="workspace" audience="everyone in the workspace" role="collaborator" />
+    </folders>
+  <private_notes status="empty" />
+  <summary>
+# Problem and Context
+
+- Invoice processing across 50+ markets, each with market-specific schemas (IBAN, PO numbers, buy IDs, work order numbers, etc.)
+- \~50% of invoices arrive as heterogeneous PDFs across multiple languages; rest are electronic (EDI, structured) and don’t need Reducto
+- Current provider: Azure DocIntelligence (manually trained, old)
+  - Starting accuracy on new markets: \~40%, takes a long time to build up
+  - Cost: \~1 cent per page
+- Competing evaluation: Azure Content Understanding in Foundry (WPP is a large Azure customer with favorable rates)
+- Scale: 10-15M PDF invoices/year across top markets; \~$10M/year spend potential on invoice processing alone
+- Urgency: expanding to \~10 new markets next year; re-architecting their IDP platform now, want a new OCR provider in place before scale-out
+
+# Demo and Evaluation Approach
+
+- Joseph demoed pipelines built per language/market from Tom’s sample invoices
+  - Reducto’s schema descriptions (not exact field labels) drive extraction: handles French abbreviations like HT (pre-tax), TTC (with tax), PU (unit price) correctly
+  - No training on WPP documents; speculative decoding (multiple models + VLM verification) keeps error rates very low
+- Tom’s evaluation criteria: first-pass accuracy only; latency is secondary
+  - WPP has 5 years of human-corrected invoice data as a golden set
+  - Tom will assemble \~2,500 representative invoices (France, Spain, Bahasa, others) within 72 hours
+  - Reducto runs evals, reports first-pass accuracy, and recommends a path to 100%
+- Feedback loop discussion: WPP currently sends correction JSON back to provider to trigger retraining; Tom wants to avoid that entirely
+  - Reducto’s approach (schema description tuning, no retraining) is a strong fit here
+
+# Commercials and Next Steps
+
+- Pricing: accuracy is the first gate; commercials discussed only after accuracy is confirmed
+  - Tom willing to pay above current \~1 cent/page if accuracy clearly beats Azure Content Understanding
+  - WPP’s Azure rates are competitive, so Reducto needs to be in the ballpark
+- Target timeline: wrap evaluation before late November (US Thanksgiving, \~Nov 26)
+  - Tom flagged urgency: new architecture has a placeholder for a new OCR provider, wants to move fast
+- Tom to get Matt (product manager) to send 2,500 diverse invoices within 72 hours
+
+# Next Steps
+
+- **Send 2,500 representative invoices for eval** (Tom)
+
+  Tom to get Matt (product lead) to assemble a diverse set across France, Spain, Bahasa, and other target markets within 72 hours.
+- **Run evals and report first-pass accuracy**
+
+  Tune schemas against the invoice sample, then return results with a recommended path to 100% accuracy.
+- **Send a follow-up calendar invite to reconvene after eval**
+
+  Schedule once invoices are received; target completion before 26th November.
+- **Draft first-pass pricing proposal**
+
+  Tom will confirm accurate annual invoice volume from his PM; use that to shape deal structure.
+</summary>
+</meeting>

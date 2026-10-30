@@ -138,3 +138,9 @@ The planner reports Filipe expects inbound-process detail Friday October 30 and 
 ## October 30 — later user-directed forecast update
 
 The [Find my Stage 0 opportunities conversation](../../shared/salesforce-updates/transcripts/codex/01a18e09-331d-700c-b218-b04c3b30f0c1.md) records Vinnie requesting DHL Land at December 15, 2026 and Best Case. The originating assistant reports verification in Salesforce with Stage 2 — Scope. This is attributed execution evidence; this archive sync did not query or modify CRM. Forecast and date are seller-directed fields, not customer purchase commitments.
+
+## October 30 — verified Salesforce MEDDPICC and next-step refresh
+
+Read back in Salesforce: 2. Scope, $100,000, Best Case, close 2026-12-15. Next step: 11/3 10:30am ET: Vinnie/Ryan review POD split/barcode results with Filipe; bring cost-per-delivery visual. Confirm case-1 volumes, case-2 samples/required rows, acceptance scorecard, legal status and business/budget owner. Next-step date 2026-11-03 is the planned action date; see evidence for confirmed versus proposed meetings.
+
+All eight MEDDPICC narrative fields and source notes were refreshed; buyer/champion contact lookups remain blank where qualification is unverified. This dated refresh supersedes older current-status statements in this file while preserving their history. [Full updated fields and sources](updates/2026-10-30-medpicc-refresh.md). [Shared forecast handoff](../../shared/salesforce-updates/updates/2026-10-30-medpicc-forecast/forecast.md): Gong submission remains blocked because this session has no Gong write/browser capability.

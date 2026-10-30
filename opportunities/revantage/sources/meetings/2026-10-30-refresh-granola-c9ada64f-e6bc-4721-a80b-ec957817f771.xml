@@ -1,0 +1,68 @@
+<!-- Provider: Granola. Retrieved 2026-10-30. Coverage: complete returned meeting metadata, notes and AI summary; NOT a verbatim transcript. -->
+<meeting id="c9ada64f-e6bc-4721-a80b-ec957817f771" title="Reducto&lt;&gt;Revantage Evaluation Kickoff and Next Steps" date="Oct 23, 2026 2:00 PM EDT" meeting_at="2026-10-23T14:00:00.000-04:00" created_at="2026-10-23T13:59:19.394-04:00" updated_at="2026-10-23T15:57:31.255-04:00" url="https://notes.granola.ai/d/c9ada64f-e6bc-4721-a80b-ec957817f771">
+  <known_participants>
+  Vinnie Vaswani (note creator) from Reducto (vinnie@reducto.ai), Edward Wiener from Revantage, A Blackstone Portfolio Company (ewiener@revantage.com), Tony Vigilante (tvigilante@revantage.com), Karan Singh (ksingh@revantage.com), Ryan Clymer from Reducto (ryan.clymer@reducto.ai), Jack Power (jpower@revantage.com), Melanie Goelz from Reducto (melanie@reducto.ai)
+  </known_participants>
+    <folders>
+    <folder id="8d7e8c07-8654-4f56-aa46-76a036ffb9f4" title="Customer calls" visibility="workspace" audience="everyone in the workspace" role="collaborator" />
+    </folders>
+  <private_notes status="empty" />
+  <summary>
+# Revantage Team Introductions
+
+- Edward Wiener: Principal Engineer, 5 years at Revantage, heads AI engineering
+  - Manages a data platform rolled out to Blackstone portfolio companies
+  - Collects financial/operational data, transforms it for BI, shares to Blackstone
+- Karan Singh: Data team, coordinator and consumer of doc extraction outputs
+  - Background in REIT, retail, Amazon, JP Morgan (15+ years in real estate tech)
+- Jack Power: Product Manager, works with Ed and Karan on reporting initiatives
+  - Seeing doc extraction requests increase: PDFs, Excel files, structured output for reporting
+
+# Key Pain Points and Requirements
+
+- Current utility bill extraction requires a double pass plus human review
+  - Accuracy today around 90-91%; target is 99.9%+ (“hands off the wheel”)
+  - Running at scale: tens of thousands of utility bills per month, routed to Databricks
+- Reporting accuracy is non-negotiable: errors cascade through downstream decisions
+- Multilingual documents flagged (Danish, Dutch utility bills)
+- Broader use cases beyond utility bills:
+  - Legal lease documents: extract rent value, start date, end date
+  - Historical lookback and future pipeline use cases both in scope
+- Cost delta matters: Revantage needs to quantify savings from eliminating human review vs. Reducto cost
+
+# Reducto Differentiation (Revantage Questions)
+
+- Edward asked how Reducto differs from Azure, AWS, Databricks built-in tools
+  - Hyperscalers (Textract, Tesseract) meet \~90% threshold but low innovation on hard docs
+  - Reducto: computer vision modeling, specialist team, only thing they do
+  - Competitive on cost vs. Textract/Tesseract, with higher accuracy
+- Karan raised longevity concern: “If I call the API in 6 months, is it going to be alive?”
+  - Reducto: \~3x more customers and \~5x more funding than comparable VC-backed peers
+  - New model releasing in one week: faster and cheaper
+- Labs comparison: labs are far more expensive at high volume; Reducto purpose-built for extraction
+
+# POC Approach Agreed
+
+- Revantage preference: run API straight out of the gate, no upfront document submission
+  - Want to pick their own utility bills to avoid biasing results
+  - Compare Reducto vs. Databricks AI extraction function head-to-head
+- Reducto’s offer: provide API access, Studio login, and clear setup instructions
+  - Schema optimization support available if accuracy falls short
+  - Melanie’s ask: don’t ghost if early results are low; team will review schemas and adjust
+- Karan’s framing of the ideal flow:
+  1. Run raw, see baseline accuracy
+  2. Move to schema optimization with Reducto engineering support
+  3. Arrive at a living, production-ready pipeline
+- Golden set / evaluations product: monitors accuracy against example docs, alerts on drift
+  - Acknowledged new utility providers won’t have a golden set initially; goal is strong generalization
+
+# Next Steps
+
+- **Send Revantage API access, Studio login, and POC setup instructions** (Ryan)
+
+  Include notes on where schema optimization has driven success and where failures have arisen.
+- **Share a setup memo and propose follow-up Zoom times for next week** (Melanie)
+
+  Aim to reconnect once Revantage has had a chance to begin testing.
+</summary>
+</meeting>

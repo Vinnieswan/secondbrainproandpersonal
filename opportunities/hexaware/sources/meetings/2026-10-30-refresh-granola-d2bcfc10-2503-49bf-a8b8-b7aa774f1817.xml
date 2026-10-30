@@ -1,0 +1,62 @@
+<!-- Provider: Granola. Retrieved 2026-10-30. Coverage: complete returned meeting metadata, notes and AI summary; NOT a verbatim transcript. -->
+<meeting id="d2bcfc10-2503-49bf-a8b8-b7aa774f1817" title="Hexaware&lt;&gt;Reducto Atlas Workflow Feedback" date="Oct 21, 2026 9:05 AM EDT" meeting_at="2026-10-21T09:05:00.000-04:00" created_at="2026-10-21T09:04:59.505-04:00" updated_at="2026-10-21T09:37:08.440-04:00" url="https://notes.granola.ai/d/d2bcfc10-2503-49bf-a8b8-b7aa774f1817">
+  <known_participants>
+  Vinnie Vaswani (note creator) from Reducto (vinnie@reducto.ai), Deepikad1 (deepikad1@hexaware.com), Santhosh Vaidhyanadhan from Hexaware Technologies (santhoshv@hexaware.com), Harshitm3 (harshitm3@hexaware.com), Josh Rosenblum from Reducto (josh.rosenblum@reducto.ai), Abhi Arya from Reducto (abhi@reducto.ai), Ryan Clymer from Reducto (ryan.clymer@reducto.ai)
+  </known_participants>
+    <folders>
+    <folder id="8d7e8c07-8654-4f56-aa46-76a036ffb9f4" title="Customer calls" visibility="workspace" audience="everyone in the workspace" role="collaborator" />
+    </folders>
+  <private_notes status="empty" />
+  <summary>
+# Team Introductions and Context
+
+- Ryan Clymer introduced as new solutions engineering point of contact, replacing Josh
+  - Joined Reducto \~1 month ago; 6 years in document extraction, primarily legal tech
+  - Josh remains available for questions but Ryan leads SE going forward
+
+# Workflow Testing Feedback (Hexaware)
+
+- Harshit tested the duplicate workflow (“Hexaware Mortgage Loan File QC – Revised POC copy 2”) with 5 loan packages
+- **Extraction accuracy:** meets Hexaware’s standards, slightly above their prior approach
+- **Business rule execution:** accuracy falls short of expectations
+  - Run 1: 3 of 5 packages returned NOT_EVALUATED for nearly all rules
+  - Run 2 (same files): most packages processed correctly, but Laurie K. Moore still NOT_EVALUATED
+  - Root cause for Laurie K.: hexaware-rule-catalog.md absent, blocking rule wording, subchecks, category, and source rows
+  - Separate issue: rules that should PASS (sufficient supporting facts) returned NEEDS_REVIEW or FAIL
+- **Inconsistency concern:** same files producing different results across runs
+  - Likely cause: agent node non-determinism, remediable through improved prompts
+- **CSV export:** current download outputs full workflow table as JSON-heavy cells, not usable as-is
+  - Hexaware needs only the rule status column (pass/fail per rule)
+  - SDK will allow programmatic extraction, making this a non-issue once available
+
+# Path Forward and Timeline
+
+- **Immediate actions:**
+  - Reducto to access Hexaware’s instance directly to review the 5 uploaded packages (file sharing via email is blocked on Hexaware’s network)
+  - Hexaware to share ground truth for the 5 packages: Excel table with expected outcome per rule (right/wrong + correct answer where wrong)
+  - Reducto FDE/Abhi to join a follow-up call to walk through prompt best practices and agent node tuning
+- **Evaluation scope:**
+  - Ground truth exists only for the current 5 packages; full sample set is 50-60 packages
+  - If POC succeeds, Hexaware may test another 5 from the broader set (outside current POC scope, potentially other verticals beyond mortgage)
+- **Commercial timeline:**
+  - \~3 weeks to complete evaluation (mid-November target)
+  - Procurement conversation to be initiated with Jith and Hexaware’s procurement team in parallel
+  - December holidays may cause delays, but contract initiation can begin now
+  - Final sign-off depends on a live demo to Jith showing accuracy and results
+
+# Next Steps
+
+- **Access Hexaware's Reducto instance and review the 5 test packages** (Ryan)
+
+  File sharing via email is blocked; instance access is the only path to inspect uploaded docs.
+- **Share ground truth Excel for the 5 packages** (Santhosh, Harshit)
+
+  100-row table with pass/fail per rule and the correct expected answer where the result was wrong.
+- **Schedule follow-up with FDE/Abhi to cover prompt best practices and agent node tuning**
+
+  Hexaware needs hands-on guidance to improve consistency and business rule accuracy.
+- **Initiate procurement conversation with Jith and Hexaware's procurement team**
+
+  Run commercial track in parallel with technical resolution; target contract initiation before December holidays.
+</summary>
+</meeting>

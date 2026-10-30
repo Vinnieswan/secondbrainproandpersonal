@@ -31,3 +31,9 @@ The full transcript is the primary evidence. This historical import does not sup
 ## October 30 — later user-directed forecast update
 
 The [Find my Stage 0 opportunities conversation](../../shared/salesforce-updates/transcripts/codex/01a18e09-331d-700c-b218-b04c3b30f0c1.md) records Vinnie requesting Dodge Construction at December 15, 2026 and Best Case. The originating assistant reports verification in Salesforce with Stage 2 — Scope. This is attributed execution evidence; this archive sync did not query or modify CRM. Forecast and date are seller-directed fields, not customer purchase commitments.
+
+## October 30 — verified Salesforce MEDDPICC and next-step refresh
+
+Read back in Salesforce: 2. Scope, $120,000, Best Case, close 2026-12-15. Next step: 11/2: Vinnie/Ryan get Sujit/Satyavrat's scored 30-drawing comparison, agree accuracy/auto-acceptance scorecard and NDA/rule sharing, then schedule CTO+SVP review of switching cost and a dated buying plan. Next-step date 2026-11-02 is the planned action date; see evidence for confirmed versus proposed meetings.
+
+All eight MEDDPICC narrative fields and source notes were refreshed; buyer/champion contact lookups remain blank where qualification is unverified. This dated refresh supersedes older current-status statements in this file while preserving their history. [Full updated fields and sources](updates/2026-10-30-medpicc-refresh.md). [Shared forecast handoff](../../shared/salesforce-updates/updates/2026-10-30-medpicc-forecast/forecast.md): Gong submission remains blocked because this session has no Gong write/browser capability.

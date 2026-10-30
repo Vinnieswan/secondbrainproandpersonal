@@ -54,3 +54,9 @@ The planner reports the customer-facing Python/TypeScript/API handoff was sent a
 ## October 29, 2026 — Santhosh text draft and email recheck
 
 The [unsent text draft](outputs/2026-10-29-santhosh-reengagement-text.md) proposes a 20-minute November 3 review with Santhosh, Harshit and Abhi, without requiring testing to be finished first. No text was sent and no appointment is established. The [source email recheck](sources/email/2026-10-29-atlas-thread-recheck.md) returns the same seven messages through October 28, now preserved with all 14 available plain-text/HTML bodies and access/download links redacted. Abhi reports the rebuild and Python SDK handoff; installation, successful execution, rule correctness, repeatability and customer acceptance remain unverified. No later reply appears in this returned thread; this is not an account-wide activity search. The earlier plain-text archive remains unchanged.
+
+## October 30 — verified Salesforce MEDDPICC and next-step refresh
+
+Read back in Salesforce: 2. Scope, $100,000, Most Likely, close 2026-10-17. Next step: 11/2: Vinnie confirm Harshit's requested walkthrough (10am ET proposed, not booked). Ryan verify 5-packet results; Abhi lead SDK/rule setup. Agree repeatability/ground truth and Jith commercial review; reset overdue close-date plan. Next-step date 2026-11-02 is the planned action date; see evidence for confirmed versus proposed meetings.
+
+All eight MEDDPICC narrative fields and source notes were refreshed; buyer/champion contact lookups remain blank where qualification is unverified. This dated refresh supersedes older current-status statements in this file while preserving their history. [Full updated fields and sources](updates/2026-10-30-medpicc-refresh.md). [Shared forecast handoff](../../shared/salesforce-updates/updates/2026-10-30-medpicc-forecast/forecast.md): Gong submission remains blocked because this session has no Gong write/browser capability.

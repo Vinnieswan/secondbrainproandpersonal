@@ -32,3 +32,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [October 29 unsent Santhosh text draft](outputs/2026-10-29-santhosh-reengagement-text.md)
 - [Atlas email thread recheck with full available plain-text/HTML bodies](sources/email/2026-10-29-atlas-thread-recheck.md)
 - [Draft text to bring Santosh back — complete conversation](transcripts/codex/01a18a24-205b-7748-b1f0-a9d0255150f5.md)
+
+- [October 30 verified Salesforce MEDDPICC refresh](updates/2026-10-30-medpicc-refresh.md) — refreshed next steps, qualification gaps and source links.

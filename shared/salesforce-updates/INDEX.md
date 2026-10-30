@@ -16,3 +16,5 @@ The local project folder had no current brief. Review the imported conversation 
 - [Workspace migration status](../../migration/STATUS.md)
 
 Keep meeting transcripts and email evidence dated and attributed. A conversation export is distinct from the original meeting transcript.
+
+- [October 30 MEDDPICC writeback and November 2 forecast handoff](updates/2026-10-30-medpicc-forecast/forecast.md) — Salesforce verified; Gong submission outstanding.

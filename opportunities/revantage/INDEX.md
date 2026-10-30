@@ -32,3 +32,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [October 29 Mel call: context and actions](outputs/2026-10-29-mel-sync-context-and-actions.md)
 - [Full available Mel/Vinnie internal transcript](transcripts/meetings/granola/2026-10-29-mel-vinnie-quick-sync.md)
 - [Add Revantage call details](transcripts/codex/01a18977-d30d-7639-b063-77bba532d0d3.md) — six visible messages, including the clarification to save in the project folder.
+
+- [October 30 verified Salesforce MEDDPICC refresh](updates/2026-10-30-medpicc-refresh.md) — refreshed next steps, qualification gaps and source links.
