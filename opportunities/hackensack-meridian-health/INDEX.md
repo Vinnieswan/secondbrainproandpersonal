@@ -25,3 +25,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [October 29 PDF-to-Word conversion](deliverables/pdf-to-word-2026-10-29/README.md)
 
 - [October 29 evening planner report](sources/slack/2026-10-29-evening-planner-report.md) — attributed secondary evidence.
+
+- [Large supporting files in private Google Drive](DRIVE-FILES.md)

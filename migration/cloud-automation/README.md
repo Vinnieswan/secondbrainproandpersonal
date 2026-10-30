@@ -1,6 +1,6 @@
 # Cloud automation migration
 
-Requested by Vinnie October 29, 2026. This migration is in preflight; existing desktop schedules remain authoritative until cloud validation and cutover are verified. Do not report migration complete merely because a schedule exists.
+Requested by Vinnie October 29, 2026. Migration is partial. Daily dossier research is enabled with explicit source gaps after verified cloud GitHub read/write preflight. Existing desktop schedules remain active until their replacement source access and cutover are verified. Do not report migration complete merely because a schedule exists.
 
 Target: Gong/context collection every 30 minutes; daily company research and dossier refresh at 9 AM America/New_York; preserve Hexaware daily 9 AM and Hackensack weekdays 9 AM/4 PM. Intriq remains paused. Existing cloud planning, meeting-prep and Wiley schedules remain unchanged.
 
@@ -12,4 +12,4 @@ Canonical source is private vinnie-reducto/reducto-sales-project main. Read late
 
 The portable Gong checkpoint is gong-checkpoint.json. It was copied from the verified desktop checkpoint for migration. Account/source histories and skills are already in the repository. Mac-only source edits and conversations remain a separate upload dependency until stored online; no cloud job can recover offline-only inputs.
 
-Google Drive large-file routing has not yet been configured or verified. Do not invent Drive links or remove originals.
+Google Drive routing is recorded in migration/drive-storage.json. Twenty existing supporting binaries over 10 MiB were copied to private per-account Drive folders and verified by size and privacy. Originals remain. Text context and skills stay in GitHub. New supporting binaries should use these folders (create a private account subfolder when needed); record file ID, source path, checksum, size, provenance and readback verification. Do not invent links, overwrite unrelated files, download Gong recordings, or remove originals. Smaller existing binaries remain in GitHub; this was not a bulk relocation of every file.

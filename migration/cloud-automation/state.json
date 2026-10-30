@@ -1,33 +1,60 @@
 {
   "schema_version": 1,
-  "status": "preflight",
+  "status": "partial_cloud_migration",
   "timezone": "America/New_York",
   "cutover_complete": false,
   "jobs": {
     "gong-and-context": {
       "enabled": false,
-      "status": "pending_cloud_validation"
+      "status": "paused_pending_workspace_admin_mcp_permission",
+      "automation_ids": [
+        "6ae4047e7f4081908a3621df7a44d2e7",
+        "6ae404bf7200819081a6a50bac4dbed9"
+      ],
+      "schedule": "Hourly at :00 and :30; user approved two staggered schedules",
+      "desktop_fallback": "sync-reducto-opportunity-workspace"
     },
     "daily-dossiers": {
-      "enabled": false,
-      "status": "pending_cloud_validation"
+      "enabled": true,
+      "status": "active_with_explicit_source_gaps",
+      "automation_id": "6ae4028981e881908fedb03351c11629",
+      "validation_path": "migration/cloud-automation/validation/daily-dossiers.json",
+      "schedule": "Daily 09:00 America/New_York",
+      "limitations": [
+        "Live CTO Gong MCP blocked by workspace permission; use archived transcripts",
+        "Deepline unavailable",
+        "Live session histories unavailable; use approved saved exports",
+        "Apollo profile probe failed; do not claim enrichment"
+      ],
+      "excluded_accounts": {
+        "intriq-ai": "Dedicated monitor remains paused; preserve prior pause until explicitly resumed."
+      }
     },
     "hexaware": {
       "enabled": false,
-      "status": "pending_cloud_validation"
+      "status": "desktop_active_until_cloud_source_validation"
     },
     "hackensack": {
       "enabled": false,
-      "status": "pending_cloud_validation"
+      "status": "desktop_active_until_cloud_source_validation"
     },
     "intriq": {
       "enabled": false,
-      "status": "pending_cloud_validation"
+      "status": "paused_preserved"
     }
   },
   "local_only_dependencies": [
     "Unpublished Mac files and skills",
     "Local-only conversation exports"
   ],
-  "drive_status": "not_configured"
+  "drive_status": "private_destination_and_20_large_binary_copies_verified",
+  "drive_manifest": "migration/drive-storage.json",
+  "blocking_issue": {
+    "code": "workspace_mcp_plugin_forbidden",
+    "message": "You do not have permission to use plugins with MCPs. Contact your workspace admin for access",
+    "plugin_created": false,
+    "server": "https://calls.reducto.ai/mcp",
+    "authentication": "Existing Reducto OAuth; no credentials copied",
+    "required_action": "Workspace admin enables custom MCP plugins, then user completes Reducto OAuth connection and cloud transcript validation."
+  }
 }
