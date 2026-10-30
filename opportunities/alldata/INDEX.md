@@ -1,0 +1,16 @@
+# ALLDATA opportunity running tab
+
+This is the durable home for the ALLDATA opportunity. Use CURRENT.md for the latest deal state, NEXT-STEPS.md for actions, and the dossier for research. Keep AutoZone enterprise context separate from subsidiary commitments.
+
+- [Current deal brief](CURRENT.md)
+- [Full ALLDATA dossier](outputs/dossier/dossier.md) · [HTML view](outputs/dossier/dossier.html)
+- [AutoZone parent dossier](../autozone/outputs/dossier/dossier.md) · [HTML view](../autozone/outputs/dossier/dossier.html)
+- [Friday meeting brief](outputs/2026-10-30-meeting-brief.md)
+- [Next steps and open questions](NEXT-STEPS.md)
+- [Timeline and decisions](TIMELINE.md)
+- [Source registry and coverage](SOURCES.md)
+- [Refresh state](sources/dossier-refresh-state.json)
+- [Landing-page handoff](outputs/dossier/landing-inputs.json) — research inputs only; private exclusions apply
+- [Session record](transcripts/codex/2026-10-29-dossier-session.md)
+
+Last substantive update: October 29, 2026. No dedicated recurring refresh was scheduled by this task. New meeting notes, emails and decisions should be reconciled here with original evidence and dated changes.

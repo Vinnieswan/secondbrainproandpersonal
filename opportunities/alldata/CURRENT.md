@@ -1,0 +1,23 @@
+# ALLDATA current opportunity
+
+Updated October 29, 2026. Full research: [dossier](outputs/dossier/dossier.md).
+
+**Next meeting:** Friday, October 30, 10:00–10:30 AM EDT with Ramakrishna Pothannagaari, James Gashi and Vinnie Vaswani; all accepted. [Calendar](https://www.google.com/calendar/event?eid=M2lhcmFlM2FtYmQ4dGg1aW5sajJlNXRpaGMgdmlubmllQHJlZHVjdG8uYWk)
+
+**CRM:** [ALLDATA New Business Q4 2026](https://reducto.lightning.force.com/lightning/r/Opportunity/006an00000z4FJtAAM/view), Stage 0 Meeting Set, amount $50,000, close date December 27, forecast Omitted. James Gashi owns account, opportunity and contacts. Amount/date are CRM entries, not confirmed customer budget/timing. NextStep, Champion, Champion Notes and Decision Process were blank on the read. No source-system changes made.
+
+**Contact:** Ramakrishna is Lead Developer per Salesforce and matching Clay profile, corporate email ramakrishna.pothannagaari@alldata.com. Meeting booked using a personal address. Duplicate Clay profile says Technical Lead; exact current remit and authority remain discovery questions. Logan McLeod and Satwinder Mangat are relevant existing CRM contacts, not established sponsors.
+
+**Opportunity thesis:** evaluate document-to-structured-content preparation for OEM technical materials; preserve applicability, revisions, conditions, units and source evidence for existing search/diagnostic applications. Repair Planner estimate uploads provide a second possible entry point. Both require confirmation of document inputs and actual pain. Structured feeds and native application records may make parsing unnecessary.
+
+**Why now:** Diagnostic Intelligence launch body dated September 29; Repair Planner enhancements October 21; connected-workflow/SEMA update October 27. Dates and direct sources are in [SOURCES.md](SOURCES.md). Product launches do not establish purchase intent.
+
+**Existing proof:** prior prep recorded Studio draft `k976qwwgw02wgtq927ybzd9mt98h7ge2`, ALLDATA — OEM Service Bulletin Context — DRAFT. Configuration previously verified; extraction untested. This task did not inspect Studio or run it. Toyota bulletin is an industry example, not an ALLDATA document.
+
+**Account structure decision:** keep the ALLDATA dossier and running opportunity distinct. Use the [AutoZone companion dossier](../autozone/outputs/dossier/dossier.md) for parent strategy, cloud context and possible enterprise expansion. Confirm procurement/security boundaries before assigning parent stakeholders.
+
+**Material corrections:** a prior preparation found no Attio opportunity; direct Salesforce now verifies the live opportunity. CRM’s low-fit description assumes mostly structured intake; discovery must test that assumption. Personal KPI suggestions from the earlier prep remain hypotheses; none of the three priority ALLDATA contacts has an evidenced personal KPI baseline.
+
+**Next success condition:** identify one real workflow, a named owner, rights-cleared examples, current volume/review cost and a dated technical next step. [Action list](NEXT-STEPS.md)
+
+Coverage gaps: no full historical Gong archive; parent Gong lookup failed; deeper Clay enrichment failed; Deepline unavailable; cross-platform session coverage partial; no customer sample or measured ROI.

@@ -24,6 +24,8 @@ Local synchronization runs with `python3 scripts/workspace_sync.py`. It preserve
 | --- | --- | --- |
 | Daily planning | [Open](shared/daily-planning/INDEX.md) | 2 |
 | AECOM | [Open](opportunities/aecom/INDEX.md) | 1 |
+| ALLDATA | [Open](opportunities/alldata/INDEX.md) | 1 session record |
+| AutoZone parent research | [Open](opportunities/autozone/INDEX.md) | Linked to ALLDATA |
 | Amerihealth | [Open](opportunities/amerihealth/INDEX.md) | 1 |
 | Amtrust | [Open](opportunities/amtrust/INDEX.md) | 1 |
 | ARAG | [Open](opportunities/arag/INDEX.md) | 5 |
