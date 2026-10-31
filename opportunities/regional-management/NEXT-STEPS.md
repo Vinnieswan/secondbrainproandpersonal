@@ -30,3 +30,5 @@ October 30 CRM housekeeping: later archived salesforce-updates chat reports a us
 Later October 30 forecast update supersedes the March 1 housekeeping note: chat reports Stage 2 — Scope, December 15, 2026, Best Case. Validate customer purchase timing separately. See CURRENT.md for provenance.
 
 Latest scheduling evidence: October 30 sent email proposes November 3, 2 p.m. ET. Confirm invitation and customer acceptance; earlier Monday notes are historical. Confirm Arth received/reviewed the user-reported intake form and brief the technical owner.
+
+October 31 update: originating chat reports the November 3, 2:00–2:45 p.m. ET invitation sent to Prabhash and Ryan. Next verify RSVPs and prepare samples, policies and technical agenda; do not resend based on older pending-invite notes.
