@@ -27,3 +27,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [October 29 evening planner report](sources/slack/2026-10-29-evening-planner-report.md) — attributed secondary evidence.
 
 - [Large supporting files in private Google Drive](DRIVE-FILES.md)
+
+- [November 1 Atlas workflow repair handoff](deliverables/2026-11-01-atlas-codex-handoff/START_HERE.md) — original parsed uploads, field comparisons, Atlas defects, visible conversation and continuation prompt; no live workflow changes made in this chat.

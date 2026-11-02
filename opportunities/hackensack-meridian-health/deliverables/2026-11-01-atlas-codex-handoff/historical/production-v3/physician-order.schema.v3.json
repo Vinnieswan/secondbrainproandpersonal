@@ -1,0 +1,5410 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Physician order extraction v3 \u2014 supported BG-C0979 C1D1 profile",
+  "type": "object",
+  "description": "Hardened review-draft contract. Retains all 77 coverage topics. Unsupported protocols and visits must be held for configuration; never coerce source facts into this profile.",
+  "properties": {
+    "study": {
+      "type": "object",
+      "description": "Protocol identity and version.",
+      "properties": {
+        "protocol_number": {
+          "$ref": "#/$defs/fact",
+          "allOf": [
+            {
+              "properties": {
+                "value": {
+                  "const": "BG-C0979-101"
+                }
+              }
+            }
+          ]
+        },
+        "protocol_version": {
+          "$ref": "#/$defs/fact",
+          "allOf": [
+            {
+              "properties": {
+                "value": {
+                  "const": "2.0"
+                }
+              }
+            }
+          ]
+        },
+        "approval_date": {
+          "$ref": "#/$defs/fact"
+        },
+        "full_study_title": {
+          "$ref": "#/$defs/fact"
+        },
+        "sponsor": {
+          "$ref": "#/$defs/fact"
+        },
+        "investigational_products": {
+          "$ref": "#/$defs/fact"
+        }
+      },
+      "required": [
+        "protocol_number",
+        "protocol_version",
+        "approval_date",
+        "full_study_title",
+        "sponsor",
+        "investigational_products"
+      ],
+      "additionalProperties": false
+    },
+    "order_context": {
+      "type": "object",
+      "description": "Caller chooses target order. Never infer an individual patient assignment from protocol.",
+      "properties": {
+        "phase": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Actual source-supported value; unsupported selections must be held by the workflow profile gate."
+        },
+        "arm": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Actual source-supported value; unsupported selections must be held by the workflow profile gate."
+        },
+        "regimen": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Actual source-supported value; unsupported selections must be held by the workflow profile gate."
+        },
+        "cycle": {
+          "const": 1
+        },
+        "day": {
+          "const": 1
+        },
+        "selection_supported": {
+          "type": "boolean",
+          "description": "Whether supplied protocol supports the requested combination."
+        },
+        "sources": {
+          "type": "array",
+          "description": "Evidence supporting selected phase/arm/regimen/visit.",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 1
+        },
+        "notes": {
+          "type": "array",
+          "description": "Missing selection, unsupported visit or cohort details.",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      },
+      "required": [
+        "phase",
+        "arm",
+        "regimen",
+        "cycle",
+        "day",
+        "selection_supported",
+        "sources",
+        "notes"
+      ],
+      "additionalProperties": false
+    },
+    "administrative_requirements": {
+      "type": "array",
+      "description": "Medication review, eligibility review, IRT and other supported administrative tasks.",
+      "items": {
+        "$ref": "#/$defs/requirement"
+      }
+    },
+    "clinical_assessments": {
+      "type": "array",
+      "description": "Physical exam, ECOG, vitals and weight.",
+      "items": {
+        "$ref": "#/$defs/clinical_assessment"
+      }
+    },
+    "safety_and_adverse_event_rules": {
+      "type": "array",
+      "description": "AE/SAE collection, events of interest and ECG or other safety responses.",
+      "items": {
+        "$ref": "#/$defs/safety_rule"
+      }
+    },
+    "supportive_treatment_recommendations": {
+      "type": "array",
+      "description": "Antiemetics, growth factors and other protocol-supported supportive therapy. Keep local precertification tasks separate.",
+      "items": {
+        "$ref": "#/$defs/requirement"
+      }
+    },
+    "procedures_and_imaging": {
+      "type": "array",
+      "description": "Separate population-specific imaging branches into distinct records: CT chest/abdomen/pelvis and other disease sites, non-CRPC and CRPC schedules, bone modalities and conditional non-CRPC bone imaging, brain imaging, ocular and cardiac assessments. Preserve exact windows, modalities, anatomical coverage and exceptions; a general imaging summary cannot satisfy all branches.",
+      "items": {
+        "$ref": "#/$defs/procedure"
+      }
+    },
+    "laboratory_tests": {
+      "type": "array",
+      "description": "Preserve tests, each analyte, specimens, conditional populations, negative-result requirements, reuse conditions and exact follow-up recurrence. Explicitly capture hepatitis follow-up frequency if sourced; do not replace a frequency with throughout the study. Local panel labels require supplied mapping evidence.",
+      "items": {
+        "$ref": "#/$defs/lab"
+      }
+    },
+    "research_sample_requirements": {
+      "type": "array",
+      "description": "PK/ADA collection, extra samples after toxicity and source-supported collection instructions; distinguish study-kit labeling from clinical requirement.",
+      "items": {
+        "$ref": "#/$defs/requirement"
+      }
+    },
+    "drug_administration": {
+      "type": "array",
+      "description": "Extract every selected-regimen drug rule separately. Required source facts include route, cycle length, administration days, dose basis, dose-weight assessment frequency, infusion duration, postinfusion observation for C1/C2/later cycles, tolerability and missed-cycle conditions. Do not substitute a reference to Table 14 for its actual durations. Never choose an individual patient dose.",
+      "items": {
+        "$ref": "#/$defs/drug"
+      },
+      "maxItems": 1
+    },
+    "dose_modification_and_safety_references": {
+      "type": "array",
+      "description": "Source section/table pointers printed on order.",
+      "items": {
+        "$ref": "#/$defs/guidance_reference"
+      }
+    },
+    "timed_procedure_events": {
+      "type": "array",
+      "description": "One event per procedure at one timepoint, including protocol-sourced VITALS as well as PK, ADA and ECG. Include linked_requirement_ids that actually exist. Never invent exact local grid rows without local evidence. Preserve visit, anchor, offset, units, windows and source words.",
+      "items": {
+        "$ref": "#/$defs/timed_event"
+      }
+    },
+    "procedure_sequence_rules": {
+      "type": "array",
+      "description": "Source-supported ordering/proximity constraints.",
+      "items": {
+        "$ref": "#/$defs/sequence_rule"
+      }
+    },
+    "template_or_local_requirements": {
+      "type": "array",
+      "description": "Only supplied hospital/local content. Preserve origin and avoid attributing it to protocol. Exclude boilerplate already handled by renderer.",
+      "items": {
+        "$ref": "#/$defs/requirement"
+      }
+    },
+    "unresolved_fields": {
+      "type": "array",
+      "description": "Missing pharmacy manual, unsupported local labels/intervals, conflicts and required runtime inputs.",
+      "items": {
+        "$ref": "#/$defs/gap"
+      }
+    },
+    "draft_status": {
+      "type": "string",
+      "enum": [
+        "requires_human_review"
+      ],
+      "description": "Extraction produces a review draft, not authorization to administer treatment.",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "coverage": {
+      "type": "object",
+      "properties": {
+        "medication_review": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Prior/concomitant medication review and recording, including applicable collection period. Source anchors (navigation hints, not evidence): [29, 85, 86]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "eligibility_review": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Completed eligibility review before treatment; distinguish screening from local EDC workflow. Source anchors (navigation hints, not evidence): [28, 98]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "irt_assignment": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "IRT study-drug assignment; do not invent vendor or local workflow. Source anchors (navigation hints, not evidence): [82]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "dose_identity_verification": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Independent dose and patient-ID confirmation at dosing, from Section 6.5. Source anchors (navigation hints, not evidence): [82]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "physical_exam": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Selected-visit targeted physical exam, supported by schedule and narrative. Source anchors (navigation hints, not evidence): [28, 102]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "ecog": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "ECOG on C1D1, not just a generic during-study statement. Source anchors (navigation hints, not evidence): [28, 106]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "weight": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Measure and record weight for the visit; AiBW dose basis alone does not cover measurement. Source anchors (navigation hints, not evidence): [28, 102]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "vital_parameters": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Temperature, pulse, respiratory rate, systolic/diastolic BP and SpO2; measurement/rest conditions. Source anchors (navigation hints, not evidence): [31, 102]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "ecg_assessment": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Single ECG schedule and triplicate confirmation when indicated; preserve rest/meal qualifications. Source anchors (navigation hints, not evidence): [28, 31, 32, 102, 103]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "ae_reporting_period": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "AE/SAE/AECI reporting period and new-anticancer-therapy endpoint; include predose procedure-related SAEs separately. Source anchors (navigation hints, not evidence): [32, 107]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "late_related_sae": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Related serious-event reporting after the usual collection period; preserve exception. Source anchors (navigation hints, not evidence): [32, 107]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "reporting_deadlines": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "SAE and AECI reporting urgency, distinguishing serious and nonserious events. Source anchors (navigation hints, not evidence): [107, 111]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "aeci_liver": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Full AND/OR liver-test trigger, units, ULN and abnormal-baseline comparisons, and reporting response. Source anchors (navigation hints, not evidence): [111]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "aeci_ild": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Grade threshold for ILD/pneumonitis events of clinical interest and reporting response. Source anchors (navigation hints, not evidence): [111]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "aeci_ocular": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Grade threshold for ocular events of clinical interest and reporting response. Source anchors (navigation hints, not evidence): [111]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "qtc_repeat_hold": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Exact QTcF trigger, repeat triplicate ECG within stated window, and drug-hold response. Source anchors (navigation hints, not evidence): [103]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "qtc_persistent_response": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Response to unchanged repeat ECG: discontinuation, notification, evaluation and follow-up endpoint. Source anchors (navigation hints, not evidence): [103]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "qtc_confirmed_pk": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Unscheduled PK after confirmed QTc prolongation; preserve should rather than may. Source anchors (navigation hints, not evidence): [103]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "antiemetic_recommendation": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Preinfusion prophylaxis should be considered; preserve optional NK1 combination, not mandatory dual therapy. Source anchors (navigation hints, not evidence): [90]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "echo_conditional": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Cardiac assessment as indicated and source-permitted alternatives. Source anchors (navigation hints, not evidence): [29, 106]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "ophthalmology_conditional": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Ophthalmology as clinically indicated, with examination scope; distinguish visual-acuity-only schedule. Source anchors (navigation hints, not evidence): [29, 32, 106]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "visual_acuity_reminder": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Day 1 every other cycle starting Cycle 3, labeled future reminder. Source anchors (navigation hints, not evidence): [29, 106]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "tumor_non_crpc": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Non-CRPC imaging schedule, modalities, sites, intervals, windows and change after first 24 weeks. Source anchors (navigation hints, not evidence): [29, 99, 100, 101]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "tumor_crpc": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "CRPC-specific imaging schedule and assessment criteria, including bone lesions. Source anchors (navigation hints, not evidence): [29, 32, 99, 100]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "bone_crpc": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "CRPC bone-scan modality, schedule, window and change point. Source anchors (navigation hints, not evidence): [100]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "bone_non_crpc": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Non-CRPC conditional bone imaging and repeat-imaging triggers, preserving compound conditions. Source anchors (navigation hints, not evidence): [100]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "brain_imaging": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Baseline NSCLC/other-tumor conditions and clinically indicated follow-up; not an unconditional C1D1 order. Source anchors (navigation hints, not evidence): [30, 32, 100]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "lab_hematology": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Complete Table 22 hematology, including reticulocytes and all differential components; reuse conditions. Source anchors (navigation hints, not evidence): [29, 32, 104, 105]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "lab_chemistry": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "All Table 22 chemistry analytes individually, including total and direct bilirubin; footnotes and reuse conditions. Source anchors (navigation hints, not evidence): [29, 32, 104, 105]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "lab_coagulation": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "PT, PTT or aPTT, INR, schedule and reuse conditions. Source anchors (navigation hints, not evidence): [29, 32, 104, 105]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "lab_urinalysis": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Dipstick components plus microscopy conditional on abnormal blood/protein; reuse conditions. Source anchors (navigation hints, not evidence): [29, 32, 104, 105]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "lab_pregnancy": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "C1D1 serum hCG and documented-negative timing; distinguish later-cycle urine and source/local ambiguities. Source anchors (navigation hints, not evidence): [29, 32, 105, 106]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "lab_psa": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "PSA for CRPC, Day 1 of each cycle; conditional lab, not an imaging row. Source anchors (navigation hints, not evidence): [30, 32, 101]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "lab_hbv_followup": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "HBV DNA follow-up: screening-result predicate, recommended interval/start cycle and clinically indicated alternative. Source anchors (navigation hints, not evidence): [29, 106]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "lab_hcv_followup": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "HCV RNA follow-up: positive HCV-antibody predicate, interval/start cycle and clinically indicated alternative. Source anchors (navigation hints, not evidence): [29, 106]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "pk_collection": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "C1D1 routine PK and opposite-arm/different-site rules. Source anchors (navigation hints, not evidence): [40, 43]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "ada_collection": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Predose ADA, separate from PK; opposite-arm/different-site rules. Source anchors (navigation hints, not evidence): [40, 43]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "toxicity_pk": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Additional PK may be collected after DLT, SAE or postbaseline QTcF >=Grade 3; keep confirmed-QTc rule separate. Source anchors (navigation hints, not evidence): [43, 111]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "drug_regimen": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "BG-C0979 only, IV Q3W on Day 1, AiBW basis and protocol dose options; do not assign patient dose. Source anchors (navigation hints, not evidence): [33, 79, 80]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "infusion_c1d1": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "C1D1 infusion duration, with temporal anchor and inclusive comparison. Source anchors (navigation hints, not evidence): [80]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "observation_c1d1": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "C1D1 postinfusion monitoring duration with explicit infusion-end anchor. Source anchors (navigation hints, not evidence): [80, 81]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "later_cycle_monitoring": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "C2/C3+ duration/monitoring reminders, prior-tolerability and missed-cycle qualifications. Source anchors (navigation hints, not evidence): [80, 81]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "administration_environment": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Emergency equipment/trained personnel and no concurrent drug administration. Source anchors (navigation hints, not evidence): [80, 90]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "ecg_precedence": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "ECG before other simultaneous assessments and close to PK; do not imply an unsupported total sequence. Source anchors (navigation hints, not evidence): [31, 103]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "vitals_blood_precedence": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Vitals before laboratory blood collection; flag applicability to PK versus local sequence for clarification. Source anchors (navigation hints, not evidence): [102]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "ref_dose_modification": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Section 6.6 dose-modification pointer. Source anchors (navigation hints, not evidence): [82, 83]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "ref_table15": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Table 15 hematologic toxicity pointer. Source anchors (navigation hints, not evidence): [89]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "ref_table16": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Table 16 gastrointestinal toxicity pointer. Source anchors (navigation hints, not evidence): [90]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "ref_table17": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Table 17 infusion-reaction pointer. Source anchors (navigation hints, not evidence): [91]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "ref_table18": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Table 18 anaphylaxis pointer. Source anchors (navigation hints, not evidence): [92]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "ref_table19": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Table 19 ILD/pneumonitis pointer. Source anchors (navigation hints, not evidence): [93]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "ref_table20": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Table 20 ocular-toxicity pointer. Source anchors (navigation hints, not evidence): [93]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "ref_table21": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Table 21 other nonhematologic-toxicity pointer. Source anchors (navigation hints, not evidence): [94]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "vitals_predose": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "One event for vitals_predose; retain source anchor and windows. Do not borrow another procedure's timing. Source anchors (navigation hints, not evidence): [31]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "vitals_during": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "One event for vitals_during; retain source anchor and windows. Do not borrow another procedure's timing. Source anchors (navigation hints, not evidence): [31]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "vitals_post": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "One event for vitals_post; retain source anchor and windows. Do not borrow another procedure's timing. Source anchors (navigation hints, not evidence): [31]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "pk_predose": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "One event for pk_predose; retain source anchor and windows. Do not borrow another procedure's timing. Source anchors (navigation hints, not evidence): [40]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "pk_eoi": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "One event for pk_eoi; retain source anchor and windows. Do not borrow another procedure's timing. Source anchors (navigation hints, not evidence): [40]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "pk_2h": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "One event for pk_2h; retain source anchor and windows. Do not borrow another procedure's timing. Source anchors (navigation hints, not evidence): [40]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "pk_4h": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "One event for pk_4h; retain source anchor and windows. Do not borrow another procedure's timing. Source anchors (navigation hints, not evidence): [40]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "pk_6h": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "One event for pk_6h; retain source anchor and windows. Do not borrow another procedure's timing. Source anchors (navigation hints, not evidence): [40]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "pk_24h_handoff": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "One event for pk_24h_handoff; retain source anchor and windows. Do not borrow another procedure's timing. Source anchors (navigation hints, not evidence): [40]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "ada_predose": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "One event for ada_predose; retain source anchor and windows. Do not borrow another procedure's timing. Source anchors (navigation hints, not evidence): [40]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "ecg_predose": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "One event for ecg_predose; retain source anchor and windows. Do not borrow another procedure's timing. Source anchors (navigation hints, not evidence): [31]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "ecg_4h": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "One event for ecg_4h; retain source anchor and windows. Do not borrow another procedure's timing. Source anchors (navigation hints, not evidence): [31]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "ecg_24h_handoff": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "One event for ecg_24h_handoff; retain source anchor and windows. Do not borrow another procedure's timing. Source anchors (navigation hints, not evidence): [31]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "local_eligibility_workflow": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Template vendor/EDC/data-team/cohort workflow, separate from protocol eligibility and IRT. Source anchors (navigation hints, not evidence): [1]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "local_id_card": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "ID card/info-sheet and note-documentation task. Source anchors (navigation hints, not evidence): [1]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "local_gcsf": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "G-CSF precertification and long-acting preference as local content. Source anchors (navigation hints, not evidence): [1]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "local_antiemetic_precert": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Local palonosetron/fosaprepitant precertification, separate from protocol recommendation. Source anchors (navigation hints, not evidence): [1]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "local_lab_labels": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "CBC/TP Chem/direct bilirubin and other form labels; names do not prove panel equivalence. Source anchors (navigation hints, not evidence): [2]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "local_tumor_marker": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "SOC tumor-marker line; do not invent marker identity or population. Source anchors (navigation hints, not evidence): [2]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "local_study_kit": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Local study-kit label, not invented kit contents. Source anchors (navigation hints, not evidence): [2]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "local_vitals_grid": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Exact template timing and shaded grid-cell applicability, supported by visual inspection. Source anchors (navigation hints, not evidence): [3]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "local_procedure_sequence": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Template ECG -> PK -> vitals sequence; preserve discrepancy with protocol for review. Source anchors (navigation hints, not evidence): [3]. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "pharmacy_preparation": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Manual-based preparation/handling details or explicit missing-manual gap. Source anchors (navigation hints, not evidence): []. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        },
+        "sample_processing": {
+          "$ref": "#/$defs/coverage_entry",
+          "description": "Laboratory-manual handling/labeling/storage/shipping details or explicit missing-manual gap. Source anchors (navigation hints, not evidence): []. An unavailable source must produce an unresolved gap, never invented content. Conditional patient applicability must be extracted as a rule, not omitted as not-applicable."
+        }
+      },
+      "required": [
+        "medication_review",
+        "eligibility_review",
+        "irt_assignment",
+        "dose_identity_verification",
+        "physical_exam",
+        "ecog",
+        "weight",
+        "vital_parameters",
+        "ecg_assessment",
+        "ae_reporting_period",
+        "late_related_sae",
+        "reporting_deadlines",
+        "aeci_liver",
+        "aeci_ild",
+        "aeci_ocular",
+        "qtc_repeat_hold",
+        "qtc_persistent_response",
+        "qtc_confirmed_pk",
+        "antiemetic_recommendation",
+        "echo_conditional",
+        "ophthalmology_conditional",
+        "visual_acuity_reminder",
+        "tumor_non_crpc",
+        "tumor_crpc",
+        "bone_crpc",
+        "bone_non_crpc",
+        "brain_imaging",
+        "lab_hematology",
+        "lab_chemistry",
+        "lab_coagulation",
+        "lab_urinalysis",
+        "lab_pregnancy",
+        "lab_psa",
+        "lab_hbv_followup",
+        "lab_hcv_followup",
+        "pk_collection",
+        "ada_collection",
+        "toxicity_pk",
+        "drug_regimen",
+        "infusion_c1d1",
+        "observation_c1d1",
+        "later_cycle_monitoring",
+        "administration_environment",
+        "ecg_precedence",
+        "vitals_blood_precedence",
+        "ref_dose_modification",
+        "ref_table15",
+        "ref_table16",
+        "ref_table17",
+        "ref_table18",
+        "ref_table19",
+        "ref_table20",
+        "ref_table21",
+        "vitals_predose",
+        "vitals_during",
+        "vitals_post",
+        "pk_predose",
+        "pk_eoi",
+        "pk_2h",
+        "pk_4h",
+        "pk_6h",
+        "pk_24h_handoff",
+        "ada_predose",
+        "ecg_predose",
+        "ecg_4h",
+        "ecg_24h_handoff",
+        "local_eligibility_workflow",
+        "local_id_card",
+        "local_gcsf",
+        "local_antiemetic_precert",
+        "local_lab_labels",
+        "local_tumor_marker",
+        "local_study_kit",
+        "local_vitals_grid",
+        "local_procedure_sequence",
+        "pharmacy_preparation",
+        "sample_processing"
+      ],
+      "additionalProperties": false,
+      "description": "All 77 topics are mandatory audit entries, not evidence. extracted requires the COMPLETE rule and valid bidirectional record links. If any required timing, condition, modality or population is absent, mark unresolved with an explicit linked gap, even if a partial record exists. Never use one generic imaging paragraph to mark all imaging branches complete."
+    },
+    "profile_id": {
+      "const": "BG-C0979-101-v2.0-phase1a-Q3W-C1D1-v2"
+    },
+    "source_inventory": {
+      "type": "object",
+      "properties": {
+        "protocol": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "supplied",
+                "not_supplied"
+              ]
+            },
+            "filename": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1,
+              "pattern": "\\S",
+              "description": ""
+            },
+            "pages_reviewed": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "uniqueItems": true
+            },
+            "limitations": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              },
+              "minItems": 0,
+              "description": ""
+            }
+          },
+          "required": [
+            "status",
+            "filename",
+            "pages_reviewed",
+            "limitations"
+          ],
+          "additionalProperties": false,
+          "description": "",
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "status": {
+                    "const": "supplied"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "filename": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "description": ""
+                  },
+                  "pages_reviewed": {
+                    "minItems": 1
+                  }
+                }
+              },
+              "else": {
+                "properties": {
+                  "filename": {
+                    "type": "null"
+                  },
+                  "pages_reviewed": {
+                    "maxItems": 0
+                  },
+                  "limitations": {
+                    "minItems": 1
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "order_example": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "supplied",
+                "not_supplied"
+              ]
+            },
+            "filename": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1,
+              "pattern": "\\S",
+              "description": ""
+            },
+            "pages_reviewed": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "uniqueItems": true
+            },
+            "limitations": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              },
+              "minItems": 0,
+              "description": ""
+            }
+          },
+          "required": [
+            "status",
+            "filename",
+            "pages_reviewed",
+            "limitations"
+          ],
+          "additionalProperties": false,
+          "description": "",
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "status": {
+                    "const": "supplied"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "filename": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "description": ""
+                  },
+                  "pages_reviewed": {
+                    "minItems": 1
+                  }
+                }
+              },
+              "else": {
+                "properties": {
+                  "filename": {
+                    "type": "null"
+                  },
+                  "pages_reviewed": {
+                    "maxItems": 0
+                  },
+                  "limitations": {
+                    "minItems": 1
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "pharmacy_manual": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "supplied",
+                "not_supplied"
+              ]
+            },
+            "filename": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1,
+              "pattern": "\\S",
+              "description": ""
+            },
+            "pages_reviewed": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "uniqueItems": true
+            },
+            "limitations": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              },
+              "minItems": 0,
+              "description": ""
+            }
+          },
+          "required": [
+            "status",
+            "filename",
+            "pages_reviewed",
+            "limitations"
+          ],
+          "additionalProperties": false,
+          "description": "",
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "status": {
+                    "const": "supplied"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "filename": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "description": ""
+                  },
+                  "pages_reviewed": {
+                    "minItems": 1
+                  }
+                }
+              },
+              "else": {
+                "properties": {
+                  "filename": {
+                    "type": "null"
+                  },
+                  "pages_reviewed": {
+                    "maxItems": 0
+                  },
+                  "limitations": {
+                    "minItems": 1
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "laboratory_manual": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "supplied",
+                "not_supplied"
+              ]
+            },
+            "filename": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1,
+              "pattern": "\\S",
+              "description": ""
+            },
+            "pages_reviewed": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "uniqueItems": true
+            },
+            "limitations": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              },
+              "minItems": 0,
+              "description": ""
+            }
+          },
+          "required": [
+            "status",
+            "filename",
+            "pages_reviewed",
+            "limitations"
+          ],
+          "additionalProperties": false,
+          "description": "",
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "status": {
+                    "const": "supplied"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "filename": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "description": ""
+                  },
+                  "pages_reviewed": {
+                    "minItems": 1
+                  }
+                }
+              },
+              "else": {
+                "properties": {
+                  "filename": {
+                    "type": "null"
+                  },
+                  "pages_reviewed": {
+                    "maxItems": 0
+                  },
+                  "limitations": {
+                    "minItems": 1
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "local_mapping": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "supplied",
+                "not_supplied"
+              ]
+            },
+            "filename": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1,
+              "pattern": "\\S",
+              "description": ""
+            },
+            "pages_reviewed": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "uniqueItems": true
+            },
+            "limitations": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              },
+              "minItems": 0,
+              "description": ""
+            }
+          },
+          "required": [
+            "status",
+            "filename",
+            "pages_reviewed",
+            "limitations"
+          ],
+          "additionalProperties": false,
+          "description": "",
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "status": {
+                    "const": "supplied"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "filename": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "description": ""
+                  },
+                  "pages_reviewed": {
+                    "minItems": 1
+                  }
+                }
+              },
+              "else": {
+                "properties": {
+                  "filename": {
+                    "type": "null"
+                  },
+                  "pages_reviewed": {
+                    "maxItems": 0
+                  },
+                  "limitations": {
+                    "minItems": 1
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "study_team_clarification": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "supplied",
+                "not_supplied"
+              ]
+            },
+            "filename": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1,
+              "pattern": "\\S",
+              "description": ""
+            },
+            "pages_reviewed": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "uniqueItems": true
+            },
+            "limitations": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              },
+              "minItems": 0,
+              "description": ""
+            }
+          },
+          "required": [
+            "status",
+            "filename",
+            "pages_reviewed",
+            "limitations"
+          ],
+          "additionalProperties": false,
+          "description": "",
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "status": {
+                    "const": "supplied"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "filename": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "description": ""
+                  },
+                  "pages_reviewed": {
+                    "minItems": 1
+                  }
+                }
+              },
+              "else": {
+                "properties": {
+                  "filename": {
+                    "type": "null"
+                  },
+                  "pages_reviewed": {
+                    "maxItems": 0
+                  },
+                  "limitations": {
+                    "minItems": 1
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      "required": [
+        "protocol",
+        "order_example",
+        "pharmacy_manual",
+        "laboratory_manual",
+        "local_mapping",
+        "study_team_clarification"
+      ],
+      "additionalProperties": false,
+      "description": "Echo actual submitted sources, not files merely mentioned in a prompt. Compared against separately supplied caller context by validator."
+    },
+    "review_questions": {
+      "type": "object",
+      "properties": {
+        "ecg_postdose_anchor": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "resolved_from_supplied_evidence",
+                "unresolved"
+              ]
+            },
+            "resolution": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1,
+              "pattern": "\\S",
+              "description": ""
+            },
+            "sources": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/source"
+              },
+              "minItems": 0,
+              "description": ""
+            },
+            "gap_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+              },
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "status",
+            "resolution",
+            "sources",
+            "gap_ids"
+          ],
+          "additionalProperties": false,
+          "description": "Resolve whether source postdose ECG is anchored to infusion start/end before merging with template EOI/PK rows; verify ECG window separately.",
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "status": {
+                    "const": "resolved_from_supplied_evidence"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "resolution": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "description": ""
+                  },
+                  "sources": {
+                    "minItems": 1
+                  },
+                  "gap_ids": {
+                    "maxItems": 0
+                  }
+                }
+              },
+              "else": {
+                "properties": {
+                  "gap_ids": {
+                    "minItems": 1
+                  },
+                  "resolution": {
+                    "type": "null"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "pk_vitals_sequence": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "resolved_from_supplied_evidence",
+                "unresolved"
+              ]
+            },
+            "resolution": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1,
+              "pattern": "\\S",
+              "description": ""
+            },
+            "sources": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/source"
+              },
+              "minItems": 0,
+              "description": ""
+            },
+            "gap_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+              },
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "status",
+            "resolution",
+            "sources",
+            "gap_ids"
+          ],
+          "additionalProperties": false,
+          "description": "Resolve template ECG-PK-vitals versus protocol ECG-first/vitals-before-laboratory-blood instructions, including applicability to PK.",
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "status": {
+                    "const": "resolved_from_supplied_evidence"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "resolution": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "description": ""
+                  },
+                  "sources": {
+                    "minItems": 1
+                  },
+                  "gap_ids": {
+                    "maxItems": 0
+                  }
+                }
+              },
+              "else": {
+                "properties": {
+                  "gap_ids": {
+                    "minItems": 1
+                  },
+                  "resolution": {
+                    "type": "null"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "local_grid_intervals": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "resolved_from_supplied_evidence",
+                "unresolved"
+              ]
+            },
+            "resolution": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1,
+              "pattern": "\\S",
+              "description": ""
+            },
+            "sources": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/source"
+              },
+              "minItems": 0,
+              "description": ""
+            },
+            "gap_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+              },
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "status",
+            "resolution",
+            "sources",
+            "gap_ids"
+          ],
+          "additionalProperties": false,
+          "description": "Confirm exact local vitals intervals and shaded-cell applicability without calling them protocol requirements.",
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "status": {
+                    "const": "resolved_from_supplied_evidence"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "resolution": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "description": ""
+                  },
+                  "sources": {
+                    "minItems": 1
+                  },
+                  "gap_ids": {
+                    "maxItems": 0
+                  }
+                }
+              },
+              "else": {
+                "properties": {
+                  "gap_ids": {
+                    "minItems": 1
+                  },
+                  "resolution": {
+                    "type": "null"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      "required": [
+        "ecg_postdose_anchor",
+        "pk_vitals_sequence",
+        "local_grid_intervals"
+      ],
+      "additionalProperties": false,
+      "description": "Known source/template interpretation questions. Confidence scores or model judgment alone cannot resolve these."
+    }
+  },
+  "required": [
+    "study",
+    "order_context",
+    "administrative_requirements",
+    "clinical_assessments",
+    "safety_and_adverse_event_rules",
+    "supportive_treatment_recommendations",
+    "procedures_and_imaging",
+    "laboratory_tests",
+    "research_sample_requirements",
+    "drug_administration",
+    "dose_modification_and_safety_references",
+    "timed_procedure_events",
+    "procedure_sequence_rules",
+    "template_or_local_requirements",
+    "unresolved_fields",
+    "draft_status",
+    "profile_id",
+    "coverage",
+    "source_inventory",
+    "review_questions"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "source": {
+      "type": "object",
+      "description": "Evidence supporting a requirement. Cite schedule cells, headers and qualifying footnotes together as needed.",
+      "properties": {
+        "document_id": {
+          "enum": [
+            "protocol",
+            "order_example",
+            "pharmacy_manual",
+            "laboratory_manual",
+            "local_mapping",
+            "study_team_clarification"
+          ]
+        },
+        "pdf_page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "printed_page": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Printed page label, which can differ from PDF page.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "section": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Exact section number/title, if present.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "table": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Exact table number/title, if present.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "footnote": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Exact footnote identifier, if present.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "supporting_text": {
+          "type": "string",
+          "description": "Brief exact supporting excerpt from source. Preserve numbers, operators and conditions.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "evidence_type": {
+          "enum": [
+            "exact_quote",
+            "table_interpretation",
+            "source_summary"
+          ],
+          "description": "Never label paraphrase as exact_quote. A table interpretation must join headers, row and relevant footnotes."
+        }
+      },
+      "required": [
+        "document_id",
+        "pdf_page",
+        "printed_page",
+        "section",
+        "table",
+        "footnote",
+        "supporting_text",
+        "evidence_type"
+      ],
+      "additionalProperties": false
+    },
+    "fact": {
+      "type": "object",
+      "description": "A sourced study fact.",
+      "properties": {
+        "value": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S",
+          "description": "Required known study fact for this fixed profile. Unsupported/mismatched study must not use this profile."
+        },
+        "sources": {
+          "type": "array",
+          "description": "Actual evidence from supplied documents only. Include the relevant schedule footnotes and narrative. Supporting text must substantiate all parts of the rule. Label paraphrases source_summary, not exact_quote. Source pages must be present in source_inventory pages_reviewed.",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "value",
+        "sources"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "value": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              }
+            },
+            "required": [
+              "value"
+            ]
+          },
+          "then": {
+            "properties": {
+              "sources": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "condition": {
+      "type": "object",
+      "description": "An unevaluated condition. Patient facts are not available from a general study protocol.",
+      "properties": {
+        "description": {
+          "type": "string",
+          "description": "Complete eligibility, visit, screening-result, tolerability or other applicability rule; preserve AND/OR grouping and exceptions.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "depends_on": {
+          "type": "array",
+          "description": "Inputs required to evaluate the rule, e.g. tumor_type, screening_hbv_dna_detectable, prior_infusion_tolerability.",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "minItems": 1
+        },
+        "sources": {
+          "type": "array",
+          "description": "Actual evidence from supplied documents only. Include the relevant schedule footnotes and narrative. Supporting text must substantiate all parts of the rule. Label paraphrases source_summary, not exact_quote. Source pages must be present in source_inventory pages_reviewed.",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "description",
+        "depends_on",
+        "sources"
+      ],
+      "additionalProperties": false
+    },
+    "timing": {
+      "type": "object",
+      "description": "One timing rule. Use multiple objects for distinct timepoints or piecewise schedules. Retain verbatim even when structured normalization is ambiguous.",
+      "properties": {
+        "verbatim": {
+          "type": "string",
+          "description": "Complete source timing statement, including qualifications.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "anchor": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Exact event measured from: infusion_start, infusion_end, first_dose, last_dose, screening, cycle_day_1, or source-specific event. Never interchange infusion start/end.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "relation": {
+          "type": "string",
+          "enum": [
+            "before",
+            "after",
+            "at",
+            "during",
+            "between",
+            "recurring",
+            "as_clinically_indicated",
+            "other",
+            "unspecified"
+          ],
+          "description": "Relation to anchor.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "offset": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Nominal offset magnitude, if stated; e.g. 2 for 2 hours after end of infusion.",
+          "minimum": 0
+        },
+        "unit": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Unit of offset/window, e.g. minutes, hours, days, weeks, cycles.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "operator": {
+          "enum": [
+            null,
+            "<",
+            "<=",
+            ">",
+            ">=",
+            "=",
+            "\u2264",
+            "\u2265"
+          ],
+          "description": "Preserve comparison for the normalized timing value, e.g. >= for at least, <= for within, = for an exact value. Unknown is null; never change an inclusive threshold to strict or vice versa."
+        },
+        "window_before": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Permitted amount earlier than nominal offset, in unit; null if not stated.",
+          "minimum": 0
+        },
+        "window_after": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Permitted amount later than nominal offset, in unit; null if not stated.",
+          "minimum": 0
+        },
+        "recurrence": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Complete recurring rule, including interval, start cycle and stop/change point; e.g. every other cycle starting Cycle 3.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "conditions": {
+          "type": "array",
+          "description": "All source conditions, including population, cycle, tolerability, screening results, missed cycles, and exceptions. When the rule is conditional, create explicit condition records; do not mark All patients or leave conditions empty.",
+          "items": {
+            "$ref": "#/$defs/condition"
+          }
+        },
+        "sources": {
+          "type": "array",
+          "description": "Actual evidence from supplied documents only. Include the relevant schedule footnotes and narrative. Supporting text must substantiate all parts of the rule. Label paraphrases source_summary, not exact_quote. Source pages must be present in source_inventory pages_reviewed.",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 1
+        },
+        "duration": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "description": "Numeric length of an infusion or observation in the stated unit. Populate when source states a duration, including a minimum. Do not leave null when verbatim gives a number. Point sample events have duration=null. Never use offset for a duration."
+        }
+      },
+      "required": [
+        "verbatim",
+        "anchor",
+        "relation",
+        "offset",
+        "unit",
+        "operator",
+        "window_before",
+        "window_after",
+        "recurrence",
+        "conditions",
+        "sources",
+        "duration"
+      ],
+      "additionalProperties": false
+    },
+    "requirement": {
+      "type": "object",
+      "description": "Reusable source-grounded requirement. A nonempty order_text requires supporting evidence; enforce this semantic rule during review.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+        },
+        "name": {
+          "type": "string",
+          "description": "Procedure or requirement name as stated in source.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "order_text": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S",
+          "description": "Faithful draft text for this sourced record. Missing content belongs in coverage and unresolved_fields, not a null record."
+        },
+        "modality": {
+          "type": "string",
+          "enum": [
+            "required",
+            "recommended",
+            "permitted",
+            "conditional",
+            "prohibited",
+            "not_specified"
+          ],
+          "description": "Preserve must/should/may. Do not convert optional recommendations into mandatory orders.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "origin": {
+          "type": "string",
+          "enum": [
+            "protocol",
+            "pharmacy_manual",
+            "hospital_template",
+            "other_supplied_document",
+            "multiple_supplied_sources"
+          ],
+          "description": "Origin of content; hospital-template instructions must not be labeled protocol-derived.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "relevance": {
+          "type": "string",
+          "enum": [
+            "selected_visit",
+            "ongoing_requirement",
+            "future_visit_reminder",
+            "conditional_for_selected_visit",
+            "unresolved"
+          ],
+          "description": "Distinguish procedures due today from future reminders carried on this order.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "population": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Relevant phase, arm, regimen, tumor group or patient subgroup. Do not mix monotherapy and combination requirements.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "conditions": {
+          "type": "array",
+          "description": "All source conditions, including population, cycle, tolerability, screening results, missed cycles, and exceptions. When the rule is conditional, create explicit condition records; do not mark All patients or leave conditions empty.",
+          "items": {
+            "$ref": "#/$defs/condition"
+          }
+        },
+        "timing": {
+          "type": "array",
+          "description": "Each separate timepoint, frequency, window and anchor.",
+          "items": {
+            "$ref": "#/$defs/timing"
+          }
+        },
+        "exceptions": {
+          "type": "array",
+          "description": "Complete exceptions, alternatives and dependencies; empty only if none found.",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "sources": {
+          "type": "array",
+          "description": "Actual evidence from supplied documents only. Include the relevant schedule footnotes and narrative. Supporting text must substantiate all parts of the rule. Label paraphrases source_summary, not exact_quote. Source pages must be present in source_inventory pages_reviewed.",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 1
+        },
+        "review_notes": {
+          "type": "array",
+          "description": "Missing context, ambiguous mapping or discrepancies affecting this requirement; never silently resolve conflicts.",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "coverage_keys": {
+          "$ref": "#/$defs/coverage_keys"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "order_text",
+        "modality",
+        "origin",
+        "relevance",
+        "population",
+        "conditions",
+        "timing",
+        "exceptions",
+        "sources",
+        "review_notes",
+        "coverage_keys"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "anyOf": [
+              {
+                "properties": {
+                  "modality": {
+                    "const": "conditional"
+                  }
+                }
+              },
+              {
+                "properties": {
+                  "relevance": {
+                    "const": "conditional_for_selected_visit"
+                  }
+                }
+              }
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "echo_conditional"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "ophthalmology_conditional"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "tumor_non_crpc"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "tumor_crpc"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "bone_crpc"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "bone_non_crpc"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "brain_imaging"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "toxicity_pk"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "qtc_repeat_hold"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "qtc_persistent_response"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "qtc_confirmed_pk"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "aeci_liver"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "aeci_ild"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "aeci_ocular"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "later_cycle_monitoring"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "infusion_c1d1"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "timing": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "observation_c1d1"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "timing": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "later_cycle_monitoring"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "timing": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "visual_acuity_reminder"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "timing": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "tumor_non_crpc"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "timing": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "tumor_crpc"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "timing": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "bone_crpc"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "timing": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "late_related_sae"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "exceptions": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "infusion_c1d1"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "timing": {
+                "contains": {
+                  "properties": {
+                    "anchor": {
+                      "const": "infusion"
+                    },
+                    "relation": {
+                      "const": "during"
+                    },
+                    "duration": {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    "unit": {
+                      "enum": [
+                        "minutes",
+                        "hours"
+                      ]
+                    },
+                    "operator": {
+                      "enum": [
+                        ">=",
+                        "\u2265"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "anchor",
+                    "relation",
+                    "duration",
+                    "unit",
+                    "operator"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "observation_c1d1"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "timing": {
+                "contains": {
+                  "properties": {
+                    "anchor": {
+                      "const": "infusion_end"
+                    },
+                    "relation": {
+                      "const": "after"
+                    },
+                    "duration": {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    "unit": {
+                      "enum": [
+                        "minutes",
+                        "hours"
+                      ]
+                    },
+                    "operator": {
+                      "enum": [
+                        ">=",
+                        "\u2265"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "anchor",
+                    "relation",
+                    "duration",
+                    "unit",
+                    "operator"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "procedure": {
+      "type": "object",
+      "description": "An assessment or procedure for page 1 or an ongoing reminder.",
+      "properties": {
+        "requirement": {
+          "$ref": "#/$defs/requirement"
+        },
+        "modality_or_method": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Method, test type, imaging modality, single/triplicate ECG or examination scope.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "body_sites_or_parameters": {
+          "type": "array",
+          "description": "Explicit anatomical sites or parameters required by the source; retain CT CAP and other disease sites when sourced. Do not omit sites because a schedule is present.",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "alternatives": {
+          "type": "array",
+          "description": "Source-permitted alternatives and conditions, e.g. MRI instead of CT.",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "due_date_rule": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Relative scheduling rule only; actual date needs patient/visit context.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "followup_schedule": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/timing"
+          },
+          "description": "Each source-supported follow-up phase with exact frequency, time window, start/end conditions, population and evidence. Missing details must create linked unresolved coverage rather than a generic throughout study summary."
+        }
+      },
+      "required": [
+        "requirement",
+        "modality_or_method",
+        "body_sites_or_parameters",
+        "alternatives",
+        "due_date_rule",
+        "followup_schedule"
+      ],
+      "additionalProperties": false
+    },
+    "lab": {
+      "type": "object",
+      "description": "A lab requirement. Keep pregnancy, PSA and hepatitis applicability distinct from general lab rules.",
+      "properties": {
+        "requirement": {
+          "$ref": "#/$defs/requirement"
+        },
+        "panel_or_test": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S",
+          "description": ""
+        },
+        "analytes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/analyte"
+          },
+          "minItems": 1,
+          "description": ""
+        },
+        "specimen": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Specimen if expressly stated.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "local_order_label": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Hospital label such as TP Chem only if supported by supplied template or mapping.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "mapping_status": {
+          "type": "string",
+          "enum": [
+            "source_name_usable",
+            "local_mapping_supported",
+            "local_mapping_needed",
+            "unresolved"
+          ],
+          "description": "Whether a hospital order name can be assigned.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "repeat_or_reuse_rule": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Full rule for reusing screening results or repeating tests, including unchanged-condition requirement and timing exceptions.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "result_requirement": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Required result before treatment when explicitly stated, e.g. documented negative pregnancy test.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "followup_schedule": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/timing"
+          },
+          "description": "Each source-supported follow-up phase with exact frequency, time window, start/end conditions, population and evidence. Missing details must create linked unresolved coverage rather than a generic throughout study summary."
+        }
+      },
+      "required": [
+        "requirement",
+        "panel_or_test",
+        "analytes",
+        "specimen",
+        "local_order_label",
+        "mapping_status",
+        "repeat_or_reuse_rule",
+        "result_requirement",
+        "followup_schedule"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "requirement": {
+                "properties": {
+                  "coverage_keys": {
+                    "contains": {
+                      "const": "lab_hematology"
+                    }
+                  }
+                },
+                "required": [
+                  "coverage_keys"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "analytes": {
+                "allOf": [
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "hematocrit"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "hemoglobin"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "mcv"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "mch"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "platelets"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "rbc"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "reticulocytes_percent"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "wbc"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "neutrophils"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "lymphocytes"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "monocytes"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "eosinophils"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "basophils"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  }
+                ]
+              },
+              "repeat_or_reuse_rule": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "requirement": {
+                "properties": {
+                  "coverage_keys": {
+                    "contains": {
+                      "const": "lab_chemistry"
+                    }
+                  }
+                },
+                "required": [
+                  "coverage_keys"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "analytes": {
+                "allOf": [
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "alt"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "ast"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "alkaline_phosphatase"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "albumin"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "bun_or_urea"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "calcium"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "creatinine"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "glucose"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "ldh"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "magnesium"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "potassium"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "sodium"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "total_bilirubin"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "direct_bilirubin"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "total_protein"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  }
+                ]
+              },
+              "repeat_or_reuse_rule": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "requirement": {
+                "properties": {
+                  "coverage_keys": {
+                    "contains": {
+                      "const": "lab_coagulation"
+                    }
+                  }
+                },
+                "required": [
+                  "coverage_keys"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "analytes": {
+                "allOf": [
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "pt"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "ptt_or_aptt"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "inr"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  }
+                ]
+              },
+              "repeat_or_reuse_rule": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "requirement": {
+                "properties": {
+                  "coverage_keys": {
+                    "contains": {
+                      "const": "lab_urinalysis"
+                    }
+                  }
+                },
+                "required": [
+                  "coverage_keys"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "analytes": {
+                "allOf": [
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "urine_blood"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "urine_glucose"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "urine_ph"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "urine_protein"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "urine_microscopy"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  }
+                ]
+              },
+              "repeat_or_reuse_rule": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "requirement": {
+                "properties": {
+                  "coverage_keys": {
+                    "contains": {
+                      "const": "lab_pregnancy"
+                    }
+                  }
+                },
+                "required": [
+                  "coverage_keys"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "analytes": {
+                "allOf": [
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "serum_hcg"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  }
+                ]
+              },
+              "specimen": {
+                "const": "serum"
+              },
+              "result_requirement": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              },
+              "requirement": {
+                "properties": {
+                  "conditions": {
+                    "minItems": 1
+                  },
+                  "population": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "description": ""
+                  },
+                  "timing": {
+                    "minItems": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "requirement": {
+                "properties": {
+                  "coverage_keys": {
+                    "contains": {
+                      "const": "lab_psa"
+                    }
+                  }
+                },
+                "required": [
+                  "coverage_keys"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "analytes": {
+                "allOf": [
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "psa"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  }
+                ]
+              },
+              "requirement": {
+                "properties": {
+                  "conditions": {
+                    "minItems": 1
+                  },
+                  "population": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "description": ""
+                  },
+                  "timing": {
+                    "minItems": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "requirement": {
+                "properties": {
+                  "coverage_keys": {
+                    "contains": {
+                      "const": "lab_hbv_followup"
+                    }
+                  }
+                },
+                "required": [
+                  "coverage_keys"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "analytes": {
+                "allOf": [
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "hbv_dna"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  }
+                ]
+              },
+              "requirement": {
+                "properties": {
+                  "conditions": {
+                    "minItems": 1
+                  },
+                  "population": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "description": ""
+                  },
+                  "timing": {
+                    "minItems": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "requirement": {
+                "properties": {
+                  "coverage_keys": {
+                    "contains": {
+                      "const": "lab_hcv_followup"
+                    }
+                  }
+                },
+                "required": [
+                  "coverage_keys"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "analytes": {
+                "allOf": [
+                  {
+                    "contains": {
+                      "properties": {
+                        "code": {
+                          "const": "hcv_rna"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ]
+                    },
+                    "minContains": 1,
+                    "maxContains": 1
+                  }
+                ]
+              },
+              "requirement": {
+                "properties": {
+                  "conditions": {
+                    "minItems": 1
+                  },
+                  "population": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "description": ""
+                  },
+                  "timing": {
+                    "minItems": 1
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drug": {
+      "type": "object",
+      "description": "Drug administration data for page 2. No patient-specific dose calculation.",
+      "properties": {
+        "requirement": {
+          "$ref": "#/$defs/requirement"
+        },
+        "drug_name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Actual source-supported value; never coerce to the configured profile."
+        },
+        "route": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Actual source-supported value; never coerce to the configured profile."
+        },
+        "cycle_length": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S",
+          "description": ""
+        },
+        "dose_days": {
+          "type": "array",
+          "description": "Days of cycle for this regimen only.",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "minItems": 1
+        },
+        "dose_basis": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S",
+          "description": ""
+        },
+        "dose_options": {
+          "type": "array",
+          "description": "Protocol-permitted dose levels for selected arm, with units and conditions; do not select a patient dose.",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "assigned_dose_status": {
+          "const": "requires_cohort_or_patient_input"
+        },
+        "infusion_duration_rules": {
+          "type": "array",
+          "description": "Separate every sourced cycle-specific infusion duration and conditions; numeric duration, unit, operator and anchor are required when stated. Include later-cycle tolerability/missed-cycle qualifications.",
+          "items": {
+            "$ref": "#/$defs/requirement"
+          }
+        },
+        "observation_rules": {
+          "type": "array",
+          "description": "Separate each cycle-specific postinfusion observation rule, with numeric duration, unit, operator, anchor and conditions. A generic may decrease statement is incomplete when the source table provides durations.",
+          "items": {
+            "$ref": "#/$defs/requirement"
+          }
+        },
+        "preparation_handling_rules": {
+          "type": "array",
+          "description": "Relevant preparation/handling instructions only when supplied; missing pharmacy manual goes in unresolved_fields.",
+          "items": {
+            "$ref": "#/$defs/requirement"
+          }
+        },
+        "cycle_length_days": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0,
+          "description": "Numeric cycle length in days from the selected regimen; null if unsupported."
+        },
+        "dose_day_numbers": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "description": "Numeric administration days within the cycle, supported by the source."
+        },
+        "dose_weight_rules": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/requirement"
+          },
+          "description": "Source-supported dosing-weight method AND when reassessed, including AiBW if stated. Distinguish from general body-weight measurement; do not derive a patient dose."
+        }
+      },
+      "required": [
+        "requirement",
+        "drug_name",
+        "route",
+        "cycle_length",
+        "dose_days",
+        "dose_basis",
+        "dose_options",
+        "assigned_dose_status",
+        "infusion_duration_rules",
+        "observation_rules",
+        "preparation_handling_rules",
+        "cycle_length_days",
+        "dose_day_numbers",
+        "dose_weight_rules"
+      ],
+      "additionalProperties": false
+    },
+    "safety_rule": {
+      "type": "object",
+      "description": "Safety trigger and response; can include event-reporting rules or toxicity-specific instructions.",
+      "properties": {
+        "requirement": {
+          "$ref": "#/$defs/requirement"
+        },
+        "trigger_expression": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S",
+          "description": ""
+        },
+        "actions": {
+          "type": "array",
+          "description": "Ordered or conditional actions: repeat ECG, hold drug, collect sample, notify, discontinue, etc. Preserve action conditions and timing.",
+          "items": {
+            "$ref": "#/$defs/safety_action"
+          },
+          "minItems": 1
+        },
+        "reporting_period": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Full reporting start/end rule and exceptions, including whichever occurs first and late-reporting exceptions when stated.",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "requirement",
+        "trigger_expression",
+        "actions",
+        "reporting_period"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "requirement": {
+                "properties": {
+                  "coverage_keys": {
+                    "contains": {
+                      "const": "qtc_repeat_hold"
+                    }
+                  }
+                },
+                "required": [
+                  "coverage_keys"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "actions": {
+                "allOf": [
+                  {
+                    "contains": {
+                      "properties": {
+                        "action_type": {
+                          "const": "repeat_ecg"
+                        }
+                      },
+                      "required": [
+                        "action_type"
+                      ]
+                    }
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "action_type": {
+                          "const": "hold_drug"
+                        }
+                      },
+                      "required": [
+                        "action_type"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "requirement": {
+                "properties": {
+                  "coverage_keys": {
+                    "contains": {
+                      "const": "qtc_persistent_response"
+                    }
+                  }
+                },
+                "required": [
+                  "coverage_keys"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "actions": {
+                "allOf": [
+                  {
+                    "contains": {
+                      "properties": {
+                        "action_type": {
+                          "const": "discontinue_drug"
+                        }
+                      },
+                      "required": [
+                        "action_type"
+                      ]
+                    }
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "action_type": {
+                          "const": "notify_medical_monitor"
+                        }
+                      },
+                      "required": [
+                        "action_type"
+                      ]
+                    }
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "action_type": {
+                          "const": "evaluate_cause"
+                        }
+                      },
+                      "required": [
+                        "action_type"
+                      ]
+                    }
+                  },
+                  {
+                    "contains": {
+                      "properties": {
+                        "action_type": {
+                          "const": "follow_up"
+                        }
+                      },
+                      "required": [
+                        "action_type"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "requirement": {
+                "properties": {
+                  "coverage_keys": {
+                    "contains": {
+                      "const": "qtc_confirmed_pk"
+                    }
+                  }
+                },
+                "required": [
+                  "coverage_keys"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "actions": {
+                "allOf": [
+                  {
+                    "contains": {
+                      "properties": {
+                        "action_type": {
+                          "const": "collect_pk"
+                        }
+                      },
+                      "required": [
+                        "action_type"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "guidance_reference": {
+      "type": "object",
+      "description": "Pointers printed in order rather than copying entire dose-modification tables.",
+      "properties": {
+        "topic": {
+          "type": "string",
+          "description": "E.g. hematologic toxicity, GI, infusion reaction, anaphylaxis, ILD, ocular or other nonhematologic toxicity.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "display_reference": {
+          "type": "string",
+          "description": "Reference to print, e.g. Tables 17 and 18 / Section 6.10.3.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "sources": {
+          "type": "array",
+          "description": "Actual evidence from supplied documents only. Include the relevant schedule footnotes and narrative. Supporting text must substantiate all parts of the rule. Label paraphrases source_summary, not exact_quote. Source pages must be present in source_inventory pages_reviewed.",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 1
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+        },
+        "coverage_keys": {
+          "$ref": "#/$defs/coverage_keys"
+        }
+      },
+      "required": [
+        "topic",
+        "display_reference",
+        "sources",
+        "id",
+        "coverage_keys"
+      ],
+      "additionalProperties": false
+    },
+    "timed_event": {
+      "type": "object",
+      "description": "One procedure at one timepoint. A renderer can group events into timepoint rows without inventing checkbox assignments.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+        },
+        "procedure": {
+          "type": "string",
+          "enum": [
+            "ecg",
+            "pk_sample",
+            "ada_sample",
+            "vital_signs",
+            "other"
+          ],
+          "description": "Exactly one procedure per event. Shared row timing does not imply all columns apply.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "procedure_name": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "linked_requirement_ids": {
+          "type": "array",
+          "description": "Nonempty list of existing requirement IDs for THIS procedure. Links must resolve to actual extracted records and matching coverage topics; never leave empty for a populated event.",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "visit": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S",
+          "description": ""
+        },
+        "relevance": {
+          "type": "string",
+          "enum": [
+            "selected_visit",
+            "future_visit_reminder",
+            "conditional_for_selected_visit",
+            "unresolved"
+          ],
+          "description": "Whether performed on requested visit.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "timing": {
+          "$ref": "#/$defs/timing"
+        },
+        "collection_or_measurement_instructions": {
+          "type": "array",
+          "description": "E.g. opposite arm for PK, ECG rest conditions, single/triplicate, required specimen; only source-supported.",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "conditions": {
+          "type": "array",
+          "description": "All source conditions, including population, cycle, tolerability, screening results, missed cycles, and exceptions. When the rule is conditional, create explicit condition records; do not mark All patients or leave conditions empty.",
+          "items": {
+            "$ref": "#/$defs/condition"
+          }
+        },
+        "sources": {
+          "type": "array",
+          "description": "Actual evidence from supplied documents only. Include the relevant schedule footnotes and narrative. Supporting text must substantiate all parts of the rule. Label paraphrases source_summary, not exact_quote. Source pages must be present in source_inventory pages_reviewed.",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 1
+        },
+        "review_notes": {
+          "type": "array",
+          "description": "Unresolved cells, unsupported template intervals or conflicts.",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "coverage_keys": {
+          "$ref": "#/$defs/coverage_keys"
+        }
+      },
+      "required": [
+        "id",
+        "procedure",
+        "procedure_name",
+        "linked_requirement_ids",
+        "visit",
+        "relevance",
+        "timing",
+        "collection_or_measurement_instructions",
+        "conditions",
+        "sources",
+        "review_notes",
+        "coverage_keys"
+      ],
+      "additionalProperties": false
+    },
+    "sequence_rule": {
+      "type": "object",
+      "description": "Pairwise precedence rather than an invented total procedure sequence.",
+      "properties": {
+        "before_procedure": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "after_procedure": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "condition": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "When this precedence applies, e.g. at the same scheduled timepoint.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "proximity_rule": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Additional proximity rule such as ECG close to PK collection.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "sources": {
+          "type": "array",
+          "description": "Actual evidence from supplied documents only. Include the relevant schedule footnotes and narrative. Supporting text must substantiate all parts of the rule. Label paraphrases source_summary, not exact_quote. Source pages must be present in source_inventory pages_reviewed.",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 1
+        },
+        "review_notes": {
+          "type": "array",
+          "description": "Conflicting template sequence goes here and in unresolved_fields.",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+        },
+        "coverage_keys": {
+          "$ref": "#/$defs/coverage_keys"
+        }
+      },
+      "required": [
+        "before_procedure",
+        "after_procedure",
+        "condition",
+        "proximity_rule",
+        "sources",
+        "review_notes",
+        "id",
+        "coverage_keys"
+      ],
+      "additionalProperties": false
+    },
+    "gap": {
+      "type": "object",
+      "description": "Unresolved content must not be silently invented.",
+      "properties": {
+        "field_path": {
+          "type": "string",
+          "description": "Affected schema path or requirement ID.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "issue_type": {
+          "type": "string",
+          "enum": [
+            "missing_source",
+            "not_found",
+            "source_conflict",
+            "ambiguous",
+            "local_mapping_needed",
+            "runtime_input_needed",
+            "unsupported_template_detail"
+          ],
+          "description": "Reason field cannot be filled directly.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "description": {
+          "type": "string",
+          "description": "Specific missing/ambiguous fact and how it affects the draft.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "needed_from": {
+          "type": "string",
+          "enum": [
+            "protocol",
+            "pharmacy_manual",
+            "hospital_template",
+            "local_policy_or_mapping",
+            "study_team",
+            "patient_or_visit_context",
+            "source_visual",
+            "laboratory_manual"
+          ],
+          "description": "Where resolution must come from.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "sources": {
+          "type": "array",
+          "description": "Actual evidence from supplied documents only. Include the relevant schedule footnotes and narrative. Supporting text must substantiate all parts of the rule. Label paraphrases source_summary, not exact_quote. Source pages must be present in source_inventory pages_reviewed.",
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        },
+        "affected_output": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Form line or timed procedure affected.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+        }
+      },
+      "required": [
+        "field_path",
+        "issue_type",
+        "description",
+        "needed_from",
+        "sources",
+        "affected_output",
+        "id"
+      ],
+      "additionalProperties": false
+    },
+    "coverage_keys": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "medication_review",
+          "eligibility_review",
+          "irt_assignment",
+          "dose_identity_verification",
+          "physical_exam",
+          "ecog",
+          "weight",
+          "vital_parameters",
+          "ecg_assessment",
+          "ae_reporting_period",
+          "late_related_sae",
+          "reporting_deadlines",
+          "aeci_liver",
+          "aeci_ild",
+          "aeci_ocular",
+          "qtc_repeat_hold",
+          "qtc_persistent_response",
+          "qtc_confirmed_pk",
+          "antiemetic_recommendation",
+          "echo_conditional",
+          "ophthalmology_conditional",
+          "visual_acuity_reminder",
+          "tumor_non_crpc",
+          "tumor_crpc",
+          "bone_crpc",
+          "bone_non_crpc",
+          "brain_imaging",
+          "lab_hematology",
+          "lab_chemistry",
+          "lab_coagulation",
+          "lab_urinalysis",
+          "lab_pregnancy",
+          "lab_psa",
+          "lab_hbv_followup",
+          "lab_hcv_followup",
+          "pk_collection",
+          "ada_collection",
+          "toxicity_pk",
+          "drug_regimen",
+          "infusion_c1d1",
+          "observation_c1d1",
+          "later_cycle_monitoring",
+          "administration_environment",
+          "ecg_precedence",
+          "vitals_blood_precedence",
+          "ref_dose_modification",
+          "ref_table15",
+          "ref_table16",
+          "ref_table17",
+          "ref_table18",
+          "ref_table19",
+          "ref_table20",
+          "ref_table21",
+          "vitals_predose",
+          "vitals_during",
+          "vitals_post",
+          "pk_predose",
+          "pk_eoi",
+          "pk_2h",
+          "pk_4h",
+          "pk_6h",
+          "pk_24h_handoff",
+          "ada_predose",
+          "ecg_predose",
+          "ecg_4h",
+          "ecg_24h_handoff",
+          "local_eligibility_workflow",
+          "local_id_card",
+          "local_gcsf",
+          "local_antiemetic_precert",
+          "local_lab_labels",
+          "local_tumor_marker",
+          "local_study_kit",
+          "local_vitals_grid",
+          "local_procedure_sequence",
+          "pharmacy_preparation",
+          "sample_processing"
+        ]
+      }
+    },
+    "analyte": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "enum": [
+            "albumin",
+            "alkaline_phosphatase",
+            "alt",
+            "ast",
+            "basophils",
+            "bun_or_urea",
+            "calcium",
+            "creatinine",
+            "direct_bilirubin",
+            "eosinophils",
+            "glucose",
+            "hbv_dna",
+            "hcv_rna",
+            "hematocrit",
+            "hemoglobin",
+            "inr",
+            "ldh",
+            "lymphocytes",
+            "magnesium",
+            "mch",
+            "mcv",
+            "monocytes",
+            "neutrophils",
+            "platelets",
+            "potassium",
+            "psa",
+            "pt",
+            "ptt_or_aptt",
+            "rbc",
+            "reticulocytes_percent",
+            "serum_hcg",
+            "sodium",
+            "total_bilirubin",
+            "total_protein",
+            "urine_blood",
+            "urine_glucose",
+            "urine_microscopy",
+            "urine_ph",
+            "urine_protein",
+            "wbc"
+          ]
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S",
+          "description": "Source name; codes normalize identity but do not replace actual source evidence."
+        },
+        "specimen": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "pattern": "\\S",
+          "description": "Only when source specifies it."
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/condition"
+          },
+          "minItems": 0,
+          "description": "All source conditions, including population, cycle, tolerability, screening results, missed cycles, and exceptions. When the rule is conditional, create explicit condition records; do not mark All patients or leave conditions empty."
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 1,
+          "description": "Actual evidence from supplied documents only. Include the relevant schedule footnotes and narrative. Supporting text must substantiate all parts of the rule. Label paraphrases source_summary, not exact_quote. Source pages must be present in source_inventory pages_reviewed."
+        }
+      },
+      "required": [
+        "code",
+        "name",
+        "specimen",
+        "conditions",
+        "sources"
+      ],
+      "additionalProperties": false,
+      "description": "One analyte. Keep microscopy conditions and chemistry footnotes at component level.",
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "code": {
+                "const": "urine_microscopy"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "safety_action": {
+      "type": "object",
+      "description": "Reusable source-grounded requirement. A nonempty order_text requires supporting evidence; enforce this semantic rule during review.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+        },
+        "name": {
+          "type": "string",
+          "description": "Procedure or requirement name as stated in source.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "order_text": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S",
+          "description": "Faithful draft text for this sourced record. Missing content belongs in coverage and unresolved_fields, not a null record."
+        },
+        "modality": {
+          "type": "string",
+          "enum": [
+            "required",
+            "recommended",
+            "permitted",
+            "conditional",
+            "prohibited",
+            "not_specified"
+          ],
+          "description": "Preserve must/should/may. Do not convert optional recommendations into mandatory orders.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "origin": {
+          "type": "string",
+          "enum": [
+            "protocol",
+            "pharmacy_manual",
+            "hospital_template",
+            "other_supplied_document",
+            "multiple_supplied_sources"
+          ],
+          "description": "Origin of content; hospital-template instructions must not be labeled protocol-derived.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "relevance": {
+          "type": "string",
+          "enum": [
+            "selected_visit",
+            "ongoing_requirement",
+            "future_visit_reminder",
+            "conditional_for_selected_visit",
+            "unresolved"
+          ],
+          "description": "Distinguish procedures due today from future reminders carried on this order.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "population": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Relevant phase, arm, regimen, tumor group or patient subgroup. Do not mix monotherapy and combination requirements.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "conditions": {
+          "type": "array",
+          "description": "All source conditions, including population, cycle, tolerability, screening results, missed cycles, and exceptions. When the rule is conditional, create explicit condition records; do not mark All patients or leave conditions empty.",
+          "items": {
+            "$ref": "#/$defs/condition"
+          }
+        },
+        "timing": {
+          "type": "array",
+          "description": "Each separate timepoint, frequency, window and anchor.",
+          "items": {
+            "$ref": "#/$defs/timing"
+          }
+        },
+        "exceptions": {
+          "type": "array",
+          "description": "Complete exceptions, alternatives and dependencies; empty only if none found.",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "sources": {
+          "type": "array",
+          "description": "Actual evidence from supplied documents only. Include the relevant schedule footnotes and narrative. Supporting text must substantiate all parts of the rule. Label paraphrases source_summary, not exact_quote. Source pages must be present in source_inventory pages_reviewed.",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 1
+        },
+        "review_notes": {
+          "type": "array",
+          "description": "Missing context, ambiguous mapping or discrepancies affecting this requirement; never silently resolve conflicts.",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "coverage_keys": {
+          "$ref": "#/$defs/coverage_keys"
+        },
+        "action_type": {
+          "enum": [
+            "record_or_report",
+            "repeat_ecg",
+            "hold_drug",
+            "discontinue_drug",
+            "notify_medical_monitor",
+            "evaluate_cause",
+            "collect_pk",
+            "follow_up",
+            "other"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "order_text",
+        "modality",
+        "origin",
+        "relevance",
+        "population",
+        "conditions",
+        "timing",
+        "exceptions",
+        "sources",
+        "review_notes",
+        "coverage_keys",
+        "action_type"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "anyOf": [
+              {
+                "properties": {
+                  "modality": {
+                    "const": "conditional"
+                  }
+                }
+              },
+              {
+                "properties": {
+                  "relevance": {
+                    "const": "conditional_for_selected_visit"
+                  }
+                }
+              }
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "echo_conditional"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "ophthalmology_conditional"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "tumor_non_crpc"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "tumor_crpc"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "bone_crpc"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "bone_non_crpc"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "brain_imaging"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "toxicity_pk"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "qtc_repeat_hold"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "qtc_persistent_response"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "qtc_confirmed_pk"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "aeci_liver"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "aeci_ild"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "aeci_ocular"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "later_cycle_monitoring"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "conditions": {
+                "minItems": 1
+              },
+              "population": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "infusion_c1d1"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "timing": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "observation_c1d1"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "timing": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "later_cycle_monitoring"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "timing": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "visual_acuity_reminder"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "timing": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "tumor_non_crpc"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "timing": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "tumor_crpc"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "timing": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "bone_crpc"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "timing": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "late_related_sae"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "exceptions": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "infusion_c1d1"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "timing": {
+                "contains": {
+                  "properties": {
+                    "anchor": {
+                      "const": "infusion"
+                    },
+                    "relation": {
+                      "const": "during"
+                    },
+                    "duration": {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    "unit": {
+                      "enum": [
+                        "minutes",
+                        "hours"
+                      ]
+                    },
+                    "operator": {
+                      "enum": [
+                        ">=",
+                        "\u2265"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "anchor",
+                    "relation",
+                    "duration",
+                    "unit",
+                    "operator"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "coverage_keys": {
+                "contains": {
+                  "const": "observation_c1d1"
+                }
+              }
+            },
+            "required": [
+              "coverage_keys"
+            ]
+          },
+          "then": {
+            "properties": {
+              "timing": {
+                "contains": {
+                  "properties": {
+                    "anchor": {
+                      "const": "infusion_end"
+                    },
+                    "relation": {
+                      "const": "after"
+                    },
+                    "duration": {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    "unit": {
+                      "enum": [
+                        "minutes",
+                        "hours"
+                      ]
+                    },
+                    "operator": {
+                      "enum": [
+                        ">=",
+                        "\u2265"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "anchor",
+                    "relation",
+                    "duration",
+                    "unit",
+                    "operator"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "action_type": {
+                "const": "repeat_ecg"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "timing": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "coverage_entry": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": [
+            "extracted",
+            "unresolved",
+            "source_conflict"
+          ]
+        },
+        "item_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+          },
+          "uniqueItems": true
+        },
+        "gap_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+          },
+          "uniqueItems": true
+        },
+        "explanation": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "pattern": "\\S",
+          "description": ""
+        }
+      },
+      "required": [
+        "status",
+        "item_ids",
+        "gap_ids",
+        "explanation"
+      ],
+      "additionalProperties": false,
+      "description": "A sourced coverage claim or an explicit linked gap; the topic-specific instruction is on its named property.",
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "extracted"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "item_ids": {
+                "minItems": 1
+              },
+              "gap_ids": {
+                "maxItems": 0
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "gap_ids": {
+                "minItems": 1
+              },
+              "explanation": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S",
+                "description": ""
+              }
+            }
+          }
+        }
+      ]
+    },
+    "clinical_assessment": {
+      "type": "object",
+      "description": "An assessment or procedure for page 1 or an ongoing reminder.",
+      "properties": {
+        "requirement": {
+          "$ref": "#/$defs/requirement"
+        },
+        "modality_or_method": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Method, test type, imaging modality, single/triplicate ECG or examination scope.",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "body_sites_or_parameters": {
+          "type": "array",
+          "description": "Explicit anatomical sites or parameters required by the source; retain CT CAP and other disease sites when sourced. Do not omit sites because a schedule is present.",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "alternatives": {
+          "type": "array",
+          "description": "Source-permitted alternatives and conditions, e.g. MRI instead of CT.",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "due_date_rule": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Relative scheduling rule only; actual date needs patient/visit context.",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "requirement",
+        "modality_or_method",
+        "body_sites_or_parameters",
+        "alternatives",
+        "due_date_rule"
+      ],
+      "additionalProperties": false
+    }
+  }
+}
