@@ -108,7 +108,34 @@
           "turn_completed_at": 1793396370
         }
       ]
+    },
+    {
+      "retrieved_at": "2026-11-02T04:13:38.479Z",
+      "coverage": {
+        "description": "Changed visible messages captured through a previously preserved turn. Attachments are separate; source and workflow claims remain attributed to the originating chat.",
+        "has_more_older_pages": true,
+        "older_history_already_preserved": true
+      },
+      "messages": [
+        {
+          "id": "01a19a5d-dd83-710c-8e1b-ed9ded502478",
+          "role": "user",
+          "text": "Provide all technical details: the use case, the nuances, and why I proposed it. Ryan is essentially asking, “Can you give me more technical details?”\n",
+          "turn_id": "01a19a5d-d2eb-7566-97fe-045390338952",
+          "turn_started_at": 1793591203,
+          "turn_completed_at": 1793591227
+        },
+        {
+          "id": "msg_087a4517c0d1d065016ae807a868c481968cdca02aa32d187b",
+          "role": "assistant",
+          "phase": "final_answer",
+          "text": "Ryan — here’s the deeper technical context from my call with Prabhash at **Regional Management** and why I brought up Atlas and Document Agents.\n\nThey currently review documents manually for roughly **700K loans annually, with 5–6 documents per loan**. Prabhash is already testing our classification and extraction APIs in the sandbox. The workflow he’s building is:\n\n**Customer captures/uploads a document → validate type, readability, and acceptability → extract normalized data → return issues to the customer or pass results into their underwriting engine.**\n\nThe nuances that matter:\n\n- **Capture experience:** Ideally, they want feedback while the customer is taking the photo—correct document type, image clarity, and guidance like edge alignment. He asked whether this could happen before taking the picture and sending it to a backend. Feedback within a few seconds after upload could also work. We need to validate the capture SDK requirements and actual latency.\n- **Document variety:** They have roughly 50 accepted document types across identity, address, income, and auto documentation. Examples include licenses, passports, bank statements, utility bills, W-2s, pay stubs, 1099s, titles, registration, insurance, and inspection documents. They also collect vehicle, odometer, and VIN-plate photos; we need to establish the supported scope for those images.\n- **Upload structure:** He intends to make customers upload into specific categories. I demonstrated parsing, splitting, and routing to document-specific schemas, but he didn’t see an immediate need for splitting because uploads should already be categorized.\n- **Acceptability goes beyond classification/extraction:** His example was a SoFi promotional mailer containing his address. Extracting the address correctly isn’t enough—the document should still fail their proof-of-address policy.\n- **Review beyond requested fields:** If a license is submitted as address proof, he wants us to flag an expiration issue even if expiration wasn’t part of the requested extraction schema. His ask was effectively: extract what I need, but also identify anything else a reviewer would notice.\n- **Comparisons and explainability:** He asked about flagging a DOB mismatch between a license and the application, with confidence scores and bounding-box citations so an underwriter can see the supporting evidence. He originally expected their underwriting engine to handle comparisons, but would prefer us to support them if feasible.\n\n**Why I proposed Atlas:** I showed it as a way to orchestrate extraction and explicit checks, assemble outputs, and route incomplete or unacceptable submissions back to the customer or to human review. Their underwriting engine would receive structured results and flags. He was clear that lending decisions stay in their system, which already incorporates complex workflows, third-party fraud data, and vendors for things like income calculation.\n\n**Why I proposed Document Agents:** He pushed back on having to encode every acceptance condition as an if/else rule. Address proof alone can come from 15–20 document types. He’s willing to provide policies and some deterministic checks, but wants broader review without exhaustively specifying every exception. That policy interpretation and exception detection is why I introduced Document Agents. A DOB equality check itself is deterministic; the broader question is whether an agent can reliably identify which checks matter across varied documents.\n\nOne important boundary: he also asked about forged or AI-generated documents. I clarified that **authenticity verification requires a separate provider**, such as Socure. Identifying suspicious content or inconsistencies is different from establishing authenticity.\n\nFor the technical follow-up, we need to:\n\n- Review representative documents, their acceptance policies, and expected outcomes.\n- Separate immediate capture feedback from deeper document review and validate latency for each.\n- Define schemas, application/context inputs, and the output contract for extracted values, flags, explanations, confidence, and citations.\n- Agree on rejection versus human-review thresholds and evaluation criteria.\n- Confirm actual processing volume, peak traffic, and deployment/data-retention requirements.\n\nThey want architecture and vendor direction defined by **December 2026**, with launch in **late Q1/early Q2 2027**, dependent on their underwriting-engine changes.\n\n**Please connect with Arth to assess the Document Agents fit and what we can credibly support. I’ve filled out the form for Arth to review.** I positioned agents positively on the call, so we should validate the proposed behavior and scope before making further commitments.",
+          "turn_id": "01a19a5d-d2eb-7566-97fe-045390338952",
+          "turn_started_at": 1793591203,
+          "turn_completed_at": 1793591227
+        }
+      ]
     }
   ],
-  "latest_observed_updated_at": 1793396370
+  "latest_observed_updated_at": 1793591227
 }
