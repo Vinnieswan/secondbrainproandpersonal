@@ -36,3 +36,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 1 Atlas workflow repair handoff](deliverables/2026-11-01-atlas-codex-handoff/START_HERE.md) — original parsed uploads, field comparisons, Atlas defects, visible conversation and continuation prompt; no live workflow changes made in this chat.
 
 - [November 1 live Atlas repairs and verification](deliverables/2026-11-01-atlas-repair/README.md) — applied through Atlas MCP; clinical and visual review remain pending.
+
+- [November 2 Lane call objectives and last-call recap](deliverables/2026-11-02-lane-call-brief.txt)
