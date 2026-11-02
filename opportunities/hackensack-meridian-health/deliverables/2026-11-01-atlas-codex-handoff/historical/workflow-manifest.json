@@ -1,0 +1,205 @@
+{
+  "workflow": {
+    "id": "47c7bbd0-b621-4805-905b-49a3fea4342d",
+    "url": "https://workflows.reducto.ai/workflows/clinical-protocol-physician-order",
+    "name": "Clinical Protocol \u2192 Physician Order",
+    "autoRunEnabled": true
+  },
+  "sourceMode": "Direct upload; clinical protocols only",
+  "schemaFile": "production-v3/physician-order.schema.v3.json",
+  "schemaFormat": "v3 Atlas field projection: 20 root fields and 77 topics; selected deterministic checks in Atlas; independent strict schema validation is local.",
+  "templateFile": "/Users/vinniesfolder/Downloads/physician-order-template.docx",
+  "templateStorageId": "47c7bbd0-b621-4805-905b-49a3fea4342d/mcp-uploads/1c9e78e4-a589-41b0-bb3c-a2f481b0334a/physician-order-template.docx",
+  "targetVisit": "BG-C0979-101 protocol v2.0, Phase 1a BG-C0979 monotherapy, Q3W, Cycle 1 Day 1",
+  "nodes": [
+    {
+      "name": "Source Documents Received",
+      "type": "source",
+      "dependencies": []
+    },
+    {
+      "name": "Classify Source Document",
+      "type": "classify",
+      "dependencies": [
+        {
+          "nodeId": "58449d11-195b-4e99-8006-659ce47bcad0"
+        }
+      ]
+    },
+    {
+      "name": "Route Clinical Protocols",
+      "type": "conditional",
+      "dependencies": [
+        {
+          "nodeId": "01a0b06e-32a3-70b8-a5ec-59811e7794ba"
+        }
+      ]
+    },
+    {
+      "name": "Extract Physician Order Values",
+      "type": "extract",
+      "dependencies": [
+        {
+          "branch": "match",
+          "nodeId": "01a0b06e-6df5-7706-a3a0-db3e671e07bc"
+        }
+      ]
+    },
+    {
+      "name": "Fill Physician Order Template",
+      "type": "edit",
+      "dependencies": [
+        {
+          "branch": "match",
+          "nodeId": "01a0b0a9-11dd-775f-8a83-80c8bbdccd60"
+        }
+      ]
+    },
+    {
+      "name": "Check Extraction and Prepare Order",
+      "type": "compute",
+      "dependencies": [
+        {
+          "nodeId": "01a0b06e-97bf-7428-9135-5ddd3b265203"
+        }
+      ]
+    },
+    {
+      "name": "Validate and Build Draft Sections",
+      "type": "compute",
+      "dependencies": [
+        {
+          "nodeId": "01a0b0a5-f009-754d-91c7-a97afc463e22"
+        }
+      ]
+    },
+    {
+      "name": "Draft Generation Gate",
+      "type": "conditional",
+      "dependencies": [
+        {
+          "nodeId": "01a0b0a8-861b-7719-a74a-5e577454c8ad"
+        }
+      ]
+    },
+    {
+      "name": "Resolve Extraction Issues",
+      "type": "review",
+      "dependencies": [
+        {
+          "branch": "no_match",
+          "nodeId": "01a0b0a9-11dd-775f-8a83-80c8bbdccd60"
+        }
+      ]
+    },
+    {
+      "name": "Read Back Generated Order",
+      "type": "extract",
+      "dependencies": [
+        {
+          "nodeId": "01a0b06f-27f7-7128-a657-1e91e84ad2fa"
+        }
+      ]
+    },
+    {
+      "name": "Audit Generated Order Content",
+      "type": "agent",
+      "dependencies": [
+        {
+          "nodeId": "01a0b0a9-ef02-7449-ab0b-a8efd155c726"
+        }
+      ]
+    },
+    {
+      "name": "Order Quality Status",
+      "type": "compute",
+      "dependencies": [
+        {
+          "nodeId": "01a0b0aa-23b0-75fb-8b3a-09addb95e0f6"
+        }
+      ]
+    },
+    {
+      "name": "Generated Document Check",
+      "type": "conditional",
+      "dependencies": [
+        {
+          "nodeId": "01a0b0aa-5590-7779-9b6f-56e594acbf06"
+        }
+      ]
+    },
+    {
+      "name": "Correct Generated Order",
+      "type": "review",
+      "dependencies": [
+        {
+          "branch": "no_match",
+          "nodeId": "01a0b0aa-c058-70cd-a6c3-dff796894aac"
+        }
+      ]
+    },
+    {
+      "name": "Customer Inputs Complete",
+      "type": "conditional",
+      "dependencies": [
+        {
+          "branch": "match",
+          "nodeId": "01a0b0aa-c058-70cd-a6c3-dff796894aac"
+        }
+      ]
+    },
+    {
+      "name": "Resolve Customer Inputs",
+      "type": "review",
+      "dependencies": [
+        {
+          "branch": "no_match",
+          "nodeId": "01a0b0aa-e6fa-73f2-941d-7a179fa5c100"
+        }
+      ]
+    },
+    {
+      "name": "Approve Physician Order Draft",
+      "type": "review",
+      "dependencies": [
+        {
+          "branch": "match",
+          "nodeId": "01a0b0aa-e6fa-73f2-941d-7a179fa5c100"
+        }
+      ]
+    },
+    {
+      "name": "Approved Draft Record",
+      "type": "compute",
+      "dependencies": [
+        {
+          "branch": "approved",
+          "nodeId": "01a0b0ab-0bf7-745f-84fe-6a21b3d99406"
+        }
+      ]
+    },
+    {
+      "name": "Document Needs Routing",
+      "type": "review",
+      "dependencies": [
+        {
+          "branch": "no_match",
+          "nodeId": "01a0b06e-6df5-7706-a3a0-db3e671e07bc"
+        }
+      ]
+    }
+  ],
+  "deepExtract": true,
+  "citations": true,
+  "verifiedEditReferences": [
+    "header_content",
+    "section_content",
+    "expected_instruction_count",
+    "review_notes",
+    "workflow_revision"
+  ],
+  "testRunCompleted": true,
+  "endToEndDocumentTestPassed": false,
+  "testRunState": "Fresh extraction completed in 8m23s and stopped at pre-generation review. Missing structured durations and source citations remain. Full generated-document audit not yet exercised.",
+  "reviewViewUrl": "https://workflows.reducto.ai/workflows/clinical-protocol-physician-order?tab=spreadsheet&view=49fad749-1f1c-47df-87fe-66aa6ea9db42"
+}

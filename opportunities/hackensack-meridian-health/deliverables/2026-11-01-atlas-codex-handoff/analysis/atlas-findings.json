@@ -1,0 +1,163 @@
+{
+  "workflow_id": "47c7bbd0-b621-4805-905b-49a3fea4342d",
+  "live_modified_in_this_conversation": false,
+  "live_run_performed_in_this_conversation": false,
+  "findings": [
+    {
+      "id": "F01",
+      "status": "confirmed_content_error",
+      "title": "Height ordered at C1D1",
+      "evidence": "Atlas p.2; protocol Table 1 footnote 6 p.31",
+      "expected_behavior": "Height is screening-only; retain weight/vitals at the visit.",
+      "qualification": "Inspect table-footnote extraction and applicability."
+    },
+    {
+      "id": "F02",
+      "status": "missing_from_delivered_output",
+      "title": "Laboratory requirements not populated",
+      "evidence": "Atlas p.4; protocol Table 22 pp.104-105; Table 1 footnotes pp.31-32",
+      "expected_behavior": "Extract tests, analytes, conditions, negative pregnancy result/window, lab-reuse conditions, PSA and hepatitis predicates.",
+      "qualification": "Raw extraction versus downstream suppression is unverified."
+    },
+    {
+      "id": "F03",
+      "status": "missing_from_delivered_output",
+      "title": "Imaging and eye requirements not populated",
+      "evidence": "Atlas p.3; protocol Table 1 pp.29-32; section 8.2.1 pp.99-101",
+      "expected_behavior": "Preserve population, indication, modality, recurrence, window and baseline-versus-follow-up distinctions.",
+      "qualification": "Local due dates remain blank without patient dates."
+    },
+    {
+      "id": "F04",
+      "status": "missing_from_delivered_output",
+      "title": "Blank procedure timetable",
+      "evidence": "Atlas p.6; protocol Table 3 p.40; Table 1 footnotes pp.31-32",
+      "expected_behavior": "Preserve individual PK/ECG/vitals events and their anchors/windows.",
+      "qualification": "Do not infer all procedures at every row or convert ECG dose anchor to EOI."
+    },
+    {
+      "id": "F05",
+      "status": "missing_from_delivered_output",
+      "title": "Safety thresholds and response actions absent",
+      "evidence": "Protocol section 8.3.3 p.103; sections 8.4.1/8.4.8 pp.107/111",
+      "expected_behavior": "Preserve QTc trigger/repeat/hold/persistent-abnormality/notification/PK sequence and AE/AECI rules.",
+      "qualification": "Clinical review still required."
+    },
+    {
+      "id": "F06",
+      "status": "missing_from_delivered_output",
+      "title": "Predose ADA and ctDNA not specified",
+      "evidence": "Protocol Table 3 p.40; Table 5 p.46",
+      "expected_behavior": "Keep research sample identity, timing, population and source explicit.",
+      "qualification": "A generic study kit is not proof of coverage."
+    },
+    {
+      "id": "F07",
+      "status": "incomplete_content",
+      "title": "Generic vitals without components/time requirements",
+      "evidence": "Atlas p.2; protocol footnote 6 p.31 and section 8.3.2 p.102",
+      "expected_behavior": "Retain temperature, pulse, RR, systolic/diastolic BP, SpO2 and source timing.",
+      "qualification": "Exact local during-infusion grid is distinct from protocol timing."
+    },
+    {
+      "id": "F08",
+      "status": "rendering_defect",
+      "title": "Six pages labeled out of three",
+      "evidence": "Atlas pp.4-6",
+      "expected_behavior": "Use correct dynamic current/total page fields.",
+      "qualification": "Not proof that exactly three pages is the appropriate complete output length."
+    },
+    {
+      "id": "F09",
+      "status": "rendering_defect",
+      "title": "Empty body pages and unused bullets",
+      "evidence": "Atlas pp.1/5 and other placeholder areas",
+      "expected_behavior": "Populate content areas; remove unused authoring bullets/labels; preserve patient blanks.",
+      "qualification": "Inspect real DOCX/PDF to diagnose page breaks and table constraints."
+    },
+    {
+      "id": "F10",
+      "status": "rendering_defect",
+      "title": "Internal metadata leaked into document",
+      "evidence": "Atlas pp.2/4",
+      "expected_behavior": "Suppress raw visit enums, repeated labels, pipe-separated metadata and diagnostic field names.",
+      "qualification": "Retain clinical meaning in readable text."
+    },
+    {
+      "id": "F11",
+      "status": "applicability_metadata_error",
+      "title": "Future-cycle infusion instructions tagged selected_visit",
+      "evidence": "Atlas p.4",
+      "expected_behavior": "Render future reminders distinctly from C1D1 orders.",
+      "qualification": "The clinical duration values themselves are supported."
+    },
+    {
+      "id": "F12",
+      "status": "evidence_gap",
+      "title": "Usable citations absent in generated instructions",
+      "evidence": "Atlas output; historical source arrays may also be incomplete",
+      "expected_behavior": "Preserve actual source page/section/table/footnote evidence through all stages.",
+      "qualification": "Historical missing citations are not a current live-run observation."
+    },
+    {
+      "id": "P01",
+      "status": "preserve_correct_content",
+      "title": "First infusion and observation durations",
+      "evidence": "Atlas p.4; protocol Table 14 p.80",
+      "expected_behavior": "At least 90 minutes infusion; at least 120 minutes postinfusion observation.",
+      "qualification": "Atlas contains more explicit infusion detail than Lane."
+    },
+    {
+      "id": "P02",
+      "status": "preserve_correct_content",
+      "title": "Later infusion tolerability qualifications",
+      "evidence": "Atlas p.4; protocol Table 14 pp.80-81",
+      "expected_behavior": "Preserve prior tolerability and equivalent-infusion conditions when decreasing duration.",
+      "qualification": "Separate infusion from postinfusion observation schedules."
+    },
+    {
+      "id": "P03",
+      "status": "preserve_correct_content",
+      "title": "Dose options not selected as patient dose",
+      "evidence": "Atlas p.4; protocol Table 13 p.80",
+      "expected_behavior": "Leave assigned patient dose blank pending cohort/patient input.",
+      "qualification": "Do not label intended patient blanks as extraction failures."
+    },
+    {
+      "id": "U01",
+      "status": "requires_live_inspection",
+      "title": "Failing workflow stage not identified",
+      "evidence": "No live Atlas access in prior cloud chat",
+      "expected_behavior": "Compare raw extraction, prepared sections, editor inputs and document.",
+      "qualification": "Do not attribute all failures to extraction or editor without checking."
+    },
+    {
+      "id": "U02",
+      "status": "requires_clarification",
+      "title": "PK/vitals sequencing and ECG postdose anchor",
+      "evidence": "Protocol sections 8.3.2-8.3.3 and Table 1 footnote 7",
+      "expected_behavior": "Preserve supported pairwise precedence and source dose wording; isolate remaining clarification.",
+      "qualification": "Do not borrow PK anchors/windows or invent a total procedure order."
+    },
+    {
+      "id": "U03",
+      "status": "historical_only",
+      "title": "Saved graphs and test counts",
+      "evidence": "historical/README.md",
+      "expected_behavior": "Read live graph before patching; preserve unrelated changes.",
+      "qualification": "No live Atlas mutation or run occurred in this conversation."
+    }
+  ],
+  "acceptance_checks": [
+    "Actual source identity/version/phase/regimen/visit validated; incompatible source is not forced into known enum.",
+    "C1D1 height is not required; source-supported vitals and weight remain.",
+    "Laboratory panels and conditions survive extraction, preparation and rendering; missing local mapping does not suppress known tests.",
+    "C1D1 Q3W PK timings and windows, predose ADA and ctDNA, and next-day coverage are preserved.",
+    "ECG, PK and vitals are not indiscriminately required at all timetable rows; ambiguous ECG anchors are not silently resolved.",
+    "QTc safety actions, AE/AECI rules, toxicity references and imaging conditions appear with citations.",
+    "Infusion durations and monitoring durations remain distinct; tolerability/missed-cycle conditions survive.",
+    "No empty authoring bullets, generic Procedure 1/2/3 placeholders, metadata enums or wrong page totals remain.",
+    "All actual generated pages visually inspected; no content loss, clipping or invented patient details.",
+    "Live run/artifact identifiers recorded and human review preserved; do not report a historical/local check as a live end-to-end pass."
+  ]
+}
