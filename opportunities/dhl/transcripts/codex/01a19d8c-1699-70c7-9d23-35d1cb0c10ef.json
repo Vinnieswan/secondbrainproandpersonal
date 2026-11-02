@@ -1,0 +1,54 @@
+{
+  "thread_id": "01a19d8c-1699-70c7-9d23-35d1cb0c10ef",
+  "account": "dhl",
+  "title": "Explain DHL My Supply Chain",
+  "source": "Codex app read_thread",
+  "messages": [],
+  "incremental_updates": [
+    {
+      "retrieved_at": "2026-11-02T18:59:44.749Z",
+      "coverage": {
+        "description": "All available user-facing messages; pagination exhausted. Source conclusions attributed to originating chat.",
+        "has_more_older_pages": false
+      },
+      "messages": [
+        {
+          "id": "01a19d8d-638d-7389-b26c-30917506c529",
+          "role": "user",
+          "text": "can you tell me more about DHL's  My supply chain, Filipe mentioned it and saif the POD information will go into my supply chain. Does DHL charge customers for it and how would a project like this help them either save costs, make more money or better improve My Supply Chain chain \n",
+          "turn_id": "01a19d8d-558b-75fd-b316-5733611ced57",
+          "turn_started_at": 1793644648,
+          "turn_completed_at": 1793644726
+        },
+        {
+          "id": "msg_0a2f515b6089ef46016ae8d86d0c2c8190a8a8bcae77edf8ca",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "I’ll look into DHL’s MySupplyChain portal, how proof-of-delivery information fits into it, and what that could mean for pricing and business value.",
+          "turn_id": "01a19d8d-558b-75fd-b316-5733611ced57",
+          "turn_started_at": 1793644648,
+          "turn_completed_at": 1793644726
+        },
+        {
+          "id": "msg_0a2f515b6089ef46016ae8d884f38881909aee2c645749c666",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "DHL’s documentation makes a useful distinction: its POD document API is free to use, while another order-data API has a rate card. I also found Filipe’s discussion of mixed document bundles and per-page processing costs, which points to a clear cost-saving opportunity.",
+          "turn_id": "01a19d8d-558b-75fd-b316-5733611ced57",
+          "turn_started_at": 1793644648,
+          "turn_completed_at": 1793644726
+        },
+        {
+          "id": "msg_0a2f515b6089ef46016ae8d895f6ac8190aa1015e61ce43cd7",
+          "role": "assistant",
+          "phase": "final_answer",
+          "text": "**MySupplyChain is DHL Supply Chain’s customer portal—and a POD automation project could make that portal more useful while lowering DHL’s cost to serve customers.** The strongest immediate business case looks like operational savings; revenue benefits would likely come through winning and retaining logistics contracts.\n\n**What MySupplyChain does**\n\nIt gives DHL’s business customers one place to track orders, see warehouse inventory and transport activity, access documents, and review performance reports. Think of a retailer or manufacturer checking the goods DHL stores and transports for them. [DHL’s product overview](https://www.dhl.com/nl-en/home/supply-chain/mysupplychain.html).\n\nPOD means **proof of delivery**: the evidence associated with a particular delivery, often including a signed delivery document. Putting it into MySupplyChain lets a customer find the evidence alongside the relevant order.\n\n**Does DHL charge customers for it?**\n\nThe public information supports a qualified answer:\n\n- **Portal access:** I couldn’t verify a standard, separately published subscription price. Whether access or particular capabilities carry charges needs to be checked against the customer’s DHL contract.\n- **POD document API:** DHL explicitly says its Documents and POD Documents API can be used free of charge.\n- **Other integrations:** DHL says its All Order Types API has a rate card.\n\nSo I would avoid saying either “MySupplyChain is entirely free” or “DHL sells it as a paid software subscription.” The specific free API does not establish pricing for the whole portal. [DHL’s API and commercial documentation](https://developer.dhl.com/api-reference/track-and-trace-supply-chain).\n\n**How Filipe’s project fits**\n\nIn the DHL call transcript I found, Filipe described drivers returning with large bundles of paperwork—sometimes scanned into a 300-page PDF. Each delivery might occupy two pages or ten, with invoices and other documents mixed in. DHL needs to identify the shipment, separate the correct pages, and put the proof into the appropriate customer records. He specifically raised **processing cost and confidence in the results** as problems.\n\nTaking your mention of MySupplyChain as the destination, the proposed workflow would be:\n\n**Scanned paperwork → separate each delivery’s documents → extract the shipment reference → match and publish the POD → customer retrieves it.**\n\nThat matching step matters as much as extraction: an accurately read document attached to the wrong shipment still creates a customer problem.\n\n**Where the business value comes from**\n\nThese are potential benefits to validate with DHL, rather than confirmed outcomes:\n\n| Opportunity | What changes | Value to DHL |\n|---|---|---|\n| Less manual handling | Staff spend less time separating, naming, matching and uploading documents | Lower processing cost and more capacity |\n| Lower document-processing spend | Use classification and selective extraction where appropriate | Lower total cost per completed POD, if the approach beats their current setup |\n| Fewer customer enquiries | Customers retrieve the correct POD themselves | Less time spent answering emails and locating paperwork |\n| Faster dispute resolution | Delivery evidence is available sooner and easier to find | Less investigation work; potentially fewer avoidable credits or claims |\n| Faster billing | Validated POD reaches a billing workflow sooner, where required | Potential cash-flow improvement for DHL or its customer, depending on who invoices |\n| Stronger customer proposition | More complete and dependable delivery records | Better support for contract renewals, new bids and account expansion |\n\n**The improvement to MySupplyChain is the quality and availability of its underlying information.** A portal can offer tracking and document storage, but customers get much more value when the correct delivery evidence appears promptly and consistently. If the project also extracts shortages, damage or delivery exceptions, it could support better alerts and analysis—but that would require scope beyond simply splitting and filing PDFs.\n\nFor scale, an **illustrative example—not DHL’s actual volumes**: saving one minute of handling across 100,000 PODs per month at a loaded labour cost of $30/hour represents **$50,000/month of staff capacity**, before software, integration and review costs. That becomes cash savings only if DHL can actually reduce expenditure; otherwise, it frees staff to handle more work.\n\nI’d frame the opportunity to Filipe this way:\n\n> **“Can we reduce the total cost of getting a correct, complete POD into MySupplyChain, while making it available to customers faster?”**\n\nThe most useful measures would be **cost per correctly published POD, percentage needing human review, shipment-matching accuracy, time from scan to availability, and POD-related customer enquiries**. Those would establish the immediate savings case; contract retention and growth would be longer-term benefits.",
+          "turn_id": "01a19d8d-558b-75fd-b316-5733611ced57",
+          "turn_started_at": 1793644648,
+          "turn_completed_at": 1793644726
+        }
+      ]
+    }
+  ],
+  "latest_observed_updated_at": 1793644726
+}
