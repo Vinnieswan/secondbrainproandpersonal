@@ -1,0 +1,70 @@
+{
+  "_id": "01a0ca46-2bcb-772d-9343-59f787650eaa",
+  "workflowId": "47c7bbd0-b621-4805-905b-49a3fea4342d",
+  "name": "Review Nursing Order Draft",
+  "type": "review",
+  "config": {
+    "scope": [
+      {
+        "columnId": "855c6ba2-bfad-4f12-a78f-7cfbe5ae5b42"
+      },
+      {
+        "columnId": "264cb02b-0736-485d-b252-a910ae2a38e7"
+      },
+      {
+        "columnId": "dd8f7f39-a1ea-4e7c-9309-9ca403f39b61"
+      }
+    ],
+    "assignmentMode": "manual"
+  },
+  "dependencies": [
+    {
+      "nodeId": "01a0b06f-27f7-7128-a657-1e91e84ad2fa"
+    }
+  ],
+  "order": 6,
+  "draft": false,
+  "generation": 2,
+  "updatedAt": "2026-09-22T18:01:13.479Z",
+  "currentRevisionId": "01a0ca46-2bf7-73ac-8fd6-6a54e2b3d10e",
+  "draftRevisionId": null,
+  "fields": [
+    {
+      "_id": "a0dab338-0349-4cb7-bf39-15a700ecf0c3",
+      "workflowId": "47c7bbd0-b621-4805-905b-49a3fea4342d",
+      "nodeId": "01a0ca46-2bcb-772d-9343-59f787650eaa",
+      "tableId": "fcc4b107-b73f-4004-a9ac-a282cdb58b3d",
+      "name": "Reviewer",
+      "type": "enum",
+      "config": {
+        "enumValues": []
+      },
+      "meta": {
+        "hitlRole": "assignee"
+      },
+      "order": 0,
+      "createdAt": "2026-09-22T17:59:51.472Z"
+    },
+    {
+      "_id": "6cb40722-b0bc-4d70-905b-aab8e011c94a",
+      "workflowId": "47c7bbd0-b621-4805-905b-49a3fea4342d",
+      "nodeId": "01a0ca46-2bcb-772d-9343-59f787650eaa",
+      "tableId": "fcc4b107-b73f-4004-a9ac-a282cdb58b3d",
+      "name": "Review status",
+      "type": "enum",
+      "config": {
+        "enumValues": [
+          "Unassigned",
+          "Assigned",
+          "Approved",
+          "Denied"
+        ]
+      },
+      "meta": {
+        "hitlRole": "state"
+      },
+      "order": 1,
+      "createdAt": "2026-09-22T17:59:51.472Z"
+    }
+  ]
+}
