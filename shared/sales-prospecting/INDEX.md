@@ -13,3 +13,7 @@ Cross-account prospecting and event-sequence work is preserved here. This folder
 - [Full cold-call playbook conversation](transcripts/codex/01a164c7-93ad-76b2-b67c-fed7038d3f2d.md)
 
 - [Atlas event team nudge draft](drafts/2026-10-29-atlas-event-team-nudge.md)
+
+## Connected prospecting project
+
+The desktop Prospecting folder (`/Users/vinniesfolder/Documents/ChatGPT/Prospecting`, project ID `323f4fc8-f45e-4a1f-91a5-4a6f19f08175`) is included in the existing 30-minute workspace sync while this Mac and Codex are available. The app currently labels it Amtrust. The folder contained only an empty Git repository when connected on November 1, 2026; no source documents were omitted. Preserve new cross-account research, lists, drafts, and visible chat history here. Route verified account-specific material to its account folder and link it from this archive. Preserve original files and never copy nested Git metadata or secrets.
