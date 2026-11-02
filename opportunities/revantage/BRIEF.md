@@ -1,5 +1,9 @@
 # Revantage — consolidated account brief
 
+## Latest verified status — November 2, 2026
+
+Edward replied October 30 that workload is delaying the PoC and he will return when he resurfaces. Testing progress and restart date remain unconfirmed. The outbound October 30 check-in is verified sent, superseding older draft/no-reply statements below. Next Steps and eight MEDPICC narratives are refreshed and read back in Salesforce. Vinnie's planned November 2 action: acknowledge the delay and propose a light November 9 check-in, subject to customer agreement; review API outputs and qualify acceptance, paid scope, budget owner and buying sequence when the team is ready. No outreach was sent by this update. [Full fields and evidence](updates/2026-11-02-medpicc-refresh.md).
+
 Assembled October 29, 2026 from preserved account evidence through October 28. This organization pass did not retrieve new customer activity. Use [CURRENT.md](CURRENT.md) for subsequent dated updates and [FILES.md](FILES.md) to find all preserved material.
 
 ## Business and initial use case

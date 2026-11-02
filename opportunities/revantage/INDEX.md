@@ -8,6 +8,8 @@ This opportunity is part of the private Reducto sales workspace.
 
 ## Current context
 
+- [November 2 verified Salesforce Next Steps and MEDPICC refresh](updates/2026-11-02-medpicc-refresh.md) — incorporates Edward's October 30 workload-delay reply; unconfirmed buying details remain explicit.
+
 - [Current context and recent conversations](CURRENT.md)
 - [October 30 direct email to Edward: goals and timing, prepared for Vinnie to send](deliverables/2026-10-30-edward-goals-and-timing-email.md)
 - [October 30 Blackstone strategic alignment: expansion beyond utility bills and Karan's North Star](outputs/2026-10-30-blackstone-strategic-alignment.md)
