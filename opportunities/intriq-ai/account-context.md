@@ -1,5 +1,15 @@
 # Intriq AI account context
 
+## November 2, 2026 — targeted email review
+
+Original October 28 emails now verified. Jess reports accuracy remains below requirements, proposed settings broke their integration, another testing bill is in progress, and her team cannot keep investing time in defining extractions. These are customer reports, not an independently reproduced technical diagnosis. Josh apologized, took ownership of the technical response, and offered access to Studio MCP schema optimization/evaluation tooling plus a walkthrough with Dana, Jeremias and the larger team using their production documents, grading criteria and ground truth. His explanation that configuration/sample coverage caused the gaps remains a seller explanation. [E29, E30]
+
+The targeted Gmail search after October 21 returned five messages with no next page: the October 21 exchange, both October 28 originals, and Vinnie's November 2 unsent follow-up draft. No later customer reply was returned. No walkthrough acceptance, setup delivery, new accuracy measurement, production acceptance, completed billing adjustment or cancellation is established. Other connectors were not refreshed.
+
+Recommended next step: a short supported walkthrough, with scope and any testing costs agreed before further runs. Prepared an unsent follow-up; no Gmail draft or source-system record changed. [Draft](deliverables/2026-11-02-followup-email.md) · [Jess original](sources/email/2026-10-28-jess-accuracy-and-testing-objection.md) · [Josh original](sources/email/2026-10-28-josh-evaluation-tools.md)
+
+### Previously preserved context (check dates below)
+
 Reviewed October 22, 2026 at the morning refresh (9:12 a.m. Eastern). Latest seller action: October 21 final $339.51 adjustment offer and renewed validation proposal; no customer response or processed adjustment verified. Latest measured results: October 1; latest customer position: October 21 objection and willingness to chat. Last verified customer working session: October 8; internal Josh/Vinnie sync: October 21. Source keys refer to [the source register](sources.md).
 
 

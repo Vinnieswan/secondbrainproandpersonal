@@ -369,3 +369,16 @@ Notes report Josh supported a final $339.51 waiver, Vinnie to reply with Josh/Je
 Seven-day overlap from October 14; Gmail/Slack conservatively include October 13. Account/domain and targeted receipt/invoice searches each returned thirteen billing messages, no next page. Five original active threads read (20, 6, 61, 2, 13); E28 is new. No later customer response or billing-completion evidence found. Slack focused search returned four hits: S09, known S08 and two already-excluded unrelated viewer references. Active technical/postponement threads read; bounded Josh DM supplies S09. Granola account/domain/stakeholder search found G05, whose original full summary was read; query’s characterization as a customer meeting corrected against original participants. Preferred Circleback domain and keyword overlap searches returned no meetings; C02 original notes and both PENDING actions reread unchanged. Domain-only search would not cover an internal meeting, hence the additional keyword search.
 
 Both primary-calendar queries October 14–December 21 at 9:13 a.m. Eastern returned no matching events or next page; this does not negate G05’s internally titled meeting. No upcoming customer session booking, new samples, measured technical result, formal acceptance or annual commitment found. All attempted checks succeeded; weekly broad-history baseline remains October 19. Gong identity/feature gap and unused Circleback connections not retried or advanced; historical coverage limits retained. No source-system changes made. Notify for changed commercial offer and renewed plan, not for unchanged connector gaps.
+
+
+## November 2, 2026 — targeted email review
+
+### E29 — Jess October 28 accuracy, effort and testing-cost objection
+
+Gmail message 1a183d0c5f5d28fc, thread 1a135a485837198f, event 2026-10-28T18:40:53Z (2:40 p.m. Eastern). [Original text and provenance](sources/email/2026-10-28-jess-accuracy-and-testing-objection.md). Customer reports integration breakage, insufficient accuracy, another testing bill in progress, and no capacity for continued extraction-definition work. Technical cause and bill amount independently unverified.
+
+### E30 — Josh October 28 technical response and tooling offer
+
+Gmail message 1a184291c671e70a, same thread, event 2026-10-28T20:17:11Z (4:17 p.m. Eastern). [Original text and provenance](sources/email/2026-10-28-josh-evaluation-tools.md). Seller apology and technical explanation; offers Studio MCP schema optimization/evaluation tools, setup details and walkthrough using customer production documents, grading criteria and ground truth. Offer is not evidence of delivery or customer acceptance.
+
+Targeted domain query after October 21 returned five messages, no next page. The November 2 item 1a19d1776a4f1c81 has DRAFT status and must not be counted as sent. Full newly authored plain-text bodies/headers preserved for E29/E30; repeated quoted history and signature images omitted. No other source refresh.
