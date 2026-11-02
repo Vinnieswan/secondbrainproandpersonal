@@ -1,5 +1,13 @@
 # Revantage — workspace context
 
+## November 2, 2026 — Salesforce refreshed after Edward's workload-delay reply
+
+Live Salesforce activity now verifies that the October 30 direct check-in was sent and Edward replied that he is deluged with work and will return to the PoC when he resurfaces. This supersedes prior no-reply/draft-only status statements. Testing progress, results and restart timing remain unconfirmed; no customer deadline or booked review is established.
+
+Updated Next Steps and all eight MEDPICC narrative sections, then verified each value by Salesforce read-back. Vinnie's November 2 planned action is to acknowledge the delay and propose a light November 9 check-in (unconfirmed); on restart, review untuned API outputs with Ryan/Karan and qualify acceptance, paid scope, budget owner and buying sequence. Economic buyer and qualified champion remain unknown. Karan's independent reuse goal includes leases as a future use case; broader Blackstone alignment remains a discovery hypothesis. Amount $85,000, stage 2. Scope and December 12 forecast close were preserved. No outreach sent.
+
+[Full updated fields, sources and verification](updates/2026-11-02-medpicc-refresh.md) · [Session record](transcripts/codex/2026-11-02-sfdc-update-session.md).
+
 ## October 30, 2026 — direct Edward email prepared
 
 Revision after user feedback: the initial draft omitted Mel's explicit advice to acknowledge that Edward may have a lot on his plate (10:38–11:22). The email now opens with that acknowledgment, asks whether help or a later check-in would be useful, and replaces the next-week meeting ask with an open offer of support. The revised draft supersedes the earlier wording below; no message was sent.
