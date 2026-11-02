@@ -313,3 +313,10 @@ Reviewed the attached ZIP and existing account evidence, verified all 46 manifes
 [Full report, final execution status and limitations](deliverables/2026-11-01-atlas-repair/README.md). Manual review stays unapproved, local/manual/interpretation gaps stay open, and actual Word page visuals require inspection. Preserved visible conversation history, source evidence and configuration/run artifacts. No customer/commercial fact changes.
 
 November 2, shortly after midnight Eastern: final calculation, Word edit and read-back completed; manual review remains pending. Read-back verifies all 54 prepared instructions, 14 timing rows and consistent 18-page footer totals. The longer form still needs visual/usability and clinical review. No approval or external delivery occurred.
+
+
+## November 2, 2026 — Ryan handoff and proposed progression plan
+
+Reconciled live Gong, Granola, three Circleback connections, Gmail, private/public Slack, Google Calendar, Salesforce, Attio, Notion, Drive and latest Git evidence. Preserved full available Granola/Circleback transcripts, selected provider snapshots, original email text and visible chat history. Drafted [Slack-ready SE handoff](deliverables/2026-11-02-ryan-slack-update.md) and [proposed evaluation/progression plan](deliverables/2026-11-02-progression-plan.md), with [coverage limits](sources/2026-11-02-ryan-brief/coverage.md).
+
+Direct CRM confirms Scope/Pipeline, $50K, Jan 15 2027; stale next-step/decision-process and Notion Not in Salesforce/silence fields identified without writing back. User confirms Ryan is SE. Latest repair remains a narrowly supported 18-page review draft with 54 prepared instructions/14 timings, not clinical or broader-profile acceptance. Recommended next milestone: Mike evaluation with representative inputs, agreed criteria/owners/dates and parallel budget/governance discovery. No messages, CRM/tracker changes or workflow runs were made.

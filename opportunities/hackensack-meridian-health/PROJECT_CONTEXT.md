@@ -1,5 +1,16 @@
 # Hackensack Meridian Health opportunity context
 
+## November 2, 2026 — current verified handoff state
+
+Direct Salesforce and Attio reads now confirm Scope / Pipeline, $50,000, January 15, 2027. The CRM's October 19 re-engagement next step and Notion's silence/Not in Salesforce fields are stale against the October 29 reply and reconfirmed November 2 calendar event. The $117,000 internal projection remains unreconciled. No customer-funded commitment, accepted pilot or hard deadline is established.
+
+The user identifies Ryan Clymer as their solutions engineer. Ryan/Lane/Vinnie have accepted November 2, 15:30–16:00 EST; Mike is not listed. Technical status is the November 1 repair appended below: 54 prepared instructions, 14 timing records and an 18-page generated draft, pending visual/usability and clinical review. Earlier S17/S18 output limitations are historical where superseded by this repair; local/manual, interpretation, broader-profile and amendment gaps remain open.
+
+Full customer transcripts from Granola and full available Circleback review transcripts are now preserved separately. Live Gong returned the two known calls/four emails. The September 22 certification session remains internal role-play. Original customer wording qualifies the 3–4-hour baseline and the one-study-MSA precedent; neither a measured denominator nor a Reducto pilot agreement follows.
+
+See [Ryan's Slack message](deliverables/2026-11-02-ryan-slack-update.md), [proposed progression/evaluation plan](deliverables/2026-11-02-progression-plan.md), and [S27 coverage](sources/2026-11-02-ryan-brief/coverage.md). Recommendations are unagreed and no external records/messages/workflows were changed.
+
+
 Updated October 29, 2026, at the afternoon Eastern refresh, preserving prior preparation and technical evidence. Internal Reducto account brief. HMH is evaluating protocol-to-nursing-order automation for Phase 1 oncology research. Customer interest and workflow pain are established; a funded purchase, agreed pilot, measurable acceptance test, and production-ready solution are not established. The immediate objective is to refine the output with Lane, then earn the primary nurse's endorsement. [S1–S3]
 
 ## Latest review outcome and next meeting

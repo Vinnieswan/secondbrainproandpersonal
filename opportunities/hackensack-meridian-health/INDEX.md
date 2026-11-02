@@ -5,6 +5,9 @@ This opportunity is part of the private Reducto sales workspace.
 ## Current context
 
 - [Current context and recent conversations](CURRENT.md)
+- [November 2 Slack-ready handoff for Ryan](deliverables/2026-11-02-ryan-slack-update.md)
+- [November 2 proposed progression plan and evaluation criteria](deliverables/2026-11-02-progression-plan.md)
+- [November 2 source coverage, reconciliations and original evidence](sources/2026-11-02-ryan-brief/coverage.md)
 
 - [MONITORING](MONITORING.md)
 - [PROJECT_CONTEXT](PROJECT_CONTEXT.md)
