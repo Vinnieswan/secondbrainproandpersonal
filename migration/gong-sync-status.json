@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "requested_at": "2026-10-28",
-  "updated_at": "2026-10-30T17:06:52.196407+00:00",
+  "updated_at": "2026-11-02T17:30:16.304Z",
   "status": "complete-accessible-verified-archive-with-gaps",
   "server_name": "gong_reducto_mcp",
   "server_url": "https://calls.reducto.ai/mcp",
   "source_mode": "read-only",
   "destination": "private-github",
   "backfill_complete": true,
-  "new_transcripts_imported": 74,
+  "new_transcripts_imported": 75,
   "connection_evidence": {
     "active_chat_tools_available": true,
     "successful_source_reads": true,
-    "verified_at": "2026-10-28T19:58:20.039779+00:00",
+    "verified_at": "2026-11-02T17:30:16.304Z",
     "tools_used": [
       "list_calls",
       "sql",
@@ -209,9 +209,7 @@
       ],
       "source_account_ids": [
         "001fn00000ee0L6AAI"
-      ],
-      "last_successful_check": "2026-10-29T20:04:36.633Z",
-      "last_incremental_result": "Two known calls with unchanged source synced_at; no new transcript needed"
+      ]
     },
     "wpp": {
       "path": "opportunities/wpp",
@@ -379,8 +377,9 @@
       "path": "opportunities/hexaware",
       "status": "imported-available-archive",
       "discovery_complete": true,
-      "matched_calls": 7,
+      "matched_calls": 8,
       "imported_call_ids": [
+        "1967285884309585802",
         "754443148833359841",
         "3830337385808490028",
         "8124274783266109340",
@@ -391,17 +390,7 @@
       ],
       "source_account_ids": [
         "001fn00000ee5AGAAY"
-      ],
-      "last_incremental_check": {
-        "account": "Hexaware",
-        "from": "2026-10-27",
-        "to": "2026-10-30",
-        "limit": 100,
-        "offset": 0,
-        "calls": 0,
-        "pagination_exhausted": true,
-        "checked_at": "2026-10-29T12:59:14.770Z"
-      }
+      ]
     },
     "tpg": {
       "path": "opportunities/tpg",
@@ -638,28 +627,6 @@
       "imported_call_ids": [],
       "source_account_ids": []
     },
-    "alldata": {
-      "path": "opportunities/alldata",
-      "status": "imported-available-archive",
-      "discovery_complete": true,
-      "matched_calls": 1,
-      "imported_call_ids": [
-        "2689063642788053580"
-      ],
-      "source_account_ids": [],
-      "checked_at": "2026-10-30T03:21:43.836104+00:00",
-      "coverage": "Account name, call title and verified company-domain participant searches returned no rows; not evidence that no meetings occurred."
-    },
-    "autozone": {
-      "path": "opportunities/autozone",
-      "status": "no-verified-matches-in-accessible-archive",
-      "discovery_complete": true,
-      "matched_calls": 0,
-      "imported_call_ids": [],
-      "source_account_ids": [],
-      "checked_at": "2026-10-30T03:21:43.836104+00:00",
-      "coverage": "Account name, call title and verified company-domain participant searches returned no rows; not evidence that no meetings occurred."
-    },
     "regional-management": {
       "path": "opportunities/regional-management",
       "status": "imported-available-archive",
@@ -670,9 +637,25 @@
       ],
       "source_account_ids": [
         "001fn00000ee6wLAAQ"
+      ]
+    },
+    "alldata": {
+      "path": "opportunities/alldata",
+      "status": "imported-available-archive",
+      "discovery_complete": true,
+      "matched_calls": 1,
+      "imported_call_ids": [
+        "2689063642788053580"
       ],
-      "checked_at": "2026-10-30T03:21:43.836104+00:00",
-      "coverage": "Account name, call title and verified company-domain participant searches returned no rows; not evidence that no meetings occurred."
+      "source_account_ids": []
+    },
+    "autozone": {
+      "path": "opportunities/autozone",
+      "status": "no-verified-matches-in-accessible-archive",
+      "discovery_complete": true,
+      "matched_calls": 0,
+      "imported_call_ids": [],
+      "source_account_ids": []
     }
   },
   "previous_connection_evidence": {
@@ -695,14 +678,14 @@
     }
   },
   "backfill_scope": "Verified matches in the custom archive snapshot only; inaccessible/unidentified records remain explicit gaps.",
-  "total_transcripts_preserved": 74,
+  "total_transcripts_preserved": 75,
   "initial_backfill_new_calls": 71,
   "discovery": {
-    "snapshot_at": "2026-10-28T19:58:20.039779+00:00",
-    "archive_call_count": 1647,
+    "snapshot_at": "2026-11-02T17:30:16.304Z",
+    "archive_call_count": 1650,
     "archive_linked_account_count": 751,
     "archive_first_call": "2025-03-06T09:30:02-08:00",
-    "archive_latest_call": "2026-10-28T11:31:56-07:00",
+    "archive_latest_call": "2026-11-02T07:01:04-08:00",
     "account_page_sizes": [
       500,
       251
@@ -714,7 +697,7 @@
       147
     ],
     "pagination_exhausted": true,
-    "project_count": 55,
+    "project_count": 58,
     "projects_with_verified_calls": 33,
     "projects_without_verified_calls": [
       "benchmark-international",
@@ -740,7 +723,8 @@
       "rakuten-and-chime",
       "snapsheet",
       "sycomp",
-      "healthfirst-nyc"
+      "healthfirst-nyc",
+      "autozone"
     ],
     "unlinked_metadata_rows_reviewed": 42
   },
@@ -763,7 +747,7 @@
   ],
   "limitations": [
     "This custom archive is not proof of complete Gong-company history.",
-    "24 project folders have no verified matching calls in this snapshot; preserve their existing non-Gong evidence.",
+    "25 project folders have no verified matching calls in this snapshot; preserve their existing non-Gong evidence.",
     "Unnamed unlinked uploads with insufficient identity remain unassigned.",
     "Dodge call 7639354024900308988 is a partial recording; event title and upload date differ.",
     "Provider summaries may misidentify speakers or companies; full source text is authoritative."

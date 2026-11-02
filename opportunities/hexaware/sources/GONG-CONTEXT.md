@@ -168,3 +168,32 @@ Gong-indexed next steps (historical; completion unverified):
 - Santosh will introduce his PM to the Reducto team to initiate the NDA process, and Phone Caller #1 will email Santosh to facilitate this connection. — source seconds [1598.3800048828125, 1709.0799560546875]
 - Phone Caller #1 and Santosh will discuss the POC structure, success criteria, and KPIs once the NDA is signed. — source seconds [1598.3800048828125]
 
+<!-- gong-archive-revision:95f6a808e19b3bc3e19f0c30c2948b60ab913082cf2b89ccd4c61b549026be63 -->
+# Hexaware — historical Gong source context
+
+Imported 2026-11-02T17:30:16.304Z. These are Gong-generated summaries, not newly verified deal status. Later customer evidence takes precedence. Seller product/pricing claims are historical statements, not validated commitments. Follow the full transcripts for speaker attribution and timestamps. An action mentioned on a call is not evidence it was completed.
+
+## 2026-11-02T07:01:04-08:00 — Hexaware<>Reducto Atlas Session and Testing
+
+[Full available transcript](../transcripts/meetings/gong/1967285884309585802.md) · [Original Gong call](https://us02-20917.app.gong.io/call?id=1967285884309585802)
+
+Gong-generated summary: Ryan, Abhi and Vinnie from Reducto, along with Harshit from Hexaware, discussed resolving technical UI errors and workflow processing delays. Vinnie agreed to replenish account credits to enable further testing, while Abhi committed to refining the UI to better display rule outcomes and extracted data. The parties agreed to reconvene later in the week to review these improvements and progress on the mortgage use case.
+
+- API and UI Errors: The customer reported 400 errors and missing status updates in the UI, which the Reducto team identified as a schema break caused by recent beta updates.
+- Processing Time Concerns: The customer noted long processing times for large mortgage PDF packets, and the Reducto team explained that deep splitting and extraction processes are resource-intensive.
+- Credit Allocation: The customer paused testing due to a lack of credits, and the Reducto team committed to providing additional credits to facilitate further evaluation.
+- UI Navigation Challenges: The customer expressed difficulty navigating the UI due to an overwhelming number of columns (over 1,000), requesting a cleaner view focused on rule outcomes and citations.
+- Reducto Commitments: The Reducto team committed to fixing the API errors, optimizing the UI for better readability, and reapplying the customer's 91 business rules to the workflow.
+- Customer Action Items: The customer agreed to republish the workflow using their agent once the additional credits are applied and the API errors are resolved.
+- Use Case Requirements: The customer clarified that their primary goal is to verify mortgage loan documents against 91 specific business rules, requiring clear pass/fail indicators and supporting citations.
+- White Labeling Discussion: The customer noted that their interest in white-labeling the platform is managed by a colleague who will discuss the details with the Reducto team in a future conversation.
+- Project Timeline: The Reducto team aims to provide an updated, more efficient workflow and UI improvements by the customer's next business day.
+- Follow-up Planning: The parties agreed to schedule a follow-up call later in the week to review progress, confirming the customer's team will be available despite the upcoming holiday.
+
+Gong-indexed next steps (historical; completion unverified):
+
+- Abhi will fix the 400 error, investigate the workflow processing time, reapply the 91 business rules, and improve the UI navigation for workflow results. — source seconds [212.77200317382812, 472.49200439453125, 636.3920288085938, 804.7319946289062, 1606.751953125]
+- Vinnie will add more credits to the Reducto account for Harshit. — source seconds [787.3419799804688, 797.3920288085938]
+- Harshit will republish the workflow with his agent and conduct testing once the credits are added and the workflow is updated. — source seconds [733.77197265625, 834.1320190429688]
+- Abhi will provide an update on the improved workflow and UI by midday or end of day tomorrow. — source seconds [1877.4420166015625]
+- Vinnie will schedule a follow-up meeting for later this week. — source seconds [1936.85205078125]

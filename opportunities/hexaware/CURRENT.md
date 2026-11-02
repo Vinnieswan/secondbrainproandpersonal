@@ -75,3 +75,14 @@ Proposed agenda: Atlas API/Python SDK and setup, rule-level outputs/citations an
 ## October 30 — draft visibility follow-up
 
 Vinnie later reported he could not see the reply in Gmail Drafts and requested copy/paste text. Both chat views preserve the response. This does not establish deletion or sending; the prior verification is historical, and current Gmail draft visibility was not rechecked by this sync.
+
+<!-- gong-archive-revision:95f6a808e19b3bc3e19f0c30c2948b60ab913082cf2b89ccd4c61b549026be63 -->
+## November 2, 2026 — Gong archive evidence added
+
+Preserved 8 verified matching call transcripts, dated 2026-07-16 through 2026-11-02. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [Hexaware<>Reducto Atlas Session and Testing](transcripts/meetings/gong/1967285884309585802.md), provider date 2026-11-02T07:01:04-08:00.
+
+Gong-generated historical summary: Ryan, Abhi and Vinnie from Reducto, along with Harshit from Hexaware, discussed resolving technical UI errors and workflow processing delays. Vinnie agreed to replenish account credits to enable further testing, while Abhi committed to refining the UI to better display rule outcomes and extracted data. The parties agreed to reconvene later in the week to review these improvements and progress on the mortgage use case.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.

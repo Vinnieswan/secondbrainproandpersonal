@@ -1,3 +1,11 @@
-# ALLDATA Gong calls
+# ALLDATA — Gong call archive
 
-[October 30 — Ramakrishna Pothannagaari](2689063642788053580.md): full available transcript, all 15 chunks verified. Identity/context match; not corporate sponsorship.
+Checked 2026-11-02T17:30:16.304Z. 1 verified matching calls. Full text is stored in this private repository.
+
+No verified match is not proof no calls exist. Unlinked records with insufficient identity and calls absent from the source archive cannot be assigned.
+
+| Provider date | Call | Coverage |
+| --- | --- | --- |
+| 2026-10-30 | [Chat with Reducto (Ramakrishna  Pothannagaari )](2689063642788053580.md) | Complete available archive text |
+
+[Dated source summaries and next-step references](../../../sources/GONG-CONTEXT.md).

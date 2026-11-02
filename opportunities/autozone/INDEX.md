@@ -9,3 +9,5 @@ AutoZone is the parent account linked to the active ALLDATA opportunity. This fo
 - [Refresh state](sources/dossier-refresh-state.json)
 
 Updated October 29, 2026. Parent expansion requires a verified workflow owner and demand. No dedicated refresh schedule created.
+
+- [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)
