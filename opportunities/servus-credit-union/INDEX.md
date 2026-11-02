@@ -36,9 +36,11 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Muhammad’s reply and sent scheduling options](sources/email/1a183be91069b22e.md)
 - [MST scheduling draft and conversation links](outputs/2026-10-29-muhammad-mst-options.md)
 
-- [October 29 verified Gong recording links](outputs/2026-10-29-gong-recordings.md) — three calls; external customer-sharing link remains pending.
+- [October 29 verified Gong recording links](outputs/2026-10-29-gong-recordings.md) — historical list; external collection completed November 2 below.
 
 - [October 29 evening planner report](sources/slack/2026-10-29-evening-planner-report.md) — attributed secondary evidence.
 
 - [October 30 Boyan technical follow-up](sources/email/1a18d95358c38c0e.md) — full available email text; inline images not retrieved.
 - [Proposed Ryan reply](outputs/2026-10-30-ryan-reply-draft.md) — unsent, technical assertions need verification.
+
+- [November 2 customer-shareable recording page](outputs/2026-11-02-gong-recordings-customer-link.md) — published with all three supplied external Gong links.

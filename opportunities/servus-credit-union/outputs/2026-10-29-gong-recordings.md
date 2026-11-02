@@ -1,3 +1,5 @@
+> Update November 2, 2026: [Customer-facing page published](2026-11-02-gong-recordings-customer-link.md) using the external share URLs supplied by Vinnie. The pending status below is historical.
+
 # Servus Credit Union — Gong recordings
 
 Checked October 29, 2026. Three matching recordings in the accessible Gong archive.
