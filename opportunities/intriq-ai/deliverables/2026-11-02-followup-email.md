@@ -1,18 +1,30 @@
-# Follow-up to Josh's evaluation-tool offer
+# Follow-up to Josh's evaluation-tool offer — expanded draft
 
 Status: proposed wording only; not sent and no Gmail draft changed.
 
-Advice: supportive intent, but make the next step specific and avoid wording that puts remaining work on Intriq or guarantees production readiness. Jess objects to further time and testing costs.
+User feedback: the first version was too vague; requested more detail. Revised to explain the testing workflow, customer criteria, ground-truth comparison, unseen-document validation, and a bounded next step. These are proposed activities, not evidence of completed work or acceptance.
+
+[Previous draft](2026-11-02-followup-email-v1.md)
 
 ## Suggested email
 
 Hi Jess and team,
 
-I wanted to follow up on Josh’s offer to walk your team through the evaluation tools we use internally. We can use that session to show how to evaluate extraction against your own documents and grading criteria, identify the remaining gaps, and assess what it would take to meet your production requirements.
+I wanted to follow up on Josh’s offer to give your team access to the schema optimization and evaluation tools we use internally.
 
-I know your team has already invested significant time in this. We’d agree on the scope and any testing costs before further runs.
+These tools would let your team test configuration changes on your own production documents, compare the extracted results with your expected outputs, and measure accuracy and consistency across the statement layouts you encounter.
 
-Would you, Dana, and Jeremias be open to a short walkthrough with Josh and me this week?
+Josh can walk Dana and Jeremias through how to:
+
+- Set up an evaluation using representative documents, including layouts where the current configuration is falling short.
+- Incorporate your grading criteria and field definitions, including requirements such as business-purpose labels and source references.
+- Compare results against your ground truth, review specific mismatches, and test whether configuration improvements hold up on documents that weren’t used to tune them.
+
+That would give both teams a concrete view of which requirements are being met, which errors remain, and what still needs to be addressed before the extraction is suitable for your product.
+
+I recognize your team has already invested significant time and that further testing needs a clear purpose and endpoint. Josh has offered to help with setup and walk through the process with your team. Before additional runs, we’d agree on the documents to test, success criteria, responsibilities, any testing costs, and a review point to assess the results and decide whether to continue.
+
+Would you, Dana, and Jeremias be open to a walkthrough with Josh and me this week to see whether this approach would be useful?
 
 Best,
 Vinnie

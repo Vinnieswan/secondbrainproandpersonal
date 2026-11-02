@@ -169,3 +169,8 @@ Full six-source coverage and limits in sources.md; five working-source checkpoin
 ## November 2, 2026 — review follow-up to Josh
 
 Verified E29/E30 originals; reconciled the October 28 planner reports with direct email evidence. Draft advice: make the supported walkthrough explicit; describe evaluation of production fit without promising successful extraction or assigning all remaining work to the customer. Address time/cost through agreed scope and testing costs before further runs. Saved [unsent draft](deliverables/2026-11-02-followup-email.md). No email sent or Gmail draft edited. Scheduled source checkpoints unchanged.
+
+
+### November 2 — follow-up draft expanded at user request
+
+User found the first email too vague. Expanded the [draft](deliverables/2026-11-02-followup-email.md) with specific evaluation steps: representative production documents, grading criteria and field definitions, ground-truth comparisons, unseen-document validation, and agreement on scope, responsibilities, costs and a review point. Preserved v1 separately. No new customer evidence, external send, Gmail draft edit or technical commitment executed.
