@@ -1,5 +1,12 @@
 # Servus Credit Union — workspace context
 
+## November 2, 2026 — Salesforce MEDPICC and next steps verified
+
+[Update report](updates/2026-11-02-medpicc-refresh.md) and [before/after source record](sources/salesforce/2026-11-02-medpicc-refresh.json). Updated Servus Credit Union Land, including all eight MEDPICC narrative fields, immediate next step/date, Mutual Action Plan and Deal Notes; all 12 changed fields verified by read-back. Next Step Date: November 3. Budget authority, qualified buying champion, security clearance, accepted scorecard and POC kickoff remain unconfirmed; their uncertainty is recorded.
+
+Current Salesforce activity adds evidence beyond the older October 30 account notes: Ryan's configuration response was sent October 30 (Task 00Tan00001YWq5sEAD), and Vinnie's November 3 sponsor-discussion invite confirmation plus acceptance are logged (00Tan00001YR3QuEAL / 00Tan00001YSdGwEAL). These supersede the earlier unsent/unconfirmed status for those specific actions. No fresh calendar timezone verification was performed. Muhammad's direct signature identifies Head of Partnerships, correcting the older CRM CFO description. Azure Document Intelligence is the named comparison. Boyan's ground-truth progress update is expected in the first half of this week (November 2–4); no completed dataset or evaluation start is established. Stage remains 2. Scope.
+
+
 ## October 28, 2026 — proposed CEO vision session
 
 Vinnie requested an [unsent email to Muhammad](outputs/2026-10-28-muhammad-ceo-vision-email.md) proposing a 30-minute session with Reducto's CEO about product vision, roadmap and broader document workflows at Servus. The draft positions Rajat's use case as a starting point and suggests business-logic-driven document review, lending support, memos and customer communications with human oversight. These are proposed possibilities, not confirmed implementation scope, product commitments or a booked meeting. The drafting chat relied on Vinnie's supplied context; no new customer email or meeting source was retrieved. [Conversation and coverage](transcripts/codex/01a183bb-4259-79d1-8b1a-1ad30bd253ee.md).

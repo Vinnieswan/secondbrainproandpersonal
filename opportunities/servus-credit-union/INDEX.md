@@ -1,5 +1,9 @@
 # Servus Credit Union
 
+- [November 2 Salesforce MEDPICC and next steps update](updates/2026-11-02-medpicc-refresh.md) — saved and read back; next-step date November 3.
+- [November 2 Salesforce source record](sources/salesforce/2026-11-02-medpicc-refresh.json) — before/after values, verification and full returned activity text.
+- [November 2 visible session record](transcripts/codex/2026-11-02-sfdc-update-session.md) — task-local coverage.
+
 This opportunity is part of the private Reducto sales workspace.
 
 ## Current context
