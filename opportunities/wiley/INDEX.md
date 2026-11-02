@@ -1,5 +1,8 @@
 # Wiley
 
+- [November 2 Salesforce next steps and MEDPICC update](deliverables/2026-11-02-sfdc-medpicc-update.md) — verified write and before/after audit.
+
+
 [Recovered cloud work and original deliverables](RECOVERED-WORK.md)
 
 This opportunity is part of the private Reducto sales workspace.

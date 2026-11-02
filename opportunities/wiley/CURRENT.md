@@ -1,5 +1,12 @@
 # Wiley — workspace context
 
+## November 2, 2026 — Salesforce next steps and MEDPICC updated
+
+User explicitly requested the SFDC update for Wiley. Updated Wiley Online Library (`006an00000xGpyvAAC`) and verified all 10 changed fields through SOQL readback: Immediate Next Step, cleared stale Next Step Date, and all eight MEDPICC narrative sections. [Complete values, evidence and verification](deliverables/2026-11-02-sfdc-medpicc-update.md).
+
+Next actions: send owed R1/ParseBench comparison and side-by-side outputs, reconnect with Sathindu around November 10 on pricing and evaluation readiness after planning season, and confirm success criteria, volume/total cost and a leadership sponsor. The evaluation has not started; no firm meeting date was agreed. Economic buyer, qualified champion, budget and procurement/security approval remain unconfirmed. Existing stage, forecast, amount and close date were retained.
+
+
 [Recovered cloud work and original deliverables](RECOVERED-WORK.md)
 
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
