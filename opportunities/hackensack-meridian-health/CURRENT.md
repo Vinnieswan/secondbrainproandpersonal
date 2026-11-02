@@ -51,3 +51,8 @@ At the user’s request, converted the supplied Cycle 1, Day 1 Phase 1a BG-C0979
 ## October 29, 2026 — evening planner report (secondary evidence)
 
 The planner reports renewed HMHN engagement and a Monday 3:30 PM meeting with Lane and Ryan accepted. Existing direct October 29 email and Calendar evidence already supports the November 2 reconnect. The recap adds no purchase commitment, approved workflow or completed customer meeting. [Preserved report](sources/slack/2026-10-29-evening-planner-report.md).
+
+
+## November 1, 2026 — Reducto Editor template-clearing prompt
+
+Drafted [copyable Editor prompt](deliverables/2026-11-01-reducto-editor-template-prompt.txt) explaining protocol-to-visit nursing order drafting and specifying removal of example-study content while retaining HMH form structure, fields and hospital boilerplate. Based on existing account context and saved template guidance; the exact document currently open in the Editor was not inspected. The user's reference to Lane's template does not independently resolve whether the authoritative blank was received. No document or workflow was edited. Next step: user applies the prompt to the intended example and reviews the retained boilerplate and cleared timing grid.
