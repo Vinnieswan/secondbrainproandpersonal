@@ -1,5 +1,7 @@
 # Salesforce Updates
 
+- [November 2 verified Q4 amounts and scenario breakdown](updates/2026-11-02-forecast-breakdown/breakdown.md) — current Salesforce amounts, components and qualification gates; Gong not submitted.
+
 This opportunity is part of the private Reducto sales workspace.
 
 ## Current context
