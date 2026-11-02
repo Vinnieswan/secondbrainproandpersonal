@@ -6,6 +6,7 @@ This opportunity is part of the private Reducto sales workspace.
 
 - [Current context and recent conversations](CURRENT.md)
 - [November 2 Slack-ready handoff for Ryan](deliverables/2026-11-02-ryan-slack-update.md)
+- [Word document — Ryan briefing, progression plan and source review](<deliverables/Hackensack Meridian Health - Ryan SE Brief and Opportunity Plan.docx>)
 - [November 2 proposed progression plan and evaluation criteria](deliverables/2026-11-02-progression-plan.md)
 - [November 2 source coverage, reconciliations and original evidence](sources/2026-11-02-ryan-brief/coverage.md)
 
