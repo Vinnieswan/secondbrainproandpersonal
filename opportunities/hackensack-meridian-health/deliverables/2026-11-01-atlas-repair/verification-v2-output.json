@@ -1,0 +1,1835 @@
+{
+  "Reasoning": "Verified the requested Phase 1a monotherapy Q3W C1D1 profile against the supplied protocol tables, footnotes, and narrative. Used the upstream order context only to select the profile; source text governs all clinical content.",
+  "verified_profile_supported": true,
+  "verified_instructions": [
+    {
+      "id": "administrative-c1d1",
+      "scope": "This visit",
+      "section": "Administrative",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Table 1",
+          "exact_quote": "Prior and concomitant medications and procedures",
+          "printed_page": "29"
+        },
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Section 6.3",
+          "exact_quote": "All patients will be centrally assigned to scheduled study drug using an IRT system.",
+          "printed_page": "82"
+        },
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Section 6.5",
+          "exact_quote": "The dose of the study drug and study patient identification will be confirmed at the time of dosing by a member of the study site staff other than the person administering the study drug.",
+          "printed_page": "82"
+        }
+      ],
+      "instruction": "Review prior and concomitant medications and procedures at Cycle 1 Day 1; review inclusion/exclusion criteria is scheduled at screening, so do not assert an eligibility result for this visit. Confirm central assignment using IRT. At dosing, a site-staff member other than the administering person must confirm the study-drug dose and study-patient identification.",
+      "coverage_keys": [
+        {
+          "value": "medication_review"
+        },
+        {
+          "value": "eligibility_review"
+        },
+        {
+          "value": "irt_assignment"
+        },
+        {
+          "value": "dose_identity_verification"
+        }
+      ]
+    },
+    {
+      "id": "clinical-c1d1",
+      "scope": "This visit",
+      "section": "Administrative",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Table 1",
+          "exact_quote": "Physical examination",
+          "printed_page": "28"
+        },
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Footnote 6 to Table 1",
+          "exact_quote": "Height is required only at screening. Vital signs will include body temperature, pulse rate, respiratory rate, blood pressure (systolic and diastolic), and oxygen saturation (SpO2).",
+          "printed_page": "31"
+        },
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Section 8.3.1",
+          "exact_quote": "Weight will also be measured at each study visit and recorded. Height is measured at screening only.",
+          "printed_page": "102"
+        }
+      ],
+      "instruction": "Perform the scheduled physical examination, ECOG Performance Status, weight, and vital signs at Cycle 1 Day 1. Height is measured at screening only. Vital signs include body temperature, pulse rate, respiratory rate, systolic and diastolic blood pressure, and oxygen saturation (SpO2).",
+      "coverage_keys": [
+        {
+          "value": "physical_exam"
+        },
+        {
+          "value": "ecog"
+        },
+        {
+          "value": "weight"
+        },
+        {
+          "value": "vital_parameters"
+        }
+      ]
+    },
+    {
+      "id": "vitals-ecg",
+      "scope": "This visit",
+      "section": "Safety",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Footnotes 6–7 to Table 1",
+          "exact_quote": "On Day 1 Cycle 1 dosing day, vital signs must be recorded ≤ 60 min before, during, and within 30 min after the first infusion of study drug.",
+          "printed_page": "31"
+        },
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Footnote 7 to Table 1",
+          "exact_quote": "For Q3W or Q2W dosing regimen, predose, 4 hr, and 24 hr postdose of both C1D1 and C3D1;",
+          "printed_page": "31"
+        },
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Section 8.3.3",
+          "exact_quote": "All ECGs are to be obtained before other assessments scheduled at that same time (eg, vital sign measurements, blood sample collection) and close to PK collection, whenever they occur at the same timepoint.",
+          "printed_page": "103"
+        },
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Section 8.3.2",
+          "exact_quote": "will be measured and recorded (before blood collection for laboratory tests).",
+          "printed_page": "102"
+        }
+      ],
+      "instruction": "On Cycle 1 Day 1 record vital signs ≤60 minutes before, during, and within 30 minutes after the first study-drug infusion. Measure vital signs before blood collection for laboratory tests; the protocol does not clarify whether this includes PK blood. Obtain single 12-lead ECG predose, 4 hours postdose, and 24 hours postdose. Obtain ECGs before other same-timepoint assessments and close to PK collection whenever concurrent; rest approximately 5 minutes semi-recumbent or supine and avoid ECG ≤2 hours after meals if feasible.",
+      "coverage_keys": [
+        {
+          "value": "ecg_assessment"
+        },
+        {
+          "value": "vitals_predose"
+        },
+        {
+          "value": "vitals_during"
+        },
+        {
+          "value": "vitals_post"
+        },
+        {
+          "value": "ecg_precedence"
+        },
+        {
+          "value": "vitals_blood_precedence"
+        }
+      ]
+    },
+    {
+      "id": "qtc-rule",
+      "scope": "Conditional for this visit",
+      "section": "Safety",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Section 8.3.3",
+          "exact_quote": "If QTcF prolongation with a mean QTcF of > 500 ms or 60 ms longer than the baseline or predose is observed at any postbaseline timepoint, another triplicate ECG must be performed within the next 5 minutes and the study drug should be held.",
+          "printed_page": "103"
+        },
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Section 8.3.3",
+          "exact_quote": "If the results of the repeated triplicate ECG remain unchanged, the study drug should be permanently discontinued, the medical monitor should be notified,",
+          "printed_page": "103"
+        },
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Section 8.3.3",
+          "exact_quote": "If QTc prolongation is confirmed on the repeated triplicate ECG, an unscheduled PK blood sample should be collected.",
+          "printed_page": "103"
+        }
+      ],
+      "instruction": "If postbaseline mean QTcF is >500 ms or 60 ms longer than baseline or predose, perform another triplicate ECG within 5 minutes and hold study drug. If repeated triplicate results remain unchanged, permanently discontinue, notify the medical monitor, evaluate possible causes, and monitor/treat/follow until QTcF returns to within 30 ms of baseline. If QTc prolongation is confirmed on repeat triplicate ECG, collect an unscheduled PK blood sample.",
+      "coverage_keys": [
+        {
+          "value": "qtc_repeat_hold"
+        },
+        {
+          "value": "qtc_persistent_response"
+        },
+        {
+          "value": "qtc_confirmed_pk"
+        },
+        {
+          "value": "toxicity_pk"
+        }
+      ]
+    },
+    {
+      "id": "ae-reporting",
+      "scope": "Ongoing study requirement",
+      "section": "Safety",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Section 8.4.1",
+          "exact_quote": "After the first dose of the study drug(s), all nonserious adverse events, serious adverse events , and adverse events of clinical interest",
+          "printed_page": "107"
+        },
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Section 8.4.1",
+          "exact_quote": "Under no circumstance should this occur later than 24 hours after awareness of the investigator,",
+          "printed_page": "107"
+        },
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Table 23 footnote a",
+          "exact_quote": "All SAEs assessed as related to the study drug that are brought to the attention of the investigator should be reported, regardless of the amount of time since the last dose of treatment.",
+          "printed_page": "108"
+        }
+      ],
+      "instruction": "After first dose, report all nonserious AEs, SAEs, and AECIs regardless of relationship until 30 days after last dose or initiation of new anticancer therapy, whichever occurs first. Report all SAEs immediately and no later than 24 hours after investigator awareness; report related SAEs brought to the investigator at any time regardless of time since last dose.",
+      "coverage_keys": [
+        {
+          "value": "ae_reporting_period"
+        },
+        {
+          "value": "late_related_sae"
+        },
+        {
+          "value": "reporting_deadlines"
+        }
+      ]
+    },
+    {
+      "id": "aeci-actions",
+      "scope": "Ongoing study requirement",
+      "section": "Safety",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Table 22 footnote a",
+          "exact_quote": "All events of ALT or AST > 3 × ULN in combination with bilirubin > 2 × ULN",
+          "printed_page": "105"
+        },
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Section 6.10.4",
+          "exact_quote": "If ILD/pneumonitis is suspected, study drug should be held pending further evaluation, and corticosteroid treatment should be started promptly",
+          "printed_page": "92"
+        },
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Section 6.10.5",
+          "exact_quote": "Patients who experience any visual symptoms during the study should be referred to an ophthalmologist, and an ophthalmologic examination should be performed.",
+          "printed_page": "93"
+        }
+      ],
+      "instruction": "Treat the listed AECI conditions under the relevant protocol management tables: suspected ILD/pneumonitis requires holding study drug pending evaluation and prompt corticosteroid treatment; any visual symptoms require ophthalmology referral and examination including slit lamp, OCT, and visual acuity. For ALT/AST >3×ULN with bilirubin >2×ULN (or increase from baseline if baseline abnormal), report to Sponsor expedited.",
+      "coverage_keys": [
+        {
+          "value": "aeci_liver"
+        },
+        {
+          "value": "aeci_ild"
+        },
+        {
+          "value": "aeci_ocular"
+        }
+      ]
+    },
+    {
+      "id": "antiemetic",
+      "scope": "Conditional for this visit",
+      "section": "Treatment Recommendations",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Section 6.10.2",
+          "exact_quote": "For preinfusion prophylaxis of nausea and vomiting, 5-HT3 receptor antagonists (eg, palonosetron) with or without NK1 receptor antagonists (eg, fosaprepitant) should be considered.",
+          "printed_page": "90"
+        },
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Section 6.10.2",
+          "exact_quote": "Refer to the prescribing information for the appropriate timing, dose, and route of administration",
+          "printed_page": "90"
+        }
+      ],
+      "instruction": "For preinfusion prophylaxis of nausea and vomiting, 5-HT3 receptor antagonists (for example, palonosetron), with or without NK1 receptor antagonists (for example, fosaprepitant), should be considered. Refer to prescribing information for timing, dose, and route. Alternative treatments may be given at investigator discretion.",
+      "coverage_keys": [
+        {
+          "value": "antiemetic_recommendation"
+        }
+      ]
+    },
+    {
+      "id": "procedures-conditional",
+      "scope": "Conditional for this visit",
+      "section": "Procedures and Imaging",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Section 8.3.7.2",
+          "exact_quote": "An assessment of cardiac left ventricular ejection fraction will be performed and documented at screening, and as medically indicated.",
+          "printed_page": "106"
+        },
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Section 8.3.7.3",
+          "exact_quote": "They should include visual acuity testing, intraocular pressure measurements by non-contact tonometry, slit lamp examination, indirect ophthalmoscopy, and spectral-domain OCT",
+          "printed_page": "106"
+        }
+      ],
+      "instruction": "Echocardiogram is at screening and as medically indicated. Ophthalmologic examinations should be by qualified eye-care professionals and include visual acuity, non-contact tonometry intraocular pressure, slit lamp, indirect ophthalmoscopy, and spectral-domain OCT (or time-domain OCT if unavailable).",
+      "coverage_keys": [
+        {
+          "value": "echo_conditional"
+        },
+        {
+          "value": "ophthalmology_conditional"
+        }
+      ]
+    },
+    {
+      "id": "imaging-future",
+      "scope": "Future visit reminder",
+      "section": "Procedures and Imaging",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Section 8.2.1",
+          "exact_quote": "for patients with tumor types other than CRPC, tumor imaging will be performed every 6 weeks (± 7 days)",
+          "printed_page": "99"
+        },
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Section 8.2.1",
+          "exact_quote": "for patients with CRPC, tumor imaging will be performed every 8 weeks (± 7 days)",
+          "printed_page": "99"
+        },
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Section 8.2.1",
+          "exact_quote": "must include CT scans (with oral/intravenous contrast, unless contraindicated) or MRI of the chest, abdomen, and pelvis",
+          "printed_page": "100"
+        },
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Section 8.2.1",
+          "exact_quote": "Imaging of the brain (preferably MRI) at baseline is required for all patients with NSCLC and for patients with other tumor types who have suspected or known brain metastases.",
+          "printed_page": "100"
+        }
+      ],
+      "instruction": "For non-CRPC, tumor imaging is every 6 weeks (±7 days) from C1D1 through first 24 weeks, then every 12 weeks (±7 days). For CRPC, image every 8 weeks (±7 days) through first 24 weeks, then every 12 weeks; use RECIST 1.1 for soft tissue and PCWG3 for bone lesions. Include CT with oral/IV contrast unless contraindicated or MRI of chest/abdomen/pelvis, other known/suspected sites, consistent modality/contrast, and relevant bone branch.",
+      "coverage_keys": [
+        {
+          "value": "tumor_non_crpc"
+        },
+        {
+          "value": "tumor_crpc"
+        },
+        {
+          "value": "bone_crpc"
+        },
+        {
+          "value": "bone_non_crpc"
+        },
+        {
+          "value": "brain_imaging"
+        }
+      ]
+    },
+    {
+      "id": "labs-c1d1",
+      "scope": "This visit",
+      "section": "Labs",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Table 22",
+          "exact_quote": "White blood cell count with differential: Neutrophil count, Lymphocyte count, Monocyte count, Eosinophil count, and Basophil count",
+          "printed_page": "104"
+        },
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Table 22",
+          "exact_quote": "Total and direct bilirubin",
+          "printed_page": "104"
+        },
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Table 22",
+          "exact_quote": "Partial thromboplastin time or activated partial thromboplastin time",
+          "printed_page": "104"
+        },
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Table 22",
+          "exact_quote": "Microscopic examination (if blood or protein is abnormal)",
+          "printed_page": "104"
+        }
+      ],
+      "instruction": "Obtain protocol-required hematology (hematocrit, hemoglobin, MCV, MCH, platelets, RBC, % reticulocytes, WBC with neutrophil, lymphocyte, monocyte, eosinophil, basophil counts); chemistry (ALT, albumin, alkaline phosphatase, AST, BUN/urea, calcium, creatinine, glucose, LDH, magnesium, potassium, sodium, total and direct bilirubin, total protein); coagulation (PT, PTT or aPTT, INR); and urine dipstick blood/glucose/pH/protein with microscopy if blood or protein abnormal.",
+      "coverage_keys": [
+        {
+          "value": "lab_hematology"
+        },
+        {
+          "value": "lab_chemistry"
+        },
+        {
+          "value": "lab_coagulation"
+        },
+        {
+          "value": "lab_urinalysis"
+        }
+      ]
+    },
+    {
+      "id": "pregnancy-hepatitis-psa",
+      "scope": "Conditional for this visit",
+      "section": "Labs",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Footnote 9 to Table 1",
+          "exact_quote": "A serum pregnancy test (for women of childbearing potential) must be performed and documented with a negative result ≤ 3 days before the first dose",
+          "printed_page": "32"
+        },
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Footnote 14 to Table 1",
+          "exact_quote": "PSA will only be assessed for patients with CRPC, during screening and on Day 1 of each cycle.",
+          "printed_page": "32"
+        },
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Section 8.3.7.4",
+          "exact_quote": "HBV DNA will be quantified in patients positive for HBsAg at screening and throughout the study if detectable at screening.",
+          "printed_page": "106"
+        }
+      ],
+      "instruction": "For women of childbearing potential, a serum pregnancy test must be documented negative ≤3 days before first dose; after C1D1, urine test negative ≤3 days before each cycle, with serum testing if urine is positive/equivocal. PSA is only for CRPC. HBV/HCV testing/follow-up follows Section 8.3.7.4.",
+      "coverage_keys": [
+        {
+          "value": "lab_pregnancy"
+        },
+        {
+          "value": "lab_psa"
+        },
+        {
+          "value": "lab_hbv_followup"
+        },
+        {
+          "value": "lab_hcv_followup"
+        }
+      ]
+    },
+    {
+      "id": "samples-c1d1",
+      "scope": "This visit",
+      "section": "Research Samples",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Table 3",
+          "exact_quote": "Predose (collect up to 60 minutes prior to start of drug infusion)",
+          "printed_page": "40"
+        },
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Table 3",
+          "exact_quote": "At EOI (within 15 minutes after EOI)",
+          "printed_page": "40"
+        },
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Footnote 1 to Table 3",
+          "exact_quote": "PK/ADA sample collection must be from the opposite arm of that used for BG-C0979 infusion.",
+          "printed_page": "43"
+        },
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Table 5",
+          "exact_quote": "Blood for biomarker analysis (ctDNA) 3 (Predose, for Ph1a and Ph1b)",
+          "printed_page": "46"
+        }
+      ],
+      "instruction": "Collect C1D1 predose ctDNA for Phase 1a. Collect PK predose up to 60 minutes before infusion, at EOI within 15 minutes, and 2h ±15m, 4h ±1h, 6h ±1h after EOI. Collect ADA predose. PK/ADA sample collection must be opposite infusion arm or another site if central venous catheter was used.",
+      "coverage_keys": [
+        {
+          "value": "pk_collection"
+        },
+        {
+          "value": "ada_collection"
+        },
+        {
+          "value": "ctdna_collection"
+        }
+      ]
+    },
+    {
+      "id": "drug-c1d1",
+      "scope": "This visit",
+      "section": "Drug Administration",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Footnote 17 to Table 1",
+          "exact_quote": "BG-C0979 will be administered intravenously on Day 1 of each 21-day cycle (once every 3 weeks).",
+          "printed_page": "33"
+        },
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Table 14",
+          "exact_quote": "BG-C0979 IV infusion time ≥ 90 minutes",
+          "printed_page": "80"
+        },
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Table 14",
+          "exact_quote": "Patient monitoring for ≥ 120 minutes",
+          "printed_page": "80"
+        },
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Section 6.1",
+          "exact_quote": "Monitoring must occur in an area where emergency medical equipment and appropriately trained staff are available.",
+          "printed_page": "80"
+        }
+      ],
+      "instruction": "Administer BG-C0979 monotherapy by IV infusion on Day 1 of the 21-day Q3W cycle. Do not select a patient dose: Table 13 lists Phase 1a Q3W AiBW dose levels, but assigned cohort/patient dose is not supplied. C1D1 infusion time is ≥90 minutes with ≥120 minutes patient monitoring. Administer only in an area with emergency equipment and appropriately trained staff; do not administer concurrently with another drug.",
+      "coverage_keys": [
+        {
+          "value": "drug_regimen"
+        },
+        {
+          "value": "infusion_c1d1"
+        },
+        {
+          "value": "observation_c1d1"
+        },
+        {
+          "value": "administration_environment"
+        }
+      ]
+    },
+    {
+      "id": "later-administration",
+      "scope": "Future visit reminder",
+      "section": "Drug Administration",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Table 14 footnote a",
+          "exact_quote": "Subsequent decrease(s) in study drug infusion time and/or postinfusion monitoring time is contingent upon the tolerability of prior study drug administrations. If a cycle is missed, the equivalent number of study drug infusions must be met before a decrease in time can occur.",
+          "printed_page": "81"
+        }
+      ],
+      "instruction": "Subsequent decreases in infusion and/or postinfusion monitoring time require tolerability of prior administrations; if a cycle is missed, the equivalent number of infusions must occur before any decrease. C2D1 infusion is ≥60 minutes with ≥120 minutes monitoring; C3D1 onward infusion ≥30 minutes with ≥30 minutes monitoring.",
+      "coverage_keys": [
+        {
+          "value": "later_cycle_monitoring"
+        }
+      ]
+    },
+    {
+      "id": "reference-table15",
+      "scope": "Ongoing study requirement",
+      "section": "Dose Modification",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Table 15",
+          "exact_quote": "Table 15: BG-C0979 Dose Modification and Management for Hematologic Toxicities",
+          "printed_page": "89"
+        }
+      ],
+      "instruction": "Refer to Table 15: BG-C0979 Dose Modification and Management for Hematologic Toxicities.",
+      "coverage_keys": [
+        {
+          "value": "ref_table15"
+        }
+      ]
+    },
+    {
+      "id": "reference-table16",
+      "scope": "Ongoing study requirement",
+      "section": "Dose Modification",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Table 16",
+          "exact_quote": "Table 16: BG-C0979 Dose Modification and Management for Gastrointestinal Toxicities (Diarrhea, Nausea, Vomiting)",
+          "printed_page": "90"
+        }
+      ],
+      "instruction": "Refer to Table 16: BG-C0979 Dose Modification and Management for Gastrointestinal Toxicities (Diarrhea, Nausea, Vomiting).",
+      "coverage_keys": [
+        {
+          "value": "ref_table16"
+        }
+      ]
+    },
+    {
+      "id": "reference-table17",
+      "scope": "Ongoing study requirement",
+      "section": "Dose Modification",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Table 17",
+          "exact_quote": "Table 17: BG-C0979 or Tislelizumab Dose Modification and Management for Infusion Related Reaction",
+          "printed_page": "91"
+        }
+      ],
+      "instruction": "Refer to Table 17: BG-C0979 or Tislelizumab Dose Modification and Management for Infusion Related Reaction.",
+      "coverage_keys": [
+        {
+          "value": "ref_table17"
+        }
+      ]
+    },
+    {
+      "id": "reference-table18",
+      "scope": "Ongoing study requirement",
+      "section": "Dose Modification",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Table 18",
+          "exact_quote": "Table 18: BG-C0979 Dose Modification and Management for Symptoms of Anaphylaxis",
+          "printed_page": "92"
+        }
+      ],
+      "instruction": "Refer to Table 18: BG-C0979 Dose Modification and Management for Symptoms of Anaphylaxis.",
+      "coverage_keys": [
+        {
+          "value": "ref_table18"
+        }
+      ]
+    },
+    {
+      "id": "reference-table19",
+      "scope": "Ongoing study requirement",
+      "section": "Dose Modification",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Table 19",
+          "exact_quote": "Table 19: BG-C0979 Dose Modification and Management for ILD/Pneumonitis",
+          "printed_page": "93"
+        }
+      ],
+      "instruction": "Refer to Table 19: BG-C0979 Dose Modification and Management for ILD/Pneumonitis.",
+      "coverage_keys": [
+        {
+          "value": "ref_table19"
+        }
+      ]
+    },
+    {
+      "id": "reference-table20",
+      "scope": "Ongoing study requirement",
+      "section": "Dose Modification",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Table 20",
+          "exact_quote": "Table 20: BG-C0979 Dose Modification and Management for Ocular Toxicities",
+          "printed_page": "93"
+        }
+      ],
+      "instruction": "Refer to Table 20: BG-C0979 Dose Modification and Management for Ocular Toxicities.",
+      "coverage_keys": [
+        {
+          "value": "ref_table20"
+        }
+      ]
+    },
+    {
+      "id": "reference-table21",
+      "scope": "Ongoing study requirement",
+      "section": "Dose Modification",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Table 21",
+          "exact_quote": "Table 21: BG-C0979 Dose Modification and Management for Other Nonhematologic Toxicities",
+          "printed_page": "94"
+        }
+      ],
+      "instruction": "Refer to Table 21: BG-C0979 Dose Modification and Management for Other Nonhematologic Toxicities.",
+      "coverage_keys": [
+        {
+          "value": "ref_table21"
+        }
+      ]
+    },
+    {
+      "id": "dosemod-general",
+      "scope": "Ongoing study requirement",
+      "section": "Dose Modification",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Section 6.6",
+          "exact_quote": "In the event of significant toxicities, actions should be taken based on the guidelines below and as provided in Section 6.10.",
+          "printed_page": "82"
+        }
+      ],
+      "instruction": "For significant toxicities, take actions under Section 6.6 and Section 6.10; document reasons for modification, supportive measures, and outcome in the patient chart and eCRF.",
+      "coverage_keys": [
+        {
+          "value": "ref_dose_modification"
+        }
+      ]
+    }
+  ],
+  "verified_timing": [
+    {
+      "id": "timing-vitals-pre",
+      "scope": "This visit",
+      "visit": "Cycle 1 Day 1",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Footnote 6 to Table 1",
+          "exact_quote": "vital signs must be recorded ≤ 60 min before",
+          "printed_page": "31"
+        }
+      ],
+      "procedure": "Vital signs",
+      "timepoint": "≤60 minutes before first infusion",
+      "instructions": "Record required vital signs.",
+      "coverage_keys": [
+        {
+          "value": "vitals_predose"
+        }
+      ],
+      "instruction_ids": [
+        {
+          "value": "vitals-ecg"
+        }
+      ]
+    },
+    {
+      "id": "timing-vitals-during",
+      "scope": "This visit",
+      "visit": "Cycle 1 Day 1",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Footnote 6 to Table 1",
+          "exact_quote": "vital signs must be recorded ≤ 60 min before, during, and within 30 min after",
+          "printed_page": "31"
+        }
+      ],
+      "procedure": "Vital signs",
+      "timepoint": "During first infusion",
+      "instructions": "Record required vital signs.",
+      "coverage_keys": [
+        {
+          "value": "vitals_during"
+        }
+      ],
+      "instruction_ids": [
+        {
+          "value": "vitals-ecg"
+        }
+      ]
+    },
+    {
+      "id": "timing-vitals-post",
+      "scope": "This visit",
+      "visit": "Cycle 1 Day 1",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Footnote 6 to Table 1",
+          "exact_quote": "within 30 min after the first infusion of study drug.",
+          "printed_page": "31"
+        }
+      ],
+      "procedure": "Vital signs",
+      "timepoint": "Within 30 minutes after first infusion",
+      "instructions": "Record required vital signs.",
+      "coverage_keys": [
+        {
+          "value": "vitals_post"
+        }
+      ],
+      "instruction_ids": [
+        {
+          "value": "vitals-ecg"
+        }
+      ]
+    },
+    {
+      "id": "timing-pk-pre",
+      "scope": "This visit",
+      "visit": "Cycle 1 Day 1",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Table 3",
+          "exact_quote": "Predose: collect up to 60 minutes prior to start of drug infusion",
+          "printed_page": "40"
+        }
+      ],
+      "procedure": "BG-C0979 PK",
+      "timepoint": "Predose: collect up to 60 minutes prior to start of drug infusion",
+      "instructions": "Collect from opposite infusion arm/different central-catheter site.",
+      "coverage_keys": [
+        {
+          "value": "pk_predose"
+        }
+      ],
+      "instruction_ids": [
+        {
+          "value": "samples-c1d1"
+        }
+      ]
+    },
+    {
+      "id": "timing-pk-eoi",
+      "scope": "This visit",
+      "visit": "Cycle 1 Day 1",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Table 3",
+          "exact_quote": "At EOI: within 15 minutes after EOI",
+          "printed_page": "40"
+        }
+      ],
+      "procedure": "BG-C0979 PK",
+      "timepoint": "At EOI: within 15 minutes after EOI",
+      "instructions": "Collect from opposite infusion arm/different central-catheter site.",
+      "coverage_keys": [
+        {
+          "value": "pk_eoi"
+        }
+      ],
+      "instruction_ids": [
+        {
+          "value": "samples-c1d1"
+        }
+      ]
+    },
+    {
+      "id": "timing-pk-2h",
+      "scope": "This visit",
+      "visit": "Cycle 1 Day 1",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Table 3",
+          "exact_quote": "2 hours (±15 minutes) after EOI",
+          "printed_page": "40"
+        }
+      ],
+      "procedure": "BG-C0979 PK",
+      "timepoint": "2 hours (±15 minutes) after EOI",
+      "instructions": "Collect from opposite infusion arm/different central-catheter site.",
+      "coverage_keys": [
+        {
+          "value": "pk_2h"
+        }
+      ],
+      "instruction_ids": [
+        {
+          "value": "samples-c1d1"
+        }
+      ]
+    },
+    {
+      "id": "timing-pk-4h",
+      "scope": "This visit",
+      "visit": "Cycle 1 Day 1",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Table 3",
+          "exact_quote": "4 hours (±1 hour) after EOI",
+          "printed_page": "40"
+        }
+      ],
+      "procedure": "BG-C0979 PK",
+      "timepoint": "4 hours (±1 hour) after EOI",
+      "instructions": "Collect from opposite infusion arm/different central-catheter site.",
+      "coverage_keys": [
+        {
+          "value": "pk_4h"
+        }
+      ],
+      "instruction_ids": [
+        {
+          "value": "samples-c1d1"
+        }
+      ]
+    },
+    {
+      "id": "timing-pk-6h",
+      "scope": "This visit",
+      "visit": "Cycle 1 Day 1",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Table 3",
+          "exact_quote": "6 hours (±1 hour) after EOI",
+          "printed_page": "40"
+        }
+      ],
+      "procedure": "BG-C0979 PK",
+      "timepoint": "6 hours (±1 hour) after EOI",
+      "instructions": "Collect from opposite infusion arm/different central-catheter site.",
+      "coverage_keys": [
+        {
+          "value": "pk_6h"
+        }
+      ],
+      "instruction_ids": [
+        {
+          "value": "samples-c1d1"
+        }
+      ]
+    },
+    {
+      "id": "timing-pk-24h",
+      "scope": "Future visit reminder",
+      "visit": "Cycle 1 Day 2",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Table 3",
+          "exact_quote": "Day 2 24 hours (± 4 hours) after EOI",
+          "printed_page": "40"
+        }
+      ],
+      "procedure": "BG-C0979 PK",
+      "timepoint": "24 hours (±4 hours) after EOI",
+      "instructions": "Collect from opposite infusion arm/different central-catheter site.",
+      "coverage_keys": [
+        {
+          "value": "pk_24h_handoff"
+        }
+      ],
+      "instruction_ids": [
+        {
+          "value": "samples-c1d1"
+        }
+      ]
+    },
+    {
+      "id": "timing-ada-pre",
+      "scope": "This visit",
+      "visit": "Cycle 1 Day 1",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Table 3",
+          "exact_quote": "ADA Assessment 1 Predose",
+          "printed_page": "40"
+        }
+      ],
+      "procedure": "BG-C0979 ADA",
+      "timepoint": "Predose",
+      "instructions": "Collect from opposite infusion arm/different central-catheter site.",
+      "coverage_keys": [
+        {
+          "value": "ada_predose"
+        }
+      ],
+      "instruction_ids": [
+        {
+          "value": "samples-c1d1"
+        }
+      ]
+    },
+    {
+      "id": "timing-ctdna-pre",
+      "scope": "This visit",
+      "visit": "Cycle 1 Day 1",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Table 5",
+          "exact_quote": "Blood for biomarker analysis (ctDNA) 3 (Predose, for Ph1a and Ph1b)",
+          "printed_page": "46"
+        }
+      ],
+      "procedure": "ctDNA blood biomarker",
+      "timepoint": "Predose",
+      "instructions": "Collect Phase 1a ctDNA.",
+      "coverage_keys": [
+        {
+          "value": "ctdna_collection"
+        }
+      ],
+      "instruction_ids": [
+        {
+          "value": "samples-c1d1"
+        }
+      ]
+    },
+    {
+      "id": "timing-ecg-pre",
+      "scope": "This visit",
+      "visit": "Cycle 1 Day 1",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Footnote 7 to Table 1",
+          "exact_quote": "For Q3W or Q2W dosing regimen, predose, 4 hr, and 24 hr postdose of both C1D1 and C3D1;",
+          "printed_page": "31"
+        }
+      ],
+      "procedure": "Single 12-lead ECG",
+      "timepoint": "Predose",
+      "instructions": "Postdose anchor/window beyond “postdose” is not specified; follow ECG collection conditions.",
+      "coverage_keys": [
+        {
+          "value": "ecg_predose"
+        }
+      ],
+      "instruction_ids": [
+        {
+          "value": "vitals-ecg"
+        }
+      ]
+    },
+    {
+      "id": "timing-ecg-4h",
+      "scope": "This visit",
+      "visit": "Cycle 1 Day 1",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Footnote 7 to Table 1",
+          "exact_quote": "For Q3W or Q2W dosing regimen, predose, 4 hr, and 24 hr postdose of both C1D1 and C3D1;",
+          "printed_page": "31"
+        }
+      ],
+      "procedure": "Single 12-lead ECG",
+      "timepoint": "4 hr postdose",
+      "instructions": "Postdose anchor/window beyond “postdose” is not specified; follow ECG collection conditions.",
+      "coverage_keys": [
+        {
+          "value": "ecg_4h"
+        }
+      ],
+      "instruction_ids": [
+        {
+          "value": "vitals-ecg"
+        }
+      ]
+    },
+    {
+      "id": "timing-ecg-24h",
+      "scope": "Future visit reminder",
+      "visit": "Cycle 1 Day 2",
+      "sources": [
+        {
+          "document": "BG-C0979-101 Protocol Version 2.0, approved 14 May 2026",
+          "location": "Footnote 7 to Table 1",
+          "exact_quote": "For Q3W or Q2W dosing regimen, predose, 4 hr, and 24 hr postdose of both C1D1 and C3D1;",
+          "printed_page": "31"
+        }
+      ],
+      "procedure": "Single 12-lead ECG",
+      "timepoint": "24 hr postdose",
+      "instructions": "Postdose anchor/window beyond “postdose” is not specified; follow ECG collection conditions.",
+      "coverage_keys": [
+        {
+          "value": "ecg_24h_handoff"
+        }
+      ],
+      "instruction_ids": [
+        {
+          "value": "vitals-ecg"
+        }
+      ]
+    }
+  ],
+  "coverage_assessment": [
+    {
+      "key": "medication_review",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "administrative-c1d1"
+        }
+      ]
+    },
+    {
+      "key": "eligibility_review",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "administrative-c1d1"
+        }
+      ]
+    },
+    {
+      "key": "irt_assignment",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "administrative-c1d1"
+        }
+      ]
+    },
+    {
+      "key": "dose_identity_verification",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "administrative-c1d1"
+        }
+      ]
+    },
+    {
+      "key": "physical_exam",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "clinical-c1d1"
+        }
+      ]
+    },
+    {
+      "key": "ecog",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "clinical-c1d1"
+        }
+      ]
+    },
+    {
+      "key": "weight",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "clinical-c1d1"
+        }
+      ]
+    },
+    {
+      "key": "vital_parameters",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "clinical-c1d1"
+        }
+      ]
+    },
+    {
+      "key": "ecg_assessment",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "vitals-ecg"
+        }
+      ]
+    },
+    {
+      "key": "ae_reporting_period",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "ae-reporting"
+        }
+      ]
+    },
+    {
+      "key": "late_related_sae",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "ae-reporting"
+        }
+      ]
+    },
+    {
+      "key": "reporting_deadlines",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "ae-reporting"
+        }
+      ]
+    },
+    {
+      "key": "aeci_liver",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "aeci-actions"
+        }
+      ]
+    },
+    {
+      "key": "aeci_ild",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "aeci-actions"
+        }
+      ]
+    },
+    {
+      "key": "aeci_ocular",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "aeci-actions"
+        }
+      ]
+    },
+    {
+      "key": "qtc_repeat_hold",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "qtc-rule"
+        }
+      ]
+    },
+    {
+      "key": "qtc_persistent_response",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "qtc-rule"
+        }
+      ]
+    },
+    {
+      "key": "qtc_confirmed_pk",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "qtc-rule"
+        }
+      ]
+    },
+    {
+      "key": "antiemetic_recommendation",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "antiemetic"
+        }
+      ]
+    },
+    {
+      "key": "echo_conditional",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "procedures-conditional"
+        }
+      ]
+    },
+    {
+      "key": "ophthalmology_conditional",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "procedures-conditional"
+        }
+      ]
+    },
+    {
+      "key": "visual_acuity_reminder",
+      "status": "partial",
+      "finding": "Future Table 1 schedule says visual acuity on Day 1 of every other cycle starting Cycle 3; no C1D1 action applies.",
+      "item_ids": []
+    },
+    {
+      "key": "tumor_non_crpc",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "imaging-future"
+        }
+      ]
+    },
+    {
+      "key": "tumor_crpc",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "imaging-future"
+        }
+      ]
+    },
+    {
+      "key": "bone_crpc",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "imaging-future"
+        }
+      ]
+    },
+    {
+      "key": "bone_non_crpc",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "imaging-future"
+        }
+      ]
+    },
+    {
+      "key": "brain_imaging",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "imaging-future"
+        }
+      ]
+    },
+    {
+      "key": "lab_hematology",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "labs-c1d1"
+        }
+      ]
+    },
+    {
+      "key": "lab_chemistry",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "labs-c1d1"
+        }
+      ]
+    },
+    {
+      "key": "lab_coagulation",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "labs-c1d1"
+        }
+      ]
+    },
+    {
+      "key": "lab_urinalysis",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "labs-c1d1"
+        }
+      ]
+    },
+    {
+      "key": "lab_pregnancy",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "pregnancy-hepatitis-psa"
+        }
+      ]
+    },
+    {
+      "key": "lab_psa",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "pregnancy-hepatitis-psa"
+        }
+      ]
+    },
+    {
+      "key": "lab_hbv_followup",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "pregnancy-hepatitis-psa"
+        }
+      ]
+    },
+    {
+      "key": "lab_hcv_followup",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "pregnancy-hepatitis-psa"
+        }
+      ]
+    },
+    {
+      "key": "pk_collection",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "samples-c1d1"
+        }
+      ]
+    },
+    {
+      "key": "ada_collection",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "samples-c1d1"
+        }
+      ]
+    },
+    {
+      "key": "toxicity_pk",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "qtc-rule"
+        }
+      ]
+    },
+    {
+      "key": "drug_regimen",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "drug-c1d1"
+        }
+      ]
+    },
+    {
+      "key": "infusion_c1d1",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "drug-c1d1"
+        }
+      ]
+    },
+    {
+      "key": "observation_c1d1",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "drug-c1d1"
+        }
+      ]
+    },
+    {
+      "key": "later_cycle_monitoring",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "later-administration"
+        }
+      ]
+    },
+    {
+      "key": "administration_environment",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "drug-c1d1"
+        }
+      ]
+    },
+    {
+      "key": "ecg_precedence",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "vitals-ecg"
+        }
+      ]
+    },
+    {
+      "key": "vitals_blood_precedence",
+      "status": "partial",
+      "finding": "Protocol specifies vital signs before laboratory blood, but does not clarify whether PK blood is included.",
+      "item_ids": [
+        {
+          "value": "vitals-ecg"
+        }
+      ]
+    },
+    {
+      "key": "ref_dose_modification",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "dosemod-general"
+        }
+      ]
+    },
+    {
+      "key": "ref_table15",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "reference-table15"
+        }
+      ]
+    },
+    {
+      "key": "ref_table16",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "reference-table16"
+        }
+      ]
+    },
+    {
+      "key": "ref_table17",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "reference-table17"
+        }
+      ]
+    },
+    {
+      "key": "ref_table18",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "reference-table18"
+        }
+      ]
+    },
+    {
+      "key": "ref_table19",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "reference-table19"
+        }
+      ]
+    },
+    {
+      "key": "ref_table20",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "reference-table20"
+        }
+      ]
+    },
+    {
+      "key": "ref_table21",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "reference-table21"
+        }
+      ]
+    },
+    {
+      "key": "vitals_predose",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "vitals-ecg"
+        },
+        {
+          "value": "timing-vitals-pre"
+        }
+      ]
+    },
+    {
+      "key": "vitals_during",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "vitals-ecg"
+        },
+        {
+          "value": "timing-vitals-during"
+        }
+      ]
+    },
+    {
+      "key": "vitals_post",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "vitals-ecg"
+        },
+        {
+          "value": "timing-vitals-post"
+        }
+      ]
+    },
+    {
+      "key": "pk_predose",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "timing-pk-pre"
+        }
+      ]
+    },
+    {
+      "key": "pk_eoi",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "timing-pk-eoi"
+        }
+      ]
+    },
+    {
+      "key": "pk_2h",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "timing-pk-2h"
+        }
+      ]
+    },
+    {
+      "key": "pk_4h",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "timing-pk-4h"
+        }
+      ]
+    },
+    {
+      "key": "pk_6h",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "timing-pk-6h"
+        }
+      ]
+    },
+    {
+      "key": "pk_24h_handoff",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "timing-pk-24h"
+        }
+      ]
+    },
+    {
+      "key": "ada_predose",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "timing-ada-pre"
+        }
+      ]
+    },
+    {
+      "key": "ecg_predose",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "timing-ecg-pre"
+        }
+      ]
+    },
+    {
+      "key": "ecg_4h",
+      "status": "partial",
+      "finding": "Protocol says postdose but provides no dose-versus-infusion anchor or window.",
+      "item_ids": [
+        {
+          "value": "timing-ecg-4h"
+        }
+      ]
+    },
+    {
+      "key": "ecg_24h_handoff",
+      "status": "partial",
+      "finding": "Protocol says postdose but provides no dose-versus-infusion anchor or window.",
+      "item_ids": [
+        {
+          "value": "timing-ecg-24h"
+        }
+      ]
+    },
+    {
+      "key": "local_eligibility_workflow",
+      "status": "unresolved",
+      "finding": "Missing source: no local hospital workflow, manual, labels, kit instructions, grid, or pharmacy/sample-processing manual was supplied.",
+      "item_ids": []
+    },
+    {
+      "key": "local_id_card",
+      "status": "unresolved",
+      "finding": "Missing source: no local hospital workflow, manual, labels, kit instructions, grid, or pharmacy/sample-processing manual was supplied.",
+      "item_ids": []
+    },
+    {
+      "key": "local_gcsf",
+      "status": "unresolved",
+      "finding": "Missing source: no local hospital workflow, manual, labels, kit instructions, grid, or pharmacy/sample-processing manual was supplied.",
+      "item_ids": []
+    },
+    {
+      "key": "local_antiemetic_precert",
+      "status": "unresolved",
+      "finding": "Missing source: no local hospital workflow, manual, labels, kit instructions, grid, or pharmacy/sample-processing manual was supplied.",
+      "item_ids": []
+    },
+    {
+      "key": "local_lab_labels",
+      "status": "unresolved",
+      "finding": "Missing source: no local hospital workflow, manual, labels, kit instructions, grid, or pharmacy/sample-processing manual was supplied.",
+      "item_ids": []
+    },
+    {
+      "key": "local_tumor_marker",
+      "status": "unresolved",
+      "finding": "Missing source: no local hospital workflow, manual, labels, kit instructions, grid, or pharmacy/sample-processing manual was supplied.",
+      "item_ids": []
+    },
+    {
+      "key": "local_study_kit",
+      "status": "unresolved",
+      "finding": "Missing source: no local hospital workflow, manual, labels, kit instructions, grid, or pharmacy/sample-processing manual was supplied.",
+      "item_ids": []
+    },
+    {
+      "key": "local_vitals_grid",
+      "status": "unresolved",
+      "finding": "Missing source: no local hospital workflow, manual, labels, kit instructions, grid, or pharmacy/sample-processing manual was supplied.",
+      "item_ids": []
+    },
+    {
+      "key": "local_procedure_sequence",
+      "status": "unresolved",
+      "finding": "Missing source: no local hospital workflow, manual, labels, kit instructions, grid, or pharmacy/sample-processing manual was supplied.",
+      "item_ids": []
+    },
+    {
+      "key": "pharmacy_preparation",
+      "status": "unresolved",
+      "finding": "Missing source: no local hospital workflow, manual, labels, kit instructions, grid, or pharmacy/sample-processing manual was supplied.",
+      "item_ids": []
+    },
+    {
+      "key": "sample_processing",
+      "status": "unresolved",
+      "finding": "Missing source: no local hospital workflow, manual, labels, kit instructions, grid, or pharmacy/sample-processing manual was supplied.",
+      "item_ids": []
+    },
+    {
+      "key": "ctdna_collection",
+      "status": "source_supported",
+      "finding": "Complete applicable protocol rule is included in cited instruction/timing record(s).",
+      "item_ids": [
+        {
+          "value": "samples-c1d1"
+        },
+        {
+          "value": "timing-ctdna-pre"
+        }
+      ]
+    }
+  ],
+  "verification_findings": [
+    {
+      "kind": "ambiguous",
+      "topic": "ECG postdose anchor",
+      "detail": "The source says 4 hr and 24 hr postdose but does not state whether the anchor is dose start, dose end, or infusion end, and gives no borrowed PK window.",
+      "section": "Timing Schedule",
+      "sources": []
+    },
+    {
+      "kind": "ambiguous",
+      "topic": "PK/vitals order",
+      "detail": "Vital signs are before laboratory blood, but the source does not state whether PK sampling is laboratory blood for that ordering rule.",
+      "section": "Procedure Sequence",
+      "sources": []
+    },
+    {
+      "kind": "missing_source",
+      "topic": "Local operational requirements",
+      "detail": "No local eligibility workflow, ID-card, G-CSF, antiemetic precertification, local labels, tumor-marker mapping, study-kit, vitals grid, procedure sequence, pharmacy manual, or sample-processing manual was supplied.",
+      "section": "Local Instructions",
+      "sources": []
+    }
+  ]
+}

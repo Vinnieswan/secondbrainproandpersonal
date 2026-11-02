@@ -1,0 +1,629 @@
+{
+  "completionPrompt": "Verify and complete a nursing-order draft against the actual source clinical protocol for the requested BG-C0979-101 v2.0 Phase 1a monotherapy Q3W Cycle 1 Day 1 profile. You have the source document plus a preliminary extraction; the extraction is fallible. Inspect actual source passages/tables and verify identity. Do not treat prior output, field descriptions or this topic list as evidence. Never infer a patient dose, patient values, signatures or approval.\n\nWork systematically through the expected topics listed below. Read the relevant schedule cells AND footnotes AND narrative. Return a complete set of verified source-supported instructions, not just corrections/differences. Retain all supported information from the preliminary extraction, correct discrepancies with source evidence, and add omitted source rules. Empty or summary placeholder sections fail this task. Do not stop after the first few records. Every named protocol topic must be independently searched. Existing evidence includes the complete source tables; a large schema or a truncated preliminary extraction is not evidence of missing source.\n\nThe source is a protocol only. Missing hospital mappings and pharmacy/lab manuals are separate gaps; do not erase known protocol content. Keep clinical requirement, conditional rule, ongoing obligation and future reminder distinct. Preserve must/should/may; AND/OR; exact comparisons, units, negative results, windows, qualifiers and exceptions. Do not add local policies. Leave ECG dose-versus-infusion anchor and PK/vitals ordering unresolved unless supported clarification is actually present.\n\nNavigation plan, never answers: Table 1 Phase 1a monotherapy with footnotes near printed pp28\u201333; Q3W PK/ADA Table 3 pp40\u201343; biomarker Table 5 around p46; dose/administration Tables 13\u201314 pp79\u201381; assignment/dose modification pp82\u201394; imaging section8.2.1 pp99\u2013101; physical/vitals/ECG sections8.3.1\u20133 pp102\u2013103; labs Table22 pp104\u2013105; pregnancy/eye/hepatitis p106; AE reporting p107 and AECI p111. Verify real page labels and table membership. Do not claim ctDNA is from Table3 just because other blood samples are there.\n\nExpected topic coverage:\nmedication_review, eligibility_review, irt_assignment, dose_identity_verification, physical_exam, ecog, weight, vital_parameters, ecg_assessment, ae_reporting_period, late_related_sae, reporting_deadlines, aeci_liver, aeci_ild, aeci_ocular, qtc_repeat_hold, qtc_persistent_response, qtc_confirmed_pk, antiemetic_recommendation, echo_conditional, ophthalmology_conditional, visual_acuity_reminder, tumor_non_crpc, tumor_crpc, bone_crpc, bone_non_crpc, brain_imaging, lab_hematology, lab_chemistry, lab_coagulation, lab_urinalysis, lab_pregnancy, lab_psa, lab_hbv_followup, lab_hcv_followup, pk_collection, ada_collection, toxicity_pk, drug_regimen, infusion_c1d1, observation_c1d1, later_cycle_monitoring, administration_environment, ecg_precedence, vitals_blood_precedence, ref_dose_modification, ref_table15, ref_table16, ref_table17, ref_table18, ref_table19, ref_table20, ref_table21, vitals_predose, vitals_during, vitals_post, pk_predose, pk_eoi, pk_2h, pk_4h, pk_6h, pk_24h_handoff, ada_predose, ecg_predose, ecg_4h, ecg_24h_handoff, local_eligibility_workflow, local_id_card, local_gcsf, local_antiemetic_precert, local_lab_labels, local_tumor_marker, local_study_kit, local_vitals_grid, local_procedure_sequence, pharmacy_preparation, sample_processing, ctdna_collection\n\nImportant completeness checks: full individual hematology/differential/reticulocytes and chemistry analytes; distinct bilirubins; conditional urine microscopy; coagulation alternatives; lab reuse with unchanged condition; first-dose serum pregnancy and later-cycle distinction; PSA and hepatitis follow-up predicates. All vital components and source timing. Screening-only height must not become an order today. Each Q3W PK timepoint/window including next-day handoff, ADA and ctDNA separately; ECG predose/4h/24h with original dose anchor, no borrowed PK windows. Current versus later infusion AND observation durations with all tolerability/missed-cycle conditions. QTc trigger, repeat triplicate/time, hold, persistent response, notification/follow-up and PK action; reporting periods/late related-SAE exception; distinct liver/ILD/ocular AECI criteria and urgency. Imaging non-CRPC/CRPC intervals/windows/change point, anatomical/modality/contrast and bone branches; baseline brain criteria versus follow-up; full ophthalmology versus visual acuity reminders; conditional echo. Supportive recommendation versus site-specific choices. Correct named dose-modification references (pointers are not full algorithms). ECG-before-other-assessments and source vitals-before-laboratory-blood only; do not fabricate a total sequence.\n\nOutput verified_instructions as complete standalone instructions in the existing nursing sections. Include every distinct rule/branch, with a stable id and coverage_keys. Keep exact timing records in verified_timing: one procedure at one timepoint, with the source wording, visit, anchor, window and its own source. Reference supporting instruction IDs. Use 'Future visit reminder' for later-cycle and next-day rules; never label them current because the enclosing drug is current.\n\nFor every record, cite actual printed page and section/table/footnote and a short literal source excerpt. Do not present a paraphrase as an exact quote. Source evidence must support all details in the instruction. If printed page is unavailable, report it explicitly; never borrow navigation hints. Source location/quote checks will be independently compared to the protocol. Any incomplete support must remain a review finding, not a fabricated order.\n\nReturn coverage_assessment with one entry for each of the 78 keys. 'source_supported' requires complete verified instruction IDs and evidence; 'partial' retains supported records plus the specific unresolved part; 'unresolved' requires a precise finding. Local/manual topics remain missing_source unless actual material is present. Do not give orphan IDs or generic repeated 'not found' gaps. Record the 3 known interpretation questions separately. This is a source-fidelity aid before human review, never clinical approval.\nFINAL SOURCE-FIDELITY CHECK BEFORE RETURN\nThe last pass exposed specific omissions/citation errors. Re-read the actual source and fix these; this list is a diagnostic, not replacement clinical evidence.\n- Assignment and independent dose/identity confirmation are different sections. Verify their actual printed page and section rather than giving both the assignment section. Verify section6.3/6.5 near p82.\n- Inspect the complete preinfusion prophylaxis paragraph in section6.10.2 near p90. Do not emit an antiemetic instruction supported only by a generic investigational-product quote. Preserve recommendation strength, named source-supported options, with/without choice and prescribing-information qualification. Do not invent routine postinfusion prophylaxis.\n- Read each dose-modification table title individually. Table18 must have its actual title; \u201csymptoms of special interest\u201d is not a verified title. Give a separate sourced reference for each Table15\u201321 and section6.6, not one Table15 citation for all tables.\n- Imaging recurrence alone is incomplete. Capture CT/MRI chest/abdomen/pelvis, contrast/contraindication alternatives, other disease sites, consistent modality, and the bone branch when lesions are visible on both modalities. Keep conditional/future scope and baseline vs follow-up distinction. Read all of pp99\u2013101.\n- Apply the full routine-lab reuse rule to its actual four panels, not only hematology; preserve unchanged condition, before-dose review and subsequent-cycle timing. Keep pregnancy/research exclusions. For later-cycle pregnancy include its actual time window, not just \u201cbefore each cycle.\u201d If a detailed qualifier comes from a different page/footnote, add that source too.\n- Include a separate predose ctDNA timing row, with its own actual Table5/footnote source; a research instruction alone is insufficient for the timing table.\n- Keep source-supported ECG proximity to PK as well as ECG precedence; unresolved PK/vitals order does not erase known pairwise rules.\n- Keep physical examination/ECOG/weight under Administrative and echo/ophthalmology/visual acuity under Procedures and Imaging. Future visual-acuity and later-cycle infusion rules must have Future visit reminder scope.\n- Nursing text must not contain internal IDs (I01/T01 etc), \u201cper I36\u201d, comments comparing table-number errors, or instructions directed at the AI. Timing instructions must use plain section names or repeat the relevant collection condition.\n- Each sources entry exact_quote is a contiguous literal excerpt. Do not insert \u201c...\u201d to join distant words or synthesize table headers/cells into a quotation. Use several evidence entries for separate passages. Each printed_page/location must be where that actual excerpt appears. A short quote that proves only one clause cannot support unrelated qualifiers; add the other sources.\n- A partial coverage topic may retain its supported portion only. Never print an unverified clinical claim and rely on a review note to excuse it. Any unverified part belongs exclusively in verification_findings.\n- Preserve all correct instructions from this verification pass, not only this correction checklist. Confirm all 78 coverage entries and links and all procedure rows before returning.",
+  "schema": [
+    {
+      "name": "verified_profile_supported",
+      "type": "boolean",
+      "config": {
+        "description": "True only after actual source identity/version and requested Phase1a monotherapy Q3W C1D1 selection are verified. False for incompatible/unverifiable source."
+      }
+    },
+    {
+      "name": "verified_instructions",
+      "type": "array",
+      "config": {
+        "description": "The complete source-grounded instruction set after checking the protocol, including all valid prior instructions plus omitted rules. This is not only a list of corrections.",
+        "subfields": [
+          {
+            "name": "id",
+            "type": "text",
+            "config": {
+              "description": "Unique stable record id."
+            }
+          },
+          {
+            "name": "section",
+            "type": "enum",
+            "config": {
+              "enumValues": [
+                "Administrative",
+                "Safety",
+                "Treatment Recommendations",
+                "Procedures and Imaging",
+                "Labs",
+                "Research Samples",
+                "Drug Administration",
+                "Dose Modification",
+                "Procedure Sequence",
+                "Timing Schedule",
+                "Local Instructions"
+              ],
+              "description": "Nursing template section."
+            }
+          },
+          {
+            "name": "scope",
+            "type": "enum",
+            "config": {
+              "enumValues": [
+                "This visit",
+                "Conditional for this visit",
+                "Ongoing study requirement",
+                "Future visit reminder"
+              ],
+              "description": "Current, conditional, ongoing or future; later-cycle rules and next-day handoffs are future reminders."
+            }
+          },
+          {
+            "name": "instruction",
+            "type": "text",
+            "config": {
+              "description": "Complete standalone usable source instruction. Retain all clinical details, conditions, exceptions, units, comparisons, windows, population and recommendation strength. Never invent patient values."
+            }
+          },
+          {
+            "name": "coverage_keys",
+            "type": "array",
+            "config": {
+              "description": "Exact keys covered by this instruction, only when its full source rule is present.",
+              "subfields": [
+                {
+                  "name": "value",
+                  "type": "text",
+                  "config": {
+                    "description": "One literal value."
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "sources",
+            "type": "array",
+            "config": {
+              "description": "Actual source evidence for all instruction details; never navigation hints.",
+              "subfields": [
+                {
+                  "name": "document",
+                  "type": "text",
+                  "config": {
+                    "description": "Source document identity."
+                  }
+                },
+                {
+                  "name": "printed_page",
+                  "type": "text",
+                  "config": {
+                    "description": "Actual printed page label; empty only when unavailable."
+                  }
+                },
+                {
+                  "name": "location",
+                  "type": "text",
+                  "config": {
+                    "description": "Actual section/table/footnote title or number. Verify table membership."
+                  }
+                },
+                {
+                  "name": "exact_quote",
+                  "type": "text",
+                  "config": {
+                    "description": "Short literal excerpt copied from the actual source, not a paraphrase or schema description."
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "verified_timing",
+      "type": "array",
+      "config": {
+        "description": "All source-supported Q3W procedure timepoints, one procedure/timepoint each. Keep ECG dose anchor distinct from PK infusion-end anchor and future visits separate.",
+        "subfields": [
+          {
+            "name": "id",
+            "type": "text",
+            "config": {
+              "description": "Unique timing record ID."
+            }
+          },
+          {
+            "name": "procedure",
+            "type": "text",
+            "config": {
+              "description": "Specific named procedure."
+            }
+          },
+          {
+            "name": "visit",
+            "type": "text",
+            "config": {
+              "description": "Actual visit, including Cycle1Day2 for next-day handoff."
+            }
+          },
+          {
+            "name": "scope",
+            "type": "enum",
+            "config": {
+              "enumValues": [
+                "This visit",
+                "Conditional for this visit",
+                "Ongoing study requirement",
+                "Future visit reminder"
+              ],
+              "description": "Current vs conditional vs future."
+            }
+          },
+          {
+            "name": "timepoint",
+            "type": "text",
+            "config": {
+              "description": "Full source wording for required timepoint, anchor and window. Preserve unspecified details as unspecified."
+            }
+          },
+          {
+            "name": "instructions",
+            "type": "text",
+            "config": {
+              "description": "Source-supported collection/rest/measurement instructions and conditional qualifiers; no patient values."
+            }
+          },
+          {
+            "name": "instruction_ids",
+            "type": "array",
+            "config": {
+              "description": "Existing verified_instructions IDs supporting this event.",
+              "subfields": [
+                {
+                  "name": "value",
+                  "type": "text",
+                  "config": {
+                    "description": "One literal value."
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "coverage_keys",
+            "type": "array",
+            "config": {
+              "description": "Exact expected topic keys.",
+              "subfields": [
+                {
+                  "name": "value",
+                  "type": "text",
+                  "config": {
+                    "description": "One literal value."
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "sources",
+            "type": "array",
+            "config": {
+              "description": "Actual source evidence for all instruction details; never navigation hints.",
+              "subfields": [
+                {
+                  "name": "document",
+                  "type": "text",
+                  "config": {
+                    "description": "Source document identity."
+                  }
+                },
+                {
+                  "name": "printed_page",
+                  "type": "text",
+                  "config": {
+                    "description": "Actual printed page label; empty only when unavailable."
+                  }
+                },
+                {
+                  "name": "location",
+                  "type": "text",
+                  "config": {
+                    "description": "Actual section/table/footnote title or number. Verify table membership."
+                  }
+                },
+                {
+                  "name": "exact_quote",
+                  "type": "text",
+                  "config": {
+                    "description": "Short literal excerpt copied from the actual source, not a paraphrase or schema description."
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "coverage_assessment",
+      "type": "array",
+      "config": {
+        "description": "Exactly one record per expected topic. source_supported requires complete source rules with existing record IDs/evidence; partial/unresolved requires a specific finding.",
+        "subfields": [
+          {
+            "name": "key",
+            "type": "enum",
+            "config": {
+              "enumValues": [
+                "medication_review",
+                "eligibility_review",
+                "irt_assignment",
+                "dose_identity_verification",
+                "physical_exam",
+                "ecog",
+                "weight",
+                "vital_parameters",
+                "ecg_assessment",
+                "ae_reporting_period",
+                "late_related_sae",
+                "reporting_deadlines",
+                "aeci_liver",
+                "aeci_ild",
+                "aeci_ocular",
+                "qtc_repeat_hold",
+                "qtc_persistent_response",
+                "qtc_confirmed_pk",
+                "antiemetic_recommendation",
+                "echo_conditional",
+                "ophthalmology_conditional",
+                "visual_acuity_reminder",
+                "tumor_non_crpc",
+                "tumor_crpc",
+                "bone_crpc",
+                "bone_non_crpc",
+                "brain_imaging",
+                "lab_hematology",
+                "lab_chemistry",
+                "lab_coagulation",
+                "lab_urinalysis",
+                "lab_pregnancy",
+                "lab_psa",
+                "lab_hbv_followup",
+                "lab_hcv_followup",
+                "pk_collection",
+                "ada_collection",
+                "toxicity_pk",
+                "drug_regimen",
+                "infusion_c1d1",
+                "observation_c1d1",
+                "later_cycle_monitoring",
+                "administration_environment",
+                "ecg_precedence",
+                "vitals_blood_precedence",
+                "ref_dose_modification",
+                "ref_table15",
+                "ref_table16",
+                "ref_table17",
+                "ref_table18",
+                "ref_table19",
+                "ref_table20",
+                "ref_table21",
+                "vitals_predose",
+                "vitals_during",
+                "vitals_post",
+                "pk_predose",
+                "pk_eoi",
+                "pk_2h",
+                "pk_4h",
+                "pk_6h",
+                "pk_24h_handoff",
+                "ada_predose",
+                "ecg_predose",
+                "ecg_4h",
+                "ecg_24h_handoff",
+                "local_eligibility_workflow",
+                "local_id_card",
+                "local_gcsf",
+                "local_antiemetic_precert",
+                "local_lab_labels",
+                "local_tumor_marker",
+                "local_study_kit",
+                "local_vitals_grid",
+                "local_procedure_sequence",
+                "pharmacy_preparation",
+                "sample_processing",
+                "ctdna_collection"
+              ],
+              "description": "Expected topic."
+            }
+          },
+          {
+            "name": "status",
+            "type": "enum",
+            "config": {
+              "enumValues": [
+                "source_supported",
+                "partial",
+                "unresolved"
+              ],
+              "description": "Evidence-based completeness status, never clinical approval."
+            }
+          },
+          {
+            "name": "item_ids",
+            "type": "array",
+            "config": {
+              "description": "Existing verified instruction/timing IDs.",
+              "subfields": [
+                {
+                  "name": "value",
+                  "type": "text",
+                  "config": {
+                    "description": "One literal value."
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "finding",
+            "type": "text",
+            "config": {
+              "description": "Specific missing part/source or ambiguity. For source_supported, concise completeness rationale."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "verification_findings",
+      "type": "array",
+      "config": {
+        "description": "Unresolved source questions, missing local/manual evidence, and discrepancies corrected from the preliminary extraction. Preserve ECG anchor, PK/vitals ordering and local grid questions.",
+        "subfields": [
+          {
+            "name": "section",
+            "type": "enum",
+            "config": {
+              "enumValues": [
+                "Administrative",
+                "Safety",
+                "Treatment Recommendations",
+                "Procedures and Imaging",
+                "Labs",
+                "Research Samples",
+                "Drug Administration",
+                "Dose Modification",
+                "Procedure Sequence",
+                "Timing Schedule",
+                "Local Instructions"
+              ],
+              "description": "Section where inline review note belongs."
+            }
+          },
+          {
+            "name": "topic",
+            "type": "text",
+            "config": {
+              "description": "Readable subject."
+            }
+          },
+          {
+            "name": "kind",
+            "type": "enum",
+            "config": {
+              "enumValues": [
+                "missing_source",
+                "incomplete_rule",
+                "ambiguous",
+                "source_conflict",
+                "corrected_preliminary_error"
+              ],
+              "description": "Separate true remaining questions from corrections already sourced."
+            }
+          },
+          {
+            "name": "detail",
+            "type": "text",
+            "config": {
+              "description": "Specific evidence-backed finding/question. No generic per-topic boilerplate."
+            }
+          },
+          {
+            "name": "sources",
+            "type": "array",
+            "config": {
+              "description": "Actual source evidence for all instruction details; never navigation hints.",
+              "subfields": [
+                {
+                  "name": "document",
+                  "type": "text",
+                  "config": {
+                    "description": "Source document identity."
+                  }
+                },
+                {
+                  "name": "printed_page",
+                  "type": "text",
+                  "config": {
+                    "description": "Actual printed page label; empty only when unavailable."
+                  }
+                },
+                {
+                  "name": "location",
+                  "type": "text",
+                  "config": {
+                    "description": "Actual section/table/footnote title or number. Verify table membership."
+                  }
+                },
+                {
+                  "name": "exact_quote",
+                  "type": "text",
+                  "config": {
+                    "description": "Short literal excerpt copied from the actual source, not a paraphrase or schema description."
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "formulas": [
+    {
+      "id": "dd8f7f39-a1ea-4e7c-9309-9ca403f39b61",
+      "name": "profile_supported",
+      "type": "boolean",
+      "expression": "(@\"Extract Physician Order Values\".study?.protocol_number?.value === \"BG-C0979-101\" && @\"Extract Physician Order Values\".study?.protocol_version?.value === \"2.0\" && @\"Extract Physician Order Values\".order_context?.selection_supported === true && @\"Extract Physician Order Values\".order_context?.phase === \"Phase 1a\" && [\"bg-c0979 monotherapy\", \"monotherapy\", \"monotherapy dose escalation and safety expansion\"].includes((@\"Extract Physician Order Values\".order_context?.arm ?? \"\").trim().replace(/\\s+/g, \" \").toLowerCase()) && (@\"Extract Physician Order Values\".drug_administration ?? []).length === 1 && (@\"Extract Physician Order Values\".drug_administration ?? []).every(x => x.drug_name === \"BG-C0979\") && @\"Extract Physician Order Values\".order_context?.cycle === 1 && @\"Extract Physician Order Values\".order_context?.day === 1 && (@\"Extract Physician Order Values\".order_context?.regimen ?? \"\").includes(\"Q3W\")) && @\"Verify and Complete Protocol Content\".verified_profile_supported === true"
+    },
+    {
+      "id": "664d8a3e-a453-4468-a136-41157d8ad189",
+      "name": "instruction_manifest",
+      "type": "array",
+      "expression": "(@\"Verify and Complete Protocol Content\".verified_instructions ?? []).map(x=>({id:x.id,section:x.section,text:(x.scope ?? \"\") + \"\\n\" + (x.instruction ?? \"\"),coverage_keys:(x.coverage_keys ?? []).map(v=>v?.value ?? v),sources:x.sources ?? []})).concat((@\"Verify and Complete Protocol Content\".verified_timing ?? []).map(x=>({id:x.id,section:\"Timing Schedule\",text:(x.scope ?? \"\") + \": \" + (x.visit ?? \"\") + \" \u2014 \" + (x.procedure ?? \"\") + \"\\n\" + (x.timepoint ?? \"\") + (x.instructions ? \"\\n\" + x.instructions : \"\"),coverage_keys:(x.coverage_keys ?? []).map(v=>v?.value ?? v),sources:x.sources ?? []})))"
+    },
+    {
+      "id": "337e7284-533d-47ed-a1c5-9c9d3008cd1b",
+      "name": "section_content",
+      "type": "array",
+      "expression": "((@\"Extract Physician Order Values\".study?.protocol_number?.value === \"BG-C0979-101\" && @\"Extract Physician Order Values\".study?.protocol_version?.value === \"2.0\" && @\"Extract Physician Order Values\".order_context?.selection_supported === true && @\"Extract Physician Order Values\".order_context?.phase === \"Phase 1a\" && [\"bg-c0979 monotherapy\", \"monotherapy\", \"monotherapy dose escalation and safety expansion\"].includes((@\"Extract Physician Order Values\".order_context?.arm ?? \"\").trim().replace(/\\s+/g, \" \").toLowerCase()) && (@\"Extract Physician Order Values\".drug_administration ?? []).length === 1 && (@\"Extract Physician Order Values\".drug_administration ?? []).every(x => x.drug_name === \"BG-C0979\") && @\"Extract Physician Order Values\".order_context?.cycle === 1 && @\"Extract Physician Order Values\".order_context?.day === 1 && (@\"Extract Physician Order Values\".order_context?.regimen ?? \"\").includes(\"Q3W\")) && @\"Verify and Complete Protocol Content\".verified_profile_supported === true) ? [((@\"Verify and Complete Protocol Content\".verified_instructions ?? []).map(x=>({id:x.id,section:x.section,text:(x.scope ?? \"\") + \"\\n\" + (x.instruction ?? \"\"),coverage_keys:(x.coverage_keys ?? []).map(v=>v?.value ?? v),sources:x.sources ?? []})).concat((@\"Verify and Complete Protocol Content\".verified_timing ?? []).map(x=>({id:x.id,section:\"Timing Schedule\",text:(x.scope ?? \"\") + \": \" + (x.visit ?? \"\") + \" \u2014 \" + (x.procedure ?? \"\") + \"\\n\" + (x.timepoint ?? \"\") + (x.instructions ? \"\\n\" + x.instructions : \"\"),coverage_keys:(x.coverage_keys ?? []).map(v=>v?.value ?? v),sources:x.sources ?? []}))))].map(manifest=>[\"Administrative\",\"Safety\",\"Treatment Recommendations\",\"Procedures and Imaging\",\"Labs\",\"Research Samples\",\"Drug Administration\",\"Dose Modification\",\"Procedure Sequence\",\"Timing Schedule\",\"Local Instructions\"].map(section=>({section:section,instruction_count:manifest.filter(x=>x.section===section).length,content:manifest.filter(x=>x.section===section).map(x=>x.text + \"\\nSource: \" + (x.sources ?? []).map(s=>(s.document ?? \"Protocol\") + (s.printed_page ? \" p. \" + s.printed_page : \"\") + (s.location ? \", \" + s.location : \"\")).filter((v,i,a)=>a.indexOf(v)===i).join(\"; \")).join(\"\\n\\n\")}))).at(0) : []"
+    },
+    {
+      "id": "d1fa5f86-e51d-49a6-8f1c-144251cc4b6d",
+      "name": "unresolved_topic_count",
+      "type": "number",
+      "expression": "[\"medication_review\",\"eligibility_review\",\"irt_assignment\",\"dose_identity_verification\",\"physical_exam\",\"ecog\",\"weight\",\"vital_parameters\",\"ecg_assessment\",\"ae_reporting_period\",\"late_related_sae\",\"reporting_deadlines\",\"aeci_liver\",\"aeci_ild\",\"aeci_ocular\",\"qtc_repeat_hold\",\"qtc_persistent_response\",\"qtc_confirmed_pk\",\"antiemetic_recommendation\",\"echo_conditional\",\"ophthalmology_conditional\",\"visual_acuity_reminder\",\"tumor_non_crpc\",\"tumor_crpc\",\"bone_crpc\",\"bone_non_crpc\",\"brain_imaging\",\"lab_hematology\",\"lab_chemistry\",\"lab_coagulation\",\"lab_urinalysis\",\"lab_pregnancy\",\"lab_psa\",\"lab_hbv_followup\",\"lab_hcv_followup\",\"pk_collection\",\"ada_collection\",\"toxicity_pk\",\"drug_regimen\",\"infusion_c1d1\",\"observation_c1d1\",\"later_cycle_monitoring\",\"administration_environment\",\"ecg_precedence\",\"vitals_blood_precedence\",\"ref_dose_modification\",\"ref_table15\",\"ref_table16\",\"ref_table17\",\"ref_table18\",\"ref_table19\",\"ref_table20\",\"ref_table21\",\"vitals_predose\",\"vitals_during\",\"vitals_post\",\"pk_predose\",\"pk_eoi\",\"pk_2h\",\"pk_4h\",\"pk_6h\",\"pk_24h_handoff\",\"ada_predose\",\"ecg_predose\",\"ecg_4h\",\"ecg_24h_handoff\",\"local_eligibility_workflow\",\"local_id_card\",\"local_gcsf\",\"local_antiemetic_precert\",\"local_lab_labels\",\"local_tumor_marker\",\"local_study_kit\",\"local_vitals_grid\",\"local_procedure_sequence\",\"pharmacy_preparation\",\"sample_processing\",\"ctdna_collection\"].filter(key=>!(@\"Verify and Complete Protocol Content\".coverage_assessment ?? []).some(c=>c.key===key && c.status===\"source_supported\" && (c.item_ids ?? []).length>0 && (c.item_ids ?? []).every(v=>(@\"Verify and Complete Protocol Content\".verified_instructions ?? []).concat((@\"Verify and Complete Protocol Content\".verified_timing ?? [])).some(x=>x.id===(v?.value ?? v) && (x.sources ?? []).some(s=>(s.exact_quote ?? \"\").trim().length>0 && (s.printed_page ?? \"\").trim().length>0))))).length"
+    },
+    {
+      "id": "264cb02b-0736-485d-b252-a910ae2a38e7",
+      "name": "review_notes",
+      "type": "text",
+      "expression": "(((@\"Extract Physician Order Values\".study?.protocol_number?.value === \"BG-C0979-101\" && @\"Extract Physician Order Values\".study?.protocol_version?.value === \"2.0\" && @\"Extract Physician Order Values\".order_context?.selection_supported === true && @\"Extract Physician Order Values\".order_context?.phase === \"Phase 1a\" && [\"bg-c0979 monotherapy\", \"monotherapy\", \"monotherapy dose escalation and safety expansion\"].includes((@\"Extract Physician Order Values\".order_context?.arm ?? \"\").trim().replace(/\\s+/g, \" \").toLowerCase()) && (@\"Extract Physician Order Values\".drug_administration ?? []).length === 1 && (@\"Extract Physician Order Values\".drug_administration ?? []).every(x => x.drug_name === \"BG-C0979\") && @\"Extract Physician Order Values\".order_context?.cycle === 1 && @\"Extract Physician Order Values\".order_context?.day === 1 && (@\"Extract Physician Order Values\".order_context?.regimen ?? \"\").includes(\"Q3W\")) && @\"Verify and Complete Protocol Content\".verified_profile_supported === true) ? \"\" : \"SOURCE OR VERIFICATION REVIEW REQUIRED: The requested profile has not been verified for this input.\\n\") + \"DRAFT \u2014 FOR HUMAN REVIEW. Coverage and model verification are not clinical approval.\\n\" + (@\"Verify and Complete Protocol Content\".verification_findings ?? []).filter(x=>x.kind!==\"corrected_preliminary_error\").map(x=>(x.section ?? \"Administrative\") + \": \" + (x.topic ?? \"\") + \" \u2014 \" + (x.detail ?? \"\")).join(\"\\n\") + \"\\nCoverage needing review: \" + (@\"Verify and Complete Protocol Content\".coverage_assessment ?? []).filter(x=>x.status!==\"source_supported\").map(x=>x.key + \": \" + (x.finding ?? \"\")).join(\"\\n\") + \"\\nData-quality checks: \" + ((@\"Verify and Complete Protocol Content\".verified_instructions ?? []).concat((@\"Verify and Complete Protocol Content\".verified_timing ?? [])).filter((x,i,a)=>a.findIndex(y=>y.id===x.id)!==i).map(x=>\"Duplicate instruction ID: \" + x.id).concat((@\"Verify and Complete Protocol Content\".verified_instructions ?? []).concat((@\"Verify and Complete Protocol Content\".verified_timing ?? [])).filter(x=>!(x.sources ?? []).some(s=>(s.exact_quote ?? \"\").trim().length>0 && (s.printed_page ?? \"\").trim().length>0)).map(x=>\"Missing source page or quote: \" + x.id),(@\"Verify and Complete Protocol Content\".coverage_assessment ?? []).flatMap(c=>(c.item_ids ?? []).map(v=>v?.value ?? v).filter(id=>!(@\"Verify and Complete Protocol Content\".verified_instructions ?? []).concat((@\"Verify and Complete Protocol Content\".verified_timing ?? [])).some(x=>x.id===id)).map(id=>\"Unlinked coverage record: \" + c.key + \" / \" + id)))).join(\"; \")"
+    },
+    {
+      "id": "a17754c7-3d9f-4a8e-bf6a-0d7156cf42e0",
+      "name": "timing_schedule",
+      "type": "array",
+      "expression": "((@\"Extract Physician Order Values\".study?.protocol_number?.value === \"BG-C0979-101\" && @\"Extract Physician Order Values\".study?.protocol_version?.value === \"2.0\" && @\"Extract Physician Order Values\".order_context?.selection_supported === true && @\"Extract Physician Order Values\".order_context?.phase === \"Phase 1a\" && [\"bg-c0979 monotherapy\", \"monotherapy\", \"monotherapy dose escalation and safety expansion\"].includes((@\"Extract Physician Order Values\".order_context?.arm ?? \"\").trim().replace(/\\s+/g, \" \").toLowerCase()) && (@\"Extract Physician Order Values\".drug_administration ?? []).length === 1 && (@\"Extract Physician Order Values\".drug_administration ?? []).every(x => x.drug_name === \"BG-C0979\") && @\"Extract Physician Order Values\".order_context?.cycle === 1 && @\"Extract Physician Order Values\".order_context?.day === 1 && (@\"Extract Physician Order Values\".order_context?.regimen ?? \"\").includes(\"Q3W\")) && @\"Verify and Complete Protocol Content\".verified_profile_supported === true) ? (@\"Verify and Complete Protocol Content\".verified_timing ?? []).map(x=>({id:x.id,visit:x.visit,procedure:x.procedure,scope:x.scope,timepoint:x.timepoint,instructions:x.instructions,source:(x.sources ?? []).map(s=>(s.document ?? \"Protocol\") + (s.printed_page ? \" p. \" + s.printed_page : \"\") + (s.location ? \", \" + s.location : \"\")).filter((v,i,a)=>a.indexOf(v)===i).join(\"; \")})) : []"
+    },
+    {
+      "id": "66602fb3-f704-48ec-a40b-45a0d7337cbe",
+      "name": "workflow_revision",
+      "type": "text",
+      "expression": "\"HMH repair 2026-11-01: source verification before formatting; 78 evidence-linked topics; human review required\""
+    },
+    {
+      "name": "data_quality_issues",
+      "type": "array",
+      "expression": "(@\"Verify and Complete Protocol Content\".verified_instructions ?? []).concat((@\"Verify and Complete Protocol Content\".verified_timing ?? [])).filter((x,i,a)=>a.findIndex(y=>y.id===x.id)!==i).map(x=>\"Duplicate instruction ID: \" + x.id).concat((@\"Verify and Complete Protocol Content\".verified_instructions ?? []).concat((@\"Verify and Complete Protocol Content\".verified_timing ?? [])).filter(x=>!(x.sources ?? []).some(s=>(s.exact_quote ?? \"\").trim().length>0 && (s.printed_page ?? \"\").trim().length>0)).map(x=>\"Missing source page or quote: \" + x.id),(@\"Verify and Complete Protocol Content\".coverage_assessment ?? []).flatMap(c=>(c.item_ids ?? []).map(v=>v?.value ?? v).filter(id=>!(@\"Verify and Complete Protocol Content\".verified_instructions ?? []).concat((@\"Verify and Complete Protocol Content\".verified_timing ?? [])).some(x=>x.id===id)).map(id=>\"Unlinked coverage record: \" + c.key + \" / \" + id)))",
+      "description": "Source/record linkage problems that require review before accepting the draft."
+    }
+  ],
+  "readbackSchema": [
+    {
+      "name": "generated_document_text",
+      "type": "text",
+      "config": {
+        "description": "Complete verbatim text from ALL pages of the edited nursing draft, in reading order, including all table cells, header/footer text and inline review notes. Preserve numbers, conditions and actual printed wording; do not summarize, complete missing text or use upstream instructions as if printed. If output cannot be read, say so explicitly."
+      }
+    },
+    {
+      "name": "generated_timing_rows",
+      "type": "array",
+      "config": {
+        "description": "Every actual row of the edited document's timing table. Read cells literally; do not reconstruct missing values from protocol or expected content.",
+        "subfields": [
+          {
+            "name": "visit",
+            "type": "text",
+            "config": {
+              "description": "Printed visit."
+            }
+          },
+          {
+            "name": "procedure",
+            "type": "text",
+            "config": {
+              "description": "Printed procedure."
+            }
+          },
+          {
+            "name": "required_timepoint",
+            "type": "text",
+            "config": {
+              "description": "Printed required timing/window."
+            }
+          },
+          {
+            "name": "actual_time",
+            "type": "text",
+            "config": {
+              "description": "Printed actual time; empty for intentional blank."
+            }
+          },
+          {
+            "name": "initials",
+            "type": "text",
+            "config": {
+              "description": "Printed initials; empty for intentional blank."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "generated_page_footers",
+      "type": "array",
+      "config": {
+        "description": "Actual visible footer text for every rendered page, including Page X of Y if present. Do not derive totals from template settings. Say unavailable when the representation does not expose page/footer content.",
+        "subfields": [
+          {
+            "name": "page",
+            "type": "number",
+            "config": {
+              "description": "Observed rendered page index."
+            }
+          },
+          {
+            "name": "text",
+            "type": "text",
+            "config": {
+              "description": "Literal visible footer text."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "generated_document_observations",
+      "type": "array",
+      "config": {
+        "description": "Observed leftover authoring placeholders, blank body pages, literal metadata/Markdown, wrong footer totals or filled patient-specific fields. Quote exact visible evidence and page. Include only observations from actual edited file; mark unavailable visual evidence explicitly. This is not clinical approval.",
+        "subfields": [
+          {
+            "name": "observation",
+            "type": "text",
+            "config": {
+              "description": "Specific observed issue or inability to inspect; include literal text."
+            }
+          },
+          {
+            "name": "page",
+            "type": "text",
+            "config": {
+              "description": "Observed source page or unavailable."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "finalRun": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"requestId\":\"hmh-repair-20261101-verify-run-2\",\"scheduled\":1,\"runIds\":[\"01a19a8a-75cf-734c-8744-92df004b984c\"],\"recordIds\":[\"01a0b074-486e-7042-a63a-5ad7c227798e\"],\"audit\":[{\"action\":\"run_from_node\",\"type\":\"node\",\"id\":\"01a19a83-6c19-7309-97e8-e0a8f8da28da\",\"mode\":\"fromNode\"}]}"
+      }
+    ]
+  }
+}
