@@ -1,0 +1,71 @@
+{
+  "thread_id": "01a19d5b-adef-7607-b4d9-5c4b9149b0ce",
+  "account": "regional-management",
+  "title": "Explain Prabash’s doc agent fit",
+  "source": "Codex app read_thread",
+  "messages": [],
+  "incremental_updates": [
+    {
+      "retrieved_at": "2026-11-02T17:59:40.713Z",
+      "coverage": {
+        "description": "All available user-facing messages; pagination exhausted. Call interpretation attributed to originating chat; underlying full Gong call already archived.",
+        "has_more_older_pages": false
+      },
+      "messages": [
+        {
+          "id": "01a19d64-7d93-75b2-8889-97d45ff1c44e",
+          "role": "user",
+          "text": "what were the primary documents that he said they use for the underwriting process. I recall drivers license \n",
+          "turn_id": "01a19d64-7adc-741f-8ebd-37409bafe1f5",
+          "turn_started_at": 1793641970,
+          "turn_completed_at": 1793641978
+        },
+        {
+          "id": "msg_0124776079352acc016ae8cdf59a848193b20971fff2e06cd5",
+          "role": "assistant",
+          "phase": "final_answer",
+          "text": "Yes—**driver’s licenses** were one of the main examples. He described four document groups:\n\n- **Identity:** driver’s license, state ID, passport.\n- **Proof of address:** utility bills, bank statements, lease agreements. He said they accept roughly 15–20 document types in this category.\n- **Income:** paystubs, W-2s, 1099s, and bank statements for income calculation.\n- **Auto collateral:** vehicle title, registration, proof of insurance, and state inspection documents. He also mentioned photos of the vehicle, odometer, and VIN plate.\n\nThe driver’s license example focused on extracting identity information, comparing the date of birth with the application, and showing the underwriter where that information appears in the image.\n\nSource: [October 30 call](https://us02-20917.app.gong.io/call?id=2371253645130633764), around 4:04–5:11 and 21:39–22:02.",
+          "turn_id": "01a19d64-7adc-741f-8ebd-37409bafe1f5",
+          "turn_started_at": 1793641970,
+          "turn_completed_at": 1793641978
+        },
+        {
+          "id": "01a19d5c-07d8-75ae-b393-c9907d3f8bb0",
+          "role": "user",
+          "text": "provide me some high level context on what Prabash is trying to solve for and why doc agents might be a good fit \n",
+          "turn_id": "01a19d5c-03c4-7493-9ca8-c513b0d7d953",
+          "turn_started_at": 1793641415,
+          "turn_completed_at": 1793641496
+        },
+        {
+          "id": "msg_0124776079352acc016ae8cbca82b08193b001dc277d5cf7e2",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "I’ll look for context on Prabash’s goals and where document agents could help.",
+          "turn_id": "01a19d5c-03c4-7493-9ca8-c513b0d7d953",
+          "turn_started_at": 1793641415,
+          "turn_completed_at": 1793641496
+        },
+        {
+          "id": "msg_0124776079352acc016ae8cbed6890819385a1ec231b9e6b21",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "I found the Regional Management context. Prabhash wants to catch unacceptable uploads early, apply document policies consistently, and explain concerns to underwriters. I’ll check the call notes for the examples that make document agents relevant.",
+          "turn_id": "01a19d5c-03c4-7493-9ca8-c513b0d7d953",
+          "turn_started_at": 1793641415,
+          "turn_completed_at": 1793641496
+        },
+        {
+          "id": "msg_0124776079352acc016ae8cc0c495481939cdc54adebe044b0",
+          "role": "assistant",
+          "phase": "final_answer",
+          "text": "Prabhash is trying to automate **the document review that happens before a loan reaches an underwriter** at Regional Management. Today, people manually review borrower uploads. He wants customers to get immediate feedback when they submit the wrong document or an unreadable photo, and underwriters to receive structured data with clear explanations of any concerns.\n\nThe key challenge is **deciding whether a document satisfies their policy**. His best example was a **SoFi marketing mailer**: it contains his name and address, but that doesn’t make it acceptable proof of address. Extracting the address correctly still misses the decision he needs.\n\nDocument agents could be a good fit because:\n\n- **He wants to supply policies without coding every variation.** Proof of address alone could involve 15–20 document types. His wording was: “I can put the policy, but I don’t want to define the rules.”\n- **He wants the whole document considered.** Alongside requested fields, he wants relevant inconsistencies or concerns surfaced as a human reviewer would.\n- **He needs explainable results.** The useful output is an acceptance recommendation or review flag, the reason, and supporting evidence—feeding Regional’s own underwriting engine.\n\nThe strongest positioning is: **“Apply your document acceptance policies to borrower uploads, explain exceptions, and deliver usable data into underwriting.”** Straightforward checks like matching dates of birth can still use explicit rules.\n\nTwo boundaries matter: document-agent availability, accuracy and response times need validation; authenticity and AI-generated-document detection require a separate provider, as discussed on the call.\n\nHe’s targeting an architecture/vendor direction by **December 2026**, with launch in **late Q1 or early Q2 2027**, dependent on changes to their underwriting engine.\n\nSource: [October 30 discovery call](https://us02-20917.app.gong.io/call?id=2371253645130633764).",
+          "turn_id": "01a19d5c-03c4-7493-9ca8-c513b0d7d953",
+          "turn_started_at": 1793641415,
+          "turn_completed_at": 1793641496
+        }
+      ]
+    }
+  ],
+  "latest_observed_updated_at": 1793641978
+}
