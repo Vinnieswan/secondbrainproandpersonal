@@ -17,3 +17,7 @@ Start with extraction of complex medical-record packets to an agreed schema and 
 Full October 26 call transcript could not be retrieved; seller notes and original logged emails are saved separately. Gmail failed; custom Gong tools were unavailable; meeting and source coverage are explicit in Section 10. Existing repository archive records zero verified Gong matches for North Carolina, not proof that no calls exist.
 
 All deliverables are saved in this account folder. GitHub publication is verified separately in the chat completion receipt. The requested Mac path is ~/Documents/ChatGPT/Blue Cross Blue Shield North Carolina. This cloud session has no local Mac filesystem access; direct Mac placement is pending local execution of SAVE-TO-MAC.command. Do not describe a prepared installer as an executed copy.
+
+## November 3 — desktop delivery verified
+
+The desktop sync completed the requested Mac copy to ~/Documents/ChatGPT/Blue Cross Blue Shield North Carolina; earlier cloud-only delivery limitation is resolved. See MAC-SAVE.md and sources/mac-copy-receipt.json. Gong was also checked by both verified Salesforce account IDs and participant domains; no accessible matching calls were returned.
