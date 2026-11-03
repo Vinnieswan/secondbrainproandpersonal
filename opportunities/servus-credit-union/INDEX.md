@@ -1,5 +1,8 @@
 # Servus Credit Union
 
+- [Executive PowerPoint](outputs/executive-deck/servus-document-infrastructure-working-draft.pptx) — Reducto Office draft for Adit and Vinnie; 10 main slides plus 6 appendix slides covering all 22 areas.
+- [Muhammad review guide](outputs/executive-deck/muhammad-review-guide.md) · [Deck source / verification ledger](outputs/executive-deck/author-source-ledger.md) · [Creation update](updates/2026-11-02-executive-deck-created.md).
+
 - [Claude Design prompt for the executive deck](outputs/2026-11-02-servus-executive-deck-claude-design-prompt.md) — first draft for Muhammad's feedback; Adit and Vinnie are the eventual presenters. Attach the dossier with the prompt.
 - [Executive deck purpose and clarified audience](updates/2026-11-02-executive-deck-direction.md) — Muhammad helps choose the executive audience, themes and agenda.
 

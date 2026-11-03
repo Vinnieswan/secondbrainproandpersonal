@@ -1,5 +1,11 @@
 # Servus Credit Union — workspace context
 
+## November 2, 2026 late evening — executive PowerPoint created
+
+Created the [editable executive PowerPoint](outputs/executive-deck/servus-document-infrastructure-working-draft.pptx) through Reducto Office, using the dossier, prior prompt and newly installed presentation-specific Reducto design skill. It contains 10 main slides, 6 appendix slides covering all 22 offering areas, and presenter notes for Adit and Vinnie. The supplied logo and embedded Roobert fonts are included. All slides were rendered and inspected; export integrity and object bounds were verified.
+
+The [separate Muhammad review guide](outputs/executive-deck/muhammad-review-guide.md) supports choosing the executive audience, themes, relevant examples and agenda. The [source / verification ledger](outputs/executive-deck/author-source-ledger.md) records factual boundaries and the brand update from the earlier prompt. [Dated task update](updates/2026-11-02-executive-deck-created.md). Next: review with Muhammad and revise before Adit presents. No broader executive session, evaluation outcome or expansion project was confirmed by creating the deck.
+
 ## November 2, 2026 late evening — executive deck for Muhammad's feedback
 
 Vinnie confirmed the active relationship with **Muhammad Shalwani, Head of Partnerships** and clarified the presentation goal: prepare **the first draft of the actual executive deck Adit and Vinnie will ultimately present**, then review it informally with Muhammad. Muhammad should help choose **the executive audience, themes and agenda**; the draft should be polished enough to circulate. Adit should present Reducto's product/vision and potential role as shared document infrastructure across Servus's use cases and business lines.
