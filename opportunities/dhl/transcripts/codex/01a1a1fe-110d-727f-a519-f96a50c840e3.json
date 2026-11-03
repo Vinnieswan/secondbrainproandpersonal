@@ -1,0 +1,98 @@
+{
+  "thread_id": "01a1a1fe-110d-727f-a519-f96a50c840e3",
+  "account": "dhl",
+  "title": "Prepare Filipe deal call",
+  "source": "Codex app read_thread",
+  "messages": [],
+  "incremental_updates": [
+    {
+      "retrieved_at": "2026-11-03T15:43:07.292Z",
+      "coverage": {
+        "description": "All available visible user and assistant messages; pagination exhausted. Source claims attributed to originating chat.",
+        "has_more_older_pages": false
+      },
+      "messages": [
+        {
+          "id": "01a1a205-a371-7642-a53a-97faf3195167",
+          "role": "user",
+          "text": "looking at old notes and emails, what was the proposed success criteria? they said something about accuracy as it pertains to raw accuracy and the accuracy of whether or not it gets routed to a person appropriately \n",
+          "turn_id": "01a1a205-9fe1-77f9-88cd-3b6d5562882f",
+          "turn_started_at": 1793719640,
+          "turn_completed_at": 1793719740
+        },
+        {
+          "id": "msg_0694e4ccf9926757016ae9fd5d896881959efa68d9499be8ba",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "I’ll trace that distinction in the earlier emails and call notes, including whether any targets were proposed or agreed.",
+          "turn_id": "01a1a205-9fe1-77f9-88cd-3b6d5562882f",
+          "turn_started_at": 1793719640,
+          "turn_completed_at": 1793719740
+        },
+        {
+          "id": "msg_0694e4ccf9926757016ae9fdadba748195a8bf1166a8e81511",
+          "role": "assistant",
+          "phase": "final_answer",
+          "text": "**Yes—you’re remembering the October 20 evaluation-planning call.** Kristin explicitly separated extraction quality from the system’s ability to recognize when a person needs to intervene. [Call notes](https://notes.granola.ai/d/540873e7-29d5-49ec-a5d2-0466949e51b6)\n\nThe proposed criteria were:\n\n| Measure | What they wanted to establish |\n|---|---|\n| **Raw accuracy** | How often Reducto correctly splits the documents and extracts the required fields before human correction. |\n| **Correct routing to human review** | Whether it reliably identifies uncertain, incorrect, or incomplete results and sends those for review, allowing sufficiently reliable results to proceed automatically. |\n| **Amount of human intervention** | What percentage of documents require review—and whether that produces attractive total transaction costs. |\n\n**Kristin’s key point:** lower raw accuracy could be acceptable if the system reliably identifies the problematic remainder and routes it to a person. The aim remained complete correctness across the overall process.\n\n**The percentages were illustrative, not agreed targets:**\n\n- Kristin used a **remaining 10% requiring human intervention** as an example. That wasn’t an agreed 90% extraction threshold.\n- You suggested **routing results below 90% confidence** as an example. That wasn’t a validated routing threshold either.\n- Confidence scores and measured accuracy are different; the POC needs to establish whether those confidence signals actually catch errors.\n\n**Filipe also made completeness explicit:** extracting eight correct rows from a ten-row document is still a failure. He proposed checking extracted line totals against the document total to detect missing information and flag the extraction. [Same discussion](https://notes.granola.ai/d/540873e7-29d5-49ec-a5d2-0466949e51b6)\n\nYour [October 21 follow-up](https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a15cb4e86902739) captured quality, completeness, flagging uncertain/incomplete outputs, and cost per POD—and said specific acceptance criteria would follow representative samples and expected outputs.\n\n**For today, I’d confirm three separate targets:** minimum raw accuracy, the percentage of failures caught for review, and the maximum acceptable review rate. A single “accuracy” number would miss the distinction they cared about.",
+          "turn_id": "01a1a205-9fe1-77f9-88cd-3b6d5562882f",
+          "turn_started_at": 1793719640,
+          "turn_completed_at": 1793719740
+        },
+        {
+          "id": "01a1a1fe-7ac9-7500-b674-e98091701cff",
+          "role": "user",
+          "text": "what do we need to accomplish on the next call with Filipe? I am meeting with him in ten mins. what is missing from this deal to progress this further along?\n",
+          "turn_id": "01a1a1fe-7578-7519-88ff-b8221170da3a",
+          "turn_started_at": 1793719170,
+          "turn_completed_at": 1793719344
+        },
+        {
+          "id": "msg_0694e4ccf9926757016ae9fb855a24819594401af2ed65f84e",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "I’ll look up the deal and recent notes with Filipe, then pull together the gaps and what to accomplish on the call.",
+          "turn_id": "01a1a1fe-7578-7519-88ff-b8221170da3a",
+          "turn_started_at": 1793719170,
+          "turn_completed_at": 1793719344
+        },
+        {
+          "id": "msg_0694e4ccf9926757016ae9fb8d878c8195832bb9d04dff797a",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "I’m using the Salesforce account-brief workflow to check the deal status, buying process, and open commitments.",
+          "turn_id": "01a1a1fe-7578-7519-88ff-b8221170da3a",
+          "turn_started_at": 1793719170,
+          "turn_completed_at": 1793719344
+        },
+        {
+          "id": "msg_0694e4ccf9926757016ae9fbb91dac8195b93ca08271ea8c2a",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "I found the DHL call with Filipe Franco. The main gap so far is a defined POC finish line: DHL’s latest email still had requirements and volume inputs outstanding, and Ryan’s testing yesterday was preliminary because the schema and expected outputs weren’t confirmed. I’m checking the commercial and approval gaps too.",
+          "turn_id": "01a1a1fe-7578-7519-88ff-b8221170da3a",
+          "turn_started_at": 1793719170,
+          "turn_completed_at": 1793719344
+        },
+        {
+          "id": "msg_0694e4ccf9926757016ae9fbfb72f48195a8d2dc93013d3aa7",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "The commercial gap is clear too: Filipe needs a tailored cost comparison to take to the business, while the budget holder and purchase process remain unconfirmed. I’d aim to leave this call with an agreed POC scorecard, owners and dates for missing inputs, and a decision meeting with the business owner.",
+          "turn_id": "01a1a1fe-7578-7519-88ff-b8221170da3a",
+          "turn_started_at": 1793719170,
+          "turn_completed_at": 1793719344
+        },
+        {
+          "id": "msg_0694e4ccf9926757016ae9fc1d79248195b5ac2350c42440cc",
+          "role": "assistant",
+          "phase": "final_answer",
+          "text": "**Today’s goal with Filipe: agree how DHL will accept the POC, prove the economics, and get the people who can approve a paid deployment involved.** We have promising results; customer acceptance, budget ownership, and the purchase process remain unconfirmed.\n\nI’d drive toward these five outcomes:\n\n1. **Agree what constitutes a successful POD test.** Show splitting plus barcode extraction from the first page after each separator. The internal review reported **37/39 IDs extracted, with two unreadable**—customer acceptance is still needed. Agree accuracy, exception handling, and which harder samples operations must validate. [Internal review](https://notes.granola.ai/d/bae4162c-e701-423f-bef0-a132da6365c0)\n\n2. **Get the missing warehouse requirements—with an owner and delivery date.** We need mandatory fields, the expected WMS output format, and a few examples with correct answers labeled, especially repeated rows, lots, quantities, and units. Filipe’s October 29 email said these details were pending; Ryan still lacked a confirmed schema yesterday. [Customer update](https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a188a95f28cd8a4) · [Latest testing](https://reductoai.slack.com/archives/C0BE6KRG1AA/p1793660562227259)\n\n3. **Build a business case Filipe can take to the business units.** He explicitly asked for tailored pricing for **both use cases**. Secure monthly volumes, typical pages per delivery, current processing costs, and review effort. Frame the comparison around **cost per successfully processed delivery**. His cited 4–8 cents/page was an all-in alternative-cost comparison; confirm currency and included services. [Customer discussion](https://notes.granola.ai/d/3bed5fc3-ff28-4868-8e47-0b2d36453cb1)\n\n4. **Identify who owns the operational decision and the money.** Filipe is coordinating the evaluation, but final spending authority is unverified. Establish the first business unit/site, who accepts the results, who funds it, and who signs. **Book the next results-and-decision meeting with those people.** [Deal qualification](https://reducto.my.salesforce.com/lightning/r/Opportunity/006an00000xHFXuAAO/view)\n\n5. **Confirm the remaining legal steps and timeline.** The NDA is signed. The latest evidence has the POC agreement with DHL legal; execution and the production procurement/security sequence remain unconfirmed. Get the remaining issues, owners, and expected dates. [Deal record](https://reducto.my.salesforce.com/lightning/r/Opportunity/006an00000xHFXuAAO/view)\n\n**The most useful question to ask:**\n\n> “If we meet the agreed quality targets at an acceptable cost per delivery, what specifically needs to happen for the first business unit to approve a paid deployment—and who needs to be involved?”\n\nLeave with **an acceptance scorecard, dated commitments for missing inputs, a named business/budget owner, and a booked decision checkpoint**. My recommendation is to let POD advance separately if warehouse requirements take longer.",
+          "turn_id": "01a1a1fe-7578-7519-88ff-b8221170da3a",
+          "turn_started_at": 1793719170,
+          "turn_completed_at": 1793719344
+        }
+      ]
+    }
+  ],
+  "latest_observed_updated_at": 1793719740
+}
