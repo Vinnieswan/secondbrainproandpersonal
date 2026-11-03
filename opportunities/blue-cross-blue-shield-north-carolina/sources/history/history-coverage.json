@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "account": "blue-cross-blue-shield-north-carolina",
+  "retrieved_at": "2026-11-03T17:01:05.600347Z",
+  "repository_snapshot": {
+    "base_commit": "ec81630",
+    "scope": "Mounted private repository after parent updated origin/main; no history source outside searched file set is implied."
+  },
+  "identity_terms": [
+    "bcbsnc.com",
+    "bluecrossnc.com",
+    "Steve Fernandes",
+    "Blue Cross NC",
+    "BCBS North Carolina",
+    "Blue Cross and Blue Shield of North Carolina"
+  ],
+  "saved_search": {
+    "artifact_count": 615,
+    "category_counts": {
+      "codex_app_exports_and_recovered_visible_chats": 594,
+      "claude_imported_artifacts": 19,
+      "chatgpt_labeled_imports": 2
+    },
+    "matching_artifact_count": 4,
+    "matching_unique_conversations": 2,
+    "physical_format_deduplication": "JSON and Markdown views of the same thread count as one conversation; recovered exact copies are not additional evidence.",
+    "detailed_manifest": "saved-export-search-result.json"
+  },
+  "platforms": {
+    "Claude": {
+      "saved_coverage": "19 text/JSON artifacts under source-labeled claude-projects import folders searched. These imports are selected saved artifacts, not a full Claude account export.",
+      "matching_artifacts": 0,
+      "live_access": "No dedicated Claude history search/read connector found in the current tool catalog.",
+      "status": "saved-imports-searched; live-history-unavailable"
+    },
+    "Codex": {
+      "saved_coverage": "594 user-facing Codex-app exports/recovered visible-chat files searched across opportunities and shared areas, including the 22-message canonical current-account capture. Some app exports stored in codex folders can originate from ChatGPT, so origin is not inferred solely from directory.",
+      "matching_unique_conversations": 2,
+      "live_access": "Current read_thread previously stalled; bounded recent list_threads call also returned no output and was terminated. No repeated current-thread read attempted.",
+      "status": "saved-exports-searched; live-list-unavailable"
+    },
+    "ChatGPT": {
+      "saved_coverage": "2 source-labeled ChatGPT import text artifacts searched, plus mixed-origin app exports in the 594-file group where retained metadata did not always establish originating platform.",
+      "matching_source_labeled_artifacts": 0,
+      "live_access": "No completed live ChatGPT history listing/search in this capture. Current-session context and canonical current-account app capture retained separately.",
+      "status": "selected-imports-and-mixed-exports-searched; exhaustive-native-history-unavailable"
+    }
+  },
+  "retained_evidence": [
+    {
+      "thread_id": "01a1a238-83a2-7031-9c0b-2293555240c6",
+      "title": "Create BCBS North Carolina dossier",
+      "path": "opportunities/blue-cross-blue-shield-north-carolina/transcripts/codex/01a1a238-83a2-7031-9c0b-2293555240c6.json",
+      "markdown_path": "opportunities/blue-cross-blue-shield-north-carolina/transcripts/codex/01a1a238-83a2-7031-9c0b-2293555240c6.md",
+      "source": "Codex app read_thread",
+      "captured_message_count": 22,
+      "retrieved_at": "2026-11-03T16:41:03.740Z",
+      "coverage": {
+        "description": "All available visible text; pagination exhausted. Image attachment bytes unavailable; signed access URL excluded. Cloud dossier package not recovered; Page link preserved.",
+        "has_more_older_pages": false,
+        "older_history_already_preserved": false
+      },
+      "relevance": "Current dossier request, failure to apply custom skill, folder-path clarification, and workflow correction discussion. Preserve the canonical export unchanged; append the separate visible-session supplement rather than replacing it."
+    },
+    {
+      "thread_id": "01a18e09-331d-700c-b218-b04c3b30f0c1",
+      "title": "Find my Stage 0 opportunities",
+      "path": "shared/salesforce-updates/transcripts/codex/01a18e09-331d-700c-b218-b04c3b30f0c1.json",
+      "markdown_path": "shared/salesforce-updates/transcripts/codex/01a18e09-331d-700c-b218-b04c3b30f0c1.md",
+      "source": "Codex app read_thread",
+      "event_time_local": "2026-10-30T15:08:39-04:00",
+      "message_id": "msg_0c614fc3b5d8ab77016ae4eb54fcd081938cfd0cb4bcfdeace",
+      "source_turn_id": "01a18e36-cfee-709e-9d2c-319dc2d6e58e",
+      "excerpt": "| [BCBS North Carolina](https://reducto.my.salesforce.com/006an00000xHFhzAAG) | Lost | $0 | Oct 26 |",
+      "relevance": "Historical Stage 0 account rollup labels the earlier opportunity Closed Lost. Exact opportunity ID matches the verified earlier North Carolina opportunity; it is not the current active opportunity.",
+      "coverage": "Only the matching seller-facing row is retained in this account evidence; original complete shared thread remains at its existing path."
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "unique_thread_id": "01a1643b-5637-7349-b413-3b2e91ec10df",
+      "account": "elevance-health",
+      "physical_files": 4,
+      "reason": "BCBS appears only in Anthem/Colorado provider-notice identifiers and does not establish Blue Cross NC identity."
+    },
+    {
+      "unique_thread_id": "01a0ceee-968a-7a41-92ee-8e72e39ea00c",
+      "account": "daily-planning",
+      "physical_files": 2,
+      "reason": "Generic BCBS meeting and calendar mentions lack NC identity, domain, matching contact or opportunity ID; not assigned to this account."
+    }
+  ],
+  "limits": [
+    "Physical file counts are not unique conversation counts.",
+    "No absence-of-history claim is made for a platform whose live history was unavailable.",
+    "The original dossier itself is not independent confirmation of CRM or public-source claims.",
+    "No meeting transcript was retrieved by this history sweep; existing Gong index separately reports zero verified NC matches and does not prove no calls exist."
+  ],
+  "session_supplement": "../transcripts/codex/2026-11-03-session-record.json"
+}

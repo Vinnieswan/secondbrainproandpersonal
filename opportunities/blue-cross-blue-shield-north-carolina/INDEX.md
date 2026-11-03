@@ -1,5 +1,11 @@
 # Blue Cross Blue Shield North Carolina
 
-[Visible dossier conversation](transcripts/codex/01a1a238-83a2-7031-9c0b-2293555240c6.md). [Current context](CURRENT.md).
-
+- [Current account context](CURRENT.md)
+- [Custom research dossier](outputs/dossier/dossier.md) · [Rendered HTML](outputs/dossier/dossier.html)
+- [Landing inputs with privacy controls](outputs/dossier/landing-inputs.json)
+- [Contact shortlist](sources/contacts/shortlist.json)
+- [Account POV document](outputs/account-pov/Blue%20Cross%20and%20Blue%20Shield%20of%20North%20Carolina%20-%20Reducto%20POV.docx) · [CSV](outputs/account-pov/Blue%20Cross%20and%20Blue%20Shield%20of%20North%20Carolina%20-%20Reducto%20POV.csv)
+- [Next steps](NEXT-STEPS.md)
 - [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)
+- [Existing visible conversation](transcripts/codex/01a1a238-83a2-7031-9c0b-2293555240c6.md) · [Supplemental session record](transcripts/codex/2026-11-03-session-record.md)
+- [Mac save instructions and status](MAC-SAVE.md)

@@ -1,0 +1,77 @@
+{
+  "retrieved_at": "2026-11-03T16:53:41Z",
+  "window_start": "2026-07-06",
+  "window_end": "2026-11-03",
+  "sources": [
+    {
+      "provider": "Salesforce",
+      "status": "checked",
+      "query_scope": "Both known Account IDs and Steve WhoId; Task CreatedDate >=2026-07-06,100 row cap; Event StartDateTime >=2026-07-06,50 cap; active/lost opportunities by exact ID",
+      "result": "9 tasks,2 events,active/lost opportunity fields retrieved; done=true for collections",
+      "limits": "Some tasks were imported October20 with older ActivityDate/CompletedDateTime; actual communication dates retained. No account mutation.",
+      "last_successful_check": "2026-11-03T16:53:41Z"
+    },
+    {
+      "provider": "Gmail",
+      "status": "failed",
+      "query": "after:2026/07/06 before:2026/11/05 {from:bcbsnc.com to:bcbsnc.com from:bluecrossnc.com to:bluecrossnc.com \"Steve Fernandes\" \"Blue Cross Blue Shield\"}",
+      "result": "FORBIDDEN / RATE_LIMIT_EXCEEDED; no mailbox results retrieved",
+      "last_successful_check": null
+    },
+    {
+      "provider": "Slack public",
+      "status": "checked_partial",
+      "query_scope": "after:2026-07-05 before:2026-11-05; variants bcbsnc; \"Blue Cross\"; \"Blue Cross\" AND Carolina; \"Steve Fernandes\"",
+      "result": "bcbsnc and Steve exact phrase no results; broader variants19 and15 results with no verified direct account engagement. One relevant public sample-EOB resource post retained.",
+      "limits": "Public channels only; no private channels/DMs searched; broad results included unrelated insurers and topics and were excluded.",
+      "last_successful_check": "2026-11-03T16:53:41Z"
+    },
+    {
+      "provider": "Granola",
+      "status": "checked",
+      "query_scope": "Jul6-Nov3; keywords Blue Cross/BCBS/Steve Fernandes plus participant bcbsnc.com; transcript terms Steve Fernandes/bcbsnc/Blue Cross North Carolina",
+      "result": "Domain0; keyword2candidate meetings were ZeOmega and internal team meeting, excluded after notes inspection; transcript search0accessible matches, cursor null/exhausted",
+      "limits": "Metadata/index searches can miss unindexed/inaccessible meetings. No direct BCBS NC transcript retrieved.",
+      "last_successful_check": "2026-11-03T16:53:41Z"
+    },
+    {
+      "provider": "Circleback",
+      "status": "checked_partial",
+      "query_scope": "All3 connected link IDs;Jul6-Nov3;domainbcbsnc.com and titleBlue Cross",
+      "result": "Domain searches returned0for all3; title searches returned20each but0verified BCBSNCmatches after exactdomain/name inspection",
+      "limits": "Title searches capped first20; not an exhaustive global meeting listing; no unrelated meeting content retained.",
+      "last_successful_check": "2026-11-03T16:53:41Z"
+    },
+    {
+      "provider": "Gong standard",
+      "status": "checked",
+      "query_scope": "Both known CRM Account IDs;2026-07-06T00:00Z to2026-11-04T00:00Z;includeSources=true",
+      "result": "0calls0emails/NO_ACTIVITY_FOUND for both accountIDs",
+      "limits": "Synthesized insight endpoint only; not raw transcript source; no account-wide completeness claim beyond these queried IDs/window",
+      "last_successful_check": "2026-11-03T16:53:41Z"
+    },
+    {
+      "provider": "Gong custom full-transcript archive",
+      "status": "unavailable",
+      "query_scope": "Tool discovery for gong_reducto_mcp",
+      "result": "No custom archive tools exposed; full transcript backfill not attempted here",
+      "last_successful_check": null
+    },
+    {
+      "provider": "Nooks metadata and email",
+      "status": "checked",
+      "query_scope": "Steve exactCRMContactID→prospect;accountcallsJul6-Nov4;Steveemails;allcollectionsnext=null",
+      "result": "1canonicalCRMprospect,1accountcallOct26(271sec),1inboundacceptanceOct27;getcallnote retrieved",
+      "limits": "Notes are seller-authored, not a verbatim prospect transcript; acceptance body is confidentiality footer only.",
+      "last_successful_check": "2026-11-03T16:53:41Z"
+    },
+    {
+      "provider": "Nooks transcript",
+      "status": "failed",
+      "query_scope": "getCallTranscript and searchCalls for matchedUUID36af71e1-fc06-490f-a383-af631926406d",
+      "result": "MetadatahasTranscript=true but advertised tools failed backend 'Tool getCallTranscript not found' and analogous searchCalls failure; no transcript text retrieved",
+      "last_successful_check": null
+    }
+  ]
+}
+

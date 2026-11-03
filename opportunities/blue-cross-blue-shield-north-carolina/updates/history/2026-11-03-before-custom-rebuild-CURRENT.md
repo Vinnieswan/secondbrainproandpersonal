@@ -1,0 +1,3 @@
+# Blue Cross Blue Shield North Carolina — preserved context
+
+November 3: user explicitly requested this account project. The originating cloud chat reports creating a [private dossier Page](https://chatgpt.com/space/page_aeaea98ff8288191ae6ea798e5f30437), without applying the custom dossier workflow. Its downloadable package remains in that cloud workspace; full deliverables have not been recovered here. Visible chat text is preserved with this limitation. Original Mac source folder is empty outside .git and unchanged. No Gong call was verified for North Carolina; LA and Massachusetts records are distinct.
