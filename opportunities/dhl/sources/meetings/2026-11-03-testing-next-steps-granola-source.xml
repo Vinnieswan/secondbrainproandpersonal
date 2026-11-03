@@ -1,0 +1,60 @@
+<meetings_data from="Nov 3, 2026" to="Nov 3, 2026" count="1">
+<meeting id="d0e2c529-314e-45ba-8c6c-531795982934" title="Reducto&lt;&gt;DHL Sync on Testing and Next Steps" date="Nov 3, 2026 10:30 AM EST" meeting_at="2026-11-03T10:30:00.000-05:00" created_at="2026-11-03T10:30:00.991-05:00" updated_at="2026-11-03T11:03:04.866-05:00" attachment_count="14" url="https://notes.granola.ai/d/d0e2c529-314e-45ba-8c6c-531795982934">
+  <known_participants>
+  Vinnie Vaswani (note creator) from Reducto (vinnie@reducto.ai), Ryan Clymer from Reducto (ryan.clymer@reducto.ai), Filipe Macias Franco from DHL Supply Chain (filipe.franco@dhl.com), Melanie Goelz from Reducto (melanie@reducto.ai)
+  </known_participants>
+    <folders>
+    <folder id="8d7e8c07-8654-4f56-aa46-76a036ffb9f4" title="Customer calls" visibility="workspace" audience="everyone in the workspace" role="collaborator" />
+    </folders>
+  <private_notes status="empty" />
+  <transcript available="true" />
+  <summary>
+# POD Extraction Results
+
+- 13 packs across 2 batches (Batch A: 52 pages, 10 packs; Batch B: 15 pages, 3 packs)
+- Splits correct on all packs across all 3 runs
+- Barcode reads: 13/13 in one run, 12/13 in the other two (one faint digit)
+- Two open questions flagged for Filipe to confirm with the business:
+  - Packs A5 and A8 share barcode 02371833 (both MARS uplift control sheets): one POD or two?
+  - Pack B3 contains a second delivery note (barcode 00098764) with no separator page: one POD or two?
+- Faint/artifacted barcodes: Reducto can provide barcode location + decoded value as a more reliable fallback than raw OCR extraction
+- Multiple barcodes per page: Ryan’s schema targets the structurally correct one; Filipe confirmed only one barcode is relevant per document for this use case
+
+# Inbound Delivery Notes Extraction
+
+- 17 delivery notes from 10 suppliers tested; 4 held-back notes had 100% accuracy on item codes and quantities across all 3 runs
+- Schema structured by box where box numbers are present (box ID + items + quantity + weight); falls back to item-level output when no box numbers exist
+- Filipe confirmed priority fields from the Spanish team:
+  - Mandatory: order number, article/item code, description, quantity
+  - Good-to-have: units, batch, expiry date
+- Matching to WMS (My Supply Chain) is out of scope for the POC: Reducto provides the extracted output; DHL handles downstream comparison
+  - Fallback identifiers (lot ID, total quantity) may help ease matching where SKU codes don’t align exactly
+- Filipe’s concern: expanding extraction fields previously caused accuracy degradation with their LLM
+  - Root cause: broader parameters caused field-location conflicts
+  - Reducto’s approach: feeds cleaner structured output into LLMs, meaningfully improving accuracy; additional fields don’t inherently compromise extraction
+
+# DHL Architecture Context and Next Steps
+
+- Documents flow: entry point (SharePoint, Box, Ricoh, etc.) → DHL Link (integration engine) → My Supply Chain (end-user interface)
+- No standardized DMS across regions: each region uses its own system; DHL’s goal is a templatized extraction layer that works across entry/exit points regardless of regional tool choice
+- Filipe’s end-state vision: direct WMS echo rather than a two-step export/import, with discrepancies flagged for human review only
+- Vinnie out of office from Wednesday; Ryan to engage with Filipe in the interim
+- Reconvene Friday to scope the formal test: document volume, structure, and success criteria
+
+# Next Steps
+
+- **Send WMS field schema to Reducto** (Filipe)
+
+  Mandatory fields confirmed: order number, article code, description, quantity. Filipe to send immediately after the call.
+- **Confirm duplicate barcode and missing separator cases with the business** (Filipe)
+
+  Packs A5/A8 (barcode 02371833) and Pack B3 (two barcodes, no separator) need business input on correct split logic.
+- **Send open barcode and schema questions to Filipe** (Ryan)
+
+  Questions raised during the demo for Filipe to discuss with the business team.
+- **Reconvene Friday to scope the POC test**
+
+  Define document volume, structure, and success criteria; Filipe may involve the business team directly.
+</summary>
+</meeting>
+</meetings_data>

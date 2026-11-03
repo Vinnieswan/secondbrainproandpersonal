@@ -1,5 +1,11 @@
 # DHL — workspace context
 
+## November 3, 2026 — customer testing review (10:30 AM EST)
+
+[Detailed update and evidence](updates/2026-11-03-testing-next-steps.md) · [Full available transcript](transcripts/meetings/granola/2026-11-03-testing-next-steps.md).
+
+Filipe confirmed priority fields: order number, item/article code, description and quantity; units, batch and expiry are optional. Reducto provides extracted output for this POC; DHL handles WMS comparison. Duplicate-barcode and missing-separator rules require business confirmation. Filipe will send fields and seek business answers; Ryan will send the questions. Friday November 6 was agreed in principle to structure the test, with no booking or acceptance thresholds established. Written follow-up delivery, budget and commercial/legal qualification remain unverified. Exact demo accuracy metrics in the generated notes remain summary-only pending inspection of test evidence. Prior dated context below is preserved.
+
 ## November 3, 2026 — diagrams tied to the November 2 transcript
 
 [Illustrated screenshot/transcript map](updates/2026-11-03-emtiaz-emon-screenshot-transcript-map.md) · [Full transcript with screenshot pointers](transcripts/meetings/granola/2026-11-02-emtiaz-emon-screen-linked.md) · [Original parse, images and provenance](sources/meetings/screenshots/2026-11-02-emtiaz-emon/README.md).

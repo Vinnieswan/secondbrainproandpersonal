@@ -1,5 +1,11 @@
 # DHL
 
+## November 3, 2026 — customer testing review
+
+- [Confirmed fields, POC scope, open barcode rules and next steps](updates/2026-11-03-testing-next-steps.md)
+- [Full available timestamped transcript](transcripts/meetings/granola/2026-11-03-testing-next-steps.md) and [JSON provenance/coverage](transcripts/meetings/granola/2026-11-03-testing-next-steps.json)
+- [Original generated notes and meeting metadata](sources/meetings/2026-11-03-testing-next-steps-granola-source.xml)
+
 ## November 3, 2026 — call diagrams and transcript
 
 - [Illustrated map: seven parsed screenshots, specific diagram regions and corresponding speech](updates/2026-11-03-emtiaz-emon-screenshot-transcript-map.md)
