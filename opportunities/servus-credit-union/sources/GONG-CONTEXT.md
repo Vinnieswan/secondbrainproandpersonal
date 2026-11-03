@@ -76,3 +76,30 @@ Gong-indexed next steps (historical; completion unverified):
 - Servus will provide a set of sample documents to Reducto to enable the creation of pipelines and the review of extraction outputs. — source seconds [2195.716064453125, 2440.31591796875]
 - Thomas and the Servus team will conduct a full security review regarding how data is moved, stored, and processed by Reducto. — source seconds [2114.115966796875]
 
+<!-- gong-archive-revision:dde68ae3c767ed4931833215c31926f0de9accabfa4c042fd649f85adc99f441 -->
+# Servus Credit Union — historical Gong source context
+
+Imported 2026-11-03T19:40:54.752Z. These are Gong-generated summaries, not newly verified deal status. Later customer evidence takes precedence. Seller product/pricing claims are historical statements, not validated commitments. Follow the full transcripts for speaker attribution and timestamps. An action mentioned on a call is not evidence it was completed.
+
+## 2026-11-03T10:32:19-08:00 — Vinnie/Muhammad discuss Reducto Exec Briefing and Roadmap
+
+[Full available transcript](../transcripts/meetings/gong/6469135871897944105.md) · [Original Gong call](https://us02-20917.app.gong.io/call?id=6469135871897944105)
+
+Gong-generated summary: Vinnie from Reducto, along with Muhammad from Servus, discussed leveraging Reducto’s document automation platform to address manual operational inefficiencies. Muhammad confirmed that expanding their partnership is contingent upon the successful completion of the current proof of concept with Rajat and Boyan. Vinnie agreed to refine his presentation deck for Muhammad’s review, focusing on high-sensitivity use cases to demonstrate potential value across Servus.
+
+- Vendor Disruption: Servus experienced a significant operational disruption in their auto-lending business over the weekend due to a faulty software update from a third-party vendor, which caused downtime and prevented loan processing.
+- POC Status: The ongoing proof of concept with the treasury team is yielding promising results, with the customer noting that the platform successfully identified current liabilities despite mislabeling in source documents.
+- Key Stakeholders: The customer identified essential internal stakeholders for future expansion, including a distribution strategy lead for triaging use cases, a data infrastructure lead, and a middle office manager overseeing manual backend processes.
+- Operational Strategy: The customer explained that Servus operates with a decentralized leadership structure and is currently focused on three-speed operational goals: running, changing, and transforming the business.
+- Platform Framework: The Reducto representative presented a framework for the platform, distinguishing between "Atlas" for repeatable workflows like loan underwriting and "Document Agents" for non-deterministic tasks such as drafting credit memos.
+- Expansion Opportunities: The customer identified potential future opportunities for Reducto within the equipment business and credit card backend operations, where manual document processing remains a significant bottleneck.
+- Documentation Updates: The Reducto representative committed to refining the initial presentation deck based on the customer's feedback and delivering the updated version by the end of the week or early the following week.
+- External Introduction: The customer offered to introduce the Reducto representative to the CEO of a payments company, who is a former colleague and is currently seeking solutions to reduce manual labor in their operations.
+- Next Steps Timeline: Both parties agreed to wait until the current POC concludes before initiating broader discussions with the identified internal stakeholders, with a target to reconvene before the holidays.
+- Partnership Motivation: The customer clarified that their advocacy for the partnership is driven by a desire to improve operational efficiency and reduce reliance on manual processes, rather than any personal incentive.
+
+Gong-indexed next steps (historical; completion unverified):
+
+- Vinnie will condense the presentation deck and send it to Muhammad by the end of the week or Monday afternoon at the latest. — source seconds [1185.9639892578125, 1508.884033203125]
+- Vinnie will wrap up the POC with Boyan within one to two weeks and reconvene with him on success criteria to ensure alignment for Databricks integration. — source seconds [1406.583984375, 1438.9639892578125]
+- Muhammad will introduce Vinnie to a new leader to define problem statements for the back office and cards business lines after the current POC is completed, and will also introduce Vinnie to David, the CEO of People's Trust. — source seconds [1080.843994140625, 1331.7239990234375]

@@ -1,5 +1,19 @@
 # Servus Credit Union — workspace context
 
+## November 3, 2026 — Muhammad executive briefing review
+
+[Full available Gong transcript](transcripts/meetings/gong/6469135871897944105.md), 29,814 characters verified against all 19 source chunks. This is the customer review of the draft executive deck, not a completed broader executive session.
+
+- **Expansion gate (19:54–23:26; 27:11):** Muhammad recommends broader leadership discussions after a successful Treasury POC with Rajat and Boyan. Rajat's visible sponsorship of a successful result is the proposed entry to wider Servus. Muhammad explicitly says expansion remains contingent on POC delivery; no rollout, budget or purchase is committed.
+- **Stakeholders (22:26–23:26):** Muhammad identifies Thomas for data infrastructure, Kathleen for distribution-strategy triage and Robert for a large team with manual processes. These are his role descriptions, not verified signing authority. He also references Dave Mukherjee and business insights. Resolve names/titles before outreach.
+- **Candidate workflows (12:00–13:00; 21:29):** equipment/Stride and credit-card backend processing are expansion possibilities. Muhammad reports roughly 70% of wire-application documents returning due to missing validation; this is an attributed estimate, not an audited baseline. His comments about protectionism are opinion, not established motive.
+- **Deck direction (19:23–21:22; 25:08):** Vinnie will condense the deck and send it for Muhammad's review, targeting end of week or Monday November 9. Muhammad cannot review before next week and wants high-sensitivity customer examples such as Harvey. Delivery is not verified; retain the existing deck as a draft.
+- **POC next step (23:26–25:08):** Vinnie proposes another one or two weeks and reconvening on exact success criteria/Databricks schema, with a possible 1,000–2,000-document test. These are seller proposals, not an agreed test volume or completion date. His report of Boyan's favorable current-liability feedback is secondhand in this call; ground truth, scorecard and acceptance remain open.
+- **Commercials (19:54–20:17):** pricing has not yet been discussed according to this exchange. Previous CRM amounts/close dates remain seller forecasts.
+- **Separate introduction (17:01–18:19):** Muhammad offers an introduction to David Raju, described by him as CEO of People's Trust; Vinnie welcomes it. Introduction completion and current external title are not verified, and this is not Servus expansion revenue.
+
+Source transcription may contain name errors. The available text ends at 28:00 while provider duration is 1,947 seconds; all exposed chunks were preserved, but that does not establish complete audio coverage. No messages, CRM edits or outreach were performed by this sync. Earlier dated evidence remains below.
+
 ## November 2, 2026 late evening — executive PowerPoint created
 
 Created the [editable executive PowerPoint](outputs/executive-deck/servus-document-infrastructure-working-draft.pptx) through Reducto Office, using the dossier, prior prompt and newly installed presentation-specific Reducto design skill. It contains 10 main slides, 6 appendix slides covering all 22 offering areas, and presenter notes for Adit and Vinnie. The supplied logo and embedded Roobert fonts are included. All slides were rendered and inspected; export integrity and object bounds were verified.
@@ -142,3 +156,14 @@ Boyan promises a ground-truth progress update in the first half of next week, no
 ## November 2, 2026 — customer recording page published
 
 Vinnie supplied external Gong share URLs for the three previously verified calls (September 24, October 20 and October 28). A [customer-facing recording page](https://servus-reducto-recordings-2026.reducto-5675.chatgpt.site) was published successfully with public link access, containing only meeting titles, dates and those supplied URLs. [Deliverable and provenance](outputs/2026-11-02-gong-recordings-customer-link.md). This resolves the October 29 collection-link blocker. It does not establish delivery to the customer, verified playback, link expiry or a changed Gong access policy. No message was sent. The page HTML and exact URL/date mapping were checked, and local preview returned HTTP 200; browser layout and Gong playback remained unverified due to tool limitations.
+
+<!-- gong-archive-revision:dde68ae3c767ed4931833215c31926f0de9accabfa4c042fd649f85adc99f441 -->
+## November 3, 2026 — Gong archive evidence added
+
+Preserved 4 verified matching call transcripts, dated 2026-09-24 through 2026-11-03. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [Vinnie/Muhammad discuss Reducto Exec Briefing and Roadmap](transcripts/meetings/gong/6469135871897944105.md), provider date 2026-11-03T10:32:19-08:00.
+
+Gong-generated historical summary: Vinnie from Reducto, along with Muhammad from Servus, discussed leveraging Reducto’s document automation platform to address manual operational inefficiencies. Muhammad confirmed that expanding their partnership is contingent upon the successful completion of the current proof of concept with Rajat and Boyan. Vinnie agreed to refine his presentation deck for Muhammad’s review, focusing on high-sensitivity use cases to demonstrate potential value across Servus.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
