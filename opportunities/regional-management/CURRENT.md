@@ -1,5 +1,18 @@
 # Regional Management current opportunity
 
+## November 3, 2026 — technical evaluation with Prabhash, Ryan and Omar
+
+[Full available Gong transcript](transcripts/meetings/gong/5983182100209660226.md). All 23 exposed chunks verified; 35,928 characters. This call supersedes earlier speculation that a Document Agent is the selected first implementation.
+
+- **Near-term scope (26:26–32:41):** Prabhash says general classification, extraction and highlighting uncertain/yellow cases for underwriters would be enough initially, with humans continuing review. Priority examples are rejecting a cat as ID and rejecting an unacceptable foreign ID. Splitting is not a major use case. Classification-score optimization is a later phase.
+- **Architecture choice (22:27–25:54; 32:10):** he is weighing a standalone document agent against feeding Reducto primitives into a broader decision engine combining application, DMV and credit-bureau information. No agent/Atlas architecture is selected. Omar offers either approach; agent capabilities and self-improvement remain seller positioning to evaluate.
+- **Authenticity (31:39):** Prabhash explicitly needs a different solution for AI-generated/fraudulent documents. Classification is not proof of authenticity.
+- **Samples/legal gate (30:38–30:57; 33:08):** customer documents require the mutual NDA/legal process first. Prabhash asks for the Reducto signer; Vinnie offers to resend Mark's email. No signed NDA or received samples are established by this call.
+- **Evaluation support (29:09–30:38; 33:08–34:40):** Omar offers access to a beta evaluation tool; Ryan/Omar request documents and expected outputs/ground truth. Vinnie proposes assisted classify/extract pipelines and one or two weeks of tests after the NDA and documents. Prabhash will work through the options and seek support. Existing Studio API access is acknowledged; beta enrollment, test kickoff and quantitative acceptance thresholds are not verified.
+- **Timing (32:59; 34:40):** Prabhash reiterates architecture and vendor-list finalization by year-end 2026, with use beginning early next year. This broader latest wording does not prove acceleration from the earlier late-Q1/early-Q2 2027 launch dependency. Budget, signed order and delivery date remain unqualified.
+
+Next: complete NDA routing, obtain representative allowed/disallowed documents plus ground truth and policy, define classification/error-review criteria, and confirm whether Regional or Reducto owns agent reasoning. No outreach, legal execution or CRM mutation was performed by this import. Prior dated evidence remains historical below.
+
 Updated October 30, 2026 after discovery. [Master dossier](outputs/dossier/dossier.md) · [Refresh report](updates/dossier/2026-10-30T175345Z.md)
 
 **Opportunity:** Regional wants to automate manual borrower-document intake, flag unacceptable uploads early and send normalized, traceable JSON into its own underwriting engine. Prabhash Verma (Lending Products) is actively using Reducto's classification/extraction sandbox and defining requirements/vendor direction. A friend at Harvey referred him. He is an active evaluator; budget authority remains unknown.
@@ -47,3 +60,14 @@ The [SE handoff drafting conversation](transcripts/codex/01a18eba-fbf3-73ff-be03
 ## October 31 — technical invitation reported sent
 
 The [follow-up chat](transcripts/codex/01a18e99-68d7-704a-b6d9-f5545065c0d0.md) records Vinnie requesting a 45-minute invitation to Prabhash and Ryan Clymer for Tuesday, November 3 at 2 p.m. ET. The assistant reports converting an empty hold into a 2:00–2:45 p.m. meeting with agenda and Google Meet link. [Reported calendar event](https://www.google.com/calendar/event?eid=MGdqc3NmOHIzZ2hodnN1cGlpcHRnMjY2ZGQgdmlubmllQHJlZHVjdG8uYWk). This is attributed execution evidence; attendee acceptance and current event state were not independently checked by the sync. Earlier notes that an invitation still needed sending are historical.
+
+<!-- gong-archive-revision:f702920282dc67f91c84e66951b268a27ca8705faf0dc43ad4824e7daed70205 -->
+## November 3, 2026 — Gong archive evidence added
+
+Preserved 2 verified matching call transcripts, dated 2026-10-30 through 2026-11-03. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [Regional Management + Reducto: Document Validation and Technical Evaluation](transcripts/meetings/gong/5983182100209660226.md), provider date 2026-11-03T12:00:40-08:00.
+
+Gong-generated historical summary: Vinnie, Ryan and Omar from Reducto, along with Prabhash from Regional Management, discussed automating loan document classification and extraction to streamline underwriting. Prabhash agreed to review the proposed architecture and provide documents for testing once a mutual NDA is signed. The parties aim to finalize the project architecture by the end of the year to begin implementation early next year.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.

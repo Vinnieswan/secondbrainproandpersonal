@@ -32,3 +32,17 @@ Later October 30 forecast update supersedes the March 1 housekeeping note: chat 
 Latest scheduling evidence: October 30 sent email proposes November 3, 2 p.m. ET. Confirm invitation and customer acceptance; earlier Monday notes are historical. Confirm Arth received/reviewed the user-reported intake form and brief the technical owner.
 
 October 31 update: originating chat reports the November 3, 2:00–2:45 p.m. ET invitation sent to Prabhash and Ryan. Next verify RSVPs and prepare samples, policies and technical agenda; do not resend based on older pending-invite notes.
+
+## November 3, 2026 — technical evaluation with Prabhash, Ryan and Omar
+
+[Full available Gong transcript](transcripts/meetings/gong/5983182100209660226.md). All 23 exposed chunks verified; 35,928 characters. This call supersedes earlier speculation that a Document Agent is the selected first implementation.
+
+- **Near-term scope (26:26–32:41):** Prabhash says general classification, extraction and highlighting uncertain/yellow cases for underwriters would be enough initially, with humans continuing review. Priority examples are rejecting a cat as ID and rejecting an unacceptable foreign ID. Splitting is not a major use case. Classification-score optimization is a later phase.
+- **Architecture choice (22:27–25:54; 32:10):** he is weighing a standalone document agent against feeding Reducto primitives into a broader decision engine combining application, DMV and credit-bureau information. No agent/Atlas architecture is selected. Omar offers either approach; agent capabilities and self-improvement remain seller positioning to evaluate.
+- **Authenticity (31:39):** Prabhash explicitly needs a different solution for AI-generated/fraudulent documents. Classification is not proof of authenticity.
+- **Samples/legal gate (30:38–30:57; 33:08):** customer documents require the mutual NDA/legal process first. Prabhash asks for the Reducto signer; Vinnie offers to resend Mark's email. No signed NDA or received samples are established by this call.
+- **Evaluation support (29:09–30:38; 33:08–34:40):** Omar offers access to a beta evaluation tool; Ryan/Omar request documents and expected outputs/ground truth. Vinnie proposes assisted classify/extract pipelines and one or two weeks of tests after the NDA and documents. Prabhash will work through the options and seek support. Existing Studio API access is acknowledged; beta enrollment, test kickoff and quantitative acceptance thresholds are not verified.
+- **Timing (32:59; 34:40):** Prabhash reiterates architecture and vendor-list finalization by year-end 2026, with use beginning early next year. This broader latest wording does not prove acceleration from the earlier late-Q1/early-Q2 2027 launch dependency. Budget, signed order and delivery date remain unqualified.
+
+Next: complete NDA routing, obtain representative allowed/disallowed documents plus ground truth and policy, define classification/error-review criteria, and confirm whether Regional or Reducto owns agent reasoning. No outreach, legal execution or CRM mutation was performed by this import. Prior dated evidence remains historical below.
+
