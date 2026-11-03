@@ -1,5 +1,11 @@
 # Servus Credit Union — workspace context
 
+## November 2, 2026 late evening — executive deck for Muhammad's feedback
+
+Vinnie confirmed the active relationship with **Muhammad Shalwani, Head of Partnerships** and clarified the presentation goal: prepare **the first draft of the actual executive deck Adit and Vinnie will ultimately present**, then review it informally with Muhammad. Muhammad should help choose **the executive audience, themes and agenda**; the draft should be polished enough to circulate. Adit should present Reducto's product/vision and potential role as shared document infrastructure across Servus's use cases and business lines.
+
+Created the [Claude Design prompt](outputs/2026-11-02-servus-executive-deck-claude-design-prompt.md), using the dossier and Reducto design guidance. It proposes ten core slides plus six appendix slides covering all 22 offering areas, separate reviewer notes/questions, draft speaking roles and a proposed 40-minute agenda. These are editable draft choices. The prompt is the deliverable; no slide deck or executive meeting was created. [Direction and source coverage](updates/2026-11-02-executive-deck-direction.md), [visible request/clarification capture](sources/session-history/2026-11-02-executive-deck-prompt.json).
+
 ## November 2, 2026 evening — business line dossier and live state reconciled
 
 Created the [Markdown dossier](outputs/dossier/dossier.md) for all identified customer businesses, disclosed subsidiaries, partner offerings and institutional services: 22 offering areas, plus indirect interests and shared functions. Each has a proposed Reducto application, fixed Atlas workflow, document-agent task, benefit and validation measure. It applies Vinnie's supplied product model and distinguishes fixed orchestration from guaranteed identical AI outputs. Business-line expansion is proposed; the current Treasury/credit extraction use case remains the supported starting point. [Update and source coverage](updates/2026-11-02-business-line-dossier.md).

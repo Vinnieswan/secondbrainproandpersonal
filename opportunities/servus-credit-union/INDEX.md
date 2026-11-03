@@ -1,5 +1,8 @@
 # Servus Credit Union
 
+- [Claude Design prompt for the executive deck](outputs/2026-11-02-servus-executive-deck-claude-design-prompt.md) — first draft for Muhammad's feedback; Adit and Vinnie are the eventual presenters. Attach the dossier with the prompt.
+- [Executive deck purpose and clarified audience](updates/2026-11-02-executive-deck-direction.md) — Muhammad helps choose the executive audience, themes and agenda.
+
 - [Business line and Reducto dossier](outputs/dossier/dossier.md) — November 2; 22 offering areas with Atlas workflows, document-agent tasks, benefits, source links and current deal state.
 - [Dossier research update and coverage](updates/2026-11-02-business-line-dossier.md) — live CRM stage and calendar verification; business-line expansions remain proposed.
 - [Dossier source registry](sources/research/2026-11-02-dossier-source-registry.json) · [Visible dossier chat export](transcripts/codex/01a19f6b-3f3c-73da-889a-66ef9bc9b0de.md).

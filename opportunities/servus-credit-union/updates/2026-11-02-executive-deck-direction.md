@@ -1,0 +1,11 @@
+# Servus executive deck direction November 2 2026
+
+Vinnie asked for a Claude Design prompt using the [business-line dossier](../outputs/dossier/dossier.md) to create a deck for a feedback conversation with **Muhammad Shalwani, Head of Partnerships**. He clarified that this should be **the first draft of the actual executive deck Adit, Reducto's CEO, and Vinnie will ultimately present**, polished enough for Muhammad to circulate. It is not merely a deck about planning another meeting.
+
+The purpose of the Muhammad review is to **choose the executive audience, themes, and agenda**. The eventual session should explain Reducto's potential role as Servus's document infrastructure, discuss product/vision/possibilities, and make the value across use cases and business lines clear. The existing Treasury/credit-data evaluation provides the concrete starting point; broader use cases remain proposed.
+
+Created the [copy-ready Claude Design prompt](../outputs/2026-11-02-servus-executive-deck-claude-design-prompt.md). Its suggested format is ten leadership-facing slides plus six appendix slides covering all 22 offering areas, with a separate Muhammad review guide, draft speaking roles, a proposed 40-minute agenda and an author-only evidence ledger. Those format/agenda details are drafting choices, not a booked or accepted meeting plan.
+
+The prompt explicitly keeps Adit in the product/vision role, explains fixed Atlas orchestration versus adaptive document agents, preserves Servus-owned Databricks approvals/rules, and excludes CRM/deal qualification, unsupported ROI/results, private contact data and invented roadmap promises from the customer deck. It includes neutral-first Reducto design guidance from the canonical design README; font/logo assets and raw color-token files were not supplied with this prompt.
+
+Claude Design should receive the dossier as an attachment with the prompt. No actual slide deck, email, CRM change, calendar change or external publication was created by this task. The [sanitized visible conversation capture](../sources/session-history/2026-11-02-executive-deck-prompt.json) preserves the request and clarification; active-turn coverage is partial until a final response is available.
