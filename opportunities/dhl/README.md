@@ -1,5 +1,7 @@
 # DHL account and opportunity workspace
 
+**Latest context addendum: November 2, 2026.** [Emtiaz Ahamed Emon's organizational, stakeholder and demo guidance](updates/2026-11-02-emtiaz-emon-context.md) is incorporated in [CURRENT.md](CURRENT.md), [OPPORTUNITY.md](OPPORTUNITY.md) and [NEXT-STEPS.md](NEXT-STEPS.md), with the original notes and full available transcript preserved. This advisory conversation adds no buyer acceptance or commercial commitment. The October 22 snapshot below remains dated historical context; use [INDEX.md](INDEX.md) for subsequent updates.
+
 **Updated 22 October 2026.** Ongoing account research, stakeholder mapping, Atlas POV, engagement planning and opportunity context. Start with [ACCOUNT-POV.md](ACCOUNT-POV.md).
 
 **Recommended focus:** DHL Supply Chain's existing POD/inbound-document evaluation is the practical entry. The current test is explicitly **API-only**; develop a separate Atlas case around remaining rules, reconciliation and human review if those gaps are real. DGF/iCAP is a distinct technical-discovery workstream. [N02–N03](research/2026-10-22/SOURCES.md)

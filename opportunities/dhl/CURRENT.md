@@ -1,5 +1,22 @@
 # DHL — workspace context
 
+## November 2, 2026 — Emtiaz Ahamed Emon account intelligence
+
+[Detailed context and recommendations](updates/2026-11-02-emtiaz-emon-context.md) · [Full available transcript](transcripts/meetings/granola/2026-11-02-emtiaz-emon.md) · [Source coverage](sources/2026-11-02-granola-emtiaz-emon-evidence.json). **G-DHL-20261102-EMON** is an advisory conversation with the existing DGF contact, not a DSC buying or acceptance decision.
+
+- **Account motion:** keep DSC, DGF/iCAP and GSC distinct. Emon describes central/global teams supplying solutions to country operations with independent systems and adoption decisions. A DSC evaluation does not establish DGF adoption, shared permissions or a global rollout.
+- **Buying map:** Emon emphasizes the functional VP who needs the business outcome, alongside the application group that buys/supplies the tool. He considers Kristin the right DSC entry but says VP approval above her is needed; title, budget and signature authority remain to be verified. He identifies Sandeep's document-management/automation remit, DGF customs as an attractive separate route and Frank as an influential GSC target. Granola notes identify Frank as Frank Schüler; current remit/title were not independently checked.
+- **Adoption risk:** Emon anticipates resistance from local in-house tool owners and back-office service teams. This is his interpretation, including his comments about Justin Chia; it does not establish anyone's motivation or invalidate technical questions.
+- **Demo:** show standardized headers/line-item tables, field-level bounding-box evidence, layout variation with one schema and an exception/human-review path. Candidate fields include product/goods description, product number, gross/net weight, UOM, package count, price and possibly HS code. These are adviser suggestions; obtain Filipe's actual required schema.
+- **Downstream fit:** use the DHL public WMS API portal as preparation for a clearly labeled mapping example. Actual WMS provider, endpoint/message direction, required fields and formats remain unknown in this conversation. Raw tables or example JSON do not prove integration or WMS matching.
+- **Deployment:** Emon recommends on-premises and customization for European stakeholders; EU data residency is a separate capability. Confirm the specific customer's requirements and supported delivery terms. His suggested hosting premium and $5K-to-millions expansion story are opinions, not approved pricing, budget or forecast.
+- **Competition:** Emon's DataCap/Azure judgments are unverified and not scoped to the DSC sample evaluation. They do not supply Filipe's unstated reason for limited Azure exploration or establish a DHL-wide policy.
+- **Recommended follow-through:** Vinnie/Ryan prepare normalized, cited outputs and verify the receiving-system contract; Vinnie qualifies the operating VP/budget path and first region. Consider a WMS practitioner/consultant and separate DGF/customs/GSC discovery; no hiring, spend or outreach was initiated.
+
+Existing evidence remains controlling: October 28 separator/first-page barcode requirements; October 29 qualified internal results, not customer acceptance; and the [October 30 refresh](updates/2026-10-30-medpicc-refresh.md), which records an accepted November 3, 10:30–11:00 AM ET review. That calendar status was not rechecked here. Warehouse output, volumes, acceptance, legal/security and commercial qualification still need resolution. The API-only DSC test has not become an agreed Atlas or integration project. No new DGF NDA/sample progress was established.
+
+The original generated notes and all 114,138 characters of available transcript are preserved separately. Earlier dated sections below remain historical. This task made no Salesforce or other source-system changes.
+
 ## October 29, 2026 — commercial coaching with Mel (3:30 PM ET)
 
 [Call recap and actions](outputs/2026-10-29-mel-sync-dhl-recap-and-actions.md) · [Full available transcript](transcripts/meetings/granola/2026-10-29-mel-vinnie-quick-sync.md) · [Source coverage](sources/2026-10-29-granola-mel-evidence.json). **G-DHL-20261029-MEL** is an internal seller/coaching conversation, not a customer call.

@@ -1,5 +1,20 @@
 # DHL next steps
 
+## November 2, 2026 — recommendations from Emon's account context
+
+Source: [G-DHL-20261102-EMON](transcripts/meetings/granola/2026-11-02-emtiaz-emon.md) · [Detailed context/action rationale](updates/2026-11-02-emtiaz-emon-context.md). Proposed internal owners below are recommendations, not new commitments accepted by DHL.
+
+1. **Vinnie/Ryan — demo preparation:** show normalized headers/line items across layouts, source/bounding-box citations and unreadable/missing-value handling. Keep the existing POD split/first-page-ID contract and validate the prior 37/39 report/wrong-digit example against ground truth.
+2. **Vinnie with Filipe/operations — confirm the receiving system:** obtain actual warehouse fields, WMS provider/interface, inbound/outbound message direction, output format and acceptance reviewer. Use the public DHL WMS portal to prepare a labeled example; validate it before presenting a completed integration.
+3. **Vinnie — qualify the operating sponsor and approval path:** ask which functional VP/budget owner must approve alongside Kristin and which region starts. Map the application purchaser, business demand owner and contracting entity separately.
+4. **Vinnie/Ryan with product/security — qualify deployment and customization:** ask which regions require data inside their network and validate supported EU residency/private hosting/on-premises options, maintenance responsibility and scoped changes. Do not quote Emon's illustrative premiums as an offer.
+5. **Vinnie — retain the total-cost discussion:** confirm case-1 volume/page mix, case-2 requirements, currency/comparable incumbent scope, manual review effort and cost per successful delivery. Emon's illustrative service rates and expansion predictions are not the customer baseline or forecast.
+6. **Vinnie — consider practitioner help:** assess whether a former DHL Supply Chain WMS/back-office practitioner would improve preparation. No consultant engagement or spend has been approved.
+7. **Vinnie — separate account development:** validate Frank's identity/remit and consider a DGF/customs functional-VP route with Emon/Sandeep. No introduction, outreach or transferred DSC buying authority is established.
+8. **Continue existing qualification:** agree measurable acceptance, reviewers and next buying decision; confirm legal/security and funding. The API-only evaluation remains the agreed product boundary; any Atlas/review/orchestration expansion needs its own scope.
+
+The [October 30 archived refresh](updates/2026-10-30-medpicc-refresh.md) records an accepted review on November 3, 10:30–11:00 AM ET with Filipe, Ryan and Vinnie. This import does not verify a change to that invitation. Older October 29 “not booked” statements below describe the earlier call, not the latest archived calendar evidence.
+
 ## October 29, 2026 — current actions after Mel sync
 
 Source: [G-DHL-20261029-MEL](transcripts/meetings/granola/2026-10-29-mel-vinnie-quick-sync.md), especially 22:34–24:16. [Detailed recap and discovery checklist](outputs/2026-10-29-mel-sync-dhl-recap-and-actions.md). Prior dated sections retain their historical status.

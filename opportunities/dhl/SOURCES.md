@@ -1,5 +1,15 @@
 # Source register and reconciliation
 
+## November 2, 2026 — Emtiaz Ahamed Emon account-intelligence import
+
+**G-DHL-20261102-EMON:** Granola `62be30f0-274e-4c31-a35c-b6027f64fc74`, “SE: REDUCTO,” November 2, 7:00 PM EST (`2026-11-03T00:00:00.000Z`). Retrieved by `2026-11-03T01:26:19Z`. [Original link](https://notes.granola.ai/t/62be30f0-274e-4c31-a35c-b6027f64fc74-008umkv4).
+
+- [Full available transcript](transcripts/meetings/granola/2026-11-02-emtiaz-emon.md) and [JSON](transcripts/meetings/granola/2026-11-02-emtiaz-emon.json): 114,138 characters from contiguous offsets 0 and 76,220; final page is not truncated and offers no continuation. Original source timestamps/text/speaker labels retained. Recording-media completeness is unverified.
+- [Complete original generated notes](sources/meetings/2026-11-02-emtiaz-emon-notes.md), [meeting-source XML](sources/meetings/2026-11-02-emtiaz-emon-granola-source.xml), [registry/coverage/reconciliation](sources/2026-11-02-granola-emtiaz-emon-evidence.json). Private notes empty; screenshot descriptions retained, images/media not fetched.
+- [Dated account context](updates/2026-11-02-emtiaz-emon-context.md) separates DSC, DGF/iCAP and GSC, preserves adviser attribution and qualifies stakeholder authority, WMS/API examples, deployment advice, competitive views and growth estimates. It does not replace the current POD requirements, customer economics or qualified internal results.
+- The October 30 archived refresh records an accepted November 3 review; this targeted import does not recheck calendar status. No new Gmail, Gong, Circleback or public-source research was performed. Salesforce was read before the user clarified the GitHub destination; no CRM/source-system write occurred.
+- [User-facing import conversation snapshot](transcripts/codex/01a19f00-3f13-7233-8eb6-5c1aead5c0c5.md) records the destination correction and active-chat coverage. Source text is retained separately from the account summary.
+
 ## October 22 account POV and context refresh
 
 Current source index, exact coverage and failures: [research/2026-10-22/SOURCES.md](research/2026-10-22/SOURCES.md). New evidence IDs **N01–N09**, product evidence **A01–A10**, public evidence **W01–W14** resolve there. Curated reads: [sources/2026-10-22-evidence.md](sources/2026-10-22-evidence.md).

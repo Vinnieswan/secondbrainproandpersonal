@@ -1,5 +1,15 @@
 # DHL
 
+## November 2, 2026 — Emon account intelligence
+
+- [Detailed organizational, stakeholder and demo context](updates/2026-11-02-emtiaz-emon-context.md)
+- [Current context](CURRENT.md) · [Opportunity brief](OPPORTUNITY.md) · [Recommended next steps](NEXT-STEPS.md)
+- [Full available Granola transcript — 114,138 characters](transcripts/meetings/granola/2026-11-02-emtiaz-emon.md) and [JSON/page coverage](transcripts/meetings/granola/2026-11-02-emtiaz-emon.json)
+- [Original AI notes](sources/meetings/2026-11-02-emtiaz-emon-notes.md), [original meeting source](sources/meetings/2026-11-02-emtiaz-emon-granola-source.xml) and [source registry](sources/2026-11-02-granola-emtiaz-emon-evidence.json)
+- [Context-import conversation snapshot](transcripts/codex/01a19f00-3f13-7233-8eb6-5c1aead5c0c5.md) — active-chat coverage described in the export.
+
+This is attributed advisory context from the existing DGF contact; DSC, DGF/iCAP and GSC remain separate. Prior dated evidence and seller forecast metadata are preserved.
+
 [Recovered cloud work and original deliverables](RECOVERED-WORK.md)
 
 This opportunity is part of the private Reducto sales workspace.
