@@ -1,5 +1,11 @@
 # DHL timeline
 
+## November 2, 2026 — Emon account intelligence
+
+At 7:00 PM EST, Vinnie and existing DGF contact Emtiaz Ahamed Emon discussed DHL's division/country structure, functional-VP sponsorship, local adoption resistance, DGF customs/GSC entry routes, WMS-oriented demo output, citations/human review, deployment and customization. This is adviser context, not a DSC buyer decision. The complete available 114,138-character transcript and generated notes are preserved. [Detailed account update](updates/2026-11-02-emtiaz-emon-context.md) · [Full source](transcripts/meetings/granola/2026-11-02-emtiaz-emon.md) · [Provenance](sources/2026-11-02-granola-emtiaz-emon-evidence.json).
+
+Reconciled against the October 28 POD requirements, October 29 internal results and October 30 accepted-review evidence. No new acceptance, DGF NDA/sample milestone, budget, deployment commitment or source-system change. The user clarified that this context belongs in the dedicated GitHub project rather than Salesforce.
+
 ## October 22 refresh — latest evidence
 
 | Date | Division | Event and evidence | Interpretation |

@@ -2,7 +2,7 @@
   "thread_id": "01a19f00-3f13-7233-8eb6-5c1aead5c0c5",
   "account": "dhl",
   "title": "Add context to DHL opportunity",
-  "source": "Codex app read_thread",
+  "source": "Codex app read_thread plus visible-session supplement",
   "messages": [],
   "incremental_updates": [
     {
@@ -25,7 +25,7 @@
           "id": "msg_0c6bd6734d95a720016ae93775ff508190a09242ed67932e5b",
           "role": "assistant",
           "phase": "commentary",
-          "text": "I’ll read the meeting notes, find the DHL opportunity, and add the relevant context.\n",
+          "text": "I\u2019ll read the meeting notes, find the DHL opportunity, and add the relevant context.\n",
           "turn_id": "01a19f00-9bea-7094-bb03-75fd114aec3a",
           "turn_started_at": 1793668979,
           "turn_completed_at": null
@@ -34,7 +34,7 @@
           "id": "msg_0c6bd6734d95a720016ae9377ae2748190b9cbfc8f8c80d658",
           "role": "assistant",
           "phase": "commentary",
-          "text": "I’m using the Salesforce writeback skill to preserve the existing opportunity details and verify the update.\n",
+          "text": "I\u2019m using the Salesforce writeback skill to preserve the existing opportunity details and verify the update.\n",
           "turn_id": "01a19f00-9bea-7094-bb03-75fd114aec3a",
           "turn_started_at": 1793668979,
           "turn_completed_at": null
@@ -48,6 +48,54 @@
           "turn_completed_at": null
         }
       ]
+    },
+    {
+      "retrieved_at": "2026-11-03T01:32:15Z",
+      "source": "Visible-session supplement from the active context-import task",
+      "coverage": {
+        "type": "active-chat-snapshot-with-visible-session-supplement",
+        "pages": 1,
+        "has_more_older_pages": false,
+        "message_character_limit": 20000,
+        "description": "The app returned four visible messages from the active turn, with no older continuation. Current visible commentary after the destination correction is preserved as a separately identified supplement. This is not a finished-chat export; later messages and the final completion response are outside the capture.",
+        "checkpoint": "The repository .sync/chat-checkpoints.json was absent in this cloud checkout.",
+        "excluded": "Reasoning, system/developer instructions, tool calls/results, credentials and execution logs."
+      },
+      "messages": [
+        {
+          "id": null,
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "Got it\u2014you mean the dedicated DHL project folder in GitHub. I haven\u2019t changed Salesforce. I\u2019ll find that folder and add the meeting context there.",
+          "source": "Visible-session supplement; current read_thread snapshot did not return these ongoing messages",
+          "sequence_after_snapshot": 1
+        },
+        {
+          "id": null,
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "I found `opportunities/dhl` in your private sales repository. I\u2019m following its persistence workflow: saving the source transcript and notes, then updating the DHL context with Emon\u2019s stakeholder advice, sales dynamics, and demo recommendations.",
+          "source": "Visible-session supplement; current read_thread snapshot did not return these ongoing messages",
+          "sequence_after_snapshot": 2
+        },
+        {
+          "id": null,
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "The main takeaway is to make the demo show standardized WMS output, source citations, and exception review, while mapping the VP approval path. I\u2019m keeping Emon\u2019s advice attributed to him and checking it against the existing DSC and DGF records before updating the project.",
+          "source": "Visible-session supplement; current read_thread snapshot did not return these ongoing messages",
+          "sequence_after_snapshot": 3
+        },
+        {
+          "id": null,
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "The DHL context files are updated, and the full available transcript is archived. I\u2019m checking the links and source coverage, then syncing the changes to GitHub.",
+          "source": "Visible-session supplement; current read_thread snapshot did not return these ongoing messages",
+          "sequence_after_snapshot": 4
+        }
+      ],
+      "context_update": "../../updates/2026-11-02-emtiaz-emon-context.md"
     }
   ],
   "latest_observed_updated_at": 1793668981

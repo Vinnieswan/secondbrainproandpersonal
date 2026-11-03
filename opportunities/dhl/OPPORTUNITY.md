@@ -1,5 +1,17 @@
 # DHL opportunity brief
 
+## Current context addendum — November 2, 2026
+
+[Emtiaz Ahamed Emon's account intelligence](updates/2026-11-02-emtiaz-emon-context.md) adds organizational, stakeholder and demo strategy from the existing DGF contact. The [full available source](transcripts/meetings/granola/2026-11-02-emtiaz-emon.md) supports attributed advice rather than a new DSC buyer decision.
+
+**DSC:** continue the existing POD/inbound API evaluation and prepare standardized line-item outputs, source citations and an explicit exception path. The adviser recommends pre-mapping output using DHL's public WMS portal and proving layout independence; actual WMS/provider/interface, must-have fields and acceptance remain to be confirmed with Filipe/operations. Emon considers Kristin a useful sponsor but says approval above her is needed. Identify the real functional VP, budget owner and first regional deploying operation. On-premises/customization are deployment discovery topics, not agreed scope or supported terms established by this call.
+
+**DGF/GSC:** Emon describes Sandeep's document-management/automation remit and iCAP as a DGF in-house tool. He recommends DGF customs/its operating VP as a separate target and Frank in GSC as another route. Notes identify Frank as Frank Schüler; current title/remit are unverified. Keep each division's stakeholders, permissions, volumes and economics separate. No new NDA, sample, paid evaluation or procurement milestone was established.
+
+The existing October 28 POD instructions and October 29 qualified internal results remain in force. The [October 30 archived refresh](updates/2026-10-30-medpicc-refresh.md) records the accepted November 3, 10:30–11:00 AM ET customer review; this import does not recheck it. This later archived evidence supersedes earlier booking-pending language below.
+
+Emon's claims about local resistance, DataCap/Azure, hosting premiums and rapid expansion are discovery context with explicit attribution. They do not change customer acceptance, seller forecast, buying authority or production commitments. [Source register and reconciliation](sources/2026-11-02-granola-emtiaz-emon-evidence.json).
+
 ## October 29, 2026 — cost-reduction case and next review
 
 The [expanded internal-call recap](outputs/2026-10-29-mel-sync-dhl-recap-and-actions.md) also preserves the user-requested Revantage discussion and Mel's direct feedback. The applicable DHL lesson is to support independent testing while agreeing timing, success criteria, business value and approvals, and to keep follow-ups concise and considerate of the customer's pace. Revantage-specific facts remain labeled separately.

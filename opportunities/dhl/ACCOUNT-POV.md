@@ -1,5 +1,11 @@
 # DHL Group × Reducto Atlas — executive account POV
 
+## November 2, 2026 — account-strategy addendum
+
+[Emon's account intelligence](updates/2026-11-02-emtiaz-emon-context.md) reinforces a DSC entry through the existing API evaluation, with a demo that produces standardized WMS-oriented output and makes source evidence, review and maintenance visible. Map the functional VP/budget path above or alongside existing sponsors; validate the receiving-system contract and first regional adopter. Emon's on-premises/customization advice is a qualification lead, not a confirmed requirement or product commitment.
+
+Keep DGF/iCAP and GSC as separate routes. Emon points to DGF customs/its operating VP, Sandeep's application/document-automation function and Frank in GSC. Their roles and authority need validation. Regional tool ownership is an adoption risk he describes; his growth estimates are not forecast evidence. The original October 22 POV below is dated historical research; use [CURRENT.md](CURRENT.md) and the [October 30 refresh](updates/2026-10-30-medpicc-refresh.md) for later sample/results and accepted-review context. No customer acceptance or broader Atlas scope was established by the November 2 conversation.
+
 **As of 22 October 2026. Internal account strategy.** Facts, inferences and proposals are separated in the linked research. No customer-verified production budget, paid amount or deployment date is established.
 
 ## Recommendation
