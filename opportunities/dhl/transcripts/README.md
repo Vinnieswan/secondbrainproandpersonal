@@ -1,5 +1,7 @@
 # Conversation history
 
+- [November 2 Emon meeting transcript with screenshot pointers](meetings/granola/2026-11-02-emtiaz-emon-screen-linked.md) — full available meeting text with added diagram cues; [illustrated map](../updates/2026-11-03-emtiaz-emon-screenshot-transcript-map.md). This is a meeting source, distinct from the Codex conversations below.
+
 - [Add Emon's November 2 context to the DHL GitHub project](codex/01a19f00-3f13-7233-8eb6-5c1aead5c0c5.md) — active-chat snapshot with visible-session supplement; final completion is outside capture.
 
 These are user-facing Codex conversation exports. Full meeting transcripts, when retrieved, belong under `meetings/`. Coverage limitations are recorded in each export.

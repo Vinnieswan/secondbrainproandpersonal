@@ -1,5 +1,9 @@
 # DHL next steps
 
+## November 3, 2026 — use the visual account map
+
+Use the [screenshot/transcript map](updates/2026-11-03-emtiaz-emon-screenshot-transcript-map.md), especially page 7 and the 39:14–43:02 dialogue, to distinguish the application group, operating VP and country adopter when qualifying the DGF route. Keep DSC and GSC discovery separate. This is preparation from existing adviser evidence; the diagrams identify roles to validate rather than named approvers or new customer commitments.
+
 ## November 2, 2026 — recommendations from Emon's account context
 
 Source: [G-DHL-20261102-EMON](transcripts/meetings/granola/2026-11-02-emtiaz-emon.md) · [Detailed context/action rationale](updates/2026-11-02-emtiaz-emon-context.md). Proposed internal owners below are recommendations, not new commitments accepted by DHL.

@@ -1,5 +1,9 @@
 # DHL timeline
 
+## November 3, 2026 — visual evidence reconciled
+
+Matched seven user-parsed diagram screenshots from the November 2 Emon call to the full transcript and specific image regions. Corrected the time-base mismatch between screenshot-list offsets and speech offsets; resolved the CIO edit, detached GSC box and duplicate VPs/Directors drawing state. Saved seven matching native stills plus a separately labeled Directors confirmation. [Illustrated concordance](updates/2026-11-03-emtiaz-emon-screenshot-transcript-map.md) · [Source archive](sources/meetings/screenshots/2026-11-02-emtiaz-emon/README.md). This is a source-interpretation update, not another meeting or a new commercial milestone.
+
 ## November 2, 2026 — Emon account intelligence
 
 At 7:00 PM EST, Vinnie and existing DGF contact Emtiaz Ahamed Emon discussed DHL's division/country structure, functional-VP sponsorship, local adoption resistance, DGF customs/GSC entry routes, WMS-oriented demo output, citations/human review, deployment and customization. This is adviser context, not a DSC buyer decision. The complete available 114,138-character transcript and generated notes are preserved. [Detailed account update](updates/2026-11-02-emtiaz-emon-context.md) · [Full source](transcripts/meetings/granola/2026-11-02-emtiaz-emon.md) · [Provenance](sources/2026-11-02-granola-emtiaz-emon-evidence.json).

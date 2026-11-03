@@ -1,5 +1,11 @@
 # DHL
 
+## November 3, 2026 — call diagrams and transcript
+
+- [Illustrated map: seven parsed screenshots, specific diagram regions and corresponding speech](updates/2026-11-03-emtiaz-emon-screenshot-transcript-map.md)
+- [Full transcript with screenshot cues](transcripts/meetings/granola/2026-11-02-emtiaz-emon-screen-linked.md)
+- [Original user parse, seven matching stills, one Directors confirmation and machine-readable provenance](sources/meetings/screenshots/2026-11-02-emtiaz-emon/README.md)
+
 ## November 2, 2026 — Emon account intelligence
 
 - [Detailed organizational, stakeholder and demo context](updates/2026-11-02-emtiaz-emon-context.md)

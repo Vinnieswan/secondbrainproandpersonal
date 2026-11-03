@@ -1,5 +1,7 @@
 # DHL — Emtiaz Ahamed Emon account context, November 2, 2026
 
+**November 3 visual follow-up:** [the seven user-parsed diagrams are linked to specific transcript passages and screenshot regions](2026-11-03-emtiaz-emon-screenshot-transcript-map.md). Matching Granola stills and one supplemental Directors frame were viewed and archived. The follow-up resolves the CIO edit, detached GSC box and duplicate VPs/Directors state; it does not visually validate the later WMS/API or profile screens.
+
 Use the current DSC POD/inbound evaluation as the entry point, then demonstrate standardized downstream output and a credible path to operational adoption. Emon's main advice is to identify the functional VP who can sponsor adoption, anticipate local tool-owner resistance, and make the demo look ready for DHL's receiving systems. Pursue DGF/customs and GSC through their own stakeholders.
 
 **Source:** G-DHL-20261102-EMON, Granola “SE: REDUCTO,” November 2, 7:00 PM EST. [Full available transcript](../transcripts/meetings/granola/2026-11-02-emtiaz-emon.md) · [Original generated notes](../sources/meetings/2026-11-02-emtiaz-emon-notes.md) · [Provenance and coverage](../sources/2026-11-02-granola-emtiaz-emon-evidence.json) · [Original meeting link](https://notes.granola.ai/t/62be30f0-274e-4c31-a35c-b6027f64fc74-008umkv4).

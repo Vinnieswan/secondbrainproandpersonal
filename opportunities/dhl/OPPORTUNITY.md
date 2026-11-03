@@ -1,5 +1,9 @@
 # DHL opportunity brief
 
+## Visual source addendum — November 3, 2026
+
+The [seven-page screenshot/transcript concordance](updates/2026-11-03-emtiaz-emon-screenshot-transcript-map.md) now links Emon's division, management-layer and DGF function sketches to the relevant speech and specific screenshot regions. It distinguishes GPAM's application role from the operating VP and country adopter, with GSC drawn separately. In-progress cid/duplicate-VPs labels are reconciled using adjacent stills and the transcript. This is supporting evidence for the November 2 adviser context; no buyer, budget or production decision is newly established.
+
 ## Current context addendum — November 2, 2026
 
 [Emtiaz Ahamed Emon's account intelligence](updates/2026-11-02-emtiaz-emon-context.md) adds organizational, stakeholder and demo strategy from the existing DGF contact. The [full available source](transcripts/meetings/granola/2026-11-02-emtiaz-emon.md) supports attributed advice rather than a new DSC buyer decision.

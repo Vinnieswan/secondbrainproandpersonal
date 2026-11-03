@@ -1,5 +1,15 @@
 # DHL — workspace context
 
+## November 3, 2026 — diagrams tied to the November 2 transcript
+
+[Illustrated screenshot/transcript map](updates/2026-11-03-emtiaz-emon-screenshot-transcript-map.md) · [Full transcript with screenshot pointers](transcripts/meetings/granola/2026-11-02-emtiaz-emon-screen-linked.md) · [Original parse, images and provenance](sources/meetings/screenshots/2026-11-02-emtiaz-emon/README.md).
+
+All seven pages in the user's Reducto parse are matched to Granola stills at transcript positions **22:02, 33:43, 33:53, 34:13, 37:23, 37:33 and 39:43**. Native capture timestamps are aligned to the first timed speech at 23:59:36.193 UTC, rather than the attachment list's first-screenshot offsets. There is no continuous video in this evidence.
+
+The drawings distinguish divisions (page 1), management layers and a separate India CEO example (pages 2–4), and DGF functions (pages 5–7). GPAM is the application/software group Emon describes serving Customs, Finance and other functions. His later 41:42–43:02 explanation distinguishes that technology group's role, the operating VP and country adoption. Those statements remain attributed adviser context.
+
+Visual corrections: page 2's GSC box is detached; the selected cid parse reading resolves to CIO through the next screenshot and speech; page 4's duplicate VPs label becomes Directors in a separately retrieved frame ten seconds later. The 10 different box is a placeholder for an approximate function count, not a department. These screenshots add source context without establishing new buyer authority, budget or evaluation progress.
+
 ## November 2, 2026 — Emtiaz Ahamed Emon account intelligence
 
 [Detailed context and recommendations](updates/2026-11-02-emtiaz-emon-context.md) · [Full available transcript](transcripts/meetings/granola/2026-11-02-emtiaz-emon.md) · [Source coverage](sources/2026-11-02-granola-emtiaz-emon-evidence.json). **G-DHL-20261102-EMON** is an advisory conversation with the existing DGF contact, not a DSC buying or acceptance decision.

@@ -1,5 +1,13 @@
 # Source register and reconciliation
 
+## November 3, 2026 — screenshot/diagram concordance
+
+**S-DHL-20261103-EMON-DIAGRAMS:** user-supplied Reducto parse job 8442cbc6-e663-48c2-beea-8889e10bf355, seven pages, reconciled to the November 2 Granola call 62be30f0-274e-4c31-a35c-b6027f64fc74. [Complete original parse and source archive](sources/meetings/screenshots/2026-11-02-emtiaz-emon/README.md) · [Structured map](sources/meetings/screenshots/2026-11-02-emtiaz-emon/screenshot-transcript-map.json) · [Illustrated interpretation](updates/2026-11-03-emtiaz-emon-screenshot-transcript-map.md).
+
+Seven main Figure blocks have exact page/zero-based block locators and normalized diagram boxes. Matching native Granola screenshots were viewed and their tool-returned PNG payloads archived unmodified; one additional still confirms the duplicated VPs box changed to Directors. The upload contains parsed text rather than original image bytes, so native matches use visible clocks, labels, layout and edit state. UTC capture metadata is aligned to the first timed transcript passage, 2026-11-02T23:59:36.193Z; the transcript version is recorded. Speech spans distinguish capture context from later explanation.
+
+The original parse is byte-for-byte preserved; its hash, image hashes, attachment IDs and exact capture times are recorded. No signed image URLs are stored. The [screen-linked transcript](transcripts/meetings/granola/2026-11-02-emtiaz-emon-screen-linked.md) retains every source character and adds removable, marked cues. Source coverage is still screenshots plus text; no continuous video was supplied or inferred. These selected pages cover organization diagrams, not the later WMS/API/profile screens. Emon's role/authority claims remain attributed and unverified.
+
 ## November 2, 2026 — Emtiaz Ahamed Emon account-intelligence import
 
 **G-DHL-20261102-EMON:** Granola `62be30f0-274e-4c31-a35c-b6027f64fc74`, “SE: REDUCTO,” November 2, 7:00 PM EST (`2026-11-03T00:00:00.000Z`). Retrieved by `2026-11-03T01:26:19Z`. [Original link](https://notes.granola.ai/t/62be30f0-274e-4c31-a35c-b6027f64fc74-008umkv4).

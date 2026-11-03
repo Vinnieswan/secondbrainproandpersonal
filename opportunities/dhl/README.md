@@ -1,5 +1,7 @@
 # DHL account and opportunity workspace
 
+**November 3, 2026 visual follow-up:** [Emon's diagrams are now linked to the relevant transcript passages](updates/2026-11-03-emtiaz-emon-screenshot-transcript-map.md), with the seven-page parse and matching still screenshots preserved. [Read the transcript with screenshot cues](transcripts/meetings/granola/2026-11-02-emtiaz-emon-screen-linked.md).
+
 **Latest context addendum: November 2, 2026.** [Emtiaz Ahamed Emon's organizational, stakeholder and demo guidance](updates/2026-11-02-emtiaz-emon-context.md) is incorporated in [CURRENT.md](CURRENT.md), [OPPORTUNITY.md](OPPORTUNITY.md) and [NEXT-STEPS.md](NEXT-STEPS.md), with the original notes and full available transcript preserved. This advisory conversation adds no buyer acceptance or commercial commitment. The October 22 snapshot below remains dated historical context; use [INDEX.md](INDEX.md) for subsequent updates.
 
 **Updated 22 October 2026.** Ongoing account research, stakeholder mapping, Atlas POV, engagement planning and opportunity context. Start with [ACCOUNT-POV.md](ACCOUNT-POV.md).
