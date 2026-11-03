@@ -1,0 +1,129 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"subroutines\": [\n    {\n      \"id\": \"t_0ti4sz7AbrufMkFsUHN\",\n      \"name\": \"Company Latest Funding\",\n      \"description\": \"Use this tool when the user wants to know about a company's most recent funding activity. It returns details on the latest funding round including stage, amount, date, and investors — useful as a buying signal or for account prioritization.\",\n      \"entityType\": \"company\",\n      \"requiredInputs\": [\n        {\n          \"name\": \"Company Domain\",\n          \"type\": \"company-domain\",\n          \"hasOptions\": false\n        }\n      ]\n    },\n    {\n      \"id\": \"t_0ti4szmZEwZSoY69Fxz\",\n      \"name\": \"Website Technology Stack\",\n      \"description\": \"Use this tool when the user wants to know what technologies, tools, or software a company uses on their website. It analyzes the site's source code via BuiltWith to return a full list of detected technologies across categories like CRM, analytics, ecommerce, hosting, marketing, and more.\",\n      \"entityType\": \"contact\",\n      \"requiredInputs\": [\n        {\n          \"name\": \"Company Domain\",\n          \"type\": \"company-domain\",\n          \"hasOptions\": false\n        }\n      ]\n    },\n    {\n      \"id\": \"t_0ti4szmA9Fd5cGyvdXs\",\n      \"name\": \"Website Traffic\",\n      \"description\": \"Uses the provided Company Domain to retrieve the Monthly Website Traffic.\",\n      \"entityType\": \"company\",\n      \"requiredInputs\": [\n        {\n          \"name\": \"domain\",\n          \"type\": \"company-domain\",\n          \"hasOptions\": false\n        }\n      ]\n    },\n    {\n      \"id\": \"t_0ti4szmnWbhqQYSBuEB\",\n      \"name\": \"Work Email\",\n      \"description\": \"Use this tool when the user needs a verified work email address for a specific person. It cascades across multiple email providers in sequence — stopping as soon as one returns a valid result — so you only pay for what it finds.\",\n      \"entityType\": \"contact\",\n      \"requiredInputs\": [\n        {\n          \"name\": \"Full Name\",\n          \"type\": \"full-name\",\n          \"hasOptions\": false\n        },\n        {\n          \"name\": \"Company Domain\",\n          \"type\": \"company-domain\",\n          \"hasOptions\": false\n        },\n        {\n          \"name\": \"Company Social Profile URL\",\n          \"type\": \"company-linkedin-url\",\n          \"hasOptions\": false\n        },\n        {\n          \"name\": \"Social Profile URL\",\n          \"type\": \"person-linkedin-url\",\n          \"hasOptions\": false\n        },\n        {\n          \"name\": \"Company Name\",\n          \"type\": \"company-name\",\n          \"hasOptions\": false\n        },\n        {\n          \"name\": \"Personal Email\",\n          \"type\": \"email\",\n          \"hasOptions\": false\n        }\n      ]\n    },\n    {\n      \"id\": \"t_0ti4sz9BfYpVQMvF8Vn\",\n      \"name\": \"Mobile Phone Number\",\n      \"description\": \"Execute the Mobile Phone Number subroutine\",\n      \"entityType\": \"contact\",\n      \"requiredInputs\": [\n        {\n          \"name\": \"Social Profile URL\",\n          \"type\": \"person-linkedin-url\",\n          \"hasOptions\": false\n        },\n        {\n          \"name\": \"Full Name\",\n          \"type\": \"full-name\",\n          \"hasOptions\": false\n        },\n        {\n          \"name\": \"Company Name\",\n          \"type\": \"company-name\",\n          \"hasOptions\": false\n        },\n        {\n          \"name\": \"Company Domain\",\n          \"type\": \"unknown\",\n          \"hasOptions\": false\n        },\n        {\n          \"name\": \"Work Email\",\n          \"type\": \"unknown\",\n          \"hasOptions\": false\n        },\n        {\n          \"name\": \"Personal Email\",\n          \"type\": \"unknown\",\n          \"hasOptions\": false\n        }\n      ]\n    }\n  ],\n  \"usage\": \"To execute, call run_subroutine with the subroutine id, taskId, and fieldMapping (maps entity fields to subroutine inputs). To run on specific entities, also provide entityIds. fieldMapping format: { \\\"entityField\\\": \\\"subroutineInput\\\" } where KEYS are entity field names and VALUES are subroutine input names.\"\n}"
+    }
+  ],
+  "structuredContent": {
+    "subroutines": [
+      {
+        "id": "t_0ti4sz7AbrufMkFsUHN",
+        "name": "Company Latest Funding",
+        "description": "Use this tool when the user wants to know about a company's most recent funding activity. It returns details on the latest funding round including stage, amount, date, and investors — useful as a buying signal or for account prioritization.",
+        "entityType": "company",
+        "requiredInputs": [
+          {
+            "name": "Company Domain",
+            "type": "company-domain",
+            "hasOptions": false
+          }
+        ]
+      },
+      {
+        "id": "t_0ti4szmZEwZSoY69Fxz",
+        "name": "Website Technology Stack",
+        "description": "Use this tool when the user wants to know what technologies, tools, or software a company uses on their website. It analyzes the site's source code via BuiltWith to return a full list of detected technologies across categories like CRM, analytics, ecommerce, hosting, marketing, and more.",
+        "entityType": "contact",
+        "requiredInputs": [
+          {
+            "name": "Company Domain",
+            "type": "company-domain",
+            "hasOptions": false
+          }
+        ]
+      },
+      {
+        "id": "t_0ti4szmA9Fd5cGyvdXs",
+        "name": "Website Traffic",
+        "description": "Uses the provided Company Domain to retrieve the Monthly Website Traffic.",
+        "entityType": "company",
+        "requiredInputs": [
+          {
+            "name": "domain",
+            "type": "company-domain",
+            "hasOptions": false
+          }
+        ]
+      },
+      {
+        "id": "t_0ti4szmnWbhqQYSBuEB",
+        "name": "Work Email",
+        "description": "Use this tool when the user needs a verified work email address for a specific person. It cascades across multiple email providers in sequence — stopping as soon as one returns a valid result — so you only pay for what it finds.",
+        "entityType": "contact",
+        "requiredInputs": [
+          {
+            "name": "Full Name",
+            "type": "full-name",
+            "hasOptions": false
+          },
+          {
+            "name": "Company Domain",
+            "type": "company-domain",
+            "hasOptions": false
+          },
+          {
+            "name": "Company Social Profile URL",
+            "type": "company-linkedin-url",
+            "hasOptions": false
+          },
+          {
+            "name": "Social Profile URL",
+            "type": "person-linkedin-url",
+            "hasOptions": false
+          },
+          {
+            "name": "Company Name",
+            "type": "company-name",
+            "hasOptions": false
+          },
+          {
+            "name": "Personal Email",
+            "type": "email",
+            "hasOptions": false
+          }
+        ]
+      },
+      {
+        "id": "t_0ti4sz9BfYpVQMvF8Vn",
+        "name": "Mobile Phone Number",
+        "description": "Execute the Mobile Phone Number subroutine",
+        "entityType": "contact",
+        "requiredInputs": [
+          {
+            "name": "Social Profile URL",
+            "type": "person-linkedin-url",
+            "hasOptions": false
+          },
+          {
+            "name": "Full Name",
+            "type": "full-name",
+            "hasOptions": false
+          },
+          {
+            "name": "Company Name",
+            "type": "company-name",
+            "hasOptions": false
+          },
+          {
+            "name": "Company Domain",
+            "type": "unknown",
+            "hasOptions": false
+          },
+          {
+            "name": "Work Email",
+            "type": "unknown",
+            "hasOptions": false
+          },
+          {
+            "name": "Personal Email",
+            "type": "unknown",
+            "hasOptions": false
+          }
+        ]
+      }
+    ],
+    "usage": "To execute, call run_subroutine with the subroutine id, taskId, and fieldMapping (maps entity fields to subroutine inputs). To run on specific entities, also provide entityIds. fieldMapping format: { \"entityField\": \"subroutineInput\" } where KEYS are entity field names and VALUES are subroutine input names."
+  },
+  "isError": false
+}

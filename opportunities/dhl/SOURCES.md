@@ -1,5 +1,9 @@
 # Source register and reconciliation
 
+## November 3, 2026 — Nooks-only enrichment of all 123
+
+**S-DHL-20261103-NOOKS-123:** [Raw Nooks receipts](research/2026-11-03-leadership-hunt/nooks-only/raw/), [123-contact execution ledger](research/2026-11-03-leadership-hunt/nooks-only/execution-ledger.json), [verified field results](research/2026-11-03-leadership-hunt/nooks-only/verified-results.json), [public/meeting person notes](research/2026-11-03-leadership-hunt/nooks-only/public-person-notes.json), and [latest workflow policy](research/2026-11-03-leadership-hunt/nooks-only/workflow-policy.json). All 123 email and phone requests executed successfully. Nooks returns primary email but omits phone outcomes and detailed biographies. Exact supplier, per-field validation and spend are not reported. Prior-origin CRM fields remain labeled; archived artifacts are excluded from active notes. See the [research README](research/2026-11-03-leadership-hunt/README.md) for coverage and public-source reconciliation.
+
 ## November 3, 2026 — screenshot/diagram concordance
 
 **S-DHL-20261103-EMON-DIAGRAMS:** user-supplied Reducto parse job 8442cbc6-e663-48c2-beea-8889e10bf355, seven pages, reconciled to the November 2 Granola call 62be30f0-274e-4c31-a35c-b6027f64fc74. [Complete original parse and source archive](sources/meetings/screenshots/2026-11-02-emtiaz-emon/README.md) · [Structured map](sources/meetings/screenshots/2026-11-02-emtiaz-emon/screenshot-transcript-map.json) · [Illustrated interpretation](updates/2026-11-03-emtiaz-emon-screenshot-transcript-map.md).
