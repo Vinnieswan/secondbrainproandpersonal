@@ -21,3 +21,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)
 
 - [Large supporting files in private Google Drive](DRIVE-FILES.md)
+
+[Project mappings and source folders](../../migration/PROJECTS.md)

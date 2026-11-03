@@ -24,3 +24,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 ## Maintained contacts
 
 - [Marla Wilson — Provider Data Solutions](contacts/marla-wilson.md), verified and sheet details updated October 29, 2026.
+
+[Project mappings and source folders](../../migration/PROJECTS.md)

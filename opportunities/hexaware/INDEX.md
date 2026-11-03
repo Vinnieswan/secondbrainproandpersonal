@@ -37,3 +37,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 
 - [October 30 reply draft for Monday’s walkthrough](outputs/2026-10-30-harshit-monday-walkthrough-reply.md)
 - [October 30 customer walkthrough request and confirmed calendar hold](sources/email/2026-10-30-harshit-walkthrough-request.md)
+
+[Project mappings and source folders](../../migration/PROJECTS.md)

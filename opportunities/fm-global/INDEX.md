@@ -24,3 +24,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Jeevan Pendli contact addition and verification](sources/contact-updates/2026-10-29-jeevan-pendli/README.md)
 
 - [Internal website source and Devin handoff](internal-site/README.md)
+
+[Project mappings and source folders](../../migration/PROJECTS.md)

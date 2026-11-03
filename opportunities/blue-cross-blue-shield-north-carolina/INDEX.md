@@ -9,3 +9,5 @@
 - [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)
 - [Existing visible conversation](transcripts/codex/01a1a238-83a2-7031-9c0b-2293555240c6.md) · [Supplemental session record](transcripts/codex/2026-11-03-session-record.md)
 - [Mac save instructions and status](MAC-SAVE.md)
+
+[Project mappings and source folders](../../migration/PROJECTS.md)

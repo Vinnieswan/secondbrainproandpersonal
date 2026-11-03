@@ -16,3 +16,5 @@ The local project folder had no current brief. Review the imported conversation 
 - [Workspace migration status](../../migration/STATUS.md)
 
 Keep meeting transcripts and email evidence dated and attributed. A conversation export is distinct from the original meeting transcript.
+
+[Project mappings and source folders](../../migration/PROJECTS.md)

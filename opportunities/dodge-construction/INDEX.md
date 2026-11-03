@@ -22,3 +22,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)
 
 - [October 30 verified Salesforce MEDDPICC refresh](updates/2026-10-30-medpicc-refresh.md) — refreshed next steps, qualification gaps and source links.
+
+[Project mappings and source folders](../../migration/PROJECTS.md)

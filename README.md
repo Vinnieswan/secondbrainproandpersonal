@@ -95,3 +95,5 @@ Local synchronization runs with `python3 scripts/workspace_sync.py`. It preserve
 - [Source-folder mapping](migration/source-mappings.json)
 
 Source imports retain their original provenance. A legacy Jane Street folder contains Hexaware research; do not infer account facts solely from its folder name. Original files remain backed up locally.
+
+[All projects and customer mappings](migration/PROJECTS.md)

@@ -90,3 +90,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Summarize Revantage call for DHL — complete available conversation](transcripts/codex/01a18a3d-6cc2-72dc-afb2-51283a0dd0e8.md) — seven visible messages; Revantage facts remain labeled separately from DHL evidence.
 
 - [October 30 verified Salesforce MEDDPICC refresh](updates/2026-10-30-medpicc-refresh.md) — refreshed next steps, qualification gaps and source links.
+
+[Project mappings and source folders](../../migration/PROJECTS.md)

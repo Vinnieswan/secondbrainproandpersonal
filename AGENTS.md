@@ -4,6 +4,10 @@ The user chose this private GitHub repository as the shared home for opportunity
 
 ## Start work
 
+Resolve the current project using `migration/project-registry.json` and `migration/accounts.json`. The registry maps all visible local and ChatGPT project IDs to their customer or shared workspace. Do not ask which customer when the current project ID or folder already identifies it. Read that mapped folder's AGENTS.md, INDEX.md and CURRENT.md. ALLDATA/AutoZone maps to the ALLDATA opportunity with separate AutoZone parent context. The Prospecting folder has an Amtrust sidebar label but remains a cross-account archive.
+
+For desktop persistence, refresh the app project inventory so newly created projects are not missed. Preserve new mappings in the registry, resolve ambiguous identities before assigning customer facts, and run `python3 scripts/archive_project_folders.py` after synchronization. It preserves local files and divergent versions without changing source Git repositories. Add concise account identity and canonical-path guidance to new writable project folders after preserving existing instructions. Never claim that a local file or GitHub commit automatically updates cloud project settings.
+
 Synchronize current GitHub state before account work when access is available. On the configured Mac, run `python3 /Users/vinniesfolder/Documents/Codex/reducto-sales-project/scripts/workspace_sync.py` before reading the account and again after saving substantive changes. The script can run from an account subfolder and preserves existing local edits. In cloud tasks, retrieve the latest main files through authenticated Git or the GitHub connector.
 
 Then read the account's INDEX.md and current context, followed by relevant sources and recent transcripts. Cloud tasks have separate files: the existence of a file in a cloud chat does not mean it is on GitHub. Never replace an account's current facts with an older import without resolving dates and provenance.

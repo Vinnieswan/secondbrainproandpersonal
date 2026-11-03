@@ -54,3 +54,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Proposed Ryan reply](outputs/2026-10-30-ryan-reply-draft.md) — unsent, technical assertions need verification.
 
 - [November 2 customer-shareable recording page](outputs/2026-11-02-gong-recordings-customer-link.md) — published with all three supplied external Gong links.
+
+[Project mappings and source folders](../../migration/PROJECTS.md)

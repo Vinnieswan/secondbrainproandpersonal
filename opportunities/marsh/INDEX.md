@@ -25,3 +25,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)
 
 - [Workspace lookup and code package conversation](transcripts/codex/01a18823-3cd3-76d8-8bcb-8f81a323d0fb.md)
+
+[Project mappings and source folders](../../migration/PROJECTS.md)

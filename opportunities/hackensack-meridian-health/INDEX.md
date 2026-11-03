@@ -38,3 +38,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 1 live Atlas repairs and verification](deliverables/2026-11-01-atlas-repair/README.md) — applied through Atlas MCP; clinical and visual review remain pending.
 
 - [November 2 Lane call objectives and last-call recap](deliverables/2026-11-02-lane-call-brief.txt)
+
+[Project mappings and source folders](../../migration/PROJECTS.md)

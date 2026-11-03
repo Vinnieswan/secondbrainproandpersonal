@@ -22,3 +22,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Large supporting files in private Google Drive](DRIVE-FILES.md)
 
 - [October 30 verified Salesforce MEDDPICC refresh](updates/2026-10-30-medpicc-refresh.md) — refreshed next steps, qualification gaps and source links.
+
+[Project mappings and source folders](../../migration/PROJECTS.md)

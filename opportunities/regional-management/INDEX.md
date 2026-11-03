@@ -30,3 +30,5 @@ The existing app project is Regional Management, project ID 4a1a4580-7ace-4308-9
 
 - [October 30 sent follow-up](sources/email/2026-10-30-sent-follow-up.md) — Tuesday proposed; invite/acceptance unverified.
 - [SE handoff conversation](transcripts/codex/01a18eba-fbf3-73ff-be03-37858df710ef.md) — draft and user-reported form completion.
+
+[Project mappings and source folders](../../migration/PROJECTS.md)

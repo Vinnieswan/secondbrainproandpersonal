@@ -18,3 +18,5 @@ This is the durable home for the ALLDATA opportunity. Use CURRENT.md for the lat
 Last substantive update: October 30, 2026. No dedicated recurring refresh was scheduled by this task. New meeting notes, emails and decisions should be reconciled here with original evidence and dated changes.
 
 - [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)
+
+[Project mappings and source folders](../../migration/PROJECTS.md)
