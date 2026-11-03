@@ -5,6 +5,7 @@ This opportunity is part of the private Reducto sales workspace.
 ## Current context
 
 - [Current context and recent conversations](CURRENT.md)
+- [November 3 re-engagement email draft](deliverables/2026-11-03-oguzhan-reengagement-email.md)
 
 The local project folder had no current brief. Review the imported conversation history and recover any isolated cloud files before stating current deal facts.
 

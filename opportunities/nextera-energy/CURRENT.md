@@ -24,3 +24,16 @@ Gong-generated historical summary: Josh and Vinnie from Reducto, along with Oguz
 
 The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
 <!-- gong-archive:end -->
+
+## November 3, 2026 — Re-engagement email prepared
+
+User reports this is an old stalled deal and requests a tailored email to Oguzhan Karaca incorporating r-1 and Extract v4. [Draft](deliverables/2026-11-03-oguzhan-reengagement-email.md). Draft only; no email sent or Gmail draft changed.
+
+Historical priorities: accurate boring-log sample depths/values; reduce near-full-time manual verification (July 9, 09:45–11:14); avoid roughly six months building broader extraction beyond his own boring-log scripts (August 4, 03:38–06:02); include thermal/electrical resistivity curves and report text for RAG. August 4 distinguished complete sample capture from accuracy of associated values. August 6 seller recap specified every sample captured and 95% fully accurate. These are evaluation targets, not measured Reducto results.
+
+Fresh evidence: [Gmail thread source](sources/email/2026-11-03-poc-thread.json), thread 19fd4c75ab05a8fc, retrieved November 3. Seven messages returned: August 6 seller scope, follow-ups through September 16, and November 3 unsent draft; no customer response in this retrieved thread. NDA completion, current vendor contract, project priority and procurement remain unverified. No new meeting transcript retrieval was performed; preserved Gong evidence was reviewed.
+
+Next step proposed in draft: 20-minute reconnect and focused retest on difficult examples. Reconfirm priorities and NDA before exchanging proprietary files. Product update wording supplied by user; r-1 blog independently confirms parsing price and improvements. Extract launch announcement supports faster/more accurate/lower-cost extraction and improved citations; default-model and confidence-score wording supplied by user. Performance on NextEra documents remains untested in this task.
+
+Persistence: workspace_sync.py blocked by write permissions on root .sync/sync.lock and .sync/last-sync.json. Personal-skill importer returned zero changed files, no errors. Latest remote CURRENT.md was read through GitHub and matched local before appending this update.
+
