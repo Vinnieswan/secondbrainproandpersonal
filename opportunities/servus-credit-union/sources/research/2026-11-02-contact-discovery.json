@@ -1,0 +1,76 @@
+{
+  "provider": "Clay",
+  "retrieved_at": "2026-11-03T03:30:22Z",
+  "query": {
+    "companyIdentifiers": [
+      "servus.ca"
+    ],
+    "dslQuery": "select from people where experiences.any(is_current = true and job_title is_similar_to (\"Head of AI\", \"Director of Data\", \"Chief Information and Payments Officer\", \"Chief Risk Officer\", \"Chief Operating Officer\", \"Head of Commercial Banking\", \"Head of Wealth\"))"
+  },
+  "coverage": "Search and get-task-context inspected; 3 people; hasMore=false. No paid email/mobile enrichment. Public employer verification required because of retired/other-current-role results.",
+  "task_id": "mcp-task_0tnwpea9tBuRkesaKR6",
+  "contacts": [
+    {
+      "name": "Atul Varde",
+      "profile_id": "166540560",
+      "latest_experience_company": "189286 Canada Inc. (O/A CUCC)",
+      "latest_experience_title": "Member Board of Directors",
+      "latest_experience_start_date": "2020-12",
+      "url": "https://www.linkedin.com/in/avarde/",
+      "location_name": "Canada",
+      "domain": "",
+      "entityId": "166540560",
+      "companyIdentifier": "servus.ca",
+      "enrichments": []
+    },
+    {
+      "name": "Caroline Ziober",
+      "profile_id": "438123638",
+      "latest_experience_company": "Self-employed",
+      "latest_experience_title": "Retired",
+      "latest_experience_start_date": "2021-06",
+      "url": "https://www.linkedin.com/in/caroline-ziober-08947041/",
+      "location_name": "Edmonton, Alberta, Canada",
+      "domain": "",
+      "entityId": "438123638",
+      "companyIdentifier": "servus.ca",
+      "enrichments": []
+    },
+    {
+      "name": "Randy Allarie",
+      "profile_id": "459551973",
+      "latest_experience_company": "Servus Credit Union",
+      "latest_experience_title": "Chief Risk Officer",
+      "latest_experience_start_date": "2022-12",
+      "url": "https://www.linkedin.com/in/randy-allarie-5b704b6/",
+      "location_name": "Edmonton, Alberta, Canada",
+      "domain": "edmontonchamber.com",
+      "entityId": "459551973",
+      "companyIdentifier": "servus.ca",
+      "enrichments": []
+    }
+  ],
+  "assessment": [
+    {
+      "name": "Atul Varde",
+      "status": "retained using current Servus official leadership page; Clay primary position is an outside board role",
+      "api_fit": "proposed platform sponsor",
+      "atlas_fit": "proposed payments/technology sponsor"
+    },
+    {
+      "name": "Randy Allarie",
+      "status": "retained; official Servus CRO page corroborates",
+      "api_fit": "proposed risk reviewer",
+      "atlas_fit": "proposed risk workflow sponsor"
+    },
+    {
+      "name": "Caroline Ziober",
+      "status": "excluded: latest experience retired/self-employed"
+    }
+  ],
+  "providers": {
+    "deepline": "unavailable: no callable tool found",
+    "apollo": "available; not used for new paid contact enrichment",
+    "clay": "used for bounded discovery; existing verified contact details reused"
+  }
+}

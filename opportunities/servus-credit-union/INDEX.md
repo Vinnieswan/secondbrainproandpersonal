@@ -1,5 +1,9 @@
 # Servus Credit Union
 
+- [Business line and Reducto dossier](outputs/dossier/dossier.md) — November 2; 22 offering areas with Atlas workflows, document-agent tasks, benefits, source links and current deal state.
+- [Dossier research update and coverage](updates/2026-11-02-business-line-dossier.md) — live CRM stage and calendar verification; business-line expansions remain proposed.
+- [Dossier source registry](sources/research/2026-11-02-dossier-source-registry.json) · [Visible dossier chat export](transcripts/codex/01a19f6b-3f3c-73da-889a-66ef9bc9b0de.md).
+
 - [November 2 Salesforce MEDPICC and next steps update](updates/2026-11-02-medpicc-refresh.md) — saved and read back; next-step date November 3.
 - [November 2 Salesforce source record](sources/salesforce/2026-11-02-medpicc-refresh.json) — before/after values, verification and full returned activity text.
 - [November 2 visible session record](transcripts/codex/2026-11-02-sfdc-update-session.md) — task-local coverage.

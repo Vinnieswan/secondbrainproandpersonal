@@ -1,5 +1,17 @@
 # Servus Credit Union — workspace context
 
+## November 2, 2026 evening — business line dossier and live state reconciled
+
+Created the [Markdown dossier](outputs/dossier/dossier.md) for all identified customer businesses, disclosed subsidiaries, partner offerings and institutional services: 22 offering areas, plus indirect interests and shared functions. Each has a proposed Reducto application, fixed Atlas workflow, document-agent task, benefit and validation measure. It applies Vinnie's supplied product model and distinguishes fixed orchestration from guaranteed identical AI outputs. Business-line expansion is proposed; the current Treasury/credit extraction use case remains the supported starting point. [Update and source coverage](updates/2026-11-02-business-line-dossier.md).
+
+**New live evidence supersedes the older stage statement below:** Salesforce now reports **3. Technical & Business Validation**, amount 80,000 in unverified CRM currency, Best Case, expected close January 15, 2027. Economic-buyer/champion contact lookups remain empty. Vinnie owns the account/opportunity; Elliot Goldwater owns the four relevant existing contact records. [Fresh bounded CRM reads](sources/salesforce/2026-11-02-dossier-live-read.json). No CRM fields changed in this research.
+
+**Calendar checked:** the November 3 Vinnie/Muhammad executive-briefing/roadmap event is confirmed for **1:30–1:45 PM America/New_York**. This is the current booked 15-minute slot, distinct from older email requests for 30 minutes; it does not establish a broader CEO session. [Calendar evidence](sources/calendar/2026-11-02-muhammad-event.json).
+
+Ryan's [October 30 sent reply](sources/email/2026-10-30-ryan-configuration-reply.json) was freshly retrieved in full available plain text. V2 maps during extraction; V3 extracts printed lines then proposes a separate rules-based mapping step intended for Servus Databricks. Both are working drafts, not held-out benchmark wins. His hierarchy-agent idea is a proposal; Parse/Extract alone do not produce that hierarchy. Attachments were identified but not fetched. Ground truth completion, security approval, accepted scorecard and funded buyer remain unconfirmed.
+
+Public research confirms conversion completed October 2–4 and distinguishes current partner-delivered insurance/trust/payment/workplace services from owned businesses. Registry operating scope, legacy Concentra-versus-Stride routing and indirect-interest workloads need validation. Source coverage is recorded without claiming complete live all-platform history or archive sweeps. [Registry](sources/research/2026-11-02-dossier-source-registry.json), [sanitized visible chat export](transcripts/codex/01a19f6b-3f3c-73da-889a-66ef9bc9b0de.md).
+
 ## November 2, 2026 — Salesforce MEDPICC and next steps verified
 
 [Update report](updates/2026-11-02-medpicc-refresh.md) and [before/after source record](sources/salesforce/2026-11-02-medpicc-refresh.json). Updated Servus Credit Union Land, including all eight MEDPICC narrative fields, immediate next step/date, Mutual Action Plan and Deal Notes; all 12 changed fields verified by read-back. Next Step Date: November 3. Budget authority, qualified buying champion, security clearance, accepted scorecard and POC kickoff remain unconfirmed; their uncertainty is recorded.
