@@ -65,7 +65,52 @@
           "turn_completed_at": 1793641496
         }
       ]
+    },
+    {
+      "retrieved_at": "2026-11-03T16:41:03.740Z",
+      "coverage": {
+        "description": "New visible messages through previously archived boundary; active follow-up retained.",
+        "has_more_older_pages": true,
+        "older_history_already_preserved": true,
+        "error": "Latest follow-up still in progress."
+      },
+      "messages": [
+        {
+          "id": "01a1a247-1ab7-717f-af1a-839161a91d3b",
+          "role": "user",
+          "text": "using both Prabash's words, the context of the call, and what Regional Management does, please identify what parts of the underwriting process, doc ingestion/doc review, and operations that would require Atlas and what would require Doc Agents \n",
+          "turn_id": "01a1a247-1794-733f-a131-e0c54fa181ff",
+          "turn_started_at": 1793723930,
+          "turn_completed_at": null
+        },
+        {
+          "id": "01a1a241-ae52-72f4-a3ad-f37e42893b74",
+          "role": "user",
+          "text": "taking the context from the call with Prabash, please reference this slack thread with me and Omar and identify which use cases would make sense for Atlas versus Document Agents&#x20;\n\n[https://reductoai.slack.com/archives/C09UM59D9DY/p1793674461704529](https://reductoai.slack.com/archives/C09UM59D9DY/p1793674461704529)\n",
+          "turn_id": "01a1a241-a9df-70a5-afc9-e748c4ddfe70",
+          "turn_started_at": 1793723574,
+          "turn_completed_at": 1793723635
+        },
+        {
+          "id": "msg_0124776079352acc016aea0cba01f88193847de008b9bfeabc",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "I’ll read the thread with Omar and map that guidance to Prabhash’s use cases from the call.",
+          "turn_id": "01a1a241-a9df-70a5-afc9-e748c4ddfe70",
+          "turn_started_at": 1793723574,
+          "turn_completed_at": 1793723635
+        },
+        {
+          "id": "msg_0124776079352acc016aea0cdb05248193aa4d99e15ef3fb6e",
+          "role": "assistant",
+          "phase": "final_answer",
+          "text": "**I’d position Atlas as the repeatable document-processing workflow, and Document Agents as the layer that handles broader policy interpretation and investigation.** They can work together.\n\nIn [Omar’s reply](https://reductoai.slack.com/archives/C09UM59D9DY/p1793677499127779), he explains that a Document Agent can use Reducto’s primitives, **Atlas workflows**, and other integrations to complete document work end to end. That makes the distinction more useful than simply “deterministic versus non-deterministic.”\n\nHere’s how I’d map that to [Prabhash’s call](https://us02-20917.app.gong.io/call?id=2371253645130633764):\n\n| Prabhash’s use case | Best fit | Why |\n|---|---|---|\n| **Extract standard data from driver’s licenses, paystubs, bank statements, leases and auto documents** | **Atlas / underlying APIs** | The fields and output schema are defined in advance. Return normalized data and citations to Regional’s underwriting engine. |\n| **Check explicit requirements:** DOB matches the application, license hasn’t expired, required fields are present | **Atlas** | These are repeatable comparisons once the values are extracted. A DOB mismatch itself does not require agentic reasoning. |\n| **Reject a clearly wrong document:** unrelated photo submitted as ID, or a known marketing mailer submitted as address proof | **Atlas / classification APIs** | When the categories and acceptance rules are defined, classification plus rules can handle the decision. |\n| **Apply a written acceptance policy across varied or ambiguous documents** | **Document Agent candidate** | This is his “I can put the policy, but I don’t want to define the rules” request. An agent could interpret the evidence, use extraction or workflows as needed, and explain whether it satisfies the policy. |\n| **“Extract what I asked for, but also tell me what else looks off”** | **Document Agent candidate** | This is his strongest agent use case: reviewing the whole document for relevant concerns beyond the requested fields, then identifying evidence and explaining what needs attention. |\n| **Investigate an exception across documents and application data, then prepare an explanation for the underwriter** | **Document Agent using Atlas/APIs** | The agent could choose which documents or fields to inspect and assemble the findings. Fixed comparisons would still run through explicit checks. This was exploratory scope on the call. |\n\n**His driver’s license example illustrates both layers:** Atlas can extract the address, DOB and expiration date, run specified checks, and provide citations. A Document Agent could evaluate whether that license meets the supplied proof-of-address policy and surface additional relevant concerns for review.\n\nThe **SoFi mailer** is a useful demonstration, but it doesn’t automatically require an agent. If the rule is simply “marketing mailers are unacceptable,” classification plus a rule may suffice. The stronger agent demonstration is an ambiguous document that requires interpreting his policy and explaining the evidence.\n\nI’d propose evaluating **Atlas for routine extraction and explicit checks, with a Document Agent for policy questions and exceptions**. That also lets you test whether agent reasoning adds enough value to justify its response time and cost.\n\nKeep three boundaries clear:\n\n- **Authenticity and AI-generated-document detection:** require a separately qualified provider; an agent’s concern is not proof of fraud.\n- **Live camera guidance:** needs separate capture/SDK and latency validation.\n- **Underwriting decisions:** stay in Regional’s engine, as Prabhash explicitly requested.\n\nThe thread also flags Document Agents as early/not generally self-serve, so confirm availability and integration support before presenting this as a production commitment.",
+          "turn_id": "01a1a241-a9df-70a5-afc9-e748c4ddfe70",
+          "turn_started_at": 1793723574,
+          "turn_completed_at": 1793723635
+        }
+      ]
     }
   ],
-  "latest_observed_updated_at": 1793641978
+  "latest_observed_updated_at": 1793723635
 }

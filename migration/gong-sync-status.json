@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "requested_at": "2026-10-28",
-  "updated_at": "2026-11-02T17:30:16.304Z",
+  "updated_at": "2026-11-03T16:41:03.740Z",
   "status": "complete-accessible-verified-archive-with-gaps",
   "server_name": "gong_reducto_mcp",
   "server_url": "https://calls.reducto.ai/mcp",
   "source_mode": "read-only",
   "destination": "private-github",
   "backfill_complete": true,
-  "new_transcripts_imported": 75,
+  "new_transcripts_imported": 76,
   "connection_evidence": {
     "active_chat_tools_available": true,
     "successful_source_reads": true,
-    "verified_at": "2026-11-02T17:30:16.304Z",
+    "verified_at": "2026-11-03T16:41:03.740Z",
     "tools_used": [
       "list_calls",
       "sql",
@@ -241,8 +241,9 @@
       "path": "opportunities/dhl",
       "status": "imported-available-archive",
       "discovery_complete": true,
-      "matched_calls": 3,
+      "matched_calls": 4,
       "imported_call_ids": [
+        "6511499625375207817",
         "886163057532245826",
         "1531977778111858892",
         "7358347227238969902"
@@ -656,6 +657,14 @@
       "matched_calls": 0,
       "imported_call_ids": [],
       "source_account_ids": []
+    },
+    "blue-cross-blue-shield-north-carolina": {
+      "path": "opportunities/blue-cross-blue-shield-north-carolina",
+      "status": "no-verified-matches-in-accessible-archive",
+      "discovery_complete": true,
+      "matched_calls": 0,
+      "imported_call_ids": [],
+      "source_account_ids": []
     }
   },
   "previous_connection_evidence": {
@@ -678,14 +687,14 @@
     }
   },
   "backfill_scope": "Verified matches in the custom archive snapshot only; inaccessible/unidentified records remain explicit gaps.",
-  "total_transcripts_preserved": 75,
+  "total_transcripts_preserved": 76,
   "initial_backfill_new_calls": 71,
   "discovery": {
-    "snapshot_at": "2026-11-02T17:30:16.304Z",
-    "archive_call_count": 1650,
+    "snapshot_at": "2026-11-03T16:41:03.740Z",
+    "archive_call_count": 1651,
     "archive_linked_account_count": 751,
     "archive_first_call": "2025-03-06T09:30:02-08:00",
-    "archive_latest_call": "2026-11-02T07:01:04-08:00",
+    "archive_latest_call": "2026-11-03T07:30:06-08:00",
     "account_page_sizes": [
       500,
       251
@@ -697,7 +706,7 @@
       147
     ],
     "pagination_exhausted": true,
-    "project_count": 58,
+    "project_count": 59,
     "projects_with_verified_calls": 33,
     "projects_without_verified_calls": [
       "benchmark-international",
@@ -724,7 +733,8 @@
       "snapsheet",
       "sycomp",
       "healthfirst-nyc",
-      "autozone"
+      "autozone",
+      "blue-cross-blue-shield-north-carolina"
     ],
     "unlinked_metadata_rows_reviewed": 42
   },
@@ -747,7 +757,7 @@
   ],
   "limitations": [
     "This custom archive is not proof of complete Gong-company history.",
-    "25 project folders have no verified matching calls in this snapshot; preserve their existing non-Gong evidence.",
+    "26 project folders have no verified matching calls in this snapshot; preserve their existing non-Gong evidence.",
     "Unnamed unlinked uploads with insufficient identity remain unassigned.",
     "Dodge call 7639354024900308988 is a partial recording; event title and upload date differ.",
     "Provider summaries may misidentify speakers or companies; full source text is authoritative."

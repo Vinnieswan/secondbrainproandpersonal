@@ -73,3 +73,30 @@ Gong-indexed next steps (historical; completion unverified):
 - Vinnie will send logistics and shipping-related use cases or PDFs to Iman. — source seconds [3641.98388671875]
 - Josh will touch base with Vinnie later today after speaking with Mel. — source seconds [569.4639892578125]
 
+<!-- gong-archive-revision:7738dc805c9647898096081322d5e75138fa7b06a9dea9e59894df83228fd530 -->
+# DHL — historical Gong source context
+
+Imported 2026-11-03T16:41:03.740Z. These are Gong-generated summaries, not newly verified deal status. Later customer evidence takes precedence. Seller product/pricing claims are historical statements, not validated commitments. Follow the full transcripts for speaker attribution and timestamps. An action mentioned on a call is not evidence it was completed.
+
+## 2026-11-03T07:30:06-08:00 — Reducto<>DHL Sync on Testing and Next Steps
+
+[Full available transcript](../transcripts/meetings/gong/6511499625375207817.md) · [Original Gong call](https://us02-20917.app.gong.io/call?id=6511499625375207817)
+
+Gong-generated summary: Melanie, Vinnie and Ryan from Reducto, along with Filipe from Dhl, discussed technical requirements for a warehouse management system integration and data extraction strategies. Filipe committed to providing specific data points for testing, and the participants agreed to hold a follow-up meeting on Friday to structure the testing phase and define the scope for a potential full-scale business deployment.
+
+- Project Objectives: The customer is seeking a vendor strategy to standardize document extraction for their Warehouse Management System (WMS) across various regions, aiming to solve specific operational problems that other vendors have not yet addressed.
+- Infrastructure Context: The customer explained that DHL currently lacks a centralized Document Management System (DMS), with different regions using fragmented tools, and they are working to build a standardized end-to-end product that integrates with their "My Supply Chain" interface.
+- Proof of Delivery POC: The Reducto team presented a proof-of-concept for extracting data from proof-of-delivery documents, demonstrating the ability to separate sections based on barcodes and separator pages.
+- Data Handling Clarification: A discussion occurred regarding how to handle documents with duplicate barcodes or missing separator pages, with the customer representative agreeing to consult their business team to determine if these should be treated as single or split sets.
+- Technical Extraction Capabilities: The Reducto team highlighted their ability to decode barcodes even in poor-quality scans and suggested using these decoded values as a reliable cross-reference point for data extraction.
+- Inbound Delivery Note Schema: The Reducto team demonstrated a preliminary extraction structure for inbound delivery notes, organizing data by box number and item, and requested confirmation on whether this schema aligns with the customer's requirements.
+- Integration and Matching: The customer clarified that the goal is to match extracted data with their WMS using SKU IDs, and they prefer that Reducto provides the output, after which the customer will handle the comparison logic.
+- Data Field Prioritization: The customer identified mandatory fields for extraction, including order number, item code, description, and quantity, while noting that other fields like units and batch expiration dates are secondary.
+- Accuracy Concerns: The customer expressed concern regarding potential accuracy degradation when using LLMs for broad extraction, prompting the Reducto team to explain how their platform can serve as a reliable first step to improve downstream LLM performance.
+- Next Steps: The customer agreed to send the specific data requirements to the Reducto team, with plans to reconvene on Friday to discuss the structure of a potential test or proof-of-concept.
+
+Gong-indexed next steps (historical; completion unverified):
+
+- Filipe will send the identified data points (order number, item code, description, and quantity) to the Reducto team and follow up with the business regarding the duplicate barcode issue, separator page splitting, and the "complicated scenario" (QR codes) to potentially involve them in the next meeting. — source seconds [647.9940185546875, 721.2639770507812, 1224.6839599609375, 1837.4239501953125]
+- Ryan will send the specific questions and document examples raised during the meeting to Filipe via email. — source seconds [647.9940185546875, 1896.573974609375]
+- Vinnie, Ryan, and Filipe will reconvene on Friday to structure the test and determine the scope of documents for the proof of concept. — source seconds [1896.573974609375]

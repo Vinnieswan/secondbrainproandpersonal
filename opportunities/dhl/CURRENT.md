@@ -177,3 +177,18 @@ The [Find my Stage 0 opportunities conversation](../../shared/salesforce-updates
 Read back in Salesforce: 2. Scope, $100,000, Best Case, close 2026-12-15. Next step: 11/3 10:30am ET: Vinnie/Ryan review POD split/barcode results with Filipe; bring cost-per-delivery visual. Confirm case-1 volumes, case-2 samples/required rows, acceptance scorecard, legal status and business/budget owner. Next-step date 2026-11-03 is the planned action date; see evidence for confirmed versus proposed meetings.
 
 All eight MEDDPICC narrative fields and source notes were refreshed; buyer/champion contact lookups remain blank where qualification is unverified. This dated refresh supersedes older current-status statements in this file while preserving their history. [Full updated fields and sources](updates/2026-10-30-medpicc-refresh.md). [Shared forecast handoff](../../shared/salesforce-updates/updates/2026-10-30-medpicc-forecast/forecast.md): Gong submission remains blocked because this session has no Gong write/browser capability.
+
+<!-- gong-archive-revision:7738dc805c9647898096081322d5e75138fa7b06a9dea9e59894df83228fd530 -->
+## November 3, 2026 — Gong archive evidence added
+
+Preserved 4 verified matching call transcripts, dated 2026-08-31 through 2026-11-03. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [Reducto<>DHL Sync on Testing and Next Steps](transcripts/meetings/gong/6511499625375207817.md), provider date 2026-11-03T07:30:06-08:00.
+
+Gong-generated historical summary: Melanie, Vinnie and Ryan from Reducto, along with Filipe from Dhl, discussed technical requirements for a warehouse management system integration and data extraction strategies. Filipe committed to providing specific data points for testing, and the participants agreed to hold a follow-up meeting on Friday to structure the testing phase and define the scope for a potential full-scale business deployment.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+
+## November 3 — Gong version of today's customer call archived
+
+The custom Gong archive exposed today's call after the 11:09 AM EST check. [Full Gong transcript](transcripts/meetings/gong/6511499625375207817.md) contains 28,936 characters verified against all 18 contiguous source chunks. This is a second provider rendering of the [same Granola meeting](transcripts/meetings/granola/2026-11-03-testing-next-steps.md), not a second customer event. The earlier dated review remains the operative interpretation; no new acceptance or commercial commitment is inferred from the duplicate recording.
