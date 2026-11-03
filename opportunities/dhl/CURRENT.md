@@ -1,5 +1,13 @@
 # DHL — workspace context
 
+## November 3, 2026 — Global Forwarding leadership research including GPAM
+
+[Research and coverage](research/2026-11-03-leadership-hunt/README.md) · [Dated update](updates/2026-11-03-dgf-leadership-hunt.md). The user's scope is every region and every country: CEO, CIO and relevant VPs, plus GSC VPs and GPAM senior leaders. 123 contacts are curated (84 eligible, 39 supporting/review), with 27 separate identity/exclusion audit rows. The worldwide checklist has 250 jurisdictions; source-supported local or cluster heads cover 61, and every country/VP census row remains partial/open. Five regional CEOs and four regional CIOs are source-supported; NORAM CIO remains unresolved after the Americas split.
+
+The GPAM file distinguishes Sandeep Biradar's adviser-attributed GPAM/iCAP manager route, Ardian Halili's supported BU-IT Solutions Domain VP role with inferred GPAM membership, Katrina Alexis Yu's provider-reported GPAM Head title awaiting a direct identity match, and other supporting/historical routes. The current GPAM group head and complete senior roster are unresolved. Ten GSC contacts preserve actual grades and center gaps.
+
+Eight work emails were reused/publicly observed, four within the eligible set; none is mailbox-validated. No mobiles were obtained. Apollo/Deepline companywide discovery is unavailable through callable tools. Four safe Nooks previews show that email lookup for the 80 eligible people missing addresses would create 80 new Salesforce/Nooks people. That additional CRM effect and unquoted billable lookup await explicit authorization. No live write, lookup or outreach occurred. This separate DGF research does not change the DSC testing conclusions below.
+
 ## November 3, 2026 — customer testing review (10:30 AM EST)
 
 [Detailed update and evidence](updates/2026-11-03-testing-next-steps.md) · [Full available transcript](transcripts/meetings/granola/2026-11-03-testing-next-steps.md).

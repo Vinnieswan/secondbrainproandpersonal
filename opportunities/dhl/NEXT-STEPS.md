@@ -1,5 +1,14 @@
 # DHL next steps
 
+## November 3, 2026 — leadership hunt follow-through
+
+1. Review the [exact 80-person proposal](research/2026-11-03-leadership-hunt/nooks-enrichment-review.csv). Live Nooks email enrichment requires creating those people in Salesforce/Nooks and has no reported quote or balance. Await explicit authorization for that effect; refresh expired previews and compare scope before an approved write. No asynchronous phone job is proposed.
+2. Continue the [every-country checklist](research/2026-11-03-leadership-hunt/country-coverage.csv) through a functioning companywide people-search connection/export when available. Resolve missing national CEO/equivalent, exact CIO/IT counterpart and all relevant VP roles; do not substitute global/regional leaders based on residence or localized web pages.
+3. Resolve North America's CIO following the Americas split; broader Americas titles alone are insufficient. Verify GPAM's current group head and reporting lines, Ardian Halili's GPAM membership and Katrina Alexis Yu's direct-profile identity/current title. Emon and Sandeep are existing routes; no introduction/outreach has been sent.
+4. Verify GSC VP grades/current remits and Chengdu/Mumbai center leadership, retaining MD/CIO/CFO/director/head titles accurately. Keep these DGF/GSC motions separate from the ongoing DSC evaluation.
+
+[Full research and access limitations](research/2026-11-03-leadership-hunt/README.md). These are internal recommendations, not DHL commitments.
+
 ## November 3, 2026 — use the visual account map
 
 Use the [screenshot/transcript map](updates/2026-11-03-emtiaz-emon-screenshot-transcript-map.md), especially page 7 and the 39:14–43:02 dialogue, to distinguish the application group, operating VP and country adopter when qualifying the DGF route. Keep DSC and GSC discovery separate. This is preparation from existing adviser evidence; the diagrams identify roles to validate rather than named approvers or new customer commitments.

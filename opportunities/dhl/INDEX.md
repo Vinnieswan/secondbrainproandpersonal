@@ -1,5 +1,14 @@
 # DHL
 
+## November 3, 2026 — Global Forwarding leadership, GPAM and GSC
+
+- [Research results, qualification and limitations](research/2026-11-03-leadership-hunt/README.md) · [Dated account update](updates/2026-11-03-dgf-leadership-hunt.md)
+- [123-person contact file](research/2026-11-03-leadership-hunt/leadership-contacts.csv) · [250-jurisdiction country coverage](research/2026-11-03-leadership-hunt/country-coverage.csv)
+- [GPAM leadership candidates and routes](research/2026-11-03-leadership-hunt/gpam-leaders.csv) · [GSC contacts](research/2026-11-03-leadership-hunt/gsc-leaders.csv)
+- [Exact 80-person Nooks CRM/email proposal — approval pending](research/2026-11-03-leadership-hunt/nooks-enrichment-review.csv)
+
+Discovery and live enrichment remain incomplete; gaps, source confidence and CRM side effects are explicit. No new CRM writes or outreach occurred.
+
 ## November 3, 2026 — customer testing review
 
 - [Confirmed fields, POC scope, open barcode rules and next steps](updates/2026-11-03-testing-next-steps.md)

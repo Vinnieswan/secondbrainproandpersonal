@@ -1,5 +1,11 @@
 # DHL opportunity brief
 
+## Leadership map addendum — November 3, 2026
+
+[The Global Forwarding/GPAM/GSC research](updates/2026-11-03-dgf-leadership-hunt.md) develops Emon's distinction between the application group, operating functional VP and local adopter. The saved roster has 123 people and an explicit every-country coverage checklist; complete country CIO/VP coverage is not established. GPAM routes include Sandeep Biradar, BU-IT Solutions Domain VP Ardian Halili (membership inferred) and GPAM Finance Rates/Billing Head candidate Katrina Alexis Yu (identity review pending). Exact titles, current evidence and membership caveats are in the [GPAM CSV](research/2026-11-03-leadership-hunt/gpam-leaders.csv). No buyer authority, budget, introduction or rollout is inferred.
+
+Nooks email enrichment for 80 eligible missing-address contacts would create new Salesforce/Nooks people. The exact list and four no-write previews are saved; authorization for that CRM side effect and billable lookup is pending. The existing DSC test, commercial qualification and source histories remain separately documented.
+
 ## Visual source addendum — November 3, 2026
 
 The [seven-page screenshot/transcript concordance](updates/2026-11-03-emtiaz-emon-screenshot-transcript-map.md) now links Emon's division, management-layer and DGF function sketches to the relevant speech and specific screenshot regions. It distinguishes GPAM's application role from the operating VP and country adopter, with GSC drawn separately. In-progress cid/duplicate-VPs labels are reconciled using adjacent stills and the transcript. This is supporting evidence for the November 2 adviser context; no buyer, budget or production decision is newly established.
