@@ -5,6 +5,8 @@ import { ArrowLeft, ArrowRight, ArrowUpRight, Bookmark, Building2, Check, CheckC
   ListTodo, LoaderCircle, LogOut, Mail, MapPin, MessageSquare, Network, Phone, Search, Users, X } from 'lucide-react';
 import type { Activity, ActivityMap, Affiliation, Contact, Filters, Snapshot, View } from './types.ts';
 import { defaultFilters, exportContacts, filterContacts, makeSearch, readLocation } from './contacts.ts';
+import { HypothesisPanel } from './HypothesisPanel.tsx';
+import './hypotheses.css';
 
 type Draft = Pick<Activity, 'status' | 'pinned' | 'notes' | 'nextCall' | 'version'>;
 type Session = { authenticated: boolean; actor: string; mode: string };
@@ -187,6 +189,7 @@ export function App() {
           <div className="intro-actions"><button className="secondary" onClick={() => { void copy(location.origin+location.pathname+makeSearch(filters, view, selected?.id), 'View link copied'); }}><Copy size={14} />Copy view link</button>
             <button className="primary" onClick={exportCsv} disabled={!visible.length}><Download size={14} />Export view</button></div>
         </section>
+        <HypothesisPanel callUrl={snapshot.meta.callUrl} diagramsUrl={snapshot.meta.diagramsUrl} explore={openCategory}/>
         <section className="metrics" aria-label="Contact coverage">
           <button onClick={clear}><span>People mapped</span><strong>{snapshot.meta.total}</strong><small>Across the saved roster</small></button>
           <button onClick={() => changeFilter('affiliation','supported')}><span>Affiliation supported</span><strong>{snapshot.meta.supported}</strong><small>Current-role evidence</small></button>
@@ -301,6 +304,7 @@ function Structure({ snapshot, openPerson, openCategory }: { snapshot: Snapshot;
   const shot = snapshot.screenshots[image];
   const selectedCountry = snapshot.countryCoverage.find(item=>item.code===country);
   return <div className="structure-page"><section className="page-intro"><div><div className="eyebrow">DHL · Structure and buying paths</div><h1>One account. Different doors.</h1><p>A practical model from Emon’s call. Use it to find the right team and the first adopter.</p></div><OutsideLink className="secondary" href={snapshot.meta.callUrl}>Read the call<FileText size={14}/></OutsideLink></section>
+    <HypothesisPanel callUrl={snapshot.meta.callUrl} diagramsUrl={snapshot.meta.diagramsUrl} explore={openCategory}/>
     <div className="structure-disclaimer"><CircleHelp size={15}/><p>Adviser-described relationships, not a verified reporting chart. GSC is a shared-service organization; GPAM is an application group within the DGF route.</p></div>
     <section className="structure-card"><div className="section-heading"><div><span className="eyebrow">Business divisions</span><h2>Start with the right organization</h2></div><span>Do not transfer approvals between divisions</span></div>
       <div className="division-grid"><button className="division selected-division" onClick={()=>openCategory('all')}><Building2 size={16}/><h3>DHL Global Forwarding</h3><p>Freight forwarding and the GPAM/iCAP route.</p><span>{snapshot.meta.total} saved contacts <ArrowRight size={13}/></span></button>

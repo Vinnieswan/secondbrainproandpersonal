@@ -9,6 +9,34 @@ async function signIn(page: Page, path='/') {
   await expect(page.getByRole('heading',{name:'Know who. Know why.'})).toBeVisible();
 }
 
+test('top section shows four hypotheses and three leadership problem statements for each organization',async({page})=>{
+  await signIn(page);
+  const panel=page.getByRole('region',{name:'Where Reducto could help'});
+  await expect(panel).toBeVisible();
+  for(const organization of ['Global Forwarding','GPAM','Customs']) {
+    await page.getByRole('tab',{name:organization,exact:true}).click();
+    await expect(page.getByRole('tab',{name:organization,exact:true})).toHaveAttribute('aria-selected','true');
+    await expect(panel.locator('.persona-problems article')).toHaveCount(3);
+    await expect(panel.locator('.account-hypotheses article')).toHaveCount(4);
+    for(const persona of ['Country manager','CIO','CEO']) await expect(panel.getByRole('heading',{name:persona,exact:true})).toBeVisible();
+    await panel.getByText('Discovery question and success measure',{exact:true}).first().click();
+    await expect(panel.getByText('Measure:',{exact:true}).first()).toBeVisible();
+  }
+  await page.getByRole('tab',{name:'Customs',exact:true}).focus();
+  await page.keyboard.press('Home');
+  await expect(page.getByRole('tab',{name:'Global Forwarding',exact:true})).toBeFocused();
+  await expect(page.getByRole('tab',{name:'Global Forwarding',exact:true})).toHaveAttribute('aria-selected','true');
+  await page.getByRole('tab',{name:'GPAM',exact:true}).click();
+  await panel.getByRole('button',{name:'Find people for this conversation'}).click();
+  await expect(page.getByLabel('Organization',{exact:true})).toHaveValue('gpam');
+  await expect(page.getByText('8 people',{exact:true})).toBeVisible();
+  await page.setViewportSize({width:390,height:844});
+  for(const organization of ['Global Forwarding','GPAM','Customs']) {
+    await page.getByRole('tab',{name:organization,exact:true}).click();
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+  }
+});
+
 test('all contacts are searchable; GPAM membership and employer warnings remain clear',async({page})=>{
   const errors:string[]=[];page.on('pageerror',error=>errors.push(error.message));
   expect((await page.request.get('/api/snapshot')).status()).toBe(401);
@@ -58,6 +86,7 @@ test('structure uses sourced concepts and displays the original protected diagra
   await expect(page.getByRole('heading',{name:'One account. Different doors.'})).toBeVisible();
   await expect(page.getByRole('heading',{name:'Connect three roles'})).toBeVisible();
   await expect(page.getByText('Adviser-described relationships, not a verified reporting chart.',{exact:false})).toBeVisible();
+  await page.getByRole('img',{name:/Emon's sketch places GPAM/}).scrollIntoViewIfNeeded();
   await expect(page.getByRole('img',{name:/Emon's sketch places GPAM/})).toBeVisible();
   expect(await page.getByRole('img',{name:/Emon's sketch places GPAM/}).evaluate((img:HTMLImageElement)=>img.complete&&img.naturalWidth>0)).toBe(true);
   await page.getByRole('button',{name:'Maja Smidt',exact:true}).click();

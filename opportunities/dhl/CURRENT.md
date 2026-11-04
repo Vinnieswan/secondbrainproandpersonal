@@ -1,5 +1,9 @@
 # DHL — workspace context
 
+## November 3, 2026 — organization hypotheses addition
+
+[Update handoff](outputs/dhl-contact-map/HYPOTHESES-UPDATE.md) · [Updated preview](outputs/dhl-contact-map/preview/desktop.png). Added three top-of-page views for Global Forwarding, GPAM and Customs, with four hypotheses and country-manager/CIO/CEO problem statements in each. The user reports Devin has deployed the original app; this addition is tested source code for Devin to apply to that deployment. Existing call notes and access settings should be preserved.
+
 ## November 3, 2026 — SDR contact-map code ready for Devin
 
 A [complete ZIP package](outputs/dhl-contact-map-package.zip) now includes the source, prebuilt UI, 123-contact snapshot, reference exports, previews and deployment handoff. The extracted package passed all 12 unit/API checks.

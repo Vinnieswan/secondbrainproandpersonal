@@ -1,0 +1,47 @@
+.hypothesis-panel { margin: 0 30px 22px; background: var(--surface); border: .5px solid var(--border); border-radius: 8px; overflow: hidden; }
+.hypothesis-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; padding: 20px 22px 16px; }
+.hypothesis-heading .eyebrow { margin-bottom: 5px; }
+.hypothesis-heading h2 { font-size: 20px; }
+.hypothesis-heading p { font-size: 11px; line-height: 1.8; color: var(--text-secondary); margin-top: 7px; max-width: 690px; }
+.hypothesis-heading button { white-space: nowrap; font-size: 11px; }
+.hypothesis-tabs { display: flex; gap: 6px; padding: 0 22px 13px; border-bottom: .5px solid var(--border-subtle); }
+.hypothesis-tabs button { font-size: 12px; border-color: transparent; background: transparent; }
+.hypothesis-tabs button[aria-selected="true"] { background: var(--selected); border-color: var(--border); }
+.hypothesis-panel [role="tabpanel"] { padding: 18px 22px 20px; }
+.hypothesis-scope { max-width: 940px; }
+.hypothesis-scope > strong { font-size: 12px; }
+.hypothesis-scope > p { font-size: 11px; line-height: 1.8; color: var(--text-secondary); margin-top: 5px; }
+.hypothesis-scope > small { display: block; font-size: 10px; margin-top: 7px; }
+.persona-problems { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; margin-top: 18px; padding-bottom: 18px; border-bottom: .5px solid var(--border-subtle); }
+.persona-problems h3 { font-size: 12px; }
+.persona-problems article > span { display: block; color: var(--text-secondary); font-size: 9px; margin-top: 3px; }
+.persona-problems p { margin-top: 7px; font-size: 12px; line-height: 1.8; }
+.account-hypotheses { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; margin-top: 18px; }
+.account-hypotheses > article { border: .5px solid var(--border-subtle); border-radius: 7px; padding: 15px; }
+.hypothesis-card-title { display: flex; align-items: baseline; gap: 9px; margin-bottom: 10px; }
+.hypothesis-card-title > span { color: var(--text-secondary); font-size: 10px; }
+.hypothesis-card-title h3 { font-size: 12px; }
+.account-hypotheses p { font-size: 11px; line-height: 1.85; margin-top: 8px; }
+.account-hypotheses .hypothesis-problem { color: var(--text-secondary); }
+.account-hypotheses details { margin-top: 12px; padding-top: 10px; border-top: .5px solid var(--border-subtle); }
+.account-hypotheses summary { font-size: 10px; cursor: pointer; }
+.hypothesis-evidence { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 18px; }
+.hypothesis-evidence > div { display: flex; gap: 14px; flex-wrap: wrap; }
+.hypothesis-evidence a, .hypothesis-evidence button { font-size: 10px; }
+.hypothesis-copy-error { margin: 0 22px 15px; font-size: 11px; color: var(--text-secondary); }
+@media (max-width: 1050px) { .persona-problems { gap: 12px; } .hypothesis-heading { flex-wrap: wrap; gap: 10px; } }
+@media (max-width: 720px) {
+  .hypothesis-panel { margin: 0 12px 18px; }
+  .hypothesis-heading { padding: 17px 15px 13px; }
+  .hypothesis-heading button { min-height: 36px; }
+  .hypothesis-tabs { gap: 4px; padding: 0 11px 12px; }
+  .hypothesis-tabs button { font-size: 11px; padding: 9px 8px; min-height: 38px; }
+  .hypothesis-panel [role="tabpanel"] { padding: 16px 15px; }
+  .persona-problems, .account-hypotheses { grid-template-columns: 1fr; }
+  .persona-problems { gap: 15px; }
+  .account-hypotheses { gap: 10px; }
+  .persona-problems p, .account-hypotheses p { font-size: 12px; }
+  .account-hypotheses summary { font-size: 11px; padding: 4px 0; }
+  .hypothesis-evidence { gap: 14px; }
+  .hypothesis-evidence button { min-height: 34px; }
+}

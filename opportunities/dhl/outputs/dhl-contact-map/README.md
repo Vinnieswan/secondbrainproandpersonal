@@ -4,6 +4,10 @@ A private, responsive workspace for James to answer three questions about every 
 
 The interface includes organization, region, explicit country scope, affiliation status, reason to contact, a working hypothesis, a discovery question and supporting evidence. All eight GPAM members/candidates and ten GSC contacts are included. Current evidence supports 49 affiliations; 70 need verification and four have newer-employer evidence. Every-country and all-VP coverage remains incomplete.
 
+## Organization hypotheses
+
+The top section has Global Forwarding, GPAM and Customs tabs, each with four Reducto hypotheses and three leadership problem statements (country manager, CIO and CEO). Each idea has a discovery question and a success measure. See [the update handoff](HYPOTHESES-UPDATE.md) to update the existing deployed app while preserving its notes and access configuration.
+
 ## Use the workspace
 
 - Search names, roles, functions and countries; filter organization, region, explicit country assignment and affiliation.

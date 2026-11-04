@@ -1,5 +1,9 @@
 # DHL
 
+## November 3, 2026 — organization hypotheses addition
+
+[Update handoff](outputs/dhl-contact-map/HYPOTHESES-UPDATE.md) · [Updated preview](outputs/dhl-contact-map/preview/desktop.png). Added three top-of-page views for Global Forwarding, GPAM and Customs, with four hypotheses and country-manager/CIO/CEO problem statements in each. The user reports Devin has deployed the original app; this addition is tested source code for Devin to apply to that deployment. Existing call notes and access settings should be preserved.
+
 ## November 3, 2026 — James’s contact-map application
 
 [Download the complete ZIP](outputs/dhl-contact-map-package.zip) · [Package manifest and verification](outputs/dhl-contact-map-package.manifest.json)
