@@ -1,5 +1,9 @@
 # DHL next steps
 
+## November 3, 2026 — deploy James’s contact map
+
+Use the [implemented code](outputs/dhl-contact-map/README.md) and [exact Devin handoff](outputs/dhl-contact-map/DEVIN-HANDOFF.md). Devin’s remaining deployment work is to assign the internal HTTPS origin, connect actual team access, mount durable state storage and validate the hosted URL on desktop and phone. The container, source snapshot, call-plan persistence and mobile interface are implemented and tested. No deployment was attempted against an unspecified internal platform. Preserve existing customer-test actions below.
+
 ## November 3, 2026 — leadership hunt follow-through
 
 Nooks email and phone enrichment requests have executed successfully for all 123 saved contacts. The [full roster](research/2026-11-03-leadership-hunt/leadership-contacts.csv), [workbook](research/2026-11-03-leadership-hunt/prospecting-sheet.xlsx) and [person notes](research/2026-11-03-leadership-hunt/person-notes.md) are the current reviewable result. No repeat approval is needed for the same authorized Nooks scope.

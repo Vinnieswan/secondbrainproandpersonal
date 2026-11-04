@@ -1,5 +1,11 @@
 # DHL
 
+## November 3, 2026 — James’s contact-map application
+
+[Application code and setup](outputs/dhl-contact-map/README.md) · [Devin deployment handoff](outputs/dhl-contact-map/DEVIN-HANDOFF.md) · [Desktop preview](outputs/dhl-contact-map/preview/desktop.png) · [Mobile person snapshot](outputs/dhl-contact-map/preview/mobile-person.png) · [Structure preview](outputs/dhl-contact-map/preview/structure.png).
+
+The deployable workspace includes all 123 contacts, affiliation and organization, a reason to contact, a working hypothesis, source evidence, an interactive structure view and server-persisted call plans. Browser tests cover desktop/mobile and notes across two devices; production-style container checks cover protected access and persistence across restart. The internal hostname, platform sign-in and durable storage still need deployment configuration by Devin. No live deployment or new enrichment is claimed.
+
 ## November 3, 2026 — Global Forwarding leadership, GPAM and GSC
 
 [All 123 contacts](research/2026-11-03-leadership-hunt/leadership-contacts.csv) · [Excel workbook](research/2026-11-03-leadership-hunt/prospecting-sheet.xlsx) · [Notes for every person](research/2026-11-03-leadership-hunt/person-notes.md) · [GPAM notes](research/2026-11-03-leadership-hunt/gpam-person-notes.md) · [Execution receipts and limits](research/2026-11-03-leadership-hunt/README.md).

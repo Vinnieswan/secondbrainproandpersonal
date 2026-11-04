@@ -1,5 +1,9 @@
 # DHL timeline
 
+## November 3, 2026 — SDR contact map implemented
+
+Built a deployable internal application for James from the 123-contact roster and the original Emon/Iman call. It provides organization, reason to contact, hypothesis, evidence, search/filters, a structure view and durable call plans. Preserved affiliation uncertainty and all GPAM/GSC distinctions. Production build, 12 unit/API checks, four browser tests and automated accessibility scans passed; a non-root/read-only container retained notes after restart. Saved [code, previews and Devin handoff](outputs/dhl-contact-map/README.md). Deployment hostname/access/storage configuration remains for Devin; no live service, outreach or new enrichment was initiated.
+
 ## November 3, 2026 — all 123 Nooks requests executed
 
 At the user's explicit direction, replaced the earlier lead-hunting workflow with the uploaded skill and stopped other enrichment-provider calls/polling. Requested Nooks email and phone enrichment for every one of the 123 existing roster contacts, including all eight GPAM entries. All requests succeeded with 123 record updates, zero duplicate creations and no reported failures. Readback exposes 90 primary emails (85 DHL-group domains; five outside-domain flags); 33 remain blank. Phone results are not exposed by this connector. Saved source-linked notes on all 123, full CSV/XLSX exports and provider receipts in the [leadership research folder](research/2026-11-03-leadership-hunt/README.md). Global leadership discovery remains incomplete; no outreach occurred.

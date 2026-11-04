@@ -1,5 +1,9 @@
 # Source register and reconciliation
 
+## November 3, 2026 — contact-map application provenance
+
+**S-DHL-20261103-CONTACT-MAP:** The [private generated snapshot](outputs/dhl-contact-map/data/dhl.json) records input hashes for the active contact roster, region/country coverage, original November 2 Granola transcript, screenshot concordance and three original images. The [offline builder](outputs/dhl-contact-map/scripts/build_data.py) is restricted to those inputs. The source call is Emtiaz Ahamed Emon, transcribed as Iman; his account is adviser evidence, not verified reporting lines. The application performs no enrichment or CRM writes. [Validation](outputs/dhl-contact-map/validation/checks.json) and [container persistence check](outputs/dhl-contact-map/validation/container-smoke.json) describe the tested scope. The hosted internal URL remains pending deployment.
+
 ## November 3, 2026 — Nooks-only enrichment of all 123
 
 **S-DHL-20261103-NOOKS-123:** [Raw Nooks receipts](research/2026-11-03-leadership-hunt/nooks-only/raw/), [123-contact execution ledger](research/2026-11-03-leadership-hunt/nooks-only/execution-ledger.json), [verified field results](research/2026-11-03-leadership-hunt/nooks-only/verified-results.json), [public/meeting person notes](research/2026-11-03-leadership-hunt/nooks-only/public-person-notes.json), and [latest workflow policy](research/2026-11-03-leadership-hunt/nooks-only/workflow-policy.json). All 123 email and phone requests executed successfully. Nooks returns primary email but omits phone outcomes and detailed biographies. Exact supplier, per-field validation and spend are not reported. Prior-origin CRM fields remain labeled; archived artifacts are excluded from active notes. See the [research README](research/2026-11-03-leadership-hunt/README.md) for coverage and public-source reconciliation.
