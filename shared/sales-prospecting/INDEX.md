@@ -21,3 +21,10 @@ The desktop Prospecting folder (`/Users/vinniesfolder/Documents/ChatGPT/Prospect
 - [Blue Cross Blue Shield North Carolina account archive](../../opportunities/blue-cross-blue-shield-north-carolina/INDEX.md): user-confirmed separate project; visible dossier history preserved, cloud package recovery still outstanding.
 
 [Project mappings and source folders](../../migration/PROJECTS.md)
+
+## November 3, 2026 — Account targeting
+
+- [Internal account-targeting app and source](apps/account-targeting/README.md)
+- [Devin deployment handoff](apps/account-targeting/DEVIN_HANDOFF.md)
+- [Account pruning recommendations and evidence](apps/account-targeting/DECISIONS.md)
+- [Visible conversation export and coverage](transcripts/codex/01a1a427-3a29-7751-a10c-06cd218150d4.md)

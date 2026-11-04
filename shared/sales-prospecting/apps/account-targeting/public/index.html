@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Rank Reducto accounts and coordinate targeting between Vinnie and James.">
+  <title>Account targeting · Reducto</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <img src="assets/logo.svg" class="logo" width="120" height="40" alt="Reducto">
+    <span class="divider"></span><span>Sales workspace</span>
+    <span class="internal">Internal</span>
+  </header>
+  <main>
+    <section class="intro">
+      <div><p class="eyebrow">Prospecting / Account targeting</p>
+        <h1>Account targeting</h1>
+        <p class="subtitle">Prioritize by product fit. Coordinate who makes the first move.</p>
+      </div>
+      <div class="actions">
+        <button id="import-open" class="primary">Import accounts</button>
+        <a id="export" class="button" href="api/export">Export all</a>
+      </div>
+    </section>
+    <section class="stats" aria-label="Account summary">
+      <div><span>Total accounts</span><strong id="total">—</strong></div>
+      <div><span>Great fits <small>8–10 in either product</small></span><strong id="great">—</strong></div>
+      <div><span>Assigned targets</span><strong id="assigned">—</strong></div>
+      <div><span>Recommended to drop</span><strong id="drop">—</strong></div>
+    </section>
+    <section class="board" aria-label="Ranked accounts">
+      <div class="board-header"><h2>Account list</h2><span>Scores reflect fit, not buying intent</span><button id="refresh">Refresh</button></div>
+      <div class="filters">
+        <label class="search">Search accounts<input type="search" id="search" placeholder="Company, use case, or buyer…"></label>
+        <label>Rank by<select id="sort" aria-label="Rank by"><option value="overall">Overall fit</option><option value="api">API fit</option><option value="atlas">Atlas fit</option></select></label>
+        <label>Targeting<select id="owner" aria-label="Targeting"><option value="all">Everyone</option><option value="">Unassigned</option><option>Vinnie</option><option>James</option></select></label>
+        <label>Recommendation<select id="decision" aria-label="Recommendation"><option value="all">All accounts</option><option>Target</option><option>Drop</option><option>Partner only</option><option>Verify first</option></select></label>
+      </div>
+      <p id="status" class="status" role="status" aria-live="polite">Loading accounts…</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Account table, scroll horizontally on small screens">
+        <table><caption class="sr-only">Ranked accounts with product scores, recommendations, and shared targeting assignments.</caption>
+          <thead><tr><th scope="col">Rank</th><th scope="col">Account / opportunity to test</th><th scope="col">Lead with</th><th scope="col">API</th><th scope="col">Atlas</th><th scope="col">Recommendation</th><th scope="col">Targeting</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <div class="board-footer"><span id="count"></span><span>Targeting choices are shared. Salesforce ownership stays unchanged.</span></div>
+    </section>
+    <details class="method"><summary>How ranking works</summary>
+      <p>Overall rank uses the higher of the API and Atlas fit scores. API and Atlas views sort by that product’s score. Ties retain the original reviewed order; new accounts follow their import order. The initial 54 accounts preserve the November 3, 2026 review.</p>
+      <p>CSV imports require account names and both fit scores (0–10). Names alone cannot establish fit. Use cases and pruning recommendations are research hypotheses to qualify. No scores are generated automatically.</p>
+    </details>
+  </main>
+  <dialog id="detail-dialog" aria-labelledby="detail-title"><div class="dialog-top"><span class="eyebrow">Account brief</span><button class="close" data-close="detail-dialog">Close</button></div>
+    <h2 id="detail-title"></h2><div id="detail-body"></div>
+  </dialog>
+  <dialog id="import-dialog" aria-labelledby="import-title"><div class="dialog-top"><span class="eyebrow">Add or update accounts</span><button class="close" data-close="import-dialog">Close</button></div>
+    <h2 id="import-title">Import a scored CSV</h2>
+    <p>Include <b>name</b>, <b>api_fit</b>, and <b>atlas_fit</b>. The ranked CSV from this chat also works. Existing targeting assignments are preserved; new accounts start unassigned.</p>
+    <p><a href="template.csv" download>Download the CSV template</a></p>
+    <label>CSV file<input type="file" id="csv-file" accept=".csv,text/csv"></label>
+    <p id="import-status" role="status" aria-live="polite"></p>
+    <div class="dialog-actions"><button id="preview-import">Preview import</button><button id="commit-import" class="primary" disabled>Import accounts</button></div>
+  </dialog>
+  <noscript>This application needs JavaScript to display and assign accounts.</noscript>
+</body>
+</html>
