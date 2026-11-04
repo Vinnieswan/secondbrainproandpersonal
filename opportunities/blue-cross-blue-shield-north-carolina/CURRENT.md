@@ -1,23 +1,21 @@
 # Blue Cross Blue Shield North Carolina current context
 
-Updated November 3, 2026. The dossier has been rebuilt using the repository's project-kickoff-research workflow, with lead hunting, contact KPI hypotheses and the companion account POV. The earlier private Page and original Markdown/HTML are preserved as historical deliverables. [Current dossier](outputs/dossier/dossier.md).
+Updated November 3, 2026 after the discovery call. [Current dossier](outputs/dossier/dossier.md).
 
 ## Deal state
 
-Active opportunity [006an00000ygx4NAAQ](https://reducto.my.salesforce.com/006an00000ygx4NAAQ) is owned by James Gashi, at 0. Meeting Set, forecast Omitted, displayed amount $100,000 and close date December 25, 2026. These are CRM values, not buyer commitment. Next steps and MEDDPICC fields are blank.
+Exploratory discovery completed. Steve needs compelling differentiation from UiPath and AWS Textract and has limited capacity alongside existing initiatives. No pilot, sample delivery, budget or purchase commitment. Last observed CRM snapshot, before the call: James Gashi owns opportunity 006an00000ygx4NAAQ; Meeting Set, forecast Omitted, $100,000, December 25 close. CRM not rechecked or changed.
 
-Steve Fernandes is the current contact; October 26 seller notes describe handwriting, difficult tables, scans/PDFs and records up to 500 pages. Clay reports Sr. Manager IT Solution Delivery; Salesforce title remains blank, so confirm the role directly. The November 3 4:00–4:30 p.m. EST meeting is scheduled; attendance is not verified. Earlier teammate outreach and the separate no-show opportunity remain in the dossier.
+## Buyer-confirmed workflow
 
-## Account thesis
+Steve’s team implements IDP for medical records from providers/stakeholders; claims review is one of several processes. Mixed faxes can reach 1,000 pages. Priorities: splitting/classification, sparse-information retrieval cost, less manual grunt work, human decision-making and integration into existing interfaces. UiPath is primary across automated workloads; AWS Textract is another major tool; legacy Rapid Capture vendor spelling remains uncertain. UiPath IXP has improved setup speed to hours. Annual volume, measured review cost and buyer authority remain open.
 
-Start with extraction of complex medical-record packets to an agreed schema and source citations. Itemized bills, prior-authorization attachments and HEDIS records are adjacent hypotheses. Actual throughput, current extraction stack, review economics, budget and decision owners remain unqualified. APIs are verified capabilities; Atlas is a conditional workflow hypothesis.
+Granola summary identifies Manager, IT Solution Delivery; Clay reported Sr. Manager; exact seniority is unverified. The call confirms team involvement, not budget authority.
 
-## Evidence and persistence
+## Agreed follow-up
 
-Full October 26 call transcript could not be retrieved; seller notes and original logged emails are saved separately. Gmail failed; custom Gong tools were unavailable; meeting and source coverage are explicit in Section 10. Existing repository archive records zero verified Gong matches for North Carolina, not proof that no calls exist.
+Vinnie committed UiPath/Textract comparison collateral and workflows information. Reconnect agreed November 19, 2026 at 3 p.m. EST. Sent calendar invitation and material delivery not verified. SE participation and a document test were offered, not accepted pilot commitments.
 
-All deliverables are saved in this account folder. GitHub publication is verified separately in the chat completion receipt. The requested Mac path is ~/Documents/ChatGPT/Blue Cross Blue Shield North Carolina. This cloud session has no local Mac filesystem access; direct Mac placement is pending local execution of SAVE-TO-MAC.command. Do not describe a prepared installer as an executed copy.
+## Evidence and delivery
 
-## November 3 — desktop delivery verified
-
-The desktop sync completed the requested Mac copy to ~/Documents/ChatGPT/Blue Cross Blue Shield North Carolina; earlier cloud-only delivery limitation is resolved. See MAC-SAVE.md and sources/mac-copy-receipt.json. Gong was also checked by both verified Salesforce account IDs and participant domains; no accessible matching calls were returned.
+Full November 3 Granola transcript preserved under transcripts/meetings/granola/. Earlier October 26 Nooks transcript and mailbox gaps remain. This refresh is scoped to the call; public news and CRM were not rechecked. Prior desktop delivery receipt remains valid for the earlier version; this update’s Mac placement has not been verified. Private GitHub sync is verified separately.

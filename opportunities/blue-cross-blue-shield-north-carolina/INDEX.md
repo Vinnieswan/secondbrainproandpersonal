@@ -1,5 +1,6 @@
 # Blue Cross Blue Shield North Carolina
 
+- [November 3 discovery transcript](transcripts/meetings/granola/2026-11-03-steve-fernandes.md)
 - [Current account context](CURRENT.md)
 - [Custom research dossier](outputs/dossier/dossier.md) · [Rendered HTML](outputs/dossier/dossier.html)
 - [Landing inputs with privacy controls](outputs/dossier/landing-inputs.json)

@@ -1,11 +1,9 @@
-# Next steps
+# Next steps — after November 3 discovery
 
-1. Confirm whether the November 3 meeting occurred and preserve its full transcript when accessible.
-2. Coordinate with James Gashi and Annabeth Lin on contact ownership before further outreach.
-3. Confirm Steve's remit, workflow owner, existing extraction tools and destination schema/system.
-4. Obtain authorized representative records and reviewer-approved reference answers, including handwriting, tables and a long packet.
-5. Measure annual volume, current reviewer cost, accuracy/exception rate and integration cost; replace the dossier's ROI assumptions.
-6. Agree on pilot acceptance criteria, responsible evaluators and a dated evaluation checkpoint.
-7. Complete Mac delivery through local execution; preserve existing folder content and Git metadata.
+1. **Vinnie — committed:** send differentiator comparison against UiPath and AWS Textract, including splitting/classification, source traceability, setup and full pipeline economics.
+2. **Vinnie — committed:** send workflows overview showing how outputs and human review fit existing interfaces.
+3. **Vinnie — follow-up coordination:** verify invitation for the agreed November 19, 2026, 3 p.m. EST reconnection. An SE was offered; confirm participation and scope.
+4. **Proposed, subject to Steve’s interest after research:** compare an authorized mixed packet on split boundaries, retrieval/extraction quality, residual review time and full endpoint costs. No sample or pilot commitment yet.
+5. **Open discovery:** annual page volume/distribution, loaded human cost, relevant-page share, destination and human-review integration, output schema, operational owner and purchasing authority.
 
-These are proposed actions. No outreach, CRM update, sample request or meeting change was performed by this research run.
+No material delivery, outreach, CRM change or calendar booking was performed by this refresh. The November 3 call occurred and its full available transcript is preserved. Earlier Mac delivery is recorded in MAC-SAVE.md; delivery of this revision to the Mac is unverified.
