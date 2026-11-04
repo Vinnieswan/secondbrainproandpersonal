@@ -1,0 +1,119 @@
+{
+  "retrieved_at_utc": "2026-11-04T02:50:43.150564+00:00",
+  "analysis_as_of": "2026-11-03 America/New_York",
+  "provider": "Web search/open of primary DHL and Reducto sources, plus existing Granola transcript archive",
+  "coverage": "Targeted primary-source review; not an exhaustive internal process audit. No new enrichment or outreach. Original public documents remain linked; findings below are concise paraphrases.",
+  "sources": [
+    {
+      "id": "D1",
+      "title": "DHL Q3 preliminary results",
+      "date": "October 16, 2026",
+      "url": "https://group.dhl.com/en/media-relations/press-releases/2026/dhl-group-raises-full-year-2026-earnings-guidance.html",
+      "scope": "Current preliminary divisional results; Group cash guidance is not a DGF target.",
+      "finding": "Global Forwarding reported approximately €260m preliminary Q3 EBIT versus €195m a year earlier. The full Q3 report is scheduled for November 5. This supports profitable-growth framing, not an assumption of deteriorating earnings."
+    },
+    {
+      "id": "D2",
+      "title": "DHL H1 2026 results of operations",
+      "date": "August 5, 2026",
+      "url": "https://reporting-hub.group.dhl.com/2026-q2/en/interim-group-management-report/report-on-economic-position/results-of-operations/",
+      "scope": "Reported Global Forwarding division includes road freight; these are not air/ocean-only or country figures.",
+      "finding": "H1 divisional revenue was €9,975m, gross profit €2,357m and EBIT €404m. Ocean volumes grew 4.7% while ocean gross profit fell 10.0%. The report attributes the latter to freight-rate normalization, not document problems."
+    },
+    {
+      "id": "D3",
+      "title": "DHL 2026 business profile, page 17",
+      "date": "March 2026",
+      "url": "https://group.dhl.com/content/dam/deutschepostdhl/en/media-center/investors/documents/business-profiles/DHL-Group-2026-Business-Profile.pdf#page=17",
+      "scope": "Global Forwarding/Freight investment priorities, not individual executive scorecards.",
+      "finding": "DHL describes an asset-light model and links IT investment to operational efficiency, customer experience, gross-profit conversion and EBIT margins."
+    },
+    {
+      "id": "D4",
+      "title": "DGF air cargo documentation guide",
+      "date": "Undated; reviewed November 3, 2026",
+      "url": "https://www.dhl.com/sg-en/home/global-forwarding/freight-forwarding-education-center/air-cargo-documentation.html",
+      "scope": "Public guidance establishes workflow and document relevance; it does not quantify DHL internal failures.",
+      "finding": "DGF identifies shipping instructions, commercial invoices, packing lists, air waybills, manifests and its own billing invoice. It stresses consistency, describes country-specific declarations, and links document errors to delays, storage fees and fines."
+    },
+    {
+      "id": "D5",
+      "title": "DGF customs services brochure, pages 4–6",
+      "date": "Older undated brochure; reviewed November 3, 2026",
+      "url": "https://www.dhl.com/content/dam/dhl/global/dhl-global-forwarding/documents/pdf/dhl-glo-dgf-customs-services-brochure.pdf#page=4",
+      "scope": "Service definitions only. Historical volume, headcount and country counts are not used in this business case.",
+      "finding": "DGF offers declaration filing, including pre-arrival where allowed. The brochure names transport documents, invoices and packing lists as customs inputs and distinguishes filing from advisory/compliance services."
+    },
+    {
+      "id": "A1",
+      "title": "Emon adviser call and diagram map",
+      "date": "November 2, 2026",
+      "url": "https://github.com/vinnie-reducto/reducto-sales-project/blob/main/opportunities/dhl/updates/2026-11-03-emtiaz-emon-screenshot-transcript-map.md#page-7",
+      "scope": "Attributed adviser account; not a verified reporting chart, budget approval or operating baseline.",
+      "finding": "At 39:14–43:02 Emon describes GPAM supplying applications, a Customs/Finance operating sponsor and separate country adoption. Page 7 captures that relationship; it does not show a process bottleneck."
+    },
+    {
+      "id": "A2",
+      "title": "Emon call: Atlas demonstration, 65:54–68:21",
+      "date": "November 2, 2026",
+      "url": "https://github.com/vinnie-reducto/reducto-sales-project/blob/main/opportunities/dhl/transcripts/meetings/granola/2026-11-02-emtiaz-emon.md?plain=1#L2335",
+      "scope": "Seller-described mock demonstration and adviser feedback; not proof of production capabilities.",
+      "finding": "The seller explicitly calls the Atlas shipment-reconciliation demonstration a mock. Emon emphasizes source evidence, customization, deployment and scanned-document quality."
+    },
+    {
+      "id": "P1",
+      "title": "Reducto Extract documentation",
+      "date": "Reviewed November 3, 2026",
+      "url": "https://docs.reducto.ai/extract/overview",
+      "scope": "Documented capability, not DHL-tested performance.",
+      "finding": "Extract returns fields against a supplied schema and builds on Parse. Its documentation warns that missed information in Parse cannot be recovered simply by changing the extraction schema."
+    },
+    {
+      "id": "P2",
+      "title": "Reducto extraction citations",
+      "date": "Reviewed November 3, 2026",
+      "url": "https://docs.reducto.ai/configs/extract/citations",
+      "scope": "Documented source-location capability; accuracy and review savings require evaluation.",
+      "finding": "Enabled citations provide page/bounding-box evidence for extracted values, with confidence information. A citation or confidence score does not by itself prove a value is correct."
+    },
+    {
+      "id": "P3",
+      "title": "Reducto workflow architecture guidance",
+      "date": "July 28, 2026",
+      "url": "https://reducto.ai/guides/document-workflow-automation",
+      "scope": "Composable document processing; business-system actions require application orchestration.",
+      "finding": "The guide covers document processing through validation and delivery, and assigns business validation, authorization and irreversible actions to application code."
+    },
+    {
+      "id": "P4",
+      "title": "Reducto enterprise deployment options",
+      "date": "Reviewed November 3, 2026",
+      "url": "https://docs.reducto.ai/onprem/enterprise_deployment_options",
+      "scope": "Options to qualify, not an approved DHL architecture or universal feature parity.",
+      "finding": "SaaS, hybrid VPC and full VPC options are documented. Hybrid processing uses Reducto compute; full VPC has customer infrastructure requirements. Validate endpoint/model availability, residency, costs and latency in the chosen mode."
+    },
+    {
+      "id": "P5",
+      "title": "Reducto FAQ: latency tradeoffs",
+      "date": "Reviewed November 3, 2026",
+      "url": "https://docs.reducto.ai/reference/faq",
+      "scope": "Configuration guidance, not a speed benchmark.",
+      "finding": "Some agentic/custom processing adds latency. Compare total workflow latency and accepted-case cost at the same quality threshold."
+    },
+    {
+      "id": "P6",
+      "title": "Reducto pipeline documentation status",
+      "date": "Reviewed November 3, 2026",
+      "url": "https://docs.reducto.ai/workflows/pipeline-basics",
+      "scope": "Current documentation deprecation notice overrides older pipeline examples.",
+      "finding": "The page marks /pipeline deprecated and directs callers to individual endpoints. No hypothesis depends on that deprecated endpoint or on an unverified Atlas connector."
+    }
+  ],
+  "exclusions": [
+    "DHL Express customs guidance excluded from DGF evidence.",
+    "A Brazil DGF billing-packet search result returned 404 on direct fetch; not used.",
+    "Deprecated /pipeline examples do not establish current deployment capability.",
+    "Older customs brochure volume/headcount claims excluded from economics."
+  ],
+  "missing_evidence": "Actual country scorecards; document volume and eligible share; incumbent performance and costs; queue cause and size; payment terms; agreed accuracy/latency thresholds; deployment/Atlas feature availability; integration effort; sponsor authority, budget and adoption. No financial forecast or funded pilot is inferred. Existing DSC tests are a separate division and do not validate these DGF hypotheses."
+}

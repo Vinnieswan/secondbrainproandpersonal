@@ -1,18 +1,27 @@
-# Update the deployed app: organization hypotheses
+# Update the deployed app: executive business hypotheses
 
-The user reports that Devin has already deployed the contact map. Apply this addition to that existing deployment. This repository update does not prove the hosted site has been updated.
+The original deployment is user-reported. This package updates its top section; applying and verifying it on the internal platform remains Devin’s step.
 
-## Requested addition
+## What changes
 
-Add a section immediately below the page introduction and above the contact metrics. Three accessible tabs: Global Forwarding, GPAM and Customs. Each tab has four Reducto hypotheses and separate country-manager, CIO and CEO problem statements. Every hypothesis includes a possible problem, how Reducto could help, a discovery question and a success measure. The content is grounded in Emon's account but explicitly marks business pain and outcomes as hypotheses. GPAM/Customs persona lenses do not imply separate executive positions in each function.
+An executive POV now leads into a role-to-KPI table and four ranked business cases. Global Forwarding shows all four; GPAM focuses on Customs adoption and second-country economics; Customs focuses on the strongest operating case. This replaces the twelve generic cards. The same four hypotheses are reused across lenses, with no duplicated savings.
 
-## Files for Devin
+Each case contains an owner, KPI direction, specific document workflow, evidence versus assumptions, business impact, Reducto intervention, causal chain, dependencies, value formulas, validation and disconfirmation criteria, and a two-sentence executive message. Expandable sections explain ranking, current primary sources, product proof (including Atlas), rejected ideas and unknowns. No DHL volumes, savings rates or budgets are invented.
 
-- src/hypotheses.ts: all 12 hypotheses and nine leadership problem statements.
-- src/HypothesisPanel.tsx: keyboard-accessible tabs, copyable brief, source links and contact-filter action.
-- src/hypotheses.css: responsive styling using the existing Reducto tokens.
-- src/App.tsx: component imports and placement in the People/call-list and Structure views.
+## Apply to the existing app
 
-Rebuild the frontend with npm run build and redeploy through the existing platform. Preserve the current hostname, authentication configuration, session secret and persistent state volume. No database migration, note reset, contact refresh or enrichment is needed. If the deployed app differs from this source tree, merge the content/component into it rather than replacing Devin's existing customizations blindly.
+Runtime files: `src/App.tsx`, `src/HypothesisPanel.tsx`, `src/hypotheses.ts`, `src/hypotheses-data.json`, `src/hypotheses.css`. The JSON file is new and required. App.tsx has the same component placement as the previous hypotheses update.
 
-Validation: production build, 12 unit/API tests and five browser tests passed. Browser checks include all three tabs, 4 hypotheses/3 personas each, keyboard navigation, GPAM contact filtering, desktop/mobile layout, cross-device notes and automated accessibility scans.
+The focused ZIP includes two app-relative patches:
+- `hypotheses-update.patch` is cumulative from the original contact-map app before the first hypotheses panel.
+- `from-previous-hypotheses.patch` updates the earlier twelve-card version.
+
+Use `git apply --check <selected-patch>` from the app root before applying the matching patch. If Devin customized the deployment, merge these files into that source instead of overwriting customizations. The complete source files are also included. Do not apply both patches.
+
+Keep the current hostname, authentication settings, session secret and persistent state volume. No database migration or contact refresh is required. Rebuild with `npm run build`, run the existing checks, and redeploy through the internal platform. Confirm all four cases, GPAM/Customs filters, mobile layout, copied source links and existing saved notes on the deployed version.
+
+## Content maintenance and verification
+
+`EXECUTIVE-POV.md` is generated from the webpage content by `node scripts/render_executive_brief.mjs`. Keep the report and code together when revising hypotheses. Public source review is current to November 3, 2026; the October 16 Q3 announcement is preliminary and schedules the full report for November 5. Role-level KPI ownership and operational bottlenecks remain inferred.
+
+Production build, 12 unit/API tests and five browser tests passed. Browser validation includes keyboard tabs, expanded business cases, clipboard citations, contact filtering, cross-device note persistence, desktop/mobile fit and automated accessibility checks. No server, authentication or storage code changed.

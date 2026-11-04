@@ -1,5 +1,13 @@
 # DHL
 
+## November 3, 2026 — executive hypotheses rebuilt from business economics
+
+[Full executive POV and ranked cases](outputs/dhl-contact-map/EXECUTIVE-POV.md) · [Primary-source registry](sources/2026-11-03-executive-hypotheses-evidence.json) · [Devin update](outputs/dhl-contact-map/HYPOTHESES-UPDATE.md) · [Update ZIP](outputs/dhl-contact-map-hypotheses-update.zip).
+
+Replaced twelve generic automation ideas with four ranked business hypotheses: customs filing readiness; usable shipment-desk capacity and operating margin; completion-to-correct-invoice/cash timing; and GPAM delivery cost for a second country. The webpage and generated report share an executive POV, role-to-KPI table, causal chains, value formulas, evidence/assumptions, discovery data, stop criteria and executive messages. GPAM and Customs views focus the same portfolio.
+
+DHL’s October 16 preliminary Q3 release and H1 report ground the profitable-growth framing; disclosed divisional figures include road freight and are not country baselines. The call’s GPAM/operating-sponsor/country map remains adviser-attributed. Atlas was a mock demonstration in the saved call; production workflow actions and comparative accuracy/speed/cost claims require proof. No savings, volumes, pilot approval or budget inferred. All 17 existing checks passed. This source update is ready for Devin; it has not been verified on the live deployment.
+
 ## November 3, 2026 — organization hypotheses addition
 
 [Update handoff](outputs/dhl-contact-map/HYPOTHESES-UPDATE.md) · [Updated preview](outputs/dhl-contact-map/preview/desktop.png). Added three top-of-page views for Global Forwarding, GPAM and Customs, with four hypotheses and country-manager/CIO/CEO problem statements in each. The user reports Devin has deployed the original app; this addition is tested source code for Devin to apply to that deployment. Existing call notes and access settings should be preserved.

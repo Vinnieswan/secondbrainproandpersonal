@@ -9,32 +9,43 @@ async function signIn(page: Page, path='/') {
   await expect(page.getByRole('heading',{name:'Know who. Know why.'})).toBeVisible();
 }
 
-test('top section shows four hypotheses and three leadership problem statements for each organization',async({page})=>{
+test('executive business cases preserve evidence, economics, filters and keyboard navigation',async({page,context})=>{
+  await context.grantPermissions(['clipboard-read','clipboard-write']);
   await signIn(page);
-  const panel=page.getByRole('region',{name:'Where Reducto could help'});
+  const panel=page.getByRole('region',{name:'Profitable growth, grounded in the workflow'});
   await expect(panel).toBeVisible();
-  for(const organization of ['Global Forwarding','GPAM','Customs']) {
+  await expect(panel.getByRole('table',{name:'Executive priorities and KPIs'})).toContainText('Divisional CEO');
+  for(const [organization,count] of [['Global Forwarding',4],['GPAM',2],['Customs',1]] as const) {
     await page.getByRole('tab',{name:organization,exact:true}).click();
     await expect(page.getByRole('tab',{name:organization,exact:true})).toHaveAttribute('aria-selected','true');
-    await expect(panel.locator('.persona-problems article')).toHaveCount(3);
-    await expect(panel.locator('.account-hypotheses article')).toHaveCount(4);
-    for(const persona of ['Country manager','CIO','CEO']) await expect(panel.getByRole('heading',{name:persona,exact:true})).toBeVisible();
-    await panel.getByText('Discovery question and success measure',{exact:true}).first().click();
-    await expect(panel.getByText('Measure:',{exact:true}).first()).toBeVisible();
+    await expect(panel.locator('.account-hypotheses article')).toHaveCount(count);
+    if(organization!=='Global Forwarding') await expect(panel.locator('.persona-problems article')).toHaveCount(3);
+    await panel.getByText('Business case, value model and validation',{exact:true}).first().click();
+    await expect(panel.getByText('Disconfirm / stop:',{exact:true}).first()).toBeVisible();
+    await expect(panel.getByText('Value model',{exact:true}).first()).toBeVisible();
   }
   await page.getByRole('tab',{name:'Customs',exact:true}).focus();
   await page.keyboard.press('Home');
   await expect(page.getByRole('tab',{name:'Global Forwarding',exact:true})).toBeFocused();
-  await expect(page.getByRole('tab',{name:'Global Forwarding',exact:true})).toHaveAttribute('aria-selected','true');
-  await page.getByRole('tab',{name:'GPAM',exact:true}).click();
+  await page.keyboard.press('ArrowRight');
+  await expect(page.getByRole('tab',{name:'GPAM',exact:true})).toBeFocused();
+  await panel.getByRole('button',{name:'Copy this brief'}).click();
+  const copied=await page.evaluate(()=>navigator.clipboard.readText());
+  expect(copied).toContain('Role-to-KPI table');
+  expect(copied).toContain('Disconfirm / stop');
+  expect(copied).toContain('Make the second country cheaper');
+  expect(copied).toContain('https://docs.reducto.ai');
   await panel.getByRole('button',{name:'Find people for this conversation'}).click();
   await expect(page.getByLabel('Organization',{exact:true})).toHaveValue('gpam');
   await expect(page.getByText('8 people',{exact:true})).toBeVisible();
   await page.setViewportSize({width:390,height:844});
   for(const organization of ['Global Forwarding','GPAM','Customs']) {
     await page.getByRole('tab',{name:organization,exact:true}).click();
+    await panel.getByText('Business case, value model and validation',{exact:true}).first().click();
     expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
   }
+  const accessibility=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze();
+  expect(accessibility.violations).toEqual([]);
 });
 
 test('all contacts are searchable; GPAM membership and employer warnings remain clear',async({page})=>{

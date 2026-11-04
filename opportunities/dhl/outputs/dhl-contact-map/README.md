@@ -1,12 +1,14 @@
 # DHL contact map
 
-A private, responsive workspace for James to answer three questions about every person: **who are they, where do they sit, and why start a conversation?** This is deployable application code with the complete saved 123-person snapshot, not a live deployment.
+A private, responsive workspace for James to answer three questions about every person: **who are they, where do they sit, and why start a conversation?** This is the source package for the complete saved 123-person snapshot. The user reports the original app is deployed; the executive-hypotheses revision must still be applied by Devin.
 
 The interface includes organization, region, explicit country scope, affiliation status, reason to contact, a working hypothesis, a discovery question and supporting evidence. All eight GPAM members/candidates and ten GSC contacts are included. Current evidence supports 49 affiliations; 70 need verification and four have newer-employer evidence. Every-country and all-VP coverage remains incomplete.
 
-## Organization hypotheses
+## Executive hypotheses
 
-The top section has Global Forwarding, GPAM and Customs tabs, each with four Reducto hypotheses and three leadership problem statements (country manager, CIO and CEO). Each idea has a discovery question and a success measure. See [the update handoff](HYPOTHESES-UPDATE.md) to update the existing deployed app while preserving its notes and access configuration.
+The top section begins with an executive POV, a country-manager/CIO/divisional-CEO KPI table and four ranked business hypotheses: customs readiness, shipment-desk capacity, billing cash cycle and GPAM delivery economics. The GPAM and Customs tabs focus that shared portfolio without duplicating financial benefits. Each case links documents to operating consequences and KPIs, separates evidence from assumptions, and includes a value model, validation/stop criteria and a two-sentence executive message.
+
+Read the [full executive POV](EXECUTIVE-POV.md), generated from the same content used by the webpage and copy action. Edit `src/hypotheses-data.json`, then run `node scripts/render_executive_brief.mjs` and rebuild. Current DHL disclosures and Reducto documentation are cited; Atlas demonstrations, comparative product claims and inferred role KPIs remain qualified. See [the update handoff](HYPOTHESES-UPDATE.md) for the existing deployment.
 
 ## Use the workspace
 
