@@ -2,6 +2,8 @@
 
 ## November 3, 2026 — James’s contact-map application
 
+[Download the complete ZIP](outputs/dhl-contact-map-package.zip) · [Package manifest and verification](outputs/dhl-contact-map-package.manifest.json)
+
 [Application code and setup](outputs/dhl-contact-map/README.md) · [Devin deployment handoff](outputs/dhl-contact-map/DEVIN-HANDOFF.md) · [Desktop preview](outputs/dhl-contact-map/preview/desktop.png) · [Mobile person snapshot](outputs/dhl-contact-map/preview/mobile-person.png) · [Structure preview](outputs/dhl-contact-map/preview/structure.png).
 
 The deployable workspace includes all 123 contacts, affiliation and organization, a reason to contact, a working hypothesis, source evidence, an interactive structure view and server-persisted call plans. Browser tests cover desktop/mobile and notes across two devices; production-style container checks cover protected access and persistence across restart. The internal hostname, platform sign-in and durable storage still need deployment configuration by Devin. No live deployment or new enrichment is claimed.

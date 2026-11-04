@@ -2,6 +2,8 @@
 
 ## November 3, 2026 — SDR contact-map code ready for Devin
 
+A [complete ZIP package](outputs/dhl-contact-map-package.zip) now includes the source, prebuilt UI, 123-contact snapshot, reference exports, previews and deployment handoff. The extracted package passed all 12 unit/API checks.
+
 [James’s contact map](outputs/dhl-contact-map/README.md) and [deployment handoff](outputs/dhl-contact-map/DEVIN-HANDOFF.md) package the 123-contact roster with the November 2 Emon/Iman call. Each snapshot separates affiliation, actual recorded scope, reason to contact, a working hypothesis, a discovery question and source evidence. All eight GPAM routes and ten GSC contacts remain included; 49 supported affiliations, 70 to verify and four newer employers remain distinct.
 
 The responsive React/TypeScript interface includes search/filters, an interactive organizational model, original protected diagrams, shareable person links, CSV export and a call list/notes/follow-up plan that persists on the server across devices. A Node 24 service and Dockerfile support internal deployment with SSO-proxy or password access and durable SQLite storage. Tests passed for data/affiliation rules, protected APIs, concurrent edit conflicts, desktop/mobile accessibility and notes surviving a container restart. This is source code and a deployment handoff; the internal URL is not live. No new provider calls, CRM changes or outreach occurred. The DSC test evidence and the incomplete country-leadership census remain unchanged.
