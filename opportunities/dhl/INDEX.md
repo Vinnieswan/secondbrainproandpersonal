@@ -2,12 +2,13 @@
 
 ## November 3, 2026 — Global Forwarding leadership, GPAM and GSC
 
-- [Research results, qualification and limitations](research/2026-11-03-leadership-hunt/README.md) · [Dated account update](updates/2026-11-03-dgf-leadership-hunt.md)
-- [123-person contact file](research/2026-11-03-leadership-hunt/leadership-contacts.csv) · [250-jurisdiction country coverage](research/2026-11-03-leadership-hunt/country-coverage.csv)
-- [GPAM leadership candidates and routes](research/2026-11-03-leadership-hunt/gpam-leaders.csv) · [GSC contacts](research/2026-11-03-leadership-hunt/gsc-leaders.csv)
-- [Exact 80-person Nooks CRM/email proposal — approval pending](research/2026-11-03-leadership-hunt/nooks-enrichment-review.csv)
+[All 123 contacts](research/2026-11-03-leadership-hunt/leadership-contacts.csv) · [Excel workbook](research/2026-11-03-leadership-hunt/prospecting-sheet.xlsx) · [Notes for every person](research/2026-11-03-leadership-hunt/person-notes.md) · [GPAM notes](research/2026-11-03-leadership-hunt/gpam-person-notes.md) · [Execution receipts and limits](research/2026-11-03-leadership-hunt/README.md).
 
-Discovery and live enrichment remain incomplete; gaps, source confidence and CRM side effects are explicit. No new CRM writes or outreach occurred.
+The user authorized every contact, explicitly replaced the prior skill and required Nooks only without another approval request. Email and phone enrichment requests succeeded for all 123, including all eight GPAM entries and ten GSC contacts. This Nooks-only phase updated 123 existing records, created zero and reported no failures/refusals. Nooks readback exposes 90 primary emails: 85 DHL-group-domain values and five outside-domain review values; 33 are blank. Mailbox validation was not run. Phone values and asynchronous field outcomes are not exposed by this Nooks connector despite successful requests.
+
+All 123 have evidence-linked person notes; detailed context comes from public and original meeting evidence because Nooks exposes no biography endpoint here. Its backend supplier is not reported and no direct Deepline run is claimed. Earlier-provider artifacts are historical only; known prior email writes retain provenance. No outreach was initiated.
+
+Current-role filtering supports 49 employer matches, leaves 70 unverified and identifies four departures. The 250-jurisdiction leadership checklist remains incomplete; five regional CEOs and four CIO routes are supported, with NORAM CIO, all-country CIO/VP coverage, overall GPAM group leadership and some GSC center roles unresolved. This work does not change the separately documented DSC testing facts.
 
 ## November 3, 2026 — customer testing review
 

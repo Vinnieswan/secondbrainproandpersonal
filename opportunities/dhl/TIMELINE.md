@@ -1,5 +1,9 @@
 # DHL timeline
 
+## November 3, 2026 — all 123 Nooks requests executed
+
+At the user's explicit direction, replaced the earlier lead-hunting workflow with the uploaded skill and stopped other enrichment-provider calls/polling. Requested Nooks email and phone enrichment for every one of the 123 existing roster contacts, including all eight GPAM entries. All requests succeeded with 123 record updates, zero duplicate creations and no reported failures. Readback exposes 90 primary emails (85 DHL-group domains; five outside-domain flags); 33 remain blank. Phone results are not exposed by this connector. Saved source-linked notes on all 123, full CSV/XLSX exports and provider receipts in the [leadership research folder](research/2026-11-03-leadership-hunt/README.md). Global leadership discovery remains incomplete; no outreach occurred.
+
 ## November 3, 2026 — visual evidence reconciled
 
 Matched seven user-parsed diagram screenshots from the November 2 Emon call to the full transcript and specific image regions. Corrected the time-base mismatch between screenshot-list offsets and speech offsets; resolved the CIO edit, detached GSC box and duplicate VPs/Directors drawing state. Saved seven matching native stills plus a separately labeled Directors confirmation. [Illustrated concordance](updates/2026-11-03-emtiaz-emon-screenshot-transcript-map.md) · [Source archive](sources/meetings/screenshots/2026-11-02-emtiaz-emon/README.md). This is a source-interpretation update, not another meeting or a new commercial milestone.

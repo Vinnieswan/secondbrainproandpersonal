@@ -2,12 +2,15 @@
 
 ## November 3, 2026 — leadership hunt follow-through
 
-1. Review the [exact 80-person proposal](research/2026-11-03-leadership-hunt/nooks-enrichment-review.csv). Live Nooks email enrichment requires creating those people in Salesforce/Nooks and has no reported quote or balance. Await explicit authorization for that effect; refresh expired previews and compare scope before an approved write. No asynchronous phone job is proposed.
-2. Continue the [every-country checklist](research/2026-11-03-leadership-hunt/country-coverage.csv) through a functioning companywide people-search connection/export when available. Resolve missing national CEO/equivalent, exact CIO/IT counterpart and all relevant VP roles; do not substitute global/regional leaders based on residence or localized web pages.
-3. Resolve North America's CIO following the Americas split; broader Americas titles alone are insufficient. Verify GPAM's current group head and reporting lines, Ardian Halili's GPAM membership and Katrina Alexis Yu's direct-profile identity/current title. Emon and Sandeep are existing routes; no introduction/outreach has been sent.
-4. Verify GSC VP grades/current remits and Chengdu/Mumbai center leadership, retaining MD/CIO/CFO/director/head titles accurately. Keep these DGF/GSC motions separate from the ongoing DSC evaluation.
+Nooks email and phone enrichment requests have executed successfully for all 123 saved contacts. The [full roster](research/2026-11-03-leadership-hunt/leadership-contacts.csv), [workbook](research/2026-11-03-leadership-hunt/prospecting-sheet.xlsx) and [person notes](research/2026-11-03-leadership-hunt/person-notes.md) are the current reviewable result. No repeat approval is needed for the same authorized Nooks scope.
 
-[Full research and access limitations](research/2026-11-03-leadership-hunt/README.md). These are internal recommendations, not DHL commitments.
+1. Use Nooks only for future enrichment. Reuse successful receipts; the current prospect API's missing phone fields do not justify resubmitting all 123 requests.
+2. Resolve 33 missing primary emails and five outside-domain identity flags through a supported Nooks result/status route when available. Validate mailboxes before treating addresses as deliverable.
+3. Confirm the still-unverified current employers/titles and distinguish the four departed identities from current DHL targets. Retain every processed row and its provenance.
+4. Continue current-role discovery for the remaining country CEO/CIO/VP and regional VP gaps, especially NORAM CIO, the overall GPAM group head and GSC center leadership.
+5. Use source-supported notes to prepare discovery around the existing Emon/Sandeep route and Tim Robertson's announced service-center/customs digitalization work. No contact, introduction, sequence or outreach was initiated or newly authorized by this file.
+
+These are internal follow-through items; the DSC customer-test actions below remain separately documented.
 
 ## November 3, 2026 — use the visual account map
 

@@ -2,6 +2,12 @@
 
 The user chose this private GitHub repository as the shared home for opportunity work on October 28, 2026. Keep each opportunity in `opportunities/<account>/`. Use `migration/accounts.json` and the root README to find existing accounts before creating a folder.
 
+## Resolve the active opportunity before asking
+
+For account-scoped requests such as "write a follow-up", use the current app project's name, project ID, working directory and established conversation context to identify the account. When cloud execution starts at /workspace, do not interpret that generic directory as absence of project context: inspect the app's current chat/project metadata when available, then resolve it through migration/accounts.json and the account INDEX.md. Read the latest GitHub account files and relevant meeting/email evidence before asking the user to name the customer. A project listing alone does not identify the active project; use chat ownership or explicit conversation context to select it. Ask only if this evidence still leaves multiple plausible accounts or materially different meetings.
+
+Regional Management project 4a1a4580-7ace-4308-9f36-ece7b5523b7e, including its local path /Users/vinniesfolder/Documents/ChatGPT/Regional Management, maps to opportunities/regional-management/. In this project, unqualified customer/opportunity requests refer to Regional Management Corp. unless the user explicitly changes the account. For customer follow-up emails, read .agents/skills/reducto-customer-followup/SKILL.md even if it is absent from the session's installed-skill catalog.
+
 ## Start work
 
 Resolve the current project using `migration/project-registry.json` and `migration/accounts.json`. The registry maps all visible local and ChatGPT project IDs to their customer or shared workspace. Do not ask which customer when the current project ID or folder already identifies it. Read that mapped folder's AGENTS.md, INDEX.md and CURRENT.md. ALLDATA/AutoZone maps to the ALLDATA opportunity with separate AutoZone parent context. The Prospecting folder has an Amtrust sidebar label but remains a cross-account archive.

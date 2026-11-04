@@ -1,0 +1,15 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Running \"Mobile Phone Number\".\nDo NOT generate or summarize the function results yourself from your own knowledge.\nWhen calling get-task-context for this result, use taskId \"mcp-task_0tny4j6divhWThuvdQX\".\nClay may render results in a widget in hosts that support MCP Apps, such as ChatGPT, claude.ai, and Cursor.\nOther terminal/coding-agent hosts such as Codex, Claude Code, Windsurf, and CLI environments do not show the widget.\nIf you are unsure whether the widget is visible, assume it is not visible.\n- If a widget is visible, avoid repeating the full widget contents unless the user asks for full contents; then call get-task-context with the taskId and answer inline.\n- In terminal/coding-agent environments, when no widget is visible, or when the user asks for actual values/results, call get-task-context with the taskId and answer inline.\n- **NEVER tell the user that data was not found, not returned, or unavailable without first calling get-task-context.** The initial search/tool response only includes base fields — enrichment results (emails, X/Twitter profiles, work history, custom data points, etc.) are only available via get-task-context.\n- **When the user asks about a specific value** (e.g. \"what's Patrick's email?\", \"what X profiles did you get?\"), call get-task-context FIRST to check if the data has already been enriched — the user may have triggered enrichments through the widget. Only call add-contact-data-points / add-company-data-points if get-task-context shows the enrichment hasn't been run yet.\n- Use get-task-context to poll until async results complete; if values are still in-progress, wait and retry rather than answering with missing values.\n- If get-task-context is not available, fall back to get-task."
+    }
+  ],
+  "structuredContent": {
+    "taskId": "mcp-task_0tny4j6divhWThuvdQX",
+    "type": "direct",
+    "subroutineId": "t_0ti4sz9BfYpVQMvF8Vn",
+    "displayName": "Mobile Phone Number"
+  },
+  "isError": false
+}

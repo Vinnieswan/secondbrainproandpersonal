@@ -15,3 +15,9 @@ This project is Regional Management. Its canonical private repository is vinnie-
 
 On this Mac the canonical folder is /Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/regional-management. Read its current files directly; this project folder may only contain a bootstrap. In a cloud chat, retrieve the same repository-relative folder through the authenticated GitHub connection. GitHub storage does not by itself inject these files into a running cloud chat.
 <!-- /project-context:managed -->
+
+## Project context and follow-up requests
+
+This is the durable account home for the Regional Management app project (4a1a4580-7ace-4308-9f36-ece7b5523b7e). The user explicitly confirmed this chat belongs to that project on November 3, 2026. An unqualified "write a follow-up" or "this opportunity" in this project means Regional Management Corp.; do not ask the user to identify the customer again. Cloud sessions may start at /workspace instead of this folder; follow the repository's project-routing instructions and latest GitHub evidence.
+
+Use ../../.agents/skills/reducto-customer-followup/SKILL.md for customer follow-up drafts. Read current context and the relevant full available transcript/email thread first. For the current November 3 follow-up, use Gong call 5983182100209660226 with Prabhash Verma, Ryan Clymer and Omar Alhait, plus the NDA thread. Newer relevant customer evidence takes precedence. Drafting alone does not authorize sending or saving a Gmail draft.

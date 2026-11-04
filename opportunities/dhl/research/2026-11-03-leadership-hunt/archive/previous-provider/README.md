@@ -1,0 +1,3 @@
+# Earlier provider history — excluded from the active Nooks deliverables
+
+The user stopped this provider and replaced the active skill on November 3, 2026. These completed/started requests and earlier draft outputs are preserved only as historical audit evidence. Do not call, poll or resume these tasks. No additional provider calls are authorized. Current exports are rebuilt from Nooks records and independently attributed public/account evidence. Some work was already written to Nooks/CRM before the stop instruction; its known upstream origin must remain labeled rather than being counted as a new Nooks reveal.

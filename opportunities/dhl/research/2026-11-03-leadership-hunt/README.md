@@ -1,75 +1,59 @@
-# DHL Global Forwarding leadership research — November 3, 2026
+# DHL Global Forwarding — Nooks enrichment and leadership research
 
-The requested scope is **every region and every country**: CEO, CIO and relevant VPs in DHL Global Forwarding, followed by relevant Global Service Center VPs and senior leaders in **GPAM**. Equivalent country titles are retained verbatim. There is no top-10 or other shortlist cap.
+**All 123 saved roster contacts received successful Nooks email and phone enrichment requests on November 3, 2026**, including all eight GPAM leaders/candidates and ten Global Service Center contacts. The current phase updated 123 existing records, created zero, and reported zero failed or refused requests. Every person has a source-linked note. The user's full roster and no-repeat-confirmation instructions override the uploaded skill's default shortlist and discovery-only restrictions.
 
-**This is a partial leadership map, not a completed worldwide census or completed enrichment run.** The roster contains 123 people, including 84 eligible for proposed email enrichment and 39 supporting/review contacts. A separate audit records 27 excluded or unresolved identities. Every geographic coverage row remains open or partial.
+- [All 123 contacts, emails, statuses and notes](leadership-contacts.csv) · [Excel workbook: all contacts, GPAM, GSC and ranked tabs](prospecting-sheet.xlsx) · [Prospecting CSV](prospecting-sheet.csv)
+- [123 detailed person notes](person-notes.md) · [Machine-readable notes](person-notes.json)
+- [All eight GPAM entries](gpam-leaders.csv) · [GPAM person notes](gpam-person-notes.md) · [Ten GSC contacts](gsc-leaders.csv)
+- [Every-country coverage: 250 jurisdictions](country-coverage.csv) · [Five regions](region-coverage.csv) · [GSC center gaps](gsc-centre-coverage.csv)
+- [Execution ledger](nooks-only/execution-ledger.json) · [Verified results for all 123](nooks-only/verified-results.json) · [Raw Nooks previews, execution receipts and readbacks](nooks-only/raw/) · [Validation](nooks-only/validation.json)
+- [Active uploaded skill](../../../../.agents/skills/reducto-lead-hunting-nooks-user/SKILL.md) · [Active workflow policy](nooks-only/workflow-policy.json) · [Run state](run-state.json)
 
-- [All 123 contacts with field provenance](leadership-contacts.csv) · [84 eligible contacts, prioritized](qualified-leaders.csv) · [39 supporting/review contacts](review-bench.csv)
-- [Every-country coverage: 250 jurisdictions](country-coverage.csv) · [Five top-level regions](region-coverage.csv) · [Observed subregional and country-cluster leadership](subregional-cluster-leaders.csv)
-- [GPAM and related routes](gpam-leaders.csv) · [GSC leaders](gsc-leaders.csv) · [Six GSC centers and gaps](gsc-centre-coverage.csv)
-- [Exact 80-person Nooks proposal](nooks-enrichment-review.csv) · [Full no-write preview and payloads](nooks-enrichment-proposal.json)
-- [False, former and unresolved identities](candidate-audit.csv) · [Existing Nooks record audit](nooks-existing-prospect-audit.csv)
-- [Counts](coverage-summary.json) · [Resumable run state](run-state.json) · [Source catalog](sources.json) · [Search ledger](search-log.json)
+## What Nooks returned
 
-## Coverage and its limits
+| Field/result | Count or status |
+| --- | --- |
+| Email and phone enrichment requests | 123 of 123 each |
+| Successful record updates in this phase | 123 |
+| Primary email values visible in Nooks | 90 |
+| DHL-group-domain email values | 85, including dpdhl.com |
+| Outside-domain email values | 5, retained in a review column |
+| No primary email value exposed | 33 |
+| Mailbox-validated addresses | 0; validation was not run |
+| Phone results | Requested successfully; values and asynchronous field outcomes are not exposed by the Nooks prospect connector |
+| Price, credit balance, actual spend | Not reported by Nooks |
 
-The worldwide checklist uses 249 ISO countries/territories plus Kosovo as a separate market code, **not a claim that DGF operates or has separate executives in all 250**. The baseline includes CEO/CIO/VP searches for every jurisdiction, reusing prior queries for five countries. A second pass searches country-manager, managing-director and IT-head aliases for 41 countries with observed DGF legal entities and leadership gaps. Searches are ranked, provider-selected results; neither country queries nor localized DHL pages establish an exhaustive employee census.
+A successful request or record update does not prove a new field was found. Existing values may be reused. Missing values are recorded as not returned, not as definitive no-match results. Existing emails for Christopher Lim and Christian Allekotte were written before the Nooks-only phase and retain their prior-origin warning; they are not described as new Nooks discoveries. Public office numbers, where already sourced, are kept separate from mobile enrichment.
 
-Source-supported country heads or explicit cluster equivalents appear for **61 countries/territories**. Seven have IT/BPO counterparts, and eight have relevant VP candidates. No separate country incumbent with an exact CIO title was established in this saved set. A cluster CEO does not prove a separate national CEO; an IT head is not relabeled CIO; a subnational VP is not given a national remit. Country rows preserve these distinctions and review candidates.
+The five outside-domain values belong to Aditi Rasquinha, Gitte Lejbach Mortensen, Samuel Weiss, Mikhail Dolin and Alexandre Bertolino. Bertolino's move to Hellmann is independently supported; the other values require identity/employer review. A matching DHL domain alone does not establish current employment or deliverability.
 
-The 2025 shareholdings list contributes 92 DGF legal-entity observations in 81 countries. Those observations are dated December 31, 2025 and do not establish present operations, national management structure or a local executive. The official “over 115 countries” figure applies to the combined Global Forwarding/Freight division and is not used as a standalone DGF denominator. Partner-operated markets and absent national organizations remain unresolved.
+## Notes, current roles and ranking
 
-The [March 2026 DHL investor chart](https://group.dhl.com/content/dam/deutschepostdhl/de/media-center/investors/documents/capital-markets-days/DHL-Group-DGFF-Capital-Market-Briefing-London-March-2026.pdf) supplies the five top-level regional CEOs. The [November 2025 organizational announcement](https://group.dhl.com/en/media-relations/press-releases/2025/dhl-global-forwarding-freight-accelerates-digitalization-and-boosts-customer-centricity-with-organizational-changes.html) establishes the Americas split. Observed clusters/subregions are also exported; a complete internal inventory of those units was unavailable.
+Each note distinguishes documented scope, what the source says, a suggested discovery question and verification gaps. **Nooks exposes no person-biography or detailed research-notes endpoint through this connection.** The detailed notes therefore use original meeting transcripts, saved public evidence and signed-out public search excerpts. They are not labeled as supplier biographies. Nooks does not disclose its underlying supplier, so no claim is made that a direct Deepline run occurred; the Deepline Run ID field is blank.
 
-| Region | CEO | Source-supported CIO | Remaining coverage |
-| --- | --- | --- | --- |
-| Asia Pacific | Niki Frank | Björn Müller | All functional/subregional VPs and national roles remain an open census. |
-| Europe | Tobias Schmidt | Frank Dauenhauer | Same; local IT/BPO counterparts and cluster mandates are separate. |
-| North America | Michael Young | Unresolved | Alejandro Palacios has an Americas title; a post-split NORAM CIO mandate is unproved. |
-| Latin America | Erik Meade | Carlos Eduardo Ramires | CIO identified by an employee event host; independent current-profile corroboration remains desirable. |
-| Middle East & Africa | Tobias Maier | Maja Smidt | Current 2026 CIO appointment supersedes the older Burak Ertuna seed. |
+Current-employer evidence supports 49 people; 70 remain unverified and four have newer departure/employer evidence. All 123 were processed and remain visible. Current titles copied into CRM by this research are not independent employment verification. Exact job titles and country/cluster scopes are preserved. No IT head is promoted to CIO, no Director to VP, and no budget or signature authority is inferred.
 
-Global functional and regional VPs are in the contact file, including digitalization, Customs, Air, Ocean, Industrial Projects and selected IT/BPO leaders. A senior title establishes neither document-AI ownership nor buying authority. Country-level, function-level and subnational mandates remain explicit. Natalia Menotti's title remains VP of acquired Aero Cargas; it is not rewritten as a DHL country VP appointment.
-
-## GPAM: leadership candidates and routes
-
-Emon's [August 31 Gong transcript](../../transcripts/meetings/gong/7358347227238969902.md), around 12:16, explicitly connects his team and iCAP to GPAM and identifies Sandeep as his manager. The [November 2 transcript and diagrams](../../updates/2026-11-03-emtiaz-emon-screenshot-transcript-map.md), especially 39:14–43:02, describe the application group serving Finance/Customs and supplying or buying tools. This is attributed customer-adviser context; it does not independently establish a purchasing mandate or reporting chart.
-
-| Person | Actual title / evidence | GPAM relationship and qualification |
+| Rank | Person | Supported connection |
 | --- | --- | --- |
-| Sandeep Biradar | Global Senior AI Product Manager; iCAP manager in Emon's account | Existing GPAM/iCAP manager route. “Director-equivalent” is Emon's characterization, not a formal title. Existing Nooks email reused, unvalidated. |
-| Ardian Halili | VP, Head of Global BU-IT Solutions Domain, since August 2024 on own XING | Current VP is supported. GPAM Solutions Domain membership is inferred and must be confirmed; no claim that he heads GPAM. |
-| Katrina Alexis Yu | Head of Finance Rates & Billing, Global Process & Applications Management; provider updated October 10, 2026 | Explicit GPAM Head title, but direct profile/identity match remains unresolved. Review only; excluded from proposed paid enrichment. |
-| Matt Davies | VP Digital Customer Interaction in a 2022 DHL release | Current DGF remit, current title and GPAM membership unverified; review only. |
-| Faruk Akın | Head of IT Product Management, AI & Digital Enablement, Europe; own 2026 announcement | Current adjacent IT leader; direct GPAM membership unverified. |
-| Prasad Attygalle | Manager, Global Process & Applications Management | Explicit GPAM member; senior group-leadership grade is not established. Supporting route. |
-| Emtiaz Ahamed Emon | Self-described GPAM/iCAP technical team lead/contact | Existing warm route; formal grade and budget authority unknown. Existing Nooks email reused, unvalidated. |
-| Samuel Weiss | GPAM IT renewal initiatives in a 2021 speaker biography | Historical membership only; current role and seniority unresolved. |
+| 1 | [Emtiaz Ahamed Emon](https://github.com/vinnie-reducto/reducto-sales-project/blob/main/opportunities/dhl/transcripts/meetings/gong/7358347227238969902.md) | Emon directly describes GPAM/iCAP intelligent capture, shipment/invoice fields and CargoWise ingestion, and says he co-leads the small team with his manager; later comments describe local adoption and review requirements. |
+| 2 | [Sandeep Biradar](https://github.com/vinnie-reducto/reducto-sales-project/blob/main/opportunities/dhl/transcripts/meetings/gong/7358347227238969902.md) | Emon’s November 2 description connects his manager Sandeep to DGF GPAM, document management/storage and document automation; the formal Global Senior AI Product Manager title remains separately directory-reported. |
+| 3 | [Tim Robertson](https://group.dhl.com/en/media-relations/press-releases/2025/dhl-global-forwarding-freight-accelerates-digitalization-and-boosts-customer-centricity-with-organizational-changes.html) | Announced responsibilities include back-office service-center transformation, global AI-powered customs clearance and a digital SMB concept; the position remains on the DGF/Freight global board. |
 
-**The current overall GPAM group head, full senior-leadership census and reporting lines remain unresolved.** Bob Chhokar is audited as a former GPAM Transport Management Domain leader who moved to HG in September 2024, not represented as a current GPAM executive. Guido Rietra and Tim Robertson are adjacent global IT/digital leaders, not asserted GPAM members. Wrong-person Ardian Halili profiles are not merged.
 
-## Global Service Centers
+Only three ranks are filled. Seven top-ten slots remain blank because the remaining evidence does not support sufficient personal document/AI work context. The ranking is a personalization aid, not a population cap. Formal grade and buying authority remain unverified for the existing Emon/Sandeep route.
 
-Ten GSC contacts are retained. Christian Allekotte has a VP title with a precise-remit caveat; Swetha Shankar's Chennai VP grade is provider-reported and separate from employer evidence. Frank Schüler is Managing Director, Mohit Rai is a reported Global Head, and Ganesh Cumarasurier is CIO; they are supporting executive routes, not retitled VPs. Their reporting relationship is unresolved. Director, center-head and CFO titles for the other contacts are likewise preserved.
+## Country, regional, GPAM and GSC coverage
 
-The center checklist covers Bogotá, Budapest, Chengdu, Chennai, Manila and Mumbai, as listed in a [June 2026 employer-posting mirror](https://careers.workforceinnovationcenter.com/companies/dhl/jobs/82855119-team-leader-ocean-freight). [Final verification notes](verification-addenda.json) retain the source and Mumbai vacancy lead. Shashank Jagirdar is an additional HR VP candidate on the review bench: historical host and 2024–25 brochure evidence do not independently establish his current DGF/GSC remit. Chengdu leadership and the Mumbai successor after Mohit Rai's reported promotion remain unresolved. Budapest's exact relationship to the named Europe near-shoring leader also needs confirmation. No claim that every GSC VP has been found is supported.
+The requested leadership scope is every region and country in DGF, plus relevant GSC VPs and GPAM leaders. **This leadership census remains incomplete.** The checklist contains 249 ISO jurisdictions plus Kosovo; it does not claim DGF has a separate operating organization or executives in all 250. The original survey found dated head/equivalent evidence covering 61 countries. After the uploaded skill's current-employer filter, 24 country rows retain a currently supported head/cluster equivalent; the rest stay open or in review. Exact country CIO coverage remains unresolved. All relevant VP coverage remains open.
 
-## Enrichment: existing data and a reviewable next action
+The March 31, 2026 DHL leadership chart supports five regional CEOs. Four regional CIO routes are supported; the post-split North America CIO remains unresolved. Country membership is never inferred from residence, a global title or a regional assignment. The 92 legal-entity observations in 81 countries are dated December 31, 2025 and are not current operating-footprint proof.
 
-Eight work emails were reused or publicly observed across the entire roster; **four** belong to the 84-person eligible set. None is mailbox-validated. Two public office numbers are recorded as office numbers; no mobiles were obtained. Blank email/mobile fields mean **not run**, not “provider found nothing.” Email spelling is never generated from a name pattern.
+GPAM's eight entries distinguish customer-attributed Sandeep/Emon relationships, Ardian Halili's inferred membership, Katrina Alexis Yu's unresolved identity, Prasad Attygalle's Manager grade, adjacent Faruk Akın, and historical/unverified Matt Davies and Samuel Weiss. Matt's dated Digital Customer Interaction role is retained; no uncorroborated current GPAM title is substituted. The overall GPAM group head and complete senior roster remain unresolved.
 
-The connected Nooks account is `Dhl`, domain `dhl.com`, Salesforce account `001fn00000ee4M9AAI`. Its 20 accessible saved prospects were reviewed and pagination exhausted. Only Sandeep and Emon were matched into this GPAM map; unrelated or untitled records are not promoted into the DGF roster. Saved-record reuse does not refresh or validate a mailbox.
+GSC's ten entries preserve the MD, Global Head, CIO, Director, center-head, CFO and VP distinctions. The six-center checklist still has Chengdu and Mumbai leadership gaps and an exact Budapest association question. Reporting lines between Frank Schüler and Mohit Rai are unverified. These DGF/GSC findings do not change the separately documented DSC test.
 
-**Nooks exposes email enrichment only as part of creating/updating CRM people.** Four no-write previews for the 80 eligible people missing email returned **80 will_create, zero will_update and zero matched_existing**. The exact names, actual titles, batch membership and side effects are in [the review CSV](nooks-enrichment-review.csv). The proposed action creates 80 Salesforce and Nooks people under the existing account and requests billable email enrichment. No live creation, update, enrichment, sequence enrollment or outreach has occurred. A price, credit balance and actual spend were not reported by the connector.
+## Execution history and reproducibility
 
-This CRM side effect requires explicit user authorization before a live call. Preview IDs expire after 15 minutes, so an approved run must refresh and compare the exact proposal before writing. Phone enrichment is not proposed: the accessible route starts an asynchronous job without a supported dedicated result-retrieval capability.
+The initial approved Nooks phase created 121 people and matched two existing records. The later Nooks-only phase requested email and phone enrichment against every one of those 123 existing records; no duplicates were created. No outreach, calls or sequence enrollment was initiated.
 
-Deepline is not directly callable here. Apollo agent routes returned `Unknown tool`, including discovery/enrichment; the direct structured-filter endpoint cannot accept model-inferred filters under its live instructions. No successful Apollo employee search, provider census pagination or reveal is claimed. Nooks' saved-prospect list is not global people discovery. These access limits leave worldwide discovery and new enrichment incomplete.
-
-## Evidence and reproducibility
-
-`contacts-master.json` is the saved normalized research input, with role-specific URLs, exact geographic scope, caveats and field statuses. `sources.json` records source URLs, titles, provider references and check dates; catalog inclusion alone does not qualify a person. The search ledger records 591 saved public-web response objects, including queries, opens or follow-up result records; that is **not** a paid-provider-call count, an employee total or a claim every page was read in full. Public search results were checked November 3, 2026; source dates vary and are preserved in individual notes/URLs. Full proprietary profile exports or complete public webpage bodies are not claimed.
-
-Run `python3 build-deliverables.py` in this directory to rebuild CSVs and summaries from saved inputs. Its assertions check unique identities, all 250 coverage rows, the exact 84/80 email scope, non-overlap with excluded identities, source coverage, email syntax and zero live preview writes. Native Greek and Korean names have distinct stable local IDs; no unproved Latin transliteration or same-name profile is substituted.
-
-Next work: approve or decline the concrete CRM/enrichment proposal; resolve GPAM identity/reporting questions and NORAM CIO; obtain a functioning companywide people-search connection or export to continue national and VP discovery. Preserve country gaps until supported by current division-specific evidence.
+The earlier mixed-provider artifacts are preserved only under [historical audit](archive/previous-provider/). They do not feed the current notes or exports. Do not resume their jobs or polling. The current offline [builder](nooks-only/build-exports.py) reads the frozen roster, public-person notes and saved Nooks receipts only. Run `python3 build-deliverables.py` from this folder, then `python3 nooks-only/finish-project.py` to refresh exports and navigation. No network or enrichment calls occur during a rebuild.
