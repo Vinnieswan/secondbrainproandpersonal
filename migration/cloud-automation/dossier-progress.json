@@ -2,7 +2,7 @@
   "schema_version": 1,
   "job_key": "daily-dossiers",
   "timezone": "America/New_York",
-  "updated_at": "2026-11-05T14:02:28Z",
+  "updated_at": "2026-11-06T14:00:26Z",
   "run_id": "2026-10-31T125619Z",
   "scope": {
     "total_opportunity_accounts": 57,
@@ -34,14 +34,14 @@
     "amerihealth",
     "ascent-funding",
     "aecom",
-    "amtrust"
-  ],
-  "active": "servus-credit-union",
-  "pending": [
+    "amtrust",
     "servus-credit-union",
     "arag",
     "instead",
-    "eq-collaborative",
+    "eq-collaborative"
+  ],
+  "active": "levy-law-firms",
+  "pending": [
     "levy-law-firms",
     "hexaware",
     "tpg",
@@ -244,22 +244,30 @@
     "servus-credit-union": {
       "name": "Servus Credit Union",
       "path": "opportunities/servus-credit-union",
-      "status": "pending"
+      "status": "updated_partial",
+      "last_checked_at": "2026-11-06T14:00:26Z",
+      "detail": "Incremental email and company-news check found Financial Statement ground-truth and schema update; protected transfer contents inaccessible."
     },
     "arag": {
       "name": "ARAG",
       "path": "opportunities/arag",
-      "status": "pending"
+      "status": "needs_baseline",
+      "last_checked_at": "2026-11-06T14:00:26Z",
+      "detail": "INDEX.md and CURRENT.md read; canonical dossier and refresh state absent."
     },
     "instead": {
       "name": "Instead",
       "path": "opportunities/instead",
-      "status": "pending"
+      "status": "needs_baseline",
+      "last_checked_at": "2026-11-06T14:00:26Z",
+      "detail": "INDEX.md and CURRENT.md read; canonical dossier and refresh state absent."
     },
     "eq-collaborative": {
       "name": "EQ Colloborative",
       "path": "opportunities/eq-collaborative",
-      "status": "pending"
+      "status": "needs_baseline",
+      "last_checked_at": "2026-11-06T14:00:26Z",
+      "detail": "INDEX.md and CURRENT.md read; canonical dossier and refresh state absent."
     },
     "levy-law-firms": {
       "name": "LevyLaw Firms",
@@ -418,10 +426,10 @@
     "chatgpt_history": "saved_exports_only_unverified"
   },
   "last_run": {
-    "run_id": "2026-11-05T140228Z",
+    "run_id": "2026-11-06T140026Z",
     "status": "partial",
     "completed_count": 4,
-    "pending_count": 33,
-    "summary": "Four additional account baselines checked and recorded as needs_baseline; no dossiers were refreshed because none existed."
+    "pending_count": 29,
+    "summary": "Servus incrementally refreshed with one material validation update; three accounts recorded as needs_baseline."
   }
 }
