@@ -167,3 +167,10 @@ Newly preserved or updated source: [Vinnie/Muhammad discuss Reducto Exec Briefin
 Gong-generated historical summary: Vinnie from Reducto, along with Muhammad from Servus, discussed leveraging Reducto’s document automation platform to address manual operational inefficiencies. Muhammad confirmed that expanding their partnership is contingent upon the successful completion of the current proof of concept with Rajat and Boyan. Vinnie agreed to refine his presentation deck for Muhammad’s review, focusing on high-sensitivity use cases to demonstrate potential value across Servus.
 
 The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+
+
+## November 4–6, 2026 — Financial Statement validation narrowed; source files pending
+
+[Boyan’s Nov. 4 email](sources/email/2026-11-04-boyan-ground-truth-and-schema.md) narrows deeper validation to **Financial Statements** to prevent scope creep. He reports two completed source-of-truth files and says a Financial Statement mapping file plus the two source-of-truth files will be sent through Servus Secure File Transfer. The protected-transfer notices confirm a message was issued but the files themselves were not accessible in this cloud refresh; no customer documents were downloaded or added.
+
+Boyan proposed additional schema fields for assurance level, audit opinion, matching status, constrained match types, source headings/section/type, inferred context, and final-total operator. Ryan’s Nov. 5 response says V4 uses the Nov. 4 data model and matches both supplied keys; that remains a seller assertion pending joint, field-level validation. No holdout result, agreed threshold, accepted scorecard, security approval, or POC completion is established. [Dated refresh report](updates/dossier/2026-11-06T140026Z.md).
