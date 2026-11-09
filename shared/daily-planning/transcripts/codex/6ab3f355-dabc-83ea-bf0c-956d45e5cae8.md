@@ -141,3 +141,107 @@ Morning plan delivered successfully.
 - [Checkpoint and evidence](https://reductoai.slack.com/archives/C0BDD08CXJS/p1793359723529889?thread_ts=1793359715.016309&cid=C0BDD08CXJS)
 
 All required sources were available; no material coverage gaps.
+
+## Updates captured 2026-11-09T18:34:24.867Z
+
+Coverage: Available user-facing conversation history; reported source checks and external actions are attributed to the originating chat, not independently verified by this export.
+
+### Assistant
+
+Evening recap completed successfully.
+
+- [Updated canvas](https://reductoai.slack.com/docs/T061S1UNK6C/F0BD8H67L7M)
+- [Full recap in #vinnie-daily](https://reductoai.slack.com/archives/C0BDD08CXJS/p1793657049985119)
+- [Recovery checkpoint](https://reductoai.slack.com/archives/C0BDD08CXJS/p1793657058260709?thread_ts=1793657049.985119&cid=C0BDD08CXJS)
+
+No material source gaps. Attio remains 28 open / 31 closed across 59 owner-filtered opportunities.
+
+### Assistant
+
+Morning plan delivered successfully.
+
+- [Full plan](https://reductoai.slack.com/archives/C0BDD08CXJS/p1793709203508329)
+- [Updated canvas](https://reductoai.slack.com/docs/T061S1UNK6C/F0BD8H67L7M)
+- [Run checkpoint](https://reductoai.slack.com/archives/C0BDD08CXJS/p1793709215526809?thread_ts=1793709203.508329&cid=C0BDD08CXJS)
+
+All requested sources were covered with no material gaps.
+
+### Assistant
+
+Evening recap completed successfully.
+
+- [Full recap](https://reductoai.slack.com/archives/C0BDD08CXJS/p1793743372870559)
+- [Updated canvas](https://reductoai.slack.com/docs/T061S1UNK6C/F0BD8H67L7M)
+- [Checkpoint and evidence](https://reductoai.slack.com/archives/C0BDD08CXJS/p1793743392225519?thread_ts=1793743372.870559&cid=C0BDD08CXJS)
+
+DHL, Servus, Regional and BCBS produced verified outcomes. MTM remains an unsent draft.
+
+### Assistant
+
+Morning plan delivered successfully.
+
+- [View the plan](https://reductoai.slack.com/archives/C0BDD08CXJS/p1793795779824999)
+- [Open the updated canvas](https://reductoai.slack.com/docs/T061S1UNK6C/F0BD8H67L7M)
+- [View the checkpoint](https://reductoai.slack.com/archives/C0BDD08CXJS/p1793795794979779?thread_ts=1793795779.824999&cid=C0BDD08CXJS)
+
+All required sources were covered with no material gaps.
+
+### Assistant
+
+Evening recap completed successfully.
+
+- [Full recap](https://reductoai.slack.com/archives/C0BDD08CXJS/p1793829750545559)
+- [Updated canvas](https://reductoai.slack.com/docs/T061S1UNK6C/F0BD8H67L7M)
+- [Checkpoint and evidence](https://reductoai.slack.com/archives/C0BDD08CXJS/p1793829768883959?thread_ts=1793829750.545559&cid=C0BDD08CXJS)
+
+All required sources were covered with no material gaps. MTM remains an unsent draft; Servus and Hexaware made meaningful progress.
+
+### Assistant
+
+Morning plan delivered successfully.
+
+- [Full plan](https://reductoai.slack.com/archives/C0BDD08CXJS/p1793881941005569)
+- [Updated canvas](https://reductoai.slack.com/docs/T061S1UNK6C/F0BD8H67L7M)
+- [Checkpoint](https://reductoai.slack.com/archives/C0BDD08CXJS/p1793881957068179?thread_ts=1793881941.005569&cid=C0BDD08CXJS)
+
+Top focus: protect OOO, confirm the Servus handoff, and leave DHL’s password issue with Ryan. No material source gaps.
+
+### Assistant
+
+Completed and verified:
+
+- [Evening recap](https://reductoai.slack.com/archives/C0BDD08CXJS/p1793916559610229)
+- [Updated canvas](https://reductoai.slack.com/docs/T061S1UNK6C/F0BD8H67L7M)
+- [Checkpoint](https://reductoai.slack.com/archives/C0BDD08CXJS/p1793916578503289?thread_ts=1793916559.610229&cid=C0BDD08CXJS)
+
+All required sources were covered with no material gaps.
+
+### Assistant
+
+Morning plan delivered successfully.
+
+- [Morning plan](https://reductoai.slack.com/archives/C0BDD08CXJS/p1793968645477109)
+- [Canvas](https://reductoai.slack.com/docs/T061S1UNK6C/F0BD8H67L7M)
+- [Checkpoint](https://reductoai.slack.com/archives/C0BDD08CXJS/p1793968666857479?thread_ts=1793968645.477109&cid=C0BDD08CXJS)
+
+All requested sources were checked; no material coverage gaps.
+
+### Assistant
+
+Friday evening recap delivered and verified.
+
+- [Full recap](https://reductoai.slack.com/archives/C0BDD08CXJS/p1794002810358719)
+- [Updated canvas](https://reductoai.slack.com/docs/T061S1UNK6C/F0BD8H67L7M)
+- [Checkpoint](https://reductoai.slack.com/archives/C0BDD08CXJS/p1794002825584219?thread_ts=1794002810.358719&cid=C0BDD08CXJS)
+
+Monday’s key change: prioritize EXL at 9:00 AM and Servus security/benchmark prep at 11:00 AM. WPP moved to Thursday.
+
+### Assistant
+
+Morning run completed and verified.
+
+- [Monday plan](https://reductoai.slack.com/archives/C0BDD08CXJS/p1794227519782539)
+- [Updated canvas](https://reductoai.slack.com/docs/T061S1UNK6C/F0BD8H67L7M)
+- [Checkpoint](https://reductoai.slack.com/archives/C0BDD08CXJS/p1794227534248029?thread_ts=1794227519.782539&cid=C0BDD08CXJS)
+
+Top focus: EXL prep, Servus security/benchmark prep, then unblock Ascent. No material source gaps.
