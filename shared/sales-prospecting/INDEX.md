@@ -28,3 +28,5 @@ The desktop Prospecting folder (`/Users/vinniesfolder/Documents/ChatGPT/Prospect
 - [Devin deployment handoff](apps/account-targeting/DEVIN_HANDOFF.md)
 - [Account pruning recommendations and evidence](apps/account-targeting/DECISIONS.md)
 - [Visible conversation export and coverage](transcripts/codex/01a1a427-3a29-7751-a10c-06cd218150d4.md)
+
+- [November 9 r-1 mini win-back snippet](deliverables/2026-11-09-r1-mini-winback-snippet.md) — unsent cross-account draft.
