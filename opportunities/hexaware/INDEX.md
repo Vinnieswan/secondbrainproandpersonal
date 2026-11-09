@@ -39,3 +39,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [October 30 customer walkthrough request and confirmed calendar hold](sources/email/2026-10-30-harshit-walkthrough-request.md)
 
 [Project mappings and source folders](../../migration/PROJECTS.md)
+
+- [November 9 Atlas follow-up draft with PT/IST time proposals](deliverables/2026-11-09-atlas-followup-time-slots.md) — unsent, no meeting booked.
