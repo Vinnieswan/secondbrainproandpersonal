@@ -222,3 +222,14 @@ The full transcript is the primary evidence. This historical import does not sup
 ## November 3 — Gong version of today's customer call archived
 
 The custom Gong archive exposed today's call after the 11:09 AM EST check. [Full Gong transcript](transcripts/meetings/gong/6511499625375207817.md) contains 28,936 characters verified against all 18 contiguous source chunks. This is a second provider rendering of the [same Granola meeting](transcripts/meetings/granola/2026-11-03-testing-next-steps.md), not a second customer event. The earlier dated review remains the operative interpretation; no new acceptance or commercial commitment is inferred from the duplicate recording.
+
+<!-- gong-archive-revision:fb4674d020df1889acf22595384908b94af5565e94d5d4df0ac186e4c5f48f0f -->
+## November 7, 2026 — Gong archive evidence added
+
+Preserved 5 verified matching call transcripts, dated 2026-08-31 through 2026-11-06. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [Reducto <> DHL | Results Review & Questions](transcripts/meetings/gong/1113456684597104921.md), provider date 2026-11-06T07:31:07-08:00.
+
+Gong-generated historical summary: Ryan from Reducto discussed API functionality, document splitting, and barcode extraction strategies with Alexandre. They agreed that validating barcode data through both parsing and bounding box decoding is a viable strategy. Ryan introduced the Atlas platform for workflow management, and Alexandre expressed interest in exploring this tool to consolidate data extraction and exception handling into a single system.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.

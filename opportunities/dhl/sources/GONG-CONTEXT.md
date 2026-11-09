@@ -100,3 +100,32 @@ Gong-indexed next steps (historical; completion unverified):
 - Filipe will send the identified data points (order number, item code, description, and quantity) to the Reducto team and follow up with the business regarding the duplicate barcode issue, separator page splitting, and the "complicated scenario" (QR codes) to potentially involve them in the next meeting. — source seconds [647.9940185546875, 721.2639770507812, 1224.6839599609375, 1837.4239501953125]
 - Ryan will send the specific questions and document examples raised during the meeting to Filipe via email. — source seconds [647.9940185546875, 1896.573974609375]
 - Vinnie, Ryan, and Filipe will reconvene on Friday to structure the test and determine the scope of documents for the proof of concept. — source seconds [1896.573974609375]
+
+<!-- gong-archive-revision:fb4674d020df1889acf22595384908b94af5565e94d5d4df0ac186e4c5f48f0f -->
+# DHL — historical Gong source context
+
+Imported 2026-11-08T02:18:25.111568+00:00. These are Gong-generated summaries, not newly verified deal status. Later customer evidence takes precedence. Seller product/pricing claims are historical statements, not validated commitments. Follow the full transcripts for speaker attribution and timestamps. An action mentioned on a call is not evidence it was completed.
+
+## 2026-11-06T07:31:07-08:00 — Reducto <> DHL | Results Review & Questions
+
+[Full available transcript](../transcripts/meetings/gong/1113456684597104921.md) · [Original Gong call](https://us02-20917.app.gong.io/call?id=1113456684597104921)
+
+Gong-generated summary: Ryan from Reducto discussed API functionality, document splitting, and barcode extraction strategies with Alexandre. They agreed that validating barcode data through both parsing and bounding box decoding is a viable strategy. Ryan introduced the Atlas platform for workflow management, and Alexandre expressed interest in exploring this tool to consolidate data extraction and exception handling into a single system.
+
+- Project Status: The customer is currently reviewing documentation and beginning to run tests and upload documents to the API and studio environment.
+- Exception Notifications: The customer inquired about the system's capability to notify users regarding business exceptions or mistakes, specifically when documents contain unexpected data.
+- System Updates: The vendor is currently updating the locally hosted site based on feedback provided by the customer's colleague regarding document splitting and batch processing.
+- Testing Resources: The vendor provided a download section containing the schema and configuration setup for the proof of delivery and inbound delivery note use cases to assist with testing.
+- API Configuration: The vendor clarified that users can switch between different endpoints, such as the European Union server, by changing the subdomain in the API call.
+- Pipeline Functionality: The vendor explained the "pipelines" concept, which allows embedding multiple actions like parsing and splitting into a single API call, and introduced the "R1 Mini" model for cost-effective, high-volume document parsing.
+- Competitive Landscape: The customer noted that they currently utilize AI Builder, UiPath, and Abbyy, but finds the latter too restrictive because it requires specifying exact locations for data extraction.
+- Platform Introduction: The vendor introduced "Atlas," a new workflow-oriented solution designed to handle data aggregation, human review, and exception management, which could potentially replace the need for external RPA or app-building tools.
+- Data Requirements: The customer was unable to confirm specific requirements for inbound delivery notes, such as whether a CSV output is needed and the preferred structure for that data, and will consult with colleagues.
+- Follow-up Plan: The vendor committed to emailing the updated links and resources by the end of the day and plans to mock up a workflow using the customer's documents for a future discussion on the Atlas platform.
+
+Gong-indexed next steps (historical; completion unverified):
+
+- Alexandre will continue testing the API and documentation, consult with the business for more samples and additional extraction requirements, and discuss the CSV output and WMS requirements with Felipe. — source seconds [147.4759979248047, 817.0159912109375, 1461.5860595703125]
+- Ryan will update the locally hosted site based on Philippe's feedback and send an email to Alexandre and Philippe by the end of the day containing the updated version, links to downloads, and EU endpoint information. — source seconds [254.38600158691406, 1555.2159423828125]
+- Ryan will mock up a demonstration of the "Atlas" platform using the client's specific documents and scenario for the next meeting. — source seconds [1207.9959716796875]
+- Ryan will recap with Vinny regarding the "Atlas" platform to prepare for future discussions. — source seconds [1555.2159423828125]

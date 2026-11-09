@@ -1,11 +1,12 @@
 # DHL — Gong call archive
 
-Checked 2026-11-03T21:10:55.653Z. 4 verified matching calls. Full text is stored in this private repository.
+Checked 2026-11-08T02:18:25.111568+00:00. 5 verified matching calls. Full text is stored in this private repository.
 
 No verified match is not proof no calls exist. Unlinked records with insufficient identity and calls absent from the source archive cannot be assigned.
 
 | Provider date | Call | Coverage |
 | --- | --- | --- |
+| 2026-11-06 | [Reducto <> DHL \| Results Review & Questions](1113456684597104921.md) | Complete available archive text |
 | 2026-11-03 | [Reducto<>DHL Sync on Testing and Next Steps](6511499625375207817.md) | Complete available archive text |
 | 2026-10-12 | [Reducto <> DHL POC Discussion](886163057532245826.md) | Complete available archive text |
 | 2026-10-07 | [Reducto <> DHL](1531977778111858892.md) | Complete available archive text |
