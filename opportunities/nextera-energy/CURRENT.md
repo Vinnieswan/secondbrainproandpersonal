@@ -37,3 +37,7 @@ Next step proposed in draft: 20-minute reconnect and focused retest on difficult
 
 Persistence: workspace_sync.py blocked by write permissions on root .sync/sync.lock and .sync/last-sync.json. Personal-skill importer returned zero changed files, no errors. Latest remote CURRENT.md was read through GitHub and matched local before appending this update.
 
+
+## November 9, 2026 — Early-call pain points reviewed
+
+Reviewed preserved June 30, July 9 and August 4 Gong transcripts. [Evidence-backed summary](deliverables/2026-11-09-oguzhan-early-calls-summary.md). Key issue: graphical sample boundaries and visual alignment must preserve exact depth intervals and associated values across variable vendor layouts. Incumbent extraction required near-full-time verification and could hallucinate in long files. Keep complete sample capture distinct from depth/value accuracy. This is historical evidence, not a new deal-status update; no source-system messages sent.
