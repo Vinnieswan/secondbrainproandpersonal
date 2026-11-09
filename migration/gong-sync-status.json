@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "requested_at": "2026-10-28",
-  "updated_at": "2026-11-08T02:18:25.111568+00:00",
+  "updated_at": "2026-11-09T18:02:21.458812+00:00",
   "status": "complete-accessible-verified-archive-with-gaps",
   "server_name": "gong_reducto_mcp",
   "server_url": "https://calls.reducto.ai/mcp",
   "source_mode": "read-only",
   "destination": "private-github",
   "backfill_complete": true,
-  "new_transcripts_imported": 79,
+  "new_transcripts_imported": 80,
   "connection_evidence": {
     "active_chat_tools_available": true,
     "successful_source_reads": true,
-    "verified_at": "2026-11-08T02:18:25.111568+00:00",
+    "verified_at": "2026-11-09T18:02:21.458812+00:00",
     "tools_used": [
       "list_calls",
       "sql",
@@ -307,8 +307,9 @@
       "path": "opportunities/servus-credit-union",
       "status": "imported-available-archive",
       "discovery_complete": true,
-      "matched_calls": 4,
+      "matched_calls": 5,
       "imported_call_ids": [
+        "1184223782039180158",
         "6469135871897944105",
         "3741759506428605608",
         "9047781438166323676",
@@ -668,6 +669,14 @@
       "matched_calls": 0,
       "imported_call_ids": [],
       "source_account_ids": []
+    },
+    "twitch": {
+      "path": "opportunities/twitch",
+      "status": "no-verified-matches-in-accessible-archive",
+      "discovery_complete": true,
+      "matched_calls": 0,
+      "imported_call_ids": [],
+      "source_account_ids": []
     }
   },
   "previous_connection_evidence": {
@@ -690,14 +699,14 @@
     }
   },
   "backfill_scope": "Verified matches in the custom archive snapshot only; inaccessible/unidentified records remain explicit gaps.",
-  "total_transcripts_preserved": 79,
+  "total_transcripts_preserved": 80,
   "initial_backfill_new_calls": 71,
   "discovery": {
-    "snapshot_at": "2026-11-08T02:18:25.111568+00:00",
-    "archive_call_count": 1712,
+    "snapshot_at": "2026-11-09T18:02:21.458812+00:00",
+    "archive_call_count": 1713,
     "archive_linked_account_count": 751,
     "archive_first_call": "2025-03-06T09:30:02-08:00",
-    "archive_latest_call": "2026-11-06T14:38:03-08:00",
+    "archive_latest_call": "2026-11-09T08:00:20-08:00",
     "account_page_sizes": [
       500,
       251
@@ -709,7 +718,7 @@
       147
     ],
     "pagination_exhausted": true,
-    "project_count": 59,
+    "project_count": 60,
     "projects_with_verified_calls": 33,
     "projects_without_verified_calls": [
       "benchmark-international",
@@ -737,7 +746,8 @@
       "sycomp",
       "healthfirst-nyc",
       "autozone",
-      "blue-cross-blue-shield-north-carolina"
+      "blue-cross-blue-shield-north-carolina",
+      "twitch"
     ],
     "unlinked_metadata_rows_reviewed": 42
   },
@@ -760,7 +770,7 @@
   ],
   "limitations": [
     "This custom archive is not proof of complete Gong-company history.",
-    "26 project folders have no verified matching calls in this snapshot; preserve their existing non-Gong evidence.",
+    "27 project folders have no verified matching calls in this snapshot; preserve their existing non-Gong evidence.",
     "Unnamed unlinked uploads with insufficient identity remain unassigned.",
     "Dodge call 7639354024900308988 is a partial recording; event title and upload date differ.",
     "Provider summaries may misidentify speakers or companies; full source text is authoritative."

@@ -103,3 +103,34 @@ Gong-indexed next steps (historical; completion unverified):
 - Vinnie will condense the presentation deck and send it to Muhammad by the end of the week or Monday afternoon at the latest. — source seconds [1185.9639892578125, 1508.884033203125]
 - Vinnie will wrap up the POC with Boyan within one to two weeks and reconvene with him on success criteria to ensure alignment for Databricks integration. — source seconds [1406.583984375, 1438.9639892578125]
 - Muhammad will introduce Vinnie to a new leader to define problem statements for the back office and cards business lines after the current POC is completed, and will also introduce Vinnie to David, the CEO of People's Trust. — source seconds [1080.843994140625, 1331.7239990234375]
+
+<!-- gong-archive-revision:7c66e7da4d022b1bcb2b640b283dc8d34391d97d337f0b6c20a44e947fc1fb77 -->
+# Servus Credit Union — historical Gong source context
+
+Imported 2026-11-09T18:02:21.458812+00:00. These are Gong-generated summaries, not newly verified deal status. Later customer evidence takes precedence. Seller product/pricing claims are historical statements, not validated commitments. Follow the full transcripts for speaker attribution and timestamps. An action mentioned on a call is not evidence it was completed.
+
+## 2026-11-09T08:00:20-08:00 — Servus <> Reducto: mapping and validation working session
+
+[Full available transcript](../transcripts/meetings/gong/1184223782039180158.md) · [Original Gong call](https://us02-20917.app.gong.io/call?id=1184223782039180158)
+
+Gong-generated summary: Vinnie from Reducto, along with Boyan from Servus, discussed security protocols and the evaluation process for document extraction pipelines. Vinnie confirmed Reducto’s zero data retention policy, and the parties agreed to conduct an apples-to-apples comparison of Reducto and Azure-based models using a set of 5 to 10 financial statements by the following week to determine the optimal solution for Servus.
+
+- Security and Data Retention: The customer's risk representative inquired about data retention policies, and the Reducto representative confirmed that enterprise customer data is not used for model training and that zero-retention agreements are in place with all sub-processors.
+- Evaluation Focus: The customer team decided to focus their evaluation on the accuracy of standard item ID mapping and inference processes, noting that raw data extraction performance is already high and comparable between the two solutions.
+- Technical Pipeline Comparison: The customer's technical lead described their existing Azure-based pipeline using Anthropic's Sonnet 3.5, which costs approximately five cents per file, and the team agreed to align configurations to ensure a fair "apples-to-apples" comparison.
+- Schema Configuration: The Reducto representative updated the schema to better handle "proposed new" and "inferred" items, allowing the customer to decide whether to require human review for inferred data or bypass it as confidence in the system grows.
+- Validation Strategy: The customer's lead noted that while they will require significant human engagement for validation initially, they expect to reduce this oversight as the system's output becomes more aligned with their expectations.
+- OCI Mapping Issue: The customer identified a specific issue where OCI (Other Comprehensive Income) items were not mapping to existing categories, and the Reducto representative committed to adjusting the schema instructions to handle these cases more effectively.
+- Evaluation Expansion: The customer plans to expand their "golden set" of test files from two to approximately ten to conduct a more robust head-to-head evaluation of the two systems next week.
+- Support and Documentation: The Reducto representative offered to provide documentation and access to the Reducto Studio interface to help the customer's technical lead evaluate the ease of implementation and debugging compared to their current setup.
+- Key Decision Factors: The team agreed that since raw data extraction accuracy is similar across solutions, the final decision will be driven by inference quality, cost, and the ease of maintaining and debugging the pipeline.
+- Next Steps: The customer will source additional financial statements for testing, and the Reducto representative will provide updated schema instructions and documentation by the end of the day to facilitate the upcoming evaluation.
+
+Gong-indexed next steps (historical; completion unverified):
+
+- Gary will continue reviewing the SOC 2 documents and email any questions to Vinnie and Boyan. — source seconds [416.6099853515625]
+- Vinnie will update the schema and instructions to address the OCI/IFRS classification and send the documentation, Reducto Studio links, and code examples to Quamran. — source seconds [2271.7900390625, 2705.679931640625, 2737.989990234375, 2829.8701171875]
+- Vinnie will send the meeting recording to the team. — source seconds [3018.64990234375]
+- Boyan will work with the Frontline team to source 5-10 additional financial statement files for the evaluation. — source seconds [2918.3701171875, 2929.330078125]
+- Boyan and Quamran will conduct the evaluation (bake-off) between Reducto and the Azure/Sonnet pipeline using the expanded set of files by the end of next week. — source seconds [2918.3701171875, 2937.7099609375]
+- Quamran will review the Reducto documentation and links provided by Vinnie. — source seconds [2705.679931640625]

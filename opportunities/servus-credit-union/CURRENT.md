@@ -174,3 +174,14 @@ The full transcript is the primary evidence. This historical import does not sup
 [Boyan’s Nov. 4 email](sources/email/2026-11-04-boyan-ground-truth-and-schema.md) narrows deeper validation to **Financial Statements** to prevent scope creep. He reports two completed source-of-truth files and says a Financial Statement mapping file plus the two source-of-truth files will be sent through Servus Secure File Transfer. The protected-transfer notices confirm a message was issued but the files themselves were not accessible in this cloud refresh; no customer documents were downloaded or added.
 
 Boyan proposed additional schema fields for assurance level, audit opinion, matching status, constrained match types, source headings/section/type, inferred context, and final-total operator. Ryan’s Nov. 5 response says V4 uses the Nov. 4 data model and matches both supplied keys; that remains a seller assertion pending joint, field-level validation. No holdout result, agreed threshold, accepted scorecard, security approval, or POC completion is established. [Dated refresh report](updates/dossier/2026-11-06T140026Z.md).
+
+<!-- gong-archive-revision:7c66e7da4d022b1bcb2b640b283dc8d34391d97d337f0b6c20a44e947fc1fb77 -->
+## November 9, 2026 — Gong archive evidence added
+
+Preserved 5 verified matching call transcripts, dated 2026-09-24 through 2026-11-09. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [Servus <> Reducto: mapping and validation working session](transcripts/meetings/gong/1184223782039180158.md), provider date 2026-11-09T08:00:20-08:00.
+
+Gong-generated historical summary: Vinnie from Reducto, along with Boyan from Servus, discussed security protocols and the evaluation process for document extraction pipelines. Vinnie confirmed Reducto’s zero data retention policy, and the parties agreed to conduct an apples-to-apples comparison of Reducto and Azure-based models using a set of 5 to 10 financial statements by the following week to determine the optimal solution for Servus.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
