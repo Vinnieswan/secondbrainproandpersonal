@@ -21,3 +21,7 @@ Gong-generated historical summary: Reducto team members discussed their "agentic
 
 The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
 <!-- gong-archive:end -->
+
+## November 10, 2026 — local project archive
+
+[Deal brief](sources/project-folders/80b36fdb-1b5b-4312-b731-35b492458b39/DEAL_BRIEF.md) and [source register](sources/project-folders/80b36fdb-1b5b-4312-b731-35b492458b39/SOURCE_REGISTER.md) preserve the originating task’s CRM and correspondence review. Reported snapshot: $50,000, Scope, Best Case, January 16, 2027 close; evaluation, budget and next meeting unconfirmed. This sync preserved files without independently requerying CRM.

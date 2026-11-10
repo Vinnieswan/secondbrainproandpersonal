@@ -1,3 +1,5 @@
+> Later November 10 correction: the originating chat removed storm-cost validation from the core presentation because an unmet document gap is not established. Lead with boring logs; bid comparison remains a hypothesis. Do not force Atlas where a Studio/API pipeline meets the need. See the latest conversation archive for details.
+
 # NextEra seven-slide design prompt
 
 Preserved from chat 01a1c373-6163-72fb-aada-f3d80964a0d8 on November 10, 2026. Historical prompt only; presentation not created by this sync. Source claims retained as supplied.

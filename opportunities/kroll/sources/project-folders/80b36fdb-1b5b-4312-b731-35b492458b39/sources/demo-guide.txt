@@ -1,0 +1,443 @@
+﻿KROLL PRIVATE CREDIT DEMO GUIDE
+REDUCTO x KROLL
+Private Credit Demo Guide
+Working talk track and exact demo runbook for Veeral Shah
+Prepared August 20, 2026
+The meeting in one sentence
+Show that Reducto converts private-credit agreements, borrower reporting and covenant documents into consistent, normalized, citation-backed facts that Kroll can govern inside its issuer, instrument, position, portfolio and valuation data model.
+	
+
+Your desired outcome
+* Confirm what Veeral means by “semantic layer”: governed data model, document retrieval, or both.
+* Agree on the first production workflow and the documents Kroll can provide for evaluation.
+* Identify where Reducto ends and Kroll’s rules, calculations and human review begin.
+What to demo
+1. Start with legal terms, then move into borrower reporting and covenant compliance.
+2. Show a governed JSON contract within each document family; keep the three schemas separate.
+3. Click citations for facility economics, period-specific financials, debt maturity and the reported covenant result.
+4. Close by mapping borrower, document, period, metric and covenant facts into Kroll’s semantic layer.
+Do not lead with the 10-K pipeline
+Keep 10-K extraction as public-company enrichment. The stronger private-capital story is legal terms, borrower reporting, covenant monitoring and position data.
+	________________
+
+
+1. Demo assets and pipeline roadmap
+Credit agreement pipeline: ready now
+Document
+	What it adds to the demo
+	Use it to prove
+	Innovative Solutions & Support
+	Full agreement with initial term and delayed-draw facilities, pricing grid and extensive definitions.
+	The same schema can normalize a long, complex agreement.
+	1-800-Flowers
+	First Amendment plus the complete amended-and-restated agreement.
+	Amendment lineage, changed definitions and conditions to effectiveness.
+	Barnes & Noble Education
+	Twelfth Amendment with a one-time waiver, budget reset and dated post-closing obligations.
+	Limited waivers and deadline-heavy provisions can be extracted separately.
+	LifeStance Health unitranche
+	Unitranche lender structure, closing term loan, delayed-draw term loan and revolver.
+	Private-credit structures can fit the same normalized output.
+	
+
+Schema in use
+kroll_credit_agreement_extract_schema_updated.json. It covers document identity, parties, facilities, pricing, maturity, amortization, prepayments, covenants, definitions, collateral, guarantees, fees, reporting, defaults, amendment changes and source citations.
+	What to build next
+Priority
+	Pipeline
+	Documents
+	Extraction schema
+	1
+	Borrower financial reporting
+	Iron Mountain Q2 and Q1; Synchronoss projections; 13-week cash-flow XLSX; Freshpet KPI deck.
+	Period, basis, metrics, debt, liquidity, adjustments, KPIs and citations.
+	2
+	Covenant compliance
+	Completed UNICEF certificate and related demo workbook; separate Quintana, Barnes & Noble, officer-certificate and RigNet tests.
+	Test date, covenant, threshold, result, status, inputs, adjustments, exceptions and citations.
+	Park
+	Portfolio position
+	No representative loan tape or position report is included in the current pack.
+	Build only after Kroll supplies a real portfolio file.
+	Park
+	10-K enrichment
+	Public filings only when useful for parent-company or comparable enrichment.
+	Do not use as the private-capital centerpiece.
+	________________
+
+
+2. What the current schema proves
+The normalized object Kroll could consume
+Schema area
+	Examples of extracted facts
+	Why Kroll cares
+	Document metadata
+	Document type, title, execution/effective date, amendment number, prior agreement and governing law.
+	Supports lineage, versioning and document identity.
+	Parties
+	Borrowers, guarantors and administrative agent.
+	Links the document to issuer and legal-entity records.
+	Facilities
+	Facility type, commitment, currency, maturity, benchmark, margin, floor, PIK, amortization and sublimits.
+	Populates instrument economics and valuation inputs.
+	Covenants and definitions
+	Thresholds, test dates, springing triggers, cure rights and complete operative definitions.
+	Preserves the exact language behind monitoring and calculation rules.
+	Credit support
+	Collateral, guarantee coverage, seniority and intercreditor or subordination summary.
+	Supports recovery, priority and capital-structure analysis.
+	Fees and reporting
+	Fee mechanics, required deliverables, frequency and deadlines.
+	Supports expected cash flows and monitoring workflows.
+	Defaults
+	Trigger, threshold, grace or cure period and remedy.
+	Supports exception handling and credit review.
+	Amendments and waivers
+	Changed term, prior/new language, effective date, conditions, limitations and section reference.
+	Supports version-aware terms and auditability.
+	
+
+The central message
+Reducto is not the semantic layer by itself. It supplies the reliable, structured and cited facts that Kroll can map into its governed borrower, facility, instrument, position and valuation objects.
+	One unitranche-specific extension to discuss, not build yet
+The current schema covers borrower-facing economics and priority through facility terms and the intercreditor/subordination summary. If Veeral also needs Agreement Among Lenders semantics, propose a small extension for:
+* First-out and last-out lender groups and allocation.
+* Payment waterfall, interest or fee skim and purchase option.
+* Voting, enforcement control and standstill mechanics.
+* AAL document reference and relationship to the borrower-facing credit agreement.
+Why wait
+Those terms often live in a separate Agreement Among Lenders and may not appear in the borrower-facing credit agreement. Confirm Kroll’s target data model before expanding the schema.
+	________________
+
+
+3. Suggested live demo talk track
+Opening: 30 seconds
+SAY: Veeral, I built this around the document inputs that sit upstream of private-credit valuation. The goal is not to show another contract summary. It is to show how varied legal documents can become consistent, cited facts that Kroll can map into its own data model.
+	Step 1: Establish the legal-terms baseline
+SAY: These documents deliberately vary. One is a full agreement, one combines an amendment with a restated agreement, one is a limited waiver, and one adds a unitranche structure. The test is whether the output remains consistent even when the document form does not.
+	* Open one credit agreement output and show a facility, covenant or amendment fact with its source citation.
+* Do not read the agreement live. Use it only to establish the governing legal terms before switching document families.
+Step 2: Show the schema boundary
+SAY: Each document family has its own governed schema. Parse preserves structure; Extract maps the relevant facts into the appropriate JSON contract with citations back to the source.
+	* Show that credit agreements, borrower reporting and covenant compliance each use a purpose-built schema. Do not mix their JSON contracts.
+* Mention that deep extraction and citations are enabled.
+Step 3: Show borrower performance and debt
+SAY: Now I am moving from governing legal terms to recurring borrower performance. The same company can be compared across periods without blending dates, scales or source documents.
+	* Open Iron Mountain Q2 and click one financial metric plus the capitalization and debt-maturity schedule.
+* Open Iron Mountain Q1 and show that the same borrower retains a distinct reporting period and source document.
+Step 4: Show covenant compliance across PDF and XLSX
+SAY: Here the certificate states the covenant outcome and the workbook supplies the reported inputs. Reducto preserves both sources; Kroll decides how to link, calculate and review them.
+	* Open the completed UNICEF certificate and show the maximum leverage ratio, reported actual result and citation.
+* Open the demo UNICEF workbook and show the same covenant inputs arriving in spreadsheet form.
+* Mention that Barnes & Noble, Quintana, RigNet and the officer-certificate forms are separate format tests—not part of the UNICEF relationship.
+________________
+
+
+4. Close the demo around the semantic layer
+Transition from extraction to Kroll
+SAY: This is the boundary I wanted to test with you. Reducto can produce the normalized, source-linked facts. Kroll can decide how those facts relate to issuer, facility, instrument, position and valuation records, and which rules determine the currently effective term.
+	The simple architecture to describe
+Layer
+	Responsibility
+	Client documents
+	Credit agreements, amendments, borrower financials, compliance certificates and position files.
+	Reducto
+	Parse complex layouts, classify documents, extract schema-controlled facts and return citations.
+	Kroll semantic layer
+	Entity resolution, document relationships, term precedence, canonical metrics, permissions and history.
+	Kroll applications
+	Private Capital Markets platform, Excel add-in, valuation models, BI, monitoring and audit support.
+	Human review
+	Resolve exceptions and own valuation judgment.
+	Ask Veeral these questions
+1. When you say semantic layer, do you mean a governed domain and metrics model, semantic retrieval over documents, or both?
+2. What is the canonical grain: issuer, facility, instrument, position, valuation date, or a combination?
+3. Should the layer determine currently effective terms across amendments, or should Reducto only supply document-level facts to a separate rules engine?
+4. Which downstream workflow matters first: valuation model updates, portfolio monitoring, Excel, BI, audit support, or an AI assistant?
+5. Where does Kroll require a human approval step, and what confidence or citation detail is needed?
+6. Can Kroll provide a representative private deal packet for an evaluation: agreement, amendment, borrower financials and compliance certificate?
+Recommended close
+SAY: If this extraction layer matches the direction, the next useful test is one representative private-credit packet from Kroll. We would use the agreement for legal terms, the borrower package for operating performance, and the compliance certificate for covenant monitoring, then see how those objects map into your semantic layer.
+	________________
+
+
+5. Key extraction points to highlight
+Innovative Solutions & Support
+* The parsed agreement identifies a $25 million initial term commitment and a $45 million delayed-draw term commitment.
+* The initial term, delayed-draw term and revolver maturities are July 18, 2030.
+* Pricing is governed by a leverage-based grid, showing why exact tables and definitions matter.
+* This is the best example for multiple facilities and definition-heavy extraction.
+1-800-Flowers
+* The document begins with a First Amendment dated January 28, 2025 and includes the amended agreement.
+* The amendment changes the Consolidated EBITDA definition, a valuation and covenant-critical term.
+* Effectiveness depends on lender signatures, an officer certificate, payment of fees and KYC documentation.
+* This is the best example for amendment lineage and conditions to effectiveness.
+Barnes & Noble Education
+* The Twelfth Amendment grants a one-time waiver for the inventory-receipts variance covenant for the period ended April 6, 2024.
+* It resets the Approved Budget and imposes specific post-closing deliverables and deadlines.
+* The document includes Form S-1 and SEC-related milestones, plus attached budget material.
+* This is the best example for limited-waiver scope, deadlines and exception monitoring.
+LifeStance Health unitranche agreement
+* The agreement establishes a $200 million closing term loan, $100 million delayed-draw term facility and $50 million revolver.
+* It defines the Unitranche Lenders to include Capital One, ULTra and HPS.
+* It contains delayed-draw mechanics, sublimits, intercreditor forms, discounted prepayment provisions and unitranche voting considerations.
+* This is the best example for private-credit structure and a possible AAL-oriented schema extension.
+Always click the source
+The strongest moment in the demo is not the JSON value by itself. It is opening the page-level or bounding-box citation and showing that an analyst can verify the exact legal language immediately.
+	________________
+
+
+6. Guardrails and likely objections
+If Veeral asks
+	Answer
+	Does Reducto create the semantic layer?
+	Reducto creates reliable, structured, cited inputs. Kroll owns the canonical model, relationships, rules and business meaning.
+	Can it determine the current term across amendments?
+	Reducto can extract each document and amendment change. Kroll should own precedence rules and approval, or explicitly define a multi-document resolution workflow.
+	Can it calculate covenant compliance?
+	The schema extracts stated thresholds, formulas and inputs. Perform calculations downstream where Kroll can govern formulas, periods and review.
+	Why not use the 10-K demo?
+	Public filings are useful enrichment, but private-credit documents have less structured coverage and create a sharper ingestion problem.
+	Why use citations?
+	Kroll’s own materials emphasize auditable valuations and evidence trails. Citations let analysts and reviewers verify each extracted fact.
+	What should be tested next?
+	A real Kroll deal packet spanning legal terms, borrower performance and covenant compliance.
+	What not to claim
+* Do not say Reducto makes the valuation decision.
+* Do not say unrelated agreements create amendment lineage.
+* Do not calculate compliance or current outstanding balances inside Extract.
+* Do not promise first-out/last-out economics unless the AAL is actually provided.
+Meeting checklist
+* Credit Agreement, Borrower Financial Reporting and Covenant Compliance pipelines all open without errors.
+* Each pipeline has the correct schema selected; Deep Extract and citations are enabled.
+* Iron Mountain Q2/Q1 and the UNICEF PDF/XLSX extraction jobs are completed before the meeting.
+* Preselect one legal-term citation, one Iron Mountain financial or debt citation and the UNICEF page-4 covenant citation.
+* Do not wait on a live extraction. Keep all showcased jobs completed and open in separate browser tabs.
+* Close with the request for a representative Kroll private-credit packet.
+________________
+
+
+7. Exact pipeline build order
+For this demonstration
+Lead with the two completed pipelines: Borrower Financial Reporting and Covenant Compliance. Use the credit-agreement output as the governing-terms baseline, and keep Portfolio Position out of the live path until Kroll provides a representative loan tape.
+	Use these two demo pipelines—keep Portfolio Position parked
+Status
+	Exact pipeline name
+	Schema file
+	Exact first upload
+	Demo 1
+	Kroll - Borrower Financial Reporting
+	kroll_borrower_financial_reporting_extract_schema.json
+	Iron Mountain Q2, followed by Iron Mountain Q1.
+	Demo 2
+	Kroll - Covenant Compliance
+	kroll_covenant_compliance_extract_schema.json
+	Completed UNICEF certificate, followed by the related demo UNICEF workbook.
+	Park
+	Kroll - Portfolio Position
+	kroll_portfolio_position_extract_schema.json
+	Do not demo without a representative Kroll loan tape or position report.
+	Universal setup—follow this every time
+Step 1 — Make one folder per pipeline
+* Do not place financial statements or compliance certificates in the credit agreement pipeline.
+* Do not reuse the credit agreement schema for a different document family.
+Step 2 — Use clean file names
+* Use Borrower_DocumentType_Period.ext—for example: Acme_ManagementFinancials_2026Q2.xlsx.
+* Keep the original file unchanged. Remove passwords only on an authorized working copy.
+Step 3 — Start with one document
+* Upload one representative file, attach the correct schema, enable Deep Extract and enable citations with numerical confidence.
+* Verify that the period, currency, scale and document type are correct before adding more files.
+Step 4 — Add the comparison document
+* Run the second file separately first. Once both outputs are clean, use their parsed job IDs together only when you need one multi-document extraction.
+Step 5 — Pass or fail the output
+* Pass only when major values are correct, the units are correct, missing values are omitted and every showcased fact has a usable citation.
+* Fail if Reducto invents totals, combines periods, changes scale, treats budget as actual or loses the source location. Fix the parse or schema before demoing it.
+Relationship rule for this public demo pack
+Only link Iron Mountain Q1 to Iron Mountain Q2, and only link the UNICEF completed certificate to the demo UNICEF workbook. Every other public document is an independent format test. Do not present the full pack as one borrower or one deal.
+	________________
+
+
+8. Pipeline 1 — Borrower Financial Reporting
+Why build it first
+This turns recurring borrower reporting into normalized performance, debt and liquidity data. It is the most direct bridge from documents into Kroll’s valuation and monitoring workflows.
+	Documents to collect
+Requirement
+	Exact document
+	How to use it
+	Required
+	Iron_Mountain_Q2_2025_Quarterly_Financials_and_Debt_Schedule.pdf
+	Current-period financial reporting and the debt-maturity schedule. Use this first.
+	Required
+	Iron_Mountain_Q1_2025_Prior_Period_Financials.pdf
+	Same company, prior quarter. Use for period-aware comparison.
+	Required
+	Iron Mountain Q2 debt schedule in the same Q2 PDF
+	Show capitalization, outstanding borrowings, weighted-average rate, maturity and maturity profile.
+	Recommended
+	Synchronoss_Management_Financial_Projections_2025-2029.pdf
+	Use as a separate forecast-format test; do not link it to Iron Mountain.
+	Recommended
+	Illustrative_13_Week_Cash_Flow_Demo.xlsx
+	Illustrative liquidity template only; do not describe it as borrower reporting.
+	Optional
+	Freshpet_Q1_2025_KPI_and_Management_Presentation.pdf
+	Use to show KPI and management-presentation extraction after the core demo works.
+	Build it exactly this way
+1 — Create the pipeline
+* Name: Kroll - Borrower Financial Reporting.
+* Schema: kroll_borrower_financial_reporting_extract_schema.json.
+2 — Run Iron Mountain Q2 by itself
+* Check document_metadata first: borrower, period end, actual/budget/forecast basis, currency and scale.
+* Then check financial_metrics, debt_balances, liquidity, management_adjustments and operational_kpis.
+3 — Run Iron Mountain Q1 separately
+* Confirm that each file retains its own period and as-of date. Do not ask Extract to calculate period-over-period change.
+4 — Prepare three demo clicks
+* Click Q2 cash of 217,992 and long-term debt of 14,818,175; both are reported in $000s.
+* On the Q2 debt page, click total facility capacity of 3,250,000, outstanding of 1,586,500, weighted-average rate of 6.08% and maturity of March 18, 2030.
+* Open Q1 and show cash of 155,338 and long-term debt of 14,177,474, again in $000s, with the earlier reporting period preserved.
+Pass criteria
+* Actual, budget, forecast and prior actual are never blended.
+* Currency, scale, period and consolidation scope accompany each important number.
+* Reported EBITDA and Adjusted EBITDA remain separate.
+* No ratios, totals, variances, leverage or liquidity are calculated unless explicitly printed in the source.
+________________
+
+
+9. Pipeline 2 — Covenant Compliance
+Why build it second
+This is the clearest semantic-layer demonstration: the compliance document states a test result, the workbook shows the reported inputs, and the credit agreement supplies the governing definition and threshold.
+	Documents to collect
+Requirement
+	Exact document
+	How to use it
+	Required
+	UNICEF_USA_Q3_FY26_Completed_Compliance_Certificate.pdf
+	Completed public certificate. Use page 4 for the leverage test and signed certification.
+	Required
+	DEMO_UNICEF_Covenant_Calculation_Workbook.xlsx
+	Related demo derivative built from the certificate; use it to show the same facts in XLSX.
+	Separate tests
+	Quintana_Form_of_Borrowing_Base_Certificate.pdf
+Barnes_and_Noble_Twelfth_Amendment_and_Waiver.pdf
+Sample_Annual_and_Quarterly_Officer_Certificates.pdf
+RigNet_Form_of_Compliance_Certificate_and_Covenant_Worksheets.pdf
+	Quintana, RigNet and the officer certificates are blank forms. Barnes & Noble is executed but unrelated to UNICEF. Process all four independently.
+	Build it exactly this way
+1 — Create the pipeline
+* Name: Kroll - Covenant Compliance.
+* Schema: kroll_covenant_compliance_extract_schema.json.
+2 — Run the completed UNICEF certificate by itself
+* Verify the March 31, 2026 test date, loans payable of $42,750,000, net assets of $22,699,501, maximum leverage of 3.5:1, reported actual of 1.9:1 and signing officer.
+3 — Run the related demo UNICEF workbook by itself
+* Verify that calculation inputs, threshold and result reconcile to the certificate while remaining a distinct XLSX source record.
+4 — Keep unrelated format tests separate
+* Barnes & Noble, Quintana, RigNet and the officer-certificate forms do not belong to the UNICEF relationship. Process them independently and label blank forms as templates.
+5 — Prepare three demo clicks
+* Show the certificate's maximum of 3.5:1 and reported actual of 1.9:1, then click the page-4 citation.
+* Show loans payable of $42,750,000 and net assets of $22,699,501 in the demo workbook.
+* Explain that a production Kroll packet would also link these reported facts to the governing covenant definition in the related credit agreement.
+Pass criteria
+* Certificate and workbook use the same borrower and test date.
+* Threshold, result and status are extracted as separate facts.
+* Inputs and add-backs remain source-stated; the pipeline does not recompute compliance or decide legal eligibility.
+* If headroom is not printed, the field is omitted.
+________________
+
+
+10. Pipeline 3 — Portfolio Position
+When to build it
+Build this after financials and compliance. Use Reducto when the source is a messy workbook or PDF with merged headers, repeated tables, multiple sheets or embedded notes. A clean database export or normalized CSV should usually flow directly into Kroll’s data layer.
+	Documents to collect
+Requirement
+	Exact document
+	Selection rule
+	Required
+	Loan tape, holdings report or position report
+	Choose a messy XLSX or PDF with issuer, instrument, principal or commitment, and an as-of date.
+	Required
+	Debt schedule for one underlying borrower
+	Use it to show instrument-level capital structure and to cross-check identity—not to force totals to match.
+	Recommended
+	Cap table or equity-kicker schedule
+	Add if the investment includes warrants, preferred equity or ownership interests.
+	Recommended
+	Valuation report or valuation support
+	Choose one with valuation date, methodology, fair value and selected yield or spread.
+	Optional
+	Cash-flow or transaction history
+	Add when it distinguishes fundings, repayments, interest, fees and realizations.
+	Build it exactly this way
+1 — Create the pipeline
+* Name: Kroll - Portfolio Position.
+* Schema: kroll_portfolio_position_extract_schema.json.
+2 — Run the loan tape or report by itself
+* Check as-of date, portfolio or fund, currency and scale before reviewing position rows.
+* Sample the first, middle and last position. Confirm issuer, instrument, principal, unfunded commitment, cost and fair value stay distinct.
+3 — Run the borrower debt schedule separately
+* Verify facility or tranche name, seniority, lien priority, maturity and principal. Do not aggregate instruments.
+4 — Add valuation or equity support last
+* Check valuation date separately from position as-of date. Keep debt and equity-kicker records separate.
+5 — Prepare three demo clicks
+* Show one position row with its issuer, instrument and principal.
+* Show fair value and valuation date without confusing either with cost or price.
+* Show a source citation from a difficult table, sheet or footnote.
+Pass criteria
+* Each source row remains a separate issuer/instrument/facility position.
+* Commitment, drawn amount, principal, unfunded amount, cost, fair value and price are not blended.
+* Currency, scale, position date and valuation date are explicit.
+* The pipeline does not aggregate, calculate totals, derive ownership or silently resolve duplicates.
+________________
+
+
+11. Final 12-minute demo run of show
+Exact sequence
+Time
+	Show
+	Say and prove
+	0:00–1:00
+	Set the frame
+	This is not another document summary. Reducto turns varied source documents into governed, cited inputs for Kroll's data model.
+	1:00–3:00
+	Credit agreement
+	Show one facility or covenant fact and its citation. Establish the governing legal-terms layer without reading the agreement live.
+	3:00–6:00
+	Iron Mountain Q2 + Q1
+	Show the Q2 financial and debt facts, then the same borrower in Q1 with a distinct period. Emphasize currency, scale and source lineage.
+	6:00–9:00
+	UNICEF PDF + XLSX
+	Show maximum leverage of 3.5:1 and reported actual of 1.9:1, then the supporting inputs in the related workbook.
+	9:00–11:00
+	Semantic-layer map
+	Map borrower to source document, reporting period, metric, facility, covenant test and citation. Kroll owns relationships and rules.
+	11:00–12:00
+	Close
+	Ask for one representative Kroll packet: governing agreement, amendment, borrower package, compliance certificate and supporting workbook.
+	Do not overstate the public demo
+Iron Mountain Q1/Q2 and the UNICEF PDF/XLSX are the only related pairs. The other documents prove format coverage. The production ask is a single representative Kroll deal packet so the semantic relationships can be tested end to end.
+	Exact close
+SAY
+Veeral, the public examples prove that Reducto can normalize the legal, financial and covenant inputs. The next meaningful test is one real Kroll private-credit packet so we can validate the entity relationships, effective terms, period alignment and review workflow inside your semantic layer.
+	12. Sources and files
+Primary sources
+Veeral Shah, Kroll official bio
+Kroll Private Capital Markets Platform
+Kroll: Valuation Infrastructure, Data and AI
+Kroll: Private Credit Valuation Best Practices
+LifeStance credit agreement, SEC Exhibit 10.1
+LifeStance Second Amendment, SEC Exhibit 10.1
+Reducto Extract overview
+Reducto Parse overview
+Reducto spreadsheet processing
+Reducto chaining API calls
+Demo files
+* Updated schema: kroll_credit_agreement_extract_schema_updated.json
+* Borrower financial reporting schema: kroll_borrower_financial_reporting_extract_schema.json
+* Covenant compliance schema: kroll_covenant_compliance_extract_schema.json
+* Upload pack: Kroll Pipeline Upload Pack (2026-08-20).zip
+* Unitranche agreement: LifeStance Unitranche Credit Agreement (2022, SEC-filed exhibit).pdf
+* This guide: Kroll Private Credit Demo Guide and Talk Track - Updated for Demo.docx
+Why this is tailored to Veeral
+Kroll identifies Veeral as the Private Capital Markets product leader responsible for generative AI. Kroll’s platform already manages issuer, instrument, position, portfolio and valuation data and states that it automatically extracts from financial statements, credit agreements and related investment documents. The demo therefore focuses on the governed ingestion layer beneath those objects.
+	
+
+Reducto working guide  |
