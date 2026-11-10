@@ -35,3 +35,5 @@ Source price anomalies are preserved. For example, CORE's form prints $55.OO/kWh
 The comparison stops for procurement review. This is approval of the reviewed comparison, not approval of a supplier award. No reviewer was invented or approval issued. Google Sheets still needs a destination connected in the UI; no external export destination was created. Native CSV export can preserve a draft, but must remain labeled unreviewed until a person actually approves it.
 
 See providence-run.json and the latest saved runtime observation for actual execution status. A valid graph does not establish field/citation accuracy; inspect source pages and proposed scope alignment before presenting as reviewed.
+
+Latest observation: all five documents classified as Supplier proposal; each is actively running extraction, with returned processing job IDs and no reported errors. Supplier fields/comparison outputs are not populated yet. Do not label the new comparison ready or reviewed until runtime completes and a person checks it. Originals and intake are complete.
