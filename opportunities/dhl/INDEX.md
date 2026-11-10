@@ -115,3 +115,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 [Project mappings and source folders](../../migration/PROJECTS.md)
 
 - [November 9 technical-win assessment](deliverables/2026-11-09-technical-win-assessment.md) — positive POD evidence; formal acceptance and economics remain open in the originating analysis.
+
+- [November 9 technical acceptance and adoption follow-up draft](deliverables/2026-11-09-technical-acceptance-adoption-followup-draft.md).

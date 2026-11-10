@@ -25,3 +25,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 [Project mappings and source folders](../../migration/PROJECTS.md)
 
 - [November 9 early-call use case and boring-log pain points](deliverables/2026-11-09-oguzhan-early-calls-summary.md)
+
+- [November 9 CEO research prompt](deliverables/2026-11-09-ceo-research-prompt.md).
