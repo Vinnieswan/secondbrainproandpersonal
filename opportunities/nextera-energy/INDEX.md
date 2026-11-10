@@ -42,3 +42,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Devin Parse + Extract prompts](deliverables/2026-11-10-devin-parse-extract-prompts.md) — bid and permit demos.
 
 - [November 10 REWIRE and equipment-manual demo prompts](deliverables/2026-11-10-rewire-and-equipment-manual-prompts.md) — proposed Studio Parse + Extract demo, not a completed build.
+
+- [CEO brief revision using attributed 2024 AI evidence](deliverables/2026-11-10-ceo-brief-revision-with-2024-ai-evidence.md) — geotechnical lead, equipment manuals second; underlying uploaded transcript/PDF remain unavailable in this export.
