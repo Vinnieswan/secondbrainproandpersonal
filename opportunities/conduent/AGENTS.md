@@ -11,3 +11,7 @@ This project is Conduent. Its canonical private repository is vinnie-reducto/red
 
 On this Mac the canonical folder is /Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/conduent. Read its current files directly; this project folder may only contain a bootstrap. In a cloud chat, retrieve the same repository-relative folder through the authenticated GitHub connection. GitHub storage does not by itself inject these files into a running cloud chat.
 <!-- /project-context:managed -->
+
+## Conduent context continuity
+
+App project ID `97f1e8cc-a908-4837-b352-004cecf4f674` (Conduent Atlas) maps to this folder. Read CURRENT.md and FILES.md before asking the user for prior account work. They locate the original research, stakeholder CSV, spreadsheets, source evidence and recovered conversation. Do not treat a placeholder or missing formal dossier as proof that account context is absent. Keep historical account facts dated. Repository availability and native app project attachment are separate states; verify each before claiming attachment is complete.

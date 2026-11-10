@@ -1,13 +1,46 @@
-# Conduent — workspace context
+# Conduent — preserved account context
 
-[Recovered cloud work and original deliverables](RECOVERED-WORK.md)
+Restored to this entry point on November 10, 2026. Account facts below are the **October 28 recovery handoff**, based on work through October 27–28; no new customer, mailbox, CRM or meeting verification was performed today.
 
-This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
+## Project and source of truth
 
-## Recent conversations
+- App project: **Conduent Atlas**, ID `97f1e8cc-a908-4837-b352-004cecf4f674`.
+- Canonical private repository: `vinnie-reducto/reducto-sales-project`, `opportunities/conduent/`.
+- Registered Mac project folder: `/Users/vinniesfolder/Documents/ChatGPT/Conduent`.
+- Canonical Mac account folder: `/Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/conduent`.
+- Original chat: **Develop Conduent account POV**, ID `01a1643b-fada-7572-8ec8-2695bc06a0ec`; currently returned by app history as a cloud chat with no project assigned. Previous project ownership is unknown.
 
-- [Conduent Atlas conversation](transcripts/codex/01a1643b-fada-7572-8ec8-2695bc06a0ec.md)
+## Last preserved account state
 
-## Next update
+Conduent was at research/qualification. The saved record did not establish an active Atlas opportunity, confirmed sponsor, budget, timeline, validated manual pain or quantified savings.
 
-Read the latest dated account materials and evidence, reconcile changes, then maintain the current status, decisions, open questions and next steps here. Preserve supporting emails and full available meeting transcripts separately.
+The most recent workflow hypotheses were H6 client contract-to-billing checks, H7 contract-to-delivery readiness and H8 service-commitment evidence review. **H6 was the first discovery priority.** Earlier ADS/digital-mailroom work was reframed as an unqualified API-component opportunity after the user challenged its Atlas application fit. H1–H5 are historical or parked research paths.
+
+On October 27 the user-supplied CSV was imported into the Conduent Google Sheet: 21 named contacts (10 retained seeds and 11 new candidates), 20 LinkedIn links and 21 provider-reported emails; six rows inserted. Gopal V and Ranjita Bhowal were excluded from active targeting while their historical evidence was preserved. Sarra Kell and Susan Dockett were the strongest reported billing candidates. Candidate roles and emails retain source uncertainty; the import did not independently verify them. Mani’s email spelling and several titles/business-unit remits need reconciliation.
+
+The original research did not use the POV skill. The skill was subsequently located on the Mac, but Conduent had not been rerun through it as of the October 28 handoff.
+
+## Read these before continuing
+
+- [Complete file index](FILES.md): every preserved account file, attachment, spreadsheet, source and chat export.
+- [Executive brief](sources/cloud-recovery/01a1643b-fada-7572-8ec8-2695bc06a0ec/files/workspace/reducto-sales-project/accounts/conduent/00_executive_brief.md)
+- [Account context](sources/cloud-recovery/01a1643b-fada-7572-8ec8-2695bc06a0ec/files/workspace/reducto-sales-project/accounts/conduent/01_account_context.md)
+- [Atlas context](sources/cloud-recovery/01a1643b-fada-7572-8ec8-2695bc06a0ec/files/workspace/reducto-sales-project/accounts/conduent/02_atlas_context.md)
+- [Workflow hypotheses](sources/cloud-recovery/01a1643b-fada-7572-8ec8-2695bc06a0ec/files/workspace/reducto-sales-project/accounts/conduent/03_workflow_hypotheses.md)
+- [Stakeholders](sources/cloud-recovery/01a1643b-fada-7572-8ec8-2695bc06a0ec/files/workspace/reducto-sales-project/accounts/conduent/04_stakeholders.md)
+- [Engagement and discovery questions](sources/cloud-recovery/01a1643b-fada-7572-8ec8-2695bc06a0ec/files/workspace/reducto-sales-project/accounts/conduent/05_engagement_and_questions.md)
+- [Source register](sources/cloud-recovery/01a1643b-fada-7572-8ec8-2695bc06a0ec/files/workspace/reducto-sales-project/accounts/conduent/06_sources.md)
+- [Stakeholder CSV](sources/cloud-recovery/01a1643b-fada-7572-8ec8-2695bc06a0ec/files/workspace/reducto-sales-project/accounts/conduent/data/conduent_stakeholder_map_2026-10-27.csv)
+- [Preserved conversation](transcripts/codex/01a1643b-fada-7572-8ec8-2695bc06a0ec.md)
+- [Recovery handoff, inventory and coverage gaps](sources/cloud-recovery/01a1643b-fada-7572-8ec8-2695bc06a0ec/RECOVERY.md)
+- [Live Conduent sheet](https://docs.google.com/spreadsheets/d/1vfH1p4CEfycSURfXM9ISRRX7W1B-a5tAcdfC0oqKqgA/edit#gid=200004): not refreshed today.
+
+## Coverage and continuation
+
+The recovery report records all 18 returned conversation pages and 79 visible user/assistant messages. Its snapshot excludes later recovery-turn completion messages. Full Conduent meeting transcripts and full email bodies were absent from the recovered material; saved excerpts, metadata and summaries must retain those labels. Workbook snapshots may include other account tabs.
+
+Use the preserved evidence before repeating research or asking the user to reconstruct the account. Reconcile newer dated evidence before changing deal facts. Save subsequent work and visible conversation records here and verify private GitHub synchronization.
+
+## App attachment status — November 10, 2026
+
+The repository files are available in this cloud workspace. This session has no supported tool for assigning an existing chat to a project and no filesystem access to the registered Mac project folder. Updating these repository files does **not** change app project membership or install files into the Mac project. The requested native project attachment remains pending; do not report it complete.
