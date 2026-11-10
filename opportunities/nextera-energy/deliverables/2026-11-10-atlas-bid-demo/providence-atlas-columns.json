@@ -1,0 +1,852 @@
+{
+  "items": [
+    {
+      "_id": "155d3791-ea2a-4c0d-abfc-977dc174b168",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c775-f94c-7536-b707-2a0c71754e84",
+      "tableId": "5d9f2961-001e-40ee-bf76-11d104c504aa",
+      "name": "Reviewer",
+      "type": "enum",
+      "config": {
+        "enumValues": []
+      },
+      "meta": {
+        "hitlRole": "assignee"
+      },
+      "order": 0,
+      "createdAt": "2026-11-10T21:55:59.907Z"
+    },
+    {
+      "_id": "1983f0c7-2695-4e89-b9fe-ee040fc1c75f",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c775-3778-741f-8f8e-e8fca181d490",
+      "tableId": "5d9f2961-001e-40ee-bf76-11d104c504aa",
+      "name": "Supplier and version index",
+      "type": "array",
+      "config": {},
+      "meta": {
+        "kind": "computed",
+        "expression": "@\"Renewable procurement package\".docs.filter(d => d.__src_node__ === \"Read supplier offers\" && d.Supplier != null).map(d => ({supplier:d.Supplier,date:d[\"Proposal date\"],version:d[\"Proposal version\"],reference:d[\"Procurement reference\"],options:d[\"Project options\"]}))",
+        "description": "Lists each actual supplier and its source proposal without choosing a preferred version."
+      },
+      "order": 0,
+      "createdAt": "2026-11-10T21:55:35.584Z"
+    },
+    {
+      "_id": "56874e04-a574-45bd-a399-6fcd0d8af46f",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c775-a89c-7338-a689-006516166bea",
+      "tableId": "5d9f2961-001e-40ee-bf76-11d104c504aa",
+      "name": "Reasoning",
+      "type": "text",
+      "config": {},
+      "meta": {
+        "kind": "agentReasoning"
+      },
+      "order": 0,
+      "createdAt": "2026-11-10T21:55:39.251Z"
+    },
+    {
+      "_id": "7c746ef3-24e1-42ac-8078-44cbb2efec42",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c775-2901-7668-9e5a-5e7d68afe9c5",
+      "tableId": "5d9f2961-001e-40ee-bf76-11d104c504aa",
+      "name": "Procurement Package",
+      "type": "text",
+      "config": {},
+      "meta": {
+        "kind": "aggregatePk",
+        "metadataField": "path"
+      },
+      "order": 0,
+      "createdAt": "2026-11-10T21:55:06.521Z"
+    },
+    {
+      "_id": "b0203426-becd-4601-bddb-caaba6ea1647",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c773-85c5-74b8-9241-ccdfd2e1174e",
+      "tableId": "58cc4fc4-a47a-4658-bcc7-7feb710e629b",
+      "name": "Supplier",
+      "type": "text",
+      "config": {
+        "description": "Actual proposing supplier name prominently printed; distinguish project partners from lead supplier. Mandatory source reading, no invented names."
+      },
+      "meta": {},
+      "order": 0,
+      "createdAt": "2026-11-10T21:53:19.254Z"
+    },
+    {
+      "_id": "ea7a1c8a-7633-4875-8a87-a14921ec837e",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c772-df44-764e-a062-ba4ec64233d4",
+      "tableId": "58cc4fc4-a47a-4658-bcc7-7feb710e629b",
+      "name": "Classification",
+      "type": "text",
+      "config": {},
+      "meta": {},
+      "order": 0,
+      "createdAt": "2026-11-10T21:52:36.632Z"
+    },
+    {
+      "_id": "12565d25-89eb-4bf3-9f44-222a43e01c18",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c775-a89c-7338-a689-006516166bea",
+      "tableId": "5d9f2961-001e-40ee-bf76-11d104c504aa",
+      "name": "Supplier offer cards",
+      "type": "array",
+      "config": {
+        "subfields": [
+          {
+            "name": "Supplier",
+            "type": "text",
+            "config": {
+              "description": "Actual supplier/lead team."
+            }
+          },
+          {
+            "name": "What they offer",
+            "type": "text",
+            "config": {
+              "description": "Plain-English offered scope and site/phase alternatives."
+            }
+          },
+          {
+            "name": "Pricing",
+            "type": "text",
+            "config": {
+              "description": "Original rates/prices with units, currency and model; separate alternatives and revenue direction."
+            }
+          },
+          {
+            "name": "Delivery and term",
+            "type": "text",
+            "config": {
+              "description": "Original conditional schedule and contract length."
+            }
+          },
+          {
+            "name": "Main differences",
+            "type": "text",
+            "config": {
+              "description": "Material differentiators, missing details and limitations, without winner selection."
+            }
+          },
+          {
+            "name": "Evidence",
+            "type": "text",
+            "config": {
+              "description": "Exact source PDF page/section, filename and verified direct link if known."
+            }
+          }
+        ],
+        "description": "Exactly one readable overview per actual supplier, with no buyer-only cards."
+      },
+      "meta": {},
+      "order": 1,
+      "createdAt": "2026-11-10T21:55:56.835Z"
+    },
+    {
+      "_id": "1b41b281-2ead-43e0-85b5-8829674c4e32",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c773-85c5-74b8-9241-ccdfd2e1174e",
+      "tableId": "58cc4fc4-a47a-4658-bcc7-7feb710e629b",
+      "name": "Proposal date",
+      "type": "text",
+      "config": {
+        "description": "Original dates from cover/letter/submission separately if different; null if not printed."
+      },
+      "meta": {},
+      "order": 1,
+      "createdAt": "2026-11-10T21:53:19.254Z"
+    },
+    {
+      "_id": "3e6d6801-dbcf-4fe5-b0d2-9346e6d87145",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c775-3778-741f-8f8e-e8fca181d490",
+      "tableId": "5d9f2961-001e-40ee-bf76-11d104c504aa",
+      "name": "Price arithmetic",
+      "type": "array",
+      "config": {},
+      "meta": {
+        "kind": "computed",
+        "expression": "@\"Renewable procurement package\".docs.filter(d => d.__src_node__ === \"Read supplier offers\" && d.Supplier != null).map(d => ({supplier:d.Supplier,lines:(d[\"Price lines\"]??[]).map(x=>({option:x.Option,description:x.Description,original:x[\"Amount raw\"],currency:x.Currency,unit:x[\"Pricing unit\"],source:x.Source,quantity:x.Quantity,unit_price:x[\"Unit price\"],printed_extension:x[\"Extended price\"],calculated_extension:typeof x.Quantity===\"number\" && typeof x[\"Unit price\"]===\"number\" ? Math.round(x.Quantity*x[\"Unit price\"]*100)/100 : null,status:typeof x.Quantity!==\"number\" || typeof x[\"Unit price\"]!==\"number\" || typeof x[\"Extended price\"]!==\"number\" ? \"no_complete_line_basis\" : Math.abs(x.Quantity*x[\"Unit price\"]-x[\"Extended price\"])<=0.01 ? \"matches\" : \"mismatch\"}))}))",
+        "description": "Checks explicit quantity × unit price only when both are stated and a printed extension exists; leaves rates and alternatives separate."
+      },
+      "order": 1,
+      "createdAt": "2026-11-10T21:55:35.584Z"
+    },
+    {
+      "_id": "c38f88cc-dac6-4cb4-bc54-56cce0afc102",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c775-f94c-7536-b707-2a0c71754e84",
+      "tableId": "5d9f2961-001e-40ee-bf76-11d104c504aa",
+      "name": "Review status",
+      "type": "enum",
+      "config": {
+        "enumValues": [
+          "Unassigned",
+          "Assigned",
+          "Approve reviewed comparison",
+          "Hold for clarification",
+          "Excluded"
+        ]
+      },
+      "meta": {
+        "hitlRole": "state"
+      },
+      "order": 1,
+      "createdAt": "2026-11-10T21:55:59.907Z"
+    },
+    {
+      "_id": "d4a72385-e26d-4aec-8a58-b408a3705fe6",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c775-2901-7668-9e5a-5e7d68afe9c5",
+      "tableId": "5d9f2961-001e-40ee-bf76-11d104c504aa",
+      "name": "uploads",
+      "type": "array",
+      "config": {},
+      "meta": {
+        "kind": "aggregateUploads"
+      },
+      "order": 1,
+      "createdAt": "2026-11-10T21:55:06.521Z"
+    },
+    {
+      "_id": "447509d9-c60a-4abd-b5a6-9487463f60c8",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c775-a89c-7338-a689-006516166bea",
+      "tableId": "5d9f2961-001e-40ee-bf76-11d104c504aa",
+      "name": "Comparison by option",
+      "type": "array",
+      "config": {
+        "subfields": [
+          {
+            "name": "Supplier",
+            "type": "text",
+            "config": {
+              "description": "Actual supplier."
+            }
+          },
+          {
+            "name": "Option",
+            "type": "text",
+            "config": {
+              "description": "Site/phase/technology/model identifying this option."
+            }
+          },
+          {
+            "name": "Scope and inclusions",
+            "type": "text",
+            "config": {
+              "description": "Services and equipment actually offered."
+            }
+          },
+          {
+            "name": "Original price basis",
+            "type": "text",
+            "config": {
+              "description": "Rate or lump sum, currency and unit; never derived cost or savings."
+            }
+          },
+          {
+            "name": "Exclusions and conditions",
+            "type": "text",
+            "config": {
+              "description": "Explicit exclusions, dependencies and buyer responsibilities."
+            }
+          },
+          {
+            "name": "Timing",
+            "type": "text",
+            "config": {
+              "description": "Schedule and whether estimated/committed with trigger."
+            }
+          },
+          {
+            "name": "Comparability status",
+            "type": "text",
+            "config": {
+              "description": "Requires review, model/site differs, missing information or supported factual alignment. No automatic equivalence."
+            }
+          },
+          {
+            "name": "Evidence",
+            "type": "text",
+            "config": {
+              "description": "Source filename/PDFpage/section and native-source locator."
+            }
+          }
+        ],
+        "description": "One row per supplier/site/model option to avoid false equivalence."
+      },
+      "meta": {},
+      "order": 2,
+      "createdAt": "2026-11-10T21:55:56.835Z"
+    },
+    {
+      "_id": "7e7b1bfa-9642-4220-a2ab-3920ec4df099",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c775-3778-741f-8f8e-e8fca181d490",
+      "tableId": "5d9f2961-001e-40ee-bf76-11d104c504aa",
+      "name": "Missing comparison evidence",
+      "type": "array",
+      "config": {},
+      "meta": {
+        "kind": "computed",
+        "expression": "@\"Renewable procurement package\".docs.filter(d => d.__src_node__ === \"Read supplier offers\" && d.Supplier != null).map(d=>({supplier:d.Supplier,missing:[(d[\"Price lines\"]??[]).length===0?\"pricing\":null,(d.Schedule??[]).length===0?\"schedule\":null,(d[\"Commercial terms\"]??[]).length===0?\"commercial_terms\":null,(d[\"Project options\"]??[]).length===0?\"option_scope\":null].filter(x=>x!=null)}))",
+        "description": "Flags missing pricing, schedule or terms for procurement review without replacing absent values with zero."
+      },
+      "order": 2,
+      "createdAt": "2026-11-10T21:55:35.584Z"
+    },
+    {
+      "_id": "c130573e-4429-4450-9580-67a38f87755a",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c775-2901-7668-9e5a-5e7d68afe9c5",
+      "tableId": "5d9f2961-001e-40ee-bf76-11d104c504aa",
+      "name": "docs",
+      "type": "array",
+      "config": {},
+      "meta": {
+        "kind": "aggregateDocs"
+      },
+      "order": 2,
+      "createdAt": "2026-11-10T21:55:06.521Z"
+    },
+    {
+      "_id": "d9cf1fd0-d807-4e03-af1d-a702a75c6cfc",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c773-85c5-74b8-9241-ccdfd2e1174e",
+      "tableId": "58cc4fc4-a47a-4658-bcc7-7feb710e629b",
+      "name": "Procurement reference",
+      "type": "text",
+      "config": {
+        "description": "RFP identifier as printed, including 18-155 if present; do not infer from folder."
+      },
+      "meta": {},
+      "order": 2,
+      "createdAt": "2026-11-10T21:53:19.254Z"
+    },
+    {
+      "_id": "573fda5b-0886-4d3e-bdfb-d95a5fda5831",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c775-a89c-7338-a689-006516166bea",
+      "tableId": "5d9f2961-001e-40ee-bf76-11d104c504aa",
+      "name": "Exceptions and clarification questions",
+      "type": "array",
+      "config": {
+        "subfields": [
+          {
+            "name": "Supplier",
+            "type": "text",
+            "config": {
+              "description": "Affected supplier."
+            }
+          },
+          {
+            "name": "Issue",
+            "type": "text",
+            "config": {
+              "description": "Specific missing/conflicting source fact or unit/scope/model difference."
+            }
+          },
+          {
+            "name": "Question",
+            "type": "text",
+            "config": {
+              "description": "Question that resolves the issue."
+            }
+          },
+          {
+            "name": "Evidence",
+            "type": "text",
+            "config": {
+              "description": "Original value and exact PDFpage/section; missing evidence stated explicitly."
+            }
+          }
+        ],
+        "description": "Concrete procurement-review issues and internal questions, no messages sent."
+      },
+      "meta": {},
+      "order": 3,
+      "createdAt": "2026-11-10T21:55:56.835Z"
+    },
+    {
+      "_id": "d42470f0-86db-4a1e-b814-25d99b8a55e9",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c773-85c5-74b8-9241-ccdfd2e1174e",
+      "tableId": "58cc4fc4-a47a-4658-bcc7-7feb710e629b",
+      "name": "Proposal version",
+      "type": "text",
+      "config": {
+        "description": "Explicit revision/version or proposal identifier; null when no revision stated."
+      },
+      "meta": {},
+      "order": 3,
+      "createdAt": "2026-11-10T21:53:19.254Z"
+    },
+    {
+      "_id": "c5685b3d-ae10-4505-beb8-6993253171b7",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c773-85c5-74b8-9241-ccdfd2e1174e",
+      "tableId": "58cc4fc4-a47a-4658-bcc7-7feb710e629b",
+      "name": "Buyer",
+      "type": "text",
+      "config": {
+        "description": "Actual procuring organization, Providence Water Supply Board, as printed; never NextEra."
+      },
+      "meta": {},
+      "order": 4,
+      "createdAt": "2026-11-10T21:53:19.254Z"
+    },
+    {
+      "_id": "d44e0b50-29ee-4557-add0-6d071be47beb",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c775-a89c-7338-a689-006516166bea",
+      "tableId": "5d9f2961-001e-40ee-bf76-11d104c504aa",
+      "name": "Version and evidence limits",
+      "type": "text",
+      "config": {
+        "description": "Versions/addenda references as proposed relationships only. Missing full buyer RFP, sample contracts, confidentiality legends, historical claims, and UNREVIEWED status remain visible."
+      },
+      "meta": {},
+      "order": 4,
+      "createdAt": "2026-11-10T21:55:56.835Z"
+    },
+    {
+      "_id": "4154a6a3-c0bb-4884-aceb-906b5b3cb215",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c773-85c5-74b8-9241-ccdfd2e1174e",
+      "tableId": "58cc4fc4-a47a-4658-bcc7-7feb710e629b",
+      "name": "Offer summary",
+      "type": "text",
+      "config": {
+        "description": "Concise description of the actual offered solution(s) and commercial model; exclude track record and marketing."
+      },
+      "meta": {},
+      "order": 5,
+      "createdAt": "2026-11-10T21:53:19.254Z"
+    },
+    {
+      "_id": "cce729c7-1894-4309-af9a-0c9615cabfb1",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c773-85c5-74b8-9241-ccdfd2e1174e",
+      "tableId": "58cc4fc4-a47a-4658-bcc7-7feb710e629b",
+      "name": "Project options",
+      "type": "array",
+      "config": {
+        "subfields": [
+          {
+            "name": "Option",
+            "type": "text",
+            "config": {
+              "description": "Exact option/site/phase identifier."
+            }
+          },
+          {
+            "name": "Site",
+            "type": "text",
+            "config": {
+              "description": "Proposed site/location and parcel IDs if stated."
+            }
+          },
+          {
+            "name": "Technology",
+            "type": "text",
+            "config": {
+              "description": "Solar/wind/hydro/storage as stated."
+            }
+          },
+          {
+            "name": "Commercial model",
+            "type": "text",
+            "config": {
+              "description": "PPA, direct EPC purchase, net metering credit, lease revenue or other, preserving raw wording."
+            }
+          },
+          {
+            "name": "Scope",
+            "type": "text",
+            "config": {
+              "description": "Equipment and services offered including design, permits, construction, interconnection, O&M."
+            }
+          },
+          {
+            "name": "Capacity raw",
+            "type": "text",
+            "config": {
+              "description": "Capacity and units exactly stated; preserve AC/DC distinction and conflicts."
+            }
+          },
+          {
+            "name": "Production raw",
+            "type": "text",
+            "config": {
+              "description": "Production or guarantee text, kWh/period and conditions; distinguish estimate from guarantee."
+            }
+          },
+          {
+            "name": "Source",
+            "type": "text",
+            "config": {
+              "description": "Exact one-based PDF page and printed section/page for this value; do not infer PDF page from printed form footer."
+            }
+          }
+        ],
+        "description": "Proposed sites/options in this RFP only. Distinguish core vs alternate, onsite vs remote, solar vs wind, ownership vs PPA vs net-metering-credit vs lease; never silently combine."
+      },
+      "meta": {},
+      "order": 6,
+      "createdAt": "2026-11-10T21:53:19.254Z"
+    },
+    {
+      "_id": "f51d12bd-20e2-4b04-91fc-ce4da427bef6",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c773-85c5-74b8-9241-ccdfd2e1174e",
+      "tableId": "58cc4fc4-a47a-4658-bcc7-7feb710e629b",
+      "name": "Price lines",
+      "type": "array",
+      "config": {
+        "subfields": [
+          {
+            "name": "Option",
+            "type": "text",
+            "config": {
+              "description": "Applicable site/option/phase and commercial model."
+            }
+          },
+          {
+            "name": "Description",
+            "type": "text",
+            "config": {
+              "description": "Exact charge/rate/lease/EPC/PPA description."
+            }
+          },
+          {
+            "name": "Amount raw",
+            "type": "text",
+            "config": {
+              "description": "Original amount and units, no conversion, e.g. $0.0915/kWh."
+            }
+          },
+          {
+            "name": "Amount",
+            "type": "number",
+            "config": {
+              "description": "Direct numeric amount only; null for blank/redacted/missing."
+            }
+          },
+          {
+            "name": "Currency",
+            "type": "text",
+            "config": {
+              "description": "Explicit currency code or original symbol; $ alone remains $, not assumed USD."
+            }
+          },
+          {
+            "name": "Pricing unit",
+            "type": "text",
+            "config": {
+              "description": "$/kWh, lump sum, $/MW/year, percent discount, or exact source unit."
+            }
+          },
+          {
+            "name": "Quantity",
+            "type": "number",
+            "config": {
+              "description": "Explicit corresponding priced quantity only; do not use MW capacity as priced quantity unless explicitly priced per MW."
+            }
+          },
+          {
+            "name": "Unit price",
+            "type": "number",
+            "config": {
+              "description": "Explicit unit price, null if unavailable."
+            }
+          },
+          {
+            "name": "Extended price",
+            "type": "number",
+            "config": {
+              "description": "Explicit printed line extension, null if unavailable; do not calculate."
+            }
+          },
+          {
+            "name": "Escalation raw",
+            "type": "text",
+            "config": {
+              "description": "Annual escalator, base date, term, reset and conditions as printed."
+            }
+          },
+          {
+            "name": "Tax freight basis",
+            "type": "text",
+            "config": {
+              "description": "Tax/freight inclusions or exclusions explicitly stated, otherwise not stated."
+            }
+          },
+          {
+            "name": "Source",
+            "type": "text",
+            "config": {
+              "description": "Exact one-based PDF page and printed section/page for this value; do not infer PDF page from printed form footer."
+            }
+          }
+        ],
+        "description": "Only actually offered pricing schedules/filled bid values for this procurement. Exclude past-project costs, blank forms and unsigned sample contract placeholders. Preserve options, currencies and basis independently."
+      },
+      "meta": {},
+      "order": 7,
+      "createdAt": "2026-11-10T21:53:19.254Z"
+    },
+    {
+      "_id": "aae5baf8-853e-467d-8041-5a0a8f5470a6",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c773-85c5-74b8-9241-ccdfd2e1174e",
+      "tableId": "58cc4fc4-a47a-4658-bcc7-7feb710e629b",
+      "name": "Inclusions",
+      "type": "array",
+      "config": {
+        "subfields": [
+          {
+            "name": "Option",
+            "type": "text",
+            "config": {
+              "description": "Affected option/site or all."
+            }
+          },
+          {
+            "name": "Description",
+            "type": "text",
+            "config": {
+              "description": "Exact inclusion and conditions."
+            }
+          },
+          {
+            "name": "Source",
+            "type": "text",
+            "config": {
+              "description": "Exact one-based PDF page and printed section/page for this value; do not infer PDF page from printed form footer."
+            }
+          }
+        ],
+        "description": "Services/equipment explicitly committed in the proposal. Marketing capabilities alone are not inclusions."
+      },
+      "meta": {},
+      "order": 8,
+      "createdAt": "2026-11-10T21:53:19.254Z"
+    },
+    {
+      "_id": "2939048f-f456-4040-a766-74fe401486ca",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c773-85c5-74b8-9241-ccdfd2e1174e",
+      "tableId": "58cc4fc4-a47a-4658-bcc7-7feb710e629b",
+      "name": "Exclusions and assumptions",
+      "type": "array",
+      "config": {
+        "subfields": [
+          {
+            "name": "Option",
+            "type": "text",
+            "config": {
+              "description": "Affected option/site."
+            }
+          },
+          {
+            "name": "Description",
+            "type": "text",
+            "config": {
+              "description": "Original text including dependencies and exceptions."
+            }
+          },
+          {
+            "name": "Source",
+            "type": "text",
+            "config": {
+              "description": "Exact one-based PDF page and printed section/page for this value; do not infer PDF page from printed form footer."
+            }
+          }
+        ],
+        "description": "Actual exclusions, buyer responsibilities, pricing assumptions and qualifications; blank is not zero or exclusion."
+      },
+      "meta": {},
+      "order": 9,
+      "createdAt": "2026-11-10T21:53:19.254Z"
+    },
+    {
+      "_id": "2e96a090-0556-40fa-862c-0956b9c2dc6b",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c773-85c5-74b8-9241-ccdfd2e1174e",
+      "tableId": "58cc4fc4-a47a-4658-bcc7-7feb710e629b",
+      "name": "Schedule",
+      "type": "array",
+      "config": {
+        "subfields": [
+          {
+            "name": "Option",
+            "type": "text",
+            "config": {
+              "description": "Affected site/model/phase."
+            }
+          },
+          {
+            "name": "Milestone",
+            "type": "text",
+            "config": {
+              "description": "Delivery/COD/PTO/permitting/interconnection/construction event."
+            }
+          },
+          {
+            "name": "Date or lead time raw",
+            "type": "text",
+            "config": {
+              "description": "Original date or lead-time string, with dependencies and estimated/firm qualifiers."
+            }
+          },
+          {
+            "name": "Source",
+            "type": "text",
+            "config": {
+              "description": "Exact one-based PDF page and printed section/page for this value; do not infer PDF page from printed form footer."
+            }
+          }
+        ],
+        "description": "Proposed schedules/lead times/milestones, preserving estimated vs committed status and triggers."
+      },
+      "meta": {},
+      "order": 10,
+      "createdAt": "2026-11-10T21:53:19.254Z"
+    },
+    {
+      "_id": "6509f0af-00ed-48e8-b070-20c70b13e3c0",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c773-85c5-74b8-9241-ccdfd2e1174e",
+      "tableId": "58cc4fc4-a47a-4658-bcc7-7feb710e629b",
+      "name": "Commercial terms",
+      "type": "array",
+      "config": {
+        "subfields": [
+          {
+            "name": "Topic",
+            "type": "text",
+            "config": {
+              "description": "Term topic."
+            }
+          },
+          {
+            "name": "Option",
+            "type": "text",
+            "config": {
+              "description": "Applicable model/site."
+            }
+          },
+          {
+            "name": "Original term",
+            "type": "text",
+            "config": {
+              "description": "Exact term with qualifications and original context."
+            }
+          },
+          {
+            "name": "Status",
+            "type": "text",
+            "config": {
+              "description": "Actual proposal commitment, proposed sample clause, unclear or missing."
+            }
+          },
+          {
+            "name": "Source",
+            "type": "text",
+            "config": {
+              "description": "Exact one-based PDF page and printed section/page for this value; do not infer PDF page from printed form footer."
+            }
+          }
+        ],
+        "description": "Payment, warranties/guarantees, validity, contract term, risk, termination and O&M. Sample PPA clauses must be explicitly labeled proposed/sample, not executed/agreed."
+      },
+      "meta": {},
+      "order": 11,
+      "createdAt": "2026-11-10T21:53:19.254Z"
+    },
+    {
+      "_id": "8dd50c88-bd8d-4ad1-a5b7-f2a2281a0409",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c773-85c5-74b8-9241-ccdfd2e1174e",
+      "tableId": "58cc4fc4-a47a-4658-bcc7-7feb710e629b",
+      "name": "Amendment references",
+      "type": "array",
+      "config": {
+        "subfields": [
+          {
+            "name": "Reference",
+            "type": "text",
+            "config": {
+              "description": "Explicit earlier/later document."
+            }
+          },
+          {
+            "name": "Change",
+            "type": "text",
+            "config": {
+              "description": "Change or acknowledgement actually stated."
+            }
+          },
+          {
+            "name": "Source",
+            "type": "text",
+            "config": {
+              "description": "Exact one-based PDF page and printed section/page for this value; do not infer PDF page from printed form footer."
+            }
+          }
+        ],
+        "description": "Explicit addendum/revision/clarification references and changes; do not apply by date alone."
+      },
+      "meta": {},
+      "order": 12,
+      "createdAt": "2026-11-10T21:53:19.254Z"
+    },
+    {
+      "_id": "259e1e77-8faf-40f2-88ed-f50a71f609f4",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c773-85c5-74b8-9241-ccdfd2e1174e",
+      "tableId": "58cc4fc4-a47a-4658-bcc7-7feb710e629b",
+      "name": "Evidence limits",
+      "type": "text",
+      "config": {
+        "description": "Redacted/blank values, omitted referenced attachments, ambiguous options, missing original RFP, internal contradictions. Historical supplier savings forecasts are claims, not measured NextEra results."
+      },
+      "meta": {},
+      "order": 13,
+      "createdAt": "2026-11-10T21:53:19.254Z"
+    },
+    {
+      "_id": "60f01036-6510-461e-8364-2f7edbca578b",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c773-85c5-74b8-9241-ccdfd2e1174e",
+      "tableId": "58cc4fc4-a47a-4658-bcc7-7feb710e629b",
+      "name": "Source document type",
+      "type": "text",
+      "config": {
+        "description": "Actual supplier response; distinguish completed bid forms from blank/sample forms within appendices."
+      },
+      "meta": {},
+      "order": 14,
+      "createdAt": "2026-11-10T21:53:19.254Z"
+    },
+    {
+      "_id": "7cf8ba12-6f54-4926-b1f1-3d5929a1562a",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c773-85c5-74b8-9241-ccdfd2e1174e",
+      "tableId": "58cc4fc4-a47a-4658-bcc7-7feb710e629b",
+      "name": "Confidentiality legend",
+      "type": "text",
+      "config": {
+        "description": "Original confidentiality restrictions or redactions despite public posting; null if absent."
+      },
+      "meta": {},
+      "order": 15,
+      "createdAt": "2026-11-10T21:53:19.254Z"
+    }
+  ],
+  "total": 30
+}

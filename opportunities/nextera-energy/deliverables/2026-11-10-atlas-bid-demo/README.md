@@ -1,5 +1,8 @@
 # NextEra opportunity hypothesis: source-linked bid comparison
 
+**New five-supplier example:** [Providence Water supplier-only comparison](five-supplier-demo.md), using five real responses in a separate procurement group.
+
+
 Prepared November 10, 2026. This is a demonstration of an equipment-procurement lot within utility construction, using City of Washington, North Carolina public records. It is not a NextEra procurement, current market pricing, or evidence of NextEra processing problems, purchasing errors, quantified savings, or customer commitments.
 
 **Demo question:** Can we produce a reliable, source-linked comparison faster while making material scope differences visible?

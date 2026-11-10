@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Supplier and version index",
+    "type": "array",
+    "description": "Lists each actual supplier and its source proposal without choosing a preferred version.",
+    "expression": "@\"Renewable procurement package\".docs.filter(d => d.__src_node__ === \"Read supplier offers\" && d.Supplier != null).map(d => ({supplier:d.Supplier,date:d[\"Proposal date\"],version:d[\"Proposal version\"],reference:d[\"Procurement reference\"],options:d[\"Project options\"]}))"
+  },
+  {
+    "name": "Price arithmetic",
+    "type": "array",
+    "description": "Checks explicit quantity × unit price only when both are stated and a printed extension exists; leaves rates and alternatives separate.",
+    "expression": "@\"Renewable procurement package\".docs.filter(d => d.__src_node__ === \"Read supplier offers\" && d.Supplier != null).map(d => ({supplier:d.Supplier,lines:(d[\"Price lines\"]??[]).map(x=>({option:x.Option,description:x.Description,original:x[\"Amount raw\"],currency:x.Currency,unit:x[\"Pricing unit\"],source:x.Source,quantity:x.Quantity,unit_price:x[\"Unit price\"],printed_extension:x[\"Extended price\"],calculated_extension:typeof x.Quantity===\"number\" && typeof x[\"Unit price\"]===\"number\" ? Math.round(x.Quantity*x[\"Unit price\"]*100)/100 : null,status:typeof x.Quantity!==\"number\" || typeof x[\"Unit price\"]!==\"number\" || typeof x[\"Extended price\"]!==\"number\" ? \"no_complete_line_basis\" : Math.abs(x.Quantity*x[\"Unit price\"]-x[\"Extended price\"])<=0.01 ? \"matches\" : \"mismatch\"}))}))"
+  },
+  {
+    "name": "Missing comparison evidence",
+    "type": "array",
+    "description": "Flags missing pricing, schedule or terms for procurement review without replacing absent values with zero.",
+    "expression": "@\"Renewable procurement package\".docs.filter(d => d.__src_node__ === \"Read supplier offers\" && d.Supplier != null).map(d=>({supplier:d.Supplier,missing:[(d[\"Price lines\"]??[]).length===0?\"pricing\":null,(d.Schedule??[]).length===0?\"schedule\":null,(d[\"Commercial terms\"]??[]).length===0?\"commercial_terms\":null,(d[\"Project options\"]??[]).length===0?\"option_scope\":null].filter(x=>x!=null)}))"
+  }
+]
