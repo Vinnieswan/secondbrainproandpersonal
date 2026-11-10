@@ -1,5 +1,7 @@
 # Marsh
 
+[Complete project context and continuity status](PROJECT-CONTEXT.md)
+
 [Recovered cloud work and original deliverables](RECOVERED-WORK.md)
 
 This opportunity is part of the private Reducto sales workspace.
