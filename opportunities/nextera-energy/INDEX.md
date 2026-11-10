@@ -40,3 +40,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 
 - [Two-page CEO brief revision prompt](deliverables/2026-11-10-two-page-ceo-brief-revision-prompt.md) — replaces storm costs with permit obligations.
 - [Devin Parse + Extract prompts](deliverables/2026-11-10-devin-parse-extract-prompts.md) — bid and permit demos.
+
+- [November 10 REWIRE and equipment-manual demo prompts](deliverables/2026-11-10-rewire-and-equipment-manual-prompts.md) — proposed Studio Parse + Extract demo, not a completed build.

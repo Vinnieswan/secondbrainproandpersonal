@@ -24,3 +24,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [October 30 verified Salesforce MEDDPICC refresh](updates/2026-10-30-medpicc-refresh.md) — refreshed next steps, qualification gaps and source links.
 
 [Project mappings and source folders](../../migration/PROJECTS.md)
+
+- [November 10 Nitin project-status follow-up draft](deliverables/2026-11-10-nitin-project-status-followup.md) — unsent; asks whether evaluation remains active.

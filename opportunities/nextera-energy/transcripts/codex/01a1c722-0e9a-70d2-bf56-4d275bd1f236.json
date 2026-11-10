@@ -124,7 +124,42 @@
           "turn_completed_at": 1794343020
         }
       ]
+    },
+    {
+      "retrieved_at": "2026-11-10T21:17:00.627Z",
+      "coverage": {
+        "description": "Full available visible conversation; tool internals excluded.",
+        "has_more_older_pages": false
+      },
+      "messages": [
+        {
+          "id": "01a1c744-04f0-7263-9fc7-a2701064c93f",
+          "role": "user",
+          "text": "why are the results still pending? \n",
+          "turn_id": "01a1c744-0410-7311-a6c4-02ae386e4199",
+          "turn_started_at": 1794344485,
+          "turn_completed_at": 1794344508
+        },
+        {
+          "id": "msg_022591163dc078e0016af38629ba6487d1b63e89968001d9a7",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "I’ll check the current execution status and look for a specific queue or processing error.",
+          "turn_id": "01a1c744-0410-7311-a6c4-02ae386e4199",
+          "turn_started_at": 1794344485,
+          "turn_completed_at": 1794344508
+        },
+        {
+          "id": "msg_022591163dc078e0016af3863b11f887d1983c66cf143065c2",
+          "role": "assistant",
+          "phase": "final_answer",
+          "text": "Atlas accepted the run, but **hasn’t started the first classification job**. I just checked: it has been queued for about 30 minutes, with no processing job ID, result, or error.\n\nThat points to an Atlas queue or worker-dispatch problem, but the MCP doesn’t expose the underlying cause. It isn’t waiting for procurement review.\n\nI should have described it as a stalled execution, rather than simply “pending.” The workflow is configured and validated, but the live demo hasn’t successfully run yet.",
+          "turn_id": "01a1c744-0410-7311-a6c4-02ae386e4199",
+          "turn_started_at": 1794344485,
+          "turn_completed_at": 1794344508
+        }
+      ]
     }
   ],
-  "latest_observed_updated_at": 1794343020
+  "latest_observed_updated_at": 1794344508
 }

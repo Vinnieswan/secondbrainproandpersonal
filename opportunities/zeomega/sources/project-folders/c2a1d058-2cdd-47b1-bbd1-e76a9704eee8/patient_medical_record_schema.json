@@ -1,0 +1,318 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Patient Medical Record Extraction",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "document_information": {
+      "type": "object",
+      "description": "Identifiers and dates appearing in the document header.",
+      "additionalProperties": false,
+      "properties": {
+        "document_type": {
+          "type": "string",
+          "description": "Document title or type printed in the header, such as Patient Medical Record."
+        },
+        "record_date": {
+          "type": "string",
+          "description": "Date associated with this record. Normalize to YYYY-MM-DD only when unambiguous; otherwise preserve the date exactly as written."
+        },
+        "medical_record_number": {
+          "type": "string",
+          "description": "Patient MRN from the field labeled MRN. Preserve letters, digits, spaces, hyphens, and leading zeroes exactly as written."
+        },
+        "chart_id": {
+          "type": "string",
+          "description": "Identifier from the field labeled Chart ID. Preserve exactly as written, including leading zeroes."
+        }
+      }
+    },
+    "facility": {
+      "type": "object",
+      "description": "Medical organization identified in the document header.",
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name of the medical facility or group shown in the header."
+        },
+        "address": {
+          "$ref": "#/$defs/address"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Facility telephone number exactly as shown."
+        }
+      }
+    },
+    "patient": {
+      "type": "object",
+      "description": "Patient identity, demographic, and contact information from the Patient Information section.",
+      "additionalProperties": false,
+      "properties": {
+        "full_name": {
+          "type": "string",
+          "description": "Patient's complete name associated with the Full Name field, preserved exactly as shown."
+        },
+        "date_of_birth": {
+          "type": "string",
+          "description": "Patient's date of birth. Normalize to YYYY-MM-DD only when unambiguous; otherwise preserve exactly as written."
+        },
+        "age_as_documented": {
+          "type": "integer",
+          "description": "Age explicitly documented on the form. Do not calculate it from the date of birth."
+        },
+        "gender_as_documented": {
+          "type": "string",
+          "description": "Gender value exactly as documented. Do not expand, normalize, or infer it."
+        },
+        "ssn": {
+          "type": "string",
+          "description": "Social Security number associated with the SSN field, preserved exactly as shown. Extract only when the downstream workflow is authorized to collect it; otherwise omit this field."
+        },
+        "marital_status": {
+          "type": "string",
+          "description": "Marital status exactly as documented."
+        },
+        "address": {
+          "$ref": "#/$defs/address"
+        },
+        "home_phone": {
+          "type": "string",
+          "description": "Telephone number from the Phone (Home) field exactly as written."
+        },
+        "mobile_phone": {
+          "type": "string",
+          "description": "Telephone number from the Phone (Mobile) field exactly as written."
+        },
+        "email": {
+          "type": "string",
+          "description": "Email address associated with the Email field, preserved exactly as shown."
+        },
+        "preferred_language": {
+          "type": "string",
+          "description": "Patient's preferred language exactly as documented."
+        },
+        "race_as_documented": {
+          "type": "string",
+          "description": "Race exactly as documented. Do not infer or normalize it."
+        },
+        "ethnicity_as_documented": {
+          "type": "string",
+          "description": "Ethnicity exactly as documented. Do not infer or normalize it."
+        },
+        "occupation": {
+          "type": "string",
+          "description": "Patient's occupation exactly as documented."
+        },
+        "employer": {
+          "type": "string",
+          "description": "Patient's employer exactly as documented."
+        }
+      }
+    },
+    "insurance_policies": {
+      "type": "array",
+      "description": "Insurance policies containing actual document values, regardless of how those values are visually represented. Do not create an item for a blank or N/A-only insurance section.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "coverage_priority": {
+            "type": "string",
+            "enum": [
+              "primary",
+              "secondary",
+              "other"
+            ],
+            "description": "Whether the policy appears in the primary, secondary, or other insurance section."
+          },
+          "payer_name": {
+            "type": "string",
+            "description": "Name of the insurance company exactly as documented."
+          },
+          "member_id": {
+            "type": "string",
+            "description": "Insurance member ID exactly as written. Preserve letters, punctuation, and leading zeroes."
+          },
+          "group_number": {
+            "type": "string",
+            "description": "Insurance group number exactly as written. Preserve letters, punctuation, and leading zeroes."
+          },
+          "subscriber_name": {
+            "type": "string",
+            "description": "Subscriber's name exactly as documented."
+          },
+          "relationship_to_subscriber": {
+            "type": "string",
+            "description": "Patient's relationship to the insurance subscriber exactly as documented."
+          }
+        }
+      }
+    },
+    "pharmacy": {
+      "type": "object",
+      "description": "Preferred pharmacy information from the Pharmacy Information section.",
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Pharmacy name, including store number when shown."
+        },
+        "address": {
+          "$ref": "#/$defs/address"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Pharmacy telephone number exactly as shown."
+        }
+      }
+    },
+    "emergency_contacts": {
+      "type": "array",
+      "description": "Emergency contacts explicitly documented on the form.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Emergency contact's name. Do not include a parenthetical relationship in this value when a separate relationship field is available."
+          },
+          "relationship": {
+            "type": "string",
+            "description": "Emergency contact's relationship to the patient exactly as documented."
+          },
+          "phone": {
+            "type": "string",
+            "description": "Emergency contact's telephone number exactly as written."
+          },
+          "address": {
+            "$ref": "#/$defs/address"
+          }
+        }
+      }
+    },
+    "advance_directives": {
+      "type": "object",
+      "description": "Advance directive and organ donor information. Determine booleans only from visible checkbox states or explicit written responses.",
+      "additionalProperties": false,
+      "properties": {
+        "has_advance_directive": {
+          "type": "boolean",
+          "description": "True when Yes is visibly selected; false when No is visibly selected. Omit when neither or both are selected, or the state is unclear."
+        },
+        "advance_directive_type": {
+          "type": "string",
+          "description": "Type of advance directive exactly as documented."
+        },
+        "healthcare_power_of_attorney": {
+          "type": "string",
+          "description": "Name or text associated with the Healthcare Power of Attorney field."
+        },
+        "organ_donor": {
+          "type": "boolean",
+          "description": "True when Yes is visibly selected; false when No is visibly selected. Omit when neither or both are selected, or the state is unclear."
+        },
+        "code_status_or_notes": {
+          "type": "string",
+          "description": "Text associated with the Notes field, including any documented code status."
+        }
+      }
+    },
+    "review_of_systems": {
+      "type": "array",
+      "description": "One item for each visible Review of Systems option. Record the checkbox state, but do not convert symptoms printed in parentheses into patient-reported symptoms. Printed examples are labels only.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "system": {
+            "type": "string",
+            "description": "Review of Systems category name, such as Cardiovascular or Respiratory."
+          },
+          "selected": {
+            "type": "boolean",
+            "description": "True if the checkbox is visibly marked and false if it is visibly unmarked. Omit if the checkbox state cannot be determined."
+          },
+          "additional_details": {
+            "type": "string",
+            "description": "Additional patient-specific details associated with this option, regardless of whether they are printed, typed, or handwritten. Do not copy generic examples, instructions, or unselected choices into this field."
+          }
+        }
+      }
+    },
+    "lifestyle": {
+      "type": "object",
+      "description": "Patient-specific values from the Lifestyle section, preserved as documented.",
+      "additionalProperties": false,
+      "properties": {
+        "smoking_status": {
+          "type": "string",
+          "description": "Complete smoking status response exactly as documented, including quit timing when present."
+        },
+        "alcohol_use": {
+          "type": "string",
+          "description": "Complete alcohol-use response exactly as documented."
+        },
+        "recreational_drug_use": {
+          "type": "string",
+          "description": "Complete recreational-drug-use response exactly as documented."
+        },
+        "exercise": {
+          "type": "string",
+          "description": "Exercise frequency or description exactly as documented."
+        },
+        "diet": {
+          "type": "string",
+          "description": "Diet response exactly as documented."
+        },
+        "caffeine_use": {
+          "type": "string",
+          "description": "Caffeine amount or frequency exactly as documented."
+        },
+        "sleep_hours_per_night": {
+          "type": "string",
+          "description": "Sleep duration exactly as documented. Keep ranges as text and do not calculate an average."
+        },
+        "seatbelt_use": {
+          "type": "string",
+          "description": "Seatbelt-use response exactly as documented."
+        },
+        "occupational_hazards": {
+          "type": "string",
+          "description": "Occupational hazards exactly as documented."
+        }
+      }
+    }
+  },
+  "$defs": {
+    "address": {
+      "type": "object",
+      "description": "Postal address. Populate structured components only when they can be read without guessing.",
+      "additionalProperties": false,
+      "properties": {
+        "full_address": {
+          "type": "string",
+          "description": "Complete address exactly as shown in the document."
+        },
+        "street": {
+          "type": "string",
+          "description": "Street address exactly as shown."
+        },
+        "city": {
+          "type": "string",
+          "description": "City exactly as shown."
+        },
+        "state": {
+          "type": "string",
+          "description": "State or region exactly as shown."
+        },
+        "postal_code": {
+          "type": "string",
+          "description": "Postal code exactly as shown, preserving leading zeroes."
+        }
+      }
+    }
+  }
+}
