@@ -259,3 +259,17 @@ End-of-day workflow completed successfully.
 - [Verified checkpoint reply](https://reductoai.slack.com/archives/C0BDD08CXJS/p1794261818118739?thread_ts=1794261758.668499&cid=C0BDD08CXJS)
 
 Attio, Gmail, Slack, Calendar, and Circleback were covered with no material source gaps.
+
+## Updates captured 2026-11-10T14:15:24.367Z
+
+Coverage: New visible messages through previously preserved history boundary. Source checks, CRM edits, sends and publication claims are attributed to the originating chat, not independently re-executed or verified by this sync. Earlier coverage gaps remain.
+
+### Assistant
+
+Morning planning run completed successfully.
+
+- [View the morning plan](https://reductoai.slack.com/archives/C0BDD08CXJS/p1794314309663049)
+- [Open the updated canvas](https://reductoai.slack.com/docs/T061S1UNK6C/F0BD8H67L7M)
+- [View the verified checkpoint](https://reductoai.slack.com/archives/C0BDD08CXJS/p1794314377748979?thread_ts=1794314309.663049&cid=C0BDD08CXJS)
+
+All requested sources were covered with no material gaps.
