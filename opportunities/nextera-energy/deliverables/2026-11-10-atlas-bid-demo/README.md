@@ -4,6 +4,14 @@ Prepared November 10, 2026. This is a demonstration of an equipment-procurement 
 
 **Demo question:** Can we produce a reliable, source-linked comparison faster while making material scope differences visible?
 
+## Live execution update — after reported bug fix
+
+Atlas now has completed extraction, arithmetic and comparison outputs. The single procurement-package record is **reviewing**, with reviewer **Unassigned**. Both line extensions match their printed values; incomplete delivered-price bases, control/package/voltage alignment, and commercial gaps are flagged. The workflow generated a requirements comparison, seven exception entries, and four internal supplier clarification questions. No supplier selected or review approved.
+
+[Actual unreviewed Atlas result JSON](atlas-results-UNREVIEWED.json) · [Actual unreviewed aggregate CSV](atlas-comparison-UNREVIEWED.csv). Nested arrays remain JSON in CSV cells. These are runtime outputs, unlike the earlier manually prepared source guide.
+
+Quality issue: source page 119 was misread as 149 and carried into generated links. The specific 13-week lead-time term is on page121, though generated references also point to123. Reviewer must verify and correct material source references before approval. Processing completion is not an accuracy certification. The historical queued-run notes below describe the initial build state and are superseded by this live observation for Atlas. Studio completion remains unverified.
+
 ## Open the build
 
 - [Atlas workflow](https://workflows.reducto.ai/workflows/nextera-demo-slatestone-regulator-bid-comparison-public-city-of-washington)

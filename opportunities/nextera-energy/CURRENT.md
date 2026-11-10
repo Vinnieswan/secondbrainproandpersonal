@@ -66,3 +66,10 @@ This is a user-requested demo proposal, not a confirmed NextEra customer commitm
 The completed [bid chat](transcripts/codex/01a1c722-0e9a-70d2-bf56-4d275bd1f236.md) reports classification has not started, with no processing job ID, result or error. The [permit chat](transcripts/codex/01a1c722-50fa-7141-b359-5aafc3e16c83.md) reports the original run skipped and a newer run pending at Source. Both suggest scheduling/dispatch trouble without diagnosing the cause; neither is waiting for reviewer approval. These are attributed originating-chat observations, not fresh Atlas checks by this archive. No runtime success is established.
 
 The user also proposed a Studio-only equipment-manual demo. [REWIRE clarification and equipment-manual prompts](deliverables/2026-11-10-rewire-and-equipment-manual-prompts.md) preserve the official SMA manual link, model-specific specifications and troubleshooting extraction requirements. NextEra use of that equipment and a Conduit manual-processing gap remain unconfirmed.
+
+
+## November 10, 2026 — Bid demo resumed after user-reported bug fix
+
+Fresh Atlas read confirms all four documents processed and one procurement-package comparison produced; current state is reviewing, reviewer Unassigned. Both supplier line multiplications match. Requirements comparison, exception list and four internal clarification questions are present. Saved actual [unreviewed results and CSV](deliverables/2026-11-10-atlas-bid-demo/README.md). User requested a plain-English walkthrough. Explain main-document rows versus one package row, extracted facts versus formulas versus contextual interpretation, and human approval before export. No winner selected or approved export.
+
+Material QA issue: extracted Eaton original packet page119 became149 and propagated into generated source links. Specific13-week lead time is on121, whereas generated references also point to123. Verify/correct all material citations before demonstrating as reviewed. No automated rerun or approval performed. Studio completion remains unverified.
