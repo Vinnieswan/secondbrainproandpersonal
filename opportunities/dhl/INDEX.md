@@ -113,3 +113,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [October 30 verified Salesforce MEDDPICC refresh](updates/2026-10-30-medpicc-refresh.md) — refreshed next steps, qualification gaps and source links.
 
 [Project mappings and source folders](../../migration/PROJECTS.md)
+
+- [November 9 technical-win assessment](deliverables/2026-11-09-technical-win-assessment.md) — positive POD evidence; formal acceptance and economics remain open in the originating analysis.
