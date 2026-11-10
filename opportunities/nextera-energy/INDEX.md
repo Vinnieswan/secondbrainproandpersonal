@@ -37,3 +37,6 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 10 public procurement Atlas/Studio bid-comparison demo](deliverables/2026-11-10-atlas-bid-demo/README.md) — actual City of Washington regulator quotations, limited buyer baseline; runtime results and reviewed export pending.
 
 - [November 10 public permit-obligations demo](deliverables/2026-11-10-permit-obligations-demo/README.md) — official NextEra/Wheatridge source package, built Studio/Atlas configuration, review gates and observed execution limitations.
+
+- [Two-page CEO brief revision prompt](deliverables/2026-11-10-two-page-ceo-brief-revision-prompt.md) — replaces storm costs with permit obligations.
+- [Devin Parse + Extract prompts](deliverables/2026-11-10-devin-parse-extract-prompts.md) — bid and permit demos.
