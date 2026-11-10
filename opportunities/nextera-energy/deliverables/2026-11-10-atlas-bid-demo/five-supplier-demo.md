@@ -37,3 +37,9 @@ The comparison stops for procurement review. This is approval of the reviewed co
 See providence-run.json and the latest saved runtime observation for actual execution status. A valid graph does not establish field/citation accuracy; inspect source pages and proposed scope alignment before presenting as reviewed.
 
 Latest observation: all five documents classified as Supplier proposal; each is actively running extraction, with returned processing job IDs and no reported errors. Supplier fields/comparison outputs are not populated yet. Do not label the new comparison ready or reviewed until runtime completes and a person checks it. Originals and intake are complete.
+
+## Completed execution and table layout
+
+Fresh read confirms all five supplier documents completed extraction, all five supplier names are populated, and all five appear in Supplier offer cards and Supplier and version index. The package comparison is waiting for manual review, with no reported node errors. Earlier running-status notes above are historical.
+
+The Main table contains the individual proposal documents. The final Renewable procurement package table intentionally has one row for the purchase; all five proposals are nested within that row. Expand Supplier offer cards or Comparison by option to see the suppliers. This grouping is a display/grain choice, not missing proposals. [Actual unreviewed combined result](providence-results-UNREVIEWED.json). No review approval or external export occurred.

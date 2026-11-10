@@ -94,3 +94,8 @@ User requested five more supplier documents for a polished demo, agreed buyer do
 ## November 10, 2026 — CEO pipeline summary prepared
 
 Preserved an [unsent five-bullet summary for Adit](deliverables/2026-11-10-ceo-slack-pipeline-draft.md) with user-supplied boring-log, permit and bid/addendum Studio URLs. Equipment-manual pipeline reported in progress; readiness of supplied Studio links is attributed to the originating conversation, not independently tested by this archive. No Slack message sent by this sync. Updated bid and permit walkthrough conversations are preserved alongside their already-published artifacts.
+
+
+## November 10, 2026 — Five-supplier comparison complete, awaiting review
+
+Fresh Atlas reads confirm all five Providence Water supplier documents completed extraction and supplier names are populated. The final aggregate row contains all five supplier offer cards and version-index entries; comparison and formulas complete, no node errors, manual review pending. User asked why the last tab does not show more proposals: Main has five document records; final procurement-package tab has one combined purchase row with nested supplier cards/options. Explained this layout; no graph/view changes made. Saved [actual unreviewed result](deliverables/2026-11-10-atlas-bid-demo/providence-results-UNREVIEWED.json).
