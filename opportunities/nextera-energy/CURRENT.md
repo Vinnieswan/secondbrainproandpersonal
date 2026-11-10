@@ -99,3 +99,8 @@ Preserved an [unsent five-bullet summary for Adit](deliverables/2026-11-10-ceo-s
 ## November 10, 2026 — Five-supplier comparison complete, awaiting review
 
 Fresh Atlas reads confirm all five Providence Water supplier documents completed extraction and supplier names are populated. The final aggregate row contains all five supplier offer cards and version-index entries; comparison and formulas complete, no node errors, manual review pending. User asked why the last tab does not show more proposals: Main has five document records; final procurement-package tab has one combined purchase row with nested supplier cards/options. Explained this layout; no graph/view changes made. Saved [actual unreviewed result](deliverables/2026-11-10-atlas-bid-demo/providence-results-UNREVIEWED.json).
+
+
+## November 10, 2026 — Additional permit demo sources curated
+
+Downloaded five additional official Oregon documents: signed WTSII certificate, 2020 WREFII Amendment 1 final order, August 2020 boundary determination, October 2020 WREFII wildlife monitoring plan, and historical split diagram. [Curated additions and source examples](deliverables/2026-11-10-permit-obligations-demo/additional-documents.md). Also indexed ODAV correspondence and draft habitat/wildfire plans inside the existing 2026 order. WTSII certificate signatures verified visually; plan approval/current version remains subject to review. Keep WREFII wind, WREFIII solar, and WTSII separate; update hard-coded grouping before ingesting. Existing Atlas extraction/review unchanged; no upload or rerun in this source-finding task.
