@@ -29,3 +29,7 @@ Built a self-contained static FM website for colleagues, with four ranked hypoth
 [Website source and local preview instructions](internal-site/README.md) · [Devin deployment handoff](internal-site/DEVIN_HANDOFF.md) · [Validation](internal-site/VALIDATION.md).
 
 The user selected a static app. The supplied code is ready for internal hosting; it is not deployed and does not include the organization's sign-in system. All data and document paths must sit behind platform access controls. Content is a shared read-only snapshot, with no automatic Google Sheet/CRM sync. Research dates and missing-source/skill-usage gaps remain explicit; this does not change account qualification.
+
+## 2026-11-10 — Website download restored
+
+Recreated the expired cloud-workspace code package as a durable [ZIP in the private repository](downloads/FM-Internal-Workspace-Devin-2026-11-10.zip?raw=true), with full source, ready-to-host files and Devin instructions. The website and research snapshot are unchanged. [Recreation provenance and checksums](downloads/RECREATED-2026-11-10.md) records source-hash and archive validation; runtime tests were not rerun because the execution environment was unavailable.
