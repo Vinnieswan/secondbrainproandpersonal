@@ -8,7 +8,9 @@ This opportunity is part of the private Reducto sales workspace.
 
 - [Current context and recent conversations](CURRENT.md)
 
-The original local folder had no current brief. Recovered cloud deliverables are now linked above; use their dated evidence and handoffs before updating deal facts.
+The current context now includes the last recovered account state, workflow decisions, stakeholder work and coverage gaps. Account facts retain their original October 2026 dates.
+
+- [Complete preserved file index](FILES.md)
 
 ## Evidence and history
 

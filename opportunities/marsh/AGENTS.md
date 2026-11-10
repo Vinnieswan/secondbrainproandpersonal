@@ -11,3 +11,7 @@ This project is Marsh. Its canonical private repository is vinnie-reducto/reduct
 
 On this Mac the canonical folder is /Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/marsh. Read its current files directly; this project folder may only contain a bootstrap. In a cloud chat, retrieve the same repository-relative folder through the authenticated GitHub connection. GitHub storage does not by itself inject these files into a running cloud chat.
 <!-- /project-context:managed -->
+
+## Continuity entry point
+
+Read PROJECT-CONTEXT.md for the recovered files, refreshed visible conversation histories, source coverage gaps and unresolved native app membership status. Save future Marsh work in this same account folder.
