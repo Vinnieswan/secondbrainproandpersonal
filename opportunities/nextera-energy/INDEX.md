@@ -31,3 +31,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [CEO account assessment for 2026–2027](deliverables/2026-11-09-ceo-account-assessment.md) — archived complete Page text, plus [retained email extract](sources/email/2026-11-09-investment-introduction-page-attachment.txt); evidence ZIP remains linked, not copied.
 
 - [November 10 first-principles growth thesis](deliverables/2026-11-10-first-principles-growth-thesis.md) — separate from historical opportunity evidence.
+
+- [November 10 seven-slide Claude Design prompt](deliverables/2026-11-10-claude-design-seven-slide-prompt.md) — geotechnical lead, no attendee slide; proposed bid and storm-cost expansion.
