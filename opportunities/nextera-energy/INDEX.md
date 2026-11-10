@@ -35,3 +35,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 10 seven-slide Claude Design prompt](deliverables/2026-11-10-claude-design-seven-slide-prompt.md) — geotechnical lead, no attendee slide; proposed bid and storm-cost expansion.
 
 - [November 10 public procurement Atlas/Studio bid-comparison demo](deliverables/2026-11-10-atlas-bid-demo/README.md) — actual City of Washington regulator quotations, limited buyer baseline; runtime results and reviewed export pending.
+
+- [November 10 public permit-obligations demo](deliverables/2026-11-10-permit-obligations-demo/README.md) — official NextEra/Wheatridge source package, built Studio/Atlas configuration, review gates and observed execution limitations.
