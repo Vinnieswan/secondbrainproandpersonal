@@ -46,3 +46,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [CEO brief revision using attributed 2024 AI evidence](deliverables/2026-11-10-ceo-brief-revision-with-2024-ai-evidence.md) — geotechnical lead, equipment manuals second; underlying uploaded transcript/PDF remain unavailable in this export.
 
 - [Five additional real supplier proposals and supplier-only Atlas example](deliverables/2026-11-10-atlas-bid-demo/five-supplier-demo.md) — Providence Water renewable-energy RFP, separate from regulator purchase.
+
+- [CEO Slack pipeline summary draft](deliverables/2026-11-10-ceo-slack-pipeline-draft.md) — unsent; supplied Studio links and equipment-manual work in progress.
