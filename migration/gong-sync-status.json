@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "requested_at": "2026-10-28",
-  "updated_at": "2026-11-09T18:02:21.458812+00:00",
+  "updated_at": "2026-11-10T17:45:23.320252+00:00",
   "status": "complete-accessible-verified-archive-with-gaps",
   "server_name": "gong_reducto_mcp",
   "server_url": "https://calls.reducto.ai/mcp",
   "source_mode": "read-only",
   "destination": "private-github",
   "backfill_complete": true,
-  "new_transcripts_imported": 80,
+  "new_transcripts_imported": 1,
   "connection_evidence": {
     "active_chat_tools_available": true,
     "successful_source_reads": true,
-    "verified_at": "2026-11-09T18:02:21.458812+00:00",
+    "verified_at": "2026-11-10T17:45:23.320252+00:00",
     "tools_used": [
       "list_calls",
       "sql",
@@ -487,8 +487,9 @@
       "path": "opportunities/equifax",
       "status": "imported-available-archive",
       "discovery_complete": true,
-      "matched_calls": 3,
+      "matched_calls": 4,
       "imported_call_ids": [
+        "4967531950248514505",
         "7405371036281738919",
         "1410367334421171741",
         "8558199411246816191"
@@ -712,14 +713,14 @@
     }
   },
   "backfill_scope": "Verified matches in the custom archive snapshot only; inaccessible/unidentified records remain explicit gaps.",
-  "total_transcripts_preserved": 80,
+  "total_transcripts_preserved": 81,
   "initial_backfill_new_calls": 71,
   "discovery": {
-    "snapshot_at": "2026-11-09T18:02:21.458812+00:00",
-    "archive_call_count": 1713,
+    "snapshot_at": "2026-11-10T17:45:23.320252+00:00",
+    "archive_call_count": 1714,
     "archive_linked_account_count": 751,
     "archive_first_call": "2025-03-06T09:30:02-08:00",
-    "archive_latest_call": "2026-11-09T08:00:20-08:00",
+    "archive_latest_call": "2026-11-10T08:30:44-08:00",
     "account_page_sizes": [
       500,
       251
@@ -760,6 +761,7 @@
       "healthfirst-nyc",
       "autozone",
       "blue-cross-blue-shield-north-carolina",
+      "twitch",
       "siemens"
     ],
     "unlinked_metadata_rows_reviewed": 42
@@ -783,7 +785,7 @@
   ],
   "limitations": [
     "This custom archive is not proof of complete Gong-company history.",
-    "27 project folders have no verified matching calls in this snapshot; preserve their existing non-Gong evidence.",
+    "28 project folders have no verified matching calls in this snapshot; preserve their existing non-Gong evidence.",
     "Unnamed unlinked uploads with insufficient identity remain unassigned.",
     "Dodge call 7639354024900308988 is a partial recording; event title and upload date differ.",
     "Provider summaries may misidentify speakers or companies; full source text is authoritative."
@@ -794,5 +796,6 @@
     "connection_recovered": true,
     "last_successful_incremental_synced_at": 1794267072859,
     "detail": "Custom MCP SQL read succeeded with no new calls after preserved watermark. Twitch full transcript endpoint still returns no transcript; retry pending call independently of update watermark."
-  }
+  },
+  "ongoing_collection_status": "current-with-pending-transcript"
 }

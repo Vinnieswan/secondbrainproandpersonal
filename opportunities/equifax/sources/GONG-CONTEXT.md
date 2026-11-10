@@ -71,3 +71,32 @@ Gong-indexed next steps (historical; completion unverified):
 - Annabeth will send follow-up materials to Attila. — source seconds [1537.8260498046875, 1563.696044921875]
 - Vinnie will inform Annabeth of Attila's feedback regarding her absence from the meeting. — source seconds [1563.696044921875]
 
+<!-- gong-archive-revision:9f7f23a8f812276881d63fc28dfa65c55256a0d28090fddd31b2f9308ed3de2b -->
+# Equifax (2026-07-01) — historical Gong source context
+
+Imported 2026-11-10T17:45:23.320252+00:00. These are Gong-generated summaries, not newly verified deal status. Later customer evidence takes precedence. Seller product/pricing claims are historical statements, not validated commitments. Follow the full transcripts for speaker attribution and timestamps. An action mentioned on a call is not evidence it was completed.
+
+## 2026-11-10T08:30:44-08:00 — Reducto <> Equifax
+
+[Full available transcript](../transcripts/meetings/gong/4967531950248514505.md) · [Original Gong call](https://us02-20917.app.gong.io/call?id=4967531950248514505)
+
+Gong-generated summary: Ryan and Nikhil from Reducto, along with Sundeep from Equifax, discussed potential use cases for Reducto’s document AI platform within Equifax’s BPO portfolio. Sundeep requested a detailed demonstration and metrics regarding cost savings and manual effort reduction. The parties agreed to hold a follow-up meeting on the following Tuesday at noon Eastern Time to address these requirements and further evaluate the technology.
+
+- Meeting Purpose: Ryan introduced Reducto as a document AI platform and outlined the goal of discussing how they can add value to Equifax's document-heavy workflows.
+- Customer Scope: The Equifax Sourcing Manager clarified their focus is on non-IT BPO spend, including contact center, back-office, and document processing operations.
+- Current Technology: The Sourcing Manager noted that Equifax is a "Google shop," currently utilizing Google Doc AI, Vortex AI, and UiPath Action Center for document processing.
+- Identified Challenges: The Reducto team identified key challenges at Equifax, including high BPO costs, manual data entry for handwritten documents, and the need for better audit trails.
+- Automation Status: The Sourcing Manager explained that while electronic document processing is automated, they still rely on human-in-the-loop processes for handwritten documents and verification tasks.
+- Proposed Value: Reducto proposed that their platform could help consolidate vendors, reduce BPO reliance, and provide predictable usage-based pricing for document extraction.
+- Decision-Making Process: The Sourcing Manager clarified that while they manage sourcing, the individual business units hold the budget and determine the priority of projects based on ROI and other initiatives.
+- Potential Use Cases: The team discussed specific areas for potential application, including employer services (unemployment claims), verification services (payroll documents), and credit disputes.
+- Information Request: The Sourcing Manager requested a follow-up to review Reducto's specific features, technical stack, client list, and evidence of cost savings compared to current solutions.
+- Next Steps: The parties agreed to schedule a follow-up meeting for the following Tuesday at 12:00 PM to dive deeper into the requested technical and financial details.
+
+Gong-indexed next steps (historical; completion unverified):
+
+- Ryan will follow up with Amber regarding the remaining MSA documentation. — source seconds [39.24800109863281]
+- Nikhil will finalize and send the draft document currently in his queue. — source seconds [51.987998962402344]
+- Sundeep will reach out to the Equifax business unit and operations team to determine the current level of automation for verification services and pay stubs. — source seconds [1617.0279541015625]
+- Ryan and Nikhil will prepare and present a follow-up deck for the next meeting covering Reducto's features, tech stack, client list, estimated cost savings, and a competitive comparison. — source seconds [1716.488037109375, 1786.93798828125, 1886.41796875]
+- Ryan will send a calendar invite to Sundeep for the follow-up meeting scheduled for next Tuesday at 9:00 AM PT. — source seconds [1886.41796875]
