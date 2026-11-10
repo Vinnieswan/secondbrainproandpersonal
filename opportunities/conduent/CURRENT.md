@@ -1,5 +1,7 @@
 # Conduent — preserved account context
 
+[Recovered cloud work and original deliverables](RECOVERED-WORK.md)
+
 Restored to this entry point on November 10, 2026. Account facts below are the **October 28 recovery handoff**, based on work through October 27–28; no new customer, mailbox, CRM or meeting verification was performed today.
 
 ## Project and source of truth
