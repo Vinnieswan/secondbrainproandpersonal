@@ -1,0 +1,452 @@
+{
+  "pipelineId": "k97d184z43epwrxvmwv2w3kbrx8hyer9",
+  "name": "NextEra demo—public Slatestone regulator procurement",
+  "orgId": "25e89aa6-e156-462d-a016-10bb8171fa8e",
+  "createdAt": 1794342537587,
+  "updatedAt": 1794342537587,
+  "version": "v3",
+  "isDeployed": false,
+  "primaryProcessorType": "EXTRACT",
+  "processors": [
+    {
+      "id": "kh79sn30zzemnymyj95a18s36h8hyqpf",
+      "type": "PARSE",
+      "name": "Parse public procurement excerpts",
+      "workingConfigId": "kd797ffh2cp4mxz6r8w6pk5q118hzw61",
+      "config": {
+        "enhance": {
+          "agentic": []
+        },
+        "formatting": {
+          "table_output_format": "html"
+        },
+        "retrieval": {
+          "chunking": {
+            "chunk_mode": "disabled",
+            "chunk_size": null
+          },
+          "filter_blocks": []
+        },
+        "settings": {
+          "model": "r-1"
+        },
+        "spreadsheet": {
+          "clustering": "accurate",
+          "exclude": [],
+          "include": [],
+          "split_large_tables": {
+            "enabled": true,
+            "size": 50
+          }
+        }
+      }
+    },
+    {
+      "id": "kh7da5p8t1r9qcy4yvkm1ewfcx8hybb5",
+      "type": "EXTRACT",
+      "name": "Source-linked procurement records",
+      "workingConfigId": "kd75zjvfj825pvms1xvp9j9aq58hz05x",
+      "config": {
+        "instructions": {
+          "schema": [
+            {
+              "description": "Exact document title or heading as printed. Do not manufacture a title from the demo name.",
+              "name": "document_title",
+              "type": "text"
+            },
+            {
+              "description": "One of buyer_requisition, approval_memo, supplier_quote, supplier_proposal, amendment_or_clarification, template, bid_tabulation, other; classify using the document itself. A buyer requisition is not the issued bid specification.",
+              "name": "document_type",
+              "type": "text"
+            },
+            {
+              "description": "Organization issuing this document, exactly as printed.",
+              "name": "issuer",
+              "type": "text"
+            },
+            {
+              "description": "Date as printed; preserve ambiguity.",
+              "name": "document_date_raw",
+              "type": "text"
+            },
+            {
+              "description": "Project/site name as printed, e.g. Slatestone Substation. Do not attribute this public utility project to NextEra.",
+              "name": "project_name_raw",
+              "type": "text"
+            },
+            {
+              "description": "Buyer requisition/procurement identifier if explicitly shown; leave null if absent. Do not copy another document's identifier into a quote.",
+              "name": "procurement_identifier_raw",
+              "type": "text"
+            },
+            {
+              "description": "Supplier providing the offer, as printed. Null for buyer-only documents.",
+              "name": "supplier_name",
+              "type": "text"
+            },
+            {
+              "description": "Manufacturer of offered equipment if separately identified; do not treat manufacturer and bidding supplier as interchangeable.",
+              "name": "manufacturer_name",
+              "type": "text"
+            },
+            {
+              "description": "Supplier quote/proposal number exactly as printed.",
+              "name": "proposal_identifier_raw",
+              "type": "text"
+            },
+            {
+              "description": "Revision/version exactly as printed; null if not stated.",
+              "name": "proposal_version_raw",
+              "type": "text"
+            },
+            {
+              "description": "Printed quote validity or expiration, including date/basis.",
+              "name": "offer_validity_raw",
+              "type": "text"
+            },
+            {
+              "description": "Exact currency symbol/code or words, e.g. $, USD. Preserve $ as $ when USD is not explicit.",
+              "name": "currency_raw",
+              "type": "text"
+            },
+            {
+              "description": "ISO currency code only if explicitly established in this document. Do not infer USD from US location or $ alone.",
+              "name": "currency_explicit_code",
+              "type": "text"
+            },
+            {
+              "description": "Every explicitly stated requirement or offered line; retain original descriptions and units, without mapping different models as equivalent.",
+              "name": "scope_lines",
+              "subfields": [
+                {
+                  "description": "Item/line number as printed.",
+                  "name": "line_identifier_raw",
+                  "type": "text"
+                },
+                {
+                  "description": "Verbatim equipment/scope description, including technical ratings and model/designation.",
+                  "name": "description_raw",
+                  "type": "text"
+                },
+                {
+                  "description": "Quantity expression as printed.",
+                  "name": "quantity_raw",
+                  "type": "text"
+                },
+                {
+                  "description": "Numeric quantity only when explicitly stated and unambiguous; null otherwise.",
+                  "name": "quantity_numeric",
+                  "type": "number"
+                },
+                {
+                  "description": "Unit of measure as printed; leave null if absent, do not assume EA.",
+                  "name": "unit_raw",
+                  "type": "text"
+                },
+                {
+                  "description": "Original unit-price expression with formatting and currency; null if absent.",
+                  "name": "unit_price_raw",
+                  "type": "text"
+                },
+                {
+                  "description": "Explicit unit price as number; do not derive from total/quantity.",
+                  "name": "unit_price_numeric",
+                  "type": "number"
+                },
+                {
+                  "description": "Original extended/line amount as printed.",
+                  "name": "line_total_raw",
+                  "type": "text"
+                },
+                {
+                  "description": "Explicit printed line total as number, never calculated.",
+                  "name": "line_total_numeric",
+                  "type": "number"
+                },
+                {
+                  "description": "Currency on this line, exactly as printed.",
+                  "name": "currency_raw",
+                  "type": "text"
+                },
+                {
+                  "description": "Base/alternate/option/lump-sum/package qualification, inclusions or quantity basis as printed.",
+                  "name": "pricing_basis_raw",
+                  "type": "text"
+                },
+                {
+                  "description": "Printed page and section/table/line locator; use excerpt-local page if original page unavailable; do not fabricate bbox.",
+                  "name": "source_locator",
+                  "type": "text"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "description": "Every explicitly stated subtotal, tax, freight, discount, total, and other amount. No arithmetic; do not treat missing amounts as zero.",
+              "name": "stated_amounts",
+              "subfields": [
+                {
+                  "description": "subtotal, tax, freight, discount, total, other, using the actual label meaning.",
+                  "name": "amount_type",
+                  "type": "text"
+                },
+                {
+                  "description": "Printed label, e.g. Total or State/County Sales Tax.",
+                  "name": "label_raw",
+                  "type": "text"
+                },
+                {
+                  "description": "Exact original amount string.",
+                  "name": "amount_raw",
+                  "type": "text"
+                },
+                {
+                  "description": "Printed numerical amount only, null when absent.",
+                  "name": "amount_numeric",
+                  "type": "number"
+                },
+                {
+                  "description": "Printed currency symbol/code associated with amount.",
+                  "name": "currency_raw",
+                  "type": "text"
+                },
+                {
+                  "description": "Whether tax/freight is included, excluded, additional, exempt or ambiguous; preserve exact words.",
+                  "name": "treatment_or_basis_raw",
+                  "type": "text"
+                },
+                {
+                  "description": "Page/section/table of the printed amount.",
+                  "name": "source_locator",
+                  "type": "text"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "description": "Printed tax rates and treatment; no assumption of exemption or zero.",
+              "name": "tax_terms",
+              "subfields": [
+                {
+                  "description": "Exact tax clause or rate label.",
+                  "name": "term_raw",
+                  "type": "text"
+                },
+                {
+                  "description": "Exact printed rate, e.g. 6.75%.",
+                  "name": "rate_raw",
+                  "type": "text"
+                },
+                {
+                  "description": "Explicit percentage as 6.75 for 6.75%, never derived.",
+                  "name": "rate_percent_numeric",
+                  "type": "number"
+                },
+                {
+                  "description": "Page and section.",
+                  "name": "source_locator",
+                  "type": "text"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "description": "Explicit included scope or services; no inference from silence.",
+              "name": "included_services",
+              "subfields": [
+                {
+                  "description": "Exact inclusion statement.",
+                  "name": "statement_raw",
+                  "type": "text"
+                },
+                {
+                  "description": "Page and section.",
+                  "name": "source_locator",
+                  "type": "text"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "description": "Explicit exclusions, exceptions or buyer responsibilities.",
+              "name": "excluded_services",
+              "subfields": [
+                {
+                  "description": "Exact exclusion/responsibility statement.",
+                  "name": "statement_raw",
+                  "type": "text"
+                },
+                {
+                  "description": "Page and section.",
+                  "name": "source_locator",
+                  "type": "text"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "description": "Every explicit lead-time, delivery date or shipping commitment; preserve trigger and conditional language.",
+              "name": "delivery_commitments",
+              "subfields": [
+                {
+                  "description": "Exact statement.",
+                  "name": "commitment_raw",
+                  "type": "text"
+                },
+                {
+                  "description": "Explicit numeric lead time only.",
+                  "name": "lead_time_numeric",
+                  "type": "number"
+                },
+                {
+                  "description": "Weeks, days etc exactly printed.",
+                  "name": "lead_time_unit_raw",
+                  "type": "text"
+                },
+                {
+                  "description": "Ex-factory, receipt of order, drawing approval etc.",
+                  "name": "trigger_or_basis_raw",
+                  "type": "text"
+                },
+                {
+                  "description": "Explicit date if stated.",
+                  "name": "delivery_date_raw",
+                  "type": "text"
+                },
+                {
+                  "description": "Page and section.",
+                  "name": "source_locator",
+                  "type": "text"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "description": "Payment, freight/title/risk, warranty and other commercial clauses; retain specific proposal and generic boilerplate separately even if inconsistent.",
+              "name": "commercial_terms",
+              "subfields": [
+                {
+                  "description": "payment, shipping_incoterm, warranty, price_escalation, cancellation, liability, other.",
+                  "name": "term_type",
+                  "type": "text"
+                },
+                {
+                  "description": "Exact relevant clause including conditions and limitations.",
+                  "name": "statement_raw",
+                  "type": "text"
+                },
+                {
+                  "description": "specific_quote, generic_terms, buyer_requirement, unclear.",
+                  "name": "clause_scope",
+                  "type": "text"
+                },
+                {
+                  "description": "Page and section.",
+                  "name": "source_locator",
+                  "type": "text"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "description": "Explicit assumptions and qualifications, including technical deviations. Do not decide equivalence.",
+              "name": "assumptions_qualifications",
+              "subfields": [
+                {
+                  "description": "Exact assumption/qualification.",
+                  "name": "statement_raw",
+                  "type": "text"
+                },
+                {
+                  "description": "Page and section.",
+                  "name": "source_locator",
+                  "type": "text"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "description": "Only explicit references to revisions, amendments, clarifications, or superseded documents. Absence returns []; do not invent amendments.",
+              "name": "change_references",
+              "subfields": [
+                {
+                  "description": "Explicit document ID/title referenced.",
+                  "name": "referenced_document_raw",
+                  "type": "text"
+                },
+                {
+                  "description": "Exact relationship statement (revises/supersedes/clarifies); no inferred effective relationship.",
+                  "name": "relationship_raw",
+                  "type": "text"
+                },
+                {
+                  "description": "Printed change and affected scope or term.",
+                  "name": "change_statement_raw",
+                  "type": "text"
+                },
+                {
+                  "description": "Page and section.",
+                  "name": "source_locator",
+                  "type": "text"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "description": "Conflicting printed specific/generic terms or ambiguous pricing scope; quote evidence only without deciding precedence.",
+              "name": "internal_conflict_evidence",
+              "subfields": [
+                {
+                  "description": "Issue topic.",
+                  "name": "topic",
+                  "type": "text"
+                },
+                {
+                  "description": "First printed statement.",
+                  "name": "first_statement_raw",
+                  "type": "text"
+                },
+                {
+                  "description": "Its source location.",
+                  "name": "first_source_locator",
+                  "type": "text"
+                },
+                {
+                  "description": "Second printed statement.",
+                  "name": "second_statement_raw",
+                  "type": "text"
+                },
+                {
+                  "description": "Its source location.",
+                  "name": "second_source_locator",
+                  "type": "text"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "description": "actual_public_document for the inspected authentic public documents; synthetic_only if the document explicitly labels itself synthetic. Public does not mean unrestricted redistribution.",
+              "name": "authenticity_label",
+              "type": "text"
+            },
+            {
+              "description": "Any printed confidentiality/restriction legend exactly as printed.",
+              "name": "confidentiality_legend_raw",
+              "type": "text"
+            }
+          ],
+          "system_prompt": "Extract records from the actual public City of Washington, North Carolina Slatestone Substation regulator procurement documents. This is an illustrative NextEra demo using another utility's authentic documents, not a NextEra procurement. Identify each document's actual type and issuer. Capture printed project/procurement identifiers, supplier/manufacturer, quote ID/version, original scope descriptions, quantities, units, unit prices and stated amounts, currencies, tax, inclusion/exclusion, delivery, warranty/payment/shipping terms, assumptions, qualifications and explicit change references. Preserve all original strings alongside direct numeric readings. Do not calculate totals, derive unit prices, turn missing prices into zero, infer currency from geography, assume different regulator models are equivalent, manufacture an issued RFP/specification, infer acceptance or select a winner. An internal buyer requisition is not an issued specification. Keep specific offer clauses separate from generic commercial terms; record conflicting evidence without resolving precedence. A printed $ does not by itself explicitly establish USD. Empty scalar values must be null and absent lists []. Every material field needs citations to its source; source_locator supplements native citations and must not fabricate coordinates or page numbers. Do not treat memo/requisition statements as supplier commitments. No original issued bid specification or amendment is established by these documents."
+        },
+        "settings": {
+          "citations": {
+            "enabled": true,
+            "numerical_confidence": true,
+            "parent_block": "full"
+          },
+          "deep_extract": false,
+          "include_images": false
+        }
+      }
+    }
+  ]
+}

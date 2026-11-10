@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Supplier version groups",
+    "type": "array",
+    "description": "Groups proposal documents by exact supplier within this procurement package; versions remain separate pending reviewer confirmation.",
+    "expression": "@\"Procurement Package\".docs.filter(d => d.__src_node__ === \"Extract Supplier Proposal\" && d.Supplier != null).filter((d,i,a) => a.findIndex(x => x.Supplier === d.Supplier) === i).map(s => ({supplier:s.Supplier, versions:@\"Procurement Package\".docs.filter(d => d.__src_node__ === \"Extract Supplier Proposal\" && d.Supplier != null).filter(d => d.Supplier === s.Supplier).map(d => ({version:d.Version, date:d[\"Document date\"], reference:d[\"Procurement reference\"], source:d[\"Source location\"]}))}))"
+  },
+  {
+    "name": "Line arithmetic checks",
+    "type": "array",
+    "description": "Computes quantity × unit price for each stated line; reports difference from its printed extension at 0.01 tolerance, preserving currency and pricing unit.",
+    "expression": "@\"Procurement Package\".docs.filter(d => d.__src_node__ === \"Extract Supplier Proposal\" && d.Supplier != null).map(d => ({supplier:d.Supplier,version:d.Version,lines:(d[\"Price lines\"] ?? []).map(x => ({item:x.Item,unit:x.Unit,currency:x.Currency,source:x.Source,quantity:x.Quantity,unit_price:x[\"Unit price\"],stated_extension:x[\"Extended price\"],calculated_extension:typeof x.Quantity === \"number\" && typeof x[\"Unit price\"] === \"number\" ? Math.round(x.Quantity*x[\"Unit price\"]*100)/100 : null,status:typeof x.Quantity !== \"number\" || typeof x[\"Unit price\"] !== \"number\" || typeof x[\"Extended price\"] !== \"number\" ? \"missing_data\" : Math.abs(x.Quantity*x[\"Unit price\"]-x[\"Extended price\"]) <= 0.01 ? \"matches\" : \"mismatch\"}))}))"
+  },
+  {
+    "name": "Total pricing completeness",
+    "type": "array",
+    "description": "Reconciles printed subtotal + tax + shipping against printed total only when all components are numeric; missing components stay null.",
+    "expression": "@\"Procurement Package\".docs.filter(d => d.__src_node__ === \"Extract Supplier Proposal\" && d.Supplier != null).map(d => ({supplier:d.Supplier,version:d.Version,currency_raw:d[\"Currency raw\"],currency_code:d[\"Currency code\"],subtotal:d.Subtotal,tax:d[\"Tax amount\"],shipping:d[\"Shipping amount\"],stated_total:d[\"Stated total\"],calculated_total:typeof d.Subtotal === \"number\" && typeof d[\"Tax amount\"] === \"number\" && typeof d[\"Shipping amount\"] === \"number\" ? Math.round((d.Subtotal+d[\"Tax amount\"]+d[\"Shipping amount\"])*100)/100 : null,status:typeof d.Subtotal !== \"number\" || typeof d[\"Tax amount\"] !== \"number\" || typeof d[\"Shipping amount\"] !== \"number\" || typeof d[\"Stated total\"] !== \"number\" ? \"incomplete_total_basis\" : Math.abs(d.Subtotal+d[\"Tax amount\"]+d[\"Shipping amount\"]-d[\"Stated total\"])<=0.01 ? \"matches\" : \"mismatch\"}))"
+  },
+  {
+    "name": "Missing commercial fields",
+    "type": "array",
+    "description": "Lists unstated delivery, tax, total, currency or commercial terms by supplier without interpreting omissions as exclusions.",
+    "expression": "@\"Procurement Package\".docs.filter(d => d.__src_node__ === \"Extract Supplier Proposal\" && d.Supplier != null).map(d => ({supplier:d.Supplier,version:d.Version,missing:[d.Delivery == null ? \"delivery\" : null,d[\"Currency code\"] == null ? \"explicit_currency_code\" : null,d[\"Tax amount\"] == null ? \"tax_amount\" : null,d[\"Stated total\"] == null ? \"grand_total\" : null,(d[\"Commercial terms\"] ?? []).length === 0 ? \"commercial_terms\" : null].filter(x => x != null)}))"
+  }
+]

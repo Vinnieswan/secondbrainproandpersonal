@@ -1,0 +1,1057 @@
+{
+  "items": [
+    {
+      "_id": "4dae9084-b755-44c9-af94-a47208cd2864",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-3833-70af-ac6f-f93f9b1655dd",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Document title",
+      "type": "text",
+      "config": {
+        "description": "Exact title or form name as printed. Null if absent."
+      },
+      "meta": {},
+      "order": 0,
+      "createdAt": "2026-11-10T20:28:53.135Z"
+    },
+    {
+      "_id": "5020a25b-78c7-488e-b7fc-ba8acf25ffc7",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Document title",
+      "type": "text",
+      "config": {
+        "description": "Exact title or form name as printed. Null if absent."
+      },
+      "meta": {},
+      "order": 0,
+      "createdAt": "2026-11-10T20:28:50.068Z"
+    },
+    {
+      "_id": "7ad740c3-5666-403d-b4bb-6888bd968d1a",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c725-13e1-77fd-b0ca-9f2fa1761c97",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Classification",
+      "type": "text",
+      "config": {},
+      "meta": {},
+      "order": 0,
+      "createdAt": "2026-11-10T20:27:38.298Z"
+    },
+    {
+      "_id": "9bd0d8c4-35f8-4d2b-ad12-bdcbcbc97bd0",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c728-5dd7-7344-a8b0-82ae3fb56646",
+      "tableId": "f69406d1-bbf9-4ba4-844c-2363ea03efb7",
+      "name": "Reviewer",
+      "type": "enum",
+      "config": {
+        "enumValues": []
+      },
+      "meta": {
+        "hitlRole": "assignee"
+      },
+      "order": 0,
+      "createdAt": "2026-11-10T20:31:13.853Z"
+    },
+    {
+      "_id": "d3c3ab4e-ca83-49de-93cd-d6383be0d412",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c728-149a-7371-8eb5-2544a53175c5",
+      "tableId": "f69406d1-bbf9-4ba4-844c-2363ea03efb7",
+      "name": "Reasoning",
+      "type": "text",
+      "config": {},
+      "meta": {
+        "kind": "agentReasoning"
+      },
+      "order": 0,
+      "createdAt": "2026-11-10T20:30:55.097Z"
+    },
+    {
+      "_id": "d722391b-ade1-4c99-93b1-2ded6bc4162e",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c727-2e1a-740b-a1f1-b46553d6e00c",
+      "tableId": "f69406d1-bbf9-4ba4-844c-2363ea03efb7",
+      "name": "Procurement Package",
+      "type": "text",
+      "config": {},
+      "meta": {
+        "kind": "aggregatePk",
+        "metadataField": "path"
+      },
+      "order": 0,
+      "createdAt": "2026-11-10T20:29:56.054Z"
+    },
+    {
+      "_id": "e195885e-d014-4de3-a56c-a974b37e313b",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-1fd8-7728-a164-ccf33350b78a",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Document title",
+      "type": "text",
+      "config": {
+        "description": "Exact title or form name as printed. Null if absent."
+      },
+      "meta": {},
+      "order": 0,
+      "createdAt": "2026-11-10T20:28:46.896Z"
+    },
+    {
+      "_id": "fcaf80a6-ff3b-4bc2-9778-32e087f6001c",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c727-5823-7447-bdbf-cbcc074a7022",
+      "tableId": "f69406d1-bbf9-4ba4-844c-2363ea03efb7",
+      "name": "Supplier version groups",
+      "type": "array",
+      "config": {},
+      "meta": {
+        "kind": "computed",
+        "expression": "@\"Procurement Package\".docs.filter(d => d.__src_node__ === \"Extract Supplier Proposal\" && d.Supplier != null).filter((d,i,a) => a.findIndex(x => x.Supplier === d.Supplier) === i).map(s => ({supplier:s.Supplier, versions:@\"Procurement Package\".docs.filter(d => d.__src_node__ === \"Extract Supplier Proposal\" && d.Supplier != null).filter(d => d.Supplier === s.Supplier).map(d => ({version:d.Version, date:d[\"Document date\"], reference:d[\"Procurement reference\"], source:d[\"Source location\"]}))}))",
+        "description": "Groups proposal documents by exact supplier within this procurement package; versions remain separate pending reviewer confirmation."
+      },
+      "order": 0,
+      "createdAt": "2026-11-10T20:30:32.719Z"
+    },
+    {
+      "_id": "0fe1a5c4-1524-4872-a2af-fd9540512d16",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Procurement reference",
+      "type": "text",
+      "config": {
+        "description": "Procurement/requisition/RFQ/project identifiers explicitly printed; preserve all original forms. Do not invent an identifier from context."
+      },
+      "meta": {},
+      "order": 1,
+      "createdAt": "2026-11-10T20:28:50.068Z"
+    },
+    {
+      "_id": "181cfd10-f15c-4fb6-af58-4c13421379f4",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c728-149a-7371-8eb5-2544a53175c5",
+      "tableId": "f69406d1-bbf9-4ba4-844c-2363ea03efb7",
+      "name": "Evidence limits",
+      "type": "text",
+      "config": {
+        "description": "Explain actual issuer, 2018 dates, absence of original issued spec, limited requisition baseline, no known selected amendments and unreviewed status."
+      },
+      "meta": {},
+      "order": 1,
+      "createdAt": "2026-11-10T20:31:10.739Z"
+    },
+    {
+      "_id": "23c6e1a0-bf76-46db-8e09-036cfb0506f4",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c727-5823-7447-bdbf-cbcc074a7022",
+      "tableId": "f69406d1-bbf9-4ba4-844c-2363ea03efb7",
+      "name": "Line arithmetic checks",
+      "type": "array",
+      "config": {},
+      "meta": {
+        "kind": "computed",
+        "expression": "@\"Procurement Package\".docs.filter(d => d.__src_node__ === \"Extract Supplier Proposal\" && d.Supplier != null).map(d => ({supplier:d.Supplier,version:d.Version,lines:(d[\"Price lines\"] ?? []).map(x => ({item:x.Item,unit:x.Unit,currency:x.Currency,source:x.Source,quantity:x.Quantity,unit_price:x[\"Unit price\"],stated_extension:x[\"Extended price\"],calculated_extension:typeof x.Quantity === \"number\" && typeof x[\"Unit price\"] === \"number\" ? Math.round(x.Quantity*x[\"Unit price\"]*100)/100 : null,status:typeof x.Quantity !== \"number\" || typeof x[\"Unit price\"] !== \"number\" || typeof x[\"Extended price\"] !== \"number\" ? \"missing_data\" : Math.abs(x.Quantity*x[\"Unit price\"]-x[\"Extended price\"]) <= 0.01 ? \"matches\" : \"mismatch\"}))}))",
+        "description": "Computes quantity × unit price for each stated line; reports difference from its printed extension at 0.01 tolerance, preserving currency and pricing unit."
+      },
+      "order": 1,
+      "createdAt": "2026-11-10T20:30:32.719Z"
+    },
+    {
+      "_id": "35a50e1f-5afd-4d34-8daa-dc24cdbd1ca8",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-1fd8-7728-a164-ccf33350b78a",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Procurement reference",
+      "type": "text",
+      "config": {
+        "description": "Procurement/requisition/RFQ/project identifiers explicitly printed; preserve all original forms. Do not invent an identifier from context."
+      },
+      "meta": {},
+      "order": 1,
+      "createdAt": "2026-11-10T20:28:46.896Z"
+    },
+    {
+      "_id": "36b900e3-04f6-4093-9d5f-8223059bc314",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-3833-70af-ac6f-f93f9b1655dd",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Procurement reference",
+      "type": "text",
+      "config": {
+        "description": "Procurement/requisition/RFQ/project identifiers explicitly printed; preserve all original forms. Do not invent an identifier from context."
+      },
+      "meta": {},
+      "order": 1,
+      "createdAt": "2026-11-10T20:28:53.135Z"
+    },
+    {
+      "_id": "b5d974f6-7a03-46f8-a25e-a5b66a49726a",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c727-2e1a-740b-a1f1-b46553d6e00c",
+      "tableId": "f69406d1-bbf9-4ba4-844c-2363ea03efb7",
+      "name": "uploads",
+      "type": "array",
+      "config": {},
+      "meta": {
+        "kind": "aggregateUploads"
+      },
+      "order": 1,
+      "createdAt": "2026-11-10T20:29:56.054Z"
+    },
+    {
+      "_id": "e1228809-cba8-4716-bb60-10bda826ee94",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c728-5dd7-7344-a8b0-82ae3fb56646",
+      "tableId": "f69406d1-bbf9-4ba4-844c-2363ea03efb7",
+      "name": "Review status",
+      "type": "enum",
+      "config": {
+        "enumValues": [
+          "Unassigned",
+          "Assigned",
+          "Approve reviewed comparison",
+          "Hold for clarification",
+          "Excluded"
+        ]
+      },
+      "meta": {
+        "hitlRole": "state"
+      },
+      "order": 1,
+      "createdAt": "2026-11-10T20:31:13.853Z"
+    },
+    {
+      "_id": "0fb06248-73db-4278-832d-d12b0eb516c5",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c728-149a-7371-8eb5-2544a53175c5",
+      "tableId": "f69406d1-bbf9-4ba4-844c-2363ea03efb7",
+      "name": "Requirements comparison",
+      "type": "array",
+      "config": {
+        "subfields": [
+          {
+            "name": "Requirement",
+            "type": "text",
+            "config": {
+              "description": "Defined buyer baseline requirement or clearly identified commercial comparison dimension."
+            }
+          },
+          {
+            "name": "Supplier",
+            "type": "text",
+            "config": {
+              "description": "Exact supplier identity."
+            }
+          },
+          {
+            "name": "Original offer",
+            "type": "text",
+            "config": {
+              "description": "Original quoted scope/value/term; not stated if missing."
+            }
+          },
+          {
+            "name": "Status",
+            "type": "text",
+            "config": {
+              "description": "supported, difference, not_stated, unclear or requires_engineering_review; never winner."
+            }
+          },
+          {
+            "name": "Interpretation",
+            "type": "text",
+            "config": {
+              "description": "Concise proposed alignment or difference and what needs human confirmation."
+            }
+          },
+          {
+            "name": "Evidence",
+            "type": "text",
+            "config": {
+              "description": "Source document, verified original packet page, clause and direct source URL with #page locator."
+            }
+          }
+        ],
+        "description": "One entry per defined requirement and supplier; preserve reviewable evidence and no certified equivalence."
+      },
+      "meta": {},
+      "order": 2,
+      "createdAt": "2026-11-10T20:31:10.739Z"
+    },
+    {
+      "_id": "69b26e04-1c8a-4ea8-9f4d-8dae08e75467",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c727-2e1a-740b-a1f1-b46553d6e00c",
+      "tableId": "f69406d1-bbf9-4ba4-844c-2363ea03efb7",
+      "name": "docs",
+      "type": "array",
+      "config": {},
+      "meta": {
+        "kind": "aggregateDocs"
+      },
+      "order": 2,
+      "createdAt": "2026-11-10T20:29:56.054Z"
+    },
+    {
+      "_id": "7e0d5d23-d441-43f8-bd18-c379fb653ea4",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Document date",
+      "type": "text",
+      "config": {
+        "description": "Issue date exactly stated, distinguish meeting/publication and quotation dates."
+      },
+      "meta": {},
+      "order": 2,
+      "createdAt": "2026-11-10T20:28:50.068Z"
+    },
+    {
+      "_id": "b9e4a9ed-9c23-4f4e-a3ab-2f9389428e0b",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c727-5823-7447-bdbf-cbcc074a7022",
+      "tableId": "f69406d1-bbf9-4ba4-844c-2363ea03efb7",
+      "name": "Total pricing completeness",
+      "type": "array",
+      "config": {},
+      "meta": {
+        "kind": "computed",
+        "expression": "@\"Procurement Package\".docs.filter(d => d.__src_node__ === \"Extract Supplier Proposal\" && d.Supplier != null).map(d => ({supplier:d.Supplier,version:d.Version,currency_raw:d[\"Currency raw\"],currency_code:d[\"Currency code\"],subtotal:d.Subtotal,tax:d[\"Tax amount\"],shipping:d[\"Shipping amount\"],stated_total:d[\"Stated total\"],calculated_total:typeof d.Subtotal === \"number\" && typeof d[\"Tax amount\"] === \"number\" && typeof d[\"Shipping amount\"] === \"number\" ? Math.round((d.Subtotal+d[\"Tax amount\"]+d[\"Shipping amount\"])*100)/100 : null,status:typeof d.Subtotal !== \"number\" || typeof d[\"Tax amount\"] !== \"number\" || typeof d[\"Shipping amount\"] !== \"number\" || typeof d[\"Stated total\"] !== \"number\" ? \"incomplete_total_basis\" : Math.abs(d.Subtotal+d[\"Tax amount\"]+d[\"Shipping amount\"]-d[\"Stated total\"])<=0.01 ? \"matches\" : \"mismatch\"}))",
+        "description": "Reconciles printed subtotal + tax + shipping against printed total only when all components are numeric; missing components stay null."
+      },
+      "order": 2,
+      "createdAt": "2026-11-10T20:30:32.719Z"
+    },
+    {
+      "_id": "d762c0bf-b7fe-4446-9c30-833762216c80",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-3833-70af-ac6f-f93f9b1655dd",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Document date",
+      "type": "text",
+      "config": {
+        "description": "Issue date exactly stated, distinguish meeting/publication and quotation dates."
+      },
+      "meta": {},
+      "order": 2,
+      "createdAt": "2026-11-10T20:28:53.135Z"
+    },
+    {
+      "_id": "f477f77d-d78e-4f32-9daf-98eb6063e6dd",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-1fd8-7728-a164-ccf33350b78a",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Document date",
+      "type": "text",
+      "config": {
+        "description": "Issue date exactly stated, distinguish meeting/publication and quotation dates."
+      },
+      "meta": {},
+      "order": 2,
+      "createdAt": "2026-11-10T20:28:46.896Z"
+    },
+    {
+      "_id": "2d310060-8899-4b2c-a5b3-5082eb641d46",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c728-149a-7371-8eb5-2544a53175c5",
+      "tableId": "f69406d1-bbf9-4ba4-844c-2363ea03efb7",
+      "name": "Exceptions",
+      "type": "array",
+      "config": {
+        "subfields": [
+          {
+            "name": "Supplier",
+            "type": "text",
+            "config": {
+              "description": "Supplier or package-wide."
+            }
+          },
+          {
+            "name": "Issue",
+            "type": "text",
+            "config": {
+              "description": "Missing scope, exclusion, unit, price, tax, currency, delivery, terms or evidence problem."
+            }
+          },
+          {
+            "name": "Materiality",
+            "type": "text",
+            "config": {
+              "description": "Why this matters to comparison, without quantified savings or business claims."
+            }
+          },
+          {
+            "name": "Evidence",
+            "type": "text",
+            "config": {
+              "description": "Exact source document, original packet page/clause, direct source URL. State not stated where absence."
+            }
+          },
+          {
+            "name": "Reviewer action",
+            "type": "text",
+            "config": {
+              "description": "Specific check or clarification required."
+            }
+          }
+        ],
+        "description": "Material differences/omissions, source conflicts, pricing completeness, delivery and scope review."
+      },
+      "meta": {},
+      "order": 3,
+      "createdAt": "2026-11-10T20:31:10.739Z"
+    },
+    {
+      "_id": "53bcd0a4-6481-4deb-a1b4-108145d72c01",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-1fd8-7728-a164-ccf33350b78a",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Version",
+      "type": "text",
+      "config": {
+        "description": "Explicit revision/version or quote number; null for absent revision, not a guessed latest."
+      },
+      "meta": {},
+      "order": 3,
+      "createdAt": "2026-11-10T20:28:46.896Z"
+    },
+    {
+      "_id": "8e8a3e09-d4f7-49ba-aba8-29866e293d74",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c727-5823-7447-bdbf-cbcc074a7022",
+      "tableId": "f69406d1-bbf9-4ba4-844c-2363ea03efb7",
+      "name": "Missing commercial fields",
+      "type": "array",
+      "config": {},
+      "meta": {
+        "kind": "computed",
+        "expression": "@\"Procurement Package\".docs.filter(d => d.__src_node__ === \"Extract Supplier Proposal\" && d.Supplier != null).map(d => ({supplier:d.Supplier,version:d.Version,missing:[d.Delivery == null ? \"delivery\" : null,d[\"Currency code\"] == null ? \"explicit_currency_code\" : null,d[\"Tax amount\"] == null ? \"tax_amount\" : null,d[\"Stated total\"] == null ? \"grand_total\" : null,(d[\"Commercial terms\"] ?? []).length === 0 ? \"commercial_terms\" : null].filter(x => x != null)}))",
+        "description": "Lists unstated delivery, tax, total, currency or commercial terms by supplier without interpreting omissions as exclusions."
+      },
+      "order": 3,
+      "createdAt": "2026-11-10T20:30:32.719Z"
+    },
+    {
+      "_id": "d73ca5ee-2888-49eb-b093-bcd8991202eb",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Version",
+      "type": "text",
+      "config": {
+        "description": "Explicit revision/version or quote number; null for absent revision, not a guessed latest."
+      },
+      "meta": {},
+      "order": 3,
+      "createdAt": "2026-11-10T20:28:50.068Z"
+    },
+    {
+      "_id": "f942e76a-e770-4501-a0ca-e2955547d009",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-3833-70af-ac6f-f93f9b1655dd",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Version",
+      "type": "text",
+      "config": {
+        "description": "Explicit revision/version or quote number; null for absent revision, not a guessed latest."
+      },
+      "meta": {},
+      "order": 3,
+      "createdAt": "2026-11-10T20:28:53.135Z"
+    },
+    {
+      "_id": "1374ab63-01d2-4c27-b15c-591083e9b0a7",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c728-149a-7371-8eb5-2544a53175c5",
+      "tableId": "f69406d1-bbf9-4ba4-844c-2363ea03efb7",
+      "name": "Proposed version relationships",
+      "type": "array",
+      "config": {
+        "subfields": [
+          {
+            "name": "Supplier",
+            "type": "text",
+            "config": {
+              "description": "Supplier name."
+            }
+          },
+          {
+            "name": "Relationship",
+            "type": "text",
+            "config": {
+              "description": "Original version or proposed earlier/later link; do not fabricate amendment."
+            }
+          },
+          {
+            "name": "Evidence",
+            "type": "text",
+            "config": {
+              "description": "Explicit document reference, original page and URL."
+            }
+          },
+          {
+            "name": "Review status",
+            "type": "text",
+            "config": {
+              "description": "Unreviewed relationship; no automatic supersession."
+            }
+          }
+        ],
+        "description": "Only explicit references establish proposed supersession; preserve versions and ask reviewer to approve."
+      },
+      "meta": {},
+      "order": 4,
+      "createdAt": "2026-11-10T20:31:10.739Z"
+    },
+    {
+      "_id": "3b7462f6-9289-4aac-bd26-d8ee81ff6c87",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-1fd8-7728-a164-ccf33350b78a",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Source location",
+      "type": "text",
+      "config": {
+        "description": "Printed original council packet page numbers, document section and clause locations for material fields. Footer pages are original packet pages; no invented citations."
+      },
+      "meta": {},
+      "order": 4,
+      "createdAt": "2026-11-10T20:28:46.896Z"
+    },
+    {
+      "_id": "5665fca0-4985-4dbf-84f4-a8a5af03ecca",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-3833-70af-ac6f-f93f9b1655dd",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Source location",
+      "type": "text",
+      "config": {
+        "description": "Printed original council packet page numbers, document section and clause locations for material fields. Footer pages are original packet pages; no invented citations."
+      },
+      "meta": {},
+      "order": 4,
+      "createdAt": "2026-11-10T20:28:53.135Z"
+    },
+    {
+      "_id": "a339d85b-844b-4600-8138-cc14f115c8a2",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Source location",
+      "type": "text",
+      "config": {
+        "description": "Printed original council packet page numbers, document section and clause locations for material fields. Footer pages are original packet pages; no invented citations."
+      },
+      "meta": {},
+      "order": 4,
+      "createdAt": "2026-11-10T20:28:50.068Z"
+    },
+    {
+      "_id": "540e5304-b0ed-425e-98c0-06a2dda3c347",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-1fd8-7728-a164-ccf33350b78a",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Buyer",
+      "type": "text",
+      "config": {
+        "description": "Purchasing organization as printed; never call this a NextEra procurement."
+      },
+      "meta": {},
+      "order": 5,
+      "createdAt": "2026-11-10T20:28:46.896Z"
+    },
+    {
+      "_id": "637d1162-f953-4875-9ef1-6e23c2a2c26f",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-3833-70af-ac6f-f93f9b1655dd",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Supplier",
+      "type": "text",
+      "config": {
+        "description": "Issuer supplier if supplier clarification; null for buyer-issued change."
+      },
+      "meta": {},
+      "order": 5,
+      "createdAt": "2026-11-10T20:28:53.135Z"
+    },
+    {
+      "_id": "c28e5716-10cf-469b-ae4d-59bfe4f40e96",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c728-149a-7371-8eb5-2544a53175c5",
+      "tableId": "f69406d1-bbf9-4ba4-844c-2363ea03efb7",
+      "name": "Supplier clarification list",
+      "type": "array",
+      "config": {
+        "subfields": [
+          {
+            "name": "Supplier",
+            "type": "text",
+            "config": {
+              "description": "Recipient supplier identity."
+            }
+          },
+          {
+            "name": "Question",
+            "type": "text",
+            "config": {
+              "description": "Specific question about missing/conflicting term or scope."
+            }
+          },
+          {
+            "name": "Reason",
+            "type": "text",
+            "config": {
+              "description": "Decision-relevant issue resolved."
+            }
+          },
+          {
+            "name": "Evidence",
+            "type": "text",
+            "config": {
+              "description": "Document and original packet page/direct URL supporting question."
+            }
+          }
+        ],
+        "description": "Internal draft only; never send to suppliers automatically."
+      },
+      "meta": {},
+      "order": 5,
+      "createdAt": "2026-11-10T20:31:10.739Z"
+    },
+    {
+      "_id": "c56688d1-87b0-4e07-bcea-34eabb499bf0",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Supplier",
+      "type": "text",
+      "config": {
+        "description": "Supplier legal/trading name printed on quote. Distinguish seller, manufacturer and order-to entity."
+      },
+      "meta": {},
+      "order": 5,
+      "createdAt": "2026-11-10T20:28:50.068Z"
+    },
+    {
+      "_id": "236ff381-13cc-4f53-a9a3-e64650d8fef6",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Manufacturer",
+      "type": "text",
+      "config": {
+        "description": "Equipment manufacturer explicitly stated; null if absent."
+      },
+      "meta": {},
+      "order": 6,
+      "createdAt": "2026-11-10T20:28:50.068Z"
+    },
+    {
+      "_id": "3efd3421-0c49-408d-b4a4-399d72dbcdc6",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-3833-70af-ac6f-f93f9b1655dd",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Changes",
+      "type": "array",
+      "config": {
+        "subfields": [
+          {
+            "name": "Prior reference",
+            "type": "text",
+            "config": {
+              "description": "Earlier quote/revision/addendum explicitly referenced."
+            }
+          },
+          {
+            "name": "Changed scope",
+            "type": "text",
+            "config": {
+              "description": "Original and revised terms as printed."
+            }
+          },
+          {
+            "name": "Source",
+            "type": "text",
+            "config": {
+              "description": "Original packet page and clause."
+            }
+          }
+        ],
+        "description": "Explicit changes only with original and revised values if stated; references establish proposed relationships, never automatically supersede."
+      },
+      "meta": {},
+      "order": 6,
+      "createdAt": "2026-11-10T20:28:53.135Z"
+    },
+    {
+      "_id": "e560222a-ecf5-4aaf-8090-23ec56f9e0ec",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-1fd8-7728-a164-ccf33350b78a",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Baseline status",
+      "type": "text",
+      "config": {
+        "description": "State whether issued RFP/specification, internal requisition, or council recommendation. An internal selected-vendor requisition is a limited buyer baseline, not a neutral issued specification."
+      },
+      "meta": {},
+      "order": 6,
+      "createdAt": "2026-11-10T20:28:46.896Z"
+    },
+    {
+      "_id": "829e2618-622e-449c-963e-c68b9cce1e09",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-1fd8-7728-a164-ccf33350b78a",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Requirements",
+      "type": "array",
+      "config": {
+        "subfields": [
+          {
+            "name": "Requirement",
+            "type": "text",
+            "config": {
+              "description": "Exact requested scope/technical rating, no assumption of equivalent vendor descriptions."
+            }
+          },
+          {
+            "name": "Quantity",
+            "type": "number",
+            "config": {
+              "description": "Explicit requested numeric quantity; null if absent."
+            }
+          },
+          {
+            "name": "Unit",
+            "type": "text",
+            "config": {
+              "description": "Quantity/rating unit exactly stated. Null if no quantity unit stated."
+            }
+          },
+          {
+            "name": "Original value",
+            "type": "text",
+            "config": {
+              "description": "Original text and value including units, punctuation and qualifications."
+            }
+          },
+          {
+            "name": "Source",
+            "type": "text",
+            "config": {
+              "description": "Original printed packet page and clause supporting this requirement."
+            }
+          }
+        ],
+        "description": "Requested equipment scope and quantities with source location. Distinguish buyer requirements from a memo's award recommendation or budget."
+      },
+      "meta": {},
+      "order": 7,
+      "createdAt": "2026-11-10T20:28:46.896Z"
+    },
+    {
+      "_id": "c2d9ac57-ebed-4d62-b86f-ba3bc6aa5ca3",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Currency raw",
+      "type": "text",
+      "config": {
+        "description": "Exact currency marker per document, e.g. USD or $. Do not infer USD solely from $."
+      },
+      "meta": {},
+      "order": 7,
+      "createdAt": "2026-11-10T20:28:50.068Z"
+    },
+    {
+      "_id": "7f3fbd08-0212-4943-9e56-dc85edea19ba",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Currency code",
+      "type": "text",
+      "config": {
+        "description": "Explicit ISO currency code only; null if only $ appears."
+      },
+      "meta": {},
+      "order": 8,
+      "createdAt": "2026-11-10T20:28:50.068Z"
+    },
+    {
+      "_id": "4d010d37-bf33-4c69-817d-301571e86316",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Price lines",
+      "type": "array",
+      "config": {
+        "subfields": [
+          {
+            "name": "Item",
+            "type": "text",
+            "config": {
+              "description": "Item number and exact scope description including model, controls and ratings."
+            }
+          },
+          {
+            "name": "Quantity raw",
+            "type": "text",
+            "config": {
+              "description": "Original quantity text."
+            }
+          },
+          {
+            "name": "Quantity",
+            "type": "number",
+            "config": {
+              "description": "Explicit numeric quantity, null if not present."
+            }
+          },
+          {
+            "name": "Unit",
+            "type": "text",
+            "config": {
+              "description": "Quoted pricing unit such as per package. Do not silently equate package and regulator."
+            }
+          },
+          {
+            "name": "Unit price raw",
+            "type": "text",
+            "config": {
+              "description": "Original unit price including currency symbol."
+            }
+          },
+          {
+            "name": "Unit price",
+            "type": "number",
+            "config": {
+              "description": "Numeric printed unit price, no conversion."
+            }
+          },
+          {
+            "name": "Extended price raw",
+            "type": "text",
+            "config": {
+              "description": "Original line total and currency."
+            }
+          },
+          {
+            "name": "Extended price",
+            "type": "number",
+            "config": {
+              "description": "Printed line extended total; do not calculate."
+            }
+          },
+          {
+            "name": "Currency",
+            "type": "text",
+            "config": {
+              "description": "Currency marker/code stated on this line."
+            }
+          },
+          {
+            "name": "Role",
+            "type": "text",
+            "config": {
+              "description": "base, option, alternate or unclear according to explicit source."
+            }
+          },
+          {
+            "name": "Source",
+            "type": "text",
+            "config": {
+              "description": "Original packet page and supplier document page/item locator."
+            }
+          }
+        ],
+        "description": "Each priced base/optional line separately; no derived arithmetic. Preserve raw values; missing numeric values null."
+      },
+      "meta": {},
+      "order": 9,
+      "createdAt": "2026-11-10T20:28:50.068Z"
+    },
+    {
+      "_id": "5d48a295-23b9-4658-814a-bc077d1339b8",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Subtotal",
+      "type": "number",
+      "config": {
+        "description": "Printed subtotal only; null if absent. Not calculated."
+      },
+      "meta": {},
+      "order": 10,
+      "createdAt": "2026-11-10T20:28:50.068Z"
+    },
+    {
+      "_id": "47aed793-c600-4a77-a2aa-8b6cbb443283",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Tax raw",
+      "type": "text",
+      "config": {
+        "description": "All explicit tax rates, amounts and exclusions. Null if absent; never treat missing as zero."
+      },
+      "meta": {},
+      "order": 11,
+      "createdAt": "2026-11-10T20:28:50.068Z"
+    },
+    {
+      "_id": "15487b66-7149-4a6f-9fca-620beb2a4da9",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Tax amount",
+      "type": "number",
+      "config": {
+        "description": "Explicit numeric total tax amount; null when unstated/excluded."
+      },
+      "meta": {},
+      "order": 12,
+      "createdAt": "2026-11-10T20:28:50.068Z"
+    },
+    {
+      "_id": "96bb04cd-845b-4018-92ff-19a33da6237a",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Shipping amount",
+      "type": "number",
+      "config": {
+        "description": "Explicit numeric shipping charge only; freight included in terms is not a printed zero."
+      },
+      "meta": {},
+      "order": 13,
+      "createdAt": "2026-11-10T20:28:50.068Z"
+    },
+    {
+      "_id": "63ff47c2-e5d7-4a41-8096-2fecff8a29f7",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Stated total",
+      "type": "number",
+      "config": {
+        "description": "Printed grand total only; null if absent. Do not use extended line price as grand total."
+      },
+      "meta": {},
+      "order": 14,
+      "createdAt": "2026-11-10T20:28:50.068Z"
+    },
+    {
+      "_id": "8800763e-3831-46dd-a90d-ffbedd23484b",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Inclusions",
+      "type": "array",
+      "config": {
+        "subfields": [
+          {
+            "name": "Description",
+            "type": "text",
+            "config": {
+              "description": "Original inclusion text; marketing services offered generally are not included."
+            }
+          },
+          {
+            "name": "Source",
+            "type": "text",
+            "config": {
+              "description": "Source original packet page and clause."
+            }
+          }
+        ],
+        "description": "Included equipment/services explicitly stated, each with exact context and original packet page."
+      },
+      "meta": {},
+      "order": 15,
+      "createdAt": "2026-11-10T20:28:50.068Z"
+    },
+    {
+      "_id": "259ba7d7-46af-40ba-ad8e-96e3fe026fba",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Exclusions",
+      "type": "array",
+      "config": {
+        "subfields": [
+          {
+            "name": "Description",
+            "type": "text",
+            "config": {
+              "description": "Exact exclusion/qualification and conditions."
+            }
+          },
+          {
+            "name": "Source",
+            "type": "text",
+            "config": {
+              "description": "Original packet page and clause."
+            }
+          }
+        ],
+        "description": "Explicit exclusions and exceptions; absence of a service does not prove exclusion."
+      },
+      "meta": {},
+      "order": 16,
+      "createdAt": "2026-11-10T20:28:50.068Z"
+    },
+    {
+      "_id": "e8fe4534-f445-4cbc-bd1b-803adb74b5f7",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Delivery",
+      "type": "text",
+      "config": {
+        "description": "All delivery/lead-time commitments verbatim with triggers, ex-factory vs arrival distinction, estimated/firm qualifications and source pages. Do not derive delivery calendar dates."
+      },
+      "meta": {},
+      "order": 17,
+      "createdAt": "2026-11-10T20:28:50.068Z"
+    },
+    {
+      "_id": "bb5b965f-3f5a-4cd7-9483-94e82c236dee",
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "tableId": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "name": "Commercial terms",
+      "type": "array",
+      "config": {
+        "subfields": [
+          {
+            "name": "Topic",
+            "type": "text",
+            "config": {
+              "description": "payment/warranty/validity/freight/risk/qualification"
+            }
+          },
+          {
+            "name": "Original value",
+            "type": "text",
+            "config": {
+              "description": "Original term text including conditions and exceptions, no legal interpretation."
+            }
+          },
+          {
+            "name": "Source",
+            "type": "text",
+            "config": {
+              "description": "Original packet page and clause."
+            }
+          }
+        ],
+        "description": "Payment, warranty, price validity, freight/risk, assumptions and qualifications. Preserve conflicting specific and boilerplate terms for review."
+      },
+      "meta": {},
+      "order": 18,
+      "createdAt": "2026-11-10T20:28:50.068Z"
+    }
+  ],
+  "total": 50
+}

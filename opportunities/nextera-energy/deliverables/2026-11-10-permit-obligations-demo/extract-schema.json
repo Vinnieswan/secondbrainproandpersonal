@@ -1,0 +1,283 @@
+{
+  "type": "object",
+  "properties": {
+    "project": {
+      "type": "string",
+      "description": "Primary project named in document. For this packet distinguish Wheatridge Renewable Energy Facility III and Wagon Trail Solar II."
+    },
+    "permit_identifier": {
+      "type": "string",
+      "description": "Exact permit/certificate identifier or official site-certificate title if no numeric identifier. Never fabricate a permit number."
+    },
+    "project_permit_key": {
+      "type": "string",
+      "description": "Shared grouping identity: primary project full name + ' | ' + base permit/certificate title, excluding version/date. Use Wheatridge Renewable Energy Facility III | Site Certificate for documents expressly concerning that certificate, including its amendment proceeding. Secondary WTSII scope remains on each obligation."
+    },
+    "issuer": {
+      "type": "string",
+      "description": "Issuing authority; distinguish agency author of correspondence from EFSC issuing certificate."
+    },
+    "document_title": {
+      "type": "string",
+      "description": "Full official document title."
+    },
+    "document_version": {
+      "type": "string",
+      "description": "Original, First Amended, RFA number or other explicit version; do not use file upload date."
+    },
+    "document_status": {
+      "type": "string",
+      "description": "Issued final approval, issued final amendment, agency correspondence, proposed/draft, application, guidance, or uncertain; use document evidence not authoritative-looking wording alone."
+    },
+    "date_evidence": {
+      "type": "array",
+      "description": "Array of explicitly labeled dates, retaining conflicts between issue, cover, signature, effective and publication dates.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": "string",
+            "description": "Date as written; normalize only unambiguous dates."
+          },
+          "date_role": {
+            "type": "string",
+            "description": "Issue/cover/signature/effective/publication etc, do not conflate."
+          },
+          "source_locator": {
+            "type": "string",
+            "description": "Page and source wording."
+          }
+        },
+        "required": [
+          "date",
+          "date_role",
+          "source_locator"
+        ]
+      }
+    },
+    "status_evidence": {
+      "type": "string",
+      "description": "Title, issuing wording, signature evidence and any uncertainty. Do not deem a draft binding."
+    },
+    "obligations": {
+      "type": "array",
+      "description": "Candidate operative requirements/prohibitions from final issued documents ONLY. [] for applications, drafts, recommendations and informational correspondence. Split independently reviewable actions, keeping full qualifiers. No deleted/struck-out clauses; do not extract quoted statutes or historical obligations as new duties unless expressly incorporated and applicable.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "provision_id": {
+            "type": "string",
+            "description": "Printed condition and subparagraph identifier, e.g. PRE-TE-01. Preserve original identifiers."
+          },
+          "project_applicability": {
+            "type": "string",
+            "description": "Exact project(s) this provision applies to; distinguish WREFIII from WTSII and shared facilities."
+          },
+          "action_or_prohibition": {
+            "type": "string",
+            "description": "One independently reviewable required action or prohibition. Preserve shall not, must, unless, may require, and all qualifications. Never treat permission as unconditional duty."
+          },
+          "verbatim_requirement": {
+            "type": "string",
+            "description": "Exact supporting operative wording, including its triggering condition and exception. Include inherited text needed to understand the clause."
+          },
+          "responsible_party": {
+            "type": "string",
+            "description": "Only expressly named obligated party/role; null if unstated. Do not invent an internal owner."
+          },
+          "applicability": {
+            "type": "string",
+            "description": "Location, activity, equipment, project phase and geographic scope, including distances, units and seasonal restrictions."
+          },
+          "triggering_event": {
+            "type": "string",
+            "description": "Exact triggering event. Null when unstated; do not invent actual event dates."
+          },
+          "timing_text": {
+            "type": "string",
+            "description": "Verbatim fixed or relative timing including immediately, promptly, at least, within, prior to, or after."
+          },
+          "fixed_deadline": {
+            "type": "string",
+            "description": "Explicit fixed due date only, ISO YYYY-MM-DD where unambiguous; otherwise null. Do not calculate."
+          },
+          "relative_offset": {
+            "type": "number",
+            "description": "Explicit numeric offset only. Null when unstated. Never convert promptly to a number."
+          },
+          "offset_unit": {
+            "type": "string",
+            "description": "Timing unit explicitly used, e.g. hours, days, months, years. Null when unstated."
+          },
+          "offset_direction": {
+            "type": "string",
+            "description": "before, after, within_after, on_or_before, or unspecified, faithful to the clause."
+          },
+          "day_basis": {
+            "type": "string",
+            "description": "calendar, business, working, or not_stated. Do not assume calendar days.",
+            "enum": [
+              "calendar",
+              "business",
+              "working",
+              "not_stated"
+            ]
+          },
+          "frequency": {
+            "type": "string",
+            "description": "Express recurring cadence, e.g. monthly or annual, preserving start/end conditions. Null if not recurring."
+          },
+          "conditions_exceptions_qualifications": {
+            "type": "string",
+            "description": "All if/unless/except clauses; prerequisite agency decision; alternatives and applicability qualifications. Never drop negation."
+          },
+          "submission_or_completion_evidence": {
+            "type": "string",
+            "description": "Required report, notice, plan, record, approval or proof; required recipient and content, only as stated."
+          },
+          "referenced_provisions": {
+            "type": "string",
+            "description": "Referenced rules, conditions, plans, attachments and historical orders. Preserve labels; do not fill missing documents from general knowledge."
+          },
+          "source_locator": {
+            "type": "string",
+            "description": "PDF page number(s), printed page labels, section and condition. Distinguish supplied excerpt page from original page if a map is supplied."
+          },
+          "review_questions": {
+            "type": "string",
+            "description": "Specific ambiguity, missing trigger/calendar rules, missing reference, conditional applicability or possible amendment requiring expert review. No compliance conclusion."
+          }
+        },
+        "required": [
+          "provision_id",
+          "project_applicability",
+          "action_or_prohibition",
+          "verbatim_requirement",
+          "responsible_party",
+          "applicability",
+          "triggering_event",
+          "timing_text",
+          "fixed_deadline",
+          "relative_offset",
+          "offset_unit",
+          "offset_direction",
+          "day_basis",
+          "frequency",
+          "conditions_exceptions_qualifications",
+          "submission_or_completion_evidence",
+          "referenced_provisions",
+          "source_locator",
+          "review_questions"
+        ]
+      }
+    },
+    "amendment_relationships": {
+      "type": "array",
+      "description": "Explicit amendment, replacement, deletion, incorporation and project-split relationships; preserve old and new provision IDs without choosing which controls.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "related_document": {
+            "type": "string",
+            "description": "Referenced document/version."
+          },
+          "relationship": {
+            "type": "string",
+            "description": "Amends/deletes/incorporates/splits/references; as stated."
+          },
+          "affected_provisions": {
+            "type": "string",
+            "description": "Exact condition IDs and project scope."
+          },
+          "source_locator": {
+            "type": "string",
+            "description": "Page and evidence."
+          },
+          "review_question": {
+            "type": "string",
+            "description": "Unresolved relationship or applicability question."
+          }
+        },
+        "required": [
+          "related_document",
+          "relationship",
+          "affected_provisions",
+          "source_locator",
+          "review_question"
+        ]
+      }
+    },
+    "nonbinding_requests_and_exclusions": {
+      "type": "array",
+      "description": "Recommendations, permissions, background, deleted clauses or draft obligations that could be confused with binding duties. Keep separate from obligations.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "item": {
+            "type": "string",
+            "description": "Brief wording and provision."
+          },
+          "reason": {
+            "type": "string",
+            "description": "Why excluded: recommendation, permission, draft, deletion or background."
+          },
+          "source_locator": {
+            "type": "string",
+            "description": "Page/section."
+          }
+        },
+        "required": [
+          "item",
+          "reason",
+          "source_locator"
+        ]
+      }
+    },
+    "referenced_documents": {
+      "type": "array",
+      "description": "Referenced documents needed for applicability or exact requirements.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "description": "Referenced document or plan title/version."
+          },
+          "source_locator": {
+            "type": "string",
+            "description": "Where referenced."
+          },
+          "purpose": {
+            "type": "string",
+            "description": "Why needed; do not assert absent from packet without packet-level check."
+          }
+        },
+        "required": [
+          "title",
+          "source_locator",
+          "purpose"
+        ]
+      }
+    },
+    "document_questions": {
+      "type": "string",
+      "description": "Uncertain status, conflicting dates, missing references or incomplete excerpt scope, without claiming legal satisfaction."
+    }
+  },
+  "required": [
+    "project",
+    "permit_identifier",
+    "project_permit_key",
+    "issuer",
+    "document_title",
+    "document_version",
+    "document_status",
+    "date_evidence",
+    "status_evidence",
+    "obligations",
+    "amendment_relationships",
+    "nonbinding_requests_and_exclusions",
+    "referenced_documents",
+    "document_questions"
+  ]
+}

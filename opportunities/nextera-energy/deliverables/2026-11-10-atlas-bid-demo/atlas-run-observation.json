@@ -1,0 +1,252 @@
+{
+  "workflow": {
+    "id": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+    "slug": "nextera-demo-slatestone-regulator-bid-comparison-public-city-of-washington",
+    "sourceNodeId": "efd04e3c-4cd3-4c62-ae5a-979f4adcb963",
+    "txid": "268336024",
+    "url": "https://workflows.reducto.ai/workflows/nextera-demo-slatestone-regulator-bid-comparison-public-city-of-washington",
+    "audit": [
+      {
+        "action": "created",
+        "type": "workflow",
+        "id": "84fd0092-a9d6-475d-b1a6-55daedd9a897"
+      },
+      {
+        "action": "created",
+        "type": "source_node",
+        "id": "efd04e3c-4cd3-4c62-ae5a-979f4adcb963"
+      }
+    ]
+  },
+  "observed_at": "2026-11-10T20:36:00Z",
+  "atlas": {
+    "summary": {
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "executionStatus": "pending",
+      "totalNodes": 1,
+      "pending": 1,
+      "running": 0,
+      "completed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "nodeErrors": {},
+      "nodeErrorsTruncated": false
+    },
+    "nextCursor": null,
+    "runs": [
+      {
+        "id": "01a1c728-b9f7-703b-bce1-cce7c00d0b8b",
+        "runId": "01a1c728-b416-714e-b277-e9d9553eed59",
+        "createdAt": "2026-11-10T20:31:37.243Z",
+        "_id": "01a1c728-b9f7-703b-bce1-cce7c00d0b8b",
+        "rowId": "01a1c727-013a-72fb-b8d9-a65b2c387af8",
+        "nodeId": "01a1c725-13e1-77fd-b0ca-9f2fa1761c97",
+        "status": "pending",
+        "result": null,
+        "hasResult": false,
+        "error": null,
+        "startedAt": 1794342697647,
+        "completedAt": null,
+        "reductoJobId": null,
+        "_creationTime": 1794342697243
+      }
+    ]
+  },
+  "eaton": {
+    "summary": {
+      "workflowId": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+      "executionStatus": "pending",
+      "totalNodes": 1,
+      "pending": 1,
+      "running": 0,
+      "completed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "nodeErrors": {},
+      "nodeErrorsTruncated": false
+    },
+    "nextCursor": null,
+    "runs": [
+      {
+        "id": "01a1c728-ba6d-72df-9019-e2057bb17a62",
+        "runId": "01a1c728-b416-714e-b277-e9d9553eed59",
+        "createdAt": "2026-11-10T20:31:37.243Z",
+        "_id": "01a1c728-ba6d-72df-9019-e2057bb17a62",
+        "rowId": "01a1c727-0244-7099-a8c5-f0f1e96ff377",
+        "nodeId": "01a1c725-13e1-77fd-b0ca-9f2fa1761c97",
+        "status": "pending",
+        "result": null,
+        "hasResult": false,
+        "error": null,
+        "startedAt": 1794342697647,
+        "completedAt": null,
+        "reductoJobId": null,
+        "_creationTime": 1794342697243
+      }
+    ]
+  },
+  "queueEvidence": {
+    "stepId": "01a1c728-ba6d-72df-9019-e2057bb17a62",
+    "runId": "01a1c728-b416-714e-b277-e9d9553eed59",
+    "nodeId": "01a1c725-13e1-77fd-b0ca-9f2fa1761c97",
+    "fieldId": null,
+    "status": "queued",
+    "finishedAt": null,
+    "nodeRevisionId": "01a1c725-1429-732a-a587-466f276be199",
+    "executedDefinition": {
+      "data": {
+        "id": "01a1c725-13e1-77fd-b0ca-9f2fa1761c97",
+        "name": "Classify procurement documents",
+        "type": "classify",
+        "draft": false,
+        "order": 1,
+        "config": {
+          "classes": [
+            {
+              "title": "Buyer baseline",
+              "keywords": [
+                "City council action request or buyer requisition",
+                "Buyer purchase quantities and requested equipment",
+                "Not a supplier quotation"
+              ]
+            },
+            {
+              "title": "Supplier proposal",
+              "keywords": [
+                "Supplier-issued quotation or proposal",
+                "Offered equipment prices and commercial terms",
+                "Transformer Maintenance & Service quotation or Eaton proposal"
+              ]
+            },
+            {
+              "title": "Clarification or amendment",
+              "keywords": [
+                "Explicit revision or clarification to an earlier procurement document",
+                "Addendum changing requirements or supplier offer; a revision 00 original proposal alone is not an amendment"
+              ]
+            },
+            {
+              "title": "Other",
+              "keywords": [
+                "Unrelated procurement lot, template, sample, tabulation or document not meeting the other categories"
+              ]
+            }
+          ]
+        },
+        "fields": [
+          {
+            "id": "7ad740c3-5666-403d-b4bb-6888bd968d1a",
+            "meta": {},
+            "name": "Classification",
+            "type": "text",
+            "order": 0,
+            "width": null,
+            "config": {},
+            "tableId": "81192558-6776-4ffe-9c29-f30312604a4d"
+          }
+        ],
+        "dependencies": [
+          {
+            "nodeId": "efd04e3c-4cd3-4c62-ae5a-979f4adcb963"
+          }
+        ]
+      },
+      "truncated": false
+    },
+    "currentNodeConfiguration": {
+      "data": {
+        "classes": [
+          {
+            "title": "Buyer baseline",
+            "keywords": [
+              "City council action request or buyer requisition",
+              "Buyer purchase quantities and requested equipment",
+              "Not a supplier quotation"
+            ]
+          },
+          {
+            "title": "Supplier proposal",
+            "keywords": [
+              "Supplier-issued quotation or proposal",
+              "Offered equipment prices and commercial terms",
+              "Transformer Maintenance & Service quotation or Eaton proposal"
+            ]
+          },
+          {
+            "title": "Clarification or amendment",
+            "keywords": [
+              "Explicit revision or clarification to an earlier procurement document",
+              "Addendum changing requirements or supplier offer; a revision 00 original proposal alone is not an amendment"
+            ]
+          },
+          {
+            "title": "Other",
+            "keywords": [
+              "Unrelated procurement lot, template, sample, tabulation or document not meeting the other categories"
+            ]
+          }
+        ]
+      },
+      "truncated": false
+    },
+    "failureCode": null,
+    "failureMessage": null,
+    "confidenceReasoning": {
+      "data": null,
+      "truncated": false
+    },
+    "fieldConfidence": {
+      "data": null,
+      "truncated": false
+    }
+  },
+  "aggregate": {
+    "rows": [],
+    "isDone": true,
+    "nextCursor": null,
+    "limit": 5
+  },
+  "studio": {
+    "pipelineId": "k97d184z43epwrxvmwv2w3kbrx8hyer9",
+    "fileIds": [
+      "js7d2da8pn6k81sx9kn4bmga658hz923",
+      "js78hxmj88q2nj5m94cy2289bs8hybbx"
+    ],
+    "activeProcessorId": "kh7da5p8t1r9qcy4yvkm1ewfcx8hybb5",
+    "additionalProcessorIds": [],
+    "terminalProcessorIds": [
+      "kh7da5p8t1r9qcy4yvkm1ewfcx8hybb5"
+    ],
+    "status": "started",
+    "processorStatuses": [
+      {
+        "processorId": "kh7da5p8t1r9qcy4yvkm1ewfcx8hybb5",
+        "latestInferenceId": "k179epk59k93efbeg3a1cps31h8hz87k",
+        "latestStatus": "pending",
+        "statuses": [
+          {
+            "fileId": "js7d2da8pn6k81sx9kn4bmga658hz923",
+            "inferenceId": "k172cf0my1qyy8txbwx32fx00d8hyhjz",
+            "hasResult": false,
+            "isConfigStale": false,
+            "status": "pending",
+            "inferenceCreatedAt": 1794342611683.6182,
+            "inferenceUpdatedAt": 1794342611683
+          },
+          {
+            "fileId": "js78hxmj88q2nj5m94cy2289bs8hybbx",
+            "inferenceId": "k179epk59k93efbeg3a1cps31h8hz87k",
+            "hasResult": false,
+            "isConfigStale": false,
+            "status": "pending",
+            "inferenceCreatedAt": 1794342611683.6184,
+            "inferenceUpdatedAt": 1794342611683
+          }
+        ]
+      }
+    ]
+  },
+  "reviewed": false,
+  "export_destination_configured": false,
+  "source_pdf_visual_verification": "All four excerpts pixel-identical to original packet pages"
+}

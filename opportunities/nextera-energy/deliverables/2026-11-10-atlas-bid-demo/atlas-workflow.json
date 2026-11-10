@@ -1,0 +1,794 @@
+{
+  "workflow": {
+    "_id": "84fd0092-a9d6-475d-b1a6-55daedd9a897",
+    "orgId": "25e89aa6-e156-462d-a016-10bb8171fa8e",
+    "name": "NextEra demo — Slatestone regulator bid comparison (public City of Washington)",
+    "slug": "nextera-demo-slatestone-regulator-bid-comparison-public-city-of-washington",
+    "type": "workflow",
+    "parentId": null,
+    "emailEnabled": false,
+    "autoRunEnabled": false,
+    "dataRetentionDays": null,
+    "documentUrlExpirationMinutes": 60,
+    "lastActivityAt": null,
+    "lastRunAt": "2026-11-10T20:31:35.839Z",
+    "version": 2,
+    "createdAt": "2026-11-10T20:27:04.010Z",
+    "updatedAt": "2026-11-10T20:31:36.118Z",
+    "myLevel": "owner",
+    "ownerUserId": "9cfd5b69-e670-4d78-889a-b90195b49381",
+    "nameSearch": "'bid':5 'city':8 'comparison':6 'demo':2 'nextera':1 'of':9 'public':7 'regulator':4 'slatestone':3 'washington':10",
+    "dataRetentionWarning7SentAt": null,
+    "dataRetentionWarning1SentAt": null,
+    "dataRetentionCleanupPendingAt": null,
+    "dataRetentionCompletionNotifiedAt": null,
+    "dataRetentionCleanupRowCount": 0,
+    "dataRetentionCleanupGeneratedRowCount": 0,
+    "dataRetentionCleanupDocumentCount": 0,
+    "dataRetentionCleanupReviewCount": 0,
+    "dataRetentionCleanupSnapshotCount": 0,
+    "url": "https://workflows.reducto.ai/workflows/nextera-demo-slatestone-regulator-bid-comparison-public-city-of-washington"
+  },
+  "tables": [
+    {
+      "_id": "81192558-6776-4ffe-9c29-f30312604a4d",
+      "kind": "root",
+      "name": "Main"
+    },
+    {
+      "_id": "f69406d1-bbf9-4ba4-844c-2363ea03efb7",
+      "kind": "aggregate",
+      "name": "Procurement Package"
+    }
+  ],
+  "nodes": [
+    {
+      "_id": "efd04e3c-4cd3-4c62-ae5a-979f4adcb963",
+      "name": "Source",
+      "type": "source",
+      "dependencies": []
+    },
+    {
+      "_id": "01a1c725-13e1-77fd-b0ca-9f2fa1761c97",
+      "name": "Classify procurement documents",
+      "type": "classify",
+      "dependencies": [
+        {
+          "nodeId": "efd04e3c-4cd3-4c62-ae5a-979f4adcb963"
+        }
+      ]
+    },
+    {
+      "_id": "01a1c726-1fd8-7728-a164-ccf33350b78a",
+      "name": "Extract Buyer Baseline",
+      "type": "extract",
+      "dependencies": [
+        {
+          "nodeId": "01a1c725-13e1-77fd-b0ca-9f2fa1761c97"
+        }
+      ]
+    },
+    {
+      "_id": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "name": "Extract Supplier Proposal",
+      "type": "extract",
+      "dependencies": [
+        {
+          "nodeId": "01a1c725-13e1-77fd-b0ca-9f2fa1761c97"
+        }
+      ]
+    },
+    {
+      "_id": "01a1c726-3833-70af-ac6f-f93f9b1655dd",
+      "name": "Extract Clarification",
+      "type": "extract",
+      "dependencies": [
+        {
+          "nodeId": "01a1c725-13e1-77fd-b0ca-9f2fa1761c97"
+        }
+      ]
+    },
+    {
+      "_id": "01a1c727-2e1a-740b-a1f1-b46553d6e00c",
+      "name": "Procurement Package",
+      "type": "aggregate",
+      "dependencies": [
+        {
+          "nodeId": "01a1c726-1fd8-7728-a164-ccf33350b78a"
+        },
+        {
+          "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd"
+        },
+        {
+          "nodeId": "01a1c726-3833-70af-ac6f-f93f9b1655dd"
+        }
+      ]
+    },
+    {
+      "_id": "01a1c727-5823-7447-bdbf-cbcc074a7022",
+      "name": "Bid arithmetic and supplier versions",
+      "type": "compute",
+      "dependencies": [
+        {
+          "nodeId": "01a1c727-2e1a-740b-a1f1-b46553d6e00c"
+        }
+      ]
+    },
+    {
+      "_id": "01a1c728-149a-7371-8eb5-2544a53175c5",
+      "name": "Reviewable requirements comparison",
+      "type": "agent",
+      "dependencies": [
+        {
+          "nodeId": "01a1c727-5823-7447-bdbf-cbcc074a7022"
+        }
+      ]
+    },
+    {
+      "_id": "01a1c728-5dd7-7344-a8b0-82ae3fb56646",
+      "name": "Procurement reviewer — verify sources and resolve exceptions",
+      "type": "review",
+      "dependencies": [
+        {
+          "nodeId": "01a1c728-149a-7371-8eb5-2544a53175c5"
+        }
+      ]
+    },
+    {
+      "_id": "01a1c728-9d10-73ef-b4a4-46e25a994a20",
+      "name": "Export reviewed comparison and clarification list",
+      "type": "export",
+      "dependencies": [
+        {
+          "nodeId": "01a1c728-5dd7-7344-a8b0-82ae3fb56646"
+        }
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "_id": "4dae9084-b755-44c9-af94-a47208cd2864",
+      "name": "Document title",
+      "type": "text",
+      "nodeId": "01a1c726-3833-70af-ac6f-f93f9b1655dd",
+      "hasFormula": false
+    },
+    {
+      "_id": "5020a25b-78c7-488e-b7fc-ba8acf25ffc7",
+      "name": "Document title",
+      "type": "text",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "hasFormula": false
+    },
+    {
+      "_id": "7ad740c3-5666-403d-b4bb-6888bd968d1a",
+      "name": "Classification",
+      "type": "text",
+      "nodeId": "01a1c725-13e1-77fd-b0ca-9f2fa1761c97",
+      "hasFormula": false
+    },
+    {
+      "_id": "9bd0d8c4-35f8-4d2b-ad12-bdcbcbc97bd0",
+      "name": "Reviewer",
+      "type": "enum",
+      "nodeId": "01a1c728-5dd7-7344-a8b0-82ae3fb56646",
+      "hasFormula": false
+    },
+    {
+      "_id": "d3c3ab4e-ca83-49de-93cd-d6383be0d412",
+      "name": "Reasoning",
+      "type": "text",
+      "nodeId": "01a1c728-149a-7371-8eb5-2544a53175c5",
+      "hasFormula": false
+    },
+    {
+      "_id": "d722391b-ade1-4c99-93b1-2ded6bc4162e",
+      "name": "Procurement Package",
+      "type": "text",
+      "nodeId": "01a1c727-2e1a-740b-a1f1-b46553d6e00c",
+      "hasFormula": false
+    },
+    {
+      "_id": "e195885e-d014-4de3-a56c-a974b37e313b",
+      "name": "Document title",
+      "type": "text",
+      "nodeId": "01a1c726-1fd8-7728-a164-ccf33350b78a",
+      "hasFormula": false
+    },
+    {
+      "_id": "fcaf80a6-ff3b-4bc2-9778-32e087f6001c",
+      "name": "Supplier version groups",
+      "type": "array",
+      "nodeId": "01a1c727-5823-7447-bdbf-cbcc074a7022",
+      "hasFormula": true
+    },
+    {
+      "_id": "0fe1a5c4-1524-4872-a2af-fd9540512d16",
+      "name": "Procurement reference",
+      "type": "text",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "hasFormula": false
+    },
+    {
+      "_id": "181cfd10-f15c-4fb6-af58-4c13421379f4",
+      "name": "Evidence limits",
+      "type": "text",
+      "nodeId": "01a1c728-149a-7371-8eb5-2544a53175c5",
+      "hasFormula": false
+    },
+    {
+      "_id": "23c6e1a0-bf76-46db-8e09-036cfb0506f4",
+      "name": "Line arithmetic checks",
+      "type": "array",
+      "nodeId": "01a1c727-5823-7447-bdbf-cbcc074a7022",
+      "hasFormula": true
+    },
+    {
+      "_id": "35a50e1f-5afd-4d34-8daa-dc24cdbd1ca8",
+      "name": "Procurement reference",
+      "type": "text",
+      "nodeId": "01a1c726-1fd8-7728-a164-ccf33350b78a",
+      "hasFormula": false
+    },
+    {
+      "_id": "36b900e3-04f6-4093-9d5f-8223059bc314",
+      "name": "Procurement reference",
+      "type": "text",
+      "nodeId": "01a1c726-3833-70af-ac6f-f93f9b1655dd",
+      "hasFormula": false
+    },
+    {
+      "_id": "b5d974f6-7a03-46f8-a25e-a5b66a49726a",
+      "name": "uploads",
+      "type": "array",
+      "nodeId": "01a1c727-2e1a-740b-a1f1-b46553d6e00c",
+      "hasFormula": false
+    },
+    {
+      "_id": "e1228809-cba8-4716-bb60-10bda826ee94",
+      "name": "Review status",
+      "type": "enum",
+      "nodeId": "01a1c728-5dd7-7344-a8b0-82ae3fb56646",
+      "hasFormula": false
+    },
+    {
+      "_id": "0fb06248-73db-4278-832d-d12b0eb516c5",
+      "name": "Requirements comparison",
+      "type": "array",
+      "nodeId": "01a1c728-149a-7371-8eb5-2544a53175c5",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "Requirement"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Supplier"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Original offer"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Status"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Interpretation"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Evidence"
+          ],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "_id": "69b26e04-1c8a-4ea8-9f4d-8dae08e75467",
+      "name": "docs",
+      "type": "array",
+      "nodeId": "01a1c727-2e1a-740b-a1f1-b46553d6e00c",
+      "hasFormula": false
+    },
+    {
+      "_id": "7e0d5d23-d441-43f8-bd18-c379fb653ea4",
+      "name": "Document date",
+      "type": "text",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "hasFormula": false
+    },
+    {
+      "_id": "b9e4a9ed-9c23-4f4e-a3ab-2f9389428e0b",
+      "name": "Total pricing completeness",
+      "type": "array",
+      "nodeId": "01a1c727-5823-7447-bdbf-cbcc074a7022",
+      "hasFormula": true
+    },
+    {
+      "_id": "d762c0bf-b7fe-4446-9c30-833762216c80",
+      "name": "Document date",
+      "type": "text",
+      "nodeId": "01a1c726-3833-70af-ac6f-f93f9b1655dd",
+      "hasFormula": false
+    },
+    {
+      "_id": "f477f77d-d78e-4f32-9daf-98eb6063e6dd",
+      "name": "Document date",
+      "type": "text",
+      "nodeId": "01a1c726-1fd8-7728-a164-ccf33350b78a",
+      "hasFormula": false
+    },
+    {
+      "_id": "2d310060-8899-4b2c-a5b3-5082eb641d46",
+      "name": "Exceptions",
+      "type": "array",
+      "nodeId": "01a1c728-149a-7371-8eb5-2544a53175c5",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "Supplier"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Issue"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Materiality"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Evidence"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Reviewer action"
+          ],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "_id": "53bcd0a4-6481-4deb-a1b4-108145d72c01",
+      "name": "Version",
+      "type": "text",
+      "nodeId": "01a1c726-1fd8-7728-a164-ccf33350b78a",
+      "hasFormula": false
+    },
+    {
+      "_id": "8e8a3e09-d4f7-49ba-aba8-29866e293d74",
+      "name": "Missing commercial fields",
+      "type": "array",
+      "nodeId": "01a1c727-5823-7447-bdbf-cbcc074a7022",
+      "hasFormula": true
+    },
+    {
+      "_id": "d73ca5ee-2888-49eb-b093-bcd8991202eb",
+      "name": "Version",
+      "type": "text",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "hasFormula": false
+    },
+    {
+      "_id": "f942e76a-e770-4501-a0ca-e2955547d009",
+      "name": "Version",
+      "type": "text",
+      "nodeId": "01a1c726-3833-70af-ac6f-f93f9b1655dd",
+      "hasFormula": false
+    },
+    {
+      "_id": "1374ab63-01d2-4c27-b15c-591083e9b0a7",
+      "name": "Proposed version relationships",
+      "type": "array",
+      "nodeId": "01a1c728-149a-7371-8eb5-2544a53175c5",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "Supplier"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Relationship"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Evidence"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Review status"
+          ],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "_id": "3b7462f6-9289-4aac-bd26-d8ee81ff6c87",
+      "name": "Source location",
+      "type": "text",
+      "nodeId": "01a1c726-1fd8-7728-a164-ccf33350b78a",
+      "hasFormula": false
+    },
+    {
+      "_id": "5665fca0-4985-4dbf-84f4-a8a5af03ecca",
+      "name": "Source location",
+      "type": "text",
+      "nodeId": "01a1c726-3833-70af-ac6f-f93f9b1655dd",
+      "hasFormula": false
+    },
+    {
+      "_id": "a339d85b-844b-4600-8138-cc14f115c8a2",
+      "name": "Source location",
+      "type": "text",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "hasFormula": false
+    },
+    {
+      "_id": "540e5304-b0ed-425e-98c0-06a2dda3c347",
+      "name": "Buyer",
+      "type": "text",
+      "nodeId": "01a1c726-1fd8-7728-a164-ccf33350b78a",
+      "hasFormula": false
+    },
+    {
+      "_id": "637d1162-f953-4875-9ef1-6e23c2a2c26f",
+      "name": "Supplier",
+      "type": "text",
+      "nodeId": "01a1c726-3833-70af-ac6f-f93f9b1655dd",
+      "hasFormula": false
+    },
+    {
+      "_id": "c28e5716-10cf-469b-ae4d-59bfe4f40e96",
+      "name": "Supplier clarification list",
+      "type": "array",
+      "nodeId": "01a1c728-149a-7371-8eb5-2544a53175c5",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "Supplier"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Question"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Reason"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Evidence"
+          ],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "_id": "c56688d1-87b0-4e07-bcea-34eabb499bf0",
+      "name": "Supplier",
+      "type": "text",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "hasFormula": false
+    },
+    {
+      "_id": "236ff381-13cc-4f53-a9a3-e64650d8fef6",
+      "name": "Manufacturer",
+      "type": "text",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "hasFormula": false
+    },
+    {
+      "_id": "3efd3421-0c49-408d-b4a4-399d72dbcdc6",
+      "name": "Changes",
+      "type": "array",
+      "nodeId": "01a1c726-3833-70af-ac6f-f93f9b1655dd",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "Prior reference"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Changed scope"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Source"
+          ],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "_id": "e560222a-ecf5-4aaf-8090-23ec56f9e0ec",
+      "name": "Baseline status",
+      "type": "text",
+      "nodeId": "01a1c726-1fd8-7728-a164-ccf33350b78a",
+      "hasFormula": false
+    },
+    {
+      "_id": "829e2618-622e-449c-963e-c68b9cce1e09",
+      "name": "Requirements",
+      "type": "array",
+      "nodeId": "01a1c726-1fd8-7728-a164-ccf33350b78a",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "Requirement"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Quantity"
+          ],
+          "type": "number"
+        },
+        {
+          "path": [
+            "Unit"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Original value"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Source"
+          ],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "_id": "c2d9ac57-ebed-4d62-b86f-ba3bc6aa5ca3",
+      "name": "Currency raw",
+      "type": "text",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "hasFormula": false
+    },
+    {
+      "_id": "7f3fbd08-0212-4943-9e56-dc85edea19ba",
+      "name": "Currency code",
+      "type": "text",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "hasFormula": false
+    },
+    {
+      "_id": "4d010d37-bf33-4c69-817d-301571e86316",
+      "name": "Price lines",
+      "type": "array",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "Item"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Quantity raw"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Quantity"
+          ],
+          "type": "number"
+        },
+        {
+          "path": [
+            "Unit"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Unit price raw"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Unit price"
+          ],
+          "type": "number"
+        },
+        {
+          "path": [
+            "Extended price raw"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Extended price"
+          ],
+          "type": "number"
+        },
+        {
+          "path": [
+            "Currency"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Role"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Source"
+          ],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "_id": "5d48a295-23b9-4658-814a-bc077d1339b8",
+      "name": "Subtotal",
+      "type": "number",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "hasFormula": false
+    },
+    {
+      "_id": "47aed793-c600-4a77-a2aa-8b6cbb443283",
+      "name": "Tax raw",
+      "type": "text",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "hasFormula": false
+    },
+    {
+      "_id": "15487b66-7149-4a6f-9fca-620beb2a4da9",
+      "name": "Tax amount",
+      "type": "number",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "hasFormula": false
+    },
+    {
+      "_id": "96bb04cd-845b-4018-92ff-19a33da6237a",
+      "name": "Shipping amount",
+      "type": "number",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "hasFormula": false
+    },
+    {
+      "_id": "63ff47c2-e5d7-4a41-8096-2fecff8a29f7",
+      "name": "Stated total",
+      "type": "number",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "hasFormula": false
+    },
+    {
+      "_id": "8800763e-3831-46dd-a90d-ffbedd23484b",
+      "name": "Inclusions",
+      "type": "array",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "Description"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Source"
+          ],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "_id": "259ba7d7-46af-40ba-ad8e-96e3fe026fba",
+      "name": "Exclusions",
+      "type": "array",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "Description"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Source"
+          ],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "_id": "e8fe4534-f445-4cbc-bd1b-803adb74b5f7",
+      "name": "Delivery",
+      "type": "text",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "hasFormula": false
+    },
+    {
+      "_id": "bb5b965f-3f5a-4cd7-9483-94e82c236dee",
+      "name": "Commercial terms",
+      "type": "array",
+      "nodeId": "01a1c726-2c3b-77ad-a2ae-1acaf84a3ecd",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "Topic"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Original value"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "Source"
+          ],
+          "type": "text"
+        }
+      ]
+    }
+  ],
+  "sampleRowByTable": {
+    "81192558-6776-4ffe-9c29-f30312604a4d": {}
+  },
+  "failedNodeCount": 0
+}
