@@ -11,3 +11,7 @@ This project is Elevance Health. Its canonical private repository is vinnie-redu
 
 On this Mac the canonical folder is /Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/elevance-health. Read its current files directly; this project folder may only contain a bootstrap. In a cloud chat, retrieve the same repository-relative folder through the authenticated GitHub connection. GitHub storage does not by itself inject these files into a running cloud chat.
 <!-- /project-context:managed -->
+
+## Durable context entry point
+
+Read CONTEXT-HOME.md alongside CURRENT.md before account work. It links the recovered research, file inventory, original conversation and live sheet. Use those existing materials before asking the user to repeat account context. App sidebar membership and repository persistence are separate; verify each before claiming a repair.
