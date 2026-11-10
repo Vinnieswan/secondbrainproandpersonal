@@ -10,7 +10,7 @@ The selected public council packet contains a buyer memo, requisition, and two a
 
 [Full official council packet](https://cms8.revize.com/revize/washingtonnc/Document_Center/City%20Council%20Agendas%20and%20Minutes/2018/Agendas/council_agenda_2018_08_13.pdf)
 
-The page anchors below refer to the original packet’s one-based PDF pages. Root visually inspected the selected documents and confirmed their boundaries before authoring the extraction schema.
+The page anchors below refer to the original packet’s one-based PDF pages. The selected documents were visually inspected and their boundaries confirmed before the extraction schema was authored.
 
 | Title | Issuer | Document date | Project / lot | Document type | Role in demo | Direct source |
 |---|---|---|---|---|---|---|

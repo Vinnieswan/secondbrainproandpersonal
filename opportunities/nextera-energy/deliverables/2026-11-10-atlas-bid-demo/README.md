@@ -54,8 +54,8 @@ These are human source-inspection observations, not verified Atlas outputs. See 
 
 The saved formulas operate inside Atlas; no LLM is asked to calculate totals or delivery dates. [atlas-formulas.json](atlas-formulas.json) contains the exact expressions.
 
-- Line extension = quantity × unit price, rounded to two decimals; compare against printed extension with an absolute tolerance of 0.01. If any input is missing, result/status is missing_data.
-- Complete total = printed subtotal + printed tax + printed shipping only when every component is numeric. Missing components stay null and status is incomplete_total_basis. Freight-included language does not silently become a numeric shipping zero.
+- Line extension = quantity × unit price; display the result rounded to two decimals. The status compares the unrounded product against the printed extension with an absolute tolerance of 0.01. If any input is missing, result/status is missing_data.
+- Complete total = printed subtotal + printed tax + printed shipping only when every component is numeric. The displayed total is rounded to two decimals; status compares the unrounded sum to the printed total with an absolute tolerance of 0.01. Missing components stay null and status is incomplete_total_basis. Freight-included language does not silently become a numeric shipping zero.
 - Supplier/version grouping uses exact supplier text and preserves every version. It does not automatically apply revisions or erase earlier values.
 - Missing-field checks identify absent delivery, explicit currency code, tax amount, grand total and commercial terms. The Agent additionally surfaces scope, unit and clause questions.
 
