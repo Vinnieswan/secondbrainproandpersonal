@@ -7,11 +7,12 @@
     "request_id": "nextera-permits-demo-20261110-initial",
     "files": 5,
     "pages": 98,
-    "status": "pending",
-    "extracted_values_observed": false,
+    "status": "reviewing",
+    "extracted_values_observed": true,
     "node_errors_observed": [],
     "validation_issues": [],
-    "auto_run_enabled": false
+    "auto_run_enabled": false,
+    "latest_run_id": "01a1c768-f604-72fb-b62c-31e93c0d71dd"
   },
   "studio": {
     "pipeline_id": "k971kewc6zamdmjz0cqy5263818hzpk5",
@@ -22,7 +23,96 @@
     "is_deployed": false,
     "limitation": "Studio MCP exposes config reads but no read-only inference-results tool; browser fallback failed due workspace symlink sandbox error. No resubmission."
   },
-  "human_review": "Not performed; no approved register generated",
+  "human_review": "Required: first gate is Unassigned. No approval performed.",
   "export_adapter": "Synthetic positive and rejection checks passed; live output not tested",
-  "accuracy_and_time_savings": "Not measured"
+  "accuracy_and_time_savings": "Not measured",
+  "recovery": {
+    "recovery_run_id": "01a1c768-f604-72fb-b62c-31e93c0d71dd",
+    "reasoning_node_id": "01a1c729-1fd5-7021-b983-daf3138584fd",
+    "status": "reviewing",
+    "upstream_unchanged": true,
+    "unresolved_questions": [
+      {
+        "issue_type": "ambiguous_timing",
+        "source_evidence": "2026 amended certificate, PDF p. 1 lists first-amended issuance date May 20, 2026; p. 39 lists certificate-holder signature June 23, 2026 and Council timestamp June 26, 2026.",
+        "suggested_next_step": "Confirm the operative date and obtain any governing final-order language; do not calculate dates.",
+        "document_and_provision": "First Amended Site Certificate for WREF III (2026), issuance/execution dates",
+        "question_for_specialist": "Which date, if any, controls for timing or effectiveness of the first amended certificate?"
+      },
+      {
+        "issue_type": "ambiguous_timing",
+        "source_evidence": "2020 certificate, PDF p. 1 lists issuance November 19, 2020; p. 41 lists EFSC-chair signature Dec. 2, 2020 and certificate-holder signature Dec. 10, 2020.",
+        "suggested_next_step": "Confirm the operative date from the governing record; do not calculate dates.",
+        "document_and_provision": "WREF III Site Certificate (2020), issuance/execution dates",
+        "question_for_specialist": "Which date, if any, controls for timing or effectiveness of the 2020 certificate?"
+      },
+      {
+        "issue_type": "ambiguous_timing",
+        "source_evidence": "PDF p. 14: \u201cWithin 30 days of use by certificate holders of the shared facilities\u201d an executed shared-use agreement must be evidenced to the Department; no use date or calendar/business-day basis is supplied.",
+        "suggested_next_step": "Request the actual use event/date and confirmation of calendar basis.",
+        "document_and_provision": "First Amended Site Certificate for WREF III, GEN-OE-05(a); timing trigger and day basis",
+        "question_for_specialist": "What actual shared-facility use date triggers GEN-OE-05(a), and how should \u201cdays\u201d be counted?"
+      },
+      {
+        "issue_type": "ambiguous_timing",
+        "source_evidence": "PDF pp. 13, 16, and 19 use \u201cwithin 72 hours,\u201d \u201cwithin 7 days,\u201d \u201cat least 30 days,\u201d and \u201cno less than 30 days\u201d; extracted day_basis is not stated and no triggering-event dates are supplied.",
+        "suggested_next_step": "Request the actual triggering events and confirmation of the applicable time-counting convention; do not calculate due dates.",
+        "document_and_provision": "First Amended Site Certificate for WREF III, GEN-OE-02, GEN-OE-03, GEN-WF-02, GEN-PS-03, and PRE-LU-03",
+        "question_for_specialist": "What event dates and calendar/business-day basis apply to these timing clauses?"
+      },
+      {
+        "issue_type": "missing_reference",
+        "source_evidence": "PDF p. 5 incorporates the WREF III Amendment 1 final order first for ambiguity, the WREF II Amendment 1 final order second, and earlier orders; PDF p. 4 lists Attachment A map. The supplied final-order excerpt covers original pages 1, 126\u2013128 only, not the full 934-page final order, and the map is not supplied as a separate item.",
+        "suggested_next_step": "Fetch the complete referenced orders and Attachment A map; preserve each source separately.",
+        "document_and_provision": "First Amended Site Certificate for WREF III, incorporated final orders and Attachment A Facility Site Boundary Map",
+        "question_for_specialist": "Can the complete incorporated orders and boundary map be provided so wording, geographic scope, and amendment treatment can be confirmed?"
+      },
+      {
+        "issue_type": "missing_reference",
+        "source_evidence": "The 2026 certificate cites ASC Exhibit I, final orders, WREF II Amendment 1 Attachments F-1 and D-1, Fish and Wildlife Habitat Condition 11, ASC Exhibit U, and third-party permits (PDF pp. 19, 21, 23, 26, 18); those contents are not supplied.",
+        "suggested_next_step": "Fetch the referenced documents/permits and confirm their version and applicability; absence from this packet is not a finding that they do not exist.",
+        "document_and_provision": "WREF III conditions PRE-SP-01, PRE-SP-02, PRE-FW-02, PRE-FW-05, PRE-PS-05, and PRE-OE-06",
+        "question_for_specialist": "Can the cited plans, exhibits, attachments, final-order portions, and actual third-party permits be provided to assess their referenced requirements?"
+      },
+      {
+        "issue_type": "potential_amendment",
+        "source_evidence": "The final-order excerpt (original p. 119) approves Request for Amendment 1 and issues the First Amended Site Certificate; the 2026 certificate incorporates that final order first for ambiguity (PDF p. 5).",
+        "suggested_next_step": "Compare the complete final order and both certificates provision-by-provision; require human confirmation of wording and amendment treatment.",
+        "document_and_provision": "WREF III 2020 Site Certificate and 2026 First Amended Site Certificate, condition set",
+        "question_for_specialist": "Which provisions were amended, superseded, retained, or deleted by Amendment 1, including treatment of historical conditions?"
+      },
+      {
+        "issue_type": "possible_duplicate",
+        "source_evidence": "Both complete certificates contain recurring IDs and similar condition text (for example GEN-OE-05(a), PRE-SP-01, PRE-FW-02, PRE-FW-05, PRE-LU-03, and PRE-PS-05), but they are different issued versions and the packet does not state whether every matching clause is unchanged.",
+        "suggested_next_step": "Retain every original candidate requirement and compare exact wording/version; do not merge or delete requirements.",
+        "document_and_provision": "WREF III 2020 Site Certificate and 2026 First Amended Site Certificate, recurring condition IDs",
+        "question_for_specialist": "Are matching conditions across the two versions duplicate records, retained clauses, or amended clauses for review purposes?"
+      },
+      {
+        "issue_type": "applicability",
+        "source_evidence": "PDF p. 14 says shared facilities are governed under WREFI, WREFII, WREFIII, or WTSII certificates; PDF p. 9 says individual certificate compliance remains applicable. The packet\u2019s complete certificate is only for WREF III, while the WTSII certificate is absent.",
+        "suggested_next_step": "Obtain the WTSII certificate and shared-use records; confirm project-specific applicability without assigning WTSII-only conditions to WREF III.",
+        "document_and_provision": "First Amended Site Certificate for WREF III, GEN-OE-05(a) and shared related/supporting facilities",
+        "question_for_specialist": "Which shared facilities and clauses apply to WREF III versus WTSII and the other certificates, and does any WTSII-only condition affect WREF III?"
+      },
+      {
+        "issue_type": "status_or_scope",
+        "source_evidence": "The proposed-order excerpt is marked \u201cPROPOSED ORDER\u201d and supplies only original pp. 1\u20138 of a 407-page order; the ODFW letter is agency correspondence with requests/recommendations, including requests concerning the WTS II draft HMP. Neither supplies a final operative condition.",
+        "suggested_next_step": "Use only the issued final certificate/order for operative conditions; fetch final adopted text if comparison is needed.",
+        "document_and_provision": "Proposed Order on Request for Site Certificate Amendment 1 and ODFW comment letter",
+        "question_for_specialist": "Confirm that no proposed-order or ODFW-request language is treated as a binding obligation, and identify any final adopted counterpart if relevant."
+      },
+      {
+        "issue_type": "status_or_scope",
+        "source_evidence": "Both certificates\u2019 nonbinding/deletion listings identify provisions deleted in the November 2020 final order (for example GEN-GS-12, GEN-PS-02, PRE-SP-03, and others); the 2026 listing also identifies additional/decorrelated deleted subclauses.",
+        "suggested_next_step": "Confirm deletion history against the complete governing final orders; preserve deleted entries as history and do not create obligations from them.",
+        "document_and_provision": "Deleted provisions in the 2020 and 2026 WREF III certificates",
+        "question_for_specialist": "How should the historical deleted-provision labels be mapped to the current amendment record without treating any deletion as an operative duty?"
+      }
+    ],
+    "packet_limitations": "This bounded packet includes two complete WREF III site-certificate versions (43 and 41 pages), but only excerpts of the 934-page WREF III Amendment 1 final order (supplied PDF pages map to original pages 1, 126, 127, and 128), the 407-page proposed order (original pages 1\u20138), and an ODFW letter (supplied PDF pages map to final-order pages 521\u2013522). Referenced final orders, plans, exhibits, permits, attachments, boundary map, and the WTSII certificate are absent from this demo packet, not shown not to exist. Issuance/execution dates, timing triggers/day basis, project-split/shared-facility applicability, amendment treatment, and deleted-provision history require human confirmation. No legal precedence, due date, owner, satisfaction, merge, or deletion determination is made.",
+    "review_status": "Unassigned",
+    "review_note": "Agent outputs are unreviewed. The claim that the boundary map is absent needs correction: both complete certificates include Attachment A map pages. Missing from a separate file list does not establish absence from the supplied PDFs. Do not present generated questions as verified findings.",
+    "observed_at": "2026-11-10T21:43:48.435491+00:00"
+  }
 }

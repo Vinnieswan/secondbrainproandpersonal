@@ -70,3 +70,7 @@ If the existing tracking system already assembles packets, reviews requirements 
 See `run-status.json` for observed state. Graph validation returned no issues. A single Studio run was accepted for the amended certificate and one Atlas run was scheduled for five files. Do not treat configured or scheduled work as completed extraction. Specialist approvals remain outstanding; this build does not fabricate an approved register.
 
 Native field citations remain available in Atlas/Studio source-document views. The approved payload preserves source locators and verbatim wording; downstream integrations must also retain the source registry, excerpt page map and native citation metadata from source rows if bounding-box highlights are required. The flat adapter does not invent citation coordinates.
+
+## Recovery result
+
+The user-authorized reasoning-only retry completed successfully and advanced to specialist review. Eleven unreviewed questions were produced. All extraction values, overrides and source job IDs were verified unchanged. See `reasoning-recovery-results.json`. The original status-lookup error remains in historical execution records; it does not indicate failure of the new run. Generated map-absence claims require correction because the complete certificate PDFs include their Attachment A maps. No actual register has been human-approved.
