@@ -77,3 +77,40 @@ I’m assembling the final 50 now: 36 claims professionals and claims product/su
 
 The final checks leave 43 contacts with evidence of professional work, two with verified role/team relevance, and five whose fit still rests mainly on title despite individual searches. There are 49 LinkedIn links; Brenda Mora is verified through her manager’s October appointment announcement. The list also flags eight active Nooks enrollments and one prior bounce.
 
+## Updates captured 2026-11-11T18:54:45.243Z
+
+Coverage: Visible messages preserved; imported account deliverables retain their source evidence and caveats. Conduent request maps to Conduent despite one chat's H&R Block working directory. Failed turns expose no visible items in this response.
+
+### Assistant — commentary
+
+The research dossier and CSV are complete, with 50 contacts and over 100 source links. I’m checking the spreadsheet’s filters, links, and long research notes, then syncing everything to the private FM account folder.
+
+
+### Assistant — final_answer
+
+Built **50 individually researched contacts**: 36 claims/support/product contacts, 12 AI/technology contacts, and two adjacent leaders. I’d lead with claims workflow owners, then involve AI counterparts.
+
+Every contact has evidence, sources, an Atlas hypothesis, a tailored discovery question, and Nooks status.
+
+:codex-file-citation{path="/Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/fm-global/deliverables/2026-11-11-contact-hunt/fm-global-50-contacts.xlsx" artifact_kind="workbook" purpose="output"}
+
+[Full individual research dossier](</Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/fm-global/deliverables/2026-11-11-contact-hunt/fm-global-contact-research.md>) · [CSV](</Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/fm-global/deliverables/2026-11-11-contact-hunt/fm-global-50-contacts.csv>)
+
+These are my first ten:
+
+| Contact | Relevant role or evidence |
+|---|---|
+| [Christian Pope Campbell](https://www.linkedin.com/in/christian-pope-campbell/) | Leads Corporate Claims Support and a smaller-loss adjusting team; detailed provider profile. |
+| [Ryan Wilkes](https://www.linkedin.com/in/ryan-wilkes-b0698a3/) | Global Portal and Claims product owner; customer-journey responsibilities. |
+| [Sunny Verma](https://www.theclm.org/Magazine/articles/containing-the-power/3498) | Operations claims manager with Dallas claims and policy-education activity. |
+| [Erik Owsik](https://www.linkedin.com/in/erik-owsik-71012937/) | Claims Finance product owner with prior claims-system development experience. |
+| [Volker Brühl](https://de.linkedin.com/in/volker-br%C3%BChl-047b032) | Claims-team management, global business rules, and adjuster coaching. |
+| [Alexandra Cadario](https://www.marshall.usc.edu/institutes-and-centers/peter-arkley-institute-for-risk-management) | Assistant Operations Claims Manager, independently listed by USC. |
+| [Jeremy Gallant](https://www.fm.com/insights/podcast-ai-automation-claims) | Claims leader who explicitly describes document-preparation and summarization initiatives. |
+| [Toby Denbow](https://www.microsoft.com/en/customers/story/26503-fm-azure) | Technical counterpart with named involvement in FM’s engineering-knowledge AI. |
+| [Miranda Roth](https://www.statewidemutual.com.au/wp-content/uploads/2022/10/Claims-Policy-workshop-AFM.pdf) | Senior adjuster with documented claims-policy workshop experience. |
+| [Jay Baskaran](https://au.linkedin.com/in/jay-baskaran-8a16ba9b) | Senior loss adjuster with large, complex Asia-Pacific claims experience. |
+
+**Outreach flags:** 14 already exist in Nooks; eight have active sequences. One has a prior bounce. Five contacts remain title-led despite individual research, and those limitations are explicit.
+
+Observed Deepline spend: **0.05 credits**. Saved and [synced to the private repository](https://github.com/vinnie-reducto/reducto-sales-project/commit/ed75baa68a9c3ecd85f66ecf49d5d0c06875d145).
