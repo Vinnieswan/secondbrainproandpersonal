@@ -11,4 +11,4 @@ Original provider results, sanitized Nooks responses and research registers: opp
 
 The separate chat JSON/Markdown preserves all returned visible user and assistant messages available at capture, with pagination exhausted. Capture precedes the final response; this completion record supplements it and does not claim to be a verbatim final-message transcript.
 
-Sync status: pending final private-repository synchronization and verification.
+Sync status: publication verified in the private repository at commit 23bb4176ddae972d61c2cedc0cb15ab87514cb13 on 2026-11-11 at 19:07:46 UTC. This completion record is included in the following housekeeping sync.
