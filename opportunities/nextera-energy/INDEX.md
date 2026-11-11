@@ -54,3 +54,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Four pipeline links and business-initiative mapping](deliverables/2026-11-10-four-pipelines-and-business-initiatives.md) — originating chat reports self-DM delivery; benefits remain proposed.
 
 - [Five-project permit-obligations Atlas demo](deliverables/2026-11-10-permit-obligations-demo/multi-project-demo.md) — 13 official documents/excerpts, separate solar/storage/transmission project groups, and source-QA record.
+
+- [Completed automatic permit determinations](deliverables/2026-11-10-permit-obligations-demo/final-project-determinations.md) — five completed project results; both review gates removed, extraction preserved.

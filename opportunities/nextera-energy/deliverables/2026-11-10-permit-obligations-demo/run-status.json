@@ -1,18 +1,18 @@
 {
-  "observed_at": "2026-11-11T01:30:34.601Z",
+  "observed_at": "2026-11-11T01:46:00.272Z",
   "atlas": {
     "workflow_url": "https://workflows.reducto.ai/workflows/nextera-wheatridge-iii-permit-obligations-review-demo",
     "workflow_id": "c61981f5-d069-4c6a-bf1f-d9fd004ddcb5",
     "run_id": "01a1c72b-0e38-77bd-933c-8669cf519b8e",
     "request_id": "nextera-permits-demo-20261110-initial",
-    "files": 5,
-    "pages": 98,
-    "status": "reviewing",
+    "files": 13,
+    "pages": 340,
+    "status": "Completed: five project determinations; no review gates",
     "extracted_values_observed": true,
-    "node_errors_observed": [],
+    "node_errors_observed": {},
     "validation_issues": [],
     "auto_run_enabled": false,
-    "latest_run_id": "01a1c768-f604-72fb-b62c-31e93c0d71dd"
+    "latest_run_id": "01a1c847-3ef4-74bb-92a6-b68a8efc9afd"
   },
   "studio": {
     "pipeline_id": "k971kewc6zamdmjz0cqy5263818hzpk5",
@@ -23,7 +23,7 @@
     "is_deployed": false,
     "limitation": "Studio MCP exposes config reads but no read-only inference-results tool; browser fallback failed due workspace symlink sandbox error. No resubmission."
   },
-  "human_review": "Required: first gate is Unassigned. No approval performed.",
+  "human_review": "No review nodes remain. Outputs are generated automatically for user inspection; no human approval is claimed.",
   "export_adapter": "Synthetic positive and rejection checks passed; live output not tested",
   "accuracy_and_time_savings": "Not measured",
   "recovery": {
@@ -127,7 +127,7 @@
     "regroup_run_id": "01a1c836-7d99-72bf-be40-6044398dc823",
     "extraction_status": "completed for all 13 source documents",
     "reasoning_status": "completed for all five project groups",
-    "review_status": "All five packets reviewing / Unassigned; no reviews approved",
+    "review_status": "No review nodes remain. Outputs are generated automatically for user inspection; no human approval is claimed.",
     "group_document_counts": {
       "Wheatridge Renewable Energy Facility III | Site Certificate": 5,
       "Wagon Trail Solar Project | Site Certificate": 3,
@@ -135,7 +135,7 @@
       "Sunstone Solar Project | Site Certificate": 2,
       "Boardman to Hemingway Transmission Line | Site Certificate": 2
     },
-    "unresolved_questions": 30,
+    "unresolved_questions": 23,
     "candidate_items_across_all_documents": 777,
     "candidate_count_note": "Unreviewed extracted candidates across versions, not unique current legal obligations or measured accuracy. Counts can vary by extraction granularity.",
     "validation_issues": [],
@@ -146,6 +146,52 @@
     "original_extraction_archive": "original-extraction-before-multi-project-UNREVIEWED.json",
     "current_extraction_snapshot": "multi-project-extraction-UNREVIEWED.json",
     "current_project_results": "multi-project-results-UNREVIEWED.json",
-    "approved_export_released": false
+    "approved_export_released": false,
+    "latest_determination_update": {
+      "observed_at": "2026-11-11T01:46:00.272Z",
+      "review_nodes": 0,
+      "project_results": 5,
+      "all_completed": true,
+      "source_extraction_preserved": true,
+      "agent_run_id": "01a1c844-c585-734e-a65e-8491e66f35e4",
+      "final_formula_run_id": "01a1c847-3ef4-74bb-92a6-b68a8efc9afd",
+      "result_file": "final-project-determinations.json",
+      "readable_result": "final-project-determinations.md",
+      "candidate_register_items": 777,
+      "unresolved_questions": 23,
+      "determinations": {
+        "Wheatridge Renewable Energy Facility III | Site Certificate": "Reconcile versions and scope",
+        "Wagon Trail Solar Project | Site Certificate": "Reconcile versions and scope",
+        "Wagon Trail Solar II | Site Certificate": "Requirements identified",
+        "Sunstone Solar Project | Site Certificate": "Reconcile versions and scope",
+        "Boardman to Hemingway Transmission Line | Site Certificate": "Reconcile versions and scope"
+      },
+      "human_approved": false,
+      "compliance_status": "not_assessed",
+      "external_export_sent": false
+    }
+  },
+  "latest_result": {
+    "observed_at": "2026-11-11T01:46:00.272Z",
+    "review_nodes": 0,
+    "project_results": 5,
+    "all_completed": true,
+    "source_extraction_preserved": true,
+    "agent_run_id": "01a1c844-c585-734e-a65e-8491e66f35e4",
+    "final_formula_run_id": "01a1c847-3ef4-74bb-92a6-b68a8efc9afd",
+    "result_file": "final-project-determinations.json",
+    "readable_result": "final-project-determinations.md",
+    "candidate_register_items": 777,
+    "unresolved_questions": 23,
+    "determinations": {
+      "Wheatridge Renewable Energy Facility III | Site Certificate": "Reconcile versions and scope",
+      "Wagon Trail Solar Project | Site Certificate": "Reconcile versions and scope",
+      "Wagon Trail Solar II | Site Certificate": "Requirements identified",
+      "Sunstone Solar Project | Site Certificate": "Reconcile versions and scope",
+      "Boardman to Hemingway Transmission Line | Site Certificate": "Reconcile versions and scope"
+    },
+    "human_approved": false,
+    "compliance_status": "not_assessed",
+    "external_export_sent": false
   }
 }

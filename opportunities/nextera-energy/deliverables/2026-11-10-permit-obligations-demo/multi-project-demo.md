@@ -4,6 +4,12 @@ Updated November 10, 2026 (America/New_York). User clarified that the demo needs
 
 [Open the expanded Atlas workflow](https://workflows.reducto.ai/workflows/nextera-wheatridge-iii-permit-obligations-review-demo?tab=spreadsheet&table=af72e060-de39-461f-8116-9b4827622e26)
 
+## Current result: automatic project determinations
+
+Both review nodes were removed at the user’s request. All five rows now finish with a populated **Project determination**. [Read the actual final determinations](final-project-determinations.md). The final flow is Source → Classify → Extract → Group → Determine project requirements → Build source-linked requirements register → Final project determination. No approval is needed to see results. AI-generated status does not imply legal approval or compliance. All original extraction values, overrides, sources and confidence data were preserved; only reasoning and downstream formulas ran.
+
+The full register contains 777 candidates across source versions; the compact final result summarizes representative requirements and retains unresolved questions. Older review-gate execution notes below are historical.
+
 ## Packet design
 
 | Project group | Ownership context | Inputs in Atlas | Why include it |
@@ -132,7 +138,7 @@ All downloads came from the Oregon Department of Energy public website. Issued s
 3. Show its November 2026 public notice: requested future split is background for review, not an issued three-way amendment. Its actual construction date is source evidence; this workflow still does no deadline calculation.
 4. Open Sunstone: certificate p27 PRE-WF-01 requires finalizing/submitting the construction wildfire plan for approval before construction or the applicable phase. Transfer order p12 identifies the new holder; an ownership change must not silently rewrite obligations.
 5. Open B2H: certificate pp52–53 preserves waterbody-specific work windows, take/salvage permit prerequisites and advance biologist notification. ADR003 p13 explicitly links changed disturbance/roads to GEN-FW-04, OPR-FW-03, PRE-RT-01 and PRE-PS-02. Do not turn the “no amendment required” determination into “no obligations apply.”
-6. Show review questions, source citations and the mandatory specialist gate. These outputs are candidates, not verified compliance status.
+6. Show the completed Project determination: result, summary, priority requirements, next action and source references. The full register and unresolved questions are available in the same project row. No review gate blocks the result.
 
 ## Scope and quality notes
 
@@ -152,7 +158,7 @@ Visible user clarification: “no but i want more relevants documents for differ
 
 Saved original AI values and exact cell edits in `multi-project-source-QA-corrections.json`. Applied demo-builder overrides, explicitly not specialist approval: (1) moved two certificate deadlines quoted by the informational Wagon Trail notice into exclusions; (2) grouped the dual-subject ODFW letter under its primary WREFIII amendment proceeding while retaining WTSII scope; (3) moved 15 quoted transfer/application-review rule entries in the Sunstone order into exclusions, retaining two PRE-RF-01 restatements for duplicate review. (4) normalized the Sunstone certificate grouping key so it joins its transfer order. Review gates remain mandatory. These examples show why unreviewed extraction is not a verified legal register.
 
-## Verified completed demo
+## Earlier five-project checkpoint (superseded by automatic determinations)
 
 All 13 source extractions and all five cross-document reasoning steps completed. The final table contains exactly five project rows and all 13 inputs: WREFIII 5, Wagon Trail Solar 3, Wagon Trail Solar II 1, Sunstone 2, and B2H 2. Every row is **reviewing / Unassigned** at the specialist gate, with no execution errors; workflow validation reports zero issues. Auto-run is off. The aggregate-only regroup was verified to preserve all source values, overrides, citations/job metadata and confidence fields.
 
