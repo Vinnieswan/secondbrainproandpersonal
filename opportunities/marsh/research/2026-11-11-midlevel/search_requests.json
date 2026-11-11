@@ -1,0 +1,42 @@
+[
+  {
+    "query": "broad",
+    "companyIdentifiers": [
+      "marsh.com"
+    ],
+    "companyTenure": "current",
+    "dslQuery": "select from people where experiences.any(is_current = true and (job_title contains \"claims\" or job_title contains \"forensic\")) limit 50"
+  },
+  {
+    "query": "global claims",
+    "companyIdentifiers": [
+      "marsh.com"
+    ],
+    "companyTenure": "current",
+    "dslQuery": "select from people where experiences.any(is_current = true and job_title contains \"claims\" and not (job_title contains \"chief\" or job_title contains \"head\" or job_title contains \"SVP\" or job_title contains \"president\" or job_title contains \"managing director\" or job_title contains \"country\" or job_title contains \"national\" or job_title contains \"regional\")) limit 50"
+  },
+  {
+    "query": "NA/UK claims",
+    "companyIdentifiers": [
+      "marsh.com"
+    ],
+    "companyTenure": "current",
+    "dslQuery": "select from people where location_country in (\"United States\", \"United Kingdom\", \"Canada\") and experiences.any(is_current = true and job_title contains \"claims\" and not (job_title contains \"chief\" or job_title contains \"global\" or job_title contains \"managing director\" or job_title contains \"head\")) limit 50"
+  },
+  {
+    "query": "FACS",
+    "companyIdentifiers": [
+      "marsh.com"
+    ],
+    "companyTenure": "current",
+    "dslQuery": "select from people where experiences.any(is_current = true and (job_title contains (\"forensic\", \"FACS\")) and not job_title contains (\"chief\", \"global\", \"managing director\")) limit 50"
+  },
+  {
+    "query": "additional claims excluding earlier retrieved names",
+    "companyIdentifiers": [
+      "marsh.com"
+    ],
+    "companyTenure": "current",
+    "dslQuery": "select from people where full_name not_in (\"Andrei Bodianschi\", \"Glenn Femminella\", \"Stella Maris García Paradiso\", \"Lylie Carla Abessolo\", \"Suleyman Salih\", \"Débora Biolchini\", \"Dianne Willoughby LLB (Hons) ACII Chartered Insurer\", \"Jeremy Maynard\", \"Dr. Krishna Sethu, Cert. CII, CPC\", \"Diaa Zarzor\", \"Brian Tunnah\", \"Peter O'Hare\", \"Florian Sättler\", \"Daniel R. Jiménez Hernández\", \"Adrián A. Hernández Bustos\", \"Mukesh Amrit\", \"Andrea Massa\", \"Jonathon Fox\", \"Juned S.\", \"Stavroula Vardakastani\", \"Audrey Lup - Gambarini\", \"Susana Iriarte\", \"Paul Bryant\", \"Vicky Andreopoulou\", \"Andrea Hermoza Castañeda\", \"Diogo Paulino\", \"Ashley Howard, AIC\", \"Harriet Brain\", \"Yusuf Supriyanto\", \"Erivaldo da Silva Junior\", \"Sophie Robson\", \"Laura Román\", \"Ravali Gundu\", \"Daniel Karmy\", \"Nicolas I.\", \"Edward Baker-Martins MEng CEng MIChemE MEI\", \"Stavroula Vardakastani (ستافرولا  فارداكاستاني)\", \"Chrystal Woodard, J.M., ARM, AIC\", \"Sheila Bafedile Ditsele\", \"Iván Núñez Rozas\", \"Madhukant Sawant\", \"William Liebler\", \"Taufik Shaleh, AAAIK, CIIB, ANZIIF Sr. Associate, CIP\", \"Nathanaelle Vercruysse\", \"Vassilena D. Hartter\", \"Richard Beaulieu CPA-CFF, CFE\", \"Ben Neat\", \"Todd Schweitzer\", \"Nicola Palazzo\", \"Nicola Goodanew\", \"Rocio Plasencia\", \"Roberta Miranda\", \"Namrata Pande\", \"Robert Kilian\", \"Siti Sofia Azmi\", \"Patil Sevagian\", \"Patrick Harrington\", \"Ruben Martinez\", \"Will Mackay (Cert CII)\", \"Juan Stone\", \"Tony M.\", \"Michael Northrop\", \"Theodore Butcher AIC, AINS, ARM\", \"Mike D'Annunzio, BA, FCIP, RIBO, CRM\", \"Rachel S. Gold, Esq.\", \"Anthony (Tony) D'Agostino\", \"Stephanie Carlson\", \"Jessica Ommen\", \"Jessica Yang\", \"Juan Pablo Peralta\", \"Helen Gillespie Cert CII\", \"Phil McVey\", \"Greig Marshall\", \"Dimple Patel-Bharadia\", \"Erica Hall\", \"Richard Steer\", \"Jacqueline Jones\", \"Luke Marcoux\", \"Sarah Chambers, CRIS\", \"Cade Hughes\", \"Natalie Cocking\", \"Lauren Castelli\", \"Tina Schmitz, AIC\", \"Richard Ashe\", \"Jan Radke, CIP, CAIB\", \"Amy Craig CPCU\", \"Samuel Attwood\", \"Alex Berthiaume, CRIS, AIC\", \"Jerry Liberatore\", \"Kimberley Read\", \"Owen Stephen\", \"Robyn Beaman\") and experiences.any(is_current = true and job_title contains \"claims\" and not (job_title contains \"chief\" or job_title contains \"head\" or job_title contains \"managing director\" or job_title contains \"SVP\" or job_title contains \"Senior Vice President\" or job_title contains \"country\" or job_title contains \"national\" or job_title contains \"regional\" or job_title contains \"junior\" or job_title contains \"trainee\" or job_title contains \"intern\")) limit 50"
+  }
+]

@@ -29,3 +29,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Workspace lookup and code package conversation](transcripts/codex/01a18823-3cd3-76d8-8bcb-8f81a323d0fb.md)
 
 [Project mappings and source folders](../../migration/PROJECTS.md)
+
+- [November 11 midlevel Atlas prospecting: 50 contacts and evidence](research/2026-11-11-midlevel/README.md)

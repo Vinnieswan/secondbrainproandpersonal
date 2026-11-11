@@ -7,3 +7,10 @@ Packaged existing Marsh account materials into a portable HTML/CSS/JavaScript ap
 ## November 10, 2026 — Context consolidated
 
 Verified all 49 original recovered-file hashes; refreshed both original chat exports through all available pages, preserved originals, and added PROJECT-CONTEXT.md. Native app project reassignment remains unavailable and is not claimed repaired.
+
+
+## November 11, 2026 — Midlevel claims prospecting for Atlas
+
+Built a [50-contact candidate shortlist](research/2026-11-11-midlevel/marsh_50_midlevel_atlas.csv) and [evidence report](research/2026-11-11-midlevel/README.md): 33 claims advocates/specialists, 13 FACS/forensic claims practitioners and four claims operations/transformation managers. Fifteen roles have public corroboration; 35 remain provider-reported. This is a prospecting hypothesis, not verified buyer, champion, budget or Atlas ownership. One surname (Juned S.) remains unresolved.
+
+Used Clay discovery because Deepline was unavailable in the session and Apollo's prospect-agent call failed. Nooks account data yielded 39 existing prospects, checked alongside prior 22 and supplied six; none of the selected 50 matched those sources. Dipanjan Paul and Clive Foley already have active Insurance SDR '26 enrollment. Claims contacts Katy Ortega, Zhaklin Kurta and Dennis Tierney are already active in Squadron Atlas Event. Known Agency, employer-conflict and SVP rows are outside the 50. Selected-contact email/mobile enrichment was not run, and no outreach or CRM changes were made. The [run state](research/2026-11-11-midlevel/state.json) preserves 185 observations, 147 provider IDs, 146 normalized people, 50 selected and 96 bench/audit rows. [Visible session record](research/2026-11-11-midlevel/session-record.md) is partial coverage, not a full chat export.
