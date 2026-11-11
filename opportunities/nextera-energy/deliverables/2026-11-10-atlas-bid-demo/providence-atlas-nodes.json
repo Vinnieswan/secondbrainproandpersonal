@@ -93,7 +93,7 @@
   {
     "_id": "01a1c775-2901-7668-9e5a-5e7d68afe9c5",
     "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
-    "name": "Renewable procurement package",
+    "name": "Supplier comparison",
     "type": "aggregate",
     "config": {
       "inputs": [
@@ -101,9 +101,10 @@
           "nodeId": "01a1c773-85c5-74b8-9241-ccdfd2e1174e"
         }
       ],
-      "pkPathScope": "root",
-      "pkOutputName": "Procurement Package",
-      "pkMetadataField": "path"
+      "pkColumn": "b0203426-becd-4601-bddb-caaba6ea1647",
+      "pkOutputName": "Supplier",
+      "normalizeKeyCase": false,
+      "normalizeKeyPunctuation": false
     },
     "dependencies": [
       {
@@ -112,9 +113,9 @@
     ],
     "order": 3,
     "draft": false,
-    "generation": 2,
-    "updatedAt": "2026-11-10T21:56:10.219Z",
-    "currentRevisionId": "01a1c775-295a-73d9-8d14-9ac74e303431",
+    "generation": 3,
+    "updatedAt": "2026-11-11T00:34:01.078Z",
+    "currentRevisionId": "01a1c796-3bad-74b9-860d-23f323b1671a",
     "draftRevisionId": null
   },
   {
@@ -130,15 +131,15 @@
     ],
     "order": 4,
     "draft": false,
-    "generation": 3,
-    "updatedAt": "2026-11-10T21:55:35.895Z",
-    "currentRevisionId": "01a1c775-9a94-743c-b420-973168ed3710",
+    "generation": 7,
+    "updatedAt": "2026-11-11T00:34:01.078Z",
+    "currentRevisionId": "01a1c806-6528-7020-b314-c0b6bd1f0e89",
     "draftRevisionId": null
   },
   {
     "_id": "01a1c775-a89c-7338-a689-006516166bea",
     "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
-    "name": "Compare supplier offers clearly",
+    "name": "Assess each supplier",
     "type": "agent",
     "config": {
       "inputs": [
@@ -147,8 +148,14 @@
         "3e6d6801-dbcf-4fe5-b0d2-9346e6d87145",
         "7e7b1bfa-9642-4220-a2ab-3920ec4df099"
       ],
-      "prompt": "Prepare a clear procurement-review comparison of FIVE ACTUAL supplier responses to Providence Water Supply Board's 2018 Renewable Energy Projects RFP18-155, using the upstream extracted source facts and formula checks. This is a public-example NextEra demo, not NextEra bids or current prices. The original full issued RFP/all addenda are not supplied. Buyer provenance and evidence limits are available as attached context, not extra supplier rows. Do not certify compliance against reconstructed requirements. Produce one readable supplier offer card per actual supplier, then a comparison by clearly identified site/option/phase/technology/commercial model, an exception list and supplier questions. The same RFP includes different sites, solar/wind, EPC purchase, PPA, net-metering credits and land-lease revenue: these are NOT identical goods or additive prices. Keep each option separate. Preserve AC/DC, estimated versus guaranteed energy, pay-by-buyer versus revenue-to-buyer, duration/escalation, permitting/interconnection conditions. Do not compare a $/kWh rate or percent credit discount to a lump-sum capital price as a single cost ranking. All arithmetic must use formula results, never LLM math. No winner, award recommendation, derived savings or NextEra failures/ROI. Past-project examples are not current-offer scope. Sample PPA clauses are proposed/sample not executed agreements. Preserve apparent typos/contradictions in source pricing and flag them; never silently fix cents/dollars or punctuation. Identify missing taxes, units, timing/conditions, exclusions and source evidence. Each material finding needs supplier document name, exact PDF page/section and source link if supported; native citations should be checked. Unknown source pages stay unverified. Propose explicit version/addendum relationships only on document references, with reviewer status. All output stays UNREVIEWED; procurement/engineering decides comparability and completeness. Explain in plain English so the supplier cards are easy to demonstrate.",
-      "contextFiles": []
+      "prompt": "Assess ONLY THE ONE SUPPLIER represented by this aggregate row. Each independent row groups source documents by exact Supplier for Providence Water's single 2018 RFP18-155, bounded to this one procurement. The top-level Supplier is already the row key. Do not produce an array of supplier cards or include other suppliers as rows inside this row. Use current extracted source documents and deterministic formula outputs as primary evidence. Attached prior-package-comparison-UNREVIEWED.md is a dated UNREVIEWED previous five-supplier comparison and verified source-URL registry for cross-offer context; it is not an answer key. If that snapshot conflicts with current source values, preserve and flag the conflict rather than copy the snapshot. Compare this supplier's offer against disclosed dimensions, source forms and contextual alternatives; full original issued RFP/all addenda are absent, so no compliance certification.\nReturn readable scalar offer, pricing, delivery, material differences and evidence columns for THIS supplier; a top-level Outcome enum and Outcome reason; and nested option and clarification lists only for this supplier. Outcome is AI triage, NOT human approval, rejection, winner, award recommendation or legal/engineering determination. Set Conflicting terms when source material for this supplier has a material contradictory amount/rate/unit/escalation/scope/date; otherwise Needs clarification when material missing terms, scope/unit/site/model alignment or conditional delivery assumptions need resolution; otherwise Ready for review when no such material issue is identified. All three remain UNREVIEWED pending human review. Explain outcome with source evidence. A difference from another supplier alone is not an internal source contradiction.\nPreserve original prices/currency/unit, AC/DC capacities, estimated versus guaranteed output, energy/lease revenue direction, and separate site/phase/model alternatives. PPA $/kWh, NMC discount, EPC capital cost and land lease revenue are different bases; never collapse into a cost ranking or sum alternatives. Sample PPA clauses are proposed examples, not executed agreements. Past projects are not this offer. Supplier forecasts/savings are claims, not measured NextEra results. All arithmetic must come from formula outputs; no model-computed cost/ROI/dates. Preserve typos and apparent price/unit conflicts, never repair cents/dollars or punctuation silently. Buyer provenance is reference context, not a supplier record. Identify exclusions, tax/freight basis, warranties, payment, schedule trigger, assumptions and amendment references; do not apply revisions on dates alone. Cite actual source PDF filename and exact one-based PDF page/section for material fields; direct original URLs are in attached registry. Do not invent page numbers or source links. Questions stay internal; do not contact suppliers or select a winner.",
+      "contextFiles": [
+        {
+          "kind": "upload",
+          "fileName": "prior-package-comparison-UNREVIEWED.md",
+          "objectKey": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef/config/848dcd0f-23e0-482e-9bf0-f1c9e46e16f3/prior-package-comparison-UNREVIEWED.md"
+        }
+      ]
     },
     "dependencies": [
       {
@@ -157,9 +164,9 @@
     ],
     "order": 5,
     "draft": false,
-    "generation": 3,
-    "updatedAt": "2026-11-10T21:55:57.152Z",
-    "currentRevisionId": "01a1c775-ed8c-776b-9016-03f351734adf",
+    "generation": 5,
+    "updatedAt": "2026-11-11T00:34:01.078Z",
+    "currentRevisionId": "01a1c806-86cb-72ec-9420-dc0b775da0b6",
     "draftRevisionId": null
   },
   {

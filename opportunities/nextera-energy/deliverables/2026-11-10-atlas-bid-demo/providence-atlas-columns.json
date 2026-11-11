@@ -26,7 +26,7 @@
       "config": {},
       "meta": {
         "kind": "computed",
-        "expression": "@\"Renewable procurement package\".docs.filter(d => d.__src_node__ === \"Read supplier offers\" && d.Supplier != null).map(d => ({supplier:d.Supplier,date:d[\"Proposal date\"],version:d[\"Proposal version\"],reference:d[\"Procurement reference\"],options:d[\"Project options\"]}))",
+        "expression": "@\"Supplier comparison\".docs.filter(d => d.__src_node__ === \"Read supplier offers\" && d.Supplier != null).map(d => ({supplier:d.Supplier,date:d[\"Proposal date\"],version:d[\"Proposal version\"],reference:d[\"Procurement reference\"],options:d[\"Project options\"]}))",
         "description": "Lists each actual supplier and its source proposal without choosing a preferred version."
       },
       "order": 0,
@@ -51,12 +51,12 @@
       "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
       "nodeId": "01a1c775-2901-7668-9e5a-5e7d68afe9c5",
       "tableId": "5d9f2961-001e-40ee-bf76-11d104c504aa",
-      "name": "Procurement Package",
+      "name": "Supplier",
       "type": "text",
       "config": {},
       "meta": {
         "kind": "aggregatePk",
-        "metadataField": "path"
+        "sourceColumnId": "b0203426-becd-4601-bddb-caaba6ea1647"
       },
       "order": 0,
       "createdAt": "2026-11-10T21:55:06.521Z"
@@ -88,64 +88,6 @@
       "createdAt": "2026-11-10T21:52:36.632Z"
     },
     {
-      "_id": "12565d25-89eb-4bf3-9f44-222a43e01c18",
-      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
-      "nodeId": "01a1c775-a89c-7338-a689-006516166bea",
-      "tableId": "5d9f2961-001e-40ee-bf76-11d104c504aa",
-      "name": "Supplier offer cards",
-      "type": "array",
-      "config": {
-        "subfields": [
-          {
-            "name": "Supplier",
-            "type": "text",
-            "config": {
-              "description": "Actual supplier/lead team."
-            }
-          },
-          {
-            "name": "What they offer",
-            "type": "text",
-            "config": {
-              "description": "Plain-English offered scope and site/phase alternatives."
-            }
-          },
-          {
-            "name": "Pricing",
-            "type": "text",
-            "config": {
-              "description": "Original rates/prices with units, currency and model; separate alternatives and revenue direction."
-            }
-          },
-          {
-            "name": "Delivery and term",
-            "type": "text",
-            "config": {
-              "description": "Original conditional schedule and contract length."
-            }
-          },
-          {
-            "name": "Main differences",
-            "type": "text",
-            "config": {
-              "description": "Material differentiators, missing details and limitations, without winner selection."
-            }
-          },
-          {
-            "name": "Evidence",
-            "type": "text",
-            "config": {
-              "description": "Exact source PDF page/section, filename and verified direct link if known."
-            }
-          }
-        ],
-        "description": "Exactly one readable overview per actual supplier, with no buyer-only cards."
-      },
-      "meta": {},
-      "order": 1,
-      "createdAt": "2026-11-10T21:55:56.835Z"
-    },
-    {
       "_id": "1b41b281-2ead-43e0-85b5-8829674c4e32",
       "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
       "nodeId": "01a1c773-85c5-74b8-9241-ccdfd2e1174e",
@@ -160,6 +102,25 @@
       "createdAt": "2026-11-10T21:53:19.254Z"
     },
     {
+      "_id": "1fabb376-db02-429f-9608-000af9d59ab1",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c775-a89c-7338-a689-006516166bea",
+      "tableId": "5d9f2961-001e-40ee-bf76-11d104c504aa",
+      "name": "Outcome",
+      "type": "enum",
+      "config": {
+        "enumValues": [
+          "Conflicting terms",
+          "Needs clarification",
+          "Ready for review"
+        ],
+        "description": "AI triage only, never approval or award. Conflicting terms for material contradictory source values; otherwise Needs clarification for material missing/unclear scope, terms or conditions; otherwise Ready for review. All remain unreviewed."
+      },
+      "meta": {},
+      "order": 1,
+      "createdAt": "2026-11-11T00:33:53.195Z"
+    },
+    {
       "_id": "3e6d6801-dbcf-4fe5-b0d2-9346e6d87145",
       "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
       "nodeId": "01a1c775-3778-741f-8f8e-e8fca181d490",
@@ -169,8 +130,8 @@
       "config": {},
       "meta": {
         "kind": "computed",
-        "expression": "@\"Renewable procurement package\".docs.filter(d => d.__src_node__ === \"Read supplier offers\" && d.Supplier != null).map(d => ({supplier:d.Supplier,lines:(d[\"Price lines\"]??[]).map(x=>({option:x.Option,description:x.Description,original:x[\"Amount raw\"],currency:x.Currency,unit:x[\"Pricing unit\"],source:x.Source,quantity:x.Quantity,unit_price:x[\"Unit price\"],printed_extension:x[\"Extended price\"],calculated_extension:typeof x.Quantity===\"number\" && typeof x[\"Unit price\"]===\"number\" ? Math.round(x.Quantity*x[\"Unit price\"]*100)/100 : null,status:typeof x.Quantity!==\"number\" || typeof x[\"Unit price\"]!==\"number\" || typeof x[\"Extended price\"]!==\"number\" ? \"no_complete_line_basis\" : Math.abs(x.Quantity*x[\"Unit price\"]-x[\"Extended price\"])<=0.01 ? \"matches\" : \"mismatch\"}))}))",
-        "description": "Checks explicit quantity × unit price only when both are stated and a printed extension exists; leaves rates and alternatives separate."
+        "expression": "@\"Supplier comparison\".docs.filter(d => d.__src_node__ === \"Read supplier offers\" && d.Supplier != null).map(d => ({supplier:d.Supplier,lines:(d[\"Price lines\"]??[]).map(x=>({option:x.Option,description:x.Description,original:x[\"Amount raw\"],currency:x.Currency,unit:x[\"Pricing unit\"],source:x.Source,quantity:x.Quantity,unit_price:x[\"Unit price\"],printed_extension:x[\"Extended price\"],calculated_extension:typeof x.Quantity===\"number\" && typeof x[\"Unit price\"]===\"number\" ? Math.round(x.Quantity*x[\"Unit price\"]*100)/100 : null,status:typeof x.Quantity!==\"number\" || typeof x[\"Unit price\"]!==\"number\" || typeof x[\"Extended price\"]!==\"number\" ? \"no_complete_line_basis\" : Math.abs(x.Quantity*x[\"Unit price\"]-x[\"Extended price\"])<=0.01 ? \"matches\" : \"mismatch\"}))}))",
+        "description": "Calculates stated quantity × unit price when present; checks against a printed extension only when present. Rates and alternatives stay separate."
       },
       "order": 1,
       "createdAt": "2026-11-10T21:55:35.584Z"
@@ -212,76 +173,18 @@
       "createdAt": "2026-11-10T21:55:06.521Z"
     },
     {
-      "_id": "447509d9-c60a-4abd-b5a6-9487463f60c8",
+      "_id": "452920b8-37d4-471f-b189-2dedb47ab0c2",
       "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
       "nodeId": "01a1c775-a89c-7338-a689-006516166bea",
       "tableId": "5d9f2961-001e-40ee-bf76-11d104c504aa",
-      "name": "Comparison by option",
-      "type": "array",
+      "name": "Outcome reason",
+      "type": "text",
       "config": {
-        "subfields": [
-          {
-            "name": "Supplier",
-            "type": "text",
-            "config": {
-              "description": "Actual supplier."
-            }
-          },
-          {
-            "name": "Option",
-            "type": "text",
-            "config": {
-              "description": "Site/phase/technology/model identifying this option."
-            }
-          },
-          {
-            "name": "Scope and inclusions",
-            "type": "text",
-            "config": {
-              "description": "Services and equipment actually offered."
-            }
-          },
-          {
-            "name": "Original price basis",
-            "type": "text",
-            "config": {
-              "description": "Rate or lump sum, currency and unit; never derived cost or savings."
-            }
-          },
-          {
-            "name": "Exclusions and conditions",
-            "type": "text",
-            "config": {
-              "description": "Explicit exclusions, dependencies and buyer responsibilities."
-            }
-          },
-          {
-            "name": "Timing",
-            "type": "text",
-            "config": {
-              "description": "Schedule and whether estimated/committed with trigger."
-            }
-          },
-          {
-            "name": "Comparability status",
-            "type": "text",
-            "config": {
-              "description": "Requires review, model/site differs, missing information or supported factual alignment. No automatic equivalence."
-            }
-          },
-          {
-            "name": "Evidence",
-            "type": "text",
-            "config": {
-              "description": "Source filename/PDFpage/section and native-source locator."
-            }
-          }
-        ],
-        "description": "One row per supplier/site/model option to avoid false equivalence."
+        "description": "Plain-English reason for this supplier's triage label with exact evidence. Distinguish source conflicts from differences between suppliers."
       },
       "meta": {},
       "order": 2,
-      "createdAt": "2026-11-10T21:55:56.835Z"
+      "createdAt": "2026-11-11T00:33:53.195Z"
     },
     {
       "_id": "7e7b1bfa-9642-4220-a2ab-3920ec4df099",
@@ -293,7 +196,7 @@
       "config": {},
       "meta": {
         "kind": "computed",
-        "expression": "@\"Renewable procurement package\".docs.filter(d => d.__src_node__ === \"Read supplier offers\" && d.Supplier != null).map(d=>({supplier:d.Supplier,missing:[(d[\"Price lines\"]??[]).length===0?\"pricing\":null,(d.Schedule??[]).length===0?\"schedule\":null,(d[\"Commercial terms\"]??[]).length===0?\"commercial_terms\":null,(d[\"Project options\"]??[]).length===0?\"option_scope\":null].filter(x=>x!=null)}))",
+        "expression": "@\"Supplier comparison\".docs.filter(d => d.__src_node__ === \"Read supplier offers\" && d.Supplier != null).map(d=>({supplier:d.Supplier,missing:[(d[\"Price lines\"]??[]).length===0?\"pricing\":null,(d.Schedule??[]).length===0?\"schedule\":null,(d[\"Commercial terms\"]??[]).length===0?\"commercial_terms\":null,(d[\"Project options\"]??[]).length===0?\"option_scope\":null].filter(x=>x!=null)}))",
         "description": "Flags missing pricing, schedule or terms for procurement review without replacing absent values with zero."
       },
       "order": 2,
@@ -328,48 +231,18 @@
       "createdAt": "2026-11-10T21:53:19.254Z"
     },
     {
-      "_id": "573fda5b-0886-4d3e-bdfb-d95a5fda5831",
+      "_id": "1ac64f06-2cf2-4279-89b0-0be0a484ab6a",
       "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
       "nodeId": "01a1c775-a89c-7338-a689-006516166bea",
       "tableId": "5d9f2961-001e-40ee-bf76-11d104c504aa",
-      "name": "Exceptions and clarification questions",
-      "type": "array",
+      "name": "What they offer",
+      "type": "text",
       "config": {
-        "subfields": [
-          {
-            "name": "Supplier",
-            "type": "text",
-            "config": {
-              "description": "Affected supplier."
-            }
-          },
-          {
-            "name": "Issue",
-            "type": "text",
-            "config": {
-              "description": "Specific missing/conflicting source fact or unit/scope/model difference."
-            }
-          },
-          {
-            "name": "Question",
-            "type": "text",
-            "config": {
-              "description": "Question that resolves the issue."
-            }
-          },
-          {
-            "name": "Evidence",
-            "type": "text",
-            "config": {
-              "description": "Original value and exact PDFpage/section; missing evidence stated explicitly."
-            }
-          }
-        ],
-        "description": "Concrete procurement-review issues and internal questions, no messages sent."
+        "description": "Scalar plain-English summary of THIS supplier's scope, sites and phases. Keep alternatives identified."
       },
       "meta": {},
       "order": 3,
-      "createdAt": "2026-11-10T21:55:56.835Z"
+      "createdAt": "2026-11-11T00:33:53.195Z"
     },
     {
       "_id": "d42470f0-86db-4a1e-b814-25d99b8a55e9",
@@ -386,6 +259,20 @@
       "createdAt": "2026-11-10T21:53:19.254Z"
     },
     {
+      "_id": "3fca3d80-87b3-420d-a2a0-11c9b7c34a4e",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c775-a89c-7338-a689-006516166bea",
+      "tableId": "5d9f2961-001e-40ee-bf76-11d104c504aa",
+      "name": "Pricing",
+      "type": "text",
+      "config": {
+        "description": "THIS supplier's original prices, rates, currency, units, escalation and models; retain conflicting values and do not sum options."
+      },
+      "meta": {},
+      "order": 4,
+      "createdAt": "2026-11-11T00:33:53.195Z"
+    },
+    {
       "_id": "c5685b3d-ae10-4505-beb8-6993253171b7",
       "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
       "nodeId": "01a1c773-85c5-74b8-9241-ccdfd2e1174e",
@@ -400,18 +287,18 @@
       "createdAt": "2026-11-10T21:53:19.254Z"
     },
     {
-      "_id": "d44e0b50-29ee-4557-add0-6d071be47beb",
+      "_id": "1e30f840-c9df-40e7-b57c-6796f119c13a",
       "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
       "nodeId": "01a1c775-a89c-7338-a689-006516166bea",
       "tableId": "5d9f2961-001e-40ee-bf76-11d104c504aa",
-      "name": "Version and evidence limits",
+      "name": "Delivery and term",
       "type": "text",
       "config": {
-        "description": "Versions/addenda references as proposed relationships only. Missing full buyer RFP, sample contracts, confidentiality legends, historical claims, and UNREVIEWED status remain visible."
+        "description": "THIS supplier's quoted conditional schedule, trigger and contract term. Do not calculate dates."
       },
       "meta": {},
-      "order": 4,
-      "createdAt": "2026-11-10T21:55:56.835Z"
+      "order": 5,
+      "createdAt": "2026-11-11T00:33:53.195Z"
     },
     {
       "_id": "4154a6a3-c0bb-4884-aceb-906b5b3cb215",
@@ -426,6 +313,20 @@
       "meta": {},
       "order": 5,
       "createdAt": "2026-11-10T21:53:19.254Z"
+    },
+    {
+      "_id": "0d40fbae-e919-4106-8629-61d2d7137bad",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c775-a89c-7338-a689-006516166bea",
+      "tableId": "5d9f2961-001e-40ee-bf76-11d104c504aa",
+      "name": "Main differences",
+      "type": "text",
+      "config": {
+        "description": "THIS supplier's material inclusions, exclusions, assumptions, qualifications and comparability questions. No winner."
+      },
+      "meta": {},
+      "order": 6,
+      "createdAt": "2026-11-11T00:33:53.195Z"
     },
     {
       "_id": "cce729c7-1894-4309-af9a-0c9615cabfb1",
@@ -498,6 +399,20 @@
       "meta": {},
       "order": 6,
       "createdAt": "2026-11-10T21:53:19.254Z"
+    },
+    {
+      "_id": "1e86d74d-a59b-4e26-bf2e-ce63f884e0a7",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c775-a89c-7338-a689-006516166bea",
+      "tableId": "5d9f2961-001e-40ee-bf76-11d104c504aa",
+      "name": "Evidence",
+      "type": "text",
+      "config": {
+        "description": "THIS supplier's source filenames, exact PDF page/section and verified direct URLs for material scalar fields. Unknown locators marked unverified."
+      },
+      "meta": {},
+      "order": 7,
+      "createdAt": "2026-11-11T00:33:53.195Z"
     },
     {
       "_id": "f51d12bd-20e2-4b04-91fc-ce4da427bef6",
@@ -600,6 +515,71 @@
       "createdAt": "2026-11-10T21:53:19.254Z"
     },
     {
+      "_id": "192f9555-6ed7-42d0-ac53-5b884c3378bb",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c775-a89c-7338-a689-006516166bea",
+      "tableId": "5d9f2961-001e-40ee-bf76-11d104c504aa",
+      "name": "Comparison by option",
+      "type": "array",
+      "config": {
+        "subfields": [
+          {
+            "name": "Option",
+            "type": "text",
+            "config": {
+              "description": "Site/phase/technology/model identifying this option."
+            }
+          },
+          {
+            "name": "Scope and inclusions",
+            "type": "text",
+            "config": {
+              "description": "Services and equipment actually offered."
+            }
+          },
+          {
+            "name": "Original price basis",
+            "type": "text",
+            "config": {
+              "description": "Rate or lump sum, currency and unit; never derived cost or savings."
+            }
+          },
+          {
+            "name": "Exclusions and conditions",
+            "type": "text",
+            "config": {
+              "description": "Explicit exclusions, dependencies and buyer responsibilities."
+            }
+          },
+          {
+            "name": "Timing",
+            "type": "text",
+            "config": {
+              "description": "Schedule and whether estimated/committed with trigger."
+            }
+          },
+          {
+            "name": "Comparability status",
+            "type": "text",
+            "config": {
+              "description": "Requires review, model/site differs, missing information or supported factual alignment. No automatic equivalence."
+            }
+          },
+          {
+            "name": "Evidence",
+            "type": "text",
+            "config": {
+              "description": "Source filename/PDFpage/section and native-source locator."
+            }
+          }
+        ],
+        "description": "THIS supplier's site/phase/model options, kept separate."
+      },
+      "meta": {},
+      "order": 8,
+      "createdAt": "2026-11-11T00:33:53.195Z"
+    },
+    {
       "_id": "aae5baf8-853e-467d-8041-5a0a8f5470a6",
       "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
       "nodeId": "01a1c773-85c5-74b8-9241-ccdfd2e1174e",
@@ -674,6 +654,43 @@
       "createdAt": "2026-11-10T21:53:19.254Z"
     },
     {
+      "_id": "5c2430f5-fbb5-49dd-a470-39c3db900cc3",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c775-a89c-7338-a689-006516166bea",
+      "tableId": "5d9f2961-001e-40ee-bf76-11d104c504aa",
+      "name": "Clarification questions",
+      "type": "array",
+      "config": {
+        "subfields": [
+          {
+            "name": "Issue",
+            "type": "text",
+            "config": {
+              "description": "Specific missing/conflicting source fact or unit/scope/model difference."
+            }
+          },
+          {
+            "name": "Question",
+            "type": "text",
+            "config": {
+              "description": "Question that resolves the issue."
+            }
+          },
+          {
+            "name": "Evidence",
+            "type": "text",
+            "config": {
+              "description": "Original value and exact PDFpage/section; missing evidence stated explicitly."
+            }
+          }
+        ],
+        "description": "Internal questions only for THIS supplier; not sent."
+      },
+      "meta": {},
+      "order": 9,
+      "createdAt": "2026-11-11T00:33:53.195Z"
+    },
+    {
       "_id": "2e96a090-0556-40fa-862c-0956b9c2dc6b",
       "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
       "nodeId": "01a1c773-85c5-74b8-9241-ccdfd2e1174e",
@@ -716,6 +733,20 @@
       "meta": {},
       "order": 10,
       "createdAt": "2026-11-10T21:53:19.254Z"
+    },
+    {
+      "_id": "f8df8086-87c5-42ed-982d-b0ed09d28e45",
+      "workflowId": "9d7d6df6-dcb2-413b-bc7b-f3562ff8d2ef",
+      "nodeId": "01a1c775-a89c-7338-a689-006516166bea",
+      "tableId": "5d9f2961-001e-40ee-bf76-11d104c504aa",
+      "name": "Version and evidence limits",
+      "type": "text",
+      "config": {
+        "description": "Explicit proposal/addenda relationships, missing full buyer baseline, confidentiality and UNREVIEWED status. Snapshot context is not independently verified."
+      },
+      "meta": {},
+      "order": 10,
+      "createdAt": "2026-11-11T00:33:53.195Z"
     },
     {
       "_id": "6509f0af-00ed-48e8-b070-20c70b13e3c0",
@@ -848,5 +879,5 @@
       "createdAt": "2026-11-10T21:53:19.254Z"
     }
   ],
-  "total": 30
+  "total": 36
 }

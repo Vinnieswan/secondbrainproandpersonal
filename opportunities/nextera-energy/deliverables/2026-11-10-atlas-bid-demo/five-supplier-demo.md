@@ -1,5 +1,8 @@
 # Five real suppliers — a separate renewable-energy procurement
 
+**Current layout:** the final table now has five independent supplier rows with top-level Supplier, Outcome, Outcome reason, offer, pricing, delivery and evidence columns. Group by Supplier or Outcome. Outcome is AI triage, while Review status remains the separate human approval state.
+
+
 Added November 10, 2026 after the user requested five more supplier examples and selected real documents from other purchases, kept in separate groups.
 
 [Open the supplier-only Atlas example](https://workflows.reducto.ai/workflows/nextera-demo-five-real-renewable-energy-suppliers-providence-water-rfp-18-155).
@@ -22,7 +25,7 @@ All five files are authentic supplier submissions, not invented examples, blank 
 
 This is a separate comparison from the City of Washington regulator purchase. Documents from different procurements are never treated as competing regulator bids. The selected five responses belong to the same Providence Water solicitation, as identified by the official Rhode Island PUC docket index. Their site, technology, ownership model, phases, AC/DC capacity and commercial alternatives remain separate.
 
-The main supplier table contains five supplier records, with descriptive document names. Buyer provenance and evidence limits are attached as supporting context outside the main table, so there is no buyer-only empty supplier group. After extraction, group by Supplier to see the five actual proposing suppliers. The aggregated procurement row contains supplier offer cards, option-by-option comparison, arithmetic checks and clarification questions.
+The main supplier table contains five supplier records, with descriptive document names. Buyer provenance and evidence limits are attached as supporting context outside the main table, so there is no buyer-only empty supplier group. After extraction, group by Supplier to see the five actual proposing suppliers. The final table now groups original documents by Supplier and contains five supplier rows with scalar summaries and triage outcomes. Options and questions remain nested only within their own supplier row.
 
 The new workflow is solar/renewable-procurement specific; the original three-regulator schema was not reused. Classification → cited supplier extraction → package grouping → deterministic pricing/completeness checks → plain-English supplier cards and comparison → manual procurement review → export. The graph and all three formulas passed validation. Auto-runs after edits are disabled. The one accepted run was started explicitly, not duplicated.
 
@@ -43,3 +46,23 @@ Latest observation: all five documents classified as Supplier proposal; each is 
 Fresh read confirms all five supplier documents completed extraction, all five supplier names are populated, and all five appear in Supplier offer cards and Supplier and version index. The package comparison is waiting for manual review, with no reported node errors. Earlier running-status notes above are historical.
 
 The Main table contains the individual proposal documents. The final Renewable procurement package table intentionally has one row for the purchase; all five proposals are nested within that row. Expand Supplier offer cards or Comparison by option to see the suppliers. This grouping is a display/grain choice, not missing proposals. [Actual unreviewed combined result](providence-results-UNREVIEWED.json). No review approval or external export occurred.
+
+## Supplier-row redesign requested by the user
+
+Regrouped the existing documents by exact Supplier (five nonmissing distinct values); Atlas does not support exploding an array into independent workflow records. Preserved the former combined package output in prior-package-comparison-UNREVIEWED.md and attached it to the Agent as explicitly unreviewed cross-offer context. Changed Agent output to scalar supplier-specific summaries and an Outcome enum. This workflow remains bounded to the one Providence Water procurement; do not later mix other purchases under a bare supplier key.
+
+Latest results, all awaiting procurement review:
+
+| Supplier | Outcome |
+|---|---|
+| Ameresco | Conflicting terms |
+| Kearsarge Energy | Needs clarification |
+| Green Development | Conflicting terms |
+| Core Development Group | Conflicting terms |
+| Tesla | Needs clarification |
+
+Outcome is AI triage: conflicting source values take priority, then material missing/unclear terms, otherwise Ready for review. It does not approve, reject or select a supplier. Human Review status remains separate.
+
+All five source extractions, overrides, source/citation/job metadata and confidence fields were compared before/after and are unchanged. Ran only Aggregate and downstream work. Final graph validation reports zero issues; all five supplier assessment rows reached human review without node errors. Native table title remains Renewable procurement package, but it now contains five independent supplier rows.
+
+[Actual five-row unreviewed JSON](providence-supplier-rows-UNREVIEWED.json) · [Five-row CSV](providence-supplier-rows-UNREVIEWED.csv) · [Source preservation audit](supplier-row-preservation-audit.json). Earlier one-package-row statements describe the historical layout and are superseded by this section.
