@@ -132,3 +132,10 @@ User explicitly requested removing both review gates so the demo produces a visi
 ## November 10, 2026 — Recommended final Edit artifact
 
 User asked what an Edit node should write for the permit use case. Recommended one Excel Permit Obligations Register per project with Project determination, Obligation register, Questions/amendments and Source documents tabs, populated from the existing results and a shared template. This supports source verification and transfer into a tracker. Recommendation only; no Edit node or workbook added. [Proposed output](deliverables/2026-11-10-permit-obligations-demo/edit-node-output-recommendation.md).
+
+
+## November 10, 2026 — Branded Word reports added to the permit demo
+
+User selected Word instead of the proposed Excel register and requested the NextEra logo in the header. Added a final Atlas Edit node using an uploaded branded template; all five project steps completed. No review gate added. Verified all 13 source extraction values, overrides, sources and confidences unchanged, as well as existing aggregate data; zero graph issues. [Word reports and configuration](deliverables/2026-11-10-permit-obligations-demo/word-output/README.md).
+
+Each report leads with the determination and next action, then priority requirements, unresolved questions, source metadata and official links. The full candidate register remains in Atlas. Sunstone and B2H remain clearly identified as comparable projects. Native files exist in Atlas but the MCP cannot download Edit attachments, so their bytes/layout are unverified. Five separately identified local Word copies from the same template and determination data are saved, with all 26 final pages rendered and visually checked. This is an AI-generated demonstration, not a human approval or compliance determination. No extraction/reasoning rerun, message, CRM update or tracker transfer.

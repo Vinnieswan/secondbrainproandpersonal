@@ -16,3 +16,6 @@ Demo payoff: open a project's workbook, read its determination, filter the regis
 Atlas MCP guidance checked this turn: Edit supports an uploaded shared template and XLSX output, with deepEdit enabled for spreadsheets. This is capability guidance, not a completed execution.
 
 Coverage: records this advisory exchange; the active turn's final message is not yet part of the canonical chat export.
+
+
+Update November 10, 2026: the user selected Word instead of Excel. The completed implementation is documented in [word-output/README.md](word-output/README.md).

@@ -80,3 +80,8 @@ Native field citations remain available in Atlas/Studio source-document views. T
 ## Recovery result
 
 The user-authorized reasoning-only retry completed successfully and advanced to specialist review. Eleven unreviewed questions were produced. All extraction values, overrides and source job IDs were verified unchanged. See `reasoning-recovery-results.json`. The original status-lookup error remains in historical execution records; it does not indicate failure of the new run. Generated map-absence claims require correction because the complete certificate PDFs include their Attachment A maps. No actual register has been human-approved.
+
+
+## November 10 Word output update
+
+The final Edit node now generates a branded Word determination for each of five projects. [Reports, provenance and verification](word-output/README.md). Upstream extraction is preserved and no review gates were reintroduced.

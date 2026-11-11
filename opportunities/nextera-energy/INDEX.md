@@ -36,7 +36,7 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 
 - [November 10 public procurement Atlas/Studio bid-comparison demo](deliverables/2026-11-10-atlas-bid-demo/README.md) — actual City of Washington regulator quotations, limited buyer baseline; runtime results and reviewed export pending.
 
-- [November 10 public permit-obligations demo](deliverables/2026-11-10-permit-obligations-demo/README.md) — official NextEra/Wheatridge source package, built Studio/Atlas configuration, review gates and observed execution limitations.
+- [November 10 public permit-obligations demo](deliverables/2026-11-10-permit-obligations-demo/README.md) — original NextEra/Wheatridge source package and build history; later entries record five projects, removed review gates and completed outputs.
 
 - [Two-page CEO brief revision prompt](deliverables/2026-11-10-two-page-ceo-brief-revision-prompt.md) — replaces storm costs with permit obligations.
 - [Devin Parse + Extract prompts](deliverables/2026-11-10-devin-parse-extract-prompts.md) — bid and permit demos.
@@ -56,3 +56,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Five-project permit-obligations Atlas demo](deliverables/2026-11-10-permit-obligations-demo/multi-project-demo.md) — 13 official documents/excerpts, separate solar/storage/transmission project groups, and source-QA record.
 
 - [Completed automatic permit determinations](deliverables/2026-11-10-permit-obligations-demo/final-project-determinations.md) — five completed project results; both review gates removed, extraction preserved.
+
+- [Branded Word permit determinations](deliverables/2026-11-10-permit-obligations-demo/word-output/README.md) — final Atlas Edit node completed for five projects; downloadable local copies with NextEra header and source links, visually checked.
