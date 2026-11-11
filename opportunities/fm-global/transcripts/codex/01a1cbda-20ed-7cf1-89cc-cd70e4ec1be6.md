@@ -149,3 +149,25 @@ Coverage gap: Current turn ongoing; final response pending.
 ### Assistant — commentary
 
 The mid-level group includes the claims workflow owners I’d prioritize: Christian Pope Campbell, Ryan Wilkes, Sunny Verma, and Erik Owsik. All 50 contacts’ original research and Nooks flags are preserved; I’m checking the grouped workbook now.
+
+## Updates captured 2026-11-11T19:54:35.473Z
+
+Coverage: Complete available visible history; corresponding updated FM workbook and seniority evidence pulled from private repository.
+
+### Assistant — final_answer
+
+Separated all **50 contacts** into individual workbook tabs:
+
+| Level | Count | Roles |
+|---|---:|---|
+| Low | 17 | Frontline adjusters, examiners and engineers |
+| Mid | 21 | Working managers, product owners and senior leads |
+| High | 12 | Division leaders, function heads and executives |
+
+Each contact retains their research, sources, and outreach notes, with a classification rationale added. “Low” describes organizational level, not experience or prospect quality.
+
+:codex-file-citation{path="/Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/fm-global/deliverables/2026-11-11-contact-hunt/fm-global-50-contacts.xlsx" artifact_kind="workbook" purpose="output"}
+
+[View all contacts grouped by level](</Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/fm-global/deliverables/2026-11-11-contact-hunt/fm-global-contacts-by-level.md>)
+
+Saved and synced to the private repository.
