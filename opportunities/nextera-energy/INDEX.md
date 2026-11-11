@@ -58,3 +58,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Completed automatic permit determinations](deliverables/2026-11-10-permit-obligations-demo/final-project-determinations.md) — five completed project results; both review gates removed, extraction preserved.
 
 - [Branded Word permit determinations](deliverables/2026-11-10-permit-obligations-demo/word-output/README.md) — final Atlas Edit node completed for five projects; downloadable local copies with NextEra header and source links, visually checked.
+
+- [CEO-ready permit workflow explanation](deliverables/2026-11-10-permit-obligations-demo/ceo-workflow-summary.md) — business importance, Edit node and the Word determination report.
