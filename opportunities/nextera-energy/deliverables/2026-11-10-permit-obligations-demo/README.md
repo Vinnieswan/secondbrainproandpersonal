@@ -1,5 +1,8 @@
 # NextEra permit-obligations demo
 
+> **Expanded November 10, 2026:** [Five-project demo guide](multi-project-demo.md). The live workflow now contains 13 documents / 340 supplied pages and five complete project packets, all awaiting specialist review. The original Wheatridge-only setup below is historical context; see the new guide and `run-status.json` for current execution and QA status.
+
+
 Built November 10, 2026. Central question: **Can we reduce the effort required to turn an approval document into an accurate, reviewable requirements register?**
 
 [Open Atlas workflow](https://workflows.reducto.ai/workflows/nextera-wheatridge-iii-permit-obligations-review-demo). Studio pipeline name: **NextEra | Energy permit obligations | Wheatridge III** (pipeline ID `k971kewc6zamdmjz0cqy5263818hzpk5`). It is saved in Studio and is not deployed as a production API endpoint.

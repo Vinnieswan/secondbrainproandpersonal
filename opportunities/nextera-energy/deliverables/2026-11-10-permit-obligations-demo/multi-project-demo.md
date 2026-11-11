@@ -14,7 +14,7 @@ Updated November 10, 2026 (America/New_York). User clarified that the demo needs
 | Sunstone Solar Project | Oregon Solar 1, LLC / Amazon after transfer; not NextEra | 2 files / 54 pages | Solar/storage duties and ownership-transfer amendment |
 | Boardman to Hemingway Transmission Line | Idaho Power; not NextEra | 2 files / 94 pages | Transmission construction restrictions and a road/disturbance determination |
 
-**13 documents, 340 supplied pages, five intended project/permit groups.** Eight documents and four project groups added. These are genuine official approvals and correspondence, not synthetic filler. The November 2026 Wagon Trail proposed split is not counted as three approved projects. Wagon Trail Solar Project and Wagon Trail Solar II are different certificates despite similar names and shared holder context.
+**13 documents, 340 supplied pages, five observed project/permit groups.** Eight documents and four project groups added. These are genuine official approvals and correspondence, not synthetic filler. The November 2026 Wagon Trail proposed split is not counted as three approved projects. Wagon Trail Solar Project and Wagon Trail Solar II are different certificates despite similar names and shared holder context.
 
 ## Execution and preservation
 
@@ -22,7 +22,7 @@ Original five-source extraction was saved with values, human overrides, citation
 
 The MCP only exposes full node/downstream reruns and retries tied to existing failed/stopped runs; creating the eight new rows did not start them. New-row retry attempts returned “No failed or stopped run contains every selected row” without starting work. Browser automation was unavailable through CUA; the alternate browser UI inspection did not start a run. Stopped queued configuration-change reruns and the previous review-waiting run, then submitted one full expanded run from Source, idempotency key `nextera-five-project-expanded-packet-20261110-01`, run `01a1c82e-2327-73cc-8292-aa122d4b3184`. This reruns the original files as well; it is not an extraction-preserving in-place rerun. Prior extraction remains archived. No review approved, internal owner assigned, due date calculated, or tracker export released.
 
-At submission: 13 source rows scheduled; B2H extraction confirmed running with job `4a2384e2-410e-4686-8018-8ff26fab0e6a`. Final completion checks are recorded in the run-status artifact and appended below when available.
+At submission: 13 source rows scheduled; B2H extraction confirmed running with job `4a2384e2-410e-4686-8018-8ff26fab0e6a`. After all 13 extractions completed, the Sunstone delimiter variation and ODFW letter key were corrected; aggregation was rerun separately with case/punctuation normalization. The regroup run (`01a1c836-7d99-72bf-be40-6044398dc823`) starts at Aggregate and preserves all completed document extractions. Five groups now contain 5, 3, 1, 2 and 2 documents respectively. Reasoning completion is recorded below.
 
 ## Changes to the existing workflow
 
@@ -118,11 +118,11 @@ All downloads came from the Oregon Department of Energy public website. Issued s
 
 - Project: Wagon Trail Solar II.
 - Issuer: Oregon Energy Facility Siting Council; executed with Wagon Trail Energy Center, LLC.
-- Date: Cover May 20, 2026; holder signature June 23; Council signature June 26 (verified visually on PDF p40). Web listing June 25 differs..
+- Date: Cover May 20, 2026; holder signature June 23; Council signature June 26 (verified visually on PDF p40). Web listing June 25 differs.
 - Status: **Final issued, signed certificate**.
 - Ownership/holder: Wagon Trail Energy Center, LLC; NextEra Energy Resources subsidiary.
 - [Official source PDF](https://www.oregon.gov/energy/facilities/Facilities%20library/2026-06-26-Attachment-A-WTSII-Site-Certificate.pdf)
-- Demo role: Primary new obligations source; separate project/permit group linked to the 2026 WREFIII split..
+- Demo role: Primary new obligations source; separate project/permit group linked to the 2026 WREFIII split.
 - Coverage: Complete 42-page signed certificate.
 
 ## Short presenter walkthrough
@@ -150,4 +150,14 @@ Visible user clarification: “no but i want more relevants documents for differ
 
 ## Source-QA corrections during execution
 
-Saved original AI values and exact cell edits in `multi-project-source-QA-corrections.json`. Applied demo-builder overrides, explicitly not specialist approval: (1) moved two certificate deadlines quoted by the informational Wagon Trail notice into exclusions; (2) grouped the dual-subject ODFW letter under its primary WREFIII amendment proceeding while retaining WTSII scope; (3) moved 15 quoted transfer/application-review rule entries in the Sunstone order into exclusions, retaining two PRE-RF-01 restatements for duplicate review. Review gates remain mandatory. These examples show why unreviewed extraction is not a verified legal register.
+Saved original AI values and exact cell edits in `multi-project-source-QA-corrections.json`. Applied demo-builder overrides, explicitly not specialist approval: (1) moved two certificate deadlines quoted by the informational Wagon Trail notice into exclusions; (2) grouped the dual-subject ODFW letter under its primary WREFIII amendment proceeding while retaining WTSII scope; (3) moved 15 quoted transfer/application-review rule entries in the Sunstone order into exclusions, retaining two PRE-RF-01 restatements for duplicate review. (4) normalized the Sunstone certificate grouping key so it joins its transfer order. Review gates remain mandatory. These examples show why unreviewed extraction is not a verified legal register.
+
+## Verified completed demo
+
+All 13 source extractions and all five cross-document reasoning steps completed. The final table contains exactly five project rows and all 13 inputs: WREFIII 5, Wagon Trail Solar 3, Wagon Trail Solar II 1, Sunstone 2, and B2H 2. Every row is **reviewing / Unassigned** at the specialist gate, with no execution errors; workflow validation reports zero issues. Auto-run is off. The aggregate-only regroup was verified to preserve all source values, overrides, citations/job metadata and confidence fields.
+
+Thirty unresolved questions remain for review. The 777 candidate items across documents are not 777 unique current duties: historical versions and restatements remain intentionally separate. No owner was assigned, due date calculated, obligation marked satisfied, review approved or approved register exported.
+
+A final source check corrected two generated reasoning errors with auditable overrides: the Wagon Trail ADR is an issued agency determination, not wholly nonbinding; and B2H PDF p74 (printed p68) shows both signatures dated September 12, 2024. The source extraction's B2H date-evidence field omitted the holder date; the final review notes explicitly identify this extraction omission. Original generated wording and exact edits are preserved in `multi-project-reasoning-QA-corrections.json`. These are demo-builder QA corrections, not specialist legal approval. Freshly regenerated outputs still require review.
+
+Saved artifacts: `multi-project-extraction-UNREVIEWED.json`, `multi-project-results-UNREVIEWED.json`, `multi-project-workflow-config.json`, both QA correction logs, and the `multi_project` section of `run-status.json`. The existing Studio/API pattern remains sufficient for extracting into an established tracker; Atlas adds the multi-document grouping, cross-document questions and explicit review gates demonstrated here.
