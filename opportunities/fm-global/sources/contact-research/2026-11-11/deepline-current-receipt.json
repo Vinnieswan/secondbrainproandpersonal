@@ -1,0 +1,185 @@
+{
+  "status": "completed",
+  "id": "6e64bb0e-41c7-4c1e-b9d0-394d6bda62e5",
+  "name": "search_contact (tool)",
+  "credits": 0,
+  "outputs": {
+    "json": {
+      "path": "/tmp/fm-hunt-2026-11-11/deepline-current.json",
+      "destination": "file",
+      "format": "json",
+      "source": "",
+      "rowCount": null,
+      "complete": null
+    },
+    "csv": []
+  },
+  "page": null,
+  "price": null,
+  "declaredOutputs": [
+    {
+      "name": "company",
+      "path": "output.persons.*.company_name"
+    },
+    {
+      "name": "email",
+      "path": "output.persons.*.professional_email"
+    },
+    {
+      "name": "first_name",
+      "path": "output.persons.*.first_name"
+    },
+    {
+      "name": "last_name",
+      "path": "output.persons.*.last_name"
+    },
+    {
+      "name": "linkedin",
+      "path": "output.persons.*.linkedin_url"
+    },
+    {
+      "name": "personal_email",
+      "path": "output.persons.*.personal_email"
+    },
+    {
+      "name": "title",
+      "path": "output.persons.*.title"
+    },
+    {
+      "name": "persons",
+      "path": "output.persons"
+    },
+    {
+      "name": "people",
+      "path": "output.persons"
+    }
+  ],
+  "schemaFile": "/var/folders/m3/wm3c0sd16mq7wj81033twvlh0000gn/T/deepline-output-4OONpB/result.schema.json",
+  "logsFile": null,
+  "collections": [
+    {
+      "source": "/output/persons",
+      "rowCount": 90,
+      "complete": null,
+      "outcomes": null,
+      "columns": [
+        "id",
+        "first_name",
+        "last_name",
+        "linkedin_id",
+        "linkedin_url",
+        "about",
+        "personal_email",
+        "location",
+        "country",
+        "company_id",
+        "company_linkedin_id",
+        "company_name",
+        "company_domain",
+        "professional_email",
+        "mobile_phone",
+        "phone_numbers",
+        "title",
+        "seniority",
+        "department",
+        "experiences",
+        "email_verified",
+        "email_confidence",
+        "email_verified_status",
+        "domain_age_days",
+        "smtp_provider",
+        "mx_record"
+      ],
+      "csv": null
+    },
+    {
+      "source": "/input/task/title_lists",
+      "rowCount": 2,
+      "complete": null,
+      "outcomes": null,
+      "columns": [
+        "name",
+        "titles"
+      ],
+      "csv": null
+    },
+    {
+      "source": "/input/task/excluded_names",
+      "rowCount": 0,
+      "complete": null,
+      "outcomes": null,
+      "columns": [],
+      "csv": null
+    },
+    {
+      "source": "/input/task/included_names",
+      "rowCount": 0,
+      "complete": null,
+      "outcomes": null,
+      "columns": [],
+      "csv": null
+    },
+    {
+      "source": "/input/task/title_filters",
+      "rowCount": 0,
+      "complete": null,
+      "outcomes": null,
+      "columns": [],
+      "csv": null
+    },
+    {
+      "source": "/input/task/departments",
+      "rowCount": 0,
+      "complete": null,
+      "outcomes": null,
+      "columns": [],
+      "csv": null
+    },
+    {
+      "source": "/input/task/seniorities",
+      "rowCount": 0,
+      "complete": null,
+      "outcomes": null,
+      "columns": [],
+      "csv": null
+    },
+    {
+      "source": "/input/task/location_countries",
+      "rowCount": 0,
+      "complete": null,
+      "outcomes": null,
+      "columns": [],
+      "csv": null
+    },
+    {
+      "source": "/input/task/company_location_countries",
+      "rowCount": 0,
+      "complete": null,
+      "outcomes": null,
+      "columns": [],
+      "csv": null
+    },
+    {
+      "source": "/input/task/company_industries",
+      "rowCount": 0,
+      "complete": null,
+      "outcomes": null,
+      "columns": [],
+      "csv": null
+    },
+    {
+      "source": "/input/task/company_employee_ranges",
+      "rowCount": 0,
+      "complete": null,
+      "outcomes": null,
+      "columns": [],
+      "csv": null
+    }
+  ],
+  "warnings": [],
+  "error": null,
+  "next": {
+    "status": "deepline runs get 6e64bb0e-41c7-4c1e-b9d0-394d6bda62e5",
+    "billing": "deepline billing usage --request-id 'public-execute:09b24d73-c689-4d4a-8a47-f501808f53ef' --json"
+  }
+}

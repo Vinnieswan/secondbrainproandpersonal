@@ -33,3 +33,13 @@ The user selected a static app. The supplied code is ready for internal hosting;
 ## 2026-11-10 — Website download restored
 
 Recreated the expired cloud-workspace code package as a durable [ZIP in the private repository](downloads/FM-Internal-Workspace-Devin-2026-11-10.zip?raw=true), with full source, ready-to-host files and Devin instructions. The website and research snapshot are unchanged. [Recreation provenance and checksums](downloads/RECREATED-2026-11-10.md) records source-hash and archive validation; runtime tests were not rerun because the execution environment was unavailable.
+
+## 2026-11-11 — Claims-focused contact research
+
+Built a [50-contact prospecting list and individual research dossier](deliverables/2026-11-11-contact-hunt/README.md) using Deepline, Nooks and public evidence: 33 claims professionals, three claims support/product contacts, 12 AI/technology contacts and two adjacent engineering/underwriting sponsors. Each includes evidence, a separate Atlas hypothesis, an individual discovery question, source dates and limitations. Forty-three have substantive professional evidence, two role/team evidence and five remain title-grade after individual searches.
+
+The strongest new business/product routes are Christian Pope Campbell (Corporate Claims Support), Ryan Wilkes (Global Portal and Claims), Sunny Verma (Dallas claims), Erik Owsik (Claims Finance) and Volker Brühl (claims team and global business rules). Prioritize a remaining preparation/review gap after existing automation, then involve an AI counterpart such as Toby Denbow or Marty Semeraro. These are discovery recommendations, not customer commitments or confirmed purchasing authority.
+
+Nooks has 23 records across separate FM and FM Global accounts. Fourteen of the selected 50 are existing contacts; eight have active enrollments and Jeevan Pendli has a prior bounce. Suman Acharya’s stored email has a non-FM domain and needs checking. Anne M. Ciresi was excluded after a retirement entry contradicted the headline. No outreach, enrollment or CRM changes were made.
+
+New public evidence includes an undated Nimble Gravity case study on existing agentic submissions and proposed extension into claims. It was available through search indexing but direct fetch did not render; treat as vendor-reported context requiring confirmation. [Full provenance and raw source responses](sources/contact-research/2026-11-11/). Deepline observed spend was 0.05 credits; current-domain contact search used its free included allowance.
