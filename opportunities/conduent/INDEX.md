@@ -24,3 +24,11 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)
 
 [Project mappings and source folders](../../migration/PROJECTS.md)
+
+## November 11, 2026 prospecting research
+
+- [50-person workbook and export package](outputs/2026-11-11-conduent-prospecting/README.md)
+- [Full individual research dossier](outputs/2026-11-11-conduent-prospecting/conduent-50-contact-research.md)
+- [Source evidence, Nooks coverage and Deepline run costs](sources/prospecting/2026-11-11/README.md)
+- [Visible conversation history](transcripts/codex/01a1cbde-55d7-7303-aeba-730e48273cd8.md)
+

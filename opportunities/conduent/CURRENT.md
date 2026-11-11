@@ -46,3 +46,16 @@ Use the preserved evidence before repeating research or asking the user to recon
 ## App attachment status — November 10, 2026
 
 The repository files are available in this cloud workspace. This session has no supported tool for assigning an existing chat to a project and no filesystem access to the registered Mac project folder. Updating these repository files does **not** change app project membership or install files into the Mac project. The requested native project attachment remains pending; do not report it complete.
+
+## November 11, 2026 — 50-person prospecting research completed
+
+Used the reducto-lead-hunting skill, Deepline role discovery, read-only Nooks context and individual public research. [Complete deliverable package](outputs/2026-11-11-conduent-prospecting/README.md) and [source/method register](sources/prospecting/2026-11-11/README.md).
+
+- 50 selected from 89 audited candidates. Evidence tiers: 42 sourced individual work/background, four title+product and four title only. All top ten have substantive individual evidence. The dossier separates current-role confidence, historical work and workflow hypotheses.
+- Prioritize Susan Dockett for contract-to-billing, Gloree Centeno for implementation handoff discovery, Michele Romeo for contract/control evidence, Alex Hawkins for invoice/contract analytics, and Nitin Jain for AI evaluation. Saurabh Prabhat adds direct enterprise GenAI/agentic-platform evidence.
+- Preserve H6/H7/H8 as hypotheses. Conduent's November 5 results announce an AI Center of Excellence and existing AI product investment. No customer-validated pain, sponsor, budget, timeline or commitment was established.
+- Jitender Bhatia is in James Gashi's active new Atlas event sequence; a ready auto-email was due November 12 at 08:27 ET. Ericka Browne and Jim Madole are in Vinnie's existing event sequence. Coordinate these activities before new outreach. No messages or CRM changes performed.
+- Gopal V and Ranjita Bhowal remain excluded. Jayan Pillai's current-employer conflict, departed contacts, title changes and weak matches are preserved in the audit. Anna Grassi was held and replaced by stronger individual evidence for Saurabh.
+- Deepline: five-contact pilot plus eight role groups; 28 unique accepted contacts. Saurabh was manually rescued from a literal role-match rejection. Measured run cost: 1.09 credits. No paid email/mobile enrichment.
+- Next action: begin targeted discovery using the ranked openers, confirm current responsibilities, then locate one named review workflow and its existing application before proposing an Atlas or component evaluation.
+
