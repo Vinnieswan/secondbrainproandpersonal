@@ -28,3 +28,10 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Marla Wilson — Provider Data Solutions](contacts/marla-wilson.md), verified and sheet details updated October 29, 2026.
 
 [Project mappings and source folders](../../migration/PROJECTS.md)
+
+## November 11 contact research
+
+- [50-contact prospecting workbook](deliverables/2026-11-11-atlas-prospecting/elevance-health-50-contacts.xlsx)
+- [Individual research and outreach rationale](deliverables/2026-11-11-atlas-prospecting/elevance-health-50-contact-dossiers.md)
+- [Portable CSV](deliverables/2026-11-11-atlas-prospecting/elevance-health-50-contacts.csv) and [candidate audit](deliverables/2026-11-11-atlas-prospecting/elevance-health-contact-audit.csv)
+- [Source registry and Nooks coverage](sources/lead-hunt/2026-11-11/README.md)

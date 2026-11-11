@@ -1,0 +1,131 @@
+{
+  "kind": "prebuilt_play",
+  "id": "prebuilt/company-to-contact-batch",
+  "displayName": "Role Contacts CSV from Companies",
+  "description": "Find people by role for a CSV of companies, from domain, name or LinkedIn company URL columns plus the roles you want. Adds the role-matched contacts or a miss reason to each row.",
+  "cost": "0.231 avg, 0.0935 median, 0.8 max Deepline credits per row (98 observed runs; not a quote)",
+  "guidance": [
+    "Calling company_titles first for each target company is strongly recommended. Select relevant roster titles for each row’s roles filter to search titles that company actually uses. Verify returned titles and current employment."
+  ],
+  "inputs": {
+    "csv": {
+      "type": "string",
+      "required": true
+    },
+    "columns": {
+      "type": "object",
+      "required": false
+    }
+  },
+  "rowInputs": {
+    "company_name": {
+      "type": "string",
+      "required": false,
+      "means": "company.name.value"
+    },
+    "domain": {
+      "type": "string",
+      "required": false,
+      "means": "company.domain.value",
+      "example": "example.com"
+    },
+    "linkedin_company_url": {
+      "type": "string",
+      "required": false,
+      "means": "company.linkedin.url.value"
+    },
+    "roles": {
+      "type": "string",
+      "required": false,
+      "description": "Titles to find, separated by ; , or |. A person matches when every word of one role is in their title, in any order: \"VP Engineering\" matches \"VP of Engineering\" and \"CTO\" matches \"Chief Technology Officer\". Default: VP Sales; Head of Sales; VP Marketing."
+    },
+    "seniority": {
+      "type": "string",
+      "required": false,
+      "description": "Seniority levels, separated by ; , or |: C-Level, Founder, VP, Head, Director, Manager, Senior, Entry or Intern. Default: VP; Head; Director; C-Level."
+    },
+    "limit": {
+      "type": "string",
+      "required": false,
+      "description": "Role-matched contacts wanted per company, 1-10 (default 3). Sources are searched cheapest first. The search stops once this many people match, or once a source returns fewer people than asked for and at least one of them matches. Every person a source returns is billed."
+    }
+  },
+  "outputs": {
+    "rows": {
+      "type": "object",
+      "description": "Durable row dataset. Each row preserves the source columns and adds the role-matched contacts."
+    }
+  },
+  "rowOutputs": {
+    "contacts": {
+      "type": "object[] | null",
+      "description": "People whose title matches a requested role, with the same fields company-to-contact returns, including location. People the sources returned in other roles are in rejected_candidates with miss_reason role_mismatch."
+    },
+    "contact_found": {
+      "type": "boolean"
+    },
+    "contact_count": {
+      "type": "number"
+    },
+    "miss_reason": {
+      "type": "string | null"
+    },
+    "first_contact_first_name": {
+      "type": "string | null",
+      "means": "person.name.first.value"
+    },
+    "first_contact_last_name": {
+      "type": "string | null",
+      "means": "person.name.last.value"
+    },
+    "first_contact_title": {
+      "type": "string | null",
+      "means": "person.job.title.value"
+    },
+    "first_contact_email": {
+      "type": "string | null",
+      "means": "person.email.value"
+    },
+    "first_contact_linkedin_url": {
+      "type": "string | null",
+      "means": "person.linkedin.url.value"
+    },
+    "first_contact_location": {
+      "type": "string | null",
+      "description": "Where the first contact is based, as the source reports it."
+    },
+    "first_contact_source": {
+      "type": "string | null"
+    },
+    "first_contact_confidence": {
+      "type": "string | null",
+      "description": "high: the title matches a requested role and the company does not conflict with the input. Off-role people are not contacts."
+    }
+  },
+  "run": {
+    "cli": "deepline run prebuilt/company-to-contact-batch --input '{\"csv\":\"...\"}'",
+    "play": "import deepline from 'deepline';\nexport default async function () {\n  const output = await deepline.runPlay('company_to_contact_batch', 'prebuilt/company-to-contact-batch', {\"csv\":\"...\"});\n  const rows = output.rows;\n  return { rows };\n}"
+  },
+  "source": "deepline plays get prebuilt/company-to-contact-batch --source --out ./company-to-contact-batch.play.ts",
+  "hidden": [
+    "roles",
+    "seniority",
+    "limit",
+    "search_limit",
+    "deepline_native_title_filter_expression",
+    "prospeo_seniority",
+    "source_attempts",
+    "rejected_candidates",
+    "provider_warnings",
+    "company_to_contact_by_role_waterfall"
+  ],
+  "dashboardUrl": "https://code.deepline.com/dashboard/plays/prebuilt%2Fcompany-to-contact-batch",
+  "command_context": {
+    "active_organization": {
+      "org_id": "jh7dt1sq9yer8mz6vh35msphtx8cmjj7",
+      "org_name": "Reducto GTM"
+    },
+    "auth_scope": "global",
+    "metadata_source": "host_env"
+  }
+}

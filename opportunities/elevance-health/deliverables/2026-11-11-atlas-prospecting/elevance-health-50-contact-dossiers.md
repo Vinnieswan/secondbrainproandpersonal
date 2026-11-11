@@ -85,7 +85,7 @@ Evidence:
 
 **Opening question:** In the authorization workflow, where do incomplete or difficult-to-parse clinical packets still require manual evidence preparation before your AI can evaluate the request?
 
-**Current-role check:** High for company; medium-high for exact seniority. MERGE with existing Madeline Nevermann record; this is one person, not an additional contact. Patent inventorship supports involvement in the invention, not proof the patented design is deployed or that she owns today's operational queue.
+**Current-role check:** High for company; medium-high for exact seniority. Patent inventorship supports involvement in the invention, not proof the patented design is deployed or that she owns the current operational queue. Director and Senior Director title variants remain; confirm exact current title.
 
 **Nooks:** No match in reviewed Elevance/Anthem accounts. Search covered 43 exact-account records; absence does not establish no relationship elsewhere.
 
@@ -1280,7 +1280,7 @@ Evidence:
 
 ## Research coverage and exclusions
 
-Audited 129 unique candidates across providers, public research and Nooks. Complete inclusion/bench decisions are in the audit CSV.
+Audited 135 unique candidates across providers, public research and Nooks. Complete inclusion/bench decisions are in the audit CSV.
 
 Recent declines: Ashok Nandepu and Dang Vo are held. Meghna Mittal, Kuber Chaurasiya, Kali Drake and Trina Loughery have contrary current-employer evidence. Srikanth Neelam, Katherine Dallow, Sherri Richardson and Sheri Reed have unresolved employment conflicts. Robyn Scrivner was excluded after retirement/death evidence. Madeline Nevermann and Madeline Glasheen were merged. These are contact-quality decisions, not source-system edits.
 
@@ -1290,4 +1290,4 @@ Nooks transcript access failed although some call records indicate transcripts e
 
 [View batch run](https://code.deepline.com/dashboard/plays/prebuilt%2Fcompany-to-contact-batch?runId=play%2Fprebuilt%2Fcompany-to-contact-batch%2Frun%2F20261111t183211-407-f2f704d9-caller-af388f668eba8685d762a0d0fd3c3a114ca6934a884d8c1c62d4f4895d5e3c77) · [View pilot](https://code.deepline.com/dashboard/plays/prebuilt%2Fcompany-to-contact?runId=play%2Fprebuilt%2Fcompany-to-contact%2Frun%2F20261111t183032-457-1f2115db-caller-2afe42ad8ef699f7cdce098b8ca892735b1abe8230577a3d30f96649cc05473f)
 
-Measured posted-wallet decrease: 5.252 credits. Pending exposure: 0.5 before and 0.53 after. This is a shared-workspace balance measurement, not a per-person invoice; composed-run parent receipts understate child-tool usage. Workspace monthly cap was off and was not changed. Pilot and batch used explicit run limits. No contact email/phone enrichment was requested or performed.
+Attributed run spend: 3.87 Deepline credits (pilot 1.11; batch 2.76), from run-scoped billing usage. The earlier 2.36-credit pilot balance decrease and 5.252-credit interim total included shared-workspace activity and must not be treated as this task's cost. Source-level entries report posted/final charges. Workspace monthly cap was off and was not changed. Pilot and batch used explicit run limits. No contact email/phone enrichment was requested or performed.

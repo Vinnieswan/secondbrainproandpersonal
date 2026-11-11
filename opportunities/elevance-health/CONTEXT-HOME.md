@@ -37,3 +37,7 @@ The recovery is not the latest complete original filesystem. Missing generated W
 Future work should read this file and CURRENT.md, save deliverables and dated source records in this same account folder, and sync to the private repository. Repository persistence does not automatically change app project settings or inject context into other running chats.
 
 [November 10 verification record](sources/context-repair-2026-11-10.json)
+
+## November 11 prospecting deliverables
+
+The new [50-contact workbook](deliverables/2026-11-11-atlas-prospecting/elevance-health-50-contacts.xlsx) and [individual dossiers](deliverables/2026-11-11-atlas-prospecting/elevance-health-50-contact-dossiers.md) include current-source checks and Nooks relationship context. Use the [source registry](sources/lead-hunt/2026-11-11/README.md) for coverage and the audit CSV for exclusions. This is prospecting research, not a newly established opportunity or customer commitment.
