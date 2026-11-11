@@ -104,3 +104,9 @@ Fresh Atlas reads confirm all five Providence Water supplier documents completed
 ## November 10, 2026 — Additional permit demo sources curated
 
 Downloaded five additional official Oregon documents: signed WTSII certificate, 2020 WREFII Amendment 1 final order, August 2020 boundary determination, October 2020 WREFII wildlife monitoring plan, and historical split diagram. [Curated additions and source examples](deliverables/2026-11-10-permit-obligations-demo/additional-documents.md). Also indexed ODAV correspondence and draft habitat/wildfire plans inside the existing 2026 order. WTSII certificate signatures verified visually; plan approval/current version remains subject to review. Keep WREFII wind, WREFIII solar, and WTSII separate; update hard-coded grouping before ingesting. Existing Atlas extraction/review unchanged; no upload or rerun in this source-finding task.
+
+## November 10, 2026 — Four-pipeline summary and initiative mapping
+
+The account chat supplied the fourth, equipment-manual Studio link and reports sending the four-pipeline summary to Vinnie’s self-DM, not Adit. [Preserved summary and mapping](deliverables/2026-11-10-four-pipelines-and-business-initiatives.md). Geotechnical extraction remains the customer-evidenced entry; equipment manuals, permits and bids map to proposed field-productivity, development and procurement benefits. No confirmed REWIRE inclusion or independently verified savings. No message sent by this archive.
+
+The bid chat reports all five Providence supplier proposals processed into one package row; subsequent supplier-layout work remains active and its incomplete turn is deferred. Permit expansion documents and provenance are already synced; no additional extraction is claimed from collecting them.
