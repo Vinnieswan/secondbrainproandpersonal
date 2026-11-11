@@ -54,3 +54,7 @@ The October 29 preparation packet reports a Monday November 2 noon Eastern meeti
 Read back in Salesforce: 2. Scope, $150,000, Most Likely, close 2026-12-17. Next step: 11/2 noon ET: Vinnie/Tom confirm legal/DDQ/MSA clearance and delivery of 2,500 invoices + ground truth; agree fair Azure comparison, review before Nov 26, initial paid volume, budget owner and procurement plan. Next-step date 2026-11-02 is the planned action date; see evidence for confirmed versus proposed meetings.
 
 All eight MEDDPICC narrative fields and source notes were refreshed; buyer/champion contact lookups remain blank where qualification is unverified. This dated refresh supersedes older current-status statements in this file while preserving their history. [Full updated fields and sources](updates/2026-10-30-medpicc-refresh.md). [Shared forecast handoff](../../shared/salesforce-updates/updates/2026-10-30-medpicc-forecast/forecast.md): Gong submission remains blocked because this session has no Gong write/browser capability.
+
+## November 11, 2026 — morning planner report (secondary evidence)
+
+The completed planner chat reports WPP requested 2,000+ invoices and moved its meeting to November 17 at 12:30 PM ET. Underlying email/calendar evidence was not re-read by this sync; this does not establish delivery or processing completion. [Preserved report and provenance](sources/slack/2026-11-11-morning-planner-report.md).

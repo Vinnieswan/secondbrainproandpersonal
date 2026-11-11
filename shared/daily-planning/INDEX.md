@@ -10,3 +10,5 @@ Cross-account plans and recaps are archived here. Each report remains dated seco
 - [October 29 morning plan and checkpoint](sources/slack/2026-10-29-morning-plan.md)
 
 - [October 29 evening recap and checkpoint](sources/slack/2026-10-29-evening-recap.md)
+
+- [November 11 WPP invoice request and meeting change](../../opportunities/wpp/sources/slack/2026-11-11-morning-planner-report.md) — account-specific result preserved with secondary-evidence coverage.

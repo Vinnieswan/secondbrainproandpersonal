@@ -31,3 +31,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 2 initiative dossier — archived Page](deliverables/2026-11-02-wpp-initiative-dossier.md)
 
 [Project mappings and source folders](../../migration/PROJECTS.md)
+
+- [November 11 morning planner report](sources/slack/2026-11-11-morning-planner-report.md) — attributed invoice request and meeting change.
