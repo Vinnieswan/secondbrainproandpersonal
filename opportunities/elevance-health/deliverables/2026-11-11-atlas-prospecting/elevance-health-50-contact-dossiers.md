@@ -98,7 +98,33 @@ Evidence:
 - [Undated indexed self-profile; retrieved 2026-11-11](https://www.linkedin.com/in/madeline-nevermann-glasheen-433386100)
 - [Granted 2025-05-06; filed 2023-04-13](https://patents.google.com/patent/US12293835B1)
 
-### 4. Billy Oropallo
+### 4. Jing Xu
+
+**Director of Data Science — Elevance Health**
+
+**Route:** Payment integrity and investigations. **Evidence:** sourced.
+
+**Individual research:** This is a direct document-agent prospect. In her own public hiring post, Xu describes recruiting GenAI/AI engineers for healthcare fraud, waste and abuse work using claims, medical records, policy and appeals information, including unstructured sources. She names intelligent workflow automation and LLM-powered insights as solution areas. A separate current profile search identifies Elevance; a contact directory supplies the Director of Data Science title. No provider-reported contact details were unlocked. The source proves her team's relevant problem domain, but does not prove current parser choice or an approved vendor evaluation.
+
+**Why reach out:** Discuss an evaluation of medical-record and appeal evidence ingestion: preserve tables and context, identify fields and cited supporting passages, and compare how much review is needed before investigators can use the output. Atlas/document agents fit the preparation and evidence-assembly layer; avoid offering automated adverse-benefit decisions.
+
+**Document-agent hypothesis:** Prepare cited medical-record and appeal evidence for FWA investigators: extract relevant fields and passages, preserve document structure, and route uncertain evidence for human review.
+
+**Opening question:** When your FWA GenAI workflows combine claims, medical records and appeal documents, which document types create the most evidence extraction or human-review work?
+
+**Current-role check:** Own current Elevance hiring post and public profile; Director title corroborated by professional directory. Current work supported by her own post; Director title from directory corroboration. Source date not explicit in returned result; retrieved November 11, 2026. Specific parser choice, vendor evaluation and purchasing authority remain unknown.
+
+**Nooks:** No match in reviewed Elevance/Anthem accounts. Reviewed the saved 43-contact account export; absence does not establish no relationship elsewhere.
+
+[LinkedIn profile](https://www.linkedin.com/in/jing-xu-b5927143)
+
+Evidence:
+
+- [Undated; retrieved 2026-11-11](https://www.linkedin.com/posts/jing-xu-b5927143_were-hiring-gen-ai-engineers-3-open-roles-activity-7460335486927106048-wzTG)
+- [Undated; retrieved 2026-11-11](https://www.linkedin.com/in/jing-xu-b5927143)
+- [Undated; retrieved 2026-11-11](https://contactout.com/Jing-Xu-668849)
+
+### 5. Billy Oropallo
 
 **AI Engineering, Data Science and Platform Executive (functional description; exact title unresolved) — Elevance Health**
 
@@ -123,7 +149,7 @@ Evidence:
 - [Relative date only; retrieved 2026-11-11](https://www.linkedin.com/posts/billyoropallo_senior-ai-platform-engineer-activity-7376996021152698368-cpMk)
 - [Relative date only; retrieved 2026-11-11](https://www.linkedin.com/posts/brian-maher-76b05a1_senior-ai-platform-engineer-activity-7377729972624584704-nArb)
 
-### 5. Venus Garg
+### 6. Venus Garg
 
 **Sr. Solutions Eng Exec Advisor, Enterprise AI — Elevance Health**
 
@@ -149,7 +175,7 @@ Evidence:
 - [2025-05-30](https://al-kindipublishers.org/index.php/jcsts/article/view/9781)
 - [Undated; profile identity checked 2026-11-11](https://globalrecognitionawards.org/winners/2025/venus-garg-recognized-with-a-2025-global-recognition-award/)
 
-### 6. Matt Glynos
+### 7. Matt Glynos
 
 **Vice President, Carelon Payment Integrity — Carelon**
 
@@ -171,7 +197,7 @@ Evidence:
 
 - [2026-04-13](https://www.elevancehealth.com/our-approach-to-health/digitally-enabled-healthcare/how-ai-helps-fight-fraud-waste-and-abuse)
 
-### 7. Abhimanyu Dhar
+### 8. Abhimanyu Dhar
 
 **Lead Business System Architect for AI based Roster Automation Solution and Provider Data Operations — Elevance Health**
 
@@ -196,7 +222,7 @@ Evidence:
 - [Undated unless specified; retrieved 2026-11-11](https://theorg.com/org/elevance-health/person/abhimanyu-dhar)
 - [Undated public search extract](https://www.linkedin.com/in/abhimanyu-dhar-81a95810)
 
-### 8. Brian Maher
+### 9. Brian Maher
 
 **Head of Engineering & Science for AI/ML/GenAI Platforms — Elevance Health**
 
@@ -221,7 +247,7 @@ Evidence:
 - [2026 event; exact post date unavailable](https://www.linkedin.com/posts/university-hospitals-ventures_ai-is-reshaping-how-healthcare-organizations-activity-7430597095704674304-wNw7)
 - [Relative date only; retrieved 2026-11-11](https://www.linkedin.com/posts/brian-maher-76b05a1_senior-ai-platform-engineer-activity-7377729972624584704-nArb)
 
-### 9. Chris Huber Reitz
+### 10. Chris Huber Reitz
 
 **Senior Director, Enterprise AI — Elevance Health**
 
@@ -246,7 +272,7 @@ Evidence:
 - [Undated; retrieved 2026-11-11](https://world.aiacceleratorinstitute.com/location/agentichealthcare/speaker/chrishuberreitz)
 - [2026; exact date not captured](https://sps.columbia.edu/news/teaching-and-learning-age-ai)
 
-### 10. Darvin Moonjely
+### 11. Darvin Moonjely
 
 **AI & Automation Manager — Elevance Health / Carelon (legacy Anthem profile)**
 
@@ -270,7 +296,7 @@ Evidence:
 
 - [Undated public profile; retrieved 2026-11-11](https://www.linkedin.com/in/darvin-moonjely)
 
-### 11. Anamika Gopal
+### 12. Anamika Gopal
 
 **AI Product Manager | Healthcare GenAI & Agentic AI / Solutions Business Architect Specialist — Elevance Health**
 
@@ -295,7 +321,7 @@ Evidence:
 - [Undated indexed profile; original posts displayed as 1 week / 1 month old; exact publication dates unverified](https://www.linkedin.com/in/anamika-gopal-03422623)
 - [Last updated 2026-09-10](https://www.signalhire.com/profiles/anamika-gopal%27s-email/6656679)
 
-### 12. Naga Vellala
+### 13. Naga Vellala
 
 **Vice President, AI & Service Engineering; AI Innovation Pod Lead — Elevance Health / Anthem**
 
@@ -320,7 +346,7 @@ Evidence:
 - [Undated; indexed profile retrieved 2026-11-11](https://www.linkedin.com/in/enterprise-technology-operations)
 - [2024](https://www.pega.com/insights/resources/pegaworld-inspire-2024-don-schuerman-keynote-future-real-time-optimization)
 
-### 13. Jennifer Bellcour
+### 14. Jennifer Bellcour
 
 **Director, Carelon Payment Integrity Solutions, Data Mining — Carelon / Elevance Health**
 
@@ -345,7 +371,7 @@ Evidence:
 - [Undated; checked 2026-11-11](https://kisacoresearch.com/node/23838)
 - [Undated public search extract; retrieved 2026-11-11](https://www.linkedin.com/in/jenniferbellcour)
 
-### 14. Jeffrey Eaton
+### 15. Jeffrey Eaton
 
 **Vice President and Chief Product Officer — Carelon**
 
@@ -370,7 +396,7 @@ Evidence:
 - [2026-05-21 appointment post, corroborated by dated report](https://www.linkedin.com/in/jeffrey-eaton-714828b6)
 - [2026-05-21](https://www.beckerspayer.com/executive-moves/elevance-taps-chief-product-officer-for-services-subsidiary/)
 
-### 15. Carl Cook
+### 16. Carl Cook
 
 **Director Digital Solutions - Payment Integrity and Revenue Recovery — Elevance Health**
 
@@ -395,7 +421,7 @@ Evidence:
 - [Undated unless specified; retrieved 2026-11-11](https://www.linkedin.com/in/cookca)
 - [Updated 2026-08-22](https://www.signalhire.com/profiles/carl-cook%27s-email/15213479)
 
-### 16. Mark Xuereb
+### 17. Mark Xuereb
 
 **AI Data Science, Digital Technology Payment Integrity Medical Director-Carelon Digital Platforms — Elevance Health**
 
@@ -420,7 +446,7 @@ Evidence:
 - [Undated unless specified; retrieved 2026-11-11](https://theorg.com/org/elevance-health/person/mark-xuereb)
 - [Undated public profile; training issued 2024-10](https://www.linkedin.com/in/mark-xuereb-md-cpc-b428074)
 
-### 17. Sangeetha Somayajula
+### 18. Sangeetha Somayajula
 
 **Senior Director AI Technology — Elevance Health**
 
@@ -446,7 +472,7 @@ Evidence:
 - [Undated; retrieved 2026-11-11](https://theorg.com/org/elevance-health/person/sangeetha-somayajula)
 - [Undated; Jan 2026 start listed](https://salesql.com/directory/people/sangeetha-somayajula-47d36ce0925d)
 
-### 18. Prasannal Nithyanandam
+### 19. Prasannal Nithyanandam
 
 **Staff VP, Responsible AI / AI Enablement — Elevance Health**
 
@@ -471,7 +497,7 @@ Evidence:
 - [2026; exact date unavailable](https://www.linkedin.com/posts/prasanna-nithyanandam_elevancehealth-responsibleai-aienablement-activity-7458920457694752768--FfJ)
 - [2026](https://lp.cdomagazine.tech/2026/top-25-chicago-data-ai-leaders-list)
 
-### 19. Beth Franke
+### 20. Beth Franke
 
 **Staff Vice President, Special Investigations Unit — Elevance Health**
 
@@ -498,7 +524,7 @@ Evidence:
 - [Undated; profile identity checked 2026-11-11](https://www.linkedin.com/in/beth-franke-281155b9)
 - [Undated; profile identity checked 2026-11-11](https://www.linkedin.com/posts/beth-franke-281155b9_business-change-director-siu-fraud-and-activity-7500965265589927936-jpFq)
 
-### 20. Aaron Browder
+### 21. Aaron Browder
 
 **President, Carelon Payment Integrity Solutions — Carelon**
 
@@ -525,7 +551,7 @@ Evidence:
 - [Undated; profile identity checked 2026-11-11](https://www.linkedin.com/in/aaron-browder)
 - [Undated; profile identity checked 2026-11-11](https://www.linkedin.com/posts/aaron-browder_im-grateful-to-work-with-such-an-amazing-activity-7256657143108378624-sbTv)
 
-### 21. Christol Green
+### 22. Christol Green
 
 **E-Solutions Senior Business Consultant/Advisor — Elevance Health**
 
@@ -550,7 +576,7 @@ Evidence:
 - [2025-06-12](https://www.caqh.org/hubfs/CORE/06.12.25%20CORE%20X12%20Attachments%20Part%202%20Webinar.pdf)
 - [Undated; search retrieved 2026-11-11](https://www.linkedin.com/in/christol-green-6249208)
 
-### 22. Mary Lynn Bushman
+### 23. Mary Lynn Bushman
 
 **Agile Product Manager, Wellpoint Federal; WEDI Attachments Sub Workgroup Co-Chair — Wellpoint Federal, an Elevance Health company**
 
@@ -573,7 +599,7 @@ Evidence:
 - [2026-05-14](https://workgroupforelectronicdatainterchangewedi.growthzoneapp.com/ap/CloudFile/Download/LwRxldxP)
 - [2026-04-08](https://members.wedi.org/event-calendar/Details/8060-fundamentals-preparing-for-the-wedi-federal-policy-consultation-fpc-1689505?sourceTypeId=Website)
 
-### 23. Ashok Chennuru
+### 24. Ashok Chennuru
 
 **Chief Data and Digital Transformation Officer — Elevance Health / Carelon**
 
@@ -598,7 +624,7 @@ Evidence:
 - [2026-06-23](https://www.elevancehealth.com/newsroom/elevance-health-makes-clinical-review-faster-more-connected-with-health-os)
 - [2026-06-24](https://www.beckerspayer.com/leadership/creating-faster-prior-authorization-pathways-through-better-information-sharing/)
 
-### 24. Bryce Ott
+### 25. Bryce Ott
 
 **Director of AI Engineering — Elevance Health**
 
@@ -623,7 +649,7 @@ Evidence:
 - [Undated; retrieved 2026-11-11](https://www.linkedin.com/in/brycedott)
 - [Undated; retrieved 2026-11-11](https://theorg.com/org/elevance-health/person/lohiya-a)
 
-### 25. Rajeev Ranjan
+### 26. Rajeev Ranjan
 
 **Director of Product Management | Enterprise AI & Business Transformation — Elevance Health**
 
@@ -647,7 +673,7 @@ Evidence:
 
 - [Profile undated; listed work issued 2022-02-17; retrieved 2026-11-11](https://www.linkedin.com/in/rajeevranjan2301)
 
-### 26. Reddi Gudla
+### 27. Reddi Gudla
 
 **Staff Vice President, Exponential Engineering — Elevance Health**
 
@@ -672,7 +698,7 @@ Evidence:
 - [2022](https://d1.awsstatic.com/events/Summits/reinvent2022/AIM204_Automate-insurance-document-processing-with-AI.pdf)
 - [2023 event; indexed profile retrieved 2026-11-11](https://www.linkedin.com/in/reddi-gudla)
 
-### 27. Kiran Canchi
+### 28. Kiran Canchi
 
 **Senior Director — Engineering — Elevance Health / Anthem**
 
@@ -696,7 +722,7 @@ Evidence:
 
 - [Post labeled 3 years old in indexed snapshot; retrieved 2026-11-11](https://www.linkedin.com/in/kirancanchi)
 
-### 28. Gino Tesei
+### 29. Gino Tesei
 
 **Principal Engineer, Enterprise AI Platform — Elevance Health**
 
@@ -723,7 +749,7 @@ Evidence:
 - [Published 2023-03-20](https://pubmed.ncbi.nlm.nih.gov/36940895/)
 - [Granted 2026-02-10](https://patents.google.com/patent/US12548680B1/en)
 
-### 29. Justin Vincent
+### 30. Justin Vincent
 
 **Senior Director, Clinical AI — Elevance Health**
 
@@ -748,7 +774,7 @@ Evidence:
 - [Undated; retrieved 2026-11-11](https://www.linkedin.com/in/justinvincentphd)
 - [2026; exact date unavailable](https://www.linkedin.com/posts/justinvincentphd_i-was-honored-to-participate-in-a-recent-activity-7439893968793968640-140C)
 
-### 30. Lohith Deshpande
+### 31. Lohith Deshpande
 
 **Director of AI & Innovation / Director Data Science & AI — Elevance Health**
 
@@ -774,7 +800,7 @@ Evidence:
 - [2025; exact date not captured](https://aijourn.com/mywellguide-personalized-article-recommendations-for-better-living/)
 - [Undated; retrieved 2026-11-11](https://www.linkedin.com/in/lohithdeshpande)
 
-### 31. Ashish Gupta
+### 32. Ashish Gupta
 
 **Managing Director-Tech & Head of AI, Carelon GCC — Elevance Health India / Carelon Global Solutions**
 
@@ -799,7 +825,7 @@ Evidence:
 - [2026; retrieved 2026-11-11](https://www.indiamobilecongress.com/speakers)
 - [Undated; retrieved 2026-11-11](https://in.linkedin.com/in/ashish-gupta-7220276)
 
-### 32. Pawan Sachdeva
+### 33. Pawan Sachdeva
 
 **Senior Managing Director and Technology Head - India — Carelon Global Solutions India**
 
@@ -824,7 +850,7 @@ Evidence:
 - [2026-10-14 to 2026-10-15 event](https://www.worldaisummit.com/assets/speaker_details/pawan-sachdeva.html)
 - [Undated; retrieved 2026-11-11](https://in.linkedin.com/in/pawans)
 
-### 33. Stacia Strouss
+### 34. Stacia Strouss
 
 **Vice President, AI Programs & Governance (provider and leadership-move report) — Elevance Health / Carelon Digital Platforms**
 
@@ -850,7 +876,7 @@ Evidence:
 - [Search index approximately 1.2 years old; exact publication date unverified](https://orangeslices.ai/27m-dhs-tss-142m-irs-scaas-news-va-fema-diu-ussocom-cms-sme-moves/)
 - [Undated public profile search result](https://www.linkedin.com/in/staciastrouss)
 
-### 34. Kristen Lawson
+### 35. Kristen Lawson
 
 **Director AI Technology - Chief Financial Office — Elevance Health**
 
@@ -876,7 +902,7 @@ Evidence:
 - [Event 2020-07-21; historical role only](https://aiforgood.itu.int/speaker/kristen-lawson/)
 - [Undated company directory; retrieved 2026-11-11](https://intch.org/company/elevance-health)
 
-### 35. Matt Monyhan
+### 36. Matt Monyhan
 
 **Executive Director, Operations & Strategy, Carelon Subrogation; newer Staff VP title unconfirmed — Carelon**
 
@@ -902,7 +928,7 @@ Evidence:
 - [Undated public search extract; retrieved 2026-11-11](https://www.linkedin.com/in/mattmonyhan)
 - [Undated](https://theorg.com/org/carelon-insights/person/matt-monyhan)
 
-### 36. Carole Rebbel
+### 37. Carole Rebbel
 
 **Business Change Director. Special Investigations Unit, Payment Integrity — Anthem, Inc.**
 
@@ -927,7 +953,7 @@ Evidence:
 - [Undated unless specified; retrieved 2026-11-11](https://www.nhcaa.org/wp-content/uploads/2021/01/2020_nhcaa_awards_program_final.pdf)
 - [Undated search extract; 2025 certification visible](https://www.linkedin.com/in/carolerebbel)
 
-### 37. Gela Cooley
+### 38. Gela Cooley
 
 **Director Financial Operations, Payment Integrity — Elevance Health**
 
@@ -951,31 +977,6 @@ Evidence:
 
 - [Undated public profile; retrieved 2026-11-11](https://www.linkedin.com/in/gelacooley)
 - [2026-04-13](https://www.elevancehealth.com/our-approach-to-health/digitally-enabled-healthcare/how-ai-helps-fight-fraud-waste-and-abuse)
-
-### 38. Shane Hochradel
-
-**Chief Execution Officer — Elevance Health**
-
-**Route:** Provider data and onboarding. **Evidence:** sourced.
-
-**Individual research:** Leads provider operations and digital/AI enablement.
-
-**Why reach out:** His operating and transformation responsibilities make him a route to residual provider administration work beyond existing digitization.
-
-**Document-agent hypothesis:** An onboarding agent could reconcile incoming documents with required evidence and route only incomplete or inconsistent packages to staff.
-
-**Opening question:** After the onboarding improvements, which exception types still require manual handoffs or re-submission?
-
-**Current-role check:** Current official source. Company has existing improvements; do not imply onboarding is wholly manual.
-
-**Nooks:** No match in reviewed Elevance/Anthem accounts. Search covered 43 exact-account records; absence does not establish no relationship elsewhere.
-
-[LinkedIn profile](https://www.linkedin.com/in/shochradel)
-
-Evidence:
-
-- [Undated; checked 2026-11-11](https://advancinghealth.elevancehealth.com/our-experts)
-- [Undated; references January 2026 dashboard](https://www.elevancehealth.com/our-approach-to-health/care-provider-partnership/onboarding-that-works-at-the-speed-of-care)
 
 ### 39. Maureen Tarpinian
 
@@ -1280,7 +1281,9 @@ Evidence:
 
 ## Research coverage and exclusions
 
-Audited 135 unique candidates across providers, public research and Nooks. Complete inclusion/bench decisions are in the audit CSV.
+Audited 136 unique candidates across providers, public research and Nooks. Complete inclusion/bench decisions are in the audit CSV.
+
+Current-employer correction: Shane Hochradel moved to Alignment Healthcare; Jing Xu replaces him in the selected 50. See the [dated correction evidence](../../research/2026-11-11-lead-hunt/shane-correction.json).
 
 Recent declines: Ashok Nandepu and Dang Vo are held. Meghna Mittal, Kuber Chaurasiya, Kali Drake and Trina Loughery have contrary current-employer evidence. Srikanth Neelam, Katherine Dallow, Sherri Richardson and Sheri Reed have unresolved employment conflicts. Robyn Scrivner was excluded after retirement/death evidence. Madeline Nevermann and Madeline Glasheen were merged. These are contact-quality decisions, not source-system edits.
 
