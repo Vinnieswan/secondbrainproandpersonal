@@ -504,7 +504,79 @@
           "turn_completed_at": 1794360699
         }
       ]
+    },
+    {
+      "retrieved_at": "2026-11-11T01:53:12.853Z",
+      "coverage": {
+        "description": "Latest completed visible turns preserved alongside existing source-chat exports. Earlier oversized turn cannot be returned even at turnLimit 1; existing exports and published deliverables retained.",
+        "has_more_older_pages": true,
+        "error": "Newest permit turn active and deferred; preceding pagination has an oversized single-turn gap."
+      },
+      "messages": [
+        {
+          "id": "01a1c840-349d-7612-ae9d-d8405a616f8c",
+          "role": "user",
+          "text": "take them both of out, the only time a review step makes sense in a demo is at the end. right now there is literally no end result to show. please fix. the end result should be a determination that someone can take a look at \n",
+          "turn_id": "01a1c840-33f5-7403-9463-41c43c8cfa0b",
+          "turn_started_at": 1794361013,
+          "turn_completed_at": 1794361667
+        },
+        {
+          "id": "msg_02a4b06f79bcedc8016af3c6b7273c87d1ba6c779861b5baf2",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "I’ll remove both review gates and make the final step produce a clear determination for each project, with supporting evidence and unresolved questions. I’ll preserve the document extractions.",
+          "turn_id": "01a1c840-33f5-7403-9463-41c43c8cfa0b",
+          "turn_started_at": 1794361013,
+          "turn_completed_at": 1794361667
+        },
+        {
+          "id": "msg_02a4b06f79bcedc8016af3c73c32b887d1b9011eb02c8cdd76",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "The old final output was labeled “approved,” so simply removing the pauses would be misleading. I’m changing it to an AI-generated project determination with key requirements, source references and next actions, and removing both review nodes.",
+          "turn_id": "01a1c840-33f5-7403-9463-41c43c8cfa0b",
+          "turn_started_at": 1794361013,
+          "turn_completed_at": 1794361667
+        },
+        {
+          "id": "msg_02a4b06f79bcedc8016af3c7d6f47c87d1b20a6bc4e863e152",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "Both review gates are removed. The final output now includes a determination, summary, priority requirements, full source-linked register and next action. I’m running those downstream steps using the existing extraction results.",
+          "turn_id": "01a1c840-33f5-7403-9463-41c43c8cfa0b",
+          "turn_started_at": 1794361013,
+          "turn_completed_at": 1794361667
+        },
+        {
+          "id": "msg_02a4b06f79bcedc8016af3c83e037887d18a01bb3fde07fcc1",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "The determinations have been generated. Two projects reached the final output; three hit an error while building the final register package. I’m checking that packaging step and will rerun only what failed.",
+          "turn_id": "01a1c840-33f5-7403-9463-41c43c8cfa0b",
+          "turn_started_at": 1794361013,
+          "turn_completed_at": 1794361667
+        },
+        {
+          "id": "msg_02a4b06f79bcedc8016af3c8abc64487d1bbe2cf543ded9945",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "All five projects now finish successfully and have a populated **Project determination**. The full requirements register is available alongside each determination. I also verified that all 13 original extractions, including their citations and corrections, are unchanged.",
+          "turn_id": "01a1c840-33f5-7403-9463-41c43c8cfa0b",
+          "turn_started_at": 1794361013,
+          "turn_completed_at": 1794361667
+        },
+        {
+          "id": "msg_02a4b06f79bcedc8016af3c941b85087d18217950d126f83bf",
+          "role": "assistant",
+          "phase": "final_answer",
+          "text": "Fixed. **Both review gates are removed**, and all five projects now finish successfully.\n\nThe final **Project determination** includes:\n\n- A clear determination and summary\n- Priority requirements with source references\n- Unresolved questions and a concrete next action\n- The full requirements register alongside it\n\nAll 13 original extractions are unchanged.\n\n[**Open the completed results**](https://workflows.reducto.ai/workflows/nextera-wheatridge-iii-permit-obligations-review-demo?tab=spreadsheet&table=af72e060-de39-461f-8116-9b4827622e26)",
+          "turn_id": "01a1c840-33f5-7403-9463-41c43c8cfa0b",
+          "turn_started_at": 1794361013,
+          "turn_completed_at": 1794361667
+        }
+      ]
     }
   ],
-  "latest_observed_updated_at": 1794361353
+  "latest_observed_updated_at": 1794361951
 }
