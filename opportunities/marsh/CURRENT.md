@@ -73,3 +73,14 @@ Completed the requested Deepline/Nooks lead hunt and saved the [current 50-conta
 Fresh Nooks read returned 41 contacts, including 13 with active sequences. All selected 50 were checked locally against those contacts, the prior 22 and the supplied six. Employer/entity/seniority conflicts were excluded and preserved in the 113-person audit. Attributable Deepline spend was 0.90 credits. No outreach, enrollment, CRM mutation or email/mobile enrichment was performed. An automatic-review rejection on the proposed name batch was resolved by using only company/title discovery inputs and local CRM matching.
 
 Next: begin with the sourced operations/FACS and specialist claims contacts, identify one recurring packet and its checks, and use the six AI contacts as technical/product partners. Verify provider-only titles and operating units before outreach.
+
+
+## November 11, 2026 — Corrected individual research for all 50 contacts
+
+The user challenged the prior shortlist for missing per-contact research and supplied a colleague’s Name / Title / Evidence / Why / Source benchmark. The [corrected research package](research/2026-11-11-individual-research/README.md) supersedes the earlier delivery. All 50 original names received individual searches; Vicky Andreopoulou and Charlotte Starrin Gydmer were moved to hold for unresolved employer conflicts and replaced by Fazal Abbas G. and Dimitri Verret. The audit preserves 54 researched people including two additional reserves.
+
+The final 50 have 20 sourced individual-work rationales, 12 researched-practice connections and 18 title-only outcomes. All top ten are sourced. The 50 received 227 targeted query attempts; 46 Marsh affiliations have public corroboration and four (Lotte Bartels, Devin Kennedy, Putu Tresna Dewi, Amina Bosnić) remain provider-only current affiliation. Exact titles, operating units, current document ownership and authority are separate uncertainties; several work examples are historical and labeled with their prior employers.
+
+Thirteen selected contacts have fresh Deepline observations; the others retain earlier discovery provenance. The original attributable Deepline spend remains 0.90 credits; this correction incurred no additional paid Deepline calls. Nooks deduplication was reapplied locally against 41 account prospects, the prior22 and the supplied6. No messages, enrollments, CRM edits or contact-detail enrichment were made. The workbook has 50 rows, five sheets and 254 native links; the CSV, full individual dossier, source ledger and audit were checked.
+
+Next: prioritize the ten work-evidenced claims/data/FACS contacts, confirm their exact team, and identify one recurring packet and its explicit checks. Keep the six original AI contacts as technical/product partners. Do not describe any prospect as a confirmed Atlas owner or buyer.
