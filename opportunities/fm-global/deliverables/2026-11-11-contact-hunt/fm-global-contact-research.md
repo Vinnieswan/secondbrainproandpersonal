@@ -28,6 +28,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 
 ### 1. [Christian Pope Campbell](https://www.linkedin.com/in/christian-pope-campbell/)
 
+**Organizational level:** Mid. Working manager of Corporate Claims Support and a North America claims-support team; AVP title does not by itself establish executive buying authority.
+
 **Assistant Vice President, Manager, Corporate Claims Support** · Claims support / product
 
 **What the evidence says:** Returned professional summary says she leads Corporate Claims Support, emphasizing operational consistency, compliant claims operations and process improvement, plus a North America support team adjusting losses below US$150,000. Public FM profile and current secondary title corroborate identity. Her prior staff-adjuster description explicitly covers consultant coordination, policies/leases/contracts, business interruption analysis, settlement and subrogation. She previously led product development/implementation and worked with product owners.
@@ -45,6 +47,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 **Sources and dates:** Deepline profile retrieved 2026-11-11; current role since 2021-09; SignalHire updated 2026-10-20. [Source 1](https://www.linkedin.com/in/christian-pope-campbell/) · [Source 2](https://www.signalhire.com/profiles/christian-pope-campbell%27s-email/7107971)
 
 ### 2. [Ryan Wilkes](https://www.linkedin.com/in/ryan-wilkes-b0698a3/)
+
+**Organizational level:** Mid. Principal product owner responsible for the portal/claims customer journey and delivery with clients and technology partners.
 
 **Principal Product Owner - Global Portal and Claims** · Claims support / product
 
@@ -64,6 +68,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 
 ### 3. [Sunny Verma](https://sg.linkedin.com/in/sunnyjaganverma)
 
+**Organizational level:** Mid. Operations claims manager with regional team and workflow responsibilities; operating VP is treated as working management.
+
 **Vice President, Operations Claims Manager** · Claims / operations
 
 **What the evidence says:** 2026 CLM author bio states the title; current own posts describe Dallas claims, policy education and AI reducing claims administration.
@@ -81,6 +87,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 **Sources and dates:** 2026; indexed ~3 months before retrieval; 2026; 2026; exact date unavailable. [Source 1](https://www.theclm.org/Magazine/articles/containing-the-power/3498) · [Source 2](https://energyinsuranceamericas.com/agenda/) · [Source 3](https://www.linkedin.com/posts/sunnyjaganverma_fm-using-ai-to-elevate-claims-to-deliver-activity-7425652125713641472-MzJ0)
 
 ### 4. [Erik Owsik](https://www.linkedin.com/in/erik-owsik-71012937/)
+
+**Organizational level:** Mid. Claims Finance product owner with prior claims-system implementation experience.
 
 **Product Owner - Claims Finance** · Claims support / product
 
@@ -100,6 +108,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 
 ### 5. [Volker Brühl](https://www.linkedin.com/in/volker-brühl-047b032/)
 
+**Organizational level:** Mid. Assistant operations manager with an adjuster team and contributions to global business rules.
+
 **Assistant Operations Claims Manager** · Claims / operations
 
 **What the evidence says:** His provider-returned profile describes managing loss adjusters in Frankfurt and Amsterdam on property damage and business interruption, and contributing to global business rules. His own recent public post describes coaching FM Claims Strategic training.
@@ -117,6 +127,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 **Sources and dates:** Provider summary undated; own post indexed as two months old on retrieval. [Source 1](https://www.linkedin.com/in/volker-brühl-047b032/) · [Source 2](https://de.linkedin.com/in/volker-br%C3%BChl-047b032)
 
 ### 6. [Alexandra Cadario](https://www.linkedin.com/in/alexandracadario)
+
+**Organizational level:** Mid. Assistant operations claims manager; current role denotes working management despite Operations VP designation.
 
 **Operations Vice President, Assistant Operations Claims Manager** · Claims / operations
 
@@ -136,6 +148,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 
 ### 7. [Jeremy Gallant](https://www.linkedin.com/in/jeremy-gallant01)
 
+**Organizational level:** High. Senior vice president with global claims leadership responsibility.
+
 **Senior Vice President, Claims** · Claims / operations
 
 **What the evidence says:** FM’s April 2026 podcast identifies him as global claims leader. He specifically discusses preparing location information from engineering reports, filing documents, extracting loss-notification data, summarizing consultant reports and drafting file narratives with human review. These were existing or exploratory initiatives, not a confirmed Reducto opportunity.
@@ -153,6 +167,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 **Sources and dates:** 2026-04-19; 2025; exact date not captured. [Source 1](https://www.fm.com/insights/Podcast-AI-Automation-Claims) · [Source 2](https://www.fm.com/insights/expert-tips-for-effective-claims-management-and-swift-recovery) · [Source 3](https://www.linkedin.com/in/jeremy-gallant01/)
 
 ### 8. [Toby Denbow](https://www.linkedin.com/in/tobydenbow)
+
+**Organizational level:** High. Vice president leading analytics technology/AI engineering capability; corporate technology function counterpart.
 
 **Vice President, Analytics Technology and AI Engineering** · AI / technology
 
@@ -172,6 +188,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 
 ### 9. [Miranda Roth](https://au.linkedin.com/in/miranda-roth)
 
+**Organizational level:** Low. Experienced senior adjuster; evidence supports hands-on claims work and policy education, not a formal team-management role.
+
 **Senior Adjuster** · Claims / operations
 
 **What the evidence says:** Her current FM profile identifies a senior adjuster working on complex, high-value claims. An August 26, 2022 AFM claims-policy workshop lists Miranda Roth and Andrea Garske as presenters, giving historical evidence of policy education as well as adjustment work; the current role is also supported by Deepline.
@@ -189,6 +207,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 **Sources and dates:** Undated; retrieved 2026-11-11; workshop August 26, 2022, current affiliation rechecked 2026-11-11. [Source 1](https://au.linkedin.com/in/miranda-roth) · [Source 2](https://www.linkedin.com/in/miranda-roth/) · [Source 3](https://www.statewidemutual.com.au/wp-content/uploads/2022/10/Claims-Policy-workshop-AFM.pdf)
 
 ### 10. [Jay Baskaran](https://au.linkedin.com/in/jay-baskaran-8a16ba9b)
+
+**Organizational level:** Low. Senior loss adjuster handling complex losses; managing claim files does not establish people or function leadership.
 
 **Senior Loss Adjuster** · Claims / operations
 
@@ -208,6 +228,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 
 ### 11. [Colleen Wright Voegele](https://www.linkedin.com/in/colleen-wright-voegele-esq-006567/)
 
+**Organizational level:** Mid. Assistant claims manager with an explicitly described team of 11 direct reports.
+
 **Assistant Vice President, Assistant Claims Manager** · Claims / operations
 
 **What the evidence says:** Her provider-returned profile describes leading 11 claims staff, adherence to reinsurance treaty and equipment-breakdown terms, and process improvement. A former Mutual Boiler Re claims intern independently names her as a claims leader.
@@ -225,6 +247,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 **Sources and dates:** Profile retrieved 2026-11-11; corroborating internship post October 2021. [Source 1](https://www.linkedin.com/in/colleen-wright-voegele-esq-006567/) · [Source 2](https://www.linkedin.com/posts/ian-hauser1_i-recently-concluded-my-internship-at-mutual-activity-6856303030363549696-3IC4)
 
 ### 12. [Romain Lestrade](https://es.linkedin.com/in/romain-lestrade-86b63858)
+
+**Organizational level:** Low. Evidence describes individual large-loss adjustment and external-consultant coordination. Operations AVP title retained; internal management scope is unconfirmed.
 
 **Operations Assistant Vice President, Senior General Adjuster** · Claims / operations
 
@@ -244,6 +268,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 
 ### 13. [Edward Mackay](https://www.linkedin.com/in/eddiemackay/)
 
+**Organizational level:** Low. Senior hands-on adjuster coordinating outside experts on claim files; no internal team-management scope established.
+
 **Senior Adjuster** · Claims / operations
 
 **What the evidence says:** His provider-returned current role describes commercial and industrial property/BI claims and managing forensic accountants, building and equipment consultants, engineers and other specialists. The FM role history starts in January 2025.
@@ -261,6 +287,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 **Sources and dates:** Provider profile retrieved 2026-11-11; current role starts January 2025. [Source 1](https://www.linkedin.com/in/eddiemackay/)
 
 ### 14. [Renata Fajgenbaum](https://www.linkedin.com/in/renata-fajgenbaum-2a50a736/)
+
+**Organizational level:** Low. Senior individual contributor investigating and settling property/BI claims and assisting with claims preparation.
 
 **Senior Claims Adjuster** · Claims / operations
 
@@ -280,6 +308,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 
 ### 15. [Sophie Gravereaux](https://www.linkedin.com/in/sophie-gravereaux-27b96320/)
 
+**Organizational level:** Mid. Paris operations claims manager leading a working claims department; regional operating VP scope.
+
 **Vice President, Paris Operations Claims Manager** · Claims / operations
 
 **What the evidence says:** FM officially appointed her to lead Paris claims in 2021 after seven years as a loss adjuster. Her 2026 public activity identifies the FM claims team and describes FM Affiliated/Essential policy workshops for brokers.
@@ -297,6 +327,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 **Sources and dates:** FM appointment 2021-02-19; AMRAE2026 post and current provider record checked 2026-11-11. [Source 1](https://www.linkedin.com/in/sophie-gravereaux-27b96320/) · [Source 2](https://www.fm.com/fr/newsroom/news/2021/fm-global-nomme-sa-cadre-dirigeante-pour-la-nouvelle-division-sinistres-europe-au-luxembourg-et-nomm) · [Source 3](https://fr.linkedin.com/posts/sophie-gravereaux-27b96320_amrae2026-noussommesfm-fmclaims-activity-7425083055872200704-57MN)
 
 ### 16. [Michael Scharf](https://www.linkedin.com/in/michael-scharf-09a84a91/)
+
+**Organizational level:** Mid. Senior claims lead with stated large-loss supervision, account coordination, mentoring and file-audit responsibilities.
 
 **Senior General Adjuster, CPCU, ARM** · Claims / operations
 
@@ -316,6 +348,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 
 ### 17. [Andrea Garske](https://au.linkedin.com/in/andrea-garske-b8325251)
 
+**Organizational level:** Mid. Australian operations claims manager leading claims work and a regional team; operating VP scope.
+
 **Vice President, Operations Claims Manager** · Claims / operations
 
 **What the evidence says:** Professional bio describes management of Australian client claims and large property/business interruption losses; current profile continues to identify FM claims-team leadership.
@@ -333,6 +367,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 **Sources and dates:** 2021; 2026 activity; profile retrieved 2026-11-11. [Source 1](https://www.insurancebusinessmag.com/au/best-insurance/pp/321071/%5C) · [Source 2](https://au.linkedin.com/in/andrea-garske-b8325251)
 
 ### 18. [April Gray](https://www.linkedin.com/in/april-gray-83649159/)
+
+**Organizational level:** Mid. Newest provider experience identifies Operations Claims Manager from February 2026; exact office/scope still needs confirmation.
 
 **Operations Claims Manager** · Claims / operations
 
@@ -352,6 +388,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 
 ### 19. [Benjamin Lin](https://sg.linkedin.com/in/benjamin-lin-62503311)
 
+**Organizational level:** Mid. Asia operations claims manager with named adjuster reporting relationship; regional working management.
+
 **Vice President, Operations Claims Manager, Asia** · Claims / operations
 
 **What the evidence says:** Current FM Senior Adjuster job listing names him as manager for large, complex property and business interruption claims. His public profile independently identifies FM Global in Asia.
@@ -369,6 +407,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 **Sources and dates:** 2026; indexed last month; Undated; retrieved 2026-11-11; final individual cross-check 2026-11-11. [Source 1](https://in.linkedin.com/jobs/view/senior-adjuster-at-fm-4461518569) · [Source 2](https://theorg.com/org/fm-global/teams/operations-and-claims-management-team) · [Source 3](https://sg.linkedin.com/in/benjamin-lin-62503311)
 
 ### 20. [Colin Lyon](https://uk.linkedin.com/in/colin-lyon-792258a8)
+
+**Organizational level:** Mid. Executive general adjuster with explicit large-loss oversight/mentoring responsibilities; operational senior lead rather than confirmed division head.
 
 **Operations Vice President, Executive General Adjuster, EMEA & Asia Pacific Division Claims** · Claims / operations
 
@@ -388,6 +428,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 
 ### 21. [Christopher Pink](https://uk.linkedin.com/in/christopher-pink-b4095762)
 
+**Organizational level:** Mid. London operations claims manager with evidence of team leadership and recruitment.
+
 **Operations Claims Manager, London** · Claims / operations
 
 **What the evidence says:** FM policy document names him claims manager; his current profile posts announce the London claims team's 2026 awards and recruitment.
@@ -405,6 +447,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 **Sources and dates:** 2019 policy document; not 2026; 2026 posts; retrieved 2026-11-11. [Source 1](https://www.countrystylerecycling.co.uk/wp-content/uploads/2019/07/Property-Business-Interruption-Policy.pdf) · [Source 2](https://uk.linkedin.com/in/christopher-pink-b4095762) · [Source 3](https://www.linkedin.com/in/christopher-pink-b4095762/)
 
 ### 22. [Josh Martinez](https://www.linkedin.com/in/josh-martinez-9603594a)
+
+**Organizational level:** Mid. San Francisco operations claims manager; regional working management despite Operations VP designation.
 
 **Operations Vice President, San Francisco Operations Claims Manager** · Claims / operations
 
@@ -424,6 +468,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 
 ### 23. [Benedict McKenna](https://www.linkedin.com/in/benedict-mckenna-53234219/)
 
+**Organizational level:** High. Division claims manager overseeing claims/adjustment across multiple regions.
+
 **Division Claims Manager, UK and Asia Pacific** · Claims / operations
 
 **What the evidence says:** FM's expert bio says he oversees claims and adjustment across the UK/Ireland, Nordics, Middle East, Africa and Asia Pacific. A 24 Apr 2026 Insurance Times contribution discusses claims performance as a driver of insurer reputation. Chartered insurer and chartered loss adjuster; official bio describes 33 years in commercial property claims, client preparedness and recovery work.
@@ -441,6 +487,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 **Sources and dates:** Undated official bio; checked 2026-11-11. [Source 1](https://www.fm.com/uk/resources/nathaz-toolkit/nathaz-report/fm-experts) · [Source 2](https://www.fm.com/insights/2026-Predictions-for-emea) · [Source 3](https://www.insurancetimes.co.uk/analysis/in-focus-is-claims-experience-beginning-to-overtake-price-as-the-deciding-factor-for-customers/1458361.article) · [Source 4](https://www.linkedin.com/in/benedict-mckenna-53234219/)
 
 ### 24. [Dean Beliveau](https://www.linkedin.com/in/dean-beliveau-422ab895/)
+
+**Organizational level:** Mid. Cargo claims manager with a specialist working-management role; precise VP designation is conflicting.
 
 **Cargo Claims Manager (VP level; exact VP designation conflicts)** · Claims / operations
 
@@ -460,6 +508,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 
 ### 25. [Jean Broderick](https://www.linkedin.com/in/jean-l-broderick-are-1bb2184b/)
 
+**Organizational level:** High. Reported VP/Division Claims Manager suggests divisional leadership. Level remains provisional because precise scope is CRM-reported.
+
 **Vice President, Division Claims Manager (CRM-reported)** · Claims / operations
 
 **What the evidence says:** Her own public post thanks FM Affiliated and claims colleagues Josh Martinez, Diana Tijerina and Kyle Lichtenberg for a Salt Lake City broker policy workshop. Current public profile shows FM. Her exact division-manager title comes from Nooks. A Jan 2020 Loss Executives Association speaker bio documents earlier FM field/general-adjusting and branch-claims management experience, then large property reinsurance and energy/property/construction claims leadership at AXA XL. Historical employment is separated from current FM evidence.
@@ -477,6 +527,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 **Sources and dates:** Post date not independently resolved; search-indexed relative date; retrieved 2026-11-11. [Source 1](https://www.linkedin.com/posts/jean-l-broderick-are-1bb2184b_wearefm-protectyourpurpose-fmaffiliated-activity-7498061826228748288-Gok5) · [Source 2](https://www.linkedin.com/in/jean-l-broderick-are-1bb2184b) · [Source 3](https://www.lossexecutives.com/wp-content/uploads/Program-Final-01-10-2020-D.pdf)
 
 ### 26. [Deanna Gajdik](https://www.linkedin.com/in/deanna-gajdik-40074565)
+
+**Organizational level:** Low. Experienced frontline claims adjuster and mentor; mentoring alone does not establish a formal management role.
 
 **Claims Adjuster** · Claims / operations
 
@@ -496,6 +548,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 
 ### 27. Brenda Mora
 
+**Organizational level:** Low. Claims examiner in Dallas; current role is an individual-contributor assignment, regardless of long FM tenure.
+
 **Claims Examiner, Dallas Operations** · Claims / operations
 
 **What the evidence says:** Sunny Verma’s appointment post places her in Dallas Claims as Claims Examiner effective October 1, 2026. He states she joined FM in 2005 and most recently worked as Senior Insurance Product Specialist with multinational-program, policy-administration, invoice-review and client-service experience.
@@ -513,6 +567,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 **Sources and dates:** Appointment effective 2026-10-01. [Source 1](https://sg.linkedin.com/in/sunnyjaganverma)
 
 ### 28. [Michael Leasure](https://www.linkedin.com/in/michael-leasure-2a9aa03a)
+
+**Organizational level:** Mid. Senior general adjuster with explicit supervision and mentoring of other adjusters on large losses.
 
 **Senior General Adjuster** · Claims / operations
 
@@ -532,6 +588,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 
 ### 29. [Amir Chadeganipour](https://www.linkedin.com/in/amirchadeganipour)
 
+**Organizational level:** Low. Senior claims adjuster with hands-on catastrophe-response work; no internal management responsibility verified.
+
 **Senior Claims Adjuster** · Claims / operations
 
 **What the evidence says:** Profile confirms FM and current claims-adjuster certification; own CAT-duty post describes helping clients recover after tornado losses.
@@ -549,6 +607,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 **Sources and dates:** Undated; retrieved 2026-11-11; Indexed Amir post ~1 month before retrieval; Undated; retrieved 2026-11-11. [Source 1](https://www.linkedin.com/in/amirchadeganipour) · [Source 2](https://ca.linkedin.com/in/stephanie-cousineau-29a17555) · [Source 3](https://theorg.com/org/fm-global/teams/claims-management)
 
 ### 30. [Heiko Stoffel](https://de.linkedin.com/in/heiko-stoffel)
+
+**Organizational level:** Low. Senior general adjuster who teaches claims handling; available evidence does not establish a team/department leadership role.
 
 **Senior General Adjuster** · Claims / operations
 
@@ -568,6 +628,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 
 ### 31. [Hans Stooker](https://nl.linkedin.com/in/hans-stooker-04108a6)
 
+**Organizational level:** Low. General adjuster working with complex multinational claims; no verified management scope.
+
 **General Adjuster** · Claims / operations
 
 **What the evidence says:** FM profile includes recommendations describing complex multinational property claims; current claims hiring activity supports team affiliation.
@@ -585,6 +647,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 **Sources and dates:** Undated; retrieved 2026-11-11; Undated; retrieved 2026-11-11. [Source 1](https://nl.linkedin.com/in/hans-stooker-04108a6) · [Source 2](https://theorg.com/org/fm-global/teams/claims-adjustment)
 
 ### 32. [Emilie Calvez](https://fr.linkedin.com/in/emilie-calvez-460551162)
+
+**Organizational level:** Low. General adjuster with policy-workshop participation; no verified internal management scope.
 
 **General Adjuster** · Claims / operations
 
@@ -604,6 +668,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 
 ### 33. [Leonist Evans](https://www.linkedin.com/in/leonist-evans-511a3a18/)
 
+**Organizational level:** Low. Senior commercial claims adjuster and mentor; available evidence supports frontline claim work.
+
 **Senior Claims Adjuster** · Claims / operations
 
 **What the evidence says:** His public summary identifies commercial claims experience. Deepline records a current Senior Claims Adjuster role at FM from October 2025; FM intern Shreshth Saride independently names him among the Dallas team and mentors.
@@ -621,6 +687,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 **Sources and dates:** Undated; retrieved 2026-11-11; 2025/2026; exact date unavailable; final individual cross-check 2026-11-11. [Source 1](https://theorg.com/org/fm-global/teams/claims-management) · [Source 2](https://www.linkedin.com/posts/shreshthsaride_with-the-first-month-back-at-ut-under-my-activity-7378058439836491776-WqP6) · [Source 3](https://www.linkedin.com/in/leonist-evans-511a3a18/)
 
 ### 34. [Julie Del Toro](https://www.linkedin.com/in/julie-del-toro-4378432b/)
+
+**Organizational level:** Low. Senior claims examiner and mentor; no formal management or program-ownership evidence.
 
 **Senior Claims Examiner** · Claims / operations
 
@@ -640,6 +708,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 
 ### 35. [Paul Oberlander](https://www.linkedin.com/in/paul-oberlander-2895277)
 
+**Organizational level:** Low. Reported financial claims examiner; current evidence supports an individual-contributor role, with exact responsibilities unverified.
+
 **Financial Claims Examiner** · Claims / operations
 
 **What the evidence says:** Current FM profile corroborates employer; directory lists financial claims examiner. His public summary also identifies Boston CPCU Society treasurer responsibilities and reinsurance professional involvement.
@@ -657,6 +727,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 **Sources and dates:** Undated; retrieved 2026-11-11; Undated; retrieved 2026-11-11; final individual cross-check 2026-11-11. [Source 1](https://www.linkedin.com/in/paul-oberlander-2895277) · [Source 2](https://theorg.com/org/fm-global/teams/claims-management)
 
 ### 36. [Scott Danielewicz](https://www.linkedin.com/in/scott-danielewicz-a220a483)
+
+**Organizational level:** Low. Newest provider experience says General Adjuster; individual claims practitioner rather than verified manager.
 
 **General Adjuster (newest provider experience)** · Claims / operations
 
@@ -676,6 +748,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 
 ### 37. [Jaap de Vries](https://www.linkedin.com/in/jaap-de-vries-ph-d-b753ba17)
 
+**Organizational level:** Mid. Principal innovation specialist with senior advisory/collaboration evidence. Staff VP title retained; organizational leadership is not established.
+
 **Staff Vice President, Principal Innovation Specialist** · AI / technology
 
 **What the evidence says:** His public posts discuss operationalizing AI workflows, modular platforms and accountable humans; an MIT GenAI Lab participant identifies him as FM collaborator on financial-data agents.
@@ -693,6 +767,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 **Sources and dates:** Posts relative dates only; retrieved 2026-11-11. [Source 1](https://www.linkedin.com/in/jaap-de-vries-ph-d-b753ba17) · [Source 2](https://www.linkedin.com/in/topaz-aharon)
 
 ### 38. [Marty Semeraro](https://www.linkedin.com/in/msemeraro)
+
+**Organizational level:** High. Reported VP/Head of AI Business Integration suggests corporate function leadership; precise scope remains partly title-reported.
 
 **Vice President, Head of AI Business Integration (reported)** · AI / technology
 
@@ -712,6 +788,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 
 ### 39. [Suman Acharya](https://in.linkedin.com/in/suman-acharya-a4b129198)
 
+**Organizational level:** Low. Senior GenAI engineer described as building solutions; no verified manager or product-owner responsibility.
+
 **Senior GenAI Engineer** · AI / technology
 
 **What the evidence says:** FM India’s employee spotlight names him Senior GenAI Engineer and describes AI work on productivity and complex processes. His own accompanying post names Jeevan, Rojin, Lalit and Adi as collaborators, giving a supported team connection for a technical evaluation. It does not establish claims ownership.
@@ -729,6 +807,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 **Sources and dates:** Corporate spotlight shown as 4 months old; retrieved 2026-11-11. [Source 1](https://in.linkedin.com/in/suman-acharya-a4b129198)
 
 ### 40. [Adi Narayana Madapakula](https://in.linkedin.com/in/adi-narayana-madapakula)
+
+**Organizational level:** Low. Senior AI/ML engineer and team collaborator; technical implementation role without verified people-management scope.
 
 **Senior AI/ML Engineer** · AI / technology
 
@@ -748,6 +828,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 
 ### 41. [Rojin Varghese](https://in.linkedin.com/in/rojinva)
 
+**Organizational level:** Mid. Reported senior AI engineering manager; working technical-management tier, with exact scope requiring confirmation.
+
 **Senior AI Engineering Manager (CRM-reported)** · AI / technology
 
 **What the evidence says:** His own public post discusses structured, confidence-scored AI decisions for document classification, workflow routing and RAG evaluation. Public profile shows FM; exact Senior AI Engineering Manager title is Nooks-reported. Visible professional activity includes enterprise-agent governance and evaluation interests. Coordinated with technology agent's research rather than treating reposts as project ownership.
@@ -765,6 +847,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 **Sources and dates:** Own post shown as relative 2 weeks in search index; retrieved 2026-11-11. [Source 1](https://in.linkedin.com/in/rojinva) · [Source 2](https://theorg.com/org/fm-global/person/don-sanders)
 
 ### 42. [Lalit Tanwar](https://www.linkedin.com/in/lalit-tanwar)
+
+**Organizational level:** Mid. Reported principal architect/forward-deployed engineering role; senior technical specialist tier with conflicting exact titles.
 
 **Principal Machine Learning / Generative AI Architect (reported)** · AI / technology
 
@@ -784,6 +868,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 
 ### 43. [Jeevan Pendli](https://www.linkedin.com/in/jeevanpendli8989)
 
+**Organizational level:** High. Reported Staff VP of AI suggests senior functional leadership; classification is provisional because exact title/scope is not independently verified.
+
 **Staff VP of AI (reported)** · AI / technology
 
 **What the evidence says:** Saved account identity and SignalHire report Staff VP of AI; Suman Acharya names him as an FM AI collaborator. Suman Acharya’s own FM India post names him as an AI-team collaborator; this is stronger affiliation evidence than the third-party title alone.
@@ -801,6 +887,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 **Sources and dates:** SignalHire updated 2026-09-23; final individual cross-check 2026-11-11. [Source 1](https://www.signalhire.com/profiles/jeevan-pendli%27s-email/2837674) · [Source 2](https://in.linkedin.com/in/suman-acharya-a4b129198)
 
 ### 44. [Pentti Tofte](https://www.linkedin.com/in/pentti-tofte)
+
+**Organizational level:** High. SVP overseeing innovation, analytics and AI across the organization.
 
 **Senior Vice President, Innovation, Analytics and AI** · AI / technology
 
@@ -820,6 +908,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 
 ### 45. [Tara Long](https://www.linkedin.com/in/tara-long-cissp-crisc-cisa-29222a3)
 
+**Organizational level:** High. SVP/CIO overseeing enterprise technology strategy and architecture.
+
 **Senior Vice President, Chief Information Officer** · AI / technology
 
 **What the evidence says:** Official FM bio states she oversees technology strategy, architecture, skills and tools supporting operations and growth. A September 2026 CIO event lists her in a leadership discussion on collaboration and change; it supports current role, not claims ownership.
@@ -837,6 +927,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 **Sources and dates:** Undated; retrieved 2026-11-11. [Source 1](https://www.fm.com/about-us/our-leadership/tara-long) · [Source 2](https://www.evanta.com/cio/boston/boston-cio-inner-circle-9411)
 
 ### 46. [Basem Neseim](https://www.linkedin.com/in/basem-neseim-9446895)
+
+**Organizational level:** High. Chief Digital Officer title places the role in corporate digital leadership; claims responsibility remains unverified.
 
 **Chief Digital Officer** · AI / technology
 
@@ -856,6 +948,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 
 ### 47. [Srinivasan Krishnamurthy](https://www.linkedin.com/in/srinikrishnamurthy1)
 
+**Organizational level:** High. SVP leading FM India operations and expansion.
+
 **Senior Vice President, FM India** · AI / technology
 
 **What the evidence says:** Official FM bio states he leads India operations and expansion, cross-functional teams and infrastructure; formerly FM CIO.
@@ -873,6 +967,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 **Sources and dates:** Undated; retrieved 2026-11-11. [Source 1](https://www.fm.com/about-us/our-leadership/srinivasan-krishnamurthy)
 
 ### 48. [Andrew Bryson](https://www.linkedin.com/in/andrew-bryson-6a096811)
+
+**Organizational level:** High. SVP leading Engineering and Research.
 
 **Senior Vice President, Engineering and Research** · Engineering / underwriting sponsor
 
@@ -892,6 +988,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 
 ### 49. [Laurel Rudnick](https://www.linkedin.com/in/laurel-rudnick-3130094)
 
+**Organizational level:** High. SVP/Chief Underwriting Officer responsible for underwriting and reinsurance.
+
 **Senior Vice President, Chief Underwriting Officer** · Engineering / underwriting sponsor
 
 **What the evidence says:** FM's current leadership bio assigns underwriting and reinsurance to her. In FM's 2026 predictions, she advocates context-specific AI insights that surface the right research/guidelines for human decisions. Former FM Affiliated division leader, New York operations manager and client-service leader, with field/account-engineering background.
@@ -909,6 +1007,8 @@ The analogous Reducto proof point is Elysian’s reported claim-audit accelerati
 **Sources and dates:** 2026-01-21. [Source 1](https://www.fm.com/about-us/our-leadership/laurel-rudnick) · [Source 2](https://www.fm.com/insights/Data-centers-AI-insights-and-ongoing-trade-uncertainty-seven-FM-predictions-for-2026)
 
 ### 50. [Tyrone Diaz](https://www.linkedin.com/in/tyrone-diaz-34258031/)
+
+**Organizational level:** Mid. Reported VP/Operations Claims Manager; working operational-management tier, with precise responsibilities still unverified.
 
 **VP, Operations Claims Manager (CRM-reported)** · Claims / operations
 
