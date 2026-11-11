@@ -43,3 +43,11 @@ Important QA: merge Madeline Nevermann/Glasheen; exclude stale/departed/conflict
 - [Source evidence and coverage](sources/lead-hunt/2026-11-11/README.md)
 
 Next: select an operating-owner/technical-counterpart pair from the top ten, coordinate active sequences, confirm exact roles where flagged, and validate one remaining document exception queue. No meetings, commitments, volumes or savings were inferred. Attributed Deepline spend: 3.87 credits.
+
+## November 11, 2026 — local-run verification and current-employer correction
+
+When the user asked to run the hunt locally, the cloud session inspected **Find 50 Elevance Health contacts**, the already-completed local chat, and fetched its saved results. Verified the local Deepline receipts and 3.87-credit run-scoped billing; no paid searches were repeated. The cloud environment itself remains unauthenticated to Deepline.
+
+Corrected the selected list after first-party Alignment/SEC evidence showed that Shane Hochradel moved to Alignment Healthcare. Removed the stale Elevance selection and added Jing Xu at priority 4, supported by her own hiring post describing Elevance GenAI work across claims, medical records, policies and appeals. Workbook, JSON, CSV, dossiers, master audit and verification records agree on 50 selections. The canonical audit now covers 136 candidates; evidence counts remain 46 work-specific and four role/product, with 48 LinkedIn URLs, seven saved Nooks matches and three active sequences.
+
+[Supplemental research and correction coverage](research/2026-11-11-lead-hunt/README.md) · [First-party departure evidence](research/2026-11-11-lead-hunt/shane-correction.json). The correction is saved to the private repository; it does not by itself execute a local workspace sync or change Nooks/CRM.
