@@ -31,3 +31,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 [Project mappings and source folders](../../migration/PROJECTS.md)
 
 - [November 11 midlevel Atlas prospecting: 50 contacts and evidence](research/2026-11-11-midlevel/README.md)
+
+- [November 11 shortlist conversation](transcripts/codex/6af49713-3530-8191-bca5-19266c4320ef.md) — visible user request, verification limitations and final results; original screenshot bytes unavailable.

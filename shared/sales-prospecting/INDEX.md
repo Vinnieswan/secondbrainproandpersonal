@@ -30,3 +30,6 @@ The desktop Prospecting folder (`/Users/vinniesfolder/Documents/ChatGPT/Prospect
 - [Visible conversation export and coverage](transcripts/codex/01a1a427-3a29-7751-a10c-06cd218150d4.md)
 
 - [November 9 r-1 mini win-back snippet](deliverables/2026-11-09-r1-mini-winback-snippet.md) — unsent cross-account draft.
+
+- [November 11 Marsh 50-contact shortlist](../../opportunities/marsh/research/2026-11-11-midlevel/README.md) — account-specific research and CSV preserved in Marsh; 15 publicly corroborated roles, 35 provider-reported, no email/mobile enrichment.
+- [November 11 Group 1001 drafts and Arguijo call preparation](transcripts/codex/01a15f26-59fb-7ff1-af7e-c0274d7d9c89.md) — shared conversation retained; neither account has a canonical mapping in migration/accounts.json. Drafts remain unsent; deal and activity claims are attributed to the source chat.
