@@ -237,3 +237,7 @@ The full transcript is the primary evidence. This historical import does not sup
 ## November 10, 2026 — Internal status reply drafted
 
 Preserved a [succinct reply to Art](deliverables/2026-11-10-art-status-reply-draft.md) describing barcode-based proof-of-delivery splitting and inbound delivery-note line-item extraction. The user has no specific rationale for Art’s help yet and intends to ask Ryan whether support is needed. Draft only; no send or new technical acceptance established by this archive.
+
+## November 11 — Global Forwarding expansion preparation
+
+User reported an upcoming Todd Chandler meeting with SDR James, focused on bills of lading and customs automation. [Preserved workflow proposal](deliverables/2026-11-11-global-forwarding-customs-workflow.md) covers document extraction and cross-document reconciliation feeding existing customs systems. This is separate from GSC; no validated bottleneck, buyer commitment or confirmed Todd remit is established.

@@ -1,0 +1,54 @@
+{
+  "thread_id": "6af4c8e7-9b40-8191-83cd-80caaf46f0fa",
+  "account": "dhl",
+  "title": "Explore freight customs workflow",
+  "source": "Codex app read_thread",
+  "messages": [],
+  "incremental_updates": [
+    {
+      "retrieved_at": "2026-11-11T20:24:42.274Z",
+      "coverage": {
+        "description": "Complete available visible conversation. Workflow and pilot are proposals, not verified DHL pain or commitments. Todd's title/remit unverified. Linked research retained as source-chat evidence, not independently revalidated by sync.",
+        "has_more_older_pages": false
+      },
+      "messages": [
+        {
+          "id": "01a1cc30-d6bc-7077-950b-13275b5c5b3e",
+          "role": "user",
+          "text": "I am expanding outreach to global freight fowarding with my SDR James. I am meeting with this guy tomorrow he cares about extracting values from bill of ladings and automated customs clearance.&#x20;\n\n[https://www.linkedin.com/in/todd-chandler-53407814/](https://www.linkedin.com/in/todd-chandler-53407814/)\n\nLets think of a reducto workflow that would be relevant to the global freight forwarding line of business at DHL. What does \"automating customs clearance mean\" \n",
+          "turn_id": "01a1cc30-d399-75e7-9eed-22cb4e838fac",
+          "turn_started_at": 1794427114,
+          "turn_completed_at": 1794427213
+        },
+        {
+          "id": "msg_028355a626780737016af4c8ecd8a487d1b9942e8593192511",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "I’ll look into Todd’s role and DHL’s freight forwarding business, then map a relevant Reducto workflow and explain where document extraction fits into customs clearance.",
+          "turn_id": "01a1cc30-d399-75e7-9eed-22cb4e838fac",
+          "turn_started_at": 1794427114,
+          "turn_completed_at": 1794427213
+        },
+        {
+          "id": "msg_028355a626780737016af4c918335887d183c977337c7f7616",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "The strongest angle is turning a shipment’s documents into checked data that DHL’s customs systems can use. The bill of lading supplies transport details; the commercial invoice and packing list supply much of the goods, value, and quantity data. DHL already has customs technology, so I’d position Reducto around the document preparation and reconciliation work that feeds it.",
+          "turn_id": "01a1cc30-d399-75e7-9eed-22cb4e838fac",
+          "turn_started_at": 1794427114,
+          "turn_completed_at": 1794427213
+        },
+        {
+          "id": "msg_028355a626780737016af4c929b2e087d19949ec537347edc4",
+          "role": "assistant",
+          "phase": "final_answer",
+          "text": "**For tomorrow, I’d lead with: “Turn incoming shipment documents into checked customs-entry data before the freight arrives.”** That connects his interest in bill-of-lading extraction to a practical business outcome: less rekeying, fewer document discrepancies, and more capacity per customs operator.\n\n“Automating customs clearance” usually means automating the work required to obtain government permission for goods to enter or leave a country:\n\n1. **Collect the shipment information:** what the goods are, who is importing them, their origin, quantity, and value.\n2. **Prepare the declaration:** apply the appropriate tariff classifications, valuation rules, duties, and permit requirements.\n3. **Submit electronically** through the broker’s customs software.\n4. **Handle responses:** fix rejected entries, supply missing evidence, arrange duties and taxes, and resolve holds.\n5. **Track release and retain records.**\n\nThe exact process varies by country. For example, New Zealand describes clearance as submitting goods information, paying charges, completing risk screening and required actions, and obtaining authorization to enter. **Software can automate preparation and submission; customs authorities decide release.** [NZ Customs overview](https://www.customs.govt.nz/media/c3gltztc/importing-goods-for-business-or-commercial-use-1.pdf)\n\nFor Reducto, the most relevant starting point is **document intake → extraction → reconciliation → a prepared declaration record.**\n\nA bill of lading is only one piece of that workflow:\n\n| Document | Useful information to extract |\n|---|---|\n| **Bill of lading** | House/master bill numbers, shipper, consignee, vessel/voyage, ports, containers, seals, package counts, gross weight, cargo description |\n| **Commercial invoice** | Seller/buyer, product lines, quantities, unit prices, totals, currency, Incoterms, stated origin and tariff codes where present |\n| **Packing list** | Packages, item quantities, packaging units, net/gross weights, container allocation |\n| **Supporting certificates or permits** | Origin evidence, permit references, product-specific information |\n\nIf by “values” he means **monetary goods values**, those typically come from the commercial invoice. Customs value may require adjustments under local rules; extracting an invoice total does not establish the final customs value.\n\nHere’s the workflow I’d propose for DHL Global Forwarding:\n\n```mermaid\nflowchart TD\n    A[Shipment PDFs and scans arrive] --> B[Reducto: classify and extract with source citations]\n    B --> C[DHL workflow: match shipment and reconcile documents]\n    C --> D{Complete and consistent?}\n    D -->|Yes| E[Populate customs software for broker approval]\n    D -->|No| F[Operator reviews flagged fields and missing documents]\n    F --> E\n    E --> G[Existing customs system submits and tracks authority responses]\n```\n\n**The compelling demo is catching a discrepancy across documents.** For an illustrative shipment:\n\n- The bill of lading says **100 cartons, 1,250 kg gross**.\n- The packing list says **100 cartons, 1,180 kg net**. Those weights can be consistent because they measure different things.\n- The invoice lists **1,000 units**, but the packing list lists **960 units**. Flag that discrepancy with both source locations.\n- The country of origin is missing. Request evidence rather than infer it from the loading port.\n\nThe output is a structured shipment record, supporting citations, and a short exception queue. DHL’s rules, product master data, customs software, and brokers then handle classification, valuation, and filing decisions. Reducto already publishes an [invoice/packing-list reconciliation example](https://reducto.ai/cookbooks/customs-shipment-reconciliation) that provides a concrete starting point; production orchestration and DHL integration would be additional work.\n\n**For DHL specifically, position this as improving the data feeding its existing systems.** DHL Global Forwarding already offers electronic customs capabilities and TradeConnect integrations. It also launched TradeNavigator in September 2026 for analyzing customs declaration data. My hypothesis is that the opportunity lies upstream: customer PDFs and scans that still require manual preparation before those systems can use them. Validate that bottleneck with Todd. [DHL customs services](https://www.dhl.com/us-en/home/global-forwarding/products-and-solutions/customs-services.html), [TradeNavigator announcement](https://group.dhl.com/en/media-relations/press-releases/2026/dhl-global-forwarding-launches-tradenavigator-tool.html)\n\nA useful opener for you and James:\n\n> “When you say automated customs clearance, which part still consumes the most operator time—reading documents, reconciling them, preparing the entry, or resolving customs exceptions? We could start with your bill-of-lading extraction and expand into a checked shipment record that feeds your existing customs software.”\n\nThen establish:\n\n- **Where is the manual work?** Which fields are people typing, and into which system?\n- **What causes exceptions?** Missing invoices, inconsistent quantities, vague descriptions, origin evidence?\n- **What is already digital?** How much arrives through EDI/API versus PDFs?\n- **Who owns the workflow?** Forwarding operations, customs brokerage, or a centralized processing team?\n\nI’d propose a pilot using **50–100 historical shipment packets from one import country and one workflow**, measured on critical-field accuracy, operator minutes per shipment, missed discrepancies, and percentage ready for broker approval without rekeying. That makes the value measurable without promising a reduction in government inspection time.\n\nI couldn’t read Todd’s full LinkedIn profile, so his current title and remit remain unverified.",
+          "turn_id": "01a1cc30-d399-75e7-9eed-22cb4e838fac",
+          "turn_started_at": 1794427114,
+          "turn_completed_at": 1794427213
+        }
+      ]
+    }
+  ],
+  "latest_observed_updated_at": 1794427213
+}
