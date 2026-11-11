@@ -147,3 +147,7 @@ All downloads came from the Oregon Department of Energy public website. Issued s
 ## Session record
 
 Visible user clarification: “no but i want more relevants documents for different projects to make the demo more complete. right now it looks baron”. The response expands the existing Atlas workflow with four additional real projects. This task record covers this follow-up and execution decisions, not a complete conversation export. No source-system message or CRM change was made.
+
+## Source-QA corrections during execution
+
+Saved original AI values and exact cell edits in `multi-project-source-QA-corrections.json`. Applied demo-builder overrides, explicitly not specialist approval: (1) moved two certificate deadlines quoted by the informational Wagon Trail notice into exclusions; (2) grouped the dual-subject ODFW letter under its primary WREFIII amendment proceeding while retaining WTSII scope; (3) moved 15 quoted transfer/application-review rule entries in the Sunstone order into exclusions, retaining two PRE-RF-01 restatements for duplicate review. Review gates remain mandatory. These examples show why unreviewed extraction is not a verified legal register.

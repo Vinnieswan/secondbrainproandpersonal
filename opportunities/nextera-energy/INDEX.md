@@ -52,3 +52,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Additional official permit-demo documents](deliverables/2026-11-10-permit-obligations-demo/additional-documents.md) — five complete downloads, supporting correspondence/plans, and recommended demo examples.
 
 - [Four pipeline links and business-initiative mapping](deliverables/2026-11-10-four-pipelines-and-business-initiatives.md) — originating chat reports self-DM delivery; benefits remain proposed.
+
+- [Five-project permit-obligations Atlas demo](deliverables/2026-11-10-permit-obligations-demo/multi-project-demo.md) — 13 official documents/excerpts, separate solar/storage/transmission project groups, and source-QA record.
