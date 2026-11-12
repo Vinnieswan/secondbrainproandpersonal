@@ -17,3 +17,7 @@ All 50 contacts are separated into **Low (17)**, **Mid (21)** and **High (12)** 
 - **High:** division/corporate executives and function heads.
 
 These are inferred organizational levels, not verified reporting lines or purchasing authority. “Low” does not mean inexperienced or low prospect value. FM’s operational VP/AVP titles are classified using the researched scope: an individual adjuster can remain Low, and an operations manager can be Mid. Existing title and employment caveats remain attached to the contact.
+
+## Updated outreach order
+
+Use the [November 12 outreach ranking](../2026-11-12-outreach-priority/README.md) for the latest priority order, individual reasons and refreshed Nooks coordination. This November 11 workbook and dossier preserve the original research order and level grouping.

@@ -84,3 +84,10 @@ The final 50 have 20 sourced individual-work rationales, 12 researched-practice 
 Thirteen selected contacts have fresh Deepline observations; the others retain earlier discovery provenance. The original attributable Deepline spend remains 0.90 credits; this correction incurred no additional paid Deepline calls. Nooks deduplication was reapplied locally against 41 account prospects, the prior22 and the supplied6. No messages, enrollments, CRM edits or contact-detail enrichment were made. The workbook has 50 rows, five sheets and 254 native links; the CSV, full individual dossier, source ledger and audit were checked.
 
 Next: prioritize the ten work-evidenced claims/data/FACS contacts, confirm their exact team, and identify one recurring packet and its explicit checks. Keep the six original AI contacts as technical/product partners. Do not describe any prospect as a confirmed Atlas owner or buyer.
+
+
+## November 12, 2026 — Outreach priorities
+
+Saved a [full 50-person outreach order](research/2026-11-12-outreach-priorities/outreach-priorities.md). First five: Diego Gaston Silva, Yusuf Supriyanto, Fazal Abbas G., Meredith Cheong and Patil Sevagian. The rationale prioritizes current claims operations, specific packet/data-check relevance and evidence quality; it does not assert buyer authority. Rodrigo, Sowmya, Andrei, Harriet and Laura form the next five. Four provider-only current affiliations are verification-gated at the end. Later-wave ordering is provisional.
+
+Use Luis Ticas, shown as a first-degree connection in the supplied screenshot, for a parallel claims-owner introduction. Coordinate Dipanjan/Clive through existing outreach records from the November 11 snapshot. No new outreach or CRM changes were made. Next: identify one recurring packet and its checks with an operations contact, then bring in the relevant product/technical counterpart.
