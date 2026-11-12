@@ -47,3 +47,9 @@ New public evidence includes an undated Nimble Gravity case study on existing ag
 ## 2026-11-11 — Contact levels added
 
 Per the user’s request, separated all 50 researched contacts into **17 Low, 21 Mid and 12 High** organizational-level groups. Added a per-contact rationale to the master dataset, CSV and research dossier, plus a [grouped contact list](deliverables/2026-11-11-contact-hunt/fm-global-contacts-by-level.md) and separate workbook tabs. Levels describe inferred role scope; they do not establish reporting lines, purchasing authority or prospect quality. Operational VP/AVP titles are interpreted alongside the available responsibilities. All original research, ranking, source links, Nooks coordination flags and uncertainty remain preserved.
+
+## 2026-11-12 — Outreach stack rank
+
+Ranked all 50 contacts for Atlas/document-agent outreach, with individual explanations and next-conversation angles. First five: Christian Pope Campbell, Sunny Verma, Volker Brühl, Ryan Wilkes and Erik Owsik. The recommendation prioritizes working claims/process/product owners, then practitioner validation and an AI counterpart. Jeremy Gallant is the strongest claims sponsor/router; Toby Denbow is the technical counterpart, with existing-sequence coordination. This is a prospecting judgment, not new customer qualification or buying interest.
+
+[Full ranking, CSV and workbook](deliverables/2026-11-12-outreach-priority/README.md). Organizational levels and original research remain preserved. Nooks refreshed November 12: 14 selected contacts present, eight active enrollments, Jeevan’s prior bounce retained. Suman’s November 4 call is labeled Follow up but its substance is unavailable; coordinate with James Gashi and verify the non-FM stored address. Andrew’s returned inbound email is an automatic reply. No substantive positive reply or warm referral was established. No outreach, CRM changes or new paid enrichment occurred.
