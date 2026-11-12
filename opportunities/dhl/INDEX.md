@@ -1,5 +1,13 @@
 # DHL
 
+## November 12, 2026 — Todd Chandler: KPIs, money and demo discussion
+
+[Todd-specific meeting brief](outputs/2026-11-12-todd-chandler-kpi-demo-economics.md) · [Role/source coverage and inference boundaries](sources/2026-11-12-todd-chandler-kpi-evidence.json) · [Visible discussion](transcripts/codex/2026-11-12-todd-chandler-kpi-session.md).
+
+User requested financial value and inferred Todd-specific KPIs. Public indexed LinkedIn places Todd at DGF in New Zealand and Fiji, but exact title/personal scorecard remains unavailable. Country-leader hypotheses prioritize EBIT vs budget, profitable growth/conversion, productivity/cost per case, customer service/retention and billing/cash. No actual target or compensation metric asserted.
+
+Demo recommendation: diagnose the current document-to-broker bottleneck, show extracted invoice/packing/transport fields, source-grounded exception checks and review handoff, then ask which operating step/time is removed. Validate local economics with operations/finance on representative NZ cases. Time released is capacity unless spending changes; new profit requires demand and incremental contribution, with no double counting of labor removal and reuse. Customer delay costs and working-capital release are separate from DHL profit. The 10,000 cases/month x six-minute example is illustrative only. No customer baseline, savings, next meeting, authority or commitment established. Current expanded customs demo remains held/rejected preparation awaiting review, not clearance or customer acceptance.
+
 ## November 12, 2026 — agent decisions, DHL reports and broader customs demo
 
 [Live Atlas workflow](https://workflows.reducto.ai/workflows/dhl-global-forwarding-nz-customs-preparation-real-documents-scenarios) · [Expanded runbook](deliverables/2026-11-12-nz-customs-workflow/atlas/expansion/README.md) · [Decision register](deliverables/2026-11-12-nz-customs-workflow/atlas/expansion/review-register.md) · [QA evidence](deliverables/2026-11-12-nz-customs-workflow/atlas/expansion/qa-summary.json).
