@@ -58,6 +58,12 @@ User requested a stack rank with reasons. Created a separate [50-person outreach
 
 Refreshed the seven existing selected Nooks matches on November 12: Ashok Chennuru, Rajeev Ranjan and Kiran Canchi remain in active sequences; Naga Vellala's previous bounce remains recorded. [Refresh evidence](sources/lead-hunt/2026-11-12-prioritization-nooks.json). No new paid lookups or source-system writes. Exact role/ownership caveats remain; the ranking is qualitative judgment about useful conversations, not a measured response probability or buying-intent score. All 50 have individual prioritization rationale, a next action, discovery question and source links.
 
+## November 12, 2026 — 250 personalized email drafts
+
+User explicitly requested a five-email sequence for each of all 50 contacts, under 150 words per email, in Word and Markdown. Completed [Word](deliverables/2026-11-12-personalized-email-sequences/elevance-250-personalized-emails.docx) and [Markdown](deliverables/2026-11-12-personalized-email-sequences/elevance-250-personalized-emails.md), with [source/verification coverage](deliverables/2026-11-12-personalized-email-sequences/README.md). All 250 subjects and bodies are distinct; each email is 49–65 words including subject, greeting and signature. Drafts use workflow-specific relevance and proposed operating measures without invented ROI, deployment, budget, relationships or queue ownership.
+
+The Word copy is also open in Reducto Office. Sources, evidence limits and routing notes are kept in an internal appendix. No sending or Nooks/CRM mutation occurred. Ashok Chennuru and Rajeev Ranjan were enrolled by James Gashi; Kiran Canchi by Jon, in Daniel Makela's **Healthcare SDR 'fy26** sequence. Coordinate these existing enrollments before using a new sequence. Naga's stored email remains a bounced route requiring validation.
+
 ## November 12 — sequence coordination reported in chat
 
 The [preserved prospect research chat](transcripts/codex/6af4b363-8f10-8191-bfdc-6f711728f0f2.md) reports that Ashok Chennuru, Rajeev Ranjan and Kiran Canchi are active in Healthcare SDR fy26, owned by Daniel Makela. Ashok and Rajeev were enrolled by James Gashi on October 27 (three delivered emails each); Kiran by Jon on November 10 (one delivered email). The chat reports zero replies for all three. This is attributed source-chat evidence captured November 12, not a fresh Nooks check by persistence; coordinate with the existing owners before additional outreach.

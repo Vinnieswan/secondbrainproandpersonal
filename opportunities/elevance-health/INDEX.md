@@ -31,6 +31,8 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 
 ## November 11 contact research
 
+- [250 personalized outreach emails — Word](deliverables/2026-11-12-personalized-email-sequences/elevance-250-personalized-emails.docx) · [Markdown](deliverables/2026-11-12-personalized-email-sequences/elevance-250-personalized-emails.md), November 12; drafts only.
+
 - [November 12 outreach priorities — all 50 ranked with reasons](deliverables/2026-11-12-outreach-priority/outreach-priority.md) · [Prioritized workbook](deliverables/2026-11-12-outreach-priority/outreach-priority.xlsx)
 
 - [50-contact prospecting workbook](deliverables/2026-11-11-atlas-prospecting/elevance-health-50-contacts.xlsx)
