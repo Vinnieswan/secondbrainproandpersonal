@@ -198,3 +198,13 @@ Christian Pope Campbell, Sunny Verma, Volker Brühl, Ryan Wilkes, and Erik Owsik
 ### Assistant — commentary
 
 I’ve moved Colleen Wright Voegele and Michael Scharf into the top ten because their team and file-review responsibilities offer a clearer path to a focused pilot. Romain Lestrade also ranks highly despite being in the low-level group: his documented work with consultant and forensic-accounting reports is especially relevant to Atlas.
+
+## Updates captured 2026-11-12T18:58:57.679Z
+
+Coverage: All visible current-turn messages through workbook completion preserved; prior history already captured. Final response not yet emitted.
+
+Coverage gap: Current turn ongoing; final response pending.
+
+### Assistant — commentary
+
+All 50 are now ranked with individual reasons and a suggested first discussion. One coordination detail matters: Suman has a call marked “Follow up,” but the conversation’s substance was unavailable. I’ve flagged it for review with James Gashi and kept it separate from evidence of buying interest.
