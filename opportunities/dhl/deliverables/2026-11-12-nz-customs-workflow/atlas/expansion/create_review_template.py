@@ -66,7 +66,8 @@ def header(title,page):
  draw_logo(c,36,H-34,120)
  c.setFillColor(DHL_RED);c.setFont('Helvetica-Bold',10);c.drawRightString(W-36,H-28,'GLOBAL FORWARDING | REVIEW DESK')
  c.setFillColor(INK);c.setFont('Helvetica-Bold',21);c.drawString(36,H-80,title)
- c.setFont('Helvetica',8);c.setFillColor(MUTED);c.drawString(36,H-96,'Internal demonstration | Source evidence retained | Preparation decision only')
+ if page==2:
+  c.setFont('Helvetica',8);c.setFillColor(MUTED);c.drawString(36,H-96,'Internal demonstration | Source evidence retained | Preparation decision only')
  c.setStrokeColor(HexColor('#CCCCCC'));c.line(36,48,W-36,48)
  c.setFont('Helvetica',7);c.drawString(36,34,'A preparation decision is not a customs release. Original source routes and assumptions must remain visible.')
  c.drawRightString(W-36,22,str(page))
