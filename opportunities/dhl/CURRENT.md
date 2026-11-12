@@ -245,3 +245,10 @@ User reported an upcoming Todd Chandler meeting with SDR James, focused on bills
 ## November 12 — preserved November 11 preparation
 
 [Customs demo proposal](deliverables/2026-11-11-nz-customs-demo-proposal.md) narrows the fictional NZ shipment to T-shirts, mugs and laptops, with a deliberate quantity mismatch. This is source-chat research, not a built demo or verified tariff implementation. [Ivan Blanco follow-up](deliverables/2026-11-11-ivan-blanco-meeting-followup-draft.md) is an unsent draft based on the user’s DHL Global Services meeting report; suggested benefits are hypotheses, not buyer-confirmed outcomes.
+
+
+## November 12, 2026 — NZ customs demo implementation
+
+[Build and exact limits](deliverables/2026-11-12-nz-customs-workflow/README.md). User requested 5–6 real shipment cases in Reducto Atlas plus customs duty, GST and fee logic. Five original public apparel invoices were imported into a new Studio Parse/Extract pipeline; their actual destinations are China or Singapore, and matching packing/transport documents remain unavailable. A sixth electronics candidate was excluded after import errors/404; no synthetic documents were substituted as real shipment evidence.
+
+Implemented a deterministic, source-linked NZ customs calculator and packet checks with 20 passing financial/exception tests, plus a separately labeled NZ what-if example. Actual source routes are preserved; origin preference, valuation, freight, classification and additional fees require evidence. All five Studio extraction jobs completed successfully with stored results; actual extracted values have not been exported/read back, so accuracy is not validated. The connected MCP exposes Studio, not Atlas workflow tools; native Atlas creation and compute/review binding remain blocked pending the requested connection. No customs filing, payment, release, public share or customer communication occurred.

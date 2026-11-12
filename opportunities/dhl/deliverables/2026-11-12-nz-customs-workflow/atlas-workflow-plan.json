@@ -1,0 +1,25 @@
+{
+  "name": "DHL Global Forwarding — NZ customs preparation and broker review",
+  "state": "native_atlas_creation_blocked_no_tools_exposed",
+  "artifact_type": "platform_neutral_build_plan_not_native_import_payload",
+  "live_workflow_id": null,
+  "automatic_runs_enabled": false,
+  "clearance_submission_enabled": false,
+  "steps": [
+    {"logical_id": "intake", "purpose": "Receive original shipment documents and preserve source file identities/route", "input": "One shipment packet, original public PDFs or authorized customer packet", "output": "Source registry and originals"},
+    {"logical_id": "extract", "depends_on": ["intake"], "purpose": "Extract all header and line facts with citations; separate origin from exporter, preserve document status", "existing_studio_pipeline_id": "k9773030khm7qp1eqhbe6ajdc98j3zkg", "schema_file": "studio-pipeline-spec.json", "binding_status": "Studio created; native Atlas extract not yet created"},
+    {"logical_id": "reconcile", "depends_on": ["extract"], "purpose": "Validate invoice arithmetic, match actual shipment keys, compare packing quantities with equal units, flag draft invoices", "implementation": "customs_rules.py source_checks and packet_checks"},
+    {"logical_id": "customs_inputs", "depends_on": ["reconcile"], "purpose": "Supply reviewed NZ tariff codes, origin/preference decision, customs valuation, freight/insurance, entry date and levy incidence; retain scenario assumptions separately", "input_contract": "assessment object, exemplified in s01-nz-what-if-input.json"},
+    {"logical_id": "calculate", "depends_on": ["customs_inputs"], "purpose": "Deterministic Decimal duty, GST, levies, levy GST and evidenced extra fees", "implementation": "customs_rules.py assess; rules.json", "binding_status": "Local Python implemented/tested. Actual Atlas supported compute or integration binding must be discovered, created and validated."},
+    {"logical_id": "broker_review", "depends_on": ["calculate"], "purpose": "Show source citations, classifications, calculations, missing evidence, mismatches and assumptions. Stop for manual broker review.", "automatic_approval": false},
+    {"logical_id": "draft_output", "depends_on": ["broker_review"], "purpose": "Generate approved preparation data for a separately agreed customs-software interface", "integration_status": "Not connected; no filing endpoint, payment or release action configured"}
+  ],
+  "completion_requirements": [
+    "Expose authenticated Reducto Atlas MCP workflow tools in this chat",
+    "Read the actual Atlas create/edit/compute/review tool schemas before binding the plan",
+    "Create and validate a native draft workflow; keep automatic runs and outbound filing disabled",
+    "Read back extraction results and verify actual values against source PDFs",
+    "Source matching original packing and transport documents before claiming complete shipment reconciliation",
+    "Run the resulting native calculation against the financial regression examples and confirm broker-review behavior"
+  ]
+}
