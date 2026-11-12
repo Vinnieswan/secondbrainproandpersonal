@@ -208,3 +208,38 @@ Coverage gap: Current turn ongoing; final response pending.
 ### Assistant — commentary
 
 All 50 are now ranked with individual reasons and a suggested first discussion. One coordination detail matters: Suman has a call marked “Follow up,” but the conversation’s substance was unavailable. I’ve flagged it for review with James Gashi and kept it separate from evidence of buying interest.
+
+## Updates captured 2026-11-12T19:29:18.401Z
+
+Coverage: Available visible messages captured through preserved boundary or exhaustion; older exports retained.
+
+### Assistant — final_answer
+
+**I’d put the first outreach effort into Christian, Sunny, Volker, Ryan, and Erik.** They offer the clearest paths to a claims team or product workflow where we can uncover a specific Atlas use case.
+
+I ranked all 50. Here are the first ten:
+
+| Rank | Contact | Level | Why prioritize them |
+|---:|---|---|---|
+| **1** | **Christian Pope Campbell** | Mid | Leads Corporate Claims Support, with reported process-improvement and smaller-loss team responsibilities. Best potential operating champion for identifying repeatable preparation and checking work. |
+| **2** | **Sunny Verma** | Mid | Working claims manager with current claims education and public discussion of AI reducing administration. Strong route to a regional team and actual adjuster workflows. [Source](https://www.theclm.org/Magazine/articles/containing-the-power/3498) |
+| **3** | **Volker Brühl** | Mid | Manages adjusters and contributes to global business rules. Particularly relevant for document comparisons, completeness checks and consistent review practices. |
+| **4** | **Ryan Wilkes** | Mid | Global Portal and Claims product owner. Strongest product contact for understanding what happens between document upload and an adjuster receiving usable information. |
+| **5** | **Erik Owsik** | Mid | Claims Finance product owner with prior claims-system development experience. Offers a focused entry into reconciling financial documents and claims-system fields. Current workflow details need validation. |
+| **6** | **Colleen Wright Voegele** | Mid | Reported leadership of 11 claims staff, process improvement and treaty/equipment-breakdown review. Provides a defined team and concrete document comparisons to investigate. |
+| **7** | **Jeremy Gallant** | High | Strongest executive sponsor: he publicly describes engineering-report preparation, consultant summaries and claim narratives. Ask which gaps remain and who owns them. [Source](https://www.fm.com/insights/Podcast-AI-Automation-Claims) |
+| **8** | **Michael Scharf** | Mid | Large-loss supervision, file audits and mentoring give him a practical role in defining evidence completeness and traceability requirements. |
+| **9** | **Romain Lestrade** | Low | Especially specific hands-on fit: specialist reports, forensic-accounting reports and claim narratives. A strong potential practitioner to test whether Atlas saves preparation effort. |
+| **10** | **Toby Denbow** | High | Strongest technical counterpart, with named involvement in FM’s deployed Azure assistant. Bring him a concrete claims problem and incremental-value test; coordinate existing outreach with James. [Source](https://www.microsoft.com/en/customers/story/26503-fm-azure) |
+
+**The outreach angle:** “Where does gathering, reconciling or checking claim evidence still consume time after your existing automation?” Establish that gap with an operating owner, then involve a practitioner and technical counterpart.
+
+Next five: **Benjamin Lin, Andrea Garske, Sophie Gravereaux, Edward Mackay and Alexandra Cadario.** Their individual reasons—and all remaining ranks—are in the deliverables.
+
+Use the **Outreach priority** workbook tab. It includes each person’s rationale, suggested first discussion, evidence confidence and refreshed Nooks coordination notes.
+
+:codex-file-citation{path="/Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/fm-global/deliverables/2026-11-12-outreach-priority/fm-global-50-outreach-ranked.xlsx" artifact_kind="workbook" purpose="output"}
+
+[Full 50-person ranking and explanations](</Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/fm-global/deliverables/2026-11-12-outreach-priority/fm-global-outreach-priority.md>)
+
+Eight selected contacts already have active sequences. Those require coordination; Jeevan’s bounced address needs verification. Saved and synced to the private repository.
