@@ -1,5 +1,7 @@
 # DHL Global Forwarding: NZ customs preparation demo
 
+[Plain-language workflow walkthrough](WALKTHROUGH.md)
+
 Built with the Reducto Atlas MCP on November 12, 2026.
 
 [Open the live Atlas workflow](https://workflows.reducto.ai/workflows/dhl-global-forwarding-nz-customs-preparation-real-documents-scenarios)
