@@ -1,0 +1,3799 @@
+{
+  "workflow": {
+    "_id": "0e29e46a-f0d3-414a-8201-91daddaaf793",
+    "orgId": "25e89aa6-e156-462d-a016-10bb8171fa8e",
+    "name": "DHL Global Forwarding | NZ Customs Preparation | Real Documents + Scenarios",
+    "slug": "dhl-global-forwarding-nz-customs-preparation-real-documents-scenarios",
+    "type": "workflow",
+    "parentId": null,
+    "emailEnabled": false,
+    "autoRunEnabled": false,
+    "dataRetentionDays": null,
+    "documentUrlExpirationMinutes": 60,
+    "lastActivityAt": null,
+    "lastRunAt": "2026-11-12T19:14:18.330Z",
+    "version": 10,
+    "createdAt": "2026-11-12T16:58:11.971Z",
+    "updatedAt": "2026-11-12T19:11:50.522Z",
+    "myLevel": "owner",
+    "ownerUserId": "9cfd5b69-e670-4d78-889a-b90195b49381",
+    "nameSearch": "'customs':5 'dhl':1 'documents':8 'forwarding':3 'global':2 'nz':4 'preparation':6 'real':7 'scenarios':9",
+    "dataRetentionWarning7SentAt": null,
+    "dataRetentionWarning1SentAt": null,
+    "dataRetentionCleanupPendingAt": null,
+    "dataRetentionCompletionNotifiedAt": null,
+    "dataRetentionCleanupRowCount": 0,
+    "dataRetentionCleanupGeneratedRowCount": 0,
+    "dataRetentionCleanupDocumentCount": 0,
+    "dataRetentionCleanupReviewCount": 0,
+    "dataRetentionCleanupSnapshotCount": 0,
+    "url": "https://workflows.reducto.ai/workflows/dhl-global-forwarding-nz-customs-preparation-real-documents-scenarios"
+  },
+  "tables": [
+    {
+      "_id": "8ebc93a3-84cd-48d7-a985-27507cb7d721",
+      "kind": "root",
+      "name": "Main"
+    },
+    {
+      "_id": "ac0c6226-169a-4daa-ba94-f5b019c05d08",
+      "kind": "aggregate",
+      "name": "Shipment"
+    }
+  ],
+  "nodes": [
+    {
+      "_id": "1045a6f0-0cf2-430f-b85d-a554832cb75a",
+      "name": "Source",
+      "type": "source",
+      "dependencies": []
+    },
+    {
+      "_id": "01a1d0b2-6da8-769a-b324-df0d3da28ec0",
+      "name": "DocumentType",
+      "type": "classify",
+      "dependencies": [
+        {
+          "nodeId": "1045a6f0-0cf2-430f-b85d-a554832cb75a"
+        }
+      ]
+    },
+    {
+      "_id": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "name": "Invoice",
+      "type": "extract",
+      "dependencies": [
+        {
+          "nodeId": "01a1d0b2-6da8-769a-b324-df0d3da28ec0"
+        }
+      ]
+    },
+    {
+      "_id": "01a1d0b3-155c-7638-93d0-1a4c84ab5d6a",
+      "name": "Origin",
+      "type": "extract",
+      "dependencies": [
+        {
+          "nodeId": "01a1d0b2-6da8-769a-b324-df0d3da28ec0"
+        }
+      ]
+    },
+    {
+      "_id": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "name": "Packing",
+      "type": "extract",
+      "dependencies": [
+        {
+          "nodeId": "01a1d0b2-6da8-769a-b324-df0d3da28ec0"
+        }
+      ]
+    },
+    {
+      "_id": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "name": "Transport",
+      "type": "extract",
+      "dependencies": [
+        {
+          "nodeId": "01a1d0b2-6da8-769a-b324-df0d3da28ec0"
+        }
+      ]
+    },
+    {
+      "_id": "01a1d0b4-5bc3-75ec-9b55-516b12aae51a",
+      "name": "Shipment",
+      "type": "aggregate",
+      "dependencies": [
+        {
+          "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa"
+        },
+        {
+          "nodeId": "01a1d0b3-155c-7638-93d0-1a4c84ab5d6a"
+        },
+        {
+          "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424"
+        },
+        {
+          "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2"
+        }
+      ]
+    },
+    {
+      "_id": "01a1d0b4-d8b6-71c9-90d1-bc96e856f0dc",
+      "name": "Reconcile",
+      "type": "compute",
+      "dependencies": [
+        {
+          "nodeId": "01a1d0b4-5bc3-75ec-9b55-516b12aae51a"
+        }
+      ]
+    },
+    {
+      "_id": "01a1d0b6-7c87-77ca-bc51-99d3d9dd4dcd",
+      "name": "Checks",
+      "type": "compute",
+      "dependencies": [
+        {
+          "nodeId": "01a1d0b4-d8b6-71c9-90d1-bc96e856f0dc"
+        }
+      ]
+    },
+    {
+      "_id": "01a1d0b7-853e-767f-a9ac-5bc0a1d8deb5",
+      "name": "Inputs",
+      "type": "compute",
+      "dependencies": [
+        {
+          "nodeId": "01a1d0b6-7c87-77ca-bc51-99d3d9dd4dcd"
+        }
+      ]
+    },
+    {
+      "_id": "01a1d0b8-3768-7165-8499-ea0b473d8c5a",
+      "name": "Calculate",
+      "type": "compute",
+      "dependencies": [
+        {
+          "nodeId": "01a1d0b7-853e-767f-a9ac-5bc0a1d8deb5"
+        }
+      ]
+    },
+    {
+      "_id": "01a1d0b9-a20b-70f9-8c27-925a856ca36f",
+      "name": "Prepare",
+      "type": "compute",
+      "dependencies": [
+        {
+          "nodeId": "01a1d0b8-3768-7165-8499-ea0b473d8c5a"
+        }
+      ]
+    },
+    {
+      "_id": "01a1d0b9-d217-7733-831a-3bda866b6ebc",
+      "name": "Broker Review \u2014 Preparation Only",
+      "type": "review",
+      "dependencies": [
+        {
+          "nodeId": "01a1d124-0cfe-739c-9a30-aa83c87de41b"
+        }
+      ]
+    },
+    {
+      "_id": "01a1d118-9456-7179-bc9b-32e7d0ed1843",
+      "name": "DecisionChecks",
+      "type": "compute",
+      "dependencies": [
+        {
+          "nodeId": "01a1d0b9-a20b-70f9-8c27-925a856ca36f"
+        }
+      ]
+    },
+    {
+      "_id": "01a1d120-f158-7126-87dd-568a76d15d81",
+      "name": "CustomsAssessor",
+      "type": "agent",
+      "dependencies": [
+        {
+          "nodeId": "01a1d118-9456-7179-bc9b-32e7d0ed1843"
+        }
+      ]
+    },
+    {
+      "_id": "01a1d121-e52c-7448-bdf1-8d49b04be0eb",
+      "name": "Disposition",
+      "type": "compute",
+      "dependencies": [
+        {
+          "nodeId": "01a1d120-f158-7126-87dd-568a76d15d81"
+        }
+      ]
+    },
+    {
+      "_id": "01a1d124-0cfe-739c-9a30-aa83c87de41b",
+      "name": "DHL Review Report",
+      "type": "edit",
+      "dependencies": [
+        {
+          "nodeId": "01a1d121-e52c-7448-bdf1-8d49b04be0eb"
+        }
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "_id": "022c0bf7-4957-4f75-b12a-de4dcd53c05c",
+      "name": "Case",
+      "type": "text",
+      "nodeId": "01a1d0b4-5bc3-75ec-9b55-516b12aae51a",
+      "hasFormula": false
+    },
+    {
+      "_id": "1bc8babd-9f85-47fe-9afe-03a5d9f34303",
+      "name": "prepared_record",
+      "type": "object",
+      "nodeId": "01a1d0b9-a20b-70f9-8c27-925a856ca36f",
+      "hasFormula": true
+    },
+    {
+      "_id": "336204e3-3077-480b-a632-bd23657fbef8",
+      "name": "document_type",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "3ecf725f-f79a-49a4-8266-bbb36125f29a",
+      "name": "document_type",
+      "type": "text",
+      "nodeId": "01a1d0b3-155c-7638-93d0-1a4c84ab5d6a",
+      "hasFormula": false
+    },
+    {
+      "_id": "4e221fad-386f-4af5-b590-a6ed3da51144",
+      "name": "final_decision",
+      "type": "enum",
+      "nodeId": "01a1d121-e52c-7448-bdf1-8d49b04be0eb",
+      "hasFormula": true
+    },
+    {
+      "_id": "59497a75-6cc2-4b56-9417-4a8d0e9af189",
+      "name": "invoice_arithmetic",
+      "type": "object",
+      "nodeId": "01a1d0b6-7c87-77ca-bc51-99d3d9dd4dcd",
+      "hasFormula": true
+    },
+    {
+      "_id": "59f70d0c-ed76-448c-bf10-27e2e29fa281",
+      "name": "Classification",
+      "type": "text",
+      "nodeId": "01a1d0b2-6da8-769a-b324-df0d3da28ec0",
+      "hasFormula": false
+    },
+    {
+      "_id": "68360427-b931-43a2-a75c-937c4c125109",
+      "name": "invoice",
+      "type": "object",
+      "nodeId": "01a1d0b4-d8b6-71c9-90d1-bc96e856f0dc",
+      "hasFormula": true
+    },
+    {
+      "_id": "7670c595-01e5-404f-ad48-6c3d1d75b72f",
+      "name": "charges",
+      "type": "object",
+      "nodeId": "01a1d0b8-3768-7165-8499-ea0b473d8c5a",
+      "hasFormula": true
+    },
+    {
+      "_id": "799aff47-2edd-436f-99a8-2176f5477dcd",
+      "name": "policy_input",
+      "type": "object",
+      "nodeId": "01a1d118-9456-7179-bc9b-32e7d0ed1843",
+      "hasFormula": true
+    },
+    {
+      "_id": "9693b660-59b4-4036-96ca-2083aa626daa",
+      "name": "Reasoning",
+      "type": "text",
+      "nodeId": "01a1d120-f158-7126-87dd-568a76d15d81",
+      "hasFormula": false
+    },
+    {
+      "_id": "ad01f7e5-120e-4034-b533-66a7b9436e2a",
+      "name": "document_type",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "ba150591-a207-493a-8fcb-4bf1708b8966",
+      "name": "Reviewer",
+      "type": "enum",
+      "nodeId": "01a1d0b9-d217-7733-831a-3bda866b6ebc",
+      "hasFormula": false
+    },
+    {
+      "_id": "bf00f1bc-ffe5-4887-b497-73e554138699",
+      "name": "assessment",
+      "type": "object",
+      "nodeId": "01a1d0b7-853e-767f-a9ac-5bc0a1d8deb5",
+      "hasFormula": true
+    },
+    {
+      "_id": "c12bb515-0670-43d3-bd8f-ead25d8105b1",
+      "name": "Edited File",
+      "type": "text",
+      "nodeId": "01a1d124-0cfe-739c-9a30-aa83c87de41b",
+      "hasFormula": false
+    },
+    {
+      "_id": "cc207eaf-d789-4a82-baf3-74fe68887cc0",
+      "name": "document_type",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "15f9212d-9547-482a-9a05-d6a7fcf240d7",
+      "name": "decision",
+      "type": "enum",
+      "nodeId": "01a1d120-f158-7126-87dd-568a76d15d81",
+      "hasFormula": false
+    },
+    {
+      "_id": "4e77e219-8421-4089-8de3-dfec819dcb60",
+      "name": "synthetic_rule_validation",
+      "type": "object",
+      "nodeId": "01a1d0b8-3768-7165-8499-ea0b473d8c5a",
+      "hasFormula": true
+    },
+    {
+      "_id": "5c9e1a14-ce5c-4201-b7b9-71f4c56ce0e6",
+      "name": "document_number",
+      "type": "text",
+      "nodeId": "01a1d0b3-155c-7638-93d0-1a4c84ab5d6a",
+      "hasFormula": false
+    },
+    {
+      "_id": "70b8263e-82bf-431b-955d-556bcf012a5b",
+      "name": "packing",
+      "type": "object",
+      "nodeId": "01a1d0b4-d8b6-71c9-90d1-bc96e856f0dc",
+      "hasFormula": true
+    },
+    {
+      "_id": "7d43dd21-59d7-4b3c-8851-8c4bf08c9393",
+      "name": "gates",
+      "type": "object",
+      "nodeId": "01a1d118-9456-7179-bc9b-32e7d0ed1843",
+      "hasFormula": true
+    },
+    {
+      "_id": "88a6b8fa-01c0-4ae2-abb2-4de0db73c0c3",
+      "name": "rules_snapshot",
+      "type": "object",
+      "nodeId": "01a1d0b7-853e-767f-a9ac-5bc0a1d8deb5",
+      "hasFormula": true
+    },
+    {
+      "_id": "8bff0be0-40a4-431f-9444-864addef1333",
+      "name": "document_number",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "9c2b5c8e-cbe2-4b75-a727-c2f92aa2f651",
+      "name": "document_number",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "a36be0c3-9417-4d5c-b956-9c48a040666a",
+      "name": "document_number",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "c0afd8fd-a961-4c5f-94bc-4b3b04a77150",
+      "name": "final_record",
+      "type": "object",
+      "nodeId": "01a1d121-e52c-7448-bdf1-8d49b04be0eb",
+      "hasFormula": true
+    },
+    {
+      "_id": "c398da07-3b87-4fe4-ab53-b2761f29e3d4",
+      "name": "Review status",
+      "type": "enum",
+      "nodeId": "01a1d0b9-d217-7733-831a-3bda866b6ebc",
+      "hasFormula": false
+    },
+    {
+      "_id": "d68d65a1-c3bc-45bd-87ca-00b2710bf709",
+      "name": "row_arithmetic_issues",
+      "type": "array",
+      "nodeId": "01a1d0b6-7c87-77ca-bc51-99d3d9dd4dcd",
+      "hasFormula": true
+    },
+    {
+      "_id": "effef296-4407-48d0-985d-f1cca37f84f3",
+      "name": "uploads",
+      "type": "array",
+      "nodeId": "01a1d0b4-5bc3-75ec-9b55-516b12aae51a",
+      "hasFormula": false
+    },
+    {
+      "_id": "fc214813-656e-4f29-a642-099ffe5adcfe",
+      "name": "review_reasons",
+      "type": "array",
+      "nodeId": "01a1d0b9-a20b-70f9-8c27-925a856ca36f",
+      "hasFormula": true
+    },
+    {
+      "_id": "1a8fce93-82ea-4b72-b6a8-f83986df79a6",
+      "name": "docs",
+      "type": "array",
+      "nodeId": "01a1d0b4-5bc3-75ec-9b55-516b12aae51a",
+      "hasFormula": false
+    },
+    {
+      "_id": "39e423aa-88d8-4aae-87eb-3b0501da1aba",
+      "name": "document_date",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "99a5f3af-2704-4c6e-967a-03de1c977d1c",
+      "name": "scenario_statutory_total_nzd",
+      "type": "number",
+      "nodeId": "01a1d0b9-a20b-70f9-8c27-925a856ca36f",
+      "hasFormula": true
+    },
+    {
+      "_id": "9edfcfff-5468-4624-b0f7-a32e5c9e3a71",
+      "name": "headline",
+      "type": "text",
+      "nodeId": "01a1d120-f158-7126-87dd-568a76d15d81",
+      "hasFormula": false
+    },
+    {
+      "_id": "a174dd89-c0c0-4323-b0b8-fc3fa9b3b150",
+      "name": "transport",
+      "type": "object",
+      "nodeId": "01a1d0b4-d8b6-71c9-90d1-bc96e856f0dc",
+      "hasFormula": true
+    },
+    {
+      "_id": "a62ef5ab-c405-4317-9865-0307c2ec1658",
+      "name": "document_date",
+      "type": "text",
+      "nodeId": "01a1d0b3-155c-7638-93d0-1a4c84ab5d6a",
+      "hasFormula": false
+    },
+    {
+      "_id": "aebe8699-795e-4053-85b8-de6b55d857ef",
+      "name": "document_date",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "b1662533-4402-4c97-8b6c-65783cb2ad85",
+      "name": "review_form",
+      "type": "object",
+      "nodeId": "01a1d121-e52c-7448-bdf1-8d49b04be0eb",
+      "hasFormula": true
+    },
+    {
+      "_id": "ca60b651-d4a5-4473-9952-1ec52a9ba53b",
+      "name": "source_issues",
+      "type": "array",
+      "nodeId": "01a1d0b6-7c87-77ca-bc51-99d3d9dd4dcd",
+      "hasFormula": true
+    },
+    {
+      "_id": "dcf116c9-aa07-4d22-b1d2-72836cbb25bc",
+      "name": "document_date",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "06df13ae-801b-4fd4-9f8f-7799e149e59a",
+      "name": "quantity_check",
+      "type": "object",
+      "nodeId": "01a1d0b6-7c87-77ca-bc51-99d3d9dd4dcd",
+      "hasFormula": true
+    },
+    {
+      "_id": "1a0281be-838c-4cf0-8618-0831be39d9be",
+      "name": "document_status",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "74f02ffc-6481-4972-9c55-ef126aeb42aa",
+      "name": "manual_review_required",
+      "type": "boolean",
+      "nodeId": "01a1d0b9-a20b-70f9-8c27-925a856ca36f",
+      "hasFormula": true
+    },
+    {
+      "_id": "932e8473-bb60-41a9-b27a-9e84a73ae5b9",
+      "name": "shipment_reference",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "9e2508f9-2fe1-4df3-b45f-2c16917afdcf",
+      "name": "basis",
+      "type": "array",
+      "nodeId": "01a1d120-f158-7126-87dd-568a76d15d81",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "code"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "reason"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "source_reference"
+          ],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "_id": "d6dba25f-0ae8-45b5-b8da-4e2ea45eb8cd",
+      "name": "shipment_reference",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "e7c84182-ac43-49d7-a51b-f38aa0c53987",
+      "name": "document_counts",
+      "type": "object",
+      "nodeId": "01a1d0b4-d8b6-71c9-90d1-bc96e856f0dc",
+      "hasFormula": true
+    },
+    {
+      "_id": "fe298f81-2423-42dc-949c-1919522f4a92",
+      "name": "shipment_reference",
+      "type": "text",
+      "nodeId": "01a1d0b3-155c-7638-93d0-1a4c84ab5d6a",
+      "hasFormula": false
+    },
+    {
+      "_id": "1e0d09cf-c99e-43b1-9774-193dec5d5610",
+      "name": "missing_documents",
+      "type": "array",
+      "nodeId": "01a1d0b4-d8b6-71c9-90d1-bc96e856f0dc",
+      "hasFormula": true
+    },
+    {
+      "_id": "50f01ee7-2462-46c1-827a-698dbcc9fab9",
+      "name": "shipment_reference",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "61b0d720-64e1-4dc3-bae2-3e2fffb6e407",
+      "name": "evidence_requests",
+      "type": "array",
+      "nodeId": "01a1d120-f158-7126-87dd-568a76d15d81",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "code"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "document_or_action"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "why"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "source_reference"
+          ],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "_id": "c391bba2-99f0-4cc8-906c-6fe025312349",
+      "name": "seller_name",
+      "type": "text",
+      "nodeId": "01a1d0b3-155c-7638-93d0-1a4c84ab5d6a",
+      "hasFormula": false
+    },
+    {
+      "_id": "e45f330c-e01d-4d25-8c0f-b155410ecf51",
+      "name": "weight_check",
+      "type": "object",
+      "nodeId": "01a1d0b6-7c87-77ca-bc51-99d3d9dd4dcd",
+      "hasFormula": true
+    },
+    {
+      "_id": "e4a95e02-87f7-4844-8b3b-eb14dad5c1d8",
+      "name": "seller_name",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "fca8f597-0bbe-4867-b4dd-9990332d82df",
+      "name": "seller_name",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "1470ab32-a88e-41f1-82b0-c4d48109bb3b",
+      "name": "consignee_name",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "7c1d31f2-9580-4025-a74f-3e64847976e1",
+      "name": "purchase_order",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "955575bc-a34f-4448-8b59-187c29a247b3",
+      "name": "consignee_name",
+      "type": "text",
+      "nodeId": "01a1d0b3-155c-7638-93d0-1a4c84ab5d6a",
+      "hasFormula": false
+    },
+    {
+      "_id": "96940cd1-e397-4c4e-94e8-ac51ff0e32a5",
+      "name": "item_assessments",
+      "type": "array",
+      "nodeId": "01a1d120-f158-7126-87dd-568a76d15d81",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "line_reference"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "description"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "decision"
+          ],
+          "type": "enum"
+        },
+        {
+          "path": [
+            "reason"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "source_reference"
+          ],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "_id": "d800cf47-570e-48f7-bf34-27d536d2df90",
+      "name": "consignee_name",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "f5005253-0aa0-4fcf-b846-abfe95335877",
+      "name": "linkage_status",
+      "type": "text",
+      "nodeId": "01a1d0b6-7c87-77ca-bc51-99d3d9dd4dcd",
+      "hasFormula": true
+    },
+    {
+      "_id": "fd6f995c-8b13-40c6-a012-e5c58a48cfa3",
+      "name": "source_manifest",
+      "type": "array",
+      "nodeId": "01a1d0b4-d8b6-71c9-90d1-bc96e856f0dc",
+      "hasFormula": true
+    },
+    {
+      "_id": "2f2dfbd0-0da5-4843-b78e-d9e635158870",
+      "name": "country_of_origin",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "957f3d2f-a475-4cc9-89a0-b17267342ae0",
+      "name": "actual_nz_charges_status",
+      "type": "text",
+      "nodeId": "01a1d0b6-7c87-77ca-bc51-99d3d9dd4dcd",
+      "hasFormula": true
+    },
+    {
+      "_id": "9f5d7a36-3da5-4461-93db-810d4f981a7b",
+      "name": "country_of_origin",
+      "type": "text",
+      "nodeId": "01a1d0b3-155c-7638-93d0-1a4c84ab5d6a",
+      "hasFormula": false
+    },
+    {
+      "_id": "b82397db-5f02-4ec7-89c8-e821f1e496b3",
+      "name": "country_of_origin",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "bd2327b4-c1e4-4955-97b5-b027685204b4",
+      "name": "supported_reject_codes",
+      "type": "array",
+      "nodeId": "01a1d120-f158-7126-87dd-568a76d15d81",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "code"
+          ],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "_id": "ca60b7e6-a9f5-48d7-bec9-7d540748a294",
+      "name": "seller_name",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "01197e8a-ac0e-4b23-94bc-2a85ea01c12d",
+      "name": "consignee_name",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "348970cf-ba3b-4c69-ae76-346791b60c34",
+      "name": "destination_country",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "54b6ec3b-527b-408f-9eec-a1bff680aae5",
+      "name": "destination_country",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "56ea7d09-31ef-4942-a395-5ca7e6fb1461",
+      "name": "source_references",
+      "type": "array",
+      "nodeId": "01a1d120-f158-7126-87dd-568a76d15d81",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "reference"
+          ],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "_id": "79d78d4c-c7cb-41c4-9867-60d450cc7e67",
+      "name": "route_check",
+      "type": "object",
+      "nodeId": "01a1d0b6-7c87-77ca-bc51-99d3d9dd4dcd",
+      "hasFormula": true
+    },
+    {
+      "_id": "af67ff61-1bcf-47f1-9b2c-5410b890844a",
+      "name": "items",
+      "type": "array",
+      "nodeId": "01a1d0b3-155c-7638-93d0-1a4c84ab5d6a",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "row_number"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "sku"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "purchase_order"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "description"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "color"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "size"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "country_of_origin"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "hs_code_printed"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "quantity"
+          ],
+          "type": "number"
+        },
+        {
+          "path": [
+            "unit"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "unit_price"
+          ],
+          "type": "number"
+        },
+        {
+          "path": [
+            "line_amount"
+          ],
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "_id": "037baec5-a65b-4aad-9939-b0a17d33dfcb",
+      "name": "source_notes",
+      "type": "array",
+      "nodeId": "01a1d0b3-155c-7638-93d0-1a4c84ab5d6a",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "note"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "page"
+          ],
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "_id": "28b4de2f-3f34-4374-ac5d-73c7249e868e",
+      "name": "package_check",
+      "type": "object",
+      "nodeId": "01a1d0b6-7c87-77ca-bc51-99d3d9dd4dcd",
+      "hasFormula": true
+    },
+    {
+      "_id": "2ea89163-f108-4078-af17-d30b67098edd",
+      "name": "destination_port",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "66992c41-68ed-4f8a-9e4c-c7f58557b1d2",
+      "name": "seller_country",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "abb4a8a7-542f-446a-afa5-224fc2d7eba0",
+      "name": "destination_port",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "67e583cf-1c5a-4f70-9910-0845fefed8a7",
+      "name": "loading_port",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "7a56ac24-9f3e-4886-b90e-7dd0270021b9",
+      "name": "party_check",
+      "type": "array",
+      "nodeId": "01a1d0b6-7c87-77ca-bc51-99d3d9dd4dcd",
+      "hasFormula": true
+    },
+    {
+      "_id": "a49ea143-1c23-4ffa-a740-fb677f388b8f",
+      "name": "manufacturer_name",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "c8022a61-7e50-4e68-b04d-019e9e091f7e",
+      "name": "loading_port",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "05cdb584-5f3f-4a05-ac6d-401d663e87f2",
+      "name": "transport_mode",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "2871c775-16a8-4dd8-9063-15a7a591ecb2",
+      "name": "transport_mode",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "cfb2312f-b5fc-4b64-b94c-e04e1c36fc73",
+      "name": "manufacturer_country",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "06c99a95-b467-4182-bc9a-c50724a83c7f",
+      "name": "country_of_origin",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "ca476cba-da84-413e-a711-2ff5e110eea9",
+      "name": "total_units",
+      "type": "number",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "f0c112ed-7cff-498f-81e5-022a3ec82b7c",
+      "name": "total_units",
+      "type": "number",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "373e74b2-b97a-4b18-a646-cebd8fbd8444",
+      "name": "destination_country",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "73757bab-c39d-4d92-86dd-c13bf1ecf18e",
+      "name": "total_unit_label",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "ff9a0a3e-4967-4f0b-9871-c1282902922f",
+      "name": "total_unit_label",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "07c6f44d-43b4-4561-bdee-e16072beba1f",
+      "name": "destination_port",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "6a83600b-0b06-45a2-a3fa-95c42819e03f",
+      "name": "package_count",
+      "type": "number",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "72a97dd6-5bbb-4c17-a3ed-8f4d61fd6ae9",
+      "name": "package_count",
+      "type": "number",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "00cda4f4-e190-44e7-a7e1-0d2869840d30",
+      "name": "net_weight",
+      "type": "number",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "6e658467-6015-457c-a4e0-0b2c0261a24e",
+      "name": "net_weight",
+      "type": "number",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "9ea9ae0a-cd45-450f-86b3-6fdd06c78ec1",
+      "name": "loading_port",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "1bcc84c2-706c-4d1c-a30b-70dd0522fa93",
+      "name": "gross_weight",
+      "type": "number",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "a22ec450-018f-4427-ad0b-09e559ce71e4",
+      "name": "transport_mode",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "eeb9ee07-0f45-466a-a9b6-64adce16a6aa",
+      "name": "gross_weight",
+      "type": "number",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "242b0311-fa34-4c59-9027-872dfb526be5",
+      "name": "incoterm",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "752cf836-e0c8-4fdb-9497-dcdb176872b2",
+      "name": "weight_unit",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "be0ac9d6-0f4f-4917-ab2d-1ab8f2d04a41",
+      "name": "weight_unit",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "a2a3d65e-34e3-40de-9723-751c9087c390",
+      "name": "source_notes",
+      "type": "array",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "note"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "page"
+          ],
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "_id": "a3ec1cb2-16f6-41fb-9946-fc7f5de5f756",
+      "name": "currency",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "fa5b7708-fe53-4533-9ae2-a0f72dffcc56",
+      "name": "items",
+      "type": "array",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "row_number"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "sku"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "purchase_order"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "description"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "color"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "size"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "country_of_origin"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "hs_code_printed"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "quantity"
+          ],
+          "type": "number"
+        },
+        {
+          "path": [
+            "unit"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "unit_price"
+          ],
+          "type": "number"
+        },
+        {
+          "path": [
+            "line_amount"
+          ],
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "_id": "01acf6eb-6051-4368-9326-0afdb156c293",
+      "name": "invoice_total",
+      "type": "number",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "116b2ebb-7767-4ec1-aec9-78b804f8c4b4",
+      "name": "source_notes",
+      "type": "array",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "note"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "page"
+          ],
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "_id": "5a56d2aa-41fb-4bd6-a6e4-bed09dbf22cf",
+      "name": "container_number",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "3977e073-1664-447c-b724-ca10c2cd9c96",
+      "name": "total_units",
+      "type": "number",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "a3166451-9529-4d6c-ba61-e101262bd85f",
+      "name": "seal_number",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "d250e7e0-e8a0-4a81-a2d7-2caa720524a7",
+      "name": "container_number",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "98701e42-0cfb-4ab8-bc3e-2d580440c9c3",
+      "name": "total_unit_label",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "9f6481b3-85f0-49ae-bd18-55e5a963f02f",
+      "name": "seal_number",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "ed4c62b0-a9e6-4b78-b1a7-00a2d061ab2f",
+      "name": "vessel_voyage",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "be9ced5c-91a7-439b-9b98-d9c0a3df28db",
+      "name": "package_count",
+      "type": "number",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "2878e7a0-617f-48bb-ba73-a134143c028b",
+      "name": "net_weight",
+      "type": "number",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "4b1b3b98-fa6e-47d1-9333-1710245b2600",
+      "name": "gross_weight",
+      "type": "number",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "21e7305d-ea0b-49df-a3f7-b670b2e1bf14",
+      "name": "weight_unit",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "c26a84b9-cca3-4ddd-a7cf-ac4c995ad57b",
+      "name": "freight_amount",
+      "type": "number",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "8a98e058-920f-4cca-9396-a68b585a667d",
+      "name": "freight_currency",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "132b74bf-5865-4234-9dbb-e06e792da885",
+      "name": "insurance_amount",
+      "type": "number",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "687b0a02-6ff7-4e90-bda3-e89c147604f5",
+      "name": "insurance_currency",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "dc2bb6b6-1e3b-4b04-97ff-a88b5c1f955a",
+      "name": "items",
+      "type": "array",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "row_number"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "sku"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "purchase_order"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "description"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "color"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "size"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "country_of_origin"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "hs_code_printed"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "quantity"
+          ],
+          "type": "number"
+        },
+        {
+          "path": [
+            "unit"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "unit_price"
+          ],
+          "type": "number"
+        },
+        {
+          "path": [
+            "line_amount"
+          ],
+          "type": "number"
+        },
+        {
+          "path": [
+            "unit_price_text"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "unit_price_basis"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "line_kind"
+          ],
+          "type": "enum"
+        }
+      ]
+    },
+    {
+      "_id": "15f2ffeb-36a2-4896-9a59-e844946701dd",
+      "name": "supporting_lines",
+      "type": "array",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "description"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "hs_code_printed"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "quantity"
+          ],
+          "type": "number"
+        },
+        {
+          "path": [
+            "unit"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "unit_price"
+          ],
+          "type": "number"
+        },
+        {
+          "path": [
+            "line_amount"
+          ],
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "_id": "1d01c17b-a1b6-42cd-9bab-1371ad79471d",
+      "name": "source_notes",
+      "type": "array",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "note"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "page"
+          ],
+          "type": "number"
+        }
+      ]
+    }
+  ],
+  "sampleRowByTable": {
+    "8ebc93a3-84cd-48d7-a985-27507cb7d721": {
+      "consignee_name": "LF Logistics Service Pte Ltd",
+      "invoice_total": 35703.33,
+      "destination_port": "Singapore/SG",
+      "supporting_lines": [],
+      "document_status": "Pending Approval",
+      "source_notes": [
+        {
+          "note": "The invoice is marked Pending Approval and shipment status is OPEN.",
+          "page": 1
+        },
+        {
+          "note": "Warning: This invoice may not be final; the shipment has not been closed and additional changes may be.",
+          "page": 1
+        }
+      ],
+      "incoterm": "EXW Irvine",
+      "destination_country": "Singapore",
+      "total_units": 6529,
+      "document_date": "2024-04-12",
+      "shipment_reference": "5011959415",
+      "Classification": "Commercial Invoice",
+      "seller_country": "USA",
+      "loading_port": "Los Angeles (CA)/US",
+      "currency": "USD",
+      "manufacturer_name": "Distribuidora Moyel, S.A. De C.V.",
+      "document_type": "commercial_invoice",
+      "package_count": 106,
+      "seller_name": "INX PRINTS, INC.",
+      "manufacturer_country": "Mexico",
+      "items": [
+        {
+          "sku": "VN000HFYBLK",
+          "size": null,
+          "unit": "PC",
+          "color": "Black",
+          "quantity": 39,
+          "line_kind": "goods",
+          "row_number": null,
+          "unit_price": 5.62,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 219.18,
+          "purchase_order": "600077167500001",
+          "hs_code_printed": "6109100004",
+          "unit_price_text": "5.62",
+          "unit_price_basis": "PC",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000HFYWHT",
+          "size": null,
+          "unit": "PC",
+          "color": "White",
+          "quantity": 39,
+          "line_kind": "goods",
+          "row_number": null,
+          "unit_price": 5.34,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 208.26,
+          "purchase_order": "600077167500002",
+          "hs_code_printed": "6109100004",
+          "unit_price_text": "5.34",
+          "unit_price_basis": "PC",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000HFYBLK",
+          "size": null,
+          "unit": "PC",
+          "color": "Black",
+          "quantity": 410,
+          "line_kind": "goods",
+          "row_number": null,
+          "unit_price": 5.62,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 2304.2,
+          "purchase_order": "600077167600001",
+          "hs_code_printed": "6109100004",
+          "unit_price_text": "5.62",
+          "unit_price_basis": "PC",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000HFYWHT",
+          "size": null,
+          "unit": "PC",
+          "color": "White",
+          "quantity": 300,
+          "line_kind": "goods",
+          "row_number": null,
+          "unit_price": 5.34,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 1602,
+          "purchase_order": "600077167600002",
+          "hs_code_printed": "6109100004",
+          "unit_price_text": "5.34",
+          "unit_price_basis": "PC",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000J4CBLK",
+          "size": null,
+          "unit": "PC",
+          "color": "Black",
+          "quantity": 871,
+          "line_kind": "goods",
+          "row_number": null,
+          "unit_price": 5.62,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 4895.02,
+          "purchase_order": "600078530200001",
+          "hs_code_printed": "6109100004",
+          "unit_price_text": "5.62",
+          "unit_price_basis": "PC",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000HG4WHT",
+          "size": null,
+          "unit": "PC",
+          "color": "White",
+          "quantity": 203,
+          "line_kind": "goods",
+          "row_number": null,
+          "unit_price": 4.81,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 976.43,
+          "purchase_order": "600078530300001",
+          "hs_code_printed": "6109100004",
+          "unit_price_text": "4.81",
+          "unit_price_basis": "PC",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000HG2BLK",
+          "size": null,
+          "unit": "PC",
+          "color": "Black",
+          "quantity": 661,
+          "line_kind": "goods",
+          "row_number": null,
+          "unit_price": 5.62,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 3714.82,
+          "purchase_order": "600078530400001",
+          "hs_code_printed": "6109100004",
+          "unit_price_text": "5.62",
+          "unit_price_basis": "PC",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000HG0BLK",
+          "size": null,
+          "unit": "PC",
+          "color": "Black",
+          "quantity": 308,
+          "line_kind": "goods",
+          "row_number": null,
+          "unit_price": 5.24,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 1613.92,
+          "purchase_order": "600078530500001",
+          "hs_code_printed": "6109100004",
+          "unit_price_text": "5.24",
+          "unit_price_basis": "PC",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000HFUBLK",
+          "size": null,
+          "unit": "PC",
+          "color": "Black",
+          "quantity": 437,
+          "line_kind": "goods",
+          "row_number": null,
+          "unit_price": 5.72,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 2499.64,
+          "purchase_order": "600078530600001",
+          "hs_code_printed": "6109100004",
+          "unit_price_text": "5.72",
+          "unit_price_basis": "PC",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000HFTBLK",
+          "size": null,
+          "unit": "PC",
+          "color": "Black",
+          "quantity": 275,
+          "line_kind": "goods",
+          "row_number": null,
+          "unit_price": 5.72,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 1573,
+          "purchase_order": "600078530700001",
+          "hs_code_printed": "6109100004",
+          "unit_price_text": "5.72",
+          "unit_price_basis": "PC",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000HFTWHT",
+          "size": null,
+          "unit": "PC",
+          "color": "White",
+          "quantity": 80,
+          "line_kind": "goods",
+          "row_number": null,
+          "unit_price": 5.44,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 435.2,
+          "purchase_order": "600078530700002",
+          "hs_code_printed": "6109100004",
+          "unit_price_text": "5.44",
+          "unit_price_basis": "PC",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000GGG8CU",
+          "size": null,
+          "unit": "PC",
+          "color": null,
+          "quantity": 60,
+          "line_kind": "goods",
+          "row_number": null,
+          "unit_price": 5.09,
+          "description": "M 100% cotton knit t-shirt",
+          "line_amount": 305.4,
+          "purchase_order": "600079014800001",
+          "hs_code_printed": "6109100004",
+          "unit_price_text": "5.09",
+          "unit_price_basis": "PC",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000GGGHLV",
+          "size": null,
+          "unit": "PC",
+          "color": null,
+          "quantity": 312,
+          "line_kind": "goods",
+          "row_number": null,
+          "unit_price": 5.09,
+          "description": "M 100% Cotton Knit T-Shirt",
+          "line_amount": 1588.08,
+          "purchase_order": "600079014800002",
+          "hs_code_printed": "6109100004",
+          "unit_price_text": "5.09",
+          "unit_price_basis": "PC",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000GGGZ3S",
+          "size": null,
+          "unit": "PC",
+          "color": "Burgundy/Black",
+          "quantity": 270,
+          "line_kind": "goods",
+          "row_number": null,
+          "unit_price": 5.09,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 1374.3,
+          "purchase_order": "600079014800003",
+          "hs_code_printed": "6109100004",
+          "unit_price_text": "5.09",
+          "unit_price_basis": "PC",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000HFPBLK",
+          "size": null,
+          "unit": "PC",
+          "color": "Black",
+          "quantity": 290,
+          "line_kind": "goods",
+          "row_number": null,
+          "unit_price": 5.62,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 1629.8,
+          "purchase_order": "600079014900001",
+          "hs_code_printed": "6109100004",
+          "unit_price_text": "5.62",
+          "unit_price_basis": "PC",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000HFGBLK",
+          "size": null,
+          "unit": "PC",
+          "color": "Black",
+          "quantity": 60,
+          "line_kind": "goods",
+          "row_number": null,
+          "unit_price": 5.09,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 305.4,
+          "purchase_order": "600079015000001",
+          "hs_code_printed": "6109100004",
+          "unit_price_text": "5.09",
+          "unit_price_basis": "PC",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN0A7SMYDAF",
+          "size": null,
+          "unit": "PC",
+          "color": null,
+          "quantity": 200,
+          "line_kind": "goods",
+          "row_number": null,
+          "unit_price": 5.62,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 1124,
+          "purchase_order": "600079015100001",
+          "hs_code_printed": "6109100004",
+          "unit_price_text": "5.62",
+          "unit_price_basis": "PC",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000KA2BLK",
+          "size": null,
+          "unit": "PC",
+          "color": "Black",
+          "quantity": 1014,
+          "line_kind": "goods",
+          "row_number": null,
+          "unit_price": 5.62,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 5698.68,
+          "purchase_order": "600079015200001",
+          "hs_code_printed": "6109100004",
+          "unit_price_text": "5.62",
+          "unit_price_basis": "PC",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000HKEBLK",
+          "size": null,
+          "unit": "PC",
+          "color": "Black",
+          "quantity": 510,
+          "line_kind": "goods",
+          "row_number": null,
+          "unit_price": 5.14,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 2621.4,
+          "purchase_order": "600079015300001",
+          "hs_code_printed": "6109100004",
+          "unit_price_text": "5.14",
+          "unit_price_basis": "PC",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000HKCWHT",
+          "size": null,
+          "unit": "PC",
+          "color": "White",
+          "quantity": 190,
+          "line_kind": "goods",
+          "row_number": null,
+          "unit_price": 5.34,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 1014.6,
+          "purchase_order": "600079015400001",
+          "hs_code_printed": "6109100004",
+          "unit_price_text": "5.34",
+          "unit_price_basis": "PC",
+          "country_of_origin": null
+        }
+      ]
+    },
+    "ac0c6226-169a-4daa-ba94-f5b019c05d08": {
+      "Case": "S06",
+      "quantity_check": {
+        "status": "candidate_quantity_match",
+        "invoice_unit": "DZ",
+        "packing_unit": "DZ",
+        "invoice_quantity": 9612,
+        "packing_quantity": 9612
+      },
+      "decision": "hold_for_evidence",
+      "docs": [
+        {
+          "items": null,
+          "currency": null,
+          "incoterm": null,
+          "file_name": "SK05-House-Bill-of-Lading.pdf",
+          "_meta:path": "S06",
+          "net_weight": null,
+          "_meta:pages": 1,
+          "seal_number": "TAF50414",
+          "seller_name": "HANGZHOU QIANWANG DRESS CO., LTD.",
+          "total_units": null,
+          "weight_unit": "KGS",
+          "__src_node__": "Transport",
+          "gross_weight": 7907.5,
+          "loading_port": "NINGBO",
+          "source_notes": [
+            {
+              "note": "The dedicated CONTAINER NOs/SEAL NOs box is blank, but the Marks and Numbers entry lists KKFU7526525/TAF50414.",
+              "page": 1
+            },
+            {
+              "note": "The destination fields print NEW YORK, NY but do not explicitly print a destination country.",
+              "page": 1
+            },
+            {
+              "note": "Only gross weight 7907.5KGS is printed in the cargo table; no net weight is shown.",
+              "page": 1
+            }
+          ],
+          "document_date": "2016-08-31",
+          "document_type": "bill_of_lading",
+          "invoice_total": null,
+          "package_count": 1095,
+          "source_row_id": "01a1d0b5-98f1-7627-aa26-9f7a3d5e6901",
+          "vessel_voyage": "YM UNIFORMITY/028E",
+          "Classification": "Transport Document",
+          "_meta:filename": "SK05-House-Bill-of-Lading",
+          "consignee_name": "SWAK KIDS INC",
+          "freight_amount": null,
+          "purchase_order": null,
+          "seller_country": null,
+          "transport_mode": "ocean",
+          "document_number": "MBE16081477",
+          "document_status": null,
+          "container_number": "KKFU7526525",
+          "destination_port": "NEW YORK, NY",
+          "freight_currency": null,
+          "insurance_amount": null,
+          "supporting_lines": null,
+          "total_unit_label": null,
+          "_meta:uploaded_at": 1794502923739,
+          "country_of_origin": "CHINA",
+          "manufacturer_name": null,
+          "insurance_currency": null,
+          "shipment_reference": null,
+          "destination_country": "United States",
+          "manufacturer_country": null
+        },
+        {
+          "items": [
+            {
+              "sku": null,
+              "size": null,
+              "unit": "DZ",
+              "color": null,
+              "quantity": 4566,
+              "line_kind": "goods",
+              "row_number": "1)",
+              "unit_price": 1.8,
+              "description": "ACRYLIC KNIT GLOVE",
+              "line_amount": 8218.8,
+              "purchase_order": null,
+              "hs_code_printed": "6116990093",
+              "unit_price_text": "1.80",
+              "unit_price_basis": "DZ",
+              "country_of_origin": null
+            },
+            {
+              "sku": null,
+              "size": null,
+              "unit": "DZ",
+              "color": null,
+              "quantity": 5046,
+              "line_kind": "goods",
+              "row_number": "2)",
+              "unit_price": 9.1,
+              "description": "ACRYLIC KNIT HAT",
+              "line_amount": 45918.6,
+              "purchase_order": null,
+              "hs_code_printed": "6505009900",
+              "unit_price_text": "9.10",
+              "unit_price_basis": "DZ",
+              "country_of_origin": null
+            }
+          ],
+          "currency": "$",
+          "incoterm": "FOB NINGBO",
+          "file_name": "SK05-Commercial-Invoice.pdf",
+          "_meta:path": "S06",
+          "net_weight": null,
+          "_meta:pages": 1,
+          "seal_number": null,
+          "seller_name": "HANGZHOU QIANWANG DRESS CO., LTD",
+          "total_units": 9612,
+          "weight_unit": null,
+          "__src_node__": "Invoice",
+          "gross_weight": null,
+          "loading_port": "NINGBO",
+          "source_notes": [],
+          "document_date": "2016-08-28",
+          "document_type": "commercial_invoice",
+          "invoice_total": 54137.4,
+          "package_count": 1095,
+          "source_row_id": "01a1d0b5-97b2-77d1-a3c4-31539a920b62",
+          "vessel_voyage": null,
+          "Classification": "Commercial Invoice",
+          "_meta:filename": "SK05-Commercial-Invoice",
+          "consignee_name": "SWAK KIDS INC",
+          "freight_amount": null,
+          "purchase_order": null,
+          "seller_country": "China",
+          "transport_mode": null,
+          "document_number": "SK05",
+          "document_status": null,
+          "container_number": null,
+          "destination_port": "NEW YORK",
+          "freight_currency": null,
+          "insurance_amount": null,
+          "supporting_lines": [],
+          "total_unit_label": "DZ",
+          "_meta:uploaded_at": 1794502923739,
+          "country_of_origin": null,
+          "manufacturer_name": null,
+          "insurance_currency": null,
+          "shipment_reference": null,
+          "destination_country": null,
+          "manufacturer_country": null
+        },
+        {
+          "items": [
+            {
+              "sku": null,
+              "size": null,
+              "unit": "DZ",
+              "color": null,
+              "quantity": 4566,
+              "row_number": "1).",
+              "unit_price": null,
+              "description": "ACRYLIC KNIT GLOVE",
+              "line_amount": null,
+              "purchase_order": null,
+              "hs_code_printed": "6116990093",
+              "country_of_origin": null
+            },
+            {
+              "sku": null,
+              "size": null,
+              "unit": "DZ",
+              "color": null,
+              "quantity": 5046,
+              "row_number": "2).",
+              "unit_price": null,
+              "description": "ACRYLIC KNIT HAT",
+              "line_amount": null,
+              "purchase_order": null,
+              "hs_code_printed": "6505009900",
+              "country_of_origin": null
+            }
+          ],
+          "currency": null,
+          "incoterm": null,
+          "file_name": "SK05-Packing-List.pdf",
+          "_meta:path": "S06",
+          "net_weight": 7116.75,
+          "_meta:pages": 1,
+          "seal_number": null,
+          "seller_name": "HANGZHOU QIANWANG DRESS CO., LTD",
+          "total_units": 9612,
+          "weight_unit": "KG",
+          "__src_node__": "Packing",
+          "gross_weight": 7907.5,
+          "loading_port": null,
+          "source_notes": [
+            {
+              "note": "The detailed packing table prints separate line weights: ACRYLIC KNIT GLOVE 2043.36KG net and 2270.40KG gross; ACRYLIC KNIT HAT 5073.39KG net and 5637.10KG gross. Its total row also prints 64.65CBM, 1095CTNS, 9612DZ, 7116.75KG, and 7907.50KG.",
+              "page": 1
+            },
+            {
+              "note": "The printed PO., STYLE:, QUAN:, and UPC CODE: labels in the marks-and-number column have no entered values.",
+              "page": 1
+            }
+          ],
+          "document_date": "2016-08-28",
+          "document_type": "packing_list",
+          "invoice_total": null,
+          "package_count": 1095,
+          "source_row_id": "01a1d0b5-9b01-747f-bf1e-89baf13b85dd",
+          "vessel_voyage": null,
+          "Classification": "Packing List",
+          "_meta:filename": "SK05-Packing-List",
+          "consignee_name": "SWAK KIDS INC",
+          "freight_amount": null,
+          "purchase_order": null,
+          "seller_country": null,
+          "transport_mode": null,
+          "document_number": "SK05",
+          "document_status": null,
+          "container_number": null,
+          "destination_port": null,
+          "freight_currency": null,
+          "insurance_amount": null,
+          "supporting_lines": null,
+          "total_unit_label": "DZ",
+          "_meta:uploaded_at": 1794502923742,
+          "country_of_origin": null,
+          "manufacturer_name": null,
+          "insurance_currency": null,
+          "shipment_reference": null,
+          "destination_country": "United States",
+          "manufacturer_country": null
+        }
+      ],
+      "prepared_record": {
+        "case": "S06",
+        "assessment": {
+          "lines": [],
+          "scenario": false,
+          "assumptions": [],
+          "additional_fees": []
+        },
+        "party_check": [
+          {
+            "field": "seller_name",
+            "status": "candidate_party_name_match",
+            "invoice": "HANGZHOU QIANWANG DRESS CO., LTD",
+            "packing": "HANGZHOU QIANWANG DRESS CO., LTD",
+            "transport": "HANGZHOU QIANWANG DRESS CO., LTD."
+          },
+          {
+            "field": "consignee_name",
+            "status": "candidate_party_name_match",
+            "invoice": "SWAK KIDS INC",
+            "packing": "SWAK KIDS INC",
+            "transport": "SWAK KIDS INC"
+          }
+        ],
+        "route_check": {
+          "status": "port_text_difference_review",
+          "invoice_loading_port": "NINGBO",
+          "transport_loading_port": "NINGBO",
+          "invoice_destination_port": "NEW YORK",
+          "transport_destination_port": "NEW YORK, NY"
+        },
+        "weight_check": {
+          "status": "candidate_gross_weight_match",
+          "packing_net": 7116.75,
+          "packing_unit": "KG",
+          "packing_gross": 7907.5,
+          "transport_unit": "KGS",
+          "transport_gross": 7907.5
+        },
+        "package_check": {
+          "status": "candidate_package_count_match",
+          "invoice_packages": 1095,
+          "packing_packages": 1095,
+          "transport_packages": 1095
+        },
+        "source_issues": [
+          "explicit_origin_missing",
+          "origin_preference_not_established",
+          "currency_code_unresolved",
+          "international_freight_not_printed",
+          "international_insurance_not_printed"
+        ],
+        "linkage_status": "Invoice and packing document share a printed reference. Confirm the transport linkage and any amendments before treating the packet as verified.",
+        "quantity_check": {
+          "status": "candidate_quantity_match",
+          "invoice_unit": "DZ",
+          "packing_unit": "DZ",
+          "invoice_quantity": 9612,
+          "packing_quantity": 9612
+        },
+        "document_counts": {
+          "invoices": 1,
+          "packing_lists": 1,
+          "origin_documents": 0,
+          "transport_documents": 1
+        },
+        "preparation_only": true,
+        "source_documents": [
+          {
+            "row": "01a1d0b5-98f1-7627-aa26-9f7a3d5e6901",
+            "file": "SK05-House-Bill-of-Lading.pdf",
+            "class": "Transport Document",
+            "origin": "CHINA",
+            "source_notes": [
+              {
+                "note": "The dedicated CONTAINER NOs/SEAL NOs box is blank, but the Marks and Numbers entry lists KKFU7526525/TAF50414.",
+                "page": 1
+              },
+              {
+                "note": "The destination fields print NEW YORK, NY but do not explicitly print a destination country.",
+                "page": 1
+              },
+              {
+                "note": "Only gross weight 7907.5KGS is printed in the cargo table; no net weight is shown.",
+                "page": 1
+              }
+            ],
+            "document_number": "MBE16081477",
+            "destination_port": "NEW YORK, NY",
+            "shipment_reference": null,
+            "destination_country": "United States"
+          },
+          {
+            "row": "01a1d0b5-97b2-77d1-a3c4-31539a920b62",
+            "file": "SK05-Commercial-Invoice.pdf",
+            "class": "Commercial Invoice",
+            "origin": null,
+            "source_notes": [],
+            "document_number": "SK05",
+            "destination_port": "NEW YORK",
+            "shipment_reference": null,
+            "destination_country": null
+          },
+          {
+            "row": "01a1d0b5-9b01-747f-bf1e-89baf13b85dd",
+            "file": "SK05-Packing-List.pdf",
+            "class": "Packing List",
+            "origin": null,
+            "source_notes": [
+              {
+                "note": "The detailed packing table prints separate line weights: ACRYLIC KNIT GLOVE 2043.36KG net and 2270.40KG gross; ACRYLIC KNIT HAT 5073.39KG net and 5637.10KG gross. Its total row also prints 64.65CBM, 1095CTNS, 9612DZ, 7116.75KG, and 7907.50KG.",
+                "page": 1
+              },
+              {
+                "note": "The printed PO., STYLE:, QUAN:, and UPC CODE: labels in the marks-and-number column have no entered values.",
+                "page": 1
+              }
+            ],
+            "document_number": "SK05",
+            "destination_port": null,
+            "shipment_reference": null,
+            "destination_country": "United States"
+          }
+        ],
+        "missing_documents": [],
+        "calculated_charges": {
+          "duty": null,
+          "status": "not_a_new_zealand_import",
+          "currency": "NZD",
+          "levy_gst": null,
+          "import_gst": null,
+          "levy_payer": null,
+          "assumptions": [],
+          "record_kind": "original_document",
+          "shipment_id": "S06",
+          "exchange_rate": null,
+          "rules_version": "nz-customs-demo-2026-11-12-v2",
+          "review_reasons": [
+            "Original destination is outside New Zealand or unresolved; no actual NZ charges applied."
+          ],
+          "additional_fees": [],
+          "mpi_levy_ex_gst": null,
+          "statutory_total": null,
+          "customs_value_nzd": null,
+          "line_calculations": [],
+          "customs_levy_ex_gst": null,
+          "known_charges_total": null,
+          "landed_cost_complete": false,
+          "levies_including_gst": null,
+          "customs_release_status": "not_requested",
+          "source_document_number": "SK05",
+          "customs_submission_enabled": false,
+          "original_destination_country": null,
+          "additional_fees_including_gst": null,
+          "levy_pass_through_to_importer": "not_assumed",
+          "manual_broker_review_required": true,
+          "assessment_destination_country": ""
+        },
+        "invoice_arithmetic": {
+          "reconciles": true,
+          "printed_total": 54137.4,
+          "valuation_note": "Invoice reconciliation does not establish customs value. Separately printed same-currency freight/insurance may explain a difference; never add a freight row twice.",
+          "sum_of_priced_lines": 54137.4
+        },
+        "line_arithmetic_issues": [],
+        "source_document_number": "SK05",
+        "actual_nz_charges_status": "Original destination is outside New Zealand or unresolved. No actual NZ duty, GST or fees are applied.",
+        "customs_submission_enabled": false,
+        "original_destination_country": null,
+        "manual_broker_review_required": true
+      },
+      "missing_documents": [],
+      "package_check": {
+        "status": "candidate_package_count_match",
+        "invoice_packages": 1095,
+        "packing_packages": 1095,
+        "transport_packages": 1095
+      },
+      "final_decision": "hold_for_evidence",
+      "synthetic_rule_validation": {
+        "failed": [],
+        "passed": 25,
+        "provenance": "Synthetic financial fixtures; native Atlas formula compared with independent Python Decimal outputs. Not real shipment facts or an extraction accuracy benchmark.",
+        "fixture_count": 25
+      },
+      "source_references": [
+        {
+          "reference": "SK05-Commercial-Invoice.pdf document SK05"
+        },
+        {
+          "reference": "SK05-Packing-List.pdf document SK05"
+        },
+        {
+          "reference": "SK05-House-Bill-of-Lading.pdf document MBE16081477"
+        }
+      ],
+      "invoice_arithmetic": {
+        "reconciles": true,
+        "printed_total": 54137.4,
+        "valuation_note": "Invoice reconciliation does not establish customs value. Separately printed same-currency freight/insurance may explain a difference; never add a freight row twice.",
+        "sum_of_priced_lines": 54137.4
+      },
+      "evidence_requests": [
+        {
+          "why": "The packet is not linked.",
+          "code": "unverified_packet_linkage",
+          "source_reference": "SK05-House-Bill-of-Lading.pdf document MBE16081477; SK05-Commercial-Invoice.pdf document SK05; SK05-Packing-List.pdf document SK05",
+          "document_or_action": "Provide a documented reviewed join or printed reference linking bill of lading MBE16081477 to invoice/packing document SK05."
+        },
+        {
+          "why": "The original destination is outside the configured NZ rules or unresolved.",
+          "code": "jurisdiction_unconfirmed",
+          "source_reference": "SK05-House-Bill-of-Lading.pdf document MBE16081477; SK05-Packing-List.pdf document SK05; policy_input.charges",
+          "document_or_action": "Provide the correct jurisdiction assessment or an actual NZ shipment packet."
+        },
+        {
+          "why": "A dollar symbol alone is insufficient for valuation assessment.",
+          "code": "currency_unresolved",
+          "source_reference": "SK05-Commercial-Invoice.pdf document SK05, policy_input.invoice.currency",
+          "document_or_action": "Provide source evidence confirming the invoice currency code for document SK05."
+        },
+        {
+          "why": "Origin and any preference assessment cannot be established from exporter information alone.",
+          "code": "origin_evidence_missing",
+          "source_reference": "SK05-Commercial-Invoice.pdf document SK05, policy_input.invoice.items[0] and items[1]; policy_input.document_counts.origin_documents",
+          "document_or_action": "Provide explicit manufacturing-origin evidence for both invoice goods lines."
+        },
+        {
+          "why": "Invoice total is not automatically customs value.",
+          "code": "valuation_unreviewed",
+          "source_reference": "SK05-Commercial-Invoice.pdf document SK05, policy_input.invoice.invoice_total; policy_input.checks.invoice_arithmetic; policy_input.checks.source_issues",
+          "document_or_action": "Provide reviewed customs valuation and any applicable freight, insurance or other adjustments."
+        },
+        {
+          "why": "Consignment aggregation and levy incidence remain unreviewed.",
+          "code": "consignment_unreviewed",
+          "source_reference": "policy_input.charges; gates.holds",
+          "document_or_action": "Provide reviewed consignment aggregation and levy-incidence evidence."
+        },
+        {
+          "why": "Printed HS codes are not reviewed NZ classifications.",
+          "code": "classification_unreviewed",
+          "source_reference": "SK05-Commercial-Invoice.pdf document SK05, policy_input.invoice.items[0] and items[1]; policy_input.rules_snapshot.product_scope_policy.printed_foreign_codes",
+          "document_or_action": "Provide supported, reviewed NZ classifications for ACRYLIC KNIT GLOVE and ACRYLIC KNIT HAT."
+        },
+        {
+          "why": "The current packet lacks inputs required for a statutory assessment.",
+          "code": "statutory_assessment_incomplete",
+          "source_reference": "gates.holds; policy_input.checks.source_issues; policy_input.charges",
+          "document_or_action": "After jurisdiction is established, provide entry-date, currency, values, freight/insurance, preference and supported tariff inputs for statutory assessment."
+        },
+        {
+          "why": "The route text difference must not be silently replaced.",
+          "code": "route_text_difference",
+          "source_reference": "SK05-Commercial-Invoice.pdf document SK05; SK05-House-Bill-of-Lading.pdf document MBE16081477",
+          "document_or_action": "Confirm the original routing where destination port is printed as NEW YORK versus NEW YORK, NY."
+        }
+      ],
+      "invoice": {
+        "items": [
+          {
+            "sku": null,
+            "size": null,
+            "unit": "DZ",
+            "color": null,
+            "quantity": 4566,
+            "line_kind": "goods",
+            "row_number": "1)",
+            "unit_price": 1.8,
+            "description": "ACRYLIC KNIT GLOVE",
+            "line_amount": 8218.8,
+            "purchase_order": null,
+            "hs_code_printed": "6116990093",
+            "unit_price_text": "1.80",
+            "unit_price_basis": "DZ",
+            "country_of_origin": null
+          },
+          {
+            "sku": null,
+            "size": null,
+            "unit": "DZ",
+            "color": null,
+            "quantity": 5046,
+            "line_kind": "goods",
+            "row_number": "2)",
+            "unit_price": 9.1,
+            "description": "ACRYLIC KNIT HAT",
+            "line_amount": 45918.6,
+            "purchase_order": null,
+            "hs_code_printed": "6505009900",
+            "unit_price_text": "9.10",
+            "unit_price_basis": "DZ",
+            "country_of_origin": null
+          }
+        ],
+        "currency": "$",
+        "incoterm": "FOB NINGBO",
+        "file_name": "SK05-Commercial-Invoice.pdf",
+        "_meta:path": "S06",
+        "net_weight": null,
+        "_meta:pages": 1,
+        "seal_number": null,
+        "seller_name": "HANGZHOU QIANWANG DRESS CO., LTD",
+        "total_units": 9612,
+        "weight_unit": null,
+        "__src_node__": "Invoice",
+        "gross_weight": null,
+        "loading_port": "NINGBO",
+        "source_notes": [],
+        "document_date": "2016-08-28",
+        "document_type": "commercial_invoice",
+        "invoice_total": 54137.4,
+        "package_count": 1095,
+        "source_row_id": "01a1d0b5-97b2-77d1-a3c4-31539a920b62",
+        "vessel_voyage": null,
+        "Classification": "Commercial Invoice",
+        "_meta:filename": "SK05-Commercial-Invoice",
+        "consignee_name": "SWAK KIDS INC",
+        "freight_amount": null,
+        "purchase_order": null,
+        "seller_country": "China",
+        "transport_mode": null,
+        "document_number": "SK05",
+        "document_status": null,
+        "container_number": null,
+        "destination_port": "NEW YORK",
+        "freight_currency": null,
+        "insurance_amount": null,
+        "supporting_lines": [],
+        "total_unit_label": "DZ",
+        "_meta:uploaded_at": 1794502923739,
+        "country_of_origin": null,
+        "manufacturer_name": null,
+        "insurance_currency": null,
+        "shipment_reference": null,
+        "destination_country": null,
+        "manufacturer_country": null
+      },
+      "packing": {
+        "items": [
+          {
+            "sku": null,
+            "size": null,
+            "unit": "DZ",
+            "color": null,
+            "quantity": 4566,
+            "row_number": "1).",
+            "unit_price": null,
+            "description": "ACRYLIC KNIT GLOVE",
+            "line_amount": null,
+            "purchase_order": null,
+            "hs_code_printed": "6116990093",
+            "country_of_origin": null
+          },
+          {
+            "sku": null,
+            "size": null,
+            "unit": "DZ",
+            "color": null,
+            "quantity": 5046,
+            "row_number": "2).",
+            "unit_price": null,
+            "description": "ACRYLIC KNIT HAT",
+            "line_amount": null,
+            "purchase_order": null,
+            "hs_code_printed": "6505009900",
+            "country_of_origin": null
+          }
+        ],
+        "currency": null,
+        "incoterm": null,
+        "file_name": "SK05-Packing-List.pdf",
+        "_meta:path": "S06",
+        "net_weight": 7116.75,
+        "_meta:pages": 1,
+        "seal_number": null,
+        "seller_name": "HANGZHOU QIANWANG DRESS CO., LTD",
+        "total_units": 9612,
+        "weight_unit": "KG",
+        "__src_node__": "Packing",
+        "gross_weight": 7907.5,
+        "loading_port": null,
+        "source_notes": [
+          {
+            "note": "The detailed packing table prints separate line weights: ACRYLIC KNIT GLOVE 2043.36KG net and 2270.40KG gross; ACRYLIC KNIT HAT 5073.39KG net and 5637.10KG gross. Its total row also prints 64.65CBM, 1095CTNS, 9612DZ, 7116.75KG, and 7907.50KG.",
+            "page": 1
+          },
+          {
+            "note": "The printed PO., STYLE:, QUAN:, and UPC CODE: labels in the marks-and-number column have no entered values.",
+            "page": 1
+          }
+        ],
+        "document_date": "2016-08-28",
+        "document_type": "packing_list",
+        "invoice_total": null,
+        "package_count": 1095,
+        "source_row_id": "01a1d0b5-9b01-747f-bf1e-89baf13b85dd",
+        "vessel_voyage": null,
+        "Classification": "Packing List",
+        "_meta:filename": "SK05-Packing-List",
+        "consignee_name": "SWAK KIDS INC",
+        "freight_amount": null,
+        "purchase_order": null,
+        "seller_country": null,
+        "transport_mode": null,
+        "document_number": "SK05",
+        "document_status": null,
+        "container_number": null,
+        "destination_port": null,
+        "freight_currency": null,
+        "insurance_amount": null,
+        "supporting_lines": null,
+        "total_unit_label": "DZ",
+        "_meta:uploaded_at": 1794502923742,
+        "country_of_origin": null,
+        "manufacturer_name": null,
+        "insurance_currency": null,
+        "shipment_reference": null,
+        "destination_country": "United States",
+        "manufacturer_country": null
+      },
+      "manual_review_required": true,
+      "charges": {
+        "duty": null,
+        "status": "not_a_new_zealand_import",
+        "currency": "NZD",
+        "levy_gst": null,
+        "import_gst": null,
+        "levy_payer": null,
+        "assumptions": [],
+        "record_kind": "original_document",
+        "shipment_id": "S06",
+        "exchange_rate": null,
+        "rules_version": "nz-customs-demo-2026-11-12-v2",
+        "review_reasons": [
+          "Original destination is outside New Zealand or unresolved; no actual NZ charges applied."
+        ],
+        "additional_fees": [],
+        "mpi_levy_ex_gst": null,
+        "statutory_total": null,
+        "customs_value_nzd": null,
+        "line_calculations": [],
+        "customs_levy_ex_gst": null,
+        "known_charges_total": null,
+        "landed_cost_complete": false,
+        "levies_including_gst": null,
+        "customs_release_status": "not_requested",
+        "source_document_number": "SK05",
+        "customs_submission_enabled": false,
+        "original_destination_country": null,
+        "additional_fees_including_gst": null,
+        "levy_pass_through_to_importer": "not_assumed",
+        "manual_broker_review_required": true,
+        "assessment_destination_country": ""
+      },
+      "policy_input": {
+        "checks": {
+          "party_check": [
+            {
+              "field": "seller_name",
+              "status": "candidate_party_name_match",
+              "invoice": "HANGZHOU QIANWANG DRESS CO., LTD",
+              "packing": "HANGZHOU QIANWANG DRESS CO., LTD",
+              "transport": "HANGZHOU QIANWANG DRESS CO., LTD."
+            },
+            {
+              "field": "consignee_name",
+              "status": "candidate_party_name_match",
+              "invoice": "SWAK KIDS INC",
+              "packing": "SWAK KIDS INC",
+              "transport": "SWAK KIDS INC"
+            }
+          ],
+          "route_check": {
+            "status": "port_text_difference_review",
+            "invoice_loading_port": "NINGBO",
+            "transport_loading_port": "NINGBO",
+            "invoice_destination_port": "NEW YORK",
+            "transport_destination_port": "NEW YORK, NY"
+          },
+          "weight_check": {
+            "status": "candidate_gross_weight_match",
+            "packing_net": 7116.75,
+            "packing_unit": "KG",
+            "packing_gross": 7907.5,
+            "transport_unit": "KGS",
+            "transport_gross": 7907.5
+          },
+          "package_check": {
+            "status": "candidate_package_count_match",
+            "invoice_packages": 1095,
+            "packing_packages": 1095,
+            "transport_packages": 1095
+          },
+          "source_issues": [
+            "explicit_origin_missing",
+            "origin_preference_not_established",
+            "currency_code_unresolved",
+            "international_freight_not_printed",
+            "international_insurance_not_printed"
+          ],
+          "linkage_status": "Invoice and packing document share a printed reference. Confirm the transport linkage and any amendments before treating the packet as verified.",
+          "quantity_check": {
+            "status": "candidate_quantity_match",
+            "invoice_unit": "DZ",
+            "packing_unit": "DZ",
+            "invoice_quantity": 9612,
+            "packing_quantity": 9612
+          },
+          "invoice_arithmetic": {
+            "reconciles": true,
+            "printed_total": 54137.4,
+            "valuation_note": "Invoice reconciliation does not establish customs value. Separately printed same-currency freight/insurance may explain a difference; never add a freight row twice.",
+            "sum_of_priced_lines": 54137.4
+          },
+          "row_arithmetic_issues": []
+        },
+        "charges": {
+          "duty": null,
+          "status": "not_a_new_zealand_import",
+          "currency": "NZD",
+          "levy_gst": null,
+          "import_gst": null,
+          "levy_payer": null,
+          "assumptions": [],
+          "record_kind": "original_document",
+          "shipment_id": "S06",
+          "exchange_rate": null,
+          "rules_version": "nz-customs-demo-2026-11-12-v2",
+          "review_reasons": [
+            "Original destination is outside New Zealand or unresolved; no actual NZ charges applied."
+          ],
+          "additional_fees": [],
+          "mpi_levy_ex_gst": null,
+          "statutory_total": null,
+          "customs_value_nzd": null,
+          "line_calculations": [],
+          "customs_levy_ex_gst": null,
+          "known_charges_total": null,
+          "landed_cost_complete": false,
+          "levies_including_gst": null,
+          "customs_release_status": "not_requested",
+          "source_document_number": "SK05",
+          "customs_submission_enabled": false,
+          "original_destination_country": null,
+          "additional_fees_including_gst": null,
+          "levy_pass_through_to_importer": "not_assumed",
+          "manual_broker_review_required": true,
+          "assessment_destination_country": ""
+        },
+        "invoice": {
+          "items": [
+            {
+              "sku": null,
+              "size": null,
+              "unit": "DZ",
+              "color": null,
+              "quantity": 4566,
+              "line_kind": "goods",
+              "row_number": "1)",
+              "unit_price": 1.8,
+              "description": "ACRYLIC KNIT GLOVE",
+              "line_amount": 8218.8,
+              "purchase_order": null,
+              "hs_code_printed": "6116990093",
+              "unit_price_text": "1.80",
+              "unit_price_basis": "DZ",
+              "country_of_origin": null
+            },
+            {
+              "sku": null,
+              "size": null,
+              "unit": "DZ",
+              "color": null,
+              "quantity": 5046,
+              "line_kind": "goods",
+              "row_number": "2)",
+              "unit_price": 9.1,
+              "description": "ACRYLIC KNIT HAT",
+              "line_amount": 45918.6,
+              "purchase_order": null,
+              "hs_code_printed": "6505009900",
+              "unit_price_text": "9.10",
+              "unit_price_basis": "DZ",
+              "country_of_origin": null
+            }
+          ],
+          "currency": "$",
+          "incoterm": "FOB NINGBO",
+          "file_name": "SK05-Commercial-Invoice.pdf",
+          "_meta:path": "S06",
+          "net_weight": null,
+          "_meta:pages": 1,
+          "seal_number": null,
+          "seller_name": "HANGZHOU QIANWANG DRESS CO., LTD",
+          "total_units": 9612,
+          "weight_unit": null,
+          "__src_node__": "Invoice",
+          "gross_weight": null,
+          "loading_port": "NINGBO",
+          "source_notes": [],
+          "document_date": "2016-08-28",
+          "document_type": "commercial_invoice",
+          "invoice_total": 54137.4,
+          "package_count": 1095,
+          "source_row_id": "01a1d0b5-97b2-77d1-a3c4-31539a920b62",
+          "vessel_voyage": null,
+          "Classification": "Commercial Invoice",
+          "_meta:filename": "SK05-Commercial-Invoice",
+          "consignee_name": "SWAK KIDS INC",
+          "freight_amount": null,
+          "purchase_order": null,
+          "seller_country": "China",
+          "transport_mode": null,
+          "document_number": "SK05",
+          "document_status": null,
+          "container_number": null,
+          "destination_port": "NEW YORK",
+          "freight_currency": null,
+          "insurance_amount": null,
+          "supporting_lines": [],
+          "total_unit_label": "DZ",
+          "_meta:uploaded_at": 1794502923739,
+          "country_of_origin": null,
+          "manufacturer_name": null,
+          "insurance_currency": null,
+          "shipment_reference": null,
+          "destination_country": null,
+          "manufacturer_country": null
+        },
+        "packing": {
+          "items": [
+            {
+              "sku": null,
+              "size": null,
+              "unit": "DZ",
+              "color": null,
+              "quantity": 4566,
+              "row_number": "1).",
+              "unit_price": null,
+              "description": "ACRYLIC KNIT GLOVE",
+              "line_amount": null,
+              "purchase_order": null,
+              "hs_code_printed": "6116990093",
+              "country_of_origin": null
+            },
+            {
+              "sku": null,
+              "size": null,
+              "unit": "DZ",
+              "color": null,
+              "quantity": 5046,
+              "row_number": "2).",
+              "unit_price": null,
+              "description": "ACRYLIC KNIT HAT",
+              "line_amount": null,
+              "purchase_order": null,
+              "hs_code_printed": "6505009900",
+              "country_of_origin": null
+            }
+          ],
+          "currency": null,
+          "incoterm": null,
+          "file_name": "SK05-Packing-List.pdf",
+          "_meta:path": "S06",
+          "net_weight": 7116.75,
+          "_meta:pages": 1,
+          "seal_number": null,
+          "seller_name": "HANGZHOU QIANWANG DRESS CO., LTD",
+          "total_units": 9612,
+          "weight_unit": "KG",
+          "__src_node__": "Packing",
+          "gross_weight": 7907.5,
+          "loading_port": null,
+          "source_notes": [
+            {
+              "note": "The detailed packing table prints separate line weights: ACRYLIC KNIT GLOVE 2043.36KG net and 2270.40KG gross; ACRYLIC KNIT HAT 5073.39KG net and 5637.10KG gross. Its total row also prints 64.65CBM, 1095CTNS, 9612DZ, 7116.75KG, and 7907.50KG.",
+              "page": 1
+            },
+            {
+              "note": "The printed PO., STYLE:, QUAN:, and UPC CODE: labels in the marks-and-number column have no entered values.",
+              "page": 1
+            }
+          ],
+          "document_date": "2016-08-28",
+          "document_type": "packing_list",
+          "invoice_total": null,
+          "package_count": 1095,
+          "source_row_id": "01a1d0b5-9b01-747f-bf1e-89baf13b85dd",
+          "vessel_voyage": null,
+          "Classification": "Packing List",
+          "_meta:filename": "SK05-Packing-List",
+          "consignee_name": "SWAK KIDS INC",
+          "freight_amount": null,
+          "purchase_order": null,
+          "seller_country": null,
+          "transport_mode": null,
+          "document_number": "SK05",
+          "document_status": null,
+          "container_number": null,
+          "destination_port": null,
+          "freight_currency": null,
+          "insurance_amount": null,
+          "supporting_lines": null,
+          "total_unit_label": "DZ",
+          "_meta:uploaded_at": 1794502923742,
+          "country_of_origin": null,
+          "manufacturer_name": null,
+          "insurance_currency": null,
+          "shipment_reference": null,
+          "destination_country": "United States",
+          "manufacturer_country": null
+        },
+        "transport": {
+          "items": null,
+          "currency": null,
+          "incoterm": null,
+          "file_name": "SK05-House-Bill-of-Lading.pdf",
+          "_meta:path": "S06",
+          "net_weight": null,
+          "_meta:pages": 1,
+          "seal_number": "TAF50414",
+          "seller_name": "HANGZHOU QIANWANG DRESS CO., LTD.",
+          "total_units": null,
+          "weight_unit": "KGS",
+          "__src_node__": "Transport",
+          "gross_weight": 7907.5,
+          "loading_port": "NINGBO",
+          "source_notes": [
+            {
+              "note": "The dedicated CONTAINER NOs/SEAL NOs box is blank, but the Marks and Numbers entry lists KKFU7526525/TAF50414.",
+              "page": 1
+            },
+            {
+              "note": "The destination fields print NEW YORK, NY but do not explicitly print a destination country.",
+              "page": 1
+            },
+            {
+              "note": "Only gross weight 7907.5KGS is printed in the cargo table; no net weight is shown.",
+              "page": 1
+            }
+          ],
+          "document_date": "2016-08-31",
+          "document_type": "bill_of_lading",
+          "invoice_total": null,
+          "package_count": 1095,
+          "source_row_id": "01a1d0b5-98f1-7627-aa26-9f7a3d5e6901",
+          "vessel_voyage": "YM UNIFORMITY/028E",
+          "Classification": "Transport Document",
+          "_meta:filename": "SK05-House-Bill-of-Lading",
+          "consignee_name": "SWAK KIDS INC",
+          "freight_amount": null,
+          "purchase_order": null,
+          "seller_country": null,
+          "transport_mode": "ocean",
+          "document_number": "MBE16081477",
+          "document_status": null,
+          "container_number": "KKFU7526525",
+          "destination_port": "NEW YORK, NY",
+          "freight_currency": null,
+          "insurance_amount": null,
+          "supporting_lines": null,
+          "total_unit_label": null,
+          "_meta:uploaded_at": 1794502923739,
+          "country_of_origin": "CHINA",
+          "manufacturer_name": null,
+          "insurance_currency": null,
+          "shipment_reference": null,
+          "destination_country": "United States",
+          "manufacturer_country": null
+        },
+        "assessment": {
+          "lines": [],
+          "scenario": false,
+          "assumptions": [],
+          "additional_fees": []
+        },
+        "case_reference": "S06",
+        "rules_snapshot": {
+          "fx": {
+            "to": "2026-11-22",
+            "from": "2026-11-09",
+            "source": "https://www.customs.govt.nz/business/import/customs-rates-of-exchange",
+            "convention": "NZD = foreign amount divided by foreign units per NZD. Select by entry date, not invoice date.",
+            "foreign_units_per_nzd": {
+              "USD": "0.55"
+            }
+          },
+          "scope": "Ordinary commercial goods, air or sea, supported tariff lines only. Estimates and review drafts, not declarations or release. Customs valuation must be reviewed; no automatic FTA entitlement or special-goods handling.",
+          "levies": {
+            "source": "https://www.customs.govt.nz/business/goods-levies",
+            "low_air": {
+              "mpi": "0.75",
+              "customs": "1.46"
+            },
+            "low_sea": {
+              "mpi": "0.75",
+              "customs": "1.34"
+            },
+            "high_air": {
+              "mpi": "44.57",
+              "customs": "7.24"
+            },
+            "high_sea": {
+              "mpi": "44.57",
+              "customs": "73.87"
+            },
+            "effective_from": "2026-04-01"
+          },
+          "tariff": {
+            "33049900": {
+              "source": "https://www.customs.govt.nz/media/tmccw34c/section-vi-effective-20-october-2026.pdf#page=55",
+              "description": "Other beauty/make-up and skin-care preparations under 3304; exact product classification and compliance review required",
+              "normal_rate": "0.05"
+            },
+            "34013000": {
+              "source": "https://www.customs.govt.nz/media/tmccw34c/section-vi-effective-20-october-2026.pdf#page=61",
+              "description": "Organic surface-active retail preparations for washing skin, liquid or cream; confirm composition/classification",
+              "normal_rate": "0.05"
+            },
+            "61091002": {
+              "source": "https://www.customs.govt.nz/media/rxuexxcm/section-xi-effective-20-october-2026.pdf#page=98",
+              "description": "Knitted cotton T-shirts, sizes not exceeding 81 cm chest",
+              "normal_rate": "0.10"
+            },
+            "61091012": {
+              "source": "https://www.customs.govt.nz/media/rxuexxcm/section-xi-effective-20-october-2026.pdf#page=98",
+              "description": "Knitted cotton T-shirts, other sizes",
+              "normal_rate": "0.10"
+            },
+            "69120001": {
+              "source": "https://www.customs.govt.nz/media/xeqlrljh/section-xiii-effective-20-october-2026.pdf",
+              "description": "Non-porcelain ceramic tableware and cooking utensils; coffee mugs require correct statistical key",
+              "normal_rate": "0.05"
+            },
+            "84713000": {
+              "source": "https://www.customs.govt.nz/media/tttlhbds/section-xvi-effective-20-october-2026.pdf#page=63",
+              "description": "Portable computers <=10kg with CPU, keyboard and display; not microphones or gaming consoles",
+              "normal_rate": "0"
+            },
+            "90041000": {
+              "source": "https://www.customs.govt.nz/media/szfjtuws/section-xviii-effective-20-october-2026.pdf#page=3",
+              "description": "Sunglasses; exact classification and statistical key require review",
+              "normal_rate": "0"
+            },
+            "90049001": {
+              "source": "https://www.customs.govt.nz/media/szfjtuws/section-xviii-effective-20-october-2026.pdf#page=3",
+              "description": "Goggles and the like; select correct swim/ski/other statistical key and review exact goods",
+              "normal_rate": "0.05"
+            },
+            "08025100": {
+              "source": "https://www.customs.govt.nz/media/cfch3obt/section-ii-effective-20-october-2026.pdf#page=15",
+              "description": "Pistachios, in shell; require exact product and applicable food/biosecurity evidence",
+              "normal_rate": "0"
+            },
+            "08025200": {
+              "source": "https://www.customs.govt.nz/media/cfch3obt/section-ii-effective-20-october-2026.pdf#page=15",
+              "description": "Pistachios, shelled; require exact product and applicable food/biosecurity evidence",
+              "normal_rate": "0"
+            }
+          },
+          "sources": {
+            "gst": "https://www.customs.govt.nz/sending-and-receiving/duty-and-gst/duty-and-allowances",
+            "valuation": "https://www.customs.govt.nz/business/import/valuation-for-import",
+            "tariff_index": "https://www.customs.govt.nz/business/tariffs/working-tariff-document"
+          },
+          "version": "nz-customs-demo-2026-11-12-v2",
+          "gst_rate": "0.15",
+          "valid_from": "2026-10-20",
+          "verified_through": "2026-11-12",
+          "product_scope_policy": {
+            "excise": "Alcohol and tobacco excluded from ordinary-goods calculator; reject current preparation and route to an excise-capable specialist.",
+            "cosmetics": "Applicable EPA cosmetic/product review required; a tariff entry is not a compliance approval.",
+            "food_plant_timber": "Applicable MPI/biosecurity/food-import evidence and professional review required; no automatic admissibility.",
+            "ordinary_goods_only": true,
+            "printed_foreign_codes": "Do not copy foreign HTS/statistical codes into NZ tariff inputs without reviewed classification."
+          },
+          "additional_charge_policy": "Brokerage, disbursement, inspections, treatment, storage, port and delivery charges are only calculated from a supplied fee schedule/evidence and explicit tax treatment. Empty fee list is not proof that no other charges exist."
+        },
+        "document_counts": {
+          "invoices": 1,
+          "packing_lists": 1,
+          "origin_documents": 0,
+          "transport_documents": 1
+        },
+        "source_manifest": [
+          {
+            "row": "01a1d0b5-98f1-7627-aa26-9f7a3d5e6901",
+            "file": "SK05-House-Bill-of-Lading.pdf",
+            "class": "Transport Document",
+            "origin": "CHINA",
+            "source_notes": [
+              {
+                "note": "The dedicated CONTAINER NOs/SEAL NOs box is blank, but the Marks and Numbers entry lists KKFU7526525/TAF50414.",
+                "page": 1
+              },
+              {
+                "note": "The destination fields print NEW YORK, NY but do not explicitly print a destination country.",
+                "page": 1
+              },
+              {
+                "note": "Only gross weight 7907.5KGS is printed in the cargo table; no net weight is shown.",
+                "page": 1
+              }
+            ],
+            "document_number": "MBE16081477",
+            "destination_port": "NEW YORK, NY",
+            "shipment_reference": null,
+            "destination_country": "United States"
+          },
+          {
+            "row": "01a1d0b5-97b2-77d1-a3c4-31539a920b62",
+            "file": "SK05-Commercial-Invoice.pdf",
+            "class": "Commercial Invoice",
+            "origin": null,
+            "source_notes": [],
+            "document_number": "SK05",
+            "destination_port": "NEW YORK",
+            "shipment_reference": null,
+            "destination_country": null
+          },
+          {
+            "row": "01a1d0b5-9b01-747f-bf1e-89baf13b85dd",
+            "file": "SK05-Packing-List.pdf",
+            "class": "Packing List",
+            "origin": null,
+            "source_notes": [
+              {
+                "note": "The detailed packing table prints separate line weights: ACRYLIC KNIT GLOVE 2043.36KG net and 2270.40KG gross; ACRYLIC KNIT HAT 5073.39KG net and 5637.10KG gross. Its total row also prints 64.65CBM, 1095CTNS, 9612DZ, 7116.75KG, and 7907.50KG.",
+                "page": 1
+              },
+              {
+                "note": "The printed PO., STYLE:, QUAN:, and UPC CODE: labels in the marks-and-number column have no entered values.",
+                "page": 1
+              }
+            ],
+            "document_number": "SK05",
+            "destination_port": null,
+            "shipment_reference": null,
+            "destination_country": "United States"
+          }
+        ],
+        "missing_documents": []
+      },
+      "route_check": {
+        "status": "port_text_difference_review",
+        "invoice_loading_port": "NINGBO",
+        "transport_loading_port": "NINGBO",
+        "invoice_destination_port": "NEW YORK",
+        "transport_destination_port": "NEW YORK, NY"
+      },
+      "party_check": [
+        {
+          "field": "seller_name",
+          "status": "candidate_party_name_match",
+          "invoice": "HANGZHOU QIANWANG DRESS CO., LTD",
+          "packing": "HANGZHOU QIANWANG DRESS CO., LTD",
+          "transport": "HANGZHOU QIANWANG DRESS CO., LTD."
+        },
+        {
+          "field": "consignee_name",
+          "status": "candidate_party_name_match",
+          "invoice": "SWAK KIDS INC",
+          "packing": "SWAK KIDS INC",
+          "transport": "SWAK KIDS INC"
+        }
+      ],
+      "gates": {
+        "holds": [
+          {
+            "code": "unverified_packet_linkage",
+            "reason": "Confirm that invoice, packing and transport documents belong to this consignment using printed references or a documented reviewed join."
+          },
+          {
+            "code": "currency_unresolved",
+            "reason": "Confirm the invoice currency code; a dollar symbol alone is insufficient."
+          },
+          {
+            "code": "origin_evidence_missing",
+            "reason": "Obtain explicit manufacturing-origin evidence; exporter or factory address alone is insufficient."
+          },
+          {
+            "code": "route_text_difference",
+            "reason": "Confirm the original routing where printed port text differs; do not silently replace it."
+          },
+          {
+            "code": "jurisdiction_unconfirmed",
+            "reason": "The original destination is outside the configured NZ rules or unresolved; supply the correct jurisdiction assessment or an actual NZ packet."
+          },
+          {
+            "code": "valuation_unreviewed",
+            "reason": "Confirm customs valuation and adjustments; invoice total is not automatically customs value."
+          },
+          {
+            "code": "consignment_unreviewed",
+            "reason": "Confirm consignment aggregation and levy incidence."
+          },
+          {
+            "code": "classification_unreviewed",
+            "reason": "Supply supported, reviewed NZ classifications for all assessed goods lines."
+          },
+          {
+            "code": "statutory_assessment_incomplete",
+            "reason": "Complete entry-date, currency, values, freight/insurance, preference and supported tariff inputs needed for a statutory assessment."
+          }
+        ],
+        "scope": "Preparation disposition only; no declaration filing, payment or government release.",
+        "scenario": false,
+        "hard_rejects": [],
+        "packet_linked": false,
+        "passed_checks": [
+          "Printed invoice total reconciles with priced lines and evidenced charges",
+          "Candidate invoice and packing quantities agree in comparable units",
+          "Candidate package counts agree",
+          "Candidate gross weights agree; net weight remains separate",
+          "Quantity units are explicit or supported consistently by line units"
+        ],
+        "case_reference": "S06",
+        "policy_version": "dhl-nz-preparation-v2-2026-11-12",
+        "minimum_decision": "hold_for_evidence",
+        "regulatory_flags": [],
+        "approval_eligible": false,
+        "original_destination": null,
+        "invoice_packing_reference_linked": true
+      },
+      "rules_snapshot": {
+        "fx": {
+          "to": "2026-11-22",
+          "from": "2026-11-09",
+          "source": "https://www.customs.govt.nz/business/import/customs-rates-of-exchange",
+          "convention": "NZD = foreign amount divided by foreign units per NZD. Select by entry date, not invoice date.",
+          "foreign_units_per_nzd": {
+            "USD": "0.55"
+          }
+        },
+        "scope": "Ordinary commercial goods, air or sea, supported tariff lines only. Estimates and review drafts, not declarations or release. Customs valuation must be reviewed; no automatic FTA entitlement or special-goods handling.",
+        "levies": {
+          "source": "https://www.customs.govt.nz/business/goods-levies",
+          "low_air": {
+            "mpi": "0.75",
+            "customs": "1.46"
+          },
+          "low_sea": {
+            "mpi": "0.75",
+            "customs": "1.34"
+          },
+          "high_air": {
+            "mpi": "44.57",
+            "customs": "7.24"
+          },
+          "high_sea": {
+            "mpi": "44.57",
+            "customs": "73.87"
+          },
+          "effective_from": "2026-04-01"
+        },
+        "tariff": {
+          "33049900": {
+            "source": "https://www.customs.govt.nz/media/tmccw34c/section-vi-effective-20-october-2026.pdf#page=55",
+            "description": "Other beauty/make-up and skin-care preparations under 3304; exact product classification and compliance review required",
+            "normal_rate": "0.05"
+          },
+          "34013000": {
+            "source": "https://www.customs.govt.nz/media/tmccw34c/section-vi-effective-20-october-2026.pdf#page=61",
+            "description": "Organic surface-active retail preparations for washing skin, liquid or cream; confirm composition/classification",
+            "normal_rate": "0.05"
+          },
+          "61091002": {
+            "source": "https://www.customs.govt.nz/media/rxuexxcm/section-xi-effective-20-october-2026.pdf#page=98",
+            "description": "Knitted cotton T-shirts, sizes not exceeding 81 cm chest",
+            "normal_rate": "0.10"
+          },
+          "61091012": {
+            "source": "https://www.customs.govt.nz/media/rxuexxcm/section-xi-effective-20-october-2026.pdf#page=98",
+            "description": "Knitted cotton T-shirts, other sizes",
+            "normal_rate": "0.10"
+          },
+          "69120001": {
+            "source": "https://www.customs.govt.nz/media/xeqlrljh/section-xiii-effective-20-october-2026.pdf",
+            "description": "Non-porcelain ceramic tableware and cooking utensils; coffee mugs require correct statistical key",
+            "normal_rate": "0.05"
+          },
+          "84713000": {
+            "source": "https://www.customs.govt.nz/media/tttlhbds/section-xvi-effective-20-october-2026.pdf#page=63",
+            "description": "Portable computers <=10kg with CPU, keyboard and display; not microphones or gaming consoles",
+            "normal_rate": "0"
+          },
+          "90041000": {
+            "source": "https://www.customs.govt.nz/media/szfjtuws/section-xviii-effective-20-october-2026.pdf#page=3",
+            "description": "Sunglasses; exact classification and statistical key require review",
+            "normal_rate": "0"
+          },
+          "90049001": {
+            "source": "https://www.customs.govt.nz/media/szfjtuws/section-xviii-effective-20-october-2026.pdf#page=3",
+            "description": "Goggles and the like; select correct swim/ski/other statistical key and review exact goods",
+            "normal_rate": "0.05"
+          },
+          "08025100": {
+            "source": "https://www.customs.govt.nz/media/cfch3obt/section-ii-effective-20-october-2026.pdf#page=15",
+            "description": "Pistachios, in shell; require exact product and applicable food/biosecurity evidence",
+            "normal_rate": "0"
+          },
+          "08025200": {
+            "source": "https://www.customs.govt.nz/media/cfch3obt/section-ii-effective-20-october-2026.pdf#page=15",
+            "description": "Pistachios, shelled; require exact product and applicable food/biosecurity evidence",
+            "normal_rate": "0"
+          }
+        },
+        "sources": {
+          "gst": "https://www.customs.govt.nz/sending-and-receiving/duty-and-gst/duty-and-allowances",
+          "valuation": "https://www.customs.govt.nz/business/import/valuation-for-import",
+          "tariff_index": "https://www.customs.govt.nz/business/tariffs/working-tariff-document"
+        },
+        "version": "nz-customs-demo-2026-11-12-v2",
+        "gst_rate": "0.15",
+        "valid_from": "2026-10-20",
+        "verified_through": "2026-11-12",
+        "product_scope_policy": {
+          "excise": "Alcohol and tobacco excluded from ordinary-goods calculator; reject current preparation and route to an excise-capable specialist.",
+          "cosmetics": "Applicable EPA cosmetic/product review required; a tariff entry is not a compliance approval.",
+          "food_plant_timber": "Applicable MPI/biosecurity/food-import evidence and professional review required; no automatic admissibility.",
+          "ordinary_goods_only": true,
+          "printed_foreign_codes": "Do not copy foreign HTS/statistical codes into NZ tariff inputs without reviewed classification."
+        },
+        "additional_charge_policy": "Brokerage, disbursement, inspections, treatment, storage, port and delivery charges are only calculated from a supplied fee schedule/evidence and explicit tax treatment. Empty fee list is not proof that no other charges exist."
+      },
+      "actual_nz_charges_status": "Original destination is outside New Zealand or unresolved. No actual NZ duty, GST or fees are applied.",
+      "Reasoning": "Decision order applied: gates.hard_rejects is empty, while gates.holds is nonempty, so the preparation is held. The holds require linkage, currency, origin, routing, jurisdiction, valuation, consignment and NZ-classification evidence; the two invoice goods lines inherit the case hold.",
+      "item_assessments": [
+        {
+          "reason": "Held with the packet pending reviewed NZ classification, origin, valuation, currency, jurisdiction and linkage evidence.",
+          "decision": "hold_for_evidence",
+          "description": "ACRYLIC KNIT GLOVE",
+          "line_reference": "items[0]",
+          "source_reference": "SK05-Commercial-Invoice.pdf document SK05, policy_input.invoice.items[0]"
+        },
+        {
+          "reason": "Held with the packet pending reviewed NZ classification, origin, valuation, currency, jurisdiction and linkage evidence.",
+          "decision": "hold_for_evidence",
+          "description": "ACRYLIC KNIT HAT",
+          "line_reference": "items[1]",
+          "source_reference": "SK05-Commercial-Invoice.pdf document SK05, policy_input.invoice.items[1]"
+        }
+      ],
+      "basis": [
+        {
+          "code": "unverified_packet_linkage",
+          "reason": "Invoice and packing share SK05, but transport linkage remains unverified.",
+          "source_reference": "SK05-Commercial-Invoice.pdf document SK05; SK05-Packing-List.pdf document SK05; SK05-House-Bill-of-Lading.pdf document MBE16081477"
+        },
+        {
+          "code": "currency_unresolved",
+          "reason": "The invoice prints only \"$\"; the currency code is unresolved.",
+          "source_reference": "SK05-Commercial-Invoice.pdf document SK05, policy_input.invoice.currency"
+        },
+        {
+          "code": "origin_evidence_missing",
+          "reason": "Explicit manufacturing-origin evidence is not supplied; exporter location is not origin proof.",
+          "source_reference": "SK05-Commercial-Invoice.pdf policy_input.invoice.items[0].country_of_origin and items[1].country_of_origin; policy_input.document_counts.origin_documents"
+        },
+        {
+          "code": "jurisdiction_unconfirmed",
+          "reason": "The packet records United States destination evidence, while NZ assessment destination is blank and charges are marked not a New Zealand import.",
+          "source_reference": "SK05-House-Bill-of-Lading.pdf document MBE16081477; SK05-Packing-List.pdf document SK05; policy_input.charges"
+        },
+        {
+          "code": "valuation_unreviewed",
+          "reason": "The reconciled invoice total does not establish customs value; freight and insurance are not printed.",
+          "source_reference": "SK05-Commercial-Invoice.pdf document SK05, policy_input.invoice.invoice_total; policy_input.checks.source_issues"
+        },
+        {
+          "code": "classification_unreviewed",
+          "reason": "Both goods lines have printed foreign HS codes, not reviewed NZ classifications.",
+          "source_reference": "SK05-Commercial-Invoice.pdf document SK05, policy_input.invoice.items[0] and items[1]"
+        }
+      ],
+      "headline": "Preparation is on hold pending linkage, jurisdiction, valuation, origin, currency and NZ classification evidence.",
+      "transport": {
+        "items": null,
+        "currency": null,
+        "incoterm": null,
+        "file_name": "SK05-House-Bill-of-Lading.pdf",
+        "_meta:path": "S06",
+        "net_weight": null,
+        "_meta:pages": 1,
+        "seal_number": "TAF50414",
+        "seller_name": "HANGZHOU QIANWANG DRESS CO., LTD.",
+        "total_units": null,
+        "weight_unit": "KGS",
+        "__src_node__": "Transport",
+        "gross_weight": 7907.5,
+        "loading_port": "NINGBO",
+        "source_notes": [
+          {
+            "note": "The dedicated CONTAINER NOs/SEAL NOs box is blank, but the Marks and Numbers entry lists KKFU7526525/TAF50414.",
+            "page": 1
+          },
+          {
+            "note": "The destination fields print NEW YORK, NY but do not explicitly print a destination country.",
+            "page": 1
+          },
+          {
+            "note": "Only gross weight 7907.5KGS is printed in the cargo table; no net weight is shown.",
+            "page": 1
+          }
+        ],
+        "document_date": "2016-08-31",
+        "document_type": "bill_of_lading",
+        "invoice_total": null,
+        "package_count": 1095,
+        "source_row_id": "01a1d0b5-98f1-7627-aa26-9f7a3d5e6901",
+        "vessel_voyage": "YM UNIFORMITY/028E",
+        "Classification": "Transport Document",
+        "_meta:filename": "SK05-House-Bill-of-Lading",
+        "consignee_name": "SWAK KIDS INC",
+        "freight_amount": null,
+        "purchase_order": null,
+        "seller_country": null,
+        "transport_mode": "ocean",
+        "document_number": "MBE16081477",
+        "document_status": null,
+        "container_number": "KKFU7526525",
+        "destination_port": "NEW YORK, NY",
+        "freight_currency": null,
+        "insurance_amount": null,
+        "supporting_lines": null,
+        "total_unit_label": null,
+        "_meta:uploaded_at": 1794502923739,
+        "country_of_origin": "CHINA",
+        "manufacturer_name": null,
+        "insurance_currency": null,
+        "shipment_reference": null,
+        "destination_country": "United States",
+        "manufacturer_country": null
+      },
+      "review_form": {
+        "line_items": "items[0] | HOLD_FOR_EVIDENCE | ACRYLIC KNIT GLOVE | Qty 4566 DZ | Amount 8218.8\nReason: Held with the packet pending reviewed NZ classification, origin, valuation, currency, jurisdiction and linkage evidence.\nSource: SK05-Commercial-Invoice.pdf document SK05, policy_input.invoice.items[0]\n\nitems[1] | HOLD_FOR_EVIDENCE | ACRYLIC KNIT HAT | Qty 5046 DZ | Amount 45918.6\nReason: Held with the packet pending reviewed NZ classification, origin, valuation, currency, jurisdiction and linkage evidence.\nSource: SK05-Commercial-Invoice.pdf document SK05, policy_input.invoice.items[1]",
+        "next_action": "Importer or shipper: supply the listed original evidence. Customs preparation professional: verify linkage, classification, valuation, jurisdiction and applicable product requirements.",
+        "held_summary": "2 goods lines held. unverified_packet_linkage: Confirm that invoice, packing and transport documents belong to this consignment using printed references or a documented reviewed join.\ncurrency_unresolved: Confirm the invoice currency code; a dollar symbol alone is insufficient.\norigin_evidence_missing: Obtain explicit manufacturing-origin evidence; exporter or factory address alone is insufficient.",
+        "case_reference": "S06 / SK05",
+        "charges_summary": "NZ statutory total withheld: required jurisdiction/evidence/assessment inputs are incomplete. Brokerage and other service costs unresolved; full landed cost is not established. ",
+        "approved_summary": "None. No goods line has preparation approval.",
+        "rejected_summary": "None. Missing evidence alone does not establish a rejection.",
+        "shipment_summary": "Original destination: United States | Original invoice: $ 54137.4\nDocuments: Invoices 1, packing 1, transport 1, origin 0\nPrincipal goods lines: 2 | Original document packet; original route and evidence status retained.",
+        "decision_headline": "Preparation held pending evidence and professional review.",
+        "evidence_requests": "HOLD unverified_packet_linkage: Confirm that invoice, packing and transport documents belong to this consignment using printed references or a documented reviewed join.\nHOLD currency_unresolved: Confirm the invoice currency code; a dollar symbol alone is insufficient.\nHOLD origin_evidence_missing: Obtain explicit manufacturing-origin evidence; exporter or factory address alone is insufficient.\nHOLD route_text_difference: Confirm the original routing where printed port text differs; do not silently replace it.\nHOLD jurisdiction_unconfirmed: The original destination is outside the configured NZ rules or unresolved; supply the correct jurisdiction assessment or an actual NZ packet.\nHOLD valuation_unreviewed: Confirm customs valuation and adjustments; invoice total is not automatically customs value.\nHOLD consignment_unreviewed: Confirm consignment aggregation and levy incidence.\nHOLD classification_unreviewed: Supply supported, reviewed NZ classifications for all assessed goods lines.\nHOLD statutory_assessment_incomplete: Complete entry-date, currency, values, freight/insurance, preference and supported tariff inputs needed for a statutory assessment.\nREQUEST unverified_packet_linkage: Provide a documented reviewed join or printed reference linking bill of lading MBE16081477 to invoice/packing document SK05. \u2014 The packet is not linked. [SK05-House-Bill-of-Lading.pdf document MBE16081477; SK05-Commercial-Invoice.pdf document SK05; SK05-Packing-List.pdf document SK05]\nREQUEST jurisdiction_unconfirmed: Provide the correct jurisdiction assessment or an actual NZ shipment packet. \u2014 The original destination is outside the configured NZ rules or unresolved. [SK05-House-Bill-of-Lading.pdf document MBE16081477; SK05-Packing-List.pdf document SK05; policy_input.charges]\nREQUEST currency_unresolved: Provide source evidence confirming the invoice currency code for document SK05. \u2014 A dollar symbol alone is insufficient for valuation assessment. [SK05-Commercial-Invoice.pdf document SK05, policy_input.invoice.currency]\nREQUEST origin_evidence_missing: Provide explicit manufacturing-origin evidence for both invoice goods lines. \u2014 Origin and any preference assessment cannot be established from exporter information alone. [SK05-Commercial-Invoice.pdf document SK05, policy_input.invoice.items[0] and items[1]; policy_input.document_counts.origin_documents]\nREQUEST valuation_unreviewed: Provide reviewed customs valuation and any applicable freight, insurance or other adjustments. \u2014 Invoice total is not automatically customs value. [SK05-Commercial-Invoice.pdf document SK05, policy_input.invoice.invoice_total; policy_input.checks.invoice_arithmetic; policy_input.checks.source_issues]\nREQUEST consignment_unreviewed: Provide reviewed consignment aggregation and levy-incidence evidence. \u2014 Consignment aggregation and levy incidence remain unreviewed. [policy_input.charges; gates.holds]\nREQUEST classification_unreviewed: Provide supported, reviewed NZ classifications for ACRYLIC KNIT GLOVE and ACRYLIC KNIT HAT. \u2014 Printed HS codes are not reviewed NZ classifications. [SK05-Commercial-Invoice.pdf document SK05, policy_input.invoice.items[0] and items[1]; policy_input.rules_snapshot.product_scope_policy.printed_foreign_codes]\nREQUEST statutory_assessment_incomplete: After jurisdiction is established, provide entry-date, currency, values, freight/insurance, preference and supported tariff inputs for statutory assessment. \u2014 The current packet lacks inputs required for a statutory assessment. [gates.holds; policy_input.checks.source_issues; policy_input.charges]\nREQUEST route_text_difference: Confirm the original routing where destination port is printed as NEW YORK versus NEW YORK, NY. \u2014 The route text difference must not be silently replaced. [SK05-Commercial-Invoice.pdf document SK05; SK05-House-Bill-of-Lading.pdf document MBE16081477]",
+        "final_disposition": "HOLD FOR EVIDENCE",
+        "source_references": "SK05-House-Bill-of-Lading.pdf | Transport Document | Document MBE16081477\nSK05-Commercial-Invoice.pdf | Commercial Invoice | Document SK05\nSK05-Packing-List.pdf | Packing List | Document SK05\nPage mapping: S12 invoice derivative p1 = original S12 p1; S12 packing derivative p1 = original S12 p2; S13 derivative p1 = original S13 p1. Other bundle pages are archived, not merged into this case.\nPreparation disposition only; human customs professional review required. No filing, payment or release.",
+        "case_reference_repeat": "S06 / SK05"
+      },
+      "supported_reject_codes": [],
+      "assessment": {
+        "lines": [],
+        "scenario": false,
+        "assumptions": [],
+        "additional_fees": []
+      },
+      "final_record": {
+        "items": [
+          {
+            "sku": null,
+            "unit": "DZ",
+            "reason": "Held with the packet pending reviewed NZ classification, origin, valuation, currency, jurisdiction and linkage evidence.",
+            "decision": "hold_for_evidence",
+            "quantity": 4566,
+            "description": "ACRYLIC KNIT GLOVE",
+            "line_amount": 8218.8,
+            "line_reference": "items[0]",
+            "source_reference": "SK05-Commercial-Invoice.pdf document SK05, policy_input.invoice.items[0]"
+          },
+          {
+            "sku": null,
+            "unit": "DZ",
+            "reason": "Held with the packet pending reviewed NZ classification, origin, valuation, currency, jurisdiction and linkage evidence.",
+            "decision": "hold_for_evidence",
+            "quantity": 5046,
+            "description": "ACRYLIC KNIT HAT",
+            "line_amount": 45918.6,
+            "line_reference": "items[1]",
+            "source_reference": "SK05-Commercial-Invoice.pdf document SK05, policy_input.invoice.items[1]"
+          }
+        ],
+        "scope": "Preparation disposition only; human customs professional review required. No filing, payment or release.",
+        "counts": {
+          "held": 2,
+          "approved": 0,
+          "rejected": 0,
+          "total_goods_lines": 2
+        },
+        "charges": {
+          "duty": null,
+          "status": "not_a_new_zealand_import",
+          "currency": "NZD",
+          "levy_gst": null,
+          "import_gst": null,
+          "levy_payer": null,
+          "assumptions": [],
+          "record_kind": "original_document",
+          "shipment_id": "S06",
+          "exchange_rate": null,
+          "rules_version": "nz-customs-demo-2026-11-12-v2",
+          "review_reasons": [
+            "Original destination is outside New Zealand or unresolved; no actual NZ charges applied."
+          ],
+          "additional_fees": [],
+          "mpi_levy_ex_gst": null,
+          "statutory_total": null,
+          "customs_value_nzd": null,
+          "line_calculations": [],
+          "customs_levy_ex_gst": null,
+          "known_charges_total": null,
+          "landed_cost_complete": false,
+          "levies_including_gst": null,
+          "customs_release_status": "not_requested",
+          "source_document_number": "SK05",
+          "customs_submission_enabled": false,
+          "original_destination_country": null,
+          "additional_fees_including_gst": null,
+          "levy_pass_through_to_importer": "not_assumed",
+          "manual_broker_review_required": true,
+          "assessment_destination_country": ""
+        },
+        "decision": "hold_for_evidence",
+        "headline": "Preparation held pending evidence and professional review.",
+        "scenario": false,
+        "agent_basis": [
+          {
+            "code": "unverified_packet_linkage",
+            "reason": "Invoice and packing share SK05, but transport linkage remains unverified.",
+            "source_reference": "SK05-Commercial-Invoice.pdf document SK05; SK05-Packing-List.pdf document SK05; SK05-House-Bill-of-Lading.pdf document MBE16081477"
+          },
+          {
+            "code": "currency_unresolved",
+            "reason": "The invoice prints only \"$\"; the currency code is unresolved.",
+            "source_reference": "SK05-Commercial-Invoice.pdf document SK05, policy_input.invoice.currency"
+          },
+          {
+            "code": "origin_evidence_missing",
+            "reason": "Explicit manufacturing-origin evidence is not supplied; exporter location is not origin proof.",
+            "source_reference": "SK05-Commercial-Invoice.pdf policy_input.invoice.items[0].country_of_origin and items[1].country_of_origin; policy_input.document_counts.origin_documents"
+          },
+          {
+            "code": "jurisdiction_unconfirmed",
+            "reason": "The packet records United States destination evidence, while NZ assessment destination is blank and charges are marked not a New Zealand import.",
+            "source_reference": "SK05-House-Bill-of-Lading.pdf document MBE16081477; SK05-Packing-List.pdf document SK05; policy_input.charges"
+          },
+          {
+            "code": "valuation_unreviewed",
+            "reason": "The reconciled invoice total does not establish customs value; freight and insurance are not printed.",
+            "source_reference": "SK05-Commercial-Invoice.pdf document SK05, policy_input.invoice.invoice_total; policy_input.checks.source_issues"
+          },
+          {
+            "code": "classification_unreviewed",
+            "reason": "Both goods lines have printed foreign HS codes, not reviewed NZ classifications.",
+            "source_reference": "SK05-Commercial-Invoice.pdf document SK05, policy_input.invoice.items[0] and items[1]"
+          }
+        ],
+        "assumptions": [],
+        "hold_reasons": [
+          {
+            "code": "unverified_packet_linkage",
+            "reason": "Confirm that invoice, packing and transport documents belong to this consignment using printed references or a documented reviewed join."
+          },
+          {
+            "code": "currency_unresolved",
+            "reason": "Confirm the invoice currency code; a dollar symbol alone is insufficient."
+          },
+          {
+            "code": "origin_evidence_missing",
+            "reason": "Obtain explicit manufacturing-origin evidence; exporter or factory address alone is insufficient."
+          },
+          {
+            "code": "route_text_difference",
+            "reason": "Confirm the original routing where printed port text differs; do not silently replace it."
+          },
+          {
+            "code": "jurisdiction_unconfirmed",
+            "reason": "The original destination is outside the configured NZ rules or unresolved; supply the correct jurisdiction assessment or an actual NZ packet."
+          },
+          {
+            "code": "valuation_unreviewed",
+            "reason": "Confirm customs valuation and adjustments; invoice total is not automatically customs value."
+          },
+          {
+            "code": "consignment_unreviewed",
+            "reason": "Confirm consignment aggregation and levy incidence."
+          },
+          {
+            "code": "classification_unreviewed",
+            "reason": "Supply supported, reviewed NZ classifications for all assessed goods lines."
+          },
+          {
+            "code": "statutory_assessment_incomplete",
+            "reason": "Complete entry-date, currency, values, freight/insurance, preference and supported tariff inputs needed for a statutory assessment."
+          }
+        ],
+        "checks_passed": [
+          "Printed invoice total reconciles with priced lines and evidenced charges",
+          "Candidate invoice and packing quantities agree in comparable units",
+          "Candidate package counts agree",
+          "Candidate gross weights agree; net weight remains separate",
+          "Quantity units are explicit or supported consistently by line units"
+        ],
+        "agent_headline": "Preparation is on hold pending linkage, jurisdiction, valuation, origin, currency and NZ classification evidence.",
+        "case_reference": "S06",
+        "decision_label": "HOLD FOR EVIDENCE",
+        "policy_version": "dhl-nz-preparation-v2-2026-11-12",
+        "document_counts": {
+          "invoices": 1,
+          "packing_lists": 1,
+          "origin_documents": 0,
+          "transport_documents": 1
+        },
+        "source_manifest": [
+          {
+            "row": "01a1d0b5-98f1-7627-aa26-9f7a3d5e6901",
+            "file": "SK05-House-Bill-of-Lading.pdf",
+            "class": "Transport Document",
+            "origin": "CHINA",
+            "source_notes": [
+              {
+                "note": "The dedicated CONTAINER NOs/SEAL NOs box is blank, but the Marks and Numbers entry lists KKFU7526525/TAF50414.",
+                "page": 1
+              },
+              {
+                "note": "The destination fields print NEW YORK, NY but do not explicitly print a destination country.",
+                "page": 1
+              },
+              {
+                "note": "Only gross weight 7907.5KGS is printed in the cargo table; no net weight is shown.",
+                "page": 1
+              }
+            ],
+            "document_number": "MBE16081477",
+            "destination_port": "NEW YORK, NY",
+            "shipment_reference": null,
+            "destination_country": "United States"
+          },
+          {
+            "row": "01a1d0b5-97b2-77d1-a3c4-31539a920b62",
+            "file": "SK05-Commercial-Invoice.pdf",
+            "class": "Commercial Invoice",
+            "origin": null,
+            "source_notes": [],
+            "document_number": "SK05",
+            "destination_port": "NEW YORK",
+            "shipment_reference": null,
+            "destination_country": null
+          },
+          {
+            "row": "01a1d0b5-9b01-747f-bf1e-89baf13b85dd",
+            "file": "SK05-Packing-List.pdf",
+            "class": "Packing List",
+            "origin": null,
+            "source_notes": [
+              {
+                "note": "The detailed packing table prints separate line weights: ACRYLIC KNIT GLOVE 2043.36KG net and 2270.40KG gross; ACRYLIC KNIT HAT 5073.39KG net and 5637.10KG gross. Its total row also prints 64.65CBM, 1095CTNS, 9612DZ, 7116.75KG, and 7907.50KG.",
+                "page": 1
+              },
+              {
+                "note": "The printed PO., STYLE:, QUAN:, and UPC CODE: labels in the marks-and-number column have no entered values.",
+                "page": 1
+              }
+            ],
+            "document_number": "SK05",
+            "destination_port": null,
+            "shipment_reference": null,
+            "destination_country": "United States"
+          }
+        ],
+        "evidence_requests": [
+          {
+            "why": "The packet is not linked.",
+            "code": "unverified_packet_linkage",
+            "source_reference": "SK05-House-Bill-of-Lading.pdf document MBE16081477; SK05-Commercial-Invoice.pdf document SK05; SK05-Packing-List.pdf document SK05",
+            "document_or_action": "Provide a documented reviewed join or printed reference linking bill of lading MBE16081477 to invoice/packing document SK05."
+          },
+          {
+            "why": "The original destination is outside the configured NZ rules or unresolved.",
+            "code": "jurisdiction_unconfirmed",
+            "source_reference": "SK05-House-Bill-of-Lading.pdf document MBE16081477; SK05-Packing-List.pdf document SK05; policy_input.charges",
+            "document_or_action": "Provide the correct jurisdiction assessment or an actual NZ shipment packet."
+          },
+          {
+            "why": "A dollar symbol alone is insufficient for valuation assessment.",
+            "code": "currency_unresolved",
+            "source_reference": "SK05-Commercial-Invoice.pdf document SK05, policy_input.invoice.currency",
+            "document_or_action": "Provide source evidence confirming the invoice currency code for document SK05."
+          },
+          {
+            "why": "Origin and any preference assessment cannot be established from exporter information alone.",
+            "code": "origin_evidence_missing",
+            "source_reference": "SK05-Commercial-Invoice.pdf document SK05, policy_input.invoice.items[0] and items[1]; policy_input.document_counts.origin_documents",
+            "document_or_action": "Provide explicit manufacturing-origin evidence for both invoice goods lines."
+          },
+          {
+            "why": "Invoice total is not automatically customs value.",
+            "code": "valuation_unreviewed",
+            "source_reference": "SK05-Commercial-Invoice.pdf document SK05, policy_input.invoice.invoice_total; policy_input.checks.invoice_arithmetic; policy_input.checks.source_issues",
+            "document_or_action": "Provide reviewed customs valuation and any applicable freight, insurance or other adjustments."
+          },
+          {
+            "why": "Consignment aggregation and levy incidence remain unreviewed.",
+            "code": "consignment_unreviewed",
+            "source_reference": "policy_input.charges; gates.holds",
+            "document_or_action": "Provide reviewed consignment aggregation and levy-incidence evidence."
+          },
+          {
+            "why": "Printed HS codes are not reviewed NZ classifications.",
+            "code": "classification_unreviewed",
+            "source_reference": "SK05-Commercial-Invoice.pdf document SK05, policy_input.invoice.items[0] and items[1]; policy_input.rules_snapshot.product_scope_policy.printed_foreign_codes",
+            "document_or_action": "Provide supported, reviewed NZ classifications for ACRYLIC KNIT GLOVE and ACRYLIC KNIT HAT."
+          },
+          {
+            "why": "The current packet lacks inputs required for a statutory assessment.",
+            "code": "statutory_assessment_incomplete",
+            "source_reference": "gates.holds; policy_input.checks.source_issues; policy_input.charges",
+            "document_or_action": "After jurisdiction is established, provide entry-date, currency, values, freight/insurance, preference and supported tariff inputs for statutory assessment."
+          },
+          {
+            "why": "The route text difference must not be silently replaced.",
+            "code": "route_text_difference",
+            "source_reference": "SK05-Commercial-Invoice.pdf document SK05; SK05-House-Bill-of-Lading.pdf document MBE16081477",
+            "document_or_action": "Confirm the original routing where destination port is printed as NEW YORK versus NEW YORK, NY."
+          }
+        ],
+        "rejection_reasons": [],
+        "agent_recommendation": "hold_for_evidence",
+        "original_destination": "United States",
+        "source_invoice_total": 54137.4,
+        "source_invoice_number": "SK05",
+        "manual_review_required": true,
+        "agent_coverage_complete": true,
+        "source_invoice_currency": "$",
+        "customs_submission_enabled": false,
+        "formula_prevented_approval": false
+      },
+      "Edited File": {
+        "name": "DHL-Customs-Preparation-Review-Template (edited).pdf",
+        "type": "binary/octet-stream",
+        "storageId": "0e29e46a-f0d3-414a-8201-91daddaaf793/01a1d130-101e-75bb-a829-579c12af3048/edits/01a1d124-0cfe-739c-9a30-aa83c87de41b/01a1d131-df9a-7288-9673-f38c895a2ba8/DHL-Customs-Preparation-Review-Template_edited_.pdf"
+      },
+      "Review status": "Unassigned",
+      "source_issues": [
+        "explicit_origin_missing",
+        "origin_preference_not_established",
+        "currency_code_unresolved",
+        "international_freight_not_printed",
+        "international_insurance_not_printed"
+      ],
+      "row_arithmetic_issues": [],
+      "weight_check": {
+        "status": "candidate_gross_weight_match",
+        "packing_net": 7116.75,
+        "packing_unit": "KG",
+        "packing_gross": 7907.5,
+        "transport_unit": "KGS",
+        "transport_gross": 7907.5
+      },
+      "document_counts": {
+        "invoices": 1,
+        "packing_lists": 1,
+        "origin_documents": 0,
+        "transport_documents": 1
+      },
+      "uploads": [
+        {
+          "path": "SK05-House-Bill-of-Lading.pdf",
+          "uploaded_at": 1794502923739,
+          "source_row_id": "01a1d0b5-98f1-7627-aa26-9f7a3d5e6901"
+        },
+        {
+          "path": "SK05-Commercial-Invoice.pdf",
+          "uploaded_at": 1794502923739,
+          "source_row_id": "01a1d0b5-97b2-77d1-a3c4-31539a920b62"
+        },
+        {
+          "path": "SK05-Packing-List.pdf",
+          "uploaded_at": 1794502923742,
+          "source_row_id": "01a1d0b5-9b01-747f-bf1e-89baf13b85dd"
+        }
+      ],
+      "linkage_status": "Invoice and packing document share a printed reference. Confirm the transport linkage and any amendments before treating the packet as verified.",
+      "review_reasons": [
+        "explicit_origin_missing",
+        "origin_preference_not_established",
+        "currency_code_unresolved",
+        "international_freight_not_printed",
+        "international_insurance_not_printed",
+        "Packet association, original routes, classification, origin preference, valuation and any fees require broker review.",
+        "Original destination is outside New Zealand or unresolved; no actual NZ charges applied."
+      ],
+      "source_manifest": [
+        {
+          "row": "01a1d0b5-98f1-7627-aa26-9f7a3d5e6901",
+          "file": "SK05-House-Bill-of-Lading.pdf",
+          "class": "Transport Document",
+          "origin": "CHINA",
+          "source_notes": [
+            {
+              "note": "The dedicated CONTAINER NOs/SEAL NOs box is blank, but the Marks and Numbers entry lists KKFU7526525/TAF50414.",
+              "page": 1
+            },
+            {
+              "note": "The destination fields print NEW YORK, NY but do not explicitly print a destination country.",
+              "page": 1
+            },
+            {
+              "note": "Only gross weight 7907.5KGS is printed in the cargo table; no net weight is shown.",
+              "page": 1
+            }
+          ],
+          "document_number": "MBE16081477",
+          "destination_port": "NEW YORK, NY",
+          "shipment_reference": null,
+          "destination_country": "United States"
+        },
+        {
+          "row": "01a1d0b5-97b2-77d1-a3c4-31539a920b62",
+          "file": "SK05-Commercial-Invoice.pdf",
+          "class": "Commercial Invoice",
+          "origin": null,
+          "source_notes": [],
+          "document_number": "SK05",
+          "destination_port": "NEW YORK",
+          "shipment_reference": null,
+          "destination_country": null
+        },
+        {
+          "row": "01a1d0b5-9b01-747f-bf1e-89baf13b85dd",
+          "file": "SK05-Packing-List.pdf",
+          "class": "Packing List",
+          "origin": null,
+          "source_notes": [
+            {
+              "note": "The detailed packing table prints separate line weights: ACRYLIC KNIT GLOVE 2043.36KG net and 2270.40KG gross; ACRYLIC KNIT HAT 5073.39KG net and 5637.10KG gross. Its total row also prints 64.65CBM, 1095CTNS, 9612DZ, 7116.75KG, and 7907.50KG.",
+              "page": 1
+            },
+            {
+              "note": "The printed PO., STYLE:, QUAN:, and UPC CODE: labels in the marks-and-number column have no entered values.",
+              "page": 1
+            }
+          ],
+          "document_number": "SK05",
+          "destination_port": null,
+          "shipment_reference": null,
+          "destination_country": "United States"
+        }
+      ]
+    }
+  },
+  "failedNodeCount": 0
+}

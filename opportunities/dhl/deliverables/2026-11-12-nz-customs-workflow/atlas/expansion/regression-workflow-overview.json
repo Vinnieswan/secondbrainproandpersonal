@@ -1,0 +1,178 @@
+{
+  "workflow": {
+    "_id": "a365733f-0796-4786-bac4-825cf43151cf",
+    "orgId": "25e89aa6-e156-462d-a016-10bb8171fa8e",
+    "name": "DHL Customs \u2014 Synthetic Decision and Financial Regression Checks",
+    "slug": "dhl-nz-customs-synthetic-financial-validation-2026-11-12",
+    "type": "workflow",
+    "parentId": null,
+    "emailEnabled": false,
+    "autoRunEnabled": false,
+    "dataRetentionDays": null,
+    "documentUrlExpirationMinutes": 60,
+    "lastActivityAt": null,
+    "lastRunAt": "2026-11-12T19:33:45.877Z",
+    "version": 1,
+    "createdAt": "2026-11-12T17:07:42.093Z",
+    "updatedAt": "2026-11-12T19:33:46.133Z",
+    "myLevel": "owner",
+    "ownerUserId": "9cfd5b69-e670-4d78-889a-b90195b49381",
+    "nameSearch": "'and':5 'checks':8 'customs':2 'decision':4 'dhl':1 'financial':6 'regression':7 'synthetic':3",
+    "dataRetentionWarning7SentAt": null,
+    "dataRetentionWarning1SentAt": null,
+    "dataRetentionCleanupPendingAt": null,
+    "dataRetentionCompletionNotifiedAt": null,
+    "dataRetentionCleanupRowCount": 0,
+    "dataRetentionCleanupGeneratedRowCount": 0,
+    "dataRetentionCleanupDocumentCount": 0,
+    "dataRetentionCleanupReviewCount": 0,
+    "dataRetentionCleanupSnapshotCount": 0,
+    "url": "https://workflows.reducto.ai/workflows/dhl-nz-customs-synthetic-financial-validation-2026-11-12"
+  },
+  "tables": [
+    {
+      "_id": "1267ccac-4788-4fd7-a263-9817dac0e1c6",
+      "kind": "root",
+      "name": "Main"
+    }
+  ],
+  "nodes": [
+    {
+      "_id": "b213fd75-b230-40d6-a86b-3ccbb11245fe",
+      "name": "Source",
+      "type": "source",
+      "dependencies": []
+    },
+    {
+      "_id": "01a1d13e-bd18-70f8-a986-fead171f4c7c",
+      "name": "SyntheticTemplate",
+      "type": "classify",
+      "dependencies": [
+        {
+          "nodeId": "b213fd75-b230-40d6-a86b-3ccbb11245fe"
+        }
+      ]
+    },
+    {
+      "_id": "01a1d13f-e1cf-761c-a6ac-5c6f5752cb87",
+      "name": "FixtureSubstrateTitle",
+      "type": "extract",
+      "dependencies": [
+        {
+          "nodeId": "01a1d13e-bd18-70f8-a986-fead171f4c7c"
+        }
+      ]
+    },
+    {
+      "_id": "01a1d140-026d-74f8-a5bf-043553e0b586",
+      "name": "RegressionChecks",
+      "type": "compute",
+      "dependencies": [
+        {
+          "nodeId": "01a1d13f-e1cf-761c-a6ac-5c6f5752cb87"
+        }
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "_id": "1b710051-7284-4d69-85f7-01a62e6afe43",
+      "name": "policy_group_1",
+      "type": "object",
+      "nodeId": "01a1d140-026d-74f8-a5bf-043553e0b586",
+      "hasFormula": true
+    },
+    {
+      "_id": "df3f59a3-9d5e-4eaa-a5bf-f423fe88f649",
+      "name": "Classification",
+      "type": "text",
+      "nodeId": "01a1d13e-bd18-70f8-a986-fead171f4c7c",
+      "hasFormula": false
+    },
+    {
+      "_id": "fe8ec1e0-0d1b-4d42-bb5e-891327680671",
+      "name": "document_title",
+      "type": "text",
+      "nodeId": "01a1d13f-e1cf-761c-a6ac-5c6f5752cb87",
+      "hasFormula": false
+    },
+    {
+      "_id": "062de32e-de05-4696-bdd6-5831af823188",
+      "name": "policy_group_2",
+      "type": "object",
+      "nodeId": "01a1d140-026d-74f8-a5bf-043553e0b586",
+      "hasFormula": true
+    },
+    {
+      "_id": "61fba54b-ddea-49cf-98a8-e9e4f3a5d9cf",
+      "name": "policy_group_3",
+      "type": "object",
+      "nodeId": "01a1d140-026d-74f8-a5bf-043553e0b586",
+      "hasFormula": true
+    },
+    {
+      "_id": "f3655958-2261-41b2-9ed7-f733e60a9025",
+      "name": "financial_regression",
+      "type": "object",
+      "nodeId": "01a1d140-026d-74f8-a5bf-043553e0b586",
+      "hasFormula": true
+    },
+    {
+      "_id": "8310dd3d-aea6-4a19-bd7a-ce62dbf75669",
+      "name": "added_tariff_codes",
+      "type": "object",
+      "nodeId": "01a1d140-026d-74f8-a5bf-043553e0b586",
+      "hasFormula": true
+    },
+    {
+      "_id": "31623746-ef92-4267-9223-36a0e229c4ca",
+      "name": "final_decision_guards",
+      "type": "object",
+      "nodeId": "01a1d140-026d-74f8-a5bf-043553e0b586",
+      "hasFormula": true
+    }
+  ],
+  "sampleRowByTable": {
+    "1267ccac-4788-4fd7-a263-9817dac0e1c6": {
+      "policy_group_2": {
+        "failed": [],
+        "passed": 10,
+        "provenance": "Synthetic policy fixtures only, not shipment evidence.",
+        "fixture_count": 10
+      },
+      "policy_group_1": {
+        "failed": [],
+        "passed": 10,
+        "provenance": "Synthetic policy fixtures only, not shipment evidence.",
+        "fixture_count": 10
+      },
+      "final_decision_guards": {
+        "failed": [],
+        "passed": 10,
+        "provenance": "Synthetic final-decision guard fixtures; not real shipment evidence.",
+        "fixture_count": 10
+      },
+      "policy_group_3": {
+        "failed": [],
+        "passed": 9,
+        "provenance": "Synthetic policy fixtures only, not shipment evidence.",
+        "fixture_count": 9
+      },
+      "added_tariff_codes": {
+        "failed": [],
+        "passed": 6,
+        "provenance": "Synthetic tariff fixtures using independently computed NZD expectations; not transaction evidence.",
+        "fixture_count": 6
+      },
+      "Classification": "Synthetic Test Template",
+      "financial_regression": {
+        "failed": [],
+        "passed": 25,
+        "provenance": "Synthetic financial fixtures; native Atlas formula compared with independent Python Decimal outputs. Not real shipment facts or an extraction accuracy benchmark.",
+        "fixture_count": 25
+      },
+      "document_title": "Customs preparation review"
+    }
+  },
+  "failedNodeCount": 0
+}

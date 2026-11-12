@@ -227,7 +227,7 @@
     }
   },
   "policy_input": "({case_reference:@Shipment.Case,invoice:@Reconcile.invoice,packing:@Reconcile.packing,transport:@Reconcile.transport,document_counts:@Reconcile.document_counts,missing_documents:@Reconcile.missing_documents,source_manifest:@Reconcile.source_manifest,checks:{invoice_arithmetic:@Checks.invoice_arithmetic,row_arithmetic_issues:@Checks.row_arithmetic_issues,source_issues:@Checks.source_issues,quantity_check:@Checks.quantity_check,weight_check:@Checks.weight_check,route_check:@Checks.route_check,package_check:@Checks.package_check,party_check:@Checks.party_check,linkage_status:@Checks.linkage_status},assessment:@Inputs.assessment,charges:@Calculate.charges,rules_snapshot:@Inputs.rules_snapshot})",
-  "gate_template": "[__POLICY_INPUT__].map(r=>Object.assign({},r,{inv:r.invoice??{},pl:r.packing??{},tr:r.transport??{},a:r.assessment??{},c:r.charges??{},k:r.checks??{},counts:r.document_counts??{},goods:(r.invoice?.items??r.packing?.items??[]),goods_text:(r.invoice?.items??r.packing?.items??[]).filter(x=>!['freight','insurance','tax','discount','other_charge'].includes(x.line_kind)).map(x=>String(x.description??'')).join(' ').toLowerCase()})).map(r=>Object.assign({},r,{tokens:r.goods_text.replaceAll(',',' ').replaceAll('/',' ').replaceAll(';',' ').replaceAll('(',' ').replaceAll(')',' ').replaceAll('-',' ').replaceAll('\\n',' ').split(' ').filter(x=>x!==''),pair_linked:Boolean(r.inv.document_number)&&r.inv.document_number===r.pl.document_number,packet_linked:(r.a.document_linkage_reviewed===true&&Boolean(r.a.document_linkage_evidence_ref))||(Boolean(r.inv.shipment_reference)&&r.inv.shipment_reference===r.pl.shipment_reference&&r.inv.shipment_reference===r.tr.shipment_reference),original_nz:['NZ','NEW ZEALAND'].includes(String(r.inv.destination_country??r.tr.destination_country??'').trim().toUpperCase()),currency_known:Boolean(r.inv.currency)&&String(r.inv.currency).length===3,units_resolved:Boolean(r.inv.total_unit_label)&&!String(r.inv.total_unit_label).toLowerCase().includes('units/sets')||((r.inv.items??[]).length>0&&(r.inv.items??[]).every(x=>Boolean(x.unit)&&!String(x.unit).toLowerCase().includes('units/sets'))&&(r.inv.items??[]).every(x=>String(x.unit).toUpperCase()===String(r.inv.items.at(0)?.unit).toUpperCase())&&r.inv.total_units!==null&&r.inv.total_units!==undefined&&Math.abs((r.inv.items??[]).reduce((s,x)=>s+Number(x.quantity??0),0)-Number(r.inv.total_units))<0.000001),draft:['pending','open','draft','not final'].some(x=>String(r.inv.document_status??'').toLowerCase().includes(x))})).map(r=>Object.assign({},r,{excise_scope:r.tokens.some(x=>['alcohol','wine','whisky','whiskey','tequila','vodka','rum','bourbon','brandy','cognac','liqueur','beer','tobacco','cigarette','cigarettes'].includes(x))||r.goods_text.includes('%alc'),food_or_plant_review:r.tokens.some(x=>['pistachio','pistachios','nuts','nut','seed','seeds','timber','lumber','wood','wooden'].includes(x))||r.goods_text.includes('df grn'),cosmetic_review:r.tokens.some(x=>['cream','serum','cleanser','sunscreen','retinol','mucin','cosmetic','cosmetics','lip','toner'].includes(x))})).map(r=>Object.assign({},r,{hard_rejects:[{code:'unsupported_excise_scope',flag:r.excise_scope,reason:'Alcohol or tobacco is outside this ordinary-goods tax and preparation ruleset; route to the appropriate specialist rather than apply ordinary duty/GST assumptions.',field:'items.description'},{code:'invoice_total_conflict',flag:r.k.invoice_arithmetic?.reconciles===false,reason:'The extracted priced lines and evidenced same-currency charges do not reconcile to the printed invoice total; reject this preparation until source/OCR or invoice values are corrected.',field:'invoice_total'},{code:'line_arithmetic_conflict',flag:(r.k.row_arithmetic_issues??[]).some(x=>x.status==='arithmetic_conflict_review_source'),reason:'A priced line has a material arithmetic conflict beyond the possible rounding interval; source verification or correction is required.',field:'items'},{code:'linked_quantity_conflict',flag:(r.packet_linked||r.pair_linked)&&r.k.quantity_check?.status==='candidate_quantity_mismatch',reason:'Invoice and explicitly linked packing quantities disagree in comparable units.',field:'total_units'},{code:'linked_package_conflict',flag:r.packet_linked&&r.k.package_check?.status==='candidate_package_count_mismatch',reason:'Verified packet documents disagree on package counts.',field:'package_count'},{code:'linked_gross_weight_conflict',flag:r.packet_linked&&r.k.weight_check?.status==='candidate_gross_weight_mismatch',reason:'Verified packet documents disagree on gross weight in comparable units.',field:'gross_weight'},{code:'invalid_net_gross_weight',flag:r.inv.net_weight!==null&&r.inv.net_weight!==undefined&&r.inv.gross_weight!==null&&r.inv.gross_weight!==undefined&&Number(r.inv.net_weight)>Number(r.inv.gross_weight),reason:'Extracted net weight exceeds gross weight; this preparation requires source correction.',field:'net_weight'}].filter(x=>x.flag).map(x=>({code:x.code,reason:x.reason,field:x.field})),holds:[{code:'missing_invoice',flag:!r.invoice,reason:'Supply the matching commercial invoice with goods values and currency.'},{code:'missing_packing_list',flag:Number(r.counts.packing_lists??0)===0,reason:'Supply the original matching packing list.'},{code:'missing_transport',flag:Number(r.counts.transport_documents??0)===0,reason:'Supply the matching bill of lading or air waybill.'},{code:'duplicate_documents',flag:Number(r.counts.invoices??0)>1||Number(r.counts.packing_lists??0)>1||Number(r.counts.transport_documents??0)>1,reason:'Resolve duplicate documents, amendments or consolidation before selecting values.'},{code:'unverified_packet_linkage',flag:!r.packet_linked,reason:'Confirm that invoice, packing and transport documents belong to this consignment using printed references or a documented reviewed join.'},{code:'invoice_not_final',flag:r.draft,reason:'Obtain the final approved invoice or written confirmation of the authoritative version.'},{code:'invoice_identifier_missing',flag:!r.inv.document_number,reason:'Confirm the authoritative invoice identifier; do not substitute a shipment reference.'},{code:'invoice_total_missing',flag:r.inv.invoice_total===null||r.inv.invoice_total===undefined||typeof r.inv.invoice_total==='boolean'||!(Number(r.inv.invoice_total)>=0),reason:'Supply the printed commercial invoice total; balance due is not goods value.'},{code:'invoice_arithmetic_incomplete',flag:r.k.invoice_arithmetic?.reconciles!==true&&r.k.invoice_arithmetic?.reconciles!==false,reason:'Complete priced-line and invoice-total reconciliation before approval.'},{code:'goods_line_values_missing',flag:r.goods.some(x=>x.quantity===null||x.quantity===undefined||!(Number(x.quantity)>=0)||(!['freight','insurance','tax','discount','other_charge'].includes(x.line_kind)&&(x.line_amount===null||x.line_amount===undefined||!(Number(x.line_amount)>=0)))),reason:'Supply goods quantities and extended line amounts; do not derive missing evidence from totals.'},{code:'invoice_date_missing',flag:!r.inv.document_date,reason:'Obtain the printed invoice date or authoritative confirmation.'},{code:'missing_goods_description',flag:r.goods.length===0||r.goods.some(x=>!x.description),reason:'Supply specific goods descriptions and any material/composition details needed for classification.'},{code:'currency_unresolved',flag:!r.currency_known,reason:'Confirm the invoice currency code; a dollar symbol alone is insufficient.'},{code:'quantity_unit_unresolved',flag:!r.units_resolved,reason:'Confirm quantity units and any set, dozen, carton or weight-priced conversions.'},{code:'printed_price_precision',flag:(r.k.row_arithmetic_issues??[]).some(x=>x.status==='possible_printed_price_rounding'),reason:'The printed unit price may be rounded; confirm the pricing precision or authoritative extended amount.'},{code:'pricing_basis_unresolved',flag:(r.k.row_arithmetic_issues??[]).some(x=>x.status==='quantity_price_basis_unresolved'),reason:'Confirm the unit-price basis and its relation to the order/carton or weight quantity.'},{code:'origin_evidence_missing',flag:!r.inv.country_of_origin&&((r.inv.items??[]).length===0||!(r.inv.items??[]).every(x=>Boolean(x.country_of_origin))),reason:'Obtain explicit manufacturing-origin evidence; exporter or factory address alone is insufficient.'},{code:'quantity_reconciliation_unresolved',flag:['unresolved_quantity_or_unit','units_differ_review_conversion'].includes(r.k.quantity_check?.status)&&r.a.quantity_reconciliation_reviewed!==true,reason:'Reconcile invoice and packing quantities using comparable units or an evidenced reviewed conversion.'},{code:'weight_reconciliation_unresolved',flag:['unresolved_weight_or_unit','weight_units_differ'].includes(r.k.weight_check?.status)&&r.a.weight_reconciliation_reviewed!==true,reason:'Confirm gross weights and comparable weight units or document the reviewed alternative.'},{code:'route_fields_missing',flag:r.k.route_check?.status==='route_field_missing'&&r.a.route_reviewed!==true,reason:'Confirm missing original route fields from authoritative transport evidence.'},{code:'package_counts_missing',flag:r.k.package_check?.status==='package_count_missing'&&r.a.package_reconciliation_reviewed!==true,reason:'Obtain or confirm comparable package counts for the linked consignment.'},{code:'party_fields_missing',flag:(r.k.party_check??[]).some(x=>x.status==='party_field_missing')&&r.a.party_reviewed!==true,reason:'Confirm the documented seller/shipper and consignee roles.'},{code:'route_text_difference',flag:r.k.route_check?.status==='port_text_difference_review',reason:'Confirm the original routing where printed port text differs; do not silently replace it.'},{code:'party_text_difference',flag:(r.k.party_check??[]).some(x=>x.status==='party_name_difference_review'),reason:'Resolve printed party-name/role differences without treating a bank consignee as a contradiction by default.'},{code:'scenario_only',flag:r.a.scenario===true,reason:'This is a hypothetical scenario. Confirm actual shipment facts and reviewed assessment inputs before preparation approval.'},{code:'jurisdiction_unconfirmed',flag:r.a.scenario!==true&&!r.original_nz,reason:'The original destination is outside the configured NZ rules or unresolved; supply the correct jurisdiction assessment or an actual NZ packet.'},{code:'valuation_unreviewed',flag:r.a.valuation_reviewed!==true,reason:'Confirm customs valuation and adjustments; invoice total is not automatically customs value.'},{code:'consignment_unreviewed',flag:r.a.consignment_aggregation_reviewed!==true,reason:'Confirm consignment aggregation and levy incidence.'},{code:'classification_unreviewed',flag:(r.a.lines??[]).length===0||(r.a.lines??[]).some(x=>x.classification_reviewed!==true),reason:'Supply supported, reviewed NZ classifications for all assessed goods lines.'},{code:'statutory_assessment_incomplete',flag:r.c.statutory_total===null||r.c.statutory_total===undefined,reason:'Complete entry-date, currency, values, freight/insurance, preference and supported tariff inputs needed for a statutory assessment.'},{code:'regulatory_evidence_required',flag:(r.food_or_plant_review||r.cosmetic_review)&&r.a.product_compliance_reviewed!==true,reason:'Obtain the applicable food, plant/timber, cosmetic or product-compliance assessment and required documentary evidence; the agent must not infer eligibility from an invoice.'}].filter(x=>x.flag).map(x=>({code:x.code,reason:x.reason}))})).map(r=>({policy_version:'dhl-nz-preparation-v2-2026-11-12',case_reference:r.case_reference,minimum_decision:r.hard_rejects.length>0?'reject':r.holds.length>0?'hold_for_evidence':'approve_preparation',approval_eligible:r.hard_rejects.length===0&&r.holds.length===0,hard_rejects:r.hard_rejects,holds:r.holds,packet_linked:r.packet_linked,invoice_packing_reference_linked:r.pair_linked,original_destination:r.inv.destination_country??null,scenario:r.a.scenario===true,regulatory_flags:[{flag:r.excise_scope,category:'excise_outside_ruleset'},{flag:r.food_or_plant_review,category:'food_plant_or_timber_review'},{flag:r.cosmetic_review,category:'cosmetic_product_review'}].filter(x=>x.flag).map(x=>x.category),passed_checks:[{flag:r.k.invoice_arithmetic?.reconciles===true,label:'Printed invoice total reconciles with priced lines and evidenced charges'},{flag:r.k.quantity_check?.status==='candidate_quantity_match',label:'Candidate invoice and packing quantities agree in comparable units'},{flag:r.k.package_check?.status==='candidate_package_count_match',label:'Candidate package counts agree'},{flag:r.k.weight_check?.status==='candidate_gross_weight_match',label:'Candidate gross weights agree; net weight remains separate'},{flag:r.currency_known,label:'Invoice currency code is explicit'},{flag:r.units_resolved,label:'Quantity units are explicit or supported consistently by line units'}].filter(x=>x.flag).map(x=>x.label),scope:'Preparation disposition only; no declaration filing, payment or government release.'})).at(0)",
+  "gate_template": "[({case_reference:@Shipment.Case,invoice:@Reconcile.invoice,packing:@Reconcile.packing,transport:@Reconcile.transport,document_counts:@Reconcile.document_counts,missing_documents:@Reconcile.missing_documents,source_manifest:@Reconcile.source_manifest,checks:{invoice_arithmetic:@Checks.invoice_arithmetic,row_arithmetic_issues:@Checks.row_arithmetic_issues,source_issues:@Checks.source_issues,quantity_check:@Checks.quantity_check,weight_check:@Checks.weight_check,route_check:@Checks.route_check,package_check:@Checks.package_check,party_check:@Checks.party_check,linkage_status:@Checks.linkage_status},assessment:@Inputs.assessment,charges:@Calculate.charges,rules_snapshot:@Inputs.rules_snapshot})].map(r=>Object.assign({},r,{inv:r.invoice??{},pl:r.packing??{},tr:r.transport??{},a:r.assessment??{},c:r.charges??{},k:r.checks??{},counts:r.document_counts??{},goods:(r.invoice?.items??r.packing?.items??[]),goods_text:(r.invoice?.items??r.packing?.items??[]).filter(x=>!['freight','insurance','tax','discount','other_charge'].includes(x.line_kind)).map(x=>String(x.description??'')).join(' ').toLowerCase()})).map(r=>Object.assign({},r,{tokens:r.goods_text.replaceAll(',',' ').replaceAll('/',' ').replaceAll(';',' ').replaceAll('(',' ').replaceAll(')',' ').replaceAll('-',' ').replaceAll('\\n',' ').split(' ').filter(x=>x!==''),pair_linked:Boolean(r.inv.document_number)&&r.inv.document_number===r.pl.document_number,packet_linked:(r.a.document_linkage_reviewed===true&&Boolean(r.a.document_linkage_evidence_ref))||(Boolean(r.inv.shipment_reference)&&r.inv.shipment_reference===r.pl.shipment_reference&&r.inv.shipment_reference===r.tr.shipment_reference),original_nz:['NZ','NEW ZEALAND'].includes(String(r.inv.destination_country??r.tr.destination_country??'').trim().toUpperCase()),currency_known:Boolean(r.inv.currency)&&String(r.inv.currency).length===3,units_resolved:Boolean(r.inv.total_unit_label)&&!String(r.inv.total_unit_label).toLowerCase().includes('units/sets')||((r.inv.items??[]).length>0&&(r.inv.items??[]).every(x=>Boolean(x.unit)&&!String(x.unit).toLowerCase().includes('units/sets'))&&(r.inv.items??[]).every(x=>String(x.unit).toUpperCase()===String(r.inv.items.at(0)?.unit).toUpperCase())&&r.inv.total_units!==null&&r.inv.total_units!==undefined&&Math.abs((r.inv.items??[]).reduce((s,x)=>s+Number(x.quantity??0),0)-Number(r.inv.total_units))<0.000001),draft:['pending','open','draft','not final'].some(x=>String(r.inv.document_status??'').toLowerCase().includes(x))})).map(r=>Object.assign({},r,{excise_candidate:r.tokens.some(x=>['alcohol','wine','whisky','whiskey','tequila','vodka','rum','bourbon','brandy','cognac','liqueur','beer','tobacco','cigarette','cigarettes'].includes(x)),excise_scope:(r.tokens.some(x=>['alcohol','wine','whisky','whiskey','tequila','vodka','rum','bourbon','brandy','cognac','liqueur','beer','tobacco','cigarette','cigarettes'].includes(x))&&['%alc','% alc',' abv','alc/vol'].some(x=>r.goods_text.includes(x)))||(r.a.special_goods_scope_reviewed===true&&r.a.special_goods_scope==='excise'&&Boolean(r.a.special_goods_scope_evidence_ref)),food_or_plant_review:r.tokens.some(x=>['pistachio','pistachios','nuts','nut','seed','seeds','timber','lumber','wood','wooden'].includes(x))||r.goods_text.includes('df grn'),cosmetic_review:r.tokens.some(x=>['cream','serum','cleanser','sunscreen','retinol','mucin','cosmetic','cosmetics','lip','toner'].includes(x))})).map(r=>Object.assign({},r,{hard_rejects:[{code:'unsupported_excise_scope',flag:r.excise_scope,reason:'Alcohol or tobacco is outside this ordinary-goods tax and preparation ruleset; route to the appropriate specialist rather than apply ordinary duty/GST assumptions.',field:'items.description'},{code:'invoice_total_conflict',flag:r.k.invoice_arithmetic?.reconciles===false,reason:'The extracted priced lines and evidenced same-currency charges do not reconcile to the printed invoice total; reject this preparation until source/OCR or invoice values are corrected.',field:'invoice_total'},{code:'line_arithmetic_conflict',flag:(r.k.row_arithmetic_issues??[]).some(x=>x.status==='arithmetic_conflict_review_source'),reason:'A priced line has a material arithmetic conflict beyond the possible rounding interval; source verification or correction is required.',field:'items'},{code:'linked_quantity_conflict',flag:(r.packet_linked||r.pair_linked)&&r.k.quantity_check?.status==='candidate_quantity_mismatch',reason:'Invoice and explicitly linked packing quantities disagree in comparable units.',field:'total_units'},{code:'linked_package_conflict',flag:r.packet_linked&&r.k.package_check?.status==='candidate_package_count_mismatch',reason:'Verified packet documents disagree on package counts.',field:'package_count'},{code:'linked_gross_weight_conflict',flag:r.packet_linked&&r.k.weight_check?.status==='candidate_gross_weight_mismatch',reason:'Verified packet documents disagree on gross weight in comparable units.',field:'gross_weight'},{code:'invalid_net_gross_weight',flag:r.inv.net_weight!==null&&r.inv.net_weight!==undefined&&r.inv.gross_weight!==null&&r.inv.gross_weight!==undefined&&Number(r.inv.net_weight)>Number(r.inv.gross_weight),reason:'Extracted net weight exceeds gross weight; this preparation requires source correction.',field:'net_weight'}].filter(x=>x.flag).map(x=>({code:x.code,reason:x.reason,field:x.field})),holds:[{code:'missing_invoice',flag:!r.invoice,reason:'Supply the matching commercial invoice with goods values and currency.'},{code:'missing_packing_list',flag:Number(r.counts.packing_lists??0)===0,reason:'Supply the original matching packing list.'},{code:'missing_transport',flag:Number(r.counts.transport_documents??0)===0,reason:'Supply the matching bill of lading or air waybill.'},{code:'duplicate_documents',flag:Number(r.counts.invoices??0)>1||Number(r.counts.packing_lists??0)>1||Number(r.counts.transport_documents??0)>1,reason:'Resolve duplicate documents, amendments or consolidation before selecting values.'},{code:'unverified_packet_linkage',flag:!r.packet_linked,reason:'Confirm that invoice, packing and transport documents belong to this consignment using printed references or a documented reviewed join.'},{code:'invoice_not_final',flag:r.draft,reason:'Obtain the final approved invoice or written confirmation of the authoritative version.'},{code:'invoice_identifier_missing',flag:!r.inv.document_number,reason:'Confirm the authoritative invoice identifier; do not substitute a shipment reference.'},{code:'invoice_total_missing',flag:r.inv.invoice_total===null||r.inv.invoice_total===undefined||typeof r.inv.invoice_total==='boolean'||!(Number(r.inv.invoice_total)>=0),reason:'Supply the printed commercial invoice total; balance due is not goods value.'},{code:'invoice_arithmetic_incomplete',flag:r.k.invoice_arithmetic?.reconciles!==true&&r.k.invoice_arithmetic?.reconciles!==false,reason:'Complete priced-line and invoice-total reconciliation before approval.'},{code:'goods_line_values_missing',flag:r.goods.some(x=>x.quantity===null||x.quantity===undefined||!(Number(x.quantity)>=0)||(!['freight','insurance','tax','discount','other_charge'].includes(x.line_kind)&&(x.line_amount===null||x.line_amount===undefined||!(Number(x.line_amount)>=0)))),reason:'Supply goods quantities and extended line amounts; do not derive missing evidence from totals.'},{code:'invoice_date_missing',flag:!r.inv.document_date,reason:'Obtain the printed invoice date or authoritative confirmation.'},{code:'missing_goods_description',flag:r.goods.length===0||r.goods.some(x=>!x.description),reason:'Supply specific goods descriptions and any material/composition details needed for classification.'},{code:'currency_unresolved',flag:!r.currency_known,reason:'Confirm the invoice currency code; a dollar symbol alone is insufficient.'},{code:'quantity_unit_unresolved',flag:!r.units_resolved,reason:'Confirm quantity units and any set, dozen, carton or weight-priced conversions.'},{code:'printed_price_precision',flag:(r.k.row_arithmetic_issues??[]).some(x=>x.status==='possible_printed_price_rounding'),reason:'The printed unit price may be rounded; confirm the pricing precision or authoritative extended amount.'},{code:'pricing_basis_unresolved',flag:(r.k.row_arithmetic_issues??[]).some(x=>x.status==='quantity_price_basis_unresolved'),reason:'Confirm the unit-price basis and its relation to the order/carton or weight quantity.'},{code:'origin_evidence_missing',flag:!r.inv.country_of_origin&&((r.inv.items??[]).length===0||!(r.inv.items??[]).every(x=>Boolean(x.country_of_origin))),reason:'Obtain explicit manufacturing-origin evidence; exporter or factory address alone is insufficient.'},{code:'quantity_reconciliation_unresolved',flag:['unresolved_quantity_or_unit','units_differ_review_conversion'].includes(r.k.quantity_check?.status)&&r.a.quantity_reconciliation_reviewed!==true,reason:'Reconcile invoice and packing quantities using comparable units or an evidenced reviewed conversion.'},{code:'weight_reconciliation_unresolved',flag:['unresolved_weight_or_unit','weight_units_differ'].includes(r.k.weight_check?.status)&&r.a.weight_reconciliation_reviewed!==true,reason:'Confirm gross weights and comparable weight units or document the reviewed alternative.'},{code:'route_fields_missing',flag:r.k.route_check?.status==='route_field_missing'&&r.a.route_reviewed!==true,reason:'Confirm missing original route fields from authoritative transport evidence.'},{code:'package_counts_missing',flag:r.k.package_check?.status==='package_count_missing'&&r.a.package_reconciliation_reviewed!==true,reason:'Obtain or confirm comparable package counts for the linked consignment.'},{code:'party_fields_missing',flag:(r.k.party_check??[]).some(x=>x.status==='party_field_missing')&&r.a.party_reviewed!==true,reason:'Confirm the documented seller/shipper and consignee roles.'},{code:'route_text_difference',flag:r.k.route_check?.status==='port_text_difference_review',reason:'Confirm the original routing where printed port text differs; do not silently replace it.'},{code:'party_text_difference',flag:(r.k.party_check??[]).some(x=>x.status==='party_name_difference_review'),reason:'Resolve printed party-name/role differences without treating a bank consignee as a contradiction by default.'},{code:'scenario_only',flag:r.a.scenario===true,reason:'This is a hypothetical scenario. Confirm actual shipment facts and reviewed assessment inputs before preparation approval.'},{code:'jurisdiction_unconfirmed',flag:r.a.scenario!==true&&!r.original_nz,reason:'The original destination is outside the configured NZ rules or unresolved; supply the correct jurisdiction assessment or an actual NZ packet.'},{code:'valuation_unreviewed',flag:r.a.valuation_reviewed!==true,reason:'Confirm customs valuation and adjustments; invoice total is not automatically customs value.'},{code:'consignment_unreviewed',flag:r.a.consignment_aggregation_reviewed!==true,reason:'Confirm consignment aggregation and levy incidence.'},{code:'classification_unreviewed',flag:(r.a.lines??[]).length===0||(r.a.lines??[]).some(x=>x.classification_reviewed!==true),reason:'Supply supported, reviewed NZ classifications for all assessed goods lines.'},{code:'statutory_assessment_incomplete',flag:r.c.statutory_total===null||r.c.statutory_total===undefined,reason:'Complete entry-date, currency, values, freight/insurance, preference and supported tariff inputs needed for a statutory assessment.'},{code:'special_goods_scope_unverified',flag:r.excise_candidate&&!r.excise_scope&&!(r.a.ordinary_goods_scope_reviewed===true&&Boolean(r.a.ordinary_goods_scope_evidence_ref)),reason:'Possible excise-related product wording requires a reviewed product-scope decision. A color, brand or novelty description alone cannot establish alcohol/tobacco scope.'},{code:'regulatory_evidence_required',flag:(r.food_or_plant_review||r.cosmetic_review)&&r.a.product_compliance_reviewed!==true,reason:'Obtain the applicable food, plant/timber, cosmetic or product-compliance assessment and required documentary evidence; the agent must not infer eligibility from an invoice.'}].filter(x=>x.flag).map(x=>({code:x.code,reason:x.reason}))})).map(r=>({policy_version:'dhl-nz-preparation-v2.1-2026-11-12',case_reference:r.case_reference,minimum_decision:r.hard_rejects.length>0?'reject':r.holds.length>0?'hold_for_evidence':'approve_preparation',approval_eligible:r.hard_rejects.length===0&&r.holds.length===0,hard_rejects:r.hard_rejects,holds:r.holds,packet_linked:r.packet_linked,invoice_packing_reference_linked:r.pair_linked,original_destination:r.inv.destination_country??null,scenario:r.a.scenario===true,regulatory_flags:[{flag:r.excise_scope,category:'excise_outside_ruleset'},{flag:r.food_or_plant_review,category:'food_plant_or_timber_review'},{flag:r.cosmetic_review,category:'cosmetic_product_review'}].filter(x=>x.flag).map(x=>x.category),passed_checks:[{flag:r.k.invoice_arithmetic?.reconciles===true,label:'Printed invoice total reconciles with priced lines and evidenced charges'},{flag:r.k.quantity_check?.status==='candidate_quantity_match',label:'Candidate invoice and packing quantities agree in comparable units'},{flag:r.k.package_check?.status==='candidate_package_count_match',label:'Candidate package counts agree'},{flag:r.k.weight_check?.status==='candidate_gross_weight_match',label:'Candidate gross weights agree; net weight remains separate'},{flag:r.currency_known,label:'Invoice currency code is explicit'},{flag:r.units_resolved,label:'Quantity units are explicit or supported consistently by line units'}].filter(x=>x.flag).map(x=>x.label),scope:'Preparation disposition only; no declaration filing, payment or government release.'})).at(0)",
   "decision_policy_fixtures": [
     {
       "id": "P01-complete-evidence",
@@ -2368,6 +2368,168 @@
           "statutory_total": "2936.21"
         }
       }
+    },
+    {
+      "id": "P28-color-word-not-excise",
+      "expected": "approve_preparation",
+      "input": {
+        "case_reference": "POLICY-TEST",
+        "invoice": {
+          "document_number": "TEST-INV",
+          "document_date": "2026-11-10",
+          "shipment_reference": "TEST-SHIP",
+          "destination_country": "New Zealand",
+          "country_of_origin": "USA",
+          "currency": "USD",
+          "invoice_total": 10000,
+          "total_units": 100,
+          "total_unit_label": "PC",
+          "items": [
+            {
+              "description": "Wine-colored cotton shirt",
+              "quantity": 100,
+              "unit": "PC",
+              "unit_price": 100,
+              "line_amount": 10000,
+              "line_kind": "goods"
+            }
+          ]
+        },
+        "packing": {
+          "document_number": "TEST-INV",
+          "shipment_reference": "TEST-SHIP",
+          "items": []
+        },
+        "transport": {
+          "document_number": "TEST-BL",
+          "shipment_reference": "TEST-SHIP"
+        },
+        "document_counts": {
+          "invoices": 1,
+          "packing_lists": 1,
+          "transport_documents": 1
+        },
+        "source_manifest": [
+          {
+            "file": "SYNTHETIC-POLICY-TEST.pdf"
+          }
+        ],
+        "checks": {
+          "invoice_arithmetic": {
+            "reconciles": true
+          },
+          "row_arithmetic_issues": [],
+          "quantity_check": {
+            "status": "candidate_quantity_match"
+          },
+          "weight_check": {
+            "status": "candidate_gross_weight_match"
+          },
+          "package_check": {
+            "status": "candidate_package_count_match"
+          },
+          "party_check": [],
+          "route_check": {
+            "status": "candidate_port_text_match"
+          }
+        },
+        "assessment": {
+          "scenario": false,
+          "valuation_reviewed": true,
+          "consignment_aggregation_reviewed": true,
+          "lines": [
+            {
+              "classification_reviewed": true
+            }
+          ],
+          "product_compliance_reviewed": true,
+          "ordinary_goods_scope_reviewed": true,
+          "ordinary_goods_scope_evidence_ref": "SYNTHETIC-reviewed-color-and-composition"
+        },
+        "charges": {
+          "statutory_total": "2936.21"
+        }
+      }
+    },
+    {
+      "id": "P29-possible-excise-needs-evidence",
+      "expected": "hold_for_evidence",
+      "input": {
+        "case_reference": "POLICY-TEST",
+        "invoice": {
+          "document_number": "TEST-INV",
+          "document_date": "2026-11-10",
+          "shipment_reference": "TEST-SHIP",
+          "destination_country": "New Zealand",
+          "country_of_origin": "USA",
+          "currency": "USD",
+          "invoice_total": 10000,
+          "total_units": 100,
+          "total_unit_label": "PC",
+          "items": [
+            {
+              "description": "Whisky product - strength not supplied",
+              "quantity": 100,
+              "unit": "PC",
+              "unit_price": 100,
+              "line_amount": 10000,
+              "line_kind": "goods"
+            }
+          ]
+        },
+        "packing": {
+          "document_number": "TEST-INV",
+          "shipment_reference": "TEST-SHIP",
+          "items": []
+        },
+        "transport": {
+          "document_number": "TEST-BL",
+          "shipment_reference": "TEST-SHIP"
+        },
+        "document_counts": {
+          "invoices": 1,
+          "packing_lists": 1,
+          "transport_documents": 1
+        },
+        "source_manifest": [
+          {
+            "file": "SYNTHETIC-POLICY-TEST.pdf"
+          }
+        ],
+        "checks": {
+          "invoice_arithmetic": {
+            "reconciles": true
+          },
+          "row_arithmetic_issues": [],
+          "quantity_check": {
+            "status": "candidate_quantity_match"
+          },
+          "weight_check": {
+            "status": "candidate_gross_weight_match"
+          },
+          "package_check": {
+            "status": "candidate_package_count_match"
+          },
+          "party_check": [],
+          "route_check": {
+            "status": "candidate_port_text_match"
+          }
+        },
+        "assessment": {
+          "scenario": false,
+          "valuation_reviewed": true,
+          "consignment_aggregation_reviewed": true,
+          "lines": [
+            {
+              "classification_reviewed": true
+            }
+          ],
+          "product_compliance_reviewed": true
+        },
+        "charges": {
+          "statutory_total": "2936.21"
+        }
+      }
     }
   ],
   "disposition_fixtures": [
@@ -3814,5 +3976,38 @@
       "pageCount": 2,
       "storageId": "0e29e46a-f0d3-414a-8201-91daddaaf793/mcp-uploads/8c67145f-7a98-42e8-933e-61385050c148/DHL-Customs-Preparation-Review-Template.pdf"
     }
-  ]
+  ],
+  "gate_template_is_resolved_native_expression": true,
+  "latest_policy_version": "dhl-nz-preparation-v2.1-2026-11-12",
+  "latest_authored_nodes_file": "latest-authored-nodes.json",
+  "regression_workflow_id": "a365733f-0796-4786-bac4-825cf43151cf",
+  "latest_production_run": {
+    "requestId": "dhl-scope-boundary-proof-final-03",
+    "scheduled": 12,
+    "runIds": [
+      "01a1d13d-c036-725c-a2b4-b3d3209cdcd4"
+    ],
+    "recordIds": [
+      "01a1d130-101e-75bb-a829-579c12af3048",
+      "01a1d130-4dd0-779a-ad92-c1e8243fb79b",
+      "01a1d130-5fc2-764c-a5d1-0bf76a68dad7",
+      "01a1d130-66df-77ee-bf40-9a2b667fd7c5",
+      "01a1d130-8202-700a-b54f-f4be974ccbbe",
+      "01a1d130-920d-73ba-9cb6-813c79e2d952",
+      "01a1d130-950e-741c-a508-30d493e6ee14",
+      "01a1d130-9817-77bb-b17a-d172d0c172d6",
+      "01a1d130-b493-738d-8e4c-fee557b2a23f",
+      "01a1d130-cae2-764a-992b-647d846a31d1",
+      "01a1d130-dd75-72ea-aeae-9579df734db2",
+      "01a1d130-e503-72ba-b20c-a6840a2d47e8"
+    ],
+    "audit": [
+      {
+        "action": "run_from_node",
+        "type": "node",
+        "id": "01a1d118-9456-7179-bc9b-32e7d0ed1843",
+        "mode": "fromNode"
+      }
+    ]
+  }
 }

@@ -1,5 +1,7 @@
 # DHL Global Forwarding: NZ customs preparation demo
 
+Latest extension: [Agent decisions, DHL-branded review reports and 15-file/12-case scope](expansion/README.md). The dated six-case results below describe the earlier build and remain preserved as history.
+
 [Plain-language workflow walkthrough](WALKTHROUGH.md)
 
 Built with the Reducto Atlas MCP on November 12, 2026.

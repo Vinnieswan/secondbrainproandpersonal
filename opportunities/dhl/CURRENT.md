@@ -1,5 +1,15 @@
 # DHL — workspace context
 
+## November 12, 2026 — agent decisions, DHL reports and broader customs demo
+
+[Live Atlas workflow](https://workflows.reducto.ai/workflows/dhl-global-forwarding-nz-customs-preparation-real-documents-scenarios) · [Expanded runbook](deliverables/2026-11-12-nz-customs-workflow/atlas/expansion/README.md) · [Decision register](deliverables/2026-11-12-nz-customs-workflow/atlas/expansion/review-register.md) · [QA evidence](deliverables/2026-11-12-nz-customs-workflow/atlas/expansion/qa-summary.json).
+
+Added formula evidence gates, a structured customs-assessor agent, a final formula enforcing gates and line coverage, and a DHL-logo Edit report before professional review. Broadened the active demonstration to 15 source PDFs, 12 curated cases and 100 goods lines, including cosmetics, pistachios, timber, spirits, watersports goods and eyewear. The seed URL returned 404 and was excluded; split-source page mappings and originals are retained. Original foreign destinations remain visible.
+
+All twelve cases completed the agent and native Edit steps and await human review: 11 held and one rejected current preparation (spirits outside the ordinary-goods ruleset), with no approvals and complete agent line coverage. All 70 native regression fixtures and 27 independent Python financial tests pass; final graph/execution checks report zero failures. The formerly unused retained draft now hosts the separate executable synthetic regression workflow. S01 remains the labeled NZD 978.30 hypothetical estimate. This is DGF demonstration work, not customer acceptance or government release.
+
+Native PDFs were generated, but their actual filled layout remains unverified: download handoff returned HTTP 400 and browser verification was unavailable. The branded blank template was rendered and checked. Full native rows, configurations, source evidence, untruncated exports, test results, report references and visible chat history are retained. Automatic reruns/email intake remain off; no filing, payment, release, CRM update, outreach or public share occurred.
+
 ## November 12, 2026 — DGF versus DSC and regional MD meeting brief
 
 [Revenue comparison and regional meeting brief](outputs/2026-11-12-dgf-vs-dsc-regional-md-brief.md) · [Financial calculations and source coverage](sources/2026-11-12-dgf-vs-dsc-evidence.json) · [Visible session record](transcripts/codex/2026-11-12-dgf-vs-dsc-session.md).
