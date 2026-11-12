@@ -22,6 +22,9 @@ to get the current balance and the relevant tools with their prices. If
 https://code.deepline.com/INSTALL.md. If search fails, follow the printed
 instructions.
 
+For a multi-step task, identify the first capability you need and search for
+it. Read `deepline search --help` for examples of phrasing and how to retry.
+
 Search and help are how you learn Deepline. Search finds what to run;
 `deepline <command> --help` explains how to run it: its purpose, inputs,
 outputs and cost, with `--verbose` for field-level detail. Read a command's
@@ -88,6 +91,10 @@ discovers failures when no Play is named.
 - **A CSV:** run the batch form of a prebuilt once over the whole file, such
   as `prebuilt/person-to-email-batch` or `prebuilt/person-to-phone-batch`.
   Do not split the file or run one record at a time.
+- **Verified work emails:** the name-and-domain route of
+  `prebuilt/person-to-email` and `prebuilt/person-to-email-batch` checks
+  catch-all addresses by default. Include the paid check in the cost estimate
+  and count any remaining `catch_all` results as unverified.
 - **Company criteria drive the task:** find the companies first, then the
   people there.
 - **Developer signals or Reo.dev questions:** read
