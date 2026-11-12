@@ -6,7 +6,7 @@ Status: unsent draft. Source: user-supplied screenshot and existing account cont
 
 Hi Brian, Alexander, and Sofie,
 
-Thanks again for the conversation and for putting Reducto through its paces with live examples. It was helpful to understand how much of your teams’ work runs through shared Excel models and PowerPoint.
+Thanks again for the conversation. I enjoyed learning more about NextEra and what matters most to your team and the broader business.
 
 I’d love to build on that with a focused working session around one of your actual workflows. We could walk through the files, identify where automation would be useful, and agree on what a successful evaluation should demonstrate.
 
