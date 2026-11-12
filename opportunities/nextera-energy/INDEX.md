@@ -62,3 +62,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [CEO-ready permit workflow explanation](deliverables/2026-11-10-permit-obligations-demo/ceo-workflow-summary.md) — business importance, Edit node and the Word determination report.
 
 - [Bid comparison workflow summary](deliverables/2026-11-10-atlas-bid-demo/ceo-workflow-summary.md).
+
+- [November 12 Adit follow-up draft](deliverables/2026-11-12-adit-meeting-followup.md) — Excel/PowerPoint working session, proposed Chakra participation; unsent.
