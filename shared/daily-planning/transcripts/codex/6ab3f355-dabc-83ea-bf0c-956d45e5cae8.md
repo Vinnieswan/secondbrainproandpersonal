@@ -301,3 +301,27 @@ Morning workflow completed and verified with no material source gaps.
 - [Successful checkpoint](https://reductoai.slack.com/archives/C0BDD08CXJS/p1794400416555989?thread_ts=1794400404.131029&cid=C0BDD08CXJS)
 
 Key change: WPP requested 2,000+ invoices and moved its meeting to Tuesday, Nov 17 at 12:30 PM ET.
+
+## Updates captured 2026-11-12T15:02:43.149Z
+
+Coverage: Available visible messages paginated to preserved history boundary or source exhaustion; older exports retained.
+
+### Assistant
+
+Evening run completed and verified.
+
+- [Evening recap](https://reductoai.slack.com/archives/C0BDD08CXJS/p1794434905336429)
+- [Updated canvas](https://reductoai.slack.com/docs/T061S1UNK6C/F0BD8H67L7M)
+- [Successful checkpoint](https://reductoai.slack.com/archives/C0BDD08CXJS/p1794434919060249?thread_ts=1794434905.336429&cid=C0BDD08CXJS)
+
+No material source gaps. WPP advanced; Ascent remains blocked on SharePoint access.
+
+### Assistant
+
+Morning workflow completed and verified.
+
+- [Morning plan](https://reductoai.slack.com/archives/C0BDD08CXJS/p1794486743169869)
+- [Updated canvas](https://reductoai.slack.com/docs/T061S1UNK6C/F0BD8H67L7M)
+- [Successful checkpoint](https://reductoai.slack.com/archives/C0BDD08CXJS/p1794486757009359?thread_ts=1794486743.169869&cid=C0BDD08CXJS)
+
+Top focus: Alfonso follow-up, HMHN and DHL preparation, then Ascent access. No material source gaps.
