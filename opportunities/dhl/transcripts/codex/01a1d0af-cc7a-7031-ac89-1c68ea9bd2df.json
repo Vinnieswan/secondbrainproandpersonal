@@ -219,7 +219,62 @@
           "turn_completed_at": null
         }
       ]
+    },
+    {
+      "retrieved_at": "2026-11-12T18:59:46.187Z",
+      "coverage": {
+        "description": "Available active-work messages captured; later results pending. Prior history retained.",
+        "has_more_older_pages": false,
+        "older_history_already_preserved": false,
+        "error": "Chat active; completion and subsequent messages pending."
+      },
+      "messages": [
+        {
+          "id": "01a1d110-2a8e-7421-9dd6-38b4ec60eae4",
+          "role": "user",
+          "text": "lets put an agent node in there with prompt that allows it to determine the result whether that is approve preparation, or hold for evidence or reject. Also add an edit node with DHL's logo that gives a customs clearance professional the ability to quickly see what is approved, what is being rejected, and what is being held up for evidence. lets also increase the scope of the the items so that we can find more document but be sure that the logic in the formulas and with the agent node are embedded to make the right determination\n",
+          "turn_id": "01a1d110-2912-7721-ae0f-318cdb3126ca",
+          "turn_started_at": 1794508859,
+          "turn_completed_at": null
+        },
+        {
+          "id": "msg_0ab8dfc9a2a8b12b016af6083dd14087d199a42d133af4f081",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "I’ll add an agent that evaluates the evidence and recommends approve, hold or reject, plus a DHL-branded review document that makes the decision and blockers easy to scan. I’ll also broaden the document set and keep the formula checks and agent instructions aligned as new item types are added.\n",
+          "turn_id": "01a1d110-2912-7721-ae0f-318cdb3126ca",
+          "turn_started_at": 1794508859,
+          "turn_completed_at": null
+        },
+        {
+          "id": "msg_0ab8dfc9a2a8b12b016af6099b297887d1b5df56c543f817b9",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "I found public documents covering cosmetics, seeds, nuts, timber, spirits, eyewear and watersports goods. I’m defining the decisions so missing or uncertain evidence produces a hold, confirmed conflicts or unsupported goods can reject the current preparation, and approval requires the required checks to pass. The final formulas will prevent the agent from approving a case with unresolved blockers.\n",
+          "turn_id": "01a1d110-2912-7721-ae0f-318cdb3126ca",
+          "turn_started_at": 1794508859,
+          "turn_completed_at": null
+        },
+        {
+          "id": "msg_0ab8dfc9a2a8b12b016af60c39a78487d1953b2f56e26f599a",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "The checks now account for printed price rounding, separate freight charges, and different quantity units. Those details matter in the broader sample: cosmetics have rounded prices, pistachios are priced by weight, and the spirits invoice shows a zero balance after payment even though the goods still have a value.\n\nI’m building the review document around three visible buckets—approved, held for evidence, and rejected—with a reason and next action for each.\n",
+          "turn_id": "01a1d110-2912-7721-ae0f-318cdb3126ca",
+          "turn_started_at": 1794508859,
+          "turn_completed_at": null
+        },
+        {
+          "id": "msg_0ab8dfc9a2a8b12b016af60082649487d1b067947ab7c3ad9a",
+          "role": "assistant",
+          "phase": "final_answer",
+          "text": "**The workflow turns shipment PDFs into a structured preparation record that a customs broker can review.** Its current final output is **six review cases in Atlas**, with extracted facts, source evidence, document checks and any configured charge estimates.\n\n```mermaid\nflowchart LR\n A[Shipment PDFs] --> B[Extract facts]\n B --> C[Group and check]\n C --> D[Calculate charges]\n D --> E[Broker review]\n```\n\n1. **Source → DocumentType: identify the documents.**  \n   Atlas receives the eight PDFs and determines which are invoices, packing lists or transport documents. Each goes to the appropriate extraction step. There is also a path for origin certificates when supplied.\n\n2. **Invoice / Packing / Transport: read the information.**  \n   The invoice provides goods descriptions, quantities, prices, currency and totals. The packing list provides quantities and weights. The bill of lading provides transport references, parties, ports, containers and seals.\n\n   Each extracted field has source citations so someone can inspect where it came from. Missing information stays empty.\n\n3. **Shipment → Reconcile → Checks: assemble and compare.**  \n   Atlas groups the documents into cases and checks whether the information agrees. **Grouping currently uses the case folders we supplied**; documentary linkage still needs confirmation.\n\n   For example, in **S06**:\n\n   - Invoice and packing list both show **9,612 dozen**.\n   - All three documents show **1,095 cartons**.\n   - Packing and transport gross weights both show **7,907.50 kg**.\n   - Packing net weight, **7,116.75 kg**, stays separate.\n   - The currency symbol `$` remains flagged because its currency code is unclear.\n\n   It also checks invoice arithmetic, missing documents, inconsistent units and draft status.\n\n4. **Inputs → Calculate: apply the customs assumptions and rules.**  \n   **AI reads the documents; fixed formulas calculate the money.** Classification, valuation, origin preference, entry date, freight and insurance are separate assessment inputs.\n\n   Only **S01** currently has an explicit NZ what-if assessment:\n\n   | Component | NZD |\n   |---|---:|\n   | Duty | 261.17 |\n   | Import GST | 580.92 |\n   | Levies including GST | 136.21 |\n   | **Estimated statutory subtotal** | **978.30** |\n\n   The NZ destination, freight and insurance are stated assumptions. The original invoice still shows Shanghai. The other cases retain their foreign destinations and receive no actual NZ charge assessment.\n\n5. **Prepare → Broker Review: present the result.**  \n   Each final case brings together the extracted data, document checks, missing information, assumptions, calculations and reasons requiring review. The broker can **approve preparation, hold for evidence or reject it**.\n\nIn the [live workflow](https://workflows.reducto.ai/workflows/dhl-global-forwarding-nz-customs-preparation-real-documents-scenarios), **Main** contains the eight source documents and **Shipment** contains the six case records. Saved JSON and CSV exports provide structured snapshots.\n\n**The workflow ends at preparation review.** Connecting approved data to DHL’s customs software and submitting a declaration would be a separate integration. Today, five cases remain invoice-only, the sixth has a candidate three-document packet, and all six await broker review.",
+          "turn_id": "01a1d0ef-10fd-7881-a18b-d09f0cd8b71d",
+          "turn_started_at": 1794506690,
+          "turn_completed_at": 1794506892
+        }
+      ]
     }
   ],
-  "latest_observed_updated_at": 1794506832
+  "latest_observed_updated_at": 1794509950
 }
