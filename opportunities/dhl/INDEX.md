@@ -180,3 +180,5 @@ Implemented a deterministic, source-linked NZ customs calculator and packet chec
 ## November 12, 2026 — local Atlas continuation package
 
 [Visible chat history and continuation guide](deliverables/2026-11-12-local-atlas-handoff/START_HERE.md) · [Complete handoff ZIP](deliverables/2026-11-12-local-atlas-handoff/dhl-customs-atlas-handoff.zip). Exported 30 user/assistant messages from all eight available turns through the handoff request, excluding tools, reasoning, credentials and system/developer context. The archive includes tested implementation components, original source URLs/import receipts and a local continuation prompt. Native Atlas workflow remains unbuilt; local tool availability must be checked.
+
+- [November 12 — verified native Atlas A01 preparation approval, unmarked packet and DHL review](deliverables/2026-11-12-nz-customs-workflow/atlas/approval-packet/README.md) — latest build and limits; supersedes earlier dated Atlas connection blockers.

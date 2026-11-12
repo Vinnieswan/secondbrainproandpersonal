@@ -1,0 +1,682 @@
+{
+  "checks": [
+    {
+      "field": "customs_value_nzd",
+      "expected": "6000.00",
+      "python": "6000.00",
+      "native": "6000.00",
+      "passed": true
+    },
+    {
+      "field": "duty",
+      "expected": "600.00",
+      "python": "600.00",
+      "native": "600.00",
+      "passed": true
+    },
+    {
+      "field": "import_gst",
+      "expected": "1134.00",
+      "python": "1134.00",
+      "native": "1134.00",
+      "passed": true
+    },
+    {
+      "field": "customs_levy_ex_gst",
+      "expected": "7.24",
+      "python": "7.24",
+      "native": "7.24",
+      "passed": true
+    },
+    {
+      "field": "mpi_levy_ex_gst",
+      "expected": "44.57",
+      "python": "44.57",
+      "native": "44.57",
+      "passed": true
+    },
+    {
+      "field": "levy_gst",
+      "expected": "7.78",
+      "python": "7.78",
+      "native": "7.78",
+      "passed": true
+    },
+    {
+      "field": "levies_including_gst",
+      "expected": "59.59",
+      "python": "59.59",
+      "native": "59.59",
+      "passed": true
+    },
+    {
+      "field": "statutory_total",
+      "expected": "1793.59",
+      "python": "1793.59",
+      "native": "1793.59",
+      "passed": true
+    },
+    {
+      "field": "landed_cost_complete",
+      "expected": false,
+      "python": false,
+      "native": false,
+      "passed": true
+    },
+    {
+      "field": "customs_submission_enabled",
+      "expected": false,
+      "python": false,
+      "native": false,
+      "passed": true
+    },
+    {
+      "field": "manual_broker_review_required",
+      "expected": true,
+      "python": true,
+      "native": true,
+      "passed": true
+    }
+  ],
+  "tamper_checks": [
+    {
+      "name": "matching_bound_packet",
+      "expected": true,
+      "actual": true,
+      "failed_checks": []
+    },
+    {
+      "name": "quantity",
+      "expected": false,
+      "actual": false,
+      "failed_checks": [
+        "all_goods_lines_match_source_profile"
+      ]
+    },
+    {
+      "name": "source_binding",
+      "expected": false,
+      "actual": false,
+      "failed_checks": [
+        "exact_source_binding"
+      ]
+    },
+    {
+      "name": "shipment_link",
+      "expected": false,
+      "actual": false,
+      "failed_checks": [
+        "printed_shipment_links"
+      ]
+    },
+    {
+      "name": "currency",
+      "expected": false,
+      "actual": false,
+      "failed_checks": [
+        "invoice_values_and_origin"
+      ]
+    },
+    {
+      "name": "packing_line",
+      "expected": false,
+      "actual": false,
+      "failed_checks": [
+        "packing_line_coverage"
+      ]
+    },
+    {
+      "name": "duplicate_document",
+      "expected": false,
+      "actual": false,
+      "failed_checks": [
+        "one_of_each_core_document"
+      ]
+    }
+  ],
+  "calculator_result": {
+    "shipment_id": "A01",
+    "record_kind": "original_document",
+    "original_destination_country": "NEW ZEALAND",
+    "assessment_destination_country": "NEW ZEALAND",
+    "source_document_number": "PL-261110-0842",
+    "source_evidence": {},
+    "citations_preserved_in_input": {
+      "items": [
+        {
+          "sku": "PL-CT-NV-M",
+          "size": "M",
+          "unit": "PCS",
+          "color": "Navy",
+          "quantity": 100,
+          "line_kind": "goods",
+          "row_number": null,
+          "unit_price": 20,
+          "description": "Men's knitted cotton T-shirt\n100% cotton; Navy; size M\nChest 104 cm; origin US",
+          "line_amount": 2000,
+          "purchase_order": null,
+          "hs_code_printed": null,
+          "unit_price_text": "20.00",
+          "unit_price_basis": "PCS",
+          "country_of_origin": "US"
+        },
+        {
+          "sku": "PL-CT-WH-L",
+          "size": "L",
+          "unit": "PCS",
+          "color": "White",
+          "quantity": 80,
+          "line_kind": "goods",
+          "row_number": null,
+          "unit_price": 20,
+          "description": "Men's knitted cotton T-shirt\n100% cotton; White; size L\nChest 112 cm; origin US",
+          "line_amount": 1600,
+          "purchase_order": null,
+          "hs_code_printed": null,
+          "unit_price_text": "20.00",
+          "unit_price_basis": "PCS",
+          "country_of_origin": "US"
+        },
+        {
+          "sku": "PL-CT-CH-XL",
+          "size": "XL",
+          "unit": "PCS",
+          "color": "Charcoal",
+          "quantity": 120,
+          "line_kind": "goods",
+          "row_number": null,
+          "unit_price": 20,
+          "description": "Men's knitted cotton T-shirt\n100% cotton; Charcoal; size XL\nChest 120 cm; origin US",
+          "line_amount": 2400,
+          "purchase_order": null,
+          "hs_code_printed": null,
+          "unit_price_text": "20.00",
+          "unit_price_basis": "PCS",
+          "country_of_origin": "US"
+        }
+      ],
+      "currency": "NZD",
+      "incoterm": "FCA LOS ANGELES",
+      "file_name": "Commercial-Invoice-PL-261110.pdf",
+      "_meta:path": "A01",
+      "net_weight": 75,
+      "_meta:pages": 1,
+      "seal_number": null,
+      "seller_name": "Pacific Loom Apparel LLC",
+      "total_units": 300,
+      "weight_unit": "KG",
+      "__src_node__": "Invoice",
+      "gross_weight": 90,
+      "loading_port": "LOS ANGELES",
+      "source_notes": [
+        {
+          "note": "International freight and insurance are excluded from the invoice total and billed separately under MKA-LAXAKL-0842.",
+          "page": 1
+        }
+      ],
+      "document_date": "2026-11-10",
+      "document_type": "commercial_invoice",
+      "invoice_total": 6000,
+      "package_count": 15,
+      "source_row_id": "01a1d174-7b10-742a-8f9d-d5714c2df60a",
+      "vessel_voyage": null,
+      "Classification": "Commercial Invoice",
+      "_meta:filename": "Commercial-Invoice-PL-261110",
+      "consignee_name": "Kestrel Harbour Outfitters Ltd",
+      "freight_amount": 900,
+      "purchase_order": "KH-PO-3100",
+      "seller_country": "UNITED STATES",
+      "transport_mode": "AIR",
+      "document_number": "PL-261110-0842",
+      "document_status": null,
+      "container_number": null,
+      "destination_port": "AUCKLAND",
+      "freight_currency": "NZD",
+      "insurance_amount": 60,
+      "supporting_lines": [],
+      "total_unit_label": "PCS",
+      "_meta:uploaded_at": 1794515433947,
+      "country_of_origin": "UNITED STATES",
+      "manufacturer_name": null,
+      "insurance_currency": "NZD",
+      "shipment_reference": "SHP-LAXAKL-0842",
+      "destination_country": "NEW ZEALAND",
+      "manufacturer_country": null
+    },
+    "rules_version": "nz-customs-demo-2026-11-12-v2",
+    "currency": "NZD",
+    "assumptions": [],
+    "review_reasons": [],
+    "duty": "600.00",
+    "import_gst": "1134.00",
+    "customs_levy_ex_gst": "7.24",
+    "mpi_levy_ex_gst": "44.57",
+    "levy_gst": "7.78",
+    "levies_including_gst": "59.59",
+    "statutory_total": "1793.59",
+    "additional_fees": [],
+    "additional_fees_including_gst": "0.00",
+    "known_charges_total": "1793.59",
+    "landed_cost_complete": false,
+    "customs_submission_enabled": false,
+    "customs_release_status": "not_requested",
+    "manual_broker_review_required": true,
+    "exchange_rate": {
+      "foreign_currency": "NZD",
+      "foreign_units_per_nzd": "1",
+      "entry_date": "2026-11-12",
+      "source": "https://www.customs.govt.nz/business/import/customs-rates-of-exchange"
+    },
+    "line_calculations": [
+      {
+        "source_line_reference": "items[0]",
+        "nz_tariff_code": "61091012",
+        "value_nzd": "2000.00",
+        "rate": "0.10",
+        "duty_nzd": "200.00",
+        "tariff_source": "https://www.customs.govt.nz/media/rxuexxcm/section-xi-effective-20-october-2026.pdf#page=98"
+      },
+      {
+        "source_line_reference": "items[1]",
+        "nz_tariff_code": "61091012",
+        "value_nzd": "1600.00",
+        "rate": "0.10",
+        "duty_nzd": "160.00",
+        "tariff_source": "https://www.customs.govt.nz/media/rxuexxcm/section-xi-effective-20-october-2026.pdf#page=98"
+      },
+      {
+        "source_line_reference": "items[2]",
+        "nz_tariff_code": "61091012",
+        "value_nzd": "2400.00",
+        "rate": "0.10",
+        "duty_nzd": "240.00",
+        "tariff_source": "https://www.customs.govt.nz/media/rxuexxcm/section-xi-effective-20-october-2026.pdf#page=98"
+      }
+    ],
+    "customs_value_nzd": "6000.00",
+    "levy_payer": "usually_importer",
+    "levy_pass_through_to_importer": "not_assumed",
+    "import_gst_base_nzd": "7560.00",
+    "status": "broker_review_required"
+  },
+  "assessment_record": {
+    "shipment_id": "A01",
+    "facts": {
+      "items": [
+        {
+          "sku": "PL-CT-NV-M",
+          "size": "M",
+          "unit": "PCS",
+          "color": "Navy",
+          "quantity": 100,
+          "line_kind": "goods",
+          "row_number": null,
+          "unit_price": 20,
+          "description": "Men's knitted cotton T-shirt\n100% cotton; Navy; size M\nChest 104 cm; origin US",
+          "line_amount": 2000,
+          "purchase_order": null,
+          "hs_code_printed": null,
+          "unit_price_text": "20.00",
+          "unit_price_basis": "PCS",
+          "country_of_origin": "US"
+        },
+        {
+          "sku": "PL-CT-WH-L",
+          "size": "L",
+          "unit": "PCS",
+          "color": "White",
+          "quantity": 80,
+          "line_kind": "goods",
+          "row_number": null,
+          "unit_price": 20,
+          "description": "Men's knitted cotton T-shirt\n100% cotton; White; size L\nChest 112 cm; origin US",
+          "line_amount": 1600,
+          "purchase_order": null,
+          "hs_code_printed": null,
+          "unit_price_text": "20.00",
+          "unit_price_basis": "PCS",
+          "country_of_origin": "US"
+        },
+        {
+          "sku": "PL-CT-CH-XL",
+          "size": "XL",
+          "unit": "PCS",
+          "color": "Charcoal",
+          "quantity": 120,
+          "line_kind": "goods",
+          "row_number": null,
+          "unit_price": 20,
+          "description": "Men's knitted cotton T-shirt\n100% cotton; Charcoal; size XL\nChest 120 cm; origin US",
+          "line_amount": 2400,
+          "purchase_order": null,
+          "hs_code_printed": null,
+          "unit_price_text": "20.00",
+          "unit_price_basis": "PCS",
+          "country_of_origin": "US"
+        }
+      ],
+      "currency": "NZD",
+      "incoterm": "FCA LOS ANGELES",
+      "file_name": "Commercial-Invoice-PL-261110.pdf",
+      "_meta:path": "A01",
+      "net_weight": 75,
+      "_meta:pages": 1,
+      "seal_number": null,
+      "seller_name": "Pacific Loom Apparel LLC",
+      "total_units": 300,
+      "weight_unit": "KG",
+      "__src_node__": "Invoice",
+      "gross_weight": 90,
+      "loading_port": "LOS ANGELES",
+      "source_notes": [
+        {
+          "note": "International freight and insurance are excluded from the invoice total and billed separately under MKA-LAXAKL-0842.",
+          "page": 1
+        }
+      ],
+      "document_date": "2026-11-10",
+      "document_type": "commercial_invoice",
+      "invoice_total": 6000,
+      "package_count": 15,
+      "source_row_id": "01a1d174-7b10-742a-8f9d-d5714c2df60a",
+      "vessel_voyage": null,
+      "Classification": "Commercial Invoice",
+      "_meta:filename": "Commercial-Invoice-PL-261110",
+      "consignee_name": "Kestrel Harbour Outfitters Ltd",
+      "freight_amount": 900,
+      "purchase_order": "KH-PO-3100",
+      "seller_country": "UNITED STATES",
+      "transport_mode": "AIR",
+      "document_number": "PL-261110-0842",
+      "document_status": null,
+      "container_number": null,
+      "destination_port": "AUCKLAND",
+      "freight_currency": "NZD",
+      "insurance_amount": 60,
+      "supporting_lines": [],
+      "total_unit_label": "PCS",
+      "_meta:uploaded_at": 1794515433947,
+      "country_of_origin": "UNITED STATES",
+      "manufacturer_name": null,
+      "insurance_currency": "NZD",
+      "shipment_reference": "SHP-LAXAKL-0842",
+      "destination_country": "NEW ZEALAND",
+      "manufacturer_country": null
+    },
+    "related_documents": [
+      {
+        "items": [
+          {
+            "sku": "PL-CT-NV-M",
+            "size": "M",
+            "unit": "PCS",
+            "color": "Navy",
+            "quantity": 100,
+            "row_number": null,
+            "unit_price": null,
+            "description": "Knitted cotton T-shirts",
+            "line_amount": null,
+            "purchase_order": null,
+            "hs_code_printed": null,
+            "country_of_origin": null
+          },
+          {
+            "sku": "PL-CT-WH-L",
+            "size": "L",
+            "unit": "PCS",
+            "color": "White",
+            "quantity": 80,
+            "row_number": null,
+            "unit_price": null,
+            "description": "Knitted cotton T-shirts",
+            "line_amount": null,
+            "purchase_order": null,
+            "hs_code_printed": null,
+            "country_of_origin": null
+          },
+          {
+            "sku": "PL-CT-CH-XL",
+            "size": "XL",
+            "unit": "PCS",
+            "color": "Charcoal",
+            "quantity": 120,
+            "row_number": null,
+            "unit_price": null,
+            "description": "Knitted cotton T-shirts",
+            "line_amount": null,
+            "purchase_order": null,
+            "hs_code_printed": null,
+            "country_of_origin": null
+          }
+        ],
+        "currency": null,
+        "incoterm": null,
+        "file_name": "Packing-List-PL-261110.pdf",
+        "_meta:path": "A01",
+        "net_weight": 75,
+        "_meta:pages": 1,
+        "seal_number": null,
+        "seller_name": "Pacific Loom Apparel LLC",
+        "total_units": 300,
+        "weight_unit": "KG",
+        "__src_node__": "Packing",
+        "gross_weight": 90,
+        "loading_port": "LOS ANGELES",
+        "source_notes": [
+          {
+            "note": "Invoice reference: PL-261110-0842.",
+            "page": 1
+          },
+          {
+            "note": "Transport reference: Air waybill MKA-LAXAKL-0842.",
+            "page": 1
+          },
+          {
+            "note": "Line table preserves carton ranges and separate weights: 01-05\u201425.00 KG net/30.00 KG gross; 06-09\u201420.00 KG net/24.00 KG gross; 10-15\u201430.00 KG net/36.00 KG gross.",
+            "page": 1
+          },
+          {
+            "note": "Packaging/shipping marks: 15 corrugated cartons; 20 pieces per carton; carton size 50 x 40 x 30 cm; total volume 0.90 CBM.",
+            "page": 1
+          }
+        ],
+        "document_date": "2026-11-10",
+        "document_type": "packing_list",
+        "invoice_total": null,
+        "package_count": 15,
+        "source_row_id": "01a1d174-7bb4-771f-b87d-68f4d4fa9b56",
+        "vessel_voyage": null,
+        "Classification": "Packing List",
+        "_meta:filename": "Packing-List-PL-261110",
+        "consignee_name": "Kestrel Harbour Outfitters Ltd",
+        "freight_amount": null,
+        "purchase_order": null,
+        "seller_country": null,
+        "transport_mode": "AIR",
+        "document_number": "PL-PK-261110-0842",
+        "document_status": null,
+        "container_number": null,
+        "destination_port": "AUCKLAND",
+        "freight_currency": null,
+        "insurance_amount": null,
+        "supporting_lines": null,
+        "total_unit_label": "PCS",
+        "_meta:uploaded_at": 1794515433953,
+        "country_of_origin": null,
+        "manufacturer_name": null,
+        "insurance_currency": null,
+        "shipment_reference": "SHP-LAXAKL-0842",
+        "destination_country": "NEW ZEALAND",
+        "manufacturer_country": null
+      },
+      {
+        "items": null,
+        "currency": null,
+        "incoterm": null,
+        "file_name": "Air-Waybill-MKA-261111.pdf",
+        "_meta:path": "A01",
+        "net_weight": 75,
+        "_meta:pages": 1,
+        "seal_number": null,
+        "seller_name": "Pacific Loom Apparel LLC",
+        "total_units": 300,
+        "weight_unit": "KG",
+        "__src_node__": "Transport",
+        "gross_weight": 90,
+        "loading_port": "LOS ANGELES",
+        "source_notes": [
+          {
+            "note": "No container, seal, or vessel/voyage identifier is printed on the available one-page air waybill; the routing section only identifies direct air service from LOS ANGELES to AUCKLAND.",
+            "page": 1
+          }
+        ],
+        "document_date": "2026-11-11",
+        "document_type": "air_waybill",
+        "invoice_total": null,
+        "package_count": 15,
+        "source_row_id": "01a1d174-7a55-7204-8f61-a3bfa27a166e",
+        "vessel_voyage": null,
+        "Classification": "Transport Document",
+        "_meta:filename": "Air-Waybill-MKA-261111",
+        "consignee_name": "Kestrel Harbour Outfitters Ltd",
+        "freight_amount": null,
+        "purchase_order": null,
+        "seller_country": null,
+        "transport_mode": "AIR",
+        "document_number": "MKA-LAXAKL-0842",
+        "document_status": null,
+        "container_number": null,
+        "destination_port": "AUCKLAND",
+        "freight_currency": null,
+        "insurance_amount": null,
+        "supporting_lines": null,
+        "total_unit_label": "PCS",
+        "_meta:uploaded_at": 1794515433949,
+        "country_of_origin": "UNITED STATES",
+        "manufacturer_name": null,
+        "insurance_currency": null,
+        "shipment_reference": "SHP-LAXAKL-0842",
+        "destination_country": "NEW ZEALAND",
+        "manufacturer_country": null
+      }
+    ],
+    "assessment": {
+      "lines": [
+        {
+          "customs_value": 2000,
+          "nz_tariff_code": "61091012",
+          "origin_country": "UNITED STATES",
+          "preference_decision": "normal_rate_no_preference_claim",
+          "tariff_decision_ref": "https://www.customs.govt.nz/media/rxuexxcm/section-xi-effective-20-october-2026.pdf#page=98",
+          "source_line_reference": "items[0]",
+          "classification_reviewed": true
+        },
+        {
+          "customs_value": 1600,
+          "nz_tariff_code": "61091012",
+          "origin_country": "UNITED STATES",
+          "preference_decision": "normal_rate_no_preference_claim",
+          "tariff_decision_ref": "https://www.customs.govt.nz/media/rxuexxcm/section-xi-effective-20-october-2026.pdf#page=98",
+          "source_line_reference": "items[1]",
+          "classification_reviewed": true
+        },
+        {
+          "customs_value": 2400,
+          "nz_tariff_code": "61091012",
+          "origin_country": "UNITED STATES",
+          "preference_decision": "normal_rate_no_preference_claim",
+          "tariff_decision_ref": "https://www.customs.govt.nz/media/rxuexxcm/section-xi-effective-20-october-2026.pdf#page=98",
+          "source_line_reference": "items[2]",
+          "classification_reviewed": true
+        }
+      ],
+      "currency": "NZD",
+      "scenario": false,
+      "entry_date": "2026-11-12",
+      "assumptions": [],
+      "fixture_checks": [
+        {
+          "check": "exact_source_binding",
+          "passed": true
+        },
+        {
+          "check": "one_of_each_core_document",
+          "passed": true
+        },
+        {
+          "check": "printed_shipment_links",
+          "passed": true
+        },
+        {
+          "check": "printed_parties_route_and_totals",
+          "passed": true
+        },
+        {
+          "check": "invoice_values_and_origin",
+          "passed": true
+        },
+        {
+          "check": "all_goods_lines_match_source_profile",
+          "passed": true
+        },
+        {
+          "check": "packing_line_coverage",
+          "passed": true
+        }
+      ],
+      "synthetic_demo": true,
+      "transport_mode": "AIR",
+      "additional_fees": [],
+      "fixture_verified": true,
+      "valuation_reviewed": true,
+      "customs_value_total": 6000,
+      "destination_country": "NEW ZEALAND",
+      "synthetic_profile_id": "A01-PL-261110-0842-v1",
+      "assessment_provenance": {
+        "kind": "authored_test_fixture",
+        "statement": "Fictional shipment and parties, with controlled test review inputs. No real shipment, professional attestation or government clearance.",
+        "manifest_ref": "approval-packet/fixture-manifest.json",
+        "source_files": [
+          "Commercial-Invoice-PL-261110.pdf",
+          "Packing-List-PL-261110.pdf",
+          "Air-Waybill-MKA-261111.pdf"
+        ],
+        "source_row_ids": [
+          "01a1d174-7b10-742a-8f9d-d5714c2df60a",
+          "01a1d174-7bb4-771f-b87d-68f4d4fa9b56",
+          "01a1d174-7a55-7204-8f61-a3bfa27a166e"
+        ]
+      },
+      "cif_or_freight_included": false,
+      "document_linkage_reviewed": true,
+      "international_freight_nzd": 900,
+      "ordinary_commercial_goods": true,
+      "classification_review_basis": "100% cotton knitted crewneck T-shirts; adult chest 104-120 cm; normal tariff 61091012, statistical key 00F; official tariff checked 2026-11-12. Controlled fixture inputs only.",
+      "international_insurance_nzd": 60,
+      "document_linkage_evidence_ref": "SHP-LAXAKL-0842 printed on all three bound source documents",
+      "consignment_aggregation_reviewed": true
+    }
+  },
+  "native_gates": {
+    "holds": [],
+    "scope": "Preparation disposition only; no declaration filing, payment or government release.",
+    "scenario": false,
+    "hard_rejects": [],
+    "packet_linked": true,
+    "passed_checks": [
+      "Printed invoice total reconciles with priced lines and evidenced charges",
+      "Candidate invoice and packing quantities agree in comparable units",
+      "Candidate package counts agree",
+      "Candidate gross weights agree; net weight remains separate",
+      "Invoice currency code is explicit",
+      "Quantity units are explicit or supported consistently by line units"
+    ],
+    "case_reference": "A01",
+    "policy_version": "dhl-nz-preparation-v2.1-2026-11-12",
+    "minimum_decision": "approve_preparation",
+    "regulatory_flags": [],
+    "approval_eligible": true,
+    "original_destination": "NEW ZEALAND",
+    "invoice_packing_reference_linked": false
+  }
+}
