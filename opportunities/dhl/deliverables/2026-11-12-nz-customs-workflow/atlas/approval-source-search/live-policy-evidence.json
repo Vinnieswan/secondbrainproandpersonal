@@ -1,0 +1,136 @@
+{
+  "inputs": {
+    "_id": "01a1d0b7-853e-767f-a9ac-5bc0a1d8deb5",
+    "workflowId": "0e29e46a-f0d3-414a-8201-91daddaaf793",
+    "name": "Inputs",
+    "type": "compute",
+    "config": {},
+    "dependencies": [
+      {
+        "nodeId": "01a1d0b6-7c87-77ca-bc51-99d3d9dd4dcd"
+      }
+    ],
+    "order": 9,
+    "draft": false,
+    "generation": 4,
+    "updatedAt": "2026-11-12T19:06:30.612Z",
+    "currentRevisionId": "01a1d125-6b18-72df-ba1a-bab30c668b95",
+    "draftRevisionId": null,
+    "fields": [
+      {
+        "_id": "bf00f1bc-ffe5-4887-b497-73e554138699",
+        "workflowId": "0e29e46a-f0d3-414a-8201-91daddaaf793",
+        "nodeId": "01a1d0b7-853e-767f-a9ac-5bc0a1d8deb5",
+        "tableId": "ac0c6226-169a-4daa-ba94-f5b019c05d08",
+        "name": "assessment",
+        "type": "object",
+        "config": {},
+        "meta": {
+          "kind": "computed",
+          "expression": "@Shipment.Case === 'S01' ? ({scenario:true,destination_country:'NZ',entry_date:'2026-11-12',transport_mode:'sea',ordinary_commercial_goods:true,valuation_reviewed:false,consignment_aggregation_reviewed:false,cif_or_freight_included:false,currency:@Reconcile.invoice?.currency??null,customs_value_total:@Reconcile.invoice?.invoice_total??null,international_freight_nzd:1000,international_insurance_nzd:0,assumptions:[\"Counterfactual NZ destination and 2026-11-12 entry; the original Shanghai route is retained.\",\"Illustrative customs value equals extracted goods line amounts without valuation adjustments.\",\"Provisional small-size cotton T-shirt code 61091002; chest dimensions and classification require broker confirmation.\",\"Normal tariff scenario without a preferential claim; Indonesian origin does not automatically establish a zero rate.\",\"Assumed international freight NZD 1000 and insurance NZD 0; these are not printed source values.\",\"One ordinary sea consignment is assumed. Brokerage, disbursement, inspection, storage, port and delivery charges remain unknown.\"],lines:(@Reconcile.invoice?.items??[]).map((x,n)=>({source_line_reference:'items['+n+']',customs_value:x.line_amount,nz_tariff_code:'61091002',classification_reviewed:false,origin_country:@Reconcile.invoice?.country_of_origin??null,preference_decision:'normal_rate_no_preference_claim'})),additional_fees:[]}) : ({scenario:false,assumptions:[],lines:[],additional_fees:[]})",
+          "description": "Separate assessment inputs. Only S01 enables an explicitly labeled NZ what-if estimate from Atlas-extracted line amounts."
+        },
+        "order": 0,
+        "createdAt": "2026-11-12T17:04:49.753Z"
+      },
+      {
+        "_id": "88a6b8fa-01c0-4ae2-abb2-4de0db73c0c3",
+        "workflowId": "0e29e46a-f0d3-414a-8201-91daddaaf793",
+        "nodeId": "01a1d0b7-853e-767f-a9ac-5bc0a1d8deb5",
+        "tableId": "ac0c6226-169a-4daa-ba94-f5b019c05d08",
+        "name": "rules_snapshot",
+        "type": "object",
+        "config": {},
+        "meta": {
+          "kind": "computed",
+          "expression": "({\"version\":\"nz-customs-demo-2026-11-12-v2\",\"valid_from\":\"2026-10-20\",\"verified_through\":\"2026-11-12\",\"gst_rate\":\"0.15\",\"scope\":\"Ordinary commercial goods, air or sea, supported tariff lines only. Estimates and review drafts, not declarations or release. Customs valuation must be reviewed; no automatic FTA entitlement or special-goods handling.\",\"fx\":{\"from\":\"2026-11-09\",\"to\":\"2026-11-22\",\"foreign_units_per_nzd\":{\"USD\":\"0.55\"},\"source\":\"https://www.customs.govt.nz/business/import/customs-rates-of-exchange\",\"convention\":\"NZD = foreign amount divided by foreign units per NZD. Select by entry date, not invoice date.\"},\"tariff\":{\"33049900\":{\"description\":\"Other beauty/make-up and skin-care preparations under 3304; exact product classification and compliance review required\",\"normal_rate\":\"0.05\",\"source\":\"https://www.customs.govt.nz/media/tmccw34c/section-vi-effective-20-october-2026.pdf#page=55\"},\"34013000\":{\"description\":\"Organic surface-active retail preparations for washing skin, liquid or cream; confirm composition/classification\",\"normal_rate\":\"0.05\",\"source\":\"https://www.customs.govt.nz/media/tmccw34c/section-vi-effective-20-october-2026.pdf#page=61\"},\"61091002\":{\"description\":\"Knitted cotton T-shirts, sizes not exceeding 81 cm chest\",\"normal_rate\":\"0.10\",\"source\":\"https://www.customs.govt.nz/media/rxuexxcm/section-xi-effective-20-october-2026.pdf#page=98\"},\"61091012\":{\"description\":\"Knitted cotton T-shirts, other sizes\",\"normal_rate\":\"0.10\",\"source\":\"https://www.customs.govt.nz/media/rxuexxcm/section-xi-effective-20-october-2026.pdf#page=98\"},\"69120001\":{\"description\":\"Non-porcelain ceramic tableware and cooking utensils; coffee mugs require correct statistical key\",\"normal_rate\":\"0.05\",\"source\":\"https://www.customs.govt.nz/media/xeqlrljh/section-xiii-effective-20-october-2026.pdf\"},\"84713000\":{\"description\":\"Portable computers <=10kg with CPU, keyboard and display; not microphones or gaming consoles\",\"normal_rate\":\"0\",\"source\":\"https://www.customs.govt.nz/media/tttlhbds/section-xvi-effective-20-october-2026.pdf#page=63\"},\"90041000\":{\"description\":\"Sunglasses; exact classification and statistical key require review\",\"normal_rate\":\"0\",\"source\":\"https://www.customs.govt.nz/media/szfjtuws/section-xviii-effective-20-october-2026.pdf#page=3\"},\"90049001\":{\"description\":\"Goggles and the like; select correct swim/ski/other statistical key and review exact goods\",\"normal_rate\":\"0.05\",\"source\":\"https://www.customs.govt.nz/media/szfjtuws/section-xviii-effective-20-october-2026.pdf#page=3\"},\"08025100\":{\"description\":\"Pistachios, in shell; require exact product and applicable food/biosecurity evidence\",\"normal_rate\":\"0\",\"source\":\"https://www.customs.govt.nz/media/cfch3obt/section-ii-effective-20-october-2026.pdf#page=15\"},\"08025200\":{\"description\":\"Pistachios, shelled; require exact product and applicable food/biosecurity evidence\",\"normal_rate\":\"0\",\"source\":\"https://www.customs.govt.nz/media/cfch3obt/section-ii-effective-20-october-2026.pdf#page=15\"}},\"levies\":{\"effective_from\":\"2026-04-01\",\"source\":\"https://www.customs.govt.nz/business/goods-levies\",\"high_air\":{\"customs\":\"7.24\",\"mpi\":\"44.57\"},\"high_sea\":{\"customs\":\"73.87\",\"mpi\":\"44.57\"},\"low_air\":{\"customs\":\"1.46\",\"mpi\":\"0.75\"},\"low_sea\":{\"customs\":\"1.34\",\"mpi\":\"0.75\"}},\"sources\":{\"gst\":\"https://www.customs.govt.nz/sending-and-receiving/duty-and-gst/duty-and-allowances\",\"valuation\":\"https://www.customs.govt.nz/business/import/valuation-for-import\",\"tariff_index\":\"https://www.customs.govt.nz/business/tariffs/working-tariff-document\"},\"additional_charge_policy\":\"Brokerage, disbursement, inspections, treatment, storage, port and delivery charges are only calculated from a supplied fee schedule/evidence and explicit tax treatment. Empty fee list is not proof that no other charges exist.\",\"product_scope_policy\":{\"ordinary_goods_only\":true,\"excise\":\"Alcohol and tobacco excluded from ordinary-goods calculator; reject current preparation and route to an excise-capable specialist.\",\"food_plant_timber\":\"Applicable MPI/biosecurity/food-import evidence and professional review required; no automatic admissibility.\",\"cosmetics\":\"Applicable EPA cosmetic/product review required; a tariff entry is not a compliance approval.\",\"printed_foreign_codes\":\"Do not copy foreign HTS/statistical codes into NZ tariff inputs without reviewed classification.\"}})",
+          "description": "Verified dated NZ tariff, FX, GST and levy rules; exact goods classifications and product evidence remain subject to professional review."
+        },
+        "order": 1,
+        "createdAt": "2026-11-12T17:04:49.753Z"
+      }
+    ]
+  },
+  "gates": {
+    "_id": "01a1d118-9456-7179-bc9b-32e7d0ed1843",
+    "workflowId": "0e29e46a-f0d3-414a-8201-91daddaaf793",
+    "name": "DecisionChecks",
+    "type": "compute",
+    "config": {},
+    "dependencies": [
+      {
+        "nodeId": "01a1d0b9-a20b-70f9-8c27-925a856ca36f"
+      }
+    ],
+    "order": 13,
+    "draft": false,
+    "generation": 6,
+    "updatedAt": "2026-11-12T19:30:47.657Z",
+    "currentRevisionId": "01a1d13d-985d-743a-b8f0-dc2a42d3b562",
+    "draftRevisionId": null,
+    "fields": [
+      {
+        "_id": "799aff47-2edd-436f-99a8-2176f5477dcd",
+        "workflowId": "0e29e46a-f0d3-414a-8201-91daddaaf793",
+        "nodeId": "01a1d118-9456-7179-bc9b-32e7d0ed1843",
+        "tableId": "ac0c6226-169a-4daa-ba94-f5b019c05d08",
+        "name": "policy_input",
+        "type": "object",
+        "config": {},
+        "meta": {
+          "kind": "computed",
+          "expression": "({case_reference:@Shipment.Case,invoice:@Reconcile.invoice,packing:@Reconcile.packing,transport:@Reconcile.transport,document_counts:@Reconcile.document_counts,missing_documents:@Reconcile.missing_documents,source_manifest:@Reconcile.source_manifest,checks:{invoice_arithmetic:@Checks.invoice_arithmetic,row_arithmetic_issues:@Checks.row_arithmetic_issues,source_issues:@Checks.source_issues,quantity_check:@Checks.quantity_check,weight_check:@Checks.weight_check,route_check:@Checks.route_check,package_check:@Checks.package_check,party_check:@Checks.party_check,linkage_status:@Checks.linkage_status},assessment:@Inputs.assessment,charges:@Calculate.charges,rules_snapshot:@Inputs.rules_snapshot})",
+          "description": "Evidence and reviewed assessment inputs for one shipment case; source facts remain separate from scenario assumptions."
+        },
+        "order": 0,
+        "createdAt": "2026-11-12T18:58:24.115Z"
+      },
+      {
+        "_id": "7d43dd21-59d7-4b3c-8851-8c4bf08c9393",
+        "workflowId": "0e29e46a-f0d3-414a-8201-91daddaaf793",
+        "nodeId": "01a1d118-9456-7179-bc9b-32e7d0ed1843",
+        "tableId": "ac0c6226-169a-4daa-ba94-f5b019c05d08",
+        "name": "gates",
+        "type": "object",
+        "config": {},
+        "meta": {
+          "kind": "computed",
+          "expression": "[({case_reference:@Shipment.Case,invoice:@Reconcile.invoice,packing:@Reconcile.packing,transport:@Reconcile.transport,document_counts:@Reconcile.document_counts,missing_documents:@Reconcile.missing_documents,source_manifest:@Reconcile.source_manifest,checks:{invoice_arithmetic:@Checks.invoice_arithmetic,row_arithmetic_issues:@Checks.row_arithmetic_issues,source_issues:@Checks.source_issues,quantity_check:@Checks.quantity_check,weight_check:@Checks.weight_check,route_check:@Checks.route_check,package_check:@Checks.package_check,party_check:@Checks.party_check,linkage_status:@Checks.linkage_status},assessment:@Inputs.assessment,charges:@Calculate.charges,rules_snapshot:@Inputs.rules_snapshot})].map(r=>Object.assign({},r,{inv:r.invoice??{},pl:r.packing??{},tr:r.transport??{},a:r.assessment??{},c:r.charges??{},k:r.checks??{},counts:r.document_counts??{},goods:(r.invoice?.items??r.packing?.items??[]),goods_text:(r.invoice?.items??r.packing?.items??[]).filter(x=>!['freight','insurance','tax','discount','other_charge'].includes(x.line_kind)).map(x=>String(x.description??'')).join(' ').toLowerCase()})).map(r=>Object.assign({},r,{tokens:r.goods_text.replaceAll(',',' ').replaceAll('/',' ').replaceAll(';',' ').replaceAll('(',' ').replaceAll(')',' ').replaceAll('-',' ').replaceAll('\\n',' ').split(' ').filter(x=>x!==''),pair_linked:Boolean(r.inv.document_number)&&r.inv.document_number===r.pl.document_number,packet_linked:(r.a.document_linkage_reviewed===true&&Boolean(r.a.document_linkage_evidence_ref))||(Boolean(r.inv.shipment_reference)&&r.inv.shipment_reference===r.pl.shipment_reference&&r.inv.shipment_reference===r.tr.shipment_reference),original_nz:['NZ','NEW ZEALAND'].includes(String(r.inv.destination_country??r.tr.destination_country??'').trim().toUpperCase()),currency_known:Boolean(r.inv.currency)&&String(r.inv.currency).length===3,units_resolved:Boolean(r.inv.total_unit_label)&&!String(r.inv.total_unit_label).toLowerCase().includes('units/sets')||((r.inv.items??[]).length>0&&(r.inv.items??[]).every(x=>Boolean(x.unit)&&!String(x.unit).toLowerCase().includes('units/sets'))&&(r.inv.items??[]).every(x=>String(x.unit).toUpperCase()===String(r.inv.items.at(0)?.unit).toUpperCase())&&r.inv.total_units!==null&&r.inv.total_units!==undefined&&Math.abs((r.inv.items??[]).reduce((s,x)=>s+Number(x.quantity??0),0)-Number(r.inv.total_units))<0.000001),draft:['pending','open','draft','not final'].some(x=>String(r.inv.document_status??'').toLowerCase().includes(x))})).map(r=>Object.assign({},r,{excise_candidate:r.tokens.some(x=>['alcohol','wine','whisky','whiskey','tequila','vodka','rum','bourbon','brandy','cognac','liqueur','beer','tobacco','cigarette','cigarettes'].includes(x)),excise_scope:(r.tokens.some(x=>['alcohol','wine','whisky','whiskey','tequila','vodka','rum','bourbon','brandy','cognac','liqueur','beer','tobacco','cigarette','cigarettes'].includes(x))&&['%alc','% alc',' abv','alc/vol'].some(x=>r.goods_text.includes(x)))||(r.a.special_goods_scope_reviewed===true&&r.a.special_goods_scope==='excise'&&Boolean(r.a.special_goods_scope_evidence_ref)),food_or_plant_review:r.tokens.some(x=>['pistachio','pistachios','nuts','nut','seed','seeds','timber','lumber','wood','wooden'].includes(x))||r.goods_text.includes('df grn'),cosmetic_review:r.tokens.some(x=>['cream','serum','cleanser','sunscreen','retinol','mucin','cosmetic','cosmetics','lip','toner'].includes(x))})).map(r=>Object.assign({},r,{hard_rejects:[{code:'unsupported_excise_scope',flag:r.excise_scope,reason:'Alcohol or tobacco is outside this ordinary-goods tax and preparation ruleset; route to the appropriate specialist rather than apply ordinary duty/GST assumptions.',field:'items.description'},{code:'invoice_total_conflict',flag:r.k.invoice_arithmetic?.reconciles===false,reason:'The extracted priced lines and evidenced same-currency charges do not reconcile to the printed invoice total; reject this preparation until source/OCR or invoice values are corrected.',field:'invoice_total'},{code:'line_arithmetic_conflict',flag:(r.k.row_arithmetic_issues??[]).some(x=>x.status==='arithmetic_conflict_review_source'),reason:'A priced line has a material arithmetic conflict beyond the possible rounding interval; source verification or correction is required.',field:'items'},{code:'linked_quantity_conflict',flag:(r.packet_linked||r.pair_linked)&&r.k.quantity_check?.status==='candidate_quantity_mismatch',reason:'Invoice and explicitly linked packing quantities disagree in comparable units.',field:'total_units'},{code:'linked_package_conflict',flag:r.packet_linked&&r.k.package_check?.status==='candidate_package_count_mismatch',reason:'Verified packet documents disagree on package counts.',field:'package_count'},{code:'linked_gross_weight_conflict',flag:r.packet_linked&&r.k.weight_check?.status==='candidate_gross_weight_mismatch',reason:'Verified packet documents disagree on gross weight in comparable units.',field:'gross_weight'},{code:'invalid_net_gross_weight',flag:r.inv.net_weight!==null&&r.inv.net_weight!==undefined&&r.inv.gross_weight!==null&&r.inv.gross_weight!==undefined&&Number(r.inv.net_weight)>Number(r.inv.gross_weight),reason:'Extracted net weight exceeds gross weight; this preparation requires source correction.',field:'net_weight'}].filter(x=>x.flag).map(x=>({code:x.code,reason:x.reason,field:x.field})),holds:[{code:'missing_invoice',flag:!r.invoice,reason:'Supply the matching commercial invoice with goods values and currency.'},{code:'missing_packing_list',flag:Number(r.counts.packing_lists??0)===0,reason:'Supply the original matching packing list.'},{code:'missing_transport',flag:Number(r.counts.transport_documents??0)===0,reason:'Supply the matching bill of lading or air waybill.'},{code:'duplicate_documents',flag:Number(r.counts.invoices??0)>1||Number(r.counts.packing_lists??0)>1||Number(r.counts.transport_documents??0)>1,reason:'Resolve duplicate documents, amendments or consolidation before selecting values.'},{code:'unverified_packet_linkage',flag:!r.packet_linked,reason:'Confirm that invoice, packing and transport documents belong to this consignment using printed references or a documented reviewed join.'},{code:'invoice_not_final',flag:r.draft,reason:'Obtain the final approved invoice or written confirmation of the authoritative version.'},{code:'invoice_identifier_missing',flag:!r.inv.document_number,reason:'Confirm the authoritative invoice identifier; do not substitute a shipment reference.'},{code:'invoice_total_missing',flag:r.inv.invoice_total===null||r.inv.invoice_total===undefined||typeof r.inv.invoice_total==='boolean'||!(Number(r.inv.invoice_total)>=0),reason:'Supply the printed commercial invoice total; balance due is not goods value.'},{code:'invoice_arithmetic_incomplete',flag:r.k.invoice_arithmetic?.reconciles!==true&&r.k.invoice_arithmetic?.reconciles!==false,reason:'Complete priced-line and invoice-total reconciliation before approval.'},{code:'goods_line_values_missing',flag:r.goods.some(x=>x.quantity===null||x.quantity===undefined||!(Number(x.quantity)>=0)||(!['freight','insurance','tax','discount','other_charge'].includes(x.line_kind)&&(x.line_amount===null||x.line_amount===undefined||!(Number(x.line_amount)>=0)))),reason:'Supply goods quantities and extended line amounts; do not derive missing evidence from totals.'},{code:'invoice_date_missing',flag:!r.inv.document_date,reason:'Obtain the printed invoice date or authoritative confirmation.'},{code:'missing_goods_description',flag:r.goods.length===0||r.goods.some(x=>!x.description),reason:'Supply specific goods descriptions and any material/composition details needed for classification.'},{code:'currency_unresolved',flag:!r.currency_known,reason:'Confirm the invoice currency code; a dollar symbol alone is insufficient.'},{code:'quantity_unit_unresolved',flag:!r.units_resolved,reason:'Confirm quantity units and any set, dozen, carton or weight-priced conversions.'},{code:'printed_price_precision',flag:(r.k.row_arithmetic_issues??[]).some(x=>x.status==='possible_printed_price_rounding'),reason:'The printed unit price may be rounded; confirm the pricing precision or authoritative extended amount.'},{code:'pricing_basis_unresolved',flag:(r.k.row_arithmetic_issues??[]).some(x=>x.status==='quantity_price_basis_unresolved'),reason:'Confirm the unit-price basis and its relation to the order/carton or weight quantity.'},{code:'origin_evidence_missing',flag:!r.inv.country_of_origin&&((r.inv.items??[]).length===0||!(r.inv.items??[]).every(x=>Boolean(x.country_of_origin))),reason:'Obtain explicit manufacturing-origin evidence; exporter or factory address alone is insufficient.'},{code:'quantity_reconciliation_unresolved',flag:['unresolved_quantity_or_unit','units_differ_review_conversion'].includes(r.k.quantity_check?.status)&&r.a.quantity_reconciliation_reviewed!==true,reason:'Reconcile invoice and packing quantities using comparable units or an evidenced reviewed conversion.'},{code:'weight_reconciliation_unresolved',flag:['unresolved_weight_or_unit','weight_units_differ'].includes(r.k.weight_check?.status)&&r.a.weight_reconciliation_reviewed!==true,reason:'Confirm gross weights and comparable weight units or document the reviewed alternative.'},{code:'route_fields_missing',flag:r.k.route_check?.status==='route_field_missing'&&r.a.route_reviewed!==true,reason:'Confirm missing original route fields from authoritative transport evidence.'},{code:'package_counts_missing',flag:r.k.package_check?.status==='package_count_missing'&&r.a.package_reconciliation_reviewed!==true,reason:'Obtain or confirm comparable package counts for the linked consignment.'},{code:'party_fields_missing',flag:(r.k.party_check??[]).some(x=>x.status==='party_field_missing')&&r.a.party_reviewed!==true,reason:'Confirm the documented seller/shipper and consignee roles.'},{code:'route_text_difference',flag:r.k.route_check?.status==='port_text_difference_review',reason:'Confirm the original routing where printed port text differs; do not silently replace it.'},{code:'party_text_difference',flag:(r.k.party_check??[]).some(x=>x.status==='party_name_difference_review'),reason:'Resolve printed party-name/role differences without treating a bank consignee as a contradiction by default.'},{code:'scenario_only',flag:r.a.scenario===true,reason:'This is a hypothetical scenario. Confirm actual shipment facts and reviewed assessment inputs before preparation approval.'},{code:'jurisdiction_unconfirmed',flag:r.a.scenario!==true&&!r.original_nz,reason:'The original destination is outside the configured NZ rules or unresolved; supply the correct jurisdiction assessment or an actual NZ packet.'},{code:'valuation_unreviewed',flag:r.a.valuation_reviewed!==true,reason:'Confirm customs valuation and adjustments; invoice total is not automatically customs value.'},{code:'consignment_unreviewed',flag:r.a.consignment_aggregation_reviewed!==true,reason:'Confirm consignment aggregation and levy incidence.'},{code:'classification_unreviewed',flag:(r.a.lines??[]).length===0||(r.a.lines??[]).some(x=>x.classification_reviewed!==true),reason:'Supply supported, reviewed NZ classifications for all assessed goods lines.'},{code:'statutory_assessment_incomplete',flag:r.c.statutory_total===null||r.c.statutory_total===undefined,reason:'Complete entry-date, currency, values, freight/insurance, preference and supported tariff inputs needed for a statutory assessment.'},{code:'special_goods_scope_unverified',flag:r.excise_candidate&&!r.excise_scope&&!(r.a.ordinary_goods_scope_reviewed===true&&Boolean(r.a.ordinary_goods_scope_evidence_ref)),reason:'Possible excise-related product wording requires a reviewed product-scope decision. A color, brand or novelty description alone cannot establish alcohol/tobacco scope.'},{code:'regulatory_evidence_required',flag:(r.food_or_plant_review||r.cosmetic_review)&&r.a.product_compliance_reviewed!==true,reason:'Obtain the applicable food, plant/timber, cosmetic or product-compliance assessment and required documentary evidence; the agent must not infer eligibility from an invoice.'}].filter(x=>x.flag).map(x=>({code:x.code,reason:x.reason}))})).map(r=>({policy_version:'dhl-nz-preparation-v2.1-2026-11-12',case_reference:r.case_reference,minimum_decision:r.hard_rejects.length>0?'reject':r.holds.length>0?'hold_for_evidence':'approve_preparation',approval_eligible:r.hard_rejects.length===0&&r.holds.length===0,hard_rejects:r.hard_rejects,holds:r.holds,packet_linked:r.packet_linked,invoice_packing_reference_linked:r.pair_linked,original_destination:r.inv.destination_country??null,scenario:r.a.scenario===true,regulatory_flags:[{flag:r.excise_scope,category:'excise_outside_ruleset'},{flag:r.food_or_plant_review,category:'food_plant_or_timber_review'},{flag:r.cosmetic_review,category:'cosmetic_product_review'}].filter(x=>x.flag).map(x=>x.category),passed_checks:[{flag:r.k.invoice_arithmetic?.reconciles===true,label:'Printed invoice total reconciles with priced lines and evidenced charges'},{flag:r.k.quantity_check?.status==='candidate_quantity_match',label:'Candidate invoice and packing quantities agree in comparable units'},{flag:r.k.package_check?.status==='candidate_package_count_match',label:'Candidate package counts agree'},{flag:r.k.weight_check?.status==='candidate_gross_weight_match',label:'Candidate gross weights agree; net weight remains separate'},{flag:r.currency_known,label:'Invoice currency code is explicit'},{flag:r.units_resolved,label:'Quantity units are explicit or supported consistently by line units'}].filter(x=>x.flag).map(x=>x.label),scope:'Preparation disposition only; no declaration filing, payment or government release.'})).at(0)",
+          "description": "Evidence-based preparation gates; missing evidence holds and possible excise wording alone cannot reject ordinary goods."
+        },
+        "order": 1,
+        "createdAt": "2026-11-12T18:58:24.115Z"
+      }
+    ]
+  },
+  "workflow": {
+    "_id": "0e29e46a-f0d3-414a-8201-91daddaaf793",
+    "orgId": "25e89aa6-e156-462d-a016-10bb8171fa8e",
+    "name": "DHL Global Forwarding | NZ Customs Preparation | Real Documents + Scenarios",
+    "slug": "dhl-global-forwarding-nz-customs-preparation-real-documents-scenarios",
+    "type": "workflow",
+    "parentId": null,
+    "emailEnabled": false,
+    "autoRunEnabled": false,
+    "dataRetentionDays": null,
+    "documentUrlExpirationMinutes": 60,
+    "lastActivityAt": null,
+    "lastRunAt": "2026-11-12T19:30:47.328Z",
+    "version": 11,
+    "createdAt": "2026-11-12T16:58:11.971Z",
+    "updatedAt": "2026-11-12T19:33:58.334Z",
+    "myLevel": "owner",
+    "ownerUserId": "9cfd5b69-e670-4d78-889a-b90195b49381",
+    "nameSearch": "'customs':5 'dhl':1 'documents':8 'forwarding':3 'global':2 'nz':4 'preparation':6 'real':7 'scenarios':9",
+    "dataRetentionWarning7SentAt": null,
+    "dataRetentionWarning1SentAt": null,
+    "dataRetentionCleanupPendingAt": null,
+    "dataRetentionCompletionNotifiedAt": null,
+    "dataRetentionCleanupRowCount": 0,
+    "dataRetentionCleanupGeneratedRowCount": 0,
+    "dataRetentionCleanupDocumentCount": 0,
+    "dataRetentionCleanupReviewCount": 0,
+    "dataRetentionCleanupSnapshotCount": 0,
+    "url": "https://workflows.reducto.ai/workflows/dhl-global-forwarding-nz-customs-preparation-real-documents-scenarios"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "request": "find some documents that would show a results of approved",
+  "user_clarification": "Genuine public documents only",
+  "date": "2026-11-12",
+  "result": "No complete genuine public packet verified as approval-ready under the current live policy.",
+  "workflow_unchanged": true,
+  "synthetic_transaction_documents_created": false,
+  "review_flags_changed": false,
+  "candidates": [
+    {
+      "id": "P01",
+      "title": "How To Motorcycle Repair LLC invoice 6908",
+      "url": "https://www.howtomotorcyclerepair.com/images/wc-shippo-shipping_e0fc1cccd1f34401848879bb6e5856b83422ddb86c0940eab45504eb0c5abd895b230fa7f25a481bba29ce2476913c881ZVB22096713644404UPSb1622a0897b846a092700575b280e2355166aa6973804fde9416462173fb88f5ups_expedited_commercial_invoice.pdf",
+      "source_kind": "Seller-published original PDF; authenticity and shipment completion not independently verified",
+      "access": "Downloaded and visually reviewed, one page",
+      "facts": {
+        "invoice_number": "6908",
+        "date": "2025-09-09",
+        "origin_as_printed": "US",
+        "destination_as_printed": "NZ; Christchurch",
+        "invoice_total": 49,
+        "currency": "USD",
+        "goods_lines": 1,
+        "packages": 1,
+        "carrier": "UPS",
+        "printed_tariff": "82055100",
+        "net_weight": "0.20 lb"
+      },
+      "eligibility": "not_approval_ready",
+      "gaps": [
+        "Matching packing list not found",
+        "Matching issued waybill not found; B/L / AWB field is blank",
+        "Incoterm and freight/insurance evidence missing",
+        "Printed tariff is outside the current allowlist and is not a reviewed NZ classification",
+        "Actual assessment date and valuation/aggregation/classification reviews not supplied"
+      ],
+      "local_path": "/Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/dhl/deliverables/2026-11-12-nz-customs-workflow/atlas/approval-source-search/seller-published-nz-invoice-6908.pdf",
+      "sha256": "22f4e40652e16e8d967b138065f42c250c57ac480e6c3c424029ddae8ae62529",
+      "size": 55918
+    },
+    {
+      "id": "P02",
+      "title": "VINAHATS invoice/packing 01/07/VEC-CCI-20",
+      "url": "https://www.scribd.com/document/586819335/Lo%E1%BA%A1i-hinh-B11-LCL-Vi-d%E1%BB%A5",
+      "source_kind": "Third-party example-titled upload; issuer provenance unverified",
+      "access": "Public text preview only; no original PDF obtained",
+      "facts": {
+        "date": "2020-08-24",
+        "destination": "Auckland, NZ",
+        "invoice_total": 3995,
+        "currency": "USD",
+        "goods": "Straw hats",
+        "quantity": 5000,
+        "cartons": 25,
+        "booking_note": "MLD2008262"
+      },
+      "eligibility": "excluded_as_verified_genuine_approval_example",
+      "gaps": [
+        "Example/training provenance unverified",
+        "Visible transport record is a booking note, not an issued bill",
+        "Valuation/classification and applicable plant-product evidence not supplied"
+      ]
+    },
+    {
+      "id": "P03",
+      "title": "Truong Thinh / Ferrier Industrial TTP-FIL230828",
+      "url": "https://www.scribd.com/document/903308461/20230930090436-inv-pkl-ttp-fil230828",
+      "source_kind": "Third-party public preview; issuer provenance unverified",
+      "access": "Public text preview only; no original PDF obtained",
+      "facts": {
+        "date": "2023-09-22",
+        "invoice_total": 12908.54,
+        "currency": "USD",
+        "buyer_address_country": "New Zealand",
+        "actual_destination": "Sydney, Australia",
+        "goods": "Laminated veneer lumber"
+      },
+      "eligibility": "outside_nz_import_scope",
+      "gaps": [
+        "NZ buyer address is not the destination; actual route is Vietnam to Australia",
+        "No matching issued bill reviewed"
+      ]
+    },
+    {
+      "id": "P04",
+      "title": "Northwind invoice pack NX-20482",
+      "url": "https://www.scribd.com/document/1078080020/01-Invoice-Pack-NX-20482",
+      "source_kind": "Unverified third-party pack",
+      "access": "Search preview only",
+      "eligibility": "excluded",
+      "gaps": [
+        "Genuine issuer provenance not verified",
+        "Apparent route NZ to USA, outside the NZ-import scope"
+      ]
+    },
+    {
+      "id": "P05",
+      "title": "Government-hosted PRODOC invoice candidate",
+      "url": "https://simrek.ditjenpkh.pertanian.go.id/file/mohon/191111-97_1733383953_73.pdf",
+      "source_kind": "Government-hosted search result",
+      "access": "Original download HTTP 403",
+      "eligibility": "unverified_unavailable",
+      "gaps": [
+        "Full document not retrieved or inspected; no approval conclusion drawn"
+      ]
+    },
+    {
+      "id": "P06",
+      "title": "Official DHL invoice templates",
+      "url": "https://mydhl.express.dhl/content/dam/downloads/nz/en/rate-guide/service_and_rate_guide_nz_en_2026.pdf.coredownload.pdf",
+      "source_kind": "Official guidance/templates",
+      "access": "Search preview",
+      "eligibility": "not_a_filled_transaction_packet"
+    },
+    {
+      "id": "P07",
+      "title": "NZ Customs import valuation guidance",
+      "url": "https://www.customs.govt.nz/business/import/valuation-for-import/customs-import-value",
+      "source_kind": "Official guidance",
+      "access": "Full HTML read",
+      "finding": "An invoice can evidence a sale; transaction value also has conditions and potential adjustments."
+    }
+  ],
+  "live_inputs_finding": {
+    "nodeId": "01a1d0b7-853e-767f-a9ac-5bc0a1d8deb5",
+    "columnId": "bf00f1bc-ffe5-4887-b497-73e554138699",
+    "finding": "All non-S01 cases default to assessment {scenario:false,assumptions:[],lines:[],additional_fees:[]}; uploads alone cannot satisfy valuation, aggregation, classification and charge gates."
+  },
+  "coverage": "Bounded search across seller-hosted PDFs, public document previews, carrier/Customs sources and available DHL Atlas workflows; not proof that no qualifying public packet exists."
+}

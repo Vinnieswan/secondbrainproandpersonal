@@ -433,7 +433,81 @@
           "turn_completed_at": 1794512586
         }
       ]
+    },
+    {
+      "retrieved_at": "2026-11-12T20:15:54.433Z",
+      "coverage": {
+        "description": "Returned visible user and assistant messages from the active approval-source search; earlier history remains preserved. The source-type question/answer is also recorded in the session note. Tools, commands, hidden reasoning and system/developer context excluded.",
+        "older_history_already_preserved": true,
+        "has_more_older_pages": true,
+        "error": "Capture precedes the final response; future final text is not yet included."
+      },
+      "messages": [
+        {
+          "id": "01a1d15b-173d-7462-9a50-d25584abee30",
+          "role": "user",
+          "phase": null,
+          "text": "find some documents that would show a results of approved \n",
+          "turn_id": "01a1d15b-1606-7b50-9b64-f6b5ee79afa5",
+          "turn_started_at": 1794513770,
+          "turn_completed_at": null
+        },
+        {
+          "id": "msg_0ab8dfc9a2a8b12b016af61b6ccafc87d1a17a9971a5dc436a",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "I’ll look for a complete document set that could earn preparation approval under the current rules. I’ll check the evidence requirements first so any approved result is supported.\n",
+          "turn_id": "01a1d15b-1606-7b50-9b64-f6b5ee79afa5",
+          "turn_started_at": 1794513770,
+          "turn_completed_at": null
+        },
+        {
+          "id": "call_9a535ca726f94bfc9cc563bf25c73c52",
+          "role": "assistant",
+          "phase": "final_answer",
+          "text": "For the approved examples, should I use only genuine public shipment documents, or also allow clearly labeled demo packets if a complete reviewed NZ import packet is unavailable?\n- Genuine public documents only\n- Allow clearly labeled demo packets",
+          "turn_id": "01a1d15b-1606-7b50-9b64-f6b5ee79afa5",
+          "turn_started_at": 1794513770,
+          "turn_completed_at": null
+        },
+        {
+          "id": "01a1d15d-3280-7f52-875c-5a4766751410",
+          "role": "user",
+          "phase": null,
+          "text": "<send_user_message_question_reply>\n[{\"questionItemId\":\"[\\\"request_user_input_async\\\",\\\"call_9a535ca726f94bfc9cc563bf25c73c52\\\",0]\",\"question\":\"For the approved examples, should I use only genuine public shipment documents, or also allow clearly labeled demo packets if a complete reviewed NZ import packet is unavailable?\",\"answer\":\"Genuine public documents only\"}]\n</send_user_message_question_reply>\n",
+          "turn_id": "01a1d15b-1606-7b50-9b64-f6b5ee79afa5",
+          "turn_started_at": 1794513770,
+          "turn_completed_at": null
+        },
+        {
+          "id": "msg_0ab8dfc9a2a8b12b016af61c33913487d1b94e99fd1e15d53f",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "I’ll keep it to genuine public documents. Approval needs more than a complete invoice: this workflow also checks the matching packing and transport records, the NZ destination, and the valuation and classification evidence. I’m looking for a packet that covers those requirements.\n",
+          "turn_id": "01a1d15b-1606-7b50-9b64-f6b5ee79afa5",
+          "turn_started_at": 1794513770,
+          "turn_completed_at": null
+        },
+        {
+          "id": "msg_0ab8dfc9a2a8b12b016af61d43b3f087d18f85c77259169c6f",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "The strongest direct source so far is a seller-published invoice for a shipment to Christchurch, but I haven’t found its matching packing list or waybill.\n\nI also confirmed a limitation in the current setup: every new case starts without a reviewed assessment. Even a complete packet would stay on hold until its valuation and classification inputs are reviewed and recorded.\n",
+          "turn_id": "01a1d15b-1606-7b50-9b64-f6b5ee79afa5",
+          "turn_started_at": 1794513770,
+          "turn_completed_at": null
+        },
+        {
+          "id": "msg_0ab8dfc9a2a8b12b016af61e66058c87d1b8460ccf825cfbc5",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "I’m saving the original invoice and an eligibility report with the gaps preventing approval. I haven’t verified a genuine public packet that meets all the current gates.\n",
+          "turn_id": "01a1d15b-1606-7b50-9b64-f6b5ee79afa5",
+          "turn_started_at": 1794513770,
+          "turn_completed_at": null
+        }
+      ]
     }
   ],
-  "latest_observed_updated_at": 1794512586
+  "latest_observed_updated_at": 1794514552
 }

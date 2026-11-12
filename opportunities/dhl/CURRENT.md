@@ -1,5 +1,11 @@
 # DHL — workspace context
 
+## November 12, 2026 — genuine public approval-example search
+
+[Source findings](deliverables/2026-11-12-nz-customs-workflow/atlas/approval-source-search/README.md) · [Candidate registry](deliverables/2026-11-12-nz-customs-workflow/atlas/approval-source-search/candidate-registry.json). The user requested documents that would return Approved and clarified **genuine public documents only**. No complete public packet was verified as approval-ready. Seller-published US-to-NZ invoice 6908 was downloaded and visually checked; matching packing/transport documents and reviewed assessment evidence remain missing. Other candidates were unverified examples, outside the NZ-import route, templates or inaccessible originals.
+
+Atlas MCP confirmed that non-S01 cases initialize with an empty assessment, so uploads alone cannot pass existing valuation/classification/charge gates. No synthetic transaction packet, source-fact change, invented review flag or forced outcome was created. The existing 15-source/12-case demo and separate regression tests remain unchanged. This is a bounded search finding, not proof that no qualifying public packet exists.
+
 ## November 12, 2026 — Todd Chandler: KPIs, money and demo discussion
 
 [Todd-specific meeting brief](outputs/2026-11-12-todd-chandler-kpi-demo-economics.md) · [Role/source coverage and inference boundaries](sources/2026-11-12-todd-chandler-kpi-evidence.json) · [Visible discussion](transcripts/codex/2026-11-12-todd-chandler-kpi-session.md).
