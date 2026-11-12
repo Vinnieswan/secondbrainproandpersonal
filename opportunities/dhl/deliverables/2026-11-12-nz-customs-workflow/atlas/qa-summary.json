@@ -1,0 +1,363 @@
+{
+  "retrieved_at": "2026-11-12T17:24:15.581Z",
+  "workflow_url": "https://workflows.reducto.ai/workflows/dhl-global-forwarding-nz-customs-preparation-real-documents-scenarios",
+  "source_file_count": 8,
+  "case_count": 6,
+  "source_processing_complete": true,
+  "all_cases_at_broker_review": true,
+  "graph_issues": [],
+  "failed_node_count": 0,
+  "priced_line_count": 59,
+  "invoice_header_checks": [
+    {
+      "case": "S06",
+      "printed_reference": "SK05",
+      "currency_as_extracted": "$",
+      "expected_total": 54137.4,
+      "atlas_total": 54137.4,
+      "total_matches": true,
+      "expected_quantity": 9612,
+      "atlas_quantity": 9612,
+      "quantity_matches": true,
+      "item_count": 2,
+      "invoice_arithmetic": {
+        "reconciles": true,
+        "printed_total": 54137.4,
+        "sum_of_priced_lines": 54137.4
+      },
+      "source_issues": [
+        "explicit_origin_missing",
+        "origin_preference_not_established",
+        "currency_code_unresolved",
+        "international_freight_not_printed",
+        "international_insurance_not_printed"
+      ]
+    },
+    {
+      "case": "S04",
+      "printed_reference": "AS022504290022",
+      "currency_as_extracted": "USD",
+      "expected_total": 11348.13,
+      "atlas_total": 11348.13,
+      "total_matches": true,
+      "expected_quantity": 1389,
+      "atlas_quantity": 1389,
+      "quantity_matches": true,
+      "item_count": 4,
+      "invoice_arithmetic": {
+        "reconciles": true,
+        "printed_total": 11348.13,
+        "sum_of_priced_lines": 11348.13
+      },
+      "source_issues": [
+        "origin_preference_not_established",
+        "goods_description_missing",
+        "invoice_quantity_unit_unresolved",
+        "international_freight_not_printed",
+        "international_insurance_not_printed"
+      ]
+    },
+    {
+      "case": "S01",
+      "printed_reference": "AS022412210005",
+      "currency_as_extracted": "USD",
+      "expected_total": 1436.4,
+      "atlas_total": 1436.4,
+      "total_matches": true,
+      "expected_quantity": 630,
+      "atlas_quantity": 630,
+      "quantity_matches": true,
+      "item_count": 4,
+      "invoice_arithmetic": {
+        "reconciles": true,
+        "printed_total": 1436.4,
+        "sum_of_priced_lines": 1436.4
+      },
+      "source_issues": [
+        "origin_preference_not_established",
+        "invoice_quantity_unit_unresolved",
+        "international_freight_not_printed",
+        "international_insurance_not_printed"
+      ]
+    },
+    {
+      "case": "S05",
+      "printed_reference": "5011959415",
+      "currency_as_extracted": "USD",
+      "expected_total": 35703.33,
+      "atlas_total": 35703.33,
+      "total_matches": true,
+      "expected_quantity": 6529,
+      "atlas_quantity": 6529,
+      "quantity_matches": true,
+      "item_count": 20,
+      "invoice_arithmetic": {
+        "reconciles": true,
+        "printed_total": 35703.33,
+        "sum_of_priced_lines": 35703.33
+      },
+      "source_issues": [
+        "invoice_not_final",
+        "explicit_origin_missing",
+        "document_number_missing",
+        "origin_preference_not_established",
+        "invoice_quantity_unit_unresolved",
+        "international_freight_not_printed",
+        "international_insurance_not_printed"
+      ]
+    },
+    {
+      "case": "S03",
+      "printed_reference": "CM20242025002043",
+      "currency_as_extracted": "USD",
+      "expected_total": 9250,
+      "atlas_total": 9250,
+      "total_matches": true,
+      "expected_quantity": 1000,
+      "atlas_quantity": 1000,
+      "quantity_matches": true,
+      "item_count": 4,
+      "invoice_arithmetic": {
+        "reconciles": true,
+        "printed_total": 9250,
+        "sum_of_priced_lines": 9250
+      },
+      "source_issues": [
+        "origin_preference_not_established",
+        "international_freight_not_printed",
+        "international_insurance_not_printed"
+      ]
+    },
+    {
+      "case": "S02",
+      "printed_reference": "AS022411210012",
+      "currency_as_extracted": "USD",
+      "expected_total": 68368,
+      "atlas_total": 68368,
+      "total_matches": true,
+      "expected_quantity": 11350,
+      "atlas_quantity": 11350,
+      "quantity_matches": true,
+      "item_count": 25,
+      "invoice_arithmetic": {
+        "reconciles": true,
+        "printed_total": 68368,
+        "sum_of_priced_lines": 68368
+      },
+      "source_issues": [
+        "origin_preference_not_established",
+        "goods_description_missing",
+        "invoice_quantity_unit_unresolved",
+        "international_freight_not_printed",
+        "international_insurance_not_printed"
+      ]
+    }
+  ],
+  "financial_fixture_count": 25,
+  "financial_fixtures_passed": true,
+  "s01_scenario": {
+    "duty": "261.17",
+    "status": "scenario_estimate_review_required",
+    "currency": "NZD",
+    "levy_gst": "17.77",
+    "import_gst": "580.92",
+    "levy_payer": "usually_importer",
+    "assumptions": [
+      "Counterfactual NZ destination and 2026-11-12 entry; the original Shanghai route is retained.",
+      "Illustrative customs value equals extracted goods line amounts without valuation adjustments.",
+      "Provisional small-size cotton T-shirt code 61091002; chest dimensions and classification require broker confirmation.",
+      "Normal tariff scenario without a preferential claim; Indonesian origin does not automatically establish a zero rate.",
+      "Assumed international freight NZD 1000 and insurance NZD 0; these are not printed source values.",
+      "One ordinary sea consignment is assumed. Brokerage, disbursement, inspection, storage, port and delivery charges remain unknown."
+    ],
+    "record_kind": "nz_what_if_scenario",
+    "shipment_id": "S01",
+    "exchange_rate": {
+      "source": "https://www.customs.govt.nz/business/import/customs-rates-of-exchange",
+      "entry_date": "2026-11-12",
+      "foreign_currency": "USD",
+      "foreign_units_per_nzd": "0.55"
+    },
+    "rules_version": "nz-customs-demo-2026-11-12-v1",
+    "review_reasons": [
+      "Customs valuation and adjustments require broker review.",
+      "Consignment aggregation and levy incidence require review.",
+      "NZ classification is provisional.",
+      "Brokerage and other service costs are unknown; statutory subtotal is not full landed cost."
+    ],
+    "additional_fees": [],
+    "mpi_levy_ex_gst": "44.57",
+    "statutory_total": "978.30",
+    "customs_value_nzd": "2611.64",
+    "line_calculations": [
+      {
+        "rate": 0.1,
+        "duty_nzd": "53.48",
+        "value_nzd": "534.76",
+        "tariff_source": "https://www.customs.govt.nz/media/rxuexxcm/section-xi-effective-20-october-2026.pdf#page=98",
+        "nz_tariff_code": "61091002",
+        "preference_valid": true,
+        "source_line_reference": "items[0]",
+        "classification_reviewed": false
+      },
+      {
+        "rate": 0.1,
+        "duty_nzd": "78.35",
+        "value_nzd": "783.49",
+        "tariff_source": "https://www.customs.govt.nz/media/rxuexxcm/section-xi-effective-20-october-2026.pdf#page=98",
+        "nz_tariff_code": "61091002",
+        "preference_valid": true,
+        "source_line_reference": "items[1]",
+        "classification_reviewed": false
+      },
+      {
+        "rate": 0.1,
+        "duty_nzd": "62.60",
+        "value_nzd": "625.96",
+        "tariff_source": "https://www.customs.govt.nz/media/rxuexxcm/section-xi-effective-20-october-2026.pdf#page=98",
+        "nz_tariff_code": "61091002",
+        "preference_valid": true,
+        "source_line_reference": "items[2]",
+        "classification_reviewed": false
+      },
+      {
+        "rate": 0.1,
+        "duty_nzd": "66.74",
+        "value_nzd": "667.42",
+        "tariff_source": "https://www.customs.govt.nz/media/rxuexxcm/section-xi-effective-20-october-2026.pdf#page=98",
+        "nz_tariff_code": "61091002",
+        "preference_valid": true,
+        "source_line_reference": "items[3]",
+        "classification_reviewed": false
+      }
+    ],
+    "customs_levy_ex_gst": "73.87",
+    "known_charges_total": "978.30",
+    "landed_cost_complete": false,
+    "levies_including_gst": "136.21",
+    "customs_release_status": "not_requested",
+    "source_document_number": "AS022412210005",
+    "customs_submission_enabled": false,
+    "original_destination_country": "PRC",
+    "additional_fees_including_gst": "0.00",
+    "levy_pass_through_to_importer": "not_assumed",
+    "manual_broker_review_required": true,
+    "assessment_destination_country": "NZ"
+  },
+  "s06_packet_checks": {
+    "invoice_arithmetic": {
+      "reconciles": true,
+      "printed_total": 54137.4,
+      "sum_of_priced_lines": 54137.4
+    },
+    "row_arithmetic_issues": [],
+    "source_issues": [
+      "explicit_origin_missing",
+      "origin_preference_not_established",
+      "currency_code_unresolved",
+      "international_freight_not_printed",
+      "international_insurance_not_printed"
+    ],
+    "quantity_check": {
+      "status": "candidate_quantity_match",
+      "invoice_unit": "DZ",
+      "packing_unit": "DZ",
+      "invoice_quantity": 9612,
+      "packing_quantity": 9612
+    },
+    "weight_check": {
+      "status": "candidate_gross_weight_match",
+      "packing_net": 7116.75,
+      "packing_unit": "KG",
+      "packing_gross": 7907.5,
+      "transport_unit": "KGS",
+      "transport_gross": 7907.5
+    },
+    "linkage_status": "Three documents copied from the prior DHL SK05 case. Invoice/packing reference SK05 and matching parties, route, packages and weight support a candidate association; common printed bill reference and independent source provenance remain to be verified.",
+    "actual_nz_charges_status": "Original destination is outside New Zealand or unresolved. No actual NZ duty, GST or fees are applied.",
+    "route_check": {
+      "status": "port_text_difference_review",
+      "invoice_loading_port": "NINGBO",
+      "transport_loading_port": "NINGBO",
+      "invoice_destination_port": "NEW YORK",
+      "transport_destination_port": "NEW YORK, NY"
+    },
+    "package_check": {
+      "status": "candidate_package_count_match",
+      "invoice_packages": 1095,
+      "packing_packages": 1095,
+      "transport_packages": 1095
+    },
+    "party_check": [
+      {
+        "field": "seller_name",
+        "status": "candidate_party_name_match",
+        "invoice": "HANGZHOU QIANWANG DRESS CO., LTD",
+        "packing": "HANGZHOU QIANWANG DRESS CO., LTD",
+        "transport": "HANGZHOU QIANWANG DRESS CO., LTD."
+      },
+      {
+        "field": "consignee_name",
+        "status": "candidate_party_name_match",
+        "invoice": "SWAK KIDS INC",
+        "packing": "SWAK KIDS INC",
+        "transport": "SWAK KIDS INC"
+      }
+    ]
+  },
+  "source_scope": "Eight actual source PDFs; five invoice-only cases plus an earlier curated three-document apparel packet candidate. Original destinations China, Singapore and the United States are preserved. None is verified as an actual NZ import. No original mug/laptop invoice was added.",
+  "interpretation_limits": "Invoice totals and total quantities were visually cross-checked for six invoices. Arithmetic is deterministic, not a full per-field extraction-accuracy benchmark. Packet association and uncertain fields require human review.",
+  "settings_notes": "Atlas keeps citations enabled and parses with R-1 automatically. Numeric confidence is returned by Atlas; its exposed Extract config does not expose the Studio numerical_confidence:false setting.",
+  "processing_passes": {
+    "source_runs": 2,
+    "source_records_scheduled": 16,
+    "compute_only_refreshes": 1,
+    "compute_records_scheduled": 6,
+    "transport_only_refreshes": 1,
+    "transport_source_rows_scheduled": 8,
+    "note": "The transport refresh was conditioned on Transport Document: seven nonmatching rows skipped that extract, and the one scanned bill received the additional extraction. Two full source passes and a compute-only refresh were also run."
+  },
+  "reported_spend": "No monetary spend or full credit tally returned by the workflow MCP; no amount inferred.",
+  "empty_unused_draft": {
+    "id": "a365733f-0796-4786-bac4-825cf43151cf",
+    "deletion_rejected_by_auto_review": true,
+    "retained": true
+  },
+  "s06_transport_extraction": {
+    "document_type": "bill_of_lading",
+    "document_number": "MBE16081477",
+    "document_date": "2016-08-31",
+    "shipment_reference": null,
+    "seller_name": "HANGZHOU QIANWANG DRESS CO., LTD.",
+    "consignee_name": "SWAK KIDS INC",
+    "country_of_origin": "CHINA",
+    "destination_country": "United States",
+    "destination_port": "NEW YORK, NY",
+    "loading_port": "NINGBO",
+    "transport_mode": "ocean",
+    "total_units": null,
+    "total_unit_label": null,
+    "package_count": 1095,
+    "net_weight": null,
+    "gross_weight": 7907.5,
+    "weight_unit": "KGS",
+    "source_notes": [
+      {
+        "note": "The dedicated CONTAINER NOs/SEAL NOs box is blank, but the Marks and Numbers area lists KKFU7526525/TAF50414.",
+        "page": 1
+      },
+      {
+        "note": "The destination country is not printed; United States is inferred from the New York, NY discharge, delivery, and consignee address.",
+        "page": 1
+      },
+      {
+        "note": "No separate cargo quantity or net weight is printed; 1095 CARTONS is the NO OF PKGS value, while 7907.5 KGS is labeled GROSS WEIGHT.",
+        "page": 1
+      }
+    ],
+    "container_number": "KKFU7526525",
+    "seal_number": "TAF50414",
+    "vessel_voyage": "YM UNIFORMITY/028E"
+  },
+  "transport_refinement": "General prompt/schema refinement and Deep Extract recovered the cargo-mark container and seal with citations and no manual overrides. The current bill identifier MBE16081477 differs from the earlier NBE16081477 parse; preserve the scanned identifier for review."
+}

@@ -1,0 +1,2159 @@
+{
+  "workflow": {
+    "_id": "0e29e46a-f0d3-414a-8201-91daddaaf793",
+    "orgId": "25e89aa6-e156-462d-a016-10bb8171fa8e",
+    "name": "DHL Global Forwarding | NZ Customs Preparation | Real Documents + Scenarios",
+    "slug": "dhl-global-forwarding-nz-customs-preparation-real-documents-scenarios",
+    "type": "workflow",
+    "parentId": null,
+    "emailEnabled": false,
+    "autoRunEnabled": false,
+    "dataRetentionDays": null,
+    "documentUrlExpirationMinutes": 60,
+    "lastActivityAt": null,
+    "lastRunAt": "2026-11-12T17:19:11.876Z",
+    "version": 6,
+    "createdAt": "2026-11-12T16:58:11.971Z",
+    "updatedAt": "2026-11-12T17:19:12.119Z",
+    "myLevel": "owner",
+    "ownerUserId": "9cfd5b69-e670-4d78-889a-b90195b49381",
+    "nameSearch": "'customs':5 'dhl':1 'documents':8 'forwarding':3 'global':2 'nz':4 'preparation':6 'real':7 'scenarios':9",
+    "dataRetentionWarning7SentAt": null,
+    "dataRetentionWarning1SentAt": null,
+    "dataRetentionCleanupPendingAt": null,
+    "dataRetentionCompletionNotifiedAt": null,
+    "dataRetentionCleanupRowCount": 0,
+    "dataRetentionCleanupGeneratedRowCount": 0,
+    "dataRetentionCleanupDocumentCount": 0,
+    "dataRetentionCleanupReviewCount": 0,
+    "dataRetentionCleanupSnapshotCount": 0,
+    "url": "https://workflows.reducto.ai/workflows/dhl-global-forwarding-nz-customs-preparation-real-documents-scenarios"
+  },
+  "tables": [
+    {
+      "_id": "8ebc93a3-84cd-48d7-a985-27507cb7d721",
+      "kind": "root",
+      "name": "Main"
+    },
+    {
+      "_id": "ac0c6226-169a-4daa-ba94-f5b019c05d08",
+      "kind": "aggregate",
+      "name": "Shipment"
+    }
+  ],
+  "nodes": [
+    {
+      "_id": "1045a6f0-0cf2-430f-b85d-a554832cb75a",
+      "name": "Source",
+      "type": "source",
+      "dependencies": []
+    },
+    {
+      "_id": "01a1d0b2-6da8-769a-b324-df0d3da28ec0",
+      "name": "DocumentType",
+      "type": "classify",
+      "dependencies": [
+        {
+          "nodeId": "1045a6f0-0cf2-430f-b85d-a554832cb75a"
+        }
+      ]
+    },
+    {
+      "_id": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "name": "Invoice",
+      "type": "extract",
+      "dependencies": [
+        {
+          "nodeId": "01a1d0b2-6da8-769a-b324-df0d3da28ec0"
+        }
+      ]
+    },
+    {
+      "_id": "01a1d0b3-155c-7638-93d0-1a4c84ab5d6a",
+      "name": "Origin",
+      "type": "extract",
+      "dependencies": [
+        {
+          "nodeId": "01a1d0b2-6da8-769a-b324-df0d3da28ec0"
+        }
+      ]
+    },
+    {
+      "_id": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "name": "Packing",
+      "type": "extract",
+      "dependencies": [
+        {
+          "nodeId": "01a1d0b2-6da8-769a-b324-df0d3da28ec0"
+        }
+      ]
+    },
+    {
+      "_id": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "name": "Transport",
+      "type": "extract",
+      "dependencies": [
+        {
+          "nodeId": "01a1d0b2-6da8-769a-b324-df0d3da28ec0"
+        }
+      ]
+    },
+    {
+      "_id": "01a1d0b4-5bc3-75ec-9b55-516b12aae51a",
+      "name": "Shipment",
+      "type": "aggregate",
+      "dependencies": [
+        {
+          "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa"
+        },
+        {
+          "nodeId": "01a1d0b3-155c-7638-93d0-1a4c84ab5d6a"
+        },
+        {
+          "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424"
+        },
+        {
+          "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2"
+        }
+      ]
+    },
+    {
+      "_id": "01a1d0b4-d8b6-71c9-90d1-bc96e856f0dc",
+      "name": "Reconcile",
+      "type": "compute",
+      "dependencies": [
+        {
+          "nodeId": "01a1d0b4-5bc3-75ec-9b55-516b12aae51a"
+        }
+      ]
+    },
+    {
+      "_id": "01a1d0b6-7c87-77ca-bc51-99d3d9dd4dcd",
+      "name": "Checks",
+      "type": "compute",
+      "dependencies": [
+        {
+          "nodeId": "01a1d0b4-d8b6-71c9-90d1-bc96e856f0dc"
+        }
+      ]
+    },
+    {
+      "_id": "01a1d0b7-853e-767f-a9ac-5bc0a1d8deb5",
+      "name": "Inputs",
+      "type": "compute",
+      "dependencies": [
+        {
+          "nodeId": "01a1d0b6-7c87-77ca-bc51-99d3d9dd4dcd"
+        }
+      ]
+    },
+    {
+      "_id": "01a1d0b8-3768-7165-8499-ea0b473d8c5a",
+      "name": "Calculate",
+      "type": "compute",
+      "dependencies": [
+        {
+          "nodeId": "01a1d0b7-853e-767f-a9ac-5bc0a1d8deb5"
+        }
+      ]
+    },
+    {
+      "_id": "01a1d0b9-a20b-70f9-8c27-925a856ca36f",
+      "name": "Prepare",
+      "type": "compute",
+      "dependencies": [
+        {
+          "nodeId": "01a1d0b8-3768-7165-8499-ea0b473d8c5a"
+        }
+      ]
+    },
+    {
+      "_id": "01a1d0b9-d217-7733-831a-3bda866b6ebc",
+      "name": "Broker Review — Preparation Only",
+      "type": "review",
+      "dependencies": [
+        {
+          "nodeId": "01a1d0b9-a20b-70f9-8c27-925a856ca36f"
+        }
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "_id": "022c0bf7-4957-4f75-b12a-de4dcd53c05c",
+      "name": "Case",
+      "type": "text",
+      "nodeId": "01a1d0b4-5bc3-75ec-9b55-516b12aae51a",
+      "hasFormula": false
+    },
+    {
+      "_id": "1bc8babd-9f85-47fe-9afe-03a5d9f34303",
+      "name": "prepared_record",
+      "type": "object",
+      "nodeId": "01a1d0b9-a20b-70f9-8c27-925a856ca36f",
+      "hasFormula": true
+    },
+    {
+      "_id": "336204e3-3077-480b-a632-bd23657fbef8",
+      "name": "document_type",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "3ecf725f-f79a-49a4-8266-bbb36125f29a",
+      "name": "document_type",
+      "type": "text",
+      "nodeId": "01a1d0b3-155c-7638-93d0-1a4c84ab5d6a",
+      "hasFormula": false
+    },
+    {
+      "_id": "59497a75-6cc2-4b56-9417-4a8d0e9af189",
+      "name": "invoice_arithmetic",
+      "type": "object",
+      "nodeId": "01a1d0b6-7c87-77ca-bc51-99d3d9dd4dcd",
+      "hasFormula": true
+    },
+    {
+      "_id": "59f70d0c-ed76-448c-bf10-27e2e29fa281",
+      "name": "Classification",
+      "type": "text",
+      "nodeId": "01a1d0b2-6da8-769a-b324-df0d3da28ec0",
+      "hasFormula": false
+    },
+    {
+      "_id": "68360427-b931-43a2-a75c-937c4c125109",
+      "name": "invoice",
+      "type": "object",
+      "nodeId": "01a1d0b4-d8b6-71c9-90d1-bc96e856f0dc",
+      "hasFormula": true
+    },
+    {
+      "_id": "7670c595-01e5-404f-ad48-6c3d1d75b72f",
+      "name": "charges",
+      "type": "object",
+      "nodeId": "01a1d0b8-3768-7165-8499-ea0b473d8c5a",
+      "hasFormula": true
+    },
+    {
+      "_id": "ad01f7e5-120e-4034-b533-66a7b9436e2a",
+      "name": "document_type",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "ba150591-a207-493a-8fcb-4bf1708b8966",
+      "name": "Reviewer",
+      "type": "enum",
+      "nodeId": "01a1d0b9-d217-7733-831a-3bda866b6ebc",
+      "hasFormula": false
+    },
+    {
+      "_id": "bf00f1bc-ffe5-4887-b497-73e554138699",
+      "name": "assessment",
+      "type": "object",
+      "nodeId": "01a1d0b7-853e-767f-a9ac-5bc0a1d8deb5",
+      "hasFormula": true
+    },
+    {
+      "_id": "cc207eaf-d789-4a82-baf3-74fe68887cc0",
+      "name": "document_type",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "4e77e219-8421-4089-8de3-dfec819dcb60",
+      "name": "synthetic_rule_validation",
+      "type": "object",
+      "nodeId": "01a1d0b8-3768-7165-8499-ea0b473d8c5a",
+      "hasFormula": true
+    },
+    {
+      "_id": "5c9e1a14-ce5c-4201-b7b9-71f4c56ce0e6",
+      "name": "document_number",
+      "type": "text",
+      "nodeId": "01a1d0b3-155c-7638-93d0-1a4c84ab5d6a",
+      "hasFormula": false
+    },
+    {
+      "_id": "70b8263e-82bf-431b-955d-556bcf012a5b",
+      "name": "packing",
+      "type": "object",
+      "nodeId": "01a1d0b4-d8b6-71c9-90d1-bc96e856f0dc",
+      "hasFormula": true
+    },
+    {
+      "_id": "88a6b8fa-01c0-4ae2-abb2-4de0db73c0c3",
+      "name": "rules_snapshot",
+      "type": "object",
+      "nodeId": "01a1d0b7-853e-767f-a9ac-5bc0a1d8deb5",
+      "hasFormula": true
+    },
+    {
+      "_id": "8bff0be0-40a4-431f-9444-864addef1333",
+      "name": "document_number",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "9c2b5c8e-cbe2-4b75-a727-c2f92aa2f651",
+      "name": "document_number",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "a36be0c3-9417-4d5c-b956-9c48a040666a",
+      "name": "document_number",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "c398da07-3b87-4fe4-ab53-b2761f29e3d4",
+      "name": "Review status",
+      "type": "enum",
+      "nodeId": "01a1d0b9-d217-7733-831a-3bda866b6ebc",
+      "hasFormula": false
+    },
+    {
+      "_id": "d68d65a1-c3bc-45bd-87ca-00b2710bf709",
+      "name": "row_arithmetic_issues",
+      "type": "array",
+      "nodeId": "01a1d0b6-7c87-77ca-bc51-99d3d9dd4dcd",
+      "hasFormula": true
+    },
+    {
+      "_id": "effef296-4407-48d0-985d-f1cca37f84f3",
+      "name": "uploads",
+      "type": "array",
+      "nodeId": "01a1d0b4-5bc3-75ec-9b55-516b12aae51a",
+      "hasFormula": false
+    },
+    {
+      "_id": "fc214813-656e-4f29-a642-099ffe5adcfe",
+      "name": "review_reasons",
+      "type": "array",
+      "nodeId": "01a1d0b9-a20b-70f9-8c27-925a856ca36f",
+      "hasFormula": true
+    },
+    {
+      "_id": "1a8fce93-82ea-4b72-b6a8-f83986df79a6",
+      "name": "docs",
+      "type": "array",
+      "nodeId": "01a1d0b4-5bc3-75ec-9b55-516b12aae51a",
+      "hasFormula": false
+    },
+    {
+      "_id": "39e423aa-88d8-4aae-87eb-3b0501da1aba",
+      "name": "document_date",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "99a5f3af-2704-4c6e-967a-03de1c977d1c",
+      "name": "scenario_statutory_total_nzd",
+      "type": "number",
+      "nodeId": "01a1d0b9-a20b-70f9-8c27-925a856ca36f",
+      "hasFormula": true
+    },
+    {
+      "_id": "a174dd89-c0c0-4323-b0b8-fc3fa9b3b150",
+      "name": "transport",
+      "type": "object",
+      "nodeId": "01a1d0b4-d8b6-71c9-90d1-bc96e856f0dc",
+      "hasFormula": true
+    },
+    {
+      "_id": "a62ef5ab-c405-4317-9865-0307c2ec1658",
+      "name": "document_date",
+      "type": "text",
+      "nodeId": "01a1d0b3-155c-7638-93d0-1a4c84ab5d6a",
+      "hasFormula": false
+    },
+    {
+      "_id": "aebe8699-795e-4053-85b8-de6b55d857ef",
+      "name": "document_date",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "ca60b651-d4a5-4473-9952-1ec52a9ba53b",
+      "name": "source_issues",
+      "type": "array",
+      "nodeId": "01a1d0b6-7c87-77ca-bc51-99d3d9dd4dcd",
+      "hasFormula": true
+    },
+    {
+      "_id": "dcf116c9-aa07-4d22-b1d2-72836cbb25bc",
+      "name": "document_date",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "06df13ae-801b-4fd4-9f8f-7799e149e59a",
+      "name": "quantity_check",
+      "type": "object",
+      "nodeId": "01a1d0b6-7c87-77ca-bc51-99d3d9dd4dcd",
+      "hasFormula": true
+    },
+    {
+      "_id": "1a0281be-838c-4cf0-8618-0831be39d9be",
+      "name": "document_status",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "74f02ffc-6481-4972-9c55-ef126aeb42aa",
+      "name": "manual_review_required",
+      "type": "boolean",
+      "nodeId": "01a1d0b9-a20b-70f9-8c27-925a856ca36f",
+      "hasFormula": true
+    },
+    {
+      "_id": "932e8473-bb60-41a9-b27a-9e84a73ae5b9",
+      "name": "shipment_reference",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "d6dba25f-0ae8-45b5-b8da-4e2ea45eb8cd",
+      "name": "shipment_reference",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "e7c84182-ac43-49d7-a51b-f38aa0c53987",
+      "name": "document_counts",
+      "type": "object",
+      "nodeId": "01a1d0b4-d8b6-71c9-90d1-bc96e856f0dc",
+      "hasFormula": true
+    },
+    {
+      "_id": "fe298f81-2423-42dc-949c-1919522f4a92",
+      "name": "shipment_reference",
+      "type": "text",
+      "nodeId": "01a1d0b3-155c-7638-93d0-1a4c84ab5d6a",
+      "hasFormula": false
+    },
+    {
+      "_id": "1e0d09cf-c99e-43b1-9774-193dec5d5610",
+      "name": "missing_documents",
+      "type": "array",
+      "nodeId": "01a1d0b4-d8b6-71c9-90d1-bc96e856f0dc",
+      "hasFormula": true
+    },
+    {
+      "_id": "50f01ee7-2462-46c1-827a-698dbcc9fab9",
+      "name": "shipment_reference",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "c391bba2-99f0-4cc8-906c-6fe025312349",
+      "name": "seller_name",
+      "type": "text",
+      "nodeId": "01a1d0b3-155c-7638-93d0-1a4c84ab5d6a",
+      "hasFormula": false
+    },
+    {
+      "_id": "e45f330c-e01d-4d25-8c0f-b155410ecf51",
+      "name": "weight_check",
+      "type": "object",
+      "nodeId": "01a1d0b6-7c87-77ca-bc51-99d3d9dd4dcd",
+      "hasFormula": true
+    },
+    {
+      "_id": "e4a95e02-87f7-4844-8b3b-eb14dad5c1d8",
+      "name": "seller_name",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "fca8f597-0bbe-4867-b4dd-9990332d82df",
+      "name": "seller_name",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "1470ab32-a88e-41f1-82b0-c4d48109bb3b",
+      "name": "consignee_name",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "7c1d31f2-9580-4025-a74f-3e64847976e1",
+      "name": "purchase_order",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "955575bc-a34f-4448-8b59-187c29a247b3",
+      "name": "consignee_name",
+      "type": "text",
+      "nodeId": "01a1d0b3-155c-7638-93d0-1a4c84ab5d6a",
+      "hasFormula": false
+    },
+    {
+      "_id": "d800cf47-570e-48f7-bf34-27d536d2df90",
+      "name": "consignee_name",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "f5005253-0aa0-4fcf-b846-abfe95335877",
+      "name": "linkage_status",
+      "type": "text",
+      "nodeId": "01a1d0b6-7c87-77ca-bc51-99d3d9dd4dcd",
+      "hasFormula": true
+    },
+    {
+      "_id": "fd6f995c-8b13-40c6-a012-e5c58a48cfa3",
+      "name": "source_manifest",
+      "type": "array",
+      "nodeId": "01a1d0b4-d8b6-71c9-90d1-bc96e856f0dc",
+      "hasFormula": true
+    },
+    {
+      "_id": "2f2dfbd0-0da5-4843-b78e-d9e635158870",
+      "name": "country_of_origin",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "957f3d2f-a475-4cc9-89a0-b17267342ae0",
+      "name": "actual_nz_charges_status",
+      "type": "text",
+      "nodeId": "01a1d0b6-7c87-77ca-bc51-99d3d9dd4dcd",
+      "hasFormula": true
+    },
+    {
+      "_id": "9f5d7a36-3da5-4461-93db-810d4f981a7b",
+      "name": "country_of_origin",
+      "type": "text",
+      "nodeId": "01a1d0b3-155c-7638-93d0-1a4c84ab5d6a",
+      "hasFormula": false
+    },
+    {
+      "_id": "b82397db-5f02-4ec7-89c8-e821f1e496b3",
+      "name": "country_of_origin",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "ca60b7e6-a9f5-48d7-bec9-7d540748a294",
+      "name": "seller_name",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "01197e8a-ac0e-4b23-94bc-2a85ea01c12d",
+      "name": "consignee_name",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "348970cf-ba3b-4c69-ae76-346791b60c34",
+      "name": "destination_country",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "54b6ec3b-527b-408f-9eec-a1bff680aae5",
+      "name": "destination_country",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "79d78d4c-c7cb-41c4-9867-60d450cc7e67",
+      "name": "route_check",
+      "type": "object",
+      "nodeId": "01a1d0b6-7c87-77ca-bc51-99d3d9dd4dcd",
+      "hasFormula": true
+    },
+    {
+      "_id": "af67ff61-1bcf-47f1-9b2c-5410b890844a",
+      "name": "items",
+      "type": "array",
+      "nodeId": "01a1d0b3-155c-7638-93d0-1a4c84ab5d6a",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "row_number"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "sku"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "purchase_order"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "description"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "color"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "size"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "country_of_origin"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "hs_code_printed"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "quantity"
+          ],
+          "type": "number"
+        },
+        {
+          "path": [
+            "unit"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "unit_price"
+          ],
+          "type": "number"
+        },
+        {
+          "path": [
+            "line_amount"
+          ],
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "_id": "037baec5-a65b-4aad-9939-b0a17d33dfcb",
+      "name": "source_notes",
+      "type": "array",
+      "nodeId": "01a1d0b3-155c-7638-93d0-1a4c84ab5d6a",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "note"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "page"
+          ],
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "_id": "28b4de2f-3f34-4374-ac5d-73c7249e868e",
+      "name": "package_check",
+      "type": "object",
+      "nodeId": "01a1d0b6-7c87-77ca-bc51-99d3d9dd4dcd",
+      "hasFormula": true
+    },
+    {
+      "_id": "2ea89163-f108-4078-af17-d30b67098edd",
+      "name": "destination_port",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "66992c41-68ed-4f8a-9e4c-c7f58557b1d2",
+      "name": "seller_country",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "abb4a8a7-542f-446a-afa5-224fc2d7eba0",
+      "name": "destination_port",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "67e583cf-1c5a-4f70-9910-0845fefed8a7",
+      "name": "loading_port",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "7a56ac24-9f3e-4886-b90e-7dd0270021b9",
+      "name": "party_check",
+      "type": "array",
+      "nodeId": "01a1d0b6-7c87-77ca-bc51-99d3d9dd4dcd",
+      "hasFormula": true
+    },
+    {
+      "_id": "a49ea143-1c23-4ffa-a740-fb677f388b8f",
+      "name": "manufacturer_name",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "c8022a61-7e50-4e68-b04d-019e9e091f7e",
+      "name": "loading_port",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "05cdb584-5f3f-4a05-ac6d-401d663e87f2",
+      "name": "transport_mode",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "2871c775-16a8-4dd8-9063-15a7a591ecb2",
+      "name": "transport_mode",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "cfb2312f-b5fc-4b64-b94c-e04e1c36fc73",
+      "name": "manufacturer_country",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "06c99a95-b467-4182-bc9a-c50724a83c7f",
+      "name": "country_of_origin",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "ca476cba-da84-413e-a711-2ff5e110eea9",
+      "name": "total_units",
+      "type": "number",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "f0c112ed-7cff-498f-81e5-022a3ec82b7c",
+      "name": "total_units",
+      "type": "number",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "373e74b2-b97a-4b18-a646-cebd8fbd8444",
+      "name": "destination_country",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "73757bab-c39d-4d92-86dd-c13bf1ecf18e",
+      "name": "total_unit_label",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "ff9a0a3e-4967-4f0b-9871-c1282902922f",
+      "name": "total_unit_label",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "07c6f44d-43b4-4561-bdee-e16072beba1f",
+      "name": "destination_port",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "6a83600b-0b06-45a2-a3fa-95c42819e03f",
+      "name": "package_count",
+      "type": "number",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "72a97dd6-5bbb-4c17-a3ed-8f4d61fd6ae9",
+      "name": "package_count",
+      "type": "number",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "00cda4f4-e190-44e7-a7e1-0d2869840d30",
+      "name": "net_weight",
+      "type": "number",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "6e658467-6015-457c-a4e0-0b2c0261a24e",
+      "name": "net_weight",
+      "type": "number",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "9ea9ae0a-cd45-450f-86b3-6fdd06c78ec1",
+      "name": "loading_port",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "1bcc84c2-706c-4d1c-a30b-70dd0522fa93",
+      "name": "gross_weight",
+      "type": "number",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "a22ec450-018f-4427-ad0b-09e559ce71e4",
+      "name": "transport_mode",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "eeb9ee07-0f45-466a-a9b6-64adce16a6aa",
+      "name": "gross_weight",
+      "type": "number",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "242b0311-fa34-4c59-9027-872dfb526be5",
+      "name": "incoterm",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "752cf836-e0c8-4fdb-9497-dcdb176872b2",
+      "name": "weight_unit",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "be0ac9d6-0f4f-4917-ab2d-1ab8f2d04a41",
+      "name": "weight_unit",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "a2a3d65e-34e3-40de-9723-751c9087c390",
+      "name": "source_notes",
+      "type": "array",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "note"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "page"
+          ],
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "_id": "a3ec1cb2-16f6-41fb-9946-fc7f5de5f756",
+      "name": "currency",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "fa5b7708-fe53-4533-9ae2-a0f72dffcc56",
+      "name": "items",
+      "type": "array",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "row_number"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "sku"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "purchase_order"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "description"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "color"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "size"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "country_of_origin"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "hs_code_printed"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "quantity"
+          ],
+          "type": "number"
+        },
+        {
+          "path": [
+            "unit"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "unit_price"
+          ],
+          "type": "number"
+        },
+        {
+          "path": [
+            "line_amount"
+          ],
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "_id": "01acf6eb-6051-4368-9326-0afdb156c293",
+      "name": "invoice_total",
+      "type": "number",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "116b2ebb-7767-4ec1-aec9-78b804f8c4b4",
+      "name": "source_notes",
+      "type": "array",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "note"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "page"
+          ],
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "_id": "5a56d2aa-41fb-4bd6-a6e4-bed09dbf22cf",
+      "name": "container_number",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "3977e073-1664-447c-b724-ca10c2cd9c96",
+      "name": "total_units",
+      "type": "number",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "a3166451-9529-4d6c-ba61-e101262bd85f",
+      "name": "seal_number",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "d250e7e0-e8a0-4a81-a2d7-2caa720524a7",
+      "name": "container_number",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "98701e42-0cfb-4ab8-bc3e-2d580440c9c3",
+      "name": "total_unit_label",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "9f6481b3-85f0-49ae-bd18-55e5a963f02f",
+      "name": "seal_number",
+      "type": "text",
+      "nodeId": "01a1d0b3-2449-73ae-9616-1fa9260b5424",
+      "hasFormula": false
+    },
+    {
+      "_id": "ed4c62b0-a9e6-4b78-b1a7-00a2d061ab2f",
+      "name": "vessel_voyage",
+      "type": "text",
+      "nodeId": "01a1d0b3-3194-71a8-a0d9-cb8a5558eff2",
+      "hasFormula": false
+    },
+    {
+      "_id": "be9ced5c-91a7-439b-9b98-d9c0a3df28db",
+      "name": "package_count",
+      "type": "number",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "2878e7a0-617f-48bb-ba73-a134143c028b",
+      "name": "net_weight",
+      "type": "number",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "4b1b3b98-fa6e-47d1-9333-1710245b2600",
+      "name": "gross_weight",
+      "type": "number",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "21e7305d-ea0b-49df-a3f7-b670b2e1bf14",
+      "name": "weight_unit",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "c26a84b9-cca3-4ddd-a7cf-ac4c995ad57b",
+      "name": "freight_amount",
+      "type": "number",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "8a98e058-920f-4cca-9396-a68b585a667d",
+      "name": "freight_currency",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "132b74bf-5865-4234-9dbb-e06e792da885",
+      "name": "insurance_amount",
+      "type": "number",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "687b0a02-6ff7-4e90-bda3-e89c147604f5",
+      "name": "insurance_currency",
+      "type": "text",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false
+    },
+    {
+      "_id": "dc2bb6b6-1e3b-4b04-97ff-a88b5c1f955a",
+      "name": "items",
+      "type": "array",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "row_number"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "sku"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "purchase_order"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "description"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "color"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "size"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "country_of_origin"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "hs_code_printed"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "quantity"
+          ],
+          "type": "number"
+        },
+        {
+          "path": [
+            "unit"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "unit_price"
+          ],
+          "type": "number"
+        },
+        {
+          "path": [
+            "line_amount"
+          ],
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "_id": "15f2ffeb-36a2-4896-9a59-e844946701dd",
+      "name": "supporting_lines",
+      "type": "array",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "description"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "hs_code_printed"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "quantity"
+          ],
+          "type": "number"
+        },
+        {
+          "path": [
+            "unit"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "unit_price"
+          ],
+          "type": "number"
+        },
+        {
+          "path": [
+            "line_amount"
+          ],
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "_id": "1d01c17b-a1b6-42cd-9bab-1371ad79471d",
+      "name": "source_notes",
+      "type": "array",
+      "nodeId": "01a1d0b3-03f6-7585-8b2a-401c8871c7aa",
+      "hasFormula": false,
+      "subfieldPaths": [
+        {
+          "path": [
+            "note"
+          ],
+          "type": "text"
+        },
+        {
+          "path": [
+            "page"
+          ],
+          "type": "number"
+        }
+      ]
+    }
+  ],
+  "sampleRowByTable": {
+    "8ebc93a3-84cd-48d7-a985-27507cb7d721": {
+      "consignee_name": "LF Logistics Service Pte Ltd",
+      "invoice_total": 35703.33,
+      "destination_port": "Singapore/SG",
+      "supporting_lines": [],
+      "document_status": "Pending Approval",
+      "source_notes": [
+        {
+          "note": "Pending Approval",
+          "page": 1
+        },
+        {
+          "note": "WARNING - This invoice may not be final. This shipment has not been closed and additional changes may be",
+          "page": 1
+        },
+        {
+          "note": "Shipment Status: OPEN",
+          "page": 1
+        }
+      ],
+      "incoterm": "EXW Irvine",
+      "destination_country": "Singapore",
+      "total_units": 6529,
+      "document_date": "04/12/24",
+      "shipment_reference": "5011959415",
+      "Classification": "Commercial Invoice",
+      "seller_country": "USA",
+      "loading_port": "Los Angeles (CA)/US",
+      "currency": "USD",
+      "manufacturer_name": "Distribuidora Moyel, S.A. De C.V.",
+      "document_type": "commercial_invoice",
+      "package_count": 106,
+      "seller_name": "INX PRINTS, INC.",
+      "manufacturer_country": "Mexico",
+      "items": [
+        {
+          "sku": "VN000HFYBLK",
+          "size": null,
+          "unit": "PC",
+          "color": "Global Line SS Black",
+          "quantity": 39,
+          "row_number": null,
+          "unit_price": 5.62,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 219.18,
+          "purchase_order": "600077167500001",
+          "hs_code_printed": "6109100004",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000HFYWHT",
+          "size": null,
+          "unit": "PC",
+          "color": "Global Line SS White",
+          "quantity": 39,
+          "row_number": null,
+          "unit_price": 5.34,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 208.26,
+          "purchase_order": "600077167500002",
+          "hs_code_printed": "6109100004",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000HFYBLK",
+          "size": null,
+          "unit": "PC",
+          "color": "Global Line SS Black",
+          "quantity": 410,
+          "row_number": null,
+          "unit_price": 5.62,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 2304.2,
+          "purchase_order": "600077167600001",
+          "hs_code_printed": "6109100004",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000HFYWHT",
+          "size": null,
+          "unit": "PC",
+          "color": "Global Line SS White",
+          "quantity": 300,
+          "row_number": null,
+          "unit_price": 5.34,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 1602,
+          "purchase_order": "600077167600002",
+          "hs_code_printed": "6109100004",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000J4CBLK",
+          "size": null,
+          "unit": "PC",
+          "color": "Wrenched SS Black",
+          "quantity": 871,
+          "row_number": null,
+          "unit_price": 5.62,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 4895.02,
+          "purchase_order": "600078530200001",
+          "hs_code_printed": "6109100004",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000HG4WHT",
+          "size": null,
+          "unit": "PC",
+          "color": "Ink a Mouse SS White",
+          "quantity": 203,
+          "row_number": null,
+          "unit_price": 4.81,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 976.43,
+          "purchase_order": "600078530300001",
+          "hs_code_printed": "6109100004",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000HG2BLK",
+          "size": null,
+          "unit": "PC",
+          "color": "Scuttle SS Black",
+          "quantity": 661,
+          "row_number": null,
+          "unit_price": 5.62,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 3714.82,
+          "purchase_order": "600078530400001",
+          "hs_code_printed": "6109100004",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000HG0BLK",
+          "size": null,
+          "unit": "PC",
+          "color": "Super Chrome SS Black",
+          "quantity": 308,
+          "row_number": null,
+          "unit_price": 5.24,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 1613.92,
+          "purchase_order": "600078530500001",
+          "hs_code_printed": "6109100004",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000HFUBLK",
+          "size": null,
+          "unit": "PC",
+          "color": "Break Made SS Black",
+          "quantity": 437,
+          "row_number": null,
+          "unit_price": 5.72,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 2499.64,
+          "purchase_order": "600078530600001",
+          "hs_code_printed": "6109100004",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000HFTBLK",
+          "size": null,
+          "unit": "PC",
+          "color": "Posted SS Black",
+          "quantity": 275,
+          "row_number": null,
+          "unit_price": 5.72,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 1573,
+          "purchase_order": "600078530700001",
+          "hs_code_printed": "6109100004",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000HFTWHT",
+          "size": null,
+          "unit": "PC",
+          "color": "Posted SS White",
+          "quantity": 80,
+          "row_number": null,
+          "unit_price": 5.44,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 435.2,
+          "purchase_order": "600078530700002",
+          "hs_code_printed": "6109100004",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000GGG8CU",
+          "size": null,
+          "unit": "PC",
+          "color": "M VANS CLASSIC",
+          "quantity": 60,
+          "row_number": null,
+          "unit_price": 5.09,
+          "description": "M 100% cotton knit t-shirt",
+          "line_amount": 305.4,
+          "purchase_order": "600079014800001",
+          "hs_code_printed": "6109100004",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000GGGHLV",
+          "size": null,
+          "unit": "PC",
+          "color": "M VANS CLASSIC",
+          "quantity": 312,
+          "row_number": null,
+          "unit_price": 5.09,
+          "description": "M 100% Cotton Knit T-Shirt",
+          "line_amount": 1588.08,
+          "purchase_order": "600079014800002",
+          "hs_code_printed": "6109100004",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000GGGZ3S",
+          "size": null,
+          "unit": "PC",
+          "color": "MN VANS CLASSIC Burgundy/Black",
+          "quantity": 270,
+          "row_number": null,
+          "unit_price": 5.09,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 1374.3,
+          "purchase_order": "600079014800003",
+          "hs_code_printed": "6109100004",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000HFPBLK",
+          "size": null,
+          "unit": "PC",
+          "color": "Vans Motors SS Black",
+          "quantity": 290,
+          "row_number": null,
+          "unit_price": 5.62,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 1629.8,
+          "purchase_order": "600079014900001",
+          "hs_code_printed": "6109100004",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000HFGBLK",
+          "size": null,
+          "unit": "PC",
+          "color": "Vans Varsity SS Black",
+          "quantity": 60,
+          "row_number": null,
+          "unit_price": 5.09,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 305.4,
+          "purchase_order": "600079015000001",
+          "hs_code_printed": "6109100004",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN0A7SMYDAF",
+          "size": null,
+          "unit": "PC",
+          "color": "CLASSIC MINI DUAL PALM II SS B",
+          "quantity": 200,
+          "row_number": null,
+          "unit_price": 5.62,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 1124,
+          "purchase_order": "600079015100001",
+          "hs_code_printed": "6109100004",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000KA2BLK",
+          "size": null,
+          "unit": "PC",
+          "color": "Bucket List SS Black",
+          "quantity": 1014,
+          "row_number": null,
+          "unit_price": 5.62,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 5698.68,
+          "purchase_order": "600079015200001",
+          "hs_code_printed": "6109100004",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000HKEBLK",
+          "size": null,
+          "unit": "PC",
+          "color": "Hopper SS Black",
+          "quantity": 510,
+          "row_number": null,
+          "unit_price": 5.14,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 2621.4,
+          "purchase_order": "600079015300001",
+          "hs_code_printed": "6109100004",
+          "country_of_origin": null
+        },
+        {
+          "sku": "VN000HKCWHT",
+          "size": null,
+          "unit": "PC",
+          "color": "Spray On SS White",
+          "quantity": 190,
+          "row_number": null,
+          "unit_price": 5.34,
+          "description": "MEN KNIT T-SHIRT 100%COTTON",
+          "line_amount": 1014.6,
+          "purchase_order": "600079015400001",
+          "hs_code_printed": "6109100004",
+          "country_of_origin": null
+        }
+      ]
+    },
+    "ac0c6226-169a-4daa-ba94-f5b019c05d08": {
+      "Case": "S04",
+      "quantity_check": {
+        "status": "missing_document",
+        "invoice_unit": "Units/Sets",
+        "packing_unit": null,
+        "invoice_quantity": 1389,
+        "packing_quantity": null
+      },
+      "docs": [
+        {
+          "items": [
+            {
+              "sku": "807383",
+              "size": "2YRS",
+              "unit": "Units/Sets",
+              "color": "DARK WASH",
+              "quantity": 228,
+              "row_number": null,
+              "unit_price": 8.17,
+              "description": null,
+              "line_amount": 1862.76,
+              "purchase_order": null,
+              "hs_code_printed": null,
+              "country_of_origin": null
+            },
+            {
+              "sku": "807383",
+              "size": "3YRS",
+              "unit": "Units/Sets",
+              "color": "DARK WASH",
+              "quantity": 454,
+              "row_number": null,
+              "unit_price": 8.17,
+              "description": null,
+              "line_amount": 3709.18,
+              "purchase_order": null,
+              "hs_code_printed": null,
+              "country_of_origin": null
+            },
+            {
+              "sku": "807383",
+              "size": "4YRS",
+              "unit": "Units/Sets",
+              "color": "DARK WASH",
+              "quantity": 389,
+              "row_number": null,
+              "unit_price": 8.17,
+              "description": null,
+              "line_amount": 3178.13,
+              "purchase_order": null,
+              "hs_code_printed": null,
+              "country_of_origin": null
+            },
+            {
+              "sku": "807383",
+              "size": "5YRS",
+              "unit": "Units/Sets",
+              "color": "DARK WASH",
+              "quantity": 318,
+              "row_number": null,
+              "unit_price": 8.17,
+              "description": null,
+              "line_amount": 2598.06,
+              "purchase_order": null,
+              "hs_code_printed": null,
+              "country_of_origin": null
+            }
+          ],
+          "currency": "USD",
+          "incoterm": "FOB",
+          "file_name": "S04-bangladesh-apparel-AS022504290022.pdf",
+          "_meta:path": "S04",
+          "net_weight": 442.89,
+          "_meta:pages": 1,
+          "seal_number": null,
+          "seller_name": "REFAT GARMENTS LTD",
+          "total_units": 1389,
+          "weight_unit": null,
+          "__src_node__": "Invoice",
+          "gross_weight": null,
+          "loading_port": "CGP-Chittagong",
+          "source_notes": [],
+          "document_date": "2025-05-04",
+          "document_type": "commercial_invoice",
+          "invoice_total": 11348.13,
+          "package_count": 32,
+          "source_row_id": "01a1d0b5-9735-764d-9741-4ded6981f52f",
+          "vessel_voyage": null,
+          "Classification": "Commercial Invoice",
+          "_meta:filename": "S04-bangladesh-apparel-AS022504290022",
+          "consignee_name": "GAIPU (SHANGHAI) COMMERCIAL CO.,LTD",
+          "freight_amount": null,
+          "purchase_order": "PD202502280014",
+          "seller_country": null,
+          "transport_mode": "OCEAN",
+          "document_number": "AS022504290022",
+          "document_status": null,
+          "container_number": null,
+          "destination_port": "SHA-Shanghai",
+          "freight_currency": null,
+          "insurance_amount": null,
+          "supporting_lines": [],
+          "total_unit_label": "Units/Sets",
+          "_meta:uploaded_at": 1794502923736,
+          "country_of_origin": "Bangladesh",
+          "manufacturer_name": null,
+          "insurance_currency": null,
+          "shipment_reference": null,
+          "destination_country": "PRC",
+          "manufacturer_country": null
+        }
+      ],
+      "prepared_record": {
+        "case": "S04",
+        "assessment": {
+          "lines": [],
+          "scenario": false,
+          "assumptions": [],
+          "additional_fees": []
+        },
+        "party_check": [
+          {
+            "field": "seller_name",
+            "status": "missing_document",
+            "invoice": "REFAT GARMENTS LTD",
+            "packing": null,
+            "transport": null
+          },
+          {
+            "field": "consignee_name",
+            "status": "missing_document",
+            "invoice": "GAIPU (SHANGHAI) COMMERCIAL CO.,LTD",
+            "packing": null,
+            "transport": null
+          }
+        ],
+        "route_check": {
+          "status": "missing_document",
+          "invoice_loading_port": "CGP-Chittagong",
+          "transport_loading_port": null,
+          "invoice_destination_port": "SHA-Shanghai",
+          "transport_destination_port": null
+        },
+        "weight_check": {
+          "status": "missing_document",
+          "packing_net": null,
+          "packing_unit": null,
+          "packing_gross": null,
+          "transport_unit": null,
+          "transport_gross": null
+        },
+        "package_check": {
+          "status": "missing_document",
+          "invoice_packages": 32,
+          "packing_packages": null,
+          "transport_packages": null
+        },
+        "source_issues": [
+          "origin_preference_not_established",
+          "goods_description_missing",
+          "invoice_quantity_unit_unresolved",
+          "international_freight_not_printed",
+          "international_insurance_not_printed"
+        ],
+        "linkage_status": "Single original invoice; matching packing list and transport document have not been supplied.",
+        "quantity_check": {
+          "status": "missing_document",
+          "invoice_unit": "Units/Sets",
+          "packing_unit": null,
+          "invoice_quantity": 1389,
+          "packing_quantity": null
+        },
+        "document_counts": {
+          "invoices": 1,
+          "packing_lists": 0,
+          "origin_documents": 0,
+          "transport_documents": 0
+        },
+        "preparation_only": true,
+        "source_documents": [
+          {
+            "row": "01a1d0b5-9735-764d-9741-4ded6981f52f",
+            "file": "S04-bangladesh-apparel-AS022504290022.pdf",
+            "class": "Commercial Invoice",
+            "origin": "Bangladesh",
+            "source_notes": [],
+            "document_number": "AS022504290022",
+            "destination_port": "SHA-Shanghai",
+            "shipment_reference": null,
+            "destination_country": "PRC"
+          }
+        ],
+        "missing_documents": [
+          "packing_list",
+          "transport_document"
+        ],
+        "calculated_charges": {
+          "duty": null,
+          "status": "not_a_new_zealand_import",
+          "currency": "NZD",
+          "levy_gst": null,
+          "import_gst": null,
+          "levy_payer": null,
+          "assumptions": [],
+          "record_kind": "original_document",
+          "shipment_id": "S04",
+          "exchange_rate": null,
+          "rules_version": "nz-customs-demo-2026-11-12-v1",
+          "review_reasons": [
+            "Original destination is outside New Zealand or unresolved; no actual NZ charges applied."
+          ],
+          "additional_fees": [],
+          "mpi_levy_ex_gst": null,
+          "statutory_total": null,
+          "customs_value_nzd": null,
+          "line_calculations": [],
+          "customs_levy_ex_gst": null,
+          "known_charges_total": null,
+          "landed_cost_complete": false,
+          "levies_including_gst": null,
+          "customs_release_status": "not_requested",
+          "source_document_number": "AS022504290022",
+          "customs_submission_enabled": false,
+          "original_destination_country": "PRC",
+          "additional_fees_including_gst": null,
+          "levy_pass_through_to_importer": "not_assumed",
+          "manual_broker_review_required": true,
+          "assessment_destination_country": "PRC"
+        },
+        "invoice_arithmetic": {
+          "reconciles": true,
+          "printed_total": 11348.13,
+          "sum_of_priced_lines": 11348.13
+        },
+        "line_arithmetic_issues": [],
+        "source_document_number": "AS022504290022",
+        "actual_nz_charges_status": "Original destination is outside New Zealand or unresolved. No actual NZ duty, GST or fees are applied.",
+        "customs_submission_enabled": false,
+        "original_destination_country": "PRC",
+        "manual_broker_review_required": true
+      },
+      "missing_documents": [
+        "packing_list",
+        "transport_document"
+      ],
+      "package_check": {
+        "status": "missing_document",
+        "invoice_packages": 32,
+        "packing_packages": null,
+        "transport_packages": null
+      },
+      "synthetic_rule_validation": {
+        "failed": [],
+        "passed": 25,
+        "provenance": "Synthetic financial fixtures; native Atlas formula compared with independent Python Decimal outputs. Not real shipment facts or an extraction accuracy benchmark.",
+        "fixture_count": 25
+      },
+      "invoice_arithmetic": {
+        "reconciles": true,
+        "printed_total": 11348.13,
+        "sum_of_priced_lines": 11348.13
+      },
+      "invoice": {
+        "items": [
+          {
+            "sku": "807383",
+            "size": "2YRS",
+            "unit": "Units/Sets",
+            "color": "DARK WASH",
+            "quantity": 228,
+            "row_number": null,
+            "unit_price": 8.17,
+            "description": null,
+            "line_amount": 1862.76,
+            "purchase_order": null,
+            "hs_code_printed": null,
+            "country_of_origin": null
+          },
+          {
+            "sku": "807383",
+            "size": "3YRS",
+            "unit": "Units/Sets",
+            "color": "DARK WASH",
+            "quantity": 454,
+            "row_number": null,
+            "unit_price": 8.17,
+            "description": null,
+            "line_amount": 3709.18,
+            "purchase_order": null,
+            "hs_code_printed": null,
+            "country_of_origin": null
+          },
+          {
+            "sku": "807383",
+            "size": "4YRS",
+            "unit": "Units/Sets",
+            "color": "DARK WASH",
+            "quantity": 389,
+            "row_number": null,
+            "unit_price": 8.17,
+            "description": null,
+            "line_amount": 3178.13,
+            "purchase_order": null,
+            "hs_code_printed": null,
+            "country_of_origin": null
+          },
+          {
+            "sku": "807383",
+            "size": "5YRS",
+            "unit": "Units/Sets",
+            "color": "DARK WASH",
+            "quantity": 318,
+            "row_number": null,
+            "unit_price": 8.17,
+            "description": null,
+            "line_amount": 2598.06,
+            "purchase_order": null,
+            "hs_code_printed": null,
+            "country_of_origin": null
+          }
+        ],
+        "currency": "USD",
+        "incoterm": "FOB",
+        "file_name": "S04-bangladesh-apparel-AS022504290022.pdf",
+        "_meta:path": "S04",
+        "net_weight": 442.89,
+        "_meta:pages": 1,
+        "seal_number": null,
+        "seller_name": "REFAT GARMENTS LTD",
+        "total_units": 1389,
+        "weight_unit": null,
+        "__src_node__": "Invoice",
+        "gross_weight": null,
+        "loading_port": "CGP-Chittagong",
+        "source_notes": [],
+        "document_date": "2025-05-04",
+        "document_type": "commercial_invoice",
+        "invoice_total": 11348.13,
+        "package_count": 32,
+        "source_row_id": "01a1d0b5-9735-764d-9741-4ded6981f52f",
+        "vessel_voyage": null,
+        "Classification": "Commercial Invoice",
+        "_meta:filename": "S04-bangladesh-apparel-AS022504290022",
+        "consignee_name": "GAIPU (SHANGHAI) COMMERCIAL CO.,LTD",
+        "freight_amount": null,
+        "purchase_order": "PD202502280014",
+        "seller_country": null,
+        "transport_mode": "OCEAN",
+        "document_number": "AS022504290022",
+        "document_status": null,
+        "container_number": null,
+        "destination_port": "SHA-Shanghai",
+        "freight_currency": null,
+        "insurance_amount": null,
+        "supporting_lines": [],
+        "total_unit_label": "Units/Sets",
+        "_meta:uploaded_at": 1794502923736,
+        "country_of_origin": "Bangladesh",
+        "manufacturer_name": null,
+        "insurance_currency": null,
+        "shipment_reference": null,
+        "destination_country": "PRC",
+        "manufacturer_country": null
+      },
+      "manual_review_required": true,
+      "charges": {
+        "duty": null,
+        "status": "not_a_new_zealand_import",
+        "currency": "NZD",
+        "levy_gst": null,
+        "import_gst": null,
+        "levy_payer": null,
+        "assumptions": [],
+        "record_kind": "original_document",
+        "shipment_id": "S04",
+        "exchange_rate": null,
+        "rules_version": "nz-customs-demo-2026-11-12-v1",
+        "review_reasons": [
+          "Original destination is outside New Zealand or unresolved; no actual NZ charges applied."
+        ],
+        "additional_fees": [],
+        "mpi_levy_ex_gst": null,
+        "statutory_total": null,
+        "customs_value_nzd": null,
+        "line_calculations": [],
+        "customs_levy_ex_gst": null,
+        "known_charges_total": null,
+        "landed_cost_complete": false,
+        "levies_including_gst": null,
+        "customs_release_status": "not_requested",
+        "source_document_number": "AS022504290022",
+        "customs_submission_enabled": false,
+        "original_destination_country": "PRC",
+        "additional_fees_including_gst": null,
+        "levy_pass_through_to_importer": "not_assumed",
+        "manual_broker_review_required": true,
+        "assessment_destination_country": "PRC"
+      },
+      "route_check": {
+        "status": "missing_document",
+        "invoice_loading_port": "CGP-Chittagong",
+        "transport_loading_port": null,
+        "invoice_destination_port": "SHA-Shanghai",
+        "transport_destination_port": null
+      },
+      "party_check": [
+        {
+          "field": "seller_name",
+          "status": "missing_document",
+          "invoice": "REFAT GARMENTS LTD",
+          "packing": null,
+          "transport": null
+        },
+        {
+          "field": "consignee_name",
+          "status": "missing_document",
+          "invoice": "GAIPU (SHANGHAI) COMMERCIAL CO.,LTD",
+          "packing": null,
+          "transport": null
+        }
+      ],
+      "rules_snapshot": {
+        "fx": {
+          "to": "2026-11-22",
+          "from": "2026-11-09",
+          "source": "https://www.customs.govt.nz/business/import/customs-rates-of-exchange",
+          "convention": "NZD = foreign amount divided by foreign units per NZD. Select by entry date, not invoice date.",
+          "foreign_units_per_nzd": {
+            "USD": "0.55"
+          }
+        },
+        "scope": "Ordinary commercial goods, air or sea, supported tariff lines only. Estimates and review drafts, not declarations or release. Customs valuation must be reviewed; no automatic FTA entitlement or special-goods handling.",
+        "levies": {
+          "source": "https://www.customs.govt.nz/business/goods-levies",
+          "low_air": {
+            "mpi": "0.75",
+            "customs": "1.46"
+          },
+          "low_sea": {
+            "mpi": "0.75",
+            "customs": "1.34"
+          },
+          "high_air": {
+            "mpi": "44.57",
+            "customs": "7.24"
+          },
+          "high_sea": {
+            "mpi": "44.57",
+            "customs": "73.87"
+          },
+          "effective_from": "2026-04-01"
+        },
+        "tariff": {
+          "61091002": {
+            "source": "https://www.customs.govt.nz/media/rxuexxcm/section-xi-effective-20-october-2026.pdf#page=98",
+            "description": "Knitted cotton T-shirts, sizes not exceeding 81 cm chest",
+            "normal_rate": "0.10"
+          },
+          "61091012": {
+            "source": "https://www.customs.govt.nz/media/rxuexxcm/section-xi-effective-20-october-2026.pdf#page=98",
+            "description": "Knitted cotton T-shirts, other sizes",
+            "normal_rate": "0.10"
+          },
+          "69120001": {
+            "source": "https://www.customs.govt.nz/media/xeqlrljh/section-xiii-effective-20-october-2026.pdf",
+            "description": "Non-porcelain ceramic tableware and cooking utensils; coffee mugs require correct statistical key",
+            "normal_rate": "0.05"
+          },
+          "84713000": {
+            "source": "https://www.customs.govt.nz/media/tttlhbds/section-xvi-effective-20-october-2026.pdf#page=63",
+            "description": "Portable computers <=10kg with CPU, keyboard and display; not microphones or gaming consoles",
+            "normal_rate": "0"
+          }
+        },
+        "sources": {
+          "gst": "https://www.customs.govt.nz/sending-and-receiving/duty-and-gst/duty-and-allowances",
+          "valuation": "https://www.customs.govt.nz/business/import/valuation-for-import",
+          "tariff_index": "https://www.customs.govt.nz/business/tariffs/working-tariff-document"
+        },
+        "version": "nz-customs-demo-2026-11-12-v1",
+        "gst_rate": "0.15",
+        "valid_from": "2026-10-20",
+        "verified_through": "2026-11-12",
+        "additional_charge_policy": "Brokerage, disbursement, inspections, treatment, storage, port and delivery charges are only calculated from a supplied fee schedule/evidence and explicit tax treatment. Empty fee list is not proof that no other charges exist."
+      },
+      "actual_nz_charges_status": "Original destination is outside New Zealand or unresolved. No actual NZ duty, GST or fees are applied.",
+      "assessment": {
+        "lines": [],
+        "scenario": false,
+        "assumptions": [],
+        "additional_fees": []
+      },
+      "Review status": "Unassigned",
+      "source_issues": [
+        "origin_preference_not_established",
+        "goods_description_missing",
+        "invoice_quantity_unit_unresolved",
+        "international_freight_not_printed",
+        "international_insurance_not_printed"
+      ],
+      "row_arithmetic_issues": [],
+      "weight_check": {
+        "status": "missing_document",
+        "packing_net": null,
+        "packing_unit": null,
+        "packing_gross": null,
+        "transport_unit": null,
+        "transport_gross": null
+      },
+      "document_counts": {
+        "invoices": 1,
+        "packing_lists": 0,
+        "origin_documents": 0,
+        "transport_documents": 0
+      },
+      "uploads": [
+        {
+          "path": "S04-bangladesh-apparel-AS022504290022.pdf",
+          "uploaded_at": 1794502923736,
+          "source_row_id": "01a1d0b5-9735-764d-9741-4ded6981f52f"
+        }
+      ],
+      "linkage_status": "Single original invoice; matching packing list and transport document have not been supplied.",
+      "review_reasons": [
+        "Missing packing_list",
+        "Missing transport_document",
+        "origin_preference_not_established",
+        "goods_description_missing",
+        "invoice_quantity_unit_unresolved",
+        "international_freight_not_printed",
+        "international_insurance_not_printed",
+        "Packet association, original routes, classification, origin preference, valuation and any fees require broker review.",
+        "Original destination is outside New Zealand or unresolved; no actual NZ charges applied."
+      ],
+      "source_manifest": [
+        {
+          "row": "01a1d0b5-9735-764d-9741-4ded6981f52f",
+          "file": "S04-bangladesh-apparel-AS022504290022.pdf",
+          "class": "Commercial Invoice",
+          "origin": "Bangladesh",
+          "source_notes": [],
+          "document_number": "AS022504290022",
+          "destination_port": "SHA-Shanghai",
+          "shipment_reference": null,
+          "destination_country": "PRC"
+        }
+      ]
+    }
+  },
+  "failedNodeCount": 0
+}

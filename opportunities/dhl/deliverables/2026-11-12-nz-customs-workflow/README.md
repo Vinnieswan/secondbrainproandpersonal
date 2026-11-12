@@ -1,5 +1,13 @@
 # DHL Global Forwarding — NZ customs preparation demo
 
+## November 12, 2026 — native Atlas implementation now available
+
+[Open the working Atlas demo](https://workflows.reducto.ai/workflows/dhl-global-forwarding-nz-customs-preparation-real-documents-scenarios) · [Native runbook and verified scope](atlas/README.md) · [QA summary](atlas/qa-summary.json).
+
+The local continuation built and ran the native graph: eight source PDFs, six cases, 59 principal priced invoice rows, 25 passing native financial fixtures, cited source checks and a manual broker-review stop. Actual routes remain outside NZ; S01's NZD 978.30 calculation is a labeled what-if. Five cases remain invoice-only, and original mug/laptop documents are unavailable. Atlas S06 is the SK05 apparel candidate packet; the original source register's excluded S06 electronics candidate remains a different, excluded source. See [case mapping](atlas/case-mapping.json).
+
+The older Studio/Atlas-unavailable status, platform-neutral plan and manually transcribed fixtures below are retained as historical handoff evidence. The native graph, execution evidence and current limits are in atlas/. No actual customs filing or release is implemented.
+
 Built November 12, 2026. This is a separate Global Forwarding demonstration, not the existing DHL Supply Chain evaluation.
 
 ## Built and blocked

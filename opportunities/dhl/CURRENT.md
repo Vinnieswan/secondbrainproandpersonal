@@ -1,5 +1,15 @@
 # DHL — workspace context
 
+## November 12, 2026 — native Atlas customs demo built and run
+
+[Live Atlas workflow](https://workflows.reducto.ai/workflows/dhl-global-forwarding-nz-customs-preparation-real-documents-scenarios) · [Runbook and exact limits](deliverables/2026-11-12-nz-customs-workflow/atlas/README.md) · [QA evidence](deliverables/2026-11-12-nz-customs-workflow/atlas/qa-summary.json).
+
+Continued the attached handoff through the available Atlas MCP. Eight original PDFs form six curated cases, with cited extraction of 59 principal priced invoice rows, deterministic packet checks and manual broker review. All source rows completed, all six cases await broker review, graph validation has no issues and the final overview has no failed nodes. The six invoice totals and total quantities match visible source values. A classifier correction and general transport-prompt refinement recovered the bill's container/seal outside blank dedicated boxes without manual overrides.
+
+Twenty-five synthetic native financial fixtures matched the independent Python Decimal reference; the original 20 Python tests pass. S01's explicit NZ what-if estimate is NZD 978.30. Original China, Singapore and US routes are preserved; no actual NZ charges were asserted. Five cases remain invoice-only. Atlas S06 is the prior SK05 candidate packet, distinct from the handoff's excluded electronics S06; independent packet provenance/linkage and the scanned bill identifier need review. Real NZ packets and original mug/laptop documents remain missing. Classification, origin preference, valuation, additional costs and broker acceptance remain open.
+
+This is a DGF demonstration, separate from DSC acceptance or a customer commitment. Automatic reruns/email intake are disabled; no customs filing, payment, release, CRM change, outreach or public share was performed. Native configuration, untruncated CSVs/rows, originals, selected citations and visible chat history are preserved. The unused empty validation draft was retained after automatic approval review rejected irreversible deletion without explicit cleanup authority. Earlier Atlas-unavailable notes below describe the superseded cloud handoff.
+
 ## November 3, 2026 — executive hypotheses rebuilt from business economics
 
 [Full executive POV and ranked cases](outputs/dhl-contact-map/EXECUTIVE-POV.md) · [Primary-source registry](sources/2026-11-03-executive-hypotheses-evidence.json) · [Devin update](outputs/dhl-contact-map/HYPOTHESES-UPDATE.md) · [Update ZIP](outputs/dhl-contact-map-hypotheses-update.zip).
