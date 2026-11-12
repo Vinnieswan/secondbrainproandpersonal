@@ -1,5 +1,13 @@
 # DHL — workspace context
 
+## November 12, 2026 — DGF versus DSC and regional MD meeting brief
+
+[Revenue comparison and regional meeting brief](outputs/2026-11-12-dgf-vs-dsc-regional-md-brief.md) · [Financial calculations and source coverage](sources/2026-11-12-dgf-vs-dsc-evidence.json) · [Visible session record](transcripts/codex/2026-11-12-dgf-vs-dsc-session.md).
+
+Latest 9M 2026 external revenue shares are 22.3% for the reported Global Forwarding division (including road freight) and 21.5% for Supply Chain, using EUR 65.445bn Group revenue. FY2025 external shares were DGF alone 16.2%, DGF + Freight 20.9%, and DSC 21.3%. Do not confuse total segment revenue including internal sales with consolidated revenue contributions, or treat the 2026 broad segment as standalone air/ocean DGF.
+
+Recommended MD discovery focuses on customs readiness, shipment-desk capacity, billing completeness/cycle time and repeatable country deployment. DHL's published 30% productivity target by 2030 vs 2024 provides business context, not an expected Reducto result. Local bottlenecks, volumes, incumbent systems, savings and buying authority remain unverified; regional angles are hypotheses. Existing customs demo is demonstration evidence awaiting broker validation, and DSC evaluation/costs remain separate. No new meetings, customer commitments, source-system changes or outreach established.
+
 ## November 12, 2026 — native Atlas customs demo built and run
 
 [Live Atlas workflow](https://workflows.reducto.ai/workflows/dhl-global-forwarding-nz-customs-preparation-real-documents-scenarios) · [Runbook and exact limits](deliverables/2026-11-12-nz-customs-workflow/atlas/README.md) · [QA evidence](deliverables/2026-11-12-nz-customs-workflow/atlas/qa-summary.json).
