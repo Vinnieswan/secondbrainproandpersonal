@@ -1,0 +1,1008 @@
+[
+  {
+    "id": "D01-complete-agent-and-gates",
+    "expected": "approve_preparation",
+    "input": {
+      "input": {
+        "case_reference": "POLICY-TEST",
+        "invoice": {
+          "document_number": "TEST-INV",
+          "document_date": "2026-11-10",
+          "shipment_reference": "TEST-SHIP",
+          "destination_country": "New Zealand",
+          "country_of_origin": "USA",
+          "currency": "USD",
+          "invoice_total": 10000,
+          "total_units": 100,
+          "total_unit_label": "PC",
+          "items": [
+            {
+              "description": "Cotton T-shirts",
+              "quantity": 100,
+              "unit": "PC",
+              "unit_price": 100,
+              "line_amount": 10000,
+              "line_kind": "goods"
+            }
+          ]
+        },
+        "packing": {
+          "document_number": "TEST-INV",
+          "shipment_reference": "TEST-SHIP",
+          "items": []
+        },
+        "transport": {
+          "document_number": "TEST-BL",
+          "shipment_reference": "TEST-SHIP"
+        },
+        "document_counts": {
+          "invoices": 1,
+          "packing_lists": 1,
+          "transport_documents": 1
+        },
+        "source_manifest": [
+          {
+            "file": "SYNTHETIC-POLICY-TEST.pdf"
+          }
+        ],
+        "checks": {
+          "invoice_arithmetic": {
+            "reconciles": true
+          },
+          "row_arithmetic_issues": [],
+          "quantity_check": {
+            "status": "candidate_quantity_match"
+          },
+          "weight_check": {
+            "status": "candidate_gross_weight_match"
+          },
+          "package_check": {
+            "status": "candidate_package_count_match"
+          },
+          "party_check": [],
+          "route_check": {
+            "status": "candidate_port_text_match"
+          }
+        },
+        "assessment": {
+          "scenario": false,
+          "valuation_reviewed": true,
+          "consignment_aggregation_reviewed": true,
+          "lines": [
+            {
+              "classification_reviewed": true
+            }
+          ],
+          "product_compliance_reviewed": true
+        },
+        "charges": {
+          "statutory_total": "2936.21"
+        }
+      },
+      "gates": {
+        "policy_version": "synthetic",
+        "approval_eligible": true,
+        "hard_rejects": [],
+        "holds": []
+      },
+      "agent": {
+        "decision": "approve_preparation",
+        "item_assessments": [
+          {
+            "line_reference": "items[0]",
+            "decision": "approve_preparation",
+            "reason": "All evidence supplied",
+            "source_reference": "SYNTHETIC"
+          }
+        ],
+        "evidence_requests": []
+      }
+    }
+  },
+  {
+    "id": "D02-agent-cannot-override-hold",
+    "expected": "hold_for_evidence",
+    "input": {
+      "input": {
+        "case_reference": "POLICY-TEST",
+        "invoice": {
+          "document_number": "TEST-INV",
+          "document_date": "2026-11-10",
+          "shipment_reference": "TEST-SHIP",
+          "destination_country": "New Zealand",
+          "country_of_origin": "USA",
+          "currency": "USD",
+          "invoice_total": 10000,
+          "total_units": 100,
+          "total_unit_label": "PC",
+          "items": [
+            {
+              "description": "Cotton T-shirts",
+              "quantity": 100,
+              "unit": "PC",
+              "unit_price": 100,
+              "line_amount": 10000,
+              "line_kind": "goods"
+            }
+          ]
+        },
+        "packing": {
+          "document_number": "TEST-INV",
+          "shipment_reference": "TEST-SHIP",
+          "items": []
+        },
+        "transport": {
+          "document_number": "TEST-BL",
+          "shipment_reference": "TEST-SHIP"
+        },
+        "document_counts": {
+          "invoices": 1,
+          "packing_lists": 1,
+          "transport_documents": 1
+        },
+        "source_manifest": [
+          {
+            "file": "SYNTHETIC-POLICY-TEST.pdf"
+          }
+        ],
+        "checks": {
+          "invoice_arithmetic": {
+            "reconciles": true
+          },
+          "row_arithmetic_issues": [],
+          "quantity_check": {
+            "status": "candidate_quantity_match"
+          },
+          "weight_check": {
+            "status": "candidate_gross_weight_match"
+          },
+          "package_check": {
+            "status": "candidate_package_count_match"
+          },
+          "party_check": [],
+          "route_check": {
+            "status": "candidate_port_text_match"
+          }
+        },
+        "assessment": {
+          "scenario": false,
+          "valuation_reviewed": true,
+          "consignment_aggregation_reviewed": true,
+          "lines": [
+            {
+              "classification_reviewed": true
+            }
+          ],
+          "product_compliance_reviewed": true
+        },
+        "charges": {
+          "statutory_total": "2936.21"
+        }
+      },
+      "gates": {
+        "policy_version": "synthetic",
+        "approval_eligible": false,
+        "hard_rejects": [],
+        "holds": [
+          {
+            "code": "missing_transport",
+            "reason": "Missing evidence"
+          }
+        ]
+      },
+      "agent": {
+        "decision": "approve_preparation",
+        "item_assessments": [
+          {
+            "line_reference": "items[0]",
+            "decision": "approve_preparation",
+            "reason": "All evidence supplied",
+            "source_reference": "SYNTHETIC"
+          }
+        ],
+        "evidence_requests": []
+      }
+    }
+  },
+  {
+    "id": "D03-agent-cannot-override-reject",
+    "expected": "reject",
+    "input": {
+      "input": {
+        "case_reference": "POLICY-TEST",
+        "invoice": {
+          "document_number": "TEST-INV",
+          "document_date": "2026-11-10",
+          "shipment_reference": "TEST-SHIP",
+          "destination_country": "New Zealand",
+          "country_of_origin": "USA",
+          "currency": "USD",
+          "invoice_total": 10000,
+          "total_units": 100,
+          "total_unit_label": "PC",
+          "items": [
+            {
+              "description": "Cotton T-shirts",
+              "quantity": 100,
+              "unit": "PC",
+              "unit_price": 100,
+              "line_amount": 10000,
+              "line_kind": "goods"
+            }
+          ]
+        },
+        "packing": {
+          "document_number": "TEST-INV",
+          "shipment_reference": "TEST-SHIP",
+          "items": []
+        },
+        "transport": {
+          "document_number": "TEST-BL",
+          "shipment_reference": "TEST-SHIP"
+        },
+        "document_counts": {
+          "invoices": 1,
+          "packing_lists": 1,
+          "transport_documents": 1
+        },
+        "source_manifest": [
+          {
+            "file": "SYNTHETIC-POLICY-TEST.pdf"
+          }
+        ],
+        "checks": {
+          "invoice_arithmetic": {
+            "reconciles": true
+          },
+          "row_arithmetic_issues": [],
+          "quantity_check": {
+            "status": "candidate_quantity_match"
+          },
+          "weight_check": {
+            "status": "candidate_gross_weight_match"
+          },
+          "package_check": {
+            "status": "candidate_package_count_match"
+          },
+          "party_check": [],
+          "route_check": {
+            "status": "candidate_port_text_match"
+          }
+        },
+        "assessment": {
+          "scenario": false,
+          "valuation_reviewed": true,
+          "consignment_aggregation_reviewed": true,
+          "lines": [
+            {
+              "classification_reviewed": true
+            }
+          ],
+          "product_compliance_reviewed": true
+        },
+        "charges": {
+          "statutory_total": "2936.21"
+        }
+      },
+      "gates": {
+        "policy_version": "synthetic",
+        "approval_eligible": false,
+        "hard_rejects": [
+          {
+            "code": "unsupported_excise_scope",
+            "reason": "Specialist scope"
+          }
+        ],
+        "holds": []
+      },
+      "agent": {
+        "decision": "approve_preparation",
+        "item_assessments": [
+          {
+            "line_reference": "items[0]",
+            "decision": "approve_preparation",
+            "reason": "All evidence supplied",
+            "source_reference": "SYNTHETIC"
+          }
+        ],
+        "evidence_requests": []
+      }
+    }
+  },
+  {
+    "id": "D04-agent-missing-line",
+    "expected": "hold_for_evidence",
+    "input": {
+      "input": {
+        "case_reference": "POLICY-TEST",
+        "invoice": {
+          "document_number": "TEST-INV",
+          "document_date": "2026-11-10",
+          "shipment_reference": "TEST-SHIP",
+          "destination_country": "New Zealand",
+          "country_of_origin": "USA",
+          "currency": "USD",
+          "invoice_total": 10000,
+          "total_units": 100,
+          "total_unit_label": "PC",
+          "items": [
+            {
+              "description": "Cotton T-shirts",
+              "quantity": 100,
+              "unit": "PC",
+              "unit_price": 100,
+              "line_amount": 10000,
+              "line_kind": "goods"
+            }
+          ]
+        },
+        "packing": {
+          "document_number": "TEST-INV",
+          "shipment_reference": "TEST-SHIP",
+          "items": []
+        },
+        "transport": {
+          "document_number": "TEST-BL",
+          "shipment_reference": "TEST-SHIP"
+        },
+        "document_counts": {
+          "invoices": 1,
+          "packing_lists": 1,
+          "transport_documents": 1
+        },
+        "source_manifest": [
+          {
+            "file": "SYNTHETIC-POLICY-TEST.pdf"
+          }
+        ],
+        "checks": {
+          "invoice_arithmetic": {
+            "reconciles": true
+          },
+          "row_arithmetic_issues": [],
+          "quantity_check": {
+            "status": "candidate_quantity_match"
+          },
+          "weight_check": {
+            "status": "candidate_gross_weight_match"
+          },
+          "package_check": {
+            "status": "candidate_package_count_match"
+          },
+          "party_check": [],
+          "route_check": {
+            "status": "candidate_port_text_match"
+          }
+        },
+        "assessment": {
+          "scenario": false,
+          "valuation_reviewed": true,
+          "consignment_aggregation_reviewed": true,
+          "lines": [
+            {
+              "classification_reviewed": true
+            }
+          ],
+          "product_compliance_reviewed": true
+        },
+        "charges": {
+          "statutory_total": "2936.21"
+        }
+      },
+      "gates": {
+        "policy_version": "synthetic",
+        "approval_eligible": true,
+        "hard_rejects": [],
+        "holds": []
+      },
+      "agent": {
+        "decision": "approve_preparation",
+        "item_assessments": [],
+        "evidence_requests": []
+      }
+    }
+  },
+  {
+    "id": "D05-agent-duplicate-line",
+    "expected": "hold_for_evidence",
+    "input": {
+      "input": {
+        "case_reference": "POLICY-TEST",
+        "invoice": {
+          "document_number": "TEST-INV",
+          "document_date": "2026-11-10",
+          "shipment_reference": "TEST-SHIP",
+          "destination_country": "New Zealand",
+          "country_of_origin": "USA",
+          "currency": "USD",
+          "invoice_total": 10000,
+          "total_units": 100,
+          "total_unit_label": "PC",
+          "items": [
+            {
+              "description": "Cotton T-shirts",
+              "quantity": 100,
+              "unit": "PC",
+              "unit_price": 100,
+              "line_amount": 10000,
+              "line_kind": "goods"
+            }
+          ]
+        },
+        "packing": {
+          "document_number": "TEST-INV",
+          "shipment_reference": "TEST-SHIP",
+          "items": []
+        },
+        "transport": {
+          "document_number": "TEST-BL",
+          "shipment_reference": "TEST-SHIP"
+        },
+        "document_counts": {
+          "invoices": 1,
+          "packing_lists": 1,
+          "transport_documents": 1
+        },
+        "source_manifest": [
+          {
+            "file": "SYNTHETIC-POLICY-TEST.pdf"
+          }
+        ],
+        "checks": {
+          "invoice_arithmetic": {
+            "reconciles": true
+          },
+          "row_arithmetic_issues": [],
+          "quantity_check": {
+            "status": "candidate_quantity_match"
+          },
+          "weight_check": {
+            "status": "candidate_gross_weight_match"
+          },
+          "package_check": {
+            "status": "candidate_package_count_match"
+          },
+          "party_check": [],
+          "route_check": {
+            "status": "candidate_port_text_match"
+          }
+        },
+        "assessment": {
+          "scenario": false,
+          "valuation_reviewed": true,
+          "consignment_aggregation_reviewed": true,
+          "lines": [
+            {
+              "classification_reviewed": true
+            }
+          ],
+          "product_compliance_reviewed": true
+        },
+        "charges": {
+          "statutory_total": "2936.21"
+        }
+      },
+      "gates": {
+        "policy_version": "synthetic",
+        "approval_eligible": true,
+        "hard_rejects": [],
+        "holds": []
+      },
+      "agent": {
+        "decision": "approve_preparation",
+        "item_assessments": [
+          {
+            "line_reference": "items[0]",
+            "decision": "approve_preparation",
+            "reason": "All evidence supplied",
+            "source_reference": "SYNTHETIC"
+          },
+          {
+            "line_reference": "items[0]",
+            "decision": "approve_preparation",
+            "reason": "All evidence supplied",
+            "source_reference": "SYNTHETIC"
+          }
+        ],
+        "evidence_requests": []
+      }
+    }
+  },
+  {
+    "id": "D06-agent-extra-line",
+    "expected": "hold_for_evidence",
+    "input": {
+      "input": {
+        "case_reference": "POLICY-TEST",
+        "invoice": {
+          "document_number": "TEST-INV",
+          "document_date": "2026-11-10",
+          "shipment_reference": "TEST-SHIP",
+          "destination_country": "New Zealand",
+          "country_of_origin": "USA",
+          "currency": "USD",
+          "invoice_total": 10000,
+          "total_units": 100,
+          "total_unit_label": "PC",
+          "items": [
+            {
+              "description": "Cotton T-shirts",
+              "quantity": 100,
+              "unit": "PC",
+              "unit_price": 100,
+              "line_amount": 10000,
+              "line_kind": "goods"
+            }
+          ]
+        },
+        "packing": {
+          "document_number": "TEST-INV",
+          "shipment_reference": "TEST-SHIP",
+          "items": []
+        },
+        "transport": {
+          "document_number": "TEST-BL",
+          "shipment_reference": "TEST-SHIP"
+        },
+        "document_counts": {
+          "invoices": 1,
+          "packing_lists": 1,
+          "transport_documents": 1
+        },
+        "source_manifest": [
+          {
+            "file": "SYNTHETIC-POLICY-TEST.pdf"
+          }
+        ],
+        "checks": {
+          "invoice_arithmetic": {
+            "reconciles": true
+          },
+          "row_arithmetic_issues": [],
+          "quantity_check": {
+            "status": "candidate_quantity_match"
+          },
+          "weight_check": {
+            "status": "candidate_gross_weight_match"
+          },
+          "package_check": {
+            "status": "candidate_package_count_match"
+          },
+          "party_check": [],
+          "route_check": {
+            "status": "candidate_port_text_match"
+          }
+        },
+        "assessment": {
+          "scenario": false,
+          "valuation_reviewed": true,
+          "consignment_aggregation_reviewed": true,
+          "lines": [
+            {
+              "classification_reviewed": true
+            }
+          ],
+          "product_compliance_reviewed": true
+        },
+        "charges": {
+          "statutory_total": "2936.21"
+        }
+      },
+      "gates": {
+        "policy_version": "synthetic",
+        "approval_eligible": true,
+        "hard_rejects": [],
+        "holds": []
+      },
+      "agent": {
+        "decision": "approve_preparation",
+        "item_assessments": [
+          {
+            "line_reference": "items[0]",
+            "decision": "approve_preparation",
+            "reason": "All evidence supplied",
+            "source_reference": "SYNTHETIC"
+          },
+          {
+            "line_reference": "items[9]",
+            "decision": "approve_preparation"
+          }
+        ],
+        "evidence_requests": []
+      }
+    }
+  },
+  {
+    "id": "D07-agent-evidence-hold",
+    "expected": "hold_for_evidence",
+    "input": {
+      "input": {
+        "case_reference": "POLICY-TEST",
+        "invoice": {
+          "document_number": "TEST-INV",
+          "document_date": "2026-11-10",
+          "shipment_reference": "TEST-SHIP",
+          "destination_country": "New Zealand",
+          "country_of_origin": "USA",
+          "currency": "USD",
+          "invoice_total": 10000,
+          "total_units": 100,
+          "total_unit_label": "PC",
+          "items": [
+            {
+              "description": "Cotton T-shirts",
+              "quantity": 100,
+              "unit": "PC",
+              "unit_price": 100,
+              "line_amount": 10000,
+              "line_kind": "goods"
+            }
+          ]
+        },
+        "packing": {
+          "document_number": "TEST-INV",
+          "shipment_reference": "TEST-SHIP",
+          "items": []
+        },
+        "transport": {
+          "document_number": "TEST-BL",
+          "shipment_reference": "TEST-SHIP"
+        },
+        "document_counts": {
+          "invoices": 1,
+          "packing_lists": 1,
+          "transport_documents": 1
+        },
+        "source_manifest": [
+          {
+            "file": "SYNTHETIC-POLICY-TEST.pdf"
+          }
+        ],
+        "checks": {
+          "invoice_arithmetic": {
+            "reconciles": true
+          },
+          "row_arithmetic_issues": [],
+          "quantity_check": {
+            "status": "candidate_quantity_match"
+          },
+          "weight_check": {
+            "status": "candidate_gross_weight_match"
+          },
+          "package_check": {
+            "status": "candidate_package_count_match"
+          },
+          "party_check": [],
+          "route_check": {
+            "status": "candidate_port_text_match"
+          }
+        },
+        "assessment": {
+          "scenario": false,
+          "valuation_reviewed": true,
+          "consignment_aggregation_reviewed": true,
+          "lines": [
+            {
+              "classification_reviewed": true
+            }
+          ],
+          "product_compliance_reviewed": true
+        },
+        "charges": {
+          "statutory_total": "2936.21"
+        }
+      },
+      "gates": {
+        "policy_version": "synthetic",
+        "approval_eligible": true,
+        "hard_rejects": [],
+        "holds": []
+      },
+      "agent": {
+        "decision": "hold_for_evidence",
+        "item_assessments": [
+          {
+            "line_reference": "items[0]",
+            "decision": "approve_preparation",
+            "reason": "All evidence supplied",
+            "source_reference": "SYNTHETIC"
+          }
+        ],
+        "evidence_requests": [
+          {
+            "code": "clarify_product"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "D08-agent-reject-needs-verification",
+    "expected": "hold_for_evidence",
+    "input": {
+      "input": {
+        "case_reference": "POLICY-TEST",
+        "invoice": {
+          "document_number": "TEST-INV",
+          "document_date": "2026-11-10",
+          "shipment_reference": "TEST-SHIP",
+          "destination_country": "New Zealand",
+          "country_of_origin": "USA",
+          "currency": "USD",
+          "invoice_total": 10000,
+          "total_units": 100,
+          "total_unit_label": "PC",
+          "items": [
+            {
+              "description": "Cotton T-shirts",
+              "quantity": 100,
+              "unit": "PC",
+              "unit_price": 100,
+              "line_amount": 10000,
+              "line_kind": "goods"
+            }
+          ]
+        },
+        "packing": {
+          "document_number": "TEST-INV",
+          "shipment_reference": "TEST-SHIP",
+          "items": []
+        },
+        "transport": {
+          "document_number": "TEST-BL",
+          "shipment_reference": "TEST-SHIP"
+        },
+        "document_counts": {
+          "invoices": 1,
+          "packing_lists": 1,
+          "transport_documents": 1
+        },
+        "source_manifest": [
+          {
+            "file": "SYNTHETIC-POLICY-TEST.pdf"
+          }
+        ],
+        "checks": {
+          "invoice_arithmetic": {
+            "reconciles": true
+          },
+          "row_arithmetic_issues": [],
+          "quantity_check": {
+            "status": "candidate_quantity_match"
+          },
+          "weight_check": {
+            "status": "candidate_gross_weight_match"
+          },
+          "package_check": {
+            "status": "candidate_package_count_match"
+          },
+          "party_check": [],
+          "route_check": {
+            "status": "candidate_port_text_match"
+          }
+        },
+        "assessment": {
+          "scenario": false,
+          "valuation_reviewed": true,
+          "consignment_aggregation_reviewed": true,
+          "lines": [
+            {
+              "classification_reviewed": true
+            }
+          ],
+          "product_compliance_reviewed": true
+        },
+        "charges": {
+          "statutory_total": "2936.21"
+        }
+      },
+      "gates": {
+        "policy_version": "synthetic",
+        "approval_eligible": true,
+        "hard_rejects": [],
+        "holds": []
+      },
+      "agent": {
+        "decision": "reject",
+        "item_assessments": [
+          {
+            "line_reference": "items[0]",
+            "decision": "approve_preparation",
+            "reason": "All evidence supplied",
+            "source_reference": "SYNTHETIC"
+          }
+        ],
+        "evidence_requests": []
+      }
+    }
+  },
+  {
+    "id": "D09-agent-absent",
+    "expected": "hold_for_evidence",
+    "input": {
+      "input": {
+        "case_reference": "POLICY-TEST",
+        "invoice": {
+          "document_number": "TEST-INV",
+          "document_date": "2026-11-10",
+          "shipment_reference": "TEST-SHIP",
+          "destination_country": "New Zealand",
+          "country_of_origin": "USA",
+          "currency": "USD",
+          "invoice_total": 10000,
+          "total_units": 100,
+          "total_unit_label": "PC",
+          "items": [
+            {
+              "description": "Cotton T-shirts",
+              "quantity": 100,
+              "unit": "PC",
+              "unit_price": 100,
+              "line_amount": 10000,
+              "line_kind": "goods"
+            }
+          ]
+        },
+        "packing": {
+          "document_number": "TEST-INV",
+          "shipment_reference": "TEST-SHIP",
+          "items": []
+        },
+        "transport": {
+          "document_number": "TEST-BL",
+          "shipment_reference": "TEST-SHIP"
+        },
+        "document_counts": {
+          "invoices": 1,
+          "packing_lists": 1,
+          "transport_documents": 1
+        },
+        "source_manifest": [
+          {
+            "file": "SYNTHETIC-POLICY-TEST.pdf"
+          }
+        ],
+        "checks": {
+          "invoice_arithmetic": {
+            "reconciles": true
+          },
+          "row_arithmetic_issues": [],
+          "quantity_check": {
+            "status": "candidate_quantity_match"
+          },
+          "weight_check": {
+            "status": "candidate_gross_weight_match"
+          },
+          "package_check": {
+            "status": "candidate_package_count_match"
+          },
+          "party_check": [],
+          "route_check": {
+            "status": "candidate_port_text_match"
+          }
+        },
+        "assessment": {
+          "scenario": false,
+          "valuation_reviewed": true,
+          "consignment_aggregation_reviewed": true,
+          "lines": [
+            {
+              "classification_reviewed": true
+            }
+          ],
+          "product_compliance_reviewed": true
+        },
+        "charges": {
+          "statutory_total": "2936.21"
+        }
+      },
+      "gates": {
+        "policy_version": "synthetic",
+        "approval_eligible": true,
+        "hard_rejects": [],
+        "holds": []
+      },
+      "agent": {}
+    }
+  },
+  {
+    "id": "D10-item-held-case-cannot-approve",
+    "expected": "hold_for_evidence",
+    "input": {
+      "input": {
+        "case_reference": "POLICY-TEST",
+        "invoice": {
+          "document_number": "TEST-INV",
+          "document_date": "2026-11-10",
+          "shipment_reference": "TEST-SHIP",
+          "destination_country": "New Zealand",
+          "country_of_origin": "USA",
+          "currency": "USD",
+          "invoice_total": 10000,
+          "total_units": 100,
+          "total_unit_label": "PC",
+          "items": [
+            {
+              "description": "Cotton T-shirts",
+              "quantity": 100,
+              "unit": "PC",
+              "unit_price": 100,
+              "line_amount": 10000,
+              "line_kind": "goods"
+            }
+          ]
+        },
+        "packing": {
+          "document_number": "TEST-INV",
+          "shipment_reference": "TEST-SHIP",
+          "items": []
+        },
+        "transport": {
+          "document_number": "TEST-BL",
+          "shipment_reference": "TEST-SHIP"
+        },
+        "document_counts": {
+          "invoices": 1,
+          "packing_lists": 1,
+          "transport_documents": 1
+        },
+        "source_manifest": [
+          {
+            "file": "SYNTHETIC-POLICY-TEST.pdf"
+          }
+        ],
+        "checks": {
+          "invoice_arithmetic": {
+            "reconciles": true
+          },
+          "row_arithmetic_issues": [],
+          "quantity_check": {
+            "status": "candidate_quantity_match"
+          },
+          "weight_check": {
+            "status": "candidate_gross_weight_match"
+          },
+          "package_check": {
+            "status": "candidate_package_count_match"
+          },
+          "party_check": [],
+          "route_check": {
+            "status": "candidate_port_text_match"
+          }
+        },
+        "assessment": {
+          "scenario": false,
+          "valuation_reviewed": true,
+          "consignment_aggregation_reviewed": true,
+          "lines": [
+            {
+              "classification_reviewed": true
+            }
+          ],
+          "product_compliance_reviewed": true
+        },
+        "charges": {
+          "statutory_total": "2936.21"
+        }
+      },
+      "gates": {
+        "policy_version": "synthetic",
+        "approval_eligible": true,
+        "hard_rejects": [],
+        "holds": []
+      },
+      "agent": {
+        "decision": "approve_preparation",
+        "item_assessments": [
+          {
+            "line_reference": "items[0]",
+            "decision": "hold_for_evidence",
+            "reason": "All evidence supplied",
+            "source_reference": "SYNTHETIC"
+          }
+        ],
+        "evidence_requests": []
+      }
+    }
+  }
+]

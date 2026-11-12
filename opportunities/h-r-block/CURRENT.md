@@ -34,3 +34,15 @@ Gong-generated historical summary: Abhi, Adit and Vinnie from Reducto, along wit
 
 The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
 <!-- gong-archive:end -->
+
+## November 12, 2026 — Atlas and document-agent prospecting
+
+Completed a 50-person researched prospecting list with Deepline, Nooks and the lead-hunting workflow. Each selected contact has research findings, sources, a reason to reach out, draft opening angle, discovery question and role caveats. Evidence classes: 48 sourced, one title+product (Lauren Fallon), one title only (Ben Kite). Fourteen match existing Nooks account records. Forty-eight have matched LinkedIn URLs; Alison Flores and Phillip Miller have primary source routes but no confirmed profile URL.
+
+Start with Bob Crawford and coordinate existing history with Nicole Chang and Nathan Rigney. New routes include Liji Thomas for agent evaluation, Nathan Hyde for Assisted Tax Guidance and Insights, Subin Krishna C for Document AI, and Maggie Griffith/Aubrey Holden for Finance Forward. These are discovery hypotheses, not confirmed project ownership or buyer commitments. Public role dates, conflicts and older evidence are explicit in the report.
+
+Nooks showed John O’Connell in an active James Gashi event sequence with a November 12 sent email. His public retail/Block Advisors scope conflicts with the Innovation title; held outside the 50. Former/stale records and uncorroborated identities were removed. Jessi/Jessica Pearcy was counted once provisionally in the audit. No outreach, enrollment, CRM update or email/phone enrichment occurred.
+
+The existing September 2 Closed Lost / Timing history is unchanged; no renewed customer commitment was established. Next: requalify capacity through Bob, confirm the selected person’s current scope, and choose one measurable document exception before any evaluation.
+
+[Workbook and full research](INDEX.md#november-12-2026--50-contact-prospecting-research). The audit retains 93 people; measured Deepline spend was 5.04 credits. [Source coverage](sources/prospecting/2026-11-12/README.md).

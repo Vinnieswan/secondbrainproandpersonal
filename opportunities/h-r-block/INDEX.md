@@ -25,3 +25,11 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)
 
 [Project mappings and source folders](../../migration/PROJECTS.md)
+
+## November 12, 2026 — 50-contact prospecting research
+
+- [Contact workbook](outputs/01a1d11b-073d-7b50-9eb0-a3ee1d454e40/hrblock-50-contacts.xlsx)
+- [50-contact CSV](outputs/01a1d11b-073d-7b50-9eb0-a3ee1d454e40/hrblock-50-contacts.csv)
+- [Individual research and outreach context](outputs/01a1d11b-073d-7b50-9eb0-a3ee1d454e40/hrblock-50-contact-research.md)
+- [93-person selection audit](outputs/01a1d11b-073d-7b50-9eb0-a3ee1d454e40/hrblock-contact-audit.csv)
+- [Source captures and run IDs](sources/prospecting/2026-11-12/README.md)
