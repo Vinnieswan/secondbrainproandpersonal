@@ -97,3 +97,9 @@ Generated November 10, 2026. Original files and historical versions remain in pl
 | [transcripts/codex/01a1643b-fada-7572-8ec8-2695bc06a0ec.json](transcripts/codex/01a1643b-fada-7572-8ec8-2695bc06a0ec.json) | 108374 |
 | [transcripts/codex/01a1643b-fada-7572-8ec8-2695bc06a0ec.md](transcripts/codex/01a1643b-fada-7572-8ec8-2695bc06a0ec.md) | 82683 |
 | [transcripts/meetings/gong/INDEX.md](transcripts/meetings/gong/INDEX.md) | 305 |
+
+## November 12, 2026 research deliverables
+
+- outputs/2026-11-12-conduent-prospecting/: workbook, 50-person CSV, 50 individual dossiers and 90-person candidate audit.
+- sources/prospecting/2026-11-12/: normalized selected evidence, finance/document-leader follow-up research, sanitized Nooks records, method and validation.
+- transcripts/codex/01a1d11b-ce61-7670-ace6-8606449f5e90.md and .json: all visible messages returned during this in-progress research turn; final completion message not yet in the source snapshot.

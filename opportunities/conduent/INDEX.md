@@ -32,3 +32,9 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Source evidence, Nooks coverage and Deepline run costs](sources/prospecting/2026-11-11/README.md)
 - [Visible conversation history](transcripts/codex/01a1cbde-55d7-7303-aeba-730e48273cd8.md)
 
+
+## November 12, 2026 prospecting refresh
+
+- [Updated 50-person workbook, CSV and individual dossiers](outputs/2026-11-12-conduent-prospecting/README.md)
+- [Refresh evidence and Nooks context](sources/prospecting/2026-11-12/README.md)
+- [Visible research-chat record](transcripts/codex/01a1d11b-ce61-7670-ace6-8606449f5e90.md)
