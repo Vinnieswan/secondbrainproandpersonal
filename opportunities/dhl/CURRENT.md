@@ -241,3 +241,7 @@ Preserved a [succinct reply to Art](deliverables/2026-11-10-art-status-reply-dra
 ## November 11 — Global Forwarding expansion preparation
 
 User reported an upcoming Todd Chandler meeting with SDR James, focused on bills of lading and customs automation. [Preserved workflow proposal](deliverables/2026-11-11-global-forwarding-customs-workflow.md) covers document extraction and cross-document reconciliation feeding existing customs systems. This is separate from GSC; no validated bottleneck, buyer commitment or confirmed Todd remit is established.
+
+## November 12 — preserved November 11 preparation
+
+[Customs demo proposal](deliverables/2026-11-11-nz-customs-demo-proposal.md) narrows the fictional NZ shipment to T-shirts, mugs and laptops, with a deliberate quantity mismatch. This is source-chat research, not a built demo or verified tariff implementation. [Ivan Blanco follow-up](deliverables/2026-11-11-ivan-blanco-meeting-followup-draft.md) is an unsent draft based on the user’s DHL Global Services meeting report; suggested benefits are hypotheses, not buyer-confirmed outcomes.

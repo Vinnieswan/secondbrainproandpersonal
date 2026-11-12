@@ -121,3 +121,8 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 10 status reply to Art — draft](deliverables/2026-11-10-art-status-reply-draft.md).
 
 - [November 11 Global Forwarding customs workflow proposal](deliverables/2026-11-11-global-forwarding-customs-workflow.md) — separate expansion hypothesis; Todd role unverified.
+
+## November 11 customs demo and leadership meeting drafts
+
+- [NZ customs fictional shipment proposal](deliverables/2026-11-11-nz-customs-demo-proposal.md) — source-chat research; rates and document bytes not independently verified by persistence.
+- [Ivan Blanco follow-up draft](deliverables/2026-11-11-ivan-blanco-meeting-followup-draft.md) — unsent, user-reported DHL Global Services remit.
