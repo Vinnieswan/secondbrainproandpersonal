@@ -2,17 +2,18 @@
 
 Status: unsent draft. Source: user-supplied screenshot and existing account context.
 
-**Subject: Next steps on a Reducto evaluation**
+**Subject: Next steps with Reducto**
 
 Hi Brian, Alexander, and Sofie,
 
 Thanks again for the conversation. I enjoyed learning more about NextEra and what matters most to your team and the broader business.
 
-I’d love to build on that with a focused working session around one of your actual workflows. We could walk through the files, identify where automation would be useful, and agree on what a successful evaluation should demonstrate.
+I’d love to continue the dialogue with a couple of suggested next steps:
 
-To help choose the right starting point, would it make sense to include Chakra Sankaraiah from NextEra Analytics, along with the person closest to the day-to-day process? We thought Chakra could be a relevant partner for connecting the technical evaluation with broader automation priorities, but would welcome your guidance on who is best placed to join.
+- **A working session:** Work through one of your actual workflows together and explore how Reducto could help you make use of the data in your Excel models and PowerPoints.
+- **An introduction to Chakra:** Would you be open to introducing us to Chakra Sankaraiah at NextEra Analytics? We’d welcome his perspective on where this could be most useful across the business.
 
-Would you be open to a 30-minute follow-up with that group? If you can bring a representative Excel or PowerPoint example, we can use it to make the discussion concrete and scope an initial evaluation together.
+Would you be open to a 30-minute follow-up to discuss these next steps?
 
 Best,
 Adit
