@@ -31,6 +31,8 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 
 ## November 11 contact research
 
+- [November 12 outreach priorities — all 50 ranked with reasons](deliverables/2026-11-12-outreach-priority/outreach-priority.md) · [Prioritized workbook](deliverables/2026-11-12-outreach-priority/outreach-priority.xlsx)
+
 - [50-contact prospecting workbook](deliverables/2026-11-11-atlas-prospecting/elevance-health-50-contacts.xlsx)
 - [Individual research and outreach rationale](deliverables/2026-11-11-atlas-prospecting/elevance-health-50-contact-dossiers.md)
 - [Portable CSV](deliverables/2026-11-11-atlas-prospecting/elevance-health-50-contacts.csv) and [candidate audit](deliverables/2026-11-11-atlas-prospecting/elevance-health-contact-audit.csv)
