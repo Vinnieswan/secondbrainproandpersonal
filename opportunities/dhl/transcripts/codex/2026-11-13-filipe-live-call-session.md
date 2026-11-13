@@ -32,3 +32,8 @@ Assistant result: Recognized explicit confirmation of mixed global-owned and reg
 User supplied fourth updated transcript attachment with no separate typed request; continued live-call coaching inferred from ongoing task.
 
 Assistant result: Shifted next questions to warehouse operator wait time, real scan-to-WMS outcome, current versus historical 30-second requirements, operations ownership and representative testing. Noted flexibility about DHL-owned review and qualified seller latency, batch pricing, residency and recovery claims. Complete attachment and evidence saved separately without replacing older excerpts.
+
+
+User: “what do i need to uncover additinally”.
+
+Assistant result: Prioritized the post-POC decision, acceptance/business/budget owners, first deployment and urgency, volume/economics, written scorecard and remaining approval blockers. Recommended closing with named sample/ground-truth owners and a dated results/decision review. Detailed questions saved in outputs/2026-11-13-remaining-discovery.md. These are open questions, not newly verified account facts.
