@@ -2,6 +2,8 @@
 
 ## November 13 2026 — brief for Dan Teller
 
+[Updated native Google Doc](https://docs.google.com/document/d/1-kqpihlKZzrHsLmh2aUSc8JEP_EOhuoWw3BwoMijOWk) created at Vinnie’s request; latest live user edits retained and two-page native PDF export checked.
+
 User requested the knowns/unknowns section at the top; the revised two-page brief now leads with it immediately below the title block. A subsequent user revision makes it specific to deal qualification: customer validation, buying team, decision/purchase path and deal size/timing. Latest revision preserves Vinnie’s live edits and separates confirmed facts from qualification gaps under distinct What we know and What we don’t know headings.
 
 [Two-page opportunity overview](deliverables/2026-11-13-dan-opportunity-brief/DHL%20opportunity%20overview%20for%20Dan.docx) · [Readable copy](deliverables/2026-11-13-dan-opportunity-brief/DHL%20opportunity%20overview%20for%20Dan.md) · [Requirements and evidence](deliverables/2026-11-13-dan-opportunity-brief/EVIDENCE.md).

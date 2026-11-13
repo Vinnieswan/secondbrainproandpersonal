@@ -19,3 +19,9 @@ Rewrote the opening knowns/unknowns section around customer validation, buying t
 ## Split knowns and unknowns after user edits
 
 User reported editing the document in Reducto Office and requested distinct What we know and What we don’t know sections. Read the current live document before editing, preserved an original user-edited Word snapshot, and reorganized only the opening qualification section. Preserved the changed introduction, removed standalone forecast paragraph and blank final contact row. Downloaded the updated live Word copy and regenerated Markdown from it; exact outside-section paragraph and table-text comparison passed.
+
+## Native Google Docs delivery
+
+User: put the updated version in Google Docs.
+
+Exported latest live Reducto Office source, sanitized title borders in an ephemeral import copy, converted to a native Google Doc through the Google Drive import action, and verified metadata/content and both rendered PDF pages. Source paragraphs and table cells match native readback. Result: https://docs.google.com/document/d/1-kqpihlKZzrHsLmh2aUSc8JEP_EOhuoWw3BwoMijOWk. File reports not shared; no outreach. The original Word deliverable remains preserved in the project.
