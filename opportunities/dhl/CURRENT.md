@@ -353,3 +353,17 @@ Filipe confirms an envisioned model combining global-team-owned pipelines and re
 [Latest call interpretation](outputs/2026-11-13-filipe-live-call-update-v4.md) · [Verbatim fourth excerpt](transcripts/meetings/user-provided/2026-11-13-technical-discussion-live-excerpt-v4.txt) · [Coverage](sources/2026-11-13-live-technical-discussion-evidence-v4.json).
 
 Filipe asks for review/correction before downstream continuation and indicates the existing API execution options may let DHL assemble that path. He asks warehouse processing time so workers can obtain WMS comparisons/deviations without waiting. His 30-second target belongs to a historical Airbus example, not an agreed current requirement. Ryan provides rough latency/batch/pricing statements and describes Atlas as early/US-hosted; no SLA, commercial terms or customer acceptance verified. Clarify current end-to-end timing with the warehouse owner, representative page/line mix and peak load; distinguish extraction time from upload, WMS and review. Current extraction-only POC boundary remains unless explicitly changed. Job ID/webhook explanations partly address tracking but do not demonstrate full source correlation or stage recovery.
+
+<!-- gong-archive-revision:d4a2621bcaa92c1be179baadafe3fe34d53f4949b21d415d9766f8600e505c87 -->
+## November 13, 2026 — Gong archive evidence added
+
+Preserved 6 verified matching call transcripts, dated 2026-08-31 through 2026-11-13. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [DHL<>Reducto Technical Discussion](transcripts/meetings/gong/8094787638443108287.md), provider date 2026-11-13T05:00:40-08:00.
+
+Gong-generated historical summary: Vinnie and Ryan from Reducto, along with Filipe and Alexandre from Dhl, discussed technical requirements for a document extraction Proof of Concept. Ryan demonstrated Reducto’s pipeline capabilities, including configuration and evaluation tools, while Filipe confirmed he would consolidate success criteria and reconnect with the team next week to align on expectations before his upcoming travel.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+
+
+Gong import clarification (November 13, 2026): this is a second provider transcript of the same call already preserved from Granola, not a new meeting. The spoken closing places criteria alignment next week (November 16–20), before travel; the generated Gong key-point reference to follow-up after travel is not authoritative. Existing transcript-based recap remains controlling.

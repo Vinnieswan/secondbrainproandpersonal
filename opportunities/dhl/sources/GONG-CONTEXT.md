@@ -129,3 +129,31 @@ Gong-indexed next steps (historical; completion unverified):
 - Ryan will update the locally hosted site based on Philippe's feedback and send an email to Alexandre and Philippe by the end of the day containing the updated version, links to downloads, and EU endpoint information. — source seconds [254.38600158691406, 1555.2159423828125]
 - Ryan will mock up a demonstration of the "Atlas" platform using the client's specific documents and scenario for the next meeting. — source seconds [1207.9959716796875]
 - Ryan will recap with Vinny regarding the "Atlas" platform to prepare for future discussions. — source seconds [1555.2159423828125]
+
+<!-- gong-archive-revision:d4a2621bcaa92c1be179baadafe3fe34d53f4949b21d415d9766f8600e505c87 -->
+# DHL — historical Gong source context
+
+Imported 2026-11-13T14:58:24.309570+00:00. These are Gong-generated summaries, not newly verified deal status. Later customer evidence takes precedence. Seller product/pricing claims are historical statements, not validated commitments. Follow the full transcripts for speaker attribution and timestamps. An action mentioned on a call is not evidence it was completed.
+
+## 2026-11-13T05:00:40-08:00 — DHL<>Reducto Technical Discussion
+
+[Full available transcript](../transcripts/meetings/gong/8094787638443108287.md) · [Original Gong call](https://us02-20917.app.gong.io/call?id=8094787638443108287)
+
+Gong-generated summary: Vinnie and Ryan from Reducto, along with Filipe and Alexandre from Dhl, discussed technical requirements for a document extraction Proof of Concept. Ryan demonstrated Reducto’s pipeline capabilities, including configuration and evaluation tools, while Filipe confirmed he would consolidate success criteria and reconnect with the team next week to align on expectations before his upcoming travel.
+
+- Unified Model Approach: Reducto explained their unified model, which combines OCR and VLM layers into a single step to improve speed, accuracy, and cost-effectiveness.
+- Independent Pipeline Management: The customer expressed a need to understand the development process and manage pipelines independently, aiming to avoid "black box" operations and ensure they can handle configurations themselves.
+- No Training Required: Reducto clarified that their system does not require traditional training on customer data, as the models are pre-trained to handle various document types and structures out of the box.
+- API Integration Options: The platform supports synchronous, asynchronous, and batch processing via API, with batch processing offering a cost discount for non-urgent tasks.
+- Process Traceability: The customer emphasized the importance of process visibility, specifically requesting the ability to identify and recover from exceptions at specific stages without reprocessing entire batches.
+- Evaluation and Testing: Reducto highlighted their evaluation tools, which allow customers to use a "golden data set" to test accuracy, prevent overfitting, and hill-climb against specific document sets.
+- Confidence and Human Review: The customer inquired about monitoring model confidence over time, and Reducto discussed their emerging "Atlas" product, which supports human-in-the-loop review for exceptions.
+- Processing Performance: Regarding the WMS use case, Reducto estimated processing times at approximately one second per page, noting that performance varies based on schema complexity.
+- Resource Sharing: Reducto committed to sharing pipeline examples and links with the customer team to facilitate their internal testing and exploration of the platform.
+- Future Action Items: The customer plans to consolidate requirements, define success criteria, and further test the platform, with a follow-up expected after their upcoming business trip.
+
+Gong-indexed next steps (historical; completion unverified):
+
+- Ryan will share the pipeline links and copies with Alexandre. — source seconds [2554.743896484375, 2583.52392578125]
+- Filipe will define success criteria, gather additional business scenarios, and provide an update to the Reducto team next week. — source seconds [2688.833984375]
+- Alexandre will test and explore the Reducto platform while Filipe is away in India. — source seconds [2688.833984375]
