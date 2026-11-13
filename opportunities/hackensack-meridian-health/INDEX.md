@@ -4,6 +4,8 @@ This opportunity is part of the private Reducto sales workspace.
 
 ## Current context
 
+- [November 13 FDE use-case recap — latest Lane call](deliverables/2026-11-13-fde-use-case-recap.md)
+
 - [Current context and recent conversations](CURRENT.md)
 - [November 2 Slack-ready handoff for Ryan](deliverables/2026-11-02-ryan-slack-update.md)
 - [Word document — Ryan briefing, progression plan and source review](<deliverables/Hackensack Meridian Health - Ryan SE Brief and Opportunity Plan.docx>)
