@@ -182,3 +182,10 @@ Implemented a deterministic, source-linked NZ customs calculator and packet chec
 [Visible chat history and continuation guide](deliverables/2026-11-12-local-atlas-handoff/START_HERE.md) · [Complete handoff ZIP](deliverables/2026-11-12-local-atlas-handoff/dhl-customs-atlas-handoff.zip). Exported 30 user/assistant messages from all eight available turns through the handoff request, excluding tools, reasoning, credentials and system/developer context. The archive includes tested implementation components, original source URLs/import receipts and a local continuation prompt. Native Atlas workflow remains unbuilt; local tool availability must be checked.
 
 - [November 12 — verified native Atlas A01 preparation approval, unmarked packet and DHL review](deliverables/2026-11-12-nz-customs-workflow/atlas/approval-packet/README.md) — latest build and limits; supersedes earlier dated Atlas connection blockers.
+
+
+## November 13, 2026 — Filipe live technical discussion (partial user transcript)
+
+[Live-call questions](outputs/2026-11-13-filipe-live-call-questions.md) · [Original supplied excerpt](transcripts/meetings/user-provided/2026-11-13-technical-discussion-live-excerpt.txt) · [Coverage/provenance](sources/2026-11-13-live-technical-discussion-evidence.json).
+
+Filipe explicitly prioritizes independent DHL configuration/maintenance, stage visibility, source-file correlation and failure recovery without repeating completed work; he cites loss of file correlation in an ABBYY hot-folder process. He wants technical criteria informed by existing tools and keeps the two POC use cases in focus. Suggested follow-through is a measurable self-service/trace/recovery test, an incumbent benchmark on representative unseen samples, explicit verification ownership and an agreed sign-off/next-decision path. These are recommendations, not accepted criteria. The excerpt ends during a clarification about training; no final meeting outcome, tested recovery capability, price, new scope, budget or commitment is established. DSC remains separate from the DGF customs demonstration.

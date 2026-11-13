@@ -1,0 +1,65 @@
+Meeting Title: DHL<>Reducto Technical Discussion 
+Date: Nov 13
+Meeting participants: Vinnie Vaswani, Alexandre Toshio, Filipe Macias Franco, Ryan Clymer
+
+Transcript:
+Them: Recording in progress. 
+Ryan Clymer: Hey, man. 
+Me: Uh, one second. Hey, what's up, man? How you doing? 
+Ryan Clymer: Good. How are you? 
+Me: I'm doing well. Good morning. 
+Ryan Clymer: Good morning. You live in Jersey City, right, Vinny? 
+Me: I do, yes. 
+Ryan Clymer: What part? 
+Me: Uh, Grove Street. 
+Ryan Clymer: I'll just look at that on my map. 
+Me: It's like downtown Jersey City. Just put in Grove Street PATH station. I live 2 blocks away from there. 
+Ryan Clymer: Oh, nice. There's like 2 main sections, right? There's one Journal Square, and then I guess the one you're on. 
+Me: Yeah, Jones Square is another stop that's not as nice, to be honest with you. It's, uh, really good Indian food. It's like Indian Square. There's not, there's not much like aesthetic, right? 
+Ryan Clymer: Yeah. 
+Me: It's just a, just building. Here we got nice neighborhoods. We got like, you know, like brownstones, little cute charming little streets, fall foliage, a lot of nice— you should come by. It's really nice out here. 
+Ryan Clymer: Oh, that's not too bad. Hey, Alexandra. Hey, Ryan. Hi, Vinny. 
+Me: Hey, good morning— good afternoon, I should say. How is everything? 
+Them: How are you doing? Oh, good, except from, uh, 
+Me: Actually, wait, if you're in Brazil, is— what is it, uh, 10 o'clock, 9 o'clock right now? 
+Them: Uh, 10 o'clock. 
+Me: 10 o'clock. All right, good morning. 
+Them: Good morning. And yeah, the Aside from the Outlook issue, yeah, all good. 
+Me: Oh yes, yes, you guys were impacted as well. 
+Them: Mm-hmm. 
+Me: Is it working now? 
+Them: Uh, kind of, uh, some accounts, some bot accounts are okay now, but, uh, yep, it's still unstable. 
+Me: All right. 
+Ryan Clymer: Crazy. 
+Me: Hey, Philippe, good afternoon. 
+Ryan Clymer: Hello, hello. 
+Them: Good afternoon, uh, good morning. 
+Ryan Clymer: Good afternoon. Actually, I'm the only one in CT, right? So good morning. Good day. Good 
+Filipe Franco: day. Very troublesome day. 
+Me: Yes. Good day, sir. Yes, did you, uh, have to stop working in the middle of the day because no one could email you? 
+Filipe Franco: That's the list of the problems, right? So I think it's really about the operations that we're having the challenges, right? 
+Me: All right, well, I'm glad everything is, uh, sorted. Uh, other than that, um, what I had in mind for an agenda, it sounded like, Philippe, you wanted to discuss like technicals, I guess essentially what's under the hood, uh, for lack of a better description. And then I also wanted to chat about like your thoughts about success criteria and what we're measuring, but anything else, Philippe, you wanted to chat about while we're here today? 
+Filipe Franco: No, not exactly. I think it's really about understanding better. So the whole development process of the extraction, I think unfortunately I could not join that first meeting with Ryan. And Alexandre, so kind of to put into perspective, yeah, so, and then try to understand, okay, so how we can evaluate it ourselves, right? So because there is, Once it's onboarded as a tool, right? So this is actually important that we would be able to manage it ourselves, right? So, and then in order to manage ourselves also, I just wanted to do that. And I want to have the view from all the different perspectives of how we can best explore the product. Yeah, so because there are too many 
+Me: Yeah. 
+Filipe Franco: subproducts around it, even though I'm focusing on the POC and we will focus only on these 2 cases for the POC. So how we are achieving that success. I don't want it to be a black box, right? So it works, but how exactly, right? So that will help me to establish then the success criteria because then it's more like, okay, I need to make the success criteria based on other existing tools and then the functionalities that are already defined, right? So on use case, yes. But on the technical capability, the success criteria will be pretty much on the technical capability for me. So this is what I have in mind. 
+Me: Got it. So just to recap what you said, it's like you under— you want to understand or have the op— you want to understand how if you're able to, let's say, set up pipelines on your own Um, and how this compares with existing solutions, because ultimately that's what the business is going to ask. Like, we have all these solutions, why not just use them? 
+Filipe Franco: Yeah. 
+Me: Okay. 
+Filipe Franco: Pretty much. 
+Me: All right, understood. And is— would you say ease of use is something important to the business in your technical criteria? 
+Filipe Franco: Yes. 
+Me: Okay. Understood. All right. Okay. Is right. Any thoughts on your end? 
+Ryan Clymer: No, let's just dive in and I can kind of cover how the configuration looks, Philippe. We can drill into I put together like a bit of a slide deck, which maybe we can skip mostly over if you're not interested on how we're kind of differentiated in the market, like what makes us unique, right? But we can cover maybe the like how this is owned and maintained piece first and then jump back into the how we're differentiated, or do you have a preference there? 
+Me: Yeah. 
+Ryan Clymer: No, go 
+Filipe Franco: straight to the technical part and then if we can explain pretty much also the process, right? So, okay, yeah, how this is then gets consumed, right? So how this is consumed via API, if I understood, it's all via API, then the phases of the extraction itself. Yeah, so if I try to compare with the traditional extraction process, right, so you classify, then you extract, then you verify. Yeah, and then you, um, if you need to verify, then how you're making that verification as a separate step, and then how you kind of get the outcome. And one of the important measures for me as well is how we can, um, how we can individualize those phases with full traceability as well. Because one of the challenges, for instance, we use also ABBYY, right? But We had a lot of processes that we used the concept of hot folder where then it's waiting, the file is waiting on a hot folder, right? So, and then the file is fetched from there, then it gets processed all right, but when the file is getting fetched from the hot folder, it creates a batch ID, but it does not allow me to have a filter parameter that correlates to that specific file anymore. So it's kind of, I throw that into the engine, if everything goes fine, yeah, fine. Otherwise, Good luck on trying to find what happened. Yeah, 
+Ryan Clymer: yeah, yeah, no, makes sense. I need to 
+Filipe Franco: understand, okay, so how we kind of can have visibility over the process in each part and how in the case of exceptions I can recover from that specific stage so that I don't have to reprocess anything so that I don't waste resources that I had previously done. Understood. 
+Ryan Clymer: Yeah, just starting from the foundation, and I won't spend a lot of time on this, but it might be worth calling out that one of the things Reducto does different is from a parse layer, we have a unified model that we own in-house. It's one of the ways that we differentiate on both speed, accuracy, as well as cost, right? Because we bring in the OCR layer and the VLM layer into one unified model, right, before we even get an output here. So again, structurally, it's a little bit different maybe than your typical, like, OCR layout rules, then you do the extraction, right? We try and unify that into one single step here. If you look at my screen now, I'm showing Reducto Studio. For background, if you haven't gotten in here and played with this yet, Filipe, it's essentially like our configuration studio. This is typically for like backend administrators to set up a pipeline. When I say pipeline, it's using our core primitives, aka like the core steps you would build into a document processing pipeline on your end, essentially, right? Part of your code you'd call. a pipeline and it run through each of these steps, you can set up as one unified concept that you just call that pipeline ID. You can also call these individually, but this gives a nicer, you know, way to own and maintain these as one singular concept. Parse should largely just work, right? If you go into Reducto today into your Studio account and you just upload some documents, right, the default settings should just work because it's just creating structure, right? Some of our customers just use this for RAG type applications, they really just want the structure, aka the bounding boxes. They want tables, they want key values, they want text, and they want it to work across a wide array of documents, right? English, Spanish, sideways in this case, upside down we try and generalize how we've post-trained our models where they can take in any variety of documents regardless of if they're a SKU, they have handwriting, right? Obviously tables have a lot of complexity. We put a lot of effort in making sure that these tables, right, this one sideways, it still has empty spaces in its array. That way when it's consumed downstream for something like split or extract, right, we have the right information up front and we have it in a very cost-effective manner, right? There are options here. I don't think for your use cases we've explored you will need to use any of these. However, it might be worth calling out that we did release a product called R1 Mini recently. I don't think it would be good for this use case because you have enough complexity around how these documents look and feel. I think you want a higher degree of accuracy and it's still not very expensive but we do have customers who process a lot of slightly less high-value documents. At like an extremely high volume and they want something that's closer to just OCR pricing, R1 Mini is just like exceedingly cheap, basically on par with a typical OCR provider. But provides like the actual layout results as well, right? So depending on the simplicity of the documents, it might be a good option in some circumstances. But for the moment, I think our base settings would be A good starting point for just getting— and again, you can see some of the, like, the JSON output here. You could click into this, see the bounding boxes, right? But this is the foundation and the first step in this pipeline. 
+Filipe Franco: Proportionally, just a quick question. So proportionally, this is in comparison to R1. So R1 Mini is Half of the price or 1/10 of the price? Yeah, it's like 
+Ryan Clymer: logarithmically cheaper, so it's 1/10 of the price. Again, R1 is still not particularly expensive, right? 
+Filipe Franco: But it's our entry point to try and take 
+Ryan Clymer: over essentially like OCR processing as well. Like, as you can imagine, there's a lot of like folks out there who process in the like hundreds of millions of just documents, but they really need to do it at like extreme scale. That's our approach to try and go down that route or for very cost-sensitive style of use cases. Okay, 
+Filipe Franco: and then one more question, right? So we are at the configuration, right? So, but then you are parsing. No matter what, you're just simply parsing in this phase, right? So it's not that it's, you're training anything, you're just parsing. Right. So there's no training associated with that. It's just how R1 is reading the document and then saying, this is a table, this is a signature, this is a text, this is a barcode. Pretty much 
+Ryan Clymer: that, right? Correct. Yes. And just when you say training, just so I can understand, you mean we're not training our models, right, on any of your data, right? Or are you thinking about training as in updating like the process on your end? 
+Them: No. 
