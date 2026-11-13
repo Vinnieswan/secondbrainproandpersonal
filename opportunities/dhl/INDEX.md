@@ -194,3 +194,8 @@ Filipe explicitly prioritizes independent DHL configuration/maintenance, stage v
 ## November 13, 2026 — implementation ownership hypothesis
 
 The user suspects Filipe will enable other teams to use the tool rather than personally implement each deployment. This remains unconfirmed. [Implementation questions](outputs/2026-11-13-filipe-implementation-ownership.md) recommend tracing the path from tool approval to the first deployment, identifying the builders and production owner, distinguishing shared-service versus regional configuration, and agreeing Reducto support and reusable onboarding material. No new scope, stakeholder authority or customer commitment established.
+
+
+## November 13, 2026 — regional ingestion/service vision verified
+
+User prompted rechecking the prior call. November 3 at 13:36–18:28 confirms Filipe's team is working toward repeatable processing between varying regional entry/exit systems while regions retain document management systems (DMS). DHL Link is the integration engine; My Supply Chain is the end-user interface. Melanie's ingestion/data-accuracy wording is a seller recap. This supports a shared-service interpretation, but does not establish Reducto selection or global deployment. [Verified architecture and implementation questions](outputs/2026-11-13-filipe-implementation-ownership.md#prior-call-verification-prompted-by-the-user).
