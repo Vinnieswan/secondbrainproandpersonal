@@ -2,7 +2,7 @@
   "schema_version": 1,
   "job_key": "daily-dossiers",
   "timezone": "America/New_York",
-  "updated_at": "2026-11-12T13:58:18.427Z",
+  "updated_at": "2026-11-13T14:04:46.811Z",
   "run_id": "2026-10-31T125619Z",
   "scope": {
     "total_opportunity_accounts": 57,
@@ -62,12 +62,12 @@
     "snapsheet",
     "stewart-title",
     "sycomp",
-    "tn-kidney"
-  ],
-  "active": "truemedlis",
-  "pending": [
+    "tn-kidney",
     "truemedlis",
-    "healthfirst-nyc",
+    "healthfirst-nyc"
+  ],
+  "active": "regional-management",
+  "pending": [
     "regional-management",
     "alldata",
     "autozone"
@@ -440,12 +440,16 @@
     "truemedlis": {
       "name": "truemedlis",
       "path": "opportunities/truemedlis",
-      "status": "pending"
+      "status": "needs_baseline",
+      "last_checked_at": "2026-11-13T14:04:46.811Z",
+      "detail": "INDEX.md and CURRENT.md read; canonical dossier and supported account brief absent."
     },
     "healthfirst-nyc": {
       "name": "Healthfirst (NYC)",
       "path": "opportunities/healthfirst-nyc",
-      "status": "pending"
+      "status": "needs_baseline",
+      "last_checked_at": "2026-11-13T14:04:46.811Z",
+      "detail": "INDEX.md and CURRENT.md read; canonical dossier and supported account brief absent."
     },
     "regional-management": {
       "name": "Regional Management",
@@ -474,10 +478,10 @@
     "chatgpt_history": "saved_exports_only_unverified"
   },
   "last_run": {
-    "run_id": "daily-dossiers-20261112T135818427Z",
+    "run_id": "daily-dossiers-20261113T140446811Z",
     "status": "partial",
-    "completed_count": 4,
-    "pending_count": 5,
-    "summary": "Four additional account baselines checked and recorded as needs_baseline; no dossiers were refreshed because none existed."
+    "completed_count": 2,
+    "pending_count": 3,
+    "summary": "Two additional account baselines checked and recorded as needs_baseline; canonical dossiers remain pending refresh."
   }
 }
