@@ -338,3 +338,8 @@ Prepared [call brief](deliverables/2026-11-02-lane-call-brief.txt) from the full
 ## November 13, 2026 — latest-call FDE handoff
 
 Re-read the November 13 full available Gong transcript and live latest-call listing; prepared [Slack-ready FDE recap](deliverables/2026-11-13-fde-use-case-recap.md). Reconciled CURRENT.md and PROJECT_CONTEXT.md around visit/day nursing roadmaps, amendment rework, discrete instructions, source references, clinical validation, end-product expectations, Google/Microsoft storage transition, version handling, rough volumes, cost/vendor risk and governance. Preserved source anchors in S28 and a visible-session export with active-turn coverage gap. Vinnie/Ryan scheduling and Lane’s offered 90-minute refinement session remain unverified completed; no pilot, security approval or budget inferred. Existing full call transcript retained; no external message, CRM change or live workflow mutation.
+
+
+### November 13 — FDE recap made self-contained
+
+At the user’s request, revised the Slack recap to introduce Lane as HMH’s research IT liaison and Mike as the primary Phase 1 nurse/requester, then use stakeholder roles throughout. Expanded principal investigator on first mention. No account facts, customer commitments or technical status changed. Refreshed the visible conversation export through this revision request; active-turn final remains outside capture.
