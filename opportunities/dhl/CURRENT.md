@@ -320,3 +320,10 @@ The user suspects Filipe will enable other teams to use the tool rather than per
 ## November 13, 2026 — regional ingestion/service vision verified
 
 User prompted rechecking the prior call. November 3 at 13:36–18:28 confirms Filipe's team is working toward repeatable processing between varying regional entry/exit systems while regions retain document management systems (DMS). DHL Link is the integration engine; My Supply Chain is the end-user interface. Melanie's ingestion/data-accuracy wording is a seller recap. This supports a shared-service interpretation, but does not establish Reducto selection or global deployment. [Verified architecture and implementation questions](outputs/2026-11-13-filipe-implementation-ownership.md#prior-call-verification-prompted-by-the-user).
+
+
+## November 13, 2026 — updated live technical excerpt: overfitting and monitoring
+
+[Updated interpretation/questions](outputs/2026-11-13-filipe-live-call-update-v2.md) · [Verbatim second excerpt](transcripts/meetings/user-provided/2026-11-13-technical-discussion-live-excerpt-v2.txt) · [Coverage](sources/2026-11-13-live-technical-discussion-evidence-v2.json).
+
+Filipe clarified training means supplying example documents for traditional extraction training. He asks about optional stages and their costs, overfitting beyond prompt-tuning samples, and a reference dataset becoming unrepresentative. He specifically wants confidence trends over time as an operational warning; his percentage examples are illustrative, not measured accuracy or verified output fields. Ryan discusses chained stages, held-out testing, evaluation tooling and work-in-progress/future monitoring ideas. No formal test plan, thresholds, numeric confidence availability, dashboard/alert feature, recovery proof or acceptance is established. The excerpt ends mid-answer. This strengthens the reusable-service operating interpretation without establishing a funded global rollout or expanding the agreed two-case POC.

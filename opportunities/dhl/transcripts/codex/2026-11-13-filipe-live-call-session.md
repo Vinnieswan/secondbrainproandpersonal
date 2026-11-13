@@ -17,3 +17,8 @@ Assistant response: This is a plausible enablement/ownership hypothesis, not con
 User: “go back to our last call, he mentioned a vision where reducto acts as a ningestion layer and every team across the world has their own database management system”
 
 Assistant result: Verified the November 3 architecture passage, clarified DMS means document management system, and distinguished Filipe’s repeatable-service vision from Melanie’s ingestion recap. Recommended asking whether Reducto is being evaluated as the common processing engine within that service, then mapping central/regional ownership, DHL Link responsibilities and what the POC must prove. Exact source timestamps and qualification limits saved in the implementation brief.
+
+
+User: “here is an updated transcript from the call” with second attachment.
+
+Assistant result: Identified newly explicit concerns about prompt overfitting, representative test data and declining confidence over time. Clarified his training question and distinguished confidence trends from measured accuracy. Recommended establishing the monitoring owner and response, central/regional configuration ownership and whether those requirements are part of the POC or production readiness. Original recovery/source-correlation questions remain unresolved. Full supplied second excerpt, provenance and detailed advice saved; first excerpt retained.
