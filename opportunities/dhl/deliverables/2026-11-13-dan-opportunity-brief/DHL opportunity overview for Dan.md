@@ -2,12 +2,13 @@
 
 ## What we know and what we do not know
 
-We know. DHL has supplied real samples, clarified outputs and returned business feedback. Filipe wants reusable processing with independent configuration. POD cost and warehouse completeness matter. An NDA was confirmed signed; POC redlines were delivered. These are concrete advances, without formal technical or commercial acceptance.
+**Customer validation. **DHL Supply Chain is evaluating two defined workflows, and Filipe has returned regional business feedback on POD results. Operations confirmed our handling of a missing separator and saw value in detecting mixed customers. That supports a credible POD opportunity; neither use case has formal acceptance. We have not established a business deadline or the consequence of staying with current tools. [3]
 
-We do not know. The economic buyer, budget source, first deploying operation, production volume/date, or what passing the POC triggers commercially. Numeric acceptance thresholds, test size/duration, sign-off owners and a results-review date remain unagreed. POC agreement execution and security approval are unverified. Global interest does not establish country adoption.
+**Buying team. **Filipe coordinates the evaluation, Alexandre runs the technical work, and Kristin sponsors the evaluation. We do not know who owns the operating budget, who can authorize a purchase, or which country/site will deploy first. Filipe is engaged; his ability to secure funding and drive a purchase is unproven.
 
-Economics and product proof. Filipe cited 4–8 cents/page across UiPath, ABBYY and Microsoft AI Builder including IT services; currency and breakdown are unknown. We need comparable cost per completed transaction, review effort and maintenance before claiming savings. Source correlation/recovery, monitoring ownership, latency and deployment requirements still need proof. A DGF volume estimate cannot size DSC. [1, 4]
+**Decision and purchase path. **Filipe plans to consolidate criteria November 16–20. We still need separate pass/fail criteria and acceptance owners for POD and inbound extraction, a results-review date, and agreement on what a pass triggers: selection, further testing or procurement. POC agreement execution and security approval remain unverified. A successful technical test alone does not establish a purchase path. [4]
 
+**Deal size and timing. **The saved forecast is $100K / Best Case / December 15, but no customer-validated budget, production volume or buying date supports it yet. Filipe’s 4–8 cents/page benchmark includes IT services; we have not demonstrated comparable savings per completed transaction. We need to establish whether one named operation will fund deployment if the two tests and economics pass. [1]
 
 Dan — DHL is the land I want us to work together on. We have an active two-use-case evaluation in Supply Chain, positive regional POD feedback, and separate expansion conversations with James. My read: credible technical progress, but we have not yet connected a successful evaluation to a funded deployment. I want your help tightening that path and testing our assumptions.
 

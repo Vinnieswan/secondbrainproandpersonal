@@ -9,3 +9,9 @@ Visible user/assistant conversation captured through the drafting progress updat
 User: put the what we know and what we do not know section on top.
 
 Moved its heading and all three paragraphs immediately below the title and author/date line in the existing live Reducto Office document. Shifted the page break to the contacts section to retain two pages. Downloaded the edited live Word file to the canonical deliverable and updated the readable copy. Content and source facts preserved.
+
+## Deal qualification rewrite requested
+
+User: make that section more deal specific and write it as a sales manager trying to understand the deal.
+
+Rewrote the opening knowns/unknowns section around customer validation, buying team, decision/purchase path, and deal size/timing. Names Filipe, Alexandre and Kristin by their evidenced roles; identifies unqualified budget authority, first deploying operation, compelling event, acceptance and post-test purchase decision. Separates POD business feedback from formal acceptance and retains $100K/December 15 as dated seller forecast metadata with no customer-validated budget or buying date. Updated existing live editor and downloaded canonical Word file; other sections retained.

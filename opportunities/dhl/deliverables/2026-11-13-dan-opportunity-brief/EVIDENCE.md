@@ -44,3 +44,5 @@ The canonical INDEX, CURRENT, OPPORTUNITY, NEXT-STEPS, account instructions, rel
 Authoritative output is the editable Word file, 949 words, rendered and visually checked on both pages. Reducto Office also reports two pages. The Markdown copy is preserved for account continuity. The evidence register is outside the two-page brief. No full meeting recording, screenshot inventory or attachment import was attempted.
 
 Layout revision at user request: knowns/unknowns is now the first section, immediately below the title and author/date line. Contacts starts page two; content and sources retained.
+
+Manager-view revision: opening section now maps known customer validation and named evaluator/sponsor roles against unknown economic buyer, funding, first operation, business urgency, pass-to-purchase decision and deal-size/timing evidence. This is a synthesis of previously cited sources; no new customer evidence or commitment is implied. Word count updated by the latest revision.
