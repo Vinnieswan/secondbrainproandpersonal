@@ -1,5 +1,9 @@
 # DHL next steps
 
+## November 13 2026 — proposed manager support
+
+The [brief for Dan](deliverables/2026-11-13-dan-opportunity-brief/EVIDENCE.md) proposes that Dan join the next criteria/decision conversation to qualify business outcome owner, funding, post-test decision and remaining purchase conditions. This is a recommendation to Vinnie, not a booked meeting or Dan/customer commitment. Filipe's spoken November 16–20 criteria-alignment next step and Ryan's pipeline-sharing commitment remain controlling; delivery/access and a results-review date need verification. No send or schedule change performed.
+
 ## November 13, 2026 — actions after completed technical discussion
 
 Source: [full available Granola transcript](transcripts/meetings/granola/2026-11-13-technical-discussion.md), [detailed update with timestamps](updates/2026-11-13-technical-discussion.md). This supersedes partial-live-call coverage, not other divisions' context.

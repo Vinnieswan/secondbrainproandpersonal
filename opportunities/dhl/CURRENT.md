@@ -1,5 +1,13 @@
 # DHL — workspace context
 
+## November 13 2026 — brief for Dan Teller
+
+[Two-page opportunity overview](deliverables/2026-11-13-dan-opportunity-brief/DHL%20opportunity%20overview%20for%20Dan.docx) · [Readable copy](deliverables/2026-11-13-dan-opportunity-brief/DHL%20opportunity%20overview%20for%20Dan.md) · [Requirements and evidence](deliverables/2026-11-13-dan-opportunity-brief/EVIDENCE.md).
+
+Created at Vinnie's request from Dan's November 12 transcript and project context through today's completed technical discussion. Dan explicitly requested knowns/unknowns; Vinnie's accepted proposal also covers status, work, contacts and BUs targeted with James. The spoken source says James, correcting the generated summary's Jamie. Full available manager-call transcript retained separately (37,296 characters through 31:30).
+
+Direct Gmail reread verifies Filipe's November 6 positive regional POD feedback and operational rules; Ryan's changes remain seller-reported. Final technical acceptance, economics, buyer/funding, legal/security and first deployment remain open. Brief carries the October 30 forecast snapshot as dated metadata, not a buying commitment. Proposed next step is for Dan to join a criteria/decision conversation; no meeting or action was assigned to him as agreed. Word copy opened in Reducto Office; no email/Slack delivery, CRM or calendar change performed.
+
 ## November 13, 2026 — completed technical discussion and next steps
 
 [Completed-call update](updates/2026-11-13-technical-discussion.md) · [Full available transcript](transcripts/meetings/granola/2026-11-13-technical-discussion.md) · [Provenance/coverage](sources/2026-11-13-granola-technical-discussion-evidence.json).

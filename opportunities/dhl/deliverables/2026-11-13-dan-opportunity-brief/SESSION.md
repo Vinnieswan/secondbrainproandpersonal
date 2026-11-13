@@ -1,0 +1,5 @@
+# Session record November 13 2026
+
+User requested a one- to two-page overview for new manager Dan, grounded in his Granola sync and all relevant DHL project context. Draft completed as two pages with the requested status/work/contacts/BU targets and explicit knowns/unknowns, dated forecast context, and a proposed manager role. Current customer commitments and seller recommendations are separated. Word file is open in Reducto Office, file ID 6f08f97f2c846c88d67f05c19871f53a. Both final page images reviewed. No outreach or source-system writes.
+
+Visible user/assistant conversation captured through the drafting progress update using read_thread and sanitized into the canonical transcript workflow. Tool activity, hidden reasoning and system/developer instructions excluded. Current active turn final delivery occurs after this capture; this session record preserves its outcome. Source provenance and coverage are in EVIDENCE.md.
