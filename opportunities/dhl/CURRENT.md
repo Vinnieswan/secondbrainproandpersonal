@@ -2,6 +2,8 @@
 
 ## November 13 2026 — brief for Dan Teller
 
+User requested the knowns/unknowns section at the top; the revised two-page brief now leads with it immediately below the title block.
+
 [Two-page opportunity overview](deliverables/2026-11-13-dan-opportunity-brief/DHL%20opportunity%20overview%20for%20Dan.docx) · [Readable copy](deliverables/2026-11-13-dan-opportunity-brief/DHL%20opportunity%20overview%20for%20Dan.md) · [Requirements and evidence](deliverables/2026-11-13-dan-opportunity-brief/EVIDENCE.md).
 
 Created at Vinnie's request from Dan's November 12 transcript and project context through today's completed technical discussion. Dan explicitly requested knowns/unknowns; Vinnie's accepted proposal also covers status, work, contacts and BUs targeted with James. The spoken source says James, correcting the generated summary's Jamie. Full available manager-call transcript retained separately (37,296 characters through 31:30).

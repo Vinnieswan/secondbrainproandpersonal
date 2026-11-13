@@ -1,5 +1,14 @@
 # DHL opportunity overview
 
+## What we know and what we do not know
+
+We know. DHL has supplied real samples, clarified outputs and returned business feedback. Filipe wants reusable processing with independent configuration. POD cost and warehouse completeness matter. An NDA was confirmed signed; POC redlines were delivered. These are concrete advances, without formal technical or commercial acceptance.
+
+We do not know. The economic buyer, budget source, first deploying operation, production volume/date, or what passing the POC triggers commercially. Numeric acceptance thresholds, test size/duration, sign-off owners and a results-review date remain unagreed. POC agreement execution and security approval are unverified. Global interest does not establish country adoption.
+
+Economics and product proof. Filipe cited 4–8 cents/page across UiPath, ABBYY and Microsoft AI Builder including IT services; currency and breakdown are unknown. We need comparable cost per completed transaction, review effort and maintenance before claiming savings. Source correlation/recovery, monitoring ownership, latency and deployment requirements still need proof. A DGF volume estimate cannot size DSC. [1, 4]
+
+
 Dan — DHL is the land I want us to work together on. We have an active two-use-case evaluation in Supply Chain, positive regional POD feedback, and separate expansion conversations with James. My read: credible technical progress, but we have not yet connected a successful evaluation to a funded deployment. I want your help tightening that path and testing our assumptions.
 
 Forecast context: the last saved CRM verification (October 30) was $100K, Stage 2 / Scope, Best Case, December 15. That is seller planning metadata; the customer has not committed to that amount or date. Multimillion-dollar potential remains an account hypothesis.
@@ -14,6 +23,8 @@ Progress: samples and POD rules are received; pipelines and results are availabl
 
 Today’s call: Filipe wants DHL to configure and maintain pipelines independently, with both centrally managed services and regional self-service. He emphasized traceability, recovery without rerunning completed work, generalization to unseen documents, confidence trends and warehouse response time. Those needs remain to be translated into agreed tests. Atlas was discussed; broader orchestration/review is not an agreed expansion of the API POC. [4]
 
+---
+
 ## Who we are working with
 
 | Contact | Role in the opportunity |
@@ -25,7 +36,6 @@ Today’s call: Filipe wants DHL to configure and maintain pipelines independent
 | Antonella Di Costa and Justin Chia | EMEA POD requirements and APAC regional routes, respectively; operating acceptance/budget owner still needed. |
 
 
----
 
 ## Expansion James and I are pursuing
 
@@ -36,14 +46,6 @@ Global Forwarding and Customs. Existing technical relationship with Emtiaz Ahame
 Global Services and GSC. James booked an Ivan Blanco discussion, per my project notes, which identify him as CIO / VP of BPO at DHL Global Services; remit and timing still need checking. Emon separately recommended a GSC route via Frank Schüler, whose current authority is unverified. Keep these routes distinct from DSC and DGF approvals.
 
 We have a 123-person research map across leadership, GPAM and supporting contacts. It is a prospecting asset, not 123 active relationships. The last role audit supported 49 affiliations, left 70 unverified and found four departures. Expansion hypotheses center on customs readiness, processing capacity, billing completeness and lower effort to deploy in another country. [5]
-
-## What we know and what we do not know
-
-We know. DHL has supplied real samples, clarified outputs and returned business feedback. Filipe wants reusable processing with independent configuration. POD cost and warehouse completeness matter. An NDA was confirmed signed; POC redlines were delivered. These are concrete advances, without formal technical or commercial acceptance.
-
-We do not know. The economic buyer, budget source, first deploying operation, production volume/date, or what passing the POC triggers commercially. Numeric acceptance thresholds, test size/duration, sign-off owners and a results-review date remain unagreed. POC agreement execution and security approval are unverified. Global interest does not establish country adoption.
-
-Economics and product proof. Filipe cited 4–8 cents/page across UiPath, ABBYY and Microsoft AI Builder including IT services; currency and breakdown are unknown. We need comparable cost per completed transaction, review effort and maintenance before claiming savings. Source correlation/recovery, monitoring ownership, latency and deployment requirements still need proof. A DGF volume estimate cannot size DSC. [1, 4]
 
 ## Next steps and where I want your help
 
