@@ -1,5 +1,15 @@
 # Hackensack Meridian Health — workspace context
 
+## November 13, 2026 — completed reconnect; latest customer evidence
+
+[Full Gong transcript](transcripts/meetings/gong/91292603382450047.md) now supersedes the older statement below that September 17 was the latest substantive customer discussion. Lane, Vinnie and Ryan attended the November 13 reconnect. The archive preserves all 18 contiguous text chunks (27,835 body characters); source speaker labels sometimes combine Ryan’s remarks under Vinnie, so individual seller attribution needs care.
+
+Lane wants discrete, visit/day-specific nursing roadmaps, with footnote requirements and source references, followed by human clinical review. Amendment-driven updates remain the major pain (26:58–27:21). She estimated roughly 13–20 new Phase 1 protocols per six months, excluding amendments, with amendments potentially every two weeks; these are estimates, not a contracted volume or measured ROI.
+
+At 19:49 Lane described IT review, advisory committees, AI/cybersecurity review and enterprise steering, followed by contracting; allow at least eight weeks from readiness to submit. Hosting appears possible but is not security approval. Cost is a sticking point (22:11), and vendor qualification is explicitly uncertain (27:52). No accepted pilot, approved budget, production readiness or purchase commitment was established.
+
+Lane offered a 90-minute refinement working session (24:38) before presenting to Mike, Phase 1 nurses and the unit director/PI (24:57). Vinnie committed to debrief with Ryan and email to schedule it (28:31); scheduling and completion are not yet verified. Mike is the requester, distinct from the director/PI; the generated outline conflates these roles. Existing commercial figures below remain dated November 2 evidence, not newly revalidated CRM data.
+
 Reviewed November 2, 2026, shortly after midnight EST, for Ryan's solutions-engineering handoff. This private repository is the canonical home. See the [Slack-ready update](deliverables/2026-11-02-ryan-slack-update.md), [proposed progression plan](deliverables/2026-11-02-progression-plan.md), and [source coverage/original evidence](sources/2026-11-02-ryan-brief/coverage.md). Historical dated updates below retain their original scope.
 
 **Current commercial state:** direct Salesforce and Attio reads both confirm Scope / Pipeline, $50,000, January 15, 2027. Customer funding, economic buyer, agreed pilot, evaluation acceptance criteria and customer deadline are still unconfirmed. Salesforce's October 19 Next Step/decision-process text and Notion's silence/Not in Salesforce labels are stale; the $117,000 internal tracker projection remains unreconciled. No CRM/tracker write was made. [S27]
@@ -80,3 +90,14 @@ Prepared [call brief](deliverables/2026-11-02-lane-call-brief.txt) from the full
 ## November 13, 2026 — Lane pain-point summary
 
 Prepared a [source-attributed summary](deliverables/2026-11-13-lane-pain-points.md) from Lane's September 17 statements: scarce nurse time, multiple visit-specific orders per protocol, footnote complexity, amendment rework, manual-edit delays before provider validation, accuracy/consistency and familiar nursing formatting. Desired outcome is protocol-to-order drafting and affected-order updates while retaining human review and provider validation. Nurse endorsement and credible economics remain relevant to Lane's IT case. This is a synthesis of historical customer evidence, not a newly completed meeting or new acceptance/ROI/deadline claim. Recommended next steps remain validation with Mike, baseline measurement and a real amendment evaluation; none was newly agreed. [Partial visible-session record](transcripts/codex/2026-11-13-lane-pain-points-session.md). Local execution was unavailable due to the configured symlinked writable root; persistence used authenticated private GitHub tools.
+
+<!-- gong-archive-revision:d5e8fa9a1b09c55098a36149c1e3b88a69d3688b04c4b74a8a48d7b86b16d893 -->
+## November 13, 2026 — Gong archive evidence added
+
+Preserved 3 verified matching call transcripts, dated 2026-09-17 through 2026-11-13. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [HMHN<>Reducto Reconnect on Nursing Order Workflow](transcripts/meetings/gong/91292603382450047.md), provider date 2026-11-13T10:00:35-08:00.
+
+Gong-generated historical summary: Vinnie from Reducto, along with Lane from Hackensack Meridian Health, discussed automating the extraction of clinical trial protocol data into visit-specific templates. Vinnie and Ryan demonstrated a prototype for the phase one unit, and Lane proposed a 90-minute working session to refine the solution for presentation to internal stakeholders, including the principal investigator, to address the significant pain point of manual protocol amendments.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.

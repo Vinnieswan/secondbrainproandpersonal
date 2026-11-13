@@ -41,3 +41,29 @@ Gong-indexed next steps (historical; completion unverified):
 - Vinnie and Josh will refine the workflow and formatting based on the provided documents and prepare a preliminary price estimate. — source seconds [1622.64599609375, 2090.47607421875, 2192.666015625]
 - Vinnie and Lane will meet on Thursday at 2:00 PM to review the refined workflow and discuss the presentation for Mike. — source seconds [2299.716064453125]
 
+<!-- gong-archive-revision:d5e8fa9a1b09c55098a36149c1e3b88a69d3688b04c4b74a8a48d7b86b16d893 -->
+# Hackensack Meridian Health — historical Gong source context
+
+Imported 2026-11-13T18:52:17.577634+00:00. These are Gong-generated summaries, not newly verified deal status. Later customer evidence takes precedence. Seller product/pricing claims are historical statements, not validated commitments. Follow the full transcripts for speaker attribution and timestamps. An action mentioned on a call is not evidence it was completed.
+
+## 2026-11-13T10:00:35-08:00 — HMHN<>Reducto Reconnect on Nursing Order Workflow
+
+[Full available transcript](../transcripts/meetings/gong/91292603382450047.md) · [Original Gong call](https://us02-20917.app.gong.io/call?id=91292603382450047)
+
+Gong-generated summary: Vinnie from Reducto, along with Lane from Hackensack Meridian Health, discussed automating the extraction of clinical trial protocol data into visit-specific templates. Vinnie and Ryan demonstrated a prototype for the phase one unit, and Lane proposed a 90-minute working session to refine the solution for presentation to internal stakeholders, including the principal investigator, to address the significant pain point of manual protocol amendments.
+
+- Project Scope: The customer is implementing a research module for Epic and requires a solution to extract data from clinical trial protocols to create "order" templates for nurses.
+- Current Workflow: The current process involves nurses manually creating paper-based order templates per visit for phase one clinical trials, which requires extracting specific clinical data from protocol footnotes.
+- Amendment Challenges: Clinical trial protocols frequently receive amendments, requiring manual updates to existing templates, which is a significant pain point for the customer's team.
+- Prototype Demonstration: Reducto demonstrated a prototype that extracts data from clinical protocols into a template, which the customer found promising and potentially time-saving for their staff.
+- Refinement Feedback: The customer requested that the output be more prescriptive and broken out by specific tasks or days to better align with nursing workflows.
+- IT Governance: The customer's IT department will require a thorough review process, including security, cost, and usability assessments, before approving a new vendor.
+- Hosting Preferences: The customer is migrating toward hosted solutions and is open to Reducto hosting the data, provided it passes the organization's strict IT governance and security reviews.
+- Next Steps: The customer and Reducto agreed to schedule a 90-minute working session to refine the prototype's output so it can be presented to the customer's internal stakeholders, including the primary investigator.
+- Volume Estimates: The customer receives approximately 20 new protocols every six months, with amendments occurring as frequently as every two weeks, suggesting high potential for efficiency gains.
+- Future Expansion: If the solution proves successful for phase one trials, the customer sees potential for expanding the tool's use to other research studies within the organization.
+
+Gong-indexed next steps (historical; completion unverified):
+
+- Vinnie will email Lane to schedule a 1.5-hour working session to refine the clinical protocol template and output format for presentation to the internal team. — source seconds [1478.77197265625, 1711.6820068359375]
+- Vinnie and Ryan will conduct an internal debrief to determine the best technical approach for handling protocol amendments and integration. — source seconds [1033.2120361328125, 1513.251953125, 1711.6820068359375]
