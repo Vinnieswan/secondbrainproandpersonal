@@ -189,3 +189,8 @@ Implemented a deterministic, source-linked NZ customs calculator and packet chec
 [Live-call questions](outputs/2026-11-13-filipe-live-call-questions.md) · [Original supplied excerpt](transcripts/meetings/user-provided/2026-11-13-technical-discussion-live-excerpt.txt) · [Coverage/provenance](sources/2026-11-13-live-technical-discussion-evidence.json).
 
 Filipe explicitly prioritizes independent DHL configuration/maintenance, stage visibility, source-file correlation and failure recovery without repeating completed work; he cites loss of file correlation in an ABBYY hot-folder process. He wants technical criteria informed by existing tools and keeps the two POC use cases in focus. Suggested follow-through is a measurable self-service/trace/recovery test, an incumbent benchmark on representative unseen samples, explicit verification ownership and an agreed sign-off/next-decision path. These are recommendations, not accepted criteria. The excerpt ends during a clarification about training; no final meeting outcome, tested recovery capability, price, new scope, budget or commitment is established. DSC remains separate from the DGF customs demonstration.
+
+
+## November 13, 2026 — implementation ownership hypothesis
+
+The user suspects Filipe will enable other teams to use the tool rather than personally implement each deployment. This remains unconfirmed. [Implementation questions](outputs/2026-11-13-filipe-implementation-ownership.md) recommend tracing the path from tool approval to the first deployment, identifying the builders and production owner, distinguishing shared-service versus regional configuration, and agreeing Reducto support and reusable onboarding material. No new scope, stakeholder authority or customer commitment established.
