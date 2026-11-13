@@ -80,3 +80,8 @@ Later October 29 context update: at the user's explicit request, expanded this s
 ## November 3, 2026 — every-country DGF leadership hunt extended to GPAM
 
 At the user's request, researched CEO, CIO and VP coverage for every region and country in Global Forwarding, relevant GSC VPs and GPAM senior leaders. Saved 123 contacts, 27 separate audit identities, five-region and 250-jurisdiction coverage files, ten GSC contacts and eight GPAM/related routes. Worldwide and VP coverage remain incomplete; exact titles, cluster mandates, identity uncertainty and provider access limits are explicit. Eight existing/public emails are unvalidated; no mobiles were obtained. Four safe Nooks previews show 80 new CRM people would be created to run email enrichment; that additional CRM effect and unquoted billable lookup await explicit authorization. No CRM write, new live lookup, sequence enrollment or outreach occurred. [Results and remaining work](updates/2026-11-03-dgf-leadership-hunt.md).
+
+
+## November 13, 2026 — DSC technical walkthrough completed
+
+8:00 AM EST scheduled discussion with Filipe, Alexandre, Ryan and Vinnie. [Full available transcript](transcripts/meetings/granola/2026-11-13-technical-discussion.md), 50,248 characters through 47:57. [Dated interpretation](updates/2026-11-13-technical-discussion.md). Global-managed and region-owned extraction pipelines both envisioned; criteria, monitoring and warehouse latency discussed. Ryan to send pipeline links; Filipe to return with criteria/scenario alignment November 16–20 before the November 23–27 Bangalore offsite. No numeric acceptance, review booking, funded deployment or buying commitment established.

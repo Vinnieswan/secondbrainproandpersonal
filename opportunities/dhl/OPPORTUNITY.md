@@ -1,5 +1,17 @@
 # DHL opportunity brief
 
+## November 13, 2026 — completed technical discussion and next steps
+
+[Completed-call update](updates/2026-11-13-technical-discussion.md) · [Full available transcript](transcripts/meetings/granola/2026-11-13-technical-discussion.md) · [Provenance/coverage](sources/2026-11-13-granola-technical-discussion-evidence.json).
+
+Granola's completed source now covers all 50,248 characters through 47:57 and supersedes the coverage limits of the four live excerpts of this same event. The two-case DSC POC remains in technical evaluation, without accepted numeric criteria or a buying/rollout commitment.
+
+Filipe confirms both global-team-owned pipelines and region-owned self-service/citizen-development use cases. DMS integration applies to some workflows; extraction alone applies to others. He prioritizes independent configuration, source-file/stage traceability, recovery without repeating completed work, generalization to unseen documents, confidence trends and warehouse response time. Original-file correlation/recovery and monitoring ownership remain unproven; a historical Airbus 30-second example is not a current pilot target.
+
+**Customer next step:** Filipe will consolidate criteria, seek more business scenarios and return with information/alignment next week (November 16–20). He expects an offsite in Bangalore November 23–27 may slow progress. **Reducto next step:** Ryan committed to share the configured pipelines with Alexandre after the call, enabling exploration and a possible Spanish/EMEA demonstration; delivery/access and any meeting are unverified. Ryan offered a rough inbound-document processing estimate. Alexandre's further exploration is expected, not a dated independent commitment.
+
+Numeric rates, test volume/duration/site count and a results-review date remain unagreed. Generated-note suggestions of 100–200 PODs, 1–2 sites, approximately two weeks and zero unflagged errors are not spoken customer commitments. Budget, economic buyer, first deployment volume/date, legal/security completion and post-POC decision remain open. Positive feedback is not acceptance. DGF/customs work remains separate; no outreach or CRM/calendar change performed.
+
 ## Leadership map addendum — November 3, 2026
 
 [All 123 contacts](research/2026-11-03-leadership-hunt/leadership-contacts.csv) · [Excel workbook](research/2026-11-03-leadership-hunt/prospecting-sheet.xlsx) · [Notes for every person](research/2026-11-03-leadership-hunt/person-notes.md) · [GPAM notes](research/2026-11-03-leadership-hunt/gpam-person-notes.md) · [Execution receipts and limits](research/2026-11-03-leadership-hunt/README.md).

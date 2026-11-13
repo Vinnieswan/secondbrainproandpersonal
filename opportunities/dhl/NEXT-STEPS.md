@@ -1,5 +1,20 @@
 # DHL next steps
 
+## November 13, 2026 — actions after completed technical discussion
+
+Source: [full available Granola transcript](transcripts/meetings/granola/2026-11-13-technical-discussion.md), [detailed update with timestamps](updates/2026-11-13-technical-discussion.md). This supersedes partial-live-call coverage, not other divisions' context.
+
+**Stated follow-through:**
+
+- Ryan: send configured Studio pipeline links to Alexandre after the call (43:17–44:19); delivery and access remain unverified. Filipe wants a working example for Alexandre and potential Spanish/EMEA demonstration, with no meeting booked.
+- Ryan: offered a rough inbound/WMS processing estimate (40:27–41:10); no benchmark or delivery date agreed.
+- Filipe: consolidate success criteria and broader business scenarios and return next week, November 16–20 (45:56–47:16). He will be at a Bangalore offsite November 23–27 and warns progress may slow. Another POC winding down may free capacity.
+- Alexandre: further exploration was Filipe's expectation, not a separately accepted deadline.
+
+**Recommended next work, not customer commitments:** verify pipeline access; finalize separate POD and inbound scorecards with named reviewers and unseen documents/expected answers; obtain warehouse process/latency baselines and peak input mix; demonstrate source-file correlation and failed-stage recovery; assign review/monitoring and regional enablement support. Qualify first operation, volume, funding, approvers, remaining approvals, post-POC decision and production timing. Agree a results-review date; none is booked in this transcript.
+
+No numeric pass thresholds or fixed test size, site count or duration were accepted. Keep generated-note 100–200 POD/1–2 site/two-week/zero-unflagged-error suggestions as summary-only. Airbus's 30 seconds was a historical example. Keep Reducto extraction and DHL WMS comparison as the current POC boundary unless changed explicitly. No outreach or source-system update performed.
+
 ## November 3, 2026 — deploy James’s contact map
 
 Use the [implemented code](outputs/dhl-contact-map/README.md) and [exact Devin handoff](outputs/dhl-contact-map/DEVIN-HANDOFF.md). Devin’s remaining deployment work is to assign the internal HTTPS origin, connect actual team access, mount durable state storage and validate the hosted URL on desktop and phone. The container, source snapshot, call-plan persistence and mobile interface are implemented and tested. No deployment was attempted against an unspecified internal platform. Preserve existing customer-test actions below.
