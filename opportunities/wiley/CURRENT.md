@@ -40,9 +40,9 @@ The full transcript is the primary evidence. This historical import does not sup
 The planner reports the evaluation is paused for planning season, with an expected update in roughly two weeks (around November 11). This was described as an earlier update, not a new October 28 win; the underlying customer message was not independently re-read here. [Preserved report and source excerpts](sources/slack/2026-10-28-evening-planner-report.md). The full recap is archived in shared daily planning; these reports do not replace independently verified account evidence.
 
 <!-- living-context-refresh:begin -->
-## Living opportunity context — reviewed November 13, 2026, 8:04:10 a.m. EST
+## Living opportunity context — reviewed November 14, 2026, 8:27:08 a.m. EST
 
-**Vinnie sent another check-in November11 at10:02:27a.m.EST**, asking if planning had eased enough to revisit evaluation, whether a comparison of r-1 mini with Wiley's benchmarks would help, or whether to check back later. [Verified email](https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a1cb21bac636bfd) · [Dated review](sources/refresh/2026-11-13.json) · [Authored source text](sources/email/2026-11-11-checkin-and-2026-11-12-event-outreach.md).
+**Vinnie sent another check-in November11 at10:02:27a.m.EST**, asking if planning had eased enough to revisit evaluation, whether a comparison of r-1 mini with Wiley's benchmarks would help, or whether to check back later. [Verified email](https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a1cb21bac636bfd) · [Dated review](sources/refresh/2026-11-14.json) · [Authored source text](sources/email/2026-11-11-checkin-and-2026-11-12-event-outreach.md).
 
 No subsequent buyer reply. The earlier [November9 mini introduction](https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a1c2334d989e5af) states **$0.001/page**, approximately1–1.5cents/document at10–15pages. Seller pricing/quality claims remain unaccepted and unvalidated against Wiley's equation/hallucination benchmarks. Do not transfer earlier r-1 batch discounts/terms to mini. Launch-blog outreach is not completion of the owed R1/ParseBench side-by-side comparison.
 
@@ -50,7 +50,7 @@ Sathindu's latest direct buyer reply remains October27: evaluations had not star
 
 **Separate account outreach:** James sent November12 event invitations to Ann/aharris@wiley.com (8:18:19a.m.EST), Albert/acascio@wiley.com (8:17:15), and Raymond/rabruzzi@wiley.com (8:16:20) for the November17 5:30–9p.m. NYC simulator/demo event. Full Attio bodies verified. No replies/RSVPs, buying roles or connection to Sathindu's project confirmed; do not treat these sends as completed deal-level multithreading.
 
-November12 Attio Notes, Next Steps and Decision Process updates were readback verified. November13 review found no material change; no CRM edit or checkpoint advance. New reminder/draft are not sent outreach or buyer activity. **2.Scope / Pipeline**, **$500,000 value/incremental ARR**, **January15 2027 close**, annualterm and **blank NextStepDate** retained. Criteria/metrics unchanged; economicbuyer, approvedbudget, security/procurement approval unknown.
+November12 Attio Notes, Next Steps and Decision Process updates were readback verified. November14 review found no material change; no CRM edit or checkpoint advance. New reminder/draft are not sent outreach or buyer activity. **2.Scope / Pipeline**, **$500,000 value/incremental ARR**, **January15 2027 close**, annualterm and **blank NextStepDate** retained. Criteria/metrics unchanged; economicbuyer, approvedbudget, security/procurement approval unknown.
 <!-- living-context-refresh:end -->
 
 <!-- planner-report:2026-10-29-evening -->
