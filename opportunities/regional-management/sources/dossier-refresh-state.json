@@ -4,20 +4,20 @@
   "company_domain": "regionalmanagement.com",
   "dossier_path": "outputs/dossier/dossier.md",
   "baseline_created_at": "2026-10-30T03:02:54Z",
-  "last_attempt_at": "2026-10-30T17:53:45Z",
-  "last_complete_check_at": null,
+  "last_attempt_at": "2026-11-14T14:06:07.030Z",
+  "last_complete_check_at": "2026-11-14T14:06:07.030Z",
   "scope": "both",
   "sources": {
     "company-news": {
-      "status": "unavailable",
-      "query_scope": "Targeted company-news query and direct IR open",
-      "coverage": "Both web calls returned empty error; retained prior public baseline.",
-      "last_attempt_at": "2026-10-30T17:53:45Z",
-      "last_successful_through": "2026-10-30T03:20:27Z",
-      "window_start": "2026-10-28T00:00:00-04:00",
-      "window_end": "2026-10-30T17:53:45Z",
+      "status": "checked",
+      "query_scope": "Official investor-relations/SEC overlap query",
+      "coverage": "No new post-checkpoint operating event identified. Q3 results were published October 28 and the November 10 8-K distributes an investor presentation; neither changes the existing deal evidence.",
+      "last_attempt_at": "2026-11-14T14:06:07.030Z",
+      "last_successful_through": "2026-11-14T14:06:07.030Z",
+      "window_start": "2026-10-30T17:53:45Z",
+      "window_end": "2026-11-14T14:06:07.030Z",
       "resume_cursor": null,
-      "failure_fingerprint": "web-empty-error"
+      "failure_fingerprint": null
     },
     "salesforce": {
       "status": "checked",
@@ -32,12 +32,12 @@
     },
     "gmail": {
       "status": "checked",
-      "query_scope": "Company/domain/name after October 28",
-      "coverage": "Four results, exhausted; two new automated meeting emails preserved; original pair reused.",
-      "last_attempt_at": "2026-10-30T17:53:45Z",
-      "last_successful_through": "2026-10-30T17:53:45Z",
-      "window_start": "2026-10-28T00:00:00-04:00",
-      "window_end": "2026-10-30T17:53:45Z",
+      "query_scope": "Regional Management/domain/Prabhash overlap after October 30",
+      "coverage": "Read full available follow-up thread. Seller emails sent November 9 and November 11 request the mutual NDA and, after clearance, representative documents, expected outputs, and policy guidance. No customer reply, signed NDA, samples, or evaluation result appears in the thread; Superhuman reminder and unsent draft excluded as customer evidence.",
+      "last_attempt_at": "2026-11-14T14:06:07.030Z",
+      "last_successful_through": "2026-11-14T14:06:07.030Z",
+      "window_start": "2026-10-30T17:53:45Z",
+      "window_end": "2026-11-14T14:06:07.030Z",
       "resume_cursor": null,
       "failure_fingerprint": null
     },
@@ -75,13 +75,13 @@
       "failure_fingerprint": null
     },
     "gong": {
-      "status": "partial",
-      "query_scope": "CRM account summary July 1–October 29",
-      "coverage": "Zero source calls/emails. Custom transcript archive unavailable.",
-      "last_attempt_at": "2026-10-30T03:02:54Z",
-      "last_successful_through": null,
-      "window_start": "2026-07-01T00:00:00Z",
-      "window_end": "2026-10-30T03:02:54Z",
+      "status": "checked",
+      "query_scope": "CRM opportunity 006an00000zI5PVAA0, overlapping activity window",
+      "coverage": "Live deal query searched 2 calls and 10 emails. It confirms the evaluation sequence and NDA/document gate; no new call or customer evidence beyond the already archived November 3 technical evaluation was returned.",
+      "last_attempt_at": "2026-11-14T14:06:07.030Z",
+      "last_successful_through": "2026-11-14T14:06:07.030Z",
+      "window_start": "2026-10-30T17:53:45Z",
+      "window_end": "2026-11-14T14:06:07.030Z",
       "resume_cursor": null,
       "failure_fingerprint": null
     },
@@ -144,10 +144,10 @@
       "status": "unavailable",
       "query_scope": "Tool discovery",
       "coverage": "No exposed provider tools.",
-      "last_attempt_at": "2026-10-30T03:29:02Z",
+      "last_attempt_at": "2026-11-14T14:06:07.030Z",
       "last_successful_through": null,
-      "window_start": "2026-07-01T00:00:00Z",
-      "window_end": "2026-10-30T03:02:54Z",
+      "window_start": "2026-10-30T17:53:45Z",
+      "window_end": "2026-11-14T14:06:07.030Z",
       "resume_cursor": null,
       "failure_fingerprint": "provider-tools-unavailable"
     },
@@ -295,12 +295,12 @@
     }
   ],
   "last_run": {
-    "run_id": "2026-10-30T175345Z",
+    "run_id": "daily-dossiers-20261114T140607030Z",
     "mode": "refresh",
-    "status": "partial",
-    "material_change_count": 8,
-    "report_path": "updates/dossier/2026-10-30T175345Z.md",
-    "notification_fingerprint": "oct30-discovery-architecture-volume-followup"
+    "status": "no_material_change",
+    "material_change_count": 0,
+    "report_path": null,
+    "notification_fingerprint": null
   },
   "scheduling": {
     "created": false,
@@ -315,5 +315,5 @@
     "Original calendar form/email pair",
     "Historical Claude/ChatGPT exports"
   ],
-  "checkpoint_note": "Successful refreshed sources advance conservatively only to run start; actual calls occurred during the run. Reused/failed broader sources retain earlier boundaries."
+  "checkpoint_note": "November 14 refresh: Gmail and live Gong deal coverage checked with overlap; no customer reply, signed NDA, samples, test result, budget change, or new confirmed milestone. Seller follow-ups and an unsent draft do not constitute customer progress."
 }

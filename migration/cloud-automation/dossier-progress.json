@@ -2,7 +2,7 @@
   "schema_version": 1,
   "job_key": "daily-dossiers",
   "timezone": "America/New_York",
-  "updated_at": "2026-11-13T14:04:46.811Z",
+  "updated_at": "2026-11-14T14:06:07.030Z",
   "run_id": "2026-10-31T125619Z",
   "scope": {
     "total_opportunity_accounts": 57,
@@ -64,11 +64,11 @@
     "sycomp",
     "tn-kidney",
     "truemedlis",
-    "healthfirst-nyc"
+    "healthfirst-nyc",
+    "regional-management"
   ],
-  "active": "regional-management",
+  "active": "alldata",
   "pending": [
-    "regional-management",
     "alldata",
     "autozone"
   ],
@@ -454,7 +454,9 @@
     "regional-management": {
       "name": "Regional Management",
       "path": "opportunities/regional-management",
-      "status": "pending"
+      "status": "checked_no_material_change",
+      "last_checked_at": "2026-11-14T14:06:07.030Z",
+      "detail": "Existing dossier refreshed against Gmail, live Gong deal query, and official public sources; no customer reply, signed NDA, samples, test result, or material change."
     },
     "alldata": {
       "name": "ALLDATA",
@@ -478,10 +480,10 @@
     "chatgpt_history": "saved_exports_only_unverified"
   },
   "last_run": {
-    "run_id": "daily-dossiers-20261113T140446811Z",
+    "run_id": "daily-dossiers-20261114T140607030Z",
     "status": "partial",
-    "completed_count": 2,
-    "pending_count": 3,
-    "summary": "Two additional account baselines checked and recorded as needs_baseline; canonical dossiers remain pending refresh."
+    "completed_count": 1,
+    "pending_count": 2,
+    "summary": "Regional Management source checkpoint completed; no material dossier change. Two canonical-dossier accounts remain pending."
   }
 }
