@@ -3,7 +3,7 @@
   "sequence_name": "Marsh | Atlas & Document Agents",
   "owner_name": "Vinnie Vaswani",
   "created_via": "Nooks MCP",
-  "status": "container_created_email_step_blocked",
+  "status": "email_step_saved_and_preview_verified",
   "subject": "question on {{company_name}} documents",
   "body": "Hi {{first_name}},\n\n{{contact.Dynamic_Hook__c}}\n\n{{contact.Persona_Pain__c}}\n\n{{contact.Persona_Solution__c}}\n\nOpen to connecting for 15 minutes next week?\n\nBest,\n{{sender.first_name}}",
   "intended_email_type": "Standard",
@@ -12,14 +12,16 @@
     "{{contact.Persona_Pain__c}}",
     "{{contact.Persona_Solution__c}}"
   ],
-  "first_step_saved": false,
-  "merge_render_verified": false,
+  "first_step_saved": true,
+  "merge_render_verified": true,
   "enrollments_created": 0,
   "emails_sent": 0,
-  "blockers": [
+  "content_note": "Salesforce values currently contain research notes and source URLs. Rendering into this email requires an outreach-copy review before sending.",
+  "previous_blockers": [
     "Nooks MCP only exposes sequence container creation; email step authoring is not exposed.",
     "CUA runtime initialization failed because a permitted workspace root is a symlink.",
     "Deepline Nooks tools were checked as a fallback; provider connection is absent and discovery exposes no sequence-step writer."
   ],
-  "content_note": "Salesforce values currently contain research notes and source URLs. Rendering into this email requires an outreach-copy review before sending."
+  "enabled": false,
+  "blockers": []
 }

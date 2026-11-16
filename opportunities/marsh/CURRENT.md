@@ -113,3 +113,8 @@ The user explicitly approved creating the47 missing contacts. Created all47 unde
 ## November 16, 2026 — Nooks sequence container created; first email blocked
 
 Created private Nooks sequence “Marsh | Atlas & Document Agents” via MCP, owned by Vinnie Vaswani (ID7ae3c150-e4ef-432b-a1d0-924c78f45289). Verified zero steps. The [exact first-email template and setup state](research/2026-11-16-nooks-sequence/README.md) preserve the user’s screenshot and three requested merge fields. Step creation is not exposed by MCP; CUA failed to initialize because the permitted legacy Marsh Atlas root is a symlink. Deepline fallback has no Nooks connection. First email not saved; merge rendering unverified; no enrollment/send. Existing SFDC values are research notes and need outbound-copy review. Next: restore app editing or add the saved Standard email in Nooks, then preview a contact.
+
+
+## November 16, 2026 — Marsh sequence first email completed
+
+The user challenged the earlier incomplete sequence report. Inspected the working H&R Block route and reused native Chrome accessibility controls after the CUA runtime failed. The [Marsh sequence](https://app2.nooks.in/workspaces/Qg6DCoFr0iccSjMI/sep/sequences/7ae3c150-e4ef-432b-a1d0-924c78f45289) now has one saved manual email matching the screenshot. MCP readback verifies exact subject and all three custom tokens; Clive Foley’s preview resolves the three Salesforce values, company, greeting and sender. Sequence inactive/archived for review, zero enrollments, zero emails sent. This supersedes the previous blocker entry. Existing field values remain research notes requiring outbound-copy review. [Completion evidence](research/2026-11-16-nooks-sequence/README.md).

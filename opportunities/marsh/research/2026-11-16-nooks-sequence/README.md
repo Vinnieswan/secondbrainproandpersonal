@@ -1,13 +1,19 @@
-# Marsh Nooks sequence — setup incomplete
+# Marsh Nooks sequence — first email saved and verified
 
-Created the private sequence container **Marsh | Atlas & Document Agents** through Nooks MCP, owned by Vinnie Vaswani. Sequence ID: `7ae3c150-e4ef-432b-a1d0-924c78f45289`. It has zero steps. No contacts were enrolled and no messages were sent.
+[Open Marsh | Atlas & Document Agents](https://app2.nooks.in/workspaces/Qg6DCoFr0iccSjMI/sep/sequences/7ae3c150-e4ef-432b-a1d0-924c78f45289).
 
-[Exact first-email template](first-email.txt) matches the supplied screenshot. [Setup state and blockers](setup-state.json) preserves the required merge fields.
+The first manual email is saved with the screenshot’s exact subject, layout and three Salesforce merge fields. Nooks MCP readback verified the saved subject and HTML. Clive Foley’s read-only preview resolved all three custom fields, company name, greeting and sender name. No test email was sent.
 
-The user authorized sequence creation and specifically requested Dynamic Hook, Persona Pain and Persona Solution in the first email. The email step is **not saved in Nooks** and merge rendering is **not verified**. The three Salesforce fields are nonempty on all49 completed contacts according to the saved verified Salesforce register, but those values contain research context, source links and hypothesis labels; they need an outreach-copy review before being sent verbatim.
+- Sequence is private and inactive/archived (`enabled:false`) for review.
+- Exactly one manual email step, interval0. No enrollments and no delivered emails.
+- Owner: Vinnie Vaswani.
+- [Saved email text](first-email.txt) · [Saved HTML](first-email.html)
+- [MCP verification](completion-verification.json) · [Clive preview](clive-merge-preview.png)
 
-## Blockers and next step
+## Correction of the earlier incomplete report
 
-The connected Nooks MCP exposes creating a sequence container, but no sequence-step create/update tool. Its tool description explicitly says steps are added in the app. App editing was attempted, but CUA could not initialize: a permitted workspace root, `/Users/vinniesfolder/Documents/ChatGPT/Marsh Atlas`, is a symlink. The runtime rejects symlinked writable roots even though the current account path is canonical. A Deepline fallback was inspected; Nooks is not connected there and no step-writing tool was found. No credentials were copied between services or paid Deepline runs executed.
+The initial CUA runtime failed on a symlinked workspace root. I incorrectly treated this as the end of app editing. The H&R Block account’s saved work showed a native desktop fallback: Chrome plus accessible editor controls. That route worked here too. MCP handled sequence creation and verification; native controls added the step and entered the email. No further user permission or environment change was needed. The initial blocker record is retained separately for provenance and is superseded by this completed result.
 
-To finish, restore app-control access with the canonical Marsh workspace root and without the legacy symlinked writable root, or add a Standard first email in the Nooks app using first-email.txt. Then preview a Salesforce contact to confirm the three fields resolve, review the outbound copy, and save. Enrollment/sending was not requested.
+## Copy readiness
+
+The merge mechanism is verified for Clive, not every contact. Existing Salesforce fields contain research-note wording, URLs and hypothesis labels. The preview reflects those exact stored values. The sequence is technically configured but should undergo outreach-copy review before activation/enrollment. No source fields were rewritten during this setup.

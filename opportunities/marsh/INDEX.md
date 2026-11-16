@@ -44,4 +44,4 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 
 - [November 16 Salesforce persona fields: two verified updates, 54 drafts and audit](research/2026-11-16-salesforce-persona-fields/README.md)
 
-- [November16 Nooks sequence: container created, email-step setup incomplete](research/2026-11-16-nooks-sequence/README.md)
+- [November16 Nooks sequence: first email saved and preview verified](research/2026-11-16-nooks-sequence/README.md)
