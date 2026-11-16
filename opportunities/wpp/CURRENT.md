@@ -63,3 +63,7 @@ The completed planner chat reports WPP requested 2,000+ invoices and moved its m
 ## November 13, 2026 — user-confirmed legal progress and sponsor meeting
 
 Vinnie confirmed MSA review is complete and a November 17 meeting with Tom. Execution/signature remains unconfirmed. The source forecast discussion reports $150K / Most Likely / December 17 as internal assumptions; technical acceptance and funding remain open. [Evidence and qualifications](sources/2026-11-13-forecast-chat-update.md).
+
+## November 16, 2026 — November 17 call preparation
+
+Calendar verifies Tom Kelshaw's November 17 12:30–1 PM ET call. Customer email verifies 1,900+ invoices supplied, Vinnie's access confirmed and Ryan granted access, and the same schema with per-invoice field applicability. Internal November 16 alignment is to clarify evaluation design and seek 20–50 customer-corrected paired examples before a broad accuracy claim; this is not customer agreement. The 262-invoice viewer discussion is not a verified quality score or proof all files ran. November 13 user-confirmed MSA review completion remains the latest known legal status; signature is not verified. [Actionable call brief](outputs/2026-11-16-nov17-call-prep.md), [original email evidence](sources/email/2026-11-16-invoice-thread-evidence.json), [internal discussion evidence](sources/slack/2026-11-16-evaluation-design-evidence.json).
