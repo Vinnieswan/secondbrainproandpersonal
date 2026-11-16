@@ -1,5 +1,14 @@
 # DHL — workspace context
 
+## November 16, 2026 — latest-call deal-risk review
+
+Reviewed the November 13 Gong call (8094787638443108287; newest DHL call returned) and November 13 Recording access email thread, retrieved November 16. Ryan's 10:13 AM ET email confirms both configured pipelines were sent, with one-week share availability and duplication/API/EU-endpoint instructions. This supersedes the earlier delivery-unverified status only; actual recipient access, duplication and testing remain unverified. Filipe requested the recording for two colleagues helping judge the tool and success criteria; their identities and authority remain unqualified. Vinnie's reply supplied a 30-day recording share (token omitted from archive).
+
+The two DSC cases remain in technical evaluation. Criteria/alignment expected November 16–20; November 23–27 offsite may slow progress. No accepted numeric criteria, review date, economic buyer, funded operation or purchase trigger established. Principal seller assessment: POC-to-purchase qualification, incumbent economics, and technical acceptance/ownership gaps. Separate DGF/customs preparation does not validate DSC deployment. Search of DHL-domain email November 14–16 returned no newer DSC criteria reply; this is bounded mailbox coverage, not proof of no other communications.
+
+[Status and visible session record](updates/2026-11-16-latest-call-deal-risks.md) · [Full available Gong transcript](transcripts/meetings/gong/2026-11-13-8094787638443108287-latest-status-review.md) · [Relevant email text](sources/email/2026-11-16-recording-access-followup.json).
+
+
 ## November 16, 2026 — Javier Tavella LATAM customs meeting preparation
 
 [Role, inferred KPIs, DHL alignment, economics and demo plan](outputs/2026-11-16-javier-tavella-meeting-brief.md) · [30-minute agenda](outputs/2026-11-17-javier-tavella-agenda.md) · [Source/coverage register](sources/2026-11-16-javier-tavella-prep-evidence.json).
