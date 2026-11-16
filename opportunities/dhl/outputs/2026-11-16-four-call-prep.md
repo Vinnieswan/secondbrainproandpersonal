@@ -1,0 +1,85 @@
+# DHL call and deal prep: November 17–18, 2026
+
+Prepared November 16 from current calendar/email and the canonical DHL project. All times Eastern. This is a recommended call plan, not customer-agreed scope.
+
+## The decision to drive
+
+Do not leave four conversations with four vague invitations to test. Leave each qualified conversation with **one workflow, its operational owner, a representative sample set, a baseline and an agreed next decision**. Separate the existing Supply Chain POC from new Forwarding/customs and service-center discovery. A shared DHL brand does not establish a shared buying process or budget.
+
+## Current schedule and attendance
+
+| Meeting | Time | Current customer RSVP | Goal |
+|---|---|---|---|
+| Ivan Blanco | Tue Nov 17, 12–12:30 PM | Needs action | Find a scalable IT/BPO entry point and an accountable operational owner |
+| Javier Tavella / LATAM | Tue Nov 17, 2:30–3 PM | Needs action | Select one country-level customs workflow with measurable economics |
+| Todd Chandler / NZ & Fiji | Tue Nov 17, 3:30–4 PM | **Accepted** | Validate the actual local bottleneck and agree a bounded test |
+| Bernardo Londono / GSC | Wed Nov 18, 2–2:30 PM | Needs action | Establish remit and choose one service-center process/queue |
+
+Adit has accepted Ivan's invitation. Calendar event status is not proof every invitee accepted. Todd's current accepted RSVP supersedes uncertainty inferred from the previous missed bridge and an unsent chase draft. No calendar changes or messages were sent for this preparation.
+
+## 1. Ivan: move from feature discussion to operational ownership
+
+**Opening:** “Given your IT and BPO remit, where does document work still prevent your teams from scaling efficiently: getting data in, checking it, or resolving exceptions?”
+
+Existing seller correspondence describes IT/BPO and Forwarding; an earlier user-reported draft described Global Services. Confirm the precise division, geography and service ownership instead of asserting a resolved title/remit.
+
+**Questions that matter**
+- Which operation pays for manual work today, and who owns its quality and turnaround targets?
+- Walk us through one document from receipt to accepted downstream output. Where is data rekeyed, checked, returned, or held?
+- What is the monthly volume and peak load? Which portion genuinely requires judgment rather than transcription?
+- Is the constraint labor spend, backlog/SLAs, growth capacity, or integration effort? Which change would appear in your operating plan?
+- If the evidence is good, who selects the first operation and funds deployment? What approval/security route applies?
+
+**Demo:** one invoice/transport packet into structured fields, one discrepancy with source evidence, and the review handoff. Show the work removed and work retained, not a generic tour. Ask whether a reusable processing component or end-to-end workflow fits their architecture. Do not claim live monitoring/recovery features without demonstrating them.
+
+**Suggested division of labor:** Vinnie drives discovery and next steps; Adit addresses strategic fit and platform questions. End with an operations sponsor, one workflow, sample owner and a criteria session. Do not make Adit's presence substitute for qualification.
+
+## 2. Javier: cost per accepted customs entry, not extraction alone
+
+Use the [existing detailed brief](2026-11-16-javier-tavella-meeting-brief.md) and [30-minute agenda](2026-11-17-javier-tavella-agenda.md). Vinnie already sent the agenda on November 16; do not send another automatically. Honor the user's earlier direction not to use James's prior framing as the basis of this preparation.
+
+**Opening:** “Where is the biggest constraint across LATAM customs today: preparing accurate entries, handling exceptions, or taking on more business?”
+
+**Discovery:** choose one country; identify complete-packet-to-broker-ready time, preparation/review minutes, first-pass quality, exception/rework share, monthly entries, current tools and who owns local standards. Ask which of those Javier actually owns rather than treating inferred KPIs as facts.
+
+**Demo:** invoice + packing list + transport reference → extract → reconcile quantities/references → expose missing evidence → human broker review. Use a second supplier layout if available. Do not transfer NZ tariff logic into a LATAM claim.
+
+**Economics:** eligible entries × minutes removed = released capacity. Determine whether it reduces paid costs, avoids incremental hiring, or supports additional contribution; subtract remaining review, processing, integration and support. Do not count freed time and avoided labor twice. Do not equate duties with DHL revenue or importer delay charges with DHL cost.
+
+**Close:** “Which country and workflow owner should help us prove this, and what operating result would justify moving beyond a test?” Secure a bounded sample/metric/owner/decision path, not unlimited testing credits.
+
+## 3. Todd: validate NZ/Fiji operations before showing customs math
+
+**Opening:** “For NZ and Fiji shipments, where do your people spend the most time between receiving the packet and having it ready for clearance?”
+
+**Questions:** NZ and Fiji may have different processes. Which country and shipment segment is first? Who prepares versus reviews versus files? Which document inconsistencies drive rework? What is the current complete-packet-to-ready baseline, cutoff exposure, workload and cost owner? Is the problem extraction, missing customer information, classification, or system handoff? Who validates a test and approves production?
+
+**Demo:** use the existing preparation workflow to contrast an evidence-complete example with a held exception. Show source evidence and human review, then only discuss charge calculation as a bounded configured illustration. Do not present the fictional A01 packet as an actual cleared shipment. Public apparel invoices have China/Singapore destinations; they are not real NZ imports. Fiji rules are not validated by NZ calculations. Existing build evidence is not a fresh run or a legal/compliance approval.
+
+**Success measures to propose:** correct required fields, correctly detected exceptions, false-review burden, reviewer minutes and end-to-end preparation time. Ask for customer thresholds rather than promising a specific reduction. Close on a local process owner and representative documents with expected answers.
+
+## 4. Bernardo: establish the service-center mandate
+
+Current invitation is labeled GSC and correspondence mentions bills of lading/customs documents. It does not prove Bernardo owns the Supply Chain POC or the same buying process as Filipe. Confirm division, served countries, operational remit and authority first.
+
+**Opening:** “Which document queues does your team own today, and where does manual review create the largest backlog or unit cost?”
+
+**Questions:** what work is done centrally versus in-country? Which queue has stable volume and a measurable SLA? What causes avoidable returns to origin teams? Who specifies the output and owns exceptions? How are savings recognized: service charge, staffing, overtime, or capacity? What can the service center change without regional approval?
+
+**Demo:** one operational queue with an evidence-backed review record and consistent output. If customs is not his queue, pivot to the actual process rather than forcing the customs story. Close with process owner, sample source, baseline and receiving-system owner.
+
+## Existing Supply Chain deal: keep the next decision visible
+
+Filipe/Alexandre's two-case POC remains POD split/indexing and inbound delivery-note extraction. November 13 discussion emphasized independent configuration, global-plus-regional ownership, source correlation, recovery, unseen documents, monitoring and warehouse response time. Technical acceptance, commercial approval, funding and deployment are not established.
+
+**Update verified today:** Ryan sent both pipeline links and duplication/API guidance November 13. The earlier call recap's “send not verified” is now resolved; access/use is not verified. Filipe requested the recording to involve two colleagues in judging the tool and success criteria. Follow-up expectation from the spoken closing is alignment in November 16–20, before travel, not an approved rollout.
+
+Next useful deal move: establish the criteria owners and review date, pair held-out samples with expected outputs, and qualify the first deploying operation, budget/approval path and production timing. Historical 30-second warehouse example is not a current SLA. The October 30 CRM forecast snapshot is dated seller metadata, not a current verified forecast or customer purchase commitment. Dan's knowns/unknowns brief already exists in the project; delivery to him was not checked here.
+
+## Before each call
+
+Recheck calendar and recent replies; open the intended demo and verify its current state; keep examples and provenance clear; do not promise unverified product features, savings, timings or country coverage. Capture exact agreed owners/dates afterward and create one follow-up draft in the appropriate thread, preserving existing human drafts. Store the record in this DHL folder while retaining separate workstream labels.
+
+## Evidence and limits
+
+[Live calendar and email evidence register](../sources/2026-11-16-four-call-prep-evidence.json). [Supply Chain technical recap](../updates/2026-11-13-technical-discussion.md). [Gong transcript](../transcripts/meetings/gong/8094787638443108287.md). [NZ demonstration provenance](../deliverables/2026-11-12-nz-customs-workflow/atlas/approval-packet/README.md). This pass refreshed schedule/RSVPs and seller emails; it did not revalidate public corporate facts, run the demo, change CRM, or send outreach.

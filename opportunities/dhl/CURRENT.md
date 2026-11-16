@@ -389,3 +389,7 @@ The full transcript is the primary evidence. This historical import does not sup
 
 
 Gong import clarification (November 13, 2026): this is a second provider transcript of the same call already preserved from Granola, not a new meeting. The spoken closing places criteria alignment next week (November 16–20), before travel; the generated Gong key-point reference to follow-up after travel is not authoritative. Existing transcript-based recap remains controlling.
+
+## November 16, 2026 — four-call preparation and RSVP refresh
+
+[Nov 17–18 call/deal preparation](outputs/2026-11-16-four-call-prep.md) and [live source register](sources/2026-11-16-four-call-prep-evidence.json) cover Ivan, Javier, Todd and Bernardo, keeping Forwarding/customs/service-center discovery separate from Supply Chain evaluation. Todd has accepted the current Nov 17 3:30 PM ET invitation; Ivan/Javier/Bernardo remain needsAction. Adit accepted Ivan's noon call. Ryan's Nov 13 pipeline-link email is verified, resolving the earlier send-verification gap without proving customer access or use. No outreach, calendar/CRM edit or new demo run. All proposed metrics and next decisions remain recommendations, not agreed scope.
