@@ -38,3 +38,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Nooks sequence: saved first email and verified contact preview](deliverables/2026-11-16-nooks-sequence/sequence-setup.md)
 
 - [Nooks enrollment: 45 active, five blocked, all-50 status](deliverables/2026-11-16-nooks-sequence/enrollment-results.md)
+
+- [Cleaned prospect-facing copy for all 50 FM contacts; Salesforce/Nooks verified](deliverables/2026-11-16-email-copy-cleanup/all-50-email-previews.md)
