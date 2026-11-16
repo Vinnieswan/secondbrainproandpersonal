@@ -33,3 +33,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 [Project mappings and source folders](../../migration/PROJECTS.md)
 
 - [November 11 morning planner report](sources/slack/2026-11-11-morning-planner-report.md) — attributed invoice request and meeting change.
+
+- [November 17 call prep, prepared November 16](outputs/2026-11-16-nov17-call-prep.md) — evaluation charter, customer ground truth, scoring and next decision, with verified customer and internal evidence.
