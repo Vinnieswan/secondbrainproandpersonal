@@ -1,5 +1,9 @@
 # DHL next steps
 
+## November 16, 2026 — proposed Javier meeting outcome
+
+For November 17, seek Javier’s actual regional customs priority, one country/workflow and operating owner, representative source packets and ground truth, a measurable preparation-cost/quality/readiness criterion, and the customs application/funding decision path. These are seller recommendations, not agreed customer actions. Use [the prepared agenda](outputs/2026-11-17-javier-tavella-agenda.md).
+
 ## November 13 2026 — proposed manager support
 
 The [brief for Dan](deliverables/2026-11-13-dan-opportunity-brief/EVIDENCE.md) proposes that Dan join the next criteria/decision conversation to qualify business outcome owner, funding, post-test decision and remaining purchase conditions. This is a recommendation to Vinnie, not a booked meeting or Dan/customer commitment. Filipe's spoken November 16–20 criteria-alignment next step and Ryan's pipeline-sharing commitment remain controlling; delivery/access and a results-review date need verification. No send or schedule change performed.

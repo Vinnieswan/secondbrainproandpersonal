@@ -1,5 +1,15 @@
 # DHL — workspace context
 
+## November 16, 2026 — Javier Tavella LATAM customs meeting preparation
+
+[Role, inferred KPIs, DHL alignment, economics and demo plan](outputs/2026-11-16-javier-tavella-meeting-brief.md) · [30-minute agenda](outputs/2026-11-17-javier-tavella-agenda.md) · [Source/coverage register](sources/2026-11-16-javier-tavella-prep-evidence.json).
+
+User reports meeting Javier tomorrow and explicitly directed that James's prior framing not guide preparation. Public appointment reporting dated December 23, 2025 identifies LATAM customs brokerage/CDZ leadership, previously CDZ/IRF for Spanish-speaking South America. Direct LinkedIn fetch unavailable; exact current personal scorecard, P&L and vendor/budget authority remain unverified. Saved roster's earlier 2026 story wording is superseded for this article's publication date only; original notes remain intact.
+
+KPI hypotheses: customs contribution/profitability; accepted entries per staff-hour and cost per accepted entry; complete-packet-to-broker readiness; first-pass quality; profitable customs growth; country adoption/reuse. Tie to official AI-powered customs/service-center transformation and divisional 35% GP-to-EBIT conversion (2030, mid-cycle assumption) and +30% productivity (2030 vs 2024), never as Javier's personal targets. Illustrative 10,000 entries x four minutes releases about 667 hours/month; no actual benefit claimed.
+
+Proposed call: diagnose one country before a focused extraction/reconciliation/review demo, then qualify economics and one country/workflow/owner/sample/metric for a follow-up test. Retain local customs professional judgment; NZ charge logic is not LATAM validation, and current example cases are not approved entries. This is preparation, not agreed customer scope or commitment. Calendar event is November 17, 2:30–3:00 PM ET; Javier's RSVP remains needsAction. Relevant seller emails/calendar preserved as historical context, not verified customer pain. No outreach, calendar edit, CRM change or demo mutation performed.
+
 ## November 13 2026 — brief for Dan Teller
 
 [Updated native Google Doc](https://docs.google.com/document/d/1-kqpihlKZzrHsLmh2aUSc8JEP_EOhuoWw3BwoMijOWk) created at Vinnie’s request; latest live user edits retained and two-page native PDF export checked.
