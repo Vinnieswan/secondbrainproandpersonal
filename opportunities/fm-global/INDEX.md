@@ -36,3 +36,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [All 50 Salesforce contacts: record links and verified persona fields](deliverables/2026-11-16-salesforce-fields/all-50-salesforce-contacts.md)
 
 - [Nooks sequence: saved first email and verified contact preview](deliverables/2026-11-16-nooks-sequence/sequence-setup.md)
+
+- [Nooks enrollment: 45 active, five blocked, all-50 status](deliverables/2026-11-16-nooks-sequence/enrollment-results.md)

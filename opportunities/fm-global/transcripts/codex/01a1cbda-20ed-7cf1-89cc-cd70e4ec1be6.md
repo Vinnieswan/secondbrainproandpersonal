@@ -466,3 +466,46 @@ Sixteen contacts are enrolled so far. The 32 confirmed addresses have synced suc
 ### Assistant — commentary
 
 Twenty-five contacts are enrolled. Each enrollment points to the first-email template with the three Salesforce fields. Nooks is creating unsent manual-email drafts; I have not sent any messages.
+
+## Updates captured 2026-11-16T20:22:06.956Z
+
+Coverage: Latest two turns of visible user and assistant messages, including the enrollment request and approved moves. Older history preserved. Current final response follows this capture.
+
+Coverage gap: Current final response not yet available.
+
+### Assistant — commentary
+
+Thirty-seven contacts are enrolled. Michael Leasure and Adi Narayana Madapakula still lack a validated address after the follow-up check. I’m checking one remaining candidate for Paul Oberlander and finishing enrollment for the confirmed contacts.
+
+### Assistant — commentary
+
+Nooks accepted 42 enrollment requests. Final verification shows that it immediately marked Jeevan Pendli’s enrollment finished, so I’m checking that exception before reporting the active count. The three unresolved addresses failed validation and remain unfilled; the five exclusive-sequence moves are still pending your decision.
+
+### Assistant — commentary
+
+Verified so far: 41 active enrollments with unsent manual-email drafts. Nooks skipped Jeevan’s email task; his stored address has a prior bounce, and I’m checking for a validated replacement. Five contacts need the pending sequence-move approval, and three still lack a validated email.
+
+### Assistant — commentary
+
+I found and validated a different FM address for Jeevan and updated his record. Nooks is now blocking re-enrollment because the earlier attempt is marked finished. I’m checking whether I can safely replace that skipped attempt, which sent no email.
+
+### User
+
+<send_user_message_question_reply>
+[{"questionItemId":"[\"request_user_input_async\",\"call_607c065fb4d04240a659a25748a0080c\",0]","question":"Nooks blocks Dean Beliveau, Jean Broderick, Rojin Varghese, Tyrone Diaz, and Andrew Bryson because they are in an exclusive sequence. May I remove them from that existing sequence and move them into FM Global | Atlas & Document Agents? This would stop their current sequence’s pending tasks.","answer":"Move the five contacts"}]
+</send_user_message_question_reply>
+
+
+### Assistant — commentary
+
+I’ll move those five now. Jeevan’s corrected enrollment is active with an unsent draft addressed to his validated email. That brings the current total to 42; moving these five will bring it to 47. The remaining three still need valid email addresses.
+
+### Assistant — commentary
+
+Dean, Jean, and Tyrone moved successfully. Nooks denied the moves for Rojin and Andrew because their current enrollments were created by another user; this connection lacks permission to remove them.
+
+That brings the accepted total to 45. The other three contacts—Michael Leasure, Paul Oberlander, and Adi Narayana Madapakula—still lack validated emails. I’m doing the final readback now.
+
+### Assistant — commentary
+
+Final verification confirms 45 active contacts and 45 unsent manual-email drafts, with all personalization fields preserved. I’m saving the complete 50-contact status report, including the two ownership restrictions and three missing-email blockers.

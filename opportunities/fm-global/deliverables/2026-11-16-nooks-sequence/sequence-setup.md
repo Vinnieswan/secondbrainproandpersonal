@@ -2,7 +2,7 @@
 
 [Open the Nooks sequence](https://app2.nooks.in/workspaces/Qg6DCoFr0iccSjMI/sep/sequences/c94cd28b-d987-4862-9a4b-72d326d7c5ed).
 
-Updated November 16, 2026. Owner: Vinnie Vaswani. Sequence ID: c94cd28b-d987-4862-9a4b-72d326d7c5ed. Interval sequence, team-visible, enabled. **One saved Standard/manual email step, zero enrollments and zero delivered emails**, verified through Nooks MCP.
+Updated November 16, 2026. Owner: Vinnie Vaswani. Sequence ID: c94cd28b-d987-4862-9a4b-72d326d7c5ed. Interval sequence, team-visible, enabled. **One saved Standard/manual email step; 45 active enrollments and zero delivered emails** after the later user-authorized enrollment. [Current enrollment results](enrollment-results.md).
 
 The earlier blocker is resolved. The Nooks MCP created the sequence and verified the final step/template; native macOS accessibility controls in the Nooks app editor added and populated the first email. Inspection of the H&R Block chat established this working method. The earlier categorical capability claim was too broad: it described the tools exposed in this chat, not every available way to finish the task.
 
