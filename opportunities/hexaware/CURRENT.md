@@ -93,3 +93,10 @@ The full transcript is the primary evidence. This historical import does not sup
 Salesforce read verifies Hexaware Land (`006an00000xGpyUAAS`): $100,000 Amount, Best Case, 3. Technical & Business Validation, close December 16, 2026. Vinnie said in the November 16 internal forecast call that he moved Hexaware into Best Case and that Most Likely fell by $150,000. The current category supports his stated move, but the current $100,000 Amount does not reconcile to the $150,000 movement claim. Preserve the discrepancy until opportunity history and actual forecast-board components establish the explanation. Do not change the deal amount or report $150,000 as Hexaware's current value based on this statement.
 
 [Original transcript excerpt and Salesforce snapshot](sources/2026-11-16-forecast-reconciliation.md).
+
+
+## November 16, 2026 — afternoon email follow-up verified
+
+Vinnie sent Harshit the Atlas testing follow-up at 3:47 p.m. Eastern. Santhosh (not Harshit) automatically replied at 3:48 p.m. that he is out of office and replies may be delayed; no return date was provided. The targeted Gmail search at 4:36 p.m. Eastern found no later substantive customer reply. Updated-runtime/republish completion, actual testing, expected-outcome comparison and a review time remain unconfirmed. Santhosh's availability is an additional uncertainty, not proof the full evaluation is blocked. Existing Salesforce status and forecast discrepancy above remain unchanged; no CRM/board write or new outreach occurred.
+
+[Email excerpts, provenance, coverage and open dependencies](sources/email/2026-11-16-followup-and-ooo.md).
