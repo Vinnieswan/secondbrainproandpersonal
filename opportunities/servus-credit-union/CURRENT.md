@@ -185,3 +185,10 @@ Newly preserved or updated source: [Servus <> Reducto: mapping and validation wo
 Gong-generated historical summary: Vinnie from Reducto, along with Boyan from Servus, discussed security protocols and the evaluation process for document extraction pipelines. Vinnie confirmed Reducto’s zero data retention policy, and the parties agreed to conduct an apples-to-apples comparison of Reducto and Azure-based models using a set of 5 to 10 financial statements by the following week to determine the optimal solution for Servus.
 
 The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+
+
+## November 16, 2026 — forecast call reconciled against Salesforce
+
+Salesforce read verifies Servus Credit Union Land (`006an00000xGpyAAAS`): $80,000 Amount, Best Case, 3. Technical & Business Validation, close January 15, 2027 (next-quarter date, not Q4). Vinnie reported in the November 16 internal forecast call that the evaluation had started and schema optimization was ongoing. He described expansion introductions through Muhammad Shalwani as conditional on success in the initial use case. His claim that internal tests slightly beat the named Azure/Sonnet comparison and that cost could decide the outcome is seller-reported, not a customer-validated result, accepted scorecard or purchase commitment. The transcript's exact model naming is unverified; confirm the actual comparison stack before repeating it externally.
+
+[Original transcript excerpt and Salesforce snapshot](sources/2026-11-16-forecast-reconciliation.md).
