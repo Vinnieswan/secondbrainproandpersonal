@@ -1,3 +1,5 @@
+> Completed: the remaining 36 were subsequently created with revised, individually tailored fields. See [all 50 final records and field text](all-50-salesforce-contacts.md). This document preserves the earlier update stage.
+
 # FM Salesforce persona fields — November 16, 2026
 
 Updated and read-back verified all three fields on 14 matched Contact records (42 values). All prior values were blank. The other 36 have no confident existing Contact match and were not created. A same-name Wells Fargo contact was excluded.

@@ -270,3 +270,38 @@ I found 14 confident Salesforce matches from the 50-person list, including Jeeva
 ### Assistant — commentary
 
 All 42 field values on the 14 matched contacts have been saved and verified by reading them back from Salesforce. Each hook includes its research sources; pains are labeled as hypotheses, and solutions describe a proposed Atlas or document-agent use case. I’m making one final check for name variants among the unmatched contacts.
+
+## Updates captured 2026-11-16T17:56:18.073Z
+
+Coverage: Visible messages for Salesforce updates and authorized contact creation captured through verification; older history already preserved. Current final response pending.
+
+Coverage gap: Current final response not yet emitted.
+
+### User
+
+Yes, create the remaining 36 under FM and populate all three fields. Make sure each one is tailored to the contact.
+
+
+### Assistant — commentary
+
+I’ll create the remaining 36 contacts under FM and tailor all three fields to each person’s researched responsibilities. I’ll check for duplicates again, then verify the saved records and field values.
+
+### Assistant — commentary
+
+FM’s account is confirmed, and the duplicate check found no new matches for the 36 contacts. I’m tailoring the copy to each role—for example, claims-rule checks for Volker, portal handoffs for Ryan, and financial-document reconciliation for Erik. I’ll leave email and phone fields blank where we haven’t verified them.
+
+### Assistant — commentary
+
+All 36 contacts have been created under FM with individually tailored hooks, pains, and solutions. I’m now checking their saved account links and field values, along with the 14 contacts updated earlier, so the full 50-person list is verified.
+
+### Assistant — final_answer
+
+Updated and verified **14 Salesforce contacts—all 42 field values**:
+
+- **Dynamic Hook:** individual evidence and sources.
+- **Persona Pain:** tailored hypothesis to validate.
+- **Persona Solution:** relevant Atlas/document-agent use case.
+
+The remaining **36 had no confident existing Contact match**. Their draft text is saved in the [field-by-field report](</Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/fm-global/deliverables/2026-11-16-salesforce-fields/salesforce-field-updates.md>), alongside links to the updated records.
+
+Should I create those 36 under the FM account and populate their fields? That would add new CRM records beyond updating the existing contacts.
