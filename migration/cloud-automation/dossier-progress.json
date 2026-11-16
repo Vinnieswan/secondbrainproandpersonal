@@ -2,7 +2,7 @@
   "schema_version": 1,
   "job_key": "daily-dossiers",
   "timezone": "America/New_York",
-  "updated_at": "2026-11-15T14:01:08.024Z",
+  "updated_at": "2026-11-16T14:16:33.029Z",
   "run_id": "2026-10-31T125619Z",
   "scope": {
     "total_opportunity_accounts": 57,
@@ -66,12 +66,11 @@
     "truemedlis",
     "healthfirst-nyc",
     "regional-management",
-    "alldata"
-  ],
-  "active": "autozone",
-  "pending": [
+    "alldata",
     "autozone"
   ],
+  "active": null,
+  "pending": [],
   "accounts": {
     "benchmark-international": {
       "name": "benchmarck international",
@@ -468,7 +467,9 @@
     "autozone": {
       "name": "AutoZone",
       "path": "opportunities/autozone",
-      "status": "pending"
+      "status": "checked_no_material_change",
+      "last_checked_at": "2026-11-16T14:16:33.029Z",
+      "detail": "Existing parent dossier refreshed against Gmail, live Gong account query, and official AutoZone sources; no customer activity or material change."
     }
   },
   "source_capabilities": {
@@ -482,10 +483,10 @@
     "chatgpt_history": "saved_exports_only_unverified"
   },
   "last_run": {
-    "run_id": "daily-dossiers-20261115T140108024Z",
-    "status": "partial",
+    "run_id": "daily-dossiers-20261116T141633029Z",
+    "status": "complete",
     "completed_count": 1,
-    "pending_count": 1,
-    "summary": "ALLDATA source checkpoint completed; no material dossier change. AutoZone remains pending."
+    "pending_count": 0,
+    "summary": "AutoZone source checkpoint completed; no material dossier change. Initial queue coverage complete."
   }
 }
