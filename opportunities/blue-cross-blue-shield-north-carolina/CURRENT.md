@@ -1,6 +1,6 @@
 # Blue Cross Blue Shield North Carolina current context
 
-Updated November 3, 2026 after the discovery call. [Current dossier](outputs/dossier/dossier.md).
+Updated November 16, 2026 with verified calendar and correspondence. Discovery findings remain sourced to November 3. [Current dossier](outputs/dossier/dossier.md).
 
 ## Deal state
 
@@ -14,8 +14,12 @@ Granola summary identifies Manager, IT Solution Delivery; Clay reported Sr. Mana
 
 ## Agreed follow-up
 
-Vinnie committed UiPath/Textract comparison collateral and workflows information. Reconnect agreed November 19, 2026 at 3 p.m. EST. Sent calendar invitation and material delivery not verified. SE participation and a document test were offered, not accepted pilot commitments.
+Vinnie committed UiPath/Textract comparison collateral and workflows information. Reconnect agreed November 19, 2026 at 3 p.m. EST. Calendar invitation verified for November 19, 3–4 PM EST. Ryan Clymer accepted; Steve is needsAction as of November 16. Walkthrough sent November 4 and r-1 mini follow-up sent November 11; reading by Steve is unverified. November 13 sample-request draft remains unsent. No test or sample delivery commitment is assumed.
 
 ## Evidence and delivery
 
 Full November 3 Granola transcript preserved under transcripts/meetings/granola/. Earlier October 26 Nooks transcript and mailbox gaps remain. This refresh is scoped to the call; public news and CRM were not rechecked. Prior desktop delivery receipt remains valid for the earlier version; this update’s Mac placement has not been verified. Private GitHub sync is verified separately.
+
+## November 16 preparation update
+
+[November 19 call brief](outputs/2026-11-16-nov19-call-prep.md) and [calendar/email evidence](sources/2026-11-16-call-prep-evidence.json) saved. Prioritize one consequential gap alongside existing UiPath/Textract work, existing-interface integration, and total processing plus reviewer cost per accepted packet. The parse-only price in seller correspondence is not an all-in quote. Full November 3 transcript reviewed; no new CRM/public-research refresh, outreach, pipeline execution or customer commitments.
