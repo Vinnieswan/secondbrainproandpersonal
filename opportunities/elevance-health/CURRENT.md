@@ -67,3 +67,17 @@ The Word copy is also open in Reducto Office. Sources, evidence limits and routi
 ## November 12 — sequence coordination reported in chat
 
 The [preserved prospect research chat](transcripts/codex/6af4b363-8f10-8191-bfdc-6f711728f0f2.md) reports that Ashok Chennuru, Rajeev Ranjan and Kiran Canchi are active in Healthcare SDR fy26, owned by Daniel Makela. Ashok and Rajeev were enrolled by James Gashi on October 27 (three delivered emails each); Kiran by Jon on November 10 (one delivered email). The chat reports zero replies for all three. This is attributed source-chat evidence captured November 12, not a fresh Nooks check by persistence; coordinate with the existing owners before additional outreach.
+
+## November 16, 2026 — Salesforce persona fields completed for all 50
+
+At the user's explicit request, filled Dynamic Hook, Persona Pain and Persona Solution on the seven verified existing Salesforce Contacts. After the user explicitly authorized creating the 43 missing Contacts, created those under the verified Elevance Health parent account with researched names, roles where available, LinkedIn URLs where verified and the prepared fields. No duplicate was created for Madeline Nevermann/Glasheen. Billy Oropallo's exact title remains unresolved and was left blank; two selected contacts lack verified LinkedIn URLs. Existing contact identities, account associations and titles were retained.
+
+Fresh Salesforce readback verified all 50 unique Contact records, all 150 requested field values and all submitted creation fields, with no mismatches. Hooks use the saved November 11–12 research; pains are explicitly potential issues to validate, and solutions are proposed Reducto Atlas/document-agent evaluations. New records have no invented email or phone. No outreach, Nooks enrollment or sequence change was made; the existing November 12 coordination/bounce caveats remain dated evidence.
+
+[All 50 Salesforce record links and exact field values](deliverables/2026-11-16-salesforce-persona-fields/all-50-persona-fields.md) · [CSV](deliverables/2026-11-16-salesforce-persona-fields/all-50-persona-fields.csv) · [Before/after and verification audit](sources/salesforce/2026-11-16-persona-writeback/README.md).
+
+## November 16, 2026 — Nooks sequence container created; email step pending
+
+User requested an Elevance Health Nooks sequence, with the first Standard email using `{{contact.Dynamic_Hook__c}}`, `{{contact.Persona_Pain__c}}` and `{{contact.Persona_Solution__c}}` as shown in their screenshot. Created **Elevance Health | Reducto Atlas & Document Agents**, ID `40767cf8-4363-4bda-8fa0-3e189e01d981`, owned by Vinnie Vaswani, interval timing, team editable. Fresh MCP reads confirm the sequence exists with zero steps. It is not yet an operational email sequence.
+
+The available Nooks MCP exposes sequence-container creation and sequence/step reads but no step/template creation or editing. No browser-control tool is callable in this session. The [exact first-email template](deliverables/2026-11-16-nooks-sequence/first-email.md) is prepared, but insertion and a Nooks-rendered preview remain pending. A Salesforce-to-Nooks sync of the 50 Contacts was rejected by automatic approval review because explicit authorization for that bulk private-data transfer was required; approval was requested. No enrollment or send was performed. [Source-system audit](sources/nooks/2026-11-16-sequence/sequence-audit.json).

@@ -31,6 +31,10 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 
 ## November 11 contact research
 
+- [November 16 Nooks first-email template and sequence status](deliverables/2026-11-16-nooks-sequence/first-email.md): sequence container created; email-step insertion and rendered merge verification pending.
+
+- [November 16 Salesforce fields — all 50 Contact links, hooks, pains and solutions](deliverables/2026-11-16-salesforce-persona-fields/all-50-persona-fields.md) · [CSV](deliverables/2026-11-16-salesforce-persona-fields/all-50-persona-fields.csv) · [Write audit](sources/salesforce/2026-11-16-persona-writeback/README.md). Seven existing Contacts updated; 43 created with explicit user authorization; all 150 field values verified.
+
 - [250 personalized outreach emails — Word](deliverables/2026-11-12-personalized-email-sequences/elevance-250-personalized-emails.docx) · [Markdown](deliverables/2026-11-12-personalized-email-sequences/elevance-250-personalized-emails.md), November 12; drafts only.
 
 - [November 12 outreach priorities — all 50 ranked with reasons](deliverables/2026-11-12-outreach-priority/outreach-priority.md) · [Prioritized workbook](deliverables/2026-11-12-outreach-priority/outreach-priority.xlsx)
