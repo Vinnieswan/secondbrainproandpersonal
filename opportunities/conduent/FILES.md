@@ -107,3 +107,5 @@ Generated November 10, 2026. Original files and historical versions remain in pl
 ## November 16, 2026 Salesforce contact messaging
 
 - outputs/2026-11-16-salesforce-messaging/: proposed fields and evidence lineage, original Salesforce values, creation/update plans, verified 50-record CSV and writeback JSON with Salesforce links. Three updated, 47 created, all 150 field values verified.
+
+- outputs/2026-11-16-nooks-sequence/: created sequence record, exact screenshot-based email template and documented step-authoring blocker. sources/nooks/2026-11-16-first-email-reference.png preserves the supplied screenshot when accessible.

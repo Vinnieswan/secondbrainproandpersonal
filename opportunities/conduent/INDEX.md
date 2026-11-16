@@ -42,3 +42,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 ## November 16, 2026 Salesforce writeback
 
 - [All 50 contacts: verified Dynamic Hook, Persona Pain and Persona Solution](outputs/2026-11-16-salesforce-messaging/README.md)
+
+- [Nooks sequence creation status and prepared first email](outputs/2026-11-16-nooks-sequence/README.md) — email step pending.

@@ -75,3 +75,9 @@ The user requested Dynamic Hook, Persona Pain and Persona Solution for the resea
 Hooks draw on the November 11–12 individual research. Persona pain is explicitly framed as an unvalidated hypothesis. Solution angles distinguish Atlas review workflows from embedded-component evaluation when applicable. Unknown emails and phones were left blank. The same-name Nitin Jain at Donegal was excluded; a separate researched Conduent Contact was created. No messages sent or sequence enrollment performed.
 
 [Verified messaging export, record links and audit](outputs/2026-11-16-salesforce-messaging/README.md). Next: use the existing outreach-owner coordination guidance and confirm current role/workflow before prospecting. The earlier research caveats and exclusions remain in force.
+
+## November 16, 2026 — Nooks sequence created; first email pending
+
+User requested a Conduent Nooks sequence with the first email using the supplied screenshot fields. Created and read back **Conduent - Atlas & Document Agents**, ID c40733bc-dd09-4da2-9024-1b8c72d56f50, owned by Vinnie, private and interval. It is an empty enabled container; no prospect enrollment or emails sent.
+
+First email subject/body is prepared with {{contact.Dynamic_Hook__c}}, {{contact.Persona_Pain__c}} and {{contact.Persona_Solution__c}} plus name/company/sender variables. **The email step was not saved:** Nooks MCP lacks a step-write tool, CUA cannot start because a configured workspace root is a symlink, and Deepline has no connected step-authoring route. Nooks rendering remains unverified. [Status and exact template](outputs/2026-11-16-nooks-sequence/README.md). Continue by adding the first Standard email step in this existing sequence and previewing a real contact; do not create another container.

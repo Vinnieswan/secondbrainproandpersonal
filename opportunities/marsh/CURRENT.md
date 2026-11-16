@@ -108,3 +108,8 @@ The user explicitly requested SFDC Dynamic Hook, Persona Pain and Persona Soluti
 ## November 16, 2026 — Approved47 contacts created and verified
 
 The user explicitly approved creating the47 missing contacts. Created all47 under the marsh.com Marsh McLennan Salesforce account, with the prepared Dynamic Hook, Persona Pain and Persona Solution fields populated, plus researched titles and profile URLs. All47 records and all141 custom-field values passed exact Salesforce readback. Combined with Clive Foley and Dipanjan Paul updated earlier,49 contacts now have the three fields completed. Seven held identities/entity cases remain uncreated. [Latest contact status/links and creation audit](research/2026-11-16-salesforce-persona-fields/README.md). No messages, email/mobile enrichment or sequence enrollments were performed.
+
+
+## November 16, 2026 — Nooks sequence container created; first email blocked
+
+Created private Nooks sequence “Marsh | Atlas & Document Agents” via MCP, owned by Vinnie Vaswani (ID7ae3c150-e4ef-432b-a1d0-924c78f45289). Verified zero steps. The [exact first-email template and setup state](research/2026-11-16-nooks-sequence/README.md) preserve the user’s screenshot and three requested merge fields. Step creation is not exposed by MCP; CUA failed to initialize because the permitted legacy Marsh Atlas root is a symlink. Deepline fallback has no Nooks connection. First email not saved; merge rendering unverified; no enrollment/send. Existing SFDC values are research notes and need outbound-copy review. Next: restore app editing or add the saved Standard email in Nooks, then preview a contact.
