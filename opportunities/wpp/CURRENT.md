@@ -67,3 +67,10 @@ Vinnie confirmed MSA review is complete and a November 17 meeting with Tom. Exec
 ## November 16, 2026 — November 17 call preparation
 
 Calendar verifies Tom Kelshaw's November 17 12:30–1 PM ET call. Customer email verifies 1,900+ invoices supplied, Vinnie's access confirmed and Ryan granted access, and the same schema with per-invoice field applicability. Internal November 16 alignment is to clarify evaluation design and seek 20–50 customer-corrected paired examples before a broad accuracy claim; this is not customer agreement. The 262-invoice viewer discussion is not a verified quality score or proof all files ran. November 13 user-confirmed MSA review completion remains the latest known legal status; signature is not verified. [Actionable call brief](outputs/2026-11-16-nov17-call-prep.md), [original email evidence](sources/email/2026-11-16-invoice-thread-evidence.json), [internal discussion evidence](sources/slack/2026-11-16-evaluation-design-evidence.json).
+
+
+## November 16, 2026 — forecast call reconciled against Salesforce
+
+Salesforce read verifies WPP Land (`006an00000xHFYiAAO`): $150,000 Amount, Most Likely, 2. Scope, close December 17, 2026. In the November 16 internal forecast call, Vinnie retained WPP in Most Likely and reported MSA review complete (not signature), approximately 2,000 supplied invoices and an internal run on about 260. He identified unconfirmed economic-buyer authority, customer ground truth, success criteria and holiday timing as the gates for the November 17 conversation. The target to finish evaluation before Thanksgiving is a seller planning target, not customer acceptance or a committed December close. The internal run is not an independently validated accuracy result.
+
+[Original transcript excerpt and Salesforce snapshot](sources/2026-11-16-forecast-reconciliation.md).
