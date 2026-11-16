@@ -20,3 +20,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)
 
 [Project mappings and source folders](../../migration/PROJECTS.md)
+
+- [November 16 Clark Minns collaboration email draft](deliverables/2026-11-16-clark-minns-collaboration-email.md) · [Session record](transcripts/codex/2026-11-16-clark-minns-email-session.md) · [Supporting email evidence](sources/email/2026-11-16-clark-minns-support-thread.json)

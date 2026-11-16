@@ -1,0 +1,143 @@
+{
+  "provider": "Gmail",
+  "retrieved_date": "2026-11-16",
+  "thread_id": "1a1a235530fd5aa3",
+  "coverage": "All 5 messages returned by read_email_thread(max_messages=15); initiating message not separately returned. Email text/MIME bodies retained; transport headers, tracking pixels and binary attachments omitted.",
+  "messages": [
+    {
+      "id": "1a1a235530fd5aa3",
+      "date": "1793722764000",
+      "headers": [
+        {
+          "name": "From",
+          "value": "sandeep <reducto@service.usepylon.com>"
+        },
+        {
+          "name": "Date",
+          "value": "Tue, 03 Nov 2026 16:19:24 +0000"
+        },
+        {
+          "name": "Subject",
+          "value": "Re: Document Parse Error"
+        },
+        {
+          "name": "To",
+          "value": "cminns@justworks.com"
+        },
+        {
+          "name": "Cc",
+          "value": "support@reducto.ai, vinnie@reducto.ai"
+        }
+      ],
+      "body": "Hi Clark,<br><br>Thanks for reaching out, and sorry for the trouble. I looked into the job <code class=\"tiptap-rte-code-no-ligatures rounded-sm border border-neutral-plus-4 bg-neutral-plus-2 px-0.5 py-px text-xs/6 text-[#E11D48] dark:text-[#FB7185]\" style=\"font-family: Menlo, Monaco, Consolas, &#34;Liberation Mono&#34;, &#34;Courier New&#34;, monospace; background-color: #f3f4f6; border: 1px solid #d1d5db; border-radius: 3px; padding: 1px 3px; font-size: 0.9em; color: #111827;\">e8a2fe3b-dedf-4ee8-8596-84de8315caea</code>. The failures aren't caused by your documents or by the parser you chose. They come from how Studio handles results for your organization's storage setup, which is why every run fails the same way. I'm checking the details with our engineering team and will follow up when I have more.<br><br>In the meantime, please run your documents through our API or SDK instead of Studio: <code class=\"tiptap-rte-code-no-ligatures rounded-sm border border-neutral-plus-4 bg-neutral-plus-2 px-0.5 py-px text-xs/6 text-[#E11D48] dark:text-[#FB7185]\" style=\"font-family: Menlo, Monaco, Consolas, &#34;Liberation Mono&#34;, &#34;Courier New&#34;, monospace; background-color: #f3f4f6; border: 1px solid #d1d5db; border-radius: 3px; padding: 1px 3px; font-size: 0.9em; color: #111827;\">/parse</code> or <code class=\"tiptap-rte-code-no-ligatures rounded-sm border border-neutral-plus-4 bg-neutral-plus-2 px-0.5 py-px text-xs/6 text-[#E11D48] dark:text-[#FB7185]\" style=\"font-family: Menlo, Monaco, Consolas, &#34;Liberation Mono&#34;, &#34;Courier New&#34;, monospace; background-color: #f3f4f6; border: 1px solid #d1d5db; border-radius: 3px; padding: 1px 3px; font-size: 0.9em; color: #111827;\">/parse_async</code> (or <code class=\"tiptap-rte-code-no-ligatures rounded-sm border border-neutral-plus-4 bg-neutral-plus-2 px-0.5 py-px text-xs/6 text-[#E11D48] dark:text-[#FB7185]\" style=\"font-family: Menlo, Monaco, Consolas, &#34;Liberation Mono&#34;, &#34;Courier New&#34;, monospace; background-color: #f3f4f6; border: 1px solid #d1d5db; border-radius: 3px; padding: 1px 3px; font-size: 0.9em; color: #111827;\">/extract</code> / <code class=\"tiptap-rte-code-no-ligatures rounded-sm border border-neutral-plus-4 bg-neutral-plus-2 px-0.5 py-px text-xs/6 text-[#E11D48] dark:text-[#FB7185]\" style=\"font-family: Menlo, Monaco, Consolas, &#34;Liberation Mono&#34;, &#34;Courier New&#34;, monospace; background-color: #f3f4f6; border: 1px solid #d1d5db; border-radius: 3px; padding: 1px 3px; font-size: 0.9em; color: #111827;\">/extract_async</code> if you need structured fields). Docs: <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"cursor-pointer\" href=\"https://docs.reducto.ai/api-reference/parse\">https://docs.reducto.ai/api-reference/parse</a>. API runs aren't affected by this, and the results go to your own storage as usual.<br><br>I'd also like to introduce Vinnie Vaswani (cc'd), your Account Executive at Reducto. He can help with anything on the account side.<br><br>Best,<br>Sandeep<br>\r\n"
+    },
+    {
+      "id": "1a1a28c4dad64645",
+      "date": "1793728464000",
+      "headers": [
+        {
+          "name": "From",
+          "value": "sandeep <reducto@service.usepylon.com>"
+        },
+        {
+          "name": "Date",
+          "value": "Tue, 03 Nov 2026 17:54:24 +0000"
+        },
+        {
+          "name": "Subject",
+          "value": "Re: Document Parse Error"
+        },
+        {
+          "name": "To",
+          "value": "cminns@justworks.com"
+        },
+        {
+          "name": "Cc",
+          "value": "support@reducto.ai, vinnie@reducto.ai"
+        }
+      ],
+      "body": "Hi Clark,<br><br>I confirmed with our engineering team that Studio is not currently supported for Hybrid VPC organizations like yours (Justworks). This is by design: with your setup, results are meant to remain in your environment, while Studio needs Reducto-hosted result storage so it can display and retrieve results later.<br><br>For testing <code class=\"tiptap-rte-code-no-ligatures rounded-sm border border-neutral-plus-4 bg-neutral-plus-2 px-0.5 py-px text-xs/6 text-[#E11D48] dark:text-[#FB7185]\" style=\"font-family: Menlo, Monaco, Consolas, &#34;Liberation Mono&#34;, &#34;Courier New&#34;, monospace; background-color: #f3f4f6; border: 1px solid #d1d5db; border-radius: 3px; padding: 1px 3px; font-size: 0.9em; color: #111827;\">r-1</code>, please use the API/SDK instead of Studio. Those runs should work with your Hybrid VPC setup and keep results in your configured storage. Please let me know if anything else comes up.<br><br>Best,<br>Sandeep<br>\r\n"
+    },
+    {
+      "id": "1a1a29755c32ff10",
+      "date": "1793729151000",
+      "headers": [
+        {
+          "name": "From",
+          "value": "Clark Minns <cminns@justworks.com>"
+        },
+        {
+          "name": "Date",
+          "value": "Tue, 3 Nov 2026 13:05:51 -0500"
+        },
+        {
+          "name": "Subject",
+          "value": "Re: Document Parse Error"
+        },
+        {
+          "name": "To",
+          "value": "support@reducto.ai"
+        },
+        {
+          "name": "Cc",
+          "value": "vinnie@reducto.ai"
+        }
+      ],
+      "body": "Hi Sandeep,\r\n\r\nThanks for confirming and the context. I have the MCP/API working.\r\n\r\n*Regards,*\r\n\r\nClark Minns [he/him/his]\r\n\r\nManager, Tax Notices\r\n\r\n\r\n<https://www.instagram.com/justworks>\r\nLearn more about Justworks.org <http://justworks.org> and our commitment to\r\ndonate 1% of Justworks’ equity and profits to removing unfair barriers for\r\nunderrepresented entrepreneurs.\r\n\r\n\r\nOn Tue, Nov 3, 2026 at 12:54 PM sandeep <reducto@service.usepylon.com>\r\nwrote:\r\n\r\n> Hi Clark,\r\n>\r\n> I confirmed with our engineering team that Studio is not currently\r\n> supported for Hybrid VPC organizations like yours (Justworks). This is by\r\n> design: with your setup, results are meant to remain in your environment,\r\n> while Studio needs Reducto-hosted result storage so it can display and\r\n> retrieve results later.\r\n>\r\n> For testing r-1, please use the API/SDK instead of Studio. Those runs\r\n> should work with your Hybrid VPC setup and keep results in your configured\r\n> storage. Please let me know if anything else comes up.\r\n>\r\n> Best,\r\n> Sandeep\r\n>\r\n\r\n-- \r\nThis email is for informational purposes and is not legal or tax advice. \r\nJustworks does not provide legal, tax, or insurance advice. This email may \r\ninclude some stuff that is proprietary and confidential between Justworks \r\nand whomever this email is intended for. So please don't share, copy, or \r\ndistribute this email. If you've received this email and shouldn't have, \r\nplease let Justworks know and immediately delete the email.\r\n\n<div dir=\"ltr\"><div>Hi Sandeep,</div><div><br></div><div>Thanks for confirming and the context. I have the MCP/API working.</div><div><br></div><div><div dir=\"ltr\" class=\"gmail_signature\" data-smartmail=\"gmail_signature\"><div dir=\"ltr\"><span><p style=\"line-height:1.2;margin-top:0pt;margin-bottom:0pt\"><span style=\"font-size:10pt;font-family:Arial,sans-serif;color:rgb(0,0,0);background-color:transparent;vertical-align:baseline\"><i>Regards,</i></span></p><p dir=\"ltr\" style=\"line-height:1.2;margin-top:0pt;margin-bottom:0pt\"><span style=\"font-size:10pt;font-family:Arial,sans-serif;color:rgb(0,0,0);background-color:transparent;vertical-align:baseline\">Clark Minns [he/him/his]</span></p><p style=\"line-height:1.2;margin-top:0pt;margin-bottom:0pt\"><font color=\"#000000\" face=\"Arial, sans-serif\"><span style=\"font-size:13.3333px\">Manager, Tax Notices</span></font></p><p dir=\"ltr\" style=\"line-height:1.2;margin-top:0pt;margin-bottom:0pt\"><br></p><p dir=\"ltr\" style=\"line-height:1.2;margin-top:0pt;margin-bottom:0pt\"><span style=\"font-size:9pt;font-family:Arial,sans-serif;color:rgb(94,97,103);background-color:transparent;vertical-align:baseline\"><a href=\"https://www.instagram.com/justworks\" style=\"font-family:Arial,Helvetica,sans-serif;font-size:small\" target=\"_blank\"><span style=\"font-size:9.5pt;font-family:Arial,sans-serif;color:rgb(17,85,204);background-color:transparent;font-style:italic;vertical-align:baseline\"><span style=\"border:none;display:inline-block;overflow:hidden;width:97px;height:20px\"></span></span></a><br></span></p><span style=\"font-size:9pt;font-family:Arial,sans-serif;color:rgb(94,97,103);background-color:transparent;vertical-align:baseline\">Learn more about </span><a href=\"http://justworks.org\" target=\"_blank\"><span style=\"font-size:9pt;font-family:Arial,sans-serif;color:rgb(17,85,204);background-color:transparent;vertical-align:baseline\">Justworks.org</span></a><span style=\"font-size:9pt;font-family:Arial,sans-serif;color:rgb(94,97,103);background-color:transparent;vertical-align:baseline\"> and our commitment to donate 1% of Justworks’ equity and profits to removing unfair barriers for underrepresented entrepreneurs.</span></span><br></div></div></div><br></div><br><div class=\"gmail_quote gmail_quote_container\"><div dir=\"ltr\" class=\"gmail_attr\">On Tue, Nov 3, 2026 at 12:54 PM sandeep &lt;<a href=\"mailto:reducto@service.usepylon.com\">reducto@service.usepylon.com</a>&gt; wrote:<br></div><blockquote class=\"gmail_quote\" style=\"margin:0px 0px 0px 0.8ex;border-left:1px solid rgb(204,204,204);padding-left:1ex\">Hi Clark,<br><br>I confirmed with our engineering team that Studio is not currently supported for Hybrid VPC organizations like yours (Justworks). This is by design: with your setup, results are meant to remain in your environment, while Studio needs Reducto-hosted result storage so it can display and retrieve results later.<br><br>For testing <code style=\"font-family:Menlo,Monaco,Consolas,&quot;Liberation Mono&quot;,&quot;Courier New&quot;,monospace;background-color:rgb(243,244,246);border:1px solid rgb(209,213,219);border-radius:3px;padding:1px 3px;font-size:0.9em;color:rgb(17,24,39)\">r-1</code>, please use the API/SDK instead of Studio. Those runs should work with your Hybrid VPC setup and keep results in your configured storage. Please let me know if anything else comes up.<br><br>Best,<br>Sandeep<br>\r\n</blockquote></div>\r\n\r\n<br>\r\n<span style=\"color:rgb(34,34,34);font-family:arial,sans-serif;font-size:small;background-color:rgb(255,255,255)\">This email is for informational purposes and is not legal or tax advice. Justworks does not provide legal, tax, or insurance advice. This email may include some stuff that is proprietary and confidential between Justworks and whomever this email is intended for. So please don&#39;t share, copy, or distribute this email. If you&#39;ve received this email and shouldn&#39;t have, please let Justworks know and immediately delete the email.</span>"
+    },
+    {
+      "id": "1a1a29957ea18cf8",
+      "date": "1793729319000",
+      "headers": [
+        {
+          "name": "From",
+          "value": "sandeep <reducto@service.usepylon.com>"
+        },
+        {
+          "name": "Date",
+          "value": "Tue, 03 Nov 2026 18:08:39 +0000"
+        },
+        {
+          "name": "Subject",
+          "value": "Re: Document Parse Error"
+        },
+        {
+          "name": "To",
+          "value": "cminns@justworks.com"
+        },
+        {
+          "name": "Cc",
+          "value": "support@reducto.ai, vinnie@reducto.ai"
+        }
+      ],
+      "body": "Hi Clark,<br><br>Glad we could get this resolved for you! I'm closing out this ticket for now, but if anything else comes up, just reply to this email, and it’ll reopen automatically.<br><br>Best,<br>Sandeep<br>\r\n"
+    },
+    {
+      "id": "1a1a2a0888d8db0d",
+      "date": "1793729791000",
+      "headers": [
+        {
+          "name": "From",
+          "value": "sandeep <reducto@service.usepylon.com>"
+        },
+        {
+          "name": "Date",
+          "value": "Tue, 03 Nov 2026 18:16:31 +0000"
+        },
+        {
+          "name": "Subject",
+          "value": "Re: Document Parse Error"
+        },
+        {
+          "name": "To",
+          "value": "cminns@justworks.com"
+        },
+        {
+          "name": "Cc",
+          "value": "support@reducto.ai, vinnie@reducto.ai"
+        }
+      ],
+      "body": "Hi Clark,<br><br>Also, another thing I wanted to add here, if you'd still like to try things in Studio(<a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"cursor-pointer\" href=\"https://studio.reducto.ai/\">https://studio.reducto.ai/</a>), we can set up a separate organisation for that. It wouldn't be on Hybrid VPC, so you could test there on your own. Studio can't be used with a Hybrid VPC organisation today.<br><br>Please note that documents and results in that separate organisation would be stored under Reducto's standard data handling, not in your own storage. I'd recommend using non-sensitive or sample documents there. Let me know if you'd like us to set it up. Happy to help.<br><br>Best,<br>Sandeep<br>\r\n"
+    }
+  ]
+}

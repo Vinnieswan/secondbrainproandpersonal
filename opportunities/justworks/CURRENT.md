@@ -21,3 +21,7 @@ Gong-generated historical summary: Vinnie from Reducto, along with Malvika from 
 
 The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
 <!-- gong-archive:end -->
+
+## November 16, 2026 — Clark Minns collaboration outreach drafted
+
+Clark Minns (Manager, Tax Notices) confirmed his MCP/API was working in a November 3 support thread, now preserved under [email evidence](sources/email/2026-11-16-clark-minns-support-thread.json). Prepared a [collaborative email draft](deliverables/2026-11-16-clark-minns-collaboration-email.md) connecting Malvika’s October 16 onboarding conversation to an invitation to discuss Clark’s workflow and get up to speed on Doc Agents and Atlas. No message sent and no meeting agreed. Next step: user review/send; learn Clark’s actual workflow and confirm capability/deployment fit before proposing implementation. [Session record and provenance](transcripts/codex/2026-11-16-clark-minns-email-session.md).
