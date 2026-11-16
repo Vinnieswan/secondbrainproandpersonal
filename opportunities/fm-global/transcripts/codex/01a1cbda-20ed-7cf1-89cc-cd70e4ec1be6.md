@@ -617,3 +617,18 @@ All 50 solution fields are updated and verified in Salesforce, and Nooks synced 
 
 Jeremy’s Nooks preview now shows the new capability-and-benefit paragraph, and the old evaluation language is gone. All 50 replacements are verified; the sequence still has 45 unsent drafts.
 
+## Updates captured 2026-11-16T21:14:32.192Z
+
+Coverage: Latest completed turn through final response; earlier messages and turns already preserved in canonical export. Attachment text references retained; image bytes not exported. Source actions attributed to source chat only.
+
+### Assistant — final_answer
+
+Updated **all 50 solution paragraphs** in Salesforce and synced Nooks. Each now explains what Reducto does and how it addresses that contact’s specific challenge—no “test,” “evaluate” or “pilot” framing.
+
+Jeremy’s now reads:
+
+> Reducto Atlas turns engineering and consultant reports into organized claim information, links extracted facts to the original pages and flags missing details for review. That helps your adjusters spend less time gathering evidence and preparing file narratives, leaving more time for complex losses and client recovery.
+
+Verified this renders correctly in Nooks. Nothing sent.
+
+[Review all 50 revised emails](/Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/fm-global/deliverables/2026-11-16-solution-value-rewrite/all-50-email-previews.md)
