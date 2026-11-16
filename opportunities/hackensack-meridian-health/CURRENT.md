@@ -1,5 +1,9 @@
 # Hackensack Meridian Health — workspace context
 
+## November 16, 2026 — follow-up drafted; internal alignment first
+
+Saved and read-back verified an unsent Gmail reply to Lane, cc Ryan, proposing the offered 90-minute refinement session. [Draft and evidence review](deliverables/2026-11-16-lane-follow-up-draft.md). No post-call follow-up or booked working session was found in the Gmail/primary-calendar scope checked. **Hold before sending:** Vinnie's latest Nov16 14:57 ET Slack guidance calls for a 15–20 minute internal sync before customer engagement. Internal coordination is active; completed alignment and FDE assignment remain unverified. Ryan flagged HMH's lack of development capacity; Ammar's amendment/versioning/editing proposal is not delivered capability. Vinnie's $85K internal estimate is not customer-approved budget or a fresh CRM verification. Customer acceptance and commercial timing remain unchanged.
+
 ## November 13, 2026 — FDE handoff reconciled to latest Lane call
 
 The latest completed customer discussion is the November 13 reconnect with Lane, Vinnie and Ryan, not the previously scheduled November 2 review or September 17 call. The [FDE Slack recap](deliverables/2026-11-13-fde-use-case-recap.md) is based on the [full available Gong transcript](transcripts/meetings/gong/91292603382450047.md), re-read against the live custom archive in this session. No new workflow execution or source-system write was requested.
