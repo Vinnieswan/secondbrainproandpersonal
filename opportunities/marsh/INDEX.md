@@ -1,5 +1,7 @@
 # Marsh
 
+**[Consolidated Marsh dossier](MARSH-DOSSIER.md)** — account research, all 56 ranked contact profiles, hooks, pains, solutions, outreach priorities and source evidence.
+
 [Complete project context and continuity status](PROJECT-CONTEXT.md)
 
 [Recovered cloud work and original deliverables](RECOVERED-WORK.md)
@@ -42,6 +44,6 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 
 - [November 12 combined ranking: 50 additional contacts plus the original six AI contacts](research/2026-11-12-combined-outreach-priorities/combined-priorities.md)
 
-- [November 16 Salesforce persona fields: two verified updates, 54 drafts and audit](research/2026-11-16-salesforce-persona-fields/README.md)
+- [November 16 Salesforce persona fields: 49 verified contacts, seven holds and audit](research/2026-11-16-salesforce-persona-fields/README.md)
 
 - [November16 Nooks sequence: first email saved and preview verified](research/2026-11-16-nooks-sequence/README.md)

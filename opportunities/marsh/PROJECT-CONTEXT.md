@@ -4,6 +4,8 @@ Canonical project: **Marsh Atlas** (`2acf81ac-72fd-4f2c-bc97-dee10accbdd2`). Can
 
 ## Read first
 
+- [Consolidated Marsh dossier](MARSH-DOSSIER.md) — account research, all 56 ranked contact profiles, hooks, pains, solutions and outreach priorities.
+
 - [Current account context](CURRENT.md)
 - [Recovered research and original deliverables](RECOVERED-WORK.md)
 - [Original recovery report, provenance and gaps](sources/cloud-recovery/01a16418-2d3d-767a-9d40-951ceb2fc0f2/RECOVERY.md)

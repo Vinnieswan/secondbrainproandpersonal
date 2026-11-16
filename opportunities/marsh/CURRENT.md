@@ -1,5 +1,7 @@
 # Marsh — workspace context
 
+**[Consolidated Marsh dossier](MARSH-DOSSIER.md)** — maintained entry point for account research, contact research and outreach planning.
+
 [Complete project context and continuity status](PROJECT-CONTEXT.md)
 
 [Recovered cloud work and original deliverables](RECOVERED-WORK.md)
@@ -118,3 +120,8 @@ Created private Nooks sequence “Marsh | Atlas & Document Agents” via MCP, ow
 ## November 16, 2026 — Marsh sequence first email completed
 
 The user challenged the earlier incomplete sequence report. Inspected the working H&R Block route and reused native Chrome accessibility controls after the CUA runtime failed. The [Marsh sequence](https://app2.nooks.in/workspaces/Qg6DCoFr0iccSjMI/sep/sequences/7ae3c150-e4ef-432b-a1d0-924c78f45289) now has one saved manual email matching the screenshot. MCP readback verifies exact subject and all three custom tokens; Clive Foley’s preview resolves the three Salesforce values, company, greeting and sender. Sequence inactive/archived for review, zero enrollments, zero emails sent. This supersedes the previous blocker entry. Existing field values remain research notes requiring outbound-copy review. [Completion evidence](research/2026-11-16-nooks-sequence/README.md).
+
+
+## November 16, 2026 — Consolidated Marsh dossier
+
+Created [the consolidated dossier](MARSH-DOSSIER.md) with the account research, all56 ranked contact profiles, complete individual source evidence, hooks/pains/solutions, combined outreach order, earlier22 stakeholder contacts, two removed contacts and two reserves, product qualifications and next steps. November16 status records take precedence:49 Salesforce contacts populated and verified, seven holds; Nooks first email saved with Clive preview and zero enrollment/send snapshot. Original dated research and source artifacts remain preserved. No new research, source-system writes, outreach or activation occurred. [Source manifest and verification](research/2026-11-16-consolidated-dossier/manifest.json).
