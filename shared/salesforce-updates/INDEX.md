@@ -24,3 +24,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Thorough Gong Details notes for Commit, Most Likely and Best Case](updates/2026-10-30-medpicc-forecast/gong-details.md) — browser submission authorized; connection still unavailable.
 
 [Project mappings and source folders](../../migration/PROJECTS.md)
+
+- [November 16 internal forecast and current Salesforce reconciliation](sources/2026-11-16-forecast-reconciliation.md) — dated seller reports, live CRM facts, and explicit verification gaps.

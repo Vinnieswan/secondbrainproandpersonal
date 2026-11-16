@@ -43,3 +43,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 9 Atlas follow-up draft with PT/IST time proposals](deliverables/2026-11-09-atlas-followup-time-slots.md) — unsent, no meeting booked.
 
 - [November 9 Santosh text-message draft](deliverables/2026-11-09-santosh-text-draft.md) — unsent; validation remains open.
+
+- [November 16 internal forecast and current Salesforce reconciliation](sources/2026-11-16-forecast-reconciliation.md) — dated seller reports, live CRM facts, and explicit verification gaps.

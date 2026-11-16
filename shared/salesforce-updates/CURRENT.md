@@ -13,3 +13,10 @@ Read the latest dated account materials and evidence, reconcile changes, then ma
 ## October 30 — verified MEDDPICC writeback and next-week forecast
 
 Seven original opportunities now have verified next-step/date, eight MEDDPICC narrative-field and source-note updates. ZeOmega moved to March 31, 2027 (Q1 placeholder), Best Case unchanged. Six remaining Q4 forecast-category deals total $655K: Best Case $405K, Most Likely $250K, open Commit $0. Closed-won Ascent $26K is separate; Omitted ALLDATA $50K is excluded from those category totals. Gong has not been submitted: no write/browser capability is exposed. [Full forecast handoff, deal actions and risks](updates/2026-10-30-medpicc-forecast/forecast.md). [Verified Salesforce snapshot](updates/2026-10-30-medpicc-forecast/salesforce-after.json).
+
+
+## November 16, 2026 — forecast call reconciled against Salesforce
+
+Fresh Salesforce reads confirm WPP Land $150,000 / Most Likely / December 17, Hexaware Land $100,000 / Best Case / December 16, and Servus Credit Union Land $80,000 / Best Case / January 15, 2027. In the November 16 internal forecast call Vinnie attributed a $150,000 Most Likely reduction to moving Hexaware to Best Case, while retaining WPP in Most Likely. The category is confirmed but the movement amount is not reconciled with Hexaware's current $100,000 Amount. Do not use that statement to manufacture a current total. This is a three-record spot-check, not a complete forecast or net-new ARR calculation. Refresh the complete period-owned opportunity set and board before Friday; preserve the user's cumulative total convention. No live Gong board read or write occurred in this pass, and no current board submission is asserted. WPP's buyer/ground truth/criteria/timing remain open; Servus evaluation start is seller-reported with conditional expansion potential.
+
+[Original transcript excerpt and Salesforce snapshot](sources/2026-11-16-forecast-reconciliation.md).
