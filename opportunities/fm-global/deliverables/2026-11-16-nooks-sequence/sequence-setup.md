@@ -1,12 +1,18 @@
 # FM Global | Atlas & Document Agents
 
-Created in Nooks on November 16, 2026. Owner: Vinnie Vaswani. Sequence ID: c94cd28b-d987-4862-9a4b-72d326d7c5ed. Interval sequence, team-visible. **Container only: zero saved steps, zero enrollments, no sends.**
+[Open the Nooks sequence](https://app2.nooks.in/workspaces/Qg6DCoFr0iccSjMI/sep/sequences/c94cd28b-d987-4862-9a4b-72d326d7c5ed).
 
-The MCP create endpoint creates the container only; this session exposes no sequence-step or template write tool. The app-editor fallback failed before opening because the computer-use runtime rejected a symlinked writable root. No approval rejection occurred. The sequence is not ready to run.
+Updated November 16, 2026. Owner: Vinnie Vaswani. Sequence ID: c94cd28b-d987-4862-9a4b-72d326d7c5ed. Interval sequence, team-visible, enabled. **One saved Standard/manual email step, zero enrollments and zero delivered emails**, verified through Nooks MCP.
+
+The earlier blocker is resolved. The Nooks MCP created the sequence and verified the final step/template; native macOS accessibility controls in the Nooks app editor added and populated the first email. Inspection of the H&R Block chat established this working method. The earlier categorical capability claim was too broad: it described the tools exposed in this chat, not every available way to finish the task.
+
+Step ID: 833a1c0b-9293-4b34-8fec-4ff01f2853bc. Template ID: c6d7a969-c9da-4da2-ae04-343303508166. Immediate manual email (interval 0). MCP readback confirms the exact subject and body tokens. Christian Pope Campbell's preview rendered all three tailored Salesforce values and the company/first name. This verifies one contact preview, not all 50. Christian has no email on file. Existing research labels and source URLs remain verbatim in the merged copy; no Salesforce cleanup was performed during this step setup.
+
+[Verification receipt](../../sources/nooks/2026-11-16-sequence/completed-first-email-verification.json) · [Rendered preview](christian-pope-campbell-preview.png).
 
 ## First email — exact requested template
 
-Standard email; recommended manual review. See [plain text](first-email.txt) and [HTML body](first-email.html). Merge-token spelling follows the user's screenshot; live Nooks field mapping and rendering have not been verified.
+Standard manual email saved in Nooks. See [plain text](first-email.txt) and [HTML body](first-email.html). Exact token spelling is verified by MCP readback, and the three fields render in the Christian Pope Campbell preview.
 
 ```text
 Subject: question on {{company_name}} documents
@@ -25,7 +31,7 @@ Best,
 {{sender.first_name}}
 ```
 
-## Proposed cadence — prepared, not installed
+## Additional cadence proposal — only the first email is installed
 
 | Target day | Step | Action |
 |---|---|---|
@@ -73,9 +79,9 @@ Best,
 
 ## Completion checks
 
-1. Add the five steps in the Nooks editor and save the first email as Standard with the exact requested merge fields.
+1. The requested first email is saved and verified. The other four proposed cadence steps remain local drafts.
 2. Preview at least one claims, product and AI contact. Salesforce hooks currently contain research sources; pain and solution fields include internal labels such as Potential pain to validate and Proposed Atlas/document-agent use case. Those values will merge verbatim. Review prospect-facing wording before activation; this task did not rewrite the fields.
-3. Verify custom-field sync and actual merge values. Do not assume all 36 newly created Salesforce contacts or their fields are already synced into Nooks.
+3. Christian, one of the newly created Salesforce Contacts, is available in Nooks and renders the three fields. Other contacts have not been individually previewed in this sequence.
 4. Check current active sequences and contact channels before any future enrollment. The 36 new contacts were created without email/phone; Jeevan previously bounced and Suman's stored email used a non-FM domain. Historical flags require current verification.
 
 No enrollment was requested or performed. Do not automatically enroll all 50, duplicate existing active sequences, or send placeholder/unresolved merge fields.
