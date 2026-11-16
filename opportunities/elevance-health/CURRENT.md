@@ -87,3 +87,9 @@ The available Nooks MCP exposes sequence-container creation and sequence/step re
 The user explicitly approved syncing the 50 Salesforce Contacts, including their persona fields, into Nooks. The approved sync completed successfully for all 50 requested Salesforce IDs with zero errors and 50 unique Nooks prospect IDs. All already existed in Nooks at sync time, so the call refreshed existing prospects. This resolves the earlier transfer-approval block. [Sync receipt and verification](sources/nooks/2026-11-16-sequence/approved-contact-sync.json).
 
 A fresh Nooks sequence read still shows zero steps. No step/template editing tool or browser-control tool is available in this session, so inserting the prepared first email and verifying custom merge fields in the Nooks editor remain pending. Sync receipts do not expose custom field values or prove a rendered merge preview. No enrollment or send was performed.
+
+## November 16, 2026 — local sequence-editing route verified
+
+After the user pointed to the successful H&R Block project, read that task's actual actions. It created the sequence through MCP, added the email in the signed-in Nooks app on the Mac, and verified the saved template and rendered preview. The earlier broad statement that the Elevance task could not be completed was too strong: the demonstrated completion route uses the local app alongside MCP. This cloud chat has no exposed Mac/browser-control tool. An attempt to open the existing Elevance sequence in a browser panel returned `queued`, and a fresh MCP read still returned zero steps. No email step or preview should be reported as complete.
+
+[Exact local-editor handoff](deliverables/2026-11-16-nooks-sequence/local-editor-handoff.md). Continue the existing sequence, use the saved first-email template, and verify rendering. All 50 Contacts are already synced; do not repeat creation, enroll prospects or send email to finish this setup.
