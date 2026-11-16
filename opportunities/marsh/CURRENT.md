@@ -103,3 +103,8 @@ New public-index research found Clive’s own policy-classification cost/time pa
 ## November 16, 2026 — Salesforce hook/pain/solution writeback
 
 The user explicitly requested SFDC Dynamic Hook, Persona Pain and Persona Solution for each ranked contact. Of56, only Clive Foley and Dipanjan Paul safely matched existing Contact records. Updated all three custom fields on each and verified all six values by readback. Saved [the write audit and all56 field drafts](research/2026-11-16-salesforce-persona-fields/README.md). Fifty-four did not match the bounded Contact checks; 47 are creation candidates and seven are held for identity/employer or Mercer scope. No new contacts, leads, enrollments or messages were created. Next: user instruction on creating the missing candidates; preserve the seven holds.
+
+
+## November 16, 2026 — Approved47 contacts created and verified
+
+The user explicitly approved creating the47 missing contacts. Created all47 under the marsh.com Marsh McLennan Salesforce account, with the prepared Dynamic Hook, Persona Pain and Persona Solution fields populated, plus researched titles and profile URLs. All47 records and all141 custom-field values passed exact Salesforce readback. Combined with Clive Foley and Dipanjan Paul updated earlier,49 contacts now have the three fields completed. Seven held identities/entity cases remain uncreated. [Latest contact status/links and creation audit](research/2026-11-16-salesforce-persona-fields/README.md). No messages, email/mobile enrichment or sequence enrollments were performed.

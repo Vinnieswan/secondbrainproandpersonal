@@ -28,3 +28,12 @@ Searches covered both Marsh McLennan account records, global exact names, suppli
 Discovered the exact updateable textarea fields and their 32768-character capacity using Contact metadata. The initial write failed on a connector GraphQL newline-escaping issue; no values were saved by that attempt. Flattened line breaks to spaces, retried the same three-field changes, received two successes and verified each field.
 
 Next step requiring user instruction: authorize creation of the 47 candidate Contact records, after final account/required-field checks, while retaining seven holds. The current request was executed against all safely matched existing records.
+
+## Creation completed after explicit user authorization
+
+The user approved creation of the47 missing contacts. All47 were created under the Marsh McLennan account for marsh.com (001fn00000ee13uAAA), with researched role titles/profile URLs and all three requested custom fields. Salesforce readback exactly matched all141 custom-field values as well as the submitted standard fields. Clive and Dipanjan remain the two previously updated contacts, making49 contacts with completed field values. The seven holds remain uncreated.
+
+- [Latest status and Salesforce links for all56](latest-56-salesforce-status.csv)
+- [Complete creation/readback audit](creation-complete.json)
+
+The earlier draft files and write audit are preserved as the pre-creation state. No email/mobile enrichment, messages or sequence enrollments were performed. Duplicate checks found no matching approved profile URLs; the existing namesake Arun Yadav has a different profile/account and was left unchanged.
