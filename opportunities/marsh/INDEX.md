@@ -41,3 +41,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 12 outreach priorities: full 50-person order and reasons](research/2026-11-12-outreach-priorities/outreach-priorities.md)
 
 - [November 12 combined ranking: 50 additional contacts plus the original six AI contacts](research/2026-11-12-combined-outreach-priorities/combined-priorities.md)
+
+- [November 16 Salesforce persona fields: two verified updates, 54 drafts and audit](research/2026-11-16-salesforce-persona-fields/README.md)
