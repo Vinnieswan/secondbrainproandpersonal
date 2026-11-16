@@ -31,3 +31,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [October 29 evening planner report](sources/slack/2026-10-29-evening-planner-report.md) — attributed secondary evidence.
 
 [Project mappings and source folders](../../migration/PROJECTS.md)
+
+- [November 16: SharePoint sample access and additional transcript scenarios](sources/email/2026-11-16-sharepoint-transcript-scenarios.md) — customer handoff verified; test inclusion and new-batch reviewer unconfirmed.
