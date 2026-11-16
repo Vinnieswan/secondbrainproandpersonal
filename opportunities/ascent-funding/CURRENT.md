@@ -52,3 +52,7 @@ The October 28 preparation packet preserves attendee-specific hypotheses and the
 ## October 29, 2026 — evening planner report (secondary evidence)
 
 The planner reports internal alignment with Josh on a 4–5-field starting schema and sample-only baseline, with Friday’s Pipeline Review moved to 12:30 PM. It lists the October 30 kickoff at 11:00 AM and asks to finalize owners, first-week work and success criteria. These remain planner-reported updates; no customer-approved scorecard, production result or calendar change is independently verified here. [Preserved report](sources/slack/2026-10-29-evening-planner-report.md).
+
+## November 16, 2026 — additional transcript scenarios
+
+Chris's November 13 email reports extra transcript-scenario files added to SharePoint by customer Ryan Valenzuela. Vinnie confirmed file access November 12 and IT closed the access ticket. The November 9 sample was customer-described as 310 folders across application/document types, including rejected documents; this is not a verified transcript count. Test-set inclusion, execution/results and a named reviewer for the added batch remain unverified. Do not assign those outcomes from the access confirmation or historical SE role. [Dated evidence, ownership distinctions and search coverage](sources/email/2026-11-16-sharepoint-transcript-scenarios.md).
