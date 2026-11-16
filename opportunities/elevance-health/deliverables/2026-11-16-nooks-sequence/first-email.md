@@ -23,6 +23,6 @@ Best,
 {{sender.first_name}}
 ```
 
-The three Salesforce fields are populated and verified on all 50 Contact records. This does not establish that Nooks has refreshed the values or that the template resolves in Nooks. The first-email step and a rendered preview still require the Nooks editor or a tool that supports step/template editing.
+The three Salesforce fields are populated and verified on all 50 Contact records. Following explicit user approval, the Salesforce-to-Nooks sync processed all 50 records successfully with zero errors. This does not establish that the three custom values resolve in a Nooks-rendered email preview. The first-email step and a rendered preview still require the Nooks editor or a tool that supports step/template editing.
 
-Automatic approval review rejected the attempted 50-contact Salesforce-to-Nooks sync because explicit approval for that private-data transfer was required. The user was asked for that approval; no transfer was completed by the rejected call.
+The initial sync attempt was blocked pending explicit transfer approval. The user subsequently approved syncing these 50 Contacts, and the approved call completed successfully. All 50 already existed in Nooks at sync time and were refreshed; no new Nooks prospects were created by this sync. No enrollments or email sends were performed.
