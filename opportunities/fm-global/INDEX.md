@@ -40,3 +40,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Nooks enrollment: 45 active, five blocked, all-50 status](deliverables/2026-11-16-nooks-sequence/enrollment-results.md)
 
 - [Cleaned prospect-facing copy for all 50 FM contacts; Salesforce/Nooks verified](deliverables/2026-11-16-email-copy-cleanup/all-50-email-previews.md)
+
+- [Current FM email copy: 50 direct, tailored solution value statements](deliverables/2026-11-16-solution-value-rewrite/all-50-email-previews.md)
