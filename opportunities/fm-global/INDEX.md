@@ -34,3 +34,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Salesforce persona-field updates and unmatched drafts (2026-11-16)](deliverables/2026-11-16-salesforce-fields/salesforce-field-updates.md)
 
 - [All 50 Salesforce contacts: record links and verified persona fields](deliverables/2026-11-16-salesforce-fields/all-50-salesforce-contacts.md)
+
+- [Nooks sequence setup, exact first email and current blocker](deliverables/2026-11-16-nooks-sequence/sequence-setup.md)

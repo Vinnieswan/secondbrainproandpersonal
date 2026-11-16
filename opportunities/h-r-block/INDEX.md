@@ -33,3 +33,8 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Individual research and outreach context](outputs/01a1d11b-073d-7b50-9eb0-a3ee1d454e40/hrblock-50-contact-research.md)
 - [93-person selection audit](outputs/01a1d11b-073d-7b50-9eb0-a3ee1d454e40/hrblock-contact-audit.csv)
 - [Source captures and run IDs](sources/prospecting/2026-11-12/README.md)
+
+## November 16, 2026 — Salesforce contact fields
+
+- [Completed writeback report, record links and verification](research/sfdc-personalization-2026-11-16/README.md)
+- [All 50 contacts and final field values](outputs/01a1d11b-073d-7b50-9eb0-a3ee1d454e40/hrblock-salesforce-personalization-2026-11-16.csv)

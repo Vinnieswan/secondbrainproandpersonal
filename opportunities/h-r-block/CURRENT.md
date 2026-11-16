@@ -46,3 +46,11 @@ Nooks showed John O’Connell in an active James Gashi event sequence with a Nov
 The existing September 2 Closed Lost / Timing history is unchanged; no renewed customer commitment was established. Next: requalify capacity through Bob, confirm the selected person’s current scope, and choose one measurable document exception before any evaluation.
 
 [Workbook and full research](INDEX.md#november-12-2026--50-contact-prospecting-research). The audit retains 93 people; measured Deepline spend was 5.04 credits. [Source coverage](sources/prospecting/2026-11-12/README.md).
+
+## November 16, 2026 — Salesforce personalization completed
+
+The user explicitly requested filling Dynamic Hook, Persona Pain and Persona Solution for the researched contacts, then explicitly authorized creating the 36 missing Contacts under H&R Block. Updated 14 existing records and created 36. All 50 now have individually tailored values in all three fields; 150 values were read back and matched exactly. The other ten existing H&R Block Contacts’ personalization fields were unchanged.
+
+New records use researched names, available profile links and supported titles; no email/phone guesses or sequence enrollments were made. Role uncertainty and historical-source dates remain explicit in the audit. Commercial status and customer commitments are unchanged by these CRM writes.
+
+[Writeback report and Salesforce record links](research/sfdc-personalization-2026-11-16/README.md) · [Final field-value CSV](outputs/01a1d11b-073d-7b50-9eb0-a3ee1d454e40/hrblock-salesforce-personalization-2026-11-16.csv)
