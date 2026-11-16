@@ -38,3 +38,7 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 
 - [Completed writeback report, record links and verification](research/sfdc-personalization-2026-11-16/README.md)
 - [All 50 contacts and final field values](outputs/01a1d11b-073d-7b50-9eb0-a3ee1d454e40/hrblock-salesforce-personalization-2026-11-16.csv)
+
+## November 16, 2026 — Nooks sequence
+
+- [Sequence link, first email and verification](research/nooks-sequence-2026-11-16/README.md)

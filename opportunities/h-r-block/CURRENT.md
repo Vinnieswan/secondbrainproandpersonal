@@ -54,3 +54,9 @@ The user explicitly requested filling Dynamic Hook, Persona Pain and Persona Sol
 New records use researched names, available profile links and supported titles; no email/phone guesses or sequence enrollments were made. Role uncertainty and historical-source dates remain explicit in the audit. Commercial status and customer commitments are unchanged by these CRM writes.
 
 [Writeback report and Salesforce record links](research/sfdc-personalization-2026-11-16/README.md) · [Final field-value CSV](outputs/01a1d11b-073d-7b50-9eb0-a3ee1d454e40/hrblock-salesforce-personalization-2026-11-16.csv)
+
+## November 16, 2026 — Nooks sequence created and verified
+
+Created the private [H&R Block | Atlas & Document Agents](https://app2.nooks.in/workspaces/Qg6DCoFr0iccSjMI/sep/sequences/a6cd0771-6109-4459-a325-b1216350b888) sequence through Nooks MCP, then used the Nooks app editor to add one manual email step matching the user’s screenshot. MCP readback verifies the exact subject and three Salesforce tokens. Bob Crawford’s preview rendered his tailored hook, pain and solution successfully. The sequence is archived/inactive with zero enrollments and zero delivered emails.
+
+Read-only Nooks pagination confirmed all 50 selected Salesforce Contact IDs already present in the account; 14 have an email address, 36 do not. A proposed manual bulk sync was rejected by automatic approval review and did not execute; no extra sync was needed because the records already existed. No outreach or customer commitment was made. [Sequence report, template and verification](research/nooks-sequence-2026-11-16/README.md).
