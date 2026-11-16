@@ -509,3 +509,41 @@ That brings the accepted total to 45. The other three contacts—Michael Leasure
 ### Assistant — commentary
 
 Final verification confirms 45 active contacts and 45 unsent manual-email drafts, with all personalization fields preserved. I’m saving the complete 50-contact status report, including the two ownership restrictions and three missing-email blockers.
+
+## Updates captured 2026-11-16T20:43:16.037Z
+
+Coverage: Current email-copy cleanup turn; earlier history already preserved. Current final response not yet available.
+
+### User
+
+clean up the dynamic hooks, persona pain and persona solution so the FM Global emails are ready to send. remove the research labels and source URLs, but keep each one tailored to the contact
+
+
+### Assistant — commentary
+
+I’ll rewrite all 50 contacts’ three fields into prospect-facing email copy, keeping each contact’s specific context. Then I’ll update Salesforce, sync Nooks, and verify the existing drafts pick up the changes without sending anything.
+
+### Assistant — commentary
+
+The fields currently mix good contact-specific research with internal notes such as “potential pain to validate” and “confirm the role.” I’m removing those notes and rewriting the copy as natural email paragraphs, while keeping unconfirmed pain points conditional.
+
+
+### Assistant — commentary
+
+All 50 rewrites are drafted. Each keeps a distinct angle—such as cargo survey reconciliation, claims finance, examiner handoffs or AI evaluation—and the three paragraphs total roughly 60–75 words per contact. I’m now saving them to Salesforce and checking the Nooks drafts.
+
+
+### Assistant — commentary
+
+The updated copy is saving successfully. Claims contacts retain their specific workflows, while AI and leadership contacts focus on evaluation, integration or measurable operating value. The original research and source links are preserved separately.
+
+
+### Assistant — commentary
+
+All 150 Salesforce fields now match the cleaned copy, and Nooks successfully synced all 50 contacts. The FM sequence still has 45 active contacts with unsent drafts. I’m checking rendered previews to confirm the merge fields show the new wording.
+
+
+### Assistant — commentary
+
+The claims preview now renders the cleaned paragraphs correctly, including the tailored smaller-loss workflow for Christian Pope Campbell. I’m checking an AI contact and a senior leader next, then saving the final copy and verification record.
+
