@@ -547,3 +547,29 @@ All 150 Salesforce fields now match the cleaned copy, and Nooks successfully syn
 
 The claims preview now renders the cleaned paragraphs correctly, including the tailored smaller-loss workflow for Christian Pope Campbell. I’m checking an AI contact and a senior leader next, then saving the final copy and verification record.
 
+## Updates captured 2026-11-16T20:44:27.417Z
+
+Coverage: Visible messages through completed latest turn; existing preserved history boundary reached. Source-chat action reports retained as evidence; no source-system actions performed by persistence.
+
+### Assistant — final_answer
+
+Done—all **150 fields across 50 contacts** are cleaned, individually tailored, updated in Salesforce and synced to Nooks.
+
+Removed research labels, source URLs and internal notes. Verified rendered previews for claims, AI and leadership contacts.
+
+The **45 enrolled contacts retain unsent drafts**. Five previously blocked enrollments remain unresolved.
+
+[Review all 50 cleaned emails](/Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/fm-global/deliverables/2026-11-16-email-copy-cleanup/all-50-email-previews.md)
+
+### Assistant — final_answer
+
+**45 of 50 contacts are now active in the [FM Global sequence](https://app2.nooks.in/workspaces/Qg6DCoFr0iccSjMI/sep/sequences/c94cd28b-d987-4862-9a4b-72d326d7c5ed)** with personalized manual-email drafts. Nothing was sent.
+
+Five remain blocked:
+
+- **Rojin Varghese and Andrew Bryson:** Nooks requires James Gashi or an admin to remove their existing exclusive enrollments.
+- **Michael Leasure, Paul Oberlander, and Adi Narayana Madapakula:** no validated email found.
+
+Dean, Jean, and Tyrone moved successfully. Enrichment cost **11.75 credits**.
+
+[Full 50-contact status report](/Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/fm-global/deliverables/2026-11-16-nooks-sequence/enrollment-results.md)
