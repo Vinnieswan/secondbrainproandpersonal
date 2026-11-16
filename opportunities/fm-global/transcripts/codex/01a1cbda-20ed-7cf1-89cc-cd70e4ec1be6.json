@@ -621,7 +621,125 @@
           "turn_completed_at": 1794853709
         }
       ]
+    },
+    {
+      "retrieved_at": "2026-11-16T20:14:25.133Z",
+      "coverage": {
+        "description": "Visible messages from changed active turn through retrieval; prior preserved boundary reached. Enrollment claims are source-chat reports; persistence performs no enrollment or sending.",
+        "older_history_already_preserved": true,
+        "has_more_older_pages": false,
+        "error": "Latest turn remains in progress; subsequent messages pending."
+      },
+      "messages": [
+        {
+          "id": "01a1e5f3-4ff3-7650-a254-2d474864b149",
+          "role": "user",
+          "text": "add all of the contacts we research and added dynamic hooks, persona pain, person solution to the FM Global Sequence \n",
+          "turn_id": "01a1e5f3-4d4c-7ab3-8df8-5c20286a00f3",
+          "turn_started_at": 1794859290,
+          "turn_completed_at": null
+        },
+        {
+          "id": "msg_0df605eb0bb89c3a016afb611e949c87d1a29b1a9422737478",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "I’ll check all 50 contacts in Nooks and enroll them in the FM Global sequence with their personalized fields. I’ll flag any contacts Nooks cannot enroll.",
+          "turn_id": "01a1e5f3-4d4c-7ab3-8df8-5c20286a00f3",
+          "turn_started_at": 1794859290,
+          "turn_completed_at": null
+        },
+        {
+          "id": "msg_0df605eb0bb89c3a016afb6154b8c887d191392811b40ef534",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "All 50 contacts are matched to their Salesforce-backed Nooks records. Currently, 38 have no email address and five are active in other sequences. I’ll add all 50 as requested; FM’s first step is a manual email, so enrollment will not automatically send it.",
+          "turn_id": "01a1e5f3-4d4c-7ab3-8df8-5c20286a00f3",
+          "turn_started_at": 1794859290,
+          "turn_completed_at": null
+        },
+        {
+          "id": "msg_0df605eb0bb89c3a016afb6179d69487d193199505ac0373a2",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "Nooks rejected the first contact because they have no email address; its enrollment enrichment option did not resolve that. I’m adding the contacts with addresses now and checking how to enrich the remaining 38 so they can also be enrolled.",
+          "turn_id": "01a1e5f3-4d4c-7ab3-8df8-5c20286a00f3",
+          "turn_started_at": 1794859290,
+          "turn_completed_at": null
+        },
+        {
+          "id": "msg_0df605eb0bb89c3a016afb618b848887d19a962809e0c74f07",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "I’m using the Deepline GTM skill to find and validate the missing work emails. The first contact with an address enrolled successfully, and I’m continuing through the existing-address group.",
+          "turn_id": "01a1e5f3-4d4c-7ab3-8df8-5c20286a00f3",
+          "turn_started_at": 1794859290,
+          "turn_completed_at": null
+        },
+        {
+          "id": "call_607c065fb4d04240a659a25748a0080c",
+          "role": "assistant",
+          "phase": "final_answer",
+          "text": "Nooks blocks Dean Beliveau, Jean Broderick, Rojin Varghese, Tyrone Diaz, and Andrew Bryson because they are in an exclusive sequence. May I remove them from that existing sequence and move them into FM Global | Atlas & Document Agents? This would stop their current sequence’s pending tasks.\n- Move the five contacts\n- Keep their existing enrollments",
+          "turn_id": "01a1e5f3-4d4c-7ab3-8df8-5c20286a00f3",
+          "turn_started_at": 1794859290,
+          "turn_completed_at": null
+        },
+        {
+          "id": "msg_0df605eb0bb89c3a016afb61ff0f6887d1a03b5046c49320a8",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "Seven contacts are now enrolled. The other five with addresses are blocked by their existing exclusive sequence; the move question is pending.\n\nFor the 38 missing addresses, Deepline’s observed pricing suggests about seven credits, though actual usage can vary. I’ll validate a three-contact pilot first, with a five-credit cap.",
+          "turn_id": "01a1e5f3-4d4c-7ab3-8df8-5c20286a00f3",
+          "turn_started_at": 1794859290,
+          "turn_completed_at": null
+        },
+        {
+          "id": "msg_0df605eb0bb89c3a016afb6250a91c87d183c1e128a4fa05b3",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "The pilot found validated FM work emails for all three contacts at a cost of 0.50 credits. I’m running the remaining 35 with a 20-credit cap, then syncing validated addresses into their existing records for enrollment. All 50 still have all three personalization fields populated.",
+          "turn_id": "01a1e5f3-4d4c-7ab3-8df8-5c20286a00f3",
+          "turn_started_at": 1794859290,
+          "turn_completed_at": null
+        },
+        {
+          "id": "msg_0df605eb0bb89c3a016afb62998e6487d184d6b4570c7f774d",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "Ten contacts are enrolled, including the three newly enriched contacts. The remaining enrichment batch has processed 32 of 35 rows; I’m checking validation results before using the addresses.",
+          "turn_id": "01a1e5f3-4d4c-7ab3-8df8-5c20286a00f3",
+          "turn_started_at": 1794859290,
+          "turn_completed_at": null
+        },
+        {
+          "id": "msg_0df605eb0bb89c3a016afb6307339887d1895ba991d1d7110b",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "The batch returned 32 clearly validated addresses and three results needing another check. Two of those three conflicted with an earlier validation rejection, so I’ve held them back. I’m syncing the 32 confirmed addresses and checking the exceptions against FM’s alternate domain.",
+          "turn_id": "01a1e5f3-4d4c-7ab3-8df8-5c20286a00f3",
+          "turn_started_at": 1794859290,
+          "turn_completed_at": null
+        },
+        {
+          "id": "msg_0df605eb0bb89c3a016afb636b895c87d1acb7fb9a19029528",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "Sixteen contacts are enrolled so far. The 32 confirmed addresses have synced successfully into their existing Nooks records, and I’m continuing enrollment. The five contacts in exclusive sequences remain unchanged while your move decision is pending.",
+          "turn_id": "01a1e5f3-4d4c-7ab3-8df8-5c20286a00f3",
+          "turn_started_at": 1794859290,
+          "turn_completed_at": null
+        },
+        {
+          "id": "msg_0df605eb0bb89c3a016afb63cc859087d1ba462eafb89a9565",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "Twenty-five contacts are enrolled. Each enrollment points to the first-email template with the three Salesforce fields. Nooks is creating unsent manual-email drafts; I have not sent any messages.",
+          "turn_id": "01a1e5f3-4d4c-7ab3-8df8-5c20286a00f3",
+          "turn_started_at": 1794859290,
+          "turn_completed_at": null
+        }
+      ]
     }
   ],
-  "latest_observed_updated_at": 1794853709
+  "latest_observed_updated_at": 1794860044
 }

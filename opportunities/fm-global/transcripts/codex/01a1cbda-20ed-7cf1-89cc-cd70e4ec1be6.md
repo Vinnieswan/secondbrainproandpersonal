@@ -407,3 +407,62 @@ I overstated the limitation and stopped too early. I’m sorry.
 [FM’s first email is now saved in Nooks](https://app2.nooks.in/workspaces/Qg6DCoFr0iccSjMI/sep/sequences/c94cd28b-d987-4862-9a4b-72d326d7c5ed), matching your screenshot. All three fields successfully populate in Christian Pope Campbell’s preview. Nothing was enrolled or sent.
 
 The merged text still includes the Salesforce research labels and source URLs, so it needs polishing before outreach.
+
+## Updates captured 2026-11-16T20:14:25.133Z
+
+Coverage: Visible messages from changed active turn through retrieval; prior preserved boundary reached. Enrollment claims are source-chat reports; persistence performs no enrollment or sending.
+
+Coverage gap: Latest turn remains in progress; subsequent messages pending.
+
+### User
+
+add all of the contacts we research and added dynamic hooks, persona pain, person solution to the FM Global Sequence 
+
+
+### Assistant — commentary
+
+I’ll check all 50 contacts in Nooks and enroll them in the FM Global sequence with their personalized fields. I’ll flag any contacts Nooks cannot enroll.
+
+### Assistant — commentary
+
+All 50 contacts are matched to their Salesforce-backed Nooks records. Currently, 38 have no email address and five are active in other sequences. I’ll add all 50 as requested; FM’s first step is a manual email, so enrollment will not automatically send it.
+
+### Assistant — commentary
+
+Nooks rejected the first contact because they have no email address; its enrollment enrichment option did not resolve that. I’m adding the contacts with addresses now and checking how to enrich the remaining 38 so they can also be enrolled.
+
+### Assistant — commentary
+
+I’m using the Deepline GTM skill to find and validate the missing work emails. The first contact with an address enrolled successfully, and I’m continuing through the existing-address group.
+
+### Assistant — final_answer
+
+Nooks blocks Dean Beliveau, Jean Broderick, Rojin Varghese, Tyrone Diaz, and Andrew Bryson because they are in an exclusive sequence. May I remove them from that existing sequence and move them into FM Global | Atlas & Document Agents? This would stop their current sequence’s pending tasks.
+- Move the five contacts
+- Keep their existing enrollments
+
+### Assistant — commentary
+
+Seven contacts are now enrolled. The other five with addresses are blocked by their existing exclusive sequence; the move question is pending.
+
+For the 38 missing addresses, Deepline’s observed pricing suggests about seven credits, though actual usage can vary. I’ll validate a three-contact pilot first, with a five-credit cap.
+
+### Assistant — commentary
+
+The pilot found validated FM work emails for all three contacts at a cost of 0.50 credits. I’m running the remaining 35 with a 20-credit cap, then syncing validated addresses into their existing records for enrollment. All 50 still have all three personalization fields populated.
+
+### Assistant — commentary
+
+Ten contacts are enrolled, including the three newly enriched contacts. The remaining enrichment batch has processed 32 of 35 rows; I’m checking validation results before using the addresses.
+
+### Assistant — commentary
+
+The batch returned 32 clearly validated addresses and three results needing another check. Two of those three conflicted with an earlier validation rejection, so I’ve held them back. I’m syncing the 32 confirmed addresses and checking the exceptions against FM’s alternate domain.
+
+### Assistant — commentary
+
+Sixteen contacts are enrolled so far. The 32 confirmed addresses have synced successfully into their existing Nooks records, and I’m continuing enrollment. The five contacts in exclusive sequences remain unchanged while your move decision is pending.
+
+### Assistant — commentary
+
+Twenty-five contacts are enrolled. Each enrollment points to the first-email template with the three Salesforce fields. Nooks is creating unsent manual-email drafts; I have not sent any messages.
