@@ -243,3 +243,30 @@ Use the **Outreach priority** workbook tab. It includes each person’s rational
 [Full 50-person ranking and explanations](</Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/fm-global/deliverables/2026-11-12-outreach-priority/fm-global-outreach-priority.md>)
 
 Eight selected contacts already have active sequences. Those require coordination; Jeevan’s bounced address needs verification. Saved and synced to the private repository.
+
+## Updates captured 2026-11-16T17:51:50.671Z
+
+Coverage: Current Salesforce update turn through read-back verification; older history preserved. Final response pending.
+
+Coverage gap: Current turn ongoing.
+
+### User
+
+can you go into SFDC and for each contact fill out the relevant dynamic hook, persona pain and persona solution please?
+
+
+### Assistant — commentary
+
+I’ll check the Salesforce contact fields, match the 50 researched people to existing records, and fill in a tailored dynamic hook, persona pain, and persona solution. I’ll keep sourced facts distinct from hypotheses and flag any contacts I can’t confidently match.
+
+### Assistant — commentary
+
+I’m using the Salesforce writeback skill. The three requested fields are writable text fields. I’m checking existing values and matching identities across the FM account records before making changes.
+
+### Assistant — commentary
+
+I found 14 confident Salesforce matches from the 50-person list, including Jeevan under “Jeevan Reddy P.” All three requested fields are blank on those records. The other 36 have no confident Contact match; a same-name Srinivasan record has a Wells Fargo email, so I’m leaving it untouched. I’ll complete the 14 updates and prepare the remaining text for review.
+
+### Assistant — commentary
+
+All 42 field values on the 14 matched contacts have been saved and verified by reading them back from Salesforce. Each hook includes its research sources; pains are labeled as hypotheses, and solutions describe a proposed Atlas or document-agent use case. I’m making one final check for name variants among the unmatched contacts.
