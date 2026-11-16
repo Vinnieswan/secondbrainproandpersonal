@@ -350,3 +350,17 @@ Created all **36 contacts under [FM in Salesforce](https://reducto.lightning.for
 Verified all **50 contacts and 150 field values**, including the earlier 14. Unverified email and phone fields remain blank.
 
 [View all record links and final field text](</Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/fm-global/deliverables/2026-11-16-salesforce-fields/all-50-salesforce-contacts.md>).
+
+## Updates captured 2026-11-16T18:14:33.218Z
+
+Coverage: Visible November 16 messages read through previously preserved boundary. Source task CRM and Nooks actions are historical evidence, not executed by sync. Attachments excluded.
+
+### Assistant — final_answer
+
+Created **FM Global | Atlas & Document Agents** in Nooks under your account.
+
+The [first email is prepared exactly as shown](</Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/fm-global/deliverables/2026-11-16-nooks-sequence/first-email.txt>), including all three custom-field tokens.
+
+**It isn’t installed yet:** Nooks MCP cannot add sequence steps, and the app editor failed to start because of a workspace error. The sequence currently has zero steps and no enrollments.
+
+The fields also contain research labels and URLs that would appear verbatim in the email; that copy needs cleanup before sending.
