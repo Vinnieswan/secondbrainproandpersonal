@@ -391,3 +391,19 @@ The native editor is working. Several account chats are using Chrome at the same
 ### Assistant — commentary
 
 FM’s first email is now saved in Nooks. MCP readback confirms the exact subject and all three custom-field tokens from your screenshot. I’m checking a contact preview to confirm the personalized text actually appears.
+
+## Updates captured 2026-11-16T18:44:33.280Z
+
+Coverage: Completed visible turns through preserved boundary. Source chats report saved Nooks templates and previews; sync performed no outreach or source-system changes.
+
+### Assistant — commentary
+
+Christian Pope Campbell’s preview successfully populates the hook, pain, and solution. The email step is saved, with zero enrollments and zero sends. The preview also confirms that the existing Salesforce research labels and source URLs appear verbatim, so the copy still needs polishing before outreach.
+
+### Assistant — final_answer
+
+I overstated the limitation and stopped too early. I’m sorry.
+
+[FM’s first email is now saved in Nooks](https://app2.nooks.in/workspaces/Qg6DCoFr0iccSjMI/sep/sequences/c94cd28b-d987-4862-9a4b-72d326d7c5ed), matching your screenshot. All three fields successfully populate in Christian Pope Campbell’s preview. Nothing was enrolled or sent.
+
+The merged text still includes the Salesforce research labels and source URLs, so it needs polishing before outreach.
