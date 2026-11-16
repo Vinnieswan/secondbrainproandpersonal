@@ -103,3 +103,7 @@ Generated November 10, 2026. Original files and historical versions remain in pl
 - outputs/2026-11-12-conduent-prospecting/: workbook, 50-person CSV, 50 individual dossiers and 90-person candidate audit.
 - sources/prospecting/2026-11-12/: normalized selected evidence, finance/document-leader follow-up research, sanitized Nooks records, method and validation.
 - transcripts/codex/01a1d11b-ce61-7670-ace6-8606449f5e90.md and .json: all visible messages returned during this in-progress research turn; final completion message not yet in the source snapshot.
+
+## November 16, 2026 Salesforce contact messaging
+
+- outputs/2026-11-16-salesforce-messaging/: proposed fields and evidence lineage, original Salesforce values, creation/update plans, verified 50-record CSV and writeback JSON with Salesforce links. Three updated, 47 created, all 150 field values verified.

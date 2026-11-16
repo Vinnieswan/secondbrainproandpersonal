@@ -38,3 +38,7 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Updated 50-person workbook, CSV and individual dossiers](outputs/2026-11-12-conduent-prospecting/README.md)
 - [Refresh evidence and Nooks context](sources/prospecting/2026-11-12/README.md)
 - [Visible research-chat record](transcripts/codex/01a1d11b-ce61-7670-ace6-8606449f5e90.md)
+
+## November 16, 2026 Salesforce writeback
+
+- [All 50 contacts: verified Dynamic Hook, Persona Pain and Persona Solution](outputs/2026-11-16-salesforce-messaging/README.md)
