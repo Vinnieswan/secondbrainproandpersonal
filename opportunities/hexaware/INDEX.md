@@ -45,3 +45,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 9 Santosh text-message draft](deliverables/2026-11-09-santosh-text-draft.md) — unsent; validation remains open.
 
 - [November 16 internal forecast and current Salesforce reconciliation](sources/2026-11-16-forecast-reconciliation.md) — dated seller reports, live CRM facts, and explicit verification gaps.
+
+- [November 16 sent follow-up and Santhosh automatic reply](sources/email/2026-11-16-followup-and-ooo.md) — awaiting substantive testing feedback; no return date provided.
