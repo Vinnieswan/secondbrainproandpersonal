@@ -37,3 +37,15 @@ Calculated EBITDA using EBIT plus depreciation and amortization only: €6.103 b
 Source: note 16 of the 2025 annual report, retrieved November 16, 2026: https://reporting-hub.group.dhl.com/2025-fy/en/consolidated-financial-statements/notes-to-the-consolidated-financial-statements-of-deutsche-post-ag/income-statement-disclosures/ . The reported combined depreciation/amortization/impairment charge is €4,867m; note 16 separately identifies €6m impairment losses (€4m aircraft and €2m right-of-use land/buildings). Thus D&A alone is €4,861m. This includes right-of-use depreciation. Adding back the entire combined line, including impairment, instead produces €10,970m and 13.24%; that broader impairment-inclusive calculation is not the pure D&A-only calculation used in the response.
 
 Source EBIT/revenue confirmation: https://reporting-hub.group.dhl.com/2025-fy/en/the-company/key-figures/ . No other account facts or customer commitments change.
+
+## Follow-up: 2025 free cash flow margin
+
+Visible user request: “what if you added amortization and took out depreciation because depcretiation is a non cash expense. I want to know what FCF is as a percentage of revenue in 2025”
+
+Answer: DHL Group reported free cash flow of €2.295 billion, or 2.77% of €82.855 billion revenue (2,295 / 82,855 x 100 = 2.769899%). Excluding acquisitions and divestitures, DHL reports €3.201 billion FCF, or 3.86% of revenue (3,201 / 82,855 x 100 = 3.863376%). Distinguish these company-defined measures explicitly.
+
+Both depreciation and amortization are noncash charges. Their reversal is already reflected in operating cash flow, so do not add them back to reported FCF again. FCF also accounts for cash investment and other cash items; EBITDA does not establish FCF.
+
+Primary source retrieved November 16, 2026: https://reporting-hub.group.dhl.com/2025-fy/en/combined-management-report/report-on-economic-position/financial-position/ , table Calculation of Free Cash Flow. Bounded source extract, 2025 €m: operating cash flow 9,119; net cash outflow from property/plant/equipment/intangibles -2,680; net acquisitions/divestitures -906; net lease cash outflow -3,200; net nonlease interest -38; FCF 2,295; FCF excluding acquisitions/divestitures 3,201. Reconciliation: 9,119 - 2,680 - 906 - 3,200 - 38 = 2,295. Revenue denominator is the verified 2025 annual-report Group figure recorded above.
+
+No outreach, CRM edits or new customer commitments. Conversation coverage remains limited to visible requests and substantive responses in this session record.
