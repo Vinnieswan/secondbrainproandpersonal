@@ -1,5 +1,11 @@
 # EQ Colloborative — workspace context
 
+## November 16, 2026 — email review and follow-up draft
+
+Gmail review supersedes the October 27 silence assessment: Mai-Ling replied October 30 that EQ was still negotiating the next phase and would reach out when complete in the coming weeks. Vinnie proposed a brief catch-up on November 2 (ET); no later customer reply appeared in the targeted search. A November 16 message contains an incomplete greeting; no substantive new customer status. Pilot scope, funding and timing remain unconfirmed.
+
+Drafted a scope/timing follow-up with a conditional invitation to reconnect; not sent. [Draft](deliverables/2026-11-16-mai-ling-followup.txt) · [Email evidence and coverage](sources/email/2026-11-16-mai-ling-thread.json) · [Session record](transcripts/codex/2026-11-16-followup-session.md). Repository sync blocked by filesystem permissions on repository-level .sync files; remote update unverified.
+
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
 
 | File | Purpose |
