@@ -66,3 +66,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 17 sent testing-timing and cost follow-up](sources/email/2026-11-17-sent-testing-timing-cost-followup.md) — sent verified; waiting for customer timing/results.
 
 - [November 17 11:47 AM Boyan cost request](sources/email/2026-11-17-boyan-cost-request.md) — ten statements pending; per-statement cost and credit questions; transfer candidates and read-only Studio coverage.
+
+- [November 17 4:30 PM ET sent cost-analysis commitment](sources/email/2026-11-17-sent-cost-analysis-commitment.md) — sample job costs promised; backfill units, file mix and monthly Treasury volume requested; actual usage and rates still needed.
