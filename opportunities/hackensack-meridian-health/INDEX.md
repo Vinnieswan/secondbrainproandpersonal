@@ -1,5 +1,7 @@
 # Hackensack Meridian Health
 
+- [November 17 internal-sync decision prep: Rishi assigned](deliverables/2026-11-17-internal-sync-decision-prep.md)
+
 - [November 16 unsent Lane follow-up draft and internal-alignment hold](deliverables/2026-11-16-lane-follow-up-draft.md)
 
 This opportunity is part of the private Reducto sales workspace.

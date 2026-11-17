@@ -1,5 +1,9 @@
 # Hackensack Meridian Health — workspace context
 
+## November 17, 2026 — internal alignment scheduled; Rishi assigned
+
+Ammar's Nov16 18:46 ET architecture-thread reply endorses pursuing HMH and names **Rishi as FDE**, superseding the prior unverified-assignment status. Calendar confirms today's 2:00–2:15 PM ET internal sync, with Vinnie, Ryan, Ammar and Rishi accepted. Capacity/start, architecture and deliverable commitments remain to be aligned. The existing Lane reply remains DRAFT and was not modified or sent. [Decision prep and source coverage](deliverables/2026-11-17-internal-sync-decision-prep.md). No completed sync or customer-session confirmation is asserted.
+
 ## November 16, 2026 — follow-up drafted; internal alignment first
 
 Saved and read-back verified an unsent Gmail reply to Lane, cc Ryan, proposing the offered 90-minute refinement session. [Draft and evidence review](deliverables/2026-11-16-lane-follow-up-draft.md). No post-call follow-up or booked working session was found in the Gmail/primary-calendar scope checked. **Hold before sending:** Vinnie's latest Nov16 14:57 ET Slack guidance calls for a 15–20 minute internal sync before customer engagement. Internal coordination is active; completed alignment and FDE assignment remain unverified. Ryan flagged HMH's lack of development capacity; Ammar's amendment/versioning/editing proposal is not delivered capability. Vinnie's $85K internal estimate is not customer-approved budget or a fresh CRM verification. Customer acceptance and commercial timing remain unchanged.
