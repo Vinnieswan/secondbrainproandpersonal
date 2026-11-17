@@ -47,3 +47,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 16 Salesforce persona fields: 49 verified contacts, seven holds and audit](research/2026-11-16-salesforce-persona-fields/README.md)
 
 - [November16 Nooks sequence: first email saved and preview verified](research/2026-11-16-nooks-sequence/README.md)
+
+- [November17 Marsh Mid Level manual email step: saved and MCP verified](sources/nooks/2026-11-17-manual-email-step.json)

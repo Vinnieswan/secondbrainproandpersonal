@@ -125,3 +125,8 @@ The user challenged the earlier incomplete sequence report. Inspected the workin
 ## November 16, 2026 — Consolidated Marsh dossier
 
 Created [the consolidated dossier](MARSH-DOSSIER.md) with the account research, all56 ranked contact profiles, complete individual source evidence, hooks/pains/solutions, combined outreach order, earlier22 stakeholder contacts, two removed contacts and two reserves, product qualifications and next steps. November16 status records take precedence:49 Salesforce contacts populated and verified, seven holds; Nooks first email saved with Clive preview and zero enrollment/send snapshot. Original dated research and source artifacts remain preserved. No new research, source-system writes, outreach or activation occurred. [Source manifest and verification](research/2026-11-16-consolidated-dossier/manifest.json).
+
+
+## November 17, 2026 — Marsh Mid Level manual email step added
+
+Added one blank Manual Email step to the existing shared [Marsh Mid Level sequence](https://app2.nooks.in/workspaces/Qg6DCoFr0iccSjMI/sep/sequences/28d348ac-46ae-4f10-8d8b-5152ded4656a), as explicitly requested. Nooks MCP readback verifies action manual_email, order0 and interval0; subject and body are blank. Native Chrome accessibility added the step because the installed MCP exposes reads but no sequence-step creation tool. No prospects enrolled and no emails sent by this task. This is a separate sequence from the November16 private Atlas & Document Agents sequence. [Verification and visible session record](sources/nooks/2026-11-17-manual-email-step.json).
