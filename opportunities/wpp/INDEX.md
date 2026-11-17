@@ -37,3 +37,8 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 17 call prep, prepared November 16](outputs/2026-11-16-nov17-call-prep.md) — evaluation charter, customer ground truth, scoring and next decision, with verified customer and internal evidence.
 
 - [November 16 internal forecast and current Salesforce reconciliation](sources/2026-11-16-forecast-reconciliation.md) — dated seller reports, live CRM facts, and explicit verification gaps.
+
+
+## November 17, 2026 — morning call readiness
+
+[Live calendar/RSVP refresh and focused call objectives](outputs/2026-11-17-morning-prep-refresh.md). Tom and Vinnie accepted today's 12:30 PM ET call; Ryan is not listed. Evaluation/ground-truth and paid-decision plan remains unchanged. No outreach or source-system change.
