@@ -1,3 +1,5 @@
+> **Later November 17 update:** Fourteen researched contacts now have enrollment records (13 active, one skipped/finished); 36 require email-enrichment approval. [Enrollment status and evidence](../nooks-enrollment-2026-11-17/README.md).
+
 # Nooks sequence visibility corrected — November 17, 2026
 
 [Open H&R Block | Atlas & Document Agents](https://app2.nooks.in/workspaces/Qg6DCoFr0iccSjMI/sep/sequences/a6cd0771-6109-4459-a325-b1216350b888).

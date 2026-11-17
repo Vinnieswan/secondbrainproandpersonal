@@ -64,3 +64,7 @@ Read-only Nooks pagination confirmed all 50 selected Salesforce Contact IDs alre
 ## November 17, 2026 — Nooks sequence visibility corrected
 
 The user could not see the sequence because the prior agent had archived it. Corrected through Nooks MCP by setting `enabled:true`; exact-name list readback verifies the existing H&R Block | Atlas & Document Agents sequence is unarchived, owned by Vinnie Vaswani, with its first manual email and all three Salesforce merge fields intact. Keep this sequence unarchived. No enrollment or email sending occurred. [Direct sequence link and correction evidence](research/nooks-sequence-2026-11-17/README.md). This supersedes the November 16 archived-state guidance.
+
+## November 17, 2026 — Researched-contact enrollment partially completed
+
+The user authorized adding all 50 researched contacts to the existing visible Nooks sequence. Created 14 enrollment records: 13 active with ready manual email drafts, and Rob Horrobin finished with a skipped task (reason not exposed). No email was sent. The other 36 lack addresses; Nooks requires a valid email even for a paused enrollment. Automatic approval review rejected third-party email enrichment as beyond the enrollment request. Explicit approval for Nooks/Deepline enrichment, validated-address writeback and subsequent enrollment is pending. Do not bypass that review rejection with another provider. [Enrollment report and all 50 statuses](research/nooks-enrollment-2026-11-17/README.md).

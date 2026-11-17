@@ -415,7 +415,71 @@
           "turn_completed_at": 1794931702
         }
       ]
+    },
+    {
+      "retrieved_at": "2026-11-17T19:57:18.066Z",
+      "coverage": {
+        "description": "Visible user and assistant messages from the active enrollment turn; earlier history is already preserved. External email-enrichment approval remains pending.",
+        "older_history_already_preserved": true,
+        "has_more_older_pages": true,
+        "error": "Active turn capture excludes the eventual approval answer and final response."
+      },
+      "messages": [
+        {
+          "id": "01a1eb0f-b1d5-7351-a7d4-e4da3eae46ab",
+          "role": "user",
+          "text": "add all the contacts we researched together for H&R Block and add them in the sequence\n",
+          "turn_id": "01a1eb0f-a8bd-7180-a063-4e7c9bbc38e5",
+          "turn_started_at": 1794945034,
+          "turn_completed_at": null
+        },
+        {
+          "id": "msg_083cb05244e69607016afcb01367c887d1abe9f834b58bb66f",
+          "role": "assistant",
+          "text": "I’ll add all 50 researched H&R Block contacts to the sequence and verify the enrollment results.",
+          "phase": "commentary",
+          "turn_id": "01a1eb0f-a8bd-7180-a063-4e7c9bbc38e5",
+          "turn_started_at": 1794945034,
+          "turn_completed_at": null
+        },
+        {
+          "id": "msg_083cb05244e69607016afcb069612887d1b6b941f63589067c",
+          "role": "assistant",
+          "text": "Nooks requires an email address before it will enroll a contact. Fourteen have addresses on file; I’ll add those and try Nooks’ email enrichment for the remaining 36.",
+          "phase": "commentary",
+          "turn_id": "01a1eb0f-a8bd-7180-a063-4e7c9bbc38e5",
+          "turn_started_at": 1794945034,
+          "turn_completed_at": null
+        },
+        {
+          "id": "msg_083cb05244e69607016afcb0fcea4c87d1b5156671171a584a",
+          "role": "assistant",
+          "text": "Eight contacts are enrolled so far. Nooks also rejected a paused enrollment without an email address, so that won’t resolve the remaining 36.\n\nAutomatic approval review blocked email enrichment because it would share contact details with a lookup provider beyond the enrollment request. I’m finishing the enrollments that don’t need enrichment.",
+          "phase": "commentary",
+          "turn_id": "01a1eb0f-a8bd-7180-a063-4e7c9bbc38e5",
+          "turn_started_at": 1794945034,
+          "turn_completed_at": null
+        },
+        {
+          "id": "call_807853be6283424397d33859428d0f79",
+          "role": "assistant",
+          "text": "May I use Nooks/Deepline email enrichment for the remaining 36 contacts, save validated work emails to Salesforce/Nooks, and then enroll them? This would share their names, company and profile details with email lookup providers.\n- Yes, enrich and enroll the remaining 36\n- Leave the remaining 36 unenrolled",
+          "phase": "final_answer",
+          "turn_id": "01a1eb0f-a8bd-7180-a063-4e7c9bbc38e5",
+          "turn_started_at": 1794945034,
+          "turn_completed_at": null
+        },
+        {
+          "id": "msg_083cb05244e69607016afcb154b27487d1b6ca29d9e635a42b",
+          "role": "assistant",
+          "text": "Fourteen contacts are now in the sequence: 13 active, and Rob Horrobin marked “finished” by Nooks. The [remaining 36](./research/nooks-enrollment-2026-11-17/remaining-36-email-required.csv) need email addresses.\n\nAutomatic approval review rejected enrichment because third-party contact lookup wasn’t explicitly authorized. The approval above covers that lookup, saving the addresses, and enrolling the remaining contacts.",
+          "phase": "commentary",
+          "turn_id": "01a1eb0f-a8bd-7180-a063-4e7c9bbc38e5",
+          "turn_started_at": 1794945034,
+          "turn_completed_at": null
+        }
+      ]
     }
   ],
-  "latest_observed_updated_at": 1794931702
+  "latest_observed_updated_at": 1794945384
 }
