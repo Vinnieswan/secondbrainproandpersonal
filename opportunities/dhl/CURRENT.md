@@ -1,6 +1,15 @@
 # DHL — workspace context
 
-## November 16 evening ET — scheduling and qualification update
+## November 16 late evening ET — reschedules verified (checked 2026-11-17T04:42:29.568Z)
+
+- **Ivan: Friday November 20, 2–2:30 PM ET.** James emailed at 10:39 PM ET that he had rescheduled the call and sent an updated invitation at 10:40 PM. The live calendar matches. Ivan, Vinnie, Adit and Cherrica are **needsAction**; James is accepted. This supersedes Tuesday noon and the earlier tentative Friday options. Do not carry forward Adit's acceptance of the old slot or describe Ivan's attendance as confirmed.
+- **Bernardo: Wednesday November 18, 3–3:30 PM ET.** The live calendar now matches his counterproposal, superseding 2–2:30 PM. Bernardo and James are **needsAction**; Vinnie is accepted. The connector does not identify who changed this event.
+- Both events have calendar status `confirmed`, which does not mean all attendees accepted. No newer customer reply was found in the bounded Gmail search; RSVP remains pending.
+- Ivan's differentiation objection remains active: he says most capabilities already exist internally and buying requires something uniquely missing. Use gap discovery and a matched-document comparison, not an unsubstantiated uniqueness claim. Keep this separate from Filipe's Supply Chain POC.
+- No outreach or calendar changes were made in this verification pass. Recheck Adit's availability/participation for the new Friday slot before relying on CEO attendance.
+
+
+## Historical snapshot: November 16 early evening ET — superseded scheduling
 
 Ivan's November 16, 6:38 PM ET email supersedes the November 17 noon plan: he cannot attend Tuesday and prefers a 30-minute Friday call. His signature confirms CIO, VP BPO USA, DHL Global Forwarding. He says most presented capabilities already exist internally and buying would require a unique missing capability; treat this as gap/differentiation discovery, not a qualified purchase. No Friday appointment agreed. Calendar still shows Tuesday noon at this check.
 
