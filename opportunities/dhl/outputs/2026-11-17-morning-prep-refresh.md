@@ -8,7 +8,7 @@ Checked November 17, approximately 7:40 AM ET. Internal recommendation, not agre
 - Ivan remains outside this packet's two-day window, moved to Friday November 20 in prior verified reschedule.
 Calendar confirmed status does not establish customer attendance.
 
-**Readiness gap:** Javier and Todd full-event responses contain no meeting location or hangout link, and descriptions refer to a video link without exposing one. This may be connector omission; verify the actual join route before those calls. Bernardo has Zoom details.
+**Join routes verified in invitation email:** Javier's original invite and Todd's latest updated invite both contain Zoom links for their current Nov17 slots. The Calendar connector omitted those details; the missing-link concern is resolved. Open [Javier's invite](https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a1ad6d4c7eb589c) or [Todd's latest invite](https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a1d1bc738bae326) for the full link. No newer replacement/cancellation found in bounded search; no meeting joined or Zoom access tested. [Verification](../sources/email/2026-11-17-join-route-verification.md). Bernardo has Zoom details.
 
 ## Call objectives
 **Javier:** choose one country and customs process. Ask where packet preparation/review impedes throughput, cost per accepted entry or profitable growth; quantify volume, review minutes, rework and ownership. Show extraction/reconciliation/evidence/human-broker handoff, then secure a country/workflow owner, samples, baseline and decision. Respect the user's direction not to anchor preparation on James's framing. [Detailed brief](2026-11-16-javier-tavella-meeting-brief.md) · [Agenda](2026-11-17-javier-tavella-agenda.md).
