@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "kind": "run_overview",
+  "runStatus": {
+    "available": true,
+    "observedAt": 1794945623565,
+    "source": {
+      "ledgerNextSeq": 14,
+      "runSnapshotLedgerNextSeq": 14,
+      "aligned": true
+    },
+    "calls": {
+      "logicalCalls": {
+        "value": 4,
+        "confirmed": true
+      },
+      "toolDispatches": {
+        "value": 4,
+        "confirmed": true
+      },
+      "provider429s": {
+        "value": 0,
+        "confirmed": true
+      }
+    },
+    "focusStep": {
+      "id": "tool:prospeo_email:prospeo_enrich_person",
+      "label": null,
+      "status": "completed",
+      "rows": {
+        "succeeded": null,
+        "failed": null,
+        "total": null
+      }
+    }
+  },
+  "run": {
+    "id": "play/remaining-prospeo/run/20261117t200013-041-9491d33f-caller-e1c6e85925f828a417aeafdac9d28ac03b5e720d0925afe2dfd6103146ca2f69",
+    "playName": "remaining-prospeo",
+    "status": "completed",
+    "runUrl": "https://code.deepline.com/dashboard/plays/remaining-prospeo?runId=play%2Fremaining-prospeo%2Frun%2F20261117t200013-041-9491d33f-caller-e1c6e85925f828a417aeafdac9d28ac03b5e720d0925afe2dfd6103146ca2f69",
+    "acceptedAt": 1794945614910,
+    "updatedAt": 1794945623565,
+    "startedAt": 1794945618086,
+    "finishedAt": 1794945623565,
+    "sandboxProvider": "modal",
+    "durationMs": 5479,
+    "activity": null,
+    "work": {
+      "scope": "terminal_attempt",
+      "logicalCalls": 4,
+      "providerRequests": 4
+    },
+    "retries": {
+      "scope": "current_epoch",
+      "resumeEpoch": 0,
+      "platformRecoveries": {
+        "preCode": 0,
+        "postCode": 0
+      },
+      "recoveryOutcome": "none"
+    }
+  },
+  "steps": [
+    {
+      "id": "prospeo_email",
+      "kind": "tool",
+      "status": "completed",
+      "execution": {
+        "kind": "completed",
+        "rows": null
+      },
+      "label": "Completed",
+      "timing": {
+        "startedAt": 1794945621139,
+        "completedAt": 1794945621139,
+        "updatedAt": 1794945621139
+      },
+      "durationMs": 0
+    }
+  ],
+  "failures": {
+    "steps": []
+  },
+  "errorDetails": {
+    "coverage": "unknown",
+    "reported": [],
+    "steps": [],
+    "getMore": "actions.getLogsCmd"
+  },
+  "rowOutcomes": {
+    "completedRows": 0,
+    "failedRows": 0,
+    "totalRows": 0,
+    "hasRowFailures": false
+  },
+  "warnings": [],
+  "datasets": [],
+  "result": {
+    "rows": [
+      {
+        "company_domain": null,
+        "domain": "marsh.com",
+        "email": null,
+        "email_status": null,
+        "first_name": "Fazal Abbas",
+        "full_name": null,
+        "last_name": "G.",
+        "linkedin_url": "https://www.linkedin.com/in/fazal-abbas-g-696a1b1ab/"
+      },
+      {
+        "company_domain": null,
+        "domain": "marsh.com",
+        "email": null,
+        "email_status": null,
+        "first_name": "Diego Gaston",
+        "full_name": null,
+        "last_name": "Silva",
+        "linkedin_url": "https://www.linkedin.com/in/diego-gaston-silva-24516714b"
+      },
+      {
+        "company_domain": null,
+        "domain": "marsh.com",
+        "email": null,
+        "email_status": null,
+        "first_name": "Mazreen",
+        "full_name": null,
+        "last_name": "Montalib",
+        "linkedin_url": "https://www.linkedin.com/in/mazreenmontalib/"
+      },
+      {
+        "company_domain": "marshcommercial.co.uk",
+        "domain": "marsh.com",
+        "email": "dianne.willoughby@marshcommercial.co.uk",
+        "email_status": {
+          "confidence": null,
+          "provider": {
+            "name": "prospeo",
+            "raw_score": null,
+            "raw_status": "VERIFIED"
+          },
+          "reasons": [],
+          "signals": {
+            "abuse": null,
+            "catch_all": null,
+            "deliverability": "unknown",
+            "disposable": null,
+            "fraud_score": null,
+            "free_email": null,
+            "mx_class": "unknown",
+            "mx_provider": null,
+            "mx_record": null,
+            "role_based": null,
+            "spamtrap": null,
+            "suspect": null,
+            "valid": null
+          },
+          "status": "valid",
+          "verdict": "send",
+          "verified": true
+        },
+        "first_name": "Dianne",
+        "full_name": "Dianne Willoughby",
+        "last_name": "Willoughby",
+        "linkedin_url": "https://www.linkedin.com/in/diannewilloughby/"
+      }
+    ]
+  },
+  "resultState": "available",
+  "actions": {
+    "getRunCmd": "deepline runs get play/remaining-prospeo/run/20261117t200013-041-9491d33f-caller-e1c6e85925f828a417aeafdac9d28ac03b5e720d0925afe2dfd6103146ca2f69",
+    "getFullRunCmd": "deepline runs get play/remaining-prospeo/run/20261117t200013-041-9491d33f-caller-e1c6e85925f828a417aeafdac9d28ac03b5e720d0925afe2dfd6103146ca2f69 --full",
+    "getBillingCmd": "deepline billing usage --run-id play/remaining-prospeo/run/20261117t200013-041-9491d33f-caller-e1c6e85925f828a417aeafdac9d28ac03b5e720d0925afe2dfd6103146ca2f69",
+    "getLogsCmd": "deepline runs logs play/remaining-prospeo/run/20261117t200013-041-9491d33f-caller-e1c6e85925f828a417aeafdac9d28ac03b5e720d0925afe2dfd6103146ca2f69 --limit 100",
+    "getReceiptCmd": "deepline runs logs 'play/remaining-prospeo/run/20261117t200013-041-9491d33f-caller-e1c6e85925f828a417aeafdac9d28ac03b5e720d0925afe2dfd6103146ca2f69' --kind receipt.completed --payloads"
+  },
+  "dashboardUrl": "https://code.deepline.com/dashboard/plays/remaining-prospeo",
+  "runUrl": "https://code.deepline.com/dashboard/plays/remaining-prospeo?runId=play%2Fremaining-prospeo%2Frun%2F20261117t200013-041-9491d33f-caller-e1c6e85925f828a417aeafdac9d28ac03b5e720d0925afe2dfd6103146ca2f69",
+  "credits": {
+    "kind": "settled",
+    "credits": 0.57
+  },
+  "command_context": {
+    "active_organization": {
+      "org_id": "jh7dt1sq9yer8mz6vh35msphtx8cmjj7",
+      "org_name": "Reducto GTM"
+    },
+    "auth_scope": "global",
+    "metadata_source": "host_env"
+  }
+}

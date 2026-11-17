@@ -1,0 +1,177 @@
+{
+  "kind": "play_check",
+  "target": "/Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/marsh/sources/nooks/2026-11-17-enrollment/remaining-prospeo.play.ts",
+  "checked": "local_artifact",
+  "scope": "Checks every exported Play without running it. Recognized dataset columns are physical SQL names known from static analysis; additional CSV passthrough columns are not included. Does not resolve a sample CSV or prove provider availability. Recognized row fields and tools are not exhaustive runtime coverage.",
+  "name": "remaining-prospeo",
+  "exportName": "default",
+  "valid": true,
+  "issues": [
+    {
+      "code": "docflow_visualization_missing",
+      "severity": "warning",
+      "message": "HIGHLY RECOMMENDED: This play has no authored Mermaid visualization. Without one, users cannot see a clear business-language diagram of how this Play works; the dashboard can show only its inferred execution graph.",
+      "path": "docflow",
+      "hint": "Easy fix: add a short `/** @mermaid ... */` flowchart at the top of the file and one `// @mermaid-node` binding directly above each visible executable step. See docs/play-syntax-spec.md#authored-flow-presentation, then run `deepline plays check` again. This remains a non-blocking recommendation for compatibility."
+    }
+  ],
+  "inputSchema": {
+    "additionalProperties": false,
+    "type": "object",
+    "required": [
+      "contacts"
+    ],
+    "properties": {
+      "contacts": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "first_name",
+            "last_name",
+            "domain",
+            "linkedin_url"
+          ],
+          "properties": {
+            "first_name": {
+              "type": "string"
+            },
+            "last_name": {
+              "type": "string"
+            },
+            "domain": {
+              "type": "string"
+            },
+            "linkedin_url": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "fields": [
+      {
+        "name": "contacts",
+        "required": true,
+        "type": "unknown[]"
+      }
+    ]
+  },
+  "recognized": {
+    "outputs": [
+      {
+        "name": "rows",
+        "isDataset": false
+      }
+    ],
+    "tools": {
+      "names": [
+        "prospeo_enrich_person"
+      ],
+      "coverage": "statically_recognized_only"
+    }
+  },
+  "runtimeLimit": {
+    "timeoutSeconds": 1800,
+    "memoryGiB": 1,
+    "cpu": 1,
+    "diskGiB": 3
+  },
+  "limits": {
+    "revisionStorage": {
+      "usedBytes": 2665,
+      "limitBytes": 1000000,
+      "withinLimit": true,
+      "breakdown": {
+        "sourceCodeBytes": 887,
+        "staticPipelineBytes": 410,
+        "staticPipelineV2Bytes": 565,
+        "bindingsBytes": 0,
+        "descriptionBytes": 0
+      }
+    },
+    "bundle": {
+      "usedBytes": 70063,
+      "limitBytes": 31457280,
+      "withinLimit": true
+    }
+  },
+  "featureFlags": [
+    {
+      "id": "docflow",
+      "label": "Docflow & Cell Provenance",
+      "enabled": true,
+      "reason": "Docflow is enabled for everyone."
+    }
+  ],
+  "toolGetterHints": [
+    {
+      "toolId": "prospeo_enrich_person",
+      "lists": [],
+      "values": [
+        {
+          "name": "company",
+          "expression": "result.fields.company.value"
+        },
+        {
+          "name": "company_domain",
+          "expression": "result.fields.company_domain.value"
+        },
+        {
+          "name": "email",
+          "expression": "result.fields.email.value"
+        },
+        {
+          "name": "email_status",
+          "expression": "result.fields.email_status.value"
+        },
+        {
+          "name": "first_name",
+          "expression": "result.fields.first_name.value"
+        },
+        {
+          "name": "full_name",
+          "expression": "result.fields.full_name.value"
+        },
+        {
+          "name": "last_name",
+          "expression": "result.fields.last_name.value"
+        },
+        {
+          "name": "linkedin",
+          "expression": "result.extractedValues.linkedin.get()"
+        },
+        {
+          "name": "phone",
+          "expression": "result.extractedValues.phone.get()"
+        },
+        {
+          "name": "title",
+          "expression": "result.fields.title.value"
+        }
+      ],
+      "raw": "toolResponse.rawV2"
+    }
+  ],
+  "sourceHash": "552036059015d285738c8ef6c5d8b02e21f4d8f6ae6bb4947dd7dc71d1a59582",
+  "artifactHash": "a7d2c67f152c6431eb73da10f94db5b971df93354ee13399d806f0eb34ec3c7a",
+  "graphHash": "075c47f9bece5990535e25dd814e8f136cafad35144caaebdc3e6099d1be7938",
+  "actions": {
+    "runExample": {
+      "command": "deepline run '/Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/marsh/sources/nooks/2026-11-17-enrollment/remaining-prospeo.play.ts' --input-file <input.json>",
+      "note": "Runs the local file without publishing and may spend credits. Supply the indicated file; JSON input must match inputSchema."
+    },
+    "getFullCheckCmd": "deepline plays check '/Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/marsh/sources/nooks/2026-11-17-enrollment/remaining-prospeo.play.ts' --full",
+    "getRunHelpCmd": "deepline run --help",
+    "publishCmd": "deepline plays publish '/Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/marsh/sources/nooks/2026-11-17-enrollment/remaining-prospeo.play.ts' --expected-artifact a7d2c67f152c6431eb73da10f94db5b971df93354ee13399d806f0eb34ec3c7a"
+  },
+  "command_context": {
+    "active_organization": {
+      "org_id": "jh7dt1sq9yer8mz6vh35msphtx8cmjj7",
+      "org_name": "Reducto GTM"
+    },
+    "auth_scope": "global",
+    "metadata_source": "host_env"
+  }
+}

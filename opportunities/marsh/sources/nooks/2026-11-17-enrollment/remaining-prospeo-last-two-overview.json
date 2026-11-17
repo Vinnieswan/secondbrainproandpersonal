@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "kind": "run_overview",
+  "runStatus": {
+    "available": true,
+    "observedAt": 1794945692624,
+    "source": {
+      "ledgerNextSeq": 13,
+      "runSnapshotLedgerNextSeq": 13,
+      "aligned": true
+    },
+    "calls": {
+      "logicalCalls": {
+        "value": 2,
+        "confirmed": true
+      },
+      "toolDispatches": {
+        "value": 2,
+        "confirmed": true
+      },
+      "provider429s": {
+        "value": 0,
+        "confirmed": true
+      }
+    },
+    "focusStep": {
+      "id": "tool:prospeo_email:prospeo_enrich_person",
+      "label": null,
+      "status": "completed",
+      "rows": {
+        "succeeded": null,
+        "failed": null,
+        "total": null
+      }
+    }
+  },
+  "run": {
+    "id": "play/remaining-prospeo/run/20261117t200119-005-f09928e6-caller-2a8651edacaee54b1b83dc25bb490b6ff699398711a4100a97637213685e9206",
+    "playName": "remaining-prospeo",
+    "status": "completed",
+    "runUrl": "https://code.deepline.com/dashboard/plays/remaining-prospeo?runId=play%2Fremaining-prospeo%2Frun%2F20261117t200119-005-f09928e6-caller-2a8651edacaee54b1b83dc25bb490b6ff699398711a4100a97637213685e9206",
+    "acceptedAt": 1794945682864,
+    "updatedAt": 1794945692624,
+    "startedAt": 1794945689807,
+    "finishedAt": 1794945692624,
+    "sandboxProvider": "modal",
+    "durationMs": 2817,
+    "activity": null,
+    "work": {
+      "scope": "terminal_attempt",
+      "logicalCalls": 2,
+      "providerRequests": 2
+    },
+    "retries": {
+      "scope": "current_epoch",
+      "resumeEpoch": 0,
+      "platformRecoveries": {
+        "preCode": 0,
+        "postCode": 0
+      },
+      "recoveryOutcome": "none"
+    }
+  },
+  "steps": [
+    {
+      "id": "prospeo_email",
+      "kind": "tool",
+      "status": "completed",
+      "execution": {
+        "kind": "completed",
+        "rows": null
+      },
+      "label": "Completed",
+      "timing": {
+        "startedAt": 1794945688247,
+        "completedAt": 1794945688247,
+        "updatedAt": 1794945688247
+      },
+      "durationMs": 0
+    }
+  ],
+  "failures": {
+    "steps": []
+  },
+  "errorDetails": {
+    "coverage": "unknown",
+    "reported": [],
+    "steps": [],
+    "getMore": "actions.getLogsCmd"
+  },
+  "rowOutcomes": {
+    "completedRows": 0,
+    "failedRows": 0,
+    "totalRows": 0,
+    "hasRowFailures": false
+  },
+  "warnings": [],
+  "datasets": [],
+  "result": {
+    "rows": [
+      {
+        "company_domain": null,
+        "domain": "marsh.com",
+        "email": null,
+        "email_status": null,
+        "first_name": "Alison",
+        "full_name": null,
+        "last_name": "Todd",
+        "linkedin_url": "https://www.linkedin.com/in/alison-todd-6022b540/"
+      },
+      {
+        "company_domain": null,
+        "domain": "marsh.com",
+        "email": null,
+        "email_status": null,
+        "first_name": "Chereen",
+        "full_name": null,
+        "last_name": "Heyward",
+        "linkedin_url": "https://www.linkedin.com/in/chereen-heyward-025b7a209/"
+      }
+    ]
+  },
+  "resultState": "available",
+  "actions": {
+    "getRunCmd": "deepline runs get play/remaining-prospeo/run/20261117t200119-005-f09928e6-caller-2a8651edacaee54b1b83dc25bb490b6ff699398711a4100a97637213685e9206",
+    "getFullRunCmd": "deepline runs get play/remaining-prospeo/run/20261117t200119-005-f09928e6-caller-2a8651edacaee54b1b83dc25bb490b6ff699398711a4100a97637213685e9206 --full",
+    "getBillingCmd": "deepline billing usage --run-id play/remaining-prospeo/run/20261117t200119-005-f09928e6-caller-2a8651edacaee54b1b83dc25bb490b6ff699398711a4100a97637213685e9206",
+    "getLogsCmd": "deepline runs logs play/remaining-prospeo/run/20261117t200119-005-f09928e6-caller-2a8651edacaee54b1b83dc25bb490b6ff699398711a4100a97637213685e9206 --limit 100",
+    "getReceiptCmd": "deepline runs logs 'play/remaining-prospeo/run/20261117t200119-005-f09928e6-caller-2a8651edacaee54b1b83dc25bb490b6ff699398711a4100a97637213685e9206' --kind receipt.completed --payloads"
+  },
+  "dashboardUrl": "https://code.deepline.com/dashboard/plays/remaining-prospeo",
+  "runUrl": "https://code.deepline.com/dashboard/plays/remaining-prospeo?runId=play%2Fremaining-prospeo%2Frun%2F20261117t200119-005-f09928e6-caller-2a8651edacaee54b1b83dc25bb490b6ff699398711a4100a97637213685e9206",
+  "credits": {
+    "kind": "settled",
+    "credits": 0.02
+  },
+  "command_context": {
+    "active_organization": {
+      "org_id": "jh7dt1sq9yer8mz6vh35msphtx8cmjj7",
+      "org_name": "Reducto GTM"
+    },
+    "auth_scope": "global",
+    "metadata_source": "host_env"
+  }
+}
