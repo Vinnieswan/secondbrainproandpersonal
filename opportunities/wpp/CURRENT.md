@@ -107,3 +107,8 @@ At the user's request, an unsent Gmail draft to Shubhodeep Mukherjee, Lokesh Pal
 ## November 17, 2026 — post-call recap sent, walkthrough still a draft
 
 Gmail independently verifies Vinnie sent the Tom/Ryan recap at 15:22 ET. The technical-walkthrough outreach remains an unsent draft; no meeting is established. No duplicate follow-up created and no email sent by the scheduled check. [Original sent text and verified status](sources/email/2026-11-17-post-call-sent-status.md).
+
+
+## November 17 — technical-team outreach now sent
+
+Vinnie sent the technical walkthrough request at 16:17:59 ET to Shubhodeep, Lokesh and Hemant, copying Tom and Ryan. The final message asks for **45 minutes**, replacing the draft's 30-minute request. This supersedes earlier unsent-draft status; availability/booking remains unconfirmed. [Verified sent message and original text](sources/email/2026-11-17-technical-walkthrough-sent.md). No duplicate draft or send performed by the scheduled check.
