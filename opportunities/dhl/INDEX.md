@@ -1,5 +1,17 @@
 # DHL
 
+## November 17 evening — Bernardo GSC readiness and existing demo
+**Current call: Wednesday November18, 3–3:30 PM ET, with Zoom.** Bernardo proposed this time himself; RSVP still needsAction. James and Vinnie now accepted. Do not call customer attendance confirmed.
+
+James sent the [GSC customs packet page](https://apps.reducto.ai/external/dhl-gsc-americas/) on November6 and9. The current page depicts public Brazilian plywood-to-US court documents (not DHL records), claims 176 extracted values, seven passing checks and five broker-review flags. Use it to anchor questions on Bernardo's actual queue, required cross-document checks, exception owner and receiving system, not as customer validation.
+
+**Important demo limits:** the page explicitly states the Atlas workflow compiles but has **not been invoked on Atlas**; its displayed Parse/Split/Extract job IDs were not audited in this check. Do not present it as a live Atlas execution. Its prominent **November11, 11:30** call-to-action is stale; current meeting time is November18 at3 PM. No page edit or new demo run performed.
+
+Propose a matched-packet comparison measuring review minutes/entry, useful flags, missed issues and total processing-plus-review cost. Confirm country/jurisdiction and operational scope before transferring US example checks. Todd's NZ manual-entry economics are not Bernardo's baseline, and Filipe's DSC POC is not this team's buying process.
+
+[Original email excerpts, calendar/ICS and rendered-page evidence](sources/email/2026-11-17-bernardo-page-readiness.md).
+
+
 ## November 17, 2026 — Todd Chandler call critique
 
 [Full critique](outputs/2026-11-17-todd-chandler-call-critique.md) · [Readable full transcript](transcripts/meetings/circleback/2026-11-17-todd-chandler.md) · [Evidence and calculation register](sources/2026-11-17-todd-call-review-evidence.json).
