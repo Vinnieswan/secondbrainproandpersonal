@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "kind": "run_overview",
+  "runStatus": {
+    "available": true,
+    "observedAt": 1794934425440,
+    "source": {
+      "ledgerNextSeq": 375,
+      "runSnapshotLedgerNextSeq": 375,
+      "aligned": true
+    },
+    "calls": {
+      "logicalCalls": {
+        "value": 197,
+        "confirmed": true
+      },
+      "toolDispatches": {
+        "value": 201,
+        "confirmed": true
+      },
+      "provider429s": {
+        "value": 0,
+        "confirmed": true
+      }
+    },
+    "focusStep": {
+      "id": "docflow:answer",
+      "label": null,
+      "status": "completed",
+      "rows": {
+        "succeeded": null,
+        "failed": null,
+        "total": null
+      }
+    }
+  },
+  "run": {
+    "id": "play/prebuilt/person-to-email-batch/run/20261117t165111-306-e6ff00a0-caller-1d3a602d1abfab714ea318f12c142fe4ea58741eb1b8089bba1670f63be7e23a",
+    "playName": "prebuilt/person-to-email-batch",
+    "revisionId": "r170r25rgyg9cyb231p5syvq5h8jcsyt",
+    "status": "failed",
+    "runUrl": "https://code.deepline.com/dashboard/plays/prebuilt%2Fperson-to-email-batch?runId=play%2Fprebuilt%2Fperson-to-email-batch%2Frun%2F20261117t165111-306-e6ff00a0-caller-1d3a602d1abfab714ea318f12c142fe4ea58741eb1b8089bba1670f63be7e23a",
+    "acceptedAt": 1794934276703,
+    "updatedAt": 1794934425440,
+    "startedAt": 1794934288228,
+    "finishedAt": 1794934424021,
+    "sandboxProvider": "modal",
+    "durationMs": 135793,
+    "error": "ToolExecutionError: tool prospeo_enrich_person 402 attempt 1/1: Deepline billing cap exceeded. Run halted before marking remaining rows processed. code=RUN_BILLING_CAP_EXCEEDED. Per-run billing cap exceeded: this play run is capped at 9.5 credits, 9.13 already spent, 0.3699999999999992 remaining, and this call needs 0.55. (provider call 380ms)",
+    "activity": null,
+    "retries": {
+      "scope": "current_epoch",
+      "resumeEpoch": 0,
+      "platformRecoveries": {
+        "preCode": 0,
+        "postCode": 0
+      },
+      "recoveryOutcome": "none"
+    }
+  },
+  "steps": [
+    {
+      "id": "csv",
+      "kind": "step",
+      "status": "completed",
+      "execution": {
+        "kind": "completed",
+        "rows": null
+      },
+      "label": "Completed",
+      "timing": {
+        "startedAt": 1794934281440,
+        "completedAt": 1794934287774,
+        "updatedAt": 1794934423267
+      },
+      "durationMs": 6334
+    },
+    {
+      "id": "person_email_rows",
+      "kind": "dataset",
+      "status": "completed",
+      "execution": {
+        "kind": "completed",
+        "rows": {
+          "completed": 38,
+          "failed": 6,
+          "total": 44
+        }
+      },
+      "label": "Completed · 38/44 ok · 6 rows failed",
+      "progress": {
+        "total": 44,
+        "executed": 38,
+        "reused": 0,
+        "failed": 6,
+        "startedRows": 44,
+        "completedRows": 38,
+        "message": "38 / 44 rows processed"
+      },
+      "timing": {
+        "startedAt": 1794934286880,
+        "completedAt": 1794934416908,
+        "updatedAt": 1794934423993
+      },
+      "durationMs": 130028
+    }
+  ],
+  "failures": {
+    "steps": [
+      {
+        "stepId": "person_email_rows",
+        "status": "completed",
+        "label": "Completed · 38/44 ok · 6 rows failed",
+        "failedRows": 6
+      }
+    ]
+  },
+  "errorDetails": {
+    "coverage": "unknown",
+    "reported": [
+      {
+        "category": "billing",
+        "cause": "tool prospeo_enrich_person 402 attempt 1/1: Deepline billing cap exceeded. Run halted before marking remaining rows processed. code=RUN_BILLING_CAP_EXCEEDED. Per-run billing cap exceeded: this play run is capped at 9.5 credits, 9.13 already spent, 0.3699999999999992 remaining, and this call needs 0.55. (provider call 380ms)",
+        "code": "RUN_BILLING_CAP_EXCEEDED",
+        "message": "tool prospeo_enrich_person 402 attempt 1/1: Deepline billing cap exceeded. Run halted before marking remaining rows processed. code=RUN_BILLING_CAP_EXCEEDED. Per-run billing cap exceeded: this play run is capped at 9.5 credits, 9.13 already spent, 0.3699999999999992 remaining, and this call needs 0.55. (provider call 380ms)",
+        "origin": "deepline",
+        "phase": "billing",
+        "retryable": false
+      }
+    ],
+    "run": "ToolExecutionError: tool prospeo_enrich_person 402 attempt 1/1: Deepline billing cap exceeded. Run halted before marking remaining rows processed. code=RUN_BILLING_CAP_EXCEEDED. Per-run billing cap exceeded: this play run is capped at 9.5 credits, 9.13 already spent, 0.3699999999999992 remaining, and this call needs 0.55. (provider call 380ms)",
+    "steps": [],
+    "getMore": "actions.getLogsCmd"
+  },
+  "rowOutcomes": {
+    "completedRows": 38,
+    "failedRows": 6,
+    "totalRows": 44,
+    "hasRowFailures": true
+  },
+  "warnings": [],
+  "datasets": [
+    {
+      "datasetId": "a9cce779aa02f93aeedac74d42ddee241164571f",
+      "name": "person_email_rows",
+      "stepId": "person_email_rows",
+      "rowCount": null,
+      "lifecycle": {
+        "phase": "registered",
+        "complete": false,
+        "persistedRowsAtLeast": 0,
+        "succeededRowsAtLeast": 0,
+        "failedRowsAtLeast": 0
+      },
+      "summary": null,
+      "storage": {
+        "schema": "storage",
+        "table": "prebuilt_person_to_email_batch_person_email_rows"
+      },
+      "preview": {
+        "population": "source-reported dataset sample; not an export count",
+        "availability": "unavailable",
+        "returnedRows": 0,
+        "totalRows": null,
+        "partial": true,
+        "rows": []
+      },
+      "recovered": false
+    }
+  ],
+  "resultState": "not_returned",
+  "actions": {
+    "getFailedLogsCmd": "deepline runs logs play/prebuilt/person-to-email-batch/run/20261117t165111-306-e6ff00a0-caller-1d3a602d1abfab714ea318f12c142fe4ea58741eb1b8089bba1670f63be7e23a --failed",
+    "getRunCmd": "deepline runs get play/prebuilt/person-to-email-batch/run/20261117t165111-306-e6ff00a0-caller-1d3a602d1abfab714ea318f12c142fe4ea58741eb1b8089bba1670f63be7e23a",
+    "getFullRunCmd": "deepline runs get play/prebuilt/person-to-email-batch/run/20261117t165111-306-e6ff00a0-caller-1d3a602d1abfab714ea318f12c142fe4ea58741eb1b8089bba1670f63be7e23a --full",
+    "getBillingCmd": "deepline billing usage --run-id play/prebuilt/person-to-email-batch/run/20261117t165111-306-e6ff00a0-caller-1d3a602d1abfab714ea318f12c142fe4ea58741eb1b8089bba1670f63be7e23a",
+    "getLogsCmd": "deepline runs logs play/prebuilt/person-to-email-batch/run/20261117t165111-306-e6ff00a0-caller-1d3a602d1abfab714ea318f12c142fe4ea58741eb1b8089bba1670f63be7e23a --failed",
+    "getReceiptCmd": "deepline runs logs 'play/prebuilt/person-to-email-batch/run/20261117t165111-306-e6ff00a0-caller-1d3a602d1abfab714ea318f12c142fe4ea58741eb1b8089bba1670f63be7e23a' --kind receipt.completed --payloads",
+    "exportDatasetCmds": [
+      "deepline runs export play/prebuilt/person-to-email-batch/run/20261117t165111-306-e6ff00a0-caller-1d3a602d1abfab714ea318f12c142fe4ea58741eb1b8089bba1670f63be7e23a --dataset 'person_email_rows' --out 'person_email_rows.csv'"
+    ],
+    "queryTableSqlCmds": [
+      "deepline db query --sql 'select * from \"storage\".\"prebuilt_person_to_email_batch_person_email_rows\" where _run_id='\\''play/prebuilt/person-to-email-batch/run/20261117t165111-306-e6ff00a0-caller-1d3a602d1abfab714ea318f12c142fe4ea58741eb1b8089bba1670f63be7e23a'\\'' limit 20' --max-rows 20"
+    ]
+  },
+  "dashboardUrl": "https://code.deepline.com/dashboard/plays/prebuilt%2Fperson-to-email-batch",
+  "runUrl": "https://code.deepline.com/dashboard/plays/prebuilt%2Fperson-to-email-batch?runId=play%2Fprebuilt%2Fperson-to-email-batch%2Frun%2F20261117t165111-306-e6ff00a0-caller-1d3a602d1abfab714ea318f12c142fe4ea58741eb1b8089bba1670f63be7e23a",
+  "credits": {
+    "kind": "settled",
+    "credits": 11.47
+  },
+  "hits": {
+    "tables": [
+      {
+        "tableNamespace": "person_email_rows",
+        "rows": 44,
+        "columns": {
+          "email_result": 38,
+          "email_source": 38,
+          "findymail_business_profile_email": 2,
+          "email_route": 38,
+          "email_validation_status": 38,
+          "prospeo_verified_email": 2,
+          "miss_reason": 0,
+          "email": 38,
+          "waterfall_attempts": 38,
+          "email_validated": 38
+        },
+        "cascades": {
+          "included_email": {
+            "total": 44,
+            "steps": [
+              {
+                "leg": "included_email__quickenrich_email",
+                "entering": 44,
+                "hits": 0,
+                "remaining": 44
+              },
+              {
+                "leg": "included_email__trykitt_email",
+                "entering": 44,
+                "hits": 0,
+                "remaining": 44
+              }
+            ],
+            "noResult": 44
+          }
+        }
+      }
+    ],
+    "failed": []
+  },
+  "command_context": {
+    "active_organization": {
+      "org_id": "jh7dt1sq9yer8mz6vh35msphtx8cmjj7",
+      "org_name": "Reducto GTM"
+    },
+    "auth_scope": "global",
+    "metadata_source": "host_env"
+  }
+}

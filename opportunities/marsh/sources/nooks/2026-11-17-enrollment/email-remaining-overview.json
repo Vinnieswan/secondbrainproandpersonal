@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "kind": "run_overview",
+  "runStatus": {
+    "available": true,
+    "observedAt": 1794934367880,
+    "source": {
+      "ledgerNextSeq": 247,
+      "runSnapshotLedgerNextSeq": 247,
+      "aligned": true
+    },
+    "calls": {
+      "logicalCalls": {
+        "value": 178,
+        "confirmed": false
+      },
+      "toolDispatches": {
+        "value": 174,
+        "confirmed": false
+      },
+      "provider429s": {
+        "value": 0,
+        "confirmed": false
+      }
+    },
+    "focusStep": {
+      "id": "map:person_email_rows",
+      "label": null,
+      "status": "running",
+      "rows": {
+        "succeeded": 36,
+        "failed": 0,
+        "total": 44
+      }
+    }
+  },
+  "run": {
+    "id": "play/prebuilt/person-to-email-batch/run/20261117t165111-306-e6ff00a0-caller-1d3a602d1abfab714ea318f12c142fe4ea58741eb1b8089bba1670f63be7e23a",
+    "playName": "prebuilt/person-to-email-batch",
+    "revisionId": "r170r25rgyg9cyb231p5syvq5h8jcsyt",
+    "status": "running",
+    "runUrl": "https://code.deepline.com/dashboard/plays/prebuilt%2Fperson-to-email-batch?runId=play%2Fprebuilt%2Fperson-to-email-batch%2Frun%2F20261117t165111-306-e6ff00a0-caller-1d3a602d1abfab714ea318f12c142fe4ea58741eb1b8089bba1670f63be7e23a",
+    "acceptedAt": 1794934276703,
+    "updatedAt": 1794934367880,
+    "startedAt": 1794934288228,
+    "finishedAt": null,
+    "durationMs": null,
+    "activity": {
+      "observation": {
+        "activityId": "provider:trykitt_verify_email",
+        "observedAt": 1794934298582,
+        "schemaVersion": 1,
+        "state": {
+          "attempt": 1,
+          "kind": "retrying",
+          "reason": "rate_limit",
+          "retryAt": 1794934416582
+        },
+        "target": {
+          "kind": "provider",
+          "label": "trykitt_verify_email",
+          "operation": "trykitt_verify_email",
+          "provider": "trykitt"
+        }
+      },
+      "summary": "Waiting for trykitt_verify_email's rate limit to allow more calls. Completed work is saved; remaining calls will continue automatically.",
+      "visibility": "hidden",
+      "classified": true
+    },
+    "retries": {
+      "scope": "current_epoch",
+      "resumeEpoch": 0,
+      "platformRecoveries": {
+        "preCode": 0,
+        "postCode": 0
+      },
+      "recoveryOutcome": "none"
+    }
+  },
+  "steps": [
+    {
+      "id": "csv",
+      "kind": "step",
+      "status": "completed",
+      "execution": {
+        "kind": "completed",
+        "rows": null
+      },
+      "label": "Completed",
+      "timing": {
+        "startedAt": 1794934281440,
+        "completedAt": 1794934287774,
+        "updatedAt": 1794934367880
+      },
+      "durationMs": 6334
+    },
+    {
+      "id": "person_email_rows",
+      "kind": "dataset",
+      "status": "running",
+      "execution": {
+        "kind": "running",
+        "rows": {
+          "completed": 36,
+          "failed": 0,
+          "total": 44
+        },
+        "startedAt": 1794934286880
+      },
+      "label": "Running · 36/44",
+      "progress": {
+        "total": 44,
+        "executed": 36,
+        "reused": 0,
+        "failed": 0,
+        "startedRows": 44,
+        "activeRows": 8,
+        "waitingRows": 0,
+        "completedRows": 36,
+        "message": "36 / 44 rows processed · 8 rows processing"
+      },
+      "timing": {
+        "startedAt": 1794934286880,
+        "completedAt": null,
+        "updatedAt": 1794934360879
+      }
+    }
+  ],
+  "failures": {
+    "steps": []
+  },
+  "errorDetails": {
+    "coverage": "unknown",
+    "reported": [],
+    "steps": [],
+    "getMore": "actions.getLogsCmd"
+  },
+  "warnings": [],
+  "datasets": [
+    {
+      "datasetId": "a9cce779aa02f93aeedac74d42ddee241164571f",
+      "name": "person_email_rows",
+      "stepId": "person_email_rows",
+      "rowCount": 44,
+      "lifecycle": {
+        "phase": "registered",
+        "complete": false,
+        "persistedRowsAtLeast": 0,
+        "succeededRowsAtLeast": 0,
+        "failedRowsAtLeast": 0
+      },
+      "summary": {
+        "reportedPopulation": {
+          "totalRows": 44,
+          "persistedRows": 44,
+          "succeededRows": 38,
+          "failedRows": 0
+        },
+        "coverage": "unknown",
+        "columnStats": {}
+      },
+      "storage": {
+        "schema": "storage",
+        "table": "prebuilt_person_to_email_batch_person_email_rows"
+      },
+      "preview": {
+        "population": "source-reported dataset sample; not an export count",
+        "availability": "unavailable",
+        "returnedRows": 0,
+        "totalRows": 44,
+        "partial": true,
+        "rows": []
+      },
+      "recovered": false
+    }
+  ],
+  "resultState": "not_returned",
+  "actions": {
+    "stopRunCmd": "deepline runs stop play/prebuilt/person-to-email-batch/run/20261117t165111-306-e6ff00a0-caller-1d3a602d1abfab714ea318f12c142fe4ea58741eb1b8089bba1670f63be7e23a",
+    "getRunCmd": "deepline runs get play/prebuilt/person-to-email-batch/run/20261117t165111-306-e6ff00a0-caller-1d3a602d1abfab714ea318f12c142fe4ea58741eb1b8089bba1670f63be7e23a",
+    "getFullRunCmd": "deepline runs get play/prebuilt/person-to-email-batch/run/20261117t165111-306-e6ff00a0-caller-1d3a602d1abfab714ea318f12c142fe4ea58741eb1b8089bba1670f63be7e23a --full",
+    "getBillingCmd": "deepline billing usage --run-id play/prebuilt/person-to-email-batch/run/20261117t165111-306-e6ff00a0-caller-1d3a602d1abfab714ea318f12c142fe4ea58741eb1b8089bba1670f63be7e23a",
+    "getLogsCmd": "deepline runs logs play/prebuilt/person-to-email-batch/run/20261117t165111-306-e6ff00a0-caller-1d3a602d1abfab714ea318f12c142fe4ea58741eb1b8089bba1670f63be7e23a --limit 100",
+    "getReceiptCmd": "deepline runs logs 'play/prebuilt/person-to-email-batch/run/20261117t165111-306-e6ff00a0-caller-1d3a602d1abfab714ea318f12c142fe4ea58741eb1b8089bba1670f63be7e23a' --kind receipt.completed --payloads",
+    "exportDatasetCmds": [
+      "deepline runs export play/prebuilt/person-to-email-batch/run/20261117t165111-306-e6ff00a0-caller-1d3a602d1abfab714ea318f12c142fe4ea58741eb1b8089bba1670f63be7e23a --dataset 'person_email_rows' --out 'person_email_rows.csv'"
+    ],
+    "queryTableSqlCmds": [
+      "deepline db query --sql 'select * from \"storage\".\"prebuilt_person_to_email_batch_person_email_rows\" where _run_id='\\''play/prebuilt/person-to-email-batch/run/20261117t165111-306-e6ff00a0-caller-1d3a602d1abfab714ea318f12c142fe4ea58741eb1b8089bba1670f63be7e23a'\\'' limit 20' --max-rows 20"
+    ]
+  },
+  "dashboardUrl": "https://code.deepline.com/dashboard/plays/prebuilt%2Fperson-to-email-batch",
+  "runUrl": "https://code.deepline.com/dashboard/plays/prebuilt%2Fperson-to-email-batch?runId=play%2Fprebuilt%2Fperson-to-email-batch%2Frun%2F20261117t165111-306-e6ff00a0-caller-1d3a602d1abfab714ea318f12c142fe4ea58741eb1b8089bba1670f63be7e23a",
+  "credits": {
+    "kind": "settling",
+    "credits": 9.5
+  },
+  "hits": {
+    "tables": [
+      {
+        "tableNamespace": "person_email_rows",
+        "rows": 44,
+        "columns": {
+          "email_source": 38,
+          "email_route": 38,
+          "email_validation_status": 38,
+          "miss_reason": 0,
+          "email": 38,
+          "email_result": 38,
+          "waterfall_attempts": 38,
+          "email_validated": 38
+        },
+        "cascades": {
+          "included_email": {
+            "total": 44,
+            "steps": [
+              {
+                "leg": "included_email__quickenrich_email",
+                "entering": 44,
+                "hits": 0,
+                "remaining": 44
+              },
+              {
+                "leg": "included_email__trykitt_email",
+                "entering": 44,
+                "hits": 0,
+                "remaining": 44
+              }
+            ],
+            "noResult": 44
+          }
+        }
+      }
+    ],
+    "failed": []
+  },
+  "command_context": {
+    "active_organization": {
+      "org_id": "jh7dt1sq9yer8mz6vh35msphtx8cmjj7",
+      "org_name": "Reducto GTM"
+    },
+    "auth_scope": "global",
+    "metadata_source": "host_env"
+  }
+}

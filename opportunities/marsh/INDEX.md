@@ -51,3 +51,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November17 Marsh Mid Level manual email step: saved and MCP verified](sources/nooks/2026-11-17-manual-email-step.json)
 
 - [November17 Marsh Mid Level exact screenshot email template: saved and MCP verified](sources/nooks/2026-11-17-manual-email-template-completion.json)
+
+- [November17 researched-contact enrollment: one enrolled; missing emails and exclusive-sequence conflict pending](sources/nooks/2026-11-17-enrollment/enrollment-audit.json)
