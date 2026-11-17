@@ -74,3 +74,8 @@ Calendar verifies Tom Kelshaw's November 17 12:30–1 PM ET call. Customer email
 Salesforce read verifies WPP Land (`006an00000xHFYiAAO`): $150,000 Amount, Most Likely, 2. Scope, close December 17, 2026. In the November 16 internal forecast call, Vinnie retained WPP in Most Likely and reported MSA review complete (not signature), approximately 2,000 supplied invoices and an internal run on about 260. He identified unconfirmed economic-buyer authority, customer ground truth, success criteria and holiday timing as the gates for the November 17 conversation. The target to finish evaluation before Thanksgiving is a seller planning target, not customer acceptance or a committed December close. The internal run is not an independently validated accuracy result.
 
 [Original transcript excerpt and Salesforce snapshot](sources/2026-11-16-forecast-reconciliation.md).
+
+
+## November 17, 2026 — morning call readiness
+
+[Live calendar/RSVP refresh and focused call objectives](outputs/2026-11-17-morning-prep-refresh.md). Tom and Vinnie accepted today's 12:30 PM ET call; Ryan is not listed. Evaluation/ground-truth and paid-decision plan remains unchanged. No outreach or source-system change.
