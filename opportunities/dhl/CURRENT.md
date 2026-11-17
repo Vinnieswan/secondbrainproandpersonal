@@ -431,3 +431,8 @@ Gong import clarification (November 13, 2026): this is a second provider transcr
 ## November 16, 2026 — four-call preparation and RSVP refresh
 
 [Nov 17–18 call/deal preparation](outputs/2026-11-16-four-call-prep.md) and [live source register](sources/2026-11-16-four-call-prep-evidence.json) cover Ivan, Javier, Todd and Bernardo, keeping Forwarding/customs/service-center discovery separate from Supply Chain evaluation. Todd has accepted the current Nov 17 3:30 PM ET invitation; Ivan/Javier/Bernardo remain needsAction. Adit accepted Ivan's noon call. Ryan's Nov 13 pipeline-link email is verified, resolving the earlier send-verification gap without proving customer access or use. No outreach, calendar/CRM edit or new demo run. All proposed metrics and next decisions remain recommendations, not agreed scope.
+
+
+## November 17, 2026 — morning call readiness
+
+[Live calendar/RSVP refresh and focused call objectives](outputs/2026-11-17-morning-prep-refresh.md). Javier remains pending today at 2:30 PM; Todd accepted 3:30 PM; Bernardo remains pending tomorrow at 3 PM. Javier/Todd connector event details expose no join link: verify actual join route, without assuming no link exists in native calendar. No outreach or source-system change.
