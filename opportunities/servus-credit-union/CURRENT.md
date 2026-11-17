@@ -206,3 +206,9 @@ Next: internally confirm v4 receipt and Definitions tab incorporation, then alig
 
 ## Nov 17 timing and cost clarification
 Boyan's Nov 9 target was final testing in week of Nov 16, not fixed start/end dates or a purchase decision. Nov 13 still sourcing ten new borrowers. Copilot Studio/Sonnet 5.5 is meeting-recorded comparator; exact model ID unverified. Quamran's stated 51 credits × $0.01 conflicts with stated $0.05/file; economics need validation. [Detailed evidence](sources/email/2026-11-17-timing-comparator-cost-clarification.md).
+
+## November 17, 2026 — timing and cost follow-up sent
+
+Gmail SENT verifies Vinnie's follow-up at 10:55:14 AM Eastern. It addresses Boyan, with Ryan in To and Boyan, Cuong, Yichuan, Gary and Quamran in Cc. The email asks whether additional statements arrived and when testing starts/ends, expresses excitement and proposes accuracy plus full-workflow cost comparison. The removed question about Ryan receiving v4/Definitions is absent. No subsequent Servus reply found in the exhausted November 17 account-domain Gmail search. Timing, comparative economics and evaluation acceptance remain open. No duplicate follow-up is needed; await the response. The sent model/pricing wording is preserved as correspondence, not independently verified product economics. The earlier internal v4-receipt uncertainty remains historical, but do not reintroduce the removed v4 question in customer follow-up. Prior January 15, 2027 / $80,000 Best Case Salesforce snapshot remains unchanged and is not a customer commitment.
+
+[Original sent email and verification coverage](sources/email/2026-11-17-sent-testing-timing-cost-followup.md).
