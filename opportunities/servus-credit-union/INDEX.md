@@ -64,3 +64,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 
 - [Nov 17 evaluation timing, competitor and pricing clarification](sources/email/2026-11-17-timing-comparator-cost-clarification.md).
 - [November 17 sent testing-timing and cost follow-up](sources/email/2026-11-17-sent-testing-timing-cost-followup.md) — sent verified; waiting for customer timing/results.
+
+- [November 17 11:47 AM Boyan cost request](sources/email/2026-11-17-boyan-cost-request.md) — ten statements pending; per-statement cost and credit questions; transfer candidates and read-only Studio coverage.
