@@ -44,3 +44,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [October 30 timing review conversation](../dhl/transcripts/codex/01a18a3d-6cc2-72dc-afb2-51283a0dd0e8.md) — full visible history of the shared DHL/Revantage coaching chat; latest follow-up concerns Revantage.
 
 [Project mappings and source folders](../../migration/PROJECTS.md)
+
+- [November 17 live CRM and subsequent-email timing reconciliation](sources/email/2026-11-17-crm-timing-reconciliation.md).
