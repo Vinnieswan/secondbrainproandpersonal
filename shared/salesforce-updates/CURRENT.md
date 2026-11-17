@@ -30,3 +30,11 @@ Harshit confirms updated workflow and active multi-package testing, with clearer
 ## November 17, 2026 — Revantage timing risk reverified
 
 Live Salesforce Revantage (`006an00000xHFgjAAG`): $85,000, 2. Scope, Best Case, December 12 close. Edward's last checked customer reply is October 30 workload delay; Vinnie sent guide November 4 and timing/milestone follow-up November 16. No customer-confirmed test restart, decision deadline or mutual close plan found. December 12 remains seller forecast, at timing risk, not a buyer commitment. NextStep still contains old November 2/9 plan; no CRM/board edits or duplicate outreach. [Sources and coverage](../../opportunities/revantage/sources/email/2026-11-17-crm-timing-reconciliation.md).
+
+
+## November 17, 2026 — Hexaware and Servus later email reconciliation
+
+- **Hexaware:** Ryan's 10:40 AM ET email reports the run-history viewer now shows all runs, with older runs taking approximately a minute on first load. Await Harshit's refresh/confirmation and scored accuracy results; do not describe the issue as customer-verified resolved. Trial balance/expiry remain unverified. Preserve prior $100,000 / Best Case / December 16 snapshot and unresolved spoken $150,000 movement discrepancy. [Source](../../opportunities/hexaware/sources/email/2026-11-17-ryan-run-history-update.md).
+- **Servus:** Vinnie's 10:55 AM ET timing/cost follow-up is SENT, includes Boyan and customer stakeholders, and omits the v4-receipt question per the user's edit. Await additional-statement availability, test start/end dates and results; do not send another equivalent chase. Preserve prior $80,000 / Best Case / January 15, 2027 snapshot as next-quarter seller forecast, not accepted pricing or a purchase commitment. [Source](../../opportunities/servus-credit-union/sources/email/2026-11-17-sent-testing-timing-cost-followup.md).
+
+Account-domain Gmail searches after November 17 were exhausted at 2026-11-17T16:42:11.414Z and found no later customer replies for either account. This updates repository forecast context only: no live CRM/category/amount/close-date edits, board submission, or outreach occurred. Intriq context remains paused and untouched.
