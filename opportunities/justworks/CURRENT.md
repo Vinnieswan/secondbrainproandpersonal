@@ -25,3 +25,9 @@ The full transcript is the primary evidence. This historical import does not sup
 ## November 16, 2026 — Clark Minns collaboration outreach drafted
 
 Clark Minns (Manager, Tax Notices) confirmed his MCP/API was working in a November 3 support thread, now preserved under [email evidence](sources/email/2026-11-16-clark-minns-support-thread.json). Prepared a [collaborative email draft](deliverables/2026-11-16-clark-minns-collaboration-email.md) connecting Malvika’s October 16 onboarding conversation to an invitation to discuss Clark’s workflow and get up to speed on Doc Agents and Atlas. No message sent and no meeting agreed. Next step: user review/send; learn Clark’s actual workflow and confirm capability/deployment fit before proposing implementation. [Session record and provenance](transcripts/codex/2026-11-16-clark-minns-email-session.md).
+
+## November 17, 2026 — live status reconciled and onboarding sketch prepared
+
+**Supersedes the November16 draft-only status above:** Gmail verifies Clark outreach was sent Nov16 at 5:15pm ET; no reply in retrieved thread. Do not duplicate it. No upcoming Justworks/Malvika event was found in primary-calendar searches Nov17–Dec15. Malvika's October16 reconnect window was **end November**, not a booked meeting or close date.
+
+Prepared [onboarding expansion brief and proposed workflow sketch](deliverables/2026-11-17-onboarding-expansion-prep.md), separating existing payroll use, planned EIN/KYB launch and golden-dataset discovery. Studio remains unsupported in their Hybrid VPC org per Nov3 support and engineering; separate-org testing changes storage and should use non-sensitive samples only. Atlas/Doc Agents deployment fit remains unverified. No workflow run, customer-data transfer, new outreach or CRM change. [Email evidence](sources/email/2026-11-17-status-check.json).

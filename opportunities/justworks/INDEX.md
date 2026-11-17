@@ -22,3 +22,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 [Project mappings and source folders](../../migration/PROJECTS.md)
 
 - [November 16 Clark Minns collaboration email draft](deliverables/2026-11-16-clark-minns-collaboration-email.md) · [Session record](transcripts/codex/2026-11-16-clark-minns-email-session.md) · [Supporting email evidence](sources/email/2026-11-16-clark-minns-support-thread.json)
+
+- [November17 onboarding expansion prep and deployment guardrails](deliverables/2026-11-17-onboarding-expansion-prep.md) · [Live email status evidence](sources/email/2026-11-17-status-check.json)
