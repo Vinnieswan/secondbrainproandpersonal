@@ -49,4 +49,9 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 
 ## November 17, 2026 — Contact enrollment
 
-- [14 enrolled, remaining 36 awaiting email-enrichment approval](research/nooks-enrollment-2026-11-17/README.md)
+- [Initial enrollment and approval history (superseded by final enriched status)](research/nooks-enrollment-2026-11-17/README.md)
+
+## November 17, 2026 — Enriched contact emails and current sequence status
+
+- [Final report: 33 enriched and added; 47 total enrolled](research/email-enrichment-2026-11-17/README.md)
+- [All 50 contacts, current email/enrollment status and three personalized fields](outputs/01a1d11b-073d-7b50-9eb0-a3ee1d454e40/hrblock-50-enrollment-status-2026-11-17.csv)

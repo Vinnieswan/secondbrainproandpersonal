@@ -1,3 +1,5 @@
+> **Final November 17 result:** 33 newly validated email addresses saved and enrolled; 47 total researched contacts are in the sequence. Three remain without verified work email. [Final enrichment report](../email-enrichment-2026-11-17/README.md). Earlier counts and approval status below are historical.
+
 > **Approval received later November 17:** The user approved email enrichment, validated-address writeback and enrollment of the remaining 36. [Approval evidence](../email-enrichment-2026-11-17/approval.json). The pending-approval description below is historical.
 
 # H&R Block sequence enrollment — November 17, 2026
