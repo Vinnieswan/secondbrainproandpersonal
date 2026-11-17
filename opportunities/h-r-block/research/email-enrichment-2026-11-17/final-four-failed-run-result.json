@@ -1,0 +1,2114 @@
+{
+  "result": {
+    "checkpointBytes": 777,
+    "checkpointDisposition": "omitted_terminal_replay",
+    "error": "AllAdmittedRowsFailedError: ALL_ADMITTED_ROWS_FAILED: ctx.dataset(\"work_email_checks\") produced no successful rows (4/4 admitted rows failed). Representative failures: work_email_checks:406ec1e460c965c927310c39005e3445d23b3c938ce5f63fc4662bb4bbbf8ad3: enrich_contact returned no declared list; a missing list is not an empty one. Read result.response.; 3 additional failure(s) omitted. Failed rows were persisted for review and may be retried on a later run.\n    at qI.runMapDefinition (/root/deepline/deepline-play-runner-edacecb2-e902-486e-9882-d85c09b69556.cjs:1491:140032)\n    at processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at /Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/h-r-block/research/email-enrichment-2026-11-17/final-four-work-email.play.ts:16:246",
+    "errors": [
+      {
+        "cause": "ALL_ADMITTED_ROWS_FAILED: ctx.dataset(\"work_email_checks\") produced no successful rows (4/4 admitted rows failed). Representative failures: work_email_checks:406ec1e460c965c927310c39005e3445d23b3c938ce5f63fc4662bb4bbbf8ad3: enrich_contact returned no declared list; a missing list is not an empty one. Read result.response.; 3 additional failure(s) omitted. Failed rows were persisted for review and may be retried on a later run.",
+        "code": "ALL_ADMITTED_ROWS_FAILED",
+        "message": "ctx.dataset(\"work_email_checks\") produced no successful rows (4/4 admitted rows failed). Representative failures: work_email_checks:406ec1e460c965c927310c39005e3445d23b3c938ce5f63fc4662bb4bbbf8ad3: enrich_contact returned no declared list; a missing list is not an empty one. Read result.response.; 3 additional failure(s) omitted. Failed rows were persisted for review and may be retried on a later run.",
+        "phase": "runtime",
+        "retryable": false
+      }
+    ],
+    "inserted": 4,
+    "logs": [],
+    "rowOutcomes": {
+      "completedRows": 0,
+      "failedRows": 4,
+      "failureCounts": {
+        "billingConstraint": 0,
+        "billingUnavailable": 0,
+        "inputOrAuth": 0,
+        "providerTransient": 0,
+        "resourceLimit": 0,
+        "runtimeInternal": 0,
+        "unknown": 4
+      },
+      "supersededRows": 0,
+      "totalRows": 4
+    },
+    "skipped": 0,
+    "stats": {
+      "rowsProcessed": 4,
+      "runtimeLogBuffer": {
+        "omittedContexts": 0,
+        "omittedLines": 0,
+        "retainedBytes": 11616,
+        "retainedContextBytes": 0,
+        "retainedLines": 23
+      },
+      "runtimeResources": {
+        "concurrencyShed": {
+          "count": 0,
+          "delayMsEwma": null
+        },
+        "executeRoute": {
+          "chargeOpen": {
+            "capPreflightMs": 0,
+            "count": 4,
+            "eligibilityMs": 224,
+            "openMutationMs": 880.413,
+            "retryWaitMs": 0
+          },
+          "chargeOpenMs": 1107.213,
+          "count": 4,
+          "executeMs": 84996.702,
+          "fixtureLoadMs": 0,
+          "gateway": {
+            "authLaunchMs": 9,
+            "authVerifyMs": 1,
+            "bodyParseMs": 2,
+            "count": 4,
+            "dispatchCallbackMs": 0,
+            "dispatchPoolMs": 0,
+            "upstreamBodyMs": 4,
+            "upstreamHeadersMs": 87552
+          },
+          "providerHttp": {
+            "count": 4,
+            "provider_admission": {
+              "count": 4,
+              "maxMs": 62.39,
+              "totalMs": 195.519
+            },
+            "provider_body_read": {
+              "count": 4,
+              "maxMs": 1.231,
+              "totalMs": 3.761
+            },
+            "provider_fetch_error_wait": {
+              "count": 0,
+              "maxMs": null,
+              "totalMs": 0
+            },
+            "provider_fetch_headers": {
+              "count": 4,
+              "maxMs": 1355.711,
+              "totalMs": 4262.319
+            },
+            "provider_json_parse": {
+              "count": 4,
+              "maxMs": 0.482,
+              "totalMs": 1.214
+            },
+            "provider_output_normalization": {
+              "count": 0,
+              "maxMs": null,
+              "totalMs": 0
+            },
+            "provider_result_transform": {
+              "count": 0,
+              "maxMs": null,
+              "totalMs": 0
+            },
+            "provider_retry_wait": {
+              "count": 0,
+              "maxMs": null,
+              "totalMs": 0
+            }
+          },
+          "totalMs": 87358.055
+        },
+        "gateway": {
+          "authSession": {
+            "coalesced": 0,
+            "hit": 12,
+            "miss": 0,
+            "unknown": 0
+          },
+          "requestBody": {
+            "count": 12,
+            "rawBytes": 87869,
+            "wireBytes": 87869
+          },
+          "successfulFlights": {
+            "other": {
+              "bodyDecode": {
+                "count": 1,
+                "maxMs": 2,
+                "totalMs": 2
+              },
+              "count": 1,
+              "headers": {
+                "count": 1,
+                "maxMs": 78,
+                "totalMs": 78
+              },
+              "roundTrip": {
+                "count": 1,
+                "maxMs": 80,
+                "totalMs": 80
+              },
+              "serverTotal": {
+                "count": 1,
+                "maxMs": 13,
+                "totalMs": 13
+              }
+            },
+            "receiptClaim": {
+              "bodyDecode": {
+                "count": 0,
+                "maxMs": null,
+                "totalMs": 0
+              },
+              "count": 0,
+              "headers": {
+                "count": 0,
+                "maxMs": null,
+                "totalMs": 0
+              },
+              "roundTrip": {
+                "count": 0,
+                "maxMs": null,
+                "totalMs": 0
+              },
+              "serverTotal": null
+            },
+            "receiptCompletion": {
+              "bodyDecode": {
+                "count": 9,
+                "maxMs": 1,
+                "totalMs": 4
+              },
+              "count": 9,
+              "headers": {
+                "count": 9,
+                "maxMs": 160,
+                "totalMs": 898
+              },
+              "roundTrip": {
+                "count": 9,
+                "maxMs": 161,
+                "totalMs": 902
+              },
+              "serverTotal": {
+                "count": 9,
+                "maxMs": 70,
+                "totalMs": 426
+              }
+            },
+            "receiptRead": {
+              "bodyDecode": {
+                "count": 2,
+                "maxMs": 2,
+                "totalMs": 3
+              },
+              "count": 2,
+              "headers": {
+                "count": 2,
+                "maxMs": 29,
+                "totalMs": 56
+              },
+              "roundTrip": {
+                "count": 2,
+                "maxMs": 30,
+                "totalMs": 59
+              },
+              "serverTotal": {
+                "count": 2,
+                "maxMs": 7,
+                "totalMs": 12
+              }
+            },
+            "rowUpdates": {
+              "bodyDecode": {
+                "count": 0,
+                "maxMs": null,
+                "totalMs": 0
+              },
+              "count": 0,
+              "headers": {
+                "count": 0,
+                "maxMs": null,
+                "totalMs": 0
+              },
+              "roundTrip": {
+                "count": 0,
+                "maxMs": null,
+                "totalMs": 0
+              },
+              "serverTotal": null
+            }
+          }
+        },
+        "mapAdmission": {
+          "work_email_checks": {
+            "activeRowPeak": 4,
+            "activeRows": 0,
+            "admissionHoldMs": 0,
+            "admissionHoldMsByCause": {
+              "callSlots": 0,
+              "eventLoop": 0,
+              "memory": 0,
+              "unpricedRows": 0,
+              "width": 0
+            },
+            "admissionHolds": 0,
+            "admissionPaused": false,
+            "admittedRows": 4,
+            "callSlotBacklogHoldMs": 0,
+            "callSlotBacklogHolds": 0,
+            "cgroupLimitBytes": 1073741824,
+            "concurrency": 4,
+            "cpuCount": 0.5,
+            "eventLoopCeiling": 4,
+            "eventLoopLagMs": 0.2299211871375583,
+            "eventLoopPressureEvents": 0,
+            "externalPressureSignals": 0,
+            "footprintSampleMinActiveRows": 16,
+            "footprintSamples": 4,
+            "gc": {
+              "byKind": {
+                "incremental": {
+                  "count": 2,
+                  "lastCompletedAtMs": 1794947451522.9944,
+                  "maxMs": 0.19107199999962177,
+                  "totalMs": 0.36197700000047917
+                },
+                "major": {
+                  "count": 2,
+                  "lastCompletedAtMs": 1794947451535.1675,
+                  "maxMs": 2.976662999999462,
+                  "totalMs": 5.12060399999973
+                },
+                "minor": {
+                  "count": 34,
+                  "lastCompletedAtMs": 1794947475880.1033,
+                  "maxMs": 2.070369999999457,
+                  "totalMs": 16.030092000002696
+                },
+                "other": {
+                  "count": 0,
+                  "lastCompletedAtMs": null,
+                  "maxMs": 0,
+                  "totalMs": 0
+                },
+                "weakcb": {
+                  "count": 0,
+                  "lastCompletedAtMs": null,
+                  "maxMs": 0,
+                  "totalMs": 0
+                }
+              },
+              "count": 38,
+              "maxMs": 2.976662999999462,
+              "observing": true,
+              "totalMs": 21.512673000002906
+            },
+            "gcAvailable": true,
+            "gcExplicitCount": 1,
+            "gcExplicitTotalMs": 11,
+            "heapLimitBytes": 587202560,
+            "heapPressureEvents": 0,
+            "heapTargetBytes": 293601280,
+            "heapUsedBytes": 18478392,
+            "heapUsedPeakBytes": 25372416,
+            "lastGcAgeMs": 33075,
+            "limitedByCallSlots": false,
+            "limitedByEventLoop": false,
+            "limitedByHeap": false,
+            "limitedByResidentMemory": false,
+            "liveBaselineBytes": 19370369,
+            "liveBytes": 22282997,
+            "livePeakBytes": 28999840,
+            "maxConcurrency": 4,
+            "measuredRowBytes": null,
+            "memory": null,
+            "memoryPressureEvents": 0,
+            "occupiedBytes": 19455356,
+            "predictedLiveBytes": 84987,
+            "probedWaitingRowReserveBytes": null,
+            "providerBodyReservationDeferred": true,
+            "residentBytes": 143237120,
+            "residentGuardBytes": 858993459,
+            "residentPeakBytes": 154701824,
+            "residentPressureEvents": 0,
+            "rowReserveBytes": 3145728,
+            "settledRows": 4,
+            "waitingRowReserveBytes": 65536,
+            "waitingRows": 0
+          }
+        },
+        "memory": {
+          "admissionHolds": 0,
+          "admittedRowReserveBytesAtObservedPeak": 12582912,
+          "baselineAtObservedPeakBytes": 19370369,
+          "baselineBytes": 19370369,
+          "bytesByCategory": {
+            "eventBuffer": 0,
+            "hydrationReadBack": 0,
+            "mapCellMetadata": 0,
+            "materializedRows": 0,
+            "providerBody": 0,
+            "receiptCompletionBuffer": 0,
+            "toolInputSnapshot": 0,
+            "transportInFlight": 0
+          },
+          "calibrationFactor": 3,
+          "calibrationSamples": 0,
+          "categoryCalibrationSamples": {
+            "eventBuffer": 0,
+            "hydrationReadBack": 0,
+            "mapCellMetadata": 0,
+            "materializedRows": 0,
+            "providerBody": 0,
+            "receiptCompletionBuffer": 0,
+            "toolInputSnapshot": 0,
+            "transportInFlight": 0
+          },
+          "categoryFactors": {
+            "eventBuffer": 3,
+            "hydrationReadBack": 1.1,
+            "mapCellMetadata": 3,
+            "materializedRows": 1,
+            "providerBody": 3,
+            "receiptCompletionBuffer": 1.1,
+            "toolInputSnapshot": 3,
+            "transportInFlight": 1.1
+          },
+          "externalPressureSignals": 0,
+          "ledgerBytesAtObservedPeak": 3814,
+          "liveBytes": 0,
+          "liveEntries": 1,
+          "livePeakBytes": 8389760,
+          "memoryPressureEvents": 0,
+          "observationAtObservedPeak": {
+            "arrayBuffersBytes": 97350,
+            "bytesByCategory": {
+              "eventBuffer": 0,
+              "hydrationReadBack": 8,
+              "mapCellMetadata": 2720,
+              "materializedRows": 0,
+              "providerBody": 0,
+              "receiptCompletionBuffer": 0,
+              "toolInputSnapshot": 1086,
+              "transportInFlight": 0
+            },
+            "externalBytes": 3373054,
+            "gcCompletedAtMs": 1794947450919.6567,
+            "heapUsedBytes": 14558568,
+            "lastLedgerMutationAtMs": 1794947443085,
+            "predictedBytesByCategory": {
+              "eventBuffer": 0,
+              "hydrationReadBack": 9,
+              "mapCellMetadata": 8160,
+              "materializedRows": 0,
+              "providerBody": 0,
+              "receiptCompletionBuffer": 0,
+              "toolInputSnapshot": 3258,
+              "transportInFlight": 0
+            },
+            "probeAtMs": 1794947450932,
+            "reason": "natural-major-gc"
+          },
+          "observedCollectedPeakBytes": 17931622,
+          "observedLiveBytes": 17831662,
+          "ownerPeakBytesByCategoryP90": {
+            "eventBuffer": 0,
+            "hydrationReadBack": 0,
+            "mapCellMetadata": 0,
+            "materializedRows": 0,
+            "providerBody": 7395,
+            "receiptCompletionBuffer": 0,
+            "toolInputSnapshot": 0,
+            "transportInFlight": 0
+          },
+          "ownerPeakBytesP50": 6013,
+          "ownerPeakBytesP90": 7395,
+          "ownerPeakSamples": 4,
+          "ownersActive": 0,
+          "ownersSettled": 4,
+          "peakBytesByCategory": {
+            "eventBuffer": 0,
+            "hydrationReadBack": 8388616,
+            "mapCellMetadata": 3492,
+            "materializedRows": 78589,
+            "providerBody": 22143,
+            "receiptCompletionBuffer": 29562,
+            "toolInputSnapshot": 1086,
+            "transportInFlight": 29562
+          },
+          "predictedAtObservedPeakBytes": 11427,
+          "predictedBytesByCategory": {
+            "eventBuffer": 0,
+            "hydrationReadBack": 0,
+            "mapCellMetadata": 0,
+            "materializedRows": 0,
+            "providerBody": 0,
+            "receiptCompletionBuffer": 0,
+            "toolInputSnapshot": 0,
+            "transportInFlight": 0
+          },
+          "predictedLiveBytes": 0,
+          "predictedLivePeakBytes": 9230910,
+          "predictedPeakBytesByCategory": {
+            "eventBuffer": 0,
+            "hydrationReadBack": 9227478,
+            "mapCellMetadata": 3432,
+            "materializedRows": 0,
+            "providerBody": 0,
+            "receiptCompletionBuffer": 0,
+            "toolInputSnapshot": 0,
+            "transportInFlight": 0
+          }
+        },
+        "memoryAdmission": {
+          "toolResponseBody": {
+            "budgetRefusals": 0,
+            "decodedUtf8BytesMax": 7395,
+            "decodedUtf8BytesTotal": 26726,
+            "measuredTurns": 4,
+            "permitBytesPeak": 7395,
+            "progressAdmissions": 4,
+            "queuedTurns": 0,
+            "turns": 4,
+            "unpricedAdmissions": 0
+          }
+        },
+        "phases": {
+          "bodyRead": {
+            "buckets": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                5,
+                1
+              ]
+            ],
+            "count": 4,
+            "ewmaMs": 4.328000000000001,
+            "maxMs": 23,
+            "p50Ms": 2,
+            "p90Ms": 23,
+            "p99Ms": 23,
+            "totalMs": 27
+          },
+          "deliveryPublishWait": {
+            "buckets": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "count": 4,
+            "ewmaMs": 1.5120000000000002,
+            "maxMs": 2,
+            "p50Ms": 1.6666666666666665,
+            "p90Ms": 2,
+            "p99Ms": 2,
+            "totalMs": 5
+          },
+          "deliveryResolve": {
+            "buckets": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "count": 4,
+            "ewmaMs": 2.1840000000000006,
+            "maxMs": 3,
+            "p50Ms": 2,
+            "p90Ms": 3,
+            "p99Ms": 3,
+            "totalMs": 7
+          },
+          "deliveryWrap": {
+            "buckets": [
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            "count": 4,
+            "ewmaMs": 4.408000000000001,
+            "maxMs": 6,
+            "p50Ms": 3.333333333333333,
+            "p90Ms": 6,
+            "p99Ms": 6,
+            "totalMs": 14
+          },
+          "dispatchQueueWait": {
+            "buckets": [
+              [
+                3,
+                4
+              ]
+            ],
+            "count": 4,
+            "ewmaMs": 6.512000000000001,
+            "maxMs": 7,
+            "p50Ms": 6,
+            "p90Ms": 7,
+            "p99Ms": 7,
+            "totalMs": 25
+          },
+          "eventLoopLag": {
+            "buckets": [
+              [
+                0,
+                35
+              ],
+              [
+                1,
+                31
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            "count": 69,
+            "ewmaMs": 0.2299211871375583,
+            "maxMs": 12,
+            "p50Ms": 0.9857142857142858,
+            "p90Ms": 1.8741935483870968,
+            "p99Ms": 10.480000000000018,
+            "totalMs": 47
+          },
+          "externalExecution": {
+            "buckets": [
+              [
+                0,
+                4
+              ]
+            ],
+            "count": 4,
+            "ewmaMs": 0,
+            "maxMs": 0,
+            "p50Ms": 0,
+            "p90Ms": 0,
+            "p99Ms": 0,
+            "totalMs": 0
+          },
+          "fetchToHeaders": {
+            "buckets": [
+              [
+                14,
+                2
+              ],
+              [
+                15,
+                2
+              ]
+            ],
+            "count": 4,
+            "ewmaMs": 18995.576,
+            "maxMs": 32443,
+            "p50Ms": 16384,
+            "p90Ms": 29491.2,
+            "p99Ms": 32440.32,
+            "totalMs": 88003
+          },
+          "fixtureDelay": {
+            "buckets": [],
+            "count": 0,
+            "ewmaMs": null,
+            "maxMs": null,
+            "p50Ms": null,
+            "p90Ms": null,
+            "p99Ms": null,
+            "totalMs": 0
+          },
+          "flightDecode": {
+            "buckets": [
+              [
+                0,
+                12
+              ]
+            ],
+            "count": 12,
+            "ewmaMs": 0,
+            "maxMs": 0,
+            "p50Ms": 0,
+            "p90Ms": 0,
+            "p99Ms": 0,
+            "totalMs": 0
+          },
+          "flightSerialize": {
+            "buckets": [
+              [
+                0,
+                12
+              ]
+            ],
+            "count": 12,
+            "ewmaMs": 0,
+            "maxMs": 0,
+            "p50Ms": 0,
+            "p90Ms": 0,
+            "p99Ms": 0,
+            "totalMs": 0
+          },
+          "flightTransport": {
+            "buckets": [
+              [
+                7,
+                7
+              ],
+              [
+                8,
+                5
+              ]
+            ],
+            "count": 12,
+            "ewmaMs": 108.71918483456002,
+            "maxMs": 177,
+            "p50Ms": 118.85714285714286,
+            "p90Ms": 177,
+            "p99Ms": 177,
+            "totalMs": 1381
+          },
+          "gatewayAuthLaunch": {
+            "buckets": [
+              [
+                0,
+                12
+              ]
+            ],
+            "count": 12,
+            "ewmaMs": 0,
+            "maxMs": 0,
+            "p50Ms": 0,
+            "p90Ms": 0,
+            "p99Ms": 0,
+            "totalMs": 0
+          },
+          "gatewayAuthVerify": {
+            "buckets": [
+              [
+                0,
+                12
+              ]
+            ],
+            "count": 12,
+            "ewmaMs": 0,
+            "maxMs": 0,
+            "p50Ms": 0,
+            "p90Ms": 0,
+            "p99Ms": 0,
+            "totalMs": 0
+          },
+          "gatewayBodyInflate": {
+            "buckets": [
+              [
+                0,
+                12
+              ]
+            ],
+            "count": 12,
+            "ewmaMs": 0,
+            "maxMs": 0,
+            "p50Ms": 0,
+            "p90Ms": 0,
+            "p99Ms": 0,
+            "totalMs": 0
+          },
+          "gatewayBodyParse": {
+            "buckets": [
+              [
+                0,
+                10
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            "count": 12,
+            "ewmaMs": 0.29163520000000015,
+            "maxMs": 5,
+            "p50Ms": 0.6,
+            "p90Ms": 1.8000000000000007,
+            "p99Ms": 5,
+            "totalMs": 6
+          },
+          "gatewayCallback": {
+            "buckets": [
+              [
+                3,
+                2
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                7,
+                1
+              ]
+            ],
+            "count": 12,
+            "ewmaMs": 43.80691425280001,
+            "maxMs": 65,
+            "p50Ms": 41.14285714285714,
+            "p90Ms": 63.08571428571429,
+            "p99Ms": 65,
+            "totalMs": 445
+          },
+          "gatewayPoolWait": {
+            "buckets": [
+              [
+                0,
+                12
+              ]
+            ],
+            "count": 12,
+            "ewmaMs": 0,
+            "maxMs": 0,
+            "p50Ms": 0,
+            "p90Ms": 0,
+            "p99Ms": 0,
+            "totalMs": 0
+          },
+          "gatewayReceiptValuePersist": {
+            "buckets": [
+              [
+                0,
+                12
+              ]
+            ],
+            "count": 12,
+            "ewmaMs": 0,
+            "maxMs": 0,
+            "p50Ms": 0,
+            "p90Ms": 0,
+            "p99Ms": 0,
+            "totalMs": 0
+          },
+          "gatewayRequestPack": {
+            "buckets": [
+              [
+                0,
+                12
+              ]
+            ],
+            "count": 12,
+            "ewmaMs": 0,
+            "maxMs": 0,
+            "p50Ms": 0,
+            "p90Ms": 0,
+            "p99Ms": 0,
+            "totalMs": 0
+          },
+          "gatewayRequestSerialize": {
+            "buckets": [
+              [
+                0,
+                12
+              ]
+            ],
+            "count": 12,
+            "ewmaMs": 0,
+            "maxMs": 0,
+            "p50Ms": 0,
+            "p90Ms": 0,
+            "p99Ms": 0,
+            "totalMs": 0
+          },
+          "gatewayRoundTrip": {
+            "buckets": [
+              [
+                5,
+                2
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                7,
+                6
+              ],
+              [
+                8,
+                2
+              ]
+            ],
+            "count": 12,
+            "ewmaMs": 89.99514765312003,
+            "maxMs": 161,
+            "p50Ms": 85.33333333333333,
+            "p90Ms": 161,
+            "p99Ms": 161,
+            "totalMs": 1043
+          },
+          "providerAdmission": {
+            "buckets": [
+              [
+                6,
+                2
+              ],
+              [
+                7,
+                2
+              ]
+            ],
+            "count": 4,
+            "ewmaMs": 53.568000000000005,
+            "maxMs": 72,
+            "p50Ms": 64,
+            "p90Ms": 72,
+            "p99Ms": 72,
+            "totalMs": 233
+          },
+          "providerResidence": {
+            "buckets": [
+              [
+                14,
+                2
+              ],
+              [
+                15,
+                2
+              ]
+            ],
+            "count": 4,
+            "ewmaMs": 18999.904000000002,
+            "maxMs": 32444,
+            "p50Ms": 16384,
+            "p90Ms": 29491.2,
+            "p99Ms": 32440.32,
+            "totalMs": 88030
+          },
+          "receiptClaim": {
+            "buckets": [
+              [
+                6,
+                1
+              ]
+            ],
+            "count": 1,
+            "ewmaMs": 45,
+            "maxMs": 45,
+            "p50Ms": 45,
+            "p90Ms": 45,
+            "p99Ms": 45,
+            "totalMs": 45
+          },
+          "receiptCompletionFlight": {
+            "buckets": [
+              [
+                7,
+                7
+              ],
+              [
+                8,
+                5
+              ]
+            ],
+            "count": 12,
+            "ewmaMs": 108.80508418048005,
+            "maxMs": 178,
+            "p50Ms": 118.85714285714286,
+            "p90Ms": 178,
+            "p99Ms": 178,
+            "totalMs": 1382
+          },
+          "receiptCompletionQueue": {
+            "buckets": [
+              [
+                4,
+                12
+              ]
+            ],
+            "count": 12,
+            "ewmaMs": 10.80894420992,
+            "maxMs": 12,
+            "p50Ms": 12,
+            "p90Ms": 12,
+            "p99Ms": 12,
+            "totalMs": 128
+          },
+          "receiptCompletionReadBack": {
+            "buckets": [],
+            "count": 0,
+            "ewmaMs": null,
+            "maxMs": null,
+            "p50Ms": null,
+            "p90Ms": null,
+            "p99Ms": null,
+            "totalMs": 0
+          },
+          "receiptHydrationGateWait": {
+            "buckets": [
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            "count": 4,
+            "ewmaMs": 2.536000000000001,
+            "maxMs": 4,
+            "p50Ms": 1.6666666666666665,
+            "p90Ms": 4,
+            "p99Ms": 4,
+            "totalMs": 7
+          },
+          "receiptSettlement": {
+            "buckets": [
+              [
+                7,
+                4
+              ],
+              [
+                8,
+                4
+              ]
+            ],
+            "count": 8,
+            "ewmaMs": 125.66234880000003,
+            "maxMs": 178,
+            "p50Ms": 128,
+            "p90Ms": 178,
+            "p99Ms": 178,
+            "totalMs": 988
+          },
+          "resultDelivery": {
+            "buckets": [
+              [
+                8,
+                4
+              ]
+            ],
+            "count": 4,
+            "ewmaMs": 178.72000000000003,
+            "maxMs": 200,
+            "p50Ms": 192,
+            "p90Ms": 200,
+            "p99Ms": 200,
+            "totalMs": 664
+          },
+          "rowAdmission": {
+            "buckets": [
+              [
+                0,
+                4
+              ]
+            ],
+            "count": 4,
+            "ewmaMs": 0,
+            "maxMs": 0,
+            "p50Ms": 0,
+            "p90Ms": 0,
+            "p99Ms": 0,
+            "totalMs": 0
+          },
+          "rowPersistence": {
+            "buckets": [
+              [
+                7,
+                1
+              ],
+              [
+                9,
+                1
+              ]
+            ],
+            "count": 2,
+            "ewmaMs": 300.4,
+            "maxMs": 354,
+            "p50Ms": 128,
+            "p90Ms": 354,
+            "p99Ms": 354,
+            "totalMs": 440
+          },
+          "rowResolverGap": {
+            "buckets": [
+              [
+                7,
+                3
+              ],
+              [
+                8,
+                1
+              ]
+            ],
+            "count": 4,
+            "ewmaMs": 124.76000000000002,
+            "maxMs": 148,
+            "p50Ms": 106.66666666666666,
+            "p90Ms": 148,
+            "p99Ms": 148,
+            "totalMs": 447
+          },
+          "toolCallLogicalWall": {
+            "buckets": [
+              [
+                14,
+                2
+              ],
+              [
+                15,
+                2
+              ]
+            ],
+            "count": 4,
+            "ewmaMs": 19329.432,
+            "maxMs": 32751,
+            "p50Ms": 16384,
+            "p90Ms": 29491.2,
+            "p99Ms": 32440.32,
+            "totalMs": 89321
+          },
+          "transportSlotWait": {
+            "buckets": [
+              [
+                0,
+                4
+              ]
+            ],
+            "count": 4,
+            "ewmaMs": 0,
+            "maxMs": 0,
+            "p50Ms": 0,
+            "p90Ms": 0,
+            "p99Ms": 0,
+            "totalMs": 0
+          }
+        },
+        "process": {
+          "cpuSystemMs": 210,
+          "cpuUserMs": 1060,
+          "externalBytes": 3848799,
+          "heapUsedBytes": 22917720,
+          "maxRssBytes": 156405760,
+          "rssBytes": 146722816
+        },
+        "processCpuWindow": {
+          "cpuSystemMs": 200,
+          "cpuUserMs": 760,
+          "elapsedMs": 35028.095296,
+          "sampledAtEpochMs": 1794947476045,
+          "scope": "process_during_governor_lifetime",
+          "startedAtEpochMs": 1794947441017
+        },
+        "providerAttribution": {
+          "deepline_native": {
+            "admission": {
+              "count": 4,
+              "ewmaMs": 53.568000000000005,
+              "maxMs": 72,
+              "totalMs": 233
+            },
+            "bodyRead": {
+              "count": 4,
+              "ewmaMs": 4.328000000000001,
+              "maxMs": 23,
+              "totalMs": 27
+            },
+            "controller": {
+              "inFlightAtPermit": {
+                "count": 0,
+                "ewma": null,
+                "max": null,
+                "total": 0
+              },
+              "minimumRttMsEwma": null,
+              "permits": 4,
+              "runInFlightAtDispatch": {
+                "count": 4,
+                "ewma": 0.9040000000000001,
+                "max": 3,
+                "total": 6
+              },
+              "targetRequestsPerSecondEwma": 100
+            },
+            "fetchToHeaders": {
+              "count": 4,
+              "ewmaMs": 18995.576,
+              "maxMs": 32443,
+              "totalMs": 88003
+            },
+            "fixtureDelay": {
+              "count": 0,
+              "ewmaMs": null,
+              "maxMs": null,
+              "totalMs": 0
+            },
+            "gateMs": 0,
+            "latencyMsEwma": 18999.904000000002,
+            "provider429Count": 0,
+            "residence": {
+              "count": 4,
+              "ewmaMs": 18999.904000000002,
+              "maxMs": 32444,
+              "totalMs": 88030
+            },
+            "retryAfterMsEwma": null,
+            "transportSlotWait": {
+              "count": 4,
+              "ewmaMs": 0,
+              "maxMs": 0,
+              "totalMs": 0
+            }
+          }
+        },
+        "providers": {
+          "deepline_native": {
+            "admission": {
+              "count": 4,
+              "ewmaMs": 53.568000000000005,
+              "maxMs": 72,
+              "totalMs": 233
+            },
+            "fetchToHeaders": {
+              "count": 0,
+              "ewmaMs": null,
+              "maxMs": null,
+              "totalMs": 0
+            },
+            "latencyMsEwma": null,
+            "provider429Count": 0,
+            "residence": {
+              "count": 0,
+              "ewmaMs": null,
+              "maxMs": null,
+              "totalMs": 0
+            },
+            "retryAfterMsEwma": null
+          },
+          "tool:enrich_contact": {
+            "admission": {
+              "count": 0,
+              "ewmaMs": null,
+              "maxMs": null,
+              "totalMs": 0
+            },
+            "fetchToHeaders": {
+              "count": 4,
+              "ewmaMs": 18995.576,
+              "maxMs": 32443,
+              "totalMs": 88003
+            },
+            "latencyMsEwma": 18999.904000000002,
+            "provider429Count": 0,
+            "residence": {
+              "count": 4,
+              "ewmaMs": 18999.904000000002,
+              "maxMs": 32444,
+              "totalMs": 88030
+            },
+            "retryAfterMsEwma": null
+          }
+        },
+        "resultEgress": {
+          "batches": 8,
+          "bytes": 82642,
+          "existingWinners": 0,
+          "legacyAcknowledgements": 0,
+          "livePublicationResults": 12,
+          "liveResultReuses": 0,
+          "maxBatchBytes": 14832,
+          "missingAcknowledgements": 0,
+          "nonterminalAcknowledgements": 0,
+          "readBackMissing": 0,
+          "readBackRecovered": 0,
+          "readBacks": 0,
+          "receipts": 16,
+          "writerPeakBufferedBytes": 29562,
+          "writerPeakBufferedItems": 4,
+          "writerPeakInFlightBatches": 2,
+          "writerPeakQueued": 2
+        },
+        "rows": {
+          "acquired": 4,
+          "admissionWaitMsEwma": 0,
+          "estimatedBytes": 1350
+        },
+        "sheetFlush": {
+          "acquired": 2,
+          "bytes": 21342,
+          "latencyMsEwma": 300.4
+        },
+        "tools": {
+          "acquired": 4,
+          "admissionWaitMsEwma": null
+        }
+      },
+      "runtimeWorkCounterSegment": {
+        "invocationSeq": 1,
+        "segmentId": "231219af-6a07-427c-9d69-0c8feec96d39"
+      },
+      "runtimeWorkCounters": {
+        "logicalCalls": 4,
+        "provider429s": 0,
+        "providerRequests": 4,
+        "reusableResultCalls": 0
+      },
+      "sandboxProvider": "modal"
+    },
+    "status": "failed",
+    "steps": [
+      {
+        "fields": [
+          "enrichment",
+          "emails",
+          "matched_names",
+          "matched_companies",
+          "matched_profiles",
+          "matched_titles",
+          "provider_response"
+        ],
+        "items": 4,
+        "substeps": [
+          {
+            "description": "Find the current H&R Block work email for the supplied identity.",
+            "results": [
+              {
+                "error": null,
+                "rowId": 0,
+                "status": "completed",
+                "success": true
+              },
+              {
+                "error": null,
+                "rowId": 1,
+                "status": "completed",
+                "success": true
+              },
+              {
+                "error": null,
+                "rowId": 2,
+                "status": "completed",
+                "success": true
+              },
+              {
+                "error": null,
+                "rowId": 3,
+                "status": "completed",
+                "success": true
+              }
+            ],
+            "toolId": "enrich_contact",
+            "type": "tool"
+          }
+        ],
+        "type": "dataset"
+      }
+    ],
+    "tableNamespace": null,
+    "totalRows": 0,
+    "workCompletedAtMs": 1794947476135
+  },
+  "datasets": {
+    "datasets.work_email_checks": [
+      {
+        "name": "Aditya Thadani",
+        "first_name": "Aditya",
+        "last_name": "Thadani",
+        "linkedin_url": "https://www.linkedin.com/in/adityathadani",
+        "source_id": "003an000010gIbCAAU",
+        "nooks_id": "6096b33d-a335-40ad-9bbf-97ea79eeca0a",
+        "enrichment": {
+          "meta": {},
+          "__kind": "deepline.tool_execute_result.v2",
+          "job_id": "ctx-tool-e2c9c6333030b3960df3db46fbb5e35e",
+          "status": "completed",
+          "billing": {
+            "cost_usd": 0,
+            "pricing_status": "final",
+            "credits_charged": 0,
+            "settlement_status": "released",
+            "billing_outcome_reason": "zero_price"
+          },
+          "metadata": {
+            "toolId": "enrich_contact",
+            "extractors": {
+              "email": {
+                "paths": [
+                  "result.data.output.email",
+                  "result.data.output.person.professional_email",
+                  "data.output.email",
+                  "data.output.person.professional_email",
+                  "data.email",
+                  "results[*].email",
+                  "email"
+                ]
+              },
+              "phone": {
+                "paths": [
+                  "result.data.output.person.mobile_phone",
+                  "result.data.output.person.phone_numbers[*]",
+                  "data.output.person.mobile_phone",
+                  "data.output.person.phone_numbers[*]",
+                  "data.phone",
+                  "results[*].phone",
+                  "phone"
+                ]
+              },
+              "title": {
+                "paths": [
+                  "result.data.output.person.title",
+                  "result.data.output.person.headline",
+                  "data.output.person.title",
+                  "data.output.person.headline",
+                  "data.title",
+                  "title"
+                ]
+              },
+              "company": {
+                "paths": [
+                  "result.data.output.person.company_name",
+                  "data.output.person.company_name",
+                  "data.company_name",
+                  "data.organization_name",
+                  "results[*].company_name",
+                  "results[*].organization_name",
+                  "company_name",
+                  "organization_name"
+                ]
+              },
+              "linkedin": {
+                "paths": [
+                  "result.data.output.linkedin_url",
+                  "result.data.output.person.linkedin_url",
+                  "data.output.linkedin_url",
+                  "data.output.person.linkedin_url",
+                  "data.linkedin_url",
+                  "results[*].linkedin_url",
+                  "linkedin"
+                ]
+              },
+              "full_name": {
+                "paths": [
+                  "result.data.output.person.full_name",
+                  "data.output.person.full_name",
+                  "data.full_name",
+                  "results[*].full_name",
+                  "full_name"
+                ]
+              }
+            },
+            "targetGetters": {
+              "email": [
+                "toolResponse.raw.output.email"
+              ],
+              "phone": [
+                "toolResponse.raw.output.person.mobile_phone"
+              ],
+              "title": [
+                "toolResponse.raw.output.person.title"
+              ],
+              "company": [
+                "toolResponse.raw.output.person.company_name"
+              ],
+              "linkedin": [
+                "toolResponse.raw.input.task.linkedin"
+              ],
+              "full_name": [
+                "toolResponse.raw.input.task.full_name"
+              ]
+            },
+            "listExtractorPaths": [
+              "results"
+            ],
+            "listIdentityGetters": {}
+          },
+          "execution": {
+            "cached": false,
+            "source": "live",
+            "cacheKey": "ctx:jh7dt1sq9yer8mz6vh35msphtx8cmjj7:call:tool:enrich_contact:e5f9817a0ae8f56f7a8bdd15fbc1208b93e3d3f6c6981513047e14a8297f2fad",
+            "freshness": {
+              "source": "executed",
+              "completedAt": 1794947454725,
+              "resultAgeMs": 145,
+              "operationReceiptKey": "ctx:jh7dt1sq9yer8mz6vh35msphtx8cmjj7:freshness:operation:37699868739cca304bf1282ce0970d954b70a5945cf3683b54f8ba5162290d85",
+              "effectiveStaleAfterSeconds": 0,
+              "requestedStaleAfterSeconds": 0
+            },
+            "idempotent": true,
+            "receiptKey": "ctx:jh7dt1sq9yer8mz6vh35msphtx8cmjj7:call:tool:enrich_contact:e5f9817a0ae8f56f7a8bdd15fbc1208b93e3d3f6c6981513047e14a8297f2fad",
+            "completedAt": 1794947454725,
+            "receiptRole": "owner",
+            "resultReceiptKey": "ctx:jh7dt1sq9yer8mz6vh35msphtx8cmjj7:call:tool:enrich_contact:411f66f11d03e846036fb047aa0c4fed78b79de23516c0292a1d6dde8863a6e0"
+          },
+          "targetValues": {
+            "email": {
+              "path": "toolResponse.raw.output.email",
+              "value": null
+            },
+            "phone": {
+              "path": "toolResponse.raw.output.person.mobile_phone",
+              "value": null
+            },
+            "title": {
+              "path": "toolResponse.raw.output.person.title",
+              "value": null
+            },
+            "company": {
+              "path": "toolResponse.raw.output.person.company_name",
+              "value": null
+            },
+            "linkedin": {
+              "path": "toolResponse.raw.input.task.linkedin",
+              "value": "https://www.linkedin.com/in/adityathadani"
+            },
+            "full_name": {
+              "path": "toolResponse.raw.input.task.full_name",
+              "value": "Aditya Thadani"
+            }
+          },
+          "toolResponse": {
+            "view": "rawV2",
+            "rawV2": {
+              "input": {
+                "task": {
+                  "email": null,
+                  "domain": "hrblock.com",
+                  "job_id": "dcefc4a2-85dd-4484-ad17-565b9b06a027",
+                  "linkedin": "https://www.linkedin.com/in/adityathadani",
+                  "full_name": "Aditya Thadani",
+                  "last_name": "Thadani",
+                  "context_id": "ef0cd7ce-fd78-4270-838a-ba2de533dbd7",
+                  "first_name": "Aditya",
+                  "webhook_url": null,
+                  "custom_fields": {
+                    "nooks_id": "6096b33d-a335-40ad-9bbf-97ea79eeca0a",
+                    "source_id": "003an000010gIbCAAU"
+                  }
+                }
+              },
+              "job_id": "dcefc4a2-85dd-4484-ad17-565b9b06a027",
+              "output": {
+                "person": {}
+              },
+              "status": "SUCCEEDED",
+              "stop_date": "2026-11-17T20:30:51.895513+00:00",
+              "start_date": "2026-11-17T20:30:43.931791+00:00"
+            }
+          }
+        },
+        "emails": null,
+        "matched_names": null,
+        "matched_companies": null,
+        "matched_profiles": null,
+        "matched_titles": null,
+        "provider_response": null,
+        "_error": "enrich_contact returned no declared list; a missing list is not an empty one. Read result.response."
+      },
+      {
+        "name": "David Longnecker",
+        "first_name": "David",
+        "last_name": "Longnecker",
+        "linkedin_url": "https://www.linkedin.com/in/davidlongnecker",
+        "source_id": "003an000010i9LdAAI",
+        "nooks_id": "eaa4fe91-6752-418a-8ebe-03cd01d1ba91",
+        "enrichment": {
+          "meta": {},
+          "__kind": "deepline.tool_execute_result.v2",
+          "job_id": "ctx-tool-f70b6a6d8aec4e0da724ee87b4639239",
+          "status": "completed",
+          "billing": {
+            "cost_usd": 0,
+            "pricing_status": "final",
+            "credits_charged": 0,
+            "settlement_status": "released",
+            "billing_outcome_reason": "zero_price"
+          },
+          "metadata": {
+            "toolId": "enrich_contact",
+            "extractors": {
+              "email": {
+                "paths": [
+                  "result.data.output.email",
+                  "result.data.output.person.professional_email",
+                  "data.output.email",
+                  "data.output.person.professional_email",
+                  "data.email",
+                  "results[*].email",
+                  "email"
+                ]
+              },
+              "phone": {
+                "paths": [
+                  "result.data.output.person.mobile_phone",
+                  "result.data.output.person.phone_numbers[*]",
+                  "data.output.person.mobile_phone",
+                  "data.output.person.phone_numbers[*]",
+                  "data.phone",
+                  "results[*].phone",
+                  "phone"
+                ]
+              },
+              "title": {
+                "paths": [
+                  "result.data.output.person.title",
+                  "result.data.output.person.headline",
+                  "data.output.person.title",
+                  "data.output.person.headline",
+                  "data.title",
+                  "title"
+                ]
+              },
+              "company": {
+                "paths": [
+                  "result.data.output.person.company_name",
+                  "data.output.person.company_name",
+                  "data.company_name",
+                  "data.organization_name",
+                  "results[*].company_name",
+                  "results[*].organization_name",
+                  "company_name",
+                  "organization_name"
+                ]
+              },
+              "linkedin": {
+                "paths": [
+                  "result.data.output.linkedin_url",
+                  "result.data.output.person.linkedin_url",
+                  "data.output.linkedin_url",
+                  "data.output.person.linkedin_url",
+                  "data.linkedin_url",
+                  "results[*].linkedin_url",
+                  "linkedin"
+                ]
+              },
+              "full_name": {
+                "paths": [
+                  "result.data.output.person.full_name",
+                  "data.output.person.full_name",
+                  "data.full_name",
+                  "results[*].full_name",
+                  "full_name"
+                ]
+              }
+            },
+            "targetGetters": {
+              "email": [
+                "toolResponse.raw.output.email"
+              ],
+              "phone": [
+                "toolResponse.raw.output.person.mobile_phone"
+              ],
+              "title": [
+                "toolResponse.raw.output.person.title"
+              ],
+              "company": [
+                "toolResponse.raw.output.person.company_name"
+              ],
+              "linkedin": [
+                "toolResponse.raw.input.task.linkedin"
+              ],
+              "full_name": [
+                "toolResponse.raw.input.task.full_name"
+              ]
+            },
+            "listExtractorPaths": [
+              "results"
+            ],
+            "listIdentityGetters": {}
+          },
+          "execution": {
+            "cached": false,
+            "source": "live",
+            "cacheKey": "ctx:jh7dt1sq9yer8mz6vh35msphtx8cmjj7:call:tool:enrich_contact:78add17d1cea134c6cca3744d69de81bcf02b59b2f176dfaa285857d0424adeb",
+            "freshness": {
+              "source": "executed",
+              "completedAt": 1794947475780,
+              "resultAgeMs": 98,
+              "operationReceiptKey": "ctx:jh7dt1sq9yer8mz6vh35msphtx8cmjj7:freshness:operation:9b8dddcb7104f3b5485413c8c1a5de6b9b8ec0518b81f338580e96e4ae6e3309",
+              "effectiveStaleAfterSeconds": 0,
+              "requestedStaleAfterSeconds": 0
+            },
+            "idempotent": true,
+            "receiptKey": "ctx:jh7dt1sq9yer8mz6vh35msphtx8cmjj7:call:tool:enrich_contact:78add17d1cea134c6cca3744d69de81bcf02b59b2f176dfaa285857d0424adeb",
+            "completedAt": 1794947475780,
+            "receiptRole": "owner",
+            "resultReceiptKey": "ctx:jh7dt1sq9yer8mz6vh35msphtx8cmjj7:call:tool:enrich_contact:4dc17a622f13386679d8c5237fd0d5b8d18f5257cab8e6ba373f300a192b2f63"
+          },
+          "targetValues": {
+            "email": {
+              "path": "toolResponse.raw.output.email",
+              "value": null
+            },
+            "phone": {
+              "path": "toolResponse.raw.output.person.mobile_phone",
+              "value": null
+            },
+            "title": {
+              "path": "toolResponse.raw.output.person.title",
+              "value": null
+            },
+            "company": {
+              "path": "toolResponse.raw.output.person.company_name",
+              "value": null
+            },
+            "linkedin": {
+              "path": "toolResponse.raw.input.task.linkedin",
+              "value": "https://www.linkedin.com/in/davidlongnecker"
+            },
+            "full_name": {
+              "path": "toolResponse.raw.input.task.full_name",
+              "value": "David Longnecker"
+            }
+          },
+          "toolResponse": {
+            "view": "rawV2",
+            "rawV2": {
+              "input": {
+                "task": {
+                  "email": null,
+                  "domain": "hrblock.com",
+                  "job_id": "2fdecb8a-4035-4388-b2c5-cf604e0aac33",
+                  "linkedin": "https://www.linkedin.com/in/davidlongnecker",
+                  "full_name": "David Longnecker",
+                  "last_name": "Longnecker",
+                  "context_id": "4141720f-9dd2-46cf-83a5-9361b4faa5c1",
+                  "first_name": "David",
+                  "webhook_url": null,
+                  "custom_fields": {
+                    "nooks_id": "eaa4fe91-6752-418a-8ebe-03cd01d1ba91",
+                    "source_id": "003an000010i9LdAAI"
+                  }
+                }
+              },
+              "job_id": "2fdecb8a-4035-4388-b2c5-cf604e0aac33",
+              "output": {
+                "person": {}
+              },
+              "status": "SUCCEEDED",
+              "stop_date": "2026-11-17T20:31:11.872229+00:00",
+              "start_date": "2026-11-17T20:30:44.542593+00:00"
+            }
+          }
+        },
+        "emails": null,
+        "matched_names": null,
+        "matched_companies": null,
+        "matched_profiles": null,
+        "matched_titles": null,
+        "provider_response": null,
+        "_error": "enrich_contact returned no declared list; a missing list is not an empty one. Read result.response."
+      },
+      {
+        "name": "Jeff Herman",
+        "first_name": "Jeff",
+        "last_name": "Herman",
+        "linkedin_url": "https://www.linkedin.com/in/jeff-herman",
+        "source_id": "003an000010i9jpAAA",
+        "nooks_id": "144a3dff-a325-466a-9acf-f63c0f68ee39",
+        "enrichment": {
+          "meta": {},
+          "__kind": "deepline.tool_execute_result.v2",
+          "job_id": "ctx-tool-4cc4ee8aeae127156a0febcf210c854c",
+          "status": "completed",
+          "billing": {
+            "cost_usd": 0,
+            "pricing_status": "final",
+            "credits_charged": 0,
+            "settlement_status": "released",
+            "billing_outcome_reason": "zero_price"
+          },
+          "metadata": {
+            "toolId": "enrich_contact",
+            "extractors": {
+              "email": {
+                "paths": [
+                  "result.data.output.email",
+                  "result.data.output.person.professional_email",
+                  "data.output.email",
+                  "data.output.person.professional_email",
+                  "data.email",
+                  "results[*].email",
+                  "email"
+                ]
+              },
+              "phone": {
+                "paths": [
+                  "result.data.output.person.mobile_phone",
+                  "result.data.output.person.phone_numbers[*]",
+                  "data.output.person.mobile_phone",
+                  "data.output.person.phone_numbers[*]",
+                  "data.phone",
+                  "results[*].phone",
+                  "phone"
+                ]
+              },
+              "title": {
+                "paths": [
+                  "result.data.output.person.title",
+                  "result.data.output.person.headline",
+                  "data.output.person.title",
+                  "data.output.person.headline",
+                  "data.title",
+                  "title"
+                ]
+              },
+              "company": {
+                "paths": [
+                  "result.data.output.person.company_name",
+                  "data.output.person.company_name",
+                  "data.company_name",
+                  "data.organization_name",
+                  "results[*].company_name",
+                  "results[*].organization_name",
+                  "company_name",
+                  "organization_name"
+                ]
+              },
+              "linkedin": {
+                "paths": [
+                  "result.data.output.linkedin_url",
+                  "result.data.output.person.linkedin_url",
+                  "data.output.linkedin_url",
+                  "data.output.person.linkedin_url",
+                  "data.linkedin_url",
+                  "results[*].linkedin_url",
+                  "linkedin"
+                ]
+              },
+              "full_name": {
+                "paths": [
+                  "result.data.output.person.full_name",
+                  "data.output.person.full_name",
+                  "data.full_name",
+                  "results[*].full_name",
+                  "full_name"
+                ]
+              }
+            },
+            "targetGetters": {
+              "email": [
+                "toolResponse.raw.output.email"
+              ],
+              "phone": [
+                "toolResponse.raw.output.person.mobile_phone"
+              ],
+              "title": [
+                "toolResponse.raw.output.person.title"
+              ],
+              "company": [
+                "toolResponse.raw.output.person.company_name"
+              ],
+              "linkedin": [
+                "toolResponse.raw.input.task.linkedin"
+              ],
+              "full_name": [
+                "toolResponse.raw.input.task.full_name"
+              ]
+            },
+            "listExtractorPaths": [
+              "results"
+            ],
+            "listIdentityGetters": {}
+          },
+          "execution": {
+            "cached": false,
+            "source": "live",
+            "cacheKey": "ctx:jh7dt1sq9yer8mz6vh35msphtx8cmjj7:call:tool:enrich_contact:2de55109a14e72006c7f07240cad12192ae8db04b3ad34307b97c23b353369bf",
+            "freshness": {
+              "source": "executed",
+              "completedAt": 1794947475723,
+              "resultAgeMs": 110,
+              "operationReceiptKey": "ctx:jh7dt1sq9yer8mz6vh35msphtx8cmjj7:freshness:operation:732614f853db262f591657015e6f966f9cebbbf57d52520a5f070ac0a49e7647",
+              "effectiveStaleAfterSeconds": 0,
+              "requestedStaleAfterSeconds": 0
+            },
+            "idempotent": true,
+            "receiptKey": "ctx:jh7dt1sq9yer8mz6vh35msphtx8cmjj7:call:tool:enrich_contact:2de55109a14e72006c7f07240cad12192ae8db04b3ad34307b97c23b353369bf",
+            "completedAt": 1794947475723,
+            "receiptRole": "owner",
+            "resultReceiptKey": "ctx:jh7dt1sq9yer8mz6vh35msphtx8cmjj7:call:tool:enrich_contact:fba800cafa957fc7534291991934891d53e58af69a637e2c628d377c9e67ff6d"
+          },
+          "targetValues": {
+            "email": {
+              "path": "toolResponse.raw.output.email",
+              "value": null
+            },
+            "phone": {
+              "path": "toolResponse.raw.output.person.mobile_phone",
+              "value": null
+            },
+            "title": {
+              "path": "toolResponse.raw.output.person.title",
+              "value": null
+            },
+            "company": {
+              "path": "toolResponse.raw.output.person.company_name",
+              "value": null
+            },
+            "linkedin": {
+              "path": "toolResponse.raw.input.task.linkedin",
+              "value": "https://www.linkedin.com/in/jeff-herman"
+            },
+            "full_name": {
+              "path": "toolResponse.raw.input.task.full_name",
+              "value": "Jeff Herman"
+            }
+          },
+          "toolResponse": {
+            "view": "rawV2",
+            "rawV2": {
+              "input": {
+                "task": {
+                  "email": null,
+                  "domain": "hrblock.com",
+                  "job_id": "e2ca0c11-07f9-4e90-b555-8c43981cfa49",
+                  "linkedin": "https://www.linkedin.com/in/jeff-herman",
+                  "full_name": "Jeff Herman",
+                  "last_name": "Herman",
+                  "context_id": "87abe641-53ee-4675-8591-0765b152be16",
+                  "first_name": "Jeff",
+                  "webhook_url": null,
+                  "custom_fields": {
+                    "nooks_id": "144a3dff-a325-466a-9acf-f63c0f68ee39",
+                    "source_id": "003an000010i9jpAAA"
+                  }
+                }
+              },
+              "job_id": "e2ca0c11-07f9-4e90-b555-8c43981cfa49",
+              "output": {
+                "person": {}
+              },
+              "status": "SUCCEEDED",
+              "stop_date": "2026-11-17T20:31:11.333086+00:00",
+              "start_date": "2026-11-17T20:30:44.054191+00:00"
+            }
+          }
+        },
+        "emails": null,
+        "matched_names": null,
+        "matched_companies": null,
+        "matched_profiles": null,
+        "matched_titles": null,
+        "provider_response": null,
+        "_error": "enrich_contact returned no declared list; a missing list is not an empty one. Read result.response."
+      },
+      {
+        "name": "Vivek K S",
+        "first_name": "Vivek",
+        "last_name": "K S",
+        "linkedin_url": "https://in.linkedin.com/in/vivek-ks",
+        "source_id": "003an000010i46LAAQ",
+        "nooks_id": "b34ea7a1-3d54-43a2-8069-08aa153657ca",
+        "enrichment": {
+          "meta": {},
+          "__kind": "deepline.tool_execute_result.v2",
+          "job_id": "ctx-tool-f079b55c0a25c2aaeea078293bacd853",
+          "status": "completed",
+          "billing": {
+            "cost_usd": 0,
+            "pricing_status": "final",
+            "credits_charged": 0,
+            "settlement_status": "released",
+            "billing_outcome_reason": "zero_price"
+          },
+          "metadata": {
+            "toolId": "enrich_contact",
+            "extractors": {
+              "email": {
+                "paths": [
+                  "result.data.output.email",
+                  "result.data.output.person.professional_email",
+                  "data.output.email",
+                  "data.output.person.professional_email",
+                  "data.email",
+                  "results[*].email",
+                  "email"
+                ]
+              },
+              "phone": {
+                "paths": [
+                  "result.data.output.person.mobile_phone",
+                  "result.data.output.person.phone_numbers[*]",
+                  "data.output.person.mobile_phone",
+                  "data.output.person.phone_numbers[*]",
+                  "data.phone",
+                  "results[*].phone",
+                  "phone"
+                ]
+              },
+              "title": {
+                "paths": [
+                  "result.data.output.person.title",
+                  "result.data.output.person.headline",
+                  "data.output.person.title",
+                  "data.output.person.headline",
+                  "data.title",
+                  "title"
+                ]
+              },
+              "company": {
+                "paths": [
+                  "result.data.output.person.company_name",
+                  "data.output.person.company_name",
+                  "data.company_name",
+                  "data.organization_name",
+                  "results[*].company_name",
+                  "results[*].organization_name",
+                  "company_name",
+                  "organization_name"
+                ]
+              },
+              "linkedin": {
+                "paths": [
+                  "result.data.output.linkedin_url",
+                  "result.data.output.person.linkedin_url",
+                  "data.output.linkedin_url",
+                  "data.output.person.linkedin_url",
+                  "data.linkedin_url",
+                  "results[*].linkedin_url",
+                  "linkedin"
+                ]
+              },
+              "full_name": {
+                "paths": [
+                  "result.data.output.person.full_name",
+                  "data.output.person.full_name",
+                  "data.full_name",
+                  "results[*].full_name",
+                  "full_name"
+                ]
+              }
+            },
+            "targetGetters": {
+              "email": [
+                "toolResponse.raw.output.email"
+              ],
+              "phone": [
+                "toolResponse.raw.output.person.mobile_phone"
+              ],
+              "title": [
+                "toolResponse.raw.output.person.title"
+              ],
+              "company": [
+                "toolResponse.raw.output.person.company_name"
+              ],
+              "linkedin": [
+                "toolResponse.raw.input.task.linkedin"
+              ],
+              "full_name": [
+                "toolResponse.raw.input.task.full_name"
+              ]
+            },
+            "listExtractorPaths": [
+              "results"
+            ],
+            "listIdentityGetters": {}
+          },
+          "execution": {
+            "cached": false,
+            "source": "live",
+            "cacheKey": "ctx:jh7dt1sq9yer8mz6vh35msphtx8cmjj7:call:tool:enrich_contact:ba6726be9b6e0e13b3327a01f78488692058cebd2263fa0b0f0776624ded1955",
+            "freshness": {
+              "source": "executed",
+              "completedAt": 1794947455205,
+              "resultAgeMs": 86,
+              "operationReceiptKey": "ctx:jh7dt1sq9yer8mz6vh35msphtx8cmjj7:freshness:operation:3ec86a4072ff2543b2ef03705738db13d527f193fc7efeb3e12366673ceb1e6b",
+              "effectiveStaleAfterSeconds": 0,
+              "requestedStaleAfterSeconds": 0
+            },
+            "idempotent": true,
+            "receiptKey": "ctx:jh7dt1sq9yer8mz6vh35msphtx8cmjj7:call:tool:enrich_contact:ba6726be9b6e0e13b3327a01f78488692058cebd2263fa0b0f0776624ded1955",
+            "completedAt": 1794947455205,
+            "receiptRole": "owner",
+            "resultReceiptKey": "ctx:jh7dt1sq9yer8mz6vh35msphtx8cmjj7:call:tool:enrich_contact:6a1a53dd8a058c3a7e177bc745d471f2e5ec5cdf12af9eb5fe93ff9343f197e1"
+          },
+          "targetValues": {
+            "email": {
+              "path": "toolResponse.raw.output.email",
+              "value": null
+            },
+            "phone": {
+              "path": "toolResponse.raw.output.person.mobile_phone",
+              "value": null
+            },
+            "title": {
+              "path": "toolResponse.raw.output.person.title",
+              "value": null
+            },
+            "company": {
+              "path": "toolResponse.raw.output.person.company_name",
+              "value": null
+            },
+            "linkedin": {
+              "path": "toolResponse.raw.input.task.linkedin",
+              "value": "https://in.linkedin.com/in/vivek-ks"
+            },
+            "full_name": {
+              "path": "toolResponse.raw.input.task.full_name",
+              "value": "Vivek K S"
+            }
+          },
+          "toolResponse": {
+            "view": "rawV2",
+            "rawV2": {
+              "input": {
+                "task": {
+                  "email": null,
+                  "domain": "hrblock.com",
+                  "job_id": "b1e7b420-a455-49ab-983c-465fad367d89",
+                  "linkedin": "https://in.linkedin.com/in/vivek-ks",
+                  "full_name": "Vivek K S",
+                  "last_name": "K S",
+                  "context_id": "f8eb7ded-37f3-4211-a7b1-ed4455f25dd0",
+                  "first_name": "Vivek",
+                  "webhook_url": null,
+                  "custom_fields": {
+                    "nooks_id": "b34ea7a1-3d54-43a2-8069-08aa153657ca",
+                    "source_id": "003an000010i46LAAQ"
+                  }
+                }
+              },
+              "job_id": "b1e7b420-a455-49ab-983c-465fad367d89",
+              "output": {
+                "person": {}
+              },
+              "status": "SUCCEEDED",
+              "stop_date": "2026-11-17T20:30:50.158878+00:00",
+              "start_date": "2026-11-17T20:30:44.388717+00:00"
+            }
+          }
+        },
+        "emails": null,
+        "matched_names": null,
+        "matched_companies": null,
+        "matched_profiles": null,
+        "matched_titles": null,
+        "provider_response": null,
+        "_error": "enrich_contact returned no declared list; a missing list is not an empty one. Read result.response."
+      }
+    ]
+  }
+}

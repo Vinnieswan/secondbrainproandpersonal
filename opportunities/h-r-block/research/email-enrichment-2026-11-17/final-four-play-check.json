@@ -1,0 +1,204 @@
+{
+  "kind": "play_check",
+  "target": "research/email-enrichment-2026-11-17/final-four-work-email.play.ts",
+  "checked": "local_artifact",
+  "scope": "Checks every exported Play without running it. Recognized dataset columns are physical SQL names known from static analysis; additional CSV passthrough columns are not included. Does not resolve a sample CSV or prove provider availability. Recognized row fields and tools are not exhaustive runtime coverage.",
+  "name": "hrblock-final-four-work-email-20261117",
+  "exportName": "default",
+  "valid": true,
+  "issues": [],
+  "inputSchema": {
+    "additionalProperties": false,
+    "type": "object",
+    "required": [
+      "contacts"
+    ],
+    "properties": {
+      "contacts": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "source_id",
+            "nooks_id",
+            "name",
+            "first_name",
+            "last_name",
+            "linkedin_url"
+          ],
+          "properties": {
+            "source_id": {
+              "type": "string"
+            },
+            "nooks_id": {
+              "type": "string"
+            },
+            "name": {
+              "type": "string"
+            },
+            "first_name": {
+              "type": "string"
+            },
+            "last_name": {
+              "type": "string"
+            },
+            "linkedin_url": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "fields": [
+      {
+        "name": "contacts",
+        "required": true,
+        "type": "unknown[]"
+      }
+    ]
+  },
+  "recognized": {
+    "datasets": [
+      {
+        "name": "work_email_checks",
+        "columns": [
+          "name",
+          "first_name",
+          "last_name",
+          "linkedin_url",
+          "source_id",
+          "nooks_id",
+          "enrichment",
+          "emails",
+          "matched_names",
+          "matched_companies",
+          "matched_profiles",
+          "matched_titles",
+          "provider_response"
+        ],
+        "undrawnColumns": [
+          "enrichment",
+          "emails",
+          "matched_names",
+          "matched_companies",
+          "matched_profiles",
+          "matched_titles",
+          "provider_response"
+        ]
+      }
+    ],
+    "rowInputs": [
+      "name",
+      "first_name",
+      "last_name",
+      "linkedin_url",
+      "source_id",
+      "nooks_id"
+    ],
+    "outputs": [
+      {
+        "name": "rows",
+        "isDataset": true,
+        "datasetName": "work_email_checks"
+      }
+    ],
+    "tools": {
+      "names": [
+        "enrich_contact"
+      ],
+      "coverage": "statically_recognized_only"
+    }
+  },
+  "runtimeLimit": {
+    "timeoutSeconds": 1800,
+    "memoryGiB": 1,
+    "cpu": 1,
+    "diskGiB": 3
+  },
+  "limits": {
+    "revisionStorage": {
+      "usedBytes": 16526,
+      "limitBytes": 1000000,
+      "withinLimit": true,
+      "breakdown": {
+        "sourceCodeBytes": 1962,
+        "staticPipelineBytes": 6138,
+        "staticPipelineV2Bytes": 7494,
+        "bindingsBytes": 0,
+        "descriptionBytes": 96
+      }
+    },
+    "bundle": {
+      "usedBytes": 71256,
+      "limitBytes": 31457280,
+      "withinLimit": true
+    }
+  },
+  "featureFlags": [
+    {
+      "id": "docflow",
+      "label": "Docflow & Cell Provenance",
+      "enabled": true,
+      "reason": "Docflow is enabled for everyone."
+    }
+  ],
+  "toolGetterHints": [
+    {
+      "toolId": "enrich_contact",
+      "lists": [
+        {
+          "name": "results",
+          "expression": "result.fields.results.values"
+        }
+      ],
+      "values": [
+        {
+          "name": "company",
+          "expression": "result.fields.company.value"
+        },
+        {
+          "name": "email",
+          "expression": "result.fields.email.value"
+        },
+        {
+          "name": "full_name",
+          "expression": "result.fields.full_name.value"
+        },
+        {
+          "name": "linkedin",
+          "expression": "result.extractedValues.linkedin.get()"
+        },
+        {
+          "name": "phone",
+          "expression": "result.extractedValues.phone.get()"
+        },
+        {
+          "name": "title",
+          "expression": "result.fields.title.value"
+        }
+      ],
+      "raw": "toolResponse.rawV2"
+    }
+  ],
+  "sourceHash": "c17d244abdaf51a270189ef3689b590e6fef7170e599cc3b5c20c3d6240f12dd",
+  "artifactHash": "e10162394455426c4a93378e2239e358960b99648488cbbab860bf0ba4e7f36a",
+  "graphHash": "3f2b2658fccd67aa6837c29f5ee80c157466cabd86cc96c750db5f1e975c2b99",
+  "actions": {
+    "runExample": {
+      "command": "deepline run 'research/email-enrichment-2026-11-17/final-four-work-email.play.ts' --input-file <input.json>",
+      "note": "Runs the local file without publishing and may spend credits. Supply the indicated file; JSON input must match inputSchema."
+    },
+    "getFullCheckCmd": "deepline plays check 'research/email-enrichment-2026-11-17/final-four-work-email.play.ts' --full",
+    "getRunHelpCmd": "deepline run --help",
+    "publishCmd": "deepline plays publish 'research/email-enrichment-2026-11-17/final-four-work-email.play.ts' --expected-artifact e10162394455426c4a93378e2239e358960b99648488cbbab860bf0ba4e7f36a"
+  },
+  "command_context": {
+    "active_organization": {
+      "org_id": "jh7dt1sq9yer8mz6vh35msphtx8cmjj7",
+      "org_name": "Reducto GTM"
+    },
+    "auth_scope": "global",
+    "metadata_source": "host_env"
+  }
+}

@@ -303,3 +303,60 @@ I’m using the Salesforce writeback and cold-email skills. I’ll work from the
 
 The research supports different angles across the list: long-policy processing for Clive, claims-data handoffs for Sowmya, loss-evidence reconciliation for forensic accountants, and preparation standards for operations managers. Where the evidence is limited to a role, I’ll ask about the work without asserting a problem or project ownership.
 
+## Updates captured 2026-11-17T20:46:09.566Z
+
+Coverage: Visible new and previously active turns through preserved history boundary; duplicate messages retained only once.
+
+### Assistant — commentary
+
+The live Salesforce values match the saved research notes: they still contain internal labels, source URLs and pilot language. I’ve preserved them. The first 17 rewrites replace those notes with a factual hook, one process question and a concrete workflow benefit.
+
+
+### Assistant — commentary
+
+All **49 complete emails are written and reviewed**. The copy distinguishes engineering inputs, financial evidence, cyber incident work and team preparation standards. I’m now updating only the three authorized fields, then I’ll verify all values and sync the 49 prospects confirmed to exist in Nooks.
+
+
+### Assistant — commentary
+
+Salesforce readback matches **all 147 values across 49 contacts**. The other **61 checked fields per contact are unchanged**. Nooks reports **49 successful refreshes of existing prospects and zero creations**. I’m now checking representative rendered previews in the app; the MCP returns stored merge tokens rather than rendered email text.
+
+
+### Assistant — commentary
+
+The field updates and Nooks sync are verified. The saved template is also unchanged. I’m checking the app’s merged view so I can distinguish a successful sync from a live preview that actually shows the new text.
+
+
+### Assistant — commentary
+
+All 49 contacts now have the rewritten fields, with 147 exact Salesforce readback matches and 49 existing Nooks records synced. No unrelated Salesforce fields changed. I’m finishing the saved email package and checking live-preview availability separately.
+
+
+
+### Assistant — commentary
+
+The 43 existing manual-email drafts still contain the expected merge fields, and all 49 prospect enrollment states are unchanged. Live rendered previews remain unverified: MCP returns stored tokens, and the app’s preview selector was unreliable. The saved package clearly labels its assembled previews.
+
+
+
+### Assistant — commentary
+
+The finished package contains all 49 emails, individual rationales, sources, original values and verification receipts. The distinct angles include policy-system debugging, loss-evidence reconciliation and supervisor preparation standards. I’m syncing these files to the private Marsh repository.
+
+
+
+### Assistant — final_answer
+
+Updated **49 contacts**, verified **147/147 Salesforce fields**, and synced **49 existing Nooks prospects**. Unrelated fields, enrollments and templates stayed unchanged. No emails sent.
+
+[Read all 49 finished emails](</Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/marsh/deliverables/2026-11-17-personalization-rewrite/finished-emails.html>).
+
+Distinct angles include:
+
+- **Clive:** tracing policy-system errors to source tables and evidence.
+- **Meredith:** reconciling disputed loss figures against financial records.
+- **Chereen:** consistent preparation checks and concrete supervisor feedback.
+
+No update or sync blockers. The 43 existing drafts retain the correct merge fields; **live rendered previews remain unverified**. Prior five missing-email cases and Dipanjan’s exclusivity block are unchanged.
+
+Copy, sources, original values and verification receipts are saved and synced to private GitHub.
