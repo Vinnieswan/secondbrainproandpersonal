@@ -1,3 +1,5 @@
+> **Approval received later November 17:** The user approved email enrichment, validated-address writeback and enrollment of the remaining 36. [Approval evidence](../email-enrichment-2026-11-17/approval.json). The pending-approval description below is historical.
+
 # H&R Block sequence enrollment — November 17, 2026
 
 The user explicitly requested adding all 50 researched contacts to [H&R Block | Atlas & Document Agents](https://app2.nooks.in/workspaces/Qg6DCoFr0iccSjMI/sep/sequences/a6cd0771-6109-4459-a325-b1216350b888).
