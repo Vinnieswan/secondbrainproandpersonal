@@ -49,3 +49,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November16 Nooks sequence: first email saved and preview verified](research/2026-11-16-nooks-sequence/README.md)
 
 - [November17 Marsh Mid Level manual email step: saved and MCP verified](sources/nooks/2026-11-17-manual-email-step.json)
+
+- [November17 Marsh Mid Level exact screenshot email template: saved and MCP verified](sources/nooks/2026-11-17-manual-email-template-completion.json)

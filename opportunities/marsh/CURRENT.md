@@ -130,3 +130,8 @@ Created [the consolidated dossier](MARSH-DOSSIER.md) with the account research, 
 ## November 17, 2026 — Marsh Mid Level manual email step added
 
 Added one blank Manual Email step to the existing shared [Marsh Mid Level sequence](https://app2.nooks.in/workspaces/Qg6DCoFr0iccSjMI/sep/sequences/28d348ac-46ae-4f10-8d8b-5152ded4656a), as explicitly requested. Nooks MCP readback verifies action manual_email, order0 and interval0; subject and body are blank. Native Chrome accessibility added the step because the installed MCP exposes reads but no sequence-step creation tool. No prospects enrolled and no emails sent by this task. This is a separate sequence from the November16 private Atlas & Document Agents sequence. [Verification and visible session record](sources/nooks/2026-11-17-manual-email-step.json).
+
+
+## November 17, 2026 — Marsh Mid Level exact screenshot template saved
+
+The user clarified that the manual email must contain the exact supplied screenshot template. Filled the existing step (fc28b390-ba67-4153-a15f-f93ca9e66517) in Standard mode with subject `question on {{company_name}} documents`, the first-name greeting, Dynamic_Hook__c / Persona_Pain__c / Persona_Solution__c tokens, the 15-minute next-week ask and sender.first_name signature. Nooks MCP readback verified the exact persisted subject and HTML at 16:34:56Z. This supersedes the blank-template state above. One step remains; no duplicate, enrollment or send. [Completion verification and visible session record](sources/nooks/2026-11-17-manual-email-template-completion.json).
