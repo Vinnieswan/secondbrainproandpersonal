@@ -49,3 +49,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 16 sent follow-up and Santhosh automatic reply](sources/email/2026-11-16-followup-and-ooo.md) — awaiting substantive testing feedback; no return date provided.
 
 - [November 17 testing, UI run-history issue and trial risk](sources/email/2026-11-17-testing-ui-and-trial-risk.md).
+
+- [November 17 Ryan's run-history viewer update](sources/email/2026-11-17-ryan-run-history-update.md) — seller-reported fix; customer confirmation pending.
