@@ -60,3 +60,6 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 16 internal forecast and current Salesforce reconciliation](sources/2026-11-16-forecast-reconciliation.md) — dated seller reports, live CRM facts, and explicit verification gaps.
 
 - [November 17 validation inputs and decision-gate review](sources/email/2026-11-17-validation-inputs-review.md) — eight keys, v3/v4 receipt discrepancy, proposed scoring and unverified next-borrower set.
+
+
+- [Nov 17 evaluation timing, competitor and pricing clarification](sources/email/2026-11-17-timing-comparator-cost-clarification.md).
