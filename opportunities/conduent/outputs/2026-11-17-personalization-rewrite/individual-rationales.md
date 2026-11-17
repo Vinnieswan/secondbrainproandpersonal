@@ -4,7 +4,7 @@ Facts and prior professional experience are separated from proposed workflows. Q
 ## 1. Susan Dockett
 - **Supported responsibility:** Her public profile describes billing leadership. A recommendation by Heidi Hutchison says Susan reviewed contracts for client-specific billing requirements and managed staff performance. This is individual evidence of contract-to-billing work, but the recommendation is undated and may describe historical responsibilities.
 - **Specific task:** Check amended terms before invoice release
-- **Document work:** Reducto Atlas can compare the agreement, amendments and billing support, then show reviewers the mismatched rates or dates beside the governing clauses
+- **Document work:** Before an invoice is approved, Reducto Atlas can check its supporting documents against the agreement and amendments, placing mismatched rates or dates beside the governing clauses
 - **Useful output:** Cited rate/date exceptions and reviewer correction record
 - **Why it matters:** Billing accuracy and consistent preparation across reviewers
 - **Product fit:** Atlas
@@ -14,7 +14,7 @@ Facts and prior professional experience are separated from proposed workflows. Q
 ## 2. Gloree Centeno
 - **Supported responsibility:** Her foundation board biography identifies her as a current Conduent Senior Director and describes IT transformation, governance and operational execution. Lead411 supplies the narrower Commercial Client Implementations title; LinkedIn independently associates her with Conduent and technical transformation.
 - **Specific task:** Reconcile scope changes with readiness evidence
-- **Document work:** With Reducto Atlas, delivery teams can check signed scope changes against readiness checklists and supporting documents
+- **Document work:** Delivery leads can use Reducto Atlas to reconcile signed scope changes with readiness checklists and supporting documents
 - **Useful output:** Requirement gap list
 - **Why it matters:** Implementation handoff readiness without claiming current implementation ownership
 - **Product fit:** Atlas
@@ -26,7 +26,7 @@ Facts and prior professional experience are separated from proposed workflows. Q
 ## 3. Michele Romeo
 - **Supported responsibility:** Author bio explicitly assigns client relationships, contract management and strategic initiatives for state healthcare agencies. Her article discusses cross-functional preparation of evidence for an EDW security assessment.
 - **Specific task:** Prepare assurance evidence against commitments
-- **Document work:** Reducto Atlas can organize the review packet around the agreed requirements and flag missing, outdated or conflicting support for a person to check
+- **Document work:** An assurance reviewer can organize the requirements and supporting packet in Reducto Atlas, with configured checks for missing evidence, conflicting details or dates outside the required period
 - **Useful output:** Commitment-to-evidence register
 - **Why it matters:** Client accountability and review preparation, not certification decisions
 - **Product fit:** Atlas
@@ -50,7 +50,7 @@ Facts and prior professional experience are separated from proposed workflows. Q
 ## 5. Nitin Jain
 - **Supported responsibility:** Investor Day names Nitin alongside the CITO for Conduent’s AI Powered Transformation. His own public profile lists the GenAI execution whitepaper, implementation webinar, and AI fraud work.
 - **Specific task:** Establish accountable operating use of document agents
-- **Document work:** Reducto Atlas combines document reading with configured checks and a review queue that retains the supporting passages and human corrections
+- **Document work:** In Reducto Atlas, document reading leads into configured checks and a review queue that keeps the supporting passages and human corrections
 - **Useful output:** Check outcomes, evidence and correction history
 - **Why it matters:** Enterprise AI accountability beyond a polished answer
 - **Product fit:** Atlas
@@ -75,7 +75,7 @@ Facts and prior professional experience are separated from proposed workflows. Q
 ## 7. Jitender Bhatia
 - **Supported responsibility:** Individual evidence supports product/data leadership and an interest in healthcare data and reliable change management. It does not establish a current document-AI project. Nooks has a new active event enrollment owned by James Gashi, so coordinate before new outreach.
 - **Specific task:** Debug document-to-application results
-- **Document work:** Reducto gives each extracted value a source reference, while Atlas keeps the workflow version and the reviewer's correction history
+- **Document work:** A disputed document result is easier to investigate when the source value, processing version and human correction stay connected
 - **Useful output:** Source values, workflow version and corrections
 - **Why it matters:** Reliable change management and reproducible investigation
 - **Product fit:** Atlas with application handoff
@@ -128,7 +128,7 @@ Facts and prior professional experience are separated from proposed workflows. Q
 ## 12. Sarra Kell
 - **Supported responsibility:** Public indexed self-profile associates Sarra with Conduent and describes more than two decades of finance/accounting experience with CPA and CFA credentials. The Org separately lists the global Order to Cash process-owner title. This confirms relevant finance background but does not establish her current billing/revenue responsibilities or a document workflow.
 - **Specific task:** Check contract-change handoff through billing
-- **Document work:** Reducto Atlas can reconcile the signed change with billing instructions and invoice support, holding mismatches for the responsible reviewer
+- **Document work:** The handoff from signed contract change to invoice can be checked in Reducto Atlas, with mismatched terms or dates held for review
 - **Useful output:** Cited handoff exception register
 - **Why it matters:** O2C process visibility without asserting current ownership
 - **Product fit:** Atlas
@@ -184,7 +184,7 @@ Facts and prior professional experience are separated from proposed workflows. Q
 ## 17. Hem Prakash Sharma
 - **Supported responsibility:** Public profile lists Conduent and contains authored quality articles from July/August 2023. It describes prior process-modeling, automation and transition projects, including BPMN 2.0 and process/data-quality governance. Those projects date to 2010–2011 and are not presented as current Conduent work.
 - **Specific task:** Investigate reviewer disagreement
-- **Document work:** Reducto Atlas lets the team apply the same configured checks and keep each finding beside its source values and subsequent correction
+- **Document work:** Reviewers can work from the same configured checks in Reducto Atlas, with each finding kept beside its source values and subsequent correction
 - **Useful output:** Consistent check plus source/correction record
 - **Why it matters:** Review consistency and teachable quality standards
 - **Product fit:** Atlas
@@ -217,7 +217,7 @@ Facts and prior professional experience are separated from proposed workflows. Q
 ## 20. Heidi Button
 - **Supported responsibility:** Alabama's September 2024 contract-review agenda explicitly names Heidi as Vice President, Contracts Management for Conduent State & Local Solutions. December 2024 and June 2025 government materials list her among Conduent entity officers in SNAP/TANF eligibility and WIC EBT contractual contexts; Houston's July 16, 2025 report lists her among persons required to report for a Healthy Communities platform award. These are meaningful primary-source corporate contract contexts but do not say she personally runs the documented client workflows.
 - **Specific task:** Connect amendment changes to delivery evidence
-- **Document work:** Reducto Atlas can organize the amendment's requirements alongside the supporting delivery documents and flag changes without matching evidence
+- **Document work:** A signed amendment can become the starting point for a Reducto Atlas review linking changed requirements to their supporting delivery documents
 - **Useful output:** Shared cited obligations/evidence comparison
 - **Why it matters:** Contract governance with human legal and operational judgment
 - **Product fit:** Atlas
@@ -230,7 +230,7 @@ Facts and prior professional experience are separated from proposed workflows. Q
 ## 21. Scott Galway
 - **Supported responsibility:** Company-hosted client material names Scott as a benefits client-management director responsible for delivery, escalations, pricing and contracts. Public LinkedIn still associates him with Conduent. The company material contains mixed historical implementation examples, so dates and exact current scope need confirmation.
 - **Specific task:** Prepare a benefits-service escalation
-- **Document work:** Reducto Atlas can assemble the governing instruction and service documents, compare the relevant dates or requirements, and highlight the conflicting evidence
+- **Document work:** For an escalation, Reducto Atlas can bring the governing client instruction and the service documents together, comparing the relevant dates and requirements
 - **Useful output:** Instruction/delivery discrepancy record
 - **Why it matters:** Evidence-based escalation handling
 - **Product fit:** Atlas
@@ -241,7 +241,7 @@ Facts and prior professional experience are separated from proposed workflows. Q
 ## 22. Katie Pierce
 - **Supported responsibility:** Company-hosted material identifies Katie coordinating benefits-service delivery and describes prior new-client implementation project management. Her public profile lists Conduent HR Services. This supports a practitioner conversation, with current team and portfolio still to verify.
 - **Specific task:** Prepare benefits implementation/service handoff
-- **Document work:** Reducto Atlas can turn the team's handoff requirements into repeatable document checks and identify missing or inconsistent items before review
+- **Document work:** Your team's handoff requirements can become repeatable document checks in Reducto Atlas, with missing instructions or inconsistent support flagged before review
 - **Useful output:** Readiness list with missing/inconsistent items
 - **Why it matters:** Practical practitioner handoff and less repeat reading
 - **Product fit:** Atlas
@@ -283,7 +283,7 @@ Facts and prior professional experience are separated from proposed workflows. Q
 ## 26. Mani Mangalathumadam
 - **Supported responsibility:** Conduent confirms Mani leads global shared-services strategy and execution and oversees procurement and real estate. His biography describes establishment of a shared-services organization during a divestiture, plus enterprise transformation and digital enablement experience.
 - **Specific task:** Reconcile supplier changes in shared-services review
-- **Document work:** Reducto Atlas can check the agreement and amendments against procurement or invoice documents, separating missing support from mismatched terms
+- **Document work:** Procurement and invoice reviewers can use Reducto Atlas to check supplier agreements and amendments against the supporting transaction documents
 - **Useful output:** Clause/transaction exceptions separated from missing support
 - **Why it matters:** Consistent procurement review across shared-service teams
 - **Product fit:** Atlas
@@ -294,7 +294,7 @@ Facts and prior professional experience are separated from proposed workflows. Q
 ## 27. Mark McGinn
 - **Supported responsibility:** Current leadership bio assigns the Office of the CEO and Enterprise Program Management Office, aligning strategy across programs and major transformation initiatives; also global real estate and business continuity.
 - **Specific task:** Validate program checkpoint evidence
-- **Document work:** Reducto Atlas can assemble the requirement, change and acceptance documents into a review table, flagging claims without matching support
+- **Document work:** At a checkpoint, Reducto Atlas can prepare a review table from the approved requirements, changes and acceptance documents
 - **Useful output:** Requirement/change/acceptance review table
 - **Why it matters:** PMO challenge and accountability for readiness reports
 - **Product fit:** Atlas
@@ -326,7 +326,7 @@ Facts and prior professional experience are separated from proposed workflows. Q
 ## 30. Denise Adaway
 - **Supported responsibility:** Company bio confirms responsibility for Government Payments strategy, delivery execution and business performance; article addresses identifying missing, conflicting or unusual information before benefit issuance.
 - **Specific task:** Prepare documentary support for payments exceptions
-- **Document work:** Reducto Atlas can prepare that document review by grouping the relevant files and checking identifiers, dates and required support across them
+- **Document work:** For a payments exception, grouping the correspondence and forms in Reducto Atlas lets the team check identifiers, dates and required support across the files
 - **Useful output:** Cross-file identifier/date/support discrepancies
 - **Why it matters:** Payments exception resolution without eligibility or issuance decisions
 - **Product fit:** Atlas
@@ -347,7 +347,7 @@ Facts and prior professional experience are separated from proposed workflows. Q
 ## 32. Shanker Balakrishnan
 - **Supported responsibility:** 2026 company event page confirms VP title. September byline addresses trusted data, flexible Medicaid operations, governance and practical AI.
 - **Specific task:** Resolve conflicts in state-specific implementation requirements
-- **Document work:** Reducto Atlas can organize the relevant instruction, specification and readiness documents around the team's checks, with discrepancies held for review
+- **Document work:** A delivery reviewer can bring the state instruction, implementation specification and readiness documents into Reducto Atlas for the team's configured checks
 - **Useful output:** Evidence-backed requirement discrepancy list
 - **Why it matters:** Governed Medicaid delivery preparation
 - **Product fit:** Atlas
@@ -389,7 +389,7 @@ Facts and prior professional experience are separated from proposed workflows. Q
 ## 36. Bill Nicholson
 - **Supported responsibility:** Conduent’s May 5, 2022 healthcare-payer recognition release names Nicholson General Manager, Commercial Healthcare. His quote discusses strategic investments in payer services aimed at operating efficiency, compliance, member experience and adaptability. This is individual primary-source business context, but historical and not evidence of a current document-review project. Indexed profile activity includes shared back-office material; likes were not treated as his own work or announcements.
 - **Specific task:** Prepare healthcare operations packets under changing instructions
-- **Document work:** Reducto Atlas lets a healthcare team define the required documents and consistency checks for a packet, then review the missing or conflicting evidence in one place
+- **Document work:** Healthcare teams can build their required-document and consistency checks into a Reducto Atlas workflow, with missing or conflicting evidence collected for review
 - **Useful output:** Repeatable completeness/consistency review
 - **Why it matters:** Adaptable operating standard; historical leadership evidence dated explicitly
 - **Product fit:** Atlas
@@ -413,7 +413,7 @@ Facts and prior professional experience are separated from proposed workflows. Q
 ## 38. Joseph Turner
 - **Supported responsibility:** Conduent Q&A identifies Joseph as a specialist integrating advanced AI in legal work. He discusses document review, processing and privilege-log automation. Current public profile identifies Conduent and participation in its 2026 Google/Viewpoint activity.
 - **Specific task:** Prepare and verify evidence for privilege-log entries
-- **Document work:** Reducto can supply source-linked document fields to a legal application, and Atlas can organize those fields against the team's preparation checklist for review
+- **Document work:** For privilege-log preparation, Reducto can supply source-linked document fields to the legal application; Atlas offers a workspace to organize them against the team's checklist
 - **Useful output:** Proposed fields and supporting passages for specialist review
 - **Why it matters:** Legal defensibility alongside existing Viewpoint AI
 - **Product fit:** API and Atlas
@@ -479,7 +479,7 @@ Facts and prior professional experience are separated from proposed workflows. Q
 ## 44. Vaibhav Kotangale
 - **Supported responsibility:** Public profile lists Conduent experience and Automation Anywhere credentials in Document Automation, IQ Bot, prompt engineering for extraction, and Agentic Process Automation. Deepline's fresh role record specifically names OCR, Hyperscience and HITL forms.
 - **Specific task:** Debug layout/table failures and downstream exceptions
-- **Document work:** Reducto's APIs preserve document layout, table structure and source locations for downstream checks, so developers can inspect where a bad value came from
+- **Document work:** Developers using Reducto's APIs can inspect the layout, table structure and source location behind an extracted value when a form fails
 - **Useful output:** Structured tables/source locations plus distinct check failures
 - **Why it matters:** Less opaque preprocessing and correction in existing automation
 - **Product fit:** API and Atlas
@@ -546,7 +546,7 @@ Facts and prior professional experience are separated from proposed workflows. Q
 ## 50. Dianna Lydiard
 - **Supported responsibility:** Company bio states she develops/implements quality data-management systems and works with Maven to tailor public-health systems to agency needs. Coauthored article discusses data standards and reconciliation.
 - **Specific task:** Reconcile documentary conflicts before accepting public-health data
-- **Document work:** Reducto Atlas can put the conflicting dates, identifiers and supporting passages side by side for a specialist to review
+- **Document work:** A specialist can review conflicting dates, identifiers and their supporting passages together in Reducto Atlas before accepting the record
 - **Useful output:** Side-by-side values and supporting passages for correction
 - **Why it matters:** Subject-matter data quality and evidence behind corrections
 - **Product fit:** Atlas
