@@ -16,3 +16,8 @@ Confirmed completed customer call, 3:30–4 PM ET. Full Circleback transcript `Z
 ## Evidence quality
 
 Granola note f9dbf28b-5abb-42db-8ca9-fd07a6b401e9 is the same event. Its AI summary incorrectly says no usable call content; its actual transcript contains Todd discussion following ambient audio. Used full speaker-labeled Circleback instead. Latest account Gong index still ends Nov13; no fresh CTO Gong tools exposed. No customer follow-up found in bounded Gmail search before draft creation. Checked 2026-11-17T21:12:27Z.
+
+
+## Later November 17 — critique and source re-verification
+
+[Detailed critique](../outputs/2026-11-17-todd-chandler-call-critique.md) adds timestamped coaching, qualified economics and a recommended next conversation. The custom Gong tools were available in this later review; the exact Todd Chandler person filter returned no calls. Live Circleback metadata and all 92 transcript segments were re-read and match the existing archive. [Source registry](../sources/2026-11-17-todd-call-review-evidence.json) records hashes and bounded Gmail/calendar checks. The earlier source-availability statement above remains a dated account of the first recap. No outreach or source-system write was performed.

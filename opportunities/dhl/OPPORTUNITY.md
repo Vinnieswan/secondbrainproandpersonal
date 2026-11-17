@@ -1,5 +1,17 @@
 # DHL opportunity brief
 
+## November 17, 2026 — Todd Chandler customs discovery and call critique
+
+[Detailed critique and recommended next conversation](outputs/2026-11-17-todd-chandler-call-critique.md) · [Full available transcript](transcripts/meetings/circleback/2026-11-17-todd-chandler.md) · [Source/coverage register](sources/2026-11-17-todd-call-review-evidence.json).
+
+**DGF New Zealand:** Todd confirms manual Manila entry into CargoWise. Cost is first priority; brokers currently check/sign every file. His phased goal is to replace offshore entry first and shorten checking only as confidence develops. Rough customer estimates are €80,000/year offshore cost, 75,000 clearances/year and five minutes checking each (6,250 hours; about NZD375,000 of effort at his NZD60/hour assumption). His €250,000–€300,000 combined estimate is not validated savings, budget or Reducto deal size. Thirty-second review remains aspirational.
+
+**Competition and next step:** iCAP and an unnamed NZ/Australia-specific alternative under trial in Australia. Todd explicitly asks for comparable customs-preparation implementation history. Vinnie committed to information/relevant freight examples; reference scope/shareability remain unverified. Todd plans to check with the team and arrange a discussion; evaluator names, date, integration, acceptance measures, funding and post-test decision remain open. No approved POC or buying commitment.
+
+**Seller assessment:** useful business discovery and tailored customs demo; long product/POD explanations delayed economics. The reference concern needs a direct evidenced answer, and the next conversation needs named evaluators, a date and an agreed decision. Assess removable offshore spend separately from later broker capacity. Keep broker sign-off explicit and qualify the CargoWise handoff. These are recommendations, not customer commitments.
+
+The existing follow-up remains a Gmail draft in the bounded same-day readback. A primary-calendar Todd search through November 30 returned only this meeting, with coverage limitations recorded. No email, calendar, CRM or workflow change was made. Keep this separate from Filipe's Supply Chain POC.
+
 ## November 13 2026 — brief for Dan Teller
 
 [Two-page opportunity overview](deliverables/2026-11-13-dan-opportunity-brief/DHL%20opportunity%20overview%20for%20Dan.docx) · [Readable copy](deliverables/2026-11-13-dan-opportunity-brief/DHL%20opportunity%20overview%20for%20Dan.md) · [Requirements and evidence](deliverables/2026-11-13-dan-opportunity-brief/EVIDENCE.md).

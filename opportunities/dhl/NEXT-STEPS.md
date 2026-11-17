@@ -1,5 +1,21 @@
 # DHL next steps
 
+## November 17, 2026 — Todd Chandler / DGF New Zealand customs
+
+Source: [full call](transcripts/meetings/circleback/2026-11-17-todd-chandler.md), [critique](outputs/2026-11-17-todd-chandler-call-critique.md), [coverage](sources/2026-11-17-todd-call-review-evidence.json). Separate from DSC.
+
+**Stated on the call, completion unverified:** Vinnie to send information and return with relevant freight examples; Todd to check project status with his team that day and get them to speak with Vinnie. No evaluator names, follow-up date or approved comparison was agreed. The previously saved follow-up remains DRAFT in the bounded same-day Gmail results.
+
+**Recommended seller actions, not agreed customer tasks:**
+
+1. Verify a shareable customs-preparation reference: deployed scope, geography, receiving system and measured result. Be explicit if a directly comparable reference is unavailable.
+2. Obtain the evaluating team's names/roles and agree a conversation date. Clarify iCAP versus the Australia trial, evaluation progress, selection timing and local/group approval authority.
+3. Validate which portion of the estimated €80,000 Manila charge can stop and when. Cost software/usage, implementation, CargoWise handoff, exceptions and support. Treat later broker time reduction as a separate capacity/cost case.
+4. Trace one representative packet into CargoWise with the process owner. Establish required fields, input mix, exception/review/sign-off path, actual integration mechanism and implementation owner.
+5. If the team wants a comparison, agree source packets and ground truth, reviewers, quality/review-effort/total-cost measures, a review date and the resulting business decision. No fixed test size or pass threshold has been accepted.
+
+Do not carry forward complete automation, 30-second checking, achieved savings, POC approval, budget or a purchasing timetable as facts. The recommendation is a focused qualification conversation before an open-ended POC.
+
 ## November 16, 2026 — proposed Javier meeting outcome
 
 For November 17, seek Javier’s actual regional customs priority, one country/workflow and operating owner, representative source packets and ground truth, a measurable preparation-cost/quality/readiness criterion, and the customs application/funding decision path. These are seller recommendations, not agreed customer actions. Use [the prepared agenda](outputs/2026-11-17-javier-tavella-agenda.md).

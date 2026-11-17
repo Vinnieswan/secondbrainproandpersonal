@@ -1,5 +1,11 @@
 # DHL
 
+## November 17, 2026 — Todd Chandler call critique
+
+[Full critique](outputs/2026-11-17-todd-chandler-call-critique.md) · [Readable full transcript](transcripts/meetings/circleback/2026-11-17-todd-chandler.md) · [Evidence and calculation register](sources/2026-11-17-todd-call-review-evidence.json).
+
+Confirmed DGF NZ manual Manila-to-CargoWise work, cost priority, broker sign-off and competitive evaluation. The critique recommends earlier economics, shorter product explanation, verified comparable customs references and a dated conversation with named evaluators. Customer cost estimates are not savings or budget; the 30-second review idea is aspirational. No approved POC or new customer commitment. Current brief and next steps now include this workstream separately from DSC. Existing follow-up is still a draft in bounded readback; no outreach or source-system writes.
+
 ## November 17, 2026 — Javier declined today's slot
 
 Verified 2026-11-17T17:36:44.623Z: Javier Tavella declined the November 17, 2:30–3:00 PM ET invitation. Decline email received at 12:19:12 PM ET; full invite.ics is METHOD:REPLY with PARTSTAT=DECLINED, blank COMMENT, and the original event UID/time. It contains no explanation or counterproposal. The live event remains **confirmed**, with Vinnie as organizer and James/Vinnie accepted. This is an attendee decline, not proof the event was cancelled or the opportunity lost.

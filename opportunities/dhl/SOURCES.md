@@ -1,5 +1,15 @@
 # Source register and reconciliation
 
+## November 17, 2026 — Todd Chandler customs call and critique
+
+**C-DHL-20261117-TODD:** Circleback ZvjT3JRiDj3oqyZGiZh5Y, scheduled November 17, 3:30–4:00 PM ET. [Original full transcript JSON](transcripts/meetings/circleback/2026-11-17-todd-chandler.json) retained unchanged; [readable full transcript](transcripts/meetings/circleback/2026-11-17-todd-chandler.md) adds navigation. Re-read live metadata and full transcript: all 92 segments match the archive, from 03:57.16 through 29:09.36 recording offset. Exact content hashes, tools, retrieval times, calculations and limits are in the [evidence register](sources/2026-11-17-todd-call-review-evidence.json).
+
+[Provider metadata and generated notes/action items](sources/meetings/2026-11-17-todd-chandler-circleback-notes.json) are separately labeled. Transcript controls over summary wording. Granola f9dbf28b-5abb-42db-8ca9-fd07a6b401e9 is the same event; the discovery page is exhausted. Its earlier ambient-only summary does not negate the substantive Circleback record. Exact-person custom Gong lookup returned no matches, not proof of no recording.
+
+[Same-day Gmail readback](sources/email/2026-11-17-todd-call-review-refresh.json) returned the existing unsent draft only, no continuation. [Bounded primary-calendar Todd search](sources/2026-11-17-todd-call-review-calendar-refresh.json) returned the completed meeting only through November 30; differently named events can be missed. No source-system write. Signed recording/join URLs and passcodes were excluded from new metadata.
+
+[Critique](outputs/2026-11-17-todd-chandler-call-critique.md) distinguishes customer testimony, arithmetic, seller claims and recommendations. Cost estimates, statutory statements and assumed AI error patterns are not independently verified; review-time aspirations and generic reference claims are not accepted results or commitments.
+
 ## November 3, 2026 — contact-map application provenance
 
 **S-DHL-20261103-CONTACT-MAP:** The [private generated snapshot](outputs/dhl-contact-map/data/dhl.json) records input hashes for the active contact roster, region/country coverage, original November 2 Granola transcript, screenshot concordance and three original images. The [offline builder](outputs/dhl-contact-map/scripts/build_data.py) is restricted to those inputs. The source call is Emtiaz Ahamed Emon, transcribed as Iman; his account is adviser evidence, not verified reporting lines. The application performs no enrichment or CRM writes. [Validation](outputs/dhl-contact-map/validation/checks.json) and [container persistence check](outputs/dhl-contact-map/validation/container-smoke.json) describe the tested scope. The hosted internal URL remains pending deployment.

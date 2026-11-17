@@ -1,5 +1,7 @@
 # DHL account and opportunity workspace
 
+**Latest DGF NZ update — November 17, 2026:** [Todd Chandler call critique](outputs/2026-11-17-todd-chandler-call-critique.md) and [full available transcript](transcripts/meetings/circleback/2026-11-17-todd-chandler.md). Customer confirms manual customs entry into CargoWise, cost priority and broker sign-off; a team comparison is prospective, with references, economics, authority and a date still to qualify. See CURRENT.md for evidence and status. This is separate from the DSC evaluation.
+
 **Latest DSC update — November 13, 2026:** [completed technical discussion](updates/2026-11-13-technical-discussion.md) and [full available Granola transcript](transcripts/meetings/granola/2026-11-13-technical-discussion.md). Filipe will consolidate criteria/scenarios and return November 16–20; Ryan committed to share pipelines with Alexandre. Global and regional self-service ownership clarified; numeric acceptance and rollout/commercial decisions remain open. See CURRENT.md for controlling dated context.
 
 **November 3, 2026 visual follow-up:** [Emon's diagrams are now linked to the relevant transcript passages](updates/2026-11-03-emtiaz-emon-screenshot-transcript-map.md), with the seven-page parse and matching still screenshots preserved. [Read the transcript with screenshot cues](transcripts/meetings/granola/2026-11-02-emtiaz-emon-screen-linked.md).

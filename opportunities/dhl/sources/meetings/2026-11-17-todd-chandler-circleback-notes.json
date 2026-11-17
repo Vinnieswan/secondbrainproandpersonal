@@ -1,0 +1,64 @@
+{
+  "provider": "Circleback",
+  "source_tool": "ReadMeetings",
+  "retrieved_at": "2026-11-17T21:48:55Z",
+  "classification": "Provider metadata and AI-generated notes/action items; transcript takes precedence for actual statements and commitments.",
+  "meeting": {
+    "id": "ZvjT3JRiDj3oqyZGiZh5Y",
+    "name": "DHL NZ & Fiji <> Reducto | Cutting Manual Review",
+    "createdAt": "2026-11-17T20:29:33.629Z",
+    "duration": 1749.658,
+    "notes": "#### Overview\n* DHL NZ is looking at AI to replace the Manila shared service center that keys customs data into CargoWise, mainly to cut cost\n* Todd sees about **€250,000–300,000** on the table, and his stated first stage is eliminating the shared service center\n* Todd liked the customs prep workflow demo, and said it matches what he envisioned\n* Todd wants to know if Reducto has a track record in customs document prep, since ICAP is the group's known solution and a bespoke system is being trialed in Australia\n* Todd will check in with his team on the project today and may introduce Vinnie by email for a proof of concept\n\n#### Why DHL NZ wants AI\n* Cost is the number one driver, and Todd expects better accuracy and consistency as a byproduct of replacing the people in Manila who key in the data today\n* Customs data entry is fully manual today, with the Manila team reading documents and typing them into CargoWise, though DHL NZ has automation elsewhere\n* In NZ and Australia the individual broker signs each customs entry and risks personal and company fines, so brokers check every file, which Todd says often takes longer than keying it themselves\n* DHL is looking at ICAP, the group solution, and a local solution available in New Zealand and Australia\n\n#### Reducto vs. OCR and LLMs\n* Vinnie says legacy OCR works well on templated, uniform documents, but invoices and bills of lading for customs are rarely consistent\n* LLMs are capable but non-deterministic, and token costs make it hard to get both accuracy and a workable cost profile\n* Vinnie pitched Reducto's models as built over three years on edge cases from every industry, working without retraining or retooling\n* Vinnie said Reducto beats Llama Extract, Datalab, and GPT 5.5 on benchmarks\n\n#### Proof of delivery barcode demo\n* Vinnie showed a **15**-page proof of delivery packet from a DHL Supply Chain proof of concept, which was parsed, split, and run through a barcode-only extraction schema\n* The extraction pulled barcodes despite faint handwriting and pages scanned in the wrong orientation\n* DHL Supply Chain currently uses separator pages to find each barcode\n* Output can go to downstream systems as JSON or through code\n\n#### Customs prep workflow demo\n* Vinnie's mock workflow classifies a document packet, sends each document to extraction, reconciles the data, and produces a review report for the broker\n* The report marks each shipment as approved for preparation, hold for evidence, or rejected, with next actions, and cites source documents and pages for each value\n* DHL NZ's own approval logic can be embedded in the workflow\n* Packet processing from ingestion to extraction took about **3–4** minutes, and Todd agreed that customs logic is deterministic\n\n#### Savings math and phased goals\n* Manila shared service costs about **€80,000** a year\n* Broker checking takes about **5** minutes per clearance across about **75,000** clearances a year, or roughly **6,250** hours at about **$60** an hour, which Todd put at roughly **NZ$370,000**, or about **€200,000**\n* Todd estimates **€250,000–300,000** in total is on the table\n* Stage one is eliminating the shared service center, and stage two is building enough trust that brokers check only the few fields where the AI tends to err, cutting review to about **30** seconds from **5** minutes\n* Todd's team works two shifts\n\n#### Track record vs. ICAP\n* Todd asked whether Reducto has done customs document prep for DHL or another freight company, since ICAP is a known quantity and the system being trialed in Australia is built for NZ and Australia customs\n* Reducto has worked with a few freight companies, but not DHL Supply Chain, which is mid-stage, and Vinnie said he'd follow up with names\n* Todd will compare what his team has seen from other options against what Reducto could deliver\n",
+    "attendees": [
+      {
+        "name": "Vinnie Vaswani",
+        "email": "vinnie@reducto.ai"
+      },
+      {
+        "name": "James Gashi",
+        "email": "james@reducto.ai"
+      },
+      {
+        "name": "Todd Chandler",
+        "email": "todd.chandler@dhl.com"
+      }
+    ],
+    "actionItems": [
+      {
+        "id": 32974796,
+        "title": "Check in with NZ team on the AI project and intro them to Vinnie",
+        "description": "Todd planned to touch base today to see where they are, then have them talk with Vinnie. Vinnie suggested an email intro and offered a quick proof of concept.",
+        "assignee": {
+          "name": "Todd Chandler",
+          "email": "todd.chandler@dhl.com"
+        },
+        "status": "PENDING"
+      },
+      {
+        "id": 32974798,
+        "title": "Get back to Todd on freight companies using Reducto for customs document prep",
+        "description": "Todd asked about Reducto's track record versus ICAP and the system being trialed in Australia. Vinnie said he can share which freight companies they work with.",
+        "assignee": {
+          "name": "Vinnie Vaswani",
+          "email": "vinnie@reducto.ai"
+        },
+        "status": "PENDING"
+      },
+      {
+        "id": 32974800,
+        "title": "Send Todd information on Reducto",
+        "description": "Vinnie offered to send info to share with the DHL team evaluating options.",
+        "assignee": {
+          "name": "Vinnie Vaswani",
+          "email": "vinnie@reducto.ai"
+        },
+        "status": "PENDING"
+      }
+    ],
+    "insights": {},
+    "tags": []
+  },
+  "redactions": [
+    "Signed recording URL, meeting join URL/passcode and invitation UID omitted."
+  ]
+}
