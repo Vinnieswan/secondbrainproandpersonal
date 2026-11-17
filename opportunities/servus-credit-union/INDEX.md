@@ -63,3 +63,4 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 
 
 - [Nov 17 evaluation timing, competitor and pricing clarification](sources/email/2026-11-17-timing-comparator-cost-clarification.md).
+- [November 17 sent testing-timing and cost follow-up](sources/email/2026-11-17-sent-testing-timing-cost-followup.md) — sent verified; waiting for customer timing/results.
