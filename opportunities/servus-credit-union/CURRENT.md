@@ -192,3 +192,13 @@ The full transcript is the primary evidence. This historical import does not sup
 Salesforce read verifies Servus Credit Union Land (`006an00000xGpyAAAS`): $80,000 Amount, Best Case, 3. Technical & Business Validation, close January 15, 2027 (next-quarter date, not Q4). Vinnie reported in the November 16 internal forecast call that the evaluation had started and schema optimization was ongoing. He described expansion introductions through Muhammad Shalwani as conditional on success in the initial use case. His claim that internal tests slightly beat the named Azure/Sonnet comparison and that cost could decide the outcome is seller-reported, not a customer-validated result, accepted scorecard or purchase commitment. The transcript's exact model naming is unverified; confirm the actual comparison stack before repeating it externally.
 
 [Original transcript excerpt and Salesforce snapshot](sources/2026-11-16-forecast-reconciliation.md).
+
+## November 17, 2026 — validation inputs and decision gates reconciled
+
+Boyan's November 13 email identifies eight completed financial-statement KEYs as current test truth and says he sent Mapping v4 with a Standard Item Definitions tab. Ryan's November 16 reply acknowledges the eight keys but says the mapping file received was v3 without that tab, requesting v4 before validation. No newer Servus email or secure-transfer notice was found in exhausted targeted Gmail searches through this review; receipt via other channels remains unverified, so do not call v4 definitively outstanding.
+
+Ryan reports configuration dated November 13, viewer Version 8, 166 standard items plus PROPOSE_NEW/NOT_APPLICABLE, updated period/operator conventions and approved wording examples. These are seller implementation claims, not independently validated outputs. The emailed Studio link is reported open until November 20, superseding the older November 17 link; live link access was not tested.
+
+Ryan proposes a shared dataset/scorer/processing stage, explicit PROPOSE_NEW scoring and repeated runs or recorded variation. No customer agreement to these precise practices or completed comparative result was found. Boyan hopes to source ten more borrowers; their arrival is unverified. After validation, Boyan sees possible further document testing, internal Azure, or Reducto, subject to wider stakeholder views. This is not a selected vendor or committed purchase.
+
+Next: internally confirm v4 receipt and Definitions tab incorporation, then align scoring and validation timing with Boyan/Quamran. Preserve the initial financial-statement scope and avoid representing proposed comparison practices as agreed criteria. [Evidence and original message excerpts](sources/email/2026-11-17-validation-inputs-review.md).
