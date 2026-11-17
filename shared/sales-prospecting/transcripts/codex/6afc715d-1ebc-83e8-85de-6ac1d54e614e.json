@@ -1,0 +1,85 @@
+{
+  "thread_id": "6afc715d-1ebc-83e8-85de-6ac1d54e614e",
+  "account": "sales-prospecting",
+  "title": "Explain Benchmark Fragility",
+  "source": "Codex app read_thread",
+  "messages": [],
+  "incremental_updates": [
+    {
+      "retrieved_at": "2026-11-17T15:46:27.487Z",
+      "coverage": {
+        "description": "All available visible messages across two pages. Shared Reducto sales education, not account-specific evidence. Blog claims attributed to source chat; unresolved inline citation tokens retained.",
+        "older_history_already_preserved": false,
+        "has_more_older_pages": false,
+        "error": null
+      },
+      "messages": [
+        {
+          "id": "24d1fac7-ade2-4e1f-8b04-8557e48e9b99",
+          "role": "user",
+          "text": "so in short, benchmarks are bullshit unless you test them with your documents and your own use case",
+          "turn_id": "24d1fac7-ade2-4e1f-8b04-8557e48e9b99",
+          "turn_started_at": 1794929384.454,
+          "turn_completed_at": 1794929389.228121
+        },
+        {
+          "id": "647a1b64-fbec-5f0d-b047-8e2c909bb9b1",
+          "role": "assistant",
+          "text": "Pretty much—but **benchmarks are a starting point, not a buying decision.**\n\nThey help you shortlist tools. Testing on your own documents tells you which actually works for your use case. And inspecting the errors tells you whether a lower score means lost information or just different formatting.\n\n**“Won the benchmark” doesn’t necessarily mean “best for your business.”**",
+          "turn_id": "24d1fac7-ade2-4e1f-8b04-8557e48e9b99",
+          "turn_started_at": 1794929384.454,
+          "turn_completed_at": 1794929389.228121
+        },
+        {
+          "id": "c54fa93a-20db-43ac-838c-cb42eaf83abb",
+          "role": "user",
+          "text": "i am still confused by this: On 9 of 12 benchmarks, the original gap between first and second was smaller than the median parser’s score loss after tilting. This shows the minuscule differences that benchmarks are working with: small variations in the document sets, even with the exact same content, can drastically change the results.\n\n\nPlease explain again",
+          "turn_id": "c54fa93a-20db-43ac-838c-cb42eaf83abb",
+          "turn_started_at": 1794929317.194,
+          "turn_completed_at": 1794929322.049016
+        },
+        {
+          "id": "bc100528-dae4-5f51-a8ba-20516296a840",
+          "role": "assistant",
+          "text": "It means **the winner’s lead was smaller than the score change caused by slightly tilting the pages.**\n\nImagine one benchmark gives these results:\n\n- First place: **95**\n- Second place: **94**\n- The winner’s lead: **1 point**\n\nThen they tilt the pages slightly and test again. The typical parser loses **2 points**.\n\nCompare those numbers: **a 1-point winning lead versus a 2-point effect from tilting the page.** The small visual change affects scores more than the gap separating the top two tools.\n\nThey found this situation on **9 of the 12 benchmarks**.\n\nThink of a race where someone wins by one second, but a slight breeze can change runners’ times by two seconds. The winner still won that race—but you’d hesitate to say they’re definitively the fastest under slightly different conditions.\n\nOne important detail: **this comparison alone doesn’t mean the winner must change.** If every parser loses exactly two points, the order stays the same. Rankings change when some parsers lose more than others. The tiny original gaps make that easier to happen.",
+          "turn_id": "c54fa93a-20db-43ac-838c-cb42eaf83abb",
+          "turn_started_at": 1794929317.194,
+          "turn_completed_at": 1794929322.049016
+        },
+        {
+          "id": "a842424d-c628-4ec4-8b26-9c39d98f7f93",
+          "role": "user",
+          "text": "explain the following to me\n\n\n\n## Our findings\n\n### Small changes reorder the leaderboards\n\nAcross all tested parsers and benchmarks, the median relative score drop after tilting was 2.3%. Yet first place changed on 8 of 12 benchmarks, showing just how narrow the margins are at the top.\n\n\n\nOn 9 of 12 benchmarks, the original gap between first and second was smaller than the median parser’s score loss after tilting. This shows the minuscule differences that benchmarks are working with: small variations in the document sets, even with the exact same content, can drastically change the results.\n\n\n\n### Preserving data can still result in a zero\n\nIn a ParseBench-2 regression table, a parse of a table preserved every coefficient and standard error but placed each standard error in its coefficient’s cell rather than on a separate row. It scored zero. Another parse preserved all text and strikethroughs on a strikeout page but omitted decorative styling. It also scored zero. You can inspect [**both examples**](https://parsejudge.com/parsebench-2).\n\nIn both cases, the content was preserved in its entirety; a human annotator would have done no better. However, strict grading rules mean that it can appear as though these parsers missed the mark entirely.\n\nThese cases show why both benchmarks and their individual scores deserve full context: a representation mismatch can receive the same score as missing information.",
+          "turn_id": "a842424d-c628-4ec4-8b26-9c39d98f7f93",
+          "turn_started_at": 1794929149.637,
+          "turn_completed_at": 1794929154.632431
+        },
+        {
+          "id": "f761a54e-b4ab-5ad2-b1ca-5880888b1277",
+          "role": "assistant",
+          "text": "There are **two separate problems** being described: rankings can change easily, and scores can make useful results look like failures.\n\n**1. “Small changes reorder the leaderboards”**\n\nImagine two parsers receive these scores. These are made-up numbers:\n\n| Parser | Original page | Slightly tilted page |\n|---|---:|---:|\n| A | 95 | 92 |\n| B | 94 | 93 |\n\nA initially wins by only **one point**. After tilting, both get worse, but A loses more points—so B becomes the winner.\n\nThe document still says exactly the same thing. A small change in how it looks changes which parser gets called “the best.”\n\nThat explains the two statistics:\n\n- **“Median relative score drop was 2.3%”** means the middle score decrease was 2.3% of the original score. For example, a score of 90 would fall to about 87.9. “Median” means the middle result when the decreases are sorted.\n- **“On 9 of 12 benchmarks…”** means the gap separating first and second was smaller than the typical damage caused by tilting the pages. The winning margin was tiny compared with the effect of a small visual change.\n\n**The point:** being ranked #1 may reflect a narrow advantage that doesn’t hold up when documents look slightly different.\n\n**2. “Preserving data can still result in a zero”**\n\nImagine the original table says:\n\n| Item | Value |\n|---|---:|\n| Estimated effect | 5 |\n| Uncertainty around that estimate | 0.2 |\n\nThe parser instead writes:\n\n| Item | Value |\n|---|---|\n| Estimated effect | 5 (uncertainty: 0.2) |\n\nThe same numbers and their relationship are preserved. But the grader expects the uncertainty on its own row. Because the structure doesn’t match its rules, it gives the result zero.\n\nThe other example is similar: the parser kept the words and crossed-out text but left out decorative styling—and still received zero.\n\n**“Representation mismatch” means the information is presented differently from the expected answer.** That differs from actually losing information, such as dropping the number 0.2 entirely.\n\nThe concern is that the score can hide that distinction. A zero might mean “the information is missing,” or it might mean “the information is here, but formatted differently.”\n\nExact formatting can matter for some workflows. **You need to inspect what caused the low score to know whether it represents a real problem for your use case.**",
+          "turn_id": "a842424d-c628-4ec4-8b26-9c39d98f7f93",
+          "turn_started_at": 1794929149.637,
+          "turn_completed_at": 1794929154.632431
+        },
+        {
+          "id": "8887e94e-1428-469e-a64c-cd1635cdf14c",
+          "role": "user",
+          "text": "explain this blog post for me like i am 15 [https://reducto.ai/blog/benchbench-document-parsing-benchmarks](https://reducto.ai/blog/benchbench-document-parsing-benchmarks)",
+          "turn_id": "8887e94e-1428-469e-a64c-cd1635cdf14c",
+          "turn_started_at": 1794929014.836,
+          "turn_completed_at": 1794929024.244409
+        },
+        {
+          "id": "375b46a2-b0a0-5b26-a00c-1e151da9eb62",
+          "role": "assistant",
+          "text": "The main idea: **a document AI winning a benchmark doesn’t automatically mean it’s the best at reading your documents. Sometimes the test itself is too sensitive or grades the wrong things.**\n\nThink of a benchmark as a school exam for AI. A document parser takes PDFs and scans and turns them into information a computer can use. The benchmark grades its work.\n\nReducto tested eight parsers across 12 benchmarks, then tilted the same pages slightly—just 2–4 degrees. **First place changed on eight of the 12 tests**, even though the pages contained the same information. That suggests the rankings can be fragile. :chatgpt-content-reference{index=\"0\"}\n\nThe post also describes outputs that preserved all the information but received zero because their formatting differed from what the grader expected. Imagine getting a math answer right but receiving no credit because you put it beside the question instead of underneath it. :chatgpt-content-reference{index=\"1\"}\n\nReducto proposes using an AI judge that looks at the original page and checks whether the information survived. But that judge isn’t perfect: it agreed with human reviewers 84% of the time **when both picked a winner**. Reducto also built the judge and sells a competing parser, so its results deserve scrutiny. :chatgpt-content-reference{index=\"2\"}\n\n**For your sales conversations:** the useful takeaway is, “Let’s compare the tools on your actual documents and inspect the errors that affect your workflow.” The post supports that approach; it doesn’t prove Reducto always wins.",
+          "turn_id": "8887e94e-1428-469e-a64c-cd1635cdf14c",
+          "turn_started_at": 1794929014.836,
+          "turn_completed_at": 1794929024.244409
+        }
+      ]
+    }
+  ],
+  "latest_observed_updated_at": 1794929393.595253
+}
