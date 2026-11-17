@@ -89,3 +89,13 @@ User rejected the evaluation-oriented solution paragraphs after inspecting Jerem
 ## 2026-11-17 — Jeremy email editorial review
 
 User asked whether Jeremy Gallant’s Nooks email sounds AI-written. Reviewed the supplied text against the recent field-rewrite context. Identified a dense podcast recap, abstract pain wording and an overloaded solution/benefit paragraph; proposed a shorter observation, concrete pain question and source-linked extraction explanation. The revised draft is a proposal, not approved copy. No Salesforce/Nooks changes or sends. [Original supplied email, critique, proposed revision and visible-session coverage](deliverables/2026-11-17-jeremy-email-review.md). Local execution was unavailable due to a symlinked writable root; context and persistence used authenticated GitHub.
+
+## 2026-11-17 — All 50 contacts rewritten in approved email style
+
+User approved the fuller Jeremy email explanation and explicitly requested the same style across all 50 FM contacts' Salesforce fields. Wrote all 50 Contact records and verified all 150 intended Dynamic Hook, Persona Pain and Persona Solution values by exact Salesforce readback. There were 148 changed values; Emilie Calvez and Jay Baskaran retained existing observation sentences that already fit. Every solution now identifies Atlas as a platform for automating document workflows, then gives a concrete, role-specific example. Pain remains a question; existing research observations are retained or shortened. Names, titles, account links and emails passed unchanged readback.
+
+Nooks synced all 50 existing prospects with zero errors and zero new prospects. Verified all 45 existing emails are ready, unsent manual drafts referencing all three merge fields; sequence delivery count remains zero. Fixed subject, greeting, CTA and signature were not edited. A fresh native-rendered preview was unavailable because the computer-use runtime could not initialize on the symlinked workspace writable root. Sync receipts and stored templates were verified; do not claim fresh rendered preview verification. Prior five enrollment/email blockers and Suman's non-FM address remain outside this copy update.
+
+[Current all-50 copy, scope and limitations](deliverables/2026-11-17-approved-style-rewrite/README.md) · [CSV](deliverables/2026-11-17-approved-style-rewrite/all-50-email-fields.csv) · [Before state and receipts](sources/salesforce/2026-11-17-approved-style-rewrite/) · [Visible conversation archive](transcripts/codex/01a1ea3b-4f91-7283-852e-521fd8df1860.md).
+
+Automatic approval review rejected the workspace-wide sync due to potential unrelated local commits. This task's files and account context were preserved through scoped authenticated GitHub writes instead.
