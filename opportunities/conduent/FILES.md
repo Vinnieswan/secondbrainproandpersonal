@@ -116,3 +116,7 @@ Generated November 10, 2026. Original files and historical versions remain in pl
 
 - outputs/2026-11-17-nooks-enrollment/: all 50 enrollment outcomes in CSV/JSON and completion report.
 - sources/nooks/2026-11-17-enrollment/: preflight, CRM/Nooks writes and readback, Deepline inputs, three run receipts/results and billing. final-verification.json is the complete source-system audit; earlier partial/timeout snapshots retain intermediate status.
+
+## November 17, 2026 personalization rewrite
+
+- outputs/2026-11-17-personalization-rewrite/: complete emails, final150fieldvalues, individual rationale/source references, originals, user request, quality review, product source refresh, Salesforce write/readback and existing Nooks sync receipts. Completion report separates local assembly, stored templates, sync and live-preview limitations.
