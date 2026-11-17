@@ -450,3 +450,8 @@ Gong import clarification (November 13, 2026): this is a second provider transcr
 ## November 17 — join-route correction
 
 Javier and Todd invitations contain Zoom links for today's current slots. Earlier Calendar connector omission is not a missing invitation link; readiness concern resolved at source level. No newer replacement/cancellation found in bounded search, and no call joined. [Source verification](sources/email/2026-11-17-join-route-verification.md).
+
+
+## November 17 — completed Todd NZ customs discovery
+
+[Customer priorities, cost estimates, next steps and draft receipt](updates/2026-11-17-todd-customs-discovery.md). Todd confirmed manual Manila-to-CargoWise entry, cost-led replacement goal, and need for customs-prep references before a team comparison. Estimated costs are not proven savings; broker sign-off remains required. Follow-up saved unsent to Todd with James copied; old scheduling chase preserved. No POC approval or calendar commitment. Separate from DSC evaluation.
