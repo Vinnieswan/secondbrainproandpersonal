@@ -1,5 +1,14 @@
 # DHL call and deal prep: November 17–20, 2026
 
+## November 17, 2026 UTC — relationship and demo-share clarification
+
+James's November 13 SDR readout reports that Ivan knows Bernardo. Treat this as an acquaintance lead only, not a shared reporting line, budget or buying process. Suggested neutral question: **“How, if at all, do your team and Bernardo's team coordinate on document workflows or technology evaluations?”** Keep each workstream independently qualified until the customer explains the connection.
+
+James's November 11 email to Ivan contains the replacement demo landing-page link. The complete build thread reports its expiry as **November 30 at 2:58 PM ET**, not the original link's November 18 expiry. Delivery of the replacement URL is verified; expiry is attributed to the build-agent report, and current link access/actual expiry metadata were not retested. Do not generate an expiry alert for Ivan's emailed demo based on November 18. This correction does not extend Ryan's separate DSC pipeline shares or the Gong recording share.
+
+[Source text and verification limits](../sources/email/2026-11-17-ivan-bernardo-relationship-demo-share.md).
+
+
 ## November 16 late evening ET — reschedules verified (checked 2026-11-17T04:42:29.568Z)
 
 - **Ivan: Friday November 20, 2–2:30 PM ET.** James emailed at 10:39 PM ET that he had rescheduled the call and sent an updated invitation at 10:40 PM. The live calendar matches. Ivan, Vinnie, Adit and Cherrica are **needsAction**; James is accepted. This supersedes Tuesday noon and the earlier tentative Friday options. Do not carry forward Adit's acceptance of the old slot or describe Ivan's attendance as confirmed.
