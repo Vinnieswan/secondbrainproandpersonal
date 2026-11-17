@@ -42,3 +42,7 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 ## November 16, 2026 — Nooks sequence
 
 - [Sequence link, first email and verification](research/nooks-sequence-2026-11-16/README.md)
+
+## November 17, 2026 — Nooks visibility correction
+
+- [Unarchived sequence and verified first email](research/nooks-sequence-2026-11-17/README.md)

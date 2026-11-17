@@ -1,3 +1,5 @@
+> **Current status, November 17:** The sequence is now unarchived (`enabled:true`) so it appears in Nooks. [Correction and current link](../nooks-sequence-2026-11-17/README.md). The November 16 archived-state description below is historical.
+
 # H&R Block Nooks sequence — November 16, 2026
 
 Created [H&R Block | Atlas & Document Agents](https://app2.nooks.in/workspaces/Qg6DCoFr0iccSjMI/sep/sequences/a6cd0771-6109-4459-a325-b1216350b888) in Vinnie Vaswani’s Nooks workspace, using the Nooks MCP to create and verify the sequence. The MCP exposes no step/template creation tool; the native Nooks app editor was used to save the first email.
