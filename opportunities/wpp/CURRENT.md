@@ -98,3 +98,12 @@ Salesforce read verifies WPP Land (`006an00000xHFYiAAO`): $150,000 Amount, Most 
 ## November 17, 2026 — next-call questions refreshed
 
 User explicitly confirmed this chat is the WPP project. The next-call priorities are agreed acceptance criteria, customer-owned corrected reference values, a fair Azure Content Understanding comparison, the initial funded deployment and approver, and a dated decision plan. [Focused questions and source qualifications](outputs/2026-11-17-next-call-questions.md). November 11–12 invoice delivery/schema messages were independently re-read through Attio; they confirm 1,900+ invoices supplied and per-invoice field applicability. The 20–50 calibration batch is an internal proposal, and the 262-file viewer is not certified accuracy. MSA review completion remains seller-reported; execution and economic-buyer authority remain unconfirmed. No new customer answers, evaluation execution, CRM changes or outreach.
+
+## November 17, 2026 — technical walkthrough email saved as draft
+
+At the user's request, an unsent Gmail draft to Shubhodeep Mukherjee, Lokesh Palaparthi and Hemant Singh was created and read back, copying Tom Kelshaw and Ryan Clymer. It says Tom asked Vinnie to arrange the team session and requests availability for a 30-minute walkthrough of setup, invoice results, schema questions and the Azure comparison. [Saved draft text](outputs/2026-11-17-team-walkthrough-email-draft.md) · [Gmail verification receipt](sources/email/2026-11-17-team-walkthrough-gmail-draft.json). No sent message or booked meeting is established; sending and scheduling remain open.
+
+
+## November 17, 2026 — post-call recap sent, walkthrough still a draft
+
+Gmail independently verifies Vinnie sent the Tom/Ryan recap at 15:22 ET. The technical-walkthrough outreach remains an unsent draft; no meeting is established. No duplicate follow-up created and no email sent by the scheduled check. [Original sent text and verified status](sources/email/2026-11-17-post-call-sent-status.md).
