@@ -48,3 +48,4 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 
 - [November 17 next-call questions](outputs/2026-11-17-next-call-questions.md) — acceptance criteria, customer reference data, Azure comparison, paid scope/approver, and a dated decision plan.
 - [November 17 independently refreshed customer email evidence](sources/email/2026-11-17-call-prep-refresh.md) and [October 6 full Attio transcript capture](transcripts/meetings/attio/2026-10-06-tom-kelshaw.md).
+- [November 17 team walkthrough email — saved unsent Gmail draft](outputs/2026-11-17-team-walkthrough-email-draft.md), with Tom and Ryan copied.
