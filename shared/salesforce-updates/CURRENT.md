@@ -25,3 +25,8 @@ Fresh Salesforce reads confirm WPP Land $150,000 / Most Likely / December 17, He
 ## November 17, 2026 — Hexaware evidence update, no forecast write
 
 Harshit confirms updated workflow and active multi-package testing, with clearer UI/outputs, but latest-run-only display is impeding comparison. Accuracy acceptance is still pending. November 16 internal bot report estimated ~28,400 credits/~$426 remaining, reported expiry Nov19; current exact balance and expiry timestamp are unverified, and report's Wednesday label conflicts with Thursday Nov19. Do not promote category or change amount from this signal. Prior Nov16 CRM snapshot remains historical, including unresolved $150K spoken movement/$100K Amount discrepancy. [Source and account next steps](../../opportunities/hexaware/sources/email/2026-11-17-testing-ui-and-trial-risk.md).
+
+
+## November 17, 2026 — Revantage timing risk reverified
+
+Live Salesforce Revantage (`006an00000xHFgjAAG`): $85,000, 2. Scope, Best Case, December 12 close. Edward's last checked customer reply is October 30 workload delay; Vinnie sent guide November 4 and timing/milestone follow-up November 16. No customer-confirmed test restart, decision deadline or mutual close plan found. December 12 remains seller forecast, at timing risk, not a buyer commitment. NextStep still contains old November 2/9 plan; no CRM/board edits or duplicate outreach. [Sources and coverage](../../opportunities/revantage/sources/email/2026-11-17-crm-timing-reconciliation.md).
