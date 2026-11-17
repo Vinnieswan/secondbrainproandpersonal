@@ -119,4 +119,4 @@ Generated November 10, 2026. Original files and historical versions remain in pl
 
 ## November 17, 2026 personalization rewrite
 
-- outputs/2026-11-17-personalization-rewrite/: complete emails, final150fieldvalues, individual rationale/source references, originals, user request, quality review, product source refresh, Salesforce write/readback and existing Nooks sync receipts. Completion report separates local assembly, stored templates, sync and live-preview limitations.
+- outputs/2026-11-17-personalization-rewrite/: complete emails, final 150 field values, individual rationale/source references, originals, user request, quality review, product source refresh, Salesforce write/readback and existing Nooks sync receipts. Completion report separates local assembly, stored templates, sync and live-preview limitations.

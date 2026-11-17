@@ -53,4 +53,4 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 
 ## November 17, 2026 personalization rewrite
 
-- [All 50 finished emails, individual rationale and verified Salesforce/Nooks changes](outputs/2026-11-17-personalization-rewrite/README.md). All150values verified; all50existingprospects synced; current live rendered previews unverified.
+- [All 50 finished emails, individual rationale and verified Salesforce/Nooks changes](outputs/2026-11-17-personalization-rewrite/README.md). All 150 values verified; all 50 existing prospects synced; current live rendered previews unverified.
