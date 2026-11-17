@@ -1,0 +1,153 @@
+{
+  "kind": "play_check",
+  "target": "/Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/marsh/sources/nooks/2026-11-17-enrollment/remaining-six-datagma.play.ts",
+  "checked": "local_artifact",
+  "scope": "Checks every exported Play without running it. Recognized dataset columns are physical SQL names known from static analysis; additional CSV passthrough columns are not included. Does not resolve a sample CSV or prove provider availability. Recognized row fields and tools are not exhaustive runtime coverage.",
+  "name": "remaining-six-datagma",
+  "exportName": "default",
+  "valid": true,
+  "issues": [
+    {
+      "code": "docflow_visualization_missing",
+      "severity": "warning",
+      "message": "HIGHLY RECOMMENDED: This play has no authored Mermaid visualization. Without one, users cannot see a clear business-language diagram of how this Play works; the dashboard can show only its inferred execution graph.",
+      "path": "docflow",
+      "hint": "Easy fix: add a short `/** @mermaid ... */` flowchart at the top of the file and one `// @mermaid-node` binding directly above each visible executable step. See docs/play-syntax-spec.md#authored-flow-presentation, then run `deepline plays check` again. This remains a non-blocking recommendation for compatibility."
+    }
+  ],
+  "inputSchema": {
+    "additionalProperties": false,
+    "type": "object",
+    "required": [
+      "contacts"
+    ],
+    "properties": {
+      "contacts": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "first_name",
+            "last_name",
+            "domain",
+            "linkedin_url"
+          ],
+          "properties": {
+            "first_name": {
+              "type": "string"
+            },
+            "last_name": {
+              "type": "string"
+            },
+            "domain": {
+              "type": "string"
+            },
+            "linkedin_url": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "fields": [
+      {
+        "name": "contacts",
+        "required": true,
+        "type": "unknown[]"
+      }
+    ]
+  },
+  "recognized": {
+    "outputs": [
+      {
+        "name": "rows",
+        "isDataset": false
+      }
+    ],
+    "tools": {
+      "names": [
+        "datagma_find_email"
+      ],
+      "coverage": "statically_recognized_only"
+    }
+  },
+  "runtimeLimit": {
+    "timeoutSeconds": 1800,
+    "memoryGiB": 1,
+    "cpu": 1,
+    "diskGiB": 3
+  },
+  "limits": {
+    "revisionStorage": {
+      "usedBytes": 2592,
+      "limitBytes": 1000000,
+      "withinLimit": true,
+      "breakdown": {
+        "sourceCodeBytes": 820,
+        "staticPipelineBytes": 405,
+        "staticPipelineV2Bytes": 560,
+        "bindingsBytes": 0,
+        "descriptionBytes": 0
+      }
+    },
+    "bundle": {
+      "usedBytes": 70020,
+      "limitBytes": 31457280,
+      "withinLimit": true
+    }
+  },
+  "featureFlags": [
+    {
+      "id": "docflow",
+      "label": "Docflow & Cell Provenance",
+      "enabled": true,
+      "reason": "Docflow is enabled for everyone."
+    }
+  ],
+  "toolGetterHints": [
+    {
+      "toolId": "datagma_find_email",
+      "lists": [],
+      "values": [
+        {
+          "name": "company_domain",
+          "expression": "result.fields.company_domain.value"
+        },
+        {
+          "name": "email",
+          "expression": "result.fields.email.value"
+        },
+        {
+          "name": "email_status",
+          "expression": "result.fields.email_status.value"
+        },
+        {
+          "name": "status",
+          "expression": "result.extractedValues.status.get()"
+        }
+      ],
+      "raw": "toolResponse.rawV2"
+    }
+  ],
+  "sourceHash": "631ae25133d27897d87ba6de1a7bd715751968c686acaf823c98cfa54d6f61a0",
+  "artifactHash": "d46314f563d3c8d2615e4e7ea75f8d3426c7763ba88c03ce08deb9ba9127c050",
+  "graphHash": "e0676b2a5bfaac8911a6a7d5a33751abea6db46c4af50e7d8994ac94b9e8e0c5",
+  "actions": {
+    "runExample": {
+      "command": "deepline run '/Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/marsh/sources/nooks/2026-11-17-enrollment/remaining-six-datagma.play.ts' --input-file <input.json>",
+      "note": "Runs the local file without publishing and may spend credits. Supply the indicated file; JSON input must match inputSchema."
+    },
+    "getFullCheckCmd": "deepline plays check '/Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/marsh/sources/nooks/2026-11-17-enrollment/remaining-six-datagma.play.ts' --full",
+    "getRunHelpCmd": "deepline run --help",
+    "publishCmd": "deepline plays publish '/Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/marsh/sources/nooks/2026-11-17-enrollment/remaining-six-datagma.play.ts' --expected-artifact d46314f563d3c8d2615e4e7ea75f8d3426c7763ba88c03ce08deb9ba9127c050"
+  },
+  "command_context": {
+    "active_organization": {
+      "org_id": "jh7dt1sq9yer8mz6vh35msphtx8cmjj7",
+      "org_name": "Reducto GTM"
+    },
+    "auth_scope": "global",
+    "metadata_source": "host_env"
+  }
+}

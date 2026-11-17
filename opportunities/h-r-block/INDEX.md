@@ -46,3 +46,7 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 ## November 17, 2026 — Nooks visibility correction
 
 - [Unarchived sequence and verified first email](research/nooks-sequence-2026-11-17/README.md)
+
+## November 17, 2026 — Contact enrollment
+
+- [14 enrolled, remaining 36 awaiting email-enrichment approval](research/nooks-enrollment-2026-11-17/README.md)
