@@ -53,3 +53,19 @@ For the three Salesforce fields, the rule should be: one relevant observation, o
 ## Status
 
 Editorial judgment and proposed draft only. No user approval of revised text is established. Existing fields and sequence drafts remain untouched. Source context: CURRENT.md and the November 16 direct solution rewrite deliverable.
+
+## Follow-up — does the revision explain Reducto?
+
+User: “okay that email sounds better but does it do a good job of explaining what Reducto is? be honest dont just cater to me”
+
+Assistant:
+
+Not fully. It explains one capability clearly, but Jeremy could come away thinking Reducto is just a PDF extraction tool. It doesn’t explain how extraction, checks and review fit together into a workflow.
+
+For a cold email, you don’t need the whole product story. You do need a clear category and a concrete example. I’d use:
+
+“Reducto Atlas is a platform for automating document workflows. For claims, it can pull key details from engineering and consultant reports, check for missing information, and organize the results for adjuster review—with links back to the original pages.”
+
+That’s a little longer, but it explains what Reducto is, what it does in Jeremy’s world, and what his team gets. The tradeoff is that “platform for automating document workflows” is generic on its own; the claims example has to immediately make it concrete.
+
+Status: proposed wording only; no source-system changes or outreach. This follow-up extends the visible-session record, not a full conversation export.
