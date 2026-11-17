@@ -1,0 +1,91 @@
+{
+  "runId": "play/prebuilt/person-to-email-batch/run/20261117t201518-628-28698244-caller-010b01e693c2508bbc8f36997f7ad53181ec780ed26a293dd2341af593bab409",
+  "runStatus": "completed",
+  "isPartial": false,
+  "datasets": [
+    {
+      "datasetId": "a9cce779aa02f93aeedac74d42ddee241164571f",
+      "name": "person_email_rows",
+      "storage": {
+        "schema": "storage",
+        "table": "prebuilt_person_to_email_batch_person_email_rows"
+      }
+    }
+  ],
+  "actions": {
+    "getRunCmd": "deepline runs get play/prebuilt/person-to-email-batch/run/20261117t201518-628-28698244-caller-010b01e693c2508bbc8f36997f7ad53181ec780ed26a293dd2341af593bab409",
+    "getFullRunCmd": "deepline runs get play/prebuilt/person-to-email-batch/run/20261117t201518-628-28698244-caller-010b01e693c2508bbc8f36997f7ad53181ec780ed26a293dd2341af593bab409 --full",
+    "getBillingCmd": "deepline billing usage --run-id play/prebuilt/person-to-email-batch/run/20261117t201518-628-28698244-caller-010b01e693c2508bbc8f36997f7ad53181ec780ed26a293dd2341af593bab409",
+    "getLogsCmd": "deepline runs logs play/prebuilt/person-to-email-batch/run/20261117t201518-628-28698244-caller-010b01e693c2508bbc8f36997f7ad53181ec780ed26a293dd2341af593bab409 --limit 100",
+    "getReceiptCmd": "deepline runs logs 'play/prebuilt/person-to-email-batch/run/20261117t201518-628-28698244-caller-010b01e693c2508bbc8f36997f7ad53181ec780ed26a293dd2341af593bab409' --kind receipt.completed --payloads",
+    "exportDatasetCmds": [
+      "deepline runs export play/prebuilt/person-to-email-batch/run/20261117t201518-628-28698244-caller-010b01e693c2508bbc8f36997f7ad53181ec780ed26a293dd2341af593bab409 --dataset 'person_email_rows' --out '/Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/h-r-block/research/email-enrichment-2026-11-17/remaining-results.json' --format json"
+    ],
+    "queryTableSqlCmds": [
+      "deepline db query --sql 'select * from \"storage\".\"prebuilt_person_to_email_batch_person_email_rows\" where _run_id='\\''play/prebuilt/person-to-email-batch/run/20261117t201518-628-28698244-caller-010b01e693c2508bbc8f36997f7ad53181ec780ed26a293dd2341af593bab409'\\'' limit 20' --max-rows 20"
+    ]
+  },
+  "json_path": "/Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/h-r-block/research/email-enrichment-2026-11-17/remaining-results.json",
+  "format": "json",
+  "source": "result.rows -> /api/v2/plays/prebuilt/person-to-email-batch/sheet?tableNamespace=person_email_rows",
+  "rowCount": 33,
+  "rowOutcomes": {
+    "succeeded": 33,
+    "failed": 0,
+    "unconfirmed": 0
+  },
+  "columns": [
+    "source_id",
+    "nooks_id",
+    "name",
+    "first_name",
+    "last_name",
+    "domain",
+    "company_name",
+    "linkedin_url",
+    "email_result",
+    "email",
+    "email_source",
+    "email_route",
+    "email_validated",
+    "email_validation_status",
+    "miss_reason",
+    "waterfall_attempts",
+    "row_id",
+    "mail_domain",
+    "pattern_first_at",
+    "pattern_flast",
+    "pattern_first_dot_last",
+    "pattern_firstl",
+    "pattern_firstlast",
+    "hunter_email",
+    "leadmagic_email",
+    "datagma_email",
+    "findymail_email",
+    "icypeas_email",
+    "prospeo_verified_email",
+    "native_email",
+    "fullenrich_email",
+    "contactout_email",
+    "pdl_email",
+    "native_contact",
+    "findymail_business_profile_email",
+    "contactout_work_email",
+    "forager_work_email",
+    "leadmagic_social_email",
+    "pdl_work_email",
+    "sheet_row",
+    "included_email__quickenrich_email",
+    "included_email__trykitt_email",
+    "included_email",
+    "included_catch_all_confirmation",
+    "fallback_email",
+    "fallback_catch_all_confirmation",
+    "trykitt_email",
+    "findymail_catch_all_confirmation",
+    "crm_id",
+    "quickenrich_email",
+    "alternate_domains"
+  ],
+  "metadata_path": "/Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/h-r-block/research/email-enrichment-2026-11-17/remaining-results.json.meta.json"
+}
