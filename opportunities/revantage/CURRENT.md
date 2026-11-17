@@ -107,3 +107,8 @@ The app selector searches registered projects; creating the repository's Revanta
 Read back in Salesforce: 2. Scope, $85,000, Best Case, close 2026-12-12. Next step: 11/2: Vinnie follow up with Edward/Karan on untuned API baseline; request initial outputs/errors and book a 30-minute Ryan review. Agree corpus, metric/acceptance, paid workload, budget owner and buying timeline. Next-step date 2026-11-02 is the planned action date; see evidence for confirmed versus proposed meetings.
 
 All eight MEDDPICC narrative fields and source notes were refreshed; buyer/champion contact lookups remain blank where qualification is unverified. This dated refresh supersedes older current-status statements in this file while preserving their history. [Full updated fields and sources](updates/2026-10-30-medpicc-refresh.md). [Shared forecast handoff](../../shared/salesforce-updates/updates/2026-10-30-medpicc-forecast/forecast.md): Gong submission remains blocked because this session has no Gong write/browser capability.
+
+
+## November 17, 2026 — current CRM and timing recheck
+
+Live Salesforce remains $85,000, 2. Scope, Best Case, close December 12. Edward's last substantive reply in checked email remains October 30 workload delay. Vinnie sent the guide November 4 and a reporting-milestone/testing-support follow-up November 16 at 11:43 a.m. Eastern; no newer customer reply was found. Do not duplicate that outreach. Testing restart/results, accepted criteria, buyer decision date and buying process remain unconfirmed; December 12 is seller forecasting, not a customer deadline. CRM NextStep still references November 2/9 and is stale versus completed outreach; no CRM change made. [Verified evidence and coverage](sources/email/2026-11-17-crm-timing-reconciliation.md).
