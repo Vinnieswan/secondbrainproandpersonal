@@ -27,3 +27,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [October 29 morning planner report](sources/slack/2026-10-29-morning-planner-report.md) — attributed secondary evidence.
 
 [Project mappings and source folders](../../migration/PROJECTS.md)
+
+- [November 17 billing dispute evidence and unresolved follow-through](sources/2026-11-17-billing-dispute-review.md).
