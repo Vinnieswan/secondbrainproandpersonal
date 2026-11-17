@@ -2,7 +2,7 @@
   "schema_version": 1,
   "job_key": "daily-dossiers",
   "timezone": "America/New_York",
-  "updated_at": "2026-11-16T14:16:33.029Z",
+  "updated_at": "2026-11-17T14:02:15.105Z",
   "run_id": "2026-10-31T125619Z",
   "scope": {
     "total_opportunity_accounts": 57,
@@ -69,8 +69,12 @@
     "alldata",
     "autozone"
   ],
-  "active": null,
-  "pending": [],
+  "active": "blue-cross-blue-shield-north-carolina",
+  "pending": [
+    "blue-cross-blue-shield-north-carolina",
+    "twitch",
+    "siemens"
+  ],
   "accounts": {
     "benchmark-international": {
       "name": "benchmarck international",
@@ -470,6 +474,21 @@
       "status": "checked_no_material_change",
       "last_checked_at": "2026-11-16T14:16:33.029Z",
       "detail": "Existing parent dossier refreshed against Gmail, live Gong account query, and official AutoZone sources; no customer activity or material change."
+    },
+    "blue-cross-blue-shield-north-carolina": {
+      "status": "pending_baseline_or_refresh",
+      "queued_at": "2026-11-17T14:02:15.105Z",
+      "detail": "Newly identified opportunity workspace queued after initial coverage."
+    },
+    "twitch": {
+      "status": "pending_baseline_or_refresh",
+      "queued_at": "2026-11-17T14:02:15.105Z",
+      "detail": "Newly identified opportunity workspace queued after initial coverage."
+    },
+    "siemens": {
+      "status": "pending_baseline_or_refresh",
+      "queued_at": "2026-11-17T14:02:15.105Z",
+      "detail": "Newly identified opportunity workspace queued after initial coverage."
     }
   },
   "source_capabilities": {
@@ -483,10 +502,10 @@
     "chatgpt_history": "saved_exports_only_unverified"
   },
   "last_run": {
-    "run_id": "daily-dossiers-20261116T141633029Z",
-    "status": "complete",
-    "completed_count": 1,
-    "pending_count": 0,
-    "summary": "AutoZone source checkpoint completed; no material dossier change. Initial queue coverage complete."
+    "run_id": "daily-dossiers-20261117T140215105Z",
+    "status": "partial",
+    "completed_count": 0,
+    "pending_count": 3,
+    "summary": "Newly mapped opportunity workspaces discovered after initial queue coverage and added for baseline or refresh assessment."
   }
 }
