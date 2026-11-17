@@ -156,3 +156,10 @@ The user explicitly approved the39 Salesforce Email fills and enrollments, plus 
 Five contacts remain without verified work emails: Fazal Abbas G., Diego Gaston Silva, Mazreen Montalib, Alison Todd and Chereen Heyward. Prior unverified catch-all candidates were not written. Dipanjan remains active in James Gashi's exclusive Insurance SDR '26 enrollment; the approved transfer cannot be performed with this connection's ownership permissions. James or a Nooks admin must release it. The prior seven research holds remain unchanged.
 
 Additional settled spend was1.33 credits, within the approved3; cumulative lookup spend13.84. All lookup runs ended; no pending approval or paid watcher remains. [All56 final statuses](sources/nooks/2026-11-17-enrollment/final-results.csv) and [final verification/spend](sources/nooks/2026-11-17-enrollment/final-summary.json) supersede the earlier pending checkpoint.
+
+
+## November 17, 2026 — Atlas personalization rewrite completed for49 contacts
+
+Rewrote all49 approved existing contacts’ Dynamic_Hook__c, Persona_Pain__c and Persona_Solution__c after per-person evidence and complete-email review. Updated147 values; every value passed exact live Salesforce readback before and after sync, with61 other selected fields per contact unchanged. All49 existing Nooks prospects synced with created:false and unchanged IDs/enrollment states. All43 existing manual-email drafts remain unsent with the expected merge fields; the saved sequence template is unchanged. No sends/test emails, enrollment changes, creates or template edits occurred.
+
+[All49 finished assembled emails, rationales, sources and verification receipts](deliverables/2026-11-17-personalization-rewrite/README.md) supersede the November16 persona copy. Actual live rendered previews remain unverified because MCP returns token-bearing storage and the native preview selector was unreliable; offline previews are explicitly distinguished from live rendering. No field-update or sync blockers. Prior five email gaps, Dipanjan exclusivity/ownership block and seven research holds persist unchanged.

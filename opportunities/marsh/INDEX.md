@@ -55,3 +55,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November17 researched-contact enrollment: one enrolled; missing emails and exclusive-sequence conflict pending](sources/nooks/2026-11-17-enrollment/enrollment-audit.json)
 
 - [November17 final enrollment results:43 active, five email gaps, one exclusive-sequence block and seven prior holds](sources/nooks/2026-11-17-enrollment/final-results.csv)
+
+- [November17 final Atlas personalization:49 rewritten emails,147 verified field values,49 existing Nooks syncs and preview limitation](deliverables/2026-11-17-personalization-rewrite/README.md)
