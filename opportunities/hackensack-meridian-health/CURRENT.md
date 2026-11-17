@@ -1,5 +1,9 @@
 # Hackensack Meridian Health — workspace context
 
+## November 17, 2026 — internal alignment completed: discovery first
+
+[Verified outcome and held-draft assessment](deliverables/2026-11-17-internal-sync-outcome.md) supersedes earlier “sync unverified” status. Full Granola transcript confirms support for document agents, with a discovery-led Lane session before a directed demo. Vinnie plans to schedule later this week/early next and prepare conceptual slides/agenda. Request actual protocol, nurse-edited roadmaps and amendment examples. Retrieval/reconciliation of edited outputs, storage and implementation remain unresolved; no firm delivery/capacity or customer acceptance established. Vinnie does not foresee a Q4 close (internal expectation only). Existing Lane draft remains DRAFT, untouched; recommend revising framing/sample request before release.
+
 ## November 17, 2026 — internal alignment scheduled; Rishi assigned
 
 Ammar's Nov16 18:46 ET architecture-thread reply endorses pursuing HMH and names **Rishi as FDE**, superseding the prior unverified-assignment status. Calendar confirms today's 2:00–2:15 PM ET internal sync, with Vinnie, Ryan, Ammar and Rishi accepted. Capacity/start, architecture and deliverable commitments remain to be aligned. The existing Lane reply remains DRAFT and was not modified or sent. [Decision prep and source coverage](deliverables/2026-11-17-internal-sync-decision-prep.md). No completed sync or customer-session confirmation is asserted.
