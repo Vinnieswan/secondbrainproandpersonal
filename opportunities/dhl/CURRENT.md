@@ -436,3 +436,8 @@ Gong import clarification (November 13, 2026): this is a second provider transcr
 ## November 17, 2026 — morning call readiness
 
 [Live calendar/RSVP refresh and focused call objectives](outputs/2026-11-17-morning-prep-refresh.md). Javier remains pending today at 2:30 PM; Todd accepted 3:30 PM; Bernardo remains pending tomorrow at 3 PM. Javier/Todd connector event details expose no join link: verify actual join route, without assuming no link exists in native calendar. No outreach or source-system change.
+
+
+## November 17 — join-route correction
+
+Javier and Todd invitations contain Zoom links for today's current slots. Earlier Calendar connector omission is not a missing invitation link; readiness concern resolved at source level. No newer replacement/cancellation found in bounded search, and no call joined. [Source verification](sources/email/2026-11-17-join-route-verification.md).
