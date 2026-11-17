@@ -42,3 +42,6 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 ## November 17, 2026 — morning call readiness
 
 [Live calendar/RSVP refresh and focused call objectives](outputs/2026-11-17-morning-prep-refresh.md). Tom and Vinnie accepted today's 12:30 PM ET call; Ryan is not listed. Evaluation/ground-truth and paid-decision plan remains unchanged. No outreach or source-system change.
+
+- [November 17 next-call questions](outputs/2026-11-17-next-call-questions.md) — acceptance criteria, customer reference data, Azure comparison, paid scope/approver, and a dated decision plan.
+- [November 17 independently refreshed customer email evidence](sources/email/2026-11-17-call-prep-refresh.md) and [October 6 full Attio transcript capture](transcripts/meetings/attio/2026-10-06-tom-kelshaw.md).

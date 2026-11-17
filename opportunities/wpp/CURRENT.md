@@ -11,11 +11,11 @@ This index was assembled on 2026-10-28. It locates preserved work; it does not a
 
 ## Recent conversations
 
-- [Tom asked for the MSA , see the email he sent. How does this response sound to suss out what his intentions are for asking? or at least his legal teams response 
+- [Tom asked for the MSA , see the email he sent. How does this response sound to suss out what his intentions are for asking? or at least his legal teams response
 
-Hi Tom, 
+Hi Tom,
 
-Please see the attachment. 
+Please see the attachment.
 
 Out of curiosity, is this required to conduct a POC or is this being reviewed to accelerate the legal review process if we meet all of the requirements needed to move forward?](transcripts/codex/01a16a70-aab7-7490-9875-5fea38eb51cd.md)
 - [Prepare WPP deal brainstorm](transcripts/codex/01a120e7-d96d-78b1-934a-d77594b4ce18.md)
@@ -79,3 +79,7 @@ Salesforce read verifies WPP Land (`006an00000xHFYiAAO`): $150,000 Amount, Most 
 ## November 17, 2026 — morning call readiness
 
 [Live calendar/RSVP refresh and focused call objectives](outputs/2026-11-17-morning-prep-refresh.md). Tom and Vinnie accepted today's 12:30 PM ET call; Ryan is not listed. Evaluation/ground-truth and paid-decision plan remains unchanged. No outreach or source-system change.
+
+## November 17, 2026 — next-call questions refreshed
+
+User explicitly confirmed this chat is the WPP project. The next-call priorities are agreed acceptance criteria, customer-owned corrected reference values, a fair Azure Content Understanding comparison, the initial funded deployment and approver, and a dated decision plan. [Focused questions and source qualifications](outputs/2026-11-17-next-call-questions.md). November 11–12 invoice delivery/schema messages were independently re-read through Attio; they confirm 1,900+ invoices supplied and per-invoice field applicability. The 20–50 calibration batch is an internal proposal, and the 262-file viewer is not certified accuracy. MSA review completion remains seller-reported; execution and economic-buyer authority remain unconfirmed. No new customer answers, evaluation execution, CRM changes or outreach.
