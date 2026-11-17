@@ -1,5 +1,14 @@
 # DHL — workspace context
 
+## November 17, 2026 — Javier declined today's slot
+
+Verified 2026-11-17T17:36:44.623Z: Javier Tavella declined the November 17, 2:30–3:00 PM ET invitation. Decline email received at 12:19:12 PM ET; full invite.ics is METHOD:REPLY with PARTSTAT=DECLINED, blank COMMENT, and the original event UID/time. It contains no explanation or counterproposal. The live event remains **confirmed**, with Vinnie as organizer and James/Vinnie accepted. This is an attendee decline, not proof the event was cancelled or the opportunity lost.
+
+No replacement was found in targeted Gmail since November 16, a DHL calendar search through November 30, or a Javier calendar search through December 17. Coverage is bounded; no explanation is established. Keep the prepared LATAM brief for a future discussion, but do not rely on Javier attending this slot. Suggested next action for the seller: ask whether he wants another time and what works; no outreach or calendar change performed in this check.
+
+[Evidence](sources/email/2026-11-17-javier-decline.md).
+
+
 ## November 17, 2026 UTC — relationship and demo-share clarification
 
 James's November 13 SDR readout reports that Ivan knows Bernardo. Treat this as an acquaintance lead only, not a shared reporting line, budget or buying process. Suggested neutral question: **“How, if at all, do your team and Bernardo's team coordinate on document workflows or technology evaluations?”** Keep each workstream independently qualified until the customer explains the connection.
