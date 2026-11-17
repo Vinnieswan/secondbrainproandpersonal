@@ -202,3 +202,7 @@ Ryan reports configuration dated November 13, viewer Version 8, 166 standard ite
 Ryan proposes a shared dataset/scorer/processing stage, explicit PROPOSE_NEW scoring and repeated runs or recorded variation. No customer agreement to these precise practices or completed comparative result was found. Boyan hopes to source ten more borrowers; their arrival is unverified. After validation, Boyan sees possible further document testing, internal Azure, or Reducto, subject to wider stakeholder views. This is not a selected vendor or committed purchase.
 
 Next: internally confirm v4 receipt and Definitions tab incorporation, then align scoring and validation timing with Boyan/Quamran. Preserve the initial financial-statement scope and avoid representing proposed comparison practices as agreed criteria. [Evidence and original message excerpts](sources/email/2026-11-17-validation-inputs-review.md).
+
+
+## Nov 17 timing and cost clarification
+Boyan's Nov 9 target was final testing in week of Nov 16, not fixed start/end dates or a purchase decision. Nov 13 still sourcing ten new borrowers. Copilot Studio/Sonnet 5.5 is meeting-recorded comparator; exact model ID unverified. Quamran's stated 51 credits × $0.01 conflicts with stated $0.05/file; economics need validation. [Detailed evidence](sources/email/2026-11-17-timing-comparator-cost-clarification.md).
