@@ -107,3 +107,10 @@ Vinnie sent Harshit the Atlas testing follow-up at 3:47 p.m. Eastern. Santhosh (
 Harshit reports the workflow is updated, testing is underway across several packages, and UI/outputs are clearer. He reports only the latest execution remains visible, impeding testing. This supersedes the earlier no-testing-confirmation status, but does not establish accuracy acceptance or a reproduced defect. A November 16 internal usage report estimated 28,400 credits (~$426) remaining and expiry November 19; neither exact current balance nor expiry timestamp/timezone is independently verified. Its weekday label conflicts with the calendar (November 19 is Thursday). Seek run-history triage and precise trial terms without promising a fix/extension. Preserve prior forecast snapshot and discrepancy; no CRM/board changes.
 
 [Customer email, usage-report provenance, evidence limits and proposed acknowledgment](sources/email/2026-11-17-testing-ui-and-trial-risk.md). No Gmail draft or email sent.
+
+
+## November 17, 2026 — Ryan's viewer update; customer confirmation pending
+
+Ryan reports the viewer now lists all workflow runs; first-open history may take about a minute to populate. Harshit has been asked to refresh and confirm. No subsequent Hexaware reply found in the exhausted November 17 account-domain Gmail search. Treat the fix as seller-reported, not customer-verified. Accuracy acceptance, exact current trial balance and expiry timestamp remain unverified. This supersedes the earlier request to triage the run-history issue: the immediate next step is customer confirmation, not another initial bug escalation. Preserve the November 16 forecast snapshot; no category promotion or amount change follows from a seller-reported fix.
+
+[Original email and verification coverage](sources/email/2026-11-17-ryan-run-history-update.md).
