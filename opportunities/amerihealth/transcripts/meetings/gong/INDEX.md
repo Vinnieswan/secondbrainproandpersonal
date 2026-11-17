@@ -1,6 +1,6 @@
 # Amerihealth — Gong call archive
 
-Checked 2026-11-10T17:45:23.320252+00:00. 1 verified matching calls. Full text is stored in this private repository.
+Checked 2026-11-17T18:16:42.564Z. 1 verified matching calls. Full text is stored in this private repository.
 
 No verified match is not proof no calls exist. Unlinked records with insufficient identity and calls absent from the source archive cannot be assigned.
 

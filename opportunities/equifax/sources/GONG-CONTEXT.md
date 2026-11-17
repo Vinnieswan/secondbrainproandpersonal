@@ -100,3 +100,32 @@ Gong-indexed next steps (historical; completion unverified):
 - Sundeep will reach out to the Equifax business unit and operations team to determine the current level of automation for verification services and pay stubs. — source seconds [1617.0279541015625]
 - Ryan and Nikhil will prepare and present a follow-up deck for the next meeting covering Reducto's features, tech stack, client list, estimated cost savings, and a competitive comparison. — source seconds [1716.488037109375, 1786.93798828125, 1886.41796875]
 - Ryan will send a calendar invite to Sundeep for the follow-up meeting scheduled for next Tuesday at 9:00 AM PT. — source seconds [1886.41796875]
+
+<!-- gong-archive-revision:71f9488295b4dda9bc7ca273a00c38db3198b33d3190474b8ff4b1d3baa2514b -->
+# Equifax (2026-07-01) — historical Gong source context
+
+Imported 2026-11-17T18:16:42.564Z. These are Gong-generated summaries, not newly verified deal status. Later customer evidence takes precedence. Seller product/pricing claims are historical statements, not validated commitments. Follow the full transcripts for speaker attribution and timestamps. An action mentioned on a call is not evidence it was completed.
+
+## 2026-11-17T09:00:13-08:00 — Reducto Demo, Equifax
+
+[Full available transcript](../transcripts/meetings/gong/5450768919856884061.md) · [Original Gong call](https://us02-20917.app.gong.io/call?id=5450768919856884061)
+
+Gong-generated summary: Omar, Ryan and Nikhil from Reducto, along with Sundeep from Equifax, discussed Reducto’s document processing capabilities and the Atlas workflow platform. Sundeep agreed to gauge interest among Equifax’s business units regarding a potential pilot, and the parties agreed to hold a follow-up meeting on Tuesday, December 1st, at 11:30 AM Eastern Time to discuss internal feedback.
+
+- Competitive Positioning: The Equifax representative requested a comparison between Reducto and their current technology stack, which includes Google Doc AI, Vertex AI, and UiPath, emphasizing the need for a compelling reason to switch tools.
+- Zero-Shot Capabilities: Reducto highlighted their "zero-shot" extraction technology, which allows the platform to process documents out-of-the-box without the manual template setup or retraining often required by competitors.
+- Parsing Demonstration: Nikhil showcased the "Parse" feature, demonstrating the ability to extract structured data from diverse document types, including handwritten text, scanned pages, and tables, into JSON format.
+- Granular Extraction: The team demonstrated the "Extract" functionality, which enables users to define specific fields for extraction, providing high-confidence results with precise bounding box coordinates and traceability.
+- Workflow Automation: Nikhil introduced "Atlas," a platform layer built on the APIs that facilitates document classification, cross-referencing, and human-in-the-loop review processes for complex document packets.
+- Deployment Flexibility: Reducto outlined various deployment options, including hosted APIs with zero data retention, as well as hybrid and full VPC deployments that keep data within the customer's own infrastructure.
+- Scale and Experience: Reducto reported processing approximately 1.5 billion pages per month, with projections to reach 10 billion by year-end, and noted experience serving over 700 customers, including large financial institutions.
+- Internal Outreach: The Equifax representative committed to contacting the Workforce Solutions (EWS) and USIS business units to determine their interest in evaluating Reducto's technology.
+- Evaluation Timeline: The Equifax representative noted that due to the upcoming holiday season, any potential pilot or evaluation would likely be scheduled for December or January.
+- Follow-up Meeting: The parties scheduled a follow-up call for Tuesday, December 1st, at 11:30 AM Eastern Time to discuss feedback from the internal business units.
+
+Gong-indexed next steps (historical; completion unverified):
+
+- Nikhil will send Ryan the link to his match highlights on YouTube. — source seconds [60.68199920654297]
+- Sundeep will forward the slides provided by Ryan to the EWS and USIS business units to gauge their interest in a demo. — source seconds [1722.3719482421875, 1806.8919677734375]
+- Ryan will send a 15-minute calendar invite for a follow-up meeting with Sundeep on Tuesday, December 1st at 11:30 AM ET. — source seconds [1887.0419921875, 1906.4019775390625]
+- Sundeep and Ryan will meet on Tuesday, December 1st at 11:30 AM ET to touch base on the feedback collected from the business units. — source seconds [1837.491943359375, 1872.322021484375]

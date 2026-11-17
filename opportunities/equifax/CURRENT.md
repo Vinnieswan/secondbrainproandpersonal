@@ -32,3 +32,14 @@ Newly preserved or updated source: [Reducto <> Equifax](transcripts/meetings/gon
 Gong-generated historical summary: Ryan and Nikhil from Reducto, along with Sundeep from Equifax, discussed potential use cases for Reducto’s document AI platform within Equifax’s BPO portfolio. Sundeep requested a detailed demonstration and metrics regarding cost savings and manual effort reduction. The parties agreed to hold a follow-up meeting on the following Tuesday at noon Eastern Time to address these requirements and further evaluate the technology.
 
 The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+
+<!-- gong-archive-revision:71f9488295b4dda9bc7ca273a00c38db3198b33d3190474b8ff4b1d3baa2514b -->
+## November 17, 2026 — Gong archive evidence added
+
+Preserved 5 verified matching call transcripts, dated 2026-08-04 through 2026-11-17. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [Reducto Demo, Equifax](transcripts/meetings/gong/5450768919856884061.md), provider date 2026-11-17T09:00:13-08:00.
+
+Gong-generated historical summary: Omar, Ryan and Nikhil from Reducto, along with Sundeep from Equifax, discussed Reducto’s document processing capabilities and the Atlas workflow platform. Sundeep agreed to gauge interest among Equifax’s business units regarding a potential pilot, and the parties agreed to hold a follow-up meeting on Tuesday, December 1st, at 11:30 AM Eastern Time to discuss internal feedback.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
