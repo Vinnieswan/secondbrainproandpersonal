@@ -27,3 +27,11 @@ Latest returned venue-thread message, November 16 at 7:55 PM, adds staff and lat
 
 ## Evidence and coverage
 Gmail host message 1a1e6797c0a1c725 read in full; venue thread 1a1d640badb45232 returned seven messages through 1a1e700469c246cb. Google Calendar staff event 4tqha9fq9hdj5bkp8s39gplvmi read in full; guest event returned by date-bounded search. No live Luma approval list or building security system inspected. This is a summary, not a full source archive.
+
+## November 17 scheduled pre-deadline recheck
+- Venue thread still ends with the November 16 7:55 PM submitted names. Targeted mailbox searches found no subsequent surname correction or venue reply. Staff were sent, but **Waswani → Vaswani correction remains unconfirmed**.
+- Latest accessible registration email, **November 17 at 9:27 AM ET**, reports **18 going, 109 pending approval, 3 not going**. [Snapshot email](https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a1e9e7e6cff6e0c). This is a timestamped email snapshot, not a live approval roster. Do not treat pending requests as approved attendees. Identity-level coverage of the latest approved guests in the venue list cannot be established from these notices.
+- Livia requested reducing the contracted guest count from 25 to 20 on November 16 at 6:06 PM. No venue response found. Neither a final 20-person capacity nor whether staff count against it is verified.
+- Livia is verified host/contact and staff-event organizer; no exclusive registration-approval owner was established. No approval or outreach performed.
+- Staff calendar reread: Vinnie's accepted block remains **5–9 PM ET**. No newer host instruction found; earlier verified guest guidance remains 5:20 arrival / 5:30 listed start / 5:40 program.
+- Actionable handoff before **11 AM ET**: have Livia reconcile the latest approved guests with the building list and correct/confirm Vinnie's surname. IDs are required. Do not infer building denial or approve the pending queue.
