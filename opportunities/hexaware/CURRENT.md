@@ -100,3 +100,10 @@ Salesforce read verifies Hexaware Land (`006an00000xGpyUAAS`): $100,000 Amount, 
 Vinnie sent Harshit the Atlas testing follow-up at 3:47 p.m. Eastern. Santhosh (not Harshit) automatically replied at 3:48 p.m. that he is out of office and replies may be delayed; no return date was provided. The targeted Gmail search at 4:36 p.m. Eastern found no later substantive customer reply. Updated-runtime/republish completion, actual testing, expected-outcome comparison and a review time remain unconfirmed. Santhosh's availability is an additional uncertainty, not proof the full evaluation is blocked. Existing Salesforce status and forecast discrepancy above remain unchanged; no CRM/board write or new outreach occurred.
 
 [Email excerpts, provenance, coverage and open dependencies](sources/email/2026-11-16-followup-and-ooo.md).
+
+
+## November 17, 2026 — active testing confirmed; UI run-history impediment
+
+Harshit reports the workflow is updated, testing is underway across several packages, and UI/outputs are clearer. He reports only the latest execution remains visible, impeding testing. This supersedes the earlier no-testing-confirmation status, but does not establish accuracy acceptance or a reproduced defect. A November 16 internal usage report estimated 28,400 credits (~$426) remaining and expiry November 19; neither exact current balance nor expiry timestamp/timezone is independently verified. Its weekday label conflicts with the calendar (November 19 is Thursday). Seek run-history triage and precise trial terms without promising a fix/extension. Preserve prior forecast snapshot and discrepancy; no CRM/board changes.
+
+[Customer email, usage-report provenance, evidence limits and proposed acknowledgment](sources/email/2026-11-17-testing-ui-and-trial-risk.md). No Gmail draft or email sent.
