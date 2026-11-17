@@ -51,3 +51,8 @@ The planner labels this post-close recovery, reports Jess says accuracy is still
 ## October 29, 2026 — morning planner report (secondary evidence)
 
 The planner continues to classify Intriq work as post-close recovery and proposes alignment with Josh on one bounded recovery or exit plan. This is a planner report; no CRM or customer exchange was independently re-read here, and no new customer commitment is established. [Preserved report](sources/slack/2026-10-29-morning-planner-report.md).
+
+
+## November 17, 2026 — billing dispute follow-through remains open
+
+Jess replied November 3 agreeing to the proposed evaluation approach conditionally on working-group sign-off before charges; this is a customer request, not a verified billing hold. Jeremias requested review/credit for the $592.94 invoice November 13, and Vinnie promised to investigate and respond. No later resolution or approved/applied credit found in checked Gmail/Slack. Devin's internal review claims contract-consistent billing but leaves ~$12 unmatched and lacks per-statement IDs; technical job completion does not prove usable results. Its ~$95/$130 possible credit estimates are not approvals. Preserve post-close recovery status, not new pipeline. Next: verify billing reconciliation and job-level quality, secure an explicit credit decision and bounded testing-cost plan, then fulfill the promised response. No outreach/billing changes made. [Evidence, original texts and limitations](sources/2026-11-17-billing-dispute-review.md).
