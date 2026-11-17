@@ -1,0 +1,693 @@
+{
+  "object": "Contact",
+  "fields": [
+    {
+      "name": "Id",
+      "type": "id",
+      "updateable": false,
+      "createable": false,
+      "length": 18,
+      "filterable": true
+    },
+    {
+      "name": "IsDeleted",
+      "type": "boolean",
+      "updateable": false,
+      "createable": false,
+      "length": 0,
+      "filterable": true
+    },
+    {
+      "name": "MasterRecordId",
+      "type": "reference",
+      "updateable": false,
+      "createable": false,
+      "length": 18,
+      "filterable": true
+    },
+    {
+      "name": "AccountId",
+      "type": "reference",
+      "updateable": true,
+      "createable": true,
+      "length": 18,
+      "filterable": true
+    },
+    {
+      "name": "LastName",
+      "type": "string",
+      "updateable": true,
+      "createable": true,
+      "length": 80,
+      "filterable": true
+    },
+    {
+      "name": "FirstName",
+      "type": "string",
+      "updateable": true,
+      "createable": true,
+      "length": 40,
+      "filterable": true
+    },
+    {
+      "name": "Salutation",
+      "type": "picklist",
+      "updateable": true,
+      "createable": true,
+      "length": 40,
+      "filterable": true
+    },
+    {
+      "name": "MiddleName",
+      "type": "string",
+      "updateable": true,
+      "createable": true,
+      "length": 40,
+      "filterable": true
+    },
+    {
+      "name": "Suffix",
+      "type": "string",
+      "updateable": true,
+      "createable": true,
+      "length": 40,
+      "filterable": true
+    },
+    {
+      "name": "Name",
+      "type": "string",
+      "updateable": false,
+      "createable": false,
+      "length": 121,
+      "filterable": true
+    },
+    {
+      "name": "MailingStreet",
+      "type": "textarea",
+      "updateable": true,
+      "createable": true,
+      "length": 255,
+      "filterable": true
+    },
+    {
+      "name": "MailingCity",
+      "type": "string",
+      "updateable": true,
+      "createable": true,
+      "length": 40,
+      "filterable": true
+    },
+    {
+      "name": "MailingState",
+      "type": "string",
+      "updateable": true,
+      "createable": true,
+      "length": 80,
+      "filterable": true
+    },
+    {
+      "name": "MailingPostalCode",
+      "type": "string",
+      "updateable": true,
+      "createable": true,
+      "length": 20,
+      "filterable": true
+    },
+    {
+      "name": "MailingCountry",
+      "type": "string",
+      "updateable": true,
+      "createable": true,
+      "length": 80,
+      "filterable": true
+    },
+    {
+      "name": "MailingLatitude",
+      "type": "double",
+      "updateable": true,
+      "createable": true,
+      "length": 0,
+      "filterable": true
+    },
+    {
+      "name": "MailingLongitude",
+      "type": "double",
+      "updateable": true,
+      "createable": true,
+      "length": 0,
+      "filterable": true
+    },
+    {
+      "name": "MailingGeocodeAccuracy",
+      "type": "picklist",
+      "updateable": true,
+      "createable": true,
+      "length": 40,
+      "filterable": true
+    },
+    {
+      "name": "MailingAddress",
+      "type": "address",
+      "updateable": false,
+      "createable": false,
+      "length": 0,
+      "filterable": true
+    },
+    {
+      "name": "Phone",
+      "type": "phone",
+      "updateable": true,
+      "createable": true,
+      "length": 40,
+      "filterable": true
+    },
+    {
+      "name": "Fax",
+      "type": "phone",
+      "updateable": true,
+      "createable": true,
+      "length": 40,
+      "filterable": true
+    },
+    {
+      "name": "MobilePhone",
+      "type": "phone",
+      "updateable": true,
+      "createable": true,
+      "length": 40,
+      "filterable": true
+    },
+    {
+      "name": "ReportsToId",
+      "type": "reference",
+      "updateable": true,
+      "createable": true,
+      "length": 18,
+      "filterable": true
+    },
+    {
+      "name": "Email",
+      "type": "email",
+      "updateable": true,
+      "createable": true,
+      "length": 80,
+      "filterable": true
+    },
+    {
+      "name": "Title",
+      "type": "string",
+      "updateable": true,
+      "createable": true,
+      "length": 128,
+      "filterable": true
+    },
+    {
+      "name": "Department",
+      "type": "string",
+      "updateable": true,
+      "createable": true,
+      "length": 80,
+      "filterable": true
+    },
+    {
+      "name": "OwnerId",
+      "type": "reference",
+      "updateable": true,
+      "createable": true,
+      "length": 18,
+      "filterable": true
+    },
+    {
+      "name": "HasOptedOutOfEmail",
+      "type": "boolean",
+      "updateable": true,
+      "createable": true,
+      "length": 0,
+      "filterable": true
+    },
+    {
+      "name": "DoNotCall",
+      "type": "boolean",
+      "updateable": true,
+      "createable": true,
+      "length": 0,
+      "filterable": true
+    },
+    {
+      "name": "CreatedDate",
+      "type": "datetime",
+      "updateable": false,
+      "createable": false,
+      "length": 0,
+      "filterable": true
+    },
+    {
+      "name": "CreatedById",
+      "type": "reference",
+      "updateable": false,
+      "createable": false,
+      "length": 18,
+      "filterable": true
+    },
+    {
+      "name": "LastModifiedDate",
+      "type": "datetime",
+      "updateable": false,
+      "createable": false,
+      "length": 0,
+      "filterable": true
+    },
+    {
+      "name": "LastModifiedById",
+      "type": "reference",
+      "updateable": false,
+      "createable": false,
+      "length": 18,
+      "filterable": true
+    },
+    {
+      "name": "SystemModstamp",
+      "type": "datetime",
+      "updateable": false,
+      "createable": false,
+      "length": 0,
+      "filterable": true
+    },
+    {
+      "name": "LastActivityDate",
+      "type": "date",
+      "updateable": false,
+      "createable": false,
+      "length": 0,
+      "filterable": true
+    },
+    {
+      "name": "LastCURequestDate",
+      "type": "datetime",
+      "updateable": false,
+      "createable": false,
+      "length": 0,
+      "filterable": true
+    },
+    {
+      "name": "LastCUUpdateDate",
+      "type": "datetime",
+      "updateable": false,
+      "createable": false,
+      "length": 0,
+      "filterable": true
+    },
+    {
+      "name": "LastViewedDate",
+      "type": "datetime",
+      "updateable": false,
+      "createable": false,
+      "length": 0,
+      "filterable": true
+    },
+    {
+      "name": "LastReferencedDate",
+      "type": "datetime",
+      "updateable": false,
+      "createable": false,
+      "length": 0,
+      "filterable": true
+    },
+    {
+      "name": "EmailBouncedReason",
+      "type": "string",
+      "updateable": true,
+      "createable": true,
+      "length": 255,
+      "filterable": true
+    },
+    {
+      "name": "EmailBouncedDate",
+      "type": "datetime",
+      "updateable": true,
+      "createable": true,
+      "length": 0,
+      "filterable": true
+    },
+    {
+      "name": "IsEmailBounced",
+      "type": "boolean",
+      "updateable": false,
+      "createable": false,
+      "length": 0,
+      "filterable": true
+    },
+    {
+      "name": "PhotoUrl",
+      "type": "url",
+      "updateable": false,
+      "createable": false,
+      "length": 255,
+      "filterable": true
+    },
+    {
+      "name": "Jigsaw",
+      "type": "string",
+      "updateable": true,
+      "createable": true,
+      "length": 20,
+      "filterable": true
+    },
+    {
+      "name": "JigsawContactId",
+      "type": "string",
+      "updateable": false,
+      "createable": false,
+      "length": 20,
+      "filterable": true
+    },
+    {
+      "name": "IsPriorityRecord",
+      "type": "boolean",
+      "updateable": false,
+      "createable": false,
+      "length": 0,
+      "filterable": false
+    },
+    {
+      "name": "ContactSource",
+      "type": "picklist",
+      "updateable": true,
+      "createable": true,
+      "length": 40,
+      "filterable": true
+    },
+    {
+      "name": "TitleType",
+      "type": "picklist",
+      "updateable": true,
+      "createable": true,
+      "length": 40,
+      "filterable": true
+    },
+    {
+      "name": "DepartmentGroup",
+      "type": "picklist",
+      "updateable": true,
+      "createable": true,
+      "length": 40,
+      "filterable": true
+    },
+    {
+      "name": "BuyerAttributes",
+      "type": "multipicklist",
+      "updateable": true,
+      "createable": true,
+      "length": 4099,
+      "filterable": true
+    },
+    {
+      "name": "Attio_Record_ID__c",
+      "type": "string",
+      "updateable": false,
+      "createable": false,
+      "length": 36,
+      "filterable": true
+    },
+    {
+      "name": "Creation_System__c",
+      "type": "string",
+      "updateable": true,
+      "createable": true,
+      "length": 64,
+      "filterable": true
+    },
+    {
+      "name": "Employment_Status__c",
+      "type": "picklist",
+      "updateable": true,
+      "createable": true,
+      "length": 255,
+      "filterable": true
+    },
+    {
+      "name": "nooks_activeinsequence__c",
+      "type": "boolean",
+      "updateable": true,
+      "createable": true,
+      "length": 0,
+      "filterable": true
+    },
+    {
+      "name": "nooks_currentsequencename__c",
+      "type": "string",
+      "updateable": true,
+      "createable": true,
+      "length": 255,
+      "filterable": true
+    },
+    {
+      "name": "nooks_currentsequencestatus__c",
+      "type": "string",
+      "updateable": true,
+      "createable": true,
+      "length": 255,
+      "filterable": true
+    },
+    {
+      "name": "nooks_sequencedby__c",
+      "type": "reference",
+      "updateable": true,
+      "createable": true,
+      "length": 18,
+      "filterable": true
+    },
+    {
+      "name": "nooks_dateaddedtocurrentsequence__c",
+      "type": "datetime",
+      "updateable": true,
+      "createable": true,
+      "length": 0,
+      "filterable": true
+    },
+    {
+      "name": "LinkedIn_URL__c",
+      "type": "url",
+      "updateable": true,
+      "createable": true,
+      "length": 255,
+      "filterable": true
+    },
+    {
+      "name": "Original_Contact_Source_Detail__c",
+      "type": "string",
+      "updateable": true,
+      "createable": true,
+      "length": 255,
+      "filterable": true
+    },
+    {
+      "name": "Original_Contact_Source__c",
+      "type": "picklist",
+      "updateable": true,
+      "createable": true,
+      "length": 255,
+      "filterable": true
+    },
+    {
+      "name": "Source_Record_ID__c",
+      "type": "string",
+      "updateable": true,
+      "createable": true,
+      "length": 128,
+      "filterable": true
+    },
+    {
+      "name": "Reducto_User_ID__c",
+      "type": "string",
+      "updateable": false,
+      "createable": false,
+      "length": 255,
+      "filterable": true
+    },
+    {
+      "name": "First_UTM_Campaign__c",
+      "type": "string",
+      "updateable": true,
+      "createable": true,
+      "length": 255,
+      "filterable": true
+    },
+    {
+      "name": "First_UTM_Content__c",
+      "type": "string",
+      "updateable": true,
+      "createable": true,
+      "length": 255,
+      "filterable": true
+    },
+    {
+      "name": "First_UTM_Medium__c",
+      "type": "string",
+      "updateable": true,
+      "createable": true,
+      "length": 255,
+      "filterable": true
+    },
+    {
+      "name": "First_UTM_Source__c",
+      "type": "string",
+      "updateable": true,
+      "createable": true,
+      "length": 255,
+      "filterable": true
+    },
+    {
+      "name": "First_UTM_Term__c",
+      "type": "string",
+      "updateable": true,
+      "createable": true,
+      "length": 255,
+      "filterable": true
+    },
+    {
+      "name": "Last_UTM_Campaign__c",
+      "type": "string",
+      "updateable": true,
+      "createable": true,
+      "length": 255,
+      "filterable": true
+    },
+    {
+      "name": "Last_UTM_Content__c",
+      "type": "string",
+      "updateable": true,
+      "createable": true,
+      "length": 255,
+      "filterable": true
+    },
+    {
+      "name": "Last_UTM_Medium__c",
+      "type": "string",
+      "updateable": true,
+      "createable": true,
+      "length": 255,
+      "filterable": true
+    },
+    {
+      "name": "Last_UTM_Source__c",
+      "type": "string",
+      "updateable": true,
+      "createable": true,
+      "length": 255,
+      "filterable": true
+    },
+    {
+      "name": "Last_UTM_Term__c",
+      "type": "string",
+      "updateable": true,
+      "createable": true,
+      "length": 255,
+      "filterable": true
+    },
+    {
+      "name": "SMS_Opt_Out__c",
+      "type": "boolean",
+      "updateable": true,
+      "createable": true,
+      "length": 0,
+      "filterable": true
+    },
+    {
+      "name": "Sales_Navigator__c",
+      "type": "string",
+      "updateable": false,
+      "createable": false,
+      "length": 1300,
+      "filterable": true
+    },
+    {
+      "name": "nooks_sequencestep__c",
+      "type": "string",
+      "updateable": true,
+      "createable": true,
+      "length": 255,
+      "filterable": true
+    },
+    {
+      "name": "nooks_lastremovedsequencename__c",
+      "type": "string",
+      "updateable": true,
+      "createable": true,
+      "length": 255,
+      "filterable": true
+    },
+    {
+      "name": "nooks_lastsequenceremovaldate__c",
+      "type": "datetime",
+      "updateable": true,
+      "createable": true,
+      "length": 0,
+      "filterable": true
+    },
+    {
+      "name": "Dynamic_Hook__c",
+      "type": "textarea",
+      "updateable": true,
+      "createable": true,
+      "length": 32768,
+      "filterable": false
+    },
+    {
+      "name": "Persona_Pain__c",
+      "type": "textarea",
+      "updateable": true,
+      "createable": true,
+      "length": 32768,
+      "filterable": false
+    },
+    {
+      "name": "Persona_Solution__c",
+      "type": "textarea",
+      "updateable": true,
+      "createable": true,
+      "length": 32768,
+      "filterable": false
+    },
+    {
+      "name": "Do_Not_Contact__c",
+      "type": "boolean",
+      "updateable": true,
+      "createable": true,
+      "length": 0,
+      "filterable": true
+    },
+    {
+      "name": "Company_Trigger__c",
+      "type": "textarea",
+      "updateable": true,
+      "createable": true,
+      "length": 32768,
+      "filterable": false
+    },
+    {
+      "name": "Lead_Status__c",
+      "type": "picklist",
+      "updateable": true,
+      "createable": true,
+      "length": 255,
+      "filterable": true
+    },
+    {
+      "name": "Product_Sign_Up_Date__c",
+      "type": "datetime",
+      "updateable": false,
+      "createable": false,
+      "length": 0,
+      "filterable": true
+    },
+    {
+      "name": "Sign_Up_or_Created_Date__c",
+      "type": "datetime",
+      "updateable": false,
+      "createable": false,
+      "length": 0,
+      "filterable": true
+    }
+  ]
+}
