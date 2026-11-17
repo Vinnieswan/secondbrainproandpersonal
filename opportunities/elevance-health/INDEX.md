@@ -8,6 +8,8 @@ This opportunity is part of the private Reducto sales workspace.
 
 ## Current context
 
+- [November 17 finished ABM emails — all 50](deliverables/2026-11-17-personalization-rewrite/all-50-finished-emails.md) · [Individual rationales/sources](deliverables/2026-11-17-personalization-rewrite/individual-rationales-and-sources.md) · [Completion audit](deliverables/2026-11-17-personalization-rewrite/README.md). Fifty Salesforce Contacts updated; 150 values verified; 50 existing Nooks records synced. No sending, enrollment changes or template edits.
+
 - [November 17 Nooks enrollment results and blockers](sources/nooks/2026-11-17-enrollment/README.md): five active; Naga finished; Rajeev blocked by an exclusive enrollment; 43 pending email addresses.
 
 - [Prepared 44-contact email-enrichment roster and approved follow-up status](deliverables/2026-11-17-email-enrichment/README.md): enrichment/move/Apollo transfer approved; Nooks creator permissions and an Apollo unknown-tool failure block completion.

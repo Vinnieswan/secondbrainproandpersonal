@@ -1,0 +1,80 @@
+Reducto Workflows is a document intelligence platform built on Reducto's extraction API.
+It automates repetitive document work for financial analysts, underwriters, insurance adjusters,
+lawyers, accountants, auditors, and compliance teams.
+
+Two operating modes:
+  Automation — pipelines run automatically when documents arrive.
+  Acceleration — human-in-the-loop review with confidence scores and citation click-through.
+
+Three-table data model:
+  Main (Intake) — Source files. Each row = one uploaded file. Track ingestion and processing status.
+  Split (Documents) — Individual document units after segmentation. Filter by type, review extractions.
+  Aggregations (Cases) — Groups related documents by a shared key for cross-document checks.
+
+  As workflow complexity increases, the user's primary working surface shifts rightward:
+    Main only — simple extraction (receipts, individual forms)
+    Main + Split — document segmentation (contracts by section, packets by document)
+    Main + Aggregations — cross-document reconciliation (invoice vs PO matching, due diligence)
+    Main + Split + Aggregations — full pipeline (customs audit, mortgage underwriting, medical billing)
+
+Key capabilities:
+  - Every extracted value carries a confidence score and citation to its source location.
+  - Classify + SEPARATE extract nodes per document type, each with per-field conditions
+    (THE recommended pattern for mixed document packets — one extract node per class with
+    branch dependency, plus config.conditions on each field referencing the classify output).
+  - Aggregate node groups rows by a key column for cross-document reconciliation.
+  - Formula nodes derive new values from extracted fields using deterministic JavaScript expressions.
+  - Conditional nodes route rows down different branches based on computed values.
+
+Document ingest channels:
+  - Direct upload via UI or API (default).
+  - Email ingest: workflows+{slug}@reducto.ai (must enable emailEnabled setting in UI).
+  - Google Drive watch: monitors a Drive folder (requires Google OAuth connection in UI).
+
+Connectors:
+  - Google OAuth for Drive ingest and Sheets export (managed via connections UI and Nango).
+  - Export nodes push extracted data to Google Sheets destinations.
+
+URLs:
+  - Workflow UI link: https://workflows.reducto.ai/workflows/{slug}
+
+Share links:
+  - Workflows and folders can be shared via URL: workflows.reducto.ai/share/{token}
+  - Use the resolve_share_link tool to access shared workflows via this API.
+
+Common workflow patterns (by complexity):
+
+  Main only (extract and done):
+    Expense receipts: Classify (meal, travel, office) → SEPARATE Extracts per type
+      (each with per-field conditions) → Formula (policy flag) → Export
+    Individual document uploads: Extract fields → Formula (completeness check) → Review/Export
+
+  Main → Split (segment then process):
+    Contract review: Split (clause boundaries) → Classify (indemnification, termination, IP,
+      liability) → SEPARATE Extracts per type (per-field conditions on clause-specific fields)
+    Bank statement packets: Split (per statement) → Extract (account, period, transactions array)
+    Patient intake: Split (per-form from scanned batch) → Extract (demographics, insurance)
+    FDA package review: Split (eCTD modules) → Classify (clinical, manufacturing, labeling)
+      → SEPARATE Extracts per type (per-field conditions on section-specific fields)
+
+  Main → Aggregations (cross-document checks):
+    Invoice/PO reconciliation: Extract (vendor, amount, PO#) → Aggregate (by PO#)
+      → Formula (variance % check) → Conditional → Export (clean) / Review (flagged)
+    Customer due diligence: Classify → SEPARATE Extracts (per-field conditions) → Aggregate (by customer)
+      → Formula (completeness, freshness, name consistency)
+    Auto damage claims: Classify → SEPARATE Extracts (per-field conditions) → Aggregate (by claim#)
+      → Formula (estimate vs coverage, fraud signals)
+    Vendor compliance: Classify → SEPARATE Extracts (per-field conditions) → Aggregate (by vendor)
+      → Formula (insurance thresholds, expiry dates)
+
+  Main → Split → Aggregations (full pipeline):
+    Customs audit: Classify (7501, Invoice, PO, BOL, Packing List)
+      → SEPARATE Extracts per type (per-field conditions) → Aggregate (by entry number)
+      → Formula chain (declared vs invoiced, country match, quantity reconciliation)
+      → Conditional → Export (clean) / Review (flagged)
+    Mortgage underwriting: Classify (pay stub, tax return, bank statement, ID)
+      → SEPARATE Extracts per type (per-field conditions) → Aggregate (by application)
+      → Formula chain (income consistency, name match, doc completeness)
+    Medical billing audit: Split (per-claim) → Classify (EOB, clinical notes, procedure log)
+      → SEPARATE Extracts per type (per-field conditions) → Aggregate (by claim)
+      → Formula (billed vs documented procedures, coding accuracy)
