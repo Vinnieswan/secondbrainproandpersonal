@@ -1,5 +1,14 @@
 # Javier Tavella: meeting preparation
 
+## November 17, 2026 — Javier declined today's slot
+
+Verified 2026-11-17T17:36:44.623Z: Javier Tavella declined the November 17, 2:30–3:00 PM ET invitation. Decline email received at 12:19:12 PM ET; full invite.ics is METHOD:REPLY with PARTSTAT=DECLINED, blank COMMENT, and the original event UID/time. It contains no explanation or counterproposal. The live event remains **confirmed**, with Vinnie as organizer and James/Vinnie accepted. This is an attendee decline, not proof the event was cancelled or the opportunity lost.
+
+No replacement was found in targeted Gmail since November 16, a DHL calendar search through November 30, or a Javier calendar search through December 17. Coverage is bounded; no explanation is established. Keep the prepared LATAM brief for a future discussion, but do not rely on Javier attending this slot. Suggested next action for the seller: ask whether he wants another time and what works; no outreach or calendar change performed in this check.
+
+[Evidence](../sources/email/2026-11-17-javier-decline.md).
+
+
 Prepared November 16, 2026 for November 17.
 
 **For Javier, lead with: “Can LATAM customs handle more business at a lower cost per accepted entry, while maintaining control over filing quality?”** That is the business question your demo should answer.
