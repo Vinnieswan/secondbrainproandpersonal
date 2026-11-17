@@ -8,6 +8,8 @@ This opportunity is part of the private Reducto sales workspace.
 
 ## Current context
 
+- [November 17 Nooks enrollment results and blockers](sources/nooks/2026-11-17-enrollment/README.md): five active; Naga finished; Rajeev blocked by an exclusive enrollment; 43 pending email addresses.
+
 - [Current context and recent conversations](CURRENT.md)
 
 The original local folder had no current brief. Recovered cloud deliverables are now linked above; use their dated evidence and handoffs before updating deal facts.
