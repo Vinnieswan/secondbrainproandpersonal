@@ -1,5 +1,21 @@
 # WPP opportunity context
 
+## Latest opportunity position — November 17, 2026
+
+Today's completed call supersedes the September snapshot below. Read the [November 17 call update](updates/2026-11-17-tom-call-update.md) and [current summary](CURRENT.md) for active decisions, owners and next steps.
+
+Tom Kelshaw confirmed corporate budget ownership; Matt owns media funding, with one combined deal intended. WPP prefers a paid pilot, then spend growing with actual rollouts and reviews about every six months. No paid order, pilot term or approved amount was agreed. Shubhodeep Mukherjee is the key Media Automation engineering/ops and Azure evaluator; Lokesh Palaparthi owns IDP and reports to him; Hemant Singh manages rollout for Tom.
+
+The next gate is a technical walkthrough and WPP review against ERP ground truth, including the same invoices through Azure Content Understanding and additional Thai/Chinese/Japanese/Korean samples. Reducto's presented 262-file run and self-scored metrics are not customer acceptance.
+
+Tom wants a vendor decision before Christmas, subject to media-team confirmation. Year-end signature is explicitly uncertain; procurement capacity, finance and vendor security assessment remain. Q1 2027 platform-v4 implementation is the business timing. MSA review is now directly customer-confirmed; execution is not established.
+
+Vinnie owns arranging the team walkthrough and first-pass pricing; Ryan owns the viewer handoff and technical work. Tom will mobilize data/SME review and check the contracting route with Matt. Individual deadlines and next meeting remain to be agreed.
+
+Commercial reference: the November 16 Salesforce read was $150K / Scope / Most Likely / December 17. This remains internal forecasting evidence, not a customer promise. The call used approximately 10M invoices / roughly 10M pages for pricing exploration, without a committed annual quantity. Tom's current rough Azure estimate is about $0.04/page, to validate with Shubhodeep.
+
+## Historical September 28 snapshot
+
 Last verified: September 28, 2026, America/Chicago. Source key and retrieval boundaries: [SOURCES.md](SOURCES.md). Technical requirements: [EVALUATION_CONTEXT.md](EVALUATION_CONTEXT.md).
 
 ## Current position

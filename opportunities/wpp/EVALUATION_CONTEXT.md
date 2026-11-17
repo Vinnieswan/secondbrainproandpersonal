@@ -1,5 +1,21 @@
 # WPP evaluation context
 
+## Latest evaluation position — November 17, 2026
+
+Read the [completed-call update](updates/2026-11-17-tom-call-update.md) and [source registry with screenshot observations](sources/2026-11-17-call-update.json). The September corpus/audit below is preserved history and does not measure this newer evaluation.
+
+- Ryan presented 262 processed files from the approximately 1,900-file customer set, covering France, Netherlands, Spain, UK and India. The screen's self-scored critical-field figures were 97.6% Extract / 98.9% Deep Extract with schema rules, and 95.8% / 98.9% as returned. WPP validation, an accepted pass threshold and complete-corpus completion remain open.
+- The separate 250-file coverage check explicitly has no answer key. Its 97% no-extraction-issue figure is 229/236 Deep Extract invoice/credit-note classifications; Extract is 213/235. Different classifications explain those denominators. This is not a payment automation rate, including 59 cases routed to humans by design.
+- First-pass invoice detail and line-item accuracy on unseen formats is the primary criterion, cost/page is second, and setup/maintenance is lower priority. Tom will have the team compare the exact same invoices against Azure Content Understanding.
+- Tom confirmed ERP reference values can be supplied. Ryan recommended calibration plus held-out validation; no customer-agreed sample count or scorer/date was established. The viewer has 12 open schema/output questions and 13 adjustments. WPP's product leads/SMEs must settle credit-note sign, discount/gross and withholding-tax behavior.
+- Country-specific schemas are acceptable to WPP and reflect current operations. Ryan proposed separating the initial unified schema; labeled jurisdiction requirements and matched comparison settings remain needed.
+- Tom wants a couple hundred additional Thai, Chinese, Japanese and Korean invoices for a Q1 2027 rollout. This directly updates the older language requirements below; receipt and results are not established.
+- Technical co-owners: Shubhodeep Mukherjee (engineering/operations and Azure expertise), Lokesh Palaparthi (IDP product owner), Hemant Singh (rollout PM). Ryan is Reducto's ongoing technical contact; Vinnie will arrange their walkthrough.
+
+Viewer shown on screen: [WPP invoice viewer](https://apps.reducto.ai/external/wpp-invoice-viewer/). Actual viewer sharing, customer-ground-truth receipt and technical-team acceptance remain open.
+
+## Historical September 28 requirements and audit
+
 As of September 28, 2026. This is a requirements and evidence brief, not an accuracy certification. Current commercial context: [OPPORTUNITY_CONTEXT.md](OPPORTUNITY_CONTEXT.md).
 
 **Audit update, later September 28:** [The completed baseline audit](audit-2026-09-28/WPP_PIPELINE_AUDIT.md) supersedes the pre-review status below. It examines all 29 PDF/output pairs, 128 source pages in the corpus, 45 extracted records, the live v3 configuration, and 29 supplied Parse exports. Material failures include repeated Kenshoo account balances in invoice amounts due, an unflagged Mitu remittance conflict, missing Google fee rows, incorrect tax/reference mappings, and incomplete market output contracts. The baseline is not ready for unattended matching/payment. No customer-approved all-field accuracy score exists. The original outputs and pipeline remain unchanged.

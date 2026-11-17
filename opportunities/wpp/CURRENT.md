@@ -1,5 +1,20 @@
 # WPP — workspace context
 
+## Current status — after the November 17 call
+
+The call with Tom, Vinnie and Ryan is complete. WPP is progressing to technical-team review and a like-for-like Azure Content Understanding comparison; no vendor selection or technical acceptance yet. [Full call update, actions and evidence](updates/2026-11-17-tom-call-update.md).
+
+- **Decision/budget:** Tom owns corporate funding; Matt owns media funding. They intend one combined deal, starting with a paid pilot and increasing spend with actual deployments. Approved spend, pilot terms and signature authority are not established.
+- **Technical gate:** engage Shubhodeep Mukherjee (Media Automation engineering/ops and Azure expert), Lokesh Palaparthi (IDP product owner), and Hemant Singh (rollout PM). Ryan is Reducto's ongoing technical contact.
+- **Eval:** 262-file run and 97.6%/98.9% critical-field figures were presented as Reducto self-scoring. The separate 250-file coverage/no-issue measure is not customer-validated accuracy or a payment-automation rate. WPP still needs to provide reference values and review the work.
+- **Next actions:** Ryan shares the viewer; Vinnie arranges the technical walkthrough and first-pass pricing; Tom mobilizes SME review, ERP ground truth and a couple hundred Thai/Chinese/Japanese/Korean invoices, and checks the decision/contract path with Matt.
+- **Timing:** desired vendor decision before Christmas, subject to the media team's confirmation; year-end signature remains uncertain. Q1 2027 implementation in platform v4 supplies the business urgency.
+- **Paper process:** Tom directly confirmed MSA review satisfactory; execution, procurement and vendor security assessment remain open.
+- **Pricing basis:** approximately 10M invoices / roughly 10M pages was accepted for initial modeling, not a committed annual quantity. Tom's current Azure estimate is about $0.04/page and needs technical confirmation.
+- **Forecast:** last Salesforce read on November 16 was $150K / 2. Scope / Most Likely / December 17. Those are internal CRM fields, not a customer-backed order or signature date; no CRM update was made here.
+
+Earlier sections below are dated history and preparation. The latest completed-call evidence supersedes their unresolved budget/MSA-review questions and pre-call timing. No task has a customer-agreed due date yet.
+
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
 
 | File | Purpose |

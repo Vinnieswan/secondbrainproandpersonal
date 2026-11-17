@@ -1,0 +1,844 @@
+{
+  "provider": "Circleback",
+  "meeting_id": "wAOkmXsDpeC3RWW3pyWI4",
+  "title": "Vinnie Vaswani - 30 mins",
+  "event_at": "2026-11-17T17:29:42.761Z",
+  "retrieved_at": "2026-11-17 18:17:57 UTC",
+  "source_url": "https://circleback.ai/meetings/wAOkmXsDpeC3RWW3pyWI4",
+  "coverage": {
+    "kind": "full_available_transcript",
+    "segments": 165,
+    "first_segment_seconds": 0.44,
+    "last_segment_seconds": 1427.64,
+    "reported_duration_seconds": 1427.876,
+    "not_media": true
+  },
+  "attribution_note": "Participant 1 appears to be Ryan Clymer during the evaluation demo, supported by explicit handoff and Granola screenshot speaker label. Source labels remain unchanged; overlapping turns and spellings may differ.",
+  "transcript": [
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Hey, Tom. How you doing?",
+      "timestamp": 0.44
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Hello, Vinnie. Doing well. Um, is there anybody else trying to get into this call? Or is that just- Yeah ... you and the note taker?",
+      "timestamp": 2.36
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "And then Ryan. We got Ryan, that's it. It's just, just, just",
+      "timestamp": 10.62
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "the",
+      "timestamp": 13.4
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "three of us. Good day, Ryan. Hey, how's it going, Tom?",
+      "timestamp": 13.52
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Good, thanks.",
+      "timestamp": 16.1
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "All right. Um, how's your week coming along?",
+      "timestamp": 17.48
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "It's doing okay. It was a rough week last week with the internet breaking and Diwali. Um, this is a little, a little better.",
+      "timestamp": 20.06
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "All right.",
+      "timestamp": 32.44
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "So let's see how we go. Uh, it's pretty early days yet. It's only Tuesday, let's see. Uh, things are going all right. Um- Uh- So you got the, you got the, the files, right? The guys sent those through to you. Did I read those emails correctly?",
+      "timestamp": 32.88
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Yep, yep. We got the files. Ran some evaluations internally, um, with the, a subset of those docs.",
+      "timestamp": 47.02
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Yeah.",
+      "timestamp": 56.04
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "So what I wanted to do today, Ryan is a solutions engineer. I know you spoke with Joseph. Ryan will be the point of contact moving forward- Yep ... on the technical side. Sure. He ran the eval. Um, and there's some, like, questions, right? Like, 'cause the thing is that, yes, we, we could run the eval, which we did, but, like, frankly we're grading our own homework, right? So- Yep, exactly ... I, I, I want to just be very clear, like, part of today's call is to just, you know, showcase what we've been able to accomplish, but then really align with, like, s- your success criteria. I know it's accuracy is very important, cost is very important. Um, and really just establish the ground truth so that, like, when we're running this again, it's actually indicative of what is very important to you and WPP rather than me telling you I'm, like, you know- Yeah ... the hottest girl in the room, right?",
+      "timestamp": 56.18
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Yeah. Fair enough. Yep.",
+      "timestamp": 101.04
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Yeah.",
+      "timestamp": 103.08
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "That all makes sense. Look, uh, yeah, those two measures, it's first pass accuracy-",
+      "timestamp": 103.32
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Mm-hmm ...",
+      "timestamp": 109.7
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "and, number one, and cost number second. All right? Anytime s- someone has to click and correct extracted material in the interface we give them, we lose money, and so I don't care if it costs three times as much per page if people don't need to click on that, 'cause even our back office humans' time is worth money, right? It's, yeah. Um, but, you know, when we look, if you can get this cheaper than Microsoft Content Understanding or, you know, insert other vendor here, great. Great. So those are all... You know, th- those are the things. It's first pass extraction of invoice detail with line items- Yep ... accuracy on the very first time you've seen that invoice type-",
+      "timestamp": 110.1
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Mm-hmm ...",
+      "timestamp": 158.24
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "is number one. And then cost per page really",
+      "timestamp": 158.98
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Yep ...",
+      "timestamp": 163.96
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "is, uh, the number two consideration. We'll balance that accuracy quotient versus that cost quotient-",
+      "timestamp": 164.18
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Mm-hmm",
+      "timestamp": 171.58
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "... and we'll come up with some metric to say vendors A, B, and C are, you know, like, here's how they stack up.",
+      "timestamp": 171.7
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "And remind me again, uh, I know Azure Content Understanding is what's being evaluated against Reducto. Yeah. Have you ran those tests yet with Azure Content Understanding?",
+      "timestamp": 182.26
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Yeah, yeah.",
+      "timestamp": 190.82
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay.",
+      "timestamp": 191.96
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "We've got those. And- I'm pretty sure. I mean, I don't have them in front of me, but I know that the guys have run those. Uh, we would p- we would do a apples to apples pure, um, like to like comparison- Okay ... so we could say back to the business who are like, \"Ugh, why we need to, like, bring a new vendor on board? Blah, blah, blah. Can't we just use Azure? You know, we get them for cheap. It's part of our deal, blah, blah, blah.\" And I can say, \"Look, here's the like for like comparison.\" Yep. So that's the thing that we'll run.",
+      "timestamp": 192.3
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "So if, if first pass accuracy is not only more accurate or better than Azure Content Understanding and is cheaper, would you say that's a no-brainer- Yeah, pretty much ... to the business?",
+      "timestamp": 224.04
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Pretty much. I mean, that third part of a total cost of ownership there is, like, look, are you easier to set up-",
+      "timestamp": 235.72
+    },
+    {
+      "speaker": "Participant 1",
+      "text": "Mm-hmm ...",
+      "timestamp": 245.4
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "to get an endpoint to build a project than Azure Content Understanding? Which is not... You know, like, if you are significantly more of a pain in the ass to deal with from a operational and, you know, a technical sense, then that's a consideration, you know. But it's not like we set these pipelines up every minute, you know?",
+      "timestamp": 245.66
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Right. And then do- It's like you set 'em-",
+      "timestamp": 271.1
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Right",
+      "timestamp": 272.98
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "... once or twice, maybe tweak them over the course of a few months.",
+      "timestamp": 273.42
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Yeah. Yeah. Or once per product instance per country or whatever.",
+      "timestamp": 275.84
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Yeah.",
+      "timestamp": 279.72
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Then yeah, that's pretty much it. But that would, that would be a low consideration on everything else.",
+      "timestamp": 280.4
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. Fair enough. I guess, Ryan, did you wanna showcase the eval and- Yeah ... walk them through exactly what this final product",
+      "timestamp": 285.36
+    },
+    {
+      "speaker": "Participant 1",
+      "text": "looks like? Let's do it, Tom. Let me, uh, share my screen with you. Yeah, of course. Yeah. All right, cool. All right, Tom, so, um, what you can see on the screen, we built a viewer for some of the results of, uh, what we've extracted so far. I have run a sample across 262 of the 1,900 invoices. If you would like, um, you know, 'cause we have some questions to answer today, I could go ahead and just run that against all 1,900 and maybe give you, like, a- Yeah ... excel output or something as well, but I figured this small sample would probably be a good starting point for us to talk about accuracy and cover maybe some of the adjustments I made and some of the open questions I had to make sure we have, you know, the right results, and we're doing apples to apples comparison. Yeah. I'd",
+      "timestamp": 290.5
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "love, I'd love, I'd love to get into... I don't know if, I, I forget what countries we supplied you with, but I'd love to get into some of the East Asian languages as well. Thai, Chinese, um- Mm-hmm ... Thai, Chinese, Japanese, and Korean would be- Yeah ... the one thing from these countries that I'm not seeing. I don't even know if we gave you this, but if we didn't, we will or we should, 'cause it's, uh... We're about to do a deployment to those countries. Uh, in Q1. So yeah. You sent me- East Asian languages would be, um, the immediate",
+      "timestamp": 341.22
+    },
+    {
+      "speaker": "Participant 1",
+      "text": "Yeah, uh, absolutely. You sent us, uh, documents from France, the Netherlands, Spain, UK, and India. Uh, for what it's worth, no issue here. It doesn't actually mean that Reducto had any issues. It's more specifically that, uh, there might be- Yeah ... like open questions or concerns they do Yeah ... ping that on them, but yeah. Um, what we found, just high level, right? And again, this is me grading my own work based on a rough understanding of your schema and doing some analysis of what is actually on some of these documents is, uh, for our two options here, if you went with our, our lowest, uh, kind of cost, highest, uh, or kind of lowest cost, uh, most kind of quick to perform or lowest latency option extract, uh, we got over 90% accuracy, essentially right out of the box, with 97.6% accuracy. And again, this is grading our own work, um- Yeah ... against the elements that are already in your schema. If you went one step up, which again, it is still not expensive, but you used our deep extract that went up to- Yeah. So",
+      "timestamp": 375.47
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "what, what is that, sorry? You might have explained it before. Could you just hit me again?",
+      "timestamp": 435.67
+    },
+    {
+      "speaker": "Participant 1",
+      "text": "Yeah. Deep extract is essentially an additional agentic pass over our extraction to just double check and verify accuracy, um, it ca- and kind of incrementally improve results, although it might run slightly longer, right? Depending on complexity of document. Uh, occasionally customers want to go with deep extract. Uh, for instance here, uh, Tom, uh, I built one schema for you for every one of these countries, right? So deep extract might be performing potentially slightly better because I have one schema and a wide number of jurisdictions that I'm covering under that, as opposed to extract, you know, maybe if we split it out where you had a schema per jurisdiction, it might be loosely equivalent performance. Um, but that does incrementally increase like the maintenance burden, right? So it might be more interesting to go the deep extract route if you just simplify and, uh, have like a tighter configuration process.",
+      "timestamp": 440.09
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Um, yeah. So by schema, that's literally looking for things like the weird tax things- Mm-hmm ... that we have in France and India, but we don't have in the US, et cetera. Like there's a different schema. Uh, that's what we're doing now. So that maintenance burden is acceptable as a schema per country because the fields are different, you know?",
+      "timestamp": 491.83
+    },
+    {
+      "speaker": "Participant 1",
+      "text": "Right. Yeah. Um, so again, I did it as one schema, but you may split into multiple as well- Right ... which it sounds like you're doing today, right? Yeah. But again, if you wanted to consolidate, we could in theory support that, but it ... it's more like what is easier for you all administratively-",
+      "timestamp": 513.05
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "No, it's like-",
+      "timestamp": 528.91
+    },
+    {
+      "speaker": "Participant 1",
+      "text": "... and what makes sense, so. We",
+      "timestamp": 529.07
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "have countries, we had countries and divisions, and it's not like we- Yeah ... add them every day, you know?",
+      "timestamp": 529.91
+    },
+    {
+      "speaker": "Participant 1",
+      "text": "Okay. Yeah. Um, one of my take homes from this then might even be to split out the schema per- Sound like that, yeah ... region. That way you have more of a distinct view that is very specific to those regions. I think also, I don't have it in front of me right now. You sent us, um, like two files for maybe what I believed were two, uh, specific jurisdictions. I think one was, uh, like a schema that seemingly was for the UK, the other might have been for France. But, uh, if you have them per jurisdiction or labeled, and I can double check on that, that might be useful- Right ... for us to see as well as we get into apples to apples, uh, comparison.",
+      "timestamp": 537.63
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Yep. Yep.",
+      "timestamp": 574.31
+    },
+    {
+      "speaker": "Participant 1",
+      "text": "Um, so the results, again, based on us grading our own work were quite good. When I sent this over to you, I also built this where there's a view of every one of these, uh, invoices where you can check what we pulled out- Yeah ... uh, specifically on the documents. One of the things that we do really well in comparison to like content understanding is we also provide citations. So it should make it really easy for you to see where we pull these concepts from- Yeah ... and whether they're right or wrong. Uh, you can also- Yep ... toggle between extract and deep distract if you wanted to- Ah, yeah, yeah ... specifically where there's, there's variance, uh, if at all. At the top here, when you're exploring this, I also have a dropdown for region.",
+      "timestamp": 576.59
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Oh,",
+      "timestamp": 614.29
+    },
+    {
+      "speaker": "Participant 1",
+      "text": "cheers. So if you want to split across the UK and just see the UK based results versus those in France, uh, or India, uh, you could see those. And obviously these are varying quality, right? Uh, different structure. But you should hopefully- Yeah ... see that the performance is consistent across these, and if it's not, it's likely just some small tweaks we need to make to the schema as we understand more about what- Yeah ... are we grading against, what is the ground truth. Maybe some of those details that you've already run through content understanding, right?",
+      "timestamp": 614.53
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Yeah.",
+      "timestamp": 643.75
+    },
+    {
+      "speaker": "Participant 1",
+      "text": "Likely just all trivial changes. Like this one's in, uh, I believe mostly French here, right?",
+      "timestamp": 643.97
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Yep. It is, yep.",
+      "timestamp": 651.61
+    },
+    {
+      "speaker": "Participant 1",
+      "text": "So I don't know if we need to go through these all today, but I did want",
+      "timestamp": 656.89
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "to- No. Can you share this with me?",
+      "timestamp": 660.35
+    },
+    {
+      "speaker": "Participant 1",
+      "text": "Yeah, yeah. We're gonna- Um. We're gonna send this as a link, as a follow-up. Yeah.",
+      "timestamp": 662.07
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Yeah. And those questions, are they questions for, for me?",
+      "timestamp": 666.51
+    },
+    {
+      "speaker": "Participant 1",
+      "text": "I... Maybe, potentially. I guess that's maybe for you, Vinnie, if you think that Tom could answer them based on the-",
+      "timestamp": 671.79
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Well, well, I'm gonna tell you they're not, I'm not gonna answer them because I'm not the product lead. No, no, that's, that's...",
+      "timestamp": 677.21
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "I think they're more like sche- schema specific questions, right?",
+      "timestamp": 681.89
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Um, because- Yeah. So they're just questions in general, right?",
+      "timestamp": 684.91
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Yeah.",
+      "timestamp": 687.31
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Cool. Correct. I can get you, I can get you someone that can answer this.",
+      "timestamp": 688.29
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. Perfect.",
+      "timestamp": 691.57
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "It's not me. I don't know the answer- ... to any of those questions, but I, I know what I don't know, and I know that somewhere between Lokesh and Hemant, um, between the product lead and the, uh, the product lead and the, the, the technical PM that's working on this, they can answer those questions.",
+      "timestamp": 692.71
+    },
+    {
+      "speaker": "Participant 1",
+      "text": "Excellent. Excellent. Yeah. And they'll- Or",
+      "timestamp": 710.45
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "they can, they can find an SME that can. So if you could share this out with myself, with Hemant and Lokesh, who I believe are on the emails to you.",
+      "timestamp": 712.07
+    },
+    {
+      "speaker": "Participant 1",
+      "text": "Mm-hmm. Yep.",
+      "timestamp": 721.45
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Ryan, um, share it with all, everyone that was on the emails to you that has a WPP or WPP media. I'm gonna get them to, to mark this homework and to look at this, and I'm gonna get them to answer those questions for you.",
+      "timestamp": 722.25
+    },
+    {
+      "speaker": "Participant 1",
+      "text": "Great. Uh, excellent. So you'll see these are pretty generic. It's mostly about, like, how do we wanna structure the output, right? Yeah. One of the things we always see going into any comparison with another vendor, like content understanding, is just making sure that we know exactly what you want produced. And we can always reach that, but sometimes folks grade like, \"Hey, this is missing, uh, this currency symbol,\" right? And we could have always produced that, but they're just kind of grading and-",
+      "timestamp": 736.4
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Yeah. Look, this is great. This is cool. If you could... Yeah, if you'd share this with everyone, I will get those guys to look at it. Um, I'll get them as well to run a side by side with the exact invoices that we gave you. But I would like them to, uh, grab you a couple of hundred East Asian language just as well.",
+      "timestamp": 762.24
+    },
+    {
+      "speaker": "Participant 1",
+      "text": "Okay, great. That'd be, that'd be perfect. One other thing for reference here on this site, um, I started a template. Uh, ideally when we're trying to compare with, like, another vendor, if you have known answers- Yeah ... we can usually use that to evaluate our, our model and make sure we get good results and have it fairly well generalized, and it's essentially like hill climbing, if you're familiar with that conceptually. Yeah. Right? Uh, and then you test on a wider set from there, right? We have like a small sample we use essentially as the training set, and then you have some hold back. Yeah. Uh, so ideally, uh, if you have answers, you could use an agent to maybe fill in exactly what you want the output to be. Yeah. And we could potentially use that to iterate as well. I'm not saying that's a requirement, but it's usually best practice in general. No,",
+      "timestamp": 782.74
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "we, we, look, I mean, it, it always what happens, right, is we, uh, bring out document processing tool into a market. They already have a ERP, right? They've already got a stack of invoices and a stack of truth.",
+      "timestamp": 827
+    },
+    {
+      "speaker": "Participant 1",
+      "text": "Yeah.",
+      "timestamp": 839.84
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "It's just that humans entered them in. So we will always have the ground truth, like golden set essentially.",
+      "timestamp": 840.18
+    },
+    {
+      "speaker": "Participant 1",
+      "text": "Awesome. Yeah.",
+      "timestamp": 847.02
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Yeah. Well, it's very realistic that we would use that, um, you know, to, to train. So we can provide that. That's, that's not like-",
+      "timestamp": 847.86
+    },
+    {
+      "speaker": "Participant 1",
+      "text": "Yeah.",
+      "timestamp": 856.96
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Yeah.",
+      "timestamp": 857.16
+    },
+    {
+      "speaker": "Participant 1",
+      "text": "That's-",
+      "timestamp": 857.38
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "That's not an unfair advantage. That's just how we would operate.",
+      "timestamp": 857.7
+    },
+    {
+      "speaker": "Participant 1",
+      "text": "Yeah, uh, exactly. And usually it's just a small sample set- Yeah ... and you can do line to comparison then later of things we've never seen. We just wanna make sure it's very well generalized, right? Yeah, agreed. The entire sample",
+      "timestamp": 861.22
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "set. Yeah. Cool. That all makes sense.",
+      "timestamp": 871.52
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "And is Hemant the one running the evaluation with Azure Content Understanding and comparing it against Reducto?",
+      "timestamp": 873.3
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Uh, probably not Shubhadip, to be honest. That's the media AI, and the media automation engineering lead. So I'll give that, I'll give that decide quality to Shubho, um, who is... I don't know. Hemant reports to me. He's Lokesh's boss, so he's the product lead's boss.",
+      "timestamp": 880.94
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "The reason I'm asking is, like, would it make sense to do, like, a quick session with that person just so they understand- Yeah ... the ease of use and, like, what- Yeah ... you know, bells and whistles. Yeah. Okay. Got it. Yeah. So I would",
+      "timestamp": 904.44
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "love, I",
+      "timestamp": 915.38
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "would love- So he's the media automation engineering lead. Is that",
+      "timestamp": 915.96
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "correct? So that's Shubhadip. Shubhadip Mukherjee. Shubhadip. I will, uh, put their email into the chat.",
+      "timestamp": 917.54
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay.",
+      "timestamp": 925.56
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Uh, hold on. Look at... See if he's at media.com. I'm just putting the emails into the chat. And Lokesh.palapati. Yeah. And then V. Hemant.Johnson. The three people to demo the platform and, like, how you set this up type thing. Like, what's, again, like, what's the setup process look like?",
+      "timestamp": 926.22
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Yep.",
+      "timestamp": 975.68
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "We",
+      "timestamp": 976.38
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "can do that.",
+      "timestamp": 976.5
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Um, th- th- those three there. So you've got Shubhadip is the head of kind of engineering and operations for WPP media automation unit. Okay. Lokesh reports to him and owns the IDP document processing product. Mm-hmm. Hemant is my project manager that is rolling out that product.",
+      "timestamp": 977.62
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Got it.",
+      "timestamp": 996.88
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Uh, different business divisions.",
+      "timestamp": 997.34
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. Got it. So Shubhadip would be the guy to, you know, to speak with about the, uh, technical implementation and, you know, how- He's",
+      "timestamp": 1000.5
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "also the guy that knows, knows the most about Azure Content Understanding.",
+      "timestamp": 1008
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. Got it. So he... Would he be able to understand... Would he be able to give us kind of a rough estimate of cost per page? I think you said four to five cents per page to extract, if I'm not mistaken.",
+      "timestamp": 1012.08
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Yeah. I think it's about four cents we're paying.",
+      "timestamp": 1021.1
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. Got",
+      "timestamp": 1024.36
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "it. Yeah.",
+      "timestamp": 1024.92
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "All right. That's fair. Um, cool. Uh, so let me link up with him. We'll send you this, uh, viewer. Um, and it looks like we just honestly have to get, you know, first pass accuracy correct, and you're gonna send over some additional invoices that encompass East Lang, East Angu, East Lang- Yeah ... East Asian languages.",
+      "timestamp": 1026.34
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Yeah.",
+      "timestamp": 1046.16
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. Um, assuming we, you know... y- you're satisfied with the results- Yep ... everything is, you know, buttoned up in a way that it's, like, implemented, you know, production ready, if you will- Yeah ... um, I guess out of curiosity, Tom, are you the one that owns the budget or is there someone else that would ultimately sign off?",
+      "timestamp": 1046.98
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Two, two, two... Currently two people own this budget. There's media, which is Shubho's colleague. Matt owns a budget for media where the... This is a business division, right? They own the budget for media. I own the budget for corporate. They are the two sides that would use this thing. So we would look at our budgets, and we would sign a singular deal, and we- Okay ... just contribute our, our budgets. Now, I know that next year there's going to be more and more... Like, w- we, what we- What we don't like doing is, you know, what I know is cool for you, is if we go and sign a five-year gigantic deal for all this stuff, great, great. You're golden. We don't like doing that. We like building up- Yep ... our ca- you know, our spend. So what we can do is commit to what we know we need now, and then just review every six months. And at, at some point- Yeah ... we'll bring procurement in, and they'll structure that deal with you. We would love a, you know, some type of paid, paid pilot period, right? Let's just check that everything works as we like. We'll get everything set up. We'll, yeah, we'll, we'll pay for that, and then let's look at, you know, what do the prices look like if we build out our scale. 'Cause we've got more and more IDP rollouts happening next year with more consolidation- Yep ... in our tech products, and our finance and our ERPs essentially. So everyone's wanting this thing, so... But we don't like to buy stuff ahead of when they literally",
+      "timestamp": 1064.8
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "are- No, that's fair",
+      "timestamp": 1157.54
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "... actually",
+      "timestamp": 1158.08
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "launching it. Most of our customers purchase like this anyways- Yeah ... so it's not an issue. So I'll, I'll think of this first pass at pricing for the 10 million invoices for this particular, you know- Yeah ... use case you had referenced.",
+      "timestamp": 1158.18
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Yeah.",
+      "timestamp": 1171.42
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Um, so that's about 10 million pages, give or take. Okay. Got it.",
+      "timestamp": 1171.62
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Yeah,",
+      "timestamp": 1175.28
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "yeah. And, um- We",
+      "timestamp": 1175.54
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "keep that as the first one, and when we need to improve upon that, we'll... You can res- you could structure some improved pricing or whatever.",
+      "timestamp": 1176.18
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Yeah, no worries.",
+      "timestamp": 1183.94
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "At that point it'll be a discussion with procurement, you know?",
+      "timestamp": 1185
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Yep, and that's fair. And it sounds like you wanted to make a decision by before Christmas. Is that a unreasonable timeline?",
+      "timestamp": 1187.8
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "No. No, I think that's okay for us. I mean, I, I'll, I'll have to confirm with the product team over in media. That's Shubho or Lokesh, just, just to check. But yeah, we, we, we'd like to make a decision before Christmas.",
+      "timestamp": 1195.12
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "And, and, and I guess when I ask that question, is this is more around like, would it be unreasonable to assume we can get a contract in place by Christmas? Or did you think about this as like we wanna wrap up the evaluation and pick a vendor by December 25th?",
+      "timestamp": 1206.58
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "That's a good question. Um, don't know. Uh, if someone made it worth our while, we might be able to move faster, but that's up to procurement, 'cause, uh, depending on the deal size, procurement either, either lead the discussions or just sign off on the actual pricing. Absolutely. And it's just, it's based on their capacity. So let me get back to you.",
+      "timestamp": 1221.04
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Got",
+      "timestamp": 1247.14
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "it. I, I, I, I, I fully understand it would be nice for you to sign deals in Q4 2026, right? No, it...",
+      "timestamp": 1247.4
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "But- It, actually it's more for you, 'cause you mentioned you have a Q1 initiative, that's why I'm asking these questions- Yeah, yeah ... right? I wanna match your level of urgency.",
+      "timestamp": 1254.56
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Yeah. It's a develop- Like we're developing V4. This would be part of our version four. Version 3.2 that we're on now has, you know, Azure content understanding plugged in. So it's like we, yeah, we would do the implementation in Q1 next year of this co- contract.",
+      "timestamp": 1261.6
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Mm-hmm.",
+      "timestamp": 1280.14
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "It might be cooler to get it signed this year. Might be cooler... Yeah. Let me, let me just check with my finance guy and-",
+      "timestamp": 1280.3
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Yeah ... put you through to him. I'll check with Matt. 'Cause it sounds like the MSA has been reviewed, so we have that done and dusted.",
+      "timestamp": 1287.44
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Yeah, you've got at least that part.",
+      "timestamp": 1291.36
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Yeah. All right. So then there's the procurement process, which would, of course, uh, prob- probably entails... I know we have security, but basically back and forth negotiation, unless I'm missing something",
+      "timestamp": 1293.5
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "here. There's a, there's a little bit more. There's a thing called a vendor security assessment. You did a security questionnaire- Okay ... to get lighter grade, but at the end of the day, mate, you've got whatever SOC 2 and a Vantage Trust Center or some shit, that's mostly enough. Um-",
+      "timestamp": 1302.76
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay.",
+      "timestamp": 1317.94
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Yeah, look, uh, just let me get back to you. I'll speak to Matt, um-",
+      "timestamp": 1318.82
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Yep. Let me know ...",
+      "timestamp": 1322.96
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "about who's just a product guy that owns the budgets for media. Um, and I'll just see. I'll see if he, if he wants to sign something sooner rather than later.",
+      "timestamp": 1324.08
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. Sounds good. So from a technical standpoint, uh, we just need ground truth, and we'll connect with the, the Shubhadip's team. Anything I'm missing here, Ryan, Tom?",
+      "timestamp": 1335.48
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "No. No. Uh, let me, let me check with them. Just get them kind of happy with the... You know, they, they're gonna do... They're gonna use Reducto. They're gonna use the interface. They're gonna set this up. Right? I just wanna know that we're giving the best product at the best price.",
+      "timestamp": 1346.36
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Yep.",
+      "timestamp": 1360.74
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Then I'm out. No, I don't-",
+      "timestamp": 1360.9
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Got it. So we gotta win these guys over.",
+      "timestamp": 1362.32
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Yeah. They're the ones that are gonna implement, and I don't want them being force-fed my really good ideas.",
+      "timestamp": 1364.64
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Yep.",
+      "timestamp": 1370.86
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "I want them to co-own the decision.",
+      "timestamp": 1371.16
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay, cool. So let me reach out to them, get them enabled, show them what Reducto's capable of. At the first pass that we took, it looks very, very promising, so I'm very confident that I think you'll be very happy with the results in con- in conjunction- Yeah ... with Shubhadip's team.",
+      "timestamp": 1373.58
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Yeah. Yeah. So have... Basically if you win Shubhadip over, we're, we're golden.",
+      "timestamp": 1391.54
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Okay. Let's do that. Cool. Anything else, Ryan?",
+      "timestamp": 1396.7
+    },
+    {
+      "speaker": "Participant 1",
+      "text": "Cool. No, no,",
+      "timestamp": 1399.84
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "no. Awesome.",
+      "timestamp": 1400.34
+    },
+    {
+      "speaker": "Participant 1",
+      "text": "No, not mine.",
+      "timestamp": 1400.72
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Thank you for the catch-up, Tom. All right. Anything planned, uh, for the rest of the week or Thanksgiving?",
+      "timestamp": 1401.42
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "Absolutely pumping to Thanksgiving. It's gonna be nice and cold. Good wine-drinking weather.",
+      "timestamp": 1407.2
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "All right. All right. Well, it sounds like fun. Let, let the",
+      "timestamp": 1413.44
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "kids entertain themselves-",
+      "timestamp": 1416.16
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "I hear you on those, man ...",
+      "timestamp": 1418.28
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "with cousins and friends, and then- ... yeah, just enjoy Long Island.",
+      "timestamp": 1419.18
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "All right.",
+      "timestamp": 1423.48
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "All right.",
+      "timestamp": 1424.06
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Cool, man. We'll be in touch.",
+      "timestamp": 1424.62
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "See you later, guys. Bye.",
+      "timestamp": 1426.24
+    },
+    {
+      "speaker": "Vinnie Vaswani",
+      "text": "Take care.",
+      "timestamp": 1427.18
+    },
+    {
+      "speaker": "Tom Kelshaw",
+      "text": "That's all",
+      "timestamp": 1427.64
+    }
+  ]
+}

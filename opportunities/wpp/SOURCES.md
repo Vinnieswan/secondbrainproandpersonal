@@ -1,5 +1,19 @@
 # WPP sources and coverage
 
+## November 17, 2026 — completed Tom call
+
+Latest source registry: [call-update provenance, coverage and screenshot observations](sources/2026-11-17-call-update.json). Both providers captured the same call, not two customer touches.
+
+- [Granola](https://notes.granola.ai/d/24c72054-2e92-444d-8954-14a9d9ae6a95): full available transcript retrieved in two contiguous pages; assembled 30,649 characters equal the provider total. [Transcript](transcripts/meetings/granola/2026-11-17-tom-kelshaw.md), [structured transcript](transcripts/meetings/granola/2026-11-17-tom-kelshaw.json), [original notes element](sources/meetings/2026-11-17-granola-notes.json). Native microphone captures both Reducto participants, so recorder identity alone does not establish every speaker.
+- [Circleback](https://circleback.ai/meetings/wAOkmXsDpeC3RWW3pyWI4): 165 full returned transcript segments, about 23m48s. Two connected accounts returned the same meeting ID. [Transcript](transcripts/meetings/circleback/2026-11-17-tom-kelshaw.md), [structured transcript](transcripts/meetings/circleback/2026-11-17-tom-kelshaw.json), [original notes/actions](sources/meetings/2026-11-17-circleback-notes.json).
+- Two Granola shared-screen images were visually inspected for the exact metrics and denominator distinctions. Their source attachment IDs and observations are preserved; expiring image and recording URLs are not saved. No recording media downloaded.
+- Direct transcripts override generated summaries: Q1 next year means Q1 2027; a Granola summary said Q1 2026. Contact spellings were checked against Attio/email records. Matt's full identity remains unresolved.
+- The viewer's self-scored critical-field measures, wider no-answer-key coverage checks and real payment automation are distinct. No current accuracy certification or accepted threshold established.
+- A bounded fresh email read returned no messages in its scope. No proof of viewer sending, new files arriving or a follow-up booking was inferred. No source-system changes or outreach were made.
+- Direct custom Gong archive tools were unavailable; this update preserves Granola and Circleback sources and makes no new Gong-import claim.
+
+## Historical September 28 coverage
+
 Retrieved September 28, 2026. Current facts were reconciled against the saved September 15 ChatGPT project context. Customer statements, CRM records, internal estimates, recommendations, and unvalidated model outputs are kept distinct.
 
 ## Source coverage

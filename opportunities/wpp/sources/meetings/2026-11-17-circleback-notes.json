@@ -1,0 +1,88 @@
+{
+  "provider": "Circleback",
+  "meeting_id": "wAOkmXsDpeC3RWW3pyWI4",
+  "event_at": "2026-11-17T17:29:42.761Z",
+  "retrieved_at": "2026-11-17 18:17:57 UTC",
+  "url": "https://circleback.ai/meetings/wAOkmXsDpeC3RWW3pyWI4",
+  "coverage": "Complete returned notes, attendee labels and action items. Expiring recording-media URL, calendar join URL and calendar UID omitted.",
+  "meeting_name": "Vinnie Vaswani - 30 mins",
+  "duration_seconds": 1427.876,
+  "notes": "#### Overview\n* WPP is evaluating Reducto for invoice extraction against Azure Content Understanding, and Tom Kelshaw wants a decision before Christmas, though whether a contract can be signed by then is still open\n* Reducto's own eval on **262** of the **1,900** sample invoices showed **97.6%** critical-field accuracy with Extract and **98.9%** with Deep Extract, but Reducto graded its own work\n* WPP will send ground truth and a couple hundred East Asian language invoices, and Reducto will share the results viewer with WPP's product team\n* Tom wants Shubhadip Mukherjee's team to co-own the decision, saying that if Reducto wins him over, \"we're golden\"\n\n#### Accuracy vs. cost priorities\n* First-pass accuracy on an invoice type the system hasn't seen, including line items, is WPP's top criterion, and cost per page is second\n* Tom doesn't mind paying 3x more per page if people don't have to click in and correct extractions, since every correction costs WPP money\n* WPP will balance accuracy against cost into one metric to rank vendors\n* Ease of setup is a low consideration, since pipelines are set up roughly once per product instance per country\n\n#### Azure comparison\n* WPP plans a like-for-like comparison so it can answer business teams asking why not just use Azure, which WPP gets cheaply as part of its deal\n* WPP's team has already run Azure Content Understanding, which Tom estimates costs about **4 cents** per page\n* Tom agreed it's pretty much a no-brainer for the business if Reducto is more accurate on first pass and cheaper than Azure\n\n#### Invoice eval results\n* Ryan, Reducto's solutions engineer, ran **262** invoices from France, the Netherlands, Spain, the UK, and India, and says Extract hit **97.6%** and Deep Extract **98.9%** on critical fields\n* Deep Extract adds an agentic verification pass and may run slightly longer\n* Reducto built a viewer with citations showing where each value came from, with toggles between Extract and Deep Extract and by region\n* Ryan offered to run all **1,900** invoices and provide an Excel output\n\n#### Schema setup per country\n* Ryan used a single schema across all countries, which may be why Deep Extract outperformed Extract\n* WPP already uses a schema per country because tax fields differ, and Tom says that maintenance is acceptable since new countries and divisions aren't added often\n* Ryan's takeaway is to split the schema by region, and he asked for WPP's schemas labeled by jurisdiction\n\n#### Open questions and ground truth\n* Reducto's open questions are mostly about how to structure the output, such as how to handle credit note signs, discounts, and withholding tax\n* Tom can't answer them since he isn't the product lead, so Lokesh, Hemant, or an expert they find will answer\n* WPP will provide ground truth from existing ERP records, which Tom says isn't an unfair advantage since that's how they'd operate anyway\n* Ryan recommends using a small sample to tune and holding back the rest to test generalization\n\n#### East Asian language test files\n* Tom wants to test Thai, Chinese, Japanese, and Korean, since WPP deploys to those countries in Q1\n* Tom will have his team send a couple hundred of those invoices, plus run a side-by-side on the exact invoices already sent to Reducto\n\n#### Getting WPP's technical team involved\n* Tom gave Vinnie contacts for a demo and setup walkthrough\n    * Shubhadip Mukherjee leads engineering and operations for WPP's media automation unit and knows Azure Content Understanding best\n    * Lokesh owns the IDP document processing product and reports to Shubhadip\n    * Hemant is Tom's project manager rolling out the product\n* Ryan will be Reducto's technical point of contact going forward\n* Tom wants the team to co-own the decision rather than be handed his ideas, since they will implement it\n\n#### Budget owners and paid pilot\n* Tom owns the corporate budget and Matt owns the media budget, and the two would sign one combined deal\n* WPP prefers to commit to current needs and review every six months rather than sign a large multi-year deal\n* Tom wants a paid pilot first, then scaled pricing, with procurement structuring the deal later\n* Vinnie will base first-pass pricing on about **10 million** invoices, roughly **10 million** pages\n\n#### Decision timeline and procurement\n* WPP wants to decide before Christmas, but Tom still has to confirm with the media product team\n* Tom doesn't know if a contract can be signed this year, which depends on procurement's capacity, and he'll check with Matt\n* Implementation would happen in Q1 2027 as part of WPP's version 4\n* The MSA has been reviewed, and a vendor security assessment remains, which Tom thinks SOC 2 and the trust center mostly cover\n",
+  "attendees": [
+    {
+      "name": "Participant 1",
+      "email": null
+    },
+    {
+      "name": "Vinnie Vaswani",
+      "email": "vinnie@reducto.ai"
+    },
+    {
+      "name": "Tom Kelshaw",
+      "email": "tom.kelshaw@wpp.com"
+    },
+    {
+      "name": "Ryan Clymer",
+      "email": null
+    }
+  ],
+  "action_items": [
+    {
+      "id": 32953475,
+      "title": "Put together first-pass pricing for about 10 million pages",
+      "description": "Based on the roughly 10 million invoice use case Tom referenced. Tom wants a paid pilot first, then pricing reviewed with procurement as volume grows.",
+      "assignee": {
+        "name": "Vinnie Vaswani",
+        "email": "vinnie@reducto.ai"
+      },
+      "status": "PENDING"
+    },
+    {
+      "id": 32953477,
+      "title": "Get back to Vinnie on signing before year-end after checking with Matt",
+      "description": "Check with Matt (owns the media budget) and the media product team on whether to sign this year. Also confirm the before-Christmas decision timeline and whether procurement can move that fast.",
+      "assignee": {
+        "name": "Tom Kelshaw",
+        "email": "tom.kelshaw@wpp.com"
+      },
+      "status": "PENDING"
+    },
+    {
+      "id": 32953480,
+      "title": "Set up a demo and setup walkthrough with Shubhadip, Lokesh and Hemant",
+      "description": "Cover ease of use and the setup process. Tom said winning over Shubhadip (WPP Media automation engineering lead) is key. Tom put their emails in the chat.",
+      "assignee": {
+        "name": "Vinnie Vaswani",
+        "email": "vinnie@reducto.ai"
+      },
+      "status": "PENDING"
+    },
+    {
+      "id": 32953484,
+      "title": "Send Ryan a couple hundred East Asian language invoices and the ground truth set",
+      "description": "Thai, Chinese, Japanese and Korean, ahead of the Q1 deployment to those countries. WPP can supply ground truth from existing ERP records.",
+      "assignee": {
+        "name": "Tom Kelshaw",
+        "email": "tom.kelshaw@wpp.com"
+      },
+      "status": "PENDING"
+    },
+    {
+      "id": 32953488,
+      "title": "Get Hemant and Lokesh to answer Ryan's questions and run a side-by-side",
+      "description": "They're to review the viewer, answer the open schema questions, and run a side-by-side on the exact invoices WPP sent Reducto. Tom isn't the right person to answer them himself.",
+      "assignee": {
+        "name": "Tom Kelshaw",
+        "email": "tom.kelshaw@wpp.com"
+      },
+      "status": "PENDING"
+    },
+    {
+      "id": 32953491,
+      "title": "Send the invoice viewer link to Tom, Hemant, Lokesh and the WPP contacts",
+      "description": "Share with everyone on the earlier emails who has a WPP or WPP Media address. Tom will have them review the results and answer the open schema questions.",
+      "assignee": null,
+      "status": "PENDING"
+    }
+  ]
+}

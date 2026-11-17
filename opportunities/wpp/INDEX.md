@@ -4,6 +4,9 @@ This opportunity is part of the private Reducto sales workspace.
 
 ## Current context
 
+- **[Latest: November 17 completed Tom call — decisions, action owners and remaining gates](updates/2026-11-17-tom-call-update.md).**
+- [November 17 source registry and transcript coverage](sources/2026-11-17-call-update.json) · [Granola transcript](transcripts/meetings/granola/2026-11-17-tom-kelshaw.md) · [Circleback transcript](transcripts/meetings/circleback/2026-11-17-tom-kelshaw.md).
+
 - [Current context and recent conversations](CURRENT.md)
 
 - [EVALUATION_CONTEXT](EVALUATION_CONTEXT.md)
