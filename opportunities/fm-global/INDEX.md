@@ -41,4 +41,8 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 
 - [Cleaned prospect-facing copy for all 50 FM contacts; Salesforce/Nooks verified](deliverables/2026-11-16-email-copy-cleanup/all-50-email-previews.md)
 
-- [Current FM email copy: 50 direct, tailored solution value statements](deliverables/2026-11-16-solution-value-rewrite/all-50-email-previews.md)
+- [November 16 FM email copy: 50 direct, tailored solution value statements](deliverables/2026-11-16-solution-value-rewrite/all-50-email-previews.md)
+
+- [Current email copy: all 50 contacts rewritten in the approved Jeremy style; Salesforce readback and Nooks sync verified (2026-11-17)](deliverables/2026-11-17-approved-style-rewrite/README.md)
+
+- [Jeremy email critique, product explanation and approved-style rewrite conversation (2026-11-17)](transcripts/codex/01a1ea3b-4f91-7283-852e-521fd8df1860.md)
