@@ -47,3 +47,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 16 internal forecast and current Salesforce reconciliation](sources/2026-11-16-forecast-reconciliation.md) — dated seller reports, live CRM facts, and explicit verification gaps.
 
 - [November 16 sent follow-up and Santhosh automatic reply](sources/email/2026-11-16-followup-and-ooo.md) — awaiting substantive testing feedback; no return date provided.
+
+- [November 17 testing, UI run-history issue and trial risk](sources/email/2026-11-17-testing-ui-and-trial-risk.md).
