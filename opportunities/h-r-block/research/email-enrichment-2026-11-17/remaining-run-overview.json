@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "kind": "run_overview",
+  "runStatus": {
+    "available": true,
+    "observedAt": 1794946617062,
+    "source": {
+      "ledgerNextSeq": 267,
+      "runSnapshotLedgerNextSeq": 267,
+      "aligned": true
+    },
+    "calls": {
+      "logicalCalls": {
+        "value": 93,
+        "confirmed": true
+      },
+      "toolDispatches": {
+        "value": 94,
+        "confirmed": true
+      },
+      "provider429s": {
+        "value": 0,
+        "confirmed": true
+      }
+    },
+    "focusStep": {
+      "id": "docflow:out",
+      "label": null,
+      "status": "completed",
+      "rows": {
+        "succeeded": null,
+        "failed": null,
+        "total": null
+      }
+    }
+  },
+  "run": {
+    "id": "play/prebuilt/person-to-email-batch/run/20261117t201518-628-28698244-caller-010b01e693c2508bbc8f36997f7ad53181ec780ed26a293dd2341af593bab409",
+    "playName": "prebuilt/person-to-email-batch",
+    "revisionId": "r170r25rgyg9cyb231p5syvq5h8jcsyt",
+    "status": "completed",
+    "runUrl": "https://code.deepline.com/dashboard/plays/prebuilt%2Fperson-to-email-batch?runId=play%2Fprebuilt%2Fperson-to-email-batch%2Frun%2F20261117t201518-628-28698244-caller-010b01e693c2508bbc8f36997f7ad53181ec780ed26a293dd2341af593bab409",
+    "acceptedAt": 1794946521527,
+    "updatedAt": 1794946617062,
+    "startedAt": 1794946524129,
+    "finishedAt": 1794946617062,
+    "sandboxProvider": "modal",
+    "durationMs": 92933,
+    "activity": null,
+    "work": {
+      "scope": "terminal_attempt",
+      "logicalCalls": 93,
+      "providerRequests": 94
+    },
+    "retries": {
+      "scope": "current_epoch",
+      "resumeEpoch": 0,
+      "platformRecoveries": {
+        "preCode": 0,
+        "postCode": 0
+      },
+      "recoveryOutcome": "none"
+    }
+  },
+  "steps": [
+    {
+      "id": "csv",
+      "kind": "step",
+      "status": "completed",
+      "execution": {
+        "kind": "completed",
+        "rows": null
+      },
+      "label": "Completed",
+      "timing": {
+        "startedAt": 1794946524119,
+        "completedAt": 1794946616977,
+        "updatedAt": 1794946616977
+      },
+      "durationMs": 92858
+    },
+    {
+      "id": "person_email_rows",
+      "kind": "dataset",
+      "status": "completed",
+      "execution": {
+        "kind": "completed",
+        "rows": {
+          "completed": 33,
+          "failed": 0,
+          "total": 33
+        }
+      },
+      "label": "Completed · 33 rows",
+      "progress": {
+        "total": 33,
+        "executed": 33,
+        "reused": 0,
+        "skipped": 0,
+        "pending": 0,
+        "failed": 0,
+        "completedRows": 33,
+        "startedRows": 33,
+        "activeRows": 0,
+        "waitingRows": 0,
+        "message": "33 / 33 rows processed"
+      },
+      "timing": {
+        "startedAt": 1794946532818,
+        "completedAt": 1794946616977,
+        "updatedAt": 1794946616977
+      },
+      "durationMs": 84159
+    }
+  ],
+  "failures": {
+    "steps": []
+  },
+  "errorDetails": {
+    "coverage": "unknown",
+    "reported": [],
+    "steps": [],
+    "getMore": "actions.getLogsCmd"
+  },
+  "rowOutcomes": {
+    "completedRows": 33,
+    "failedRows": 0,
+    "totalRows": 33,
+    "hasRowFailures": false
+  },
+  "warnings": [],
+  "datasets": [
+    {
+      "datasetId": "a9cce779aa02f93aeedac74d42ddee241164571f",
+      "name": "person_email_rows",
+      "stepId": "person_email_rows",
+      "rowCount": 33,
+      "lifecycle": {
+        "phase": "available",
+        "complete": true,
+        "persistedRowsAtLeast": 33,
+        "succeededRowsAtLeast": 33,
+        "failedRowsAtLeast": 0
+      },
+      "summary": {
+        "reportedPopulation": {
+          "totalRows": 33,
+          "persistedRows": 33,
+          "succeededRows": 33,
+          "failedRows": 0
+        },
+        "coverage": "unknown",
+        "columnStats": {}
+      },
+      "storage": {
+        "schema": "storage",
+        "table": "prebuilt_person_to_email_batch_person_email_rows"
+      },
+      "preview": {
+        "population": "source-reported dataset sample; not an export count",
+        "availability": "available",
+        "returnedRows": 5,
+        "totalRows": 33,
+        "partial": true,
+        "rows": [
+          {
+            "company_name": "H&R Block",
+            "domain": "hrblock.com",
+            "email": "nathan.hyde@hrblock.com",
+            "email_result": {
+              "email": "nathan.hyde@hrblock.com",
+              "email_route": "name_and_domain",
+              "email_source": "quickenrich_email",
+              "email_validated": true,
+              "email_validation_status": "valid",
+              "miss_reason": null,
+              "waterfall_attempts": {
+                "name_and_domain": {
+                  "mail_domain": "[Object]",
+                  "quickenrich_email": "nathan.hyde@hrblock.com"
+                }
+              }
+            },
+            "email_route": "name_and_domain",
+            "email_source": "quickenrich_email",
+            "email_validated": true,
+            "email_validation_status": "valid",
+            "first_name": "Nathan",
+            "last_name": "Hyde",
+            "linkedin_url": "https://www.linkedin.com/in/nathan-hyde",
+            "miss_reason": null,
+            "name": "Nathan Hyde",
+            "nooks_id": "12406040-618c-43ef-a3b1-f6e4ab4ddd9e",
+            "source_id": "003an000010hGNfAAM",
+            "waterfall_attempts": {
+              "name_and_domain": {
+                "mail_domain": {
+                  "accepted_domains": "[Array]",
+                  "domain": "hrblock.com",
+                  "outcome": "mx_found",
+                  "pattern_domain": "hrblock.com",
+                  "reason": null,
+                  "resolved_domain": null
+                },
+                "quickenrich_email": "nathan.hyde@hrblock.com"
+              }
+            }
+          },
+          {
+            "company_name": "H&R Block",
+            "domain": "hrblock.com",
+            "email": "melissa.alger@hrblock.com",
+            "email_result": {
+              "email": "melissa.alger@hrblock.com",
+              "email_route": "name_and_domain",
+              "email_source": "quickenrich_email",
+              "email_validated": true,
+              "email_validation_status": "valid",
+              "miss_reason": null,
+              "waterfall_attempts": {
+                "name_and_domain": {
+                  "mail_domain": "[Object]",
+                  "quickenrich_email": "melissa.alger@hrblock.com"
+                }
+              }
+            },
+            "email_route": "name_and_domain",
+            "email_source": "quickenrich_email",
+            "email_validated": true,
+            "email_validation_status": "valid",
+            "first_name": "Melissa",
+            "last_name": "Alger",
+            "linkedin_url": "https://www.linkedin.com/in/melissa-alger-429626a6",
+            "miss_reason": null,
+            "name": "Melissa Alger",
+            "nooks_id": "6c980b99-25da-4a8f-990e-204c60018bbd",
+            "source_id": "003an000010gtpDAAQ",
+            "waterfall_attempts": {
+              "name_and_domain": {
+                "mail_domain": {
+                  "accepted_domains": "[Array]",
+                  "domain": "hrblock.com",
+                  "outcome": "mx_found",
+                  "pattern_domain": "hrblock.com",
+                  "reason": null,
+                  "resolved_domain": null
+                },
+                "quickenrich_email": "melissa.alger@hrblock.com"
+              }
+            }
+          },
+          {
+            "company_name": "H&R Block",
+            "domain": "hrblock.com",
+            "email": "aditya.ajith@hrblock.com",
+            "email_result": {
+              "email": "aditya.ajith@hrblock.com",
+              "email_route": "name_and_domain",
+              "email_source": "quickenrich_email",
+              "email_validated": true,
+              "email_validation_status": "valid",
+              "miss_reason": null,
+              "waterfall_attempts": {
+                "name_and_domain": {
+                  "mail_domain": "[Object]",
+                  "quickenrich_email": "aditya.ajith@hrblock.com"
+                }
+              }
+            },
+            "email_route": "name_and_domain",
+            "email_source": "quickenrich_email",
+            "email_validated": true,
+            "email_validation_status": "valid",
+            "first_name": "Aditya",
+            "last_name": "Ajith",
+            "linkedin_url": "https://www.linkedin.com/in/aaditya-ajith",
+            "miss_reason": null,
+            "name": "Aditya Ajith",
+            "nooks_id": "e00efdbe-5a7a-4fb5-97fe-3860dd7cfb7b",
+            "source_id": "003an000010hSJuAAM",
+            "waterfall_attempts": {
+              "name_and_domain": {
+                "mail_domain": {
+                  "accepted_domains": "[Array]",
+                  "domain": "hrblock.com",
+                  "outcome": "mx_found",
+                  "pattern_domain": "hrblock.com",
+                  "reason": null,
+                  "resolved_domain": null
+                },
+                "quickenrich_email": "aditya.ajith@hrblock.com"
+              }
+            }
+          },
+          {
+            "company_name": "H&R Block",
+            "domain": "hrblock.com",
+            "email": "ian.thompson@hrblock.com",
+            "email_result": {
+              "email": "ian.thompson@hrblock.com",
+              "email_route": "name_and_domain",
+              "email_source": "quickenrich_email",
+              "email_validated": true,
+              "email_validation_status": "valid",
+              "miss_reason": null,
+              "waterfall_attempts": {
+                "name_and_domain": {
+                  "mail_domain": "[Object]",
+                  "quickenrich_email": "ian.thompson@hrblock.com"
+                }
+              }
+            },
+            "email_route": "name_and_domain",
+            "email_source": "quickenrich_email",
+            "email_validated": true,
+            "email_validation_status": "valid",
+            "first_name": "Ian",
+            "last_name": "Thompson",
+            "linkedin_url": "https://www.linkedin.com/in/ian-thompson-733167109",
+            "miss_reason": null,
+            "name": "Ian Thompson",
+            "nooks_id": "05a0cf9d-cb0b-43b0-b6cb-da27cbbe9e5f",
+            "source_id": "003an000010i9yLAAQ",
+            "waterfall_attempts": {
+              "name_and_domain": {
+                "mail_domain": {
+                  "accepted_domains": "[Array]",
+                  "domain": "hrblock.com",
+                  "outcome": "mx_found",
+                  "pattern_domain": "hrblock.com",
+                  "reason": null,
+                  "resolved_domain": null
+                },
+                "quickenrich_email": "ian.thompson@hrblock.com"
+              }
+            }
+          },
+          {
+            "company_name": "H&R Block",
+            "domain": "hrblock.com",
+            "email": "maggie.griffith@hrblock.com",
+            "email_result": {
+              "email": "maggie.griffith@hrblock.com",
+              "email_route": "name_and_domain",
+              "email_source": "quickenrich_email",
+              "email_validated": true,
+              "email_validation_status": "valid",
+              "miss_reason": null,
+              "waterfall_attempts": {
+                "name_and_domain": {
+                  "mail_domain": "[Object]",
+                  "quickenrich_email": "maggie.griffith@hrblock.com"
+                }
+              }
+            },
+            "email_route": "name_and_domain",
+            "email_source": "quickenrich_email",
+            "email_validated": true,
+            "email_validation_status": "valid",
+            "first_name": "Maggie",
+            "last_name": "Griffith",
+            "linkedin_url": "https://www.linkedin.com/in/maggiemgriffith",
+            "miss_reason": null,
+            "name": "Maggie Griffith",
+            "nooks_id": "52b19154-7714-4812-b51b-ccba606a06c1",
+            "source_id": "003an000010i9DZAAY",
+            "waterfall_attempts": {
+              "name_and_domain": {
+                "mail_domain": {
+                  "accepted_domains": "[Array]",
+                  "domain": "hrblock.com",
+                  "outcome": "mx_found",
+                  "pattern_domain": "hrblock.com",
+                  "reason": null,
+                  "resolved_domain": null
+                },
+                "quickenrich_email": "maggie.griffith@hrblock.com"
+              }
+            }
+          }
+        ]
+      },
+      "recovered": false
+    }
+  ],
+  "result": {
+    "rows": {
+      "kind": "dataset",
+      "datasetId": "a9cce779aa02f93aeedac74d42ddee241164571f"
+    }
+  },
+  "resultState": "available",
+  "actions": {
+    "getRunCmd": "deepline runs get play/prebuilt/person-to-email-batch/run/20261117t201518-628-28698244-caller-010b01e693c2508bbc8f36997f7ad53181ec780ed26a293dd2341af593bab409",
+    "getFullRunCmd": "deepline runs get play/prebuilt/person-to-email-batch/run/20261117t201518-628-28698244-caller-010b01e693c2508bbc8f36997f7ad53181ec780ed26a293dd2341af593bab409 --full",
+    "getBillingCmd": "deepline billing usage --run-id play/prebuilt/person-to-email-batch/run/20261117t201518-628-28698244-caller-010b01e693c2508bbc8f36997f7ad53181ec780ed26a293dd2341af593bab409",
+    "getLogsCmd": "deepline runs logs play/prebuilt/person-to-email-batch/run/20261117t201518-628-28698244-caller-010b01e693c2508bbc8f36997f7ad53181ec780ed26a293dd2341af593bab409 --limit 100",
+    "getReceiptCmd": "deepline runs logs 'play/prebuilt/person-to-email-batch/run/20261117t201518-628-28698244-caller-010b01e693c2508bbc8f36997f7ad53181ec780ed26a293dd2341af593bab409' --kind receipt.completed --payloads",
+    "exportDatasetCmds": [
+      "deepline runs export play/prebuilt/person-to-email-batch/run/20261117t201518-628-28698244-caller-010b01e693c2508bbc8f36997f7ad53181ec780ed26a293dd2341af593bab409 --dataset 'person_email_rows' --out 'rows.csv'"
+    ],
+    "queryTableSqlCmds": [
+      "deepline db query --sql 'select * from \"storage\".\"prebuilt_person_to_email_batch_person_email_rows\" where _run_id='\\''play/prebuilt/person-to-email-batch/run/20261117t201518-628-28698244-caller-010b01e693c2508bbc8f36997f7ad53181ec780ed26a293dd2341af593bab409'\\'' limit 20' --max-rows 20"
+    ]
+  },
+  "dashboardUrl": "https://code.deepline.com/dashboard/plays/prebuilt%2Fperson-to-email-batch",
+  "runUrl": "https://code.deepline.com/dashboard/plays/prebuilt%2Fperson-to-email-batch?runId=play%2Fprebuilt%2Fperson-to-email-batch%2Frun%2F20261117t201518-628-28698244-caller-010b01e693c2508bbc8f36997f7ad53181ec780ed26a293dd2341af593bab409",
+  "credits": {
+    "kind": "settled",
+    "credits": 3.71
+  },
+  "hits": {
+    "tables": [
+      {
+        "tableNamespace": "person_email_rows",
+        "rows": 33,
+        "columns": {
+          "email_source": 29,
+          "email_route": 29,
+          "email_validation_status": 29,
+          "miss_reason": 4,
+          "email": 29,
+          "email_result": 33,
+          "waterfall_attempts": 33,
+          "email_validated": 33
+        },
+        "cascades": {
+          "included_email": {
+            "total": 33,
+            "steps": [
+              {
+                "leg": "included_email__quickenrich_email",
+                "entering": 33,
+                "hits": 33,
+                "remaining": 0
+              },
+              {
+                "leg": "included_email__trykitt_email",
+                "entering": 0,
+                "hits": 0,
+                "remaining": 0
+              }
+            ],
+            "noResult": 0
+          }
+        }
+      }
+    ],
+    "failed": []
+  },
+  "command_context": {
+    "active_organization": {
+      "org_id": "jh7dt1sq9yer8mz6vh35msphtx8cmjj7",
+      "org_name": "Reducto GTM"
+    },
+    "auth_scope": "global",
+    "metadata_source": "host_env"
+  }
+}

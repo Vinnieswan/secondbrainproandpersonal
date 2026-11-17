@@ -46,3 +46,7 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Nooks sequence creation status and prepared first email](outputs/2026-11-16-nooks-sequence/README.md) — email step pending.
 
 - [Completed Nooks sequence and verified first-email preview](outputs/2026-11-16-nooks-sequence/README.md) — supersedes the earlier pending status.
+
+## November 17, 2026 sequence enrollment
+
+- [44 enrolled; six pending, with reasons and full audit](outputs/2026-11-17-nooks-enrollment/README.md). 42 newly verified work emails saved; no messages sent.

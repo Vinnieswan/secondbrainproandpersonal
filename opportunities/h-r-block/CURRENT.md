@@ -68,3 +68,7 @@ The user could not see the sequence because the prior agent had archived it. Cor
 ## November 17, 2026 — Researched-contact enrollment partially completed
 
 The user authorized adding all 50 researched contacts to the existing visible Nooks sequence. Created 14 enrollment records: 13 active with ready manual email drafts, and Rob Horrobin finished with a skipped task (reason not exposed). No email was sent. The other 36 lack addresses; Nooks requires a valid email even for a paused enrollment. Automatic approval review rejected third-party email enrichment as beyond the enrollment request. Explicit approval for Nooks/Deepline enrichment, validated-address writeback and subsequent enrollment is pending. Do not bypass that review rejection with another provider. [Enrollment report and all 50 statuses](research/nooks-enrollment-2026-11-17/README.md).
+
+## November 17, 2026 — Remaining-contact enrichment approved
+
+The user explicitly approved Nooks/Deepline enrichment for the remaining 36 contacts, saving validated work emails to Salesforce/Nooks and enrolling them. The prior approval blocker is resolved. Work is underway; a three-contact Deepline email-waterfall pilot precedes the remaining batch. No email sending was requested. [Approval and run evidence](research/email-enrichment-2026-11-17/approval.json).
