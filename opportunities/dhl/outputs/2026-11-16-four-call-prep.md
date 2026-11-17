@@ -1,5 +1,16 @@
 # DHL call and deal prep: November 17–18, 2026
 
+## November 16 evening ET — scheduling and qualification update
+
+Ivan's November 16, 6:38 PM ET email supersedes the November 17 noon plan: he cannot attend Tuesday and prefers a 30-minute Friday call. His signature confirms CIO, VP BPO USA, DHL Global Forwarding. He says most presented capabilities already exist internally and buying would require a unique missing capability; treat this as gap/differentiation discovery, not a qualified purchase. No Friday appointment agreed. Calendar still shows Tuesday noon at this check.
+
+Bernardo's November 16, 7:35 PM ET COUNTER invitation proposes Wednesday November 18, 3–3:30 PM ET instead of 2–2:30 PM. Vinnie and James are free 3–3:30 PM at this check, but the calendar remains at 2 PM. No acceptance, reschedule or outreach performed. No newer James email about either change was found.
+
+Friday November 20 availability checked for Vinnie, Adit and James: 11–11:30 AM or 1–1:30 PM ET are candidate common-free windows; Ivan's availability is unknown. Recheck before offering or booking. For Ivan, replace the generic tour with: what stack/workflows already work; which exceptions or documents remain costly; which quality, total cost or integration threshold would justify evaluation; then one matched comparison on his documents. Do not claim uniqueness before evidence. Keep Adit's involvement deliberate and separate this discovery from Filipe's Supply Chain POC.
+
+[Source evidence and options](../sources/email/2026-11-16-evening-ivan-bernardo-changes.md).
+
+
 Prepared November 16 from current calendar/email and the canonical DHL project. All times Eastern. This is a recommended call plan, not customer-agreed scope.
 
 ## The decision to drive
