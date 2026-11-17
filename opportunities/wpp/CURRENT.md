@@ -102,3 +102,8 @@ User explicitly confirmed this chat is the WPP project. The next-call priorities
 ## November 17, 2026 — technical walkthrough email saved as draft
 
 At the user's request, an unsent Gmail draft to Shubhodeep Mukherjee, Lokesh Palaparthi and Hemant Singh was created and read back, copying Tom Kelshaw and Ryan Clymer. It says Tom asked Vinnie to arrange the team session and requests availability for a 30-minute walkthrough of setup, invoice results, schema questions and the Azure comparison. [Saved draft text](outputs/2026-11-17-team-walkthrough-email-draft.md) · [Gmail verification receipt](sources/email/2026-11-17-team-walkthrough-gmail-draft.json). No sent message or booked meeting is established; sending and scheduling remain open.
+
+
+## November 17, 2026 — post-call recap sent, walkthrough still a draft
+
+Gmail independently verifies Vinnie sent the Tom/Ryan recap at 15:22 ET. The technical-walkthrough outreach remains an unsent draft; no meeting is established. No duplicate follow-up created and no email sent by the scheduled check. [Original sent text and verified status](sources/email/2026-11-17-post-call-sent-status.md).
