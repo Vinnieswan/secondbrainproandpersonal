@@ -8,7 +8,7 @@ Hi team,
 
 The biggest opportunity for Justworks is to onboard customers faster, reduce manual document review and reuse customer information across teams. Here’s how our updates since June could help:
 
-- **Less repeated work across onboarding — Document Agents + Atlas:** Atlas provides repeatable document workflows, while Document Agents use tools to work across multiple files. Together, they could help compare onboarding documents, flag inconsistencies and prepare cited outputs—supporting the “golden dataset” across benefits, tax and workers comp, alongside your existing orchestrator and verification services.
+- **Doc Agents and Atlas** — Faster onboarding with less manual review and a shared customer record across tax, benefits and workers comp. Atlas connects document classification, extraction and business rules into repeatable workflows. Doc Agents work across documents and tools to compare information, flag discrepancies and prepare cited summaries. Together, they could help build the “golden dataset” you described.
 
 - **Lower payroll-history ingestion costs — [r-1 mini](https://reducto.ai/blog/reducto-r-1-mini-parse-model):** Our new lower-cost parsing model has public list pricing of $1 per 1,000 pages. It’s worth benchmarking on your larger payroll-history packets to assess savings against your accuracy requirements.
 
@@ -24,3 +24,5 @@ Vinnie
 Internal note (not customer email): Atlas and Document Agents deployment fit with Justworks’ Hybrid VPC still needs confirmation.
 
 [Previously verified product/account evidence](../sources/product-updates/2026-11-18-product-capabilities.md). This is an editorial revision; no new capability claims or customer commitments.
+
+November 18 wording refinement: user specified product label first (“Doc Agents and Atlas”), followed by the outcome and then the product explanation. Only the combined section was revised.

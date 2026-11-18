@@ -45,3 +45,7 @@ Prepared a [short customer email](deliverables/2026-11-18-product-update-since-j
 ### November 18 revision — outcome first
 
 User requested combining Document Agents and Atlas and leading with business outcomes. Saved the [revised customer email](deliverables/2026-11-18-product-update-since-june-v2.md), organized around less repeated onboarding work, lower payroll-history ingestion cost and less manual data entry. Prior draft and evidence preserved. Deployment fit remains unverified; no message sent.
+
+### November 18 wording clarification
+
+User clarified the combined section format: “Doc Agents and Atlas” as the label, then the outcome, then what the products are. Updated the [current product email](deliverables/2026-11-18-product-update-since-june-v2.md) accordingly. Scope remains a draft; no message sent or deployment commitments added.
