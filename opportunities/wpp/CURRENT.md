@@ -1,5 +1,11 @@
 # WPP — workspace context
 
+## November 18, 2026 — user clarification and Friday call
+
+Vinnie reports he called Shubhodeep this morning and confirms a call for Friday, November 20 at 9 a.m. EST. This supersedes the earlier booking-unconfirmed status for this call; calendar details and the full attendee list were not independently checked by this persistence run. Vinnie also clarifies that the Q1 rollout is ongoing rather than a single definitive launch deadline, and says the business impact is known; the correction does not supply quantified impact or a new signing deadline. MSA execution and other approval gates remain unconfirmed.
+
+Source: [complete visible clarification chat](transcripts/codex/6afdb842-7e90-8191-988e-f72e59ed00e9.md), user message November 18, preserved November 18. No outreach or source-system change performed.
+
 ## Current status — after the November 17 call
 
 The call with Tom, Vinnie and Ryan is complete. WPP is progressing to technical-team review and a like-for-like Azure Content Understanding comparison; no vendor selection or technical acceptance yet. [Full call update, actions and evidence](updates/2026-11-17-tom-call-update.md).

@@ -4,6 +4,8 @@ This opportunity is part of the private Reducto sales workspace.
 
 ## Current context
 
+- [November 18 user clarification: ongoing Q1 rollout and Friday 9 a.m. EST call](transcripts/codex/6afdb842-7e90-8191-988e-f72e59ed00e9.md).
+
 - **[Latest: November 17 completed Tom call — decisions, action owners and remaining gates](updates/2026-11-17-tom-call-update.md).**
 - [November 17 source registry and transcript coverage](sources/2026-11-17-call-update.json) · [Granola transcript](transcripts/meetings/granola/2026-11-17-tom-kelshaw.md) · [Circleback transcript](transcripts/meetings/circleback/2026-11-17-tom-kelshaw.md).
 
