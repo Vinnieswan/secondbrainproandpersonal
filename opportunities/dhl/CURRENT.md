@@ -1,5 +1,13 @@
 # DHL — workspace context
 
+## November 18, 2026 — Todd savings model and Devin landing-page brief
+
+[Ready-to-paste Devin brief](deliverables/2026-11-18-todd-chandler-landing-page/DEVIN-BRIEF.md) · [Detailed savings breakdown](deliverables/2026-11-18-todd-chandler-landing-page/SAVINGS.md) · [Calculator inputs/formulas](deliverables/2026-11-18-todd-chandler-landing-page/SAVINGS-MODEL.json) · [Dated outcome and limits](updates/2026-11-18-todd-savings-landing-page.md).
+
+Todd's approximate NZ baseline reconciles to **6,250 broker hours/year and NZ$375,000 of review labor value**, plus **€80,000/year** of Manila processing cost. At his aspirational 30-second average review, the full-volume scenario releases **5,625 hours/year**, valued at **NZ$337,500** (approximately **€180,000** using Todd's own rough conversion). With full Manila cost removal, combined gross annual economic opportunity is approximately **€260,000 before delivery costs**. Broker capacity is not cash savings unless spending changes; finance must also validate the avoidable portion of the internal shared-service charge. No verified price, net savings, payback, POC or performance commitment.
+
+The handoff includes 3-, 2-, 1- and 0.5-minute review scenarios, cash-realization and cost sensitivity, retained broker sign-off, proposed CargoWise handoff and the unresolved customs-reference request. Fresh Gong text exactly matches the preserved full transcript. Bounded Gmail refresh still shows the customs follow-up as DRAFT, with no newer substantive customer reply in the returned results. Page draft only: no publication, outreach, CRM or workflow change. Separate from DSC, GSC and other-country economics.
+
 ## November 18 — 10:42 AM ET reminder and demo expectation
 James [emailed Bernardo](https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a1ef52e58e07e2f) that a tailored bills-of-lading/clearance-document demo is being prepared, and referenced yesterday's NZ discussion. This raises the demo expectation but is not evidence of a rehearsed live workflow or customer samples. Current calendar stays **today3–3:30 PM ET with Zoom**; Bernardo needsAction, James/Vinnie accepted. No newer customer reply found.
 

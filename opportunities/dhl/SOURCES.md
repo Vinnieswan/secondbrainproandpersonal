@@ -1,5 +1,9 @@
 # Source register and reconciliation
 
+## November 18, 2026 — Todd landing-page economics
+
+[Source/coverage register](sources/2026-11-18-todd-landing-page-evidence.json) and [bounded Gmail context](sources/email/2026-11-18-todd-landing-page-context.json) support the [Devin handoff and savings model](deliverables/2026-11-18-todd-chandler-landing-page/DEVIN-BRIEF.md). Live custom Gong full transcript matches the preserved source text SHA-256 d05d43fb2153d8a9a50d5271bc6741a4859ea61f3a36aeed76416c89ace18699. The Circleback record is the same meeting, with different offsets and a clearer CargoWise rendering. NZD375k baseline, NZD337.5k target capacity value and EUR260k combined gross opportunity are derived scenarios, not achieved savings; EUR conversions reuse Todd's approximation, not live FX. Actual delivery costs and cash realizability remain unknown. Existing customs follow-up remains DRAFT in the returned Gmail results. No source-system writes.
+
 ## November 17, 2026 — Todd Chandler customs call and critique
 
 **C-DHL-20261117-TODD:** Circleback ZvjT3JRiDj3oqyZGiZh5Y, scheduled November 17, 3:30–4:00 PM ET. [Original full transcript JSON](transcripts/meetings/circleback/2026-11-17-todd-chandler.json) retained unchanged; [readable full transcript](transcripts/meetings/circleback/2026-11-17-todd-chandler.md) adds navigation. Re-read live metadata and full transcript: all 92 segments match the archive, from 03:57.16 through 29:09.36 recording offset. Exact content hashes, tools, retrieval times, calculations and limits are in the [evidence register](sources/2026-11-17-todd-call-review-evidence.json).

@@ -1,5 +1,9 @@
 # DHL next steps
 
+## November 18, 2026 — Todd economics and landing-page follow-through
+
+Prepared [Devin brief](deliverables/2026-11-18-todd-chandler-landing-page/DEVIN-BRIEF.md) and [detailed savings analysis](deliverables/2026-11-18-todd-chandler-landing-page/SAVINGS.md). Proposed seller follow-through: validate matched volume/spend scope, avoidable shared-service charges, hourly cost basis and representative average review including exceptions; obtain actual delivery/implementation costs and ramp; confirm CargoWise ownership and broker controls; verify a shareable comparable customs reference; and identify evaluators/date for a matched comparison. Page copy must separate up to €80k gross processing cost removal from 5,625 hours/NZ$337.5k of potential review capacity at the aspirational 30-second aspiration. No new customer commitment, page publication or outreach.
+
 ## November 17, 2026 — Todd Chandler / DGF New Zealand customs
 
 Source: [full call](transcripts/meetings/circleback/2026-11-17-todd-chandler.md), [critique](outputs/2026-11-17-todd-chandler-call-critique.md), [coverage](sources/2026-11-17-todd-call-review-evidence.json). Separate from DSC.
