@@ -345,3 +345,5 @@ Javier and Todd invitations contain Zoom links for today's current slots. Earlie
 ## November 18 — Todd customs reference research
 
 [Internal reference leads and sharing limits](sources/2026-11-18-customs-reference-leads.md). Baker Tilly has dated seller-reported customs audit/reconciliation use and September usage evidence, but current deployment/outcomes and external reference permission remain unverified. Green Worldwide is a historical evaluation lead with a canceled SE ticket, not a proven implementation. Public customs cookbooks illustrate synthetic technical examples, not customer track record. Todd's reference request remains open; no outreach or draft change.
+
+- [November 18: Todd draft cross-checked against late Gong transcript](updates/2026-11-18-todd-followup-gong-crosscheck.md)
