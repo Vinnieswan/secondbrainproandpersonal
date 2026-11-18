@@ -1,28 +1,42 @@
-# TPG — workspace context
+# TPG current opportunity context
 
-This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
+Updated November 18, 2026, America/New_York.
 
-| File | Purpose |
-| --- | --- |
-| [TPG_OPPORTUNITY_MEMORY.md](TPG_OPPORTUNITY_MEMORY.md) | Existing account work; check its date and sources |
+TPG remains a sponsor/distribution relationship with a potential internal use case. No verified portfolio introduction, real evaluation corpus, agreed success criteria, budget or active customer buying process is established in the reviewed records.
 
-## Recent conversations
+## Current recommendation
 
-- [Plan ILTACON startup pitch](transcripts/codex/01a036e3-97cd-7473-88e4-f2cf2b138e57.md)
-- [This project is dedicated to the opportunity of tbg so please pull in all referenceable material in Granola CircleBack, Gmail, Slack, calendar, and anything else you could find on this opportunity. Put this in your memory right now](transcripts/codex/01a0356b-c277-7c42-9116-cc2374846d0f.md)
+1. Smith + Howard assurance document inputs: Brian to Amanda Popolare, Chief Innovation Officer, plus an assurance workflow sponsor. New acquisitions and an explicit AI-assurance evaluation role support timing. Qualify Suralink overlap.
+2. TPG Lab 39 document ingestion: route to the owner of inputs for internal AI/IC reporting. TPG publicly describes Samantha and a purpose-built IC assistant; parser and actual error classes remain unknown.
+3. G&A Partners: Brian specifically named it July 16. Qualify third-party payroll-notice handling with Nick Seewer and payroll operations, because onboarding forms/data transfer are already automated.
+4. Creative Planning: qualify wealth-onboarding work outside tax automation. Accrual publishes a Creative Planning tax-leader testimonial; do not generalize the historical build-first preference into a refusal to buy.
+5. Conservice: keep warm for an acknowledged residual document gap alongside DeployCo. Allon confirmed August 24 that leadership saw Reducto and chose DeployCo first.
+6. WellSky and AvidXchange: strong new technical fits, with established extraction stacks and no direct buying interest. WellSky documents Google Vertex AI/Gemini in a medication-extraction workflow; AvidXchange uses proprietary extraction plus expert indexing.
 
-## Next update
+## Verified relationship updates
 
-Read the latest dated account materials and evidence, reconcile changes, then maintain the current status, decisions, open questions and next steps here. Preserve supporting emails and full available meeting transcripts separately.
+- July 22 recap was sent.
+- August 24: Brian offered portfolio circulation or a group session; Allon confirmed Conservice chose DeployCo first. Vinnie sent the one-pager that evening. Brian's last reply, August 25 UTC / August 24 New York, said he would share it and confirmed Toast was no longer an active TPG investment.
+- September 4: Colin Ward declined a dinner due to travel, with a friendly possible-future response; this is an acquaintance, not a discovery meeting. An automated Rob Graffeo reply says he left and directs inquiries to Ayanna Clunis.
+- A September internal forecast update moved the close date to January 15, 2027. An October 23 seller forecast still listed TPG at $100,000 Best Case. Both are historical internal forecasts; current CRM fields were not reverified.
+- Fresh Gmail searches found no later portfolio introduction or eval in the accessible matching messages. Gong returned only the existing June 23 call for the TPG account-name filter.
 
-<!-- gong-archive:begin -->
-## October 28, 2026 — Gong archive evidence added
+## Evidence and deliverables
 
-Preserved 1 verified matching call transcripts, dated 2026-06-23 through 2026-06-23. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+- [November 18 research assessment](research/2026-11-18-tpg-wedge-assessment.md)
+- [Word research pack](<Reducto Account POVs/TPG portfolio wedges (2026-11-18)/TPG portfolio wedges - Reducto POV.docx>)
+- [Company research CSV](<Reducto Account POVs/TPG portfolio wedges (2026-11-18)/TPG portfolio wedges - Reducto POV.csv>)
+- [Structured research and public source registry](sources/research/2026-11-18/source-registry.json)
+- [Full available Circleback transcript archive](transcripts/meetings/circleback/INDEX.md), including July 16 demo
+- [Full Gong transcript archive](transcripts/meetings/gong/INDEX.md)
+- [Email source refresh](sources/email/2026-11-18-refresh.md)
+- [Slack source refresh and qualifications](sources/slack/2026-11-18-research.md)
+- [Prior account memory with dated update](TPG_OPPORTUNITY_MEMORY.md)
 
-Latest source: [ZOOM: [Elliot Goldwater (Reducto) | Allon Katz (TPG)] ](transcripts/meetings/gong/2899789971690689287.md), provider date 2026-06-23T08:00:04-07:00.
+## Next steps and boundaries
 
-Gong-generated historical summary: Vinnie and Elliot from Reducto, along with Allon from TPG Inc., discussed Reducto's "agentic document platform" for ingesting unstructured data into LLMs and workflows, highlighting its ability to handle diverse document types, including handwritten notes. Allon proposed potential use cases for TPG portfolio companies, Conservis (utility bill ingestion) and Creative Planning (financial document processing), seeking to understand Reducto's integration, cost-effectiveness, and ability to improve accuracy and reduce costs compared to current solutions. The call concluded with plans for Elliot to provide Allon with more information and schedule a demo to showcase Reducto's capabilities for these specific use cases.
+Reopen Brian/Allon with a short discussion to select Smith + Howard or internal Lab 39 and name the workflow owner; G&A is the next portfolio alternative. Propose a bounded evaluation only after identifying a real gap, representative files, required fields and baseline economics. Compare false acceptances and correction minutes as well as extraction accuracy and total cost per correct document.
 
-The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
-<!-- gong-archive:end -->
+The July client-packet demo is synthetic. The 3–5 hour to two-minute claim and historical fractions-of-a-cent pricing were seller/demo estimates, not customer-validated outcomes. Retest workflow citations and integration behavior before reuse. Cross-system reconciliation, duplicate history, payroll/clinical judgments and legal signature validity require the customer's systems and business logic; do not infer those are established Reducto capabilities from the demo.
+
+No outreach or source-system changes were made for this research. Persistence is to the authorized private sales repository.

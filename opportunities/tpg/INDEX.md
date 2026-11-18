@@ -20,3 +20,11 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)
 
 [Project mappings and source folders](../../migration/PROJECTS.md)
+
+- [November 18 account and portfolio wedge assessment](research/2026-11-18-tpg-wedge-assessment.md)
+
+- [Full available Circleback meeting transcripts](transcripts/meetings/circleback/INDEX.md)
+
+- [November 18 research evidence registry](sources/research/2026-11-18/source-registry.json)
+
+- [Word research pack and CSV](<Reducto Account POVs/TPG portfolio wedges (2026-11-18)/>)

@@ -1,5 +1,21 @@
 # TPG opportunity memory
 
+## November 18 2026 research refresh
+
+The current recommendation supersedes the older executive summary below: prioritize Smith + Howard, then TPG internal Lab 39 ingestion, then G&A Partners. Conservice remains technically well matched but chose DeployCo first. Creative Planning has verified vendor-published Accrual tax usage, so test an uncovered wealth-onboarding workflow rather than generic tax intake.
+
+The August follow-up was sent and the one-pager was delivered. Brian's final August 24 New York reply said he would share it and confirmed TPG was no longer active with Toast. The old unfinished-draft language below describes the historical August snapshot, not a current draft check. No direct portfolio introduction or evaluation was verified in the fresh source searches.
+
+Fresh public triggers include November Smith + Howard acquisitions and its live AI-assurance evaluation role; TPG's November 3 internal AI productivity statement; G&A's AI leadership and Project Compass transformation role; Creative Planning's November Rockbridge acquisition; WellSky's August clinical AI release; and AvidXchange's October embedded-AP announcement. All proposed residual pain and ROI still require corpus validation.
+
+Important source-level additions: Brian explicitly mentioned G&A Partners at 22:40 in the July demo, and the full available June and July Circleback text has now been separately archived from the preserved recovery capture. New Gmail/Slack evidence, ownership/stack caveats, pilot measures and source coverage are linked from [CURRENT.md](CURRENT.md) and the [November assessment](research/2026-11-18-tpg-wedge-assessment.md).
+
+Commercial correction: a September internal update moved the historical close to January 15, 2027, and an October 23 seller forecast still showed $100,000 Best Case. These do not establish current CRM state or a customer commitment.
+
+## Historical August 24 consolidation
+
+The earlier narrative is preserved below, including its original status claims and subsequent August reply updates. Use the dated November update and CURRENT.md for present recommendations.
+
 Last consolidated: **2026-08-24, America/New_York**
 
 ## Executive summary

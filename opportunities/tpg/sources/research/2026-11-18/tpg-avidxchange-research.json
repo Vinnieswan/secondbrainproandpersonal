@@ -1,0 +1,214 @@
+{
+  "company": "AvidXchange",
+  "domain": "avidxchange.com",
+  "vertical": "Accounts payable software and payments",
+  "headcount": "1,500+ (corporate fact sheet, updated February 2026)",
+  "classification": "PRODUCT",
+  "buyer_type": "PRODUCT",
+  "persona": "LEADER + DOER",
+  "data_quality": "SPECIFIC",
+  "fit": "HOT",
+  "fit_score": 75,
+  "fit_band": "HIGH",
+  "timing_band": "HIGH",
+  "fit_reason": "HOT technical fit: all six ICP signals observed and October 2026 embedded AI invoice rollout provides timing. Sales readiness remains unqualified: proprietary extraction already exists, with no verified Reducto introduction, dissatisfaction, corpus, budget, or willingness to buy.",
+  "overview": "TPG-controlled AP automation and payment platform serving mid-market businesses and ERP partners. Acquisition closed October 15, 2025; Corpay September 2026 10-Q still reports TPG holding approximately 56% of the partnership, Corpay approximately 35%, with management holding the remainder.",
+  "documents": "Supplier invoices, purchase orders, receipt data; handwritten invoices and long invoice line-item tables are explicitly addressed in current product pages.",
+  "edge_cases": "Observed: handwriting and invoices reaching approximately 100 line items. Proposed benchmark strata, inferred rather than admitted failures: unseen supplier layouts, degraded scans, multipage tables, and line-item continuation across pages.",
+  "volume": "Current AI page states millions of invoices monthly. Corporate fact sheet reports 79.6M transactions processed in 2025, which must not be relabeled as invoices or pages. It lists 8,000+ buyers and 1,500+ employees.",
+  "ai_use_case": "Invoice capture, history-based exception reduction, PO line matching, approval recommendations, and embedded AP as a Service.",
+  "current_approach": "Confirmed proprietary invoice-extraction algorithm plus human expert indexing and review. AI page labels extraction 99.2% in a heading and 99%+ in body text; these are vendor claims and do not disclose pre-review accuracy or labor cost. Historical 2025 filing identifies Azure public-cloud hosting; this does not establish Azure Document Intelligence or another third-party OCR supplier. No named OCR engine supplier verified.",
+  "consequences": "Inference: incorrect header or line-item values can create downstream matching exceptions, coding errors, delayed approvals, or wrong payments; expert indexing creates operational cost. Existing controls and human review already mitigate those risks.",
+  "biggest_pain": "Hypothesis: the residual invoice formats requiring expert indexing may cost more to process as embedded distribution expands.",
+  "where_it_breaks": "Proposed test boundary is extraction before expert indexing for difficult invoices; actual failure rates and failure classes have not been disclosed.",
+  "consequence_if_unfixed": "Hypothesis: manual correction capacity grows with volume or limits service margin; there is no verified evidence the existing service is failing.",
+  "why_reducto": "Test Parse and Extract as an additional extraction path for hard invoices, using structured fields, table handling, confidence and citations. Leave AvidXchange matching, approvals, supplier network and payments in place. Fit is a reason to benchmark, not proof Reducto outperforms their proprietary system.",
+  "recommended_angle": "Brian Goffman to TPG account team (John Flynn/Tim Millikin named in closing release), then invoice-capture engineering and expert-indexing operations. Pair an operations sponsor with the ML owner. Lead with cost per correctly captured exception invoice.",
+  "use_cases": [
+    "Accurately extract invoice line items for embedded AP workflows.",
+    "Handle handwritten supplier invoices before expert indexing review.",
+    "Return cited invoice fields for faster exception resolution."
+  ],
+  "use_case_why": [
+    "Embedded ERP distribution creates additional volume for the existing capture service.",
+    "Handwriting is explicitly covered today; test labor savings without promising displacement.",
+    "Source location can make corrections faster if their reviewers find it useful."
+  ],
+  "leader_opener": "Which invoices still consume the most expert-indexing time? Asking because your embedded AP rollout makes cost per correctly captured invoice a useful place to test additional extraction capacity.",
+  "doer_opener": "How does capture accuracy change before expert review on unseen supplier layouts? Asking because that is where an additional parsing path may reduce corrections without changing your matching agents.",
+  "value_hypothesis": "Reduce expert-indexing minutes on difficult invoices while preserving accepted payment-field accuracy.",
+  "insight_line": "Customer-visible capture accuracy and the labor required to achieve it are different measures.",
+  "peer_proof": "No directly comparable approved AP-platform proof point verified for this account. Use the difficult-table capability and a corpus evaluation; do not borrow unrelated customer percentages.",
+  "trigger_event": "October 28, 2026: FRONTSTEPS embedded invoice automation announced, with broad availability planned for November 1. Announcement states invoice capture, GL/PO matching and approval routing are embedded.",
+  "subject_lines": [
+    "expert indexing on difficult invoices",
+    "capture cost behind embedded AP",
+    "unseen supplier layouts"
+  ],
+  "linkedin_example": "Which invoice formats still take the most expert-indexing time? Your embedded AP expansion made me curious whether an additional extraction path could lower correction effort while keeping accepted-field accuracy steady.",
+  "email_example": "Subject: expert indexing on difficult invoices\n\nHi {first},\n\nWhich invoice formats still take the most expert-indexing time?\n\nThe FRONTSTEPS embedded rollout made me wonder whether those invoices are a useful place to measure capture economics. AvidXchange already has proprietary extraction and matching, so I would start with a small sample of difficult invoices before expert review.\n\nReducto can return structured invoice fields with source citations for a side-by-side test. The useful measures would be accepted-field accuracy, reviewer minutes and total cost per correct invoice.\n\nWould the capture owner be open to defining that test?",
+  "situational_events": [
+    "2026-10-28: FRONTSTEPS embedded AI invoice automation announced; November 1 broad availability was planned. https://www.avidxchange.com/press-releases/frontsteps-and-avidxchange-announce-exclusive-embedded-partnership-to-simplify-accounts-payable-in-frontsteps-manager/",
+    "2026-06-04: Wade Fairey appointed COO with an operational scaling remit. https://www.globenewswire.com/news-release/2026/06/04/3306917/37161/en/payments-and-fintech-leader-wade-fairey-joins-avidxchange-as-chief-operating-officer.html",
+    "2026-02-05 (outside last six months): ERP updates explicitly use OCR and AI for PO/invoice-line matching. https://www.avidxchange.com/press-releases/avidxchange-modernizes-ap-workflows-with-enhanced-integrations-for-leading-financial-platforms/",
+    "2025-04-02 (historical): AI approval, PO matching and capture enhancements launched. https://www.avidxchange.com/press-releases/avidxchange-unveils-new-ai-agents-to-elevate-accounts-payable-processes/"
+  ],
+  "signals": {
+    "ai_ml_on_documents": {
+      "status": "observed",
+      "points": 20,
+      "evidence": "Current product explains AI invoice capture.",
+      "source": "https://www.avidxchange.com/solutions/invoice-automation-software/"
+    },
+    "complex_documents": {
+      "status": "observed",
+      "points": 13,
+      "evidence": "Handwritten invoices and approximately 100 line-item invoices.",
+      "sources": [
+        "https://www.avidxchange.com/solutions/invoice-automation-software/",
+        "https://www.avidxchange.com/ai-in-accounting-and-finance/"
+      ]
+    },
+    "accuracy_requirements": {
+      "status": "observed",
+      "points": 13,
+      "evidence": "Customer approvals retain final control; extraction is expert-validated; financial controls described.",
+      "sources": [
+        "https://www.avidxchange.com/solutions/invoice-automation-software/",
+        "https://www.avidxchange.com/ai-in-accounting-and-finance/"
+      ]
+    },
+    "high_document_volume": {
+      "status": "observed",
+      "points": 13,
+      "evidence": "Millions of invoices monthly stated.",
+      "source": "https://www.avidxchange.com/ai-in-accounting-and-finance/"
+    },
+    "ai_ml_usage_general": {
+      "status": "observed",
+      "points": 10,
+      "evidence": "Approval agents and pattern-based recommendations.",
+      "source": "https://www.avidxchange.com/press-releases/avidxchange-unveils-new-ai-agents-to-elevate-accounts-payable-processes/"
+    },
+    "compliance_audit": {
+      "status": "observed",
+      "points": 6,
+      "evidence": "Explicit invoice audit trails; security page names PCI DSS, NIST and COSO as guiding standards.",
+      "sources": [
+        "https://www.avidxchange.com/solutions/invoice-automation-software/",
+        "https://www.avidxchange.com/security/"
+      ]
+    }
+  },
+  "pilot": {
+    "proposal": "Two-week shadow comparison on a suggested 200-500 historical invoices, paired against current machine output before human indexing; include a random production sample and a separately reported exception-enriched set. Agree actual size and threshold with owner.",
+    "ground_truth": "Adjudicated expert labels; blind held-out suppliers/layouts; same required fields and equal human-review budget. Retain customer-specific field requirements.",
+    "metrics": [
+      "Required-field exact-match and numeric-tolerance accuracy",
+      "Line-item completeness and table row association",
+      "False acceptance rate for payment-critical fields",
+      "Expert correction minutes per invoice",
+      "Fraction accepted without indexing intervention",
+      "End-to-end cost per correctly captured invoice, including review",
+      "Latency and reliability"
+    ],
+    "economic_model": "Savings = eligible invoice volume × (baseline machine+review cost − proposed machine+review cost) − integration/operating cost. Volumes, labor rates and achievable deltas unknown.",
+    "go_no_go": "Only progress if review cost drops without weakening agreed acceptance accuracy and controls. A second parser that cannot beat current end-to-end economics is not a wedge."
+  },
+  "buyers": [
+    {
+      "name": "Wade Fairey",
+      "role": "COO",
+      "basis": "June 4 2026 company-issued appointment release; likely operations sponsor, not verified document-capture owner",
+      "source": "https://www.globenewswire.com/news-release/2026/06/04/3306917/37161/en/payments-and-fintech-leader-wade-fairey-joins-avidxchange-as-chief-operating-officer.html"
+    },
+    {
+      "name": "Dan Drees",
+      "role": "President",
+      "basis": "Current leadership page; executive sponsor candidate",
+      "source": "https://www.avidxchange.com/about/leadership/"
+    },
+    {
+      "role": "Leader of invoice capture / ML and expert indexing operations",
+      "basis": "Recommended functional owner; named current holder not verified"
+    },
+    {
+      "names": [
+        "John Flynn",
+        "Tim Millikin"
+      ],
+      "role": "TPG Partners named in acquisition closing release",
+      "basis": "Possible sponsor navigation; not proof of willingness or operational ownership",
+      "source": "https://www.avidxchange.com/press-releases/tpg-corpay-complete-acquisition-of-avidxchange/"
+    }
+  ],
+  "disqualifiers": [
+    "Existing proprietary capture, PO matching, approval agent and expert indexing create substantial overlap.",
+    "No evidence current customers lack invoice capture, that the parser is inadequate, or that they want a new supplier.",
+    "Published accuracy may already include expert validation; never compare it directly to a Reducto model benchmark.",
+    "79.6M transactions is not an invoice/page-volume count.",
+    "Payment execution, supplier network, ERP business logic and fraud platform are not Reducto parsing replacements.",
+    "Cloud hosting on Azure does not identify the production OCR engine."
+  ],
+  "priority_recommendation": "Secondary new portfolio research target: pursue after warm named opportunities unless Brian can easily introduce the invoice-capture and operations owners. Technical fit HOT; sales opportunity unqualified.",
+  "evidence_facts": [
+    {
+      "fact": "Acquisition closed October 15 2025; TPG majority owner.",
+      "source": "https://www.avidxchange.com/press-releases/tpg-corpay-complete-acquisition-of-avidxchange/",
+      "observed": true
+    },
+    {
+      "fact": "Corpay September 30 2026 10-Q reports approximately 56% TPG and 35% Corpay partnership equity.",
+      "source": "https://investor.corpay.com/node/20636/html",
+      "observed": true
+    },
+    {
+      "fact": "Purpose-built invoice algorithm and expert-indexing review described.",
+      "source": "https://www.avidxchange.com/ai-in-accounting-and-finance/",
+      "observed": true
+    },
+    {
+      "fact": "Human reviewer effort remains a potential cost lever, but its size is undisclosed.",
+      "observed": false,
+      "status": "inference"
+    }
+  ],
+  "sources": [
+    "https://www.avidxchange.com/press-releases/tpg-corpay-complete-acquisition-of-avidxchange/",
+    "https://investor.corpay.com/node/20636/html",
+    "https://www.avidxchange.com/ai-in-accounting-and-finance/",
+    "https://www.avidxchange.com/solutions/invoice-automation-software/",
+    "https://www.avidxchange.com/press-releases/frontsteps-and-avidxchange-announce-exclusive-embedded-partnership-to-simplify-accounts-payable-in-frontsteps-manager/",
+    "https://www.avidxchange.com/press-releases/avidxchange-modernizes-ap-workflows-with-enhanced-integrations-for-leading-financial-platforms/",
+    "https://www.globenewswire.com/news-release/2026/06/04/3306917/37161/en/payments-and-fintech-leader-wade-fairey-joins-avidxchange-as-chief-operating-officer.html",
+    "https://www.avidxchange.com/wp-content/uploads/2026/03/Corporate-Fact-Sheet-Update_2_11_26.pdf",
+    "https://www.avidxchange.com/security/",
+    "https://www.avidxchange.com/about/leadership/",
+    "https://www.avidxchange.com/press-releases/avidxchange-unveils-new-ai-agents-to-elevate-accounts-payable-processes/",
+    "https://ir.avidxchange.com/static-files/f7b817f7-45bd-4a1c-9321-a9afa1ee0c2a"
+  ],
+  "source_labels": {
+    "acquisition": "https://www.avidxchange.com/press-releases/tpg-corpay-complete-acquisition-of-avidxchange/",
+    "ownership_2026": "https://investor.corpay.com/node/20636/html",
+    "ai": "https://www.avidxchange.com/ai-in-accounting-and-finance/",
+    "invoice": "https://www.avidxchange.com/solutions/invoice-automation-software/",
+    "frontsteps": "https://www.avidxchange.com/press-releases/frontsteps-and-avidxchange-announce-exclusive-embedded-partnership-to-simplify-accounts-payable-in-frontsteps-manager/",
+    "integrations": "https://www.avidxchange.com/press-releases/avidxchange-modernizes-ap-workflows-with-enhanced-integrations-for-leading-financial-platforms/",
+    "coo": "https://www.globenewswire.com/news-release/2026/06/04/3306917/37161/en/payments-and-fintech-leader-wade-fairey-joins-avidxchange-as-chief-operating-officer.html",
+    "fact_sheet": "https://www.avidxchange.com/wp-content/uploads/2026/03/Corporate-Fact-Sheet-Update_2_11_26.pdf",
+    "security": "https://www.avidxchange.com/security/",
+    "leadership": "https://www.avidxchange.com/about/leadership/",
+    "ai_agents": "https://www.avidxchange.com/press-releases/avidxchange-unveils-new-ai-agents-to-elevate-accounts-payable-processes/",
+    "azure_historical": "https://ir.avidxchange.com/static-files/f7b817f7-45bd-4a1c-9321-a9afa1ee0c2a"
+  },
+  "researched_at": "2026-11-18",
+  "coverage": "Public primary-source research plus inherited TPG account context. No direct AvidXchange customer discovery, paid people search or CRM write performed.",
+  "top_signals": [
+    "ai_ml_on_documents: Current product explains AI invoice capture. (observed)",
+    "complex_documents: Handwritten invoices and approximately 100 line-item invoices. (observed)",
+    "accuracy_requirements: Customer approvals retain final control; extraction is expert-validated; financial controls described. (observed)",
+    "high_document_volume: Millions of invoices monthly stated. (observed)",
+    "ai_ml_usage_general: Approval agents and pattern-based recommendations. (observed)",
+    "compliance_audit: Explicit invoice audit trails; security page names PCI DSS, NIST and COSO as guiding standards. (observed)"
+  ]
+}

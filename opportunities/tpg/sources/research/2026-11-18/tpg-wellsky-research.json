@@ -1,0 +1,182 @@
+{
+  "company": "WellSky",
+  "domain": "wellsky.com",
+  "vertical": "Healthcare software, post-acute care coordination and EHRs",
+  "headcount": "Current total not verified; enterprise scale",
+  "classification": "PRODUCT",
+  "buyer_type": "PRODUCT",
+  "data_quality": "SPECIFIC",
+  "fit": "HOT",
+  "fit_reason": "HOT technical fit: document AI, handwritten inputs, clinician-reviewed accuracy, institutional scale, broader AI workflows and HIPAA requirements are observed; CareBrief shipped August 2026. Commercial demand, corpus access, budget and a TPG introduction are unqualified, and an existing Google/Gemini implementation raises the proof threshold.",
+  "overview": "Healthcare software and services company whose products support care transitions, post-acute referrals, home health, hospice and other clinical workflows. TPG’s August 2026 healthcare newsletter identifies WellSky as one of its current investments; current ownership percentages are not public in the sources reviewed.",
+  "documents": "Referral packets and referral documents; medical records; handwritten medication lists; photographs of medication bottle labels; clinical summaries; OASIS medication information; Continuity of Care Documents (CCDs).",
+  "edge_cases": "Observed: fragmented and inconsistent referral packets with missing information; handwritten medication lists; bottle-label photographs; multiple clinical records for one referral. Hypotheses to test: poor fax/scan quality, repeated or conflicting medication lists, table extraction and lengthy mixed packets. No public evidence that WellSky’s current system fails these cases.",
+  "volume": "A Nov12 2026 company press release reports nearly 55 million post-acute referrals sent through the WellSky network in 2025. This is referral volume, not a document or page count. A 2024 engineering post reported more than 100 million annual forms across home-based and specialty care; historical and not necessarily the addressable extraction corpus.",
+  "ai_use_case": "WellSky Extract performs medication extraction for clinician review; CarePort Summarize supports referral assessment; Enterprise Referral Manager uses AI quality scores and extraction; August 2026 CareBrief summarizes fragmented patient information inside transition workflows; September 2026 Navigator/RevenueQueue prioritize operational and reimbursement work.",
+  "current_approach": "CONFIRMED AS OF AUG28 2025: WellSky Extract in Home Health uses Google Vertex AI and Gemini for medication information from referral documents, handwriting and label photographs, followed by clinician approval. CONFIRMED MAY1 2026: CarePort Summarize is an internal cross-functional product with a clinician-scored golden dataset. Public sources do not name the current parser or model for every CarePort/Enterprise Referral Manager component. Do not equate the known medication-extraction stack with all referral systems or assume Google Document AI is used.",
+  "consequences": "Observed stakes include slow referral assessment and delayed care transitions. Inference: an omitted medication or wrong field can impair clinical assessment or create rework, so any extraction improvement must be clinically validated. No evidence of an actual harmful WellSky incident was found.",
+  "biggest_pain": "Possible residual review burden on the most difficult clinical document inputs as existing AI intake and summarization products scale.",
+  "where_it_breaks": "Hypothesis: the source-document extraction layer before medication reconciliation and referral summarization, especially incomplete packets, handwriting and poor images. Failures are not publicly admitted and must be demonstrated on their test set.",
+  "consequence_if_unfixed": "If material input errors remain, WellSky’s customers spend clinical time checking or re-entering referral information and may respond more slowly to placements; this is a value hypothesis, not an observed WellSky failure.",
+  "why_reducto": "Benchmark Reducto Parse/Extract/Split as a modular document-input layer against the current Google/Gemini or other existing route, measuring difficult-document field completeness, source citations, review effort and total cost. The relevant supported proof is Reducto’s healthcare work with Anterior; use its vendor-published results as context, not a promised WellSky outcome. Preserve WellSky’s clinical prompts, products, human review and routing.",
+  "recommended_angle": "Ask Brian Goffman for the WellSky product/AI owner responsible for CarePort intake or WellSky Extract. Lead with a technical comparison on an already-clinician-scored corpus, anchored to CareBrief expansion. Do not pitch a replacement EHR, a new referral UI or generic AI adoption.",
+  "use_cases": [
+    "Accurately parse and extract referral-packet data for CarePort intake.",
+    "Extract handwritten medication lists with source citations for clinician review.",
+    "Compare difficult-document review effort against the existing Google/Gemini route."
+  ],
+  "use_case_why": [
+    "CarePort already summarizes fragmented referral packets, making input quality directly relevant to its clinical workflow.",
+    "Handwritten lists and label photographs are documented WellSky inputs; source evidence helps reviewers verify fields.",
+    "The company has already invested in production extraction; incremental accuracy or economics must justify adding a supplier."
+  ],
+  "leader_opener": "How much clinical review remains on your hardest referral packets? Asking because CareBrief’s expansion makes reliable source data as important as the summary itself.",
+  "doer_opener": "Have you benchmarked handwriting and poor scans separately from clean referrals? Asking because aggregate scores can hide where extraction still creates clinician review.",
+  "trigger_event": "August 20, 2026: launched CareBrief and Patient Visibility Pro; September 22: launched Navigator and RevenueQueue. November12 Evolution of Care report adds a current conversation hook around scale and trust.",
+  "peer_proof": "Reducto’s published Anterior healthcare example is relevant evidence to discuss; it is not validation on WellSky documents.",
+  "insight_line": "A clinical summary can only include the medication or detail that survives the source-document layer.",
+  "value_hypothesis": "Reduce review on difficult referral inputs while WellSky retains its clinical workflow and AI products.",
+  "subject_lines": [
+    "CarePort’s hardest referral packets",
+    "clinical review on handwritten inputs",
+    "a corpus comparison beneath CareBrief"
+  ],
+  "linkedin_example": "How are you measuring extraction quality on CarePort’s hardest referral packets? CareBrief’s expansion made me curious whether handwriting and poor scans have separate evals. Open to comparing approaches?",
+  "email_example": "Subject: CarePort’s hardest referral packets\n\nHi {first},\n\nHow much clinical review remains on the hardest referral packets? I read about CareBrief’s August launch and your team’s clinician-scored evaluation approach.\n\nHandwritten medication lists and fragmented records make source accuracy a separate question from summary quality. Your existing Google/Gemini work gives a useful baseline.\n\nWould a 20-minute technical discussion about comparing extraction on an existing labeled corpus be useful? The takeaway would be where a specialist document layer improves review effort or economics, and where your current route already does enough.",
+  "top_signals": [
+    "ai_ml_on_documents: observed, production WellSky Extract medication extraction and CarePort summarization [incumbent; referral_golden_set]",
+    "complex_documents: observed, handwritten lists and bottle-label photographs [incumbent]",
+    "accuracy_requirements: observed, clinician approval and clinically scored golden dataset [incumbent; referral_golden_set]",
+    "high_document_volume: observed institutional scale, nearly55M network referrals in2025; not a page count [volume_trust]",
+    "ai_ml_usage_general: observed, Navigator/RevenueQueue AI prioritization [navigator_launch]",
+    "compliance_audit: observed, HIPAA PHI and business-associate provisions in license agreement [compliance]"
+  ],
+  "fit_score": 75,
+  "fit_band": "HIGH",
+  "timing_band": "HIGH",
+  "deal_temperature": "Unqualified net-new portfolio lead; no WellSky buyer engagement confirmed",
+  "situational_events": [
+    "2026-08-20: CareBrief and Patient Visibility Pro launched [carebrief_launch]",
+    "2026-09-22: Navigator and RevenueQueue launched [navigator_launch]",
+    "2026-11-12: Evolution of Care report released, including2025 network referral volume and AI trust priorities [volume_trust]"
+  ],
+  "sources": [
+    "https://www.tpg.com/news-and-insights/investing-perspectives-shaping-the-future-of-healthcare-technology",
+    "https://engineering.wellsky.com/post/wellsky-extract-powering-home-health-with-ai",
+    "https://engineering.wellsky.com/post/from-prototype-to-production-deploying-clinical-ai-summaries-without-a-playbook",
+    "https://www.businesswire.com/news/home/20261112777499/en/Healthcare-Professionals-Are-Ready-for-More-AI-69-Want-Expanded-Use-as-Care-Grows-More-Complex",
+    "https://www.businesswire.com/news/home/20260820917603/en/WellSky-Introduces-New-Capabilities-That-Combine-AI-Powered-Patient-Summarization-With-Visibility-Beyond-Discharge",
+    "https://www.businesswire.com/news/home/20260127232204/en/WellSky-Launches-New-AI-Capabilities-to-Automate-and-Scale-Referral-Intake",
+    "https://www.businesswire.com/news/home/20260922162212/en/WellSky-Unveils-Agentic-AI-Workflows-to-Help-Skilled-Nursing-Providers-Turn-Data-Into-Action-Faster",
+    "https://engineering.wellsky.com/author/joel-dolisy",
+    "https://store.wellsky.com/index.php?dispatch=pages.view&page_id=46",
+    "https://engineering.wellsky.com/post/wellsky-showcased-at-google-cloud-next-24-conference",
+    "https://software.tpg.com/portfolio/wellsky/"
+  ],
+  "source_map": {
+    "ownership": "https://www.tpg.com/news-and-insights/investing-perspectives-shaping-the-future-of-healthcare-technology",
+    "incumbent": "https://engineering.wellsky.com/post/wellsky-extract-powering-home-health-with-ai",
+    "referral_golden_set": "https://engineering.wellsky.com/post/from-prototype-to-production-deploying-clinical-ai-summaries-without-a-playbook",
+    "volume_trust": "https://www.businesswire.com/news/home/20261112777499/en/Healthcare-Professionals-Are-Ready-for-More-AI-69-Want-Expanded-Use-as-Care-Grows-More-Complex",
+    "carebrief_launch": "https://www.businesswire.com/news/home/20260820917603/en/WellSky-Introduces-New-Capabilities-That-Combine-AI-Powered-Patient-Summarization-With-Visibility-Beyond-Discharge",
+    "referral_launch": "https://www.businesswire.com/news/home/20260127232204/en/WellSky-Launches-New-AI-Capabilities-to-Automate-and-Scale-Referral-Intake",
+    "navigator_launch": "https://www.businesswire.com/news/home/20260922162212/en/WellSky-Unveils-Agentic-AI-Workflows-to-Help-Skilled-Nursing-Providers-Turn-Data-Into-Action-Faster",
+    "cto": "https://engineering.wellsky.com/author/joel-dolisy",
+    "compliance": "https://store.wellsky.com/index.php?dispatch=pages.view&page_id=46",
+    "historical_scale": "https://engineering.wellsky.com/post/wellsky-showcased-at-google-cloud-next-24-conference",
+    "portfolio_listing": "https://software.tpg.com/portfolio/wellsky/"
+  },
+  "source_facts": [
+    {
+      "key": "ownership",
+      "event_date": "2026-08",
+      "fact": "TPG newsletter describes WellSky as one of its investments and includes it among investments currently made. This is stronger current evidence than a2021 portfolio card; percentages and control not verified."
+    },
+    {
+      "key": "incumbent",
+      "event_date": "2025-08-28",
+      "fact": "WellSky Extract uses Vertex AI/Gemini on referral documents, handwritten medication lists and bottle-label photos, then writes medication data for manual clinician approval. It reports60% less medication-reconciliation time in early adopters; this is WellSky-reported and not a Reducto result."
+    },
+    {
+      "key": "referral_golden_set",
+      "event_date": "2026-05-01",
+      "fact": "CarePort Summarize team built prompts around10 clinical questions and a clinician-scored golden dataset to assess realistic referral-packet outputs. Useful request: benchmark extraction against that existing evaluation structure."
+    },
+    {
+      "key": "volume_trust",
+      "event_date": "2026-11-12",
+      "fact": "Nearly55M post-acute referrals in2025; human oversight, clinical validation, transparency and workflow alignment are trust priorities in WellSky survey. Referral volume must not be relabeled as pages or documents."
+    },
+    {
+      "key": "carebrief_launch",
+      "event_date": "2026-08-20",
+      "fact": "CareBrief turns fragmented patient data into clinician-reviewed summaries in care-transition workflows. The network connects over2000 hospitals and120000 post-acute/community providers. This is network reach, not number of paying clients for a Reducto opportunity."
+    },
+    {
+      "key": "navigator_launch",
+      "event_date": "2026-09-22",
+      "fact": "Navigator surfaces operational/clinical KPIs; RevenueQueue prioritizes reimbursement work. These demonstrate broader product AI, not proof of an unfilled extraction need."
+    },
+    {
+      "key": "cto",
+      "event_date": null,
+      "fact": "Official current engineering author bio names Joel Dolisy as CTO responsible for product development and IT."
+    },
+    {
+      "key": "compliance",
+      "event_date": null,
+      "fact": "Master license includes HIPAA PHI and business-associate terms. This establishes compliance context, not legal advice."
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Joel Dolisy",
+      "title": "Chief Technology Officer",
+      "verification": "Official engineering bio read Nov18 2026",
+      "url": "https://engineering.wellsky.com/author/joel-dolisy",
+      "role_in_sale": "Possible executive sponsor; request specific intake/AI product owner rather than assuming he owns procurement"
+    },
+    {
+      "name": "Bill Miller",
+      "title": "Chairman and CEO",
+      "verification": "November12 2026 company press release",
+      "url": "https://www.businesswire.com/news/home/20261112777499/en/Healthcare-Professionals-Are-Ready-for-More-AI-69-Want-Expanded-Use-as-Care-Grows-More-Complex",
+      "role_in_sale": "Executive sponsor only; too senior for first technical benchmark"
+    }
+  ],
+  "pilot": {
+    "status": "Proposed only, not customer-agreed",
+    "sponsor_ask": "Brian introduces the WellSky owner of document ingestion for CarePort intake/Extract, with clinical and engineering participation.",
+    "corpus": "Propose100-300 deidentified historical referral packets/images, covering real source mix with a held-out segment and an enriched hard-document segment. Use existing clinician ground truth if available; confirm patient/packet boundaries and evaluation rights.",
+    "scope": "One extraction schema for referral demographics, insurance and clinically agreed facts, or a medication-list schema. Retain current downstream clinical decisioning.",
+    "compare": "Existing route versus Reducto on the same artifacts and clinical ground truth. Evaluate the actual parser/model used for the selected component, not an assumed one.",
+    "metrics": [
+      "critical-field precision/recall and omission rate",
+      "evidence/citation correctness",
+      "clinician correction time per packet",
+      "percentage requiring review at agreed accuracy threshold",
+      "p50/p95 latency",
+      "total cost per reviewed packet including human labor",
+      "performance by handwriting/scan/layout subgroup"
+    ],
+    "success_gate": "Agree numerical threshold with WellSky before running; proceed only with a material improvement in quality or reviewed-packet economics and acceptable integration/security burden. Do not substitute external benchmark scores for this gate."
+  },
+  "qualification_gaps": [
+    "No verified WellSky introduction or product-owner conversation",
+    "No budget, timeline or procurement path",
+    "Current supplier per CarePort component unknown",
+    "No demonstrated residual extraction error, review cost or accuracy plateau",
+    "Current AI contract/model changes since published2025 Extract engineering post unknown",
+    "Addressable document/page volume and per-packet costs unknown"
+  ],
+  "overlap_and_disqualifiers": [
+    "WellSky already ships extraction, summarization and review; treat as component comparison, not greenfield workflow automation.",
+    "Google/Gemini is a documented incumbent for medication extraction. Adding Reducto requires incremental measured value.",
+    "If bottleneck is payer connectivity, structured interoperability or clinical decision logic rather than source documents, Reducto is a thin wedge.",
+    "If existing route already meets critical-field accuracy and cost targets, deprioritize.",
+    "Do not infer from Nov13 general data-pipeline reconciliation blog that WellSky has an extraction failure or that Reducto supplies cross-system reconciliation."
+  ],
+  "relative_priority": "Strongest new healthcare PRODUCT candidate to screen through Brian, but behind direct sponsor-nominated opportunities on relationship readiness. HOT fit is not a HOT deal.",
+  "coverage": "Public-source pass onNov18 2026; official WellSky main product page returned403, so used official engineering posts, TPG statements and company-authored BusinessWire releases. No private WellSky source access and no confirmation of current vendor terms.",
+  "retrieved_at": "2026-11-18"
+}
