@@ -70,3 +70,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 17 4:30 PM ET sent cost-analysis commitment](sources/email/2026-11-17-sent-cost-analysis-commitment.md) — sample job costs promised; backfill units, file mix and monthly Treasury volume requested; actual usage and rates still needed.
 
 - [November 18 access and billing check](sources/slack/2026-11-18-access-and-billing-check.md) — historical Gary workspace issue, current membership unverified; aggregate usage is not sample cost evidence.
+
+- [November 18 phase-2 eight-file request and volume assumptions](sources/email/2026-11-18-phase2-eight-statements.md) — 300k upfront/90k annual pages derived from rough customer inputs; protected transfer unaccessed; per-file measurement checklist.
