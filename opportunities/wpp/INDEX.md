@@ -59,3 +59,5 @@ Vinnie sent the technical walkthrough request at 16:17:59 ET to Shubhodeep, Loke
 
 
 - [November 18 internal pricing model](outputs/2026-11-18-internal-pricing-model.md) — verified experiment rates, conditional volume arithmetic, paid-pilot scaffold and unresolved approval/billing gates; not a customer quote.
+
+- [November 18 live kickoff calendar/RSVP verification](sources/2026-11-18-kickoff-calendar-verification.json).
