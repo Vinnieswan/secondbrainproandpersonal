@@ -231,3 +231,10 @@ No newer Servus response was found in exhausted targeted Gmail searches. Action:
 ## November 18, 2026 — historical access risk checked
 
 Devin's Nov11 report said Gary Leung had signed up twice without joining the Servus workspace. No later membership confirmation was found; current access is unverified, not a confirmed ongoing blocker. Verify internally before the next round if Gary needs to run tests. Historical 20-page aggregate usage is not a job-level billing ledger and cannot price the promised sample analysis. Latest customer evidence still has ten new statements pending; no duplicate chase is warranted. [Dated evidence and coverage](sources/slack/2026-11-18-access-and-billing-check.md).
+
+
+## November 18, 2026 — 10:23 AM ET: eight phase-2 statements reported sent
+
+Boyan reports sending eight new phase-2 financial statements and requests per-document cost/time to JSON, same outputs as before, and extraction red flags; Servus will produce the same. A 10:06 ET secure-transfer notice exists, but requires sign-in; actual contents and processing are unverified. This supersedes “ten files still pending” as current customer status: eight reported sent, not ten verified received.
+
+His rough Treasury pricing assumptions now mean **20,000 upfront documents / 300,000 pages**, then **6,000 annual documents / 90,000 pages**: upfront 10k FS at 10pp and 10k credit applications at 20pp; ongoing 3k of each annually. PDFs/Word, no spreadsheets. These replace the old 50k assumption for planning, not committed consumption; other-area expansion is aspirational. Read-only Studio still shows the Nov13 Parse r-1 + deep Extract/citations configuration; no phase-2 runs or exact costs are verified. Next: authorized secure retrieval, freeze configuration/definitions, capture actual job billing and timestamps, and produce per-file evidence. No login, upload, run, outreach or price promise performed. [Original request, volume arithmetic and practical checklist](sources/email/2026-11-18-phase2-eight-statements.md).
