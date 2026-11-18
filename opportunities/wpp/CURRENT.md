@@ -127,3 +127,5 @@ Vinnie sent the technical walkthrough request at 16:17:59 ET to Shubhodeep, Loke
 ## November 18 — Friday technical kickoff independently verified
 
 Live calendar verifies Friday November 20, 9–9:45 AM EST, titled WPP<>Reducto Eval Kickoff. Vinnie, Ryan and Lokesh are accepted; Shubhodeep and Hemant remain needsAction. Tom is not listed. This confirms the booked time without implying every attendee accepted or the evaluation is technically approved. [Dated calendar evidence](sources/2026-11-18-kickoff-calendar-verification.json). No invite/email/draft changed. Vinnie's reported morning call with Shubhodeep has no separate transcript found; its known scheduling outcome is already reflected in this invitation, so no duplicate recap was fabricated.
+
+November 18, 16:56 UTC RSVP refresh: **Hemant now accepted** Friday's 9–9:45 AM EST kickoff. Shubhodeep remains needsAction; Lokesh, Ryan and Vinnie accepted. This supersedes only Hemant's earlier pending RSVP. [Evidence history](sources/2026-11-18-kickoff-calendar-verification.json). No outreach or meeting change.
