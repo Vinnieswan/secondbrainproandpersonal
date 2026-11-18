@@ -479,3 +479,8 @@ Javier and Todd invitations contain Zoom links for today's current slots. Earlie
 ## November 17 — completed Todd NZ customs discovery
 
 [Customer priorities, cost estimates, next steps and draft receipt](updates/2026-11-17-todd-customs-discovery.md). Todd confirmed manual Manila-to-CargoWise entry, cost-led replacement goal, and need for customs-prep references before a team comparison. Estimated costs are not proven savings; broker sign-off remains required. Follow-up saved unsent to Todd with James copied; old scheduling chase preserved. No POC approval or calendar commitment. Separate from DSC evaluation.
+
+
+## November 18 — Todd customs reference research
+
+[Internal reference leads and sharing limits](sources/2026-11-18-customs-reference-leads.md). Baker Tilly has dated seller-reported customs audit/reconciliation use and September usage evidence, but current deployment/outcomes and external reference permission remain unverified. Green Worldwide is a historical evaluation lead with a canceled SE ticket, not a proven implementation. Public customs cookbooks illustrate synthetic technical examples, not customer track record. Todd's reference request remains open; no outreach or draft change.
