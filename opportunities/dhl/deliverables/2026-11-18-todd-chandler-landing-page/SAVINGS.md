@@ -1,12 +1,12 @@
 # Todd Chandler — savings analysis for DHL Global Forwarding New Zealand
 
-## November 18 follow-up — review reduced by 30 seconds
+## Clarified desired state — 30 seconds total review
 
-The user proposes saving **30 seconds per clearance**, so review falls from **5:00 to 4:30**, a **10% reduction**. This differs from Todd's aspirational total review time of 30 seconds.
+The user confirms the intended scenario is Todd's stated desired state: **five minutes down to 30 seconds per clearance**. Todd explicitly said: “It'll be 30 seconds rather than five minutes.” The prior 4.5-minute interpretation was an assistant error and has been removed from active guidance; its audit history is retained separately.
 
-At 75,000 clearances/year, 75,000 × 0.5 ÷ 60 = **625 hours released/year**, or **52.08 hours/month**. At NZ$60/hour this is **NZ$37,500/year**, **NZ$3,125/month**, or **NZ$0.50/clearance** of broker capacity. It equals about **78 eight-hour workdays/year**. Remaining review is 5,625 hours/year, valued at NZ$337,500.
+At 75,000 clearances/year, review falls from 6,250 to 625 hours/year. This releases **5,625 broker hours/year** (468.75/month), a **90% reduction**, valued at **NZ$337,500/year** at Todd's NZ$60/hour estimate. Remaining review is 625 hours/year, valued at NZ$37,500. This is approximately 2.8 full-time role-equivalents at an illustrative 2,000 productive hours/year; it is capacity, not a headcount plan.
 
-Using Todd's rough conversion, released capacity is approximately **€20,000/year**. If the separate €80,000 Manila cost can also be removed in full, combined gross annual opportunity is approximately **€100,000 before replacement costs**. The 30-second review reduction by itself does not imply Manila removal. Actual cash savings require reduced spending; unchanged broker staffing produces released capacity. This is a user-assumed conservative scenario, not measured performance or a new customer commitment.
+Using Todd's own rough euro conversion, released review capacity is approximately **€180,000/year**. If the separate **€80,000/year Manila processing cost** can be fully removed, combined gross annual opportunity is approximately **€260,000 before replacement costs**. Cash savings require avoidable spend; the capacity value becomes cash only where spending changes. The 30-second desired state remains unmeasured and must retain broker sign-off and required controls.
 
 Prepared November 18, 2026. Based on the November 17 call. All figures are annual steady-state scenarios based on Todd's approximate inputs; they are not measured Reducto outcomes or an approved budget.
 
