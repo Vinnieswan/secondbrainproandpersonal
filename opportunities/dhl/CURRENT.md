@@ -529,3 +529,13 @@ Newly preserved or updated source: [DHL NZ & Fiji <> Reducto | Cutting Manual Re
 Gong-generated historical summary: Vinnie from Reducto, along with Todd from Dhl, discussed automating customs document processing to reduce manual labor costs and improve accuracy. Todd agreed to consult with his team regarding the project's status and facilitate an introduction to Vinnie, who proposed a proof of concept to compare Reducto’s capabilities against other solutions currently under evaluation for the New Zealand and Australia markets.
 
 The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+
+## November 18, 2026 — U.S. customs workflow replicated in Atlas
+
+[U.S. workflow and validation](deliverables/2026-11-18-us-customs-workflow/README.md) · [Four public product references](deliverables/2026-11-18-us-customs-workflow/SOURCE-CATALOG.md).
+
+At the user's request, duplicated the NZ preparation workflow into a separate U.S. version with the same 17 nodes, per-item agent decisions, DHL-branded report and manual broker review. Replaced the NZ tax assumptions with reviewed U.S. HTS, additional-duty, MPF/HMF, valuation and evidence controls in USD. Four dutiable product examples are a cotton pullover, cotton T-shirt, ceramic mug assortment and polyester backpack, documented by three official public CBP rulings. These are classification references, not actual complete shipment packets.
+
+The three cases extracted four goods, generated three native Edit report files and reached manual review without node failures. All four goods correctly held for missing shipment and entry-specific review evidence; none is represented as a genuine approved shipment. The 22 financial fixtures passed both locally and natively; 14 gate and nine final-guard controls passed locally, plus ten independent Decimal monetary comparisons. Generated report binaries were not retrieved for final visual/editability QA; source pages and the reused template were inspected. The original NZ workflow and 18 original source rows were verified intact after removing copied NZ rows from the new U.S. source table only.
+
+This is a user-directed demonstration, not a DHL acceptance, agreed POC expansion, actual duty assessment, customs release or production deployment. Real entry packets and current dated classification/origin/remedy/valuation/product/fee reviews remain necessary before preparation approval. No filing, payment or outreach; automatic runs and email disabled. Keep separate from the Supply Chain extraction POC and Todd's still-open customer reference request.
