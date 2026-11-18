@@ -49,3 +49,7 @@ User requested combining Document Agents and Atlas and leading with business out
 ### November 18 wording clarification
 
 User clarified the combined section format: “Doc Agents and Atlas” as the label, then the outcome, then what the products are. Updated the [current product email](deliverables/2026-11-18-product-update-since-june-v2.md) accordingly. Scope remains a draft; no message sent or deployment commitments added.
+
+### November 18 full-email assembly
+
+User requested the full email with the same format for all three sections: product name, outcome, then what it is. Saved the [assembled email](deliverables/2026-11-18-product-update-since-june-v3.md), retaining combined Doc Agents/Atlas and applying the format to r-1 mini and Extract v4. Source evidence and prior drafts preserved. No message sent; deployment fit and realized savings remain unverified.
