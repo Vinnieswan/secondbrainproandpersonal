@@ -4,8 +4,8 @@
   "company_domain": "bluecrossnc.com",
   "dossier_path": "outputs/dossier/dossier.md",
   "baseline_created_at": "2026-11-03T17:01:30.256019+00:00",
-  "last_attempt_at": "2026-11-04T02:30:50.970009+00:00",
-  "last_complete_check_at": null,
+  "last_attempt_at": "2026-11-18T13:58:54.583Z",
+  "last_complete_check_at": "2026-11-18T13:58:54.583Z",
   "scope": "both",
   "sources": {
     "salesforce": {
@@ -20,15 +20,15 @@
       "failure_fingerprint": null
     },
     "gmail": {
-      "query_scope": "after:2026/07/06 before:2026/11/05 {from:bcbsnc.com to:bcbsnc.com from:bluecrossnc.com to:bluecrossnc.com \"Steve Fernandes\" \"Blue Cross Blue Shield\"}",
-      "last_attempt_at": "2026-11-03T16:53:41Z",
-      "last_successful_through": null,
-      "status": "unavailable",
-      "window_start": "2026-07-06",
-      "window_end": "2026-11-03",
+      "status": "checked",
+      "query_scope": "BCBSNC/Steve overlap after November 16",
+      "coverage": "One sent timing-reconfirmation email; a draft and reminder were excluded. No customer reply or acceptance change found.",
+      "last_attempt_at": "2026-11-18T13:58:54.583Z",
+      "last_successful_through": "2026-11-18T13:58:54.583Z",
+      "window_start": "2026-11-16T00:00:00Z",
+      "window_end": "2026-11-18T13:58:54.583Z",
       "resume_cursor": null,
-      "coverage": "FORBIDDEN / RATE_LIMIT_EXCEEDED; no mailbox results retrieved ",
-      "failure_fingerprint": "gmail-partial-or-unavailable"
+      "failure_fingerprint": null
     },
     "slack-public": {
       "query_scope": "after:2026-07-05 before:2026-11-05; variants bcbsnc; \"Blue Cross\"; \"Blue Cross\" AND Carolina; \"Steve Fernandes\"",
@@ -86,7 +86,7 @@
       "failure_fingerprint": "gong-custom-full-transcript-archive-partial-or-unavailable"
     },
     "nooks-metadata-and-email": {
-      "query_scope": "Steve exactCRMContactID\u2192prospect;accountcallsJul6-Nov4;Steveemails;allcollectionsnext=null",
+      "query_scope": "Steve exactCRMContactID→prospect;accountcallsJul6-Nov4;Steveemails;allcollectionsnext=null",
       "last_attempt_at": "2026-11-03T16:53:41Z",
       "last_successful_through": "2026-11-03T16:53:41Z",
       "status": "checked",
@@ -152,14 +152,14 @@
       "failure_fingerprint": null
     },
     "deepline": {
-      "query_scope": "Connector not exposed; no successful checkpoint.",
-      "last_attempt_at": "2026-11-03T17:01:30.256019+00:00",
-      "last_successful_through": null,
       "status": "unavailable",
-      "window_start": null,
-      "window_end": "2026-11-03",
+      "query_scope": "Tool discovery",
+      "coverage": "No exposed provider tools.",
+      "last_attempt_at": "2026-11-18T13:58:54.583Z",
+      "last_successful_through": null,
+      "window_start": "2026-11-16T00:00:00Z",
+      "window_end": "2026-11-18T13:58:54.583Z",
       "resume_cursor": null,
-      "coverage": "Connector not exposed; no successful checkpoint.",
       "failure_fingerprint": "deepline-unavailable"
     },
     "apollo": {
@@ -205,6 +205,17 @@
       "resume_cursor": null,
       "coverage": "Available saved exports/app listing scope only; see history-coverage.json.",
       "failure_fingerprint": "chatgpt-history-partial"
+    },
+    "gong": {
+      "status": "checked",
+      "query_scope": "CRM deal 006an00000ygx4NAAQ overlap",
+      "coverage": "Live deal query found zero calls and zero emails.",
+      "last_attempt_at": "2026-11-18T13:58:54.583Z",
+      "last_successful_through": "2026-11-18T13:58:54.583Z",
+      "window_start": "2026-11-16T00:00:00Z",
+      "window_end": "2026-11-18T13:58:54.583Z",
+      "resume_cursor": null,
+      "failure_fingerprint": null
     }
   },
   "seen_evidence": [
@@ -225,11 +236,11 @@
     }
   ],
   "last_run": {
-    "run_id": "2026-11-04T023050Z",
+    "run_id": "daily-dossiers-20261118T135854583Z",
     "mode": "refresh",
-    "scope": "call-context",
-    "status": "complete_for_requested_call",
-    "report_path": "updates/dossier/2026-11-04T023050Z.md",
-    "material_change_count": 7
+    "status": "no_material_change",
+    "material_change_count": 0,
+    "report_path": null,
+    "notification_fingerprint": null
   }
 }
