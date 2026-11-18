@@ -544,3 +544,17 @@ This is a user-directed demonstration, not a DHL acceptance, agreed POC expansio
 ## November 18 — completed Bernardo GSC discovery
 
 [Verified call context and follow-up preparation](updates/2026-11-18-bernardo-gsc-discovery.md). Bernardo prioritized automation/man-hours and reported existing document splitting/enrichment; incumbent and accuracy remain unverified. He will ask internally for the appropriate OPEX/process owner. Follow-up saved unsent with written Supply Chain examples, but the promised exact presentation remains missing and is visibly marked before-send. No duplicate, no send, no agreed POC or next meeting. Full Granola transcript preserved; keep GSC separate from DSC/NZ.
+
+<!-- gong-archive-revision:7da00eaa1d7f8bba6f21c5151007fccf9b1ceb2eca5b6a7184644c9045652754 -->
+## November 18, 2026 — Gong archive evidence added
+
+Preserved 8 verified matching call transcripts, dated 2026-08-31 through 2026-11-18. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [DHL GSC | Reducto - Cutting Manual Review](transcripts/meetings/gong/9154717036725235003.md), provider date 2026-11-18T12:03:04-08:00.
+
+Gong-generated historical summary: Vinnie from Reducto discussed his company’s agentic document platform with Belondon, focusing on automating document processing and reducing human hours within DHL Supply Chain. Belondon confirmed his interest in the technology and requested that Vinnie share the presentation for further internal evaluation, noting he would consult with colleagues to identify the appropriate technical stakeholder for potential future collaboration.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+
+
+Gong import clarification (November 18, 2026): call 9154717036725235003 is the Bernardo GSC discovery already captured from Granola, not an additional meeting. The provider summary labels the workstream Supply Chain; retain the verified GSC distinction and the existing transcript-based November 18 recap. This import adds a complete available second-provider transcript and does not establish a new POC, meeting or completed follow-up.

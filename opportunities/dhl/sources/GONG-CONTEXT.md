@@ -185,3 +185,30 @@ Gong-indexed next steps (historical; completion unverified):
 - Vinnie will send information to Todd and provide references for other freight companies they are currently working with. — source seconds [1374.1600341796875, 1490.5400390625]
 - Todd will touch base with his team to discuss the project status and introduce them to Vinnie via email to facilitate further discussions. — source seconds [1467.449951171875]
 - Vinnie will conduct a proof of concept with Todd's team to compare Reducto's performance against other solutions they are evaluating. — source seconds [1490.5400390625]
+
+<!-- gong-archive-revision:7da00eaa1d7f8bba6f21c5151007fccf9b1ceb2eca5b6a7184644c9045652754 -->
+# DHL — historical Gong source context
+
+Imported 2026-11-18T21:27:30.482029+00:00. These are Gong-generated summaries, not newly verified deal status. Later customer evidence takes precedence. Seller product/pricing claims are historical statements, not validated commitments. Follow the full transcripts for speaker attribution and timestamps. An action mentioned on a call is not evidence it was completed.
+
+## 2026-11-18T12:03:04-08:00 — DHL GSC | Reducto - Cutting Manual Review
+
+[Full available transcript](../transcripts/meetings/gong/9154717036725235003.md) · [Original Gong call](https://us02-20917.app.gong.io/call?id=9154717036725235003)
+
+Gong-generated summary: Vinnie from Reducto discussed his company’s agentic document platform with Belondon, focusing on automating document processing and reducing human hours within DHL Supply Chain. Belondon confirmed his interest in the technology and requested that Vinnie share the presentation for further internal evaluation, noting he would consult with colleagues to identify the appropriate technical stakeholder for potential future collaboration.
+
+- Meeting Purpose: Vinnie introduced Reducto's document processing and automation capabilities to the customer representative, who is focused on cost reduction and process automation within the supply chain unit.
+- Customer Priorities: The customer representative identified automation as a top priority, specifically aiming to reduce human labor hours spent on reviewing documents, interacting with web pages, and managing logistics data.
+- Current Technology: The customer representative noted that the organization currently uses an existing solution for document splitting and data extraction, though they were unsure of the specific technology name.
+- Reducto's Value Proposition: Vinnie explained that Reducto provides an agentic document platform that uses intelligent models to parse, classify, and extract data from unstructured, multi-lingual, or poorly scanned documents without requiring retraining.
+- Cost and Efficiency: Vinnie highlighted that Reducto aims to lower costs by processing only relevant pages within a document packet, contrasting this with current solutions that may charge per page regardless of utility.
+- Demonstration of Capabilities: Vinnie showcased examples of how the platform handles complex documents, such as proof of delivery and inbound delivery forms, by extracting specific values like barcodes and descriptions.
+- Downstream Automation: The discussion covered how Reducto’s platform can perform downstream tasks, such as reconciling shipment documents and providing status reports, rather than just simple data extraction.
+- Customer Feedback: The customer representative expressed interest in the technology but clarified that they are not the technical owner of the process and would need to consult with their operations team.
+- Referral to Operations: The customer representative agreed to connect Vinnie with their OPEX head, who possesses the technical knowledge and performance metrics to evaluate the potential fit of the solution.
+- Next Steps: Vinnie committed to sending a presentation and additional information about Reducto’s work with the supply chain team, while the customer representative will identify the appropriate internal contact for further engagement.
+
+Gong-indexed next steps (historical; completion unverified):
+
+- Vinnie will send the presentation and examples of Reducto's work with the supply chain team to Belondon. — source seconds [1218.865966796875, 1365.2559814453125]
+- Belondon will consult with his team to identify the appropriate OPEX contact and introduce them to Vinnie to further discuss automation initiatives. — source seconds [1058.2559814453125, 1283.3260498046875, 1320.7860107421875]
