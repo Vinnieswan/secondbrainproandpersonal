@@ -114,3 +114,12 @@ Harshit reports the workflow is updated, testing is underway across several pack
 Ryan reports the viewer now lists all workflow runs; first-open history may take about a minute to populate. Harshit has been asked to refresh and confirm. No subsequent Hexaware reply found in the exhausted November 17 account-domain Gmail search. Treat the fix as seller-reported, not customer-verified. Accuracy acceptance, exact current trial balance and expiry timestamp remain unverified. This supersedes the earlier request to triage the run-history issue: the immediate next step is customer confirmation, not another initial bug escalation. Preserve the November 16 forecast snapshot; no category promotion or amount change follows from a seller-reported fix.
 
 [Original email and verification coverage](sources/email/2026-11-17-ryan-run-history-update.md).
+
+
+## November 18, 2026 — trial extension evidence resolves earlier expiry concern
+
+Devin reported November 17 at 10:03 a.m. Eastern that Hexaware's trial credit was extended through the end of November 30 Pacific and that he checked the change in Metronome. This dated report supersedes the older November 19 expiry estimate above; it is not an independent live billing verification. The approximately 20,000-credit balance was a November 17 snapshot, not a current balance. Two later loan-audit-rules v1 completions are directly verified in November 18 Atlas logs; their credit debit is unavailable, so current balance cannot be calculated from these logs.
+
+The latest account-domain Gmail search still finds no customer response after Ryan's November 17 viewer fix email. Continued execution does not prove run-list acceptance, accuracy acceptance or production readiness. Next steps remain customer confirmation and scored results, not another initial bug escalation or duplicate chase. Verify live balance and exact expiry timestamp before any new trial commitment. No outreach, billing or CRM changes performed.
+
+[Original expiry report, later usage evidence and coverage](sources/slack/2026-11-18-trial-extension-and-usage.md).
