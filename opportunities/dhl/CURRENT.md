@@ -1,5 +1,9 @@
 # DHL — workspace context
 
+## November 18, 2026 — Bernardo opening problem slide
+
+Prepared [ready-to-paste Claude Design brief](deliverables/2026-11-18-bernardo-problem-slide/CLAUDE-DESIGN-BRIEF.md) for one opening slide before the existing EY reference deck's first slide. It frames DHL GSC's proposed accuracy/cost tradeoff through manual checking, error-driven rework and AI-processing expense, with total cost per correctly processed packet as the evaluation measure. This is a discussion hypothesis for Bernardo, not confirmed pain or quantified savings. Exact remit, baseline and quality standard remain unverified; Todd NZ figures and Filipe DSC economics were excluded. [Evidence and reference](sources/2026-11-18-bernardo-problem-slide-evidence.json). No deck edit, outreach or source-system write.
+
 ## November 18, 2026 — Todd savings model and Devin landing-page brief
 
 [Ready-to-paste Devin brief](deliverables/2026-11-18-todd-chandler-landing-page/DEVIN-BRIEF.md) · [Detailed savings breakdown](deliverables/2026-11-18-todd-chandler-landing-page/SAVINGS.md) · [Calculator inputs/formulas](deliverables/2026-11-18-todd-chandler-landing-page/SAVINGS-MODEL.json) · [Dated outcome and limits](updates/2026-11-18-todd-savings-landing-page.md).

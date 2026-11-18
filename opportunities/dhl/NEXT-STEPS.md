@@ -1,5 +1,9 @@
 # DHL next steps
 
+## November 18, 2026 — proposed Bernardo problem-slide follow-through
+
+Use the [Claude Design brief](deliverables/2026-11-18-bernardo-problem-slide/CLAUDE-DESIGN-BRIEF.md) to add one opening slide. With Bernardo, validate the queue/country, document mix, cost of preparation/review/rework, quality standard, ongoing support and required sign-off. Compare representative packets using the same quality threshold and total cost; separate freed capacity from cash savings. These are seller recommendations, not agreed customer actions.
+
 ## November 18, 2026 — Todd economics and landing-page follow-through
 
 Prepared [Devin brief](deliverables/2026-11-18-todd-chandler-landing-page/DEVIN-BRIEF.md) and [detailed savings analysis](deliverables/2026-11-18-todd-chandler-landing-page/SAVINGS.md). Proposed seller follow-through: validate matched volume/spend scope, avoidable shared-service charges, hourly cost basis and representative average review including exceptions; obtain actual delivery/implementation costs and ramp; confirm CargoWise ownership and broker controls; verify a shareable comparable customs reference; and identify evaluators/date for a matched comparison. Page copy must separate up to €80k gross processing cost removal from 5,625 hours/NZ$337.5k of potential review capacity at the aspirational 30-second aspiration. No new customer commitment, page publication or outreach.
