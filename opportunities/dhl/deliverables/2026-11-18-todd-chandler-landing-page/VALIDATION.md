@@ -8,4 +8,4 @@ Live Gong text exactly matched the preserved full available transcript, SHA-256 
 
 This verifies arithmetic and source consistency. It does not validate customer estimates, actual time savings, avoidable spend, price, quality, legal controls, integration or deployment. No landing page was built or published.
 
-Clarification verified: desired total review0.5 minutes yields625 remaining hours and5,625 released hours at75,000 clearances, NZD337,500 of released capacity, approximately EUR180,000 at the existing implied conversion, and EUR260,000 combined gross opportunity with full EUR80,000 Manila removal. The incorrect4.5-minute interpretation is excluded from active scenarios and retained only in the correction audit.
+Clarification verified: desired total review 0.5 minutes yields 625 remaining hours and 5,625 released hours at 75,000 clearances, NZD337,500 of released capacity, approximately EUR180,000 at the existing implied conversion, and EUR260,000 combined gross opportunity with full EUR80,000 Manila removal. The incorrect 4.5-minute interpretation is excluded from active scenarios and retained only in the correction audit.
