@@ -1,5 +1,5 @@
 # DHL GSC: Bernardo call prep
-Prepared November 18, 2026, 07:20 ET. Refresh of existing preparation, not new customer qualification.
+Prepared November 18, 2026. All meeting times Eastern. Refresh of existing preparation, not new customer qualification.
 
 ## Read this first
 **Today, 3:00–3:30 PM ET.** Bernardo Londono remains needsAction; James Gashi and Vinnie accepted. Zoom is present in the live invitation. Bernardo proposed this time, but do not describe attendance as confirmed. No newer reply surfaced in the bounded Gmail check since November 16.
