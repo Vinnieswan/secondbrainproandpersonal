@@ -157,3 +157,31 @@ Gong-indexed next steps (historical; completion unverified):
 - Ryan will share the pipeline links and copies with Alexandre. — source seconds [2554.743896484375, 2583.52392578125]
 - Filipe will define success criteria, gather additional business scenarios, and provide an update to the Reducto team next week. — source seconds [2688.833984375]
 - Alexandre will test and explore the Reducto platform while Filipe is away in India. — source seconds [2688.833984375]
+
+<!-- gong-archive-revision:3bc507b599d1d63e7eb8fe11b4ac61c7639fc9f03901df87e3becf7c0f047c18 -->
+# DHL — historical Gong source context
+
+Imported 2026-11-18T14:24:03.043987+00:00. These are Gong-generated summaries, not newly verified deal status. Later customer evidence takes precedence. Seller product/pricing claims are historical statements, not validated commitments. Follow the full transcripts for speaker attribution and timestamps. An action mentioned on a call is not evidence it was completed.
+
+## 2026-11-17T12:35:07-08:00 — DHL NZ & Fiji <> Reducto | Cutting Manual Review
+
+[Full available transcript](../transcripts/meetings/gong/4724601423656866180.md) · [Original Gong call](https://us02-20917.app.gong.io/call?id=4724601423656866180)
+
+Gong-generated summary: Vinnie from Reducto, along with Todd from Dhl, discussed automating customs document processing to reduce manual labor costs and improve accuracy. Todd agreed to consult with his team regarding the project's status and facilitate an introduction to Vinnie, who proposed a proof of concept to compare Reducto’s capabilities against other solutions currently under evaluation for the New Zealand and Australia markets.
+
+- Meeting Objective: Vinnie from Reducto introduced the company's document processing capabilities to Todd from DHL, noting existing engagement with the supply chain division and exploring support for global freight forwarding initiatives.
+- Customer Pain Points: Todd is evaluating AI solutions to automate document data entry into their operating system, specifically aiming to reduce costs associated with a shared service center in Manila.
+- Current Operational Workflow: The current process relies on manual data entry by an offshore team, followed by mandatory broker review for every file to ensure compliance and avoid potential fines.
+- Primary Objectives: The customer's main driver is cost reduction, with an expected secondary benefit of increased accuracy and consistency in customs entries to streamline the broker validation process.
+- Reducto Platform Overview: Reducto provides a platform that extracts unstructured data from various document types, such as faxes or handwritten notes, into structured formats for downstream applications without needing retooling or retraining.
+- Demonstration of Capabilities: Vinnie showcased a pipeline that parses, classifies, and extracts key values like barcodes from document packets, demonstrating the ability to handle poor scan quality and non-standard document orientations.
+- Automation Vision: The proposed solution aims to automate customs preparation, potentially eliminating manual offshore processing and allowing brokers to focus on exception handling, which could reduce review time from five minutes to 30 seconds per clearance.
+- Financial Impact: Todd estimated the current manual process costs approximately 200,000 to 300,000 euros annually, based on 75,000 clearances per year and significant broker time investment.
+- Competitive Landscape: The customer is currently investigating group-wide solutions like ICAP and a local bespoke system in New Zealand and Australia, and requested information on Reducto's specific track record in customs document preparation.
+- Next Steps: Todd plans to consult with internal team members evaluating the project and will introduce them to Vinnie via email to compare Reducto against other options and potentially initiate a proof of concept.
+
+Gong-indexed next steps (historical; completion unverified):
+
+- Vinnie will send information to Todd and provide references for other freight companies they are currently working with. — source seconds [1374.1600341796875, 1490.5400390625]
+- Todd will touch base with his team to discuss the project status and introduce them to Vinnie via email to facilitate further discussions. — source seconds [1467.449951171875]
+- Vinnie will conduct a proof of concept with Todd's team to compare Reducto's performance against other solutions they are evaluating. — source seconds [1490.5400390625]

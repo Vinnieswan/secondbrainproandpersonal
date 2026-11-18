@@ -484,3 +484,14 @@ Javier and Todd invitations contain Zoom links for today's current slots. Earlie
 ## November 18 — Todd customs reference research
 
 [Internal reference leads and sharing limits](sources/2026-11-18-customs-reference-leads.md). Baker Tilly has dated seller-reported customs audit/reconciliation use and September usage evidence, but current deployment/outcomes and external reference permission remain unverified. Green Worldwide is a historical evaluation lead with a canceled SE ticket, not a proven implementation. Public customs cookbooks illustrate synthetic technical examples, not customer track record. Todd's reference request remains open; no outreach or draft change.
+
+<!-- gong-archive-revision:3bc507b599d1d63e7eb8fe11b4ac61c7639fc9f03901df87e3becf7c0f047c18 -->
+## November 18, 2026 — Gong archive evidence added
+
+Preserved 7 verified matching call transcripts, dated 2026-08-31 through 2026-11-17. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [DHL NZ & Fiji <> Reducto | Cutting Manual Review](transcripts/meetings/gong/4724601423656866180.md), provider date 2026-11-17T12:35:07-08:00.
+
+Gong-generated historical summary: Vinnie from Reducto, along with Todd from Dhl, discussed automating customs document processing to reduce manual labor costs and improve accuracy. Todd agreed to consult with his team regarding the project's status and facilitate an introduction to Vinnie, who proposed a proof of concept to compare Reducto’s capabilities against other solutions currently under evaluation for the New Zealand and Australia markets.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
