@@ -24,3 +24,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 16 Clark Minns collaboration email draft](deliverables/2026-11-16-clark-minns-collaboration-email.md) · [Session record](transcripts/codex/2026-11-16-clark-minns-email-session.md) · [Supporting email evidence](sources/email/2026-11-16-clark-minns-support-thread.json)
 
 - [November17 onboarding expansion prep and deployment guardrails](deliverables/2026-11-17-onboarding-expansion-prep.md) · [Live email status evidence](sources/email/2026-11-17-status-check.json)
+
+- [November 18 signup email template](deliverables/2026-11-18-signup-email-template.md) · [Session record](transcripts/codex/2026-11-18-signup-email-session.md) · [Conversation snapshot](transcripts/codex/01a1efe6-fb6b-7e23-9a6f-27c08ad8dfc8.md)
