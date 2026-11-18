@@ -54,3 +54,6 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 ## November 17 — technical-team outreach now sent
 
 Vinnie sent the technical walkthrough request at 16:17:59 ET to Shubhodeep, Lokesh and Hemant, copying Tom and Ryan. The final message asks for **45 minutes**, replacing the draft's 30-minute request. This supersedes earlier unsent-draft status; availability/booking remains unconfirmed. [Verified sent message and original text](sources/email/2026-11-17-technical-walkthrough-sent.md). No duplicate draft or send performed by the scheduled check.
+
+
+- [November 18 internal pricing model](outputs/2026-11-18-internal-pricing-model.md) — verified experiment rates, conditional volume arithmetic, paid-pilot scaffold and unresolved approval/billing gates; not a customer quote.
