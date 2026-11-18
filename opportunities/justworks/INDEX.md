@@ -28,3 +28,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 18 signup email template](deliverables/2026-11-18-signup-email-template.md) · [Session record](transcripts/codex/2026-11-18-signup-email-session.md) · [Conversation snapshot](transcripts/codex/01a1efe6-fb6b-7e23-9a6f-27c08ad8dfc8.md)
 
 - [November 18 product update since June: r-1 mini, Extract v4, Document Agents and Atlas](deliverables/2026-11-18-product-update-since-june.md) · [Product evidence](sources/product-updates/2026-11-18-product-capabilities.md) · [Conversation capture](transcripts/codex/01a1f063-c4ed-7961-9b36-c3cb441d1a17.md)
+
+- [November 18 revised product update: outcome first, Document Agents and Atlas combined](deliverables/2026-11-18-product-update-since-june-v2.md). Supersedes the earlier email draft for review.

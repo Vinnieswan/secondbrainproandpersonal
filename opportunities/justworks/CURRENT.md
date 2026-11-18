@@ -41,3 +41,7 @@ Gmail recheck of Clark's existing thread shows the November 16 sent introduction
 ## November 18, 2026 — product update since June drafted
 
 Prepared a [short customer email](deliverables/2026-11-18-product-update-since-june.md) describing r-1 mini, Extract v4, Document Agents and Atlas, tied to payroll-history ingestion, EIN/KYB extraction and the shared onboarding dataset. Verified current product documentation and relevant internal product context. Savings and workflow applications are proposals to evaluate; no achieved results, GA Document Agents availability or Hybrid VPC compatibility promised. Atlas/Document Agents deployment fit remains open. No message sent or external draft created. Next step: user review/send, then evaluate one onboarding workflow and confirm deployment compatibility. [Evidence and limits](sources/product-updates/2026-11-18-product-capabilities.md) · [Visible conversation capture](transcripts/codex/01a1f063-c4ed-7961-9b36-c3cb441d1a17.md).
+
+### November 18 revision — outcome first
+
+User requested combining Document Agents and Atlas and leading with business outcomes. Saved the [revised customer email](deliverables/2026-11-18-product-update-since-june-v2.md), organized around less repeated onboarding work, lower payroll-history ingestion cost and less manual data entry. Prior draft and evidence preserved. Deployment fit remains unverified; no message sent.
