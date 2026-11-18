@@ -56,3 +56,7 @@ The planner reports internal alignment with Josh on a 4–5-field starting schem
 ## November 16, 2026 — additional transcript scenarios
 
 Chris's November 13 email reports extra transcript-scenario files added to SharePoint by customer Ryan Valenzuela. Vinnie confirmed file access November 12 and IT closed the access ticket. The November 9 sample was customer-described as 310 folders across application/document types, including rejected documents; this is not a verified transcript count. Test-set inclusion, execution/results and a named reviewer for the added batch remain unverified. Do not assign those outcomes from the access confirmation or historical SE role. [Dated evidence, ownership distinctions and search coverage](sources/email/2026-11-16-sharepoint-transcript-scenarios.md).
+
+## November 18, 2026 — customer requests progress update
+
+Chris asked whether files had been accessed and progress made, cc Garrett. No reply found in the checked Gmail thread/search. November 12 access confirmation predates November 13 extra scenarios. Studio shows an existing three-file transcript pipeline and schema, but its metadata does not establish new-batch inclusion, runs or results. Those remain unverified; do not describe the work as completed or not started without run/file evidence. [Source evidence and coverage limits](sources/email/2026-11-18-progress-check.md).
