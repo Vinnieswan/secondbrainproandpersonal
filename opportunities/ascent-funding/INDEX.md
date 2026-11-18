@@ -33,3 +33,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 [Project mappings and source folders](../../migration/PROJECTS.md)
 
 - [November 16: SharePoint sample access and additional transcript scenarios](sources/email/2026-11-16-sharepoint-transcript-scenarios.md) — customer handoff verified; test inclusion and new-batch reviewer unconfirmed.
+
+- [November 18 progress check and Studio evidence limits](sources/email/2026-11-18-progress-check.md) — no new-batch processing/result confirmation; customer reply not found.
