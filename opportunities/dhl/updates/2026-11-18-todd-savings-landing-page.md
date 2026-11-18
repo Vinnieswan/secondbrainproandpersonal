@@ -15,3 +15,12 @@ Next proposed seller steps: validate avoidable spend and representative review t
 Persistence: deliverables, evidence and dated account context saved in the canonical DHL folder. [Visible conversation export](../transcripts/codex/01a1efff-5761-75f0-a703-8119b52e9560.md) captures the available user/assistant messages at an in-progress checkpoint and explicitly identifies that the final response was not yet emitted. No hidden reasoning or tool results are exported.
 
 Actions: source access was read-only. No page publication, messages, CRM changes, calendar changes, customs filings or workflow mutations occurred.
+
+## November 18 follow-up — review reduced by 30 seconds
+
+The user proposes saving **30 seconds per clearance**, so review falls from **5:00 to 4:30**, a **10% reduction**. This differs from Todd's aspirational total review time of 30 seconds.
+
+At 75,000 clearances/year, 75,000 × 0.5 ÷ 60 = **625 hours released/year**, or **52.08 hours/month**. At NZ$60/hour this is **NZ$37,500/year**, **NZ$3,125/month**, or **NZ$0.50/clearance** of broker capacity. It equals about **78 eight-hour workdays/year**. Remaining review is 5,625 hours/year, valued at NZ$337,500.
+
+Using Todd's rough conversion, released capacity is approximately **€20,000/year**. If the separate €80,000 Manila cost can also be removed in full, combined gross annual opportunity is approximately **€100,000 before replacement costs**. The 30-second review reduction by itself does not imply Manila removal. Actual cash savings require reduced spending; unchanged broker staffing produces released capacity. This is a user-assumed conservative scenario, not measured performance or a new customer commitment.
+

@@ -1,5 +1,9 @@
 # DHL opportunity brief
 
+## November 18, 2026 — conservative Todd review-time scenario
+
+User proposes a 30-second reduction per clearance: 5:00 to 4:30, not total review of 30 seconds. At 75,000 clearances and NZ$60/hour, this releases 625 hours/year (52.08/month), valued at NZ$37,500/year or approximately EUR20k using Todd's rough conversion. With separately validated full EUR80k Manila removal, combined gross annual opportunity is approximately EUR100k before delivery costs. Review benefit alone is capacity unless spending falls. Updated [savings model](deliverables/2026-11-18-todd-chandler-landing-page/SAVINGS.md) and [Devin brief](deliverables/2026-11-18-todd-chandler-landing-page/DEVIN-BRIEF.md); no new customer commitment, outreach or publication.
+
 ## November 18, 2026 — Bernardo opening problem slide
 
 Prepared [ready-to-paste Claude Design brief](deliverables/2026-11-18-bernardo-problem-slide/CLAUDE-DESIGN-BRIEF.md) for one opening slide before the existing EY reference deck's first slide. It frames DHL GSC's proposed accuracy/cost tradeoff through manual checking, error-driven rework and AI-processing expense, with total cost per correctly processed packet as the evaluation measure. This is a discussion hypothesis for Bernardo, not confirmed pain or quantified savings. Exact remit, baseline and quality standard remain unverified; Todd NZ figures and Filipe DSC economics were excluded. [Evidence and reference](sources/2026-11-18-bernardo-problem-slide-evidence.json). No deck edit, outreach or source-system write.

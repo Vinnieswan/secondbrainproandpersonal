@@ -1,5 +1,13 @@
 # Todd Chandler — savings analysis for DHL Global Forwarding New Zealand
 
+## November 18 follow-up — review reduced by 30 seconds
+
+The user proposes saving **30 seconds per clearance**, so review falls from **5:00 to 4:30**, a **10% reduction**. This differs from Todd's aspirational total review time of 30 seconds.
+
+At 75,000 clearances/year, 75,000 × 0.5 ÷ 60 = **625 hours released/year**, or **52.08 hours/month**. At NZ$60/hour this is **NZ$37,500/year**, **NZ$3,125/month**, or **NZ$0.50/clearance** of broker capacity. It equals about **78 eight-hour workdays/year**. Remaining review is 5,625 hours/year, valued at NZ$337,500.
+
+Using Todd's rough conversion, released capacity is approximately **€20,000/year**. If the separate €80,000 Manila cost can also be removed in full, combined gross annual opportunity is approximately **€100,000 before replacement costs**. The 30-second review reduction by itself does not imply Manila removal. Actual cash savings require reduced spending; unchanged broker staffing produces released capacity. This is a user-assumed conservative scenario, not measured performance or a new customer commitment.
+
 Prepared November 18, 2026. Based on the November 17 call. All figures are annual steady-state scenarios based on Todd's approximate inputs; they are not measured Reducto outcomes or an approved budget.
 
 ## What the numbers support

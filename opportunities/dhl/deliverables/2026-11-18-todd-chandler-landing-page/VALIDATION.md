@@ -7,3 +7,5 @@ Checks also confirmed unknown delivery/implementation costs remain null; broker 
 Live Gong text exactly matched the preserved full available transcript, SHA-256 d05d43fb2153d8a9a50d5271bc6741a4859ea61f3a36aeed76416c89ace18699.
 
 This verifies arithmetic and source consistency. It does not validate customer estimates, actual time savings, avoidable spend, price, quality, legal controls, integration or deployment. No landing page was built or published.
+
+Follow-up verified with Decimal arithmetic: 30 seconds saved across75,000 clearances =625 hours/year; at NZD60/hour =NZD37,500/year; EUR20,000 at the existing implied1.875 FX assumption. Distinct from the30-second-total-review scenario.
