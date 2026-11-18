@@ -63,3 +63,5 @@ Vinnie sent the technical walkthrough request at 16:17:59 ET to Shubhodeep, Loke
 - [November 18 live kickoff calendar/RSVP verification](sources/2026-11-18-kickoff-calendar-verification.json).
 
 - [November 18 Ryan's sent viewer-access and technical-preparation email](sources/email/2026-11-18-ryan-viewer-followup.json).
+
+- [November 18 Friday kickoff preparation](outputs/2026-11-18-friday-kickoff-prep.md) — independently refreshed Ryan email, 262-run versus 26-document scoring scope, unscored line items, access and customer-input gaps, proposed 45-minute agenda.
