@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "prepared_date": "2026-11-18",
+  "account": "DHL Global Forwarding New Zealand",
+  "meeting_date_et": "2026-11-17",
+  "status": "Scenario model from approximate customer inputs; no verified realized savings or commercial quote",
+  "source": {
+    "gong_call_id": "4724601423656866180",
+    "url": "https://us02-20917.app.gong.io/call?id=4724601423656866180",
+    "gong_economics_offsets": "18:49–20:49",
+    "circleback_meeting_id": "ZvjT3JRiDj3oqyZGiZh5Y",
+    "circleback_economics_offsets": "22:46–25:04"
+  },
+  "inputs": {
+    "annual_clearances": {
+      "value": 75000,
+      "status": "Todd estimate; geographic and spend overlap to confirm"
+    },
+    "current_review_minutes": {
+      "value": 5,
+      "status": "Todd estimate"
+    },
+    "review_hourly_value_nzd": {
+      "value": 60,
+      "status": "Todd estimate; paid, loaded or opportunity-cost basis unconfirmed"
+    },
+    "annual_manila_cost_eur": {
+      "value": 80000,
+      "status": "Todd estimate; avoidability and internal allocation basis unconfirmed"
+    },
+    "target_review_minutes": {
+      "value": 0.5,
+      "status": "Todd aspiration; not measured or accepted performance"
+    },
+    "nzd_per_eur": {
+      "value": 1.875,
+      "status": "Implied solely by Todd's rounded NZD375000 ≈ EUR200000 comparison; not current market FX"
+    },
+    "automation_coverage_fraction": {
+      "value": 1,
+      "status": "Full-coverage scenario assumption"
+    },
+    "realizable_manila_cost_fraction": {
+      "value": 1,
+      "status": "Full-removal scenario assumption, not validated"
+    },
+    "cash_realization_fraction_of_review_value": {
+      "value": 0,
+      "status": "Conservative default until finance identifies reducible spend"
+    },
+    "annual_recurring_delivery_cost_eur": {
+      "value": null,
+      "status": "Unknown, include Reducto, integration run costs, support, QA and incremental exception handling"
+    },
+    "one_time_implementation_cost_eur": {
+      "value": null,
+      "status": "Unknown"
+    },
+    "productive_hours_per_fte_year": {
+      "value": 2000,
+      "status": "Illustrative comparison assumption, not DHL staffing data"
+    }
+  },
+  "baseline": {
+    "review_hours": 6250,
+    "review_labor_value_nzd": 375000,
+    "review_labor_value_eur_rough": 200000,
+    "combined_processing_and_review_value_eur_rough": 280000,
+    "monthly_clearances": 6250,
+    "manila_cost_eur_per_clearance": 1.0666666666666667,
+    "review_labor_value_nzd_per_clearance": 5
+  },
+  "scenarios": [
+    {
+      "review_minutes": 5,
+      "review_hours": 6250,
+      "hours_saved": 0,
+      "review_reduction_pct": 0,
+      "remaining_review_labor_nzd": 375000,
+      "review_labor_value_released_nzd": 0,
+      "review_labor_value_released_eur_rough": 0,
+      "gross_economic_opportunity_eur_rough_if_full_manila_removal": 80000
+    },
+    {
+      "review_minutes": 3,
+      "review_hours": 3750,
+      "hours_saved": 2500,
+      "review_reduction_pct": 40,
+      "remaining_review_labor_nzd": 225000,
+      "review_labor_value_released_nzd": 150000,
+      "review_labor_value_released_eur_rough": 80000,
+      "gross_economic_opportunity_eur_rough_if_full_manila_removal": 160000
+    },
+    {
+      "review_minutes": 2,
+      "review_hours": 2500,
+      "hours_saved": 3750,
+      "review_reduction_pct": 60,
+      "remaining_review_labor_nzd": 150000,
+      "review_labor_value_released_nzd": 225000,
+      "review_labor_value_released_eur_rough": 120000,
+      "gross_economic_opportunity_eur_rough_if_full_manila_removal": 200000
+    },
+    {
+      "review_minutes": 1,
+      "review_hours": 1250,
+      "hours_saved": 5000,
+      "review_reduction_pct": 80,
+      "remaining_review_labor_nzd": 75000,
+      "review_labor_value_released_nzd": 300000,
+      "review_labor_value_released_eur_rough": 160000,
+      "gross_economic_opportunity_eur_rough_if_full_manila_removal": 240000
+    },
+    {
+      "review_minutes": 0.5,
+      "review_hours": 625,
+      "hours_saved": 5625,
+      "review_reduction_pct": 90,
+      "remaining_review_labor_nzd": 37500,
+      "review_labor_value_released_nzd": 337500,
+      "review_labor_value_released_eur_rough": 180000,
+      "gross_economic_opportunity_eur_rough_if_full_manila_removal": 260000
+    }
+  ],
+  "target": {
+    "remaining_review_hours": 625,
+    "hours_saved": 5625,
+    "hours_saved_per_month": 468.75,
+    "labor_value_released_nzd": 337500,
+    "labor_value_released_eur_rough": 180000,
+    "gross_manila_cost_removal_opportunity_eur": 80000,
+    "gross_combined_economic_opportunity_eur_rough": 260000,
+    "residual_review_labor_value_nzd": 37500,
+    "residual_review_labor_value_eur_rough": 20000,
+    "fte_capacity_equivalent_at_2000_hours": 2.8125,
+    "gross_manila_removal_break_even_all_in_recurring_eur_per_clearance": 1.0666666666666667,
+    "review_value_released_nzd_per_clearance": 4.5
+  },
+  "formulas": {
+    "review_hours_saved": "annual_clearances * automation_coverage_fraction * (current_review_minutes - blended_future_review_minutes) / 60",
+    "gross_review_labor_value_released_nzd": "review_hours_saved * review_hourly_value_nzd",
+    "gross_manila_cost_removal_eur": "annual_manila_cost_eur * realizable_manila_cost_fraction",
+    "recurring_cash_savings_eur": "gross_manila_cost_removal_eur + gross_review_labor_value_released_nzd / nzd_per_eur * cash_realization_fraction_of_review_value - annual_recurring_delivery_cost_eur",
+    "first_year_cash_savings_eur": "recurring_cash_savings_eur - one_time_implementation_cost_eur",
+    "retained_capacity_value_eur": "gross_review_labor_value_released_nzd / nzd_per_eur * (1 - cash_realization_fraction_of_review_value)",
+    "net_recurring_economic_benefit_eur": "recurring_cash_savings_eur + retained_capacity_value_eur",
+    "blended_future_review_minutes": "standard_case_fraction * standard_case_review_minutes + exception_case_fraction * exception_case_review_minutes; fractions sum to 1 and all required QA/correction time included",
+    "payback_months_steady_state_only": "one_time_implementation_cost_eur / (recurring_cash_savings_eur / 12); valid only when recurring_cash_savings_eur > 0 and excludes rollout delay"
+  },
+  "cash_realization_sensitivity": [
+    {
+      "cash_realization_fraction_of_review_value": 0,
+      "gross_cash_savings_eur_before_delivery_costs_if_full_manila_removal": 80000,
+      "remaining_capacity_value_eur_rough": 180000
+    },
+    {
+      "cash_realization_fraction_of_review_value": 0.25,
+      "gross_cash_savings_eur_before_delivery_costs_if_full_manila_removal": 125000,
+      "remaining_capacity_value_eur_rough": 135000
+    },
+    {
+      "cash_realization_fraction_of_review_value": 0.5,
+      "gross_cash_savings_eur_before_delivery_costs_if_full_manila_removal": 170000,
+      "remaining_capacity_value_eur_rough": 90000
+    },
+    {
+      "cash_realization_fraction_of_review_value": 1,
+      "gross_cash_savings_eur_before_delivery_costs_if_full_manila_removal": 260000,
+      "remaining_capacity_value_eur_rough": 0
+    }
+  ],
+  "illustrative_all_in_recurring_cost_sensitivity_eur": [
+    {
+      "annual_recurring_delivery_cost_eur": 20000,
+      "gross_manila_removal_assumed_eur": 80000,
+      "net_recurring_cash_savings_without_review_cash_conversion_eur": 60000,
+      "status": "Hypothetical cost input, not a Reducto quote; implementation additional"
+    },
+    {
+      "annual_recurring_delivery_cost_eur": 40000,
+      "gross_manila_removal_assumed_eur": 80000,
+      "net_recurring_cash_savings_without_review_cash_conversion_eur": 40000,
+      "status": "Hypothetical cost input, not a Reducto quote; implementation additional"
+    },
+    {
+      "annual_recurring_delivery_cost_eur": 60000,
+      "gross_manila_removal_assumed_eur": 80000,
+      "net_recurring_cash_savings_without_review_cash_conversion_eur": 20000,
+      "status": "Hypothetical cost input, not a Reducto quote; implementation additional"
+    }
+  ],
+  "limits": [
+    "Annual steady-state run rates, not first-year forecast",
+    "Broker sign-off and quality controls remain",
+    "No measured review, accuracy, cycle-time or production CargoWise integration result",
+    "Manila operator minutes and staffing unknown; do not invent time saved",
+    "Do not add released review labor value again after converting it to cash",
+    "No expansion of Todd's NZ baseline to Fiji, Australia, GSC, DSC or all DHL",
+    "Model omits unquantified fines, demurrage, revenue, working capital and taxes",
+    "Unknown cost fields must stay blank and prevent a final net-savings claim"
+  ]
+}
