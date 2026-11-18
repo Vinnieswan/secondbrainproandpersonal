@@ -389,3 +389,8 @@ Javier and Todd invitations contain Zoom links for today's current slots. Earlie
 - [Final native file receipts, graph validation and case matrix](deliverables/2026-11-18-us-customs-workflow/atlas/final-verification.json)
 
 The U.S. copy retains the NZ workflow's agent dispositions, DHL review report and human broker step. All four genuine public reference products held because their rulings do not supply actual shipment packets. This user-directed build establishes no customer commitment or customs release.
+
+
+## November 18 — completed Bernardo GSC discovery
+
+[Verified call context and follow-up preparation](updates/2026-11-18-bernardo-gsc-discovery.md). Bernardo prioritized automation/man-hours and reported existing document splitting/enrichment; incumbent and accuracy remain unverified. He will ask internally for the appropriate OPEX/process owner. Follow-up saved unsent with written Supply Chain examples, but the promised exact presentation remains missing and is visibly marked before-send. No duplicate, no send, no agreed POC or next meeting. Full Granola transcript preserved; keep GSC separate from DSC/NZ.
