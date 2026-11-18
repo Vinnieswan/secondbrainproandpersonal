@@ -1,4 +1,14 @@
 # DHL GSC: Bernardo call prep
+
+## November 18 — 10:42 AM ET reminder and demo expectation
+James [emailed Bernardo](https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a1ef52e58e07e2f) that a tailored bills-of-lading/clearance-document demo is being prepared, and referenced yesterday's NZ discussion. This raises the demo expectation but is not evidence of a rehearsed live workflow or customer samples. Current calendar stays **today3–3:30 PM ET with Zoom**; Bernardo needsAction, James/Vinnie accepted. No newer customer reply found.
+
+The [full Nov6 build thread](https://reductoai.slack.com/archives/C08U6KF4AGM/p1793985106248959) corroborates the API runs and explicitly says **Atlas was not invoked**. Use the [original customer share link](https://apps.reducto.ai/pTmJ09lGfS1230BK7PfgcA), not the canonical /external URL when sharing externally: the builder says the canonical URL requires Reducto access and temporary share expires **November20**. Expiry is builder-reported, not a fresh metadata check. Yesterday's page loaded; today's web-fetch could not retrieve it. Stale Nov11 11:30 CTA remains unverified as corrected.
+
+**Before the call:** rehearse the exact route with James and distinguish a walkthrough of precomputed API results from a live Atlas execution. Correct obsolete CTA through the authorized page owner if re-sharing; don't send another customer reminder automatically. If no customer samples, clearly label the public court packet. NZ use-case findings can open a question, not establish GSC's economics, requirements or buying path.
+
+[Message, calendar status, complete build-thread evidence and limits](../sources/email/2026-11-18-bernardo-demo-expectation.md).
+
 Prepared November 18, 2026. All meeting times Eastern. Refresh of existing preparation, not new customer qualification.
 
 ## Read this first
@@ -35,7 +45,7 @@ Prepared November 18, 2026. All meeting times Eastern. Refresh of existing prepa
 - Cross-country reuse: establish local requirements and maintenance ownership before assuming reusable global logic.
 
 ## Demo provenance and caution
-Use the existing [GSC page](https://apps.reducto.ai/external/dhl-gsc-americas/) only within its verified limits. November 17 inspection found public Brazilian plywood-to-US court exhibits, not DHL documents. Displayed 176 values, seven checks and five flags are page claims, not independently rerun accuracy results. The page says its Atlas workflow compiled but was not invoked on Atlas. Its November 11 11:30 CTA is stale. This morning's pass did not rerun or edit the page; do not present it as live Atlas execution or current scheduling guidance. Human customs judgment and jurisdiction-specific rules remain outside a generic example.
+Use the existing [GSC customer share page](https://apps.reducto.ai/pTmJ09lGfS1230BK7PfgcA) only within its verified limits. November 17 inspection found public Brazilian plywood-to-US court exhibits, not DHL documents. Displayed 176 values, seven checks and five flags are page claims, not independently rerun accuracy results. The page says its Atlas workflow compiled but was not invoked on Atlas. Its November 11 11:30 CTA is stale. This morning's pass did not rerun or edit the page; do not present it as live Atlas execution or current scheduling guidance. Human customs judgment and jurisdiction-specific rules remain outside a generic example.
 
 ## Sources and coverage
 - [Live calendar](https://www.google.com/calendar/event?eid=NjkwN3VqanV2cjE5b2FqNmlncHVvaHFpcnAgdmlubmllQHJlZHVjdG8uYWk): read November 18; time/status/RSVP/join-link presence verified.
