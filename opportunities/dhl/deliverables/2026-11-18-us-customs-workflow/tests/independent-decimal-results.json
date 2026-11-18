@@ -1,0 +1,126 @@
+{
+  "method": "Independent Python Decimal ROUND_HALF_UP; monetary expectations include per-line rounding and one entry-level MPF/HMF. Controlled examples are not shipment facts.",
+  "cases": [
+    {
+      "case": "air_tshirt",
+      "passed": true,
+      "actual": {
+        "customs_value_usd": "10000.00",
+        "base_duty": "1650.00",
+        "additional_duties": "0.00",
+        "mpf": "34.64",
+        "hmf": "0.00",
+        "statutory_total": "1684.64"
+      }
+    },
+    {
+      "case": "sea_mug_minimum_mpf",
+      "passed": true,
+      "actual": {
+        "customs_value_usd": "1000.00",
+        "base_duty": "100.00",
+        "additional_duties": "0.00",
+        "mpf": "34.58",
+        "hmf": "1.25",
+        "statutory_total": "135.83"
+      }
+    },
+    {
+      "case": "sea_backpack",
+      "passed": true,
+      "actual": {
+        "customs_value_usd": "10000.00",
+        "base_duty": "1760.00",
+        "additional_duties": "0.00",
+        "mpf": "34.64",
+        "hmf": "12.50",
+        "statutory_total": "1807.14"
+      }
+    },
+    {
+      "case": "four_lines_one_entry_fee",
+      "passed": true,
+      "actual": {
+        "customs_value_usd": "4000.00",
+        "base_duty": "606.00",
+        "additional_duties": "0.00",
+        "mpf": "34.58",
+        "hmf": "5.00",
+        "statutory_total": "645.58"
+      }
+    },
+    {
+      "case": "manual_entry_surcharge",
+      "passed": true,
+      "actual": {
+        "customs_value_usd": "10000.00",
+        "base_duty": "1650.00",
+        "additional_duties": "0.00",
+        "mpf": "38.79",
+        "hmf": "0.00",
+        "statutory_total": "1688.79"
+      }
+    },
+    {
+      "case": "maximum_mpf",
+      "passed": true,
+      "actual": {
+        "customs_value_usd": "1000000.00",
+        "base_duty": "176000.00",
+        "additional_duties": "0.00",
+        "mpf": "670.86",
+        "hmf": "1250.00",
+        "statutory_total": "177920.86"
+      }
+    },
+    {
+      "case": "no_automatic_800_exemption",
+      "passed": true,
+      "actual": {
+        "customs_value_usd": "500.00",
+        "base_duty": "82.50",
+        "additional_duties": "0.00",
+        "mpf": "34.58",
+        "hmf": "0.00",
+        "statutory_total": "117.08"
+      }
+    },
+    {
+      "case": "foreign_currency_direction",
+      "passed": true,
+      "actual": {
+        "customs_value_usd": "1000.00",
+        "base_duty": "100.00",
+        "additional_duties": "0.00",
+        "mpf": "34.58",
+        "hmf": "0.00",
+        "statutory_total": "134.58"
+      }
+    },
+    {
+      "case": "separate_additional_layers",
+      "passed": true,
+      "actual": {
+        "customs_value_usd": "1000.00",
+        "base_duty": "100.00",
+        "additional_duties": "375.00",
+        "mpf": "34.58",
+        "hmf": "1.25",
+        "statutory_total": "510.83"
+      }
+    },
+    {
+      "case": "reviewed_mpf_exemption",
+      "passed": true,
+      "actual": {
+        "customs_value_usd": "10000.00",
+        "base_duty": "1650.00",
+        "additional_duties": "0.00",
+        "mpf": "0.00",
+        "hmf": "0.00",
+        "statutory_total": "1650.00"
+      }
+    }
+  ],
+  "passed": 10
+}

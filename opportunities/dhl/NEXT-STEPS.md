@@ -1,5 +1,9 @@
 # DHL next steps
 
+## November 18, 2026 — feedback slide for Bernardo deck
+
+Use the [verified quote slide brief](deliverables/2026-11-18-dhl-feedback-slide/CLAUDE-DESIGN-BRIEF.md), preserving names, dates, the explicit ellipsis and Supply Chain demo/POC subtitle. Ask Bernardo which capabilities apply to his actual GSC queue. Do not turn peer feedback into a claim of GSC deployment or achieved savings. These are proposed seller actions, not customer commitments.
+
 ## November 18, 2026 — proposed Bernardo problem-slide follow-through
 
 Use the [Claude Design brief](deliverables/2026-11-18-bernardo-problem-slide/CLAUDE-DESIGN-BRIEF.md) to add one opening slide. With Bernardo, validate the queue/country, document mix, cost of preparation/review/rework, quality standard, ongoing support and required sign-off. Compare representative packets using the same quality threshold and total cost; separate freed capacity from cash savings. These are seller recommendations, not agreed customer actions.

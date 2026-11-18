@@ -1,5 +1,9 @@
 # DHL — workspace context
 
+## November 18, 2026 — DHL feedback-slide quotes
+
+Prepared [three verified quotes and Claude Design brief](deliverables/2026-11-18-dhl-feedback-slide/CLAUDE-DESIGN-BRIEF.md) from Antonella Di Costa’s October 22 demo feedback (forwarded by Filipe October 28), Filipe’s November 6 regional-team report, and Alexandre’s November 6 results-review reaction. [Evidence and full-source coverage](deliverables/2026-11-18-dhl-feedback-slide/EVIDENCE.json): five relevant email threads/52 messages, seven full Gong calls and nine full DHL-labelled Granola records, with provider overlap and no-show/ambient limitations. Quotes remain scoped to Supply Chain demo/POC feedback; no production acceptance, quantified savings or GSC validation inferred. Named reviewer of anonymous business feedback remains unidentified. No outreach, deck editing or source-system change.
+
 ## November 18, 2026 — Todd desired state clarified: 30 seconds total
 
 User confirms the intended scenario is **five-minute review reduced to 30 seconds total**, as Todd explicitly stated. The preceding 4.5-minute scenario was the assistant's misinterpretation, not a new user/customer requirement. At 75,000 clearances and NZ$60/hour, the desired-state model releases **5,625 hours/year**, worth **NZ$337,500/year** (approximately EUR180k using Todd's rough conversion), with 625 review hours remaining. Full removal of the separate EUR80k Manila cost produces approximately **EUR260k gross annual economic opportunity before delivery costs**. Capacity is not automatically cash savings; actual avoided spend and delivery costs remain unvalidated. [Corrected Devin brief](deliverables/2026-11-18-todd-chandler-landing-page/DEVIN-BRIEF.md) · [Arithmetic](deliverables/2026-11-18-todd-chandler-landing-page/SAVINGS.md) · [Preserved correction audit](sources/2026-11-18-todd-review-interpretation-correction.json). No outreach or page publication.

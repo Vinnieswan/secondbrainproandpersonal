@@ -1,5 +1,9 @@
 # Source register and reconciliation
 
+## November 18, 2026 — original colleague feedback verified
+
+[Quote register](deliverables/2026-11-18-dhl-feedback-slide/QUOTES.json), [verbatim source excerpts](deliverables/2026-11-18-dhl-feedback-slide/SOURCE-EXCERPTS.md), and [full review provenance](deliverables/2026-11-18-dhl-feedback-slide/EVIDENCE.json). Primary sources: Gmail 1a18378c4c9883fc (Antonella October 22 within Filipe October 28 forward), Gmail 1a1b0337920df5f5 (Filipe November 6), and Gong 1113456684597104921 at 24:21 (Alexandre November 6). Read all seven accessible account Gong transcripts and all nine DHL-labelled Granola transcripts; overlap, ambient/no-show material and inferred attribution limits are explicit. Full relevant email text retained with access secrets redacted.
+
 ## November 18, 2026 — Bernardo problem-slide reference
 
 [Evidence register](sources/2026-11-18-bernardo-problem-slide-evidence.json) preserves the attached six-page EY reference deck's SHA-256, archived original and extraction coverage, with links to the November 17–18 Bernardo correspondence and prep. The proposed DHL GSC slide is a hypothesis; no customer-confirmed baseline or numerical savings. Existing source archives were reviewed after workspace sync; no fresh source-system retrieval.

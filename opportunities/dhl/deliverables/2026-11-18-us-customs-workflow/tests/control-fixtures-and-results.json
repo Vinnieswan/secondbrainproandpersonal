@@ -1,0 +1,5053 @@
+{
+  "rules": {
+    "version": "us-customs-2026-11-18-v1",
+    "jurisdiction": "US",
+    "currency": "USD",
+    "hts_revision": "2026 HTS Revision 23",
+    "valid_from": "2026-11-10",
+    "verified_through": "2026-11-18",
+    "tariffs": [
+      {
+        "code": "6109100040",
+        "description": "Women's cotton knitted T-shirt",
+        "normal_rate": 0.165,
+        "source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+      },
+      {
+        "code": "6110202079",
+        "description": "Women's cotton knitted pullover, other",
+        "normal_rate": 0.165,
+        "source": "https://hts.usitc.gov/reststop/search?keyword=61102020"
+      },
+      {
+        "code": "6912004400",
+        "description": "Non-porcelain ceramic mugs and other steins",
+        "normal_rate": 0.1,
+        "source": "https://hts.usitc.gov/reststop/search?keyword=69120044"
+      },
+      {
+        "code": "4202923120",
+        "description": "Man-made textile outer-surface backpack",
+        "normal_rate": 0.176,
+        "source": "https://hts.usitc.gov/reststop/search?keyword=42029231"
+      }
+    ],
+    "mpf": {
+      "rate": 0.003464,
+      "minimum": 34.58,
+      "maximum": 670.86,
+      "manual_surcharge": 4.15,
+      "valid_from": "2026-10-01",
+      "valid_to": "2027-09-30",
+      "source": "https://www.govinfo.gov/content/pkg/FR-2026-07-31/html/2026-15530.htm"
+    },
+    "hmf": {
+      "rate": 0.00125,
+      "source": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.24",
+      "policy": "Applies only to reviewed, non-exempt commercial cargo unloaded from a vessel at a covered port; no HMF for air/land. Applicability is not inferred solely from a place name."
+    },
+    "additional_tariffs": {
+      "policy": "No flat additional tariff is assumed. Verify origin, entry date, Chapter 99, current Section 301/232/338 measures, exclusions and AD/CVD scope. Apply only separately reviewed dated ad-valorem components, or an explicit documented none-applicable decision. Unknown is not zero.",
+      "current_action_source": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations",
+      "historical_ieepa_source": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/40b11c9",
+      "historical_ieepa_note": "Historical IEEPA rates printed in older rulings must not be copied into a current assessment."
+    },
+    "scope": "Selected four ordinary-goods ad-valorem classifications and reviewed formal U.S. consumption entries. Specific/compound duties, quotas, excise, AD/CVD calculations, postal/informal entries and special programs require a separate supported assessment. No blanket GST/VAT is added. Brokerage, bonds, storage and delivery are separate and unknown unless documented.",
+    "sources": {
+      "hts": "https://hts.usitc.gov/",
+      "mpf_regulation": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.23",
+      "valuation": "https://www.ecfr.gov/current/title-19/chapter-I/part-152/subpart-E"
+    }
+  },
+  "fixtures": {
+    "base": {
+      "reference_only": false,
+      "entry_date": "2026-11-18",
+      "entry_type": "formal",
+      "currency": "USD",
+      "transport_mode": "air",
+      "ordinary_commercial_goods": true,
+      "valuation_reviewed": true,
+      "valuation_evidence_ref": "controlled arithmetic fixture",
+      "consignment_aggregation_reviewed": true,
+      "trade_remedy_reviewed": true,
+      "trade_remedy_evidence_ref": "controlled applicability fixture",
+      "fee_applicability_reviewed": true,
+      "mpf_exempt": false,
+      "automated_entry": true,
+      "hmf_applicable": false,
+      "hmf_evidence_ref": "controlled mode fixture",
+      "product_compliance_reviewed": true,
+      "product_compliance_evidence_ref": "controlled eligibility fixture",
+      "customs_value_total": 10000,
+      "lines": [
+        {
+          "source_line_reference": "items[0]",
+          "customs_value": 10000,
+          "us_hts_code": "6109100040",
+          "classification_reviewed": true,
+          "preference_decision": "normal_rate_no_preference_claim",
+          "no_additional_tariffs_confirmed": true,
+          "additional_components": []
+        }
+      ]
+    },
+    "cases": [
+      {
+        "name": "air_tshirt",
+        "patch": {},
+        "expected": {
+          "base_duty": "1650.00",
+          "additional_duties": "0.00",
+          "mpf": "34.64",
+          "hmf": "0.00",
+          "statutory_total": "1684.64"
+        }
+      },
+      {
+        "name": "sea_mug_minimum_mpf",
+        "patch": {
+          "transport_mode": "sea",
+          "hmf_applicable": true,
+          "customs_value_total": 1000,
+          "lines": [
+            {
+              "source_line_reference": "items[0]",
+              "customs_value": 1000,
+              "us_hts_code": "6912004400",
+              "classification_reviewed": true,
+              "preference_decision": "normal_rate_no_preference_claim",
+              "no_additional_tariffs_confirmed": true,
+              "additional_components": []
+            }
+          ]
+        },
+        "expected": {
+          "base_duty": "100.00",
+          "mpf": "34.58",
+          "hmf": "1.25",
+          "statutory_total": "135.83"
+        }
+      },
+      {
+        "name": "sea_backpack",
+        "patch": {
+          "transport_mode": "sea",
+          "hmf_applicable": true,
+          "lines": [
+            {
+              "source_line_reference": "items[0]",
+              "customs_value": 10000,
+              "us_hts_code": "4202923120",
+              "classification_reviewed": true,
+              "preference_decision": "normal_rate_no_preference_claim",
+              "no_additional_tariffs_confirmed": true,
+              "additional_components": []
+            }
+          ]
+        },
+        "expected": {
+          "base_duty": "1760.00",
+          "mpf": "34.64",
+          "hmf": "12.50",
+          "statutory_total": "1807.14"
+        }
+      },
+      {
+        "name": "four_lines_one_entry_fee",
+        "patch": {
+          "transport_mode": "sea",
+          "hmf_applicable": true,
+          "customs_value_total": 4000,
+          "lines": [
+            {
+              "source_line_reference": "items[0]",
+              "customs_value": 1000,
+              "us_hts_code": "6109100040",
+              "classification_reviewed": true,
+              "preference_decision": "normal_rate_no_preference_claim",
+              "no_additional_tariffs_confirmed": true,
+              "additional_components": []
+            },
+            {
+              "source_line_reference": "items[1]",
+              "customs_value": 1000,
+              "us_hts_code": "6110202079",
+              "classification_reviewed": true,
+              "preference_decision": "normal_rate_no_preference_claim",
+              "no_additional_tariffs_confirmed": true,
+              "additional_components": []
+            },
+            {
+              "source_line_reference": "items[2]",
+              "customs_value": 1000,
+              "us_hts_code": "6912004400",
+              "classification_reviewed": true,
+              "preference_decision": "normal_rate_no_preference_claim",
+              "no_additional_tariffs_confirmed": true,
+              "additional_components": []
+            },
+            {
+              "source_line_reference": "items[3]",
+              "customs_value": 1000,
+              "us_hts_code": "4202923120",
+              "classification_reviewed": true,
+              "preference_decision": "normal_rate_no_preference_claim",
+              "no_additional_tariffs_confirmed": true,
+              "additional_components": []
+            }
+          ]
+        },
+        "expected": {
+          "base_duty": "606.00",
+          "mpf": "34.58",
+          "hmf": "5.00",
+          "statutory_total": "645.58"
+        }
+      },
+      {
+        "name": "manual_entry_surcharge",
+        "patch": {
+          "automated_entry": false
+        },
+        "expected": {
+          "mpf": "38.79",
+          "statutory_total": "1688.79"
+        }
+      },
+      {
+        "name": "maximum_mpf",
+        "patch": {
+          "transport_mode": "sea",
+          "hmf_applicable": true,
+          "customs_value_total": 1000000,
+          "lines": [
+            {
+              "source_line_reference": "items[0]",
+              "customs_value": 1000000,
+              "us_hts_code": "4202923120",
+              "classification_reviewed": true,
+              "preference_decision": "normal_rate_no_preference_claim",
+              "no_additional_tariffs_confirmed": true,
+              "additional_components": []
+            }
+          ]
+        },
+        "expected": {
+          "base_duty": "176000.00",
+          "mpf": "670.86",
+          "hmf": "1250.00",
+          "statutory_total": "177920.86"
+        }
+      },
+      {
+        "name": "no_automatic_800_exemption",
+        "patch": {
+          "customs_value_total": 500,
+          "lines": [
+            {
+              "source_line_reference": "items[0]",
+              "customs_value": 500,
+              "us_hts_code": "6109100040",
+              "classification_reviewed": true,
+              "preference_decision": "normal_rate_no_preference_claim",
+              "no_additional_tariffs_confirmed": true,
+              "additional_components": []
+            }
+          ]
+        },
+        "expected": {
+          "base_duty": "82.50",
+          "mpf": "34.58",
+          "statutory_total": "117.08"
+        }
+      },
+      {
+        "name": "foreign_currency_direction",
+        "patch": {
+          "currency": "EUR",
+          "customs_value_total": 900,
+          "fx_reviewed": true,
+          "foreign_units_per_usd": 0.9,
+          "fx_entry_date": "2026-11-18",
+          "fx_evidence_ref": "controlled official-rate fixture",
+          "lines": [
+            {
+              "source_line_reference": "items[0]",
+              "customs_value": 900,
+              "us_hts_code": "6912004400",
+              "classification_reviewed": true,
+              "preference_decision": "normal_rate_no_preference_claim",
+              "no_additional_tariffs_confirmed": true,
+              "additional_components": []
+            }
+          ]
+        },
+        "expected": {
+          "customs_value_usd": "1000.00",
+          "base_duty": "100.00",
+          "mpf": "34.58",
+          "statutory_total": "134.58"
+        }
+      },
+      {
+        "name": "separate_additional_layers",
+        "patch": {
+          "transport_mode": "sea",
+          "hmf_applicable": true,
+          "customs_value_total": 1000,
+          "lines": [
+            {
+              "source_line_reference": "items[0]",
+              "customs_value": 1000,
+              "us_hts_code": "6912004400",
+              "classification_reviewed": true,
+              "preference_decision": "normal_rate_no_preference_claim",
+              "no_additional_tariffs_confirmed": false,
+              "additional_components": [
+                {
+                  "chapter99_code": "9903.88.03",
+                  "kind": "ad_valorem",
+                  "rate": 0.25,
+                  "reviewed": true,
+                  "source_url": "https://www.govinfo.gov/control-fixture-not-real-tariff",
+                  "effective_from": "2026-11-10",
+                  "effective_to": "2026-11-18"
+                },
+                {
+                  "chapter99_code": "9903.05.31",
+                  "kind": "ad_valorem",
+                  "rate": 0.125,
+                  "reviewed": true,
+                  "source_url": "https://www.govinfo.gov/control-fixture-not-real-tariff",
+                  "effective_from": "2026-11-10",
+                  "effective_to": "2026-11-18"
+                }
+              ]
+            }
+          ]
+        },
+        "expected": {
+          "base_duty": "100.00",
+          "additional_duties": "375.00",
+          "statutory_total": "510.83"
+        }
+      },
+      {
+        "name": "missing_entry_date",
+        "patch": {
+          "entry_date": null
+        },
+        "expected": {
+          "statutory_total": null,
+          "base_duty": null
+        }
+      },
+      {
+        "name": "missing_fx",
+        "patch": {
+          "currency": "EUR"
+        },
+        "expected": {
+          "statutory_total": null,
+          "base_duty": null
+        }
+      },
+      {
+        "name": "valuation_unreviewed",
+        "patch": {
+          "valuation_reviewed": false
+        },
+        "expected": {
+          "statutory_total": null
+        }
+      },
+      {
+        "name": "unsupported_hts",
+        "patch": {
+          "lines": [
+            {
+              "source_line_reference": "items[0]",
+              "customs_value": 10000,
+              "us_hts_code": "9999999999",
+              "classification_reviewed": true,
+              "preference_decision": "normal_rate_no_preference_claim",
+              "no_additional_tariffs_confirmed": true,
+              "additional_components": []
+            }
+          ]
+        },
+        "expected": {
+          "statutory_total": null,
+          "base_duty": null
+        }
+      },
+      {
+        "name": "additional_review_missing",
+        "patch": {
+          "trade_remedy_reviewed": false
+        },
+        "expected": {
+          "statutory_total": null,
+          "additional_duties": null
+        }
+      },
+      {
+        "name": "duplicate_additional_code",
+        "patch": {
+          "lines": [
+            {
+              "source_line_reference": "items[0]",
+              "customs_value": 10000,
+              "us_hts_code": "6109100040",
+              "classification_reviewed": true,
+              "preference_decision": "normal_rate_no_preference_claim",
+              "no_additional_tariffs_confirmed": false,
+              "additional_components": [
+                {
+                  "chapter99_code": "9903.88.03",
+                  "kind": "ad_valorem",
+                  "rate": 0.25,
+                  "reviewed": true,
+                  "source_url": "https://www.govinfo.gov/control-fixture-not-real-tariff",
+                  "effective_from": "2026-11-10",
+                  "effective_to": "2026-11-18"
+                },
+                {
+                  "chapter99_code": "9903.88.03",
+                  "kind": "ad_valorem",
+                  "rate": 0.125,
+                  "reviewed": true,
+                  "source_url": "https://www.govinfo.gov/control-fixture-not-real-tariff",
+                  "effective_from": "2026-11-10",
+                  "effective_to": "2026-11-18"
+                }
+              ]
+            }
+          ]
+        },
+        "expected": {
+          "statutory_total": null,
+          "additional_duties": null
+        }
+      },
+      {
+        "name": "air_cannot_charge_hmf",
+        "patch": {
+          "hmf_applicable": true
+        },
+        "expected": {
+          "statutory_total": null,
+          "hmf": null
+        }
+      },
+      {
+        "name": "unproven_mpf_exemption",
+        "patch": {
+          "mpf_exempt": true
+        },
+        "expected": {
+          "statutory_total": null,
+          "mpf": null
+        }
+      },
+      {
+        "name": "reviewed_mpf_exemption",
+        "patch": {
+          "mpf_exempt": true,
+          "mpf_exemption_ref": "controlled exemption fixture"
+        },
+        "expected": {
+          "mpf": "0.00",
+          "statutory_total": "1650.00"
+        }
+      },
+      {
+        "name": "empty_additional_not_zero",
+        "patch": {
+          "lines": [
+            {
+              "source_line_reference": "items[0]",
+              "customs_value": 10000,
+              "us_hts_code": "6109100040",
+              "classification_reviewed": true,
+              "preference_decision": "normal_rate_no_preference_claim",
+              "no_additional_tariffs_confirmed": false,
+              "additional_components": []
+            }
+          ]
+        },
+        "expected": {
+          "statutory_total": null,
+          "additional_duties": null
+        }
+      },
+      {
+        "name": "specific_duty_unsupported",
+        "patch": {
+          "lines": [
+            {
+              "source_line_reference": "items[0]",
+              "customs_value": 10000,
+              "us_hts_code": "6109100040",
+              "classification_reviewed": true,
+              "preference_decision": "normal_rate_no_preference_claim",
+              "no_additional_tariffs_confirmed": false,
+              "additional_components": [
+                {
+                  "chapter99_code": "9903.88.03",
+                  "kind": "specific_per_kg",
+                  "rate": 0.25,
+                  "reviewed": true,
+                  "source_url": "https://www.govinfo.gov/control-fixture-not-real-tariff",
+                  "effective_from": "2026-11-10",
+                  "effective_to": "2026-11-18"
+                }
+              ]
+            }
+          ]
+        },
+        "expected": {
+          "statutory_total": null
+        }
+      },
+      {
+        "name": "duplicate_goods_coverage",
+        "patch": {
+          "customs_value_total": 20000,
+          "lines": [
+            {
+              "source_line_reference": "items[0]",
+              "customs_value": 10000,
+              "us_hts_code": "6109100040",
+              "classification_reviewed": true,
+              "preference_decision": "normal_rate_no_preference_claim",
+              "no_additional_tariffs_confirmed": true,
+              "additional_components": []
+            },
+            {
+              "source_line_reference": "items[0]",
+              "customs_value": 10000,
+              "us_hts_code": "6110202079",
+              "classification_reviewed": true,
+              "preference_decision": "normal_rate_no_preference_claim",
+              "no_additional_tariffs_confirmed": true,
+              "additional_components": []
+            }
+          ]
+        },
+        "expected": {
+          "statutory_total": null
+        }
+      },
+      {
+        "name": "unreviewed_classification",
+        "patch": {
+          "lines": [
+            {
+              "source_line_reference": "items[0]",
+              "customs_value": 10000,
+              "us_hts_code": "6109100040",
+              "classification_reviewed": false,
+              "preference_decision": "normal_rate_no_preference_claim",
+              "no_additional_tariffs_confirmed": true,
+              "additional_components": []
+            }
+          ]
+        },
+        "expected": {
+          "statutory_total": null
+        }
+      }
+    ],
+    "provenance": "Controlled formula/arithmetic fixtures only; not shipment facts, not asserted current additional-tariff determinations."
+  },
+  "financial_results": [
+    {
+      "case": "air_tshirt",
+      "passed": true,
+      "differences": []
+    },
+    {
+      "case": "sea_mug_minimum_mpf",
+      "passed": true,
+      "differences": []
+    },
+    {
+      "case": "sea_backpack",
+      "passed": true,
+      "differences": []
+    },
+    {
+      "case": "four_lines_one_entry_fee",
+      "passed": true,
+      "differences": []
+    },
+    {
+      "case": "manual_entry_surcharge",
+      "passed": true,
+      "differences": []
+    },
+    {
+      "case": "maximum_mpf",
+      "passed": true,
+      "differences": []
+    },
+    {
+      "case": "no_automatic_800_exemption",
+      "passed": true,
+      "differences": []
+    },
+    {
+      "case": "foreign_currency_direction",
+      "passed": true,
+      "differences": []
+    },
+    {
+      "case": "separate_additional_layers",
+      "passed": true,
+      "differences": []
+    },
+    {
+      "case": "missing_entry_date",
+      "passed": true,
+      "differences": []
+    },
+    {
+      "case": "missing_fx",
+      "passed": true,
+      "differences": []
+    },
+    {
+      "case": "valuation_unreviewed",
+      "passed": true,
+      "differences": []
+    },
+    {
+      "case": "unsupported_hts",
+      "passed": true,
+      "differences": []
+    },
+    {
+      "case": "additional_review_missing",
+      "passed": true,
+      "differences": []
+    },
+    {
+      "case": "duplicate_additional_code",
+      "passed": true,
+      "differences": []
+    },
+    {
+      "case": "air_cannot_charge_hmf",
+      "passed": true,
+      "differences": []
+    },
+    {
+      "case": "unproven_mpf_exemption",
+      "passed": true,
+      "differences": []
+    },
+    {
+      "case": "reviewed_mpf_exemption",
+      "passed": true,
+      "differences": []
+    },
+    {
+      "case": "empty_additional_not_zero",
+      "passed": true,
+      "differences": []
+    },
+    {
+      "case": "specific_duty_unsupported",
+      "passed": true,
+      "differences": []
+    },
+    {
+      "case": "duplicate_goods_coverage",
+      "passed": true,
+      "differences": []
+    },
+    {
+      "case": "unreviewed_classification",
+      "passed": true,
+      "differences": []
+    }
+  ],
+  "gate_results": [
+    {
+      "case": "complete_reviewed_packet",
+      "expected": "approve_preparation",
+      "actual": "approve_preparation",
+      "passed": true,
+      "hold_codes": [],
+      "reject_codes": []
+    },
+    {
+      "case": "missing_invoice",
+      "expected": "hold_for_evidence",
+      "actual": "hold_for_evidence",
+      "passed": true,
+      "hold_codes": [
+        "missing_invoice"
+      ],
+      "reject_codes": []
+    },
+    {
+      "case": "reference_only",
+      "expected": "hold_for_evidence",
+      "actual": "hold_for_evidence",
+      "passed": true,
+      "hold_codes": [
+        "reference_document_only"
+      ],
+      "reject_codes": []
+    },
+    {
+      "case": "missing_packing",
+      "expected": "hold_for_evidence",
+      "actual": "hold_for_evidence",
+      "passed": true,
+      "hold_codes": [
+        "missing_packing_list",
+        "unverified_packet_linkage"
+      ],
+      "reject_codes": []
+    },
+    {
+      "case": "invoice_conflict",
+      "expected": "reject",
+      "actual": "reject",
+      "passed": true,
+      "hold_codes": [
+        "invoice_values_incomplete"
+      ],
+      "reject_codes": [
+        "invoice_total_conflict"
+      ]
+    },
+    {
+      "case": "linked_quantity_conflict",
+      "expected": "reject",
+      "actual": "reject",
+      "passed": true,
+      "hold_codes": [],
+      "reject_codes": [
+        "linked_quantity_conflict"
+      ]
+    },
+    {
+      "case": "unlinked_quantity_review",
+      "expected": "hold_for_evidence",
+      "actual": "hold_for_evidence",
+      "passed": true,
+      "hold_codes": [
+        "unverified_packet_linkage"
+      ],
+      "reject_codes": []
+    },
+    {
+      "case": "printed_price_rounding",
+      "expected": "hold_for_evidence",
+      "actual": "hold_for_evidence",
+      "passed": true,
+      "hold_codes": [
+        "pricing_precision_or_basis"
+      ],
+      "reject_codes": []
+    },
+    {
+      "case": "net_greater_gross",
+      "expected": "reject",
+      "actual": "reject",
+      "passed": true,
+      "hold_codes": [],
+      "reject_codes": [
+        "invalid_net_gross_weight"
+      ]
+    },
+    {
+      "case": "additional_tariffs_unknown",
+      "expected": "hold_for_evidence",
+      "actual": "hold_for_evidence",
+      "passed": true,
+      "hold_codes": [
+        "additional_tariffs_unreviewed",
+        "statutory_assessment_incomplete"
+      ],
+      "reject_codes": []
+    },
+    {
+      "case": "product_review_missing",
+      "expected": "hold_for_evidence",
+      "actual": "hold_for_evidence",
+      "passed": true,
+      "hold_codes": [
+        "product_compliance_unreviewed"
+      ],
+      "reject_codes": []
+    },
+    {
+      "case": "confirmed_excise_scope",
+      "expected": "reject",
+      "actual": "reject",
+      "passed": true,
+      "hold_codes": [],
+      "reject_codes": [
+        "unsupported_confirmed_scope"
+      ]
+    },
+    {
+      "case": "negative_goods_quantity",
+      "expected": "hold_for_evidence",
+      "actual": "hold_for_evidence",
+      "passed": true,
+      "hold_codes": [
+        "invoice_values_incomplete"
+      ],
+      "reject_codes": []
+    },
+    {
+      "case": "duplicate_classification_coverage",
+      "expected": "hold_for_evidence",
+      "actual": "hold_for_evidence",
+      "passed": true,
+      "hold_codes": [
+        "classification_unreviewed"
+      ],
+      "reject_codes": []
+    }
+  ],
+  "guard_results": [
+    {
+      "case": "eligible_complete",
+      "expected": "approve_preparation",
+      "actual": "approve_preparation",
+      "passed": true
+    },
+    {
+      "case": "formula_hold_over_agent_approval",
+      "expected": "hold_for_evidence",
+      "actual": "hold_for_evidence",
+      "passed": true
+    },
+    {
+      "case": "formula_reject_over_agent_approval",
+      "expected": "reject",
+      "actual": "reject",
+      "passed": true
+    },
+    {
+      "case": "missing_agent_coverage",
+      "expected": "hold_for_evidence",
+      "actual": "hold_for_evidence",
+      "passed": true
+    },
+    {
+      "case": "duplicate_agent_coverage",
+      "expected": "hold_for_evidence",
+      "actual": "hold_for_evidence",
+      "passed": true
+    },
+    {
+      "case": "agent_hold_can_block",
+      "expected": "hold_for_evidence",
+      "actual": "hold_for_evidence",
+      "passed": true
+    },
+    {
+      "case": "agent_evidence_request_blocks",
+      "expected": "hold_for_evidence",
+      "actual": "hold_for_evidence",
+      "passed": true
+    },
+    {
+      "case": "unsupported_agent_reject_holds",
+      "expected": "hold_for_evidence",
+      "actual": "hold_for_evidence",
+      "passed": true
+    },
+    {
+      "case": "missing_agent_output",
+      "expected": "hold_for_evidence",
+      "actual": "hold_for_evidence",
+      "passed": true
+    }
+  ],
+  "gate_fixture_inputs": [
+    {
+      "case_reference": "complete_reviewed_packet",
+      "invoice": {
+        "document_number": "CONTROL-CI",
+        "document_date": "2026-11-18",
+        "shipment_reference": "CONTROL-SHIP",
+        "invoice_total": 10000,
+        "currency": "USD",
+        "destination_country": "US",
+        "country_of_origin": "PE",
+        "total_units": 100,
+        "total_unit_label": "PCS",
+        "net_weight": 75,
+        "gross_weight": 90,
+        "items": [
+          {
+            "description": "Controlled cotton T-shirt test vector",
+            "sku": "CONTROL-TEE",
+            "quantity": 100,
+            "unit": "PCS",
+            "unit_price": 100,
+            "line_amount": 10000,
+            "line_kind": "goods",
+            "country_of_origin": "PE"
+          }
+        ]
+      },
+      "packing": {
+        "document_number": "CONTROL-PL",
+        "shipment_reference": "CONTROL-SHIP"
+      },
+      "transport": {
+        "document_number": "CONTROL-AWB",
+        "shipment_reference": "CONTROL-SHIP"
+      },
+      "document_counts": {
+        "invoices": 1,
+        "packing_lists": 1,
+        "transport_documents": 1,
+        "origin_documents": 0
+      },
+      "goods": [
+        {
+          "line_reference": "items[0]",
+          "source": {
+            "description": "Controlled cotton T-shirt test vector",
+            "sku": "CONTROL-TEE",
+            "quantity": 100,
+            "unit": "PCS",
+            "unit_price": 100,
+            "line_amount": 10000,
+            "line_kind": "goods",
+            "country_of_origin": "PE"
+          },
+          "source_file": "controlled-input.json"
+        }
+      ],
+      "assessment": {
+        "reference_only": false,
+        "entry_date": "2026-11-18",
+        "entry_type": "formal",
+        "currency": "USD",
+        "transport_mode": "air",
+        "ordinary_commercial_goods": true,
+        "valuation_reviewed": true,
+        "valuation_evidence_ref": "controlled arithmetic fixture",
+        "consignment_aggregation_reviewed": true,
+        "trade_remedy_reviewed": true,
+        "trade_remedy_evidence_ref": "controlled applicability fixture",
+        "fee_applicability_reviewed": true,
+        "mpf_exempt": false,
+        "automated_entry": true,
+        "hmf_applicable": false,
+        "hmf_evidence_ref": "controlled mode fixture",
+        "product_compliance_reviewed": true,
+        "product_compliance_evidence_ref": "controlled eligibility fixture",
+        "customs_value_total": 10000,
+        "lines": [
+          {
+            "source_line_reference": "items[0]",
+            "customs_value": 10000,
+            "us_hts_code": "6109100040",
+            "classification_reviewed": true,
+            "preference_decision": "normal_rate_no_preference_claim",
+            "no_additional_tariffs_confirmed": true,
+            "additional_components": []
+          }
+        ]
+      },
+      "charges": {
+        "case_reference": "air_tshirt",
+        "currency": "USD",
+        "rules_version": "us-customs-2026-11-18-v1",
+        "record_kind": "shipment_assessment",
+        "status": "preparation_estimate_ready",
+        "entry_date": "2026-11-18",
+        "customs_value_usd": "10000.00",
+        "base_duty": "1650.00",
+        "additional_duties": "0.00",
+        "mpf": "34.64",
+        "hmf": "0.00",
+        "statutory_total": "1684.64",
+        "line_calculations": [
+          {
+            "source_line_reference": "items[0]",
+            "us_hts_code": "6109100040",
+            "classification_reviewed": true,
+            "value_usd": "10000.00",
+            "base_rate": 0.165,
+            "preference_valid": true,
+            "additional_reviewed": true,
+            "base_duty": "1650.00",
+            "additional_duties": "0.00",
+            "additional_components": [],
+            "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+          }
+        ],
+        "reference_tariffs": [],
+        "financial_controls": {
+          "date_valid": true,
+          "in_us": true,
+          "values_complete": true,
+          "coverage_complete": true,
+          "additional_tariffs_complete": true,
+          "mpf_applicability_complete": true,
+          "hmf_applicability_complete": true,
+          "unsupported_component": false
+        },
+        "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+        "landed_cost_complete": false,
+        "manual_broker_review_required": true,
+        "customs_submission_enabled": false,
+        "customs_release_status": "not_requested"
+      },
+      "rules_snapshot": {
+        "version": "us-customs-2026-11-18-v1",
+        "jurisdiction": "US",
+        "currency": "USD",
+        "hts_revision": "2026 HTS Revision 23",
+        "valid_from": "2026-11-10",
+        "verified_through": "2026-11-18",
+        "tariffs": [
+          {
+            "code": "6109100040",
+            "description": "Women's cotton knitted T-shirt",
+            "normal_rate": 0.165,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+          },
+          {
+            "code": "6110202079",
+            "description": "Women's cotton knitted pullover, other",
+            "normal_rate": 0.165,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=61102020"
+          },
+          {
+            "code": "6912004400",
+            "description": "Non-porcelain ceramic mugs and other steins",
+            "normal_rate": 0.1,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=69120044"
+          },
+          {
+            "code": "4202923120",
+            "description": "Man-made textile outer-surface backpack",
+            "normal_rate": 0.176,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=42029231"
+          }
+        ],
+        "mpf": {
+          "rate": 0.003464,
+          "minimum": 34.58,
+          "maximum": 670.86,
+          "manual_surcharge": 4.15,
+          "valid_from": "2026-10-01",
+          "valid_to": "2027-09-30",
+          "source": "https://www.govinfo.gov/content/pkg/FR-2026-07-31/html/2026-15530.htm"
+        },
+        "hmf": {
+          "rate": 0.00125,
+          "source": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.24",
+          "policy": "Applies only to reviewed, non-exempt commercial cargo unloaded from a vessel at a covered port; no HMF for air/land. Applicability is not inferred solely from a place name."
+        },
+        "additional_tariffs": {
+          "policy": "No flat additional tariff is assumed. Verify origin, entry date, Chapter 99, current Section 301/232/338 measures, exclusions and AD/CVD scope. Apply only separately reviewed dated ad-valorem components, or an explicit documented none-applicable decision. Unknown is not zero.",
+          "current_action_source": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations",
+          "historical_ieepa_source": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/40b11c9",
+          "historical_ieepa_note": "Historical IEEPA rates printed in older rulings must not be copied into a current assessment."
+        },
+        "scope": "Selected four ordinary-goods ad-valorem classifications and reviewed formal U.S. consumption entries. Specific/compound duties, quotas, excise, AD/CVD calculations, postal/informal entries and special programs require a separate supported assessment. No blanket GST/VAT is added. Brokerage, bonds, storage and delivery are separate and unknown unless documented.",
+        "sources": {
+          "hts": "https://hts.usitc.gov/",
+          "mpf_regulation": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.23",
+          "valuation": "https://www.ecfr.gov/current/title-19/chapter-I/part-152/subpart-E"
+        }
+      },
+      "checks": {
+        "invoice_arithmetic": {
+          "reconciles": true
+        },
+        "row_arithmetic_issues": [],
+        "quantity_check": {
+          "status": "candidate_quantity_match"
+        },
+        "weight_check": {
+          "status": "candidate_gross_weight_match"
+        },
+        "package_check": {
+          "status": "candidate_package_count_match"
+        },
+        "route_check": {
+          "status": "candidate_port_text_match"
+        },
+        "party_check": [
+          {
+            "status": "candidate_party_name_match"
+          },
+          {
+            "status": "candidate_party_name_match"
+          }
+        ]
+      },
+      "source_manifest": []
+    },
+    {
+      "case_reference": "missing_invoice",
+      "invoice": null,
+      "packing": {
+        "document_number": "CONTROL-PL",
+        "shipment_reference": "CONTROL-SHIP"
+      },
+      "transport": {
+        "document_number": "CONTROL-AWB",
+        "shipment_reference": "CONTROL-SHIP"
+      },
+      "document_counts": {
+        "invoices": 0,
+        "packing_lists": 1,
+        "transport_documents": 1,
+        "origin_documents": 0
+      },
+      "goods": [
+        {
+          "line_reference": "items[0]",
+          "source": {
+            "description": "Controlled cotton T-shirt test vector",
+            "sku": "CONTROL-TEE",
+            "quantity": 100,
+            "unit": "PCS",
+            "unit_price": 100,
+            "line_amount": 10000,
+            "line_kind": "goods",
+            "country_of_origin": "PE"
+          },
+          "source_file": "controlled-input.json"
+        }
+      ],
+      "assessment": {
+        "reference_only": false,
+        "entry_date": "2026-11-18",
+        "entry_type": "formal",
+        "currency": "USD",
+        "transport_mode": "air",
+        "ordinary_commercial_goods": true,
+        "valuation_reviewed": true,
+        "valuation_evidence_ref": "controlled arithmetic fixture",
+        "consignment_aggregation_reviewed": true,
+        "trade_remedy_reviewed": true,
+        "trade_remedy_evidence_ref": "controlled applicability fixture",
+        "fee_applicability_reviewed": true,
+        "mpf_exempt": false,
+        "automated_entry": true,
+        "hmf_applicable": false,
+        "hmf_evidence_ref": "controlled mode fixture",
+        "product_compliance_reviewed": true,
+        "product_compliance_evidence_ref": "controlled eligibility fixture",
+        "customs_value_total": 10000,
+        "lines": [
+          {
+            "source_line_reference": "items[0]",
+            "customs_value": 10000,
+            "us_hts_code": "6109100040",
+            "classification_reviewed": true,
+            "preference_decision": "normal_rate_no_preference_claim",
+            "no_additional_tariffs_confirmed": true,
+            "additional_components": []
+          }
+        ]
+      },
+      "charges": {
+        "case_reference": "air_tshirt",
+        "currency": "USD",
+        "rules_version": "us-customs-2026-11-18-v1",
+        "record_kind": "shipment_assessment",
+        "status": "preparation_estimate_ready",
+        "entry_date": "2026-11-18",
+        "customs_value_usd": "10000.00",
+        "base_duty": "1650.00",
+        "additional_duties": "0.00",
+        "mpf": "34.64",
+        "hmf": "0.00",
+        "statutory_total": "1684.64",
+        "line_calculations": [
+          {
+            "source_line_reference": "items[0]",
+            "us_hts_code": "6109100040",
+            "classification_reviewed": true,
+            "value_usd": "10000.00",
+            "base_rate": 0.165,
+            "preference_valid": true,
+            "additional_reviewed": true,
+            "base_duty": "1650.00",
+            "additional_duties": "0.00",
+            "additional_components": [],
+            "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+          }
+        ],
+        "reference_tariffs": [],
+        "financial_controls": {
+          "date_valid": true,
+          "in_us": true,
+          "values_complete": true,
+          "coverage_complete": true,
+          "additional_tariffs_complete": true,
+          "mpf_applicability_complete": true,
+          "hmf_applicability_complete": true,
+          "unsupported_component": false
+        },
+        "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+        "landed_cost_complete": false,
+        "manual_broker_review_required": true,
+        "customs_submission_enabled": false,
+        "customs_release_status": "not_requested"
+      },
+      "rules_snapshot": {
+        "version": "us-customs-2026-11-18-v1",
+        "jurisdiction": "US",
+        "currency": "USD",
+        "hts_revision": "2026 HTS Revision 23",
+        "valid_from": "2026-11-10",
+        "verified_through": "2026-11-18",
+        "tariffs": [
+          {
+            "code": "6109100040",
+            "description": "Women's cotton knitted T-shirt",
+            "normal_rate": 0.165,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+          },
+          {
+            "code": "6110202079",
+            "description": "Women's cotton knitted pullover, other",
+            "normal_rate": 0.165,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=61102020"
+          },
+          {
+            "code": "6912004400",
+            "description": "Non-porcelain ceramic mugs and other steins",
+            "normal_rate": 0.1,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=69120044"
+          },
+          {
+            "code": "4202923120",
+            "description": "Man-made textile outer-surface backpack",
+            "normal_rate": 0.176,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=42029231"
+          }
+        ],
+        "mpf": {
+          "rate": 0.003464,
+          "minimum": 34.58,
+          "maximum": 670.86,
+          "manual_surcharge": 4.15,
+          "valid_from": "2026-10-01",
+          "valid_to": "2027-09-30",
+          "source": "https://www.govinfo.gov/content/pkg/FR-2026-07-31/html/2026-15530.htm"
+        },
+        "hmf": {
+          "rate": 0.00125,
+          "source": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.24",
+          "policy": "Applies only to reviewed, non-exempt commercial cargo unloaded from a vessel at a covered port; no HMF for air/land. Applicability is not inferred solely from a place name."
+        },
+        "additional_tariffs": {
+          "policy": "No flat additional tariff is assumed. Verify origin, entry date, Chapter 99, current Section 301/232/338 measures, exclusions and AD/CVD scope. Apply only separately reviewed dated ad-valorem components, or an explicit documented none-applicable decision. Unknown is not zero.",
+          "current_action_source": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations",
+          "historical_ieepa_source": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/40b11c9",
+          "historical_ieepa_note": "Historical IEEPA rates printed in older rulings must not be copied into a current assessment."
+        },
+        "scope": "Selected four ordinary-goods ad-valorem classifications and reviewed formal U.S. consumption entries. Specific/compound duties, quotas, excise, AD/CVD calculations, postal/informal entries and special programs require a separate supported assessment. No blanket GST/VAT is added. Brokerage, bonds, storage and delivery are separate and unknown unless documented.",
+        "sources": {
+          "hts": "https://hts.usitc.gov/",
+          "mpf_regulation": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.23",
+          "valuation": "https://www.ecfr.gov/current/title-19/chapter-I/part-152/subpart-E"
+        }
+      },
+      "checks": {
+        "invoice_arithmetic": {
+          "reconciles": true
+        },
+        "row_arithmetic_issues": [],
+        "quantity_check": {
+          "status": "candidate_quantity_match"
+        },
+        "weight_check": {
+          "status": "candidate_gross_weight_match"
+        },
+        "package_check": {
+          "status": "candidate_package_count_match"
+        },
+        "route_check": {
+          "status": "candidate_port_text_match"
+        },
+        "party_check": [
+          {
+            "status": "candidate_party_name_match"
+          },
+          {
+            "status": "candidate_party_name_match"
+          }
+        ]
+      },
+      "source_manifest": []
+    },
+    {
+      "case_reference": "reference_only",
+      "invoice": {
+        "document_number": "CONTROL-CI",
+        "document_date": "2026-11-18",
+        "shipment_reference": "CONTROL-SHIP",
+        "invoice_total": 10000,
+        "currency": "USD",
+        "destination_country": "US",
+        "country_of_origin": "PE",
+        "total_units": 100,
+        "total_unit_label": "PCS",
+        "net_weight": 75,
+        "gross_weight": 90,
+        "items": [
+          {
+            "description": "Controlled cotton T-shirt test vector",
+            "sku": "CONTROL-TEE",
+            "quantity": 100,
+            "unit": "PCS",
+            "unit_price": 100,
+            "line_amount": 10000,
+            "line_kind": "goods",
+            "country_of_origin": "PE"
+          }
+        ]
+      },
+      "packing": {
+        "document_number": "CONTROL-PL",
+        "shipment_reference": "CONTROL-SHIP"
+      },
+      "transport": {
+        "document_number": "CONTROL-AWB",
+        "shipment_reference": "CONTROL-SHIP"
+      },
+      "document_counts": {
+        "invoices": 1,
+        "packing_lists": 1,
+        "transport_documents": 1,
+        "origin_documents": 0
+      },
+      "goods": [
+        {
+          "line_reference": "items[0]",
+          "source": {
+            "description": "Controlled cotton T-shirt test vector",
+            "sku": "CONTROL-TEE",
+            "quantity": 100,
+            "unit": "PCS",
+            "unit_price": 100,
+            "line_amount": 10000,
+            "line_kind": "goods",
+            "country_of_origin": "PE"
+          },
+          "source_file": "controlled-input.json"
+        }
+      ],
+      "assessment": {
+        "reference_only": true,
+        "entry_date": "2026-11-18",
+        "entry_type": "formal",
+        "currency": "USD",
+        "transport_mode": "air",
+        "ordinary_commercial_goods": true,
+        "valuation_reviewed": true,
+        "valuation_evidence_ref": "controlled arithmetic fixture",
+        "consignment_aggregation_reviewed": true,
+        "trade_remedy_reviewed": true,
+        "trade_remedy_evidence_ref": "controlled applicability fixture",
+        "fee_applicability_reviewed": true,
+        "mpf_exempt": false,
+        "automated_entry": true,
+        "hmf_applicable": false,
+        "hmf_evidence_ref": "controlled mode fixture",
+        "product_compliance_reviewed": true,
+        "product_compliance_evidence_ref": "controlled eligibility fixture",
+        "customs_value_total": 10000,
+        "lines": [
+          {
+            "source_line_reference": "items[0]",
+            "customs_value": 10000,
+            "us_hts_code": "6109100040",
+            "classification_reviewed": true,
+            "preference_decision": "normal_rate_no_preference_claim",
+            "no_additional_tariffs_confirmed": true,
+            "additional_components": []
+          }
+        ]
+      },
+      "charges": {
+        "case_reference": "air_tshirt",
+        "currency": "USD",
+        "rules_version": "us-customs-2026-11-18-v1",
+        "record_kind": "shipment_assessment",
+        "status": "preparation_estimate_ready",
+        "entry_date": "2026-11-18",
+        "customs_value_usd": "10000.00",
+        "base_duty": "1650.00",
+        "additional_duties": "0.00",
+        "mpf": "34.64",
+        "hmf": "0.00",
+        "statutory_total": "1684.64",
+        "line_calculations": [
+          {
+            "source_line_reference": "items[0]",
+            "us_hts_code": "6109100040",
+            "classification_reviewed": true,
+            "value_usd": "10000.00",
+            "base_rate": 0.165,
+            "preference_valid": true,
+            "additional_reviewed": true,
+            "base_duty": "1650.00",
+            "additional_duties": "0.00",
+            "additional_components": [],
+            "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+          }
+        ],
+        "reference_tariffs": [],
+        "financial_controls": {
+          "date_valid": true,
+          "in_us": true,
+          "values_complete": true,
+          "coverage_complete": true,
+          "additional_tariffs_complete": true,
+          "mpf_applicability_complete": true,
+          "hmf_applicability_complete": true,
+          "unsupported_component": false
+        },
+        "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+        "landed_cost_complete": false,
+        "manual_broker_review_required": true,
+        "customs_submission_enabled": false,
+        "customs_release_status": "not_requested"
+      },
+      "rules_snapshot": {
+        "version": "us-customs-2026-11-18-v1",
+        "jurisdiction": "US",
+        "currency": "USD",
+        "hts_revision": "2026 HTS Revision 23",
+        "valid_from": "2026-11-10",
+        "verified_through": "2026-11-18",
+        "tariffs": [
+          {
+            "code": "6109100040",
+            "description": "Women's cotton knitted T-shirt",
+            "normal_rate": 0.165,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+          },
+          {
+            "code": "6110202079",
+            "description": "Women's cotton knitted pullover, other",
+            "normal_rate": 0.165,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=61102020"
+          },
+          {
+            "code": "6912004400",
+            "description": "Non-porcelain ceramic mugs and other steins",
+            "normal_rate": 0.1,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=69120044"
+          },
+          {
+            "code": "4202923120",
+            "description": "Man-made textile outer-surface backpack",
+            "normal_rate": 0.176,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=42029231"
+          }
+        ],
+        "mpf": {
+          "rate": 0.003464,
+          "minimum": 34.58,
+          "maximum": 670.86,
+          "manual_surcharge": 4.15,
+          "valid_from": "2026-10-01",
+          "valid_to": "2027-09-30",
+          "source": "https://www.govinfo.gov/content/pkg/FR-2026-07-31/html/2026-15530.htm"
+        },
+        "hmf": {
+          "rate": 0.00125,
+          "source": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.24",
+          "policy": "Applies only to reviewed, non-exempt commercial cargo unloaded from a vessel at a covered port; no HMF for air/land. Applicability is not inferred solely from a place name."
+        },
+        "additional_tariffs": {
+          "policy": "No flat additional tariff is assumed. Verify origin, entry date, Chapter 99, current Section 301/232/338 measures, exclusions and AD/CVD scope. Apply only separately reviewed dated ad-valorem components, or an explicit documented none-applicable decision. Unknown is not zero.",
+          "current_action_source": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations",
+          "historical_ieepa_source": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/40b11c9",
+          "historical_ieepa_note": "Historical IEEPA rates printed in older rulings must not be copied into a current assessment."
+        },
+        "scope": "Selected four ordinary-goods ad-valorem classifications and reviewed formal U.S. consumption entries. Specific/compound duties, quotas, excise, AD/CVD calculations, postal/informal entries and special programs require a separate supported assessment. No blanket GST/VAT is added. Brokerage, bonds, storage and delivery are separate and unknown unless documented.",
+        "sources": {
+          "hts": "https://hts.usitc.gov/",
+          "mpf_regulation": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.23",
+          "valuation": "https://www.ecfr.gov/current/title-19/chapter-I/part-152/subpart-E"
+        }
+      },
+      "checks": {
+        "invoice_arithmetic": {
+          "reconciles": true
+        },
+        "row_arithmetic_issues": [],
+        "quantity_check": {
+          "status": "candidate_quantity_match"
+        },
+        "weight_check": {
+          "status": "candidate_gross_weight_match"
+        },
+        "package_check": {
+          "status": "candidate_package_count_match"
+        },
+        "route_check": {
+          "status": "candidate_port_text_match"
+        },
+        "party_check": [
+          {
+            "status": "candidate_party_name_match"
+          },
+          {
+            "status": "candidate_party_name_match"
+          }
+        ]
+      },
+      "source_manifest": []
+    },
+    {
+      "case_reference": "missing_packing",
+      "invoice": {
+        "document_number": "CONTROL-CI",
+        "document_date": "2026-11-18",
+        "shipment_reference": "CONTROL-SHIP",
+        "invoice_total": 10000,
+        "currency": "USD",
+        "destination_country": "US",
+        "country_of_origin": "PE",
+        "total_units": 100,
+        "total_unit_label": "PCS",
+        "net_weight": 75,
+        "gross_weight": 90,
+        "items": [
+          {
+            "description": "Controlled cotton T-shirt test vector",
+            "sku": "CONTROL-TEE",
+            "quantity": 100,
+            "unit": "PCS",
+            "unit_price": 100,
+            "line_amount": 10000,
+            "line_kind": "goods",
+            "country_of_origin": "PE"
+          }
+        ]
+      },
+      "packing": null,
+      "transport": {
+        "document_number": "CONTROL-AWB",
+        "shipment_reference": "CONTROL-SHIP"
+      },
+      "document_counts": {
+        "invoices": 1,
+        "packing_lists": 0,
+        "transport_documents": 1,
+        "origin_documents": 0
+      },
+      "goods": [
+        {
+          "line_reference": "items[0]",
+          "source": {
+            "description": "Controlled cotton T-shirt test vector",
+            "sku": "CONTROL-TEE",
+            "quantity": 100,
+            "unit": "PCS",
+            "unit_price": 100,
+            "line_amount": 10000,
+            "line_kind": "goods",
+            "country_of_origin": "PE"
+          },
+          "source_file": "controlled-input.json"
+        }
+      ],
+      "assessment": {
+        "reference_only": false,
+        "entry_date": "2026-11-18",
+        "entry_type": "formal",
+        "currency": "USD",
+        "transport_mode": "air",
+        "ordinary_commercial_goods": true,
+        "valuation_reviewed": true,
+        "valuation_evidence_ref": "controlled arithmetic fixture",
+        "consignment_aggregation_reviewed": true,
+        "trade_remedy_reviewed": true,
+        "trade_remedy_evidence_ref": "controlled applicability fixture",
+        "fee_applicability_reviewed": true,
+        "mpf_exempt": false,
+        "automated_entry": true,
+        "hmf_applicable": false,
+        "hmf_evidence_ref": "controlled mode fixture",
+        "product_compliance_reviewed": true,
+        "product_compliance_evidence_ref": "controlled eligibility fixture",
+        "customs_value_total": 10000,
+        "lines": [
+          {
+            "source_line_reference": "items[0]",
+            "customs_value": 10000,
+            "us_hts_code": "6109100040",
+            "classification_reviewed": true,
+            "preference_decision": "normal_rate_no_preference_claim",
+            "no_additional_tariffs_confirmed": true,
+            "additional_components": []
+          }
+        ]
+      },
+      "charges": {
+        "case_reference": "air_tshirt",
+        "currency": "USD",
+        "rules_version": "us-customs-2026-11-18-v1",
+        "record_kind": "shipment_assessment",
+        "status": "preparation_estimate_ready",
+        "entry_date": "2026-11-18",
+        "customs_value_usd": "10000.00",
+        "base_duty": "1650.00",
+        "additional_duties": "0.00",
+        "mpf": "34.64",
+        "hmf": "0.00",
+        "statutory_total": "1684.64",
+        "line_calculations": [
+          {
+            "source_line_reference": "items[0]",
+            "us_hts_code": "6109100040",
+            "classification_reviewed": true,
+            "value_usd": "10000.00",
+            "base_rate": 0.165,
+            "preference_valid": true,
+            "additional_reviewed": true,
+            "base_duty": "1650.00",
+            "additional_duties": "0.00",
+            "additional_components": [],
+            "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+          }
+        ],
+        "reference_tariffs": [],
+        "financial_controls": {
+          "date_valid": true,
+          "in_us": true,
+          "values_complete": true,
+          "coverage_complete": true,
+          "additional_tariffs_complete": true,
+          "mpf_applicability_complete": true,
+          "hmf_applicability_complete": true,
+          "unsupported_component": false
+        },
+        "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+        "landed_cost_complete": false,
+        "manual_broker_review_required": true,
+        "customs_submission_enabled": false,
+        "customs_release_status": "not_requested"
+      },
+      "rules_snapshot": {
+        "version": "us-customs-2026-11-18-v1",
+        "jurisdiction": "US",
+        "currency": "USD",
+        "hts_revision": "2026 HTS Revision 23",
+        "valid_from": "2026-11-10",
+        "verified_through": "2026-11-18",
+        "tariffs": [
+          {
+            "code": "6109100040",
+            "description": "Women's cotton knitted T-shirt",
+            "normal_rate": 0.165,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+          },
+          {
+            "code": "6110202079",
+            "description": "Women's cotton knitted pullover, other",
+            "normal_rate": 0.165,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=61102020"
+          },
+          {
+            "code": "6912004400",
+            "description": "Non-porcelain ceramic mugs and other steins",
+            "normal_rate": 0.1,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=69120044"
+          },
+          {
+            "code": "4202923120",
+            "description": "Man-made textile outer-surface backpack",
+            "normal_rate": 0.176,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=42029231"
+          }
+        ],
+        "mpf": {
+          "rate": 0.003464,
+          "minimum": 34.58,
+          "maximum": 670.86,
+          "manual_surcharge": 4.15,
+          "valid_from": "2026-10-01",
+          "valid_to": "2027-09-30",
+          "source": "https://www.govinfo.gov/content/pkg/FR-2026-07-31/html/2026-15530.htm"
+        },
+        "hmf": {
+          "rate": 0.00125,
+          "source": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.24",
+          "policy": "Applies only to reviewed, non-exempt commercial cargo unloaded from a vessel at a covered port; no HMF for air/land. Applicability is not inferred solely from a place name."
+        },
+        "additional_tariffs": {
+          "policy": "No flat additional tariff is assumed. Verify origin, entry date, Chapter 99, current Section 301/232/338 measures, exclusions and AD/CVD scope. Apply only separately reviewed dated ad-valorem components, or an explicit documented none-applicable decision. Unknown is not zero.",
+          "current_action_source": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations",
+          "historical_ieepa_source": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/40b11c9",
+          "historical_ieepa_note": "Historical IEEPA rates printed in older rulings must not be copied into a current assessment."
+        },
+        "scope": "Selected four ordinary-goods ad-valorem classifications and reviewed formal U.S. consumption entries. Specific/compound duties, quotas, excise, AD/CVD calculations, postal/informal entries and special programs require a separate supported assessment. No blanket GST/VAT is added. Brokerage, bonds, storage and delivery are separate and unknown unless documented.",
+        "sources": {
+          "hts": "https://hts.usitc.gov/",
+          "mpf_regulation": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.23",
+          "valuation": "https://www.ecfr.gov/current/title-19/chapter-I/part-152/subpart-E"
+        }
+      },
+      "checks": {
+        "invoice_arithmetic": {
+          "reconciles": true
+        },
+        "row_arithmetic_issues": [],
+        "quantity_check": {
+          "status": "candidate_quantity_match"
+        },
+        "weight_check": {
+          "status": "candidate_gross_weight_match"
+        },
+        "package_check": {
+          "status": "candidate_package_count_match"
+        },
+        "route_check": {
+          "status": "candidate_port_text_match"
+        },
+        "party_check": [
+          {
+            "status": "candidate_party_name_match"
+          },
+          {
+            "status": "candidate_party_name_match"
+          }
+        ]
+      },
+      "source_manifest": []
+    },
+    {
+      "case_reference": "invoice_conflict",
+      "invoice": {
+        "document_number": "CONTROL-CI",
+        "document_date": "2026-11-18",
+        "shipment_reference": "CONTROL-SHIP",
+        "invoice_total": 10000,
+        "currency": "USD",
+        "destination_country": "US",
+        "country_of_origin": "PE",
+        "total_units": 100,
+        "total_unit_label": "PCS",
+        "net_weight": 75,
+        "gross_weight": 90,
+        "items": [
+          {
+            "description": "Controlled cotton T-shirt test vector",
+            "sku": "CONTROL-TEE",
+            "quantity": 100,
+            "unit": "PCS",
+            "unit_price": 100,
+            "line_amount": 10000,
+            "line_kind": "goods",
+            "country_of_origin": "PE"
+          }
+        ]
+      },
+      "packing": {
+        "document_number": "CONTROL-PL",
+        "shipment_reference": "CONTROL-SHIP"
+      },
+      "transport": {
+        "document_number": "CONTROL-AWB",
+        "shipment_reference": "CONTROL-SHIP"
+      },
+      "document_counts": {
+        "invoices": 1,
+        "packing_lists": 1,
+        "transport_documents": 1,
+        "origin_documents": 0
+      },
+      "goods": [
+        {
+          "line_reference": "items[0]",
+          "source": {
+            "description": "Controlled cotton T-shirt test vector",
+            "sku": "CONTROL-TEE",
+            "quantity": 100,
+            "unit": "PCS",
+            "unit_price": 100,
+            "line_amount": 10000,
+            "line_kind": "goods",
+            "country_of_origin": "PE"
+          },
+          "source_file": "controlled-input.json"
+        }
+      ],
+      "assessment": {
+        "reference_only": false,
+        "entry_date": "2026-11-18",
+        "entry_type": "formal",
+        "currency": "USD",
+        "transport_mode": "air",
+        "ordinary_commercial_goods": true,
+        "valuation_reviewed": true,
+        "valuation_evidence_ref": "controlled arithmetic fixture",
+        "consignment_aggregation_reviewed": true,
+        "trade_remedy_reviewed": true,
+        "trade_remedy_evidence_ref": "controlled applicability fixture",
+        "fee_applicability_reviewed": true,
+        "mpf_exempt": false,
+        "automated_entry": true,
+        "hmf_applicable": false,
+        "hmf_evidence_ref": "controlled mode fixture",
+        "product_compliance_reviewed": true,
+        "product_compliance_evidence_ref": "controlled eligibility fixture",
+        "customs_value_total": 10000,
+        "lines": [
+          {
+            "source_line_reference": "items[0]",
+            "customs_value": 10000,
+            "us_hts_code": "6109100040",
+            "classification_reviewed": true,
+            "preference_decision": "normal_rate_no_preference_claim",
+            "no_additional_tariffs_confirmed": true,
+            "additional_components": []
+          }
+        ]
+      },
+      "charges": {
+        "case_reference": "air_tshirt",
+        "currency": "USD",
+        "rules_version": "us-customs-2026-11-18-v1",
+        "record_kind": "shipment_assessment",
+        "status": "preparation_estimate_ready",
+        "entry_date": "2026-11-18",
+        "customs_value_usd": "10000.00",
+        "base_duty": "1650.00",
+        "additional_duties": "0.00",
+        "mpf": "34.64",
+        "hmf": "0.00",
+        "statutory_total": "1684.64",
+        "line_calculations": [
+          {
+            "source_line_reference": "items[0]",
+            "us_hts_code": "6109100040",
+            "classification_reviewed": true,
+            "value_usd": "10000.00",
+            "base_rate": 0.165,
+            "preference_valid": true,
+            "additional_reviewed": true,
+            "base_duty": "1650.00",
+            "additional_duties": "0.00",
+            "additional_components": [],
+            "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+          }
+        ],
+        "reference_tariffs": [],
+        "financial_controls": {
+          "date_valid": true,
+          "in_us": true,
+          "values_complete": true,
+          "coverage_complete": true,
+          "additional_tariffs_complete": true,
+          "mpf_applicability_complete": true,
+          "hmf_applicability_complete": true,
+          "unsupported_component": false
+        },
+        "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+        "landed_cost_complete": false,
+        "manual_broker_review_required": true,
+        "customs_submission_enabled": false,
+        "customs_release_status": "not_requested"
+      },
+      "rules_snapshot": {
+        "version": "us-customs-2026-11-18-v1",
+        "jurisdiction": "US",
+        "currency": "USD",
+        "hts_revision": "2026 HTS Revision 23",
+        "valid_from": "2026-11-10",
+        "verified_through": "2026-11-18",
+        "tariffs": [
+          {
+            "code": "6109100040",
+            "description": "Women's cotton knitted T-shirt",
+            "normal_rate": 0.165,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+          },
+          {
+            "code": "6110202079",
+            "description": "Women's cotton knitted pullover, other",
+            "normal_rate": 0.165,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=61102020"
+          },
+          {
+            "code": "6912004400",
+            "description": "Non-porcelain ceramic mugs and other steins",
+            "normal_rate": 0.1,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=69120044"
+          },
+          {
+            "code": "4202923120",
+            "description": "Man-made textile outer-surface backpack",
+            "normal_rate": 0.176,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=42029231"
+          }
+        ],
+        "mpf": {
+          "rate": 0.003464,
+          "minimum": 34.58,
+          "maximum": 670.86,
+          "manual_surcharge": 4.15,
+          "valid_from": "2026-10-01",
+          "valid_to": "2027-09-30",
+          "source": "https://www.govinfo.gov/content/pkg/FR-2026-07-31/html/2026-15530.htm"
+        },
+        "hmf": {
+          "rate": 0.00125,
+          "source": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.24",
+          "policy": "Applies only to reviewed, non-exempt commercial cargo unloaded from a vessel at a covered port; no HMF for air/land. Applicability is not inferred solely from a place name."
+        },
+        "additional_tariffs": {
+          "policy": "No flat additional tariff is assumed. Verify origin, entry date, Chapter 99, current Section 301/232/338 measures, exclusions and AD/CVD scope. Apply only separately reviewed dated ad-valorem components, or an explicit documented none-applicable decision. Unknown is not zero.",
+          "current_action_source": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations",
+          "historical_ieepa_source": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/40b11c9",
+          "historical_ieepa_note": "Historical IEEPA rates printed in older rulings must not be copied into a current assessment."
+        },
+        "scope": "Selected four ordinary-goods ad-valorem classifications and reviewed formal U.S. consumption entries. Specific/compound duties, quotas, excise, AD/CVD calculations, postal/informal entries and special programs require a separate supported assessment. No blanket GST/VAT is added. Brokerage, bonds, storage and delivery are separate and unknown unless documented.",
+        "sources": {
+          "hts": "https://hts.usitc.gov/",
+          "mpf_regulation": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.23",
+          "valuation": "https://www.ecfr.gov/current/title-19/chapter-I/part-152/subpart-E"
+        }
+      },
+      "checks": {
+        "invoice_arithmetic": {
+          "reconciles": false
+        },
+        "row_arithmetic_issues": [],
+        "quantity_check": {
+          "status": "candidate_quantity_match"
+        },
+        "weight_check": {
+          "status": "candidate_gross_weight_match"
+        },
+        "package_check": {
+          "status": "candidate_package_count_match"
+        },
+        "route_check": {
+          "status": "candidate_port_text_match"
+        },
+        "party_check": [
+          {
+            "status": "candidate_party_name_match"
+          },
+          {
+            "status": "candidate_party_name_match"
+          }
+        ]
+      },
+      "source_manifest": []
+    },
+    {
+      "case_reference": "linked_quantity_conflict",
+      "invoice": {
+        "document_number": "CONTROL-CI",
+        "document_date": "2026-11-18",
+        "shipment_reference": "CONTROL-SHIP",
+        "invoice_total": 10000,
+        "currency": "USD",
+        "destination_country": "US",
+        "country_of_origin": "PE",
+        "total_units": 100,
+        "total_unit_label": "PCS",
+        "net_weight": 75,
+        "gross_weight": 90,
+        "items": [
+          {
+            "description": "Controlled cotton T-shirt test vector",
+            "sku": "CONTROL-TEE",
+            "quantity": 100,
+            "unit": "PCS",
+            "unit_price": 100,
+            "line_amount": 10000,
+            "line_kind": "goods",
+            "country_of_origin": "PE"
+          }
+        ]
+      },
+      "packing": {
+        "document_number": "CONTROL-PL",
+        "shipment_reference": "CONTROL-SHIP"
+      },
+      "transport": {
+        "document_number": "CONTROL-AWB",
+        "shipment_reference": "CONTROL-SHIP"
+      },
+      "document_counts": {
+        "invoices": 1,
+        "packing_lists": 1,
+        "transport_documents": 1,
+        "origin_documents": 0
+      },
+      "goods": [
+        {
+          "line_reference": "items[0]",
+          "source": {
+            "description": "Controlled cotton T-shirt test vector",
+            "sku": "CONTROL-TEE",
+            "quantity": 100,
+            "unit": "PCS",
+            "unit_price": 100,
+            "line_amount": 10000,
+            "line_kind": "goods",
+            "country_of_origin": "PE"
+          },
+          "source_file": "controlled-input.json"
+        }
+      ],
+      "assessment": {
+        "reference_only": false,
+        "entry_date": "2026-11-18",
+        "entry_type": "formal",
+        "currency": "USD",
+        "transport_mode": "air",
+        "ordinary_commercial_goods": true,
+        "valuation_reviewed": true,
+        "valuation_evidence_ref": "controlled arithmetic fixture",
+        "consignment_aggregation_reviewed": true,
+        "trade_remedy_reviewed": true,
+        "trade_remedy_evidence_ref": "controlled applicability fixture",
+        "fee_applicability_reviewed": true,
+        "mpf_exempt": false,
+        "automated_entry": true,
+        "hmf_applicable": false,
+        "hmf_evidence_ref": "controlled mode fixture",
+        "product_compliance_reviewed": true,
+        "product_compliance_evidence_ref": "controlled eligibility fixture",
+        "customs_value_total": 10000,
+        "lines": [
+          {
+            "source_line_reference": "items[0]",
+            "customs_value": 10000,
+            "us_hts_code": "6109100040",
+            "classification_reviewed": true,
+            "preference_decision": "normal_rate_no_preference_claim",
+            "no_additional_tariffs_confirmed": true,
+            "additional_components": []
+          }
+        ]
+      },
+      "charges": {
+        "case_reference": "air_tshirt",
+        "currency": "USD",
+        "rules_version": "us-customs-2026-11-18-v1",
+        "record_kind": "shipment_assessment",
+        "status": "preparation_estimate_ready",
+        "entry_date": "2026-11-18",
+        "customs_value_usd": "10000.00",
+        "base_duty": "1650.00",
+        "additional_duties": "0.00",
+        "mpf": "34.64",
+        "hmf": "0.00",
+        "statutory_total": "1684.64",
+        "line_calculations": [
+          {
+            "source_line_reference": "items[0]",
+            "us_hts_code": "6109100040",
+            "classification_reviewed": true,
+            "value_usd": "10000.00",
+            "base_rate": 0.165,
+            "preference_valid": true,
+            "additional_reviewed": true,
+            "base_duty": "1650.00",
+            "additional_duties": "0.00",
+            "additional_components": [],
+            "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+          }
+        ],
+        "reference_tariffs": [],
+        "financial_controls": {
+          "date_valid": true,
+          "in_us": true,
+          "values_complete": true,
+          "coverage_complete": true,
+          "additional_tariffs_complete": true,
+          "mpf_applicability_complete": true,
+          "hmf_applicability_complete": true,
+          "unsupported_component": false
+        },
+        "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+        "landed_cost_complete": false,
+        "manual_broker_review_required": true,
+        "customs_submission_enabled": false,
+        "customs_release_status": "not_requested"
+      },
+      "rules_snapshot": {
+        "version": "us-customs-2026-11-18-v1",
+        "jurisdiction": "US",
+        "currency": "USD",
+        "hts_revision": "2026 HTS Revision 23",
+        "valid_from": "2026-11-10",
+        "verified_through": "2026-11-18",
+        "tariffs": [
+          {
+            "code": "6109100040",
+            "description": "Women's cotton knitted T-shirt",
+            "normal_rate": 0.165,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+          },
+          {
+            "code": "6110202079",
+            "description": "Women's cotton knitted pullover, other",
+            "normal_rate": 0.165,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=61102020"
+          },
+          {
+            "code": "6912004400",
+            "description": "Non-porcelain ceramic mugs and other steins",
+            "normal_rate": 0.1,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=69120044"
+          },
+          {
+            "code": "4202923120",
+            "description": "Man-made textile outer-surface backpack",
+            "normal_rate": 0.176,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=42029231"
+          }
+        ],
+        "mpf": {
+          "rate": 0.003464,
+          "minimum": 34.58,
+          "maximum": 670.86,
+          "manual_surcharge": 4.15,
+          "valid_from": "2026-10-01",
+          "valid_to": "2027-09-30",
+          "source": "https://www.govinfo.gov/content/pkg/FR-2026-07-31/html/2026-15530.htm"
+        },
+        "hmf": {
+          "rate": 0.00125,
+          "source": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.24",
+          "policy": "Applies only to reviewed, non-exempt commercial cargo unloaded from a vessel at a covered port; no HMF for air/land. Applicability is not inferred solely from a place name."
+        },
+        "additional_tariffs": {
+          "policy": "No flat additional tariff is assumed. Verify origin, entry date, Chapter 99, current Section 301/232/338 measures, exclusions and AD/CVD scope. Apply only separately reviewed dated ad-valorem components, or an explicit documented none-applicable decision. Unknown is not zero.",
+          "current_action_source": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations",
+          "historical_ieepa_source": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/40b11c9",
+          "historical_ieepa_note": "Historical IEEPA rates printed in older rulings must not be copied into a current assessment."
+        },
+        "scope": "Selected four ordinary-goods ad-valorem classifications and reviewed formal U.S. consumption entries. Specific/compound duties, quotas, excise, AD/CVD calculations, postal/informal entries and special programs require a separate supported assessment. No blanket GST/VAT is added. Brokerage, bonds, storage and delivery are separate and unknown unless documented.",
+        "sources": {
+          "hts": "https://hts.usitc.gov/",
+          "mpf_regulation": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.23",
+          "valuation": "https://www.ecfr.gov/current/title-19/chapter-I/part-152/subpart-E"
+        }
+      },
+      "checks": {
+        "invoice_arithmetic": {
+          "reconciles": true
+        },
+        "row_arithmetic_issues": [],
+        "quantity_check": {
+          "status": "candidate_quantity_mismatch"
+        },
+        "weight_check": {
+          "status": "candidate_gross_weight_match"
+        },
+        "package_check": {
+          "status": "candidate_package_count_match"
+        },
+        "route_check": {
+          "status": "candidate_port_text_match"
+        },
+        "party_check": [
+          {
+            "status": "candidate_party_name_match"
+          },
+          {
+            "status": "candidate_party_name_match"
+          }
+        ]
+      },
+      "source_manifest": []
+    },
+    {
+      "case_reference": "unlinked_quantity_review",
+      "invoice": {
+        "document_number": "CONTROL-CI",
+        "document_date": "2026-11-18",
+        "shipment_reference": "CONTROL-SHIP",
+        "invoice_total": 10000,
+        "currency": "USD",
+        "destination_country": "US",
+        "country_of_origin": "PE",
+        "total_units": 100,
+        "total_unit_label": "PCS",
+        "net_weight": 75,
+        "gross_weight": 90,
+        "items": [
+          {
+            "description": "Controlled cotton T-shirt test vector",
+            "sku": "CONTROL-TEE",
+            "quantity": 100,
+            "unit": "PCS",
+            "unit_price": 100,
+            "line_amount": 10000,
+            "line_kind": "goods",
+            "country_of_origin": "PE"
+          }
+        ]
+      },
+      "packing": {
+        "document_number": "CONTROL-PL",
+        "shipment_reference": "UNRELATED"
+      },
+      "transport": {
+        "document_number": "CONTROL-AWB",
+        "shipment_reference": "CONTROL-SHIP"
+      },
+      "document_counts": {
+        "invoices": 1,
+        "packing_lists": 1,
+        "transport_documents": 1,
+        "origin_documents": 0
+      },
+      "goods": [
+        {
+          "line_reference": "items[0]",
+          "source": {
+            "description": "Controlled cotton T-shirt test vector",
+            "sku": "CONTROL-TEE",
+            "quantity": 100,
+            "unit": "PCS",
+            "unit_price": 100,
+            "line_amount": 10000,
+            "line_kind": "goods",
+            "country_of_origin": "PE"
+          },
+          "source_file": "controlled-input.json"
+        }
+      ],
+      "assessment": {
+        "reference_only": false,
+        "entry_date": "2026-11-18",
+        "entry_type": "formal",
+        "currency": "USD",
+        "transport_mode": "air",
+        "ordinary_commercial_goods": true,
+        "valuation_reviewed": true,
+        "valuation_evidence_ref": "controlled arithmetic fixture",
+        "consignment_aggregation_reviewed": true,
+        "trade_remedy_reviewed": true,
+        "trade_remedy_evidence_ref": "controlled applicability fixture",
+        "fee_applicability_reviewed": true,
+        "mpf_exempt": false,
+        "automated_entry": true,
+        "hmf_applicable": false,
+        "hmf_evidence_ref": "controlled mode fixture",
+        "product_compliance_reviewed": true,
+        "product_compliance_evidence_ref": "controlled eligibility fixture",
+        "customs_value_total": 10000,
+        "lines": [
+          {
+            "source_line_reference": "items[0]",
+            "customs_value": 10000,
+            "us_hts_code": "6109100040",
+            "classification_reviewed": true,
+            "preference_decision": "normal_rate_no_preference_claim",
+            "no_additional_tariffs_confirmed": true,
+            "additional_components": []
+          }
+        ]
+      },
+      "charges": {
+        "case_reference": "air_tshirt",
+        "currency": "USD",
+        "rules_version": "us-customs-2026-11-18-v1",
+        "record_kind": "shipment_assessment",
+        "status": "preparation_estimate_ready",
+        "entry_date": "2026-11-18",
+        "customs_value_usd": "10000.00",
+        "base_duty": "1650.00",
+        "additional_duties": "0.00",
+        "mpf": "34.64",
+        "hmf": "0.00",
+        "statutory_total": "1684.64",
+        "line_calculations": [
+          {
+            "source_line_reference": "items[0]",
+            "us_hts_code": "6109100040",
+            "classification_reviewed": true,
+            "value_usd": "10000.00",
+            "base_rate": 0.165,
+            "preference_valid": true,
+            "additional_reviewed": true,
+            "base_duty": "1650.00",
+            "additional_duties": "0.00",
+            "additional_components": [],
+            "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+          }
+        ],
+        "reference_tariffs": [],
+        "financial_controls": {
+          "date_valid": true,
+          "in_us": true,
+          "values_complete": true,
+          "coverage_complete": true,
+          "additional_tariffs_complete": true,
+          "mpf_applicability_complete": true,
+          "hmf_applicability_complete": true,
+          "unsupported_component": false
+        },
+        "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+        "landed_cost_complete": false,
+        "manual_broker_review_required": true,
+        "customs_submission_enabled": false,
+        "customs_release_status": "not_requested"
+      },
+      "rules_snapshot": {
+        "version": "us-customs-2026-11-18-v1",
+        "jurisdiction": "US",
+        "currency": "USD",
+        "hts_revision": "2026 HTS Revision 23",
+        "valid_from": "2026-11-10",
+        "verified_through": "2026-11-18",
+        "tariffs": [
+          {
+            "code": "6109100040",
+            "description": "Women's cotton knitted T-shirt",
+            "normal_rate": 0.165,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+          },
+          {
+            "code": "6110202079",
+            "description": "Women's cotton knitted pullover, other",
+            "normal_rate": 0.165,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=61102020"
+          },
+          {
+            "code": "6912004400",
+            "description": "Non-porcelain ceramic mugs and other steins",
+            "normal_rate": 0.1,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=69120044"
+          },
+          {
+            "code": "4202923120",
+            "description": "Man-made textile outer-surface backpack",
+            "normal_rate": 0.176,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=42029231"
+          }
+        ],
+        "mpf": {
+          "rate": 0.003464,
+          "minimum": 34.58,
+          "maximum": 670.86,
+          "manual_surcharge": 4.15,
+          "valid_from": "2026-10-01",
+          "valid_to": "2027-09-30",
+          "source": "https://www.govinfo.gov/content/pkg/FR-2026-07-31/html/2026-15530.htm"
+        },
+        "hmf": {
+          "rate": 0.00125,
+          "source": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.24",
+          "policy": "Applies only to reviewed, non-exempt commercial cargo unloaded from a vessel at a covered port; no HMF for air/land. Applicability is not inferred solely from a place name."
+        },
+        "additional_tariffs": {
+          "policy": "No flat additional tariff is assumed. Verify origin, entry date, Chapter 99, current Section 301/232/338 measures, exclusions and AD/CVD scope. Apply only separately reviewed dated ad-valorem components, or an explicit documented none-applicable decision. Unknown is not zero.",
+          "current_action_source": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations",
+          "historical_ieepa_source": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/40b11c9",
+          "historical_ieepa_note": "Historical IEEPA rates printed in older rulings must not be copied into a current assessment."
+        },
+        "scope": "Selected four ordinary-goods ad-valorem classifications and reviewed formal U.S. consumption entries. Specific/compound duties, quotas, excise, AD/CVD calculations, postal/informal entries and special programs require a separate supported assessment. No blanket GST/VAT is added. Brokerage, bonds, storage and delivery are separate and unknown unless documented.",
+        "sources": {
+          "hts": "https://hts.usitc.gov/",
+          "mpf_regulation": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.23",
+          "valuation": "https://www.ecfr.gov/current/title-19/chapter-I/part-152/subpart-E"
+        }
+      },
+      "checks": {
+        "invoice_arithmetic": {
+          "reconciles": true
+        },
+        "row_arithmetic_issues": [],
+        "quantity_check": {
+          "status": "candidate_quantity_mismatch"
+        },
+        "weight_check": {
+          "status": "candidate_gross_weight_match"
+        },
+        "package_check": {
+          "status": "candidate_package_count_match"
+        },
+        "route_check": {
+          "status": "candidate_port_text_match"
+        },
+        "party_check": [
+          {
+            "status": "candidate_party_name_match"
+          },
+          {
+            "status": "candidate_party_name_match"
+          }
+        ]
+      },
+      "source_manifest": []
+    },
+    {
+      "case_reference": "printed_price_rounding",
+      "invoice": {
+        "document_number": "CONTROL-CI",
+        "document_date": "2026-11-18",
+        "shipment_reference": "CONTROL-SHIP",
+        "invoice_total": 10000,
+        "currency": "USD",
+        "destination_country": "US",
+        "country_of_origin": "PE",
+        "total_units": 100,
+        "total_unit_label": "PCS",
+        "net_weight": 75,
+        "gross_weight": 90,
+        "items": [
+          {
+            "description": "Controlled cotton T-shirt test vector",
+            "sku": "CONTROL-TEE",
+            "quantity": 100,
+            "unit": "PCS",
+            "unit_price": 100,
+            "line_amount": 10000,
+            "line_kind": "goods",
+            "country_of_origin": "PE"
+          }
+        ]
+      },
+      "packing": {
+        "document_number": "CONTROL-PL",
+        "shipment_reference": "CONTROL-SHIP"
+      },
+      "transport": {
+        "document_number": "CONTROL-AWB",
+        "shipment_reference": "CONTROL-SHIP"
+      },
+      "document_counts": {
+        "invoices": 1,
+        "packing_lists": 1,
+        "transport_documents": 1,
+        "origin_documents": 0
+      },
+      "goods": [
+        {
+          "line_reference": "items[0]",
+          "source": {
+            "description": "Controlled cotton T-shirt test vector",
+            "sku": "CONTROL-TEE",
+            "quantity": 100,
+            "unit": "PCS",
+            "unit_price": 100,
+            "line_amount": 10000,
+            "line_kind": "goods",
+            "country_of_origin": "PE"
+          },
+          "source_file": "controlled-input.json"
+        }
+      ],
+      "assessment": {
+        "reference_only": false,
+        "entry_date": "2026-11-18",
+        "entry_type": "formal",
+        "currency": "USD",
+        "transport_mode": "air",
+        "ordinary_commercial_goods": true,
+        "valuation_reviewed": true,
+        "valuation_evidence_ref": "controlled arithmetic fixture",
+        "consignment_aggregation_reviewed": true,
+        "trade_remedy_reviewed": true,
+        "trade_remedy_evidence_ref": "controlled applicability fixture",
+        "fee_applicability_reviewed": true,
+        "mpf_exempt": false,
+        "automated_entry": true,
+        "hmf_applicable": false,
+        "hmf_evidence_ref": "controlled mode fixture",
+        "product_compliance_reviewed": true,
+        "product_compliance_evidence_ref": "controlled eligibility fixture",
+        "customs_value_total": 10000,
+        "lines": [
+          {
+            "source_line_reference": "items[0]",
+            "customs_value": 10000,
+            "us_hts_code": "6109100040",
+            "classification_reviewed": true,
+            "preference_decision": "normal_rate_no_preference_claim",
+            "no_additional_tariffs_confirmed": true,
+            "additional_components": []
+          }
+        ]
+      },
+      "charges": {
+        "case_reference": "air_tshirt",
+        "currency": "USD",
+        "rules_version": "us-customs-2026-11-18-v1",
+        "record_kind": "shipment_assessment",
+        "status": "preparation_estimate_ready",
+        "entry_date": "2026-11-18",
+        "customs_value_usd": "10000.00",
+        "base_duty": "1650.00",
+        "additional_duties": "0.00",
+        "mpf": "34.64",
+        "hmf": "0.00",
+        "statutory_total": "1684.64",
+        "line_calculations": [
+          {
+            "source_line_reference": "items[0]",
+            "us_hts_code": "6109100040",
+            "classification_reviewed": true,
+            "value_usd": "10000.00",
+            "base_rate": 0.165,
+            "preference_valid": true,
+            "additional_reviewed": true,
+            "base_duty": "1650.00",
+            "additional_duties": "0.00",
+            "additional_components": [],
+            "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+          }
+        ],
+        "reference_tariffs": [],
+        "financial_controls": {
+          "date_valid": true,
+          "in_us": true,
+          "values_complete": true,
+          "coverage_complete": true,
+          "additional_tariffs_complete": true,
+          "mpf_applicability_complete": true,
+          "hmf_applicability_complete": true,
+          "unsupported_component": false
+        },
+        "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+        "landed_cost_complete": false,
+        "manual_broker_review_required": true,
+        "customs_submission_enabled": false,
+        "customs_release_status": "not_requested"
+      },
+      "rules_snapshot": {
+        "version": "us-customs-2026-11-18-v1",
+        "jurisdiction": "US",
+        "currency": "USD",
+        "hts_revision": "2026 HTS Revision 23",
+        "valid_from": "2026-11-10",
+        "verified_through": "2026-11-18",
+        "tariffs": [
+          {
+            "code": "6109100040",
+            "description": "Women's cotton knitted T-shirt",
+            "normal_rate": 0.165,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+          },
+          {
+            "code": "6110202079",
+            "description": "Women's cotton knitted pullover, other",
+            "normal_rate": 0.165,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=61102020"
+          },
+          {
+            "code": "6912004400",
+            "description": "Non-porcelain ceramic mugs and other steins",
+            "normal_rate": 0.1,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=69120044"
+          },
+          {
+            "code": "4202923120",
+            "description": "Man-made textile outer-surface backpack",
+            "normal_rate": 0.176,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=42029231"
+          }
+        ],
+        "mpf": {
+          "rate": 0.003464,
+          "minimum": 34.58,
+          "maximum": 670.86,
+          "manual_surcharge": 4.15,
+          "valid_from": "2026-10-01",
+          "valid_to": "2027-09-30",
+          "source": "https://www.govinfo.gov/content/pkg/FR-2026-07-31/html/2026-15530.htm"
+        },
+        "hmf": {
+          "rate": 0.00125,
+          "source": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.24",
+          "policy": "Applies only to reviewed, non-exempt commercial cargo unloaded from a vessel at a covered port; no HMF for air/land. Applicability is not inferred solely from a place name."
+        },
+        "additional_tariffs": {
+          "policy": "No flat additional tariff is assumed. Verify origin, entry date, Chapter 99, current Section 301/232/338 measures, exclusions and AD/CVD scope. Apply only separately reviewed dated ad-valorem components, or an explicit documented none-applicable decision. Unknown is not zero.",
+          "current_action_source": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations",
+          "historical_ieepa_source": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/40b11c9",
+          "historical_ieepa_note": "Historical IEEPA rates printed in older rulings must not be copied into a current assessment."
+        },
+        "scope": "Selected four ordinary-goods ad-valorem classifications and reviewed formal U.S. consumption entries. Specific/compound duties, quotas, excise, AD/CVD calculations, postal/informal entries and special programs require a separate supported assessment. No blanket GST/VAT is added. Brokerage, bonds, storage and delivery are separate and unknown unless documented.",
+        "sources": {
+          "hts": "https://hts.usitc.gov/",
+          "mpf_regulation": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.23",
+          "valuation": "https://www.ecfr.gov/current/title-19/chapter-I/part-152/subpart-E"
+        }
+      },
+      "checks": {
+        "invoice_arithmetic": {
+          "reconciles": true
+        },
+        "row_arithmetic_issues": [
+          {
+            "status": "possible_printed_price_rounding"
+          }
+        ],
+        "quantity_check": {
+          "status": "candidate_quantity_match"
+        },
+        "weight_check": {
+          "status": "candidate_gross_weight_match"
+        },
+        "package_check": {
+          "status": "candidate_package_count_match"
+        },
+        "route_check": {
+          "status": "candidate_port_text_match"
+        },
+        "party_check": [
+          {
+            "status": "candidate_party_name_match"
+          },
+          {
+            "status": "candidate_party_name_match"
+          }
+        ]
+      },
+      "source_manifest": []
+    },
+    {
+      "case_reference": "net_greater_gross",
+      "invoice": {
+        "document_number": "CONTROL-CI",
+        "document_date": "2026-11-18",
+        "shipment_reference": "CONTROL-SHIP",
+        "invoice_total": 10000,
+        "currency": "USD",
+        "destination_country": "US",
+        "country_of_origin": "PE",
+        "total_units": 100,
+        "total_unit_label": "PCS",
+        "net_weight": 100,
+        "gross_weight": 90,
+        "items": [
+          {
+            "description": "Controlled cotton T-shirt test vector",
+            "sku": "CONTROL-TEE",
+            "quantity": 100,
+            "unit": "PCS",
+            "unit_price": 100,
+            "line_amount": 10000,
+            "line_kind": "goods",
+            "country_of_origin": "PE"
+          }
+        ]
+      },
+      "packing": {
+        "document_number": "CONTROL-PL",
+        "shipment_reference": "CONTROL-SHIP"
+      },
+      "transport": {
+        "document_number": "CONTROL-AWB",
+        "shipment_reference": "CONTROL-SHIP"
+      },
+      "document_counts": {
+        "invoices": 1,
+        "packing_lists": 1,
+        "transport_documents": 1,
+        "origin_documents": 0
+      },
+      "goods": [
+        {
+          "line_reference": "items[0]",
+          "source": {
+            "description": "Controlled cotton T-shirt test vector",
+            "sku": "CONTROL-TEE",
+            "quantity": 100,
+            "unit": "PCS",
+            "unit_price": 100,
+            "line_amount": 10000,
+            "line_kind": "goods",
+            "country_of_origin": "PE"
+          },
+          "source_file": "controlled-input.json"
+        }
+      ],
+      "assessment": {
+        "reference_only": false,
+        "entry_date": "2026-11-18",
+        "entry_type": "formal",
+        "currency": "USD",
+        "transport_mode": "air",
+        "ordinary_commercial_goods": true,
+        "valuation_reviewed": true,
+        "valuation_evidence_ref": "controlled arithmetic fixture",
+        "consignment_aggregation_reviewed": true,
+        "trade_remedy_reviewed": true,
+        "trade_remedy_evidence_ref": "controlled applicability fixture",
+        "fee_applicability_reviewed": true,
+        "mpf_exempt": false,
+        "automated_entry": true,
+        "hmf_applicable": false,
+        "hmf_evidence_ref": "controlled mode fixture",
+        "product_compliance_reviewed": true,
+        "product_compliance_evidence_ref": "controlled eligibility fixture",
+        "customs_value_total": 10000,
+        "lines": [
+          {
+            "source_line_reference": "items[0]",
+            "customs_value": 10000,
+            "us_hts_code": "6109100040",
+            "classification_reviewed": true,
+            "preference_decision": "normal_rate_no_preference_claim",
+            "no_additional_tariffs_confirmed": true,
+            "additional_components": []
+          }
+        ]
+      },
+      "charges": {
+        "case_reference": "air_tshirt",
+        "currency": "USD",
+        "rules_version": "us-customs-2026-11-18-v1",
+        "record_kind": "shipment_assessment",
+        "status": "preparation_estimate_ready",
+        "entry_date": "2026-11-18",
+        "customs_value_usd": "10000.00",
+        "base_duty": "1650.00",
+        "additional_duties": "0.00",
+        "mpf": "34.64",
+        "hmf": "0.00",
+        "statutory_total": "1684.64",
+        "line_calculations": [
+          {
+            "source_line_reference": "items[0]",
+            "us_hts_code": "6109100040",
+            "classification_reviewed": true,
+            "value_usd": "10000.00",
+            "base_rate": 0.165,
+            "preference_valid": true,
+            "additional_reviewed": true,
+            "base_duty": "1650.00",
+            "additional_duties": "0.00",
+            "additional_components": [],
+            "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+          }
+        ],
+        "reference_tariffs": [],
+        "financial_controls": {
+          "date_valid": true,
+          "in_us": true,
+          "values_complete": true,
+          "coverage_complete": true,
+          "additional_tariffs_complete": true,
+          "mpf_applicability_complete": true,
+          "hmf_applicability_complete": true,
+          "unsupported_component": false
+        },
+        "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+        "landed_cost_complete": false,
+        "manual_broker_review_required": true,
+        "customs_submission_enabled": false,
+        "customs_release_status": "not_requested"
+      },
+      "rules_snapshot": {
+        "version": "us-customs-2026-11-18-v1",
+        "jurisdiction": "US",
+        "currency": "USD",
+        "hts_revision": "2026 HTS Revision 23",
+        "valid_from": "2026-11-10",
+        "verified_through": "2026-11-18",
+        "tariffs": [
+          {
+            "code": "6109100040",
+            "description": "Women's cotton knitted T-shirt",
+            "normal_rate": 0.165,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+          },
+          {
+            "code": "6110202079",
+            "description": "Women's cotton knitted pullover, other",
+            "normal_rate": 0.165,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=61102020"
+          },
+          {
+            "code": "6912004400",
+            "description": "Non-porcelain ceramic mugs and other steins",
+            "normal_rate": 0.1,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=69120044"
+          },
+          {
+            "code": "4202923120",
+            "description": "Man-made textile outer-surface backpack",
+            "normal_rate": 0.176,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=42029231"
+          }
+        ],
+        "mpf": {
+          "rate": 0.003464,
+          "minimum": 34.58,
+          "maximum": 670.86,
+          "manual_surcharge": 4.15,
+          "valid_from": "2026-10-01",
+          "valid_to": "2027-09-30",
+          "source": "https://www.govinfo.gov/content/pkg/FR-2026-07-31/html/2026-15530.htm"
+        },
+        "hmf": {
+          "rate": 0.00125,
+          "source": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.24",
+          "policy": "Applies only to reviewed, non-exempt commercial cargo unloaded from a vessel at a covered port; no HMF for air/land. Applicability is not inferred solely from a place name."
+        },
+        "additional_tariffs": {
+          "policy": "No flat additional tariff is assumed. Verify origin, entry date, Chapter 99, current Section 301/232/338 measures, exclusions and AD/CVD scope. Apply only separately reviewed dated ad-valorem components, or an explicit documented none-applicable decision. Unknown is not zero.",
+          "current_action_source": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations",
+          "historical_ieepa_source": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/40b11c9",
+          "historical_ieepa_note": "Historical IEEPA rates printed in older rulings must not be copied into a current assessment."
+        },
+        "scope": "Selected four ordinary-goods ad-valorem classifications and reviewed formal U.S. consumption entries. Specific/compound duties, quotas, excise, AD/CVD calculations, postal/informal entries and special programs require a separate supported assessment. No blanket GST/VAT is added. Brokerage, bonds, storage and delivery are separate and unknown unless documented.",
+        "sources": {
+          "hts": "https://hts.usitc.gov/",
+          "mpf_regulation": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.23",
+          "valuation": "https://www.ecfr.gov/current/title-19/chapter-I/part-152/subpart-E"
+        }
+      },
+      "checks": {
+        "invoice_arithmetic": {
+          "reconciles": true
+        },
+        "row_arithmetic_issues": [],
+        "quantity_check": {
+          "status": "candidate_quantity_match"
+        },
+        "weight_check": {
+          "status": "candidate_gross_weight_match"
+        },
+        "package_check": {
+          "status": "candidate_package_count_match"
+        },
+        "route_check": {
+          "status": "candidate_port_text_match"
+        },
+        "party_check": [
+          {
+            "status": "candidate_party_name_match"
+          },
+          {
+            "status": "candidate_party_name_match"
+          }
+        ]
+      },
+      "source_manifest": []
+    },
+    {
+      "case_reference": "additional_tariffs_unknown",
+      "invoice": {
+        "document_number": "CONTROL-CI",
+        "document_date": "2026-11-18",
+        "shipment_reference": "CONTROL-SHIP",
+        "invoice_total": 10000,
+        "currency": "USD",
+        "destination_country": "US",
+        "country_of_origin": "PE",
+        "total_units": 100,
+        "total_unit_label": "PCS",
+        "net_weight": 75,
+        "gross_weight": 90,
+        "items": [
+          {
+            "description": "Controlled cotton T-shirt test vector",
+            "sku": "CONTROL-TEE",
+            "quantity": 100,
+            "unit": "PCS",
+            "unit_price": 100,
+            "line_amount": 10000,
+            "line_kind": "goods",
+            "country_of_origin": "PE"
+          }
+        ]
+      },
+      "packing": {
+        "document_number": "CONTROL-PL",
+        "shipment_reference": "CONTROL-SHIP"
+      },
+      "transport": {
+        "document_number": "CONTROL-AWB",
+        "shipment_reference": "CONTROL-SHIP"
+      },
+      "document_counts": {
+        "invoices": 1,
+        "packing_lists": 1,
+        "transport_documents": 1,
+        "origin_documents": 0
+      },
+      "goods": [
+        {
+          "line_reference": "items[0]",
+          "source": {
+            "description": "Controlled cotton T-shirt test vector",
+            "sku": "CONTROL-TEE",
+            "quantity": 100,
+            "unit": "PCS",
+            "unit_price": 100,
+            "line_amount": 10000,
+            "line_kind": "goods",
+            "country_of_origin": "PE"
+          },
+          "source_file": "controlled-input.json"
+        }
+      ],
+      "assessment": {
+        "reference_only": false,
+        "entry_date": "2026-11-18",
+        "entry_type": "formal",
+        "currency": "USD",
+        "transport_mode": "air",
+        "ordinary_commercial_goods": true,
+        "valuation_reviewed": true,
+        "valuation_evidence_ref": "controlled arithmetic fixture",
+        "consignment_aggregation_reviewed": true,
+        "trade_remedy_reviewed": true,
+        "trade_remedy_evidence_ref": "controlled applicability fixture",
+        "fee_applicability_reviewed": true,
+        "mpf_exempt": false,
+        "automated_entry": true,
+        "hmf_applicable": false,
+        "hmf_evidence_ref": "controlled mode fixture",
+        "product_compliance_reviewed": true,
+        "product_compliance_evidence_ref": "controlled eligibility fixture",
+        "customs_value_total": 10000,
+        "lines": [
+          {
+            "source_line_reference": "items[0]",
+            "customs_value": 10000,
+            "us_hts_code": "6109100040",
+            "classification_reviewed": true,
+            "preference_decision": "normal_rate_no_preference_claim",
+            "no_additional_tariffs_confirmed": true,
+            "additional_components": []
+          }
+        ]
+      },
+      "charges": {
+        "case_reference": "air_tshirt",
+        "currency": "USD",
+        "rules_version": "us-customs-2026-11-18-v1",
+        "record_kind": "shipment_assessment",
+        "status": "preparation_estimate_ready",
+        "entry_date": "2026-11-18",
+        "customs_value_usd": "10000.00",
+        "base_duty": "1650.00",
+        "additional_duties": "0.00",
+        "mpf": "34.64",
+        "hmf": "0.00",
+        "statutory_total": null,
+        "line_calculations": [
+          {
+            "source_line_reference": "items[0]",
+            "us_hts_code": "6109100040",
+            "classification_reviewed": true,
+            "value_usd": "10000.00",
+            "base_rate": 0.165,
+            "preference_valid": true,
+            "additional_reviewed": true,
+            "base_duty": "1650.00",
+            "additional_duties": "0.00",
+            "additional_components": [],
+            "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+          }
+        ],
+        "reference_tariffs": [],
+        "financial_controls": {
+          "date_valid": true,
+          "in_us": true,
+          "values_complete": true,
+          "coverage_complete": true,
+          "additional_tariffs_complete": false,
+          "mpf_applicability_complete": true,
+          "hmf_applicability_complete": true,
+          "unsupported_component": false
+        },
+        "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+        "landed_cost_complete": false,
+        "manual_broker_review_required": true,
+        "customs_submission_enabled": false,
+        "customs_release_status": "not_requested"
+      },
+      "rules_snapshot": {
+        "version": "us-customs-2026-11-18-v1",
+        "jurisdiction": "US",
+        "currency": "USD",
+        "hts_revision": "2026 HTS Revision 23",
+        "valid_from": "2026-11-10",
+        "verified_through": "2026-11-18",
+        "tariffs": [
+          {
+            "code": "6109100040",
+            "description": "Women's cotton knitted T-shirt",
+            "normal_rate": 0.165,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+          },
+          {
+            "code": "6110202079",
+            "description": "Women's cotton knitted pullover, other",
+            "normal_rate": 0.165,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=61102020"
+          },
+          {
+            "code": "6912004400",
+            "description": "Non-porcelain ceramic mugs and other steins",
+            "normal_rate": 0.1,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=69120044"
+          },
+          {
+            "code": "4202923120",
+            "description": "Man-made textile outer-surface backpack",
+            "normal_rate": 0.176,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=42029231"
+          }
+        ],
+        "mpf": {
+          "rate": 0.003464,
+          "minimum": 34.58,
+          "maximum": 670.86,
+          "manual_surcharge": 4.15,
+          "valid_from": "2026-10-01",
+          "valid_to": "2027-09-30",
+          "source": "https://www.govinfo.gov/content/pkg/FR-2026-07-31/html/2026-15530.htm"
+        },
+        "hmf": {
+          "rate": 0.00125,
+          "source": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.24",
+          "policy": "Applies only to reviewed, non-exempt commercial cargo unloaded from a vessel at a covered port; no HMF for air/land. Applicability is not inferred solely from a place name."
+        },
+        "additional_tariffs": {
+          "policy": "No flat additional tariff is assumed. Verify origin, entry date, Chapter 99, current Section 301/232/338 measures, exclusions and AD/CVD scope. Apply only separately reviewed dated ad-valorem components, or an explicit documented none-applicable decision. Unknown is not zero.",
+          "current_action_source": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations",
+          "historical_ieepa_source": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/40b11c9",
+          "historical_ieepa_note": "Historical IEEPA rates printed in older rulings must not be copied into a current assessment."
+        },
+        "scope": "Selected four ordinary-goods ad-valorem classifications and reviewed formal U.S. consumption entries. Specific/compound duties, quotas, excise, AD/CVD calculations, postal/informal entries and special programs require a separate supported assessment. No blanket GST/VAT is added. Brokerage, bonds, storage and delivery are separate and unknown unless documented.",
+        "sources": {
+          "hts": "https://hts.usitc.gov/",
+          "mpf_regulation": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.23",
+          "valuation": "https://www.ecfr.gov/current/title-19/chapter-I/part-152/subpart-E"
+        }
+      },
+      "checks": {
+        "invoice_arithmetic": {
+          "reconciles": true
+        },
+        "row_arithmetic_issues": [],
+        "quantity_check": {
+          "status": "candidate_quantity_match"
+        },
+        "weight_check": {
+          "status": "candidate_gross_weight_match"
+        },
+        "package_check": {
+          "status": "candidate_package_count_match"
+        },
+        "route_check": {
+          "status": "candidate_port_text_match"
+        },
+        "party_check": [
+          {
+            "status": "candidate_party_name_match"
+          },
+          {
+            "status": "candidate_party_name_match"
+          }
+        ]
+      },
+      "source_manifest": []
+    },
+    {
+      "case_reference": "product_review_missing",
+      "invoice": {
+        "document_number": "CONTROL-CI",
+        "document_date": "2026-11-18",
+        "shipment_reference": "CONTROL-SHIP",
+        "invoice_total": 10000,
+        "currency": "USD",
+        "destination_country": "US",
+        "country_of_origin": "PE",
+        "total_units": 100,
+        "total_unit_label": "PCS",
+        "net_weight": 75,
+        "gross_weight": 90,
+        "items": [
+          {
+            "description": "Controlled cotton T-shirt test vector",
+            "sku": "CONTROL-TEE",
+            "quantity": 100,
+            "unit": "PCS",
+            "unit_price": 100,
+            "line_amount": 10000,
+            "line_kind": "goods",
+            "country_of_origin": "PE"
+          }
+        ]
+      },
+      "packing": {
+        "document_number": "CONTROL-PL",
+        "shipment_reference": "CONTROL-SHIP"
+      },
+      "transport": {
+        "document_number": "CONTROL-AWB",
+        "shipment_reference": "CONTROL-SHIP"
+      },
+      "document_counts": {
+        "invoices": 1,
+        "packing_lists": 1,
+        "transport_documents": 1,
+        "origin_documents": 0
+      },
+      "goods": [
+        {
+          "line_reference": "items[0]",
+          "source": {
+            "description": "Controlled cotton T-shirt test vector",
+            "sku": "CONTROL-TEE",
+            "quantity": 100,
+            "unit": "PCS",
+            "unit_price": 100,
+            "line_amount": 10000,
+            "line_kind": "goods",
+            "country_of_origin": "PE"
+          },
+          "source_file": "controlled-input.json"
+        }
+      ],
+      "assessment": {
+        "reference_only": false,
+        "entry_date": "2026-11-18",
+        "entry_type": "formal",
+        "currency": "USD",
+        "transport_mode": "air",
+        "ordinary_commercial_goods": true,
+        "valuation_reviewed": true,
+        "valuation_evidence_ref": "controlled arithmetic fixture",
+        "consignment_aggregation_reviewed": true,
+        "trade_remedy_reviewed": true,
+        "trade_remedy_evidence_ref": "controlled applicability fixture",
+        "fee_applicability_reviewed": true,
+        "mpf_exempt": false,
+        "automated_entry": true,
+        "hmf_applicable": false,
+        "hmf_evidence_ref": "controlled mode fixture",
+        "product_compliance_reviewed": false,
+        "product_compliance_evidence_ref": "controlled eligibility fixture",
+        "customs_value_total": 10000,
+        "lines": [
+          {
+            "source_line_reference": "items[0]",
+            "customs_value": 10000,
+            "us_hts_code": "6109100040",
+            "classification_reviewed": true,
+            "preference_decision": "normal_rate_no_preference_claim",
+            "no_additional_tariffs_confirmed": true,
+            "additional_components": []
+          }
+        ]
+      },
+      "charges": {
+        "case_reference": "air_tshirt",
+        "currency": "USD",
+        "rules_version": "us-customs-2026-11-18-v1",
+        "record_kind": "shipment_assessment",
+        "status": "preparation_estimate_ready",
+        "entry_date": "2026-11-18",
+        "customs_value_usd": "10000.00",
+        "base_duty": "1650.00",
+        "additional_duties": "0.00",
+        "mpf": "34.64",
+        "hmf": "0.00",
+        "statutory_total": "1684.64",
+        "line_calculations": [
+          {
+            "source_line_reference": "items[0]",
+            "us_hts_code": "6109100040",
+            "classification_reviewed": true,
+            "value_usd": "10000.00",
+            "base_rate": 0.165,
+            "preference_valid": true,
+            "additional_reviewed": true,
+            "base_duty": "1650.00",
+            "additional_duties": "0.00",
+            "additional_components": [],
+            "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+          }
+        ],
+        "reference_tariffs": [],
+        "financial_controls": {
+          "date_valid": true,
+          "in_us": true,
+          "values_complete": true,
+          "coverage_complete": true,
+          "additional_tariffs_complete": true,
+          "mpf_applicability_complete": true,
+          "hmf_applicability_complete": true,
+          "unsupported_component": false
+        },
+        "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+        "landed_cost_complete": false,
+        "manual_broker_review_required": true,
+        "customs_submission_enabled": false,
+        "customs_release_status": "not_requested"
+      },
+      "rules_snapshot": {
+        "version": "us-customs-2026-11-18-v1",
+        "jurisdiction": "US",
+        "currency": "USD",
+        "hts_revision": "2026 HTS Revision 23",
+        "valid_from": "2026-11-10",
+        "verified_through": "2026-11-18",
+        "tariffs": [
+          {
+            "code": "6109100040",
+            "description": "Women's cotton knitted T-shirt",
+            "normal_rate": 0.165,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+          },
+          {
+            "code": "6110202079",
+            "description": "Women's cotton knitted pullover, other",
+            "normal_rate": 0.165,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=61102020"
+          },
+          {
+            "code": "6912004400",
+            "description": "Non-porcelain ceramic mugs and other steins",
+            "normal_rate": 0.1,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=69120044"
+          },
+          {
+            "code": "4202923120",
+            "description": "Man-made textile outer-surface backpack",
+            "normal_rate": 0.176,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=42029231"
+          }
+        ],
+        "mpf": {
+          "rate": 0.003464,
+          "minimum": 34.58,
+          "maximum": 670.86,
+          "manual_surcharge": 4.15,
+          "valid_from": "2026-10-01",
+          "valid_to": "2027-09-30",
+          "source": "https://www.govinfo.gov/content/pkg/FR-2026-07-31/html/2026-15530.htm"
+        },
+        "hmf": {
+          "rate": 0.00125,
+          "source": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.24",
+          "policy": "Applies only to reviewed, non-exempt commercial cargo unloaded from a vessel at a covered port; no HMF for air/land. Applicability is not inferred solely from a place name."
+        },
+        "additional_tariffs": {
+          "policy": "No flat additional tariff is assumed. Verify origin, entry date, Chapter 99, current Section 301/232/338 measures, exclusions and AD/CVD scope. Apply only separately reviewed dated ad-valorem components, or an explicit documented none-applicable decision. Unknown is not zero.",
+          "current_action_source": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations",
+          "historical_ieepa_source": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/40b11c9",
+          "historical_ieepa_note": "Historical IEEPA rates printed in older rulings must not be copied into a current assessment."
+        },
+        "scope": "Selected four ordinary-goods ad-valorem classifications and reviewed formal U.S. consumption entries. Specific/compound duties, quotas, excise, AD/CVD calculations, postal/informal entries and special programs require a separate supported assessment. No blanket GST/VAT is added. Brokerage, bonds, storage and delivery are separate and unknown unless documented.",
+        "sources": {
+          "hts": "https://hts.usitc.gov/",
+          "mpf_regulation": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.23",
+          "valuation": "https://www.ecfr.gov/current/title-19/chapter-I/part-152/subpart-E"
+        }
+      },
+      "checks": {
+        "invoice_arithmetic": {
+          "reconciles": true
+        },
+        "row_arithmetic_issues": [],
+        "quantity_check": {
+          "status": "candidate_quantity_match"
+        },
+        "weight_check": {
+          "status": "candidate_gross_weight_match"
+        },
+        "package_check": {
+          "status": "candidate_package_count_match"
+        },
+        "route_check": {
+          "status": "candidate_port_text_match"
+        },
+        "party_check": [
+          {
+            "status": "candidate_party_name_match"
+          },
+          {
+            "status": "candidate_party_name_match"
+          }
+        ]
+      },
+      "source_manifest": []
+    },
+    {
+      "case_reference": "confirmed_excise_scope",
+      "invoice": {
+        "document_number": "CONTROL-CI",
+        "document_date": "2026-11-18",
+        "shipment_reference": "CONTROL-SHIP",
+        "invoice_total": 10000,
+        "currency": "USD",
+        "destination_country": "US",
+        "country_of_origin": "PE",
+        "total_units": 100,
+        "total_unit_label": "PCS",
+        "net_weight": 75,
+        "gross_weight": 90,
+        "items": [
+          {
+            "description": "Controlled cotton T-shirt test vector",
+            "sku": "CONTROL-TEE",
+            "quantity": 100,
+            "unit": "PCS",
+            "unit_price": 100,
+            "line_amount": 10000,
+            "line_kind": "goods",
+            "country_of_origin": "PE"
+          }
+        ]
+      },
+      "packing": {
+        "document_number": "CONTROL-PL",
+        "shipment_reference": "CONTROL-SHIP"
+      },
+      "transport": {
+        "document_number": "CONTROL-AWB",
+        "shipment_reference": "CONTROL-SHIP"
+      },
+      "document_counts": {
+        "invoices": 1,
+        "packing_lists": 1,
+        "transport_documents": 1,
+        "origin_documents": 0
+      },
+      "goods": [
+        {
+          "line_reference": "items[0]",
+          "source": {
+            "description": "Controlled cotton T-shirt test vector",
+            "sku": "CONTROL-TEE",
+            "quantity": 100,
+            "unit": "PCS",
+            "unit_price": 100,
+            "line_amount": 10000,
+            "line_kind": "goods",
+            "country_of_origin": "PE"
+          },
+          "source_file": "controlled-input.json"
+        }
+      ],
+      "assessment": {
+        "reference_only": false,
+        "entry_date": "2026-11-18",
+        "entry_type": "formal",
+        "currency": "USD",
+        "transport_mode": "air",
+        "ordinary_commercial_goods": true,
+        "valuation_reviewed": true,
+        "valuation_evidence_ref": "controlled arithmetic fixture",
+        "consignment_aggregation_reviewed": true,
+        "trade_remedy_reviewed": true,
+        "trade_remedy_evidence_ref": "controlled applicability fixture",
+        "fee_applicability_reviewed": true,
+        "mpf_exempt": false,
+        "automated_entry": true,
+        "hmf_applicable": false,
+        "hmf_evidence_ref": "controlled mode fixture",
+        "product_compliance_reviewed": true,
+        "product_compliance_evidence_ref": "controlled eligibility fixture",
+        "customs_value_total": 10000,
+        "lines": [
+          {
+            "source_line_reference": "items[0]",
+            "customs_value": 10000,
+            "us_hts_code": "6109100040",
+            "classification_reviewed": true,
+            "preference_decision": "normal_rate_no_preference_claim",
+            "no_additional_tariffs_confirmed": true,
+            "additional_components": []
+          }
+        ],
+        "special_scope_reviewed": true,
+        "special_scope": "excise",
+        "scope_evidence_ref": "controlled scope fixture"
+      },
+      "charges": {
+        "case_reference": "air_tshirt",
+        "currency": "USD",
+        "rules_version": "us-customs-2026-11-18-v1",
+        "record_kind": "shipment_assessment",
+        "status": "preparation_estimate_ready",
+        "entry_date": "2026-11-18",
+        "customs_value_usd": "10000.00",
+        "base_duty": "1650.00",
+        "additional_duties": "0.00",
+        "mpf": "34.64",
+        "hmf": "0.00",
+        "statutory_total": "1684.64",
+        "line_calculations": [
+          {
+            "source_line_reference": "items[0]",
+            "us_hts_code": "6109100040",
+            "classification_reviewed": true,
+            "value_usd": "10000.00",
+            "base_rate": 0.165,
+            "preference_valid": true,
+            "additional_reviewed": true,
+            "base_duty": "1650.00",
+            "additional_duties": "0.00",
+            "additional_components": [],
+            "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+          }
+        ],
+        "reference_tariffs": [],
+        "financial_controls": {
+          "date_valid": true,
+          "in_us": true,
+          "values_complete": true,
+          "coverage_complete": true,
+          "additional_tariffs_complete": true,
+          "mpf_applicability_complete": true,
+          "hmf_applicability_complete": true,
+          "unsupported_component": false
+        },
+        "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+        "landed_cost_complete": false,
+        "manual_broker_review_required": true,
+        "customs_submission_enabled": false,
+        "customs_release_status": "not_requested"
+      },
+      "rules_snapshot": {
+        "version": "us-customs-2026-11-18-v1",
+        "jurisdiction": "US",
+        "currency": "USD",
+        "hts_revision": "2026 HTS Revision 23",
+        "valid_from": "2026-11-10",
+        "verified_through": "2026-11-18",
+        "tariffs": [
+          {
+            "code": "6109100040",
+            "description": "Women's cotton knitted T-shirt",
+            "normal_rate": 0.165,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+          },
+          {
+            "code": "6110202079",
+            "description": "Women's cotton knitted pullover, other",
+            "normal_rate": 0.165,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=61102020"
+          },
+          {
+            "code": "6912004400",
+            "description": "Non-porcelain ceramic mugs and other steins",
+            "normal_rate": 0.1,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=69120044"
+          },
+          {
+            "code": "4202923120",
+            "description": "Man-made textile outer-surface backpack",
+            "normal_rate": 0.176,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=42029231"
+          }
+        ],
+        "mpf": {
+          "rate": 0.003464,
+          "minimum": 34.58,
+          "maximum": 670.86,
+          "manual_surcharge": 4.15,
+          "valid_from": "2026-10-01",
+          "valid_to": "2027-09-30",
+          "source": "https://www.govinfo.gov/content/pkg/FR-2026-07-31/html/2026-15530.htm"
+        },
+        "hmf": {
+          "rate": 0.00125,
+          "source": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.24",
+          "policy": "Applies only to reviewed, non-exempt commercial cargo unloaded from a vessel at a covered port; no HMF for air/land. Applicability is not inferred solely from a place name."
+        },
+        "additional_tariffs": {
+          "policy": "No flat additional tariff is assumed. Verify origin, entry date, Chapter 99, current Section 301/232/338 measures, exclusions and AD/CVD scope. Apply only separately reviewed dated ad-valorem components, or an explicit documented none-applicable decision. Unknown is not zero.",
+          "current_action_source": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations",
+          "historical_ieepa_source": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/40b11c9",
+          "historical_ieepa_note": "Historical IEEPA rates printed in older rulings must not be copied into a current assessment."
+        },
+        "scope": "Selected four ordinary-goods ad-valorem classifications and reviewed formal U.S. consumption entries. Specific/compound duties, quotas, excise, AD/CVD calculations, postal/informal entries and special programs require a separate supported assessment. No blanket GST/VAT is added. Brokerage, bonds, storage and delivery are separate and unknown unless documented.",
+        "sources": {
+          "hts": "https://hts.usitc.gov/",
+          "mpf_regulation": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.23",
+          "valuation": "https://www.ecfr.gov/current/title-19/chapter-I/part-152/subpart-E"
+        }
+      },
+      "checks": {
+        "invoice_arithmetic": {
+          "reconciles": true
+        },
+        "row_arithmetic_issues": [],
+        "quantity_check": {
+          "status": "candidate_quantity_match"
+        },
+        "weight_check": {
+          "status": "candidate_gross_weight_match"
+        },
+        "package_check": {
+          "status": "candidate_package_count_match"
+        },
+        "route_check": {
+          "status": "candidate_port_text_match"
+        },
+        "party_check": [
+          {
+            "status": "candidate_party_name_match"
+          },
+          {
+            "status": "candidate_party_name_match"
+          }
+        ]
+      },
+      "source_manifest": []
+    },
+    {
+      "case_reference": "negative_goods_quantity",
+      "invoice": {
+        "document_number": "CONTROL-CI",
+        "document_date": "2026-11-18",
+        "shipment_reference": "CONTROL-SHIP",
+        "invoice_total": 10000,
+        "currency": "USD",
+        "destination_country": "US",
+        "country_of_origin": "PE",
+        "total_units": 100,
+        "total_unit_label": "PCS",
+        "net_weight": 75,
+        "gross_weight": 90,
+        "items": [
+          {
+            "description": "Controlled cotton T-shirt test vector",
+            "sku": "CONTROL-TEE",
+            "quantity": 100,
+            "unit": "PCS",
+            "unit_price": 100,
+            "line_amount": 10000,
+            "line_kind": "goods",
+            "country_of_origin": "PE"
+          }
+        ]
+      },
+      "packing": {
+        "document_number": "CONTROL-PL",
+        "shipment_reference": "CONTROL-SHIP"
+      },
+      "transport": {
+        "document_number": "CONTROL-AWB",
+        "shipment_reference": "CONTROL-SHIP"
+      },
+      "document_counts": {
+        "invoices": 1,
+        "packing_lists": 1,
+        "transport_documents": 1,
+        "origin_documents": 0
+      },
+      "goods": [
+        {
+          "line_reference": "items[0]",
+          "source": {
+            "description": "Controlled cotton T-shirt test vector",
+            "sku": "CONTROL-TEE",
+            "quantity": -1,
+            "unit": "PCS",
+            "unit_price": 100,
+            "line_amount": 10000,
+            "line_kind": "goods",
+            "country_of_origin": "PE"
+          },
+          "source_file": "controlled-input.json"
+        }
+      ],
+      "assessment": {
+        "reference_only": false,
+        "entry_date": "2026-11-18",
+        "entry_type": "formal",
+        "currency": "USD",
+        "transport_mode": "air",
+        "ordinary_commercial_goods": true,
+        "valuation_reviewed": true,
+        "valuation_evidence_ref": "controlled arithmetic fixture",
+        "consignment_aggregation_reviewed": true,
+        "trade_remedy_reviewed": true,
+        "trade_remedy_evidence_ref": "controlled applicability fixture",
+        "fee_applicability_reviewed": true,
+        "mpf_exempt": false,
+        "automated_entry": true,
+        "hmf_applicable": false,
+        "hmf_evidence_ref": "controlled mode fixture",
+        "product_compliance_reviewed": true,
+        "product_compliance_evidence_ref": "controlled eligibility fixture",
+        "customs_value_total": 10000,
+        "lines": [
+          {
+            "source_line_reference": "items[0]",
+            "customs_value": 10000,
+            "us_hts_code": "6109100040",
+            "classification_reviewed": true,
+            "preference_decision": "normal_rate_no_preference_claim",
+            "no_additional_tariffs_confirmed": true,
+            "additional_components": []
+          }
+        ]
+      },
+      "charges": {
+        "case_reference": "air_tshirt",
+        "currency": "USD",
+        "rules_version": "us-customs-2026-11-18-v1",
+        "record_kind": "shipment_assessment",
+        "status": "preparation_estimate_ready",
+        "entry_date": "2026-11-18",
+        "customs_value_usd": "10000.00",
+        "base_duty": "1650.00",
+        "additional_duties": "0.00",
+        "mpf": "34.64",
+        "hmf": "0.00",
+        "statutory_total": "1684.64",
+        "line_calculations": [
+          {
+            "source_line_reference": "items[0]",
+            "us_hts_code": "6109100040",
+            "classification_reviewed": true,
+            "value_usd": "10000.00",
+            "base_rate": 0.165,
+            "preference_valid": true,
+            "additional_reviewed": true,
+            "base_duty": "1650.00",
+            "additional_duties": "0.00",
+            "additional_components": [],
+            "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+          }
+        ],
+        "reference_tariffs": [],
+        "financial_controls": {
+          "date_valid": true,
+          "in_us": true,
+          "values_complete": true,
+          "coverage_complete": true,
+          "additional_tariffs_complete": true,
+          "mpf_applicability_complete": true,
+          "hmf_applicability_complete": true,
+          "unsupported_component": false
+        },
+        "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+        "landed_cost_complete": false,
+        "manual_broker_review_required": true,
+        "customs_submission_enabled": false,
+        "customs_release_status": "not_requested"
+      },
+      "rules_snapshot": {
+        "version": "us-customs-2026-11-18-v1",
+        "jurisdiction": "US",
+        "currency": "USD",
+        "hts_revision": "2026 HTS Revision 23",
+        "valid_from": "2026-11-10",
+        "verified_through": "2026-11-18",
+        "tariffs": [
+          {
+            "code": "6109100040",
+            "description": "Women's cotton knitted T-shirt",
+            "normal_rate": 0.165,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+          },
+          {
+            "code": "6110202079",
+            "description": "Women's cotton knitted pullover, other",
+            "normal_rate": 0.165,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=61102020"
+          },
+          {
+            "code": "6912004400",
+            "description": "Non-porcelain ceramic mugs and other steins",
+            "normal_rate": 0.1,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=69120044"
+          },
+          {
+            "code": "4202923120",
+            "description": "Man-made textile outer-surface backpack",
+            "normal_rate": 0.176,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=42029231"
+          }
+        ],
+        "mpf": {
+          "rate": 0.003464,
+          "minimum": 34.58,
+          "maximum": 670.86,
+          "manual_surcharge": 4.15,
+          "valid_from": "2026-10-01",
+          "valid_to": "2027-09-30",
+          "source": "https://www.govinfo.gov/content/pkg/FR-2026-07-31/html/2026-15530.htm"
+        },
+        "hmf": {
+          "rate": 0.00125,
+          "source": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.24",
+          "policy": "Applies only to reviewed, non-exempt commercial cargo unloaded from a vessel at a covered port; no HMF for air/land. Applicability is not inferred solely from a place name."
+        },
+        "additional_tariffs": {
+          "policy": "No flat additional tariff is assumed. Verify origin, entry date, Chapter 99, current Section 301/232/338 measures, exclusions and AD/CVD scope. Apply only separately reviewed dated ad-valorem components, or an explicit documented none-applicable decision. Unknown is not zero.",
+          "current_action_source": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations",
+          "historical_ieepa_source": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/40b11c9",
+          "historical_ieepa_note": "Historical IEEPA rates printed in older rulings must not be copied into a current assessment."
+        },
+        "scope": "Selected four ordinary-goods ad-valorem classifications and reviewed formal U.S. consumption entries. Specific/compound duties, quotas, excise, AD/CVD calculations, postal/informal entries and special programs require a separate supported assessment. No blanket GST/VAT is added. Brokerage, bonds, storage and delivery are separate and unknown unless documented.",
+        "sources": {
+          "hts": "https://hts.usitc.gov/",
+          "mpf_regulation": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.23",
+          "valuation": "https://www.ecfr.gov/current/title-19/chapter-I/part-152/subpart-E"
+        }
+      },
+      "checks": {
+        "invoice_arithmetic": {
+          "reconciles": true
+        },
+        "row_arithmetic_issues": [],
+        "quantity_check": {
+          "status": "candidate_quantity_match"
+        },
+        "weight_check": {
+          "status": "candidate_gross_weight_match"
+        },
+        "package_check": {
+          "status": "candidate_package_count_match"
+        },
+        "route_check": {
+          "status": "candidate_port_text_match"
+        },
+        "party_check": [
+          {
+            "status": "candidate_party_name_match"
+          },
+          {
+            "status": "candidate_party_name_match"
+          }
+        ]
+      },
+      "source_manifest": []
+    },
+    {
+      "case_reference": "duplicate_classification_coverage",
+      "invoice": {
+        "document_number": "CONTROL-CI",
+        "document_date": "2026-11-18",
+        "shipment_reference": "CONTROL-SHIP",
+        "invoice_total": 10000,
+        "currency": "USD",
+        "destination_country": "US",
+        "country_of_origin": "PE",
+        "total_units": 100,
+        "total_unit_label": "PCS",
+        "net_weight": 75,
+        "gross_weight": 90,
+        "items": [
+          {
+            "description": "Controlled cotton T-shirt test vector",
+            "sku": "CONTROL-TEE",
+            "quantity": 100,
+            "unit": "PCS",
+            "unit_price": 100,
+            "line_amount": 10000,
+            "line_kind": "goods",
+            "country_of_origin": "PE"
+          }
+        ]
+      },
+      "packing": {
+        "document_number": "CONTROL-PL",
+        "shipment_reference": "CONTROL-SHIP"
+      },
+      "transport": {
+        "document_number": "CONTROL-AWB",
+        "shipment_reference": "CONTROL-SHIP"
+      },
+      "document_counts": {
+        "invoices": 1,
+        "packing_lists": 1,
+        "transport_documents": 1,
+        "origin_documents": 0
+      },
+      "goods": [
+        {
+          "line_reference": "items[0]",
+          "source": {
+            "description": "Controlled cotton T-shirt test vector",
+            "sku": "CONTROL-TEE",
+            "quantity": 100,
+            "unit": "PCS",
+            "unit_price": 100,
+            "line_amount": 10000,
+            "line_kind": "goods",
+            "country_of_origin": "PE"
+          },
+          "source_file": "controlled-input.json"
+        }
+      ],
+      "assessment": {
+        "reference_only": false,
+        "entry_date": "2026-11-18",
+        "entry_type": "formal",
+        "currency": "USD",
+        "transport_mode": "air",
+        "ordinary_commercial_goods": true,
+        "valuation_reviewed": true,
+        "valuation_evidence_ref": "controlled arithmetic fixture",
+        "consignment_aggregation_reviewed": true,
+        "trade_remedy_reviewed": true,
+        "trade_remedy_evidence_ref": "controlled applicability fixture",
+        "fee_applicability_reviewed": true,
+        "mpf_exempt": false,
+        "automated_entry": true,
+        "hmf_applicable": false,
+        "hmf_evidence_ref": "controlled mode fixture",
+        "product_compliance_reviewed": true,
+        "product_compliance_evidence_ref": "controlled eligibility fixture",
+        "customs_value_total": 10000,
+        "lines": [
+          {
+            "source_line_reference": "items[0]",
+            "customs_value": 10000,
+            "us_hts_code": "6109100040",
+            "classification_reviewed": true,
+            "preference_decision": "normal_rate_no_preference_claim",
+            "no_additional_tariffs_confirmed": true,
+            "additional_components": []
+          },
+          {
+            "source_line_reference": "items[0]",
+            "customs_value": 10000,
+            "us_hts_code": "6109100040",
+            "classification_reviewed": true,
+            "preference_decision": "normal_rate_no_preference_claim",
+            "no_additional_tariffs_confirmed": true,
+            "additional_components": []
+          }
+        ]
+      },
+      "charges": {
+        "case_reference": "air_tshirt",
+        "currency": "USD",
+        "rules_version": "us-customs-2026-11-18-v1",
+        "record_kind": "shipment_assessment",
+        "status": "preparation_estimate_ready",
+        "entry_date": "2026-11-18",
+        "customs_value_usd": "10000.00",
+        "base_duty": "1650.00",
+        "additional_duties": "0.00",
+        "mpf": "34.64",
+        "hmf": "0.00",
+        "statutory_total": "1684.64",
+        "line_calculations": [
+          {
+            "source_line_reference": "items[0]",
+            "us_hts_code": "6109100040",
+            "classification_reviewed": true,
+            "value_usd": "10000.00",
+            "base_rate": 0.165,
+            "preference_valid": true,
+            "additional_reviewed": true,
+            "base_duty": "1650.00",
+            "additional_duties": "0.00",
+            "additional_components": [],
+            "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+          }
+        ],
+        "reference_tariffs": [],
+        "financial_controls": {
+          "date_valid": true,
+          "in_us": true,
+          "values_complete": true,
+          "coverage_complete": true,
+          "additional_tariffs_complete": true,
+          "mpf_applicability_complete": true,
+          "hmf_applicability_complete": true,
+          "unsupported_component": false
+        },
+        "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+        "landed_cost_complete": false,
+        "manual_broker_review_required": true,
+        "customs_submission_enabled": false,
+        "customs_release_status": "not_requested"
+      },
+      "rules_snapshot": {
+        "version": "us-customs-2026-11-18-v1",
+        "jurisdiction": "US",
+        "currency": "USD",
+        "hts_revision": "2026 HTS Revision 23",
+        "valid_from": "2026-11-10",
+        "verified_through": "2026-11-18",
+        "tariffs": [
+          {
+            "code": "6109100040",
+            "description": "Women's cotton knitted T-shirt",
+            "normal_rate": 0.165,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+          },
+          {
+            "code": "6110202079",
+            "description": "Women's cotton knitted pullover, other",
+            "normal_rate": 0.165,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=61102020"
+          },
+          {
+            "code": "6912004400",
+            "description": "Non-porcelain ceramic mugs and other steins",
+            "normal_rate": 0.1,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=69120044"
+          },
+          {
+            "code": "4202923120",
+            "description": "Man-made textile outer-surface backpack",
+            "normal_rate": 0.176,
+            "source": "https://hts.usitc.gov/reststop/search?keyword=42029231"
+          }
+        ],
+        "mpf": {
+          "rate": 0.003464,
+          "minimum": 34.58,
+          "maximum": 670.86,
+          "manual_surcharge": 4.15,
+          "valid_from": "2026-10-01",
+          "valid_to": "2027-09-30",
+          "source": "https://www.govinfo.gov/content/pkg/FR-2026-07-31/html/2026-15530.htm"
+        },
+        "hmf": {
+          "rate": 0.00125,
+          "source": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.24",
+          "policy": "Applies only to reviewed, non-exempt commercial cargo unloaded from a vessel at a covered port; no HMF for air/land. Applicability is not inferred solely from a place name."
+        },
+        "additional_tariffs": {
+          "policy": "No flat additional tariff is assumed. Verify origin, entry date, Chapter 99, current Section 301/232/338 measures, exclusions and AD/CVD scope. Apply only separately reviewed dated ad-valorem components, or an explicit documented none-applicable decision. Unknown is not zero.",
+          "current_action_source": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations",
+          "historical_ieepa_source": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/40b11c9",
+          "historical_ieepa_note": "Historical IEEPA rates printed in older rulings must not be copied into a current assessment."
+        },
+        "scope": "Selected four ordinary-goods ad-valorem classifications and reviewed formal U.S. consumption entries. Specific/compound duties, quotas, excise, AD/CVD calculations, postal/informal entries and special programs require a separate supported assessment. No blanket GST/VAT is added. Brokerage, bonds, storage and delivery are separate and unknown unless documented.",
+        "sources": {
+          "hts": "https://hts.usitc.gov/",
+          "mpf_regulation": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.23",
+          "valuation": "https://www.ecfr.gov/current/title-19/chapter-I/part-152/subpart-E"
+        }
+      },
+      "checks": {
+        "invoice_arithmetic": {
+          "reconciles": true
+        },
+        "row_arithmetic_issues": [],
+        "quantity_check": {
+          "status": "candidate_quantity_match"
+        },
+        "weight_check": {
+          "status": "candidate_gross_weight_match"
+        },
+        "package_check": {
+          "status": "candidate_package_count_match"
+        },
+        "route_check": {
+          "status": "candidate_port_text_match"
+        },
+        "party_check": [
+          {
+            "status": "candidate_party_name_match"
+          },
+          {
+            "status": "candidate_party_name_match"
+          }
+        ]
+      },
+      "source_manifest": []
+    }
+  ],
+  "calculator_outputs": [
+    {
+      "case_reference": "air_tshirt",
+      "currency": "USD",
+      "rules_version": "us-customs-2026-11-18-v1",
+      "record_kind": "shipment_assessment",
+      "status": "preparation_estimate_ready",
+      "entry_date": "2026-11-18",
+      "customs_value_usd": "10000.00",
+      "base_duty": "1650.00",
+      "additional_duties": "0.00",
+      "mpf": "34.64",
+      "hmf": "0.00",
+      "statutory_total": "1684.64",
+      "line_calculations": [
+        {
+          "source_line_reference": "items[0]",
+          "us_hts_code": "6109100040",
+          "classification_reviewed": true,
+          "value_usd": "10000.00",
+          "base_rate": 0.165,
+          "preference_valid": true,
+          "additional_reviewed": true,
+          "base_duty": "1650.00",
+          "additional_duties": "0.00",
+          "additional_components": [],
+          "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+        }
+      ],
+      "reference_tariffs": [],
+      "financial_controls": {
+        "date_valid": true,
+        "in_us": true,
+        "values_complete": true,
+        "coverage_complete": true,
+        "additional_tariffs_complete": true,
+        "mpf_applicability_complete": true,
+        "hmf_applicability_complete": true,
+        "unsupported_component": false
+      },
+      "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+      "landed_cost_complete": false,
+      "manual_broker_review_required": true,
+      "customs_submission_enabled": false,
+      "customs_release_status": "not_requested"
+    },
+    {
+      "case_reference": "sea_mug_minimum_mpf",
+      "currency": "USD",
+      "rules_version": "us-customs-2026-11-18-v1",
+      "record_kind": "shipment_assessment",
+      "status": "preparation_estimate_ready",
+      "entry_date": "2026-11-18",
+      "customs_value_usd": "1000.00",
+      "base_duty": "100.00",
+      "additional_duties": "0.00",
+      "mpf": "34.58",
+      "hmf": "1.25",
+      "statutory_total": "135.83",
+      "line_calculations": [
+        {
+          "source_line_reference": "items[0]",
+          "us_hts_code": "6912004400",
+          "classification_reviewed": true,
+          "value_usd": "1000.00",
+          "base_rate": 0.1,
+          "preference_valid": true,
+          "additional_reviewed": true,
+          "base_duty": "100.00",
+          "additional_duties": "0.00",
+          "additional_components": [],
+          "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=69120044"
+        }
+      ],
+      "reference_tariffs": [],
+      "financial_controls": {
+        "date_valid": true,
+        "in_us": true,
+        "values_complete": true,
+        "coverage_complete": true,
+        "additional_tariffs_complete": true,
+        "mpf_applicability_complete": true,
+        "hmf_applicability_complete": true,
+        "unsupported_component": false
+      },
+      "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+      "landed_cost_complete": false,
+      "manual_broker_review_required": true,
+      "customs_submission_enabled": false,
+      "customs_release_status": "not_requested"
+    },
+    {
+      "case_reference": "sea_backpack",
+      "currency": "USD",
+      "rules_version": "us-customs-2026-11-18-v1",
+      "record_kind": "shipment_assessment",
+      "status": "preparation_estimate_ready",
+      "entry_date": "2026-11-18",
+      "customs_value_usd": "10000.00",
+      "base_duty": "1760.00",
+      "additional_duties": "0.00",
+      "mpf": "34.64",
+      "hmf": "12.50",
+      "statutory_total": "1807.14",
+      "line_calculations": [
+        {
+          "source_line_reference": "items[0]",
+          "us_hts_code": "4202923120",
+          "classification_reviewed": true,
+          "value_usd": "10000.00",
+          "base_rate": 0.176,
+          "preference_valid": true,
+          "additional_reviewed": true,
+          "base_duty": "1760.00",
+          "additional_duties": "0.00",
+          "additional_components": [],
+          "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=42029231"
+        }
+      ],
+      "reference_tariffs": [],
+      "financial_controls": {
+        "date_valid": true,
+        "in_us": true,
+        "values_complete": true,
+        "coverage_complete": true,
+        "additional_tariffs_complete": true,
+        "mpf_applicability_complete": true,
+        "hmf_applicability_complete": true,
+        "unsupported_component": false
+      },
+      "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+      "landed_cost_complete": false,
+      "manual_broker_review_required": true,
+      "customs_submission_enabled": false,
+      "customs_release_status": "not_requested"
+    },
+    {
+      "case_reference": "four_lines_one_entry_fee",
+      "currency": "USD",
+      "rules_version": "us-customs-2026-11-18-v1",
+      "record_kind": "shipment_assessment",
+      "status": "preparation_estimate_ready",
+      "entry_date": "2026-11-18",
+      "customs_value_usd": "4000.00",
+      "base_duty": "606.00",
+      "additional_duties": "0.00",
+      "mpf": "34.58",
+      "hmf": "5.00",
+      "statutory_total": "645.58",
+      "line_calculations": [
+        {
+          "source_line_reference": "items[0]",
+          "us_hts_code": "6109100040",
+          "classification_reviewed": true,
+          "value_usd": "1000.00",
+          "base_rate": 0.165,
+          "preference_valid": true,
+          "additional_reviewed": true,
+          "base_duty": "165.00",
+          "additional_duties": "0.00",
+          "additional_components": [],
+          "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+        },
+        {
+          "source_line_reference": "items[1]",
+          "us_hts_code": "6110202079",
+          "classification_reviewed": true,
+          "value_usd": "1000.00",
+          "base_rate": 0.165,
+          "preference_valid": true,
+          "additional_reviewed": true,
+          "base_duty": "165.00",
+          "additional_duties": "0.00",
+          "additional_components": [],
+          "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61102020"
+        },
+        {
+          "source_line_reference": "items[2]",
+          "us_hts_code": "6912004400",
+          "classification_reviewed": true,
+          "value_usd": "1000.00",
+          "base_rate": 0.1,
+          "preference_valid": true,
+          "additional_reviewed": true,
+          "base_duty": "100.00",
+          "additional_duties": "0.00",
+          "additional_components": [],
+          "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=69120044"
+        },
+        {
+          "source_line_reference": "items[3]",
+          "us_hts_code": "4202923120",
+          "classification_reviewed": true,
+          "value_usd": "1000.00",
+          "base_rate": 0.176,
+          "preference_valid": true,
+          "additional_reviewed": true,
+          "base_duty": "176.00",
+          "additional_duties": "0.00",
+          "additional_components": [],
+          "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=42029231"
+        }
+      ],
+      "reference_tariffs": [],
+      "financial_controls": {
+        "date_valid": true,
+        "in_us": true,
+        "values_complete": true,
+        "coverage_complete": true,
+        "additional_tariffs_complete": true,
+        "mpf_applicability_complete": true,
+        "hmf_applicability_complete": true,
+        "unsupported_component": false
+      },
+      "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+      "landed_cost_complete": false,
+      "manual_broker_review_required": true,
+      "customs_submission_enabled": false,
+      "customs_release_status": "not_requested"
+    },
+    {
+      "case_reference": "manual_entry_surcharge",
+      "currency": "USD",
+      "rules_version": "us-customs-2026-11-18-v1",
+      "record_kind": "shipment_assessment",
+      "status": "preparation_estimate_ready",
+      "entry_date": "2026-11-18",
+      "customs_value_usd": "10000.00",
+      "base_duty": "1650.00",
+      "additional_duties": "0.00",
+      "mpf": "38.79",
+      "hmf": "0.00",
+      "statutory_total": "1688.79",
+      "line_calculations": [
+        {
+          "source_line_reference": "items[0]",
+          "us_hts_code": "6109100040",
+          "classification_reviewed": true,
+          "value_usd": "10000.00",
+          "base_rate": 0.165,
+          "preference_valid": true,
+          "additional_reviewed": true,
+          "base_duty": "1650.00",
+          "additional_duties": "0.00",
+          "additional_components": [],
+          "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+        }
+      ],
+      "reference_tariffs": [],
+      "financial_controls": {
+        "date_valid": true,
+        "in_us": true,
+        "values_complete": true,
+        "coverage_complete": true,
+        "additional_tariffs_complete": true,
+        "mpf_applicability_complete": true,
+        "hmf_applicability_complete": true,
+        "unsupported_component": false
+      },
+      "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+      "landed_cost_complete": false,
+      "manual_broker_review_required": true,
+      "customs_submission_enabled": false,
+      "customs_release_status": "not_requested"
+    },
+    {
+      "case_reference": "maximum_mpf",
+      "currency": "USD",
+      "rules_version": "us-customs-2026-11-18-v1",
+      "record_kind": "shipment_assessment",
+      "status": "preparation_estimate_ready",
+      "entry_date": "2026-11-18",
+      "customs_value_usd": "1000000.00",
+      "base_duty": "176000.00",
+      "additional_duties": "0.00",
+      "mpf": "670.86",
+      "hmf": "1250.00",
+      "statutory_total": "177920.86",
+      "line_calculations": [
+        {
+          "source_line_reference": "items[0]",
+          "us_hts_code": "4202923120",
+          "classification_reviewed": true,
+          "value_usd": "1000000.00",
+          "base_rate": 0.176,
+          "preference_valid": true,
+          "additional_reviewed": true,
+          "base_duty": "176000.00",
+          "additional_duties": "0.00",
+          "additional_components": [],
+          "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=42029231"
+        }
+      ],
+      "reference_tariffs": [],
+      "financial_controls": {
+        "date_valid": true,
+        "in_us": true,
+        "values_complete": true,
+        "coverage_complete": true,
+        "additional_tariffs_complete": true,
+        "mpf_applicability_complete": true,
+        "hmf_applicability_complete": true,
+        "unsupported_component": false
+      },
+      "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+      "landed_cost_complete": false,
+      "manual_broker_review_required": true,
+      "customs_submission_enabled": false,
+      "customs_release_status": "not_requested"
+    },
+    {
+      "case_reference": "no_automatic_800_exemption",
+      "currency": "USD",
+      "rules_version": "us-customs-2026-11-18-v1",
+      "record_kind": "shipment_assessment",
+      "status": "preparation_estimate_ready",
+      "entry_date": "2026-11-18",
+      "customs_value_usd": "500.00",
+      "base_duty": "82.50",
+      "additional_duties": "0.00",
+      "mpf": "34.58",
+      "hmf": "0.00",
+      "statutory_total": "117.08",
+      "line_calculations": [
+        {
+          "source_line_reference": "items[0]",
+          "us_hts_code": "6109100040",
+          "classification_reviewed": true,
+          "value_usd": "500.00",
+          "base_rate": 0.165,
+          "preference_valid": true,
+          "additional_reviewed": true,
+          "base_duty": "82.50",
+          "additional_duties": "0.00",
+          "additional_components": [],
+          "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+        }
+      ],
+      "reference_tariffs": [],
+      "financial_controls": {
+        "date_valid": true,
+        "in_us": true,
+        "values_complete": true,
+        "coverage_complete": true,
+        "additional_tariffs_complete": true,
+        "mpf_applicability_complete": true,
+        "hmf_applicability_complete": true,
+        "unsupported_component": false
+      },
+      "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+      "landed_cost_complete": false,
+      "manual_broker_review_required": true,
+      "customs_submission_enabled": false,
+      "customs_release_status": "not_requested"
+    },
+    {
+      "case_reference": "foreign_currency_direction",
+      "currency": "USD",
+      "rules_version": "us-customs-2026-11-18-v1",
+      "record_kind": "shipment_assessment",
+      "status": "preparation_estimate_ready",
+      "entry_date": "2026-11-18",
+      "customs_value_usd": "1000.00",
+      "base_duty": "100.00",
+      "additional_duties": "0.00",
+      "mpf": "34.58",
+      "hmf": "0.00",
+      "statutory_total": "134.58",
+      "line_calculations": [
+        {
+          "source_line_reference": "items[0]",
+          "us_hts_code": "6912004400",
+          "classification_reviewed": true,
+          "value_usd": "1000.00",
+          "base_rate": 0.1,
+          "preference_valid": true,
+          "additional_reviewed": true,
+          "base_duty": "100.00",
+          "additional_duties": "0.00",
+          "additional_components": [],
+          "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=69120044"
+        }
+      ],
+      "reference_tariffs": [],
+      "financial_controls": {
+        "date_valid": true,
+        "in_us": true,
+        "values_complete": true,
+        "coverage_complete": true,
+        "additional_tariffs_complete": true,
+        "mpf_applicability_complete": true,
+        "hmf_applicability_complete": true,
+        "unsupported_component": false
+      },
+      "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+      "landed_cost_complete": false,
+      "manual_broker_review_required": true,
+      "customs_submission_enabled": false,
+      "customs_release_status": "not_requested"
+    },
+    {
+      "case_reference": "separate_additional_layers",
+      "currency": "USD",
+      "rules_version": "us-customs-2026-11-18-v1",
+      "record_kind": "shipment_assessment",
+      "status": "preparation_estimate_ready",
+      "entry_date": "2026-11-18",
+      "customs_value_usd": "1000.00",
+      "base_duty": "100.00",
+      "additional_duties": "375.00",
+      "mpf": "34.58",
+      "hmf": "1.25",
+      "statutory_total": "510.83",
+      "line_calculations": [
+        {
+          "source_line_reference": "items[0]",
+          "us_hts_code": "6912004400",
+          "classification_reviewed": true,
+          "value_usd": "1000.00",
+          "base_rate": 0.1,
+          "preference_valid": true,
+          "additional_reviewed": true,
+          "base_duty": "100.00",
+          "additional_duties": "375.00",
+          "additional_components": [
+            {
+              "chapter99_code": "99038803",
+              "rate": 0.25,
+              "valid": true,
+              "source_url": "https://www.govinfo.gov/control-fixture-not-real-tariff"
+            },
+            {
+              "chapter99_code": "99030531",
+              "rate": 0.125,
+              "valid": true,
+              "source_url": "https://www.govinfo.gov/control-fixture-not-real-tariff"
+            }
+          ],
+          "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=69120044"
+        }
+      ],
+      "reference_tariffs": [],
+      "financial_controls": {
+        "date_valid": true,
+        "in_us": true,
+        "values_complete": true,
+        "coverage_complete": true,
+        "additional_tariffs_complete": true,
+        "mpf_applicability_complete": true,
+        "hmf_applicability_complete": true,
+        "unsupported_component": false
+      },
+      "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+      "landed_cost_complete": false,
+      "manual_broker_review_required": true,
+      "customs_submission_enabled": false,
+      "customs_release_status": "not_requested"
+    },
+    {
+      "case_reference": "missing_entry_date",
+      "currency": "USD",
+      "rules_version": "us-customs-2026-11-18-v1",
+      "record_kind": "shipment_assessment",
+      "status": "evidence_required",
+      "entry_date": null,
+      "customs_value_usd": null,
+      "base_duty": null,
+      "additional_duties": null,
+      "mpf": null,
+      "hmf": null,
+      "statutory_total": null,
+      "line_calculations": [
+        {
+          "source_line_reference": "items[0]",
+          "us_hts_code": "6109100040",
+          "classification_reviewed": true,
+          "value_usd": "10000.00",
+          "base_rate": 0.165,
+          "preference_valid": true,
+          "additional_reviewed": true,
+          "base_duty": "1650.00",
+          "additional_duties": "0.00",
+          "additional_components": [],
+          "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+        }
+      ],
+      "reference_tariffs": [],
+      "financial_controls": {
+        "date_valid": false,
+        "in_us": true,
+        "values_complete": true,
+        "coverage_complete": true,
+        "additional_tariffs_complete": true,
+        "mpf_applicability_complete": false,
+        "hmf_applicability_complete": true,
+        "unsupported_component": false
+      },
+      "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+      "landed_cost_complete": false,
+      "manual_broker_review_required": true,
+      "customs_submission_enabled": false,
+      "customs_release_status": "not_requested"
+    },
+    {
+      "case_reference": "missing_fx",
+      "currency": "USD",
+      "rules_version": "us-customs-2026-11-18-v1",
+      "record_kind": "shipment_assessment",
+      "status": "evidence_required",
+      "entry_date": "2026-11-18",
+      "customs_value_usd": null,
+      "base_duty": null,
+      "additional_duties": null,
+      "mpf": null,
+      "hmf": null,
+      "statutory_total": null,
+      "line_calculations": [
+        {
+          "source_line_reference": "items[0]",
+          "us_hts_code": "6109100040",
+          "classification_reviewed": true,
+          "value_usd": null,
+          "base_rate": 0.165,
+          "preference_valid": true,
+          "additional_reviewed": true,
+          "base_duty": null,
+          "additional_duties": "0.00",
+          "additional_components": [],
+          "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+        }
+      ],
+      "reference_tariffs": [],
+      "financial_controls": {
+        "date_valid": true,
+        "in_us": true,
+        "values_complete": false,
+        "coverage_complete": true,
+        "additional_tariffs_complete": false,
+        "mpf_applicability_complete": true,
+        "hmf_applicability_complete": true,
+        "unsupported_component": false
+      },
+      "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+      "landed_cost_complete": false,
+      "manual_broker_review_required": true,
+      "customs_submission_enabled": false,
+      "customs_release_status": "not_requested"
+    },
+    {
+      "case_reference": "valuation_unreviewed",
+      "currency": "USD",
+      "rules_version": "us-customs-2026-11-18-v1",
+      "record_kind": "shipment_assessment",
+      "status": "evidence_required",
+      "entry_date": "2026-11-18",
+      "customs_value_usd": "10000.00",
+      "base_duty": "1650.00",
+      "additional_duties": "0.00",
+      "mpf": "34.64",
+      "hmf": "0.00",
+      "statutory_total": null,
+      "line_calculations": [
+        {
+          "source_line_reference": "items[0]",
+          "us_hts_code": "6109100040",
+          "classification_reviewed": true,
+          "value_usd": "10000.00",
+          "base_rate": 0.165,
+          "preference_valid": true,
+          "additional_reviewed": true,
+          "base_duty": "1650.00",
+          "additional_duties": "0.00",
+          "additional_components": [],
+          "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+        }
+      ],
+      "reference_tariffs": [],
+      "financial_controls": {
+        "date_valid": true,
+        "in_us": true,
+        "values_complete": true,
+        "coverage_complete": true,
+        "additional_tariffs_complete": true,
+        "mpf_applicability_complete": true,
+        "hmf_applicability_complete": true,
+        "unsupported_component": false
+      },
+      "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+      "landed_cost_complete": false,
+      "manual_broker_review_required": true,
+      "customs_submission_enabled": false,
+      "customs_release_status": "not_requested"
+    },
+    {
+      "case_reference": "unsupported_hts",
+      "currency": "USD",
+      "rules_version": "us-customs-2026-11-18-v1",
+      "record_kind": "shipment_assessment",
+      "status": "evidence_required",
+      "entry_date": "2026-11-18",
+      "customs_value_usd": null,
+      "base_duty": null,
+      "additional_duties": null,
+      "mpf": null,
+      "hmf": null,
+      "statutory_total": null,
+      "line_calculations": [
+        {
+          "source_line_reference": "items[0]",
+          "us_hts_code": "9999999999",
+          "classification_reviewed": true,
+          "value_usd": "10000.00",
+          "base_rate": null,
+          "preference_valid": true,
+          "additional_reviewed": true,
+          "base_duty": null,
+          "additional_duties": "0.00",
+          "additional_components": [],
+          "tariff_source": null
+        }
+      ],
+      "reference_tariffs": [],
+      "financial_controls": {
+        "date_valid": true,
+        "in_us": true,
+        "values_complete": false,
+        "coverage_complete": true,
+        "additional_tariffs_complete": true,
+        "mpf_applicability_complete": true,
+        "hmf_applicability_complete": true,
+        "unsupported_component": false
+      },
+      "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+      "landed_cost_complete": false,
+      "manual_broker_review_required": true,
+      "customs_submission_enabled": false,
+      "customs_release_status": "not_requested"
+    },
+    {
+      "case_reference": "additional_review_missing",
+      "currency": "USD",
+      "rules_version": "us-customs-2026-11-18-v1",
+      "record_kind": "shipment_assessment",
+      "status": "evidence_required",
+      "entry_date": "2026-11-18",
+      "customs_value_usd": "10000.00",
+      "base_duty": "1650.00",
+      "additional_duties": null,
+      "mpf": "34.64",
+      "hmf": "0.00",
+      "statutory_total": null,
+      "line_calculations": [
+        {
+          "source_line_reference": "items[0]",
+          "us_hts_code": "6109100040",
+          "classification_reviewed": true,
+          "value_usd": "10000.00",
+          "base_rate": 0.165,
+          "preference_valid": true,
+          "additional_reviewed": false,
+          "base_duty": "1650.00",
+          "additional_duties": null,
+          "additional_components": [],
+          "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+        }
+      ],
+      "reference_tariffs": [],
+      "financial_controls": {
+        "date_valid": true,
+        "in_us": true,
+        "values_complete": true,
+        "coverage_complete": true,
+        "additional_tariffs_complete": false,
+        "mpf_applicability_complete": true,
+        "hmf_applicability_complete": true,
+        "unsupported_component": false
+      },
+      "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+      "landed_cost_complete": false,
+      "manual_broker_review_required": true,
+      "customs_submission_enabled": false,
+      "customs_release_status": "not_requested"
+    },
+    {
+      "case_reference": "duplicate_additional_code",
+      "currency": "USD",
+      "rules_version": "us-customs-2026-11-18-v1",
+      "record_kind": "shipment_assessment",
+      "status": "evidence_required",
+      "entry_date": "2026-11-18",
+      "customs_value_usd": "10000.00",
+      "base_duty": "1650.00",
+      "additional_duties": null,
+      "mpf": "34.64",
+      "hmf": "0.00",
+      "statutory_total": null,
+      "line_calculations": [
+        {
+          "source_line_reference": "items[0]",
+          "us_hts_code": "6109100040",
+          "classification_reviewed": true,
+          "value_usd": "10000.00",
+          "base_rate": 0.165,
+          "preference_valid": true,
+          "additional_reviewed": false,
+          "base_duty": "1650.00",
+          "additional_duties": null,
+          "additional_components": [
+            {
+              "chapter99_code": "99038803",
+              "rate": 0.25,
+              "valid": true,
+              "source_url": "https://www.govinfo.gov/control-fixture-not-real-tariff"
+            },
+            {
+              "chapter99_code": "99038803",
+              "rate": 0.125,
+              "valid": true,
+              "source_url": "https://www.govinfo.gov/control-fixture-not-real-tariff"
+            }
+          ],
+          "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+        }
+      ],
+      "reference_tariffs": [],
+      "financial_controls": {
+        "date_valid": true,
+        "in_us": true,
+        "values_complete": true,
+        "coverage_complete": true,
+        "additional_tariffs_complete": false,
+        "mpf_applicability_complete": true,
+        "hmf_applicability_complete": true,
+        "unsupported_component": false
+      },
+      "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+      "landed_cost_complete": false,
+      "manual_broker_review_required": true,
+      "customs_submission_enabled": false,
+      "customs_release_status": "not_requested"
+    },
+    {
+      "case_reference": "air_cannot_charge_hmf",
+      "currency": "USD",
+      "rules_version": "us-customs-2026-11-18-v1",
+      "record_kind": "shipment_assessment",
+      "status": "evidence_required",
+      "entry_date": "2026-11-18",
+      "customs_value_usd": "10000.00",
+      "base_duty": "1650.00",
+      "additional_duties": "0.00",
+      "mpf": "34.64",
+      "hmf": null,
+      "statutory_total": null,
+      "line_calculations": [
+        {
+          "source_line_reference": "items[0]",
+          "us_hts_code": "6109100040",
+          "classification_reviewed": true,
+          "value_usd": "10000.00",
+          "base_rate": 0.165,
+          "preference_valid": true,
+          "additional_reviewed": true,
+          "base_duty": "1650.00",
+          "additional_duties": "0.00",
+          "additional_components": [],
+          "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+        }
+      ],
+      "reference_tariffs": [],
+      "financial_controls": {
+        "date_valid": true,
+        "in_us": true,
+        "values_complete": true,
+        "coverage_complete": true,
+        "additional_tariffs_complete": true,
+        "mpf_applicability_complete": true,
+        "hmf_applicability_complete": false,
+        "unsupported_component": false
+      },
+      "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+      "landed_cost_complete": false,
+      "manual_broker_review_required": true,
+      "customs_submission_enabled": false,
+      "customs_release_status": "not_requested"
+    },
+    {
+      "case_reference": "unproven_mpf_exemption",
+      "currency": "USD",
+      "rules_version": "us-customs-2026-11-18-v1",
+      "record_kind": "shipment_assessment",
+      "status": "evidence_required",
+      "entry_date": "2026-11-18",
+      "customs_value_usd": "10000.00",
+      "base_duty": "1650.00",
+      "additional_duties": "0.00",
+      "mpf": null,
+      "hmf": "0.00",
+      "statutory_total": null,
+      "line_calculations": [
+        {
+          "source_line_reference": "items[0]",
+          "us_hts_code": "6109100040",
+          "classification_reviewed": true,
+          "value_usd": "10000.00",
+          "base_rate": 0.165,
+          "preference_valid": true,
+          "additional_reviewed": true,
+          "base_duty": "1650.00",
+          "additional_duties": "0.00",
+          "additional_components": [],
+          "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+        }
+      ],
+      "reference_tariffs": [],
+      "financial_controls": {
+        "date_valid": true,
+        "in_us": true,
+        "values_complete": true,
+        "coverage_complete": true,
+        "additional_tariffs_complete": true,
+        "mpf_applicability_complete": false,
+        "hmf_applicability_complete": true,
+        "unsupported_component": false
+      },
+      "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+      "landed_cost_complete": false,
+      "manual_broker_review_required": true,
+      "customs_submission_enabled": false,
+      "customs_release_status": "not_requested"
+    },
+    {
+      "case_reference": "reviewed_mpf_exemption",
+      "currency": "USD",
+      "rules_version": "us-customs-2026-11-18-v1",
+      "record_kind": "shipment_assessment",
+      "status": "preparation_estimate_ready",
+      "entry_date": "2026-11-18",
+      "customs_value_usd": "10000.00",
+      "base_duty": "1650.00",
+      "additional_duties": "0.00",
+      "mpf": "0.00",
+      "hmf": "0.00",
+      "statutory_total": "1650.00",
+      "line_calculations": [
+        {
+          "source_line_reference": "items[0]",
+          "us_hts_code": "6109100040",
+          "classification_reviewed": true,
+          "value_usd": "10000.00",
+          "base_rate": 0.165,
+          "preference_valid": true,
+          "additional_reviewed": true,
+          "base_duty": "1650.00",
+          "additional_duties": "0.00",
+          "additional_components": [],
+          "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+        }
+      ],
+      "reference_tariffs": [],
+      "financial_controls": {
+        "date_valid": true,
+        "in_us": true,
+        "values_complete": true,
+        "coverage_complete": true,
+        "additional_tariffs_complete": true,
+        "mpf_applicability_complete": true,
+        "hmf_applicability_complete": true,
+        "unsupported_component": false
+      },
+      "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+      "landed_cost_complete": false,
+      "manual_broker_review_required": true,
+      "customs_submission_enabled": false,
+      "customs_release_status": "not_requested"
+    },
+    {
+      "case_reference": "empty_additional_not_zero",
+      "currency": "USD",
+      "rules_version": "us-customs-2026-11-18-v1",
+      "record_kind": "shipment_assessment",
+      "status": "evidence_required",
+      "entry_date": "2026-11-18",
+      "customs_value_usd": "10000.00",
+      "base_duty": "1650.00",
+      "additional_duties": null,
+      "mpf": "34.64",
+      "hmf": "0.00",
+      "statutory_total": null,
+      "line_calculations": [
+        {
+          "source_line_reference": "items[0]",
+          "us_hts_code": "6109100040",
+          "classification_reviewed": true,
+          "value_usd": "10000.00",
+          "base_rate": 0.165,
+          "preference_valid": true,
+          "additional_reviewed": false,
+          "base_duty": "1650.00",
+          "additional_duties": null,
+          "additional_components": [],
+          "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+        }
+      ],
+      "reference_tariffs": [],
+      "financial_controls": {
+        "date_valid": true,
+        "in_us": true,
+        "values_complete": true,
+        "coverage_complete": true,
+        "additional_tariffs_complete": false,
+        "mpf_applicability_complete": true,
+        "hmf_applicability_complete": true,
+        "unsupported_component": false
+      },
+      "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+      "landed_cost_complete": false,
+      "manual_broker_review_required": true,
+      "customs_submission_enabled": false,
+      "customs_release_status": "not_requested"
+    },
+    {
+      "case_reference": "specific_duty_unsupported",
+      "currency": "USD",
+      "rules_version": "us-customs-2026-11-18-v1",
+      "record_kind": "shipment_assessment",
+      "status": "evidence_required",
+      "entry_date": "2026-11-18",
+      "customs_value_usd": "10000.00",
+      "base_duty": "1650.00",
+      "additional_duties": null,
+      "mpf": "34.64",
+      "hmf": "0.00",
+      "statutory_total": null,
+      "line_calculations": [
+        {
+          "source_line_reference": "items[0]",
+          "us_hts_code": "6109100040",
+          "classification_reviewed": true,
+          "value_usd": "10000.00",
+          "base_rate": 0.165,
+          "preference_valid": true,
+          "additional_reviewed": false,
+          "base_duty": "1650.00",
+          "additional_duties": null,
+          "additional_components": [
+            {
+              "chapter99_code": "99038803",
+              "rate": 0.25,
+              "valid": false,
+              "source_url": "https://www.govinfo.gov/control-fixture-not-real-tariff"
+            }
+          ],
+          "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+        }
+      ],
+      "reference_tariffs": [],
+      "financial_controls": {
+        "date_valid": true,
+        "in_us": true,
+        "values_complete": true,
+        "coverage_complete": true,
+        "additional_tariffs_complete": false,
+        "mpf_applicability_complete": true,
+        "hmf_applicability_complete": true,
+        "unsupported_component": true
+      },
+      "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+      "landed_cost_complete": false,
+      "manual_broker_review_required": true,
+      "customs_submission_enabled": false,
+      "customs_release_status": "not_requested"
+    },
+    {
+      "case_reference": "duplicate_goods_coverage",
+      "currency": "USD",
+      "rules_version": "us-customs-2026-11-18-v1",
+      "record_kind": "shipment_assessment",
+      "status": "evidence_required",
+      "entry_date": "2026-11-18",
+      "customs_value_usd": null,
+      "base_duty": null,
+      "additional_duties": null,
+      "mpf": null,
+      "hmf": null,
+      "statutory_total": null,
+      "line_calculations": [
+        {
+          "source_line_reference": "items[0]",
+          "us_hts_code": "6109100040",
+          "classification_reviewed": true,
+          "value_usd": "10000.00",
+          "base_rate": 0.165,
+          "preference_valid": true,
+          "additional_reviewed": true,
+          "base_duty": "1650.00",
+          "additional_duties": "0.00",
+          "additional_components": [],
+          "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+        },
+        {
+          "source_line_reference": "items[0]",
+          "us_hts_code": "6110202079",
+          "classification_reviewed": true,
+          "value_usd": "10000.00",
+          "base_rate": 0.165,
+          "preference_valid": true,
+          "additional_reviewed": true,
+          "base_duty": "1650.00",
+          "additional_duties": "0.00",
+          "additional_components": [],
+          "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61102020"
+        }
+      ],
+      "reference_tariffs": [],
+      "financial_controls": {
+        "date_valid": true,
+        "in_us": true,
+        "values_complete": true,
+        "coverage_complete": false,
+        "additional_tariffs_complete": true,
+        "mpf_applicability_complete": true,
+        "hmf_applicability_complete": true,
+        "unsupported_component": false
+      },
+      "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+      "landed_cost_complete": false,
+      "manual_broker_review_required": true,
+      "customs_submission_enabled": false,
+      "customs_release_status": "not_requested"
+    },
+    {
+      "case_reference": "unreviewed_classification",
+      "currency": "USD",
+      "rules_version": "us-customs-2026-11-18-v1",
+      "record_kind": "shipment_assessment",
+      "status": "evidence_required",
+      "entry_date": "2026-11-18",
+      "customs_value_usd": "10000.00",
+      "base_duty": "1650.00",
+      "additional_duties": "0.00",
+      "mpf": "34.64",
+      "hmf": "0.00",
+      "statutory_total": null,
+      "line_calculations": [
+        {
+          "source_line_reference": "items[0]",
+          "us_hts_code": "6109100040",
+          "classification_reviewed": false,
+          "value_usd": "10000.00",
+          "base_rate": 0.165,
+          "preference_valid": true,
+          "additional_reviewed": true,
+          "base_duty": "1650.00",
+          "additional_duties": "0.00",
+          "additional_components": [],
+          "tariff_source": "https://hts.usitc.gov/reststop/search?keyword=61091000"
+        }
+      ],
+      "reference_tariffs": [],
+      "financial_controls": {
+        "date_valid": true,
+        "in_us": true,
+        "values_complete": true,
+        "coverage_complete": true,
+        "additional_tariffs_complete": true,
+        "mpf_applicability_complete": true,
+        "hmf_applicability_complete": true,
+        "unsupported_component": false
+      },
+      "service_costs_status": "Brokerage, bond, storage, delivery and other commercial charges are not established.",
+      "landed_cost_complete": false,
+      "manual_broker_review_required": true,
+      "customs_submission_enabled": false,
+      "customs_release_status": "not_requested"
+    }
+  ]
+}

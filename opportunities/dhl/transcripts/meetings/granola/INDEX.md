@@ -1,5 +1,9 @@
 # DHL — preserved Granola transcripts
 
+## November 18, 2026 — full records for quote review
+
+[Complete text for nine DHL-labelled Granola records](2026-11-18-feedback-review/INDEX.md), checked against all 15 contiguous source pages and reported lengths. Some are duplicate events in Gong; September 8 and parts of Todd contain pre-call/ambient material, not customer feedback. Original archives retained.
+
 See dated account updates for interpretation; full available source text and generated notes are distinct.
 
 
