@@ -14,3 +14,5 @@
 [Project mappings and source folders](../../migration/PROJECTS.md)
 
 - [November 19 call preparation, prepared November 16](outputs/2026-11-16-nov19-call-prep.md) · [Calendar and email evidence](sources/2026-11-16-call-prep-evidence.json)
+
+- [November 18 readiness refresh for November 19](outputs/2026-11-18-morning-prep-refresh.md)
