@@ -112,3 +112,8 @@ Gmail independently verifies Vinnie sent the Tom/Ryan recap at 15:22 ET. The tec
 ## November 17 — technical-team outreach now sent
 
 Vinnie sent the technical walkthrough request at 16:17:59 ET to Shubhodeep, Lokesh and Hemant, copying Tom and Ryan. The final message asks for **45 minutes**, replacing the draft's 30-minute request. This supersedes earlier unsent-draft status; availability/booking remains unconfirmed. [Verified sent message and original text](sources/email/2026-11-17-technical-walkthrough-sent.md). No duplicate draft or send performed by the scheduled check.
+
+
+## November 18, 2026 — internal pricing scaffold
+
+[Source-linked first-pass model and approval gates](outputs/2026-11-18-internal-pricing-model.md). The November 17 sent recap promises pricing; targeted email/project checks found no later delivery. Elliot's November 17 pricing experiment offers Regular Extract at $10/1k, Deep v4c only at $20/1k, and other Deep at $40/1k. Billing units and WPP eligibility need confirmation; the evaluated Deep model is not verified as v4c. Conditional extraction-only amounts at 10M billable pages are $100K/$200K/$400K, not annual committed totals or all-in quotes. Confirm period, billable-page conversion, rollout, paid-pilot cap/term, fixed fees and approvals before external use. Lower $6–7/1k requires escalation; no such discount assumed. No outreach or pricing commitment made.
