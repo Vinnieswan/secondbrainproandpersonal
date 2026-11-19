@@ -1,5 +1,9 @@
 # Hackensack Meridian Health — workspace context
 
+## November 19, 2026 — user confirms team support; revised Lane email
+
+Vinnie reports the FDE and product teams have approved proceeding with Lane's use case. Prepared a [revised follow-up email](deliverables/2026-11-19-lane-follow-up.md) stating support, explaining that amendment handling needs further work and a customer workshop, and framing automatic visit-roadmap creation and amendment updates as the vision. Preserve nurse edits and clinical review in that design. Proposed early-next-week working session (week of November 23); request representative protocol, resulting roadmaps and amendment. No time booked, source-system change or engineering delivery/capacity deadline asserted. This chat draft was not sent and the existing Gmail draft was not changed. Source: current user message and archived November 13/17 context.
+
 ## November 17, 2026 — internal alignment completed: discovery first
 
 [Verified outcome and held-draft assessment](deliverables/2026-11-17-internal-sync-outcome.md) supersedes earlier “sync unverified” status. Full Granola transcript confirms support for document agents, with a discovery-led Lane session before a directed demo. Vinnie plans to schedule later this week/early next and prepare conceptual slides/agenda. Request actual protocol, nurse-edited roadmaps and amendment examples. Retrieval/reconciliation of edited outputs, storage and implementation remain unresolved; no firm delivery/capacity or customer acceptance established. Vinnie does not foresee a Q4 close (internal expectation only). Existing Lane draft remains DRAFT, untouched; recommend revising framing/sample request before release.

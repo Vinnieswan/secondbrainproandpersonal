@@ -1,5 +1,7 @@
 # Hackensack Meridian Health
 
+- [November 19 Lane follow-up after team go-ahead](deliverables/2026-11-19-lane-follow-up.md)
+
 - [November 17 completed internal-sync outcome](deliverables/2026-11-17-internal-sync-outcome.md)
 
 - [November 17 internal-sync decision prep: Rishi assigned](deliverables/2026-11-17-internal-sync-decision-prep.md)

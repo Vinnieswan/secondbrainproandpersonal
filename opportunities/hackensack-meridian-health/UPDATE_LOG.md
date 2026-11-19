@@ -343,3 +343,7 @@ Re-read the November 13 full available Gong transcript and live latest-call list
 ### November 13 — FDE recap made self-contained
 
 At the user’s request, revised the Slack recap to introduce Lane as HMH’s research IT liaison and Mike as the primary Phase 1 nurse/requester, then use stakeholder roles throughout. Expanded principal investigator on first mention. No account facts, customer commitments or technical status changed. Refreshed the visible conversation export through this revision request; active-turn final remains outside capture.
+
+## November 19, 2026 — revised Lane follow-up and user-reported go-ahead
+
+User confirms FDE/product support to proceed. Saved a ready-to-send email describing support, further amendment work and a collaborative workshop, with automatic visit-roadmap generation and amendment updates as the intended vision. Asked for availability early the week of November 23 and representative inputs. Reconciled current/project briefs and preserved user-facing chat messages with the active-turn coverage gap documented. Read the complete archived November 13 customer transcript and latest November 17/18 internal records. No email sent, existing Gmail draft changed, meeting booked, CRM write or workflow mutation. [Email and provenance](deliverables/2026-11-19-lane-follow-up.md).

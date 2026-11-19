@@ -1,5 +1,9 @@
 # Hackensack Meridian Health opportunity context
 
+## November 19, 2026 — user confirms team support; revised Lane email
+
+Vinnie reports the FDE and product teams have approved proceeding with Lane's use case. Prepared a [revised follow-up email](deliverables/2026-11-19-lane-follow-up.md) stating support, explaining that amendment handling needs further work and a customer workshop, and framing automatic visit-roadmap creation and amendment updates as the vision. Preserve nurse edits and clinical review in that design. Proposed early-next-week working session (week of November 23); request representative protocol, resulting roadmaps and amendment. No time booked, source-system change or engineering delivery/capacity deadline asserted. This chat draft was not sent and the existing Gmail draft was not changed. Source: current user message and archived November 13/17 context.
+
 ## November 13, 2026 — FDE handoff reconciled to latest Lane call
 
 The latest completed customer discussion is the November 13 reconnect with Lane, Vinnie and Ryan, not the previously scheduled November 2 review or September 17 call. The [FDE Slack recap](deliverables/2026-11-13-fde-use-case-recap.md) is based on the [full available Gong transcript](transcripts/meetings/gong/91292603382450047.md), re-read against the live custom archive in this session. No new workflow execution or source-system write was requested.
