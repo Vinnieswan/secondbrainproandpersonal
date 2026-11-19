@@ -129,3 +129,7 @@ Newly preserved or updated source: [HMHN<>Reducto Reconnect on Nursing Order Wor
 Gong-generated historical summary: Vinnie from Reducto, along with Lane from Hackensack Meridian Health, discussed automating the extraction of clinical trial protocol data into visit-specific templates. Vinnie and Ryan demonstrated a prototype for the phase one unit, and Lane proposed a 90-minute working session to refine the solution for presentation to internal stakeholders, including the principal investigator, to address the significant pain point of manual protocol amendments.
 
 The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+
+## November 18, 2026 — later-decision reconciliation
+
+[Verified status distinctions](deliverables/2026-11-18-status-reconciliation.md): Rishi is assigned and November 17 internal alignment is complete; discovery precedes a directed demo. April remains a storage migration marker, $85K an internal estimate, and HMH developer capacity remains constrained. Retrieval of nurse-edited roadmaps, amendments, version handling and storage remain unresolved, not delivered functionality. No later customer follow-up or booked session found in bounded Gmail/calendar checks; existing draft remains untouched. No new customer or engineering commitment established.
