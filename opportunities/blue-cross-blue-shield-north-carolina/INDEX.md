@@ -16,3 +16,5 @@
 - [November 19 call preparation, prepared November 16](outputs/2026-11-16-nov19-call-prep.md) · [Calendar and email evidence](sources/2026-11-16-call-prep-evidence.json)
 
 - [November 18 readiness refresh for November 19](outputs/2026-11-18-morning-prep-refresh.md)
+
+- [November 19 Steve commitments recap](transcripts/codex/6aff4597-7308-8191-9190-34f4e3f170ee.md) — preserved chat citing seller email and invitation; scoping discussion, not an agreed test or sample delivery.
