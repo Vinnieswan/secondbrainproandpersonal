@@ -123,3 +123,12 @@ Devin reported November 17 at 10:03 a.m. Eastern that Hexaware's trial credit wa
 The latest account-domain Gmail search still finds no customer response after Ryan's November 17 viewer fix email. Continued execution does not prove run-list acceptance, accuracy acceptance or production readiness. Next steps remain customer confirmation and scored results, not another initial bug escalation or duplicate chase. Verify live balance and exact expiry timestamp before any new trial commitment. No outreach, billing or CRM changes performed.
 
 [Original expiry report, later usage evidence and coverage](sources/slack/2026-11-18-trial-extension-and-usage.md).
+
+
+## November 19, 2026 — promising evaluation reaches management diligence
+
+Harshit reports significant evaluation progress and promising outcomes, with findings shared with Jith and interest in exploring the next phase. Internal review and documentation remain underway; this is not Jith approval or a purchase commitment. He requests Atlas GA/Python SDK roadmap, support hours/channels/response commitments, and global availability including Europe/residency/compliance. No reply to this request found in the targeted mailbox search; no relevant current draft found.
+
+Important response constraint: Abhi said Atlas is US-only on October 5; November 18 platform-to-Atlas rollout scope still explicitly excludes EU/AU/PrivateLink. Generic API EU/ZDR documentation does not establish Atlas coverage. No approved Atlas GA date, official SDK release roadmap, EU delivery date or Hexaware-specific support entitlement verified. Obtain product-approved wording from Abhi/Raunak, applicable support terms from Samuel, and Atlas-specific residency/retention/compliance scope from Palis/Ambar before committing. Ask whether EU-only residency is required for the initial deployment or later expansion. No outreach, Gmail draft, CRM or billing changes.
+
+[Customer source, product/support verification, limits and suggested acknowledgment](sources/email/2026-11-19-management-diligence.md).
