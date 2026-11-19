@@ -1,5 +1,10 @@
 # DHL — workspace context
 
+## November 19 — Ivan join-route correction
+
+The November 20, 2–2:30 PM ET invitation **does contain a Zoom link**, hosted by James. The Calendar connector omits the conferencing block; the earlier missing-link alert was incorrect. Source invitation body verified. Vinnie, Adit and James now accepted; Ivan/Cherrica still needsAction. No newer customer confirmation found in bounded search. Existing four-call prep already addresses Ivan's differentiation concern through gap discovery and matched-document comparison. No new conference or outreach needed on the basis of the connector omission. [Source and correction](sources/email/2026-11-19-ivan-join-route-correction.md).
+
+
 ## November 18, 2026 — preserve-deck insertion prompt
 
 Saved a [copy-and-paste Claude Design prompt](deliverables/2026-11-18-dhl-feedback-slide/CLAUDE-DESIGN-INSERTION-PROMPT.txt) at the user's request. It adds exactly one quote slide after the company overview labeled THE BUSINESS while preserving all existing slides, including the DHL problem slide. Verified all three quotations against the saved register; attributions, demo/POC scope and source details are retained. This is prompt content only; no deck edit or external action.
