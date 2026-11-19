@@ -1,10 +1,16 @@
 # DHL
 
+## November 19, 2026 — division framing corrected after user clarification
+
+The user clarified that GSC is a different division. The attached GSC/Bernardo deck is a reference to adapt for the original Ivan/DGF call-preparation objective; it is not evidence that GSC owns DGF's investor initiatives. [Corrected Ivan/DGF adaptation](deliverables/2026-11-19-ivan-dgf-deck-adaptation.md). The [GSC critique](outputs/2026-11-19-gsc-deck-critique.md) and [GSC-only copy](deliverables/2026-11-19-gsc-recommended-slide-copy.md) now explicitly separate GSC priorities from adjacent DGF context. Original review versions are retained under sources/review-revisions/2026-11-19-gsc-dgf-correction/.
+
+For Ivan: change the cover/audience to DGF and Ivan, use the RFQ and booking initiatives as DGF context, qualify his US scope and actual capability gap, and show a document component fitting the current architecture. GSC's man-hour priority and incumbent details are not Ivan's confirmed facts. DSC feedback remains separately attributed evaluation proof. HappyRobot's DGF relationship does not establish its GSC presence or the exact DHL-to-Reducto route. No original deck edit or source-system change; this correction supersedes the earlier cross-division framing.
+
 ## November 19, 2026 — supplied GSC deck reviewed against investor AI initiatives
 
 Reviewed all eight pages of the user-supplied DHL GSC PDF, text-extracted and individually rendered/viewed, plus the supplied November investor screenshots (printed pages 38 RFQ and 39 booking/enrichment). [Full slide critique](outputs/2026-11-19-gsc-deck-critique.md) · [Proposed replacement copy](deliverables/2026-11-19-gsc-recommended-slide-copy.md) · [Evidence register](sources/2026-11-19-gsc-deck-review-evidence.json) · [Unchanged input archive](sources/decks/2026-11-19-gsc-review/MANIFEST.json).
 
-Recommendation: retain the visual system but replace the generic finance/loan narrative with a concrete shipment booking/enrichment example, source-backed discrepancy review, an incremental cost/quality comparison and OPEX/process-owner ask. RFQ document preparation is secondary; calls/follow-up/pricing remain in DHL's existing workflow. Corporate investor numbers and DSC evaluation feedback are not GSC baselines or Reducto outcomes. HappyRobot is a potential existing orchestration path; the exact DHL-to-Reducto route remains unverified.
+Corrected after the user's division clarification: keep GSC, DGF and DSC separate. For GSC, replace generic examples with a process-owner-confirmed GSC queue and its own baseline; DGF investor programs are adjacent context only. The separate Ivan/DGF adaptation uses the investor initiatives directly while qualifying his US remit. HappyRobot's GSC involvement and the exact DHL-to-Reducto route remain unverified. Earlier review wording is superseded by the dated division correction.
 
 Primary checks confirm the benchmark's 99.6% row recall but do not establish a universal 99% straight-through threshold. Mini Parse/batch price is a component rate; eligible batch has a published completion window rather than a seconds-level promise. Cost the actual endpoint path, including remaining review/rework/support, without charging parsing again where included. Proposed slide copy and comparison measures are recommendations only. Original PDF and screenshots are preserved by hash; no deck edit, email/draft update, sharing or source-system change. This attachment is available for critique but is not verified byte-identical to the deck shown November 18.
 

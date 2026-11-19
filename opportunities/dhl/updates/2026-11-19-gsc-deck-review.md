@@ -1,3 +1,5 @@
+**Superseded framing:** See 2026-11-19-gsc-dgf-division-correction.md. The original review below is retained as a dated audit; DGF initiatives are not assigned to GSC.
+
 ## November 19, 2026 — supplied GSC deck reviewed against investor AI initiatives
 
 Reviewed all eight pages of the user-supplied DHL GSC PDF, text-extracted and individually rendered/viewed, plus the supplied November investor screenshots (printed pages 38 RFQ and 39 booking/enrichment). [Full slide critique](outputs/2026-11-19-gsc-deck-critique.md) · [Proposed replacement copy](deliverables/2026-11-19-gsc-recommended-slide-copy.md) · [Evidence register](sources/2026-11-19-gsc-deck-review-evidence.json) · [Unchanged input archive](sources/decks/2026-11-19-gsc-review/MANIFEST.json).

@@ -1,5 +1,9 @@
 # DHL next steps
 
+## November 19, 2026 — use the DGF adaptation for Ivan
+
+Use [the corrected DGF adaptation](deliverables/2026-11-19-ivan-dgf-deck-adaptation.md) for Ivan's call. The existing PDF is a GSC reference; remove its GSC/Bernardo audience framing in a DGF version. Keep DGF investor programs, GSC discovery and DSC feedback distinct. Ask Ivan which US workflows he owns, what remains manual, how the current HappyRobot/document architecture works and what incremental improvement would justify evaluation. For any separate GSC follow-through, use [the corrected GSC copy](deliverables/2026-11-19-gsc-recommended-slide-copy.md) and establish whether the DGF initiatives have any operational connection before applying them.
+
 ## November 19, 2026 — use the GSC deck review for the next revision
 
 Use the [slide critique](outputs/2026-11-19-gsc-deck-critique.md) and [replacement copy](deliverables/2026-11-19-gsc-recommended-slide-copy.md) to prepare a GSC version focused on shipment booking/enrichment. Preserve the supplied source. Replace loan/financial examples, add the RFQ/booking alignment and existing-workflow fit, and end with one queue/process-owner/baseline comparison. Keep DSC feedback scoped and benchmark/component prices distinct from DHL performance and full workflow cost. No presentation revision or customer send is authorized by this critique request; the review itself is complete. Existing Bernardo draft and its asset placeholder remain unchanged.

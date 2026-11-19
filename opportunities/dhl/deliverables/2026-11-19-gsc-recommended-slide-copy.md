@@ -1,59 +1,44 @@
-# Proposed DHL GSC slide copy
+# Proposed DHL GSC slide copy corrected for division separation
 
-Draft recommendations from the November 19 review. Preserve the supplied deck as the source. These are proposed slides, not a created or modified presentation. Match the supplied visual system; use a specific shipment example and label illustrative data. Keep corporate results, proposed GSC measures and Reducto proof separate.
+Corrected November 19, 2026 following the user's clarification. This is a GSC-specific option. For the Ivan/DGF adaptation, use 2026-11-19-ivan-dgf-deck-adaptation.md. Original PDF unchanged.
 
 ## Opening
 
-**Title** Reduce manual work in shipment booking and enrichment
+**Title** Reduce manual work in GSC document processes
 
-**Subtitle** Build on DHL's existing automation and measure the cost of the work that remains
+**Subtitle** Compare the current process on human effort, required quality and total cost
 
-**Three points**
-- Prepare complete shipment data from varied source documents.
-- Help reviewers resolve discrepancies with direct source evidence.
-- Compare total cost per accepted shipment at the required quality.
+- Build on the splitting and enrichment Bernardo described.
+- Help reviewers verify extracted values and resolve relevant discrepancies.
+- Identify the process owner and measure one actual GSC queue.
 
-**Footer** Proposed contribution to validate with DHL GSC
+**Footer** Proposed opportunity to validate with DHL GSC
 
-## DHL initiative alignment
+## GSC workflow example
 
-**Title** Support the document work behind DHL's AI initiatives
+Select a document queue confirmed by the GSC owner. Bernardo described shipment-related documents and enrichment, so a shipment packet can be an illustration without claiming GSC owns the DGF booking program. Show required fields, source evidence, configured checks, review and output to GSC's confirmed receiving system.
 
-**RFQ preparation** Extract shipment requirements from attachments into quote-ready inputs. Measure preparation time and completeness; pricing and follow-up remain in the existing workflow.
+Do not assume CW1, HappyRobot, a named incumbent, the DGF 70-field schema or DGF program volumes apply to GSC. Preserve the source association and required human decisions.
 
-**Booking and enrichment** Extract required fields, configure relevant checks and provide review evidence before the existing CW1 handoff. Measure manual minutes, rework, accepted quality and full delivery cost.
+## Adjacent DGF context optional
 
-**Source note** DHL Group investor presentation November 2026 pages 38 and 39. Reported corporate outcomes are DHL examples, not Reducto results or agreed GSC targets.
+**Title** Related document automation elsewhere in DHL
 
-## Shipment example
+The supplied investor slides concern Global Forwarding RFQ and booking initiatives. Use them as examples of adjacent activity, followed by the question: Does GSC support either of these processes, and if so which tasks and owners?
 
-**Title** One shipment packet into a reviewable booking record
-
-**Inputs** Booking request, commercial invoice, packing list and transport document for one verified shipment identity
-
-**Document component** Identify document types; extract the agreed fields; preserve citations; check relevant quantities, units and references
-
-**Human decision** Review a clearly evidenced discrepancy or missing field under agreed rules
-
-**Output** Structured data and review status for DHL's existing integration
-
-**Footer** Illustrative workflow. Critical fields, rules, ownership and integration route to be agreed; live CW1 connectivity is not demonstrated by this slide.
+Do not present DGF's quoting volume, booking volume, productivity gain or hit-rate lift as GSC's targets or outcomes. Remove this slide if the relationship is not relevant to the selected GSC queue.
 
 ## Cost and quality comparison
 
-**Title** Compare the current process with the same shipment packets
-
-Use a two-column table, Current process and Proposed path, with cells marked To measure for:
-- Manual minutes per accepted shipment
+Compare Current process and Proposed path using cells marked To measure:
+- Human minutes per accepted case
 - Critical-field correctness and missed discrepancies
-- Unnecessary review flags and correction time
-- Document-to-record turnaround
-- Technology, remaining labor and support cost per accepted shipment
+- Review, correction and rework time
+- End-to-end turnaround
+- Technology, remaining labor and support cost per accepted case
 
-Keep one-time integration cost separate. Insert actual measured values only after a comparison. Do not substitute Parse price for complete workflow cost or treat released capacity as automatic cash savings.
+Keep start-up/integration costs separate. Released hours and cash savings require separate interpretation. Use GSC's own baseline.
 
-## Next step
+## Evidence and next step
 
-**Title** Select one GSC queue with its process owner
-
-Agree the queue, representative documents, quality requirements, baseline cost and a review date. Ask Bernardo to identify the appropriate OPEX/process and technical owners. The comparison should determine whether an incremental improvement merits further evaluation.
+Label Supply Chain feedback as separate DSC demo/POC feedback. Ask Bernardo to identify the appropriate GSC OPEX/process and technical owners, then agree the queue, samples, required quality, baseline and comparison review. No GSC project, ownership or deployment is assumed from DGF or DSC evidence.
