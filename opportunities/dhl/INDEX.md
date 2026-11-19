@@ -1,5 +1,13 @@
 # DHL
 
+## November 19, 2026 — supplied GSC deck reviewed against investor AI initiatives
+
+Reviewed all eight pages of the user-supplied DHL GSC PDF, text-extracted and individually rendered/viewed, plus the supplied November investor screenshots (printed pages 38 RFQ and 39 booking/enrichment). [Full slide critique](outputs/2026-11-19-gsc-deck-critique.md) · [Proposed replacement copy](deliverables/2026-11-19-gsc-recommended-slide-copy.md) · [Evidence register](sources/2026-11-19-gsc-deck-review-evidence.json) · [Unchanged input archive](sources/decks/2026-11-19-gsc-review/MANIFEST.json).
+
+Recommendation: retain the visual system but replace the generic finance/loan narrative with a concrete shipment booking/enrichment example, source-backed discrepancy review, an incremental cost/quality comparison and OPEX/process-owner ask. RFQ document preparation is secondary; calls/follow-up/pricing remain in DHL's existing workflow. Corporate investor numbers and DSC evaluation feedback are not GSC baselines or Reducto outcomes. HappyRobot is a potential existing orchestration path; the exact DHL-to-Reducto route remains unverified.
+
+Primary checks confirm the benchmark's 99.6% row recall but do not establish a universal 99% straight-through threshold. Mini Parse/batch price is a component rate; eligible batch has a published completion window rather than a seconds-level promise. Cost the actual endpoint path, including remaining review/rework/support, without charging parsing again where included. Proposed slide copy and comparison measures are recommendations only. Original PDF and screenshots are preserved by hash; no deck edit, email/draft update, sharing or source-system change. This attachment is available for critique but is not verified byte-identical to the deck shown November 18.
+
 ## November 19, 2026 — Ivan KPI and cost-reduction point of view
 
 Prepared the [KPI and cost brief](research/2026-11-19-ivan-kpis/IVAN-KPI-BRIEF.md), [source register](sources/2026-11-19-ivan-kpi-evidence.json) and [conversation-ready analysis](deliverables/2026-11-19-ivan-blanco-kpi-cost-brief.md). Likely personal measures are hypotheses: total cost per accepted transaction, paid-hour productivity, first-pass quality/rework, turnaround and technology cost/reliability. DHL explicitly uses Business Process Optimization for comparable BPO roles; Ivan's exact remit and targets remain to be confirmed.

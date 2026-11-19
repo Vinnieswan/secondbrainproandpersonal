@@ -1,5 +1,9 @@
 # DHL next steps
 
+## November 19, 2026 — use the GSC deck review for the next revision
+
+Use the [slide critique](outputs/2026-11-19-gsc-deck-critique.md) and [replacement copy](deliverables/2026-11-19-gsc-recommended-slide-copy.md) to prepare a GSC version focused on shipment booking/enrichment. Preserve the supplied source. Replace loan/financial examples, add the RFQ/booking alignment and existing-workflow fit, and end with one queue/process-owner/baseline comparison. Keep DSC feedback scoped and benchmark/component prices distinct from DHL performance and full workflow cost. No presentation revision or customer send is authorized by this critique request; the review itself is complete. Existing Bernardo draft and its asset placeholder remain unchanged.
+
 ## November 19, 2026 — qualify Ivan's scorecard and remaining document cost
 
 Use the [KPI/cost brief](research/2026-11-19-ivan-kpis/IVAN-KPI-BRIEF.md) on November 20. Ask Ivan for his actual measures and targets; identify the remaining document intervention after HappyRobot/other automation; confirm the precise HappyRobot-to-Reducto route and process owner; measure one queue's eligible volume, handling minutes, accepted quality and total cost. Finance should identify the spending that would change, separating capacity, hiring avoidance, local service charges and group cost removed. Then agree samples, comparison criteria and a review date if fit exists. All are proposed steps, not commitments. Keep DSC, GSC and NZ data separately qualified.
