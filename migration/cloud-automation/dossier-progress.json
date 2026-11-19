@@ -2,7 +2,7 @@
   "schema_version": 1,
   "job_key": "daily-dossiers",
   "timezone": "America/New_York",
-  "updated_at": "2026-11-18T13:58:54.583Z",
+  "updated_at": "2026-11-19T14:00:00.000Z",
   "run_id": "2026-10-31T125619Z",
   "scope": {
     "total_opportunity_accounts": 57,
@@ -68,11 +68,11 @@
     "regional-management",
     "alldata",
     "autozone",
-    "blue-cross-blue-shield-north-carolina"
+    "blue-cross-blue-shield-north-carolina",
+    "twitch"
   ],
-  "active": "twitch",
+  "active": "siemens",
   "pending": [
-    "twitch",
     "siemens"
   ],
   "accounts": {
@@ -482,9 +482,10 @@
       "last_checked_at": "2026-11-18T13:58:54.583Z"
     },
     "twitch": {
-      "status": "pending_baseline_or_refresh",
+      "status": "needs_baseline",
       "queued_at": "2026-11-17T14:02:15.105Z",
-      "detail": "Newly identified opportunity workspace queued after initial coverage."
+      "detail": "INDEX.md and CURRENT.md read; canonical dossier and supported account brief absent. User-reported inbound context and pending Gong metadata preserved; no dossier invented.",
+      "last_checked_at": "2026-11-19T14:00:00.000Z"
     },
     "siemens": {
       "status": "pending_baseline_or_refresh",
@@ -503,10 +504,10 @@
     "chatgpt_history": "saved_exports_only_unverified"
   },
   "last_run": {
-    "run_id": "daily-dossiers-20261118T135854583Z",
+    "run_id": "daily-dossiers-20261119T140000000Z",
     "status": "partial",
     "completed_count": 1,
-    "pending_count": 2,
-    "summary": "Blue Cross NC source checkpoint completed; no material dossier change. Twitch and Siemens remain queued."
+    "pending_count": 1,
+    "summary": "Twitch baseline check completed; no canonical dossier or supported account brief. Siemens remains queued."
   }
 }
