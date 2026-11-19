@@ -1,5 +1,9 @@
 # DHL next steps
 
+## November 19, 2026 — qualify Ivan's scorecard and remaining document cost
+
+Use the [KPI/cost brief](research/2026-11-19-ivan-kpis/IVAN-KPI-BRIEF.md) on November 20. Ask Ivan for his actual measures and targets; identify the remaining document intervention after HappyRobot/other automation; confirm the precise HappyRobot-to-Reducto route and process owner; measure one queue's eligible volume, handling minutes, accepted quality and total cost. Finance should identify the spending that would change, separating capacity, hiring avoidance, local service charges and group cost removed. Then agree samples, comparison criteria and a review date if fit exists. All are proposed steps, not commitments. Keep DSC, GSC and NZ data separately qualified.
+
 ## November 19, 2026 — proposed next step for Ivan's November 20 call
 
 Use the [new high-level agenda](deliverables/2026-11-19-ivan-blanco-call-agenda.md) to establish the current stack, an unresolved document workflow and the improvement that would justify comparison. If fit emerges, ask Ivan for the process-owner introduction, representative documents, agreed quality/review/cost measures and a dated evaluation review. No sample delivery, test scope, owner, threshold, funding or next meeting is agreed. Existing source invitation has Zoom; do not infer a missing route from Calendar connector fields. Keep this U.S. DGF discovery separate from the other DHL workstreams.

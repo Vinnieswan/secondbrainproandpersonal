@@ -1,5 +1,13 @@
 # DHL — workspace context
 
+## November 19, 2026 — Ivan KPI and cost-reduction point of view
+
+Prepared the [KPI and cost brief](research/2026-11-19-ivan-kpis/IVAN-KPI-BRIEF.md), [source register](sources/2026-11-19-ivan-kpi-evidence.json) and [conversation-ready analysis](deliverables/2026-11-19-ivan-blanco-kpi-cost-brief.md). Likely personal measures are hypotheses: total cost per accepted transaction, paid-hour productivity, first-pass quality/rework, turnaround and technology cost/reliability. DHL explicitly uses Business Process Optimization for comparable BPO roles; Ivan's exact remit and targets remain to be confirmed.
+
+Fresh primary evidence verifies HappyRobot as a DGF partner through Tim Robertson and DHL's Digiweek post, extending older public DSC-only context. Adit's September recap supports a subset of HappyRobot documents going to Reducto; it does not establish the DHL data route. November investor materials already describe agentic booking/enrichment (2.5m annual requests, 70+ fields, reported 40% productivity gain), so qualify remaining manual work and incremental improvement over the current stack. Corporate/example numbers are not Ivan baselines or Reducto outcomes.
+
+Cost model is illustrative: 100k packets × 3 minutes = 5,000 hours; USD40/hour yields USD200k gross capacity value before delivery costs. Actual cash savings require changed spending and must avoid double counting, including prior automation benefits and internal service charges. No actual price, savings, US volume, customer KPI, budget or commitment established. Full profile fetch blocked; public job-post/customer-email evidence used. Local/private repository work only; no outreach or source-system changes.
+
 ## November 19, 2026 — Ivan agenda and intended call outcome
 
 Prepared a [high-level 30-minute agenda and ideal outcome](deliverables/2026-11-19-ivan-blanco-call-agenda.md) for November 20, 2–2:30 PM Eastern. Fresh Gmail confirms Ivan's November 16 differentiation objection; live Calendar matches the scheduled time. Recommended objective: identify one meaningful gap in his U.S. IT/BPO document operations and secure support for a focused comparison, with a named owner, representative samples, agreed measures and a dated decision step. These are proposed outcomes, not customer commitments; attendance, workflow ownership, budget and purchase intent remain unverified.
