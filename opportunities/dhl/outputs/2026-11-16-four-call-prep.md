@@ -1,5 +1,14 @@
 # DHL call and deal prep: November 17–20, 2026
 
+## November 19 scheduled preparation refresh: Ivan
+
+Current relevant call is Friday November 20, 2–2:30 PM ET. James, Vinnie and Adit accepted; Ivan and Cherrica needsAction. **The original invitation contains Zoom hosted by James** despite the Calendar connector omitting conferencing. Use the existing invitation; do not create a second conference. These statuses supersede all older RSVP assertions below. [Verified joining-route source](../sources/email/2026-11-19-ivan-join-route-correction.md).
+
+Open with Ivan's own distinction: most capabilities already exist, so which document exceptions still cost manual work and what result would justify comparing? Use the existing Ivan section below, not a generic uniqueness pitch. Proposed 30 minutes: 10 current stack and unresolved operation; 10 one packet with source-backed discrepancy and review handoff; 10 named operational owner, baseline, authorized samples, success criterion and next decision. No assumed sample delivery, business case or POC. Keep Bernardo GSC, Todd NZ and Filipe Supply Chain evidence separate. Earlier past-call schedules below are historical.
+
+Live Calendar `3vscmp0qbn3j87fka1s7ifsaub` and bounded mail to/from Ivan after November17 were reread November19; only the existing reschedule and invite surfaced, no newer customer confirmation. No demo run, fresh access test, outreach, invitation edit, public research or CRM update.
+
+
 ## November 17 evening — Bernardo GSC readiness and existing demo
 **Current call: Wednesday November18, 3–3:30 PM ET, with Zoom.** Bernardo proposed this time himself; RSVP still needsAction. James and Vinnie now accepted. Do not call customer attendance confirmed.
 
