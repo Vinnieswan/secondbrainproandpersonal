@@ -1,5 +1,9 @@
 # DHL next steps
 
+## November 19, 2026 — Claude Design handoff for Ivan deck
+
+Use the [finished prompt](deliverables/2026-11-19-ivan-dgf-claude-design-prompt.txt) in Claude Design with the source eight-slide PDF and both November investor screenshots. The requested output is a separate eight-slide DGF version preserving the design. Keep the original GSC PDF unchanged. Validate DGF audience labels, DSC quote scope, corporate metric attribution, illustrative sample labels and the cost/quality close in the resulting deck. No new presentation has been created by this prompt-writing task.
+
 ## November 19, 2026 — use the DGF adaptation for Ivan
 
 Use [the corrected DGF adaptation](deliverables/2026-11-19-ivan-dgf-deck-adaptation.md) for Ivan's call. The existing PDF is a GSC reference; remove its GSC/Bernardo audience framing in a DGF version. Keep DGF investor programs, GSC discovery and DSC feedback distinct. Ask Ivan which US workflows he owns, what remains manual, how the current HappyRobot/document architecture works and what incremental improvement would justify evaluation. For any separate GSC follow-through, use [the corrected GSC copy](deliverables/2026-11-19-gsc-recommended-slide-copy.md) and establish whether the DGF initiatives have any operational connection before applying them.

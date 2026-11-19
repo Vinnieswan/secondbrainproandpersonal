@@ -1,5 +1,11 @@
 # DHL
 
+## November 19, 2026 — Claude Design prompt for Ivan DGF
+
+Saved the complete [copy-and-paste prompt](deliverables/2026-11-19-ivan-dgf-claude-design-prompt.txt) and [source-linked version](deliverables/2026-11-19-ivan-dgf-claude-design-prompt.md). It requests a separate eight-slide DGF adaptation for Ivan while preserving the attached deck's design. Slide order: DGF cost opportunity, RFQ/booking initiative context, existing company overview, separately attributed DSC feedback, document component within the current architecture, illustrative RFQ preparation, illustrative shipment enrichment and cost/quality comparison with an owner/sample/review-date close.
+
+The prompt explicitly removes GSC/Bernardo audience framing, keeps GSC/DGF/DSC distinct, preserves quotation attribution, and separates DHL corporate metrics from proposed Reducto contributions. HappyRobot's actual DHL routing and Ivan's US scope/targets remain unverified. Generic financial/loan examples and the universal 99% straight-through claim are removed in the requested future version; no invented performance or savings values. The prompt uses the PDF and two investor screenshots as references. Prompt only: no deck edited, no Claude/Office session opened, no outreach or source-system change.
+
 ## November 19, 2026 — division framing corrected after user clarification
 
 The user clarified that GSC is a different division. The attached GSC/Bernardo deck is a reference to adapt for the original Ivan/DGF call-preparation objective; it is not evidence that GSC owns DGF's investor initiatives. [Corrected Ivan/DGF adaptation](deliverables/2026-11-19-ivan-dgf-deck-adaptation.md). The [GSC critique](outputs/2026-11-19-gsc-deck-critique.md) and [GSC-only copy](deliverables/2026-11-19-gsc-recommended-slide-copy.md) now explicitly separate GSC priorities from adjacent DGF context. Original review versions are retained under sources/review-revisions/2026-11-19-gsc-dgf-correction/.
