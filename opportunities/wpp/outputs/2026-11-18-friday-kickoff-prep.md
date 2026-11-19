@@ -1,5 +1,12 @@
 # WPP Friday kickoff prep: verified November 18, 2026
 
+## November 19 scheduled preparation refresh
+
+Live event read November 19: Friday November 20, 9–9:45 AM EST, Zoom present. Lokesh, Hemant, Ryan and Vinnie accepted; Shubhodeep needsAction. A confirmed event does not mean all invitees accepted. Scoped WPP-domain mailbox search after November 18 returned Ryan's already-preserved viewer email and the two acceptance messages, no later substantive customer reply or requested reference data. Hemant's signup remains distinct from successful viewer access. Preserve the methodology, shared-screen fallback and proposed 45-minute plan below. No additional outreach is needed merely because customer inputs remain outstanding.
+
+Evidence: Google Calendar event `5h5ohdekuf8sc0rjov2msm22e3`; Gmail `1a1efd32c817cbc7`, `1a1ef71fef92a657`, `1a1ef3a2dee77586`. Search coverage is bounded, not a claim no off-email work occurred. No new evaluation, current-pricing/public-research refresh or source-system change.
+
+
 Checked at 2026-11-18T23:43:51Z. Internal preparation, not customer commitments.
 
 ## Confirmed progress and scope
