@@ -1,5 +1,9 @@
 # DHL next steps
 
+## November 19, 2026 — proposed next step for Ivan's November 20 call
+
+Use the [new high-level agenda](deliverables/2026-11-19-ivan-blanco-call-agenda.md) to establish the current stack, an unresolved document workflow and the improvement that would justify comparison. If fit emerges, ask Ivan for the process-owner introduction, representative documents, agreed quality/review/cost measures and a dated evaluation review. No sample delivery, test scope, owner, threshold, funding or next meeting is agreed. Existing source invitation has Zoom; do not infer a missing route from Calendar connector fields. Keep this U.S. DGF discovery separate from the other DHL workstreams.
+
 ## November 19, 2026 — Todd draft ready for review
 
 [Landing-page follow-up](deliverables/2026-11-19-todd-landing-page-followup.md) is saved in the existing Gmail draft to Todd, with James copied. Review the link before sending: the supplied short URL returned HTTP 404 in an unauthenticated check; page content was not independently viewed. If sent, proposed next step is an introduction to the team comparing iCAP and the local alternative, followed by an agreed matched-packet comparison. Relevant customs implementation examples/shareability still need confirmation. No email sent or new customer commitment.

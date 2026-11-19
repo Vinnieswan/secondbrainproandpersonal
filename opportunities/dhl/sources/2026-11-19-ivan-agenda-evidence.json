@@ -1,0 +1,82 @@
+{
+  "retrieved_at": "2026-11-19T20:15:25.723Z",
+  "meeting": {
+    "provider": "Google Calendar",
+    "source_id": "3vscmp0qbn3j87fka1s7ifsaub",
+    "title": "DHL <> Reducto | Cutting Manual Review Time",
+    "start": "2026-11-20T14:00:00-05:00",
+    "end": "2026-11-20T14:30:00-05:00",
+    "status": "confirmed",
+    "coverage": "Search result fields; current user RSVP accepted. Does not establish Ivan attendance. Prior November 19 source confirms Zoom in actual invitation despite connector conferencing omission.",
+    "prior_source": "sources/email/2026-11-19-ivan-join-route-correction.md"
+  },
+  "email": {
+    "source": "sources/email/2026-11-19-ivan-agenda-thread.json",
+    "search_query": "(\"Ivan Blanco\" OR \"ivan.blanco\")",
+    "max_results": 30,
+    "returned": 6,
+    "next_page_token": null
+  },
+  "meeting_searches": [
+    {
+      "provider": "Gong Reducto archive",
+      "operation": "list_calls",
+      "args": {
+        "account": "DHL",
+        "person": "Ivan",
+        "limit": 20
+      },
+      "result": "No matching calls returned; not a full account backfill."
+    },
+    {
+      "provider": "Granola",
+      "operation": "search_meetings",
+      "date_range": [
+        "2026-09-01",
+        "2026-11-19"
+      ],
+      "searches": [
+        {
+          "participant": "Ivan Blanco"
+        },
+        {
+          "participant": "Blanco"
+        },
+        {
+          "keywords": [
+            "Ivan Blanco"
+          ]
+        }
+      ],
+      "result": "No matches, no continuation. Metadata/notes discovery only; does not prove no prior conversation."
+    },
+    {
+      "provider": "Circleback",
+      "operation": "SearchMeetings",
+      "searchTerm": "Ivan Blanco",
+      "link_id": "link_6a42ccbcefd08191a4b674256d13e96b",
+      "pageIndex": 0,
+      "result": "No matches. Other two connections not searched."
+    }
+  ],
+  "local_sources": [
+    "AGENTS.md",
+    "INDEX.md",
+    "CURRENT.md",
+    "OPPORTUNITY.md",
+    "NEXT-STEPS.md",
+    "README.md",
+    "SOURCES.md",
+    "sources/migration/original-AGENTS.md",
+    "outputs/2026-11-16-four-call-prep.md",
+    "sources/email/2026-11-19-ivan-join-route-correction.md"
+  ],
+  "facts": [
+    "Ivan's November 16 signature says CIO, VP BPO USA, DHL Global Forwarding.",
+    "Ivan says most presented capabilities already exist and buying would require a unique missing capability.",
+    "November 20 2–2:30 PM Eastern is scheduled; customer attendance not established."
+  ],
+  "recommendations": "Agenda, owner introduction, samples, measures, evaluation and date are seller recommendations, not customer commitments.",
+  "separation": "Do not transfer Todd NZ cost figures, Bernardo GSC ownership, or Filipe DSC POC commitments into Ivan's US remit.",
+  "actions": "Local/private GitHub persistence only. No outreach, CRM, calendar, demo, enrichment or source-system changes."
+}

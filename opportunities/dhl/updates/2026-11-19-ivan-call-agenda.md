@@ -1,0 +1,5 @@
+## November 19, 2026 — Ivan agenda and intended call outcome
+
+Prepared a [high-level 30-minute agenda and ideal outcome](deliverables/2026-11-19-ivan-blanco-call-agenda.md) for November 20, 2–2:30 PM Eastern. Fresh Gmail confirms Ivan's November 16 differentiation objection; live Calendar matches the scheduled time. Recommended objective: identify one meaningful gap in his U.S. IT/BPO document operations and secure support for a focused comparison, with a named owner, representative samples, agreed measures and a dated decision step. These are proposed outcomes, not customer commitments; attendance, workflow ownership, budget and purchase intent remain unverified.
+
+[Source register and coverage](sources/2026-11-19-ivan-agenda-evidence.json) · [Full available relevant email text](sources/email/2026-11-19-ivan-agenda-thread.json). Targeted Gong, Granola and one Circleback connection returned no Ivan matches; no new meeting transcript available. Keep DSC, GSC and NZ findings separately qualified. No outreach or source-system change.
