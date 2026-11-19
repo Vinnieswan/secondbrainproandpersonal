@@ -73,3 +73,32 @@ Gong-indexed next steps (historical; completion unverified):
 - Vinnie will send a follow-up email to Oguzhan after the call. — source seconds [2219.6201171875]
 - Vinnie and Oguzhan will meet on Thursday at 2 PM to review the pipeline results. — source seconds [2192.610107421875]
 
+<!-- gong-archive-revision:e4263ce286bf1254adb4f124cf11123f404743a063c3bccb7cac3e31f5c6ec43 -->
+# next energy — historical Gong source context
+
+Imported 2026-11-19T23:59:05.975610+00:00. These are Gong-generated summaries, not newly verified deal status. Later customer evidence takes precedence. Seller product/pricing claims are historical statements, not validated commitments. Follow the full transcripts for speaker attribution and timestamps. An action mentioned on a call is not evidence it was completed.
+
+## 2026-11-19T14:01:59-08:00 — NextEra <> Reducto AI- Testing and Use Cases
+
+[Full available transcript](../transcripts/meetings/gong/2004871025972231034.md) · [Original Gong call](https://us02-20917.app.gong.io/call?id=2004871025972231034)
+
+Gong-generated summary: Ryan and Vinnie from Reducto discussed potential use cases for their parsing platform with Sofie from Nextera Analytics, focusing on an AI chatbot for wind turbine maintenance and internal contract analysis. Sofie agreed to introduce a technical lead to facilitate a trial and evaluation of Reducto’s capabilities, with a decision on the pilot expected within two weeks to align with Q1 planning.
+
+- Wind Technician Chatbot: The client is developing an AI chatbot for wind technicians to assist with maintenance and troubleshooting, which requires parsing complex manuals, diagrams, and parts lists.
+- Contracts AI Analysis: The client manages an internal tool for analyzing Power Purchase Agreements (PPAs) and is interested in whether Reducto can improve the ingestion of complex schematics found within these documents.
+- Excel Ingestion Capabilities: There is interest in exploring Reducto's capabilities for Excel ingestion, particularly for handling messy data, charts, and multi-sheet files, which could potentially support M&A due diligence processes.
+- Technical Challenges: The client noted that current AI tools struggle to interpret process diagrams and images, which are critical for the wind technician chatbot's ability to provide accurate maintenance advice.
+- Evaluation Methodology: The Reducto team introduced their "Parse Judge" methodology, an open-source tool that allows for comparing parsing performance across different vendors to ensure an apples-to-apples evaluation.
+- Project Timeline: The client aims to make a decision on whether to adopt Reducto within the next two weeks to align with upcoming Q1 planning cycles.
+- Stakeholder Introduction: The client will coordinate an introduction between the Reducto team and the internal technical lead and product manager responsible for the wind technician project.
+- Trial Account Setup: Reducto agreed to provide a trial account to facilitate testing, with the goal of enabling the client's team to evaluate the platform's effectiveness on specific turbine manuals.
+- Document Sharing: The client plans to share sample documents, including parts manuals and troubleshooting guides, to help the Reducto team provide tailored recommendations for the evaluation.
+- Future Working Session: The parties agreed to schedule a 15-20 minute working session with the client's technical lead once the introduction is made to discuss implementation and testing.
+
+Gong-indexed next steps (historical; completion unverified):
+
+- Vinnie and Ryan will set up a trial account for the team and send the Parse Judge resource as a follow-up. — source seconds [793.2960205078125, 1280.0159912109375]
+- Sofie will share example manuals, including parts manuals and troubleshooting guides, with Ryan. — source seconds [1210.365966796875]
+- Sofie will consult with the current project team regarding their evaluation methods and report back. — source seconds [681.135986328125, 1120.3360595703125]
+- Sofie will introduce the tech lead and product manager to Vinnie and Ryan. — source seconds [1120.3360595703125, 1329.5260009765625]
+- Vinnie and Ryan will conduct a 15-20 minute working session with the tech lead to assist with the evaluation. — source seconds [1280.0159912109375, 1329.5260009765625]

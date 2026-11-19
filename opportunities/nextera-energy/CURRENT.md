@@ -152,3 +152,22 @@ User supplied Slack feedback from Adit’s meeting with Brian Sykes, Alexander K
 November 12 follow-up revision: user requested an opening centered on Adit enjoying learning about NextEra and priorities for the attendees and broader business. Updated the unsent draft accordingly.
 
 November 12 next-steps revision: user requested two explicit next steps—working through an actual workflow using their Excel/PowerPoint data and asking for an introduction to Chakra. Updated the unsent email to that structure.
+
+<!-- gong-archive-revision:e4263ce286bf1254adb4f124cf11123f404743a063c3bccb7cac3e31f5c6ec43 -->
+## November 19, 2026 — Gong archive evidence added
+
+Preserved 4 verified matching call transcripts, dated 2026-06-30 through 2026-11-19. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [NextEra <> Reducto AI- Testing and Use Cases](transcripts/meetings/gong/2004871025972231034.md), provider date 2026-11-19T14:01:59-08:00.
+
+Gong-generated historical summary: Ryan and Vinnie from Reducto discussed potential use cases for their parsing platform with Sofie from Nextera Analytics, focusing on an AI chatbot for wind turbine maintenance and internal contract analysis. Sofie agreed to introduce a technical lead to facilitate a trial and evaluation of Reducto’s capabilities, with a decision on the pilot expected within two weeks to align with Q1 planning.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+
+## November 19, 2026 — Sofie testing and use-case discussion
+
+[Full available Gong transcript](transcripts/meetings/gong/2004871025972231034.md) preserved with all 18 source chunks verified. Sofie describes herself as a product manager in product R&D, formerly NextEra Analytics and now within the broader technology organization after a reorganization (02:46). The immediate evaluation discussion concerns ingestion of wind-turbine maintenance manuals, schematics and troubleshooting guides for the wind-technician chatbot; contract/PPA analysis and messy Excel/M&A ingestion are additional possibilities, not agreed deployments.
+
+At 14:05 she suggests deciding in roughly two weeks whether broader testing or a change is worth pursuing while Q1 planning is underway. This is a desired evaluation decision window, not a committed purchase or full replacement deadline. At 15:02 the desired outcome is more effective, interpretable technician guidance from better understanding of complex manuals; no measured improvement is established.
+
+At 20:10–22:09 Sofie offers to try to collect more typical manuals, says test scope belongs with the technical lead, and agrees to an introduction/working-session path. Reducto offers a trial account; credits and document scope remain to be determined. No completed account provisioning, introduction, scheduled session, numerical success threshold or pilot result is verified by this transcript. At 24:23 Sofie identifies M&A contacts as a possible avenue while explicitly noting she does not know their current evaluation process or satisfaction. Keep this workstream separate from the older geotechnical opportunity and public demonstration artifacts.
