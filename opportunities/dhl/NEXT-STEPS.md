@@ -1,5 +1,9 @@
 # DHL next steps
 
+## November 19, 2026 — Todd draft ready for review
+
+[Landing-page follow-up](deliverables/2026-11-19-todd-landing-page-followup.md) is saved in the existing Gmail draft to Todd, with James copied. Review the link before sending: the supplied short URL returned HTTP 404 in an unauthenticated check; page content was not independently viewed. If sent, proposed next step is an introduction to the team comparing iCAP and the local alternative, followed by an agreed matched-packet comparison. Relevant customs implementation examples/shareability still need confirmation. No email sent or new customer commitment.
+
 ## November 18, 2026 — feedback slide for Bernardo deck
 
 Use the [verified quote slide brief](deliverables/2026-11-18-dhl-feedback-slide/CLAUDE-DESIGN-BRIEF.md), preserving names, dates, the explicit ellipsis and Supply Chain demo/POC subtitle. Ask Bernardo which capabilities apply to his actual GSC queue. Do not turn peer feedback into a claim of GSC deployment or achieved savings. These are proposed seller actions, not customer commitments.

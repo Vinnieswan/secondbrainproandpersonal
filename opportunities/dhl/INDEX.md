@@ -1,5 +1,13 @@
 # DHL
 
+## November 19, 2026 — Todd landing-page follow-up saved in Gmail drafts
+
+At the user's request, updated the existing customs follow-up draft to Todd, retaining James Cc, with the [user-supplied walkthrough](https://apps.reducto.ai/aYAtgx1G-xcO4Nw78YeeAA). [Saved email](deliverables/2026-11-19-todd-landing-page-followup.md) · [Source, prior draft and verified receipt](sources/email/2026-11-19-todd-landing-page-draft.json).
+
+The email connects replacing Manila entry and shortening broker checks to the proposed nine-page packet walkthrough, source citations, cross-document checks and preparation report with broker sign-off. It uses the confirmed five-minute-to-30-second goal, distinguishes broker capacity from reduced spending, retains the open customs-reference request and asks for the evaluating-team introduction. User describes public court-record example documents, not DHL files.
+
+Readback verifies To Todd, Cc James, exact subject/body and DRAFT status. **No email sent.** Link verification remains limited: unauthenticated HTTP returned 404; browser access was unavailable. Draft retains supplied URL and description; verify access before sending. No workflow, CRM or calendar changes.
+
 ## November 19 — Ivan join-route correction
 
 The November 20, 2–2:30 PM ET invitation **does contain a Zoom link**, hosted by James. The Calendar connector omits the conferencing block; the earlier missing-link alert was incorrect. Source invitation body verified. Vinnie, Adit and James now accepted; Ivan/Cherrica still needsAction. No newer customer confirmation found in bounded search. Existing four-call prep already addresses Ivan's differentiation concern through gap discovery and matched-document comparison. No new conference or outreach needed on the basis of the connector omission. [Source and correction](sources/email/2026-11-19-ivan-join-route-correction.md).

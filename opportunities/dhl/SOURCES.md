@@ -1,5 +1,13 @@
 # Source register and reconciliation
 
+## November 19, 2026 — Todd landing-page follow-up saved in Gmail drafts
+
+At the user's request, updated the existing customs follow-up draft to Todd, retaining James Cc, with the [user-supplied walkthrough](https://apps.reducto.ai/aYAtgx1G-xcO4Nw78YeeAA). [Saved email](deliverables/2026-11-19-todd-landing-page-followup.md) · [Source, prior draft and verified receipt](sources/email/2026-11-19-todd-landing-page-draft.json).
+
+The email connects replacing Manila entry and shortening broker checks to the proposed nine-page packet walkthrough, source citations, cross-document checks and preparation report with broker sign-off. It uses the confirmed five-minute-to-30-second goal, distinguishes broker capacity from reduced spending, retains the open customs-reference request and asks for the evaluating-team introduction. User describes public court-record example documents, not DHL files.
+
+Readback verifies To Todd, Cc James, exact subject/body and DRAFT status. **No email sent.** Link verification remains limited: unauthenticated HTTP returned 404; browser access was unavailable. Draft retains supplied URL and description; verify access before sending. No workflow, CRM or calendar changes.
+
 ## November 18, 2026 — original colleague feedback verified
 
 [Quote register](deliverables/2026-11-18-dhl-feedback-slide/QUOTES.json), [verbatim source excerpts](deliverables/2026-11-18-dhl-feedback-slide/SOURCE-EXCERPTS.md), and [full review provenance](deliverables/2026-11-18-dhl-feedback-slide/EVIDENCE.json). Primary sources: Gmail 1a18378c4c9883fc (Antonella October 22 within Filipe October 28 forward), Gmail 1a1b0337920df5f5 (Filipe November 6), and Gong 1113456684597104921 at 24:21 (Alexandre November 6). Read all seven accessible account Gong transcripts and all nine DHL-labelled Granola transcripts; overlap, ambient/no-show material and inferred attribution limits are explicit. Full relevant email text retained with access secrets redacted.

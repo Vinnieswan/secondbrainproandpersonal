@@ -1,0 +1,74 @@
+{
+  "date_et": "2026-11-19",
+  "retrieved_at_utc": "2026-11-19T19:54:15.302Z",
+  "action": "Updated existing unsent Gmail follow-up at user's explicit request; no email sent",
+  "skill": "/Users/vinniesfolder/.codex/skills/reducto-customer-followup/SKILL.md",
+  "portable_skill": ".agents/skills/reducto-customer-followup/SKILL.md",
+  "draft": {
+    "id": "r-1562128701936807769",
+    "previous_message_id": "1a1eb593d6c003ff",
+    "current_message_id": "1a1f55ed6e8130f1",
+    "thread_id": "1a1eb593d6c003ff",
+    "to": "Todd Chandler <todd.chandler@dhl.com>",
+    "cc": "James Gashi <james@reducto.ai>",
+    "subject": "DHL NZ / Reducto: your customs preparation walkthrough",
+    "readback_exact_body_match": true,
+    "labels": [
+      "DRAFT"
+    ]
+  },
+  "sources": [
+    {
+      "provider": "Gmail",
+      "query": "(\"todd.chandler@dhl.com\" OR \"Todd Chandler\") after:2026/11/16",
+      "retrieved_date_et": "2026-11-19",
+      "returned_message_ids": [
+        "1a1eba9386f1019e",
+        "1a1eb593d6c003ff",
+        "1a1eb53078446f82",
+        "1a1e61d1ea531327"
+      ],
+      "next_page_token": null,
+      "coverage": "Bounded customer-name/address search; existing customs follow-up and old chase still drafts before update; not proof of no communication elsewhere."
+    },
+    {
+      "provider": "Gong preserved full transcript",
+      "call_id": "4724601423656866180",
+      "event_date_et": "2026-11-17",
+      "path": "transcripts/meetings/gong/4724601423656866180.md",
+      "retrieval": "Relevant economics, desired state, reference and evaluator-introduction utterances read from preserved full text on2026-11-19; no fresh Gong call retrieval in this task."
+    },
+    {
+      "provider": "User",
+      "landing_url": "https://apps.reducto.ai/aYAtgx1G-xcO4Nw78YeeAA",
+      "description": "Nine-page customs packet; layout reading, document separation, field extraction with source-page citations, cross-document checks, broker preparation report, savings model and fair comparison against iCAP/local alternative. Example uses public court records, not DHL files.",
+      "coverage": "Page description supplied by user; full visible request preserved in conversation export."
+    }
+  ],
+  "link_verification": {
+    "url": "https://apps.reducto.ai/aYAtgx1G-xcO4Nw78YeeAA",
+    "web_open": "Unable to access page",
+    "python_https": "Certificate-chain verification failed",
+    "system_curl": "HTTP404 returned in unauthenticated GET",
+    "browser": "Unavailable due to local sandbox symlink initialization error; no page view obtained",
+    "outcome": "Page content and access not independently verified. User-supplied link retained in unsent draft, and limitation reported outside the customer email."
+  },
+  "wording_decisions": [
+    "Retain goal of total review reduced from five minutes to30 seconds, not a30-second incremental reduction",
+    "Use call estimates: EUR80000 potential Manila cost and5625 broker hours released at30-second goal over75000 annual clearances",
+    "Distinguish released broker capacity from spending reduction and note replacement costs",
+    "Explain proposed rekeying/review benefits and keep broker sign-off",
+    "Identify public court-record example provenance",
+    "Keep comparable customs reference request open; do not claim verified reference",
+    "Propose evaluator introduction and matched-packet comparison; no test or meeting booked"
+  ],
+  "prior_draft": {
+    "subject": "DHL NZ / Reducto: customs preparation next steps",
+    "to": "Todd Chandler <todd.chandler@dhl.com>",
+    "cc": "James Gashi <james@reducto.ai>",
+    "from": "vinnie@reducto.ai",
+    "date": "Tue, 17 Nov 2026 15:10:56 -0600",
+    "body_html": "<p>Hi Todd,</p><p>Thanks for the time today. The first priority is replacing the manual customs-data entry your Manila team handles in CargoWise, then reducing the time your brokers spend checking it as confidence builds. Broker review and sign-off remain part of the workflow.</p><p>The figures you shared give us a useful starting point: roughly €80,000 a year for the shared service center, plus about five minutes of checking across 75,000 annual clearances. Any evaluation should test the actual savings, not just extraction accuracy.</p><p>The customs-preparation demo showed the approach we could test with your team: extract the shipment details, reconcile the documents, flag missing or conflicting information, and give the broker a review report with source references. We'd need to validate that on your documents and work through the CargoWise handoff.</p><p>You also asked about our track record in customs document preparation. I’ll come back with relevant freight examples we can share, rather than assume our Supply Chain evaluation answers that question.</p><p>Once you've checked in with the team evaluating ICAP and the Australia/New Zealand option, could you introduce us by email? We can then agree a focused comparison on representative shipment packets and the cost and review-time measures that matter to you.</p><p>Thanks,<br>Vinnie</p>"
+  },
+  "new_draft_body_html": "<p>Hi Todd,</p><p>Thanks again for the conversation. Your first priority is replacing the manual customs-data entry handled in Manila. The next is reducing the checking your brokers still have to do in CargoWise, with the aim of moving from five minutes to 30 seconds as confidence builds.</p><p>I put together this <a href=\"https://apps.reducto.ai/aYAtgx1G-xcO4Nw78YeeAA\">customs preparation walkthrough</a> for you and the team.</p><p>To show how we could replace rekeying and make checking faster, it follows a nine-page packet through layout reading, document separation, field extraction with page citations, and cross-document checks. It ends with a preparation report for broker review and sign-off. The example documents are a public court record, not DHL files.</p><p>Based on your figures, the opportunity to test is: replacing the approximately €80,000 annual Manila processing cost and, if review reaches 30 seconds across 75,000 clearances, releasing 5,625 broker hours a year. Those hours are capacity until they translate into reduced spending; replacement costs also need to be factored in.</p><p>It also lays out how to compare Reducto fairly with iCAP and the local alternative on your own packets. I’ll follow up separately on the customs implementation examples you asked about.</p><p>Could you introduce me to the colleagues evaluating those options so we can agree the packets and cost, quality and review-time measures for a comparison?</p><p>Thanks,<br>Vinnie</p>"
+}
