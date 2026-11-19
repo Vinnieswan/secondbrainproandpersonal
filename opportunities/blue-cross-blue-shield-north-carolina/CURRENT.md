@@ -37,3 +37,22 @@ Sources: [full November 3 transcript](transcripts/meetings/granola/2026-11-03-st
 ## November 18 readiness check
 
 [Concise call brief](outputs/2026-11-18-morning-prep-refresh.md). November 19, 3–4 PM ET remains scheduled with Google Meet present. Ryan and Vinnie accepted; Steve needsAction. Scoped mailbox search found no later reply after Vinnie's November 16 reconfirmation. Keep exploratory scope, no sample/test commitment, focus on meaningful incremental gap and total cost per accepted packet. Full November 3 Granola transcript reread; no outreach or source-system change.
+
+<!-- gong-archive-revision:3c45cb02000ed719e9f4eacfc04ee863411bc16c011865f0e647e2914ab6e141 -->
+## November 19, 2026 — Gong archive evidence added
+
+Preserved 1 verified matching call transcripts, dated 2026-11-19 through 2026-11-19. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [Blue Cross NC + Reducto: Use Case Scoping & Test Success Criteria](transcripts/meetings/gong/3673016840248745460.md), provider date 2026-11-19T12:02:01-08:00.
+
+Gong-generated historical summary: Vinnie from Reducto, along with Steve from bcbsnc.com, discussed optimizing high-volume document processing by splitting files and extracting specific data fields to reduce costs. Steve agreed to provide a schema for public domain medical records, and Vinnie committed to modeling a cost-benefit analysis based on a 100,000-page monthly benchmark. Both parties agreed to reconvene on December 3rd at 3:00 P.M. ET.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+
+## November 19 scoping call — primary transcript reconciliation
+
+[Full timestamped Gong transcript](transcripts/meetings/gong/3673016840248745460.md), captured November 19 with all 20 available chunks verified. Steve prioritized high-volume, relatively simple extraction at defensible cost; he did not establish a numerical accuracy target or approve a purchase/pilot. At 25:53–27:29 he cautioned that internal architecture, procurement and a differentiated business case determine whether this progresses beyond him.
+
+At 28:30–30:05 Steve said he cannot presently share real medical records because of sensitive health information. Reducto proposed using public-domain examples and assumed fields to build an illustrative splitting/extraction cost model; Steve agreed to that approach. The provider summary says Steve agreed to provide a schema, but the transcript does not establish that commitment. Do not turn the earlier request for samples/schema into an accepted buyer action.
+
+At 30:23–30:53 Steve lacked exact volume counts and accepted 100,000 pages/month as a fair modeling assumption, not measured production volume; 10,000 ten-page packets was seller arithmetic. At 31:21–31:37 they agreed verbally to December 3 at 3 p.m. Eastern, and Vinnie said he would send an invitation. This archive has not verified that invitation was sent. The November 19 preparation notes above remain historical.

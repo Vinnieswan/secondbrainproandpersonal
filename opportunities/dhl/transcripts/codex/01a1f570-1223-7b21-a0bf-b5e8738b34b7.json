@@ -228,7 +228,36 @@
           "turn_completed_at": 1795123288
         }
       ]
+    },
+    {
+      "retrieved_at": "2026-11-19T21:37:25.194Z",
+      "coverage": {
+        "description": "Changed visible turns through completion; older turn boundary already preserved. Attachments referenced, not re-exported from chat.",
+        "older_history_already_preserved": true,
+        "has_more_older_pages": false,
+        "error": null
+      },
+      "messages": [
+        {
+          "id": "msg_0cce33e26e5dd0b4016aff6b58719087d183fee8e35f63e2f2",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "I’ve saved the full critique and proposed replacement copy. The recommended story is: DHL’s initiative → Reducto’s role in the existing workflow → one shipment example → cost and quality comparison → a next step with the process owner. The original deck remains unchanged.",
+          "turn_id": "01a1f5b5-3c3c-7a33-8b90-82942bb697c9",
+          "turn_started_at": 1795123657,
+          "turn_completed_at": 1795124131
+        },
+        {
+          "id": "msg_0cce33e26e5dd0b4016aff6b923e6087d1b85b910c64779683",
+          "role": "assistant",
+          "phase": "final_answer",
+          "text": "**Keep the visual design. Rebuild the story around how Reducto improves DHL’s existing shipment workflows.**\n\nThe opening establishes a relevant GSC cost problem, but slides 3–8 become a general product presentation with financial and lending examples. The audience has to translate those examples into its own operation.\n\nI reviewed all eight slides of :codex-file-citation{path=\"/Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/dhl/sources/decks/2026-11-19-gsc-review/Reducto for DHL.pdf\" purpose=\"source\"}.\n\nHere is what I would change:\n\n| Current slide | Recommended change |\n|---|---|\n| **1 — GSC opportunity** | Keep the total-cost framing. Acknowledge existing automation and sharpen the headline to **“Reduce manual work in shipment booking and enrichment.”** |\n| **2 — DHL feedback** | Keep as supporting proof, after the workflow example. Shorten the quotations and retain the explicit **Supply Chain demo/POC** attribution. These are encouraging reactions, not GSC operating results. |\n| **3 — Company overview** | Make this a brief introduction or appendix slide. Operational credibility matters more here than funding, headcount and a broad logo wall. |\n| **4 — Generic agent problem** | Replace underwriting, claims and tax examples with shipment fields: incorrect weight, quantity, reference or invoice value creating another manual correction. |\n| **5 — Five APIs** | Simplify to the work DHL needs: identify documents → extract fields → preserve evidence → check discrepancies → hand off structured data. Put endpoint names and Office editing in backup. |\n| **6 — Accuracy and cost** | Replace the headline with **“Compare cost and quality on DHL shipment packets.”** Keep benchmark detail in backup and show the economics of the complete workflow. |\n| **7 — Loan-file workflow** | Replace the 2,412-page loan file with **one shipment packet**: invoice, packing list and transport document → extracted booking data → evidenced exception → payload for DHL’s existing integration. |\n| **8 — Financial reconciliation** | Replace revenue/deposit comparisons with shipment-specific checks. Show exactly what a reviewer sees and how they resolve a discrepancy. Then finish with a clear process-owner/comparison ask. |\n\n**Shipment booking and enrichment should be the primary story.** Bernardo already described an existing splitting/enrichment solution and identified reducing man-hours as his priority. The opportunity is to establish where manual work remains and whether Reducto improves that process. [November 18 call](https://us02-20917.app.gong.io/call?id=9154717036725235003)\n\nThe two investor initiatives give you a concrete alignment:\n\n| DHL initiative | Reducto’s proposed contribution | What to measure |\n|---|---|---|\n| **Shipment booking and enrichment** | Extract required fields from varied packets, provide source evidence, configure relevant cross-document checks, and feed the existing CW1 integration. | Human minutes per accepted shipment, corrections, missed discrepancies, turnaround and total cost. |\n| **RFQ preparation** | Extract shipment requirements from attachments and tables into consistent, quote-ready inputs for the existing pricing/agent workflow. | Preparation time, missing fields, first-pass completeness and processing cost. |\n\nThis mapping follows the supplied booking and RFQ examples:\n\n:codex-file-citation{path=\"/Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/dhl/sources/decks/2026-11-19-gsc-review/DHL-Nov-2026-investor-page-39-booking.png\" purpose=\"source\"}\n:codex-file-citation{path=\"/Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/dhl/sources/decks/2026-11-19-gsc-review/DHL-Nov-2026-investor-page-38-rfq.png\" purpose=\"source\"}\n\nThe **40% productivity gain and ≥10% hit-rate lift are DHL’s reported example outcomes**. Position Reducto’s incremental contribution as something to prove against the current process.\n\n**Slide 6 needs two substantive corrections.**\n\n- **Remove “99% is the bar for straight-through processing.”** The 99.6% figure is supported benchmark recall on long, dense documents; it does not establish a universal release threshold or DHL shipment accuracy. DHL should define the critical checks and review requirements. [Primary benchmark](https://www.micro1.ai/benchmark/long-extraction)\n- **Separate component pricing from workflow economics.** The $0.80 batch Parse figure excludes the complete extraction/checking/review/integration process. Batch also has a published completion window of up to 12 hours, so it needs separate treatment from seconds-sensitive RFQs. [Pricing](https://reducto.ai/pricing), [batch guidance](https://reducto.ai/guides/async-batch-ocr-long-pdfs)\n\nGiven HappyRobot’s relationship with DGF, add a simple explanation of **where Reducto fits within the existing architecture**. Show document processing supporting the current agents and receiving systems. Make Atlas’s role specific to the document/checking work being proposed, and confirm the actual deployment route.\n\nI’d open with:\n\n> **“DHL is already automating booking and quotation workflows. We want to identify where better document processing can remove additional manual work while maintaining the quality the next system requires.”**\n\nI’d close with:\n\n> **“Could we bring in the owner of shipment enrichment and compare one queue against the current process, using manual minutes, required quality and total cost per accepted shipment?”**\n\nSaved and synced: [full critique](/Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/dhl/outputs/2026-11-19-gsc-deck-critique.md) · [proposed replacement slide copy](/Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/dhl/deliverables/2026-11-19-gsc-recommended-slide-copy.md).",
+          "turn_id": "01a1f5b5-3c3c-7a33-8b90-82942bb697c9",
+          "turn_started_at": 1795123657,
+          "turn_completed_at": 1795124131
+        }
+      ]
     }
   ],
-  "latest_observed_updated_at": 1795124039
+  "latest_observed_updated_at": 1795124131
 }
