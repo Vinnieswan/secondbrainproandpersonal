@@ -65,3 +65,5 @@ Vinnie sent the technical walkthrough request at 16:17:59 ET to Shubhodeep, Loke
 - [November 18 Ryan's sent viewer-access and technical-preparation email](sources/email/2026-11-18-ryan-viewer-followup.json).
 
 - [November 18 Friday kickoff preparation](outputs/2026-11-18-friday-kickoff-prep.md) — independently refreshed Ryan email, 262-run versus 26-document scoring scope, unscored line items, access and customer-input gaps, proposed 45-minute agenda.
+
+- [November 19 Hemant signup and access-status check](sources/2026-11-19-hemant-signup-access-check.md) — signup reported in expected WPP account; viewer access and wppmedia.com approval/implementation remain unverified.
