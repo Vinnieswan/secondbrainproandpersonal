@@ -46,3 +46,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 [Project mappings and source folders](../../migration/PROJECTS.md)
 
 - [November 17 live CRM and subsequent-email timing reconciliation](sources/email/2026-11-17-crm-timing-reconciliation.md).
+
+- [November 18 testing-status recheck and existing timing draft](sources/email/2026-11-18-testing-status-recheck.md) — no confirmed execution/decision timing; Studio visibility limits; duplicate outreach avoided.
