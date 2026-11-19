@@ -53,3 +53,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 17 Ryan's run-history viewer update](sources/email/2026-11-17-ryan-run-history-update.md) — seller-reported fix; customer confirmation pending.
 
 - [November 18 trial extension evidence and continued usage](sources/slack/2026-11-18-trial-extension-and-usage.md) — November 30 Pacific expiry reported; current credit balance unverified.
+
+- [November 19 management diligence and Atlas response constraints](sources/email/2026-11-19-management-diligence.md) — promising evaluation; GA/SDK, support and Europe questions remain to answer.
