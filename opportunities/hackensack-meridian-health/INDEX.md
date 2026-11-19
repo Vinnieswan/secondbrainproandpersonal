@@ -48,3 +48,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 2 Lane call objectives and last-call recap](deliverables/2026-11-02-lane-call-brief.txt)
 
 [Project mappings and source folders](../../migration/PROJECTS.md)
+
+- [November 18 status reconciliation](deliverables/2026-11-18-status-reconciliation.md) — superseded internal-alignment hold versus still-open migration, commercial, capacity and amendment/editing questions.
