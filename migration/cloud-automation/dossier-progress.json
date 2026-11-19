@@ -2,7 +2,7 @@
   "schema_version": 1,
   "job_key": "daily-dossiers",
   "timezone": "America/New_York",
-  "updated_at": "2026-11-19T14:00:00.000Z",
+  "updated_at": "2026-11-19T14:09:15.000Z",
   "run_id": "2026-10-31T125619Z",
   "scope": {
     "total_opportunity_accounts": 57,
@@ -69,12 +69,11 @@
     "alldata",
     "autozone",
     "blue-cross-blue-shield-north-carolina",
-    "twitch"
-  ],
-  "active": "siemens",
-  "pending": [
+    "twitch",
     "siemens"
   ],
+  "active": null,
+  "pending": [],
   "accounts": {
     "benchmark-international": {
       "name": "benchmarck international",
@@ -488,9 +487,10 @@
       "last_checked_at": "2026-11-19T14:00:00.000Z"
     },
     "siemens": {
-      "status": "pending_baseline_or_refresh",
+      "status": "needs_baseline",
       "queued_at": "2026-11-17T14:02:15.105Z",
-      "detail": "Newly identified opportunity workspace queued after initial coverage."
+      "detail": "INDEX.md and CURRENT.md read; canonical dossier and supported account brief absent. Unsent draft and conversation-attributed context preserved; no dossier invented.",
+      "last_checked_at": "2026-11-19T14:09:15.000Z"
     }
   },
   "source_capabilities": {
@@ -504,10 +504,10 @@
     "chatgpt_history": "saved_exports_only_unverified"
   },
   "last_run": {
-    "run_id": "daily-dossiers-20261119T140000000Z",
-    "status": "partial",
+    "run_id": "daily-dossiers-20261119T140915000Z",
+    "status": "complete",
     "completed_count": 1,
-    "pending_count": 1,
-    "summary": "Twitch baseline check completed; no canonical dossier or supported account brief. Siemens remains queued."
+    "pending_count": 0,
+    "summary": "Siemens baseline check completed; no canonical dossier or supported account brief. Initial queue coverage is complete; no dossier was invented."
   }
 }
