@@ -1,5 +1,9 @@
 # DHL
 
+## November 20, 2026 — rationale for executive questions 3 and 4
+
+User retains both questions and asks why they were selected. [Rationale and timing](updates/2026-11-20-ivan-questions-3-4-rationale.md): question 3 lets Ivan define evaluation-worthy value from his existing-capability objection; question 4 establishes validation criteria after a gap emerges. Suggested conditional wording for question 4 avoids prematurely seeking an evaluation. Active four-question wording unchanged; optional refinement not yet adopted. No new customer evidence or commitments.
+
 ## November 20, 2026 — question 1 names the earnings-call speaker
 
 The [active questions](deliverables/2026-11-20-ivan-four-executive-questions.md) now open with a paraphrase attributed to Melanie Kreis, Group CFO, from the November 5 Q3 call: continued cost discipline and AI productivity. The question then asks broadly about Ivan’s productivity/cost priority. [Sources and attribution](updates/2026-11-20-ivan-attributed-earnings-opener.md). No document-workflow restriction restored; questions 2–4 unchanged.
