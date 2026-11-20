@@ -121,7 +121,53 @@
           "turn_completed_at": 1795013836
         }
       ]
+    },
+    {
+      "retrieved_at": "2026-11-20T13:58:43.240Z",
+      "coverage": {
+        "description": "Changed visible turn; prior completed turn already preserved.",
+        "older_history_already_preserved": true,
+        "has_more_older_pages": false,
+        "error": null
+      },
+      "messages": [
+        {
+          "id": "01a1f93e-62e1-76e1-a963-c080ba64be23",
+          "role": "user",
+          "text": "what are key things we need to address in my meeting with Shubodeep, Hemant, and Lokesh? \n",
+          "turn_id": "01a1f93e-6218-76cc-a49b-e8cf4cf14141",
+          "turn_started_at": 1795182977,
+          "turn_completed_at": 1795183091
+        },
+        {
+          "id": "msg_004bac8ba82ba3a3016b0051847d8887d187df8eb6763e0835",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "I’ll check the latest WPP updates and pull together the key questions and decisions for this call.",
+          "turn_id": "01a1f93e-6218-76cc-a49b-e8cf4cf14141",
+          "turn_started_at": 1795182977,
+          "turn_completed_at": 1795183091
+        },
+        {
+          "id": "msg_004bac8ba82ba3a3016b005199199887d19bd90af930fb5fdc",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "I’m using the Salesforce account-brief skill to check for changes since Tom’s call. The main goal is to get this team’s own criteria for choosing Reducto over Azure and agree how they’ll validate the results.",
+          "turn_id": "01a1f93e-6218-76cc-a49b-e8cf4cf14141",
+          "turn_started_at": 1795182977,
+          "turn_completed_at": 1795183091
+        },
+        {
+          "id": "msg_004bac8ba82ba3a3016b0051e8c29087d1a18270e8115448ad",
+          "role": "assistant",
+          "phase": "final_answer",
+          "text": "The priority is **getting their technical buy-in and leaving with an agreed evaluation plan**. Tom wants the implementation team to co-own the decision. [November 17 call](https://notes.granola.ai/d/24c72054-2e92-444d-8954-14a9d9ae6a95)\n\n1. **What would make them choose Reducto?**  \n   Ask Shubhodeep where Azure falls short today and what improvement would justify switching. Agree what success means: first-pass accuracy, fewer human corrections, complete line items, cost and maintenance effort.\n\n2. **Agree on a fair comparison with Azure.**  \n   Use the same invoices, market schemas, reference values and scoring method. Keep the preliminary results precise: **262 documents processed, but the reported accuracy was scored on 26 invoices/credit notes against our drafted answer key; line items aren’t scored yet.** Get their agreement on how to validate those results. [Ryan’s pre-read](https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a1efd32c817cbc7)\n\n3. **Get owners and delivery dates for the missing inputs.**  \n   Confirm who will provide the market-specific schemas, ERP-backed ground truth for headers and line items, Azure results, and Thai/Chinese/Japanese/Korean samples. Assign someone to resolve the viewer’s open schema questions.\n\n4. **Show how their team would actually use it.**  \n   Have Ryan demonstrate setup, country-specific schemas, reviewing errors and making adjustments. Ask what integration or operational concerns could prevent adoption. Also confirm everyone can access the viewer—Ryan flagged the `wpp.com` / `wppmedia.com` organization issue.\n\n5. **Connect the evaluation to the ongoing rollout.**  \n   Ask Hemant and Lokesh which markets come next, their deployment sequence, and when each needs a provider decision. Define a practical paid pilot: markets, volume, duration and acceptance criteria.\n\n6. **Map what happens after a technical yes.**  \n   Confirm who gives technical approval, which additional SMEs need involvement, and how the recommendation reaches Tom and Matt. Ask: *If we agreed Reducto was the right technical fit today, what steps, people and lead times would be needed to sign—and would December 23 be feasible?* This directly addresses Mel’s concern about procurement timing. [November 18 discussion](https://notes.granola.ai/d/dddf6083-bb2a-4e13-925d-fb64de2ac4cd)\n\nBefore ending, **book the joint results review and confirm an owner and date for every required input**.",
+          "turn_id": "01a1f93e-6218-76cc-a49b-e8cf4cf14141",
+          "turn_started_at": 1795182977,
+          "turn_completed_at": 1795183091
+        }
+      ]
     }
   ],
-  "latest_observed_updated_at": 1795013836
+  "latest_observed_updated_at": 1795183091
 }
