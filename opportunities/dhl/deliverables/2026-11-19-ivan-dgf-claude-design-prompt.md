@@ -1,222 +1,94 @@
-# Claude Design prompt for Ivan at DHL Global Forwarding
+# Claude Design prompt for Ivan preserving the original deck
 
-Prepared November 19, 2026. Prompt only; no presentation edited.
-
-Attach the supplied eight-page deck and both November investor screenshots in Claude Design, then paste the text from [the prompt file](2026-11-19-ivan-dgf-claude-design-prompt.txt).
-
-The source PDF is the design reference. This prompt requests a separate eight-slide DGF version for Ivan, retaining the company overview and scoped DSC feedback while replacing GSC audience framing and generic financial examples. It keeps DGF reported metrics separate from proposed Reducto value and illustrative examples.
-
-## Source references
-
-- [Corrected DGF adaptation](2026-11-19-ivan-dgf-deck-adaptation.md)
-- [Unchanged PDF and screenshots](../sources/decks/2026-11-19-gsc-review/MANIFEST.json)
-- [Verified DSC quotations](2026-11-18-dhl-feedback-slide/QUOTES.json)
-- [KPI and relationship evidence](../sources/2026-11-19-ivan-kpi-evidence.json)
-- [Benchmark and pricing review](../sources/2026-11-19-gsc-deck-review-evidence.json)
-
-## Prompt
+Current version after the user rejected the RFQ-led rewrite. Use the original Reducto for DHL.pdf, preserve its eight-slide product story and keep the primitives slide completely unchanged. Previous prompt is archived under sources/review-revisions/2026-11-19-original-deck-reset/.
 
 ```text
-Adapt the attached eight-slide “Reducto for DHL” presentation into a deck for Ivan Blanco, CIO, VP BPO USA, DHL Global Forwarding (DGF).
-
-Create the adapted presentation directly, as a separate version. Preserve the original GSC deck.
-
-DESIGN AND FORMAT
-Use the attached deck as the visual authority. Keep its 16:9 format, background treatment, large serif headlines, existing body and monospace fonts, plum emphasis, restrained orange accents, rounded white cards, thin rules, spacing and Reducto logo placement. Reuse its layouts and visual components. Do not switch to a yellow DHL theme or introduce stock photography, new illustrations or a different template. Keep text and diagrams editable where possible. Cut copy before reducing font size.
-
-Produce exactly eight slides, in the order below. This is a content adaptation using the same design.
-
-AUDIENCE AND POSITIONING
-The source deck was prepared for GSC and Bernardo Londoño. This version is for Ivan at Global Forwarding. GSC, Global Forwarding and Supply Chain must remain distinct.
-
-Ivan has said DHL already has most of the capabilities presented and would consider buying only if something meaningfully missing emerges. Respect the automation DGF already has. Focus on the additional manual work Reducto could remove, the quality required, and the resulting operating economics.
-
-Core message:
-“Help DGF’s existing AI workflows process shipment documents with less manual intervention and lower total operating cost.”
-
-HappyRobot is a DGF technology partner, and Reducto provides document processing for a subset of HappyRobot’s documents. This is a relevant relationship, but the precise DHL deployment route is unverified. Present a proposed fit within the existing architecture. Do not claim that Reducto already processes DHL documents through HappyRobot or propose replacing HappyRobot.
-
-Keep this positioning practical and understated. Replace generic claims such as “superintelligent” with specific operational language.
-
-SLIDE 1 — THE DGF OPPORTUNITY
-Adapt the current opening slide, retaining its headline, three-card and bottom-takeaway layout.
-
-Eyebrow: THE DHL GLOBAL FORWARDING OPPORTUNITY
-Headline: Lower the cost of preparing accurate shipment data
-Context: RFQ preparation · shipment booking · document enrichment
-Audience: For discussion with Ivan Blanco, CIO, VP BPO USA
-
-Card 1 — Less manual preparation
-Extract the required information from requests and attachments to reduce re-keying.
-
-Card 2 — Faster exception review
-Make missing information and conflicting values easier to verify against the source.
-
-Card 3 — Lower total operating cost
-Evaluate processing cost together with the human review, rework and support that remain.
-
-Bottom takeaway:
-Measure the incremental improvement on one DGF workflow.
-
-Small footer:
-Proposed opportunity for discussion; workflow scope and targets to be confirmed.
-
-SLIDE 2 — DGF’S RFQ AND BOOKING INITIATIVES
-Use two balanced panels in the existing design language. Use the attached investor screenshots as factual references, not as the new deck’s design template.
-
-Title: Supporting DGF’s RFQ and booking initiatives
-
-Left panel — RFQ preparation
-DHL-reported context:
-• 1.6 million quotes per year
-• Quoting time: 30 minutes to seconds
-• ≥10% hit-rate lift
-
-Proposed Reducto contribution:
-Extract shipment requirements from attachments and tables into consistent quote-ready inputs.
-
-Right panel — Shipment booking and enrichment
-DHL-reported context:
-• 2.5 million air/ocean booking requests per year
-• 70+ fields
-• Reported 40% productivity gain
-
-Proposed Reducto contribution:
-Extract required shipment fields, preserve source evidence and help reviewers resolve discrepancies before downstream handoff.
-
-Make “DHL-reported context” visually distinct from “Proposed Reducto contribution.” Do not use a chart suggesting Reducto caused these outcomes.
-
-Visible source:
-DHL Group Investor Presentation, November 2026, pp. 38–39.
-
-Small note:
-Division-level examples; not Ivan’s confirmed US baseline or Reducto results.
-
-SLIDE 3 — REDUCTO OVERVIEW
-Retain the existing company overview slide and its visual treatment. Preserve the provided customer logos, descriptions and company figures without adding new claims or changing their meaning.
-
-Keep this as a brief credibility introduction. Do not add more fundraising or company-history content.
-
-SLIDE 4 — SEPARATE DHL SUPPLY CHAIN FEEDBACK
-Reuse the existing customer-feedback slide, including the exact quotation wording, names, roles and dates.
-
-Title: Early feedback from DHL Supply Chain
-Subtitle: Demonstrations and initial POC review, October–November 2026
-
-Keep the three existing quotations as separately attributed feedback. Retain a clear footer identifying the Supply Chain evaluation scope.
-
-Do not relabel these people as DGF stakeholders, describe the feedback as GSC or DGF acceptance, or imply production deployment or achieved savings.
-
-SLIDE 5 — WHERE REDUCTO FITS
-Adapt the product-primitives design into a simple, editable workflow.
-
-Title: A document layer for DGF’s existing workflows
-
-Show:
-Customer requests and attachments
-→ Reducto document processing
-→ Existing DGF agents and systems
-
-Inside the Reducto stage:
-• Identify document types and separate mixed packets where needed
-• Extract the agreed fields with source citations
-• Apply configured checks and provide evidence for human review
-
-Inside the existing-workflow stage:
-• Quote preparation and pricing workflow
-• Shipment enrichment and existing CW1 integration
-• Agent orchestration, including HappyRobot where used
-
-Show human review as a connected handoff for missing or conflicting information.
-
-Caption:
-Proposed integration pattern; current ownership and routing to be confirmed.
-
-Keep API names and dense JSON out of the main visual. Do not imply a live Reducto-to-CW1 connector or guaranteed automatic approval. Atlas may support document checks where useful; it is not a required replacement for existing orchestration.
-
-SLIDE 6 — RFQ PREPARATION EXAMPLE
-Replace the generic model-benchmark slide with a concrete RFQ illustration.
-
-Title: RFQ documents into quote-ready inputs
-
-Reuse the deck’s restrained cards and source-evidence styling.
-
-Show three stages:
-1. Request and attachment
-2. Structured shipment requirements
-3. Missing information routed for review
-
-Use this clearly labeled illustrative request:
-“Air freight from Chicago to Frankfurt, 1,200 kg. Dimensions not supplied.”
-
-Show extracted fields for origin, destination, mode and weight. Highlight “Dimensions missing — review required.” Do not invent dimensions or calculate a rate.
-
-The output feeds the existing quotation workflow. Pricing, scheduled calls, follow-up and win/loss capture remain responsibilities of the broader workflow.
-
-Bottom measures:
-Preparation minutes · required-field completeness · cost per quote-ready request
-
-Visible label:
-Illustrative example, not a DHL document or measured result.
-
-SLIDE 7 — SHIPMENT BOOKING AND ENRICHMENT EXAMPLE
-Replace the 2,412-page loan illustration with one shipment packet, reusing its input → processing → output/review layout.
-
-Title: Shipment documents into reviewable booking data
-
-Inputs:
-Commercial invoice, packing list and transport document associated with one shipment.
-
-Processing:
-Identify documents → extract required fields → check relevant relationships → review discrepancies → hand off structured output.
-
-Illustrative check:
-Invoice: 120 pieces of Item A
-Packing list: 100 pieces of Item A
-Review flag: “Quantity difference — confirm whether a partial shipment is authorized.”
-
-Use the same item and unit in both documents. Show a source reference beside each value so the reviewer can trace the discrepancy. Do not label the shipment erroneous or approved solely because the quantities differ.
-
-Output:
-Required shipment data, source references and review status for the existing receiving workflow.
-
-Reuse the original compact output and review-queue visual style. Do not claim that all 70+ DGF fields are covered by this illustration, that CW1 is already connected, or that every unflagged page can bypass human review.
-
-Visible label:
-Illustrative workflow; fields, checks and integration to be agreed.
-
-SLIDE 8 — COST REDUCTION AND NEXT STEP
-Adapt the current reconciliation slide into an operational comparison and a clear close.
-
-Title: Prove an improvement against the current process
-
-Use a clean comparison layout headed “Current process” and “Proposed path.” Present these as measures to establish, without invented baseline or result values:
-• Human minutes per accepted shipment
-• Critical-field correctness and missed discrepancies
-• Review and correction effort
-• End-to-end turnaround
-• Total recurring cost per accepted shipment
-
-Show the cost model in a concise footer or takeaway:
-Processing technology + remaining human review + rework + ongoing support
-
-Treat one-time implementation separately. Distinguish released capacity from actual spending reductions or hiring avoidance. Measure incremental benefits after existing automation.
-
-Bottom next-step statement:
-Agree one US workflow, its owner, representative documents and a date to review the comparison.
-
-Small note:
-Proposed measures for discussion, not agreed targets.
-
-CONTENT TO REMOVE OR REPLACE
-Remove the GSC/Bernardo audience framing from this DGF version.
-Remove the loan-file, bank-deposit, tax-return and broad financial-industry examples.
-Remove the universal “99% is the bar for straight-through processing” claim and the illustrative “other 2,411 pages flow straight through” claim.
-Do not present the batch Parse price as the complete workflow cost or as pricing for a seconds-level service.
-Do not introduce unverified savings percentages, personal KPIs, budget, purchase intent, customer performance or production references.
-
-FINAL QUALITY CHECK
-Keep exactly eight slides and the reference deck’s design. Ensure every slide is readable, with no overflow, tiny text, stretched logos or crowded footnotes. Clearly distinguish DHL-reported program context, proposed Reducto contributions and illustrative examples.
-
-The finished deck should help Ivan identify a specific gap worth comparing within the automation he already has. Return the adapted presentation, not another critique or a written plan.
+Use the ORIGINAL attached “Reducto for DHL.pdf” as the source deck. Do not use “Reducto for DHL global freight forwarding.pdf” as the starting point; that rewrite is not the direction I want.
+
+Make a light adaptation for Ivan Blanco at DHL Global Forwarding. Keep the original presentation’s product story, eight-slide order, content density and visual design. The goal is to make the existing deck more relevant to freight forwarding, not to turn it into a new use-case presentation or a discovery worksheet.
+
+DESIGN
+Preserve the original backgrounds, fonts, serif headlines, plum/orange accents, logo placement, cards, diagrams, spacing and navigation:
+01 Primitives → 02 Intelligence → 03 Agents → 04 Across documents.
+
+Reuse the existing slide compositions. Do not redesign or add slides.
+
+NON-NEGOTIABLE
+Keep the original document-primitives slide completely unchanged: all five rows, API endpoint names, explanations, examples, code snippet and model strip. This is a core part of the presentation.
+
+Do not build the deck around RFQ intake. RFQ appeared in DGF’s investor presentation, but Ivan has not identified it as his problem. Do not add an RFQ demonstration, investor-metric dashboard or blank “To establish” comparison table.
+
+MINIMAL CHANGES TO THE ORIGINAL EIGHT SLIDES
+
+1. THE DHL GSC OPPORTUNITY
+Change the audience to DHL Global Forwarding and Ivan Blanco, CIO, VP BPO USA.
+Keep the original headline:
+“Lower document-processing costs without compromising accuracy.”
+Keep the three original problem cards and the total-cost takeaway.
+Remove GSC and Bernardo references. Use bills of lading, invoices, packing lists and customs documents as the relevant document context. Treat the opportunity as a discussion hypothesis, not a diagnosis of Ivan’s operation.
+
+2. DHL CUSTOMER FEEDBACK
+Keep the original slide and exact quotations, names, roles and dates.
+Retain the existing attribution to DHL Supply Chain demos and POC review.
+Do not relabel this as Global Forwarding feedback. Avoid adding large disclaimers or new evaluation banners.
+
+3. THE BUSINESS
+Keep the company overview slide unchanged, including its layout, logos and existing company figures. Do not add new claims.
+
+4. THE PROBLEM
+Keep the original headline, misread-page concept, diagram and overall composition.
+Only replace the generic agent examples with these freight-related illustrations:
+• Shipment enrichment agent — Captures the wrong weight
+• Document indexing agent — Links a document to the wrong shipment
+• Invoice processing agent — Captures the wrong invoice value
+• Customs preparation agent — Copies the wrong item description
+• Exception review agent — Misses a quantity mismatch
+These are illustrative risks, not incidents attributed to DHL.
+Keep the original page-reading example; do not fabricate a real DHL source document.
+
+5. DOCUMENT PRIMITIVES
+Keep this slide EXACTLY as in the original:
+Sort /classify
+Read /parse
+Split /split
+Extract /extract
+Edit /edit
+Preserve the examples, endpoint labels, citations/code and model strip. Do not replace it with an integration diagram or simplify away the technical substance.
+
+6. INTELLIGENCE AND COST
+Restore the original benchmark-and-cost slide, including its visual comparison, recall/completion figures, pricing structure and source footnotes.
+Make only these factual clarifications:
+• Remove the assertion that 99% is a universal threshold for straight-through processing.
+• Describe 99.6% as recall on the named benchmark.
+• Keep Parse pricing identified as Parse pricing, with batch pricing distinguished from time-sensitive processing.
+Do not replace this slide with RFQ intake, proposed KPIs or empty evaluation cells.
+
+7. ATLAS AGENTS
+Keep the original file-view → Atlas workflow → structured output → human-review composition and the existing illustrative loan-file example. Its purpose is to explain the capability, not to claim a live DHL workflow.
+Add only a short applicability caption if space permits:
+“DGF applications to explore: shipment-document grouping, extraction and exception review.”
+Retain the illustrative-example label. Remove the unsupported sentence claiming the other 2,411 pages automatically flow straight through.
+Do not introduce a new RFQ or CW1 implementation diagram.
+
+8. ACROSS-DOCUMENT RECONCILIATION
+Keep the original three-source-card, comparison-chart and review-queue design.
+Make this example freight-related using a clearly labeled illustration:
+• Commercial invoice: gross weight 1,200 kg
+• Packing list: gross weight 1,200 kg
+• Bill of lading: gross weight 1,000 kg
+Use the same consignment and gross-weight basis for the comparison.
+The result should be a review flag:
+“Gross weight differs across source records.”
+Preserve source references and the visual explanation of why an item is flagged.
+Do not impose an invented universal tolerance or imply this is an actual DHL shipment.
+Replace the broad industry list with possible DGF applications: shipment enrichment, document association, invoice checks and customs-preparation support. These are areas to explore, not confirmed projects.
+
+POSITIONING
+Ivan believes DHL already has comparable solutions. Let the original product demonstration explain what is distinctive, then use the conversation to identify whether a gap exists.
+
+HappyRobot is a relevant DGF partner connection. Keep that as brief speaker context rather than adding a new architecture slide or claiming a verified DHL-to-Reducto production route.
+
+Keep qualifications concise in existing footnotes or speaker notes. Do not fill the slides with “proposed,” “scope to confirm” or “to establish” labels.
+
+Deliver a separate adapted deck that looks and reads like the ORIGINAL presentation, with limited DGF-specific edits. Keep exactly eight slides in the original order.
 ```

@@ -1,3 +1,5 @@
+**Superseded deck direction:** The user rejected the RFQ-led restructure and requested the original product deck with the primitives slide unchanged. Use 2026-11-19-ivan-dgf-claude-design-prompt-v2-original-preserved.txt. The earlier recommendation below is retained as history.
+
 # Adapt the GSC reference deck for Ivan Blanco at DHL Global Forwarding
 
 Corrected November 19, 2026 after the user's division clarification. The attached PDF is a GSC reference deck for Bernardo; tomorrow's Ivan conversation is DGF. This is an adaptation recommendation, not an edited presentation.

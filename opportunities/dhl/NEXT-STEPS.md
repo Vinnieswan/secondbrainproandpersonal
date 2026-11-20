@@ -1,5 +1,9 @@
 # DHL next steps
 
+## November 19, 2026 — original deck controls the Ivan adaptation
+
+Use [the original-preserving prompt](deliverables/2026-11-19-ivan-dgf-claude-design-prompt-v2-original-preserved.txt) with the earlier Reducto for DHL.pdf. Preserve original slide count/order, the product narrative and the primitives slide exactly. Make limited DGF/Ivan audience edits and freight-related example changes. Do not start from the rejected Reducto for DHL global freight forwarding.pdf or reintroduce RFQ-led restructuring, empty comparison tables or generic integration diagrams in place of the APIs. Qualify actual needs with Ivan; the investor RFQ example alone does not establish a use case. No presentation edit has been performed in this chat.
+
 ## November 19, 2026 — Claude Design handoff for Ivan deck
 
 Use the [finished prompt](deliverables/2026-11-19-ivan-dgf-claude-design-prompt.txt) in Claude Design with the source eight-slide PDF and both November investor screenshots. The requested output is a separate eight-slide DGF version preserving the design. Keep the original GSC PDF unchanged. Validate DGF audience labels, DSC quote scope, corporate metric attribution, illustrative sample labels and the cost/quality close in the resulting deck. No new presentation has been created by this prompt-writing task.

@@ -1,5 +1,13 @@
 # DHL — workspace context
 
+## November 19, 2026 — user restores original product deck and locks primitives slide
+
+The user rejected the RFQ-led DGF rewrite, explicitly liked the original document-primitives slide and requested retaining the earlier deck with limited DGF-focused edits. This supersedes the earlier eight-slide restructuring and RFQ-intake emphasis. RFQ was the assistant's hypothesis from investor material, not a need Ivan qualified. Keep RFQ as background/question only; it must not drive the presentation.
+
+The active [Claude Design prompt](deliverables/2026-11-19-ivan-dgf-claude-design-prompt.txt) now restores the original eight-slide order and product narrative, locks the original primitives slide completely unchanged, preserves the company overview and exact DSC feedback, and limits DGF adaptation to audience labels and selected freight-document examples. [Explicit version](deliverables/2026-11-19-ivan-dgf-claude-design-prompt-v2-original-preserved.txt) · [Evidence and source hashes](sources/2026-11-19-original-deck-reset-evidence.json). The original GSC PDF remains the design/content source; the newly supplied DGF PDF is retained as the rejected rewrite under sources/decks/2026-11-19-dgf-rejected-redesign/.
+
+Restore the benchmark/cost and Atlas capability slides rather than substitute a hypothetical RFQ demonstration or empty comparison worksheet. Retain material factual qualifications in concise footnotes: benchmark recall is not a universal straight-through threshold, and component/batch rates are not a full workflow price or live-flow SLA. Preserve GSC/DGF/DSC boundaries. No deck was edited; revised prompt and private context only.
+
 ## November 19, 2026 — Claude Design prompt for Ivan DGF
 
 Saved the complete [copy-and-paste prompt](deliverables/2026-11-19-ivan-dgf-claude-design-prompt.txt) and [source-linked version](deliverables/2026-11-19-ivan-dgf-claude-design-prompt.md). It requests a separate eight-slide DGF adaptation for Ivan while preserving the attached deck's design. Slide order: DGF cost opportunity, RFQ/booking initiative context, existing company overview, separately attributed DSC feedback, document component within the current architecture, illustrative RFQ preparation, illustrative shipment enrichment and cost/quality comparison with an owner/sample/review-date close.
