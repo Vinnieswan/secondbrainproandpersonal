@@ -254,3 +254,10 @@ The targeted Gmail check found no delivery reply or matching draft after [Boyan'
 ## November 20, 2026 — Salesforce MEDPICC refresh verified
 
 Updated 1 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.
+
+
+## November 20, 2026 — user-directed pricing draft (conversation evidence)
+
+The [completed draft conversation](transcripts/codex/6b00b7a4-848c-83ea-8013-fbfbdaf3f0c6.md) records Vinnie correcting the requested Extract rate from $2 to **$20 per 1,000 pages ($0.02/page)**. Boyan’s quoted rough Treasury assumptions are 10,000 ten-page financial statements plus 10,000 twenty-page credit applications upfront (300,000 pages, $6,000), then 3,000 of each annually (90,000 pages, $1,800); combined first-year arithmetic is $7,800. This is a user-directed draft estimate, not customer acceptance or verified billing/debits; currency, additional charges and contractual terms are not established here.
+
+The source chat reports updating the existing Gmail reply draft with the breakdown and per-file costs, without sending. This is later than the earlier no-draft check above. Draft contents/send status were not independently queried by this persistence task. Full supplied technical details and the formatting-only chat’s two views are preserved in the conversation archive; extraction performance remains seller-reported, not independently tested here.
