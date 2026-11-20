@@ -268,3 +268,10 @@ The source chat reports updating the existing Gmail reply draft with the breakdo
 [Gmail SENT receipt](https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a1fae86ecb4a6d5): Vinnie emailed Boyan November 20 at 4:41 p.m. ET, sharing the Phase 2 results and viewer location, providing a preliminary first-year Treasury usage estimate exclusive of the deployment-dependent platform fee, and asking whether the target with Quamran still held or had shifted. Sent status and message body verified November 20 at 5:42 p.m. ET; customer receipt, independent validation, and timing confirmation are not established.
 
 The sent version gives a per-file cost formula, not the individual dollar costs requested. Applicable Phase 2 billable units, job debits, rate and currency remain unverified. The estimate is not billed usage or accepted commercial terms. This supersedes the earlier no-reply/unsent status, not Ryan's technical handoff.
+
+
+## November 20, 2026 — Boyan acknowledged Phase 2 handoff; evaluation next steps
+
+[Boyan's Gmail reply](https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a1fb3328222c4a5) at 6:03 p.m. ET, verified at 6:44 p.m. ET, acknowledges the results and estimates. Quamran produced Servus's internal-model outputs. Boyan plans to produce eight answer keys to score both outputs and present the findings internally Friday, November 27. He expects guidance on next steps, not necessarily a decision. The answer keys, completed scoring, and any outcome remain unverified.
+
+Boyan requests an early-week discussion and asks whether Hybrid VPC supports Azure or is AWS-only, and for the annual platform fee to include in the internal presentation. Deployment support and the applicable fee are unconfirmed. Next: verify both internally before making a customer commitment. This records the reply without changing the earlier sent handoff or conducting outreach.
