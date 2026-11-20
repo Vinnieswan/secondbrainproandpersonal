@@ -1,0 +1,22 @@
+# November 20, 2026 — WPP evaluation kickoff completed; reply draft verified
+
+Reviewed 2026-11-20T15:01:44.139Z. Source: [complete Granola transcript](../transcripts/meetings/granola/2026-11-20-eval-kickoff.md) ([Granola](https://notes.granola.ai/d/305e975a-0ef9-49e1-a85e-42ec56bdc6b7)); Calendar event `5h5ohdekuf8sc0rjov2msm22e3`; targeted Gmail correspondence and all draft pages reviewed before creation. Gong did not yet list this call at initial check. Circleback sent its note notification at 09:53 Eastern; this record uses Granola verbatim evidence, not the notification, as the basis.
+
+## Verified call outcomes
+
+- Vinnie and Ryan attended with Shubhodeep Mukherjee, Lokesh Palaparthi, Hemant Singh and Suresh (governance/automation delivery), established by introductions and dialogue. Tom was not part of the recorded discussion.
+- IDP V4 vision: one extraction endpoint/engine with market-specific classifiers and rules, leveraging common fields and cross-market rules. WPP wants to compare the same existing-market invoices against prior Azure Content Understanding results, then compare newer sets such as Korea and Malaysia in parallel as available. Cost, speed, accuracy, quality and support are selection dimensions. Missing/misinterpreted invoices and field-level confidence, especially inferred values, are important. Viewer results are not customer-validated and line items remain unscored until customer reference data is provided.
+- Lokesh will coordinate full market schemas for France, Netherlands, Spain and UK, with Ryan configuring and tuning Reducto. Shubhodeep asked Lokesh and Hemant for roughly 10 representative invoices each for France, UK, NMS and US and the prior outputs; Ryan requested expected/reference values in Excel or CSV for calibration. No delivery date or receipt verified. These are distinct scope lists, not a contradiction.
+- Suresh agreed to build the IDP V4 evaluation checklist for Azure Content Understanding, Document Intelligence and Reducto. Hemant agreed to create an external-facing Teams channel including Vinnie and Ryan; Tom, Matt and the WPP group were named. Neither checklist nor channel creation is verified.
+- Hemant said he accessed the viewer and saw the open questions. Studio self-service was discussed via existing WPP.com accounts. Do not infer wppmedia.com domain addition, or confirmed Lokesh/Suresh access.
+- WPP estimated 2–4 weeks. December 11 is the last code-deployment date before freeze. Vinnie floated a directional read by then; Shubhodeep called the third week of December the safer technical evaluation window. No firm decision date, deployment, production approval, economic buyer sign-off or paid commitment.
+- Reducto to compile applicable support, data hops/residency/retention and deletion, regional endpoint and deployment options (on-prem only a question), request caps, usage pricing and costs. Keep private pricing assumptions, regional compliance assertions and unverified SLAs out of external copy. The customer’s ACU cost estimate was explicitly not evaluated; do not treat it as a bill. The call references an NDA signed and MSA reviewed; no MSA execution was verified here.
+
+## Gmail draft receipt
+
+**Unsent**, native reply; draft ID `r-4783300566967458955`, message ID `1a1f978bc13aba87`, thread ID `1a1eb2f1e929a15d`, reply anchor `1a1eb5fb54b77638`. [Open Gmail thread](https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a1eb2f1e929a15d).
+
+- Subject: Re: WPP / Reducto technical walkthrough.
+- To: shubhodeep.mukherjee@wppmedia.com, lokesh.palaparthi@wppmedia.com, v-hemant.singh@wpp.com. Cc: tom.kelshaw@wpp.com, ryan.clymer@reducto.ai. Exact audience matches the verified technical-walkthrough message. Suresh's email was not established from that audience and was not guessed.
+- Verified by Gmail read-back: DRAFT label, thread, reply headers, recipient headers and body. No post-kickoff equivalent found in checked team correspondence, and the earlier draft to Tom was not altered. Existing morning note describes a prior Tom follow-up; whether there is a separate sent message does not change the verified draft status here.
+- Draft recaps inputs, checklist and scoring, Teams/Studio access, and the regional/commercial details to assemble. It asks when the first samples and schemas will be ready and does not state unverified terms as commitments. No mail sent, no access granted, and no CRM change.
