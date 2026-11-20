@@ -152,3 +152,16 @@ A 2:04 a.m. EST signup alert associates `v-hemant.singh@wpp.com` with WPP's exis
 Shubhodeep, Lokesh, Hemant and Suresh attended with Vinnie and Ryan. WPP will compare the same existing-market invoices and newer Korea/Malaysia samples against Azure as available. Lokesh/Hemant own the initial test inputs; Suresh owns the IDP V4 checklist, Hemant the external Teams channel, and Reducto will configure schemas and gather deployment, support and commercial details. December 11 is the last code-deployment date; third week of December is a safer evaluation target, not a firm decision deadline. Customer validation, input delivery, regional terms, paid scope and approvals remain open. An unsent reply to the established technical audience was saved and verified; no outreach was sent.
 
 [Verified outcomes and Gmail draft receipt](updates/2026-11-20-eval-kickoff.md) · [Full Granola transcript](transcripts/meetings/granola/2026-11-20-eval-kickoff.md).
+
+<!-- gong-archive-revision:591a87939529ebcd5ee4e9b445781a29eb12bb650693d13ca4407e89c1e6edf8 -->
+## November 20, 2026 — Gong archive evidence added
+
+Preserved 4 verified matching call transcripts, dated 2026-08-05 through 2026-11-20. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [WPP<>Reducto Eval Kickoff](transcripts/meetings/gong/575662177543343852.md), provider date 2026-11-20T06:00:52-08:00.
+
+Gong-generated historical summary: Ryan and Vinnie from Reducto, along with Hemant and Shubhodeep from WPP, discussed a comparative evaluation of Reducto against Azure Content Understanding for WPP’s Intelligent Document Processing system. The parties agreed to conduct a two-to-four-week technical trial using market-specific schemas and datasets, with a goal to finalize the evaluation by the third week of December to inform potential future integration.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+
+Gong reconciliation (November 20): [full kickoff transcript](transcripts/meetings/gong/575662177543343852.md) is a second-provider record of the same Granola meeting above, not an additional kickoff. At 40:22 Shubhodeep corrects the last deployment date to December 11 and describes the third week of December as a safer evaluation window after code freeze. The provider summary incorrectly says this is ahead of the freeze; retain the primary transcript chronology and do not treat the window as a firm purchase deadline. At 45:20–48:33 the IDP V4 checklist, regional processing/data handling, support and commercial questions remain evaluation work; no new technical acceptance or approved commercial terms are established by this import.

@@ -69,3 +69,32 @@ Gong-indexed next steps (historical; completion unverified):
 - Vinnie will send Tom documentation regarding the Reducto platform and independent benchmark studies. — source seconds [1373.083984375, 1852.56396484375]
 - Vinnie will review the documents and volume data provided by Tom to create pipelines, prepare a cost estimate, and bring a solutions engineer to the next meeting to discuss the technical implementation. — source seconds [1640.823974609375, 1742.843994140625]
 
+<!-- gong-archive-revision:591a87939529ebcd5ee4e9b445781a29eb12bb650693d13ca4407e89c1e6edf8 -->
+# WPP — historical Gong source context
+
+Imported 2026-11-20T15:29:14.528014+00:00. These are Gong-generated summaries, not newly verified deal status. Later customer evidence takes precedence. Seller product/pricing claims are historical statements, not validated commitments. Follow the full transcripts for speaker attribution and timestamps. An action mentioned on a call is not evidence it was completed.
+
+## 2026-11-20T06:00:52-08:00 — WPP<>Reducto Eval Kickoff
+
+[Full available transcript](../transcripts/meetings/gong/575662177543343852.md) · [Original Gong call](https://us02-20917.app.gong.io/call?id=575662177543343852)
+
+Gong-generated summary: Ryan and Vinnie from Reducto, along with Hemant and Shubhodeep from WPP, discussed a comparative evaluation of Reducto against Azure Content Understanding for WPP’s Intelligent Document Processing system. The parties agreed to conduct a two-to-four-week technical trial using market-specific schemas and datasets, with a goal to finalize the evaluation by the third week of December to inform potential future integration.
+
+- Project Context: WPP is evaluating Reducto for their Intelligent Document Processing (IDP) project, which currently utilizes Azure Content Understanding to process vendor invoices across multiple global markets.
+- Current Workflow: The WPP team manages invoice extraction via a centralized pipeline that triggers downstream processes, with a goal of achieving 99-100% accuracy for financial data.
+- Evaluation Criteria: WPP will evaluate Reducto based on cost, speed, accuracy, quality, and the ability to handle diverse language requirements across different regions.
+- Testing Methodology: The WPP team plans to conduct a side-by-side comparison of Reducto and their existing Azure solution using a "golden set" of invoices, including the top 10 documents from each market.
+- Data Requirements: To ensure an accurate comparison, WPP will provide Reducto with market-specific schemas and ground truth data for the test sets.
+- Timeline: The technical evaluation is scheduled to conclude by the third week of December, ahead of the WPP team's code freeze on December 12th.
+- Platform Access: Reducto provided instructions for the WPP team to access the Reducto Studio platform via their corporate email domains to begin testing.
+- Security and Compliance: WPP raised critical questions regarding data residency, GDPR compliance, and the availability of EU-based endpoints for processing European invoices.
+- Support and SLAs: WPP emphasized the need for clear support SLAs and information on how quickly bugs or extraction issues can be resolved within the Reducto development pipeline.
+- Communication Plan: The teams agreed to establish a shared Microsoft Teams channel to streamline communication, share artifacts, and coordinate the evaluation process.
+
+Gong-indexed next steps (historical; completion unverified):
+
+- Lokesh and Hemant will select the top 10 invoices per market (France, UK, NMS, and US) to create an evaluation set and share the corresponding market-level schemas and ground truth data with the Reducto team. — source seconds [1585.345947265625, 2213.43603515625, 2255.115966796875]
+- Shubhodeep will invite Lokesh and Sureshkumar to the Reducto Studio organization. — source seconds [1901.3759765625]
+- Hemant will create an outward-facing Microsoft Teams channel and add Ryan, Vinnie, Tom, Matt, and the project team to facilitate communication. — source seconds [2632.115966796875]
+- Sureshkumar will create a checklist of evaluation criteria to compare Azure Content Understanding, Document Intelligence, and Reducto. — source seconds [2720.39599609375]
+- Vinnie and Ryan will provide information regarding data residency, security, deployment options, and commercial usage limits. — source seconds [2849.785888671875]
