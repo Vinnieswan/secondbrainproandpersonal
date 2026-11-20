@@ -1,5 +1,9 @@
 # DHL — workspace context
 
+## November 20, 2026 — question 1 names the earnings-call speaker
+
+The [active questions](deliverables/2026-11-20-ivan-four-executive-questions.md) now open with a paraphrase attributed to Melanie Kreis, Group CFO, from the November 5 Q3 call: continued cost discipline and AI productivity. The question then asks broadly about Ivan’s productivity/cost priority. [Sources and attribution](updates/2026-11-20-ivan-attributed-earnings-opener.md). No document-workflow restriction restored; questions 2–4 unchanged.
+
 ## November 20, 2026 — executive questions broadened after user feedback
 
 User found question 1 too document-specific and question 3 too leading. The [active four questions](deliverables/2026-11-20-ivan-four-executive-questions.md) now open with Ivan’s broad productivity/operating-cost priority and ask openly what makes a new solution worth evaluating. [Reasoning and user feedback](updates/2026-11-20-ivan-question-refinement.md); [prior wording retained](sources/review-revisions/2026-11-20-ivan-questions-v1.md). Qualify document relevance after learning his priorities. This supersedes the earlier total-cost-as-unique wording; no new customer facts or commitments.
