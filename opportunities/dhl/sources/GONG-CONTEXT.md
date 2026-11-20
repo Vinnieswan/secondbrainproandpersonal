@@ -212,3 +212,30 @@ Gong-indexed next steps (historical; completion unverified):
 
 - Vinnie will send the presentation and examples of Reducto's work with the supply chain team to Belondon. — source seconds [1218.865966796875, 1365.2559814453125]
 - Belondon will consult with his team to identify the appropriate OPEX contact and introduce them to Vinnie to further discuss automation initiatives. — source seconds [1058.2559814453125, 1283.3260498046875, 1320.7860107421875]
+
+<!-- gong-archive-revision:5782394c20953353a71169dc32e80a7fc219ba3995be62e7cc9325ec68150fcf -->
+# DHL — historical Gong source context
+
+Imported 2026-11-20T20:29:23.369492+00:00. These are Gong-generated summaries, not newly verified deal status. Later customer evidence takes precedence. Seller product/pricing claims are historical statements, not validated commitments. Follow the full transcripts for speaker attribution and timestamps. An action mentioned on a call is not evidence it was completed.
+
+## 2026-11-20T11:00:10-08:00 — DHL <> Reducto | Cutting Manual Review Time
+
+[Full available transcript](../transcripts/meetings/gong/371763455396960734.md) · [Original Gong call](https://us02-20917.app.gong.io/call?id=371763455396960734)
+
+Gong-generated summary: Arth, Vinnie and Adit from Reducto, along with Ivan from DHL Global Forwarding, discussed Reducto’s agentic document platform and its potential application for automating customs and freight workflows. Ivan confirmed that while he is not currently seeking new vendors due to existing integrations, he agreed to maintain contact and may reach out if specific process gaps arise that align with Reducto’s capabilities.
+
+- Meeting Objective: Reducto representatives met with the CIO of DHL Global Forwarding to discuss potential collaboration on document ingestion, processing, and agentic workflows to improve productivity and reduce costs.
+- Current Automation Status: The customer explained that their organization is already heavily invested in AI-driven automation for customs brokerage, shipment creation, and email ingestion, with some processes reaching 70% automation.
+- Reducto Value Proposition: Reducto presented their platform as an agentic solution capable of extracting unstructured data from various document types without retraining, while providing traceable citations for all extracted values.
+- Customs Clearance Demo: An engineer from Reducto demonstrated a customs clearance use case, highlighting the platform's ability to reconcile data across multiple documents, such as commercial invoices and packing lists, to identify discrepancies.
+- Self-Improvement Capabilities: Reducto highlighted a self-improvement layer in their agents that allows them to learn from human feedback, enabling the system to adapt to new edge cases and improve accuracy over time.
+- Deployment and Pricing: The team clarified that their platform can be deployed via hosted SaaS or on-premise within a VPC, with pricing based on consumption volume, specifically the number of pages processed.
+- Consulting Model: Reducto confirmed that they do not charge separate consulting fees, as their implementation support is included as part of the partnership to ensure customer success.
+- Customer Feedback: The CIO of DHL Global Forwarding stated that while the technology is impressive, the company is currently satisfied with their existing vendors and internal solutions, making it difficult to justify onboarding a new provider at this time.
+- Future Engagement: The customer expressed interest in keeping the line of communication open, noting that if specific existing agents underperform or new requirements emerge, they would consider re-engaging with Reducto.
+- Next Steps: The meeting concluded with an agreement to stay in touch, and Reducto committed to providing a summary of the discussion as a leave-behind for the customer's future reference.
+
+Gong-indexed next steps (historical; completion unverified):
+
+- Adit will send a "leave behind" summary of the meeting to Ivan. — source seconds [2331.006103515625]
+- Adit and the Reducto team will maintain contact with Ivan to discuss potential future use cases as they arise. — source seconds [2264.115966796875, 2320.946044921875]

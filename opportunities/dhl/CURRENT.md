@@ -657,3 +657,19 @@ The full transcript is the primary evidence. This historical import does not sup
 
 
 Gong import clarification (November 18, 2026): call 9154717036725235003 is the Bernardo GSC discovery already captured from Granola, not an additional meeting. The provider summary labels the workstream Supply Chain; retain the verified GSC distinction and the existing transcript-based November 18 recap. This import adds a complete available second-provider transcript and does not establish a new POC, meeting or completed follow-up.
+
+<!-- gong-archive-revision:5782394c20953353a71169dc32e80a7fc219ba3995be62e7cc9325ec68150fcf -->
+## November 20, 2026 — Gong archive evidence added
+
+Preserved 9 verified matching call transcripts, dated 2026-08-31 through 2026-11-20. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [DHL <> Reducto | Cutting Manual Review Time](transcripts/meetings/gong/371763455396960734.md), provider date 2026-11-20T11:00:10-08:00.
+
+Gong-generated historical summary: Arth, Vinnie and Adit from Reducto, along with Ivan from DHL Global Forwarding, discussed Reducto’s agentic document platform and its potential application for automating customs and freight workflows. Ivan confirmed that while he is not currently seeking new vendors due to existing integrations, he agreed to maintain contact and may reach out if specific process gaps arise that align with Reducto’s capabilities.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+
+
+## November 20, 2026 — Ivan DGF meeting outcome (full Gong evidence)
+
+[Full transcript](transcripts/meetings/gong/371763455396960734.md). Ivan identifies himself as North America DGF CIO covering USA/Canada. At 35:45–38:40 he says current document-processing and reconciliation needs are covered by integrated vendors/internal agents; adding another integration is a burden. No active evaluation, POC or purchase was agreed. He may return if an existing agent cannot be improved or a new process emerges; staying in contact is permitted. At 38:51 Adit promises a leave-behind summary; delivery is not verified. This outcome supersedes pre-call hypotheses about an active Ivan workflow gap, without changing other DHL divisions’ opportunities. Demonstrated features, implementation examples and pricing remain seller statements, not verified DHL deployment or measured savings.
