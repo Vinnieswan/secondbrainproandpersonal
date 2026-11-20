@@ -151,9 +151,9 @@ A 2:04 a.m. EST signup alert associates `v-hemant.singh@wpp.com` with WPP's exis
 
 ## November 20, 2026 — WPP technical kickoff completed
 
-Shubhodeep, Lokesh, Hemant and Suresh attended with Vinnie and Ryan. WPP will compare the same existing-market invoices and newer Korea/Malaysia samples against Azure as available. Lokesh/Hemant own the initial test inputs; Suresh owns the IDP V4 checklist, Hemant the external Teams channel, and Reducto will configure schemas and gather deployment, support and commercial details. December 11 is the last code-deployment date; third week of December is a safer evaluation target, not a firm decision deadline. Customer validation, input delivery, regional terms, paid scope and approvals remain open. An unsent reply to the established technical audience was saved and verified; no outreach was sent.
+Shubhodeep, Lokesh, Hemant and Suresh attended with Vinnie and Ryan. WPP will compare the same existing-market invoices and newer Korea/Malaysia samples against Azure as available. Lokesh/Hemant own the initial test inputs; Suresh owns the IDP V4 checklist, Hemant the external Teams channel, and Reducto will configure schemas and gather deployment, support and commercial details. December 11 is the last code-deployment date; third week of December is a safer evaluation target, not a firm decision deadline. Customer validation, input delivery, regional terms, paid scope and approvals remain open. Vinnie sent the recap at 3:59 PM ET; no subsequent customer reply, initial inputs or delivery ETA appeared in the checked mailbox. [Verified sent receipt and dependencies](sources/email/2026-11-20-eval-kickoff-sent.md).
 
-[Verified outcomes and Gmail draft receipt](updates/2026-11-20-eval-kickoff.md) · [Full Granola transcript](transcripts/meetings/granola/2026-11-20-eval-kickoff.md).
+[Verified call outcomes and historical Gmail draft receipt](updates/2026-11-20-eval-kickoff.md) · [Full Granola transcript](transcripts/meetings/granola/2026-11-20-eval-kickoff.md).
 
 <!-- gong-archive-revision:591a87939529ebcd5ee4e9b445781a29eb12bb650693d13ca4407e89c1e6edf8 -->
 ## November 20, 2026 — Gong archive evidence added
