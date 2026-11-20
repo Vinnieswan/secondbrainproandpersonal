@@ -1,5 +1,9 @@
 # DHL
 
+## November 20, 2026 — question 3 grounds gap discovery in other-team findings
+
+At the user’s request, the [active question 3](deliverables/2026-11-20-ivan-four-executive-questions.md) now names accuracy across document formats, regional requirements and manual-review costs heard from other DHL teams, then asks which, if any, remain a gap in Ivan’s operation. These are attributed hypotheses to validate, not established Ivan/DGF operating problems. Questions 1, 2 and 4 and their purposes remain unchanged. Prior wording retained in sources/review-revisions/. No new customer facts, commitments or outreach.
+
 ## November 20, 2026 — final executive questions and short rationale
 
 Saved the [final four questions with purpose](deliverables/2026-11-20-ivan-four-executive-questions.md): earnings-linked business priority; existing iCAP/solution coverage; remaining gap; evidence required for a worthwhile comparison. User clarified that question 3 must identify a gap and that the four questions cover the whole meeting rather than require immediate adjacency. This supersedes earlier suggestions to turn question 3 into a buying-process or evaluation-worthiness question. The original other-team/regional-gap wording in question 2 is replaced by a current-approach question to avoid duplicating question 3. Prior wording retained under sources/review-revisions/.

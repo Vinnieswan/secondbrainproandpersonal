@@ -10,7 +10,7 @@ Prepared November 20, 2026. These cover four areas across the call; they do not 
 
    Why: Understand what DHL already has and which capabilities Ivan considers covered.
 
-3. Where, if anywhere, are those solutions still falling short?
+3. We’ve heard from other DHL teams about challenges with accuracy across document formats, regional requirements and manual review costs. Which of those, if any, remain a gap in your operation?
 
    Why: Identify a meaningful gap and test whether Reducto has something relevant to contribute.
 
