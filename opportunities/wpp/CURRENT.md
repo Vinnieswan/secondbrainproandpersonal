@@ -1,5 +1,9 @@
 # WPP — workspace context
 
+## November 20, 2026 — technical kickoff delta
+
+Vinnie sent Tom a November 19 follow-up requesting ERP reference values, additional market invoices, and the Tom/Matt decision and procurement path. No newer reply found in the bounded mailbox search. The Friday 9:00 a.m. ET kickoff is confirmed; Lokesh, Hemant, Vinnie and Ryan accepted, Shubhodeep has not RSVP’d. Agree customer ownership and timing for technical validation before treating any result as acceptance. [Morning delta](outputs/2026-11-20-kickoff-refresh.md) · [Sent email evidence](sources/email/2026-11-19-tom-eval-followup.md).
+
 ## November 18, 2026 — user clarification and Friday call
 
 Vinnie reports he called Shubhodeep this morning and confirms a call for Friday, November 20 at 9 a.m. EST. This supersedes the earlier booking-unconfirmed status for this call; calendar details and the full attendee list were not independently checked by this persistence run. Vinnie also clarifies that the Q1 rollout is ongoing rather than a single definitive launch deadline, and says the business impact is known; the correction does not supply quantified impact or a new signing deadline. MSA execution and other approval gates remain unconfirmed.
