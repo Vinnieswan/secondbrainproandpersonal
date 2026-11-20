@@ -1,5 +1,11 @@
 # DHL — workspace context
 
+## November 20, 2026 — final executive questions and short rationale
+
+Saved the [final four questions with purpose](deliverables/2026-11-20-ivan-four-executive-questions.md): earnings-linked business priority; existing iCAP/solution coverage; remaining gap; evidence required for a worthwhile comparison. User clarified that question 3 must identify a gap and that the four questions cover the whole meeting rather than require immediate adjacency. This supersedes earlier suggestions to turn question 3 into a buying-process or evaluation-worthiness question. The original other-team/regional-gap wording in question 2 is replaced by a current-approach question to avoid duplicating question 3. Prior wording retained under sources/review-revisions/.
+
+Question 4 now conditionally asks what a comparison must prove. Its timing depends on whether a meaningful gap emerges. No newly established customer facts, commitments, workflow focus, outreach or source-system changes.
+
 ## November 20, 2026 — rationale for executive questions 3 and 4
 
 User retains both questions and asks why they were selected. [Rationale and timing](updates/2026-11-20-ivan-questions-3-4-rationale.md): question 3 lets Ivan define evaluation-worthy value from his existing-capability objection; question 4 establishes validation criteria after a gap emerges. Suggested conditional wording for question 4 avoids prematurely seeking an evaluation. Active four-question wording unchanged; optional refinement not yet adopted. No new customer evidence or commitments.
