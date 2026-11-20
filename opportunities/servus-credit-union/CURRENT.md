@@ -243,3 +243,10 @@ His rough Treasury pricing assumptions now mean **20,000 upfront documents / 300
 ## November 18, 2026 — phase 2 validation evidence
 
 Boyan supplied eight phase-two financial statements via protected transfer and asked Reducto to record per-statement cost alongside the evaluation. The source email is preserved at [2026-11-18 Boyan phase 2 financial statements](sources/email/2026-11-18-boyan-phase-2-financial-statements.md). The protected transfer’s file contents were not accessible in this cloud run, so no document-level results, metrics, or completion are inferred. This is material progress in the validation process, not a purchase commitment.
+
+
+## November 20, 2026 — Phase 2 technical handoff reported; pricing open
+
+[Ryan's 10:46 a.m. ET technical handoff](https://reductoai.slack.com/archives/D0C826PRVT8/p1795189581882689) reports eight Phase 2 statements (192 input pages), one run per file using the shared configuration, and 2.3–3.4 minutes to JSON per file (2.9 minutes average; files ran concurrently). He reported a combined CSV, per-file JSON with citations, draft answer-key workbooks and a November 20 mapping fix in Downloads → “Phase 2 statements · Nov 18” in the existing Servus viewer. The viewer was previously shared with Boyan; live access and artifact contents were not independently verified. The seller's printed-total tie-out is not a customer-validated accuracy score.
+
+The targeted Gmail check found no delivery reply or matching draft after [Boyan's request](https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a18520d16844a39). No outreach was sent. Approved Servus rates, billable units and completed-job debits, currency, and any combined Parse/Extract charges remain unverified. Do not turn input pages or public rates into a customer quote. This summary omits individual statements and their artifacts.
