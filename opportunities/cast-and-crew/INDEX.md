@@ -27,3 +27,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Latest shorter Reducto outreach revisions](outputs/2026-10-29-katarina-residuals-email-revisions.md) — both requested revisions preserved; unsent.
 
 - [October 29 evening planner report](sources/slack/2026-10-29-evening-planner-report.md) — attributed secondary evidence.
+
+- [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.

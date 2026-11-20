@@ -167,3 +167,7 @@ Gong-generated historical summary: Ryan and Vinnie from Reducto, along with Hema
 The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
 
 Gong reconciliation (November 20): [full kickoff transcript](transcripts/meetings/gong/575662177543343852.md) is a second-provider record of the same Granola meeting above, not an additional kickoff. At 40:22 Shubhodeep corrects the last deployment date to December 11 and describes the third week of December as a safer evaluation window after code freeze. The provider summary incorrectly says this is ahead of the freeze; retain the primary transcript chronology and do not treat the window as a firm purchase deadline. At 45:20–48:33 the IDP V4 checklist, regional processing/data handling, support and commercial questions remain evaluation work; no new technical acceptance or approved commercial terms are established by this import.
+
+## November 20, 2026 — Salesforce MEDPICC refresh verified
+
+Updated 1 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.

@@ -31,3 +31,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 [Project mappings and source folders](../../migration/PROJECTS.md)
 
 - [November 9 r-1 follow-up draft](deliverables/2026-11-09-r1-followup-draft.md) — unsent.
+
+- [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.

@@ -28,3 +28,7 @@ Both requested shorter responses are now available in the [revision archive](out
 ## October 29, 2026 — evening planner report (secondary evidence)
 
 The planner reports an external account page was published and revised while Attio remains Closed Lost. Page contents and live CRM status were not independently retrieved by this sync. Treat this as reported account work, not a reopened opportunity or customer engagement; the outreach drafts remain separately archived. [Preserved report](sources/slack/2026-10-29-evening-planner-report.md).
+
+## November 20, 2026 — Salesforce MEDPICC refresh verified
+
+Updated 1 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.

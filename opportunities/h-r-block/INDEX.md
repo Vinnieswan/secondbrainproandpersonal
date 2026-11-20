@@ -61,3 +61,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [All 50 finished emails](deliverables/2026-11-17-atlas-personalization/all-50-finished-emails.md)
 - [Research, individual rationales and source caveats](deliverables/2026-11-17-atlas-personalization/contact-rationales-and-sources.md)
 - [Verified Salesforce/Nooks result and complete audit](deliverables/2026-11-17-atlas-personalization/README.md)
+
+- [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.

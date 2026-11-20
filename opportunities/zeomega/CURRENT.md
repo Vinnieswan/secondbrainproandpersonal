@@ -33,3 +33,7 @@ All eight MEDDPICC narrative fields and source notes were refreshed; buyer/champ
 ## November 10, 2026 — Project-status follow-up draft
 
 Preserved an [unsent follow-up to Nitin](deliverables/2026-11-10-nitin-project-status-followup.md), asking whether evaluation remains active or follow-ups should pause and incorporating user-supplied product announcements. Prior citation-highlighting requirements and product claims are attributed to the drafting conversation; no new customer response, send, or independently verified deal-stage change. Full available visible history is preserved in both ChatGPT and execution-chat exports.
+
+## November 20, 2026 — Salesforce MEDPICC refresh verified
+
+Updated 1 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.

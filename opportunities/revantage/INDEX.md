@@ -48,3 +48,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 17 live CRM and subsequent-email timing reconciliation](sources/email/2026-11-17-crm-timing-reconciliation.md).
 
 - [November 18 testing-status recheck and existing timing draft](sources/email/2026-11-18-testing-status-recheck.md) — no confirmed execution/decision timing; Studio visibility limits; duplicate outreach avoided.
+
+- [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.

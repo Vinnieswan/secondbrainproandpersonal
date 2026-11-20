@@ -55,3 +55,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 18 trial extension evidence and continued usage](sources/slack/2026-11-18-trial-extension-and-usage.md) — November 30 Pacific expiry reported; current credit balance unverified.
 
 - [November 19 management diligence and Atlas response constraints](sources/email/2026-11-19-management-diligence.md) — promising evaluation; GA/SDK, support and Europe questions remain to answer.
+
+- [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.

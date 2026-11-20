@@ -28,3 +28,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 18 research evidence registry](sources/research/2026-11-18/source-registry.json)
 
 - [Word research pack and CSV](<Reducto Account POVs/TPG portfolio wedges (2026-11-18)/>)
+
+- [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.

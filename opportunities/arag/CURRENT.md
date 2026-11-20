@@ -46,3 +46,7 @@ The October 29 planner reports a 2:00 PM meeting and $50K Best Case. It proposes
 ## October 29, 2026 — evening planner report (secondary evidence)
 
 The planner reports both attendees reached the bridge, a 19:45 recording was generated and Ryan started Atlas-only testing. It explicitly reports no substantive customer outcome or documented commitment and asks for Ryan’s results and a written recap. This sync did not retrieve the recording or verify the claimed test; no new pilot agreement or customer decision is asserted. [Preserved report](sources/slack/2026-10-29-evening-planner-report.md).
+
+## November 20, 2026 — Salesforce MEDPICC refresh verified
+
+Updated 1 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.

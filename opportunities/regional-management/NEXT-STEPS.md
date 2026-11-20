@@ -46,3 +46,7 @@ October 31 update: originating chat reports the November 3, 2:00–2:45 p.m. ET 
 
 Next: complete NDA routing, obtain representative allowed/disallowed documents plus ground truth and policy, define classification/error-review criteria, and confirm whether Regional or Reducto owns agent reasoning. No outreach, legal execution or CRM mutation was performed by this import. Prior dated evidence remains historical below.
 
+
+## November 20 MEDPICC reconciliation
+
+Salesforce qualification is now aligned to the archived technical evidence. Remaining gates: mutual NDA and approved samples/ground truth, agreed classification/extraction scorecard, architecture ownership, economic buyer and a customer-confirmed buying milestone. [Verified receipt](updates/2026-11-20-medpicc-sfdc-refresh.md).

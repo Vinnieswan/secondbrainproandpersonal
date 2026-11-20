@@ -116,3 +116,7 @@ Live Salesforce remains $85,000, 2. Scope, Best Case, close December 12. Edward'
 ## November 18, 2026 — testing status and existing timing draft verified
 
 No newly verified customer progress. Edward's October 30 workload-delay reply remains the latest substantive customer reply found; actual utility-bill test execution/results and buyer decision timing remain unconfirmed. November 18 Superhuman reminder is not a customer reply. Existing timing-check message `1a1eebf597a89355` was verified DRAFT and left untouched; it overlaps the November 16 sent timing/support follow-up, so no duplicate outreach was created. Two accessible Studio pipelines are internal assets, not proof of customer testing; ordinary job/customer-activity evidence is unavailable. December 12 remains seller forecasting, not a buyer deadline. The $85K / 2. Scope / Best Case values are attributed to the November 17 CRM check, not reverified today. [Source record, exact draft and limitations](sources/email/2026-11-18-testing-status-recheck.md). Checked November 19 03:42 UTC / November 18 Eastern; no outreach, runs or CRM edits.
+
+## November 20, 2026 — Salesforce MEDPICC refresh verified
+
+Updated 1 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.

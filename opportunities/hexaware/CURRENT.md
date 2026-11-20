@@ -132,3 +132,7 @@ Harshit reports significant evaluation progress and promising outcomes, with fin
 Important response constraint: Abhi said Atlas is US-only on October 5; November 18 platform-to-Atlas rollout scope still explicitly excludes EU/AU/PrivateLink. Generic API EU/ZDR documentation does not establish Atlas coverage. No approved Atlas GA date, official SDK release roadmap, EU delivery date or Hexaware-specific support entitlement verified. Obtain product-approved wording from Abhi/Raunak, applicable support terms from Samuel, and Atlas-specific residency/retention/compliance scope from Palis/Ambar before committing. Ask whether EU-only residency is required for the initial deployment or later expansion. No outreach, Gmail draft, CRM or billing changes.
 
 [Customer source, product/support verification, limits and suggested acknowledgment](sources/email/2026-11-19-management-diligence.md).
+
+## November 20, 2026 — Salesforce MEDPICC refresh verified
+
+Updated 1 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.

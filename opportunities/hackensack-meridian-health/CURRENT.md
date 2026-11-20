@@ -137,3 +137,7 @@ The full transcript is the primary evidence. This historical import does not sup
 ## November 18, 2026 — later-decision reconciliation
 
 [Verified status distinctions](deliverables/2026-11-18-status-reconciliation.md): Rishi is assigned and November 17 internal alignment is complete; discovery precedes a directed demo. April remains a storage migration marker, $85K an internal estimate, and HMH developer capacity remains constrained. Retrieval of nurse-edited roadmaps, amendments, version handling and storage remain unresolved, not delivered functionality. No later customer follow-up or booked session found in bounded Gmail/calendar checks; existing draft remains untouched. No new customer or engineering commitment established.
+
+## November 20, 2026 — Salesforce MEDPICC refresh verified
+
+Updated 1 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.

@@ -51,3 +51,7 @@ The [follow-up chat](transcripts/codex/01a18e99-68d7-704a-b6d9-f5545065c0d0.md) 
 
 Next: complete NDA routing, obtain representative allowed/disallowed documents plus ground truth and policy, define classification/error-review criteria, and confirm whether Regional or Reducto owns agent reasoning. No outreach, legal execution or CRM mutation was performed by this import. Prior dated evidence remains historical below.
 
+
+## November 20, 2026 — Salesforce MEDPICC refresh verified
+
+Reconciled all eight narrative sections to the November 3 technical evidence; verified Salesforce readback. [Receipt](updates/2026-11-20-medpicc-sfdc-refresh.md).

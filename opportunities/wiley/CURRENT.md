@@ -57,3 +57,7 @@ November12 Attio Notes, Next Steps and Decision Process updates were readback ve
 ## October 29, 2026 — evening planner report (secondary evidence)
 
 The planner repeats a planning-season pause and estimates an update around November 11. The later saved direct October 27 customer email says likely within two weeks, approximately November 10, rather than a fixed deadline. That primary evidence takes precedence; the planner does not establish evaluation results or a new commitment. [Preserved report](sources/slack/2026-10-29-evening-planner-report.md).
+
+## November 20, 2026 — Salesforce MEDPICC refresh verified
+
+Updated 1 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.

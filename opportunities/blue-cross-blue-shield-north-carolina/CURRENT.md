@@ -56,3 +56,7 @@ The full transcript is the primary evidence. This historical import does not sup
 At 28:30–30:05 Steve said he cannot presently share real medical records because of sensitive health information. Reducto proposed using public-domain examples and assumed fields to build an illustrative splitting/extraction cost model; Steve agreed to that approach. The provider summary says Steve agreed to provide a schema, but the transcript does not establish that commitment. Do not turn the earlier request for samples/schema into an accepted buyer action.
 
 At 30:23–30:53 Steve lacked exact volume counts and accepted 100,000 pages/month as a fair modeling assumption, not measured production volume; 10,000 ten-page packets was seller arithmetic. At 31:21–31:37 they agreed verbally to December 3 at 3 p.m. Eastern, and Vinnie said he would send an invitation. This archive has not verified that invitation was sent. The November 19 preparation notes above remain historical.
+
+## November 20, 2026 — Salesforce MEDPICC refresh verified
+
+Updated 2 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.

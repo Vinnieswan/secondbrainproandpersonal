@@ -25,3 +25,7 @@ The full transcript is the primary evidence. This historical import does not sup
 ## November 10, 2026 — local project archive
 
 [Deal brief](sources/project-folders/80b36fdb-1b5b-4312-b731-35b492458b39/DEAL_BRIEF.md) and [source register](sources/project-folders/80b36fdb-1b5b-4312-b731-35b492458b39/SOURCE_REGISTER.md) preserve the originating task’s CRM and correspondence review. Reported snapshot: $50,000, Scope, Best Case, January 16, 2027 close; evaluation, budget and next meeting unconfirmed. This sync preserved files without independently requerying CRM.
+
+## November 20, 2026 — Salesforce MEDPICC refresh verified
+
+Updated 1 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.

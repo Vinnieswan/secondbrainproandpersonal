@@ -22,3 +22,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Large supporting files in private Google Drive](DRIVE-FILES.md)
 
 - [November 10 Kroll project hub and source archive](sources/project-folders/80b36fdb-1b5b-4312-b731-35b492458b39/README.md) — preserved local project with 46 email threads, provenance, deal tracker and meeting evidence.
+
+- [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.

@@ -40,3 +40,7 @@ Reopen Brian/Allon with a short discussion to select Smith + Howard or internal 
 The July client-packet demo is synthetic. The 3–5 hour to two-minute claim and historical fractions-of-a-cent pricing were seller/demo estimates, not customer-validated outcomes. Retest workflow citations and integration behavior before reuse. Cross-system reconciliation, duplicate history, payroll/clinical judgments and legal signature validity require the customer's systems and business logic; do not infer those are established Reducto capabilities from the demo.
 
 No outreach or source-system changes were made for this research. Persistence is to the authorized private sales repository.
+
+## November 20, 2026 — Salesforce MEDPICC refresh verified
+
+Updated 1 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.

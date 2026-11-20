@@ -32,3 +32,5 @@ The existing app project is Regional Management, project ID 4a1a4580-7ace-4308-9
 - [SE handoff conversation](transcripts/codex/01a18eba-fbf3-73ff-be03-37858df710ef.md) — draft and user-reported form completion.
 
 [Project mappings and source folders](../../migration/PROJECTS.md)
+
+- [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.

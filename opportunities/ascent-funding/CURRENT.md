@@ -60,3 +60,7 @@ Chris's November 13 email reports extra transcript-scenario files added to Share
 ## November 18, 2026 — customer requests progress update
 
 Chris asked whether files had been accessed and progress made, cc Garrett. No reply found in the checked Gmail thread/search. November 12 access confirmation predates November 13 extra scenarios. Studio shows an existing three-file transcript pipeline and schema, but its metadata does not establish new-batch inclusion, runs or results. Those remain unverified; do not describe the work as completed or not started without run/file evidence. [Source evidence and coverage limits](sources/email/2026-11-18-progress-check.md).
+
+## November 20, 2026 — Salesforce MEDPICC refresh verified
+
+Updated 1 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.

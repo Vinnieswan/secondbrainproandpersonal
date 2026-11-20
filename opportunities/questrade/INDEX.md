@@ -18,3 +18,5 @@ The local project folder had no current brief. Review the imported conversation 
 Keep meeting transcripts and email evidence dated and attributed. A conversation export is distinct from the original meeting transcript.
 
 - [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)
+
+- [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.

@@ -493,3 +493,5 @@ The U.S. copy retains the NZ workflow's agent dispositions, DHL review report an
 ## November 18 — completed Bernardo GSC discovery
 
 [Verified call context and follow-up preparation](updates/2026-11-18-bernardo-gsc-discovery.md). Bernardo prioritized automation/man-hours and reported existing document splitting/enrichment; incumbent and accuracy remain unverified. He will ask internally for the appropriate OPEX/process owner. Follow-up saved unsent with written Supply Chain examples, but the promised exact presentation remains missing and is visibly marked before-send. No duplicate, no send, no agreed POC or next meeting. Full Granola transcript preserved; keep GSC separate from DSC/NZ.
+
+- [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.

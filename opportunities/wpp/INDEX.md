@@ -72,3 +72,5 @@ Vinnie sent the technical walkthrough request at 16:17:59 ET to Shubhodeep, Loke
 - [November 20 kickoff morning update](outputs/2026-11-20-kickoff-refresh.md) · [November 19 unsent follow-up draft to Tom](sources/email/2026-11-19-tom-eval-followup.md).
 
 - [November 20 Lokesh signup and access check](sources/2026-11-20-lokesh-signup-access-check.md) — signup reported; organization membership and viewer access not verified.
+
+- [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.

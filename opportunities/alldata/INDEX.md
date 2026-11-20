@@ -20,3 +20,5 @@ Last substantive update: October 30, 2026. No dedicated recurring refresh was sc
 - [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)
 
 [Project mappings and source folders](../../migration/PROJECTS.md)
+
+- [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.

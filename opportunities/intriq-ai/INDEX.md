@@ -31,3 +31,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 17 billing dispute evidence and unresolved follow-through](sources/2026-11-17-billing-dispute-review.md).
 
 - [November 18 verification: invoice explanation sent November 17, credit decision and technical acceptance still unverified](sources/email/2026-11-18-billing-response-and-acceptance-recheck.md).
+
+- [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.

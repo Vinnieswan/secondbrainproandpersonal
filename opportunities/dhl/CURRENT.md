@@ -676,3 +676,7 @@ The full transcript is the primary evidence. This historical import does not sup
 
 
 **November 20, 2026 — Ivan Global Forwarding leave-behind prepared (unsent).** The [Gmail reply draft](https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a1f9954336e27fd) was read back as DRAFT, message `1a1fab2ebbfb02cf`, draft `r-3788565609161139911`, reply to the original Ivan agenda thread. The draft summarizes the illustrated customs and shipment reconciliation workflows, source citations and integration into existing reviewer tools. It acknowledges no active priority and asks for no action now. No deck or unverified external asset was included; no email was sent. This is DHL Global Forwarding, separate from the Bernardo/GSC and Todd workstreams.
+
+## November 20, 2026 — Salesforce MEDPICC refresh verified
+
+Updated 3 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.

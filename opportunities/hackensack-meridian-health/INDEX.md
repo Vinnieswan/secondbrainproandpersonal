@@ -52,3 +52,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 [Project mappings and source folders](../../migration/PROJECTS.md)
 
 - [November 18 status reconciliation](deliverables/2026-11-18-status-reconciliation.md) — superseded internal-alignment hold versus still-open migration, commercial, capacity and amendment/editing questions.
+
+- [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.

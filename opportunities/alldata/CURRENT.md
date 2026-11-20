@@ -35,3 +35,7 @@ Coverage gaps: one full available October 30 Gong transcript now preserved; no p
 - **Qualification/competitive evidence (23:14, 24:41, 27:42):** he reported no current issues, said their process captures more detail than the demonstrated image output, and mentioned similar capabilities already under development/POC. No quantified pain, budget, buyer, volume or acceptance criteria was established.
 - **Next steps (26:23–28:02):** Vinnie offered to send information; Rama would share it with technical managers but did not commit to timing or a manager meeting. Sending and introductions remain unverified. No customer sample or agreed Reducto pilot.
 - Seller accuracy/deployment claims and demonstrated outputs are call statements, not independently tested benchmarks or commitments.
+
+## November 20, 2026 — Salesforce MEDPICC refresh verified
+
+Updated 1 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.

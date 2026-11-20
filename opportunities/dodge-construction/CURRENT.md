@@ -37,3 +37,7 @@ The [Find my Stage 0 opportunities conversation](../../shared/salesforce-updates
 Read back in Salesforce: 2. Scope, $120,000, Best Case, close 2026-12-15. Next step: 11/2: Vinnie/Ryan get Sujit/Satyavrat's scored 30-drawing comparison, agree accuracy/auto-acceptance scorecard and NDA/rule sharing, then schedule CTO+SVP review of switching cost and a dated buying plan. Next-step date 2026-11-02 is the planned action date; see evidence for confirmed versus proposed meetings.
 
 All eight MEDDPICC narrative fields and source notes were refreshed; buyer/champion contact lookups remain blank where qualification is unverified. This dated refresh supersedes older current-status statements in this file while preserving their history. [Full updated fields and sources](updates/2026-10-30-medpicc-refresh.md). [Shared forecast handoff](../../shared/salesforce-updates/updates/2026-10-30-medpicc-forecast/forecast.md): Gong submission remains blocked because this session has no Gong write/browser capability.
+
+## November 20, 2026 — Salesforce MEDPICC refresh verified
+
+Updated 1 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.
