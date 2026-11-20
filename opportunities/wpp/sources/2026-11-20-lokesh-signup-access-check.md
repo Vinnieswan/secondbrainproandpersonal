@@ -1,0 +1,5 @@
+# WPP — Lokesh signup and access verification
+
+Checked 2026-11-20T17:48:26.811Z UTC. [Internal signup notification](https://reductoai.slack.com/archives/C0BU3SD1LE4/p1795190637046159) reports Lokesh Palaparthi registered on Nov 20 at 11:03 a.m. ET using his WPP corporate-domain address, linked to the same WPP Salesforce account and Reducto account reference as the earlier Hemant signup. This verifies a signup signal, not organization membership, viewer access, or role assignment.
+
+The [completed kickoff record](../updates/2026-11-20-eval-kickoff.md) separates the planned Studio invitations from signups. Studio MCP confirmed a connected production session but exposes no organization member roster or read API for other user's membership. The accessible Slack and Gmail checks did not establish successful viewer access, Suresh signup, or approval/implementation of the additional WPP Media domain. Do not represent these as complete. No invitation, account access change, or communication occurred during this check.

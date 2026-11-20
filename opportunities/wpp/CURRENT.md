@@ -2,7 +2,9 @@
 
 ## November 20, 2026 — technical kickoff delta
 
-Vinnie sent Tom a November 19 follow-up requesting ERP reference values, additional market invoices, and the Tom/Matt decision and procurement path. No newer reply found in the bounded mailbox search. The Friday 9:00 a.m. ET kickoff is confirmed; Lokesh, Hemant, Vinnie and Ryan accepted, Shubhodeep has not RSVP’d. Agree customer ownership and timing for technical validation before treating any result as acceptance. [Morning delta](outputs/2026-11-20-kickoff-refresh.md) · [Sent email evidence](sources/email/2026-11-19-tom-eval-followup.md).
+Vinnie’s November 19 note to Tom is an unsent Gmail draft. It asks for ERP reference values, additional market invoices, and the Tom/Matt decision and procurement path; do not treat it as outreach. The kickoff subsequently took place; Shubhodeep accepted after the morning snapshot. [Completed kickoff](updates/2026-11-20-eval-kickoff.md) · [Morning delta](outputs/2026-11-20-kickoff-refresh.md) · [Draft evidence](sources/email/2026-11-19-tom-eval-followup.md).
+
+An internal notification reported Lokesh’s WPP-domain signup at 11:03 a.m. ET. WPP organization membership, invoice viewer access, and Suresh signup remain unverified. [Access check](sources/2026-11-20-lokesh-signup-access-check.md).
 
 ## November 18, 2026 — user clarification and Friday call
 
