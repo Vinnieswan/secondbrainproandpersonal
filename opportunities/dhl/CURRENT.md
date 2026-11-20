@@ -1,5 +1,9 @@
 # DHL — workspace context
 
+## November 20, 2026 — executive questions broadened after user feedback
+
+User found question 1 too document-specific and question 3 too leading. The [active four questions](deliverables/2026-11-20-ivan-four-executive-questions.md) now open with Ivan’s broad productivity/operating-cost priority and ask openly what makes a new solution worth evaluating. [Reasoning and user feedback](updates/2026-11-20-ivan-question-refinement.md); [prior wording retained](sources/review-revisions/2026-11-20-ivan-questions-v1.md). Qualify document relevance after learning his priorities. This supersedes the earlier total-cost-as-unique wording; no new customer facts or commitments.
+
 ## November 20, 2026 — four executive questions grounded in latest earnings
 
 Prepared [four pointed questions](deliverables/2026-11-20-ivan-four-executive-questions.md) for Ivan’s skeptical 30-minute call: cost-per-shipment priority, any residual document/regional gaps, whether better total economics qualifies as unique value, and the improvement needed to justify an owner-led comparison. [Source register and coverage](sources/2026-11-20-ivan-latest-earnings-question-evidence.json).
