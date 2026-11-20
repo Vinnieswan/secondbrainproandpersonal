@@ -1,5 +1,9 @@
 # DHL next steps
 
+## November 20, 2026 — confirmation reply available for Ivan
+
+The [attendance-confirmation agenda](deliverables/2026-11-20-ivan-attendance-confirmation-email.md) is ready for the user to reply in the existing thread. It asks whether Ivan can still join the scheduled 2 PM Eastern call and outlines current-process discovery, the prepared DHL pipeline/agents and a potential incremental-value comparison. Ivan's acceptance remains pending in the latest calendar read. No outreach has been performed by the assistant.
+
 ## November 19, 2026 — original deck controls the Ivan adaptation
 
 Use [the original-preserving prompt](deliverables/2026-11-19-ivan-dgf-claude-design-prompt-v2-original-preserved.txt) with the earlier Reducto for DHL.pdf. Preserve original slide count/order, the product narrative and the primitives slide exactly. Make limited DGF/Ivan audience edits and freight-related example changes. Do not start from the rejected Reducto for DHL global freight forwarding.pdf or reintroduce RFQ-led restructuring, empty comparison tables or generic integration diagrams in place of the APIs. Qualify actual needs with Ivan; the investor RFQ example alone does not establish a use case. No presentation edit has been performed in this chat.

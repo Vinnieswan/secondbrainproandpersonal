@@ -6,7 +6,7 @@
 
 - Ivan believes DHL already has many of the capabilities we offer. We need to establish what differentiated value would justify an evaluation.
 - HappyRobot is a strong DGF partner with positive senior-leader feedback. Reducto processes a subset of HappyRobot’s documents; DHL-specific usage still needs confirmation.
-- Explore where document preparation, extraction and exception handling still require manual effort, and whether we can improve the cost, quality or review burden of the current process.
+- Present the DHL-specific pipeline and document agents Arth created, showing how Reducto could reduce manual document preparation, extraction and exception-handling work.
 - Aim to leave with one promising use case, its process owner and a measurable next step covering cost, quality and turnaround.
 
 ## Internal editing notes
@@ -20,3 +20,5 @@ HappyRobot: public DGF partnership and positive senior-leader feedback were veri
 Agenda: keep broad document preparation/extraction/exception work; do not reintroduce unqualified RFQ intake as the central use case. Proposed outcome, not a secured commitment: one candidate workflow, owner and measurable next step.
 
 Evidence: sources/email/2026-11-19-ivan-agenda-thread.json; sources/2026-09-24-adit-voice-note.md; sources/2026-11-19-ivan-kpi-evidence.json; current user draft and latest user deck preference. Retrieved/checked 2026-11-20T13:59:29.541Z.
+
+User update November 20: Arth created the DHL-specific pipeline and document agents for the walkthrough. This is user-provided preparation context, not a validated production result.

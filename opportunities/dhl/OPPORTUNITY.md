@@ -1,5 +1,11 @@
 # DHL opportunity brief
 
+## November 20, 2026 — Ivan attendance-confirmation reply prepared
+
+Prepared a [ready-to-copy reply agenda](deliverables/2026-11-20-ivan-attendance-confirmation-email.md) acknowledging existing capabilities and proposing current-process discovery, the DHL-specific pipeline/document-agent walkthrough and a cost/quality/review-effort fit discussion. User says Arth created the DHL-specific pipeline and agents; no new run or capability validation performed. The copy mentions Adit's intended participation and asks Ivan to confirm attendance.
+
+[Live email/calendar evidence and complete available relevant email text](sources/email/2026-11-20-ivan-attendance-confirmation-evidence.json). Calendar remains November20, 2–2:30 PM Eastern; Ivan needsAction, while Adit, Arth, Vinnie and James accepted. The original thread still has Ivan's November16 differentiation reply as its newest customer message; a bounded to/from search after November18 returned no newer messages. Scheduled status is not attendance confirmation. No Gmail draft or message created, updated or sent; no calendar change.
+
 ## November 20, 2026 — high-level Ivan brief for Adit
 
 Prepared a concise [CEO meeting brief](deliverables/2026-11-20-adit-ivan-meeting-brief.md) from the user's draft: current-tool differentiation objection, HappyRobot partner connection, remaining manual document work and one qualified next-step objective. Omitted geographic remit in the copy because the saved customer signature says USA while the draft says Americas. Qualified the proposed indirect-usage claim: HappyRobot's use of a Reducto document subset does not establish DHL-specific traffic. Broad document-processing discovery remains the agenda; RFQ intake is not a qualified central use case. Draft only; no message to Adit or other source-system action.

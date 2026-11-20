@@ -1,0 +1,5 @@
+## November 20, 2026 — Ivan attendance-confirmation reply prepared
+
+Prepared a [ready-to-copy reply agenda](deliverables/2026-11-20-ivan-attendance-confirmation-email.md) acknowledging existing capabilities and proposing current-process discovery, the DHL-specific pipeline/document-agent walkthrough and a cost/quality/review-effort fit discussion. User says Arth created the DHL-specific pipeline and agents; no new run or capability validation performed. The copy mentions Adit's intended participation and asks Ivan to confirm attendance.
+
+[Live email/calendar evidence and complete available relevant email text](sources/email/2026-11-20-ivan-attendance-confirmation-evidence.json). Calendar remains November20, 2–2:30 PM Eastern; Ivan needsAction, while Adit, Arth, Vinnie and James accepted. The original thread still has Ivan's November16 differentiation reply as its newest customer message; a bounded to/from search after November18 returned no newer messages. Scheduled status is not attendance confirmation. No Gmail draft or message created, updated or sent; no calendar change.
