@@ -28,3 +28,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 16 internal forecast and current Salesforce reconciliation](sources/2026-11-16-forecast-reconciliation.md) — dated seller reports, live CRM facts, and explicit verification gaps.
 
 - [November 18 Mel 1:1 decision agenda](deliverables/2026-11-18-mel-1on1-prep.md) — verified noon ET meeting; Revantage restart, WPP funded decision path and Servus cost evidence. No notes-document edit or outreach.
+
+- [November 20 verified Friday forecast](updates/2026-11-20-forecast/forecast.md) — both quarters, complete owned Salesforce rollup, current deal gates, and Gong already matched with no new save.
