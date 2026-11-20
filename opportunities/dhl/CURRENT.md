@@ -1,5 +1,9 @@
 # DHL — workspace context
 
+## November 20, 2026 — latest earnings initiatives summarized
+
+Prepared [eight initiative bullets](deliverables/2026-11-20-latest-earnings-key-initiatives.md) from the November 5 Q3 call’s accessible transcript and official CFO presentation, with division labels and direct citations. [Source coverage](sources/2026-11-20-latest-earnings-initiatives-evidence.json). Earnings context includes AI/productivity, continued cost discipline, DGF profit conversion and specialized/digital capabilities, integrated data-center logistics, industrial Express and selective growth investment. Corporate priorities are not Ivan’s verified KPIs or operating gaps. Public transcript is partial; no full audio review claimed. No outreach or source-system change.
+
 ## November 20, 2026 — question 3 grounds gap discovery in other-team findings
 
 At the user’s request, the [active question 3](deliverables/2026-11-20-ivan-four-executive-questions.md) now names accuracy across document formats, regional requirements and manual-review costs heard from other DHL teams, then asks which, if any, remain a gap in Ivan’s operation. These are attributed hypotheses to validate, not established Ivan/DGF operating problems. Questions 1, 2 and 4 and their purposes remain unchanged. Prior wording retained in sources/review-revisions/. No new customer facts, commitments or outreach.
