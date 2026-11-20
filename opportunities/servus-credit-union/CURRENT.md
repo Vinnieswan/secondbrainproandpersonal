@@ -261,3 +261,10 @@ Updated 1 Salesforce opportunity record(s) from available dated evidence, with u
 The [completed draft conversation](transcripts/codex/6b00b7a4-848c-83ea-8013-fbfbdaf3f0c6.md) records Vinnie correcting the requested Extract rate from $2 to **$20 per 1,000 pages ($0.02/page)**. Boyan’s quoted rough Treasury assumptions are 10,000 ten-page financial statements plus 10,000 twenty-page credit applications upfront (300,000 pages, $6,000), then 3,000 of each annually (90,000 pages, $1,800); combined first-year arithmetic is $7,800. This is a user-directed draft estimate, not customer acceptance or verified billing/debits; currency, additional charges and contractual terms are not established here.
 
 The source chat reports updating the existing Gmail reply draft with the breakdown and per-file costs, without sending. This is later than the earlier no-draft check above. Draft contents/send status were not independently queried by this persistence task. Full supplied technical details and the formatting-only chat’s two views are preserved in the conversation archive; extraction performance remains seller-reported, not independently tested here.
+
+
+## November 20, 2026 — Phase 2 handoff email sent
+
+[Gmail SENT receipt](https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a1fae86ecb4a6d5): Vinnie emailed Boyan November 20 at 4:41 p.m. ET, sharing the Phase 2 results and viewer location, providing a preliminary first-year Treasury usage estimate exclusive of the deployment-dependent platform fee, and asking whether the target with Quamran still held or had shifted. Sent status and message body verified November 20 at 5:42 p.m. ET; customer receipt, independent validation, and timing confirmation are not established.
+
+The sent version gives a per-file cost formula, not the individual dollar costs requested. Applicable Phase 2 billable units, job debits, rate and currency remain unverified. The estimate is not billed usage or accepted commercial terms. This supersedes the earlier no-reply/unsent status, not Ryan's technical handoff.
