@@ -1,5 +1,9 @@
 # DHL — workspace context
 
+## November 20, 2026 — high-level Ivan brief for Adit
+
+Prepared a concise [CEO meeting brief](deliverables/2026-11-20-adit-ivan-meeting-brief.md) from the user's draft: current-tool differentiation objection, HappyRobot partner connection, remaining manual document work and one qualified next-step objective. Omitted geographic remit in the copy because the saved customer signature says USA while the draft says Americas. Qualified the proposed indirect-usage claim: HappyRobot's use of a Reducto document subset does not establish DHL-specific traffic. Broad document-processing discovery remains the agenda; RFQ intake is not a qualified central use case. Draft only; no message to Adit or other source-system action.
+
 ## November 19, 2026 — user restores original product deck and locks primitives slide
 
 The user rejected the RFQ-led DGF rewrite, explicitly liked the original document-primitives slide and requested retaining the earlier deck with limited DGF-focused edits. This supersedes the earlier eight-slide restructuring and RFQ-intake emphasis. RFQ was the assistant's hypothesis from investor material, not a need Ivan qualified. Keep RFQ as background/question only; it must not drive the presentation.

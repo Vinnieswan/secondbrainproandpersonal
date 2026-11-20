@@ -1,0 +1,3 @@
+## November 20, 2026 — high-level Ivan brief for Adit
+
+Prepared a concise [CEO meeting brief](deliverables/2026-11-20-adit-ivan-meeting-brief.md) from the user's draft: current-tool differentiation objection, HappyRobot partner connection, remaining manual document work and one qualified next-step objective. Omitted geographic remit in the copy because the saved customer signature says USA while the draft says Americas. Qualified the proposed indirect-usage claim: HappyRobot's use of a Reducto document subset does not establish DHL-specific traffic. Broad document-processing discovery remains the agenda; RFQ intake is not a qualified central use case. Draft only; no message to Adit or other source-system action.
