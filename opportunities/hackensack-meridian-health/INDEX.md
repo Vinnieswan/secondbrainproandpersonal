@@ -1,5 +1,7 @@
 # Hackensack Meridian Health
 
+- **November 19 workshop request sent:** [Verified Gmail sent message](https://mail.google.com/mail/u/0/#all/1a1f550120c7e787), at 2:37 p.m. ET. This is separate from the November 16 draft. As of the November 21 Gmail and primary-calendar check, no reply or booking was found; do not resend based on earlier draft status.
+
 - [November 19 Lane follow-up after team go-ahead](deliverables/2026-11-19-lane-follow-up.md)
 
 - [November 17 completed internal-sync outcome](deliverables/2026-11-17-internal-sync-outcome.md)
