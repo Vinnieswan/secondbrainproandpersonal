@@ -41,3 +41,7 @@ All eight MEDDPICC narrative fields and source notes were refreshed; buyer/champ
 ## November 20, 2026 — Salesforce MEDPICC refresh verified
 
 Updated 1 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.
+
+## November 21 — paired evaluation scorecard (internal)
+
+[Proposed Dodge-vs-Landing-AI scorecard](deliverables/2026-11-21-paired-evaluation-scorecard.md) turns the existing test plan into comparable held-out auto-acceptance, wrong approvals and manual-review minutes. Keep vendor thresholds frozen and use the same error ceiling and answer key. No newer customer reply or scored result was found in the checked sources; no new outcome, outreach or CRM change.
