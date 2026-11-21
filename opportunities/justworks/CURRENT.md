@@ -53,3 +53,7 @@ User clarified the combined section format: “Doc Agents and Atlas” as the la
 ### November 18 full-email assembly
 
 User requested the full email with the same format for all three sections: product name, outcome, then what it is. Saved the [assembled email](deliverables/2026-11-18-product-update-since-june-v3.md), retaining combined Doc Agents/Atlas and applying the format to r-1 mini and Extract v4. Source evidence and prior drafts preserved. No message sent; deployment fit and realized savings remain unverified.
+
+## November 21, 2026 — November 18 Slack delivery verified
+
+The product update email remained a draft. Vinnie posted the outcome-first update in the [existing Justworks Slack thread](https://reductoai.slack.com/archives/C0CK22WE2EM/p1795036605057189) on November 18 at 4:16 p.m. ET and offered a walkthrough. No reply in the checked thread or later booking was found as of November 21. Do not resend the product update. For the late-November planning check, verify whether EIN/business verification is live, where manual review remains, and who from Engineering owns the first step. If a test is warranted, confirm the existing API route with Ryan first; Studio is unsupported in the current setup, and Atlas/Doc Agents compatibility remains unverified. Clark’s tax-notice follow-up and Lena’s outreach are separate.
