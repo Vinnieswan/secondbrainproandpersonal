@@ -33,3 +33,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 9 r-1 follow-up draft](deliverables/2026-11-09-r1-followup-draft.md) — unsent.
 
 - [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.
+
+- November 21, 2026: [Living-context refresh](sources/refresh/2026-11-21.json) and [November 20 ParseJudge follow-up source](sources/email/2026-11-20-parsejudge-followup.md); verified Attio context updates, with buyer outcome and meeting still pending.
