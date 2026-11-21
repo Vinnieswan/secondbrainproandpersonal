@@ -1,5 +1,9 @@
 # WPP — workspace context
 
+## November 20, 2026 — evaluation reproducibility
+
+December 7 Parse and citation defaults can affect a side-by-side test that spans the change. [Internal version-control note](updates/2026-11-20-eval-model-version-control.md) distinguishes an inspected non-deployed baseline from the unverified active evaluation setup and rollout status.
+
 ## November 20, 2026 — technical kickoff delta
 
 Vinnie’s November 19 note to Tom is an unsent Gmail draft. It asks for ERP reference values, additional market invoices, and the Tom/Matt decision and procurement path; do not treat it as outreach. The kickoff subsequently took place; Shubhodeep accepted after the morning snapshot. [Completed kickoff](updates/2026-11-20-eval-kickoff.md) · [Morning delta](outputs/2026-11-20-kickoff-refresh.md) · [Draft evidence](sources/email/2026-11-19-tom-eval-followup.md).

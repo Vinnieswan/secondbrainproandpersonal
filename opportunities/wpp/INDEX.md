@@ -4,6 +4,8 @@ This opportunity is part of the private Reducto sales workspace.
 
 ## Current context
 
+- [November 20 evaluation version-control note](updates/2026-11-20-eval-model-version-control.md).
+
 - [November 18 user clarification: ongoing Q1 rollout and Friday 9 a.m. EST call](transcripts/codex/6afdb842-7e90-8191-988e-f72e59ed00e9.md).
 
 - **[Latest: November 20 completed technical kickoff](updates/2026-11-20-eval-kickoff.md).** [Verified sent recap and dependencies](sources/email/2026-11-20-eval-kickoff-sent.md) · [Full Granola transcript](transcripts/meetings/granola/2026-11-20-eval-kickoff.md).
