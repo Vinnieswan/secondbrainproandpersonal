@@ -29,3 +29,8 @@ The full transcript is the primary evidence. This historical import does not sup
 ## November 20, 2026 — Salesforce MEDPICC refresh verified
 
 Updated 1 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.
+
+## November 22, 2026 — sent-mail reconciliation and restart preparation
+
+- The archived November 10 brief’s September 23 outbound cutoff is superseded by [Vinnie’s November 10 send](https://mail.google.com/mail/u/0/#all/1a1c70b3823f1cbe), verified in Gmail. It proposed a conversation about source-traceable work product in Databricks and a meeting the week of November 16. That window has passed. The later reminder is not a customer reply. No later buyer reply or meeting surfaced in the scoped check; no new outreach or buyer commitment.
+- If Kroll reengages, confirm the first use case before pitching a broader rollout. For a public rehearsal, [Stantec’s Amendment No. 3](https://www.sec.gov/Archives/edgar/data/1131383/000117184326004682/exh_991.htm) has three distinct facility changes in §§2.1–2.3. Ask for Tranche B only and require the original and replacement dates with the correct clause. Ask separately for the §2.5 threshold and expect an explicit redaction, not a guessed amount. Score facility identity, prior/replacement status and evidence separately. Section 4.1 conditions effectiveness. This is a public fixture, not Kroll portfolio evidence, a rate benchmark, or a current legal determination. No test was run.
