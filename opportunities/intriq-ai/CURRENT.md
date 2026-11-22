@@ -64,3 +64,9 @@ Vinnie sent the $592.94 invoice explanation November 17 at 10:09 a.m. Eastern (S
 ## November 20, 2026 — Salesforce MEDPICC refresh verified
 
 Updated 1 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.
+
+## November 22, 2026 — November 19 follow-up and workbook reconciled
+
+Vinnie [followed up with Jeremias](https://mail.google.com/mail/u/0/#all/1a1f469279ab6964) on November 19 at 10:24 a.m. ET, asking whether he had reviewed the invoice explanation and offering to look at statements that failed balance checks. This neither requested Reducto job IDs nor decided the credit. No later customer response or approved/applied adjustment surfaced in checked Gmail and Slack; the billing system was not checked.
+
+The [original customer workbook](https://mail.google.com/mail/u/0/#all/1a1d6718565637e7) has 385 detail rows (97 red, 28 partial, 260 retry-to-green). All have a customer statement ID and environment, 380 have a processing timestamp, and none have a Reducto file or job ID. On the next substantive touch, ask for attempt-level Reducto job IDs, UTC timestamps, environments, API operations and balance-check outcomes for two statements per category. Josh can match those to metering and output quality; route the credit decision separately to the billing owner and agree any testing-cost boundary before new runs. Do not repeat the invoice explanation or treat completed API jobs as customer acceptance.
