@@ -280,3 +280,8 @@ Boyan requests an early-week discussion and asks whether Hybrid VPC supports Azu
 ## November 20, 2026 — comparative validation milestone
 
 Boyan confirmed Servus has internal model results and will produce eight KEY files to score both outputs. The team plans an internal findings presentation next Friday, which may provide guidance rather than a final decision. He asked whether Hybrid VPC can be implemented in Azure and requested an early-next-week touchpoint on that question and annual platform cost. [Original email](sources/email/2026-11-20-boyan-internal-results-and-key-files.md). This is a buyer-confirmed evaluation and planning milestone, not a purchase approval or confirmed meeting.
+
+
+## November 21, 2026 — testing-results sync confirmed
+
+Boyan accepted the “Servus<>Reducto Sync on Testing Results” invitation. The acceptance confirms the meeting only; no internal-review outcome, purchase decision, or new file delivery was stated. [Source](sources/email/2026-11-21-boyan-testing-results-sync-accepted.md).
