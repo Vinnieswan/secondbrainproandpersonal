@@ -18,6 +18,7 @@ This opportunity is part of the private Reducto sales workspace.
 
 ## Current context
 
+- [November 23 Treasury testing sync prep](outputs/2026-11-23-monday-treasury-prep.md) — same-file scoring, Friday’s internal readout, and Azure and platform-fee questions.
 - [Current context and recent conversations](CURRENT.md)
 - [Unsent CEO vision-session email to Muhammad](outputs/2026-10-28-muhammad-ceo-vision-email.md)
 
