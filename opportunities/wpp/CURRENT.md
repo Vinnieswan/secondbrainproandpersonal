@@ -185,3 +185,7 @@ Updated 1 Salesforce opportunity record(s) from available dated evidence, with u
 ## November 23, 2026 — Wednesday sample request sent
 
 [Vinnie sent the follow-up](https://mail.google.com/mail/u/0/#all/1a20a08e84809807) in the technical-walkthrough thread at 3:11 p.m. ET. He asked for initial market schemas and invoice samples by Wednesday, November 25, along with expected outputs and any existing Azure results, so Ryan can configure the comparison before the December 11 code freeze. This supersedes the [earlier draft status](transcripts/codex/6b048d5e-0898-83e9-8872-52bc1e8790d3.md). Wednesday is Reducto’s requested date, not a WPP commitment; delivery and buyer acceptance remain unverified.
+
+## November 23, 2026 — Tom commercial checkpoint canceled
+
+The November 24 10:30 a.m. ET [booking](https://mail.google.com/mail/u/0/#all/1a20a2a5ad246c57) was meant to discuss testing and procurement deliverables if technical fit is validated. Tom’s booking system sent a [cancellation](https://mail.google.com/mail/u/0/#all/1a20a548cd2f22d0) at 4:33 p.m. ET November 23. No reason or replacement was found in the checked correspondence. Keep evaluation inputs on their separate track. Get a new buyer-confirmed checkpoint and named commercial/procurement ownership with Tom, Matt or their delegates; do not interpret cancellation as a lost evaluation.
