@@ -70,3 +70,10 @@ The user requested a Chris reply grounded in Grace/Joe feedback, then explicitly
 ## November 22, 2026 — usage versus commitment analysis
 
 The completed source chat’s illustrative analysis finds historical 306.6–320.9M annualized pages fit within original Core’s $1.4M minimum. A $1.5M usage commitment at $4.25/1K covers about 352.9M pages (10–15% headroom); at $3.50/1K it covers 428.6M (34–40%). Neither rate is agreed for the counterproposal. Original Core/Growth fee comparison crosses at about 479M pages, subject to the original assumptions. The analysis concludes historical usage alone does not establish a $2M requirement; future Kuai volume, unit rate and whether $250K platform is additional remain unresolved. These are source-chat calculations, not accepted terms, forecast changes or newly verified customer commitments. [Preserved analysis](transcripts/codex/01a20608-dc87-7150-9bd0-e5acc977c1e0.md).
+
+
+## November 22, 2026 — usage-only clarification and ARR reconstruction corrected
+
+The user explicitly clarified that $1.5M is for usage. This clarifies intended scope, not agreement to a rate or execution of either contract. The source chat reports the sales dashboard imports $1,786,654 from Finance FCT_ARR_DAILY_SNAPSHOT; Finance itself remained inaccessible behind separate sign-in. The user requested an explanation using the parsed screenshot.
+
+The final correction states the parsed output cannot reproduce the exact headline: 53.2M credits at the latest invoice rate of $0.00850 annualizes to $1,833,922; $413,215 invoiced annualizes to $1,675,816. $440,544.82 qualifying 90-day revenue is only the implied input for the headline. The earlier approximately $16.5K late-August reconstruction was a back-calculated balance and did not verify underlying daily revenue. Preserve this correction over the earlier reconstruction; qualifying revenue rows, adjustments and cutoff remain unverified. [Full visible exchange](transcripts/codex/01a20608-dc87-7150-9bd0-e5acc977c1e0.md).
