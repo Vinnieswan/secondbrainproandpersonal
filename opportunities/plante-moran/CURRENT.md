@@ -1,5 +1,15 @@
 # Plante Moran — current context
 
+## November 23, 2026 | Deep account analysis
+
+Completed the [deep dossier](outputs/2026-11-23-deep-account-dossier.md) using 29 public sources plus existing account evidence and fresh email/Gong checks. Public signals include a June 30 statement of more than $500 million in planned technology investment over several years, the CIO's August discussion of AI cost governance, current Fabric/Azure data engineering and Copilot Studio consulting roles, AI-enabled audit delivery, and tax workflow modernization. The investment is not an AI budget or a Reducto allocation. The May international-expansion release describes 4,500-plus professionals, superseding older 3,800-person context. [Source registry](sources/deep-dossier-2026-11-23.json).
+
+Stakeholder priorities: Frederique as the existing entry point, Paul Blowers as a potential technology sponsor, Gerry Stein as the verified tax technology and innovation leader, Bryan Welsh for assurance, and Mark Richards/Cole Weinman for client AI delivery. Buying roles and reporting relationships remain hypotheses. No new buyer commitments, incumbent identity, sample, cost baseline or technical owner were established. HOT is strategic account prioritization, not a qualified deal forecast.
+
+The November 23 [seller-authored email](sources/email/1a20a2aa77be657e.md) asks for samples but contains conflicting weekday wording; the previously verified calendar remains November 24 at 3 p.m. ET. Fresh Gmail search returned five messages, no customer response or sample. Custom Gong account/attendee listings returned no calls. The full booking transcript remains unavailable. Preserve the cost-comparison opening because the existing provider is reportedly satisfactory.
+
+Next step: identify one workflow, equivalent output, engineering owner and practice reviewer, then offer a bounded comparison of quality, review effort and configured total cost. Audit/tax intake, reusable consulting ingestion, diligence and Northstar are proposed expansion paths with varying evidence. Current pricing explicitly says r-1 mini cannot process spreadsheets; do not quote its headline page price for an Excel workflow or compare Parse with a full structured Extract output.
+
 ## November 23, 2026 | Meeting preparation verified against live sources
 
 Prepared the [November 24 meeting brief](outputs/2026-11-24-meeting-brief.md) with an opener, a 30-minute agenda, prioritized discovery questions, demo branches, pricing distinctions and a proposed comparison. Live calendar confirms November 24, 3:00–3:30 p.m. ET; Frederique, Vinnie and James show accepted. The existing Salesforce-sourced Nooks contact and Frederique's own public announcement support a Data, Analytics & AI leadership remit. James's “CDAIO” label does not establish an exact executive title or buying authority.
