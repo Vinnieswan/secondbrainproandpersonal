@@ -53,3 +53,10 @@ Keep headline revenue ARR distinct from pages, accrued revenue and invoiced reve
 Chris's $1.5M counter, unknown rate/overage/rollover/platform treatment and unsigned status remain unchanged. No source-system writes or outbound messages were made.
 
 Latest project versions: [README.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/README.version-ca5f2e498ff4d5f3.md) · [DASHBOARD_RECONCILIATION.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/DASHBOARD_RECONCILIATION.md) · [COMMERCIALS.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/COMMERCIALS.version-6baa705c1832ece7.md) · [LATEST_COMMERCIAL_UPDATE.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/LATEST_COMMERCIAL_UPDATE.version-d898c59bc0bd4a59.md) · [PROGRESS.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/PROGRESS.version-9fb96626e22a9be2.md) · [sources/INDEX.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/sources/INDEX.version-e94f8ef67b44b9dd.md).
+
+
+## November 22, 2026 — headline ARR explanation
+
+The completed source chat explains headline ARR as the higher of annual commitment or trailing 90-day revenue annualized by 365/90, citing Finance methodology and its ARR data model. The displayed $1,786,654 implies $440,544.82 in 90-day revenue; this input was inferred, not independently verified. The displayed $413,215 invoiced total annualizes to about $1,675,816, so the underlying revenue measure and cutoff still require reconciliation. Core reprices page volume under proposed rates and is a different measure. This clarification does not change Chris’s $1.5M counterproposal, unsigned status or unresolved platform fee treatment. [Preserved conversation and cited sources](transcripts/codex/01a20608-dc87-7150-9bd0-e5acc977c1e0.md).
+
+The four subsequent completed chat turns are now archived. The original research turn remains too large for full export; its source documents and prior snapshot remain preserved.
