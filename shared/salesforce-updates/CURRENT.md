@@ -42,3 +42,7 @@ Account-domain Gmail searches after November 17 were exhausted at 2026-11-17T16:
 ## November 20, 2026 — all-owned-opportunity MEDPICC refresh verified
 
 Verified 71 Vinnie-owned opportunities (30 open, 41 closed), with 509 MEDPICC field changes. All eight narrative sections contain supported context or explicit gaps. Tom Kelshaw is linked as WPP's corporate funding owner; shared media funding/signature details remain open. Closed records retain historical context and distinct re-engagements are kept separate. Every intended value matched a fresh Salesforce readback. [Audit and complete before/after values](updates/2026-11-20-medpicc-refresh/report.md). No non-MEDPICC field was included in the write requests.
+
+## November 23, 2026 — Closed / Commit / Most Likely reverified
+
+Fresh Q4 Salesforce read confirms $26,000 closed won (Ascent), $26,000 cumulative Commit with no open Commit, and $176,000 cumulative Most Likely including WPP $150,000. All three are unchanged versus the verified November 20 snapshot. WPP customer kickoff established a 2–4 week technical evaluation; third-week-December timing is not a purchase/signature commitment. No later substantive buyer reply returned in the scoped WPP mailbox search. [Template answer, snapshots and coverage](updates/2026-11-23-forecast/forecast.md). No CRM, board or outreach changes.
