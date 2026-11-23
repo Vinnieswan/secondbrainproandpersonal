@@ -84,3 +84,10 @@ The final correction states the parsed output cannot reproduce the exact headlin
 The user supplied Devin’s invoice-period page breakdown: rounded 30.7M, 27.0M and 16.3M pages, totaling 74M against $413,215.12 billed, approximately $5.584/1K realized pricing. Applying this historical average to Hex’s 320.9M annualized pages gives about $1.792M, near Finance’s $1.787M headline. This reconciles magnitude only: rounded pages, different periods and UTC invoice-cutoff limitations mean it does not verify Finance’s exact inputs. The separate all-credits-at-$0.00850 illustration using Hex’s 54,202,159 credits yields about $1.868M and remains assumption-dependent.
 
 The latest explanation distinguishes 90-day observations from an annual commitment: $1.5M at $4.25/1K covers 352.9M annual pages, equivalent to roughly 87M over 90 days for comparison, not a contractual quarterly limit. This is about 10% above current Hex annualized pace. Chris’s rate and Kuai’s incremental forecast remain unconfirmed. No accepted terms or outbound action established. [User-supplied evidence and full visible exchange](transcripts/codex/01a20608-dc87-7150-9bd0-e5acc977c1e0.md).
+
+
+## November 23, 2026 — incremental-volume hypothesis and clarifying drafts
+
+The user clarified the concern is whether existing usage plus Kuai’s workload exceeds annual coverage and confirmed no actual Kuai volume estimate is available. The source chat reverse-engineered $1.5M: at $4.25/1K it leaves about 32M annual pages above the 320.9M existing pace; at $3.50 it leaves about 108M. Treat the idea that Chris added $100K for Kuai to original Core as a hypothesis only, not customer evidence. Original Core with $4 overage is distinct from a new $1.5M minimum at $4.25.
+
+Internal and Chris-facing drafts ask for team-level annual page forecasts, assumed rate and ramp timing. The final Chris draft uses 353M annual pages and 32M headroom only as sizing references and reiterates that $3.50 was tied to $2M. Drafts are not verified sent messages, pricing acceptance or order-form commitments. [Preserved conversation](transcripts/codex/01a20608-dc87-7150-9bd0-e5acc977c1e0.md).
