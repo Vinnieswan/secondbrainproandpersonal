@@ -26,3 +26,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.
 
 - [November 23 tax-season renewal note](deliverables/2026-11-23-michael-tax-season-renewal-note.md) — unsent draft; [context](updates/2026-11-23-tax-season-renewal-note.md) and [Slack evidence](sources/slack/2026-11-23-usage-thread.md).
+
+- [November 23 Michael early-renewal draft and usage-based revision](transcripts/codex/01a20a4a-8eaa-73b3-b427-d01bb73a9aee.md) — source-chat evidence and explicit assumptions; no new buyer commitment.

@@ -75,3 +75,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 18 phase-2 eight-file request and volume assumptions](sources/email/2026-11-18-phase2-eight-statements.md) — 300k upfront/90k annual pages derived from rough customer inputs; protected transfer unaccessed; per-file measurement checklist.
 
 - [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.
+
+- [November 23 results-discussion preparation questions](transcripts/codex/6b04aedc-6168-83e9-bbfb-9b7d1082f0e3.md) — source-chat evidence and explicit assumptions; no new buyer commitment.
