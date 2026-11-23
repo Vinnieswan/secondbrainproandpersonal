@@ -32,3 +32,5 @@ Updated 1 Salesforce opportunity record(s) from available dated evidence, with u
 ## November 23, 2026 — tax-season volume and possible early renewal
 
 Reviewed the November 3–23 internal Slack usage thread. Whether the October spike indicates January–April 2027 volumes remains an open customer question. Prepared an unsent, conditional early-renewal note to Michael; no customer forecast or renewal agreement was established. [Dated context](updates/2026-11-23-tax-season-renewal-note.md) · [Draft](deliverables/2026-11-23-michael-tax-season-renewal-note.md) · [Full returned Slack thread](sources/slack/2026-11-23-usage-thread.md).
+
+November 23 draft revision: added the dated usage baseline, spike, commitment consumption and conditional May 2027 exhaustion estimate to explain the early-renewal rationale. These remain internal Hex estimates. Michael’s expected January–April volumes are unconfirmed. Draft remains unsent.
