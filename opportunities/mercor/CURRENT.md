@@ -40,3 +40,16 @@ Hex added 16,537,748 November 1–22 pages: approximately 751,716/day, 22.55M at
 Against the previously read $1,786,873 baseline, $1.5M implies –$286,873 renewal net new ARR. If $250K platform remains additional, $1.75M combined implies –$36,873. Both fee treatment and final rates remain open; CRM has not been updated.
 
 Latest project versions: [README.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/README.version-05731875048c79dc.md) · [LATEST_COMMERCIAL_UPDATE.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/LATEST_COMMERCIAL_UPDATE.md) · [PROGRESS.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/PROGRESS.version-1b9678e5e608a2e9.md) · [COMMERCIALS.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/COMMERCIALS.version-63c6a7c7d9dd94b2.md) · [sources/INDEX.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/sources/INDEX.version-94f4d959bcde94bb.md). The source archive now contains 236 connector responses plus the preserved user image and provenance.
+
+
+## November 22, 2026 — internal sales dashboard supplied by user
+
+User supplied an internal sales dashboard screenshot at 9:03 p.m. ET. It reports 75.6M pages over 90 days, $1,786,654 headline revenue ARR, $413,215 invoiced last 90 days, 53.2M 90-day credits, and 48% hosted margin over 28 days. Underlying queries were not accessed. The source image and extracted-value provenance are preserved.
+
+75.6M / 90 × 365 = 306.6M annual pages; at $4.25/1K the usage value is $1,303,050, so Core still costs its $1.4M minimum, or $1.65M if the separate $250K VPC fee applies. Hex's 79.12M-page 90-day total also remains under Core minimum. The dashboard/Hex discrepancy affects utilization but not this fee result.
+
+Keep headline revenue ARR distinct from pages, accrued revenue and invoiced revenue. Displayed 0.96 credits/page and $7.84/1K appear consistent with TTM values, not 90-day ratios. November 30 is explicitly an estimated billing-anniversary renewal; December 4 remains the working contract date. Owner/record-count and historical-chart differences also remain unreconciled.
+
+Chris's $1.5M counter, unknown rate/overage/rollover/platform treatment and unsigned status remain unchanged. No source-system writes or outbound messages were made.
+
+Latest project versions: [README.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/README.version-ca5f2e498ff4d5f3.md) · [DASHBOARD_RECONCILIATION.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/DASHBOARD_RECONCILIATION.md) · [COMMERCIALS.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/COMMERCIALS.version-6baa705c1832ece7.md) · [LATEST_COMMERCIAL_UPDATE.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/LATEST_COMMERCIAL_UPDATE.version-d898c59bc0bd4a59.md) · [PROGRESS.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/PROGRESS.version-9fb96626e22a9be2.md) · [sources/INDEX.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/sources/INDEX.version-e94f8ef67b44b9dd.md).

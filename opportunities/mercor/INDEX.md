@@ -41,3 +41,13 @@ Canonical account archive established November 22, 2026 from the app Mercor proj
 - [TIMELINE.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/TIMELINE.version-d8985e49c0777725.md)
 - [SESSION_RECORD.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/SESSION_RECORD.version-b5f553d3def82395.md)
 - [sources/INDEX.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/sources/INDEX.version-94f4d959bcde94bb.md)
+
+
+## Internal dashboard reconciliation update
+
+- [README.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/README.version-ca5f2e498ff4d5f3.md)
+- [DASHBOARD_RECONCILIATION.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/DASHBOARD_RECONCILIATION.md)
+- [COMMERCIALS.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/COMMERCIALS.version-6baa705c1832ece7.md)
+- [LATEST_COMMERCIAL_UPDATE.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/LATEST_COMMERCIAL_UPDATE.version-d898c59bc0bd4a59.md)
+- [PROGRESS.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/PROGRESS.version-9fb96626e22a9be2.md)
+- [sources/INDEX.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/sources/INDEX.version-e94f8ef67b44b9dd.md)
