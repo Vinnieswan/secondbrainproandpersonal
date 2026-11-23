@@ -16,3 +16,14 @@ Newly preserved or updated source: [Vinnie / Keya](transcripts/meetings/gong/829
 Gong-generated historical summary: Vinnie from Reducto discussed with Keyavaria the need for a deep-dive discovery session with Ronak regarding Reducto’s data requirements and model training. Vinnie agreed to inform Ronak that the upcoming renewal is not contingent on the Mercor sales opportunity. Keyavaria committed to resending a Slack invitation to the correct domain to facilitate further partnership discussions.
 
 The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+
+
+## November 22, 2026 — completed opportunity research
+
+Completed the requested cross-source project record: 233 preserved connector responses, 53 Notion pages, 35 Drive files, full available meeting text, customer/internal Slack history, email, current Salesforce records and proposal/legal files. The source project independently refreshed these systems. The current sent proposal is $2M annual consumption plus a separate $250K VPC platform fee, targeting December 4 renewal; neither signature was established. Salesforce records $213,127 net new ARR on the renewal and $250,000 on the separate expansion. Keya's November 22 email says the renewal should be unblocked and independent from Mercor selling data to Reducto; Chris/Melissa still need to confirm execution steps.
+
+Priorities: obtain an execution plan from Chris/Melissa, finalize the usage form and revised platform paper, resolve deployment/security/benchmark acceptance, and keep data purchase discovery with Raunak separate. Grace said November 22 she would follow up; completion remains unverified.
+
+Latest local research versions: [README.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/README.md) · [PROGRESS.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/PROGRESS.version-aba9ae57860506ec.md) · [OPPORTUNITY_CONTEXT.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/OPPORTUNITY_CONTEXT.md) · [sources/INDEX.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/sources/INDEX.md).
+
+Coverage: the old signed-contract Drive link returned Not Found; the handwriting ZIP was unsupported; full current chat export remains unavailable, and a visible session record is preserved. No source-system writes, outbound messages or automations were performed. The private-repository copies are sanitized; source project originals remain intact.
