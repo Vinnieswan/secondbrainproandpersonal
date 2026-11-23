@@ -65,3 +65,8 @@ The four subsequent completed chat turns are now archived. The original research
 ## November 22, 2026 — Chris reply draft revised
 
 The user requested a Chris reply grounded in Grace/Joe feedback, then explicitly removed language implying an order form would be supplied or the requested commitment accepted. The final draft asks for projected annual page volumes by existing use cases and Kuai’s team, ramp timing, and which unit rate produced the $1.5M request. It distinguishes Core $4.25/1K from $3.50/1K tied to $2M. This is a draft only; no sent reply, accepted $1.5M terms or order-form commitment is established. [Preserved conversation](transcripts/codex/01a20608-dc87-7150-9bd0-e5acc977c1e0.md).
+
+
+## November 22, 2026 — usage versus commitment analysis
+
+The completed source chat’s illustrative analysis finds historical 306.6–320.9M annualized pages fit within original Core’s $1.4M minimum. A $1.5M usage commitment at $4.25/1K covers about 352.9M pages (10–15% headroom); at $3.50/1K it covers 428.6M (34–40%). Neither rate is agreed for the counterproposal. Original Core/Growth fee comparison crosses at about 479M pages, subject to the original assumptions. The analysis concludes historical usage alone does not establish a $2M requirement; future Kuai volume, unit rate and whether $250K platform is additional remain unresolved. These are source-chat calculations, not accepted terms, forecast changes or newly verified customer commitments. [Preserved analysis](transcripts/codex/01a20608-dc87-7150-9bd0-e5acc977c1e0.md).
