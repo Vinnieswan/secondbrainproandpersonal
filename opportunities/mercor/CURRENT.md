@@ -27,3 +27,16 @@ Priorities: obtain an execution plan from Chris/Melissa, finalize the usage form
 Latest local research versions: [README.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/README.md) · [PROGRESS.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/PROGRESS.version-aba9ae57860506ec.md) · [OPPORTUNITY_CONTEXT.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/OPPORTUNITY_CONTEXT.md) · [sources/INDEX.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/sources/INDEX.md).
 
 Coverage: the old signed-contract Drive link returned Not Found; the handwriting ZIP was unsupported; full current chat export remains unavailable, and a visible session record is preserved. No source-system writes, outbound messages or automations were performed. The private-repository copies are sanitized; source project originals remain intact.
+
+
+## November 22, 2026 — customer counterproposal and November pace
+
+Chris's 6:13 p.m. ET customer DM reports agreement with Kuai on a requested $1.5M commitment based on their combined estimated usage, and asks Reducto to draft an order form to finish contracting quickly. This is the latest customer counter to the $2M offer, not an executed deal or approval of its rate. [Customer message](https://reductoai.slack.com/archives/C0CHFH2399S/p1795389221102709).
+
+The user-supplied October proposal image confirms Core $1.4M at $4.25/1K with $4 overage and Growth $2M at $3.50/1K with $3.25 overage and conditional rollover. Do not carry Growth pricing/rollover automatically into $1.5M. Confirm platform-fee treatment, rate, overage, rollover, effective term and signing path with commercial leadership and Chris/Melissa. No source-system write or customer reply was made.
+
+Hex added 16,537,748 November 1–22 pages: approximately 751,716/day, 22.55M at a 30-day pace and 274.38M annualized; November 22 may be incomplete. This is 14.49% below trailing-90-day daily pace. Cause is unverified; future anonymization ramp must be separately qualified. [Usage thread](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1795393358308439).
+
+Against the previously read $1,786,873 baseline, $1.5M implies –$286,873 renewal net new ARR. If $250K platform remains additional, $1.75M combined implies –$36,873. Both fee treatment and final rates remain open; CRM has not been updated.
+
+Latest project versions: [README.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/README.version-05731875048c79dc.md) · [LATEST_COMMERCIAL_UPDATE.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/LATEST_COMMERCIAL_UPDATE.md) · [PROGRESS.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/PROGRESS.version-1b9678e5e608a2e9.md) · [COMMERCIALS.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/COMMERCIALS.version-63c6a7c7d9dd94b2.md) · [sources/INDEX.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/sources/INDEX.version-94f4d959bcde94bb.md). The source archive now contains 236 connector responses plus the preserved user image and provenance.

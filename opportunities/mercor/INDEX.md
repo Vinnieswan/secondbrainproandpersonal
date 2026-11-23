@@ -27,3 +27,17 @@ Canonical account archive established November 22, 2026 from the app Mercor proj
 
 - [Granola full transcripts](transcripts/meetings/granola/)
 - [Email evidence](sources/email/)
+
+
+## Latest customer counterproposal update
+
+- [README.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/README.version-05731875048c79dc.md)
+- [LATEST_COMMERCIAL_UPDATE.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/LATEST_COMMERCIAL_UPDATE.md)
+- [COMMERCIALS.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/COMMERCIALS.version-63c6a7c7d9dd94b2.md)
+- [PROGRESS.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/PROGRESS.version-1b9678e5e608a2e9.md)
+- [OPPORTUNITY_CONTEXT.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/OPPORTUNITY_CONTEXT.version-987f83080996594c.md)
+- [LEGAL_AND_PROCUREMENT.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/LEGAL_AND_PROCUREMENT.version-2e3b20106f8ad893.md)
+- [STAKEHOLDERS.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/STAKEHOLDERS.version-d6245021bbc5d93e.md)
+- [TIMELINE.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/TIMELINE.version-d8985e49c0777725.md)
+- [SESSION_RECORD.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/SESSION_RECORD.version-b5f553d3def82395.md)
+- [sources/INDEX.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/sources/INDEX.version-94f4d959bcde94bb.md)
