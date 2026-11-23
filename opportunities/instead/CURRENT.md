@@ -28,3 +28,7 @@ The full transcript is the primary evidence. This historical import does not sup
 ## November 20, 2026 — Salesforce MEDPICC refresh verified
 
 Updated 1 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.
+
+## November 23, 2026 — tax-season volume and possible early renewal
+
+Reviewed the November 3–23 internal Slack usage thread. Whether the October spike indicates January–April 2027 volumes remains an open customer question. Prepared an unsent, conditional early-renewal note to Michael; no customer forecast or renewal agreement was established. [Dated context](updates/2026-11-23-tax-season-renewal-note.md) · [Draft](deliverables/2026-11-23-michael-tax-season-renewal-note.md) · [Full returned Slack thread](sources/slack/2026-11-23-usage-thread.md).

@@ -24,3 +24,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 [Project mappings and source folders](../../migration/PROJECTS.md)
 
 - [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.
+
+- [November 23 tax-season renewal note](deliverables/2026-11-23-michael-tax-season-renewal-note.md) — unsent draft; [context](updates/2026-11-23-tax-season-renewal-note.md) and [Slack evidence](sources/slack/2026-11-23-usage-thread.md).
