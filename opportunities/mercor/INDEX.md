@@ -53,3 +53,5 @@ Canonical account archive established November 22, 2026 from the app Mercor proj
 - [sources/INDEX.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/sources/INDEX.version-e94f8ef67b44b9dd.md)
 
 - [November 23 Chris-facing deal-risk questions](deliverables/2026-11-23-chris-deal-risk-questions.md), grounded in [November 18 Mel 1:1](transcripts/meetings/granola/2026-11-18-vinnie-mel-1on1/transcript.md) and later account evidence. Draft only.
+
+- [November 23 verified Most Likely category updates](updates/2026-11-23-most-likely/update.md) — renewal and expansion, exact before/after values and owner/quarter distinctions.

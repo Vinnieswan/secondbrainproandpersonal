@@ -96,3 +96,7 @@ Internal and Chris-facing drafts ask for team-level annual page forecasts, assum
 ## November 23, 2026 — Mel coaching translated into Chris questions
 
 Preserved the full available November 18 Vinnie/Mel 1:1 transcript and a [ten-question Chris draft](deliverables/2026-11-23-chris-deal-risk-questions.md). Mel’s Mercor-specific coaching focused on signer engagement, procurement, security confirmation and a feasible December 4 signature plan. The draft also incorporates the newer $1.5M usage request, unconfirmed rate/volume assumptions, separate VPC budget/review, technical acceptance and independence from data purchasing. These are questions to validate current state, not evidence that every possible issue is a blocker. No outbound message, accepted terms or executed agreement established.
+
+## November 23, 2026 — Most Likely forecast categories verified
+
+At Vinnie’s explicit request, changed Mercor - Renewal (006an00000xHFYGAA4) from Best Case to Most Likely and Mercor Expansion Q1 2027 (006an000011MTP5AAO) from Pipeline to Most Likely. Fresh Salesforce readback verified both and unchanged owners, stages, amounts and dates. Renewal remains owned by 005fn000007yMw5AAE with December 4 close; Vinnie’s expansion remains March 31, 2027. This classification does not establish accepted commercial terms. [Before/after audit and personal forecast impact](updates/2026-11-23-most-likely/update.md).

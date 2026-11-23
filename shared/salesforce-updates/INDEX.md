@@ -34,3 +34,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 20 all-owned-opportunity MEDPICC refresh](updates/2026-11-20-medpicc-refresh/report.md) — 71 opportunities, 509 verified field changes, sources and explicit qualification gaps.
 
 - [November 23 Closed / Commit / Most Likely forecast](updates/2026-11-23-forecast/forecast.md) — fresh Q4 Salesforce totals, zero change versus November 20, and WPP customer evidence.
+
+- [November 23 Mercor Most Likely writeback](../../opportunities/mercor/updates/2026-11-23-most-likely/update.md) — both records verified; owned Q4 $176K unchanged and Q1 $250K.

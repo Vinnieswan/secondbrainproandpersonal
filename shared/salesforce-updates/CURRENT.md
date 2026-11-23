@@ -46,3 +46,7 @@ Verified 71 Vinnie-owned opportunities (30 open, 41 closed), with 509 MEDPICC fi
 ## November 23, 2026 — Closed / Commit / Most Likely reverified
 
 Fresh Q4 Salesforce read confirms $26,000 closed won (Ascent), $26,000 cumulative Commit with no open Commit, and $176,000 cumulative Most Likely including WPP $150,000. All three are unchanged versus the verified November 20 snapshot. WPP customer kickoff established a 2–4 week technical evaluation; third-week-December timing is not a purchase/signature commitment. No later substantive buyer reply returned in the scoped WPP mailbox search. [Template answer, snapshots and coverage](updates/2026-11-23-forecast/forecast.md). No CRM, board or outreach changes.
+
+## November 23, 2026 — Mercor moved to Most Likely
+
+Per explicit user request, both Mercor opportunities now have verified Most Likely categories. Renewal ($213,127 net new ARR; $2M Amount; December 4) is owned by another rep, so Vinnie’s Q4 cumulative Most Likely stays $176,000. His $250,000 expansion closes March 31, 2027 and raises owned Q1 cumulative Most Likely to $250,000. No ownership, amount, stage or close-date change. [Verified writeback and source snapshots](../../opportunities/mercor/updates/2026-11-23-most-likely/update.md).
