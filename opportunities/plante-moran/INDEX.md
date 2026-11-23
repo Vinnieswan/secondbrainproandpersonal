@@ -11,3 +11,5 @@ Canonical private opportunity folder for Plante Moran in `vinnie-reducto/reducto
 - [Brief already delivered to Vinnie](https://reductoai.slack.com/archives/C0CJKBA4RPT/p1795263844284149)
 
 Plante Moran is at initial discovery. The scheduled conversation is for qualifying one fair cost comparison, not assuming an incumbent replacement. Keep dated evidence, decisions and outputs in this account folder. The workspace setup does not establish customer acceptance of a test, pricing or scope.
+
+- [November 23 meeting-preparation conversation](transcripts/codex/01a209c7-01e5-7fb1-8708-1cde7264ef12.md) — full available visible history; booking-call full transcript unavailable. Custom Gong full-history account and participant searches returned no matching calls on November 23.
