@@ -1,0 +1,60 @@
+=== THREAD PARENT MESSAGE ===
+From: Nithik Reddy Yekollu <nithik@mercor.com> (U095H0U760M, external: Mercor)
+Time: 2025-07-29 21:58:48 EDT
+Message TS: 1753840728.895929
+Hey team, we’re seeing a large token count increase when processing CSVs via the parse endpoint. For example:
+• Raw CSV pasted directly: ~68,000 tokens
+• Same CSV via Reducto (`table_output_format: md`): ~110,000 tokens
+Workflow:
+```{
+  "options": {
+    "force_url_result": false,
+    "ocr_mode": "standard",
+    "extraction_mode": "ocr",
+    "chunking": { "chunk_mode": "disabled" }
+  },
+  "advanced_options": {
+    "enable_change_tracking": false,
+    "table_output_format": "md"
+  },
+  "experimental_options": {
+    "danger_filter_wide_boxes": false
+  },
+  "priority": true,
+  "document_url": "<file_id>"
+}```
+Are there any options we can tweak to reduce overhead (e.g. around formatting or character encoding)?
+
+Included the original csv and parsed markdown format for reference.
+
+Thank you!
+Reactions: white_check_mark (1)
+Files: 867 - Kaggle HR-Employee-Attrition - Original REDUCED.csv (ID: F098432BAN8, text/csv, 160.4 KB), Kaggle HR-Employee-Attrition - Original REDUCED.csv.MD (ID: F097YHPPXTM, text/plain, 547.9 KB)
+
+=== THREAD REPLIES (4 total) ===
+
+--- Reply 1 of 4 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2025-07-29 22:15:35 EDT
+Message TS: 1753841735.317469
+hmm so your output format is `md` which is naturally a format that includes more filler tokens than a csv format which is a lot more character efficient.
+
+what would you be looking for exactly? CSV is probably one of the most token efficient formats you can get in general. if you want us to output CSV you can do that via: `table_output_format=csv`
+
+--- Reply 2 of 4 ---
+From: Nithik Reddy Yekollu <nithik@mercor.com> (U095H0U760M, external: Mercor)
+Time: 2025-07-29 23:00:18 EDT
+Message TS: 1753844418.447209
+Thank you can check out the csv extraction. We were using reducto to pass in messy files that were in the csv format but not the most organized.
+
+--- Reply 3 of 4 ---
+From: Bertie Vidgen <bertie@mercor.com> (U09FJBFFYR0, external: Mercor)
+Time: 2025-07-30 11:00:48 EDT
+Message TS: 1753887648.065159
+Yeah some of the files are actual tables with rows and columns — but others have multiple sections and richer formatting. So we had wanted to use MD
+
+--- Reply 4 of 4 ---
+From: Bertie Vidgen <bertie@mercor.com> (U09FJBFFYR0, external: Mercor)
+Time: 2025-07-30 11:00:59 EDT
+Message TS: 1753887659.941859
+But CSV is fine, we just want it to be consistent 

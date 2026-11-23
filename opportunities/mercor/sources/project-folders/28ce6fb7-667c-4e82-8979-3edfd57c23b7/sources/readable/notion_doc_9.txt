@@ -1,0 +1,3464 @@
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/3ab4a78a1c878014bd66c94d64be2ad9 as of 2026-09-08T18:42:22.304Z:
+<page url="https://app.notion.com/p/3ab4a78a1c878014bd66c94d64be2ad9">
+<ancestor-path>
+<parent-data-source url="collection://3aa4a78a-1c87-80ad-9931-000b6460af8d" name="Product Docs"/>
+<ancestor-2-database url="https://app.notion.com/p/3aa4a78a1c8780599b6ce99019183ce4" title=""/>
+</ancestor-path>
+<properties>
+{"Category":["Parse"],"Created by":"user://395d872b-594c-8188-9667-00027564cdd3","Created time":"2026-07-28T19:35:40.779Z","Doc name":"R1 Configs","Last edited by":"user://395d872b-594c-8188-9667-00027564cdd3","Last updated time":"2026-09-08T18:42:18.342Z","url":"https://app.notion.com/p/3ab4a78a1c878014bd66c94d64be2ad9"}
+</properties>
+<iconMetadata>null</iconMetadata>
+<content>
+# <span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/3c74a78a-1c87-8083-8cba-cad81ed8da41/3c74a78a-1c87-8042-8ed2-001c5a3966f2">Fallback</span> (updated Aug 26)
+
+<i>Fallback here just refers to when R1 fails and we need to use another method to process a page. This does NOT refer to the expected use of the agentic pipeline with R1 for settings like custom prompts etc. </i>
+
+### <b>When does R1 fallback? Failure Modes</b>
+
+- Repetition (most common, we should be detecting it more and earlier now)
+- Broken VLM output format (like if the block format etc is broken we're not able to convert it to Reducto format correctly) This doesn't happen too often, but we it happened a bit on some vecflow docs this week, still figuring out why.
+- Very dense/highres documents (like construction, CAD etc)
+  <ul>
+  <li>
+  These could either fall into repetition
+  </li>
+  <li>
+  Or the output is not reliable 
+  </li>
+  </ul>
+
+#### Detect failure modes proactively and fix —> implemented before launch
+
+- <b>CAD challenging docs detector and repetition detectors proactively identifies 90% of failure mode pages. </b>
+  - <b>75% of repetition failure cases hit R1 again with diff settings and successfully complete. </b>
+  - <b>All still failing docs will need the fallback approach. </b>
+
+### <b>What does R1 fall back to? Options</b>
+
+1. <b><span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/3c74a78a-1c87-8096-aa45-fe8e2347c397/3c74a78a-1c87-804a-84dc-001c296cc6d5">Use a fig sum model to interpret the full page as a figure and provide a summary of the page </span></b>
+   <ol>
+   <li>
+   <b>This approach trades off accuracy for latency. </b>For \<1% of pages, we’ll produce a lower accuracy parse at R1 latency. The parse will be one figure bounding box and a summary of the entire page. This is vastly lower quality than a normal default or agentic Parse. 
+   </li>
+   <li>
+   For future R1 developments we can improve the accuracy of this approach. 
+   </li>
+   </ol>
+2. <b>Default to agentic pipeline always (currently this is what is implemented) </b>
+   <ol>
+   <li>
+   <b>We trade off latency for accuracy by default here. </b>
+   </li>
+   <li>
+   Quality of outputs will be high. We risk no degradation to low qual Reducto default parses for complex customer pages. 
+   </li>
+   </ol>
+
+   <ul>
+   <li>
+   Cost: cost will be higher, but we will absorb the cost 
+   </li>
+   <li>
+   Latency: latency will be higher compared to R1 in cases of failure. 
+   </li>
+   </ul>
+3. <b>Customer provides a new setting that says their preference for high accuracy or low latency. This tells us what fallback settings to use. </b>
+   1. Not ideal; not confidence-building.
+4. <s><b>Intuit Reducto default or agentic settings to fall back to based on customer R1 configs</b></s>
+   1. <s><b>This approach trades off latency for accuracy in cases of failure. </b></s>
+   2. <s>We need to know if they need agentic mode for figure/table/text/layout, even if they are not using custom prompts / advanced chart agent. This is a confusing and poor design choice because it makes it seem like we will be going through an agentic pipeline + charge agentic prices. </s>
+   3. Other configs
+      - <s><code>enhance.summarize_figures</code></s><s>  always true</s>
+      - <s><code>enhance.intelligent_ordering</code></s><s> always true </s>
+      - <s>Formatting configs: we can use all the same configs as the R1 configs</s>
+      - <s>OCR settings — extraction\_mode: hybrid; ocr setting: standard</s>
+
+<b>What do we tell customers about this?</b>
+
+We should be transparent in documentation about the fallback strategy and our fallback rates. <span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/3c74a78a-1c87-802e-a62b-f941f6098425/3c74a78a-1c87-8055-bc59-001cfd936852">Pages that the fallback applied to should be clearly identified in the API response. </span>
+
+# R1 Configs
+
+## <span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/6ffa3752-7e07-4efd-b4ef-8a04586ea8ad/3c74a78a-1c87-8047-9f56-001cfa800181">Enhance</span>
+
+<table header-row="true">
+<colgroup>
+<col />
+<col width="94.60938262939453" />
+<col width="158.00000762939453" />
+<col width="166.00000762939453" />
+<col />
+</colgroup>
+<tr>
+<td>
+Feature / config path
+</td>
+<td>
+Studio / API exposure
+</td>
+<td>
+R1 native behavior
+</td>
+<td>
+<span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/629c1721-e29e-4e7b-be2a-97ee68fa4a4a/3c74a78a-1c87-801b-b4c9-001cbd7a6bad">API behavior if R1 is selected</span>
+</td>
+<td>
+<span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/629c1721-e29e-4e7b-be2a-97ee68fa4a4a/3c64a78a-1c87-80c2-87ee-001cded7de10,discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/629c1721-e29e-4e7b-be2a-97ee68fa4a4a/3c74a78a-1c87-8013-b480-001c2be6de07,discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/629c1721-e29e-4e7b-be2a-97ee68fa4a4a/3c84a78a-1c87-80a5-9f83-001c08b59fb1">UI behavior if R1 is selected</span>
+</td>
+</tr>
+<tr>
+<td>
+<code>enhance.agentic[scope=figure]</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+R1 achieves agentic equivalent performance, so this is an irrelevant feature. 
+</td>
+<td>
+Error.
+</td>
+<td>
+Not allowed. Greyed out. 
+</td>
+</tr>
+<tr>
+<td>
+agentic figure advanced chart agent
+</td>
+<td>
+Yes. Currently requires user to turn on agentic figure, then select this option.
+</td>
+<td>
+Not supported. 
+</td>
+<td>
+<span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/3b44a78a-1c87-8061-a871-ebcad7490e79/3c74a78a-1c87-8047-ba88-001c9f96b19b">If this is selected, then we use R1 + run chart extraction agent + then augment the R1 results with the chart extraction agent results. </span>
+</td>
+<td>
+Allowed, same as API. Should surface as its own category, not as part of agentic figures. 
+</td>
+</tr>
+<tr>
+<td>
+<code>enhance.agentic[scope=table]</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+R1 achieves agentic equivalent performance, so this is an irrelevant feature. 
+</td>
+<td>
+<span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/888f7a28-e9a2-414b-b5eb-c66bd1aa2a8c/3c74a78a-1c87-80a8-9bf4-001cbf0f75e4">Error. </span>
+</td>
+<td>
+Not allowed. Greyed out. 
+</td>
+</tr>
+<tr>
+<td>
+<code>enhance.agentic[scope=text]</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+R1 achieves agentic equivalent performance, so this is an irrelevant feature. 
+</td>
+<td>
+Error. 
+</td>
+<td>
+Not allowed. Greyed out. 
+</td>
+</tr>
+<tr>
+<td>
+<code>enhance.agentic[scope=layout]</code>
+</td>
+<td>
+Feature-flagged
+</td>
+<td>
+R1 achieves agentic equivalent performance, so this is an irrelevant feature. 
+</td>
+<td>
+Error. 
+</td>
+<td>
+<span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/8a5a8779-f2a5-469b-a29c-f6ae4a49eac3/3c74a78a-1c87-801a-9d5d-001ce178c4be">Not allowed. Greyed out. </span>
+</td>
+</tr>
+<tr>
+<td>
+custom prompts (only relevant for enhance.agentic)
+</td>
+<td>
+Yes
+</td>
+<td>
+Not supported.
+</td>
+<td>
+Pages that require the custom prompt (e.g. pages with tables, if an agentic table custom prompt is included) will run on the agentic pipeline. All other pages that go through this config will go through R1.<br /><br /><span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/3c14a78a-1c87-801b-ab52-c5c2f7d2e291/3c74a78a-1c87-8064-aa3c-001c1f2e4d2b">custom prompts with agentic layout are NOT supported at all. </span>This is because the other agentic models are additive to R1 v. agentic layout is completely different.  
+</td>
+<td>
+<span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/3c14a78a-1c87-801b-ab52-c5c2f7d2e291/3c74a78a-1c87-80cb-b777-001cf2997a6e">Allowed, same as API, except for agentic layout. </span>
+</td>
+</tr>
+<tr>
+<td>
+<code>enhance.summarize_figures</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+R1 generates figure summaries by default. This is a strict improvement compared to parse with this off. When this is toggled off, Figures are still detected and returned as <code>Figure</code> blocks without a description of them. Turning this on simply augments the Parse.
+</td>
+<td>
+Ignore and no-op. 
+</td>
+<td>
+Should appear on the UI checked and greyed out. 
+</td>
+</tr>
+<tr>
+<td>
+<span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/6c3fa1c2-3256-409e-82fe-3d1a3e6e123e/3c34a78a-1c87-80d1-b599-001ccb88b0cc"><code>enhance.intelligent_ordering</code></span>
+</td>
+<td>
+Yes
+</td>
+<td>
+R1 generates figure summaries by default. This is a strict improvement compared to Parse without this. 
+</td>
+<td>
+<span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/6c3fa1c2-3256-409e-82fe-3d1a3e6e123e/3c74a78a-1c87-808f-86be-001c414f8839">Ignore and no-op. </span>
+</td>
+<td>
+Should appear on the UI checked and greyed out. 
+</td>
+</tr>
+<tr>
+<td>
+enhance.agentic.table.mode
+</td>
+<td>
+Yes
+</td>
+<td>
+<span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/3c74a78a-1c87-80f0-b014-c2e665f648d5/3c74a78a-1c87-8081-a603-001cd4ff1601">Supported by default</span>
+</td>
+<td>
+Error.
+</td>
+<td>
+Should not appear on the UI.
+</td>
+</tr>
+</table>
+
+## Retrieval
+
+<p>
+<i>Most of this is post-processing, so transitioning to R1 has no impact. The only functionality that was augmented is </i><code>retrieval.embedding_optimized</code> which summarizes tables to use for RAG. 
+</p>
+
+| Feature / config path | Studio exposure | R1 behavior | API behavior if R1 is selected | UI behavior if R1 is selected |
+| --- | --- | --- | --- | --- |
+| <span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/ae1a3cc0-72e2-4e23-8297-2a8de2f74136/3ac4a78a-1c87-80c4-bbdb-001c5ec10e3c"><code>retrieval.embedding_optimized</code></span> | Yes | Supported | Supported | Supported |
+| <code>retrieval.chunking.chunk_mode</code> | Yes | Supported | Supported | Supported |
+| <code>retrieval.chunking.chunk_size</code> | Yes | Supported | Supported | Supported |
+| <code>retrieval.chunking.chunk_overlap</code> | API / JSON only | Supported | Supported | Supported |
+| <code>retrieval.filter_blocks</code> | Yes | Supported | Supported | Supported |
+
+## Formatting
+
+<table header-row="true">
+<tr>
+<td>
+Feature / config path
+</td>
+<td>
+Studio exposure
+</td>
+<td>
+R1 behavior
+</td>
+<td>
+API behavior if R1 is selected
+</td>
+<td>
+UI behavior if R1 is selected
+</td>
+</tr>
+<tr>
+<td>
+<code>formatting.include = ignore_watermarks</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+S<span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/3db823fd-9c64-4916-ba61-98c7246465ad/3ac4a78a-1c87-803c-99c8-001c1774f6dd">upported</span> by default
+</td>
+<td>
+<span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/3db823fd-9c64-4916-ba61-98c7246465ad/3c94a78a-1c87-80e9-9ee4-001c7fc033fd">Ignore and no-op</span>, this is always included.
+</td>
+<td>
+Automatically checked, it cannot be unchecked. Greyed out. 
+</td>
+</tr>
+<tr>
+<td>
+<code>formatting.table_output_format = md/json/csv/dynamic/html</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+Supported
+</td>
+<td>
+Supported
+</td>
+<td>
+Supported
+</td>
+</tr>
+<tr>
+<td>
+<span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/3c14a78a-1c87-80f7-a954-e3ae744ce0a3/3c14a78a-1c87-80d7-b688-001c6a9b18ae"><code>formatting.table_output_format = jsonbbox</code></span>
+</td>
+<td>
+Yes
+</td>
+<td>
+Not supported
+</td>
+<td>
+Error.
+</td>
+<td>
+Not allowed. Greyed out. 
+</td>
+</tr>
+<tr>
+<td>
+<code>formatting.merge_tables</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+<span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/c5080010-eb73-4d28-b8dc-a2757c100162/3c74a78a-1c87-80c9-84ea-001c18587300">Supported</span>
+</td>
+<td>
+Supported
+</td>
+<td>
+Supported
+</td>
+</tr>
+<tr>
+<td>
+<code>formatting.add_page_markers</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+<span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/3a1c54fd-caab-4d17-8bf2-c750d9d82e08/3c74a78a-1c87-807d-92a8-001c0e151fb7">S</span>upported, on and off
+</td>
+<td>
+Supported
+</td>
+<td>
+Supported
+</td>
+</tr>
+<tr>
+<td>
+<code>formatting.include = comments</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+Supported, on and off 
+</td>
+<td>
+Supported
+</td>
+<td>
+Supported
+</td>
+</tr>
+<tr>
+<td>
+<code>formatting.include = change_tracking</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+Supported, on and off
+</td>
+<td>
+Supported
+</td>
+<td>
+Supported
+</td>
+</tr>
+<tr>
+<td>
+<code>formatting.include = highlight</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+Only <i>on </i>is supported, this is not configurable
+</td>
+<td>
+<span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/d9c35cd9-eb82-4e7f-af4f-bed9192df09a/3c84a78a-1c87-8018-8b85-001cd1470339">Ignore and no-op, this is always included.</span>
+</td>
+<td>
+Automatically checked, it cannot be unchecked. Greyed out. 
+</td>
+</tr>
+<tr>
+<td>
+<code>formatting.include = hyperlinks</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+<span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/39717c3c-c2bb-4dcc-83f1-4fa3efd2f5e4/3c84a78a-1c87-8012-a5de-001cf8678a57">Not supported</span>
+</td>
+<td>
+Error if this is set to true. 
+</td>
+<td>
+Not allowed. Greyed out. 
+</td>
+</tr>
+<tr>
+<td>
+<span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/74ffc821-f95e-47b4-ba45-4a0770eaeda2/3c74a78a-1c87-8056-a46f-001cc2f78c32"><code>formatting</code></span><code>.include = signatures</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+Only <i>on </i>is supported, this is not configurable
+</td>
+<td>
+<span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/74ffc821-f95e-47b4-ba45-4a0770eaeda2/3c84a78a-1c87-8066-b564-001c2328c417">Ignore and no-op, this is always included.</span>
+</td>
+<td>
+Automatically checked, it cannot be unchecked. Greyed out. 
+</td>
+</tr>
+</table>
+
+## Settings and result controls
+
+<table header-row="true">
+<colgroup>
+<col />
+<col width="119.00000762939453" />
+<col />
+<col />
+<col />
+</colgroup>
+<tr>
+<td>
+Feature / config path
+</td>
+<td>
+Studio exposure
+</td>
+<td>
+R1 behavior
+</td>
+<td>
+API behavior if R1 is selected
+</td>
+<td>
+UI behavior if R1 is selected
+</td>
+</tr>
+<tr>
+<td>
+<span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/c178cdd6-95dd-40f1-a705-ed19c2afe4f5/3ac4a78a-1c87-80f7-8296-001c69deb320"><code>settings.extraction_mode</code></span>
+</td>
+<td>
+Yes
+</td>
+<td>
+Not supported because not needed for good performance 
+</td>
+<td>
+<span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/c178cdd6-95dd-40f1-a705-ed19c2afe4f5/3c74a78a-1c87-80fb-ad49-001c0ea52633">Ignore and no-op</span>
+</td>
+<td>
+Greyed out.
+</td>
+</tr>
+<tr>
+<td>
+<code>settings.ocr_system</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+<span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/12e14e29-b3e3-4995-b1b9-aaf6706fd48c/3c04a78a-1c87-8032-8eb6-001c1ae616b9">Not supported</span> because not needed for good performance
+</td>
+<td>
+<span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/12e14e29-b3e3-4995-b1b9-aaf6706fd48c/3ca4a78a-1c87-8062-9cb9-001c34e0ae9c">Ignore and no-op</span>
+</td>
+<td>
+Greyed out. 
+</td>
+</tr>
+<tr>
+<td>
+<span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/addc66fa-8a0c-45d4-a32c-da57481b0c58/3ac4a78a-1c87-80f5-a3a3-001cec06d6af"><code>settings.return_ocr_data</code></span>
+</td>
+<td>
+Yes
+</td>
+<td>
+Supported
+</td>
+<td>
+Supported
+</td>
+<td>
+Supported
+</td>
+</tr>
+<tr>
+<td>
+<code>settings.embed_pdf_metadata</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+Supported
+</td>
+<td>
+Supported
+</td>
+<td>
+Supported
+</td>
+</tr>
+<tr>
+<td>
+<code>settings.embed_pdf_metadata_dpi</code>
+</td>
+<td>
+Conditional in Studio
+</td>
+<td>
+Supported
+</td>
+<td>
+Supported
+</td>
+<td>
+Supported
+</td>
+</tr>
+<tr>
+<td>
+<span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/0a759a2e-d4e6-47a9-8736-9504f72476f0/3ac4a78a-1c87-8070-b1a7-001cd76466d5">Word/line offsets (</span><span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/0a759a2e-d4e6-47a9-8736-9504f72476f0/3ac4a78a-1c87-8070-b1a7-001cd76466d5"><code>track_offsets</code></span><span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/0a759a2e-d4e6-47a9-8736-9504f72476f0/3ac4a78a-1c87-8070-b1a7-001cd76466d5">)</span>
+</td>
+<td>
+API alpha / not standard Studio
+</td>
+<td>
+<span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/0a759a2e-d4e6-47a9-8736-9504f72476f0/3c04a78a-1c87-8004-b278-001ce4fada3a">Not supported</span>
+</td>
+<td>
+Error.
+</td>
+<td>
+Not on UI. 
+</td>
+</tr>
+<tr>
+<td>
+<code>settings.return_images</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+Supported across figure, table, page
+</td>
+<td>
+Supported
+</td>
+<td>
+Supported
+</td>
+</tr>
+<tr>
+<td>
+<code>settings.timeout</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+Supported
+</td>
+<td>
+Supported
+</td>
+<td>
+Supported
+</td>
+</tr>
+<tr>
+<td>
+<code>settings.page_range</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+Supported
+</td>
+<td>
+Supported
+</td>
+<td>
+Supported
+</td>
+</tr>
+<tr>
+<td>
+<code>settings.persist_results</code>
+</td>
+<td>
+API / JSON only
+</td>
+<td>
+Supported
+</td>
+<td>
+Supported
+</td>
+<td>
+N/A
+</td>
+</tr>
+<tr>
+<td>
+<code>settings.force_url_result</code>
+</td>
+<td>
+API / JSON only
+</td>
+<td>
+Supported
+</td>
+<td>
+Supported
+</td>
+<td>
+N/A
+</td>
+</tr>
+<tr>
+<td>
+<code>settings.force_file_extension</code>
+</td>
+<td>
+API / JSON only
+</td>
+<td>
+Supported
+</td>
+<td>
+Supported
+</td>
+<td>
+N/A
+</td>
+</tr>
+<tr>
+<td>
+<code>settings.document_password</code>
+</td>
+<td>
+API / JSON only
+</td>
+<td>
+Supported
+</td>
+<td>
+Supported
+</td>
+<td>
+N/A
+</td>
+</tr>
+<tr>
+<td>
+Rotated pages
+</td>
+<td>
+Implicit behavior
+</td>
+<td>
+Supported
+</td>
+<td>
+Supported
+</td>
+<td>
+N/A
+</td>
+</tr>
+</table>
+
+## <span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/b16d1d07-968e-4f7e-aee7-921e094bd074/3ac4a78a-1c87-8098-b4bd-001c722d0b00">Spreadsheet</span> — N/A, separate coding model is in charge of
+
+## Feature-flagged / internal settings
+
+- <code>settings.alpha.use_alpha_models</code> / “Enable Preview Models”
+- <code>settings.alpha.promptable_agentic_text_on_regular_blocks</code>
+- <code>settings.alpha.kv_onprem</code>
+- Internal OCR-system values and model pins
+- <code>tenant_throttling</code>, <code>hybrid_vpc</code>, and other infrastructure-only fields
+- The FPP routing flag itself (<code>settings.alpha.experimental_fpp_model</code>)
+- <span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/3bb4a78a-1c87-804b-9948-cab8903fae9d/3bb4a78a-1c87-80a0-8db8-001c1b281612">Opt-out list for organizations that want to stay on legacy path because of missing features.</span>
+- <span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/3bb4a78a-1c87-8073-9900-e79e3b73e748/3bb4a78a-1c87-80a0-8db8-001c1b281612">Support EU/AU customers. Currently model app is deployed to US only.</span>
+
+<h1>
+API V2 configs - WE DON’T SUPPORT R-1 WITH V2! Disregard 
+</h1>
+
+## Enhance
+
+<table header-row="true">
+<tr>
+<td>
+Feature / config path
+</td>
+<td>
+Studio / API exposure
+</td>
+<td>
+R1 native behavior (Codex generated)
+</td>
+<td>
+API behavior if R1 is selected
+</td>
+</tr>
+<tr>
+<td>
+<code>options.ocr_mode = standard</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+R1 already produces the enhanced text and table output.
+</td>
+<td>
+Ignore and no-op
+</td>
+</tr>
+<tr>
+<td>
+<code>options.ocr_mode = agentic</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+Legacy coarse switch that adds table and text agentic correction. R1 already provides the default enhancement.
+</td>
+<td>
+Error
+</td>
+</tr>
+<tr>
+<td>
+<code>options.table_summary.enabled</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+Not agentic table parsing. It generates a short 1–4 sentence description for each table and stores it as embedding-optimized text. V3 equivalent: <code>retrieval.embedding_optimized</code>.
+</td>
+<td>
+Supported
+</td>
+</tr>
+<tr>
+<td>
+<code>options.table_summary.prompt</code>
+</td>
+<td>
+API and V2 Studio
+</td>
+<td>
+Adds instructions to the table-summary model; it does not change the extracted table itself.
+</td>
+<td>
+Supported
+</td>
+</tr>
+<tr>
+<td>
+<code>options.figure_summary.enabled</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+R1 generates figure descriptions by default.
+</td>
+<td>
+Ignore and no-op.
+</td>
+</tr>
+<tr>
+<td>
+<code>options.figure_summary.prompt</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+Custom figure instructions are not native to R1.
+</td>
+<td>
+This should use the R1 + agentic figure custom prompt flow. 
+</td>
+</tr>
+<tr>
+<td>
+<code>options.figure_summary.override</code>
+</td>
+<td>
+API and V2 Studio
+</td>
+<td>
+When true, the customer's figure prompt replaces Reducto's entire base figure-summary prompt. When false, the customer prompt is appended to the base prompt.
+</td>
+<td>
+Error
+</td>
+</tr>
+<tr>
+<td>
+<code>options.figure_summary.advanced_chart_agent</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+Not supported
+</td>
+<td>
+Use R1, then run the chart agent on detected charts and augment the R1 result.
+</td>
+</tr>
+<tr>
+<td>
+<code>experimental_options.enrich.enabled / mode / prompt</code>
+</td>
+<td>
+Legacy V2 API and Studio
+</td>
+<td>
+<code>page</code> rewrites the whole page into one model-generated text block. <code>table</code> reruns every table through the deep table model. <code>table_auto</code> does the same only for router-selected tables. <code>standard</code> is effectively a stale/no-op mode (it doesn’t do anything in the code, but people use it).
+</td>
+<td>
+<code>standard</code>: ignore and no-op. <br /><br /><code>table</code> / <code>table_auto</code> without a prompt: ignore and no-op because R1 already owns table quality. <br /><br />With a non-empty table prompt: use the supported agentic-table custom-prompt path on relevant pages. <br /><br /><code>page</code>: error because it would replace the R1 page wholesale.
+</td>
+</tr>
+<tr>
+<td>
+<code>experimental_options.layout_enrichment</code>
+</td>
+<td>
+Legacy V2 API and Studio
+</td>
+<td>
+Old beta reading-order/layout enhancement. Current V2 conversion already disables it; R1 has native reading order.
+</td>
+<td>
+Ignore and no-op.
+</td>
+</tr>
+</table>
+
+## Retrieval
+
+| Feature / config path | Studio / API exposure | R1 native behavior | API behavior if R1 is selected | UI behavior if R1 is selected |
+| --- | --- | --- | --- | --- |
+| <code>options.chunking.chunk_mode / chunk_size / chunk_overlap</code> | Yes | Post-processing after parsing. | Supported. | Supported. |
+| <code>options.filter_blocks</code> | Yes | Post-processing after parsing. | Supported. | Supported. |
+| <b><code>advanced_options.continue_hierarchy</code></b> | <b>V2 only</b> | <b>Chunk-formatting behavior applied after parsing. V3 keeps the default behavior but does not publicly expose the switch.</b> | <b>Supported for both </b><b><code>true</code></b><b> and </b><b><code>false</code></b><b>. </b> | <b>Supported for existing V2 pipelines.</b> |
+
+## Formatting
+
+<table header-row="true">
+<tr>
+<td>
+Feature / config path
+</td>
+<td>
+Studio / API exposure
+</td>
+<td>
+R1 native behavior
+</td>
+<td>
+API behavior if R1 is selected
+</td>
+</tr>
+<tr>
+<td>
+<code>advanced_options.table_output_format = html / json / md / csv / dynamic</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+Supported.
+</td>
+<td>
+Supported.
+</td>
+</tr>
+<tr>
+<td>
+<code>advanced_options.table_output_format = jsonbbox</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+Not supported.
+</td>
+<td>
+Error.
+</td>
+</tr>
+<tr>
+<td>
+<code>advanced_options.table_output_format = ai_json</code>
+</td>
+<td>
+Legacy V2 only
+</td>
+<td>
+No supported V3 equivalent.
+</td>
+<td>
+Error.
+</td>
+</tr>
+<tr>
+<td>
+<code>advanced_options.merge_tables</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+Supported.
+</td>
+<td>
+Supported.
+</td>
+</tr>
+<tr>
+<td>
+<code>advanced_options.add_page_markers</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+Supported.
+</td>
+<td>
+Supported.
+</td>
+</tr>
+<tr>
+<td>
+<code>advanced_options.read_comments</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+Supported.
+</td>
+<td>
+Supported.
+</td>
+</tr>
+<tr>
+<td>
+<code>advanced_options.enable_change_tracking</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+Supported.
+</td>
+<td>
+Supported.
+</td>
+</tr>
+<tr>
+<td>
+<code>advanced_options.enable_highlight_detection</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+Only <i>on </i>is supported, this is not configurable
+</td>
+<td>
+Ignore and no-op, this is always included.
+</td>
+</tr>
+<tr>
+<td>
+<code>experimental_options.detect_signatures</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+Only <i>on </i>is supported, this is not configurable
+</td>
+<td>
+Ignore and no-op, this is always included.
+</td>
+</tr>
+<tr>
+<td>
+<code>advanced_options.ignore_watermarks</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+By default supported
+</td>
+<td>
+<span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/41c0ba8c-caa9-444a-b761-115697a359fd/3c94a78a-1c87-8079-bea3-001c09b1c89d">Ignore and no-op</span>
+</td>
+</tr>
+<tr>
+<td>
+<code>advanced_options.keep_line_breaks</code>
+</td>
+<td>
+V2 only
+</td>
+<td>
+The legacy line-break-preservation path is not applied to successful R1 pages; R1 generates its own semantic line breaks.
+</td>
+<td>
+<span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/7634ca0e-9b47-441f-ae1d-239fdc1d7842/3c84a78a-1c87-80bf-8b0f-001c96e010b0">Error</span> 
+</td>
+</tr>
+<tr>
+<td>
+<code>advanced_options.remove_text_formatting</code>
+</td>
+<td>
+V2 only
+</td>
+<td>
+Final text-output transform applied after parsing, so it can operate on R1 blocks.
+</td>
+<td>
+<span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/bb3981ac-37f8-4ccc-8136-295c6b5a2e6c/3c84a78a-1c87-8004-80d2-001cc61f212c">Error if true, may be supported in R1 V2.</span>
+</td>
+</tr>
+<tr>
+<td>
+<code>advanced_options.filter_line_numbers</code>
+</td>
+<td>
+V2 only
+</td>
+<td>
+Legacy layout post-processing with no public V3 equivalent.
+</td>
+<td>
+Error if true, potentially supported in R1 V2.
+</td>
+</tr>
+</table>
+
+## Settings and result controls
+
+<table header-row="true">
+<tr>
+<td>
+Feature / config path
+</td>
+<td>
+Studio / API exposure
+</td>
+<td>
+R1 native behavior
+</td>
+<td>
+API behavior if R1 is selected
+</td>
+</tr>
+<tr>
+<td>
+<code>options.extraction_mode</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+R1 owns page extraction. Hosted V2 defaults to <code>ocr</code>, unlike V3's <code>hybrid</code> default.
+</td>
+<td>
+Ignore and no-op.
+</td>
+</tr>
+<tr>
+<td>
+<code>advanced_options.ocr_system</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+R1 does not use the legacy OCR choice for its page parse. V2 <code>highres</code> is an adaptive English-focused legacy route; V3 <code>standard</code> maps directly to multilingual Google OCR.
+</td>
+<td>
+Ignore and no-op.
+</td>
+</tr>
+<tr>
+<td>
+<code>advanced_options.return_ocr_data</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+Supported through companion OCR.
+</td>
+<td>
+Supported.
+</td>
+</tr>
+<tr>
+<td>
+<code>experimental_options.embed_text_metadata_pdf / embed_pdf_metadata_dpi</code>
+</td>
+<td>
+Yes / conditional
+</td>
+<td>
+Supported through companion OCR and PDF post-processing.
+</td>
+<td>
+Supported.
+</td>
+</tr>
+<tr>
+<td>
+<code>experimental_options.return_figure_images / return_table_images / return_page_images</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+Supported, just like V3
+</td>
+<td>
+Supported, just like V3
+</td>
+</tr>
+<tr>
+<td>
+<code>advanced_options.page_range / document_password / force_file_extension / persist_results</code>
+</td>
+<td>
+Studio and/or API
+</td>
+<td>
+Input selection or result controls independent of R1.
+</td>
+<td>
+Supported.
+</td>
+</tr>
+<tr>
+<td>
+<code>options.force_url_result</code>
+</td>
+<td>
+API / JSON
+</td>
+<td>
+Result-delivery control independent of R1.
+</td>
+<td>
+Supported.
+</td>
+</tr>
+<tr>
+<td>
+<code>experimental_options.timeout / user_specified_timeout_seconds</code>
+</td>
+<td>
+API / JSON
+</td>
+<td>
+Job timeout controls independent of output quality.
+</td>
+<td>
+Support user\_specified, but not experimental\_options (error)
+</td>
+</tr>
+<tr>
+<td>
+<code>experimental_options.rotate_pages</code>
+</td>
+<td>
+Yes
+</td>
+<td>
+R1 handles rotated pages natively. V2 defaults this to true in hosted environments.
+</td>
+<td>
+Ignore and no-op.
+</td>
+</tr>
+<tr>
+<td>
+<code>experimental_options.rotate_figures</code>
+</td>
+<td>
+V2 only
+</td>
+<td>
+Legacy figure-orientation model with no V3 equivalent.
+</td>
+<td>
+Ignore and no-op
+</td>
+</tr>
+<tr>
+<td>
+<code>experimental_options.enable_checkboxes</code>
+</td>
+<td>
+Legacy V2 API and Studio
+</td>
+<td>
+R1 detects checkbox/form content natively, but does not run the separate legacy checkbox model.
+</td>
+<td>
+Ignore and no-op
+</td>
+</tr>
+<tr>
+<td>
+<code>experimental_options.enable_equations / enable_scripts</code>
+</td>
+<td>
+Legacy V2 API and Studio
+</td>
+<td>
+Separate legacy equation and subscript/superscript paths without a defined R1 compatibility contract.
+</td>
+<td>
+Ignore and no-op
+</td>
+</tr>
+<tr>
+<td>
+<code>experimental_options.layout_model </code>
+</td>
+<td>
+Legacy V2 API; some may appear in developer/experimental UI
+</td>
+<td>
+R1 is better
+</td>
+<td>
+Ignore and no-op
+</td>
+</tr>
+<tr>
+<td>
+<code>experimental_options.use_fast_inference / use_gpu_ocr / max_batch_size / num_ocr_crops</code>
+</td>
+<td>
+Legacy V2 API; some may appear in developer/experimental UI
+</td>
+<td>
+Not supported
+</td>
+<td>
+Error in V1, potentially to implement or deprecate for V2. 
+</td>
+</tr>
+<tr>
+<td>
+<code>experimental_options.danger_filter_wide_boxes</code>
+</td>
+<td>
+Legacy V2 API
+</td>
+<td>
+Legacy layout filter with no V3 equivalent.
+</td>
+<td>
+Accept the default <code>false</code>; error if true.
+</td>
+</tr>
+<tr>
+<td>
+<code>experimental_options.custom_format = ai_usage / aml / aml_chunking</code>
+</td>
+<td>
+Legacy V2 API
+</td>
+<td>
+Legacy whole-result formats with no V3 equivalent.
+</td>
+<td>
+Error when set, potentially implement for V2.
+</td>
+</tr>
+<tr>
+<td>
+<code>experimental_options.extra_metadata / customer_id</code>
+</td>
+<td>
+API; <code>customer_id</code> is relevant to on-prem queue limiting
+</td>
+<td>
+Logging or infrastructure metadata, not parsing behavior.
+</td>
+<td>
+Supported / unaffected by R1.
+</td>
+</tr>
+<tr>
+<td>
+Async <code>priority / webhook / queue_priority</code>
+</td>
+<td>
+API
+</td>
+<td>
+Queueing and result-delivery controls independent of R1.
+</td>
+<td>
+Supported
+</td>
+</tr>
+</table>
+
+## Recent V2 usage for legacy settings
+
+<i>Completed hosted V2 parse jobs in production over the trailing 90 days; four internal test accounts excluded. Pages are processed-page telemetry and feature rows overlap.</i>
+
+<table header-row="true">
+<tr>
+<td>
+Setting
+</td>
+<td>
+90d pages
+</td>
+<td>
+Share of V2 pages
+</td>
+<td>
+Accounts
+</td>
+<td>
+Product implication
+</td>
+<td>
+Decision (Versions refer to R1 versions not API versions)
+</td>
+</tr>
+<tr>
+<td>
+<code>keep_line_breaks = true</code>
+</td>
+<td>
+22.46M
+</td>
+<td>
+10.63%
+</td>
+<td>
+11
+</td>
+<td>
+Too material to reject blindly. Accept/no-op with R1 and test the largest users.
+</td>
+<td>
+We can deprecate this, bc R1 should respect line breaks in input documents by default. 
+</td>
+</tr>
+<tr>
+<td>
+<code>continue_hierarchy = false</code>
+</td>
+<td>
+6.40M
+</td>
+<td>
+3.03%
+</td>
+<td>
+6
+</td>
+<td>
+Post-processing and technically supportable; preserve for V2.
+</td>
+<td>
+V2, not for V1
+</td>
+</tr>
+<tr>
+<td>
+<code>enrich.enabled = true</code>
+</td>
+<td>
+4.01M
+</td>
+<td>
+1.90%
+</td>
+<td>
+12
+</td>
+<td>
+3.47M pages are stale <code>standard</code> mode. Full-page mode is only 323K pages; table modes are about 216K pages, with only about 2K prompted pages. Handle by mode rather than rejecting every enriched config.
+</td>
+<td>
+Should support in V1, as above.
+</td>
+</tr>
+<tr>
+<td>
+<code>remove_text_formatting = true</code>
+</td>
+<td>
+471K
+</td>
+<td>
+0.22%
+</td>
+<td>
+3
+</td>
+<td>
+Final post-processing and technically supportable; preserve for V2.
+</td>
+<td>
+V2
+</td>
+</tr>
+<tr>
+<td>
+<code>filter_line_numbers = true</code>
+</td>
+<td>
+111K
+</td>
+<td>
+0.05%
+</td>
+<td>
+2
+</td>
+<td>
+Legacy layout behavior; reasonable to reject until there is an R1 equivalent.
+</td>
+<td>
+Would try to deprecate. Only 2 accounts use it, almost entirely OffDeal at 111k pages.
+</td>
+</tr>
+<tr>
+<td>
+<code>enable_scripts = true</code>
+</td>
+<td>
+620K
+</td>
+<td>
+0.29%
+</td>
+<td>
+3
+</td>
+<td>
+Small and lacks a defined R1 contract.
+</td>
+<td>
+R1 should handle
+</td>
+</tr>
+<tr>
+<td>
+<code>enable_equations = true</code>
+</td>
+<td>
+33K
+</td>
+<td>
+0.02%
+</td>
+<td>
+4
+</td>
+<td>
+Small and lacks a defined R1 contract.
+</td>
+<td>
+R1 should handle
+</td>
+</tr>
+<tr>
+<td>
+<code>advanced_options.table_output_format = ai_json</code>
+</td>
+<td></td>
+<td></td>
+<td>
+1
+</td>
+<td></td>
+<td>
+Concierge AI, 21 jobs/839 pages. —> we should deprecate 
+</td>
+</tr>
+<tr>
+<td>
+figure summary override
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>
+should deprecate
+</td>
+</tr>
+<tr>
+<td>
+<code>experimental_options.custom_format = ai_usage / aml / aml_chunking</code>
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>
+potentially deprecate
+</td>
+</tr>
+</table>
+
+<b>Concentration:</b> checkbox usage includes Tavrn, Foundation, Further AI, Anterior, and Oyster Technologies. Line-break preservation is dominated by Tavrn and Linq. <code>continue_hierarchy = false</code> is dominated by Linq. The high page counts justify targeted parity testing; they do not mean every legacy switch needs to remain a separately configurable R1 feature.
+
+<p />
+
+---
+
+# Archive
+
+# Feature Prioritization
+
+1. Review “supported, not configurable” options
+2. Major features not supported
+   <ol>
+   <li>
+   <span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/3ac4a78a-1c87-805e-9957-c28f76853cd9/3ac4a78a-1c87-805a-942b-001cf8dbad5e">OCR-dependent (within settings): </span><s><span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/3ac4a78a-1c87-805e-9957-c28f76853cd9/3ac4a78a-1c87-805a-942b-001cf8dbad5e"><code>settings.extraction_mode</code></span></s><s><span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/3ac4a78a-1c87-805e-9957-c28f76853cd9/3ac4a78a-1c87-805a-942b-001cf8dbad5e"> , </span></s><s><span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/3ac4a78a-1c87-805e-9957-c28f76853cd9/3ac4a78a-1c87-805a-942b-001cf8dbad5e"><code>settings.ocr_system</code></span></s><span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/3ac4a78a-1c87-805e-9957-c28f76853cd9/3ac4a78a-1c87-805a-942b-001cf8dbad5e"> , </span><span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/3ac4a78a-1c87-805e-9957-c28f76853cd9/3ac4a78a-1c87-805a-942b-001cf8dbad5e,discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/3ac4a78a-1c87-805e-9957-c28f76853cd9/3ac4a78a-1c87-803e-8557-001c3f20e258"><code>settings.return_ocr_data</code></span><span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/3ac4a78a-1c87-805e-9957-c28f76853cd9/3ac4a78a-1c87-805a-942b-001cf8dbad5e,discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/3ac4a78a-1c87-805e-9957-c28f76853cd9/3ac4a78a-1c87-803e-8557-001c3f20e258"> , </span><span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/3ac4a78a-1c87-805e-9957-c28f76853cd9/3ac4a78a-1c87-805a-942b-001cf8dbad5e,discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/3ac4a78a-1c87-805e-9957-c28f76853cd9/3ac4a78a-1c87-803e-8557-001c3f20e258"><code>settings.embed_pdf_metadata</code></span><span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/3ac4a78a-1c87-805e-9957-c28f76853cd9/3ac4a78a-1c87-805a-942b-001cf8dbad5e"> , </span><span discussion-urls="discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/3ac4a78a-1c87-805e-9957-c28f76853cd9/3ac4a78a-1c87-805a-942b-001cf8dbad5e,discussion://3ab4a78a-1c87-8014-bd66-c94d64be2ad9/3ac4a78a-1c87-805e-9957-c28f76853cd9/3ac4a78a-1c87-8034-ac57-001c3271ff5c"><code>track_offsets</code></span>
+   </li>
+   <li>
+   Formatting options: <code>formatting.table_output_format = md/json/jsonbbox/csv/dynamic</code>, <code>formatting.include = ignore_watermarks</code> , <code>formatting.merge_tables</code> , <code>formatting.include = comments</code> .
+   </li>
+   <li>
+   Retrieval option: <code>retrieval.embedding_optimized</code> 
+   </li>
+   </ol>
+
+<p />
+
+<b>Immediate term plan:</b>
+
+<ul>
+<li>
+<code>settings.return_ocr_data</code> , <code>settings.embed_pdf_metadata</code> 
+</li>
+<li>
+<code>formatting.table_output_format = md/json/</code><s><code>jsonbbox</code></s><code>/csv/dynamic</code>, , <code>formatting.merge_tables</code> , <code>formatting.include = comments</code> .
+</li>
+</ul>
+
+<b>Next</b>
+
+<ul>
+<li>
+<code>formatting.table_output_format = jsonbbox</code>
+</li>
+<li>
+<code>formatting.include = ignore_watermarks</code>
+</li>
+<li>
+potentially rewrite existing pipeline to fpp + add in the extra features we don’t support yet → deprecate old system and use this instead 
+</li>
+</ul>
+
+<p />
+
+<p>
+<b>Track offsets?</b> For Eve Legal 
+</p>
+
+<p />
+
+<b>Prioritization framework</b>
+
+<ol>
+<li>
+90 day and 30 day usage trends (num pages processed)
+</li>
+<li>
+Strategic customer accounts
+</li>
+<li>
+Strategic prospect likely usage 
+</li>
+</ol>
+
+<p />
+
+---
+
+---
+
+<toggle heading="h1">
+All Snowflake usage analysis — July 28, 2026
+
+> This is a new, append-only analysis. The earlier inventory and prioritization tables above were intentionally left unchanged.
+
+## Executive readout
+
+- <b>V3 is now the center of gravity:</b> 354.2M processed pages in the last 90 full days, versus 210.5M for V2.
+- <b>Only 13.37% of V2+V3 pages are currently validator-compatible with FPP.</b> V3 alone is 5.47% compatible.
+- <b>Non-HTML table output is the largest rollout blocker:</b> it appears on 60.0% of V2+V3 pages and is the only modeled hard blocker for 120.3M pages.
+- <b>Merge tables is the second-highest marginal unlock:</b> 60.9M pages would become validator-compatible if merge tables alone were supported. Airtable drives the largest single fingerprint.
+- <b>Figure summaries and rotation need P0 contract/correctness decisions.</b> They appear in effective configs for 62.1% and 99.6% of pages, respectively. These are partly default-inflated, so they are not clean opt-in demand signals.
+- <b>Agentic enhancement affects 102.8M pages and 11 strategic customers</b>, but it often co-occurs with other blockers; its single-feature marginal unlock is 16.1M pages.
+- <b>OCR data is a meaningful growth workstream:</b> 63.6M pages, seven strategic customers, and normalized recent growth of 20.3%.
+
+## 1. Traffic baseline and compatibility
+
+<table>
+<tr>
+<td>
+API version
+</td>
+<td>
+90d jobs
+</td>
+<td>
+90d processed pages
+</td>
+<td>
+Accounts
+</td>
+<td>
+Last 30d pages
+</td>
+<td>
+Validator-compatible pages
+</td>
+<td>
+Compatible share
+</td>
+<td>
+Conservative parity share
+</td>
+</tr>
+<tr>
+<td>
+---
+</td>
+<td>
+---:
+</td>
+<td>
+---:
+</td>
+<td>
+---:
+</td>
+<td>
+---:
+</td>
+<td>
+---:
+</td>
+<td>
+---:
+</td>
+<td>
+---:
+</td>
+</tr>
+<tr>
+<td>
+V2
+</td>
+<td>
+31.0M
+</td>
+<td>
+210.5M
+</td>
+<td>
+409
+</td>
+<td>
+75.5M
+</td>
+<td>
+56.1M
+</td>
+<td>
+26.65%
+</td>
+<td>
+22.29%
+</td>
+</tr>
+<tr>
+<td>
+V3
+</td>
+<td>
+36.8M
+</td>
+<td>
+354.2M
+</td>
+<td>
+2,310
+</td>
+<td>
+120.4M
+</td>
+<td>
+19.4M
+</td>
+<td>
+5.47%
+</td>
+<td>
+0.67%
+</td>
+</tr>
+<tr>
+<td>
+<b>V2 + V3</b>
+</td>
+<td>
+<b>67.8M</b>
+</td>
+<td>
+<b>564.8M</b>
+</td>
+<td>
+<b>Not additive across versions</b>
+</td>
+<td>
+<b>195.8M</b>
+</td>
+<td>
+<b>75.5M</b>
+</td>
+<td>
+<b>13.37%</b>
+</td>
+<td>
+<b>8.73%</b>
+</td>
+</tr>
+</table>
+
+For context, all hosted parse versions, including V1 and unknown-version events, totaled <b>621.6M processed pages</b> in the same period. Feature prioritization below uses V2+V3 because those versions map to the current FPP migration and config surface.
+
+<b>Validator-compatible</b> excludes the modeled hard blockers: non-HTML table output, merge tables, agentic enhancement, intelligent ordering, embedding optimization, PDF metadata embedding, and word/line offsets. <b>Conservative parity</b> additionally excludes figure summaries, other formatting includes, and OCR data; it is directional, not a tested end-to-end contract.
+
+## 2. Data-only prioritization candidates
+
+This is a data recommendation, not the final ranking. Add the first-principles product judgment separately.
+
+<table>
+<tr>
+<td>
+Feature or decision
+</td>
+<td>
+Current FPP issue
+</td>
+<td>
+90d pages
+</td>
+<td>
+Share of V2+V3 pages
+</td>
+<td>
+Accounts
+</td>
+<td>
+Normalized L30 trend
+</td>
+<td>
+Pages unlocked if it is the only blocker
+</td>
+<td>
+Data-only priority
+</td>
+</tr>
+<tr>
+<td>
+---
+</td>
+<td>
+---
+</td>
+<td>
+---:
+</td>
+<td>
+---:
+</td>
+<td>
+---:
+</td>
+<td>
+---:
+</td>
+<td>
+---:
+</td>
+<td>
+---
+</td>
+</tr>
+<tr>
+<td>
+Non-HTML table formats
+</td>
+<td>
+Hard fail
+</td>
+<td>
+338.7M
+</td>
+<td>
+59.98%
+</td>
+<td>
+1,705
+</td>
+<td>
++2.2%
+</td>
+<td>
+120.3M
+</td>
+<td>
+<b>P0</b>
+</td>
+</tr>
+<tr>
+<td>
+Merge tables
+</td>
+<td>
+Hard fail
+</td>
+<td>
+120.4M
+</td>
+<td>
+21.32%
+</td>
+<td>
+291
+</td>
+<td>
+-9.5%
+</td>
+<td>
+60.9M
+</td>
+<td>
+<b>P0</b>
+</td>
+</tr>
+<tr>
+<td>
+Figure summaries
+</td>
+<td>
+Forced off / output divergence
+</td>
+<td>
+350.8M
+</td>
+<td>
+62.12%
+</td>
+<td>
+2,212
+</td>
+<td>
++3.4%
+</td>
+<td>
+N/A
+</td>
+<td>
+<b>P0 contract decision</b>
+</td>
+</tr>
+<tr>
+<td>
+Rotation correctness
+</td>
+<td>
+Planned / verify
+</td>
+<td>
+562.4M
+</td>
+<td>
+99.59%
+</td>
+<td>
+2,484
+</td>
+<td>
++6.0%
+</td>
+<td>
+N/A
+</td>
+<td>
+<b>P0 correctness gate</b>
+</td>
+</tr>
+<tr>
+<td>
+Agentic enhancement
+</td>
+<td>
+Hard fail
+</td>
+<td>
+102.8M
+</td>
+<td>
+18.20%
+</td>
+<td>
+1,093
+</td>
+<td>
++10.1%
+</td>
+<td>
+16.1M
+</td>
+<td>
+<b>P1</b>
+</td>
+</tr>
+<tr>
+<td>
+Embedding optimized
+</td>
+<td>
+Hard fail
+</td>
+<td>
+143.7M
+</td>
+<td>
+25.45%
+</td>
+<td>
+274
+</td>
+<td>
++5.3%
+</td>
+<td>
+22.6M
+</td>
+<td>
+<b>P1</b>
+</td>
+</tr>
+<tr>
+<td>
+Embed PDF metadata
+</td>
+<td>
+Hard fail
+</td>
+<td>
+38.3M
+</td>
+<td>
+6.78%
+</td>
+<td>
+73
+</td>
+<td>
++6.9%
+</td>
+<td>
+35.0M
+</td>
+<td>
+<b>P1</b>
+</td>
+</tr>
+<tr>
+<td>
+Page markers
+</td>
+<td>
+Accepted; verify parity
+</td>
+<td>
+133.7M
+</td>
+<td>
+23.68%
+</td>
+<td>
+514
+</td>
+<td>
++0.6%
+</td>
+<td>
+N/A
+</td>
+<td>
+<b>P1 verification</b>
+</td>
+</tr>
+<tr>
+<td>
+Other formatting includes
+</td>
+<td>
+Default / no-op divergence
+</td>
+<td>
+93.1M
+</td>
+<td>
+16.48%
+</td>
+<td>
+178
+</td>
+<td>
++15.7%
+</td>
+<td>
+N/A
+</td>
+<td>
+<b>P1 contract decision</b>
+</td>
+</tr>
+<tr>
+<td>
+Return OCR data
+</td>
+<td>
+Partial
+</td>
+<td>
+63.6M
+</td>
+<td>
+11.26%
+</td>
+<td>
+361
+</td>
+<td>
++20.3%
+</td>
+<td>
+N/A
+</td>
+<td>
+<b>P1</b>
+</td>
+</tr>
+<tr>
+<td>
+Return images
+</td>
+<td>
+Verify path and parity
+</td>
+<td>
+67.2M
+</td>
+<td>
+11.90%
+</td>
+<td>
+353
+</td>
+<td>
+-1.1%
+</td>
+<td>
+N/A
+</td>
+<td>
+<b>P1 verification</b>
+</td>
+</tr>
+<tr>
+<td>
+Change tracking
+</td>
+<td>
+Partial
+</td>
+<td>
+62.1M
+</td>
+<td>
+10.99%
+</td>
+<td>
+112
+</td>
+<td>
+-30.7%
+</td>
+<td>
+N/A
+</td>
+<td>
+<b>P1/P2</b>
+</td>
+</tr>
+<tr>
+<td>
+Intelligent ordering
+</td>
+<td>
+Hard fail
+</td>
+<td>
+23.8M
+</td>
+<td>
+4.22%
+</td>
+<td>
+435
+</td>
+<td>
++152.6%
+</td>
+<td>
+0.7M
+</td>
+<td>
+<b>P2</b>
+</td>
+</tr>
+<tr>
+<td>
+Word / line offsets
+</td>
+<td>
+Hard fail
+</td>
+<td>
+9.4M
+</td>
+<td>
+1.67%
+</td>
+<td>
+5
+</td>
+<td>
+-12.2%
+</td>
+<td>
+9.4M
+</td>
+<td>
+<b>P2/P3</b>
+</td>
+</tr>
+</table>
+
+The most useful distinction is <b>raw reach versus marginal unlock</b>. For example, embedding optimization touches 143.7M pages, but only 22.6M pages have it as their sole hard blocker. Supporting non-HTML output alone unlocks 120.3M pages because many of those configurations otherwise already pass the validator.
+
+## 3. Strategic-customer exposure
+
+| Feature or decision | Strategic customers observed in the 90d window |
+| --- | --- |
+| Non-HTML table formats | Basis, Further, Hebbia, Legora, Linq, Luminai, Mercor, Parallel, Rogo, Scale, SixFold, Thomson Reuters, Vanta |
+| Merge tables | Airtable, SixFold |
+| Figure summaries / rotation | Airtable, Basis, Further, Hebbia, Legora, Linq, Luminai, Mercor, Parallel, Rogo, Scale, Sema4, SixFold, Thomson Reuters, Vanta |
+| Agentic enhancement | Basis, Further, Hebbia, Legora, Luminai, Parallel, Rogo, Scale, Sema4, SixFold, Thomson Reuters |
+| Embedding optimized | Luminai, Parallel, Scale, SixFold |
+| Embed PDF metadata | Hebbia, Luminai, Thomson Reuters |
+| Page markers | Basis, Further, Hebbia, Scale, SixFold |
+| Other formatting includes | Hebbia, Scale, SixFold, Thomson Reuters |
+| Return OCR data | Airtable, Basis, Further, Luminai, Scale, SixFold, Thomson Reuters |
+| Return images | Further, Mercor, Scale, SixFold, Thomson Reuters |
+| Change tracking | Hebbia, Scale, SixFold, Thomson Reuters |
+| Intelligent ordering | Further, Hebbia, Scale, SixFold |
+| Word / line offsets | None from the canonical strategic list |
+
+## 4. Marginal hard-blocker unlock
+
+These rows count only configurations where the named feature is the <b>single modeled hard blocker</b>. They are the cleanest estimate of pages unlocked by implementing one feature in isolation.
+
+<table>
+<tr>
+<td>
+Hard blocker
+</td>
+<td>
+Jobs unlocked
+</td>
+<td>
+Pages unlocked
+</td>
+<td>
+Share of all V2+V3 pages
+</td>
+<td>
+Accounts
+</td>
+<td>
+Strategic customers in marginal set
+</td>
+</tr>
+<tr>
+<td>
+---
+</td>
+<td>
+---:
+</td>
+<td>
+---:
+</td>
+<td>
+---:
+</td>
+<td>
+---:
+</td>
+<td>
+---
+</td>
+</tr>
+<tr>
+<td>
+Non-HTML table formats
+</td>
+<td>
+17.0M
+</td>
+<td>
+120.3M
+</td>
+<td>
+21.29%
+</td>
+<td>
+1,357
+</td>
+<td>
+Basis, Further, Hebbia, Legora, Linq, Luminai, Mercor, Parallel, Rogo, Scale, SixFold, Vanta
+</td>
+</tr>
+<tr>
+<td>
+Merge tables
+</td>
+<td>
+10.3M
+</td>
+<td>
+60.9M
+</td>
+<td>
+10.78%
+</td>
+<td>
+45
+</td>
+<td>
+Airtable, SixFold
+</td>
+</tr>
+<tr>
+<td>
+Embed PDF metadata
+</td>
+<td>
+1.5M
+</td>
+<td>
+35.0M
+</td>
+<td>
+6.20%
+</td>
+<td>
+5
+</td>
+<td>
+Hebbia
+</td>
+</tr>
+<tr>
+<td>
+Embedding optimized
+</td>
+<td>
+1.6M
+</td>
+<td>
+22.6M
+</td>
+<td>
+4.00%
+</td>
+<td>
+31
+</td>
+<td>
+Scale
+</td>
+</tr>
+<tr>
+<td>
+Agentic enhancement
+</td>
+<td>
+1.0M
+</td>
+<td>
+16.1M
+</td>
+<td>
+2.85%
+</td>
+<td>
+459
+</td>
+<td>
+Further, Legora, Luminai, Scale, Sema4, SixFold, Thomson Reuters
+</td>
+</tr>
+<tr>
+<td>
+Word / line offsets
+</td>
+<td>
+112K
+</td>
+<td>
+9.4M
+</td>
+<td>
+1.67%
+</td>
+<td>
+2
+</td>
+<td>
+None
+</td>
+</tr>
+<tr>
+<td>
+Intelligent ordering
+</td>
+<td>
+52K
+</td>
+<td>
+0.7M
+</td>
+<td>
+0.12%
+</td>
+<td>
+46
+</td>
+<td>
+Hebbia
+</td>
+</tr>
+</table>
+
+## 5. Table output formats
+
+<table>
+<tr>
+<td>
+Version
+</td>
+<td>
+Table format
+</td>
+<td>
+90d pages
+</td>
+<td>
+Share within version
+</td>
+<td>
+Accounts
+</td>
+<td>
+Last 30d pages
+</td>
+</tr>
+<tr>
+<td>
+---
+</td>
+<td>
+---
+</td>
+<td>
+---:
+</td>
+<td>
+---:
+</td>
+<td>
+---:
+</td>
+<td>
+---:
+</td>
+</tr>
+<tr>
+<td>
+V2
+</td>
+<td>
+HTML
+</td>
+<td>
+141.4M
+</td>
+<td>
+67.16%
+</td>
+<td>
+360
+</td>
+<td>
+57.1M
+</td>
+</tr>
+<tr>
+<td>
+V2
+</td>
+<td>
+Markdown
+</td>
+<td>
+54.9M
+</td>
+<td>
+26.09%
+</td>
+<td>
+50
+</td>
+<td>
+14.1M
+</td>
+</tr>
+<tr>
+<td>
+V2
+</td>
+<td>
+Dynamic
+</td>
+<td>
+11.7M
+</td>
+<td>
+5.55%
+</td>
+<td>
+7
+</td>
+<td>
+3.4M
+</td>
+</tr>
+<tr>
+<td>
+V2
+</td>
+<td>
+JSON
+</td>
+<td>
+1.7M
+</td>
+<td>
+0.80%
+</td>
+<td>
+19
+</td>
+<td>
+0.8M
+</td>
+</tr>
+<tr>
+<td>
+V2
+</td>
+<td>
+CSV
+</td>
+<td>
+0.8M
+</td>
+<td>
+0.40%
+</td>
+<td>
+13
+</td>
+<td>
+0.03M
+</td>
+</tr>
+<tr>
+<td>
+V3
+</td>
+<td>
+Dynamic
+</td>
+<td>
+189.2M
+</td>
+<td>
+53.41%
+</td>
+<td>
+1,265
+</td>
+<td>
+69.5M
+</td>
+</tr>
+<tr>
+<td>
+V3
+</td>
+<td>
+HTML
+</td>
+<td>
+84.6M
+</td>
+<td>
+23.90%
+</td>
+<td>
+1,209
+</td>
+<td>
+24.2M
+</td>
+</tr>
+<tr>
+<td>
+V3
+</td>
+<td>
+JSON
+</td>
+<td>
+52.6M
+</td>
+<td>
+14.85%
+</td>
+<td>
+242
+</td>
+<td>
+18.7M
+</td>
+</tr>
+<tr>
+<td>
+V3
+</td>
+<td>
+Markdown
+</td>
+<td>
+26.8M
+</td>
+<td>
+7.57%
+</td>
+<td>
+507
+</td>
+<td>
+7.7M
+</td>
+</tr>
+<tr>
+<td>
+V3
+</td>
+<td>
+CSV
+</td>
+<td>
+0.9M
+</td>
+<td>
+0.26%
+</td>
+<td>
+64
+</td>
+<td>
+0.3M
+</td>
+</tr>
+</table>
+
+The key change from older analyses is that <b>76.1% of V3 pages now use a non-HTML table format</b>. An HTML-only FPP validator therefore excludes most current V3 traffic before any other feature check.
+
+## 6. Explicit V3 agentic scopes
+
+Scopes can co-occur, so these rows are not additive. These use the raw user-facing V3 config rather than effective defaults.
+
+<table>
+<tr>
+<td>
+Agentic scope
+</td>
+<td>
+90d jobs
+</td>
+<td>
+90d pages
+</td>
+<td>
+Accounts
+</td>
+<td>
+Last 30d pages
+</td>
+<td>
+Strategic customers
+</td>
+</tr>
+<tr>
+<td>
+---
+</td>
+<td>
+---:
+</td>
+<td>
+---:
+</td>
+<td>
+---:
+</td>
+<td>
+---:
+</td>
+<td>
+---
+</td>
+</tr>
+<tr>
+<td>
+Text
+</td>
+<td>
+14.3M
+</td>
+<td>
+54.5M
+</td>
+<td>
+685
+</td>
+<td>
+21.5M
+</td>
+<td>
+Basis, Further, Hebbia, Legora, Luminai, Parallel, Scale, SixFold, Thomson Reuters
+</td>
+</tr>
+<tr>
+<td>
+Table
+</td>
+<td>
+4.2M
+</td>
+<td>
+42.8M
+</td>
+<td>
+874
+</td>
+<td>
+18.2M
+</td>
+<td>
+Basis, Further, Hebbia, Legora, Luminai, Parallel, Rogo, Scale, Sema4, SixFold, Thomson Reuters
+</td>
+</tr>
+<tr>
+<td>
+Figure
+</td>
+<td>
+3.2M
+</td>
+<td>
+41.2M
+</td>
+<td>
+552
+</td>
+<td>
+11.0M
+</td>
+<td>
+Further, Hebbia, Luminai, Parallel, Rogo, Scale, SixFold
+</td>
+</tr>
+<tr>
+<td>
+Layout
+</td>
+<td>
+14.9K
+</td>
+<td>
+0.7M
+</td>
+<td>
+21
+</td>
+<td>
+0.08M
+</td>
+<td>
+None
+</td>
+</tr>
+</table>
+
+## 7. Individual formatting includes
+
+These use effective internal configuration and may be inflated by version defaults; treat them as output-contract exposure, not necessarily explicit customer opt-in.
+
+<table>
+<tr>
+<td>
+Include
+</td>
+<td>
+90d pages
+</td>
+<td>
+Share of V2+V3 pages
+</td>
+<td>
+Accounts
+</td>
+<td>
+Last 30d pages
+</td>
+<td>
+Strategic customers
+</td>
+</tr>
+<tr>
+<td>
+---
+</td>
+<td>
+---:
+</td>
+<td>
+---:
+</td>
+<td>
+---:
+</td>
+<td>
+---:
+</td>
+<td>
+---
+</td>
+</tr>
+<tr>
+<td>
+Comments
+</td>
+<td>
+70.0M
+</td>
+<td>
+12.39%
+</td>
+<td>
+93
+</td>
+<td>
+21.0M
+</td>
+<td>
+Hebbia, Scale, SixFold, Thomson Reuters
+</td>
+</tr>
+<tr>
+<td>
+Signatures
+</td>
+<td>
+66.1M
+</td>
+<td>
+11.71%
+</td>
+<td>
+96
+</td>
+<td>
+26.7M
+</td>
+<td>
+Hebbia, Scale, Thomson Reuters
+</td>
+</tr>
+<tr>
+<td>
+Hyperlinks
+</td>
+<td>
+57.1M
+</td>
+<td>
+10.10%
+</td>
+<td>
+115
+</td>
+<td>
+23.0M
+</td>
+<td>
+Hebbia, Scale, Thomson Reuters
+</td>
+</tr>
+<tr>
+<td>
+Ignore watermarks
+</td>
+<td>
+46.1M
+</td>
+<td>
+8.16%
+</td>
+<td>
+58
+</td>
+<td>
+19.2M
+</td>
+<td>
+Hebbia, Thomson Reuters
+</td>
+</tr>
+<tr>
+<td>
+Highlights
+</td>
+<td>
+37.0M
+</td>
+<td>
+6.55%
+</td>
+<td>
+92
+</td>
+<td>
+11.9M
+</td>
+<td>
+Hebbia, Scale, Thomson Reuters
+</td>
+</tr>
+</table>
+
+## 8. Highest-volume normalized config fingerprints
+
+<table>
+<tr>
+<td>
+Rank
+</td>
+<td>
+Version
+</td>
+<td>
+Normalized fingerprint summary
+</td>
+<td>
+Hard blockers
+</td>
+<td>
+90d pages
+</td>
+<td>
+Accounts
+</td>
+<td>
+Strategic customer signal
+</td>
+</tr>
+<tr>
+<td>
+---:
+</td>
+<td>
+---
+</td>
+<td>
+---
+</td>
+<td>
+---
+</td>
+<td>
+---:
+</td>
+<td>
+---:
+</td>
+<td>
+---
+</td>
+</tr>
+<tr>
+<td>
+1
+</td>
+<td>
+V2
+</td>
+<td>
+HTML, variable chunks, merge tables
+</td>
+<td>
+Merge tables
+</td>
+<td>
+60.4M
+</td>
+<td>
+4
+</td>
+<td>
+Airtable
+</td>
+</tr>
+<tr>
+<td>
+2
+</td>
+<td>
+V2
+</td>
+<td>
+Markdown, chunking disabled
+</td>
+<td>
+Non-HTML
+</td>
+<td>
+48.8M
+</td>
+<td>
+18
+</td>
+<td>
+Mercor
+</td>
+</tr>
+<tr>
+<td>
+3
+</td>
+<td>
+V3
+</td>
+<td>
+Dynamic, page chunks, figure summaries, embedding optimized
+</td>
+<td>
+Non-HTML; embedding optimized
+</td>
+<td>
+43.7M
+</td>
+<td>
+6
+</td>
+<td>
+None from canonical list
+</td>
+</tr>
+<tr>
+<td>
+4
+</td>
+<td>
+V2
+</td>
+<td>
+HTML, variable chunks, no modeled hard blocker
+</td>
+<td>
+None
+</td>
+<td>
+28.9M
+</td>
+<td>
+279
+</td>
+<td>
+Basis, Further, Hebbia, Luminai, Mercor, SixFold, Thomson Reuters, Vanta
+</td>
+</tr>
+<tr>
+<td>
+5
+</td>
+<td>
+V3
+</td>
+<td>
+JSON, page sections, figure summaries, embedding optimized
+</td>
+<td>
+Non-HTML; embedding optimized
+</td>
+<td>
+26.0M
+</td>
+<td>
+3
+</td>
+<td>
+None from canonical list
+</td>
+</tr>
+<tr>
+<td>
+6
+</td>
+<td>
+V3
+</td>
+<td>
+HTML, variable chunks, figure summaries, PDF metadata, other formatting
+</td>
+<td>
+Embed PDF metadata
+</td>
+<td>
+24.9M
+</td>
+<td>
+1
+</td>
+<td>
+Hebbia
+</td>
+</tr>
+<tr>
+<td>
+7
+</td>
+<td>
+V3
+</td>
+<td>
+HTML, variable chunks, figure summaries, embedding optimized
+</td>
+<td>
+Embedding optimized
+</td>
+<td>
+18.3M
+</td>
+<td>
+11
+</td>
+<td>
+None from canonical list
+</td>
+</tr>
+<tr>
+<td>
+8
+</td>
+<td>
+V3
+</td>
+<td>
+Dynamic, chunking disabled, figure summaries
+</td>
+<td>
+Non-HTML
+</td>
+<td>
+17.0M
+</td>
+<td>
+953
+</td>
+<td>
+Further, Hebbia, Legora, Linq, Luminai, Mercor, Rogo, Scale, SixFold
+</td>
+</tr>
+</table>
+
+## 9. Methodology and caveats
+
+- <b>Window:</b> April 29 through July 27, 2026, inclusive — the last 90 complete days as of July 28. The current partial day is excluded.
+- <b>Recent trend:</b> last 30 complete days compared with one-half of the preceding 60-day volume. This normalizes the comparison to equal 30-day periods.
+- <b>Source:</b> completed hosted parse jobs in the Firehose analytics events table, production environments only, using processed <code>num_pages</code>.
+- <b>Scope:</b> V2 and V3 for feature prioritization. V1 and unknown-version events are retained only in the overall traffic context.
+- <b>Exclusions:</b> known test accounts, on-prem environments, and Apple-hosted environments that are not represented in Firehose.
+- <b>Customer usage signal:</b> processed pages is the primary workload measure here. ARR was not added because account ARR becomes non-additive when the same customer uses multiple features, and the current billing data has known coverage gaps. Strategic-customer presence is shown separately.
+- <b>Overlap:</b> feature rows overlap and must not be summed.
+- <b>Defaults:</b> effective config values can overstate explicit customer demand, especially for rotation, figure summaries, and formatting includes. Raw user config was used where explicit scope mattered, including V3 agentic scopes.
+- <b>Strategic customers:</b> matched against the canonical 18-account strategic list in the customer tracker.
+- <b>Marginal unlock:</b> counts a config only when the named feature is its sole modeled hard blocker. It does not estimate effort or output-quality risk.
+- <b>Current validator check:</b> <code>check_experimental_fpp_model</code> rejects non-HTML table output, offsets, explicit agentic enhancement, intelligent ordering, merge tables, embedding optimization, and PDF metadata embedding. It does <b>not</b> hard-fail <code>return_ocr_data</code>, <code>extraction_mode</code>, or <code>ocr_system</code>; those remain parity risks. This differs from a few inventory labels above, which were intentionally left untouched.
+- <b>Priority labels:</b> data-only recommendations. Final order should combine page leverage, strategic-account commitments, engineering or ML effort, and the first-principles product judgment column.
+</toggle>
+
+---
+
+<toggle heading="h1">
+Focused unsupported-feature usage — July 28, 2026
+
+> New append-only analysis. No existing inventory or analysis table was modified.
+
+## Executive readout
+
+- The requested non-HTML table formats represent <b>337.0M processed pages</b> over 90 days, or <b>59.67% of V2+V3 page volume</b>. <code>dynamic</code> is the largest at <b>200.9M pages</b>.
+- The cross-version embedding-optimized capability represents <b>161.8M pages</b>, <b>11.9M jobs</b>, and <b>311 accounts</b>. The V2 equivalent is <code>options.table_summary.enabled</code>.
+- <code>merge_tables</code> represents <b>120.4M pages</b>. V2 contributes 75.9M of those pages and V3 contributes 44.5M.
+- Comments represent <b>70.0M pages</b>; ignore-watermarks represents <b>46.1M pages</b> and is almost entirely V3 traffic.
+- The three opt-in OCR output capabilities—return OCR data, embed PDF metadata, and offsets—cover <b>97.0M unique pages</b>, <b>11.0M jobs</b>, and <b>381 accounts</b> after deduplicating overlaps.
+- Extraction mode and OCR system are not clean demand signals: they are populated for nearly every parse because each version has defaults. V2 is mostly <code>ocr</code> + <code>highres</code>; V3 is mostly <code>hybrid</code> + <code>standard</code>.
+
+## 1. Requested non-HTML table output formats — combined V2 + V3
+
+| Requested output format | 90d jobs | 90d pages | Accounts | Last 30d pages | Strategic customers |
+| --- | --- | --- | --- | --- | --- |
+| <code>dynamic</code> | 26,619,448 | 200,895,853 | 1,268 | 72,948,204 | Further, Hebbia, Legora, Linq, Luminai, Mercor, Parallel, Rogo, Scale, SixFold, Thomson Reuters, Vanta |
+| <code>md</code> | 10,757,298 | 80,061,077 | 541 | 21,612,157 | Mercor, Rogo, Scale, SixFold, Vanta |
+| <code>json</code> | 3,210,692 | 49,210,446 | 187 | 17,557,937 | Basis, Further, SixFold |
+| <code>jsonbbox</code> | 1,279,218 | 5,092,118 | 97 | 1,924,986 | Basis |
+| <code>csv</code> | 1,250,115 | 1,770,492 | 77 | 309,196 | Mercor |
+
+These rows use the <b>user-facing requested value</b>, with the version default substituted when the field is absent: V2 defaults to HTML and V3 defaults to dynamic. Consequently, the very large V3 dynamic row is partly default behavior rather than evidence that every account consciously selected dynamic.
+
+## 2. Table output formats by API version
+
+| Version | Format | 90d jobs | 90d pages | Accounts | Last 30d pages | Strategic customers |
+| --- | --- | --- | --- | --- | --- | --- |
+| V3 | <code>dynamic</code> | 25,704,259 | 189,212,605 | 1,265 | 69,536,250 | Further, Hebbia, Legora, Linq, Luminai, Mercor, Parallel, Rogo, Scale, SixFold, Thomson Reuters |
+| V3 | <code>json</code> | 3,069,581 | 48,599,142 | 180 | 17,238,862 | Basis, Further, SixFold |
+| V3 | <code>md</code> | 1,613,832 | 26,822,883 | 507 | 7,654,017 | Rogo, Scale, SixFold, Vanta |
+| V3 | <code>jsonbbox</code> | 854,214 | 4,021,460 | 90 | 1,438,371 | Basis |
+| V3 | <code>csv</code> | 413,340 | 933,448 | 64 | 277,118 | None |
+| V2 | <code>md</code> | 9,143,466 | 53,238,194 | 45 | 13,958,140 | Mercor, Vanta |
+| V2 | <code>dynamic</code> | 915,189 | 11,683,248 | 7 | 3,411,954 | SixFold, Vanta |
+| V2 | <code>jsonbbox</code> | 425,004 | 1,070,658 | 7 | 486,615 | None |
+| V2 | <code>csv</code> | 836,775 | 837,044 | 13 | 32,078 | Mercor |
+| V2 | <code>json</code> | 141,111 | 611,304 | 12 | 319,075 | Further |
+
+## 3. Unsupported formatting and retrieval flags — combined V2 + V3
+
+| Feature | 90d jobs | 90d pages | Accounts | Last 30d pages | Strategic customers |
+| --- | --- | --- | --- | --- | --- |
+| <code>retrieval.embedding_optimized</code> / V2 table-summary equivalent | 11,850,259 | 161,822,026 | 311 | 55,342,204 | Further, Luminai, Parallel, Scale, SixFold, Vanta |
+| <code>formatting.merge_tables</code> | 17,019,111 | 120,415,047 | 290 | 37,507,097 | Airtable, SixFold |
+| <code>formatting.include = comments</code> | 4,242,551 | 69,964,156 | 93 | 21,012,447 | Hebbia, Scale, SixFold, Thomson Reuters |
+| <code>formatting.include = ignore_watermarks</code> | 2,402,680 | 46,080,372 | 58 | 19,217,327 | Hebbia, Thomson Reuters |
+
+### Version concentration
+
+| Feature | V2 pages | V3 pages | Interpretation |
+| --- | --- | --- | --- |
+| Embedding optimized / table summary | 18,084,432 | 143,737,594 | Primarily V3, but the V2 equivalent is material and should not be omitted. |
+| Merge tables | 75,921,590 | 44,493,457 | V2 remains the majority of page impact; the largest strategic signal is Airtable. |
+| Comments | 11,731,248 | 58,232,908 | Mostly V3; four strategic accounts are exposed. |
+| Ignore watermarks | 239 | 46,080,133 | Effectively a V3 compatibility decision. |
+
+## 4. Opt-in OCR output capabilities
+
+| Feature | 90d jobs | 90d pages | Accounts | Last 30d pages | Strategic customers |
+| --- | --- | --- | --- | --- | --- |
+| <code>settings.return_ocr_data</code> | 9,587,310 | 63,610,445 | 360 | 23,896,901 | Airtable, Basis, Further, Luminai, Scale, SixFold, Thomson Reuters |
+| <code>settings.embed_pdf_metadata</code> | 1,609,532 | 38,268,572 | 73 | 13,330,609 | Hebbia, Luminai, Thomson Reuters |
+| <code>track_offsets</code> | 112,456 | 9,429,973 | 5 | 2,877,552 | None |
+| <b>Any of the three, deduplicated</b> | <b>10,961,310</b> | <b>96,974,615</b> | <b>381</b> | <b>34,908,822</b> | <b>Airtable, Basis, Further, Hebbia, Luminai, Scale, SixFold, Thomson Reuters</b> |
+
+### OCR-output overlap
+
+| Exact capability combination | 90d jobs | 90d pages | Accounts | Last 30d pages | Strategic customers |
+| --- | --- | --- | --- | --- | --- |
+| Return OCR only | 9,239,322 | 49,276,070 | 331 | 18,700,661 | Airtable, Basis, Further, Luminai, Scale, SixFold |
+| Embed PDF only | 1,374,000 | 33,364,170 | 32 | 11,011,921 | Hebbia, Luminai |
+| Return OCR + offsets | 112,456 | 9,429,973 | 5 | 2,877,552 | None |
+| Return OCR + embed PDF | 235,532 | 4,904,402 | 47 | 2,318,688 | Thomson Reuters |
+
+<code>track_offsets</code> always appears with <code>return_ocr_data</code>, consistent with the config dependency. No offsets-only or embed-PDF-plus-offsets traffic was observed.
+
+## 5. Extraction-mode usage
+
+| Version | Extraction mode | 90d jobs | 90d pages | Accounts | Last 30d pages | Strategic customers |
+| --- | --- | --- | --- | --- | --- | --- |
+| V2 | <code>ocr</code> | 29,406,864 | 200,500,574 | 388 | 72,278,518 | Airtable, Basis, Further, Hebbia, Linq, Luminai, Mercor, Scale, SixFold, Thomson Reuters, Vanta |
+| V2 | <code>hybrid</code> | 1,593,220 | 10,017,851 | 51 | 3,189,202 | Further, Mercor, Sema4, SixFold, Thomson Reuters |
+| V2 | <code>metadata</code> | 634 | 3,684 | 6 | 724 | None |
+| V3 | <code>hybrid</code> | 34,059,050 | 308,379,244 | 2,251 | 108,001,198 | Basis, Further, Hebbia, Legora, Linq, Luminai, Mercor, Parallel, Rogo, Scale, Sema4, SixFold, Thomson Reuters, Vanta |
+| V3 | <code>ocr</code> | 2,731,548 | 45,834,508 | 241 | 12,358,994 | Airtable, Further, Luminai |
+| V3 | <code>metadata</code> | 5,291 | 23,927 | 15 | 14,377 | Basis, Scale |
+
+## 6. OCR-system usage
+
+| Version | OCR system | 90d jobs | 90d pages | Accounts | Last 30d pages | Strategic customers |
+| --- | --- | --- | --- | --- | --- | --- |
+| V2 | <code>highres</code> | 28,912,729 | 181,799,348 | 394 | 67,173,539 | Airtable, Basis, Further, Hebbia, Linq, Luminai, Mercor, Scale, Sema4, SixFold, Thomson Reuters, Vanta |
+| V2 | <code>multilingual</code> | 1,633,714 | 21,665,097 | 23 | 6,112,242 | Linq, Thomson Reuters |
+| V2 | <code>combined</code> | 450,216 | 6,965,206 | 8 | 2,182,615 | Further |
+| V2 | <code>reducto-v2</code> | 4,058 | 92,457 | 1 | 48 | None |
+| V2 | <code>reducto-v3</code> | 1 | 1 | 1 | 0 | None |
+| V3 | <code>standard</code> | 35,922,998 | 334,325,757 | 2,310 | 114,476,222 | Airtable, Basis, Further, Hebbia, Legora, Linq, Luminai, Mercor, Parallel, Rogo, Scale, Sema4, SixFold, Thomson Reuters, Vanta |
+| V3 | <code>legacy</code> | 872,817 | 19,911,187 | 20 | 5,898,340 | Airtable, SixFold |
+| V3 | <code>reducto-v3</code> | 67 | 726 | 4 | 1 | None |
+| V3 | <code>reducto-v2</code> | 5 | 7 | 3 | 5 | None |
+| V3 | <code>reducto</code> | 2 | 2 | 2 | 1 | None |
+
+## 7. Product interpretation
+
+1. <b>Table-output compatibility is still the broadest rollout lever.</b> Dynamic alone exceeds every individual unsupported boolean feature by page volume.
+2. <b>Embedding optimization and merge tables form the next tier.</b> Embedding optimization has greater page reach; merge tables has more jobs and a very large V2/Airtable concentration.
+3. <b>OCR support has a defensible customer-output case independent of default OCR routing.</b> The deduplicated output-feature footprint is 97.0M pages across 381 accounts and eight strategic customers.
+4. <b>Prioritize </b><b><code>return_ocr_data</code></b><b> before offsets if the OCR workstream must be staged.</b> It has much broader account coverage, and offsets are a strict dependent subset.
+5. <b>Comments have more reach than watermark removal.</b> Comments cover 70.0M pages and four strategic accounts; watermark removal covers 46.1M pages and two strategic accounts.
+6. <b>Do not rank extraction mode or OCR system from raw volume alone.</b> Their dominant rows are version defaults. Use them to define required parity and architecture, not as evidence of explicit feature demand.
+
+## 8. Methodology and caveats
+
+- Window: April 29 through July 27, 2026, inclusive—the last 90 complete days as of July 28.
+- Last-30-day pages use June 28 through July 27, excluding the current partial day.
+- Source: completed hosted parse jobs from <code>EXTERNAL_APPS.FIREHOSE.ANALYTICS_EVENTS_RAW_V2</code>, production environments only.
+- Pages are processed <code>num_pages</code>, not full source-document pages.
+- V2 and V3 are included; V1 and unknown-version events are excluded from this feature analysis.
+- Known internal test accounts are excluded. Firehose does not include on-prem or Apple-environment traffic.
+- Boolean feature rows use the resolved internal config so they represent features that were effective on the job.
+- Table-output rows use the user-facing config paths so <code>jsonbbox</code> remains distinct from <code>json</code>. The resolved internal config maps <code>jsonbbox</code> to JSON.
+- The V2 equivalent of V3 <code>retrieval.embedding_optimized</code> is <code>options.table_summary.enabled</code>; the combined row includes both.
+- Feature rows overlap and must not be summed. The OCR “any” row is explicitly deduplicated.
+- Account counts are distinct within each row but are not additive across rows or versions.
+- Strategic customers are matched against the canonical 18-account tracker list.
+</toggle>
+
+---
+
+<toggle heading="h1">
+Agentic mode custom prompt users
+
+Definition: completed hosted V3 parse jobs from April 29–July 27, with a non-empty <code>prompt</code> inside an <code>enhance.agentic</code> scope. “Customer” means mapped account; known test accounts were excluded.
+
+<i><b>over the last 90 days, 313/1059 accounts using V3 enhance.agentic used a custom prompt at least once </b></i>
+
+| Scope | Agentic accounts | Accounts using prompts | Share |
+| --- | --- | --- | --- |
+| Table | 874 | 207 | 23.7% |
+| Figure | 552 | 141 | 25.5% |
+| Text | 685 | 129 | 18.8% |
+| Layout | 21 | 11 | 52.4% |
+
+Additional findings:
+
+- <b>160 of the 313 prompted accounts</b> used multiple distinct prompt texts.
+- <b>130 accounts</b> used prompts across multiple agentic scopes.
+- In the last 30 days, <b>142 of 551 agentic accounts</b> used prompts: 25.8%.
+- Only <b>3.7% of agentic jobs</b> contained a prompt, but they represented <b>15.9% of agentic pages</b>. Prompt usage is therefore concentrated in larger-volume jobs.
+- Figure prompts drove most prompted-page volume: approximately <b>11.5M pages</b>.
+
+<p />
+
+<b>over the last 30 days -</b>
+
+| Scope | Agentic accounts | Prompted accounts | Account adoption | Prompted pages |
+| --- | --- | --- | --- | --- |
+| Table | 461 | 92 | 20.0% | 325,831 |
+| Text | 367 | 68 | 18.5% | 274,030 |
+| Figure | 281 | 64 | 22.8% | 5,015,333 |
+| Layout | 11 | 6 | 54.5% | 24,722 |
+
+<p>
+What are they using as prompts? 
+</p>
+
+- Ensure that they do not need them anymore
+- Or if they do, keep them routed to the old setup<b> </b>
+
+<p />
+
+<p />
+
+<b>Tables</b>
+
+- Table prompts frequently mitigate missing rows/columns, merged cells, watermarks, and alignment. These are also strong FPP-replacement candidates.
+
+<p />
+
+<b>Figures</b>
+
+- Figure prompts represent 89% of prompted pages in the latest 30 days. Brilliant Harvest is the clearest FPP test candidate: 3.9M pages focused on equipment diagrams and relationship interpretation.
+- Other strong outreach candidates include avallon, basepilot, General Magic, Province, Antes AI, ByzFunder, Cascade Health, Rox, Sola AI, planweave, and Symbolic Health.
+
+<p />
+
+<b>Text</b>
+
+- Text prompts are heavily about OCR, handwriting, scan recovery, and exact transcription—core quality problems FPP should test. This category involved 42 customers and 127K pages in the last 30 days.
+
+<p />
+
+<b>Layout</b>
+
+- Layout is small—six active customers—but 4,230 of its 4,381 recent jobs involve figure/text region reclassification, making it a concentrated FPP validation case.
+
+<p />
+
+<p />
+
+- Gumloop accounts for 1,385 distinct prompts. This appears more like dynamically generated, workflow-specific instructions than 1,385 separate product requirements; I would analyze it separately.
+- Customers such as Docsum, Norm AI, Hadrius, and Coral AI encode explicit schemas, tags, selection rules, or organization-specific behavior. FPP may improve their base parse, but probably will not fully replace their prompts.
+- Sample Healthcare, Patlytics, Finbar, clarifeye.ai, and assetmark look like good “FPP plus prompt fallback” candidates: meaningful model-quality needs combined with specialized guidance.
+
+<p />
+</toggle>
+
+---
+</content>
+</page>
+
+<parent-data-source-schema url="collection://3aa4a78a-1c87-80ad-9931-000b6460af8d">
+The SQLite table definition for this page's parent data source. Use these column names and option values to set this page's properties, create sibling pages, or query the data source.
+These columns are read-only, so don't set them: "Last edited by", "Created by", "Created time", "Last updated time".
+<sqlite-table>
+CREATE TABLE IF NOT EXISTS "collection://3aa4a78a-1c87-80ad-9931-000b6460af8d" (
+	url TEXT UNIQUE,
+	createdTime TEXT, -- ISO-8601 datetime string, automatically set. This is the canonical time for when the page was created.
+	"Last edited by" TEXT,
+	"Created by" TEXT,
+	"Created time" TEXT NOT NULL, -- ISO-8601 datetime string, automatically set. This is the canonical time for when the page was created.
+	"Last updated time" TEXT NOT NULL, -- ISO-8601 datetime string, automatically set. This is the canonical time for when the page was last edited.
+	"Category" TEXT, -- JSON array with zero or more of ["Parse", "Extract", "Studio", "Atlas"]
+	"Doc name" TEXT
+)
+</sqlite-table>
+</parent-data-source-schema>

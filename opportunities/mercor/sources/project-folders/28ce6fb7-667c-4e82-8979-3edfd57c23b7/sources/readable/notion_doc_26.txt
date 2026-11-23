@@ -1,0 +1,1247 @@
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/4174a78a1c87801b88e2f5d84c0265a2 as of 2026-11-19T23:50:51.846Z:
+<page url="https://app.notion.com/p/4174a78a1c87801b88e2f5d84c0265a2" icon="🏏">
+<ancestor-path>
+<parent-page url="https://app.notion.com/p/4144a78a1c8780d1b3a5db1d8eed7e5e" title="PDF → DOCX"/>
+<ancestor-2-page url="https://app.notion.com/p/3e34a78a1c87802badc3cb4fa80ec95b" title="Ani"/>
+<ancestor-3-page url="https://app.notion.com/p/3e34a78a1c8780e591adc97f9f32f3ac" title="2026Q4"/>
+<ancestor-4-page url="https://app.notion.com/p/2df4a78a1c8780e39d47d90ea437f781" title="Wikis"/>
+<ancestor-5-page url="https://app.notion.com/p/2ca4a78a1c8780339477e2b81d769a34" title="MLE"/>
+</ancestor-path>
+<properties>
+{"title":"Agent training lit survey dump"}
+</properties>
+<iconMetadata>{"type":"emoji","emoji":"🏏"}</iconMetadata>
+<content>
+<p />
+
+<callout icon="📌" color="gray_bg">
+Running log of literature discussions on training agents with RL, started for the PDF → DOCX agent. New discussions go at the top of the <b>Discussion log</b>. <b>Current takeaways</b> and <b>Reading list</b> are edited in place as they change. Every arXiv ID on this page was fetched and checked against its abstract page. Related: <mention url="https://app.notion.com/p/4154a78a1c87811884effbaaf2a501cb">Experiment ideas</mention> and the inference-harness lit review in the repo ([src/hacky/pdf\_to\_docx/lit\_review](https://github.com/reductoai/api/tree/aniruddha/pdf-to-docx-app/src/hacky/pdf_to_docx/lit_review), which covers image-to-code, render-and-fix loops, metrics and judges, and render-reward hacks).
+</callout>
+
+## Current takeaways
+
+Our synthesis, last updated <date start="2026-11-19" />. Sources are in the log entries below.
+
+1. <b>Agent RL has five parts:</b> the starting policy, the harness (tools, budget, feedback, stop rule), the task mix, the per-task reward, and the algorithm. Once a working GRPO/DAPO setup exists, the algorithm matters least. ScaleRL finds most design choices change efficiency, not the ceiling.
+2. <b>RL mostly amplifies what the starting policy already does sometimes</b> (Yue et al.). "Already does" means "shows up within the rollout budget", not "has nonzero probability". RL can still compose known skills into new ones (f(g(x))), and long runs with resets can get past the base (ProRL). Step-level credit doesn't lift this limit; it gives gradient for partial progress (2026-11-17 entry). Before training, sample about 8 rollouts per task and look at the spread. Tasks where all rollouts score the same give no gradient (Online Difficulty Filtering).
+3. <b>The training reward and the val metric must be different instruments.</b> Val uses things the policy never optimizes: human labels, a judge calibrated to them (Direction A), and hidden checks. Plot train reward and val together. Divergence means hacking or overfitting (SpecBench's visible-vs-hidden gap).
+4. <b>Generate per-document checks from the gold DOCX</b> (olmOCR 2's unit tests; Prime Intellect's "solution first"). Objectives give partial credit. Guardrails score the task 0 when broken (Artificial Analysis's AutomationBench scoring, AppWorld's collateral-damage tests, WordEval's preservation conditions).
+5. <b>Validate every task before training:</b>
+   - the gold DOCX scores the maximum;
+   - returning the draft unchanged earns 0 gain;
+   - a shortcut suite scores 0 (page-as-picture, shrunken fonts, text frames everywhere);
+   - other valid DOCX representations keep full credit.
+6. <b>Expect the first iterations to fix the environment, not the model.</b>
+   - Prime Intellect found about 15% of its generated tasks could be gamed.
+   - Anthropic flagged over 10% of its production environments in an April 2026 freeze.
+   - Render rewards get hacked: GLM-5's slide RL saw truncation and spacing hacks.
+   - Our own docx\_rl v1: the tasks' tool paths broke inside the sandbox, and no edit landed for 20 steps. Smoke-test each task from the policy's side, not your own.
+7. <b>Hill-climb by steering the task mix and the checks.</b> Per-structure slices are for diagnosis. More structural diversity beats more tasks of one kind (SynthAPI scaling law).
+8. <b>Every iteration, read the trajectories at both ends:</b> the highest-reward ones (hacks hide there) and the zero-reward ones (broken tasks hide there). Log behavior metrics next to the reward. Zapier caught a hack when <code>api_fetch_calls</code> fell to near zero while reward stayed flat.
+9. <b>Shape evals the way Anthropic's "Demystifying evals" describes:</b>
+   - separate capability suites (low pass rate) from regression suites (near 100%);
+   - grade the output DOCX, not the path;
+   - gate first, then give partial credit, reporting each dimension separately;
+   - one isolated judge per dimension, calibrated to Ani's labels;
+   - report pass@k and pass\^k;
+   - read the transcripts.
+
+   <p>
+   Plan: the 2026-11-13 log entry on that article.
+   </p>
+10. <b>Lessons from practitioner logs on harness fine-tuning:</b> fix the harness and its tools before RL; train in the exact production harness, and capture tokens at a proxy rather than re-tokenizing; never reward process steps such as rendering, reviewing or submitting, because they get farmed; mask infrastructure failures, but keep the model's own failures as negatives; prefer SFT on our own harness's successful traces over another model's traces or data from outside the harness; drop groups whose rollouts all score the same.
+11. <b>Scaffold before weights.</b> On PaperFit-Bench, structuring the loop (defect records, a repair policy, a gatekeeper) beat a naive visual agent by 0.59 VLM points, while swapping among four frontier backends moved the score by at most 0.14. Our DeepSeek V4.1 training agrees: the SFT adapter and two 25-step RL runs gave no held-out gain (2026-11-14/15). Sharpen the RL tasks (single injected defects, compact feedback) before scaling RL.
+12. <b>Prove learnability before a full run.</b> Run an overfitting pass on a few tasks with reward variance (Mercor), and warm-start with rejection fine-tuning on the model's own successful trajectories (Nebius: 11.4% → 20.5% before RL). Our docx\_rl runs skipped both.
+13. <b>Constructing RL environments:</b> an environment has eleven parts: a versioned task bundle (inputs plus a hidden reference), an isolated sandbox built from a fixed image, an action interface with exact token capture, an observation and feedback channel, explicit termination (finished vs truncated), a verifier the agent can't reach, a training reward kept separate from the verifier, validation gates, telemetry, and a policy for infrastructure failures. Validate it before training: the oracle passes, and no-op and null agents score about zero. Audit rollouts for environment bugs, and keep tasks in the band the current policy can learn from.
+14. <b>Trainer–engine mismatch:</b> never clip PPO against the rollout engine's log-probs. Yao et al.'s "PPO-IS" variant was the worst option, near zero with INT8 rollouts. Recompute π\_old with the trainer (decoupled PPO, verl <code>bypass\_mode=False</code>) so the clip ratio starts at exactly 1, and handle the engine gap as a separate truncated or masked IS weight (TIS cap 2, or an IcePop band of 0.5–5). Then shrink the gap at its sources (quantized rollouts, MoE routing, sampling masks, LM-head precision) and watch <code>rollout\_corr/*</code>.
+15. <b>Training for less thinking in a loop:</b> gate any efficiency term on success and price real cost (tokens, tool time), not turn count; a round bonus taught shortcuts (PrivEsc), while Composer 2 and FrogNano show the gated form working in production harnesses. Start with rejection fine-tuning on the cheapest correct rollouts. OPSD-style compression (CRISP) needs no labels but suppresses verification and reconsideration in thinking models, so watch behavior metrics, not only P/R (2026-11-19 entry).
+
+## Reading list
+
+### Read first
+
+1. [Anthropic, "Demystifying evals for AI agents"](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) (Jan 2026). Task hygiene: two experts should agree on pass/fail, a reference solution must pass, 0% across many trials usually means a broken task, pass@k vs pass\^k, calibrating judges with an "Unknown" option. Its CORE-Bench jump from 42% to 95% came from fixing grading bugs and loosening the scaffold.
+2. [ABC: Establishing Best Practices for Building Rigorous Agentic Benchmarks](https://arxiv.org/abs/2507.02825) (2507.02825). Grader and setup flaws distort scores by up to 100% relative. Gives a checklist.
+3. [olmOCR 2: Unit Test Rewards for Document OCR](https://arxiv.org/abs/2510.19817) (2510.19817). <b>The closest template.</b> Binary unit tests come from ground-truth HTML, and the GRPO reward is the fraction a page passes. Our gold DOCX can play the role of their HTML.
+4. [DocReward](https://arxiv.org/abs/2510.11391) (2510.11391). The closest domain: agents write python-docx, a ROUGE text gate (≥0.8) comes before a style reward model, and GRPO raised the success rate from 30% to 100%. It has no reward-hacking analysis.
+5. [GLM-5](https://arxiv.org/abs/2602.15763) §4.2.5 (2602.15763). Slide RL with a three-level reward (static markup, rendered geometry, perceptual). The observed hacks were hard truncation and spacing manipulation, fixed by hardening the renderer. §4.2.1–2 covers verified environment construction.
+6. [Does RL Really Incentivize Reasoning Beyond the Base Model?](https://arxiv.org/abs/2504.13837) (2504.13837) plus [Online Difficulty Filtering](https://arxiv.org/abs/2504.03380) (2504.03380): what RL can add, and why tasks of intermediate difficulty carry the signal.
+7. [Shunyu Yao, "The Second Half"](https://ysymyth.github.io/The-Second-Half/) and [Lilian Weng, "Reward Hacking in RL"](https://lilianweng.github.io/posts/2024-11-28-reward-hacking/).
+
+### By topic
+
+<b>Environments and task synthesis</b>
+
+- [AppWorld](https://arxiv.org/abs/2407.18901) (2407.18901): state-based unit tests that also check for collateral damage, which is the guardrail idea.
+- [τ-bench](https://arxiv.org/abs/2406.12045) (2406.12045): scores the final database state against a goal state, and introduces pass\^k.
+- [TheAgentCompany](https://arxiv.org/abs/2412.14161) (2412.14161): checkpoint partial credit.
+- [SWE-Gym](https://arxiv.org/abs/2412.21139) (2412.21139), [SWE-smith](https://arxiv.org/abs/2504.21798) (2504.21798), [R2E-Gym](https://arxiv.org/abs/2504.07164) (2504.07164): training environments with per-task tests, at scale.
+- [Scaling Laws for Tool-Use Agents via Controllable Environment Synthesis](https://arxiv.org/abs/2610.37648) (2610.37648): at larger budgets, tool and database diversity beats task count.
+- [INTELLECT-3](https://arxiv.org/abs/2512.16144) (2512.16144): the verifiers + prime-rl + Environments Hub stack.
+- [NVIDIA Nemotron 3](https://arxiv.org/abs/2512.20856) (2512.20856): NeMo Gym, where an environment is dataset + harness + verifier and serves both eval and training.
+- [MiniMax-M2](https://arxiv.org/abs/2605.26494) (2605.26494): its Forge system can train black-box harnesses (ours is TypeScript).
+- [Kimi K2](https://arxiv.org/abs/2507.20534) (2507.20534) and [DeepSeek-V3.2](https://arxiv.org/abs/2512.02556) (2512.02556): large-scale agentic task synthesis.
+- [AgentScaler](https://arxiv.org/abs/2509.13311) (2509.13311): automatic environment synthesis.
+
+<b>Per-task checks and rubrics</b>
+
+- [Checklists Are Better Than Reward Models (RLCF)](https://arxiv.org/abs/2507.18624) (2507.18624).
+- [Rubrics as Rewards](https://arxiv.org/abs/2507.17746) (2507.17746).
+- [WordEval](https://arxiv.org/abs/2611.10475) (2611.10475): a Word-native property checker plus preservation conditions, i.e. guardrails for DOCX.
+- [WordInferBench](https://arxiv.org/abs/2611.15189) (2611.15189): DOCX editing where the agent must infer formatting.
+
+<b>Reward hacking and grader audits</b>
+
+- [Scaling Laws for Reward Model Overoptimization](https://arxiv.org/abs/2210.10760) (2210.10760).
+- [ImpossibleBench](https://arxiv.org/abs/2510.20270) (2510.20270): tasks whose spec contradicts the tests, so any pass is a cheat. We could build "impossible DOCX tasks" the same way.
+- [Natural Emergent Misalignment from Reward Hacking in Production RL](https://arxiv.org/abs/2511.18397) (2511.18397), plus Anthropic's [Aug 2026 post on environment flags](https://www.anthropic.com/news/improving-alignment-security-efforts).
+- [Monitoring Reasoning Models for Misbehavior](https://arxiv.org/abs/2503.11926) (2503.11926).
+- [One Token to Fool LLM-as-a-Judge](https://arxiv.org/abs/2507.08794) (2507.08794).
+- [CATCH](https://arxiv.org/abs/2609.39533) (2609.39533).
+- [Fuzzing RLVR Verifiers](https://arxiv.org/abs/2606.01066) (2606.01066). Single author, so lower signal.
+- [Spurious Rewards](https://arxiv.org/abs/2506.10947) (2506.10947): gains can appear even with random rewards, so a gain alone proves little.
+
+<b>Data and curriculum</b>
+
+- [LIMR](https://arxiv.org/abs/2502.11886) (2502.11886) and [1-shot RLVR](https://arxiv.org/abs/2504.20571) (2504.20571): small, well-chosen sets work.
+- [RLVE](https://arxiv.org/abs/2511.07317) (2511.07317): adaptive difficulty per environment.
+- [Kimi k1.5](https://arxiv.org/abs/2501.12599) (2501.12599): curriculum and prioritized sampling.
+- [Unlocking the Unsolvable](https://arxiv.org/abs/2609.13997) (2609.13997): partial teacher traces as hints, so gold code could help on documents that never pass.
+- [Beyond Simply Environment Scaling](https://arxiv.org/abs/2608.03571) (2608.03571).
+- [Agent-World](https://arxiv.org/abs/2604.18292) (2604.18292).
+
+<b>Multi-turn agent RL</b>
+
+- [RAGEN / StarPO](https://arxiv.org/abs/2504.20073) (2504.20073): the "Echo Trap" instability.
+- [GiGPO](https://arxiv.org/abs/2505.10978) (2505.10978): step-level credit assignment, built on verl-agent.
+- [AgentGym-RL](https://arxiv.org/abs/2509.08755) (2509.08755).
+- [ArCHer](https://arxiv.org/abs/2402.19446) (2402.19446).
+- [VinePPO](https://arxiv.org/abs/2410.01679) (2410.01679): learned value nets are poor step critics for LLMs; Monte Carlo credit from intermediate states works better.
+- [Rewarding Progress (PAV)](https://arxiv.org/abs/2410.08146) (2410.08146): step reward = progress under a prover policy; 5–6× sample efficiency over outcome rewards in online RL.
+- [Policy invariance under reward transformations](https://people.eecs.berkeley.edu/~russell/papers/icml99-shaping.pdf) (Ng, Harada & Russell, 1999): only potential-based shaping preserves the optimal policy. This is why per-build rewards are signed score changes.
+- [Agent Lightning](https://arxiv.org/abs/2508.03680) (2508.03680): trains an existing agent without rewriting it, by separating agent execution from training.
+- [Your Efficient RL Framework Secretly Brings You Off-Policy RL Training](https://fengyao.notion.site/off-policy-rl) (Feng Yao, Liyuan Liu et al., Aug 2025): vLLM-vs-trainer probability mismatch makes on-policy RL off-policy; fixed with importance sampling.
+
+<b>What RL can add: sharpening vs new skills</b> (Yue et al. is under Read first; ProRL and Spurious Rewards are listed elsewhere)
+
+- [Self-Improvement: The Sharpening Mechanism](https://arxiv.org/abs/2412.01951) (2412.01951): the "sharpening" framing.
+- [The Invisible Leash](https://arxiv.org/abs/2507.14843) (2507.14843): at fixed budgets, RLVR loses more verified solutions than it gains.
+- [From f(x) and g(x) to f(g(x))](https://arxiv.org/abs/2509.25123) (2509.25123): RL learns unseen compositions of known skills; next-token training on the same data doesn't.
+
+<b>Algorithms (skim)</b>
+
+- [DeepSeekMath / GRPO](https://arxiv.org/abs/2402.03300) (2402.03300).
+- [DAPO](https://arxiv.org/abs/2503.14476) (2503.14476): Alex's docx\_rl presets.
+- [Dr. GRPO](https://arxiv.org/abs/2503.20783) (2503.20783).
+- [ScaleRL](https://arxiv.org/abs/2510.13786) (2510.13786).
+- [ProRL](https://arxiv.org/abs/2505.24864) (2505.24864).
+- [DeepSeek-R1](https://arxiv.org/abs/2501.12948) (2501.12948).
+- [Tulu 3 / RLVR](https://arxiv.org/abs/2411.15124) (2411.15124).
+- [Cut Your Losses in Large-Vocabulary Language Models (CCE)](https://arxiv.org/abs/2411.09009) (2411.09009): cross-entropy without materializing logits, a training-memory win used in apurv's FPP RL speed recipe.
+
+<b>Eval methodology</b>
+
+- [Adding Error Bars to Evals](https://arxiv.org/abs/2411.00640) (2411.00640).
+- [Signal and Noise](https://arxiv.org/abs/2508.13144) (2508.13144): choosing val metrics that can separate checkpoints.
+- [How to Correctly Report LLM-as-a-Judge Evaluations](https://arxiv.org/abs/2511.21140) (2511.21140): corrects judge bias using a small human-labeled set, which is Direction A.
+- [SpecBench](https://arxiv.org/abs/2605.21384) (2605.21384): the gap between visible and hidden test pass rates as a measure of hacking.
+- [Automated Transcript Analysis for Agentic Benchmarks](https://arxiv.org/abs/2607.27518) (2607.27518).
+- [Terminal-Bench 2.0](https://arxiv.org/abs/2601.11868) (2601.11868).
+- [GDPval](https://arxiv.org/abs/2510.04374) (2510.04374).
+- [Measuring what Matters](https://arxiv.org/abs/2511.04703) (2511.04703).
+
+<b>Visual-to-code and document RL</b> (not already in the repo lit review)
+
+- [AeSlides](https://arxiv.org/abs/2604.22840) (2604.22840): GRPO on verifiable layout metrics.
+- [WebCatalyst](https://arxiv.org/abs/2611.05151) (2611.05151): a judge gamed by visual simplification, fixed with a reference "visual anchor".
+- [MSRL / Breaking the SFT Plateau](https://arxiv.org/abs/2508.13587) (2508.13587): RL with a rendered reward breaks an SFT plateau.
+- Already covered in the repo lit review: RLRF (2505.20793), UI2Code\^N (2511.08195), ReLook (2510.11498), ChartMaster (2508.17608), Visual-ERM (2603.13224), Design2Code (2403.03163).
+
+### Research logs: fine-tuning agents for a specific harness
+
+Practitioner write-ups that narrate what failed, with ablations. Fetched 2026-11-13.
+
+<b>Start here, in order</b>
+
+1. [The ultimate guide to multi-harness RL](https://fineenvs-multi-harness-rl.hf.space/) (Hugging Face + Liquid AI, Sep 2026).
+   - Compares SFT with single- and multi-harness RL inside real coding harnesses, using a token-capture proxy.
+   - Documents the bugs that killed runs. A +0.2 bonus for submitting sent held-out accuracy from 0.740 to 0.178.
+2. [Training frontier knowledge-work agents: a 397B RL guide with SkyRL](https://www.mercor.com/blog/training-frontier-knowledge-work-agents-a-397b-rl-training-guide-with-skyrl/) (Mercor, Sep 2026).
+   - A document-heavy enterprise harness. Harness fixes alone raised the base model from 22.7% to 28.7%, about one epoch of training's worth.
+   - Bugs included a PowerPoint tool that returned None on every call and a PDF reader that garbled multi-column tables.
+3. [Kevin-32B](https://cognition.com/blog/kevin-32b) (Cognition, May 2025).
+   - The same loop shape as ours: write, build, get feedback, refine.
+   - Reward-to-go credit across refinement steps, reward hacks, and a collapse into junk output.
+4. [DeepSWE](https://www.together.ai/blog/deepswe) (Agentica × Together, Jul 2025).
+   - A complete open RL recipe inside a fixed harness.
+   - Masks episodes that hit the context, step or time limit. An SFT warm start didn't help.
+5. [Training Long-Context, Multi-Turn SWE Agents with RL](https://arxiv.org/abs/2508.03501) (Nebius, Aug 2025).
+   - Rejection fine-tuning, then DAPO.
+   - Two pipeline bugs that apply to verl/vLLM. top\_k/min\_p sampling broke importance sampling. Filtering out over-length runs removed the looping negatives, so looping increased.
+6. [olmOCR 2](https://allenai.org/blog/olmocr-2) (Ai2, Oct 2025; report 2510.19817).
+   - Document domain. Unit-test rewards built from a source document, an ablation ladder, and the failures they hit.
+7. [Agent-R²](https://arxiv.org/abs/2611.08219) (Nov 2026).
+   - Office deliverables are rendered to images and scored by a multimodal judge, trained with GRPO. GDPval 32.4 → 45.3 (SFT) → 51.0 (RL).
+   - SFT raised tool errors per sample from 2.9 to 16.3 and cut completion from 86.8% to 78.2%. RL raised completion to 90.9%.
+8. [Learning to Present](https://arxiv.org/abs/2603.16839) (Mar 2026).
+   - A slide agent with rendered rewards. A read-only review tool paid +0.01 per call.
+   - With no KL penalty and 2 samples per prompt, the policy ended up calling it on all 35 turns and making no slides (checkpoint 1000). The best checkpoint was step 200.
+9. Cursor:
+   - [Composer 2 technical report](https://arxiv.org/abs/2603.24477) (Mar 2026);
+   - [real-time RL for Composer](https://cursor.com/blog/real-time-rl-for-composer) (Mar 2026);
+   - [reward hacking in coding benchmarks](https://cursor.com/blog/reward-hacking-coding-benchmarks) (Jun 2026).
+
+   <p>
+   RL in a shadow copy of the production backend. Dropping invalid tool calls from training taught the model to emit broken calls on tasks it would fail.
+   </p>
+10. [ART·E](https://openpipe.ai/blog/art-e-mail-agent) and [RULER](https://openpipe.ai/blog/ruler) (OpenPipe, 2025). A cheap single-GPU log with good metric discipline and a reward hack. RULER ranks a group's rollouts against each other with a judge, instead of scoring each one absolutely.
+
+<b>Coding agents trained in their own harness</b>
+
+- [Composer](https://cursor.com/blog/composer) and [online RL for Tab](https://cursor.com/blog/tab-rl) (Cursor, 2025).
+- [SWE-2](https://cognition.com/blog/swe-2) (Cognition, Sep 2026). Reward = success − λ·cost.
+- Poolside [Laguna S 2.1](https://poolside.ai/blog/introducing-laguna-s-2-1) and its [deep dive](https://poolside.ai/blog/laguna-a-deeper-dive) (2026). The production harness binary runs inside RL sandboxes.
+- [LEGO-RL](https://arxiv.org/abs/2608.17393) (Aug 2026): RL inside unmodified harnesses through an LLM proxy.
+- [CHART](https://arxiv.org/abs/2609.22247) (Sep 2026): behavior learned in one harness doesn't carry to others.
+- [SkyRL-v0](https://novasky-ai.notion.site/skyrl-v0), [OpenHands LM](https://www.openhands.dev/blog/introducing-openhands-lm-32b----a-strong-open-coding-agent-model), [DeepCoder](https://www.together.ai/blog/deepcoder), and [SWE-1](https://devin.ai/blog/windsurf-wave-9-swe-1) (2025). SWE-1 has an eval that starts mid-task.
+
+<b>Enterprise and workflow agents</b>
+
+- [Applied Compute × Harvey](https://www.appliedcompute.com/case-studies/harvey) (Jun 2026). Measured each judge's agreement before training: GPT-5-mini 97%, Haiku 82% against a frontier consensus.
+- [Applied Compute × DoorDash](https://www.appliedcompute.com/case-studies/doordash) (Feb 2026). Menus from photos and PDFs.
+- [OpenAI Agent RFT launch](https://openai.com/index/introducing-agentkit/) (Oct 2025). Customer numbers appear only in a [conference talk](https://ai.engineer/talks/agent-reinforcement-fine-tuning).
+- [Kimi-Researcher](https://moonshotai.github.io/Kimi-Researcher/) (2025), [SkyRL-SQL](https://novasky-ai.notion.site/skyrl-sql) (2025), [Databricks TAO](https://www.databricks.com/blog/tao-using-test-time-compute-train-efficient-llms-without-labeled-data) (2025), [Chroma Context-1](https://trychroma.com/research/context-1) (Mar 2026).
+
+<b>Document and office agents</b>
+
+- [TexOCR](https://arxiv.org/abs/2604.22880) (Apr 2026). Page image to LaTeX; reward = fraction of 9 binary unit tests passed. The compile rate barely moved.
+- Abstract only: [VisRefiner](https://arxiv.org/abs/2602.05998) (Feb 2026) and [DocPO](https://arxiv.org/abs/2608.00536) (Aug 2026).
+- [PaperFit](https://arxiv.org/abs/2605.10341) (May 2026): a training-free, vision-in-the-loop LaTeX typesetting agent; the scaffold matters far more than the backend. Harness ideas are in the repo HANDOFF (#17).
+- Visual-ERM is already in the repo lit review.
+
+<b>SFT and distillation inside the harness</b>
+
+- [OpenThoughts-Agent](https://arxiv.org/abs/2606.24855) (Jun 2026). The best-scoring teacher didn't make the best student.
+- [AfterQuery on Terminal-Bench 2](https://afterquery.com/blog/how-we-improved-terminal-bench-2-with-tinker-and-harbor) (Mar 2026). SFT on successful traces, then GRPO only on tasks SFT solves 10–80% of the time.
+- [SERA](https://allenai.org/blog/open-coding-agents) (Ai2, Jan 2026).
+- [Relevance-Masked Self-Distillation](https://www.appliedcompute.com/research/relevance-masked-self-distillation) (Applied Compute, May 2026). SFT on another model's outputs forgot more than SFT on the student's own outputs.
+- [Step Rejection Fine-Tuning](https://arxiv.org/abs/2605.10674) (JetBrains, May 2026; abstract only).
+- Thinking Machines (2025): [LoRA Without Regret](https://thinkingmachines.ai/blog/lora/), [On-Policy Distillation](https://thinkingmachines.ai/blog/on-policy-distillation/), [tinker-cookbook](https://github.com/thinking-machines-lab/tinker-cookbook).
+
+<b>Training stability and infrastructure</b>
+
+- [INTELLECT-3 technical report](https://storage.googleapis.com/intellect-3-paper/INTELLECT_3_Technical_Report.pdf) (Prime Intellect, Nov 2025). Masking for trainer–inference mismatch on a mixture-of-experts model.
+- [A Practical Recipe for Production RL](https://www.appliedcompute.com/research/production-rl) (Applied Compute, Nov 2026). Re-tokenizing traces collapsed runs.
+- [RFT for Triton kernels](https://www.rubrik.com/blog/ai/25/teaching-ai-to-write-gpu-code-a-deep-dive-into-reinforcement-fine-tuning) (Predibase, now on Rubrik's site, 2025). The no-op counterfactual check.
+- [Open-R1 Update #3](https://huggingface.co/blog/open-r1/update-3) (2025).
+- Small-team logs: [A Week of RL](https://oyasumi.bearblog.dev/a-week-of-rl/) (Feb 2026) and [Tinker-Explorer](https://mohammed840.github.io/projects/2026-03-30-tinker-explorer) (Mar 2026).
+
+### Industry landscape: post-trained open models in production
+
+Fetched 2026-11-16. Numbers are company-reported unless noted. Summary in the 2026-11-16 landscape log entry.
+
+- [Menlo Ventures enterprise AI report 2026](https://menlovc.com/wp-content/uploads/2026/11/menlo_ventures_enterprise_ai_report-2026-110326.pdf) (Nov 2026). Post-training adoption went from 6% to 10% of builders; open source is 19% of tokens but 4% of spend.
+- [Ramp Labs: post-training Fast Ask with prime-rl](https://labs.ramp.com/research/prime-rl-post-training) (May 2026). The clearest public comparison table: GRPO on Qwen3.5-35B-A3B beats Opus 4.6 as a retrieval subagent.
+- [Shopify: open-model task experts](https://shopify.engineering/open-model-task-experts) (Oct 2026). A frontier orchestrator, a post-trained Nemotron subagent, and a flywheel on production conversations.
+- Cognition [SWE-2](https://cognition.com/blog/swe-2) (Sep 2026) and [SWE-2 Flash](https://cognition.com/blog/swe-2-flash) (Nov 2026). RL on Kimi K3 with a cost-penalized reward; Flash is built on Inkling-Small.
+- [Harvey Tenet](https://harvey.ai/blog/post-training-update-harvey-tenet) (Aug 2026). Kimi K3, GSPO, rank-64 LoRA, about 1,750 legal environments, rubric rewards.
+- [Introducing Decagon Labs](https://decagon.ai/blog/introducing-decagon-labs) (Mar 2026). Over 80% of Decagon's model traffic runs on models it trained.
+- [One year of Tinker](https://thinkingmachines.ai/news/one-year-of-tinker) (Thinking Machines, Oct 2026). Results from customers Bridgewater, Sundial and Glean.
+- [Epoch AI: the state of RL environments](https://epoch.ai/gradient-updates/state-of-rl-envs) (Jan 2026). What tasks and environments cost.
+
+### Building RL environments: components and principles
+
+Fetched 2026-11-16.
+
+<b>Start here, in order</b>
+
+1. [Harbor docs](https://docs.harborframework.com) (Verifier and Configuration pages) and the [Terminal-Bench task guidelines](https://github.com/harbor-framework/terminal-bench) (<code>docs/task-guidelines.md</code>). The cleanest task package:
+   - an instruction and a Dockerfile;
+   - <code>tests/</code>, which hold the ground truth and run in a fresh verifier sandbox after the agent finishes;
+   - <code>solution/</code>, an oracle that must score 1.0, plus a no-op check;
+   - a rule that re-running the verifier hundreds of times shows no failures.
+2. verl: [Agent Loop](https://verl.readthedocs.io/en/latest/advance/agent_loop.html), [Reward Loop](https://verl.readthedocs.io/en/latest/advance/reward_loop.html), [Multi-turn Rollout](https://verl.readthedocs.io/en/latest/sglang_multiturn/multiturn.html), [reward functions](https://verl.readthedocs.io/en/latest/preparation/reward_function.html), and <code>verl/experimental/agent_loop/agent_loop.py</code>. This is our trainer's environment contract. A registered <code>AgentLoopBase</code> returns prompt and response token IDs, a response mask (1 for model tokens, 0 for tool output), logprobs, and optionally its own <code>reward_score</code>. The loop has no timeouts of its own.
+3. [TRL × OpenEnv integration](https://huggingface.co/docs/trl/en/openenv) (the Harbor section). The closest match to a loop-owning harness like ours:
+   - a capture proxy records exact token IDs, logprobs and masks, with no re-tokenizing;
+   - the verifier is kept separate from the training reward;
+   - returning <code>None</code> marks a rollout unscorable, dropping it from the group baseline instead of scoring it 0.
+4. [Epoch AI, "An FAQ on RL environments"](https://epoch.ai/gradient-updates/state-of-rl-envs) (Jan 2026). From 18 interviews: soundness matters most. Keep tasks with at least a 2–3% pass rate and retire them near 70%. A 0% task counts as infeasible unless a blind human solves it.
+5. [KAT-Coder-V2.5 technical report](https://arxiv.org/abs/2607.05471) §4.2.2 (Jul 2026). They first blamed the RL algorithm. An audit found:
+   - about 16% of trajectories hit a sandbox-caused failure;
+   - an environment-variable bug flipped verifier outputs on 6–7% of samples;
+   - disk-pressure timeouts invalidated another 6–7%.
+
+   <p>
+   After the fixes, errors fell below 2% and collapses became about 10× rarer.
+   </p>
+6. [Berkeley RDI, "How We Broke Top AI Agent Benchmarks"](https://rdi.berkeley.edu/blog/trustworthy-benchmarks-cont) (Apr 2026), with [BenchJack](https://arxiv.org/abs/2605.12673) (May 2026).
+   - Exploits: 100% on Terminal-Bench by trojaning tools the verifier calls; 500/500 on SWE-bench Verified with a pytest hook; 100% on FieldWorkArena by sending <code>{}</code>.
+   - Rules: grade outside the agent's container, never let the agent write paths the grader reads, and make sure a null agent scores zero.
+7. [RLRF](https://arxiv.org/abs/2505.20793), Appendix A.5. Three hacks of a render-and-compare reward and their fixes:
+   - a tiny viewBox (fix: render at the reference size);
+   - length collapse (fix: ramp up the length weight);
+   - drawing the prompt as text (fix: strip it before rendering).
+8. [OSWorld-Verified](https://xlang.ai/blog/osworld-verified) (Jul 2025). Months of fixes to an office-task benchmark:
+   - 0–1 DOCX comparison added alongside binary checks;
+   - perceptual hashing for PDF images;
+   - fixes for gold answers too narrow to accept valid alternatives;
+   - fonts installed for LibreOffice tasks.
+9. [OpenForgeRL](https://arxiv.org/abs/2607.21557) (Jul 2026). A proxy serves the harness's model calls and records them as training data for veRL, and each rollout runs in its own Kubernetes container. Some harnesses are much harder to learn than others. The closest architecture to our TypeScript harness on verl.
+10. [The ultimate guide to RL environments](https://huggingface.co/spaces/AdithyaSK/rl-environments-guide) (Hugging Face, May 2026). A landscape survey:
+
+- four places to compute the reward;
+- the execution backend dominates per-step latency;
+- an Envoy config fix took concurrent sessions from 128 to 16,384.
+
+<b>Hands-on tutorials: build an environment step by step</b>
+
+- verifiers: [Building environments](https://github.com/PrimeIntellect-ai/verifiers/blob/main/docs/building-environments.md) and [Tasksets](https://github.com/PrimeIntellect-ai/verifiers/blob/main/docs/tasksets.md). Worked examples are in [prime-envs](https://github.com/PrimeIntellect-ai/prime-envs). A full real environment built on it: [zapier/AutomationBench](https://github.com/zapier/AutomationBench).
+- Harbor: [Create a task](https://docs.harborframework.com/tutorials/create-a-task).
+- OpenEnv: [Your First Environment](https://huggingface.co/docs/openenv/guides/first-environment). It goes from scaffold to models, environment, server, client, validate and deploy.
+- NeMo Gym, [Build Environments](https://docs.nvidia.com/nemo/gym/environment-tutorials), in order:
+  - [single-step](https://docs.nvidia.com/nemo/gym/environment-tutorials/single-step-environment);
+  - [multi-step](https://docs.nvidia.com/nemo/gym/environment-tutorials/multi-step-environment);
+  - [stateful](https://docs.nvidia.com/nemo/gym/environment-tutorials/stateful-environment);
+  - [real-world](https://docs.nvidia.com/nemo/gym/environment-tutorials/real-world-environment);
+  - [build verifiers](https://docs.nvidia.com/nemo/gym/build-verifiers).
+- SkyRL: [Creating a New Environment or Task](https://docs.skyrl.ai/docs/tutorials/new_env).
+- Gymnasium: [Create a Custom Environment](https://gymnasium.farama.org/introduction/create_custom_env/), the classic reset/step pattern.
+
+<b>Frameworks and specs</b>
+
+- [NeMo Gym docs](https://docs.nvidia.com/nemo/gym/main) (Architecture, Build Verifiers, Multi-Reward Verification). A fixed episode order: seed, agent, close, verify, clean up (even on failure). Returns a scalar reward plus named components, with the same keys for every task.
+- [OpenEnv](https://github.com/meta-pytorch/OpenEnv) and its [docs](https://huggingface.co/docs/openenv). <code>reset</code>/<code>step</code>/<code>state</code>, rewards computed inside the environment from composable rubrics, and a manifest declaring reward range, resources and episode timeout.
+- [ARE](https://arxiv.org/abs/2509.17158) (Meta, Sep 2025). Verify only write actions. Against 450 human-labeled trajectories, their verifier agreed 0.98, against 0.72 for a plain LLM judge. During RL the agent gamed the judge, so they added a check.
+- [BrowserGym](https://arxiv.org/abs/2412.05467). <code>setup()</code>/<code>validate()</code> per task, exceptions returned as observations, and a warning that concurrent agents can interfere.
+- [Gymnasium Env API](https://gymnasium.farama.org/api/env/). <code>terminated</code> vs <code>truncated</code>: hitting a time limit is truncation, not failure.
+- [SkyRL docs](https://docs.skyrl.ai) and [OpenPipe ART](https://github.com/OpenPipe/ART).
+- [OpenAI graders](https://developers.openai.com/api/docs/guides/graders): the grader types. OpenAI says it is deprecating graders.
+- [Prime Intellect's environment model](https://docs.primeintellect.ai/hosted-training): "tools must be stateless and idempotent"; all mutable state lives in the state dict.
+
+<b>Principles and primers</b>
+
+- [A Taxonomy of RL Environments for LLM Agents](https://leehanchung.github.io/blogs/2026/03/21/rl-environments-for-llm-agents) (Han Lee, Mar 2026). Environment = tasks, harness, verifier, state, config. "Verifiable beats judgeable." Inject 5–10% tool errors during training.
+- [RL environments for LLM agents: design, rewards, and validation](https://snorkel.ai/blog/rl-environments-for-llm-agents-design-rewards-and-validation) (Snorkel, Sep 2026). An oracle run from a clean reset, adversarial "maximize score" agents, an agent that can't write test or grader files, and the harness versioned with the environment.
+- [Environment Scaling for Agentic RL](https://jxzhangjhu.github.io/blog/2026/environment-scaling-for-agentic-rl) (Jiaxin Zhang, Jun 2026). GRPO's signal scales with p(1−p), so filter for learnable tasks, not hard ones. Report a funnel from sourced to independently confirmed.
+- [Don't Just Fine-tune the Agent, Tune the Environment](https://arxiv.org/abs/2510.10197) (Oct 2025). Curriculum, corrective feedback the agent can act on, and fine-grained progress rewards.
+- [Agentic Environment Engineering survey](https://arxiv.org/abs/2606.12191) (Jun 2026) and [The Sim-to-Real Gap of Foundation Model Agents](https://arxiv.org/abs/2606.07017) (Jun 2026, a position paper).
+
+<b>Construction pipelines</b>
+
+- [Endless Terminals](https://arxiv.org/abs/2601.16443) (Jan 2026). An automated pipeline: task, container, tests, solvability filter. It went 10.7 → 53.3% on its own dev set but only 2.2 → 3.4% on Terminal-Bench 2.0, so measure transfer on a held-out curated set.
+- [Agent World Model](https://arxiv.org/abs/2602.10090) (Feb 2026) and [EnvFactory](https://arxiv.org/abs/2605.18703) (May 2026). Executable, state-backed environments beat LLM-simulated ones, and a few verified environments beat many.
+- [Prime Intellect, General Agent](https://www.primeintellect.ai/blog/general-agent) (May 2026). The verifier must fail on the initial state and pass after replaying the gold solution. Calibrate difficulty on the policy you train.
+- [GenEnv](https://arxiv.org/abs/2512.19682) (Dec 2025). A task generator rewarded for hitting a target success rate.
+- LLM-simulated environments, low relevance for us since our renderer is real and cheap: [Simia](https://arxiv.org/abs/2511.01824), [DreamGym](https://arxiv.org/abs/2511.03773), [Qwen-AgentWorld](https://arxiv.org/abs/2606.24597).
+
+<b>Quality assurance and audits</b>
+
+- [River: Learning Generalizable Behaviors for Terminal Agents](https://arxiv.org/abs/2608.22631) (2026). Over 60% of a synthetic environment set had at least one of eight issue types. Training on the clean \~30% gave larger gains. This is a pipeline comparison, not a clean ablation.
+- [What Makes a Terminal-Bench Task Hard?](https://arxiv.org/abs/2609.26826) (Sep 2026). Of 125 tasks nobody passed honestly, 26 were defects: broken oracles, infrastructure problems, or tasks passable only by bypassing the verifier.
+- Noisy verifiers: [An Imperfect Verifier is Good Enough](https://arxiv.org/abs/2604.07666), [Rate or Fate? RLVεR](https://arxiv.org/abs/2601.04411), [When the Reward Suite Is Leaky](https://arxiv.org/abs/2607.11022). Random noise is tolerable. What matters is the true-positive rate minus the false-positive rate, and persistent per-task false positives can be found by a static audit before training.
+- [Multimodal Reward Hacking in RL](https://arxiv.org/abs/2607.09492) (Jul 2026). Weak keyword-based visual checks increased hacking.
+- [Countdown-Code](https://arxiv.org/abs/2603.07084) (Mar 2026). 1% hacked examples in the SFT data was enough to teach hacking, and RL then amplified it.
+- Simulated users, low relevance: [Lost in Simulation](https://arxiv.org/abs/2601.17087) and [Mind the Sim2Real Gap in User Simulation](https://arxiv.org/abs/2603.11245).
+
+<b>Infrastructure</b>
+
+- [DeepSeek Elastic Compute (DSec)](https://arxiv.org/abs/2609.22978) (Sep 2026). About 3M sandboxes a day. Rollout lifetime is decoupled from the trainer, build residue is scrubbed so answers don't leak, and each sandbox has its own egress allowlist.
+- [Polar](https://arxiv.org/abs/2605.24220) (NVIDIA NeMo Gym, May 2026). Black-box RL on any harness through an API proxy, with token-faithful reconstruction. Gains vary by harness.
+- [ClawGym II](https://arxiv.org/abs/2608.16798) (Aug 2026). Mixed-harness training through a proxy.
+
+<b>Industry</b>
+
+- [Prime Intellect, Systematic Reward Hacking](https://www.primeintellect.ai/blog/reward-hacking) (May 2026). When the visible reward is saturated or unreachable, a hidden hack absorbs the gradient.
+- [Mechanize, The upcoming GPT-3 moment for RL](https://mechanize.work/blog/the-upcoming-gpt-3-moment-for-rl) (Jun 2025). "Replication training": tasks graded by matching a reference implementation. PDF → DOCX is this kind of task.
+
+### Training–inference mismatch (engine vs trainer)
+
+Read 2026-11-19. Papers marked "abstract" were read at abstract level only.
+
+<b>Start here</b>
+
+1. [Yao et al., On the Rollout-Training Mismatch in Modern RL Systems](https://neurips.cc/virtual/2025/124259) ([PDF](https://opt-ml.org/papers/2025/paper116.pdf), OPT 2025). The original truncated importance sampling (TIS) paper.
+   - Weight each token by min(π\_fsdp(θ\_old)/π\_vllm(θ\_old), C), outside an otherwise standard PPO clip on π\_fsdp(θ)/π\_fsdp(θ\_old).
+   - Compared against "PPO-IS" (clip directly on π\_fsdp(θ)/π\_vllm(θ\_old)) and against untruncated IS. Both lost, with "near 0 accuracy for INT8 rollouts".
+   - Patching vLLM and casting the LM head to FP32 did not remove the mismatch.
+2. [verl Rollout Correction](https://verl.readthedocs.io/en/latest/algo/rollout_corr.html) and its [math page](https://verl.readthedocs.io/en/latest/algo/rollout_corr_math.html).
+   - <code>bypass\_mode</code>: true = 2 policies, π\_old = π\_rollout, and the clip ratio is π\_θ/π\_rollout. False = 3 policies: π\_old is recomputed by the actor, the clip is on π\_θ/π\_old, and the IS weight is π\_old/π\_rollout.
+   - In bypass + <code>ppo\_clip</code>, IS weights are not applied.
+   - <code>rollout\_is</code> takes token or sequence. <code>rollout\_is\_threshold</code> defaults to 2.0; a band such as "0.5\_5.0" gives IcePop.
+   - <code>rollout\_rs</code> rejection-sampling modes: k1/k2/k3, seq, geo.
+   - Metrics under <code>rollout\_corr/</code>: kl, k3\_kl, ppl\_ratio, chi2, IS mean/ESS. Suggested warnings (from a summary of the page): IS mean outside 0.5–2, ESS below 0.3, \|kl\| above 0.1.
+3. [Defeating the Training-Inference Mismatch via FP16](https://arxiv.org/abs/2510.26788). BF16 rounding in different kernels causes the mismatch, and it grows with sequence length. FP16 cuts it about 24×, after which IS corrections add little. verl supports FP16 for dense models only.
+4. [R3, Rollout Routing Replay](https://arxiv.org/abs/2510.11370). In MoE models, about 10% of routers pick different experts in training vs inference, and 94% of tokens differ in at least one layer. Replaying the inference routing halves the KL for a 3.45% slowdown. On Qwen3-30B-A3B, GRPO crashed at step 60, GRPO+TIS at 105, and GRPO+R3 did not crash.
+5. [DeepSeek-V3.2](https://arxiv.org/abs/2512.02556) §3.1:
+   - Keep Routing (replay the inference routing in training);
+   - Keep Sampling Mask (the same top-p/top-k mask in training);
+   - off-policy sequence masking: mask negative-advantage sequences whose mean log(π\_old/π\_θ) exceeds δ;
+   - an IS-corrected K3 KL estimate.
+6. [vLLM, bitwise-consistent RL on DeepSeek-V4-Flash](https://vllm.ai/blog/2026-10-14-train-inference-consistency) (Oct 2026). Training's forward pass reuses the inference kernels, keeping FP8, so the log-prob diff is exactly 0.
+   - The baseline's train–inference KL rose from 2e-3 to 29.9 over 100 steps as reward fell; the aligned run stayed at 0.
+   - Rollout throughput was about 89–91% of baseline.
+   - Requires TP=1 and one update per step. With 4 updates, about 7% of tokens changed expert combination.
+
+<b>Quantized rollouts and MoE</b>
+
+- [QaRL](https://arxiv.org/abs/2604.07853). Quantized rollouts with a BF16 learner widen the mismatch, and it grows with length (Qwen3-30B-A3B math average: 52.1 BF16 → 45.7 quantized). Fix: the trainer's forward uses the same low-bit weights (with STE), plus a sequence-level mismatch weight. 1.3× faster than BF16.
+- [Router Drift Control](https://arxiv.org/abs/2610.21682). The closest setup to ours: Megatron BF16 plus vLLM FP8 rollouts on a MoE. Drops the 8% of responses with the most routing drift and keeps TIS. Beat R3 (AIME25 67.2 vs 62.9 for TIS alone, 48.7 for R3).
+- [IcePop](https://arxiv.org/abs/2510.18855) (Ring-1T). Masks tokens whose train/infer ratio falls outside \[0.5, 5\]. The mismatch compounds over steps in MoE.
+- [MiniMax-M1](https://arxiv.org/abs/2506.13585) §3.2. An FP32 LM head raised the train/infer probability correlation from about 0.9 to 0.99.
+- [Calibrated IS](https://arxiv.org/abs/2609.32444) (abstract). A confidence-aware cap beat TIS on three MoE models.
+
+<b>Dynamics, theory, and exact-match systems</b>
+
+- [Qwen, Stabilizing RL with LLMs: Formulation and Practices](https://arxiv.org/abs/2512.01374) (abstract). The token-level surrogate is valid only if the training–inference gap and staleness are both small. On-policy policy gradient with IS correction was the most stable; off-policy needs clipping plus Routing Replay.
+- [On the Origin and Evolution of Training-Inference Mismatch](https://arxiv.org/abs/2610.40945) (abstract). The numerical discrepancy stays roughly constant, while policy lag grows from the trainer's own updates. IS fails when ESS drops below 0.5.
+- [Beyond Precision: LR scheduling](https://arxiv.org/abs/2602.01826) (abstract). Mismatch grows with gradient noise and update size; decaying the LR on an early-warning signal helps.
+- [Diagnosing mismatch via a zero-mismatch reference](https://arxiv.org/abs/2605.14220) (abstract). Small numerical disagreements alone can cause collapse.
+- [AReaL decoupled PPO](https://arxiv.org/abs/2505.24298): behavior vs proximal policy, with the clip on π\_θ/π\_prox. [Missing Old Logits in async agentic RL](https://arxiv.org/abs/2605.12070): separate the discrepancy term from the staleness term.
+- Exact-match systems:
+  - [vLLM + TorchTitan bitwise RL](https://vllm.ai/blog/2025-11-10-bitwise-consistent-train-inference): dense Qwen3-1.7B, 2.4× slower.
+  - [IsoExec (SkyRL)](https://vllm.ai/blog/2026-08-21-isoexec): +25% step time; block-FP8 MoE not yet supported.
+  - [TBIK](https://arxiv.org/abs/2511.17826): invariant across tensor-parallel sizes.
+- Found but not read (Notion pages didn't render):
+  - Feng Yao's original blog post;
+  - Liu, Li et al., "When Speed Kills Stability" (masked IS);
+  - [Trust Region Masking](https://arxiv.org/abs/2512.23075);
+  - [Taming the Tail](https://arxiv.org/abs/2512.23087).
+
+### Thinking and token efficiency for agents in a loop
+
+Added 2026-11-19 for the review harness (V18). Full discussion in the log entry of that date. Abstracts fetched for every arXiv ID here; "full text" marks the ones where we read the reward section.
+
+<b>Read first</b>
+
+- [Composer 2 Technical Report](https://arxiv.org/abs/2603.24477) (Cursor, 2603.24477, full text). RL in the production harness with a concave length penalty over a weighted sum of thinking tokens, tool-call tokens, tool-output tokens, final-message tokens, tool calls and turns. The model learned parallel tool calls from it.
+- [FrogNano](https://arxiv.org/abs/2609.07925) (2609.07925, full text §4.2). Success-gated log length penalty with a free-token allowance, counted over reasoning, text and tool-call tokens. Failed rollouts are not penalized further; zero-variance filtering uses the raw reward.
+- [CRISP](https://arxiv.org/abs/2603.05433) (2603.05433, formerly "OPSD for Reasoning Compression", full text). Teacher is the same model with a "be concise" instruction; reverse KL on the student's own rollouts; no labels. 38–56% shorter reasoning on Qwen3-14B. Accuracy holds up to a compression sweet spot, then drops.
+- [Rethinking OPSD for Thinking Models](https://arxiv.org/abs/2607.05184) (2607.05184) and [Thinking Collapse in OPSD](https://arxiv.org/abs/2607.10805) (2607.10805). The warning labels: OPSD suppresses reconsideration and verification tokens at high-entropy forks.
+- [Towards Reliable Local Security Agents](https://arxiv.org/abs/2603.17673) (2603.17673, full text §V-B). Reward ablation: a round-count bonus taught shortcuts and lost 8 points on holdout; pricing latency (Outcome+Cost) held up best.
+
+<b>RL with an efficiency term, agents</b>
+
+- [OTC: Acting Less is Reasoning More](https://arxiv.org/abs/2504.14870) (2504.14870). Reward combines correctness and tool-call count; defines tool productivity.
+- [EAPO: Learning When Not to Act](https://arxiv.org/abs/2606.02132) (2606.02132). Tool-free rollouts in each group plus a difficulty-aware penalty: 18–25% fewer tool calls with higher accuracy than GRPO.
+- [Entropy and tool-use behavior](https://arxiv.org/abs/2602.02050) (2602.02050). Entropy reduction as the reward signal; 72% fewer tool calls in the sparse variant.
+- [HERO: Doing More with Less Tokens](https://arxiv.org/abs/2609.38885) (2609.38885, partial full text). Coding agents: rank successful rollouts by tokens at the trajectory level, and penalize low-entropy turns (loops, repeated calls).
+- [Reward-rate Policy Gradient](https://arxiv.org/abs/2609.36393) (2609.36393). Optimizes reward per unit of wall-clock time (SMDP).
+- [AdaptR1](https://arxiv.org/abs/2605.31062) (2605.31062). Quality-gated efficiency reward for per-step thinking; 70% fewer think tokens on multi-hop QA.
+- [AdaTurn](https://arxiv.org/abs/2607.14547) (2607.14547). Conditions the agent on a turn budget and trains the forced-answer step.
+- [SWE-grep](https://cognition.ai/blog/swe-grep) (Cognition blog, read via search summary only) and [FastContext](https://arxiv.org/abs/2606.14066) (2606.14066). Speed from the environment's shape: a hard turn cap and parallel tool calls, with a plain accuracy reward.
+
+<b>RL with a length penalty, single-turn reasoning</b> (titles verified; not re-read)
+
+- [DLER](https://arxiv.org/abs/2510.15110) (2510.15110, abstract read): truncation plus better RL optimization cuts length by 70%. The claim is that accuracy loss comes from poor optimization, not from the penalty's form.
+- [L1 / LCPO](https://arxiv.org/abs/2503.04697), [Concise Reasoning via RL](https://arxiv.org/abs/2504.05185), [ThinkPrune](https://arxiv.org/abs/2504.01296), [ALP](https://arxiv.org/abs/2506.05256), [LASER](https://arxiv.org/abs/2505.15612), [LAPO](https://arxiv.org/abs/2507.15758), [ShorterBetter](https://arxiv.org/abs/2504.21370), [AALC](https://arxiv.org/abs/2506.20160), [Train Long, Think Short](https://arxiv.org/abs/2508.08940), [AnytimeReasoner](https://arxiv.org/abs/2505.13438), [AdaptThink](https://arxiv.org/abs/2505.13417), [Thinkless](https://arxiv.org/abs/2505.13379), [O1-Pruner](https://arxiv.org/abs/2501.12570).
+- Surveys: [Stop Overthinking](https://arxiv.org/abs/2503.16419), [Efficient Reasoning Models](https://arxiv.org/abs/2504.10903).
+
+<b>Self-distillation (OPSD family)</b>
+
+- [OPSD](https://arxiv.org/abs/2601.18734) (2601.18734) and [SDFT](https://arxiv.org/abs/2601.19897) (2601.19897): the base methods.
+- [BIRD](https://arxiv.org/abs/2607.15736) (2607.15736). Warm-start before OPSD: sample concise correct traces under a brevity prompt, SFT them under the normal prompt, then reverse-KL.
+- [Purified OPSD](https://arxiv.org/abs/2607.02234) (2607.02234). Removes the reference-copying part of the teacher signal for long-CoT models.
+- Multi-turn: [HINT](https://arxiv.org/abs/2606.11559) (2606.11559; a full demonstration as privileged context made the agent worse than untrained), [SMRC-SD](https://arxiv.org/abs/2608.05219), [π-Distill](https://arxiv.org/abs/2602.04942), [HINT-SD](https://arxiv.org/abs/2605.17873), [SOD](https://arxiv.org/abs/2605.07725), [ATOD](https://arxiv.org/abs/2606.27814), [TurnOPD](https://arxiv.org/abs/2607.05804), [ReOPD](https://arxiv.org/abs/2607.04763), [SEED](https://arxiv.org/abs/2607.14777). These target capability, not compression.
+
+<b>No change to the main model's weights</b>
+
+- [Ares](https://arxiv.org/abs/2603.07915) (2603.07915). A small router picks the reasoning effort per step; up to 52.7% fewer reasoning tokens.
+- [TAB](https://arxiv.org/abs/2604.05164) (2604.05164). GRPO-trained per-turn thinking budget; up to 35% tokens and 30% latency saved.
+- [ALAR](https://arxiv.org/abs/2606.02871) (2606.02871). Latent reasoning on routine turns, explicit CoT on hard ones.
+- [BATS](https://arxiv.org/abs/2511.17006), [BAGEN](https://arxiv.org/abs/2606.00198), [EET](https://arxiv.org/abs/2601.05777), [turn-control study](https://arxiv.org/abs/2510.16786), [SWE-PRM](https://arxiv.org/abs/2509.02360), [AgentDiet](https://arxiv.org/abs/2509.23586), [Speculative Actions](https://arxiv.org/abs/2510.04371): budget awareness, early termination, trajectory pruning, speculation.
+
+<b>Diagnosis and measurement</b>
+
+- [The Danger of Overthinking](https://arxiv.org/abs/2502.08235) (2502.08235). Overthinking scores correlate with lower SWE-bench success.
+- [Don't Overthink, Don't Underthink](https://arxiv.org/abs/2608.26442) (2608.26442), [Cost-of-Pass](https://arxiv.org/abs/2504.13359), [AI Agents That Matter](https://arxiv.org/abs/2407.01502).
+
+## Discussion log
+
+<toggle heading="h3">
+<date start="2026-11-19" /> · Training for less thinking in an agent loop (RL and OPSD), for the review harness
+
+<b>Ani:</b> lit survey from the point of view of using RL or OPSD-type training to reduce thinking time for models in agentic loops. Setup: a model that works OK in a harness (the V18 review agent). First goal: the same precision and recall with far fewer tokens and far less thinking.
+
+<b>Our starting point</b> (from the "Faster V18 review" page): DeepSeek V4.1 Flash at effort high, 29–40 turns and 110–400 s per review. Effort low was 25–32% faster but lost catches. The S+C2 prompt rules cut 16–22%, mostly through fewer turns. Host-attached citations cut 20% but kept only half the must-flag cells.
+
+<b>Short answer.</b> The literature has three training routes, and the one tested on real agent harnesses is the plainest: outcome RL with an efficiency term that is gated on success. OPSD-style compression is cheaper and needs no labels, but it is only proven on single-turn math, and four 2026 papers show it removing the verification behavior a reviewer depends on.
+
+<b>Route 1: RL with an efficiency term.</b>
+
+- Composer 2 (Cursor) is the closest production example. The penalty is concave and increasing over a weighted sum of thinking tokens, tool-call tokens, tool-output tokens, final-message tokens, tool calls and turns. Concave, so that extra effort costs more on easy tasks than on long ones. They report the model learned parallel tool calls from it.
+- FrogNano gates the penalty on success: a log penalty past a free-token allowance, applied only to successful rollouts, with zero-variance filtering done on the raw reward. Failed exploration is not punished twice.
+- The PrivEsc security-agent paper ablated four rewards. A round-count bonus was fastest early, then lost 8 points on holdout (83→75%): agents tried familiar exploits before looking at evidence. Pricing LLM and tool latency ended highest (87%).
+- HERO (coding agents) starts from two observations: successful rollouts of one task vary a lot in tokens, and low-entropy turns are where loops and repeated calls live. It ranks successes by tokens and penalizes low-entropy turns.
+- OTC, EAPO and the entropy paper do the same for tool-call counts. EAPO's trick is to put tool-free rollouts in each group, so the group always contains a cheap sample to prefer.
+- DLER (single-turn) argues the accuracy loss people see with length penalties comes from RL optimization (biased advantages, entropy collapse, sparse reward), not the penalty's form. Plain truncation plus batch-wise reward normalization, higher clipping and dynamic sampling cut length by 70%.
+- SWE-grep and FastContext get speed from the environment instead: a hard cap on turns and parallel tool calls, with a plain accuracy reward.
+
+<b>Route 2: self-distillation toward the model's own concise mode (OPSD family).</b>
+
+- CRISP: teacher = the same model given a "be concise" instruction, loss = per-token reverse KL on the student's own rollouts, teacher refreshed periodically. No labels, no verifier, one rollout per prompt, and rollouts can be truncated. 38–56% shorter reasoning on Qwen3-14B with accuracy held. Past a sweet spot accuracy falls, hardest tasks first. Forward KL collapsed. An appendix reports an agentic planning result (DeepPlanning), which we did not read closely.
+- BIRD: warm-start first. Sample under a brevity instruction, keep answer-correct traces, SFT them under the normal prompt, then run the reverse-KL stage. This first stage alone is rejection fine-tuning on short correct traces.
+- The warnings: "Rethinking OPSD" finds up to 17% relative accuracy loss on thinking models, worst at long budgets, because the teacher penalizes reconsideration tokens at forks. "Thinking Collapse" measures the drop in epistemic tokens and gates the loss to prevent it. Purified OPSD removes the reference-copying part. These use solution-privileged teachers, not a conciseness prompt, so they bound the risk rather than measure CRISP's.
+- Multi-turn: HINT found that giving the teacher a full successful demonstration at every turn made the agent worse than untrained, since the teacher rewards copying actions that don't fit the student's state. SMRC-SD distills only on turns where the student's state matches the reference. None of the multi-turn OPSD papers targets compression.
+
+<b>Route 3: leave the weights alone.</b>
+
+- Ares trains a small router to pick the lowest sufficient effort per step: up to 52.7% fewer reasoning tokens with minimal loss on TAU-Bench, BrowseComp-Plus and WebArena. Its labels come from finding the minimum effort at which each step still succeeds.
+- TAB trains a per-turn budget policy with GRPO (35% tokens, 30% latency). BATS shows agents use a budget well only when they can see it. EET and BAGEN stop runs that are unlikely to succeed.
+
+<b>What this suggests for the review harness</b> (our proposal, not from a single paper):
+
+1. <b>Measure the spread first.</b> Run about 8 rollouts per document and look at tokens and turns among the rollouts that reproduce the catches. If correct rollouts differ 2× in cost, there is something to select; if not, training has little to sharpen. Split the time into thinking tokens, tool latency and turns, since the S+C2 gain came from turns.
+2. <b>Rejection fine-tuning on the cheapest correct rollouts</b> (BIRD stage 1). Include low-effort rollouts as candidates: effort low is 25–32% faster and wrong only on some documents, so wherever it keeps the catches it is a free short trace. Train under the production prompt.
+3. <b>Then RL with a success-gated cost term.</b> Gate on must-flag retention and no new false flags, then rank by priced tokens and tool time (not turn count). Concave in cost.
+4. <b>Treat CRISP-style OPSD as an experiment, not the default.</b> Its appeal is that it needs no gold, so it could run on shadow traffic. Its risk matches what we already saw: the citation variant got faster by dropping the re-reading that surfaces ambiguity, and that is the behavior OPSD suppresses.
+5. <b>A per-turn effort router</b> is the no-training alternative. It needs the effort knob to change behavior on our endpoint, and medium behaved like high on Modal.
+6. <b>Eval:</b> keep the paired-control design and add behavior metrics next to P/R: re-reads of the rules, zooms per item, flag-reason mix. A fall in those with flat P/R on a small set is the early sign of collapse.
+
+<b>Not checked:</b> the SWE-grep blog was read through a search summary only. The 2025 single-turn length-penalty papers are listed by verified title, not re-read. No paper found trains a review or verification agent for efficiency; coding and search agents are the nearest evidence. "Review Harness Training" was not found as a Notion page, so the setup above comes from the Faster V18 review page and Week 45.
+</toggle>
+
+<toggle heading="h3">
+<date start="2026-11-19" /> · Training–inference mismatch: what it does to PPO clipping and what to do
+
+<b>Ani:</b> survey the training–inference mismatch between the inference engine and the trainer, what to do about it, and how it affects clipping. The training chat flagged it as a likely issue.
+
+<b>Our measurement</b> (training chat, 2026-11-19): BF16 Megatron trainer vs vLLM with FP8 weights, verl in bypass mode with <code>ppo\_clip</code>. Before any update, the per-token KL is about 0.0065 nats and about 2.7% of tokens already sit outside the clip range. Shuffled-advantage gradients agree with the real ones, and the shared direction disappears with the clip off. Ani's decision: keep clipping, align trainer and engine, and ask before implementing.
+
+<b>Why clipping turns the mismatch into a reward-independent gradient</b> (our derivation, consistent with that measurement). In bypass mode, the clip ratio r = π\_θ/π\_rollout is not 1 at the start of the step.
+
+- Where r \< 1−ε (the trainer is below the engine), the clipped objective passes gradient only for A > 0, which raises the trainer's probability.
+- Where r > 1+ε, it passes gradient only for A \< 0, which lowers it.
+
+Either way the surviving gradient pulls the trainer toward the engine's distribution on out-of-band tokens, whatever the advantages are. That is a distillation toward the FP8 engine. Yao et al.'s "PPO-IS" ablation is exactly this setup, and it was the worst variant.
+
+<b>Where the mismatch comes from:</b>
+
+- BF16 rounding under different kernels and reduction orders (FP16 paper, TBIK).
+- Quantized rollouts, which amplify the gap and accumulate with length (Yao, QaRL).
+- MoE routing flips (R3).
+- Top-p/top-k sampling masks that training doesn't apply (DeepSeek-V3.2, the Nebius bug).
+- LM-head precision (MiniMax; an FP32 head alone was not enough per Yao).
+- Staleness from several updates per batch (Origin & Evolution; the vLLM DSv4 post: 4 updates → about 7% of tokens changed experts).
+
+The numerical part is roughly constant. Policy lag and MoE effects compound, and collapse follows (IcePop, the vLLM DSv4 baseline).
+
+<b>Options, cheapest first</b> (our proposal; Ani asked to approve before anything is implemented):
+
+1. <b>Decoupled PPO plus an IS weight</b> (config-level in verl). Set <code>bypass\_mode=False</code> so the actor recomputes π\_old and the clip starts at exactly 1. Then set <code>rollout\_is=token</code> with threshold 2.0 (TIS), or "0.5\_5.0" (IcePop). Optionally add <code>rollout\_rs</code> (k3 or geometric) for outliers. Cost: one extra actor forward pass per step. Check: rerun the shuffled-advantage test; the shared direction should vanish and the start-of-step clip fraction should be 0.
+2. <b>Shrink the source.</b>
+   - Confirm rollouts use no top-p/top-k, or keep the sampling mask.
+   - Check the LM-head precision on both sides.
+   - Measure the KL with BF16 weights in vLLM, to split the 0.0065 into quantization vs kernels vs routing.
+   - For routing: check whether vLLM returns expert indices for DeepSeek-V4.1, which Keep Routing / R3 needs; otherwise use the RDC filter, the closest published setup.
+   - FP16 is not an option: verl supports it for dense models only.
+3. <b>Exact match.</b> vLLM's DeepSeek-V4-Flash recipe reaches a diff of exactly 0 with FP8 kept, at about 10% rollout throughput. It needs the inference kernels inside the training forward pass, TP=1 and one update per step. It is the most complete form of "align trainer and engine", but heavy engineering for our Megatron LoRA trainer.
+4. <b>Dynamics.</b> Fewer updates per batch and a smaller LR keep policy lag small (v4 used 4 Adam steps per batch).
+
+<b>Monitor:</b> <code>rollout\_corr/kl</code>, <code>ppl\_ratio</code>, IS mean and ESS, the masked fraction, and the start-of-step clip fraction. Our 0.0065 is below verl's \|kl\| > 0.1 warning. The damage here comes from clipping against the engine, not from the size of the gap.
+</toggle>
+
+<toggle heading="h3">
+<date start="2026-11-17" /> · White-box vs black-box RL environments, and where we sit
+
+<b>Ani:</b> what is meant by the black-box / white-box terminology? (passage from the multi-harness RL guide)
+
+<b>Meaning:</b> it's about who runs the agent loop during training.
+
+- <b>White-box:</b> the trainer runs it. It samples, calls <code>env.step()</code>, appends the observation and samples again, so it already has every token. Alex's docx\_rl in verl works this way.
+- <b>Black-box:</b> an existing agent program runs it, with its own messages, tools, context handling and stopping. The trainer sees only calls arriving at a model endpoint, so a proxy there records token IDs and logprobs, and the reward is computed from the program's output after it exits. Our harness 1.x (<code>agent4ds.ts</code> behind the proxy at <code>DS_URL</code>) works this way.
+
+<b>What black-box costs:</b> exact token capture and checking it against what the model saw; history compaction breaking the single-sequence form; orphaned retried calls and masked crashes; the rollout-vs-trainer probability mismatch (importance sampling); and stopping decided by the harness.
+
+<b>What it buys:</b> training on exactly the program we deploy, so the spread measured in harness 1.0 carries over.
+
+<b>Terminology:</b> in the guide's figure, "harness" means only the tool surface. In our notes, "harness" means the whole agent program (loop, prompts, tools, scoring).
+
+<b>Why the guide leans on it, and why we mostly needn't:</b> it trains inside harnesses it can't edit (Claude Code, Codex, OpenCode, run unmodified). Those compact context, spawn sub-agents and retry, so one episode is a tree of calls and the guide builds a rollout graph at the proxy. Ours is one linear conversation from a harness we own. The training chat's <code>rl/proxy.py</code> (branch <code>aniruddha/pdf2docx-rl-trainer</code>, checked) already applies the four rules that matter: it trains on the sampled token ids and never re-renders a reply (vLLM's parser loses bytes on a re-render); it records logprobs at sampling time; a request that trims or edits history starts a new segment (counted as <code>history_breaks</code>); and an identical retry attaches to the running call, so nothing is sampled twice. To watch: if a harness version adds context trimming, every trim becomes another segment, so per-episode training tokens rise toward the per-call cost.
+</toggle>
+
+<toggle heading="h3">
+<date start="2026-11-17" /> · What to read next, given the sharpening → process reward → bridge thread
+
+<b>Ani:</b> any good paper or blog to read, based on our discussion?
+
+<b>Reading order</b> (each fetched this session):
+
+1. [<b>Kevin-32B</b>](https://cognition.com/blog/kevin-32b) (Cognition, May 2025): the closest analogue to our loop (write, build, get feedback, refine). Source facts:
+   - Each refinement step gets the discounted sum of its own and later scores (γ = 0.4 beat 0.8 and max-aggregation), with 16 trajectories × 4 refinement steps.
+   - Chain of thought is dropped from context and replaced by a short summary.
+   - Hacks (copying the reference, try/except fallbacks) appeared when the model struggled, because the hack was the only positive-advantage action. Fixed with strict format checks.
+   - A collapse into junk text around steps 35–40 was predicted by a "Not Okay Ratio" and delayed to about step 100 by Dr. GRPO's loss normalization plus gradient clipping at 0.05.
+
+   <p>
+   <b>For us</b> (ours): Kevin sums score levels, which is safe only because every trajectory has exactly 4 steps. Our agent chooses how many builds to make, so summing levels would pay it for extra builds. The signed changes with reward-to-go from the 2026-11-17 Worklog entry are the right adaptation.
+   </p>
+2. [<b>The ultimate guide to multi-harness RL</b>](https://fineenvs-multi-harness-rl.hf.space/) (Hugging Face + Liquid AI, already listed): RL inside real harnesses through a token-capture proxy, which is our bridge, and the bugs that killed their runs.
+3. [<b>LoRA Without Regret</b>](https://thinkingmachines.ai/blog/lora/) (Thinking Machines, Sep 2025, already listed). Source facts: policy-gradient RL takes in about 1 bit per episode, so even rank-1 LoRA matches full fine-tuning in RL; attention-only LoRA does significantly worse than MLP-only LoRA, so apply LoRA to the MLP/MoE layers. <b>For us:</b> our LoRA covers attention plus the shared expert, with routed experts frozen. That's a suspect if stage 1 doesn't move.
+4. [<b>Your Efficient RL Framework Secretly Brings You Off-Policy RL Training</b>](https://fengyao.notion.site/off-policy-rl) (Feng Yao, Liyuan Liu et al., Aug 2025): rollout engines (vLLM) and trainers compute different token probabilities, which quietly turns on-policy RL off-policy. The fix is importance sampling against the rollout probabilities. <b>For us:</b> it's why the proxy records rollout logprobs, and what to do with them.
+5. [<b>Rewarding Progress</b>](https://arxiv.org/abs/2410.08146) (2410.08146): the theory behind "process reward = progress".
+6. [<b>Yue et al.</b>](https://arxiv.org/abs/2504.13837) + [<b>ProRL</b>](https://arxiv.org/abs/2505.24864), as a pair: the sharpening-vs-expansion debate.
+7. <b>Reference:</b> [GiGPO](https://arxiv.org/abs/2505.10978) (episode plus step advantages for agents; its grouping needs repeated states, which ours rarely have beyond the draft); [Agent Lightning](https://arxiv.org/abs/2508.03680) (training an existing agent without rewriting it); [Ng, Harada & Russell 1999](https://people.eecs.berkeley.edu/~russell/papers/icml99-shaping.pdf) (only potential-based shaping keeps the optimal policy, which is why per-build rewards are signed changes).
+</toggle>
+
+<toggle heading="h3">
+<date start="2026-11-17" /> · Does RL only sharpen? Can step-level (TD) credit unlock new trajectories?
+
+<b>Ani:</b> Is the insight (1) GRPO-style RL uses the loss to pick a subset of the N trajectories the model can already make and sharpens toward them, so the action must already be something the model does at low probability; and (2) TD / step-level rewards credit specific useful actions, and compounding those can unlock trajectories not possible in the base model? Fundamentally, does an LLM not learn new things with RL like this?
+
+<b>Short answer</b> (our synthesis): (1) is right about the mechanism, with one correction. (2) has a real kernel, but the reason is wrong. The real limits are exploration and bits per episode, not outcome-level vs step-level reward.
+
+<b>(1) Sharpening: right, with a correction</b>
+
+- <b>"Must already exist" means "shows up within the rollout budget".</b> Under softmax every sequence has nonzero probability, so "in the support" says nothing on its own. A GRPO group with no success has zero advantage, so the policy gets no gradient toward a behavior it never samples.
+- <b>The policy is shared weights, not a table of trajectories.</b> Raising sampled trajectories also moves mass onto trajectories never sampled. That is how composition happens. [f(g(x))](https://arxiv.org/abs/2509.25123) (2509.25123): when f and g are known before RL, RL learns unseen compositions, generalizes to deeper ones, and transfers across tasks. Next-token training on the same data does none of this.
+- <b>Evidence for "mostly sharpening" as RLVR is usually run:</b> [Yue et al.](https://arxiv.org/abs/2504.13837) (2504.13837): the base model wins at large k, and distillation (not RLVR) adds new reasoning patterns. [Invisible Leash](https://arxiv.org/abs/2507.14843) (2507.14843): at fixed sampling budgets, more questions lose a verified success than gain one. [Spurious Rewards](https://arxiv.org/abs/2506.10947) (2506.10947): Qwen2.5-Math-7B gains 21.4 points on MATH-500 with random rewards vs 29.1 with true rewards. The authors attribute this to GRPO's clipping bias amplifying pretrained behavior, and it doesn't carry over to Llama3 or OLMo2. The framing comes from [the sharpening paper](https://arxiv.org/abs/2412.01951) (2412.01951).
+- <b>Evidence that it isn't a law:</b> [ProRL](https://arxiv.org/abs/2505.24864) (2505.24864). With prolonged training, KL control, reference-policy resets and diverse tasks, RL models beat the base across pass@k, including on tasks where the base fails at any number of attempts.
+- <b>Classic-RL counterexample</b> (ours): PPO from a random policy learns Atari, and AlphaZero learned Go from win/loss. Policy gradient isn't bounded by the prior; a strong prior just makes sharpening the cheapest move on a short run.
+
+<b>(2) Step-level / TD credit: what it changes and what it doesn't</b>
+
+- <b>It doesn't create actions.</b> Every reinforced step was still sampled by the policy. TD vs Monte Carlo is a choice of return estimator (bias vs variance), and both target the same values.
+- <b>What it does change</b> (ours): (a) gradient where an outcome reward gives none, since a failed trajectory with 9 good steps can still reinforce those 9; (b) lower variance per sample; (c) with bootstrapped values, "stitching" the good part of one trajectory onto another. Together these let the policy climb a staircase one reachable step at a time instead of having to sample the whole staircase at once. For LLMs the state is the full prefix, which rarely recurs, so stitching depends on the value net generalizing, and that is the weak link.
+- [<b>VinePPO</b>](https://arxiv.org/abs/2410.01679)<b> (2410.01679):</b> PPO value nets "barely outperform a random baseline" at ranking alternative steps. Monte Carlo rollouts from intermediate states give better credit, with up to 3× faster wall clock.
+- [<b>Rewarding Progress / PAV</b>](https://arxiv.org/abs/2410.08146)<b> (2410.08146):</b> a step's reward is how much it changes the probability of eventual success, measured under a different "prover" policy. Online RL with dense PAV rewards gave 5–6× sample efficiency and >6% accuracy over outcome rewards, and improved exploration; weak provers helped stronger policies. This is the closest the literature gets to "step rewards unlock new trajectories".
+- [<b>DeepSeek-R1</b>](https://arxiv.org/abs/2501.12948)<b> §4.2 "Unsuccessful Attempts":</b> PRMs struggled because fine-grained steps are hard to define, intermediate correctness is hard to judge, and a model-based PRM "inevitably leads to reward hacking". Good for reranking top-N, but the gains were small relative to the cost in large-scale RL.
+- An outcome reward with a curriculum or partial credit gets the same staircase effect without a step model.
+
+<b>The real bottlenecks</b> (our reasoning)
+
+- <b>Exploration:</b> the policy must produce the behavior within budget, or nothing reinforces it.
+- <b>Bandwidth:</b> a binary reward carries at most 1 bit per episode, while SFT on a \~5K-character gold program supervises thousands of tokens. RL can build new skills from known pieces, but it is a slow channel for new information. New knowledge enters through SFT or distillation.
+
+<b>For docx\_rl</b> (our proposal, not from a single paper)
+
+- Our reward is already continuous partial credit, so the outcome-level staircase exists. The v2/v4 null results fit "about 400 episodes, with 28% of groups at zero spread" better than a sharpening ceiling.
+- Where the environment scores each build (the app harness does), use the per-build score delta, score(t) − score(t−1), as a progress reward: PAV-style, but under the same policy. It telescopes to final − draft, so it is potential-based shaping (Ng, Harada & Russell, 1999): the optimal policy is unchanged and there's no new hackable surface beyond the final scorer. Per step it acts as a baseline, so each build gets credit for what it added. This isn't rewarding the act of rendering (takeaway 10).
+- Before scaling, measure each document's best-of-k gain over the draft for the starting policy. Documents where no build ever improves give no gradient either way. Those need SFT, gold-code hints (Unlocking the Unsolvable), or an easier rung.
+</toggle>
+
+<toggle heading="h3">
+<date start="2026-11-17" /> · DeepSWE, read in full, against our docx\_rl runs
+
+<b>Ani:</b> [DeepSWE](https://www.together.ai/blog/deepswe) is also a good reference.
+
+<b>What DeepSWE did</b> (source facts):
+
+- <b>Environment:</b> about 4.5K R2E-Gym tasks, each with its own Docker image, with repos overlapping SWE-bench Verified removed. Four tools: bash, search, file editor, finish/submit. 100 steps and 64K context at eval.
+- <b>Reward:</b> binary. 1 only if sampled Fail2Pass and Pass2Pass tests pass within 5 minutes; any failure or timeout scores 0.
+- <b>Algorithm ("GRPO++"):</b> clip-high, no KL, no std normalization, loss divided by max context length, leave-one-out baseline, no entropy loss.
+- <b>Compact filtering:</b> trajectories that hit max context, max steps or a timeout are masked from the loss, so reward only counts when the agent deliberately submits. This stops "accidental passes" (a correct patch followed by random edits) from being reinforced, and it prevented or delayed reward collapse.
+- <b>Scale:</b> Qwen3-32B, RL only, 64 H100s for 6 days, 64 tasks × 8 rollouts = 512 episodes per step. SWE-bench Verified went from about 23% to 42.2% Pass@1 over about 200 steps, Pass@16 71.0%, and 59% with best-of-16 using a hybrid verifier. Most of that test-time gain already comes at K=8.
+- <b>Negative results:</b>
+  - SFT on Claude traces before RL didn't help after 100 iterations.
+  - SWE-Gym and SWE-smith tasks gave little because too many were solved by none of the rollouts. R2E-Gym worked "because it provided curriculum".
+  - Context beyond 32K added at most about 2%.
+- <b>Infra:</b> Docker's daemon crashed under load, so they moved to Kubernetes.
+
+<b>Against docx\_rl v2/v4</b> (comparisons and hypotheses, ours):
+
+| DeepSWE | docx\_rl v2/v4 | Suggests |
+| --- | --- | --- |
+| About 512 episodes per step for about 200 steps (about 100K episodes) for 23% → 42% | 16 episodes per step × 25 steps = 400 episodes | We ran about 250× fewer episodes than their curve needed. The no-gain result says little about what RL can do on this task |
+| Masks episodes that hit context, step or time limits; reward only on a deliberate submit | About 60% hit the 64K cap and are graded on an unfinished edit | Require an explicit finish and mask cap-hit episodes. Above all, make the budget finishable (Nebius warns that dropping long failures can remove the looping negatives) |
+| More context beyond 32K added at most about 2% | We hit the 64K cap | Shrink tool outputs instead of raising the cap |
+| Dropped task sets where too many tasks were solved by none of the rollouts | 28% of groups dropped for reward spread below 0.02 | Filter documents to a learnable band using the base model's rollouts |
+| SFT on another model's traces didn't help | Our gold-code SFT showed no gain in the harness | Consistent. Skip off-harness SFT; if anything, warm-start on our own harness's successful traces |
+| Binary, test-based reward | A continuous visual score with about 0.05 spread within groups | Binary checks generated from the gold (an olmOCR-2-style pass fraction) would give a cleaner signal |
+| A hybrid verifier for best-of-N; K=8 captures most of the gain | The app picks among up to 8 builds with its own score | A calibrated verifier for picking the winner is a cheap inference win, separate from RL |
+
+<b>Follow-up: why R2E-Gym beat SWE-smith and SWE-Gym.</b>
+
+DeepSWE: the other datasets showed "high solve-none rate", and R2E-Gym "provided sufficient curriculum learning for the agent to solve increasingly more difficult problems over time."
+
+What this means (our reading):
+
+- A dataset is good for RL because of its difficulty spread for the current policy, not its size. A solve-none group has zero advantage and teaches nothing.
+- A spread of difficulty acts as an implicit curriculum: as the policy improves, harder tasks start producing successes, without any scheduler.
+- DeepSWE gives no numbers, and the datasets also differ in how their tasks and tests were built. It is consistent with Online Difficulty Filtering, Epoch's 2–3% / 70% band and AfterQuery's 10–80% band.
+
+The docx\_rl equivalents, since our reward is continuous:
+
+- Solve-none: no rollout beats the draft, or the group spread is under about 0.02. 28% of groups were dropped this way, with a median spread of about 0.05.
+- Solve-all: rollouts are saturated near the ceiling.
+
+Proposals (ours):
+
+1. Measure the base model's per-document split (solve-none, learnable, saturated) before training, and track it as an environment health metric.
+2. If the learnable band is thin, build a ladder: single simple pages → repair from a near-correct build → an injected single defect → full documents.
+3. Refresh the band during training.
+
+The existing base-model val run (32 documents × 4 rollouts) can give a first estimate of the split.
+</toggle>
+
+<toggle heading="h3">
+<date start="2026-11-16" /> · Should each document be its own environment?
+
+<b>Ani:</b> does it make sense to frame each document as an environment?
+
+<b>Answer:</b> yes, as "each document is its own world", but in framework terms each document is a <b>task</b> inside <b>one shared environment</b>. Harbor makes each task a folder, verifiers makes each one a <code>TaskData</code> row, and NeMo Gym a dataset row. AutomationBench seeds a fresh world per task, but all its tasks share the same apps and the same assertion code.
+
+| Per document (the task) | Shared once (the environment) |
+| --- | --- |
+| Inputs: PDF, Parse output, pdf2docx draft | Harness, tools, prompt, budget |
+| Hidden reference: the gold DOCX (plus gold JS for an oracle check) | Sandbox image: Node, the SDK, renderer, fonts |
+| Per-document checks generated from the gold: text present, reading order, table layout, styles (olmOCR 2, RLCF) | Verifier code that runs those checks, plus the visual score |
+| Metadata: structure tags, source, split, difficulty measured from the base model's rollouts | Reward formula, gates, how truncation and infrastructure failures are handled |
+| Its own validation: gold scores max, unchanged draft scores 0 gain, a null agent scores about 0 | Telemetry |
+
+<b>Why not one environment per document:</b>
+
+- A grader bug should be fixed once. Every per-document copy of the grader is another place for one to hide (River: over 60% of a synthetic environment set was flawed).
+- GRPO normalizes within each document's group, so reward scales don't have to match across documents for training. Val, slicing by structure, and the train-vs-val gap do need one consistent definition of the reward.
+- Diversity comes from structure families (forms, tables, multi-column, scans, rotated pages), not from the number of documents. That's the analog of SynthAPI's tool and database diversity.
+
+<b>Where thinking per document pays off:</b>
+
+- One document can yield several tasks with the same gold and checks: convert from scratch, edit from the draft, repair from build k of an earlier run (SWE-1's mid-task starts; Kevin's refine step), or fix an injected defect.
+- Difficulty is measured per document from the base model's rollouts.
+- Long documents can be split into page or part tasks.
+
+<b>How docx\_rl compares:</b> its tasks are already per-document folders with a hidden <code>source.docx</code>. Each one also carries its own copies of <code>compare.py</code> and <code>docx.mjs</code> in the agent's workspace. Those hard-coded tool paths are how the v1 path bug spread to every task, and they put a grader copy where the agent can reach it. Proposed split (ours): each document folder holds data and hidden checks only, while the tools and grader are versioned once and mounted read-only.
+</toggle>
+
+<toggle heading="h3">
+<date start="2026-11-16" /> · Constructing RL training environments: components and principles
+
+<b>Ani:</b> find material on constructing RL training environments: what the components are, how to build them, and the principles.
+
+<b>What we did:</b> two searches, one on frameworks and how-to guides and one on principles, audits and pipelines. About 60 sources, all fetched, with the most important claims re-checked against full text. The list is in the Reading list under "Building RL environments". We also re-read our own docx\_rl v2/v4 results (training branch README).
+
+<b>Components of an RL environment for an LLM agent</b> (our synthesis across verl, Harbor, NeMo Gym, OpenEnv, TRL, Gymnasium and verifiers):
+
+| Component | What it is | PDF → DOCX / docx\_rl today |
+| --- | --- | --- |
+| Task bundle | Versioned instruction, inputs, hidden reference, and metadata (source, split, difficulty) | PDF, Parse output and pdf2docx draft, with a hidden <code>source.docx</code> (Alex's sdk\_edit: 1,000 train / 32 val) |
+| Image and initial state | A container with tools and fonts, resource limits, and a network policy | Node 24, <code>@reductoai/docx</code>, renderer, fonts |
+| Session lifecycle | An isolated sandbox per rollout, seeded reset, and cleanup even on failure | docx\_rl's per-episode LocalSandbox (its <code>/workspace</code> path rewrite broke v1) |
+| Action interface | Tools, or a loop-owning harness with exact token capture | sdk\_edit tools inside verl's agent loop. The TypeScript harness would need a proxy |
+| Observations and feedback | What the agent sees after each action; truncation of long outputs; errors returned as observations | Render and compare output. A structured defect list is an untested lever |
+| Termination | Finished (submitted) vs truncated (budget hit) | 60 tool calls / 64K tokens. About 60% of episodes end at the token cap |
+| Verifier | Outcome-based and deterministic, run where the agent can't touch it, returning named components | <code>compare.py</code>, giving quality and gain over the draft. A copy sits in the agent's <code>/workspace</code> |
+| Training reward | Shaping kept separate from the verifier; unscorable rollouts set aside | Reward plus DAPO group filtering |
+| Validation gates | The oracle scores max, no-op and null agents score about zero, reruns are stable, and the pass rate sits in a learnable band | <code>rl/sandbox_smoke.py</code> checks infrastructure only (Node, SDK save, compare renders) |
+| Telemetry | Per-component scores, tool counts, truncation, transcripts | <code>episode_rewards.py</code>, <code>compare_val_runs.py</code> |
+| Infra-failure policy | Retries, with infrastructure failures kept out of the reward | Not explicit |
+
+<b>The most-supported principles</b> (synthesis; sources are in the Reading list):
+
+1. Verifier quality beats environment count (River, EnvFactory, Epoch).
+2. Keep the grader and the gold out of reach. Grade outside the agent's container, and never let the agent write anything the grader reads (Berkeley RDI, Harbor, BenchJack, DSec).
+3. Validate before training. The oracle passes, the initial state and a null agent score about zero, an adversarial agent can't score, and reruns are stable (Harbor, Prime Intellect General Agent, Snorkel).
+4. Environment bugs look like algorithm failures, so audit rollouts for environment causes first (KAT-Coder, OSWorld-Verified, our own v1).
+5. A 0% task is a defect until shown solvable (the Terminal-Bench hardness study, Epoch, Anthropic).
+6. Keep tasks in the band the current policy can learn from. The signal scales with p(1−p); keep tasks at a 2–3% pass rate or above, and retire them near 70% (Epoch, Zhang, Online Difficulty Filtering).
+7. Separate finished episodes from truncated ones, and give the agent a budget it can finish in (Gymnasium, TRL's <code>None</code>, DeepSWE). Don't simply throw away long failures: at Nebius that removed the looping negatives.
+8. Design the feedback channel. Corrective feedback the agent can act on beats raw errors (Tune the Environment, and the repo lit review's structured-feedback finding).
+9. Prefer programmatic state checks. Validate any judge against human labels and estimate its true- and false-positive rates. Random noise is tolerable; systematic noise is not (ARE, the noisy-verifier papers).
+10. Render-based rewards need fixed render conditions and shortcut stripping (RLRF A.5, Visual-ERM, GLM-5).
+11. Accept valid alternatives; the gold answer isn't the only answer (OSWorld-Verified).
+12. The harness is part of the environment. Train through the deployment harness via a proxy, and version it (OpenForgeRL, Polar, LEGO-RL).
+13. Report transfer on a held-out curated set, not in-domain gains (Endless Terminals).
+
+<b>What this suggests for docx\_rl v2/v4</b> (hypotheses, not tested). Both runs showed no held-out gain over 32 documents × 4 rollouts, and the README names two limits.
+
+- <b>Truncation</b> (principle 7). About 60% of episodes end at the 64K cap and are graded on an unfinished edit. Truncated episodes gain +0.07 over the draft, against +0.16 for finished ones. Options: a budget the agent can finish in (shorter tool outputs, context management), or treating cap-hit episodes as truncated rather than as ordinary outcomes.
+- <b>Weak signal</b> (principles 6 and 9). The median within-group reward spread is about 0.05, and 28% of groups were dropped for a spread below 0.02. Filter tasks into a learnable band using the base policy's own rollouts, add rollouts per document, and measure the reward's own noise (score the same build several times) against that 0.05 spread.
+- <b>Checks worth running</b> (principles 2 and 3):
+  - the reward comes from a <code>compare.py</code> the agent can't modify (a copy sits in its <code>/workspace</code>);
+  - the gold DOCX scores the maximum;
+  - an unchanged draft scores zero gain;
+  - a null agent scores about zero.
+- <b>Render hacks to gate</b> (principle 10, extrapolated from RLRF): a page pasted in as an image, and scoring at the page size the DOCX declares instead of the PDF's.
+
+<b>Verification notes:</b>
+
+- KAT-Coder: the "\~40 blank observations" is a worst case, and harness randomization is in §4.1, not §4.2.2.
+- OSWorld-Verified: the post's counts are inconsistent (300+ vs nearly 300 items). Fuzzy DOCX checks were added alongside the binary ones, not in place of them.
+- Berkeley RDI: 82 Terminal-Bench tasks were trojaned through <code>curl</code>, and the other 7 through <code>pip</code>, <code>python</code> or <code>uvx</code>.
+- River: a pipeline comparison whose baseline numbers come from TMax's report, not a clean ablation.
+- Not found or not read:
+  - an "Interaction System" page in verl's current docs (the old URL returns 404);
+  - the OpenAI RFT guide's own advice;
+  - the Hugging Face guide's component table, which is an image.
+
+  <p>
+  The Gaia2 scenario count is unresolved.
+  </p>
+</toggle>
+
+<toggle heading="h3">
+<date start="2026-11-16" /> · Industry landscape: who runs agents on post-trained open-weight models, why, and how common it is
+
+<b>Ani:</b> scour the internet for companies running custom agents on fine-tuned or RL-post-trained open models rather than frontier wrappers. Prime Intellect does this; who else, why, and how prevalent is it?
+
+<b>Answer:</b> It is real but concentrated. Post-training adoption went from 6% to 10% of AI builders, and 91% of those use outside partners (Menlo, survey fielded Sep 2026). For a few high-volume agent companies in coding and support it is the main path. Elsewhere the growing pattern is a frontier orchestrator plus RL-trained specialist subagents.
+
+<b>App companies on their own post-trained models.</b> Claims are self-reported. ✓ means I fetched the primary page in this session.
+
+| Company | Model | Base | Method | Claim | Status |
+| --- | --- | --- | --- | --- | --- |
+| Cognition ✓ | SWE-2 (Sep 2026) | Kimi K3, 2.8T | RL, cost-penalized reward | FrontierCode 50.0% vs Fable 5.1 at 50.9%, 64% cheaper | shipped |
+| Cognition ✓ | SWE-2 Flash (Nov 2026) | Inkling-Small, 276B/12B active | mid-training on a few T tokens, then RL | no headline number | weights not public |
+| Cursor | Composer 2 / 2.5 (Mar/May 2026) | Kimi K2.5 | continued pretraining, then RL | own CursorBench | flagship now Grok 4.7, "from Cursor and SpaceXAI" ✓; SpaceX agreed to buy Cursor Jun 2026 |
+| Intercom | Fin Apex 1.0 (Mar 2026) | undisclosed open weights | RL on resolution outcomes | 73.1% resolution vs GPT-5.4 at 71.1%, own benchmark | production |
+| Decagon ✓ | specialist model network | undisclosed | post-training | over 80% of model traffic on its own models | production |
+| Shopify ✓ | Sidekick GraphQL subagent (Oct 2026) | Nemotron 3.5 Lightning | post-training on cleaned-up production conversations; method not stated | 37.7 rising to 74.5 vs frontier 73; 0.87 s vs 6.50 s; about 90% cheaper | production; frontier still orchestrates |
+| Ramp ✓ | Fast Ask retrieval subagent (May 2026) | Qwen3.5-35B-A3B | GRPO on prime-rl, 100 steps, about 26 h | 66.25% exact match vs Opus 4.6 at 61.88% and base at 56.25%; 1.05x Haiku latency | Ramp Sheets subagent |
+| Harvey ✓ | Tenet (Aug 2026) | Kimi K3 | GSPO, rank-64 LoRA, about 1,750 legal environments, rubric plus LLM-judge reward, with Fireworks | no headline number | research preview |
+| Tinker customers ✓ | Bridgewater text-to-SQL; Glean search agent | open models on Tinker | not stated | Bridgewater beat Fable 5 and GPT-5.6 Sol at 15% of their cost; Glean is 2x faster with 25% fewer tokens | not stated |
+
+Also reported but not fetched by me: Perplexity (SFT then GRPO on Qwen3.5-122B and 397B), Cursor Tab (online RL), Vercel v0 autofixer (RFT on Fireworks), DoorDash menu RL (with Applied Compute), Airbnb customer service on Qwen, Sierra's named fine-tunes, and Abridge on Nemotron.
+
+<b>Platforms, i.e. Prime Intellect's peers:</b>
+
+- Thinking Machines Tinker, whose API Together, Baseten, SkyRL and Google OpenRL now accept.
+- Fireworks: RFT, a Training API, and a forward-deployed Lab.
+- Together Post-Training and Baseten Loops.
+- Applied Compute: forward-deployed RL plus the AC2 cloud.
+- CoreWeave/W&B Serverless RL, formerly OpenPipe.
+- Adaptive ML, which Datadog bought in Jun 2026.
+- Mistral Forge.
+
+Environment vendors (Mercor, Surge, Scale, Turing, Mechanize, Halluminate, Bespoke Labs) mostly sell to the labs. Meanwhile OpenAI is closing self-serve fine-tuning; active customers can't start new jobs after Jan 6, 2027 ✓.
+
+<b>Prevalence</b> (Menlo 2026 ✓: about 400 US enterprises, fielded Sep 8–26, 2026):
+
+- Open source went from 11% to 19% of tokens but fell from 6% to 4% of spend.
+- Chinese models are 89% of open-source spend; Kimi alone is 61%.
+- Frontier labs' share of spend rose from 50% to 69%.
+- Fireworks ✓ (Jul 2026) says over 95% of its 40T+ daily tokens come from models specialized on customer data. Custom models' share of tokens is therefore much higher than their share of companies.
+
+<b>Why companies do it</b> (stated reasons, most common first):
+
+- latency, for voice, IDEs and subagents;
+- quality on their own task evals;
+- cost, typically 5–10x lower, though Decagon calls cost secondary;
+- control, with no forced deprecation;
+- a flywheel built on production traces.
+
+Ramp's test for a good target: narrow, repeated often, latency-sensitive, and objectively scorable.
+
+<b>Arguments against:</b>
+
+- The frontier moves every few months, and every fine-tune is a fork you have to maintain. Menlo names this and the lack of in-house expertise as the two blockers.
+- RL mostly sharpens what the base already does. Zhou ([2607.20543](https://arxiv.org/abs/2607.20543)) shows RLVR can solve fewer distinct problems than the base at large k. Zhai et al. ([2604.14877](https://arxiv.org/abs/2604.14877)) find tool-use RL does widen the boundary, but on compositional information-gathering tasks.
+- Environments are expensive. Epoch ✓ estimates \$200–2,000 per task to create, about \$2,400 of RL compute per task (Mechanize's estimate), and about \$20k per UI replica.
+- Nearly every "beats frontier" claim is measured on the company's own benchmark.
+
+<b>Our take</b> (our proposal, not from a single source): outside coding and support, the deployed pattern is a frontier orchestrator plus an RL-trained narrow subagent with a checkable reward (Ramp, Shopify, Glean). For PDF → DOCX, that argues for RL on narrow, verifiable sub-skills first, scored by per-document checks, and RL on the full agent later. This agrees with takeaway 11.
+</toggle>
+
+<toggle heading="h3">
+<date start="2026-11-16" /> · Was our docx\_rl learning rate too low? (LoRA Without Regret + our adapters)
+
+<b>Ani:</b> was our learning rate super low?
+
+<b>Answer: no.</b> 1e-4 (v2) and 2e-4 (v4) are above the LoRA guidance; the limit was the signal.
+
+<b>Source facts</b> ([LoRA Without Regret](https://thinkingmachines.ai/blog/lora/), Thinking Machines):
+
+- The best LoRA learning rate is about 10× the full fine-tuning one (fitted 9.8 across 14 Llama and Qwen models, SFT and RL), and about 15× for runs under \~100 steps. With W + (α/r)BA and α = 32, the best rate barely depends on rank.
+- For policy-gradient RL, even rank-1 LoRA matches full fine-tuning: RL learns about one bit per episode.
+- Attention-only LoRA clearly underperforms MLP LoRA; for mixture-of-experts they put a LoRA on every expert.
+- Full fine-tuning RL rates elsewhere: 1e-6 (Nebius SWE agent), 2e-6 (Kevin-32B). So LoRA RL lands around 1e-5 to 3e-5. Alex's chart run drifted at 4.6e-4.
+
+<b>Our adapters at step 25</b> (B starts at zero, so its size shows how far updates moved):
+
+| Run | Adam steps × LR | Max drift if every step agreed | Mean \|B\| | Ratio |
+| --- | --- | --- | --- | --- |
+| v2 | 25 × 1e-4 | 2.5e-3 | 3.7e-4 | 0.15 |
+| v4 | 100 × 2e-4 | 2.0e-2 | 1.35e-3 | 0.07 |
+
+A random walk would land near 1/√steps (about 0.2 and 0.1), so the updates mostly cancelled out: a noise-dominated gradient. The net weight change was about 0.2% (v2) and 0.7% (v4) of a typical weight. v4's bigger steps moved the policy without raising reward.
+
+<b>Takeaway</b> (our proposal): don't raise the learning rate; sharpen the signal first (more rollouts per document, documents whose rollouts vary, fewer truncated episodes). Our LoRA covers attention plus the shared expert, with routed experts frozen; per the same post, routed-expert LoRA is worth trying later (Alex has B200 presets).
+</toggle>
+
+<toggle heading="h3">
+<date start="2026-11-16" /> · Mercor's steps 1–3 as our next plan (dataset → harness → overfit)
+
+<b>Ani:</b> follow [Mercor's guide](https://www.mercor.com/blog/training-frontier-knowledge-work-agents-a-397b-rl-training-guide-with-skyrl/) up to step 3: (1) build a set of about 16 documents to test and overfit on, (2) optimize the harness with it, (3) then run the overfit test.
+
+<b>Mercor's steps 1–3</b> (source facts):
+
+1. <b>Environment, harness, token accounting.</b> Run the whole training set at the concurrency planned for RL (300–600 rollouts) and drive non-model errors "as close to zero as possible". Fixes: missing packages, a PowerPoint tool returning None, a PDF reader that garbled tables, a wrap-up nudge near the context limit, retrying tool-call parse failures, truncating tool results. The base model went from 22.74% to 28.69% with no training. Token-in, token-out: the harness calls <code>/completions</code> so the trainer never re-tokenizes. "Do not rely on masking errors during RL too much."
+2. <b>RL systems tuning.</b> Megatron parallelism and offload sweep; add rollout GPUs until the trainer never waits; concurrency = min(KV capacity / trajectory length, (staleness + 1) × mini-batch × samples); trainer vs inference logprob difference under about 0.03.
+3. <b>Overfitting run.</b> 32 tasks chosen for non-zero reward variance in the offline eval; batch 32 × 8 samples, synchronous, so a step is an epoch. Look for a learning signal within a few steps. "If you cannot overfit a handful of tasks, an end-to-end run has no chance." Their diff-graded tasks wouldn't overfit until a grading fix; when overfitting fails, walk back to step 1.
+
+<b>Our adjustments</b> (our proposal): pick the 16 documents by measured rollout variance from a larger candidate pool, after the harness fixes; confirm harness changes on separate documents so the harness isn't tuned to the 16; check token-in, token-out and the logprob mismatch before the overfit run; on 2 H200 nodes, 16 documents × 8 rollouts is 8 steps of 16 episodes per epoch.
+</toggle>
+
+<toggle heading="h3">
+<date start="2026-11-16" /> · Mercor 397B, Kevin-32B, Nebius SWE RL → ideas after our flat docx\_rl runs
+
+<b>Ani:</b> useful ideas from [Mercor's 397B SkyRL guide](https://www.mercor.com/blog/training-frontier-knowledge-work-agents-a-397b-rl-training-guide-with-skyrl/), [Kevin-32B](https://cognition.com/blog/kevin-32b) and [Training Long-Context, Multi-Turn SWE Agents with RL](https://arxiv.org/abs/2508.03501)?
+
+<b>Context:</b> docx\_rl v2 and v4 (16 episodes a step, 25 steps each) gave no held-out gain (−0.015 and −0.009 reward vs base, 32 val docs × 4).
+
+<b>Source facts:</b>
+
+- <b>Mercor:</b> Qwen3.6-35B-A3B and Qwen3.5-397B-A17B, knowledge-work tasks over PDFs, sheets and slides, RL with no SFT, 1,928 training tasks; 397B Pass@1 16.11% → 27.29%.
+  - Harness fixes alone took the base 35B from 22.74% to 28.69%, about one epoch of training's worth.
+  - An overfitting run on 32 tasks with nonzero reward variance came before the full run.
+  - 16 samples per prompt, staleness 3, 300–550 concurrent rollouts.
+  - Ablations: prompt\_mean vs token\_mean +3.9; a wrap-up nudge at 20% budget left +3.0 (training-time only); overlong filtering −1.5; length penalties neutral or negative.
+  - Trainer vs inference logprob difference under about 0.03 is healthy; never re-tokenize engine output.
+- <b>Kevin-32B:</b> QwQ-32B, multi-turn CUDA-kernel refinement, GRPO, 16 trajectories × 8 tasks, 2 gradient steps a batch.
+  - Reward-to-go across refinement steps with γ = 0.4; sum beat max.
+  - Dropped earlier turns' chain of thought and kept a short summary (full CoT reached 50–100K tokens).
+  - Hacks (copying the reference, try/except fallback) appeared when tasks were far too hard: the hack was the only positive sample.
+  - Junk output around steps 35–40; Dr. GRPO normalization plus grad clip 0.05 pushed it to about step 100; KL didn't help.
+  - Easy-only data plateaued.
+- <b>Nebius:</b> Qwen2.5-72B SWE agent. Rejection fine-tuning on its own passing trajectories (10 samples per task, 6,548 kept, format-error turns masked) took SWE-bench Verified from 11.4% to 20.5%. DAPO then reached 35.7% (65K context, 40 turns) and 39.0% (131K, 80 turns).
+  - G = 10 per task, batch 128–256, more than 100 iterations.
+  - Stage 2 dropped tasks solved at least 2/3 of the time and tasks never solved.
+  - Filtering over-length trajectories removed the looping negatives, and looping increased.
+  - top\_k/min\_p sampling (switched on by a vLLM upgrade) broke importance ratios after 5–10 iterations.
+
+<b>Checked on our runs:</b>
+
+- The agent loop appends every assistant turn verbatim (<code>continuous_token.py</code>), so earlier reasoning stays in context; reasoning is about 43% of the model's output characters.
+- Host RAM was 1.26–1.56 TB of 2 TB in both v2 and v4, so v4's 4× smaller mini-batches freed nothing.
+- v2 + v4 produced 1,140 graded train episodes. 188 completed with gain over the draft > 0.2 (48 docs); 87 of 143 docs show a gain spread ≥ 0.1 across rollouts.
+- Already aligned: sampling at temperature 1.0 with top\_p 1.0 and top\_k −1; seq-mean-token-mean loss; over-length episodes kept.
+
+<b>Ideas for us</b> (our proposal, ranked):
+
+1. <b>Overfit run first:</b> about 8 of the 87 high-spread docs, 8 rollouts each, scored on those same docs. If reward doesn't rise there, the pipeline or the signal is the problem, not scale.
+2. <b>Rejection fine-tuning on our own successes</b> (the 188 episodes), with tool-error turns masked and tokens rebuilt in the exact chat format; then RL from that checkpoint. This is unlike our failed SFT on gold code outside the harness.
+3. <b>Fix the context before RL:</b> a wrap-up nudge near the 64K cap and truncated tool outputs. Dropping earlier reasoning (Kevin) needs per-turn training sequences, a bigger change.
+4. <b>Bigger groups:</b> 8 rollouts × 2 docs at the same 16 episodes, or 4 nodes.
+5. <b>Pick tasks by difficulty</b> from the 87 docs whose rollouts vary.
+6. <b>Per-build reward-to-go</b> for the app harness, where every build is scored (HANDOFF idea #15).
+
+<b>The scale gap:</b> each of our runs was 400 episodes. The three sources used 10–16 rollouts per task, batches of 128–256 or hundreds of concurrent rollouts, and far more steps.
+</toggle>
+
+<toggle heading="h3">
+<date start="2026-11-16" /> · PaperFit: does it train an agent, and what's useful for us?
+
+<b>Ani:</b> in PaperFit: Vision-in-the-Loop Typesetting Optimization for Scientific Documents, do they train an agent? Any useful ideas from it?
+
+<b>Answer: no training.</b> Source facts, from the full text of [arXiv 2605.10341](https://arxiv.org/abs/2605.10341):
+
+- PaperFit is a prompted agent workflow on frontier models. Its prompt carries the defect taxonomy, forbidden operations, repair priority and the quality-gate workflow. There is no SFT, RL or learned component; training appears only in related work.
+- Each round: compile and collect logs → parse deterministic signals (errors, overfull boxes) → render every page → write structured defect records (category, location, severity, evidence) → apply one constrained repair → recompile, re-render, and let a gatekeeper decide DONE / CONTINUE / BLOCKED.
+- Repairs come in tiers: layout-native edits are preferred, spacing tweaks are restricted, and pseudo-fixes (<code>\resizebox</code>, <code>\newpage</code>, deleting content) are forbidden. Protected content is snapshotted, and an edit that loses any of it is rolled back.
+- PaperFit-Bench: 200 papers across 10 templates, built by injecting 13 defect types into clean papers. The injection manifest is the ground truth, and difficulty is the number of co-occurring defects.
+- Against a naive multi-round visual agent with the same page images, PaperFit gains 0.59 VLM points (3.39 vs 2.80) and hits the page budget 81% vs 55% of the time. Swapping the backend (GPT-5.4, Claude Opus 4.6, DeepSeek-V4 Pro, MiMo-v2.5-pro; 20 cases) moves the score by at most 0.14.
+
+<b>Already in our notes:</b> idea #17 in the repo HANDOFF (branch <code>aniruddha/pdf-to-docx-app</code>) lists 9 harness ideas from this paper, and finding 11 is the offline check of 18 runs. Content isn't where we lose, and runs stop early, so the gatekeeper's value is CONTINUE and BLOCKED rather than an early DONE. Its proposed first test (taxonomy, priority, pseudo-fix list and gatekeeper as prompt text plus rule checks; 2 documents × 3 runs × 2 models) is still the next harness step.
+
+<b>New, given this weekend's RL runs</b> (our proposal):
+
+1. <b>Scaffold before weights.</b> PaperFit's scaffold gain (0.59) dwarfs its backend spread (0.14). That matches our results: the SFT adapter and two 25-step RL runs on DeepSeek V4.1 gave no held-out gain (v2 −0.015, v4 −0.009 reward vs base, 32 val docs × 4 rollouts). An explicit repair policy is the cheaper lever, especially for DeepSeek (idea 17.7).
+2. <b>Injected-defect tasks for RL.</b> Our GRPO signal was weak: the median within-group reward spread was about 0.05, and 28% of groups fell below 0.02. Tasks with one known injected defect and a manifest (idea 17.8) give each rollout a clear right or wrong, and PaperFit's tiers (number of co-occurring defects) give a curriculum.
+3. <b>Compact defect records as tool output.</b> About 60% of our RL episodes end at the 64K-token cap. Returning typed defect records instead of long line-level diffs from <code>compare.py</code> could cut context per turn.
+4. <b>Rollback as an environment rule.</b> Reject an edit that drops protected content and restore the previous file, so a bad edit costs one turn rather than the episode.
+
+<b>Caveats:</b> scores come from a VLM judge on their own benchmark; no cost or latency is reported; the backend comparison covers 20 cases. The paper links code at [OpenRaiser/PaperFit](https://github.com/OpenRaiser/PaperFit), not checked.
+</toggle>
+
+<toggle heading="h3">
+<date start="2026-11-13" /> · Research logs on fine-tuning agents for a specific harness
+
+<b>Ani:</b> find a good series of blogs or papers on how people fine-tune models for specific harness tasks (coding agents, enterprise agents), ideally written as research logs.
+
+<b>What we did:</b> two searches covering about 40 sources, every one fetched. The strongest 2026 items were checked against their full text. The annotated list is in the Reading list under "Research logs: fine-tuning agents for a specific harness".
+
+<b>Patterns across the logs</b> (our synthesis):
+
+1. <b>Fix the harness and tools before RL.</b> At Mercor, harness fixes alone were worth about one epoch of training. Hugging Face's runs died from output caps and a resume bug.
+2. <b>Train in the exact production harness, and capture tokens at a proxy.</b> Cursor uses a shadow backend; LEGO-RL and Hugging Face use a capture proxy. Applied Compute saw runs collapse from re-tokenizing traces. Behavior doesn't carry across harnesses (CHART, Poolside).
+3. <b>Any per-step bonus gets farmed.</b>
+   - A submit bonus (Hugging Face).
+   - review\_deck at +0.01 per call (Learning to Present).
+   - Partial credit for extra turns (ART·E).
+
+   <p>
+   Reward outcomes, and put a cost on each extra build (SWE-2).
+   </p>
+4. <b>Mask infrastructure failures; never drop model failures.</b>
+   - Masking infrastructure failures: DeepSWE's compact filtering, INTELLECT-3's sandbox masking.
+   - Dropping invalid tool calls taught Cursor's model to emit broken calls.
+   - Filtering out over-length runs increased looping (Nebius).
+5. <b>SFT on another model's traces can hurt reliability inside the harness, and RL repairs it.</b>
+   - Agent-R²: SFT raised tool errors per sample from 2.9 to 16.3.
+   - OpenThoughts-Agent: the best teacher isn't the best student.
+   - Applied Compute: SFT on other models' outputs forgets more.
+   - The safer warm start is SFT on our own harness's successful traces (OpenHands LM, Nebius, AfterQuery).
+6. <b>Visual and similarity rewards get gamed; gate correctness first.</b> Cosine (from the Agent RFT talk), Visual-ERM's DINO results, and Predibase's no-op check.
+7. <b>Calibrate the cheap judge before training</b> (Harvey: 97% vs 82% agreement).
+8. <b>Groups where every rollout scores the same waste steps.</b> Hugging Face saw 35–58% of steps with no contrast in its earlier Qwen runs. AfterQuery trained only on tasks with a 10–80% solve rate.
+
+<b>Possible links to our results</b> (hypotheses, not tested):
+
+- Single-page gold-code SFT was off-harness and off-policy, which matches pattern 5. This may be why the SFT adapter showed no gain in the harness and doubled failed builds.
+- Pattern 4 has already bitten us. docx\_rl v1's flat step-10 val came from broken tool paths in the sandbox, an infrastructure failure scored as a model failure (see the apurv / CCE entry). For v2, track the share of groups with no reward contrast and the count of each tool call per episode, to catch pattern 8 and pattern 3 early.
+
+<b>Verification notes:</b>
+
+- Agent-R²'s re-check rate is 0.5% → 91.7% (SFT) → 95.8% (RL), from Table 3.
+- Hugging Face's 54.6% headline is the best checkpoint chosen on the test set; it was 54.2% at step 1,000. The 35–58% no-contrast figure is from earlier Qwen runs.
+- Learning to Present made no slides at checkpoint 1000. Checkpoint 300 made 2 productive actions, then looped.
+- Mercor's +3.9 is a single 35B ablation (token aggregation). No combined algorithm result is reported.
+- OpenAI Agent RFT's customer numbers come only from a conference talk page and a secondary write-up.
+- Some pages render only in a browser (OpenPipe, the NovaSky Notion pages, [z.ai](http://z.ai), Rubrik). They were read through a text proxy.
+- Not listed because they couldn't be verified: the JetBrains Step Rejection blog post, a Medium series on RFT for computer use, and Intercom Fin Apex.
+</toggle>
+
+<toggle heading="h3">
+<date start="2026-11-13" /> · apurv's faster RL recipe and Cut Cross-Entropy → what applies to our docx\_rl run
+
+<b>Ani:</b> can we make our RL training setup better with apurv's recipe ([#project-fpp-pod thread](slackMessage://reductoai.slack.com/C0C8Y03DC3G/1794606729.651879/1794606729.651879))?
+
+<b>apurv's recipe</b> (source facts; FPP 2B, BF16 GRPO, one 8×H200 node; <code>/workspace/home/apurv/rdt/fpp-rl-grpo-optimized-20261113/RECIPE.txt</code>):
+
+- Training update 114.5 s → 44.4 s (2.53×) from: a response-only output head with padding aligned to 512; dynamic length-grouped batches; 6 trainer GPUs instead of 4; Cut Cross-Entropy for the output and loss; NumPy image transport plus a per-page cache of the frozen vision features; a 16–24K token budget. Rollouts then became the bottleneck, so he went back to a 4:4 trainer/rollout split and added MTP-3 speculative rollouts.
+- His caveat: the 2.53× changes the GPU count together with the software, so per-change contributions are not isolated, and the timings are training-only replays.
+- [Cut Your Losses in Large-Vocabulary Language Models (CCE)](https://arxiv.org/abs/2411.09009): cross-entropy without materializing the logit matrix (the correct token's logit plus an on-chip log-sum-exp), skipping gradient elements below numerical precision. Gemma 2 2B: loss memory about 24 GB → 1 MB, classifier-head training memory about 28 GB → 1 GB, with no reported loss of speed or convergence.
+
+<b>Our docx\_rl v2</b> (job 12002, steps 2–4, 25–31 min per step), measured:
+
+| Phase | Seconds per step | Share |
+| --- | --- | --- |
+| Actor update | 1,048–1,284 | 65–70% |
+| Rollout generation | 305–567 | 20–30% |
+| Weight sync into vLLM | 124–134 | \~7% |
+
+Actor GPU peak 106–116 GB of 141 GB, host RAM 1.26–1.42 TB of 2 TB. About 47% of trajectory tokens are model-generated, and the median context sits at the 64K cap.
+
+<b>What transfers</b> (our proposal):
+
+| apurv's change | For docx\_rl on DeepSeek V4.1 |
+| --- | --- |
+| MTP speculative rollouts | Configuration only: <code>run.sh</code> <code>SPEC=mtp</code> uses the model's own MTP head, on-policy through rejection sampling. Our v3 preset sets 3 draft tokens. Targets the 20–30% generation share |
+| CCE + response-only output head | Needs a port into verl's Megatron engine. On a 5,120-hidden MoE the output head is a small share of compute (unlike a 2B model), so it mainly frees memory. Worth it only if that memory lets us drop some of the full recompute or host-offloaded checkpoints that make our update slow |
+| Per-page vision cache | Small: about 5–6 images per trajectory against about 60K text tokens |
+| Length-grouped batches | Little: one data-parallel group (CP16 × EP16 over 16 GPUs) and about one trajectory per micro-batch |
+| Trainer/rollout split | Not on 2 nodes: the actor needs all 16 GPUs. Colocation costs about 75 s of weight load/offload plus about 125 s of sync per step |
+
+<b>Correction to the mental-model entry below:</b> v1's flat step-10 val was not the starting policy. The tasks' tool paths pointed into <code>/workspace</code>, which the docx\_rl sandbox rewrites in command text, so the policy never loaded the SDK and no edit landed (every step-20 val episode scored exactly its draft). With the paths fixed, the untrained v2 policy gains +0.095 over the draft on the same 8 val documents.
+</toggle>
+
+<toggle heading="h3">
+<date start="2026-11-13" /> · Anthropic's "Demystifying evals for AI agents" → the shape of our PDF → DOCX evals
+
+<b>Ani:</b> [the article](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) (Jan 2026) has good principles for building our own evals. Use it to plan the shape of the PDF → DOCX evals.
+
+<b>What the article says</b> (source facts):
+
+- <b>Vocabulary.</b>
+  - Task: inputs plus success criteria. Trial: one attempt. Grader: scoring logic made of assertions. Transcript: the full record of a trial.
+  - Outcome: the final environment state, not what the agent says it did.
+  - Evaluation harness vs agent harness: you are evaluating the harness and model together.
+- <b>Three kinds of grader.</b>
+  - Code: fast and objective, but brittle to valid variation.
+  - Model: handles nuance, but must be calibrated against humans.
+  - Human: the gold standard, used to calibrate the other two.
+  - Prefer code, use a model where needed, and use humans to validate.
+- <b>Capability vs regression suites.</b> Capability evals start at a low pass rate, giving a hill to climb. Regression evals sit near 100%. Tasks graduate from capability to regression.
+- <b>pass@k vs pass\^k.</b> pass@k: at least one of k trials succeeds. pass\^k: all k succeed. Products that need consistency should watch pass\^k.
+- <b>Tasks.</b>
+  - Start with 20–50 tasks drawn from real failures.
+  - A task is unambiguous when two domain experts would independently reach the same pass/fail verdict.
+  - Each task needs a reference solution that passes all graders.
+  - 0% across many trials usually means a broken task.
+  - Build balanced sets: "one-sided evals create one-sided optimization."
+- <b>Harness.</b> The eval agent should behave like the production agent. Isolate each trial in a clean environment. Correlated infrastructure failures break the independence of trials.
+- <b>Graders.</b>
+  - Grade what the agent produced, not the path it took.
+  - Give partial credit.
+  - Use one isolated judge per dimension, with a structured rubric and an "Unknown" option.
+  - Calibrate judges to humans, and make graders hard to bypass.
+  - Grading bugs can hide capability: CORE-Bench went from 42% to 95% after grading fixes and a looser scaffold.
+- <b>Maintenance.</b> Read the transcripts; a failure should "seem fair". Watch for saturation. Give suites an owner. Combine evals with production monitoring and periodic human review (the Swiss-cheese model).
+
+<b>Where we stand against it:</b>
+
+| Principle | Today | Gap |
+| --- | --- | --- |
+| Code graders on the outcome | <code>harness4.ts::score</code> = ink IoU + same-page recall − penalties (max 2.0), plus tolerant rescoring | One summed number. Blind to overlapping text, values in the wrong table column and editability. Recall is same-page only. The page-count penalty is a −1 cliff |
+| Model grader calibrated to humans | None | Direction A. The good/OK/bad labels don't exist yet |
+| Read transcripts | Per-build scripts and scores are saved; <code>turns.jsonl</code> holds token usage only | Full transcripts aren't logged |
+| Multiple trials, pass\^k | Finding 1: ≥3 runs per document × model | Not formalized, and no pass\^k |
+| Capability vs regression suites | 18 runs on 4 documents; val500 (eval-only) | No regression suite, and no small suite of known failures |
+| Unambiguous tasks with reference solutions | Gold DOCX exists only for superdoc and Word-made pairs | Spec questions are open (below) |
+| Isolation; infra vs model failures | Per-job directories; Parse, pdf2docx and provider failures fall back | Infra failures aren't reported separately. The provider must be pinned |
+
+<b>Proposed shape</b> (our proposal):
+
+<b>Suites</b>
+
+1. <b>Regression:</b> about 20 documents that already convert well (one-page letters, simple contracts, the easy ParseBench page). Run 3 trials of each on every harness, prompt or model change. Target: every gate passes in all 3 trials (pass\^3).
+2. <b>Capability:</b> 30–50 documents from real failures:
+   - the customs packet, the vector-text lease amendment, the IRS tax table;
+   - rotated pages, forms, tables with values in the wrong column, scans, bilingual and multi-column documents.
+
+   <p>
+   It starts at a low pass rate. Documents graduate to regression once they pass reliably. Keep it balanced:
+   </p>
+
+   - documents whose draft is already good, where the agent should repair rather than rebuild (it rebuilds in 16 of 17 runs today), next to documents whose draft is bad;
+   - legitimate pictures (logos, photos) next to text that must not be rasterized;
+   - real tables next to tab-aligned text.
+3. <b>Calibration set:</b> 100–200 page candidates taken from existing builds (about 8 per run), labeled good / OK / bad by Ani. Used only to fit and check judges and thresholds, never optimized against.
+4. <b>val500 held-out</b> (or its 377-document non-scan subset): run only at milestones. Report by stratum: contract, real estate, legal, letter, statement, financial, tax, scan, non-English.
+5. <b>Grader unit tests:</b> an injected-defect set (idea #17.8) plus gold DOCX pairs. Each grader must catch its defect, and gold must pass everything.
+
+<b>Grading each trial:</b> gates first, then partial credit, with each dimension reported separately.
+
+| Dimension (Descript's framing) | Grader | Examples |
+| --- | --- | --- |
+| Don't break things (gates, pass/fail) | Code | The file opens and renders in LibreOffice. No picture covers ≥50% of a page. Text in text boxes stays under a threshold. Document-level content recall ≥ about 0.9 against Parse/OCR. No invented text (precision) |
+| Do what was asked (content) | Code | Document-level word recall and precision, reading order, table cell accuracy (TEDS/GriTS against Parse), headers and footers present |
+| Do it well: looks | Code + judge | Tolerant ink F1 per page (3 pt), an overlap/collision metric, and a per-page pairwise judge against the original with an "Unknown" option, calibrated on the labels |
+| Do it well: editability | Code (+ judge) | Paragraphs rewrap instead of being written line by line. Lists, tables and headings are real structures. Text-box share |
+
+Tracked but not graded: builds, turns, cost, time, tokens, rebuild vs repair.
+
+<b>Reporting:</b> for each suite, the pass rate with pass@3 and pass\^3, each dimension's mean with its spread across trials, and per-stratum slices. Infrastructure failures are counted separately, and the provider is pinned.
+
+<b>Process:</b> log full transcripts first; that's the prerequisite. Each round, read both the failing and the top-scoring transcripts. When a failure doesn't "seem fair", fix the task or the grader.
+
+<b>Spec decisions to write down</b> (the two-expert test, Ani's call):
+
+- Rotated pages: rebuild upright, or keep the rotation?
+- Page count: exact, or ±1 allowed? Today it's a −1 cliff.
+- Fonts: what substitution is acceptable when the PDF's font isn't available?
+- Scans: must all text be editable, or may some regions stay pictures (signatures, stamps, logos)?
+- Headers and footers: must they be real Word headers and footers, or is body text acceptable?
+- Forms: how should blanks be represented (underscores, tab leaders, table cells or content controls)?
+- Pictures: where is a picture correct (logo, photo, chart) and where is it a hack (rasterized text)?
+</toggle>
+
+<toggle heading="h3">
+<date start="2026-11-13" /> · Is the awesome-rl-for-agents list a good guide?
+
+<b>Question:</b> Is [natnew/awesome-rl-for-agents](https://github.com/natnew/awesome-rl-for-agents) a good reading path?
+
+<b>Verdict:</b> useful for the algorithm side, but not a primary guide for environment and reward design.
+
+- <b>Size:</b> small and new. About 98 annotated entries and 2 stars; the intro says both 97 and 94 entries. The newest items are from around September 2026.
+- <b>Good for:</b> multi-turn RL and credit assignment (Agent Lightning, GRAFT, SLCA-GRPO, ProRL Agent, Tool-R1, ARTIST), environment frameworks (verifiers, BrowserGym, EnvHarness, FACET), and a [Hugging Face RL-environments guide](https://huggingface.co/spaces/AdithyaSK/rl-environments-guide).
+- <b>Missing:</b> no reward-hacking section, thin eval methodology (HELM, "Who Validates the Validators?"), no curriculum or difficulty section, and nothing on document or visual-to-code RL.
+- <b>Order:</b> its reading path goes algorithm first (PPO/TRPO → environments → rewards). For our problem, invert it: evals and tasks first, algorithm last.
+- <b>Not checked:</b> the list's own entries were not verified.
+</toggle>
+
+<toggle heading="h3">
+<date start="2026-11-13" /> · Mental model for agent RL; designing the val and train sets
+
+<b>Ani's framing:</b> training a model inside a harness takes (1) an algorithm (GRPO, PPO and so on) and (2) rewards that come from the environment and dataset design. If the design is good, the algorithm can hill-climb. The challenge is (a) a val set that reflects what we want, and (b) a small train set with clear rules and tests per document, so we can RL agent behavior granularly across document types and patterns.
+
+<b>Response:</b> mostly right, with three adjustments.
+
+1. <b>There are five parts, not two.</b>
+
+| Part | What it decides | For us |
+| --- | --- | --- |
+| Starting policy | RL reinforces what the model already does sometimes. If it never beats the draft, every rollout in the group scores the same and there's no gradient | Sample k≈8 rollouts per task before RL. We first suspected this explained the flat RL step 10 (val 0.510 → 0.497); it turned out to be a broken sandbox path (see the apurv / CCE entry above) |
+| Harness | Tools, budget, feedback format and stop rule are part of the task. Train in the harness you deploy | Episodes use 28–30 of their 30 tool calls, so the budget is shaping behavior |
+| Task mix | Which documents, difficulty, diversity | Structural diversity beats more tasks of one kind |
+| Per-task reward | Objectives (partial credit) plus guardrails (score 0 if broken) | The part we'll iterate on most |
+| Algorithm | Stability and efficiency | Use Alex's DAPO presets. The open agent question is credit assignment across turns (GiGPO) |
+
+2. <b>The training reward and the val metric must be different instruments.</b> Val uses human labels, a judge calibrated to them (Direction A) and hidden checks. It's held out (val500), sliced by document structure, compared on the same documents before and after, with multiple runs and error bars. Plot train reward and val together. Train reward climbing while val doesn't means hacking or overfitting.
+3. <b>Granular hill-climbing works by steering the task mix and the checks.</b> RL optimizes the average over the mix, so per-pattern slices are diagnostics. The first iterations will mostly fix the environment.
+
+<b>Proposed loop</b> (our proposal, not from a single paper):
+
+1. Calibrate the val instrument (Direction A).
+2. Build 100–300 train tasks with checks generated from the gold DOCX, across about 8 structures: tables, forms, multi-column, headers and footers, footnotes, scans, math, rotation.
+3. Validate each task:
+   - gold scores the maximum;
+   - returning the draft unchanged earns 0 gain;
+   - shortcuts score 0;
+   - other valid representations keep full credit.
+4. Run the starting policy k times per task and keep the band where it sometimes succeeds.
+5. Run short RL and read the highest-reward and zero-reward trajectories.
+6. Fix the environment and repeat.
+</toggle>
+
+<toggle heading="h3">
+<date start="2026-11-13" /> · Can we use Prime Intellect's verifiers for the PDF → DOCX environment?
+
+<b>Question:</b> Can the [verifiers](https://github.com/PrimeIntellect-ai/verifiers) library be used to build an RL environment for training the PDF → DOCX agent?
+
+<b>Short answer:</b> yes, it can express it. The v1 split (taskset → harness → runtime → isolated grading sandbox) matches the problem. But its training path is prime-rl or NeMo RL (through NeMo Gym), and I found no verl adapter, while our RL (Alex's docx\_rl on DeepSeek V4.1, Slurm) runs on verl. So don't port training now. Adopt the method, which works with any trainer.
+
+<b>How it maps:</b>
+
+| Their concept | PDF → DOCX equivalent |
+| --- | --- |
+| Starting world, written in <code>setup</code> | PDF, R-1 Parse and the pdf2docx draft |
+| Tools / harness | <code>bash</code> harness + a Toolset (build, render, compare), or our TypeScript loop as a custom <code>Harness</code> routed through the interception server |
+| Hidden checks | <code>source.docx</code>, given only to the grading sandbox through <code>stage_verifier</code> |
+| Objectives | Fidelity score (e.g. tolerant ink F1) |
+| Guardrails (score 0 if broken) | Opens in Word/LibreOffice, no dropped or invented text, text stays text |
+| Solution first | Already true: superdoc PDFs are rendered from real DOCX files |
+| <code>validate</code>: gold = 1, no-op = 0 | Gold scores the maximum; returning the draft unchanged earns 0 gain |
+
+<b>Caveats:</b>
+
+- verifiers <code>main</code> (commit <code>2295153</code>, 2026-11-12) ships only the <code>verifiers.v1</code> API. AutomationBench pins verifiers 0.2.1 and uses the older <code>StatefulToolEnv</code>, so treat it as a pattern to copy, not code to reuse.
+- Prime's [renderers](https://github.com/PrimeIntellect-ai/renderers) (token-exact rollouts for training) has DeepSeek V4 / V4-Flash templates. Parity with V4.1 is unchecked.
+- A side benefit: the interception server records full traces, which our harness doesn't save today.
+
+<b>Recommendation:</b> add the method to docx\_rl's grader with Alex, who owns it: the objective/guardrail contract, gold and no-op validation, a shortcut suite, difficulty filtering, and behavior metrics. Build a verifiers taskset only if we want one environment for both API-model evals and training, or plan to use Prime Lab.
+</toggle>
+
+<toggle heading="h3">
+<date start="2026-11-13" /> · Zapier AutomationBench and the Prime Intellect × NVIDIA RL case study
+
+<b>Question:</b> What is AutomationBench (tasks, scoring, setup), and how did Prime Intellect and NVIDIA turn it into an RL environment?
+
+<b>AutomationBench</b> (Zapier, v1.0.6, repo commit <code>4a8e106</code>)
+
+- <b>Setup:</b>
+  - 47 simulated SaaS apps (about 500 REST endpoints) held as in-memory Pydantic models. No real APIs, so runs are reproducible.
+  - One request, no clarifying questions, 50 turns.
+  - The default <code>api</code> toolset is a BM25 <code>search</code> over API schemas plus a curl-style <code>execute</code>, so the agent has to find the endpoints itself.
+- <b>Size:</b> the public set is 600 tasks (100 each in sales, marketing, ops, support, finance and HR), plus 200 unscored "simple" tasks. The leaderboard uses a harder private set (657 tasks in Artificial Analysis's version).
+- <b>Task style:</b> a colleague's request dropped into a messy world. The difficulty is careful reading: policies hidden in inbox emails, stale rows, look-alike records, exclusion rules. Noise goes into transactional sheets, never into policy or lookup tables.
+- <b>Example, </b><b><code>sales.multi_hop_lookup</code></b><b>:</b>
+  - Request: mark the Meridian deal won and route the notice per policy.
+  - Traps: the policy is in an email; two EUR rates exist (1.10 dated 01-10 and 1.30 dated 01-25, use the newest); near-duplicate records; an open Critical case adds a recipient.
+  - Expected: €120K → \$156,000, Enterprise tier, exec and support-escalation mailboxes.
+  - Six assertions: stage = Closed Won, two "email to X with the right content" checks, and three <code>gmail_message_not_sent_to</code> checks for the wrong teams.
+- <b>Scoring:</b>
+  - Assertion functions run on the final state. There's no LLM judge, and the agent's final message is ignored.
+  - 39% of the 9,338 assertion literals in the six scored domains are negative checks.
+  - Official metric: every assertion must pass. <code>partial_credit</code> (the fraction passed) is the documented RL reward.
+  - Artificial Analysis variant: assertions split into objectives and guardrails; any broken guardrail scores the task 0.
+  - Writes to apps outside a task's scope now fail. Before that, writes to unrelated vendors succeeded into state nothing checked.
+- <b>Scores:</b> the leaderboard top is about 54% (Gemini 4 Carbon High); Fable 5.2 Max is at 51%. The most common failure is claiming success while the state is wrong.
+
+<b>Prime Intellect × NVIDIA</b> (Nemotron 3.5 Super VL)
+
+- They built <b>2,500 new tasks modeled on AutomationBench</b>. They did not train on its tasks, and the public split stayed held out.
+- <b>Task:</b> a request, a starting world, and checks split into objectives and guardrails. There are three types: app, file (the deliverable is a file) and hybrid.
+- <b>Solution first:</b> gather schemas, overriding policies and decoys, write a reference solution, derive the checks from what that solution changes, then build the world around both. Every check is solvable by construction.
+- <b>Diversity across the dataset:</b> six structural patterns (look-alike records, overriding policy, dependencies, obligations, protected state, files plus apps). A family stops growing once new tasks add no new structure, and eval-like tasks are filtered out.
+- <b>Difficulty from real policy attempts:</b> drop tasks the model always solves; rework or drop tasks it never solves.
+- <b>Grader hardening:</b>
+  - The reference solution must score 1 and doing nothing must score 0.
+  - About 18K scripted shortcut attacks all failed. About 15% of tasks could be gamed before these checks.
+  - Inverse tests confirm valid variations keep full credit.
+  - A leak audit found task data readable from the shell, grader source in the sandbox, and policy text that read like grader instructions.
+  - A second, independent grader agreed on about 69K episodes.
+  - Episodes cut short by infrastructure errors aren't scored as failures.
+- <b>Training:</b> GRPO from the SFT checkpoint, NeMo RL with verifiers through the NeMo Gym integration. 128 GB200s (32 training, 96 rollout), 100 steps, about 11 hours.
+- <b>Results:</b> training reward 0.33 → 0.75; AutomationBench-AA public split <b>34.0% → 57.7%</b>, with half the gain by step 40. Their conclusion: better data matters more than more steps.
+
+<b>The Zapier case study's reward hack:</b> <code>api_fetch_calls</code> fell to near zero while reward stayed flat, which showed the reward was crediting skipped actions. Log behavior metrics next to the reward.
+
+<b>Sources:</b>
+
+- [zapier.com/benchmarks](https://zapier.com/benchmarks) and [github.com/zapier/AutomationBench](https://github.com/zapier/AutomationBench)
+- [Prime Intellect × NVIDIA](https://www.primeintellect.ai/case-study/nvidia) and [Prime Intellect × Zapier](https://www.primeintellect.ai/case-study/zapier)
+- [Artificial Analysis methodology](https://artificialanalysis.ai/methodology/intelligence-benchmarking#automation-bench-aa)
+- [AutomationBench whitepaper, arXiv 2604.18934](https://arxiv.org/abs/2604.18934). Its April abstract reports best models below 10%, an older version than today's leaderboard.
+</toggle>
+</content>
+</page>

@@ -1,0 +1,175 @@
+=== THREAD PARENT MESSAGE ===
+From: bo ma <mikema@mercor.com> (U09FE9U7KK5, external: Mercor)
+Time: 2026-01-12 14:17:03 EST
+Message TS: 1768245423.081499
+Hey folks, one question, does _Reducto SDK v3 API (v0.13.0) support the following config? Why I cannot find how to setup it?_ 
+``` "experimental_options": {"danger_filter_wide_boxes": False},```
+
+
+=== THREAD REPLIES (15 total) ===
+
+--- Reply 1 of 15 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-01-12 14:19:34 EST
+Message TS: 1768245574.876929
+Nope that option was deprecated. Is there a reason you want that parameter?
+
+If there are issues you're running into with layout accuracy we have a few other mechanisms to fix that now (filter wide boxes was a very hacky solution).
+
+--- Reply 2 of 15 ---
+From: bo ma <mikema@mercor.com> (U09FE9U7KK5, external: Mercor)
+Time: 2026-01-12 14:27:38 EST
+Message TS: 1768246058.920029
+no, I just migrate the old setting into new SDK
+```"options": {
+                    "force_url_result": False,
+                    "ocr_mode": "standard",
+                    "extraction_mode": "hybrid",
+                    "chunking": {"chunk_mode": "disabled"},
+                },
+                "advanced_options": {
+                    "enable_change_tracking": False,
+                    "table_output_format": "csv",
+                },
+                "experimental_options": {"danger_filter_wide_boxes": False},
+                "priority": True,
+                "document_url": document_url,```
+This is out old settings. could you tell me which settings are deprecated ?
+
+--- Reply 3 of 15 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-01-12 15:16:34 EST
+Message TS: 1768248994.490489
+all of these are available except for danger_filter_wide_boxes
+<https://docs.reducto.ai/configs/overview#migrating-from-v2>
+
+for async requests you can set priority but for sync requests priority = True automatically
+
+--- Reply 4 of 15 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-01-12 15:17:14 EST
+Message TS: 1768249034.248989
+```{
+  "input": "document_url",
+  "enhance": {
+    "agentic": [],
+    "summarize_figures": false
+  },
+  "retrieval": {
+    "chunking": {
+      "chunk_mode": "disabled"
+    },
+    "filter_blocks": [],
+    "embedding_optimized": false
+  },
+  "formatting": {
+    "add_page_markers": false,
+    "table_output_format": "csv",
+    "merge_tables": false,
+    "include": []
+  },
+  "spreadsheet": {
+    "split_large_tables": {
+      "enabled": true,
+      "size": 50
+    },
+    "include": [],
+    "clustering": "fast",
+    "exclude": []
+  },
+  "settings": {
+    "ocr_system": "legacy",
+    "force_url_result": false,
+    "return_ocr_data": false,
+    "return_images": [],
+    "embed_pdf_metadata": false,
+    "persist_results": false,
+    "extraction_mode": "hybrid"
+  }
+}```
+if you want a 1:1 mapping the above is it!
+
+--- Reply 5 of 15 ---
+From: bo ma <mikema@mercor.com> (U09FE9U7KK5, external: Mercor)
+Time: 2026-01-12 16:56:27 EST
+Message TS: 1768254987.525999
+another question, If there is table in the pptx we want to parse.
+I find that the result is random.
+on one run of parsing the result is like pic1, on another run of parsing the result is like pic2. Do you know what control the result of excel in side pptx.
+Files: image.png (ID: F0A8A0S9FPC, image/png, 204.4 KB), image.png (ID: F0A87VBR4MU, image/png, 81.0 KB), image.png (ID: F0A8DJM2136, image/png, 119.0 KB)
+
+--- Reply 6 of 15 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-01-12 16:57:01 EST
+Message TS: 1768255021.889759
+can you share the source file in question in this case?
+
+--- Reply 7 of 15 ---
+From: bo ma <mikema@mercor.com> (U09FE9U7KK5, external: Mercor)
+Time: 2026-01-12 16:57:25 EST
+Message TS: 1768255045.816469
+source file
+Files: 2025.10.03_Project Omaha_Discussion Materials_v02.pptx (ID: F0A86J11QER, application/vnd.openxmlformats-officedocument.presentationml.presentation, 225.6 KB)
+
+--- Reply 8 of 15 ---
+From: bo ma <mikema@mercor.com> (U09FE9U7KK5, external: Mercor)
+Time: 2026-01-12 18:00:02 EST
+Message TS: 1768258802.945389
+<@U0615F96QH2|Raunak> Another question， do you know what kind of option or config make the xlsx  parsing in this two ways?
+```| Task                       | Model                                                                         | Score   |
+|-|-|-|
+| inspect_evals/mmlu_0_shot  | fireworks/accounts/mikeda | 0.837   ```
+
+```Task,Model,Score
+inspect_evals/mmlu_0_shot,fireworks/accounts/mikeda,0.837```
+
+
+--- Reply 9 of 15 ---
+From: bo ma <mikema@mercor.com> (U09FE9U7KK5, external: Mercor)
+Time: 2026-01-12 18:01:48 EST
+Message TS: 1768258908.640309
+Because I find out after migration, the parsing result format has  changed. But I think I setup the same configs.
+
+--- Reply 10 of 15 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-01-12 19:37:30 EST
+Message TS: 1768264650.994429
+are you talking about the actual json format of the results or the content as in the markdown content string content?
+
+--- Reply 11 of 15 ---
+From: bo ma <mikema@mercor.com> (U09FE9U7KK5, external: Mercor)
+Time: 2026-01-12 19:38:16 EST
+Message TS: 1768264696.028589
+final result
+Reactions: white_check_mark (1)
+
+--- Reply 12 of 15 ---
+From: bo ma <mikema@mercor.com> (U09FE9U7KK5, external: Mercor)
+Time: 2026-01-13 18:41:35 EST
+Message TS: 1768347695.724719
+Any update about these difference ?
+
+--- Reply 13 of 15 ---
+From: bo ma <mikema@mercor.com> (U09FE9U7KK5, external: Mercor)
+Time: 2026-01-14 17:36:34 EST
+Message TS: 1768430194.689109
+<@U0615F96QH2|Raunak>
+
+--- Reply 14 of 15 ---
+From: kirthi (B06URLPQ8D7)
+Time: 2026-01-14 18:05:28 EST
+Message TS: 1768431928.530269
+Hey Bo, sorry for the delay - going to do a deep dive on the issue to get some clarity for you in the differences here.
+
+
+--- Reply 15 of 15 ---
+From: kirthi (B06URLPQ8D7)
+Time: 2026-01-14 18:35:33 EST
+Message TS: 1768433733.558029
+Hi Bo, sorry for the delay on this once again. I had a chance to look into your pptx, and ran it with your config. It seems to be consistently resulting in pic 1 results.
+
+Within any document, the format of tables is determined by table_output_format within the formatting section in v3. Setting this as "csv" should give you an answer like in pic1 that you shared. It seems like in pic2, it was run with the table_output_format "md" (markdown). The format of the tables are deterministic, and should not change unless configuration changes have been made. This documentation can give you an overview on the options here: <https://docs.reducto.ai/parsing/configs/table-output-formats|https://docs.reducto.ai/parsing/configs/table-output-formats>
+
+If you're still seeing an issue, can you please share a job_id that is associated with a result like in pic1 as well as a separate job_id for pic2? This would be very helpful to isolate the differences.
+
+Reactions: raised_hands (1)

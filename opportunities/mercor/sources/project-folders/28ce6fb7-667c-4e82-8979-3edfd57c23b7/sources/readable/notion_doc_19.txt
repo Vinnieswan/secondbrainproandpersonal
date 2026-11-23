@@ -1,0 +1,153 @@
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/3db4a78a1c878069ac6fd3abae14fab1 as of 2026-09-16T03:20:13.346Z:
+<page url="https://app.notion.com/p/3db4a78a1c878069ac6fd3abae14fab1" icon="⚽">
+<page-discussions discussion-count="1" url="pageDiscussions://3db4a78a-1c87-8069-ac6f-d3abae14fab1">
+<example-discussions>
+<discussion id="discussion://3db4a78a-1c87-8069-ac6f-d3abae14fab1/3dc4a78a-1c87-805b-823f-f324c93963bd/3dd4a78a-1c87-80dd-8c4e-001cec6c0f30" comment-count="2" resolved="false" type="comment" context="inline" text-context="Link: http...ironments/">
+<comment id="3dd4a78a-1c87-80e0-a07f-001d64b80eb0" url="https://app.notion.com/p/3db4a78a1c878069ac6fd3abae14fab1?d=3dd4a78a1c8780dd8c4e001cec6c0f30&amp;pvs=42#3dc4a78a1c87805b823ff324c93963bd" user-url="user://325d872b-594c-81f4-a88f-0002b0e03f0c" datetime="2026-09-16T18:26:18.256Z"><mention url="user://20ed872b-594c-81b4-bb2b-000201fb553b/arth@reducto.ai">Arth Bohra</mention> can you give me access?</comment>
+<comment id="3dd4a78a-1c87-8021-a799-001d85a86902" url="https://app.notion.com/p/3db4a78a1c878069ac6fd3abae14fab1?d=3dd4a78a1c8780dd8c4e001cec6c0f30&amp;pvs=42#3dc4a78a1c87805b823ff324c93963bd" user-url="user://33ad872b-594c-8177-bc4e-0002eefbfbb6" datetime="2026-09-16T18:48:48.540Z">me too</comment>
+</discussion>
+</example-discussions>
+
+</page-discussions>
+
+<ancestor-path></ancestor-path>
+<properties>
+{"title":"Reducto"}
+</properties>
+<iconMetadata>{"type":"emoji","emoji":"⚽"}</iconMetadata>
+<content>
+# My Thesis
+
+<p>
+The next big-unlock of Reducto is turning document-heavy workloads into environments where agents (model & harness) can be evaluated, trained, and improved. Today, we build document tools (parse and extract) for models to more accurately understand documents. For our customers, document processing is simply a primitive within a broader task. From building an enterprise-wide knowledge service (parse) to doing claims reconciliation (extract): per <i>task, </i>understanding<i> </i>document(s) are a means to do some economically valuable work downstream. 
+</p>
+
+In the short-term, this RL environments we build would be extremely valuable to frontier labs and can produce on the order of \$XXXm in revenue. We process over 150k <b>trainable </b>documents/day across nearly every niche, so when a lab needs financial tasks, we can churn out thousands of tasks (each valued at \$1k+). Additionally, we can also <b>build environments for our enterprise clients</b> (Harvey pays 2k per environment), whose agents mostly operate on documents.
+
+The RL environments we build will be <b>highly differentiated, </b>because we will focus on two key pillars that even the most frontier models struggle with within enterprise tasks: handling ambiguity and confidence (more details below).
+
+Longer term, we can conduct research on how building these RL environments in specific verticals and niches (hedgefund market research, claims processing, etc), can agents build better context engines, use documents better, gain knowledge of enterprise-specific policies & nuances (like schemas), and most importantly, improve over time to complete the economic task required of them. Furthermore, building environments for customers can also show them where agents get stuck executing tasks, specifically around documents, and how they can better frame prompts.
+
+I believe Reducto is well-position to build <b>the best </b>RL environments with documents in the industry, which can lead to hundreds of millions of dollars of revenue.
+
+# Industry Observations
+
+- Model execution is getting cheaper and more widely available. The harder asset to reproduce is the definition of the work: the data, schemas, tools, edge cases, and feedback that tell a model what success means.
+- The most successful eval and data companies compete at a level above evaluating primitives. They turn real work into tasks that models can attempt and that someone can reliably grade. That makes the data useful for evaluation and training, because it shows how specific primitives allow for economically valuable actions to be executed.
+- Agents are capable but non-deterministic. This is <b>explicitly highlighted </b>with documents, where the bottleneck is increasingly becoming how do we map enterprise context, knowledge into generalizable instructions for agents. In the context of RL environments, it needs an environment that provides the right objective, context, tools, and feedback.
+- Most enterprise tasks contain documents (hence Mercor uses us so much), but understanding the document is rarely the final goal of the agent. The agent may need to reconcile a payment, investigate a claim, or even find analysis to support making an investment.
+- Agents seek to replace the work that humans are currently doing. These “operators” (the same ones data labelling companies employ) learned the tasks through examples, corrections, and tribal knowledges. The very ways that they learned, correcting themselves and improving over time, are useful because they explain both the right answer and the policy behind it.
+- Enterprises care about whether the work succeeded and what it cost. Primitive measures such as extraction accuracy are useful when they explain a failure, but task success should remain the main score.
+- Evaluating an environment is just as important as building it. A weak reward or grader makes a model look a lot better while teaching it the wrong behavior.
+
+Reading all of these observations, we at Reducto have found our own solutions and formed strong opinions on <b>all </b>of these points, and therefore, is <b>perfectly </b>position to capitalize on it. We’ve seen companies conduct bad evals, the difficult of mapping context to schemas, and with workflows, are working on building ways for humans to both pass on tribal knowledge to agents but also do economically valuable work with AI.
+
+# TLDR
+
+In the short term, we should build and sell environments from documents (the trainable ones). These environments will help us evaluate models, generate synthetic data, and improve how agents read docs, use tools, and apply policies. Equally importantly, they will help us train agents to find, build, and maintain the right context for enterprise work relative to a given document which work is being applied too. As we’ve seen, leveraging the right context and policies to a document is a key part of the opportunity and should not be understated.
+
+Building these environments and studying how models behave inside them will teach us how documents create economic value across real workflows. Longer term, we can turn that process into a horizontal system for customers: build private environments from their documents and workflows, run evals, train or adapt their agents, and prove whether the changes improve business outcomes. That would let Reducto own the improvement loop over time.
+
+<h2>
+The task intelligence we can capture 
+</h2>
+
+<p>
+A few weeks ago, we discussed over Slack why customers are so bad at evaluations and schemas, when <b>all</b> of the information needed to parse or extract correctly exists <b>somewhere </b>inside the enterprise. 
+</p>
+
+<p>
+In my head, part of the answer is that evals are becoming increasingly vibes based and less linked to business impact. More enterprise transformation is being implemented by AI and agents are not very good at translating loose business context into precise instructions, schemas, and policies. The information exists but it doesn’t make it’s way into executive of AI primitives like document extraction. 
+</p>
+
+Building environments gives us a way to tackle that <b>for the first time </b>because we are allowing agents to actually see how those nuances and edge-cases affect downstream task success - contextualizing agents to see those errors can help <i>meta-agents </i>pull the right context and continue seeding environments with more and more context until tasks succeed. TLDR is that we can run a task, see why it failed, clarify the policy, and try again until the task works. In doing so, we learn which context the agent actually needs, how it should find and use it, and how that knowledge should be represented in a schema, prompt, or workflow.
+
+We also learn where agents struggle on a company's data: unusual document formats, internal terminology, policy conflicts, missing reference data, or edge cases that nobody had written down. That is useful to the enterprise in its own right. We can help it organize its documents, examples, metadata, and policies so future agents have a much better starting point. TLDR is we can figure out a way to turn tribal knowledge into context that <b>any agent, </b>even beyond document processing, can utilize. We are effectively helping enterprises build richer context and knowledge for themselves.
+
+This is why I think the value is much richer than an environment or a success score. We improve the agent doing the work, but we also give the enterprise a better way to structure its context and encode how it operates. That knowledge should make our execution engines better and give every future agent working with the company's documents a better foundation.
+
+## Turning a set of documents into an environment
+
+We would take a group of documents (from the same organization / niche) as the inputs, and we would build a set of agents that perform the following actions:
+
+1. <b>Defining the work.</b> What is the agent trying to accomplish, and what final outcome matters? For most of the customers we have, we can actually <b>infer the task, </b>from their website (how David does spotlight of the week), their schemas (literally tells us what they’re trying to do), and the document.
+2. <b>Assemble the case.</b> Gather the documents, relevant context, customer policies, available tools, and any existing workflow. We can generate synthetic <i>company context.</i>
+3. <b>Define success.</b> We have to determine given the above steps, what success of the entire task looks like. I imagine we can base a lot of this on talking to some of the labs and trying to understand what kind of tasks, success they are looking for.
+4. <b>Building the grader.</b> For a given task, we need to build a strong reward function on the final outcome and a observability around, when tasks fail, the ability to actually diagnose why agents are failing, as this is what model companies will use to improve harness + models.
+
+One key point is that the environment should allow multiple valid paths. We care that the agent completed the task correctly, not that it copied one historical trace.
+
+## Building environments that are differentiated
+
+What we’ve learned from customers is that enterprise work is full of ambiguity and edge cases. Trained human operators do more than follow instructions. They recognize when information is missing, know which policy or source to consult, and decide whether to proceed, ask for help, or leave an answer blank.
+
+Agents do not make these decisions reliably. We’ve seen this with our extract model and even deep extract. When a task is underspecified, they may fill in the gaps and act confidently even though the evidence does not support an answer. Standard evaluations can make this worse by rewarding a lucky guess while treating a careful abstention as a failure. Had Codex do some research for me on this topic:
+
+<callout icon="🤖" color="gray_bg">
+OpenAI has argued that accuracy-only evaluations directly incentivize this behavior, while Anthropic found that models can estimate uncertainty in controlled settings but become less calibrated on new tasks. More recent agent research found that the best model tested correctly handled paired act-versus-abstain scenarios only 59.5% of the time. [OpenAI](https://openai.com/index/why-language-models-hallucinate/), [Anthropic](https://www.anthropic.com/research/language-models-mostly-know-what-they-know), [AgentAbstain](https://arxiv.org/abs/2607.10059).
+</callout>
+
+I did initial experimentation building RL environments with trainable organizations and across the environments I created, ambiguous environments produced 0/9 successful tasks, compared with 3/9 after the policies and environment were clarified. I initially was just trying to make difficult environments, but the experiment highlighted smth even more valuable \~ ambiguity can live in several places to prevent a tasks’ success. For example, a healthcare task used a vague “use your judgment” rule where a specific clinical policy was required.
+
+The point isn’t that adding a prompt automatically solves the task - a good environment should determine whether the failure came from the agent, missing context, an incomplete schema, an unclear policy, or a bad reward. In our multi-document experiment, Astra and Sol each made 8/9 correct terminal decisions, but both missed the same case because the action taxonomy itself was ambiguous. Part of value is admitting / detecting ambiguity, but also leveraging that to improve the task definitions, not simply producing a higher score.
+
+<p>
+Confidence is the other half of this. The correct behavior under uncertainty may be to retrieve another document, ask a targeted question, hold the workflow for review, omit an unsupported value, or proceed because the evidence is strong enough. Our environments should test whether the agent chooses the right behavior, not simply whether it eventually outputs the expected answer. 
+</p>
+
+I think this can give Reducto a unique angle on RL environments. Not only will we be able to provide really solid standard environments with documents, we should also be able to surface high value capabilities like ambiguity detection and confidence.
+
+## Building the best verticalized environments
+
+Another facet of building this product is that we can be the experts on building environments for specific verticals, and as a result, be highly valuable to the AI-natives in that space.
+
+- Legal (Harvey, Legora): Both companies are the <i>future of legal AI </i>and they are essentially building agents for law. All of law is documents and building agents that interact with documents. They pay thousands of dollars per task to Mercor - with our data <b>and </b>expertise on synthetic data generation, we should be able to be the provider.
+- Underwriting (Sixfold, FurtherAI): We <b>know </b>that the way these companies build agents is that they assemble packets and send to Reducto to parse and their agents are the ones that interact with those results. This is economically valuable work being done downstream of Reducto and we have <b>zero visibility </b>into what those agents are doing and how they can be improved. These are the same companies that struggle with schema design and ambiguity. I’ Building them environments w/ Reducto as a parsing engine is unbelievably valuable.
+- Hedgefunds (Optiver, Citadel, Bridgewater): I think this one is the most interesting (I’m planning to reach out to Evan and talk to him about it), because we have financial firms processing so many documents per day with our product to feed some agents on top that make decisions / do research. They have infinite budget and to gain with agents. We should be selling them market research agent environments that are really good at finding the signals they care about within documents.
+
+I think this venture ties in really well to how well GPDval went for OpenAI. Once we become really good at building vertical environments, we can have releases like Apex, GDPVal, etc.
+
+# A Quick POC
+
+Put this together - it took very little time but I would ideally spend a lot more time per task & reach even higher quality.
+
+<span discussion-urls="discussion://3db4a78a-1c87-8069-ac6f-d3abae14fab1/3dc4a78a-1c87-805b-823f-f324c93963bd/3dd4a78a-1c87-80dd-8c4e-001cec6c0f30">Link: </span>[<span discussion-urls="discussion://3db4a78a-1c87-8069-ac6f-d3abae14fab1/3dc4a78a-1c87-805b-823f-f324c93963bd/3dd4a78a-1c87-80dd-8c4e-001cec6c0f30">https://share.reducto.ai/reducto-rl-environments/</span>](https://share.reducto.ai/reducto-rl-environments/)
+
+# Outlook for Reducto
+
+I am not a business expert, nor am I founder, but this section is my attempt and telling you what I think are the positive outcomes for our company:
+
+<ul>
+<li>
+We can become the defacto environments provider for AI-native companies (Harvey, Legora, FurtherAI, Basis, etc) for their agents.
+</li>
+<li>
+Very high revenue upside with the frontier labs from trainable data. Some napkin math: 
+
+<ul>
+<li>
+Assuming 30% of our trainable documents are high quality, if we build environments with 1% of those, thats 0.3%. 
+</li>
+<li>
+We have 4,013,890 trainable documents submitted monthly
+</li>
+<li>
+At \$1k per task, that’s \$12,041,670 MRR and roughly <b>\$150m ARR business</b>
+</li>
+</ul>
+</li>
+<li>
+Our expertise in documents and richness of our data enable us to build the best vertical environments (e.g market research environments, legal claims environments)
+</li>
+<li>
+Revenue in data and RL-environments seems to be really high signal for investors right now (AfterQuery raise, Mercor and Handshake valuations). If we prove out that we can make money in this space, and get \$XXm in the short-term from a lab/enterprise, our series C can be a lot bigger.
+</li>
+</ul>
+
+# Proposal
+
+Discussed this idea a lot with Mohammed, who led the pivot into environments for Handshake. He has several connects with big buyers at these large labs, and I think it would be great to work together to scope out what kind of environments / data they want.
+
+<p />
+</content>
+</page>

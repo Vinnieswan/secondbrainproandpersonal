@@ -1,0 +1,195 @@
+=== THREAD PARENT MESSAGE ===
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-11-17 11:16:10 EST
+Message TS: 1794932170.607609
+<@U0A7B25RV7C|Alex Quach> <@U090PAXSE03|Arth> 
+Reactions: eyes (6)
+Files: Image from iOS.jpg (ID: F0CKCK1A2D6, image/jpeg, 224.9 KB), Image from iOS.jpg (ID: F0CKCK774Q0, image/jpeg, 17.0 KB)
+
+=== THREAD REPLIES (29 total) ===
+
+--- Reply 1 of 29 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-11-17 11:16:45 EST
+Message TS: 1794932205.418689
+<@U0A7B25RV7C|Alex Quach> is there a benchmark I can attach for #1?
+
+--- Reply 2 of 29 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-17 11:59:56 EST
+Message TS: 1794934796.755699
+i don’t think we do skewed text in prod today, but it should be possible with GCV
+
+--- Reply 3 of 29 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-17 12:01:56 EST
+Message TS: 1794934916.000179
+I can do a workaround in staging to do skewed boxes and judge it with citation judge. What comparisons would you want? like LlamaParse (has parse citations that are bad), Extend doesn’t do parse citations but just plain OCR
+
+--- Reply 4 of 29 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-17 12:02:20 EST
+Message TS: 1794934940.074359
+and i’m not sure we want to directly compare with OCR yet
+
+--- Reply 5 of 29 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-11-17 12:02:21 EST
+Message TS: 1794934941.571359
+compare with textract and llamaparse to start
+
+--- Reply 6 of 29 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-11-17 12:02:28 EST
+Message TS: 1794934948.612599
+oh then just llamaparse is fine
+
+--- Reply 7 of 29 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-17 12:02:38 EST
+Message TS: 1794934958.422599
+do we know who AfterQuery is also talking to
+
+--- Reply 8 of 29 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-11-17 12:02:53 EST
+Message TS: 1794934973.305009
+not sure, maybe the move is just to say yes and meet with them while we work on this
+
+--- Reply 9 of 29 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-17 12:03:14 EST
+Message TS: 1794934994.795179
+i might be able to get results EOD
+Reactions: raised_hands (1)
+
+--- Reply 10 of 29 ---
+From: apurv <apurv@reducto.ai> (U0AQP3BGTKR)
+Time: 2026-11-17 12:30:15 EST
+Message TS: 1794936615.553789
+afterquery is a really cool logo. fastest YC unicorn.
+
+I think we can get a prototype quickly. we already get the tilt info, but re-level the boxes in the code <https://github.com/reductoai/api/blob/c0ed245cbb521fd43da39f90a2f6e8155dccbf18/src/lib/ocr/providers/gcloud.py#L672|here>
+Files: image.png (ID: F0CJDRV9JLV, image/png, 2.8 MB)
+App notification from App (https://github.com/reductoai/api/blob/c0ed245cbb521fd43da39f90a2f6e8155dccbf18/src/lib/ocr/providers/gcloud.py#L672): ```
+                    delta = (word_rotation - paragraph_rotation + 180) % 360 - 180
+```
+
+--- Reply 11 of 29 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-17 12:32:13 EST
+Message TS: 1794936733.153549
+Let's goooo
+
+--- Reply 12 of 29 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-17 12:32:43 EST
+Message TS: 1794936763.286849
+Here is current Prod / skewed staging / Llamaparse. (We’re better than llamaparse) <https://reductoai.slack.com/archives/C0CFT6LPCBB/p1794936689821319?thread_ts=1794935080.754909&cid=C0CFT6LPCBB|https://reductoai.slack.com/archives/C0CFT6LPCBB/p1794936689821319?thread_ts=1794935080.754909&cid=C0CFT6LPCBB>
+Forwarded message from Tau: Same page skewed about 7 degrees, three versions attached: check_reducto_upright.png is what Parse returns today (upright boxes around tilted words, overlapping the lines above and below), check_reducto_skewed.png is the workaround (the same words on GCV's four tilted corners), and check_llamaparse.png is LlamaParse's rotated boxes (it misses the start of the title here). The full 100-page judge run is going now. <https://app.devin.ai/sessions/f0063fc4ac4244d18250ec37e993f26e?ts=1794936684807&event=AaHqkEEHdmOKNx8j|[↗︎]>
+
+--- Reply 13 of 29 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-17 12:32:56 EST
+Message TS: 1794936776.996939
+<https://reductoai.slack.com/archives/C0CFT6LPCBB/p1794936692926089?thread_ts=1794935080.754909&cid=C0CFT6LPCBB|https://reductoai.slack.com/archives/C0CFT6LPCBB/p1794936692926089?thread_ts=1794935080.754909&cid=C0CFT6LPCBB>
+Forwarded message from Tau: [November 17th, 2026 9:31 AM] tau: check_reducto_upright.png check_reducto_skewed.png check_llamaparse.png
+
+--- Reply 14 of 29 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-17 12:33:28 EST
+Message TS: 1794936808.316319
+One thing about these data companies i think is I'm pretty sure they'll buy software if their competitor is using us. Like we should definitely drop that we're doing this for “other big environment companies”
+
+--- Reply 15 of 29 ---
+From: apurv <apurv@reducto.ai> (U0AQP3BGTKR)
+Time: 2026-11-17 12:33:28 EST
+Message TS: 1794936808.455589
+is llamaparse the 3rd image? their boxes are bad
+
+--- Reply 16 of 29 ---
+From: apurv <apurv@reducto.ai> (U0AQP3BGTKR)
+Time: 2026-11-17 12:33:43 EST
+Message TS: 1794936823.531829
+they probably finetuned some model themselves poorly
+
+--- Reply 17 of 29 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-17 12:33:47 EST
+Message TS: 1794936827.992599
+yeah LP is 3rd
+
+--- Reply 18 of 29 ---
+From: apurv <apurv@reducto.ai> (U0AQP3BGTKR)
+Time: 2026-11-17 12:34:02 EST
+Message TS: 1794936842.646679
+why are these boxes so big lmao
+Files: image.png (ID: F0CJDTBAD6Z, image/png, 301.6 KB)
+
+--- Reply 19 of 29 ---
+From: apurv <apurv@reducto.ai> (U0AQP3BGTKR)
+Time: 2026-11-17 12:37:59 EST
+Message TS: 1794937079.947389
+<@U090PAXSE03|Arth> do you know why these companies don’t use GCV directly? Do you think they’d want us to help with the actual PII detection part
+
+--- Reply 20 of 29 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-17 12:39:22 EST
+Message TS: 1794937162.756859
+I think they're all moving on really right deliverable deadlines and just want something that works. The hard part that their research team works on (from what I hear) is the scale of how much data there is and making these knowledge and entity graphs 
+
+--- Reply 21 of 29 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-17 12:41:13 EST
+Message TS: 1794937273.995079
+so do we think they need the parse for the creating of knowledge/entity graphs primarily?
+
+--- Reply 22 of 29 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-17 12:41:43 EST
+Message TS: 1794937303.513909
+Like they'll have agents use JSON outputs to detect PII (which we should do) and then create knowledge graphs 
+
+--- Reply 23 of 29 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-17 12:41:50 EST
+Message TS: 1794937310.632329
+From those entities across the datasets they buy
+
+--- Reply 24 of 29 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-17 12:41:55 EST
+Message TS: 1794937315.491389
+Which are usually company datasets 
+
+--- Reply 25 of 29 ---
+From: apurv <apurv@reducto.ai> (U0AQP3BGTKR)
+Time: 2026-11-17 12:42:03 EST
+Message TS: 1794937323.075709
+ideally we can sink our teeth into another piece of their workflow because it won’t take long for someone to just try GCV
+
+--- Reply 26 of 29 ---
+From: apurv <apurv@reducto.ai> (U0AQP3BGTKR)
+Time: 2026-11-17 12:42:09 EST
+Message TS: 1794937329.184989
+PII detection is a good next step
+
+--- Reply 27 of 29 ---
+From: apurv <apurv@reducto.ai> (U0AQP3BGTKR)
+Time: 2026-11-17 12:42:22 EST
+Message TS: 1794937342.387769
+i am confident we can do it cheaper, better, faster and we’ve seen it come up a lot now
+
+--- Reply 28 of 29 ---
+From: apurv <apurv@reducto.ai> (U0AQP3BGTKR)
+Time: 2026-11-17 12:42:25 EST
+Message TS: 1794937345.178369
+(Redacto)
+
+--- Reply 29 of 29 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-17 14:43:41 EST
+Message TS: 1794944621.858729
+<@U0615F96QH2|Raunak> <https://citationjudge-internal.reducto.ai/skew#/u/8c4e8c4e61fc4ce19d05e6060415d1ef|citationjudge-internal.reducto.ai/skew#/u/…>
+• 8.8 Reducto vs 5.9 Llama Parse
+Files: image.png (ID: F0CJQ96P360, image/png, 136.6 KB), image.png (ID: F0CJ56VCN79, image/png, 2.3 MB)

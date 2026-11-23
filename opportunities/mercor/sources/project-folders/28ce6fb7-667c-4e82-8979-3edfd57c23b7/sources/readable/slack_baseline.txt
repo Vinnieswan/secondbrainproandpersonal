@@ -1,0 +1,143 @@
+=== THREAD PARENT MESSAGE ===
+From: Vinnie Vaswani <vinnie@reducto.ai> (U0B909V73FT)
+Time: 2026-11-09 14:37:17 EST
+Message TS: 1794253037.834379
+<@U084JJSNTK5|Devin> Can you tell me Mercor’s baseline revenue?
+
+=== THREAD REPLIES (17 total) ===
+
+--- Reply 1 of 17 ---
+From: Devin <botuser-T061S1UNK6C-B084M71MLDS@slack-bots.com> (U084JJSNTK5)
+Time: 2026-11-09 14:37:30 EST
+Message TS: 1794253050.111759
+On it, pulling Mercor's baseline revenue from Attio/billing data now. <https://app.devin.ai/sessions/a24006a5c8854c5188141003c1c6dfa0?ts=1794253048263&event=AaHB0MnHc1CO6Tw1|[↗︎]>
+
+--- Reply 2 of 17 ---
+From: Devin <botuser-T061S1UNK6C-B084M71MLDS@slack-bots.com> (U084JJSNTK5)
+Time: 2026-11-09 14:38:15 EST
+Message TS: 1794253095.248539
+Mercor's baseline revenue is about $1.79M a year (Baseline ARR: $1,786,873). It comes from the "Mercor - Renewal" opportunity in Attio.
+
+Other numbers on that deal:
+• The renewal is valued at $1.4M, so Attio records -$386,873 of incremental ARR (a drop from the baseline).
+• Close date is 12/4/2026. Stage is 3, Technical & Business Validation, with forecast set to Best Case.
+• On the account itself, the contracted ARR (annual minimum commit) is only $29,750. Lifetime invoiced is $1.32M. That fits the opportunity note that Mercor "blew past their annual commit".
+Account: <https://app.attio.com/reducto/accounts/7e511f03-50e1-570c-b99d-e42a443e1c93/overview|app.attio.com/reducto/accounts/…/overview> <https://app.devin.ai/sessions/a24006a5c8854c5188141003c1c6dfa0?ts=1794253090662&event=AaHB0W9mfcKQJwX-|[↗︎]>
+
+--- Reply 3 of 17 ---
+From: Jenny <jenny@reducto.ai> (U0BP1E16DV1)
+Time: 2026-11-09 14:45:32 EST
+Message TS: 1794253532.813419
+<@U084JJSNTK5|Devin> you should stop referencing attio and use salesforce instead
+
+--- Reply 4 of 17 ---
+From: Devin <botuser-T061S1UNK6C-B084M71MLDS@slack-bots.com> (U084JJSNTK5)
+Time: 2026-11-09 14:45:41 EST
+Message TS: 1794253541.545399
+Got it, checking Mercor in Salesforce now. <https://app.devin.ai/sessions/a24006a5c8854c5188141003c1c6dfa0?ts=1794253540056&event=AaHB2ErYeGK1SvhO|[↗︎]>
+
+--- Reply 5 of 17 ---
+From: Devin <botuser-T061S1UNK6C-B084M71MLDS@slack-bots.com> (U084JJSNTK5)
+Time: 2026-11-09 14:46:31 EST
+Message TS: 1794253591.361179
+Thanks Jenny, I'll use Salesforce from now on. Salesforce shows the same number. Baseline ARR on "Mercor - Renewal" is $1,786,873.
+
+• Amount (ACV): $1,400,000, so Net New ARR is -$386,873
+• Stage 3, Technical & Business Validation, closing 12/4/2026
+This came from the Snowflake copy of Salesforce, synced today at 1:35am. I left out deleted records. Baseline ARR is the account's ARR at the moment automation stamped it on the deal. For renewals it gets stamped again shortly before close, so the number could still change.
+
+Opportunity: <https://reducto.my.salesforce.com/006an00000xHFYGAA4|reducto.my.salesforce.com/…> <https://app.devin.ai/sessions/a24006a5c8854c5188141003c1c6dfa0?ts=1794253588115&event=AaHB2QaTciOPXaK1|[↗︎]>
+
+--- Reply 6 of 17 ---
+From: Vinnie Vaswani <vinnie@reducto.ai> (U0B909V73FT)
+Time: 2026-11-09 14:47:32 EST
+Message TS: 1794253652.356919
+<@U084JJSNTK5|Devin> that is the opp amount, I want to know usage and what we billed them the past 90 days?
+
+--- Reply 7 of 17 ---
+From: Devin <botuser-T061S1UNK6C-B084M71MLDS@slack-bots.com> (U084JJSNTK5)
+Time: 2026-11-09 14:47:37 EST
+Message TS: 1794253657.499189
+Got it. Pulling Mercor's usage and what we billed them over the last 90 days from Snowflake. Should take a few minutes. <https://app.devin.ai/sessions/a24006a5c8854c5188141003c1c6dfa0?ts=1794253655042&event=AaHB2gwCemKxT1jA|[↗︎]>
+
+--- Reply 8 of 17 ---
+From: Devin <botuser-T061S1UNK6C-B084M71MLDS@slack-bots.com> (U084JJSNTK5)
+Time: 2026-11-09 14:49:01 EST
+Message TS: 1794253741.576269
+Here are Mercor's last 90 days (Aug 11 to Nov 9).
+
+*Billed: $413,215.* All three invoices are paid.
+• Aug 31: $84,447
+• Oct 1: $152,993
+• Oct 31: $175,776
+Each invoice goes out at the end of the month and covers that month's usage. At October's level that's about $2.1M a year. At the average of the last three months it's about $1.65M a year.
+
+*Usage: 75.0M pages across 13.0M jobs. All of it was Parse.*
+• Aug 11–31: 11.0M pages
+• September: 27.3M pages
+• October: 30.7M pages
+• Nov 1–9: 6.0M pages
+Usage is growing month over month.
+
+The billing numbers come from Stripe and the page counts come from our usage table. If Mercor paid anything outside Stripe, like a wire, it isn't included here. <https://app.devin.ai/sessions/a24006a5c8854c5188141003c1c6dfa0?ts=1794253731480&event=AaHB2zaYdMKEPyIV|[↗︎]>
+
+--- Reply 9 of 17 ---
+From: David <david@reducto.ai> (U09KLABRX2S)
+Time: 2026-11-09 15:13:41 EST
+Message TS: 1794255221.211909
+aside - hey <@U0B909V73FT|Vinnie Vaswani> - devin intentionally doesn’t have access to all our ARR data. If you want to check specific customers, you can always see the latest “ARR” at a glance customer usage dash. or for more detail can use <http://sales.reducto.ai|sales.reducto.ai> (new tool, just learned about this)
+Reactions: raised_hands::skin-tone-4 (1), ty (1)
+Files: image.png (ID: F0CG2MU083X, image/png, 66.4 KB)
+
+--- Reply 10 of 17 ---
+From: Vinnie Vaswani <vinnie@reducto.ai> (U0B909V73FT)
+Time: 2026-11-10 09:22:54 EST
+Message TS: 1794320574.200709
+<@U084JJSNTK5|Devin> can you grant me access to <http://sales.reducto.ai|sales.reducto.ai> ?
+
+--- Reply 11 of 17 ---
+From: Devin <botuser-T061S1UNK6C-B084M71MLDS@slack-bots.com> (U084JJSNTK5)
+Time: 2026-11-10 09:23:03 EST
+Message TS: 1794320583.759209
+On it, checking how access to sales.reducto.ai is controlled. <https://app.devin.ai/sessions/a24006a5c8854c5188141003c1c6dfa0?ts=1794320581591&event=AaHF10PXdvOp-1hm|[↗︎]>
+
+--- Reply 12 of 17 ---
+From: Devin <botuser-T061S1UNK6C-B084M71MLDS@slack-bots.com> (U084JJSNTK5)
+Time: 2026-11-10 09:25:35 EST
+Message TS: 1794320735.326869
+I can't give you access to sales.reducto.ai. Ibrahim (<mailto:ibrahim@reducto.ai>) owns that dashboard and controls who can see it. It sits behind a Cloudflare login with an allowlist of emails, and I'm not allowed to change that.
+
+To get in, ask Ibrahim to add <mailto:vinnie@reducto.ai> to the allowlist. It's the "Sales Dashboards" Cloudflare Access app, policy `sales-dash-allowlist`.
+
+Until then, I can pull any account's usage or billing for you directly, the same way I did for Mercor. <https://app.devin.ai/sessions/a24006a5c8854c5188141003c1c6dfa0?ts=1794320733088&event=AaHF2ZOgdUGLwPmz|[↗︎]>
+
+--- Reply 13 of 17 ---
+From: Vinnie Vaswani <vinnie@reducto.ai> (U0B909V73FT)
+Time: 2026-11-18 13:01:21 EST
+Message TS: 1795024881.704829
+<@U0B70QS0LHM|ibrahim> Can you grant me access to the <http://sales.reducto.ai|sales.reducto.ai> dash?
+
+--- Reply 14 of 17 ---
+From: Vinnie Vaswani <vinnie@reducto.ai> (U0B909V73FT)
+Time: 2026-11-19 13:50:50 EST
+Message TS: 1795114250.325739
+<@U0B70QS0LHM|ibrahim> Following up on the above^
+Reactions: eyes (1)
+
+--- Reply 15 of 17 ---
+From: ibrahim <ibrahim@reducto.ai> (U0B70QS0LHM)
+Time: 2026-11-19 14:28:54 EST
+Message TS: 1795116534.208969
+you should be in
+
+--- Reply 16 of 17 ---
+From: ibrahim <ibrahim@reducto.ai> (U0B70QS0LHM)
+Time: 2026-11-19 14:28:56 EST
+Message TS: 1795116536.645239
+sorry for the delay
+
+--- Reply 17 of 17 ---
+From: Vinnie Vaswani <vinnie@reducto.ai> (U0B909V73FT)
+Time: 2026-11-19 14:33:12 EST
+Message TS: 1795116792.997959
+Thank you!!

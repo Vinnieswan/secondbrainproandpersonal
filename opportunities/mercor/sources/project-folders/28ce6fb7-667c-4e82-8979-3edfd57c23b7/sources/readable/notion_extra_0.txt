@@ -1,0 +1,1093 @@
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/40f4a78a1c8780c4ac5ef79e90c27842 as of 2026-11-20T00:10:02.750Z:
+<page url="https://app.notion.com/p/40f4a78a1c8780c4ac5ef79e90c27842" icon="🌚">
+<ancestor-path></ancestor-path>
+<properties>
+{"title":"Claude worklog - review first pass"}
+</properties>
+<iconMetadata>{"type":"emoji","emoji":"🌚"}</iconMetadata>
+<content>
+Running log of the first-pass failure analysis of the committed confidence harness (V18 + V31-lite, one judgment pass; policy <code>v18-v31-lite-1x</code>). The goal is to find where false positives (FPs) and misses come from, by stage, and turn them into actionable fixes.
+
+## Scope and rules (agreed <date start="2026-11-05" />)
+
+- <b>Data:</b> Omni Extract Bench (OEB) endpoint run: 536 completed documents, with real gold labels (<code>labels_approx.json</code>). SafetyWing: 547 reconciled results, with a 7-field partial answer key and 64 earlier adjudications.
+- <b>Flag sources:</b> V18 (the primary agent); V31-added (mechanical <code>v31a10</code>, judgment <code>v31c</code>, record <code>v31e2</code>); combined.
+- <b>A legitimate flag:</b> a wrong value, a material ambiguity or missing evidence. A representation-only flag (null vs empty string, case, punctuation, URL scheme) is valid only when a rule explicitly requires that form.
+- <b>Ground truth:</b> labels and answer keys are treated as imperfect proxies. Disputed cases are read against the source.
+- <b>Fix experiments:</b> local hacky harness, budget \$50, stage not chosen in advance.
+
+## Log
+
+### 1. SafetyWing: where flags come from (547 results, 103,810 targets)
+
+- <b>Volume:</b> 19,462 targets are flagged. V18 flags 9,326; V31 adds 10,136.
+- <b>V31's added flags, attributed to the narrowest concern touching each field:</b>
+  - by pass: record pass <code>v31e2</code> 6,434 (E1 eligibility 3,548, E2 summary or duplicate 2,886); mechanical <code>v31a10</code> 2,563; judgment <code>v31c</code> 1,139;
+  - by concern size: 37% come from concerns covering more than 100 fields, and only 18% from single-field concerns;
+  - 31 concerns each cover more than 100 fields, and 41 concerns cover no field at all.
+- <b>Concentration:</b> the top 10 of 547 samples hold 47.6% of all flags.
+
+<b>Partial answer key</b> (7 fields, 1,800+ cells; proxy precision = the share of flagged cells the key marks wrong):
+
+| Source of the flag | Flagged cells | Key-wrong | Proxy precision |
+| --- | --- | --- | --- |
+| V18 | 60 | 43 | 71.7% |
+| V31 mechanical, narrow concern (≤10 fields) | 91 | 33 | 36.3% |
+| V31 judgment, narrow concern | 38 | 14 | 36.8% |
+| V31 record pass, broad concern (>10 fields) | 72 | 5 | 6.9% |
+
+<b>Reading:</b> V18 flags are mostly right. V31's field-level questions are mixed. V31's record-level concerns, propagated to every field under them, are nearly all noise against the key. 115 of the 210 key-wrong cells are not flagged at all: issuer 45, patient 20, document type 15, issue date 13, total 12.
+
+<b>Root causes already seen in the earlier adjudications</b> (to confirm across more samples):
+
+- V31 ignores an explicit permission or exception (Q38: 355 fields; Q58; Q17; Q37: 387 fields).
+- V31 can't see sibling fields elsewhere in the candidate (Q26; M01 in the itinerary case).
+- Neighbouring-document borrowing (Q29).
+- OCR treated as truth over the image (Q48 in V31; Q07 and Q13 in V18).
+- Speculative entity splitting (Q21).
+- Duplicate concerns across passes (M02).
+- Records citing pages that are not in the reviewed PDF (20 of 547 calls, 43.5% of flagged targets).
+
+### 2. OEB: where flags come from (536 completed documents, 358K targets, gold labels)
+
+- <b>Volume:</b> 7,938 targets flagged. V18 flags 591; V31 adds 7,347. Gold has 3,438 errors.
+
+| Source of the flag | Flagged fields | Real gold errors | Precision |
+| --- | --- | --- | --- |
+| V18 | 591 | 407 | 68.9% |
+| V31 mechanical, narrow concern (≤10 fields) | 431 | 114 | 26.5% |
+| V31 judgment, narrow | 459 | 62 | 13.5% |
+| V31 record, narrow | 81 | 10 | 12.3% |
+| V31 mechanical, broad concern (>10 fields) | 3,383 | 126 | 3.7% |
+| V31 judgment, broad | 2,108 | 16 | 0.8% |
+| V31 record, broad | 885 | 23 | 2.6% |
+
+- <b>V31 by question:</b>
+  | Question | Flagged fields | Precision |
+  | --- | --- | --- |
+  | Q1 (V18's basis admits a deviation) | 2,385 | 1% |
+  | C1 (stated condition) | 1,938 | 2% |
+  | Q4 (explicit constraint) | 1,279 | 12% |
+  | E1 (record eligibility) | 598 | 0% |
+  | C2 (competing values) | 592 | 5% |
+  | E2 (summary/duplicate records) | 368 | 8% |
+  | Q3 (source prints a value) | 113 | 53% |
+  | C3 (dropped qualifier) | 37 | 32% |
+- <b>By document size:</b>
+  - 1,001–5,000 fields: V18's flags are 92.5% real, but V31 adds about 3,650 flags and drags combined precision to 9.1%;
+  - more than 5,000 fields: combined precision is 1.3%;
+  - 69 long documents where V31 saw only a source excerpt hold 5,497 of V31's 6,996 false-flag fields.
+- <b>V18's weaker flags:</b> 98 of V18's 184 gold-correct flags are empty-string-vs-null flags. Without them V18's precision is about 83%.
+- <b>Misses:</b> 2,680 of 3,438 gold errors are unflagged (misread 1,583, fabricated 514, unfound null 369, invented item 214).
+
+### 3. Manual review (about 125 cases read against the source)
+
+Samples: OEB 75 (V18 flags 19, V31 broad 12, V31 narrow 20, misses 24). SafetyWing 50 new cases beyond the earlier 64 (V18 8, V31 narrow 16, V31 broad 12, misses 14).
+
+<b>V18 flags are mostly legitimate:</b>
+
+- <b>OEB:</b> of 14 "false positives" by gold, 6 are empty-vs-null flags with an explicit null rule (valid under our policy but low value) and 6 are genuine ambiguities or missing evidence where gold picked one reading. Examples: a blank cell filled from totals; one combined checkbox mapped to three booleans; a dash read as 0. 2 are gold gaps (gold lacks the field). 1 is a true false positive.
+- <b>SafetyWing:</b> all 8 sampled are legitimate. But 87% of SafetyWing V18 flags (8,074 of 9,326) come from 20 samples whose records cite pages that are not in the reviewed PDF. That is an input-packaging problem painted across whole records.
+
+<b>V31's broad concerns are the main source of false flags.</b> All 12 sampled OEB broad false positives are real, from four mechanisms:
+
+1. <b>A row-specific concern blankets the whole group.</b> It names no instances, so the whole cluster is flagged ("check 2109\* is included": 540 fields; "a batch code '23' on one line": 486; "page-20 rows shifted": 347). Keyword estimate: about 2,800 false-flag fields.
+2. <b>Q1 critiques V18's explanation, not the value.</b> Examples: "the reviewer's instance counts appear reversed" (1,105 correct fields); "basis cites page 0"; "the basis admits USD was inferred". Estimate: about 2,300 fields, at 1% precision.
+3. <b>The long-document excerpt hides the evidence.</b> "The balance sheet / exhibit index is not in the provided excerpt", so whole tables that exist are flagged. Estimate: about 700+ fields directly; 69 excerpted documents.
+4. <b>Over-literal contract reading where the value is right.</b> Examples: the value comes from a different section than the one the contract names (an age from the demographics listing, a district from the header); a form-version label (Section IV vs V); a constructed label; "row labels are not unique"; a sentence added by the benchmark's schema overlay. The reverse also happens on SafetyWing: an explicit permission is ignored (row currency rule 33, already seen in Q38).
+
+<b>V31's narrow concerns are better than gold suggests:</b>
+
+- <b>OEB:</b> of 14 gold false positives, about 5 are legitimate under the field's own contract, for example a buyer contact identical to the requisitioner, and a date range with identical endpoints where the contract says null. 3 more are representation flags backed by an explicit rule.
+- <b>SafetyWing:</b> about 13 of 16 are legitimate, for example a phone field with an "ER:" label fused in, or a clinician role inferred from "Doctor:". The false positives trust garbled OCR over the image (Arabic text).
+- <b>SafetyWing broad cluster concerns</b> are often legitimate systematic issues, for example all 27 line amounts left unnormalized. <b>SafetyWing record-level concerns</b> are usually legitimate document-scope questions (a report routed to a prescription call; a till receipt and a POS slip merged) but paint 27–275 fields each, hence about 7% against the answer key.
+
+<b>Misses: only about a quarter look like real, catchable harness misses.</b>
+
+- <b>OEB (24 sampled):</b> about 10 are span or granularity conventions gold uses but the schema does not define ("Table 1 —" in a caption; full sentence vs "BS"; "As of" in a date). About 4 are representation or default disagreements, and about 4 are inclusion choices where V18's reading is defensible. About 5 are real:
+  - an explicit rule ignored: "false if left blank". 23 checkboxes on one form are null, and no run flags them. Across OEB, 96 fields are null where gold has true/false, and 6 are flagged. <i>Correction (after rechecking): the H-9 "Ft." case is a gold convention, not a miss. The rule says to include the unit only "if written", the unit is preprinted, and gold adds it anyway;</i>
+  - a value printed elsewhere in the document (the SIN list);
+  - the wrong level of a hierarchy (row label vs program header);
+  - a shifted transaction row in a long array.
+- <b>SafetyWing (14 sampled against the key):</b> mostly key conventions or join artifacts. The real ones are material ambiguities V18 settled confidently instead of flagging: transaction amount vs the fee-inclusive final amount; two passengers in a single-name field; a fiscal number with its series prefix dropped.
+
+### 4. Offline merge-policy simulation (no model calls)
+
+Each policy changes only which existing concerns become field flags. Broad concerns would move to a group- or document-level queue rather than being dropped.
+
+| Policy | OEB flags | OEB field P / R | OEB group P / R | SW flags | SW key P / R |
+| --- | --- | --- | --- | --- | --- |
+| Current | 7,938 | 9.5% / 22.0% | 27.5% / 27.0% | 19,462 | 36.4% / 45.2% |
+| No field flags from broad V31 (>10 fields) | 1,562 | 38.0% / 17.2% | 31.5% / 24.4% | 12,791 | 47.6% / 42.9% |
+| Broad kept only if Q3 or instances named; no broad Q1 or record | 2,305 | 28.5% / 19.1% | 31.7% / 25.0% | 13,026 | 47.6% / 42.9% |
+| V18 only | 591 | 68.9% / 11.8% | 51.6% / 11.0% | 9,326 | 71.7% / 20.5% |
+
+Broad concerns that did catch real errors are systematic ones that apply to every listed row ("all 75 lines carry the invoice-level 'Y'"; "the 12 comparables whose option block was left null"). By question, broad Q3 is 46 of 46 correct, and broad Q1 is 5 of 2,314. A merge rule alone cannot tell "every instance" from "one row I didn't name". The next step tests V31 stating each concern's scope explicitly.
+
+### 5. Fix experiments in the local harness (29 OEB documents, 17 SafetyWing samples)
+
+<b>Setup.</b> Only V31 is rerun (DeepSeek), on the endpoint's own V18 decisions. OEB: the 10 documents with the most broad false flags, 7 where broad concerns caught real errors, and 12 small documents. 655 gold errors fall on scoreable fields; 926 are labelled in total. On these documents V18 alone raises 174 flags at 90.2% precision and 24.0% recall. SafetyWing: 16 known cases from the adjudications (11 should clear, 5 should stay flagged) across 17 samples. Code: branch <code>ani/confidence-fp-fixes</code> (presets <code>v31-lite-scoped</code>, <code>-scoped-queue</code>, <code>-scoped-narrow</code>, <code>-scoped2</code>). Total cost of all experiments: about \$31 of the \$50 budget.
+
+<b>Arms:</b>
+
+- <b>Baseline:</b> a fresh rerun of <code>v31-lite</code>.
+- <b>Scoped:</b> each flag states its scope (all instances, listed instances, or record/document; a listed flag that names no instance marks nothing). Q1 concerns the value, not mistakes in V18's explanation. Excerpt rule: what the excerpt does not show is unknown, not absent. Permission rule: an explicit permission overrides a general rule.
+- <b>+ queue</b> (offline replay): record-pass concerns become one document-level review item each, with the same 2-of-3 vote, instead of marking every value in the record.
+- <b>+ narrow</b> (offline replay): a cluster-wide flag that quotes particular values marks only the rows holding them. Values the contract quote names are the allowed domain and do not count.
+
+<b>First finding: the endpoint run is not a fair baseline.</b> The same <code>v31-lite</code> prompt, rerun on the same 29 documents, did not raise 14 of the endpoint's 48 broad concerns. Those covered 2,381 field marks, 1.1% of them on gold errors. The 34 that did recur are still mostly wrong (4,180 marks, 5.4% on errors). A broad concern is a noisy sample: one run blankets a table, the next does not. All comparisons below are against the fresh baseline.
+
+<b>OEB</b> (all 29 documents, gold labels):
+
+| Arm | Flags | Field P | Field R | V31-added | V31 precision |
+| --- | --- | --- | --- | --- | --- |
+| Endpoint as run | 6,041 | 5.4% | 49.8% | 5,867 | 2.9% |
+| Baseline rerun | 2,965 | 10.9% | 49.5% | 2,791 | 6.0% |
+| Scoped | 1,562 | 19.4% | 46.3% | 1,388 | 10.5% |
+| Scoped + queue | 1,493 | 19.3% | 44.0% | 1,319 | 9.9% |
+| Scoped + queue + narrow | 1,008 | 28.6% | 44.0% | 834 | 15.7% |
+
+- <b>10 broad-FP documents:</b> V31's false-flag fields fall from 2,534 (baseline) to 1,173 (scoped) and 645 (+ narrow). Scope cleared the USD blanket on one statement (900 fields) and the Exxon 10-K tables (176). Narrowing turned "batch code '23' is outside 'PO'/'--'" from 486 fields into 1; the model had labelled it all-instances despite the prompt.
+- <b>7 broad-TP documents:</b> V31 precision rises from 70.4% to 79.4% (scoped) and 83.5% (+ queue).
+- <b>Still getting through:</b> two systematic concerns that recur in every run. A currency code inferred as USD on a statement that prints none (220 fields). Age, sex and race read from the demographics listing instead of the AE header, with identical values (398 fields). Both are over-literal contract readings.
+- <b>Recall cost:</b> field recall falls from 49.5% to 44.0%, about 36 of 655 gold errors. The scoped run did not raise Q3 and Q4 concerns that both earlier runs raised: vehicle option blocks (12 errors), exhibit references (11) and check descriptions (10). A correct record concern (a fourth Schedule E property past a three-property cap, 18 errors) moves to the queue: it is still surfaced, but no longer marks the fields. <i>Later both scoped2 samples raised the vehicle-option and exhibit concerns again, so their absence here was at least partly sample noise (see 5b).</i>
+
+<b>SafetyWing</b> (16 known cases, 17 samples):
+
+| Case | Baseline rerun | Scoped | Scoped + queue |
+| --- | --- | --- | --- |
+| Q38 row currency, rule 33 (355 fields; should clear) | 355 flagged | 0 | 0 |
+| Q37 test-request eligibility (387; should clear) | 1 | 387 | 4 (+1 queue item) |
+| Row currency, invoice details 4 (27; should clear) | 0 | 27 | 27 |
+| 8 narrow false flags (BIC, OCR spelling, borrowed diagnosis, address split, risk type, Arabic label, claim scope, ticket IDs) | 6 of 8 flagged | 8 of 8 | 8 of 8 |
+| 5 true flags (should stay flagged) | 5 of 5 | 5 of 5 | 5 of 5 |
+| V31-added fields, 17 samples | 1,000 | 908 | 153, plus 17 queue items |
+
+- The permission rule cleared Q38, but the row-currency case on invoice details 4 came back through Q2 (absence form).
+- The 17 queue items are mostly sensible document-level questions: a report routed to the lab/imaging call, a till receipt and a POS slip merged, a "Totaal" row in a size-band table, "of which" sub-lines duplicating payer allocations. A few are near-duplicates of each other.
+- The narrow semantic false flags are untouched by scope or queue. Those are context problems: a sibling field elsewhere in the candidate, OCR read over the image, a neighbouring document's diagnosis, a speculative entity split.
+- <b>Full-OEB simulation (536 documents, no model calls):</b> queue alone takes flags from 7,938 to 6,972 (P 9.5% → 10.4%, R 22.0% → 21.1%, 48 queue items); queue plus narrowing reaches 6,338 (P 11.4%, R 21.0%). Narrowing fires on only 5 concerns at that scale (1,167 field marks → 44). It is wrong once: an "e.g. 'Number', 'Total'" example quote drops 4 real errors.
+
+### 5b. Materiality rule and two-sample agreement (same 29 + 17)
+
+<code>v31-lite-scoped2</code> adds a materiality rule to scoped + queue + narrow. A value read from another place, or a normalization the source makes unambiguous, is not a flag unless the instructions forbid it. It was run twice (two independent samples), then the samples were combined offline under different vote policies.
+
+<b>OEB</b> (all 29; reference: baseline rerun 2,965 flags / 10.9% / 49.5%; V18 alone 174 / 90.2% / 24.0%):
+
+| Arm | Flags | Field P | Field R | V31-added | V31 precision |
+| --- | --- | --- | --- | --- | --- |
+| Scoped + queue + narrow (1 sample) | 1,008 | 28.6% | 44.0% | 834 | 15.7% |
+| Scoped2, sample A | 911 | 31.2% | 43.4% | 737 | 17.2% |
+| Scoped2, sample B | 509 | 59.1% | 46.0% | 335 | 43.0% |
+| Scoped2, union of A and B | 1,040 | 30.2% | 47.9% | 866 | 18.1% |
+| <b>Scoped2, broad concerns (>10 fields) need both samples</b> | <b>413</b> | <b>73.1%</b> | <b>46.1%</b> | 239 | 60.7% |
+| Scoped2, broad concerns need both samples on the same cluster (any question) | 482 | 65.1% | 47.9% | 308 | 51.0% |
+| Scoped2, every concern needs both samples | 308 | 83.8% | 39.4% | 134 | 75.4% |
+
+- <b>Materiality:</b> removed the inferred-USD blanket (220 → 3 fields). It did not stop the age/sex/race concern (401 fields). That document is excerpted: V31 sees 20 of 32 pages and keeps asking whether each value "is actually printed in the AE header". Each sample also added new one-off broad false flags: HTSUS rates (75), em-dash par text (57), equipment rows (12).
+- <b>Two samples of the same prompt differ a lot:</b> 911 vs 509 flags, and different real catches (each sample found errors the other missed).
+- <b>Agreement on broad concerns is the strongest fix found.</b> On the 10 broad-FP documents it gives 177 flags at 92.7% precision and 60.5% recall (baseline: 2,697 / 6.0% / 60.1%). Every broad false-positive concern was raised by only one sample. On the 7 broad-TP documents: 155 / 70.3% / 44.0% (baseline 204 / 65.2% / 53.6%). The one real broad catch it loses was raised as Q3 by one sample and C1 by the other; counting agreement per cluster keeps it.
+- <b>SafetyWing with the same policy:</b> V31-added fields 1,000 → 158; all 5 true flags kept; rule-33 Q38 cleared; the invoice-details-4 row currency cleared (only one sample raised it); Q37 goes to the queue. Still flagged: the 7 narrow semantic false flags (OCR, sibling fields, borrowed diagnosis, entity split, claim scope, risk type).
+- <b>Cost:</b> a full second screen sample adds about 85% to V31's cost (about \$0.14 per document on DeepSeek here). Cheaper: re-ask only the clusters that carry a broad concern, a handful per document.
+
+### 6. Shortcomings and actionables
+
+<b>Which stage adds the false flags:</b> V31, through broad concerns. On OEB, V18 raises 591 flags at 68.9% precision. V31 adds 7,347 at about 3%, and 6,376 of those come from concerns that each mark more than 10 fields. On SafetyWing, V31 adds 10,136 flags, and its record-level concerns are about 7% precise against the answer key. V18's own problems are narrower: representation-only flags, and on SafetyWing an input-packaging problem. In order of expected impact:
+
+<b>A. V31 marks whole clusters and records for concerns that are noisy or about a few rows (largest source; tested)</b>
+
+- <b>Problem:</b> a single V31 sample turns one concern into a flag on every value it touches. Row-specific, document-scope and column-level questions all get painted over tens to hundreds of correct values. Broad concerns are unstable: rerunning the same prompt dropped 14 of the endpoint's 48, and in scoped2 every broad false-positive concern came from one sample only.
+- <b>Tested result (29 OEB documents):</b> flags 2,965 → 413, field precision 10.9% → 73.1%, recall 49.5% → 46.1%. The fixes stack: scope + queue + narrow, then two-sample agreement on broad concerns. SafetyWing: V31-added fields 1,000 → 158 plus about 20 queue items, all true flags kept. <i>Caveat: the 29 documents were chosen to be enriched for broad false flags (10 of 29), and the policy was evaluated on the same documents used to diagnose the problem. The 10-field threshold predates the test (it comes from the section 4 simulation), but the gain on the full 536 documents will be smaller in relative terms and is not yet measured. Next step: a held-out live run of </i><i><code>v31-lite-scoped2-agree</code></i><i>.</i>
+- <b>Actions:</b>
+  1. Require agreement before a concern may mark more than 10 fields. Cheapest form: one targeted re-ask of the flagged clusters. <i>Updated in section 7: the targeted re-ask was built and tested; a 25-field line works better than 10, and a held-out check is included.</i>
+  2. Adopt scope on every flag, plus a record/document queue. The product needs a document-level review item, for example "is this a lab report?" or "are these two receipts one document?".
+  3. Show a cluster-wide concern as one column-level item, not N field flags. The invoice-level "Y" copied to 75 lines, a real error, is one decision for the reviewer.
+  4. Dedup near-identical queue items.
+  5. Judge every prompt change on at least two samples and on the broad-TP documents. A single sample moves recall and precision by tens of points.
+
+<b>B. Context given to the reviewers is incomplete or the wrong kind</b>
+
+- <b>Long documents (V31):</b> 69 excerpted documents hold 5,497 of V31's 6,996 false-flag fields on OEB, and the most persistent false flag in the tests sits on an excerpted document. Action: give each batch the pages that hold its clusters' values, instead of one excerpt per document.
+- <b>Input packaging (V18, SafetyWing):</b> 20 samples whose records cite pages missing from the reviewed PDF hold 87% of V18's flags. Action: check page coverage before review; send the right pages, or queue the record once.
+- <b>Sibling fields (V31):</b> "the BIC is missing" when it is in the transactions. Action: show the record's other fields with each cluster.
+- <b>OCR over the image (both stages):</b> a garbled Arabic OCR line used to "correct" a label; an OCR spelling demanded. Action: send image crops for text fields where the OCR is suspect, or tell V31 not to correct toward garbled OCR.
+
+<b>C. Contract reading is mis-calibrated (V31)</b>
+
+- <b>Over-literal:</b> correct values flagged because they came from a different section than the one named, an inferred default (USD), a form-version label, or a constructed label.
+- <b>Too lenient on explicit permissions:</b> SafetyWing rule 33.
+- <b>Tested:</b> the permission rule cleared Q38 (355 fields) but not the invoice-details-4 row currency, where a general field rule and a specific global rule conflict. The materiality rule cleared the USD blanket but not the excerpted location case.
+- <b>Actions:</b> keep both rules. When declining to flag, V31 must quote the permission. Reconcile conflicting customer instructions at the source.
+
+<b>D. Q1 critiques V18's explanation instead of the value (V31 mechanical)</b>
+
+- Q1 has 1% precision on OEB (2,385 fields); broad Q1 is 5 of 2,314. Typical flags: "the reviewer's counts are reversed", "the basis cites page 0", "the basis admits USD was inferred". The value-only wording helped but still raised the USD blanket once.
+- <b>Action:</b> Q1 must name a concrete alternative value from the source, or drop the "basis admits a deviation" trigger.
+
+<b>E. Representation is handled inconsistently</b>
+
+- V18 spends 98 of its 184 gold-correct OEB flags on empty string vs null.
+- Meanwhile 96 OEB fields are null where gold has true/false, mostly under "false if left blank" rules, and only 6 are flagged.
+- <b>Action:</b> a deterministic contract-form step that applies explicit form rules (null if blank, false if unchecked, leading zeros). Keep review flags for content.
+
+<b>F. Real misses (recall)</b>
+
+About a quarter of sampled misses are real and catchable:
+
+- the "false if blank" rule above;
+- a value printed elsewhere in the document (the SIN list);
+- the wrong level of a hierarchy;
+- a shifted row in a long array;
+- on SafetyWing, material ambiguities V18 settled confidently: transaction amount vs the fee-inclusive final amount; two passengers in a one-name field; a dropped fiscal-number prefix.
+
+<b>Actions:</b>
+
+- Q3 searches the whole document, not only the cluster's pages.
+- V18 flags when two plausible values compete, instead of choosing one.
+- Row-alignment checks for long arrays (counts, totals).
+- Note that V31's real catches also differ between samples, so the agreement step from A should be the union for narrow concerns and agreement only for broad ones.
+
+<b>G. Measurement</b>
+
+- The endpoint run is one noisy sample. Compare arms against fresh reruns, over at least two samples or same-sample replays.
+- About 10 of 24 sampled OEB misses are span or granularity conventions the schema does not define. The H-9 "Ft." case is gold adding a preprinted unit that the rule excludes. Treat OEB recall as an upper bound on real misses.
+- Count review burden in decisions: field flags + column items + queue items.
+
+<b>Artifacts.</b> Code: [PR #14037](https://github.com/reductoai/api/pull/14037), branch <code>ani/confidence-fp-fixes</code>. Presets <code>v31-lite-scoped</code>, <code>-scoped-queue</code>, <code>-scoped-narrow</code>, <code>-scoped2</code> and <code>-scoped2-agree</code> (the last applies the two-sample rule for broad concerns inside the harness; replaying it reproduces 413 / 73.1% / 46.1%). All experimental; existing presets unchanged. Runs: <code>confidence_recall_v31_20261103/iterations/fp_*</code>. Analysis scripts, tables and local rounds: <code>/home/ubuntu/data/extract_confidence_model_codex/confidence_fp_review_20261105/</code> (README inside). Case rows in the Harness review cases database carry per-case retest notes.
+
+### 7. Round 2: targeted re-ask, full-candidate context, held-out check
+
+<b>Context problem in V31 (the e439 example): not fixed by sections 5–5b; a fix was tested here.</b> Each V31 batch saw the instructions, the source and only its own clusters (plus three sample records' sibling scalars). It never saw the rest of the extraction, so it called values missing that sat in another field: the e439 ticket in <code>passengers</code>, the Q26 BICs in <code>transactions</code>. The scope, queue and agreement changes only control which concerns become field flags, so they could not fix this. In those runs the e439 ticket case cleared by chance; Q26 stayed flagged in every run.
+
+<b>Three additions</b> (branch <code>ani/confidence-fp-fixes</code>):
+
+- <b>Full-candidate context</b> (<code>v31-lite-scoped3</code>): every batch gets the whole extraction as <code>pointer: value</code> lines, capped at 40K characters and identical across a document's batches so it caches. It comes with one line: before calling a value missing, check whether the candidate already holds it.
+- <b>Blind targeted re-ask</b> (<code>v31-lite-scoped2-confirm</code>, also in scoped3): only clusters carrying an unconfirmed broad concern are asked again, with the same prompt. A re-ask concern on the same cluster confirms it (matched per cluster, because the same issue came back under another question code). The confirmed concern keeps the original rows.
+- <b>Reuse of saved answers</b> (<code>--reuse-from</code>): byte-identical requests reuse saved answers, so the re-ask could be tested on the saved scoped2 samples for \$0.25.
+
+<b>29 OEB documents</b> (gold; V31 cost per document at DeepSeek list prices):
+
+| Arm | Flags | Field P | Field R | V31 cost/doc |
+| --- | --- | --- | --- | --- |
+| Baseline rerun (<code>v31-lite</code>) | 2,965 | 10.9% | 49.5% | \$0.182 |
+| Scoped2, one sample (A / B) | 911 / 509 | 31.2% / 59.1% | 43.4% / 46.0% | \$0.182 / \$0.141 |
+| Scoped2 + targeted re-ask (A / B) | 360 / 428 | 72.5% / 64.7% | 39.8% / 42.3% | +\$0.005 |
+| Scoped2, two full samples, broad concerns need both | 413 | 73.1% | 46.1% | \$0.322 |
+| Scoped2 + full-candidate context, one sample | 348 | 78.4% | 41.7% | \$0.141 |
+| Scoped3 (candidate context + re-ask) | 324 | 80.6% | 39.8% | \$0.143 |
+
+- On these 29 documents, candidate context alone gives the precision of two-sample agreement at single-sample cost (the held-out check below does not confirm this). Input per call grows 34%, but more of it is cached (76% vs 62%), so DeepSeek list cost per document did not rise.
+- <b>The re-ask is a noisy confirmer.</b> It rejected most broad false flags, but also two real catches (vehicle option blocks, 24 errors), and in sample B it confirmed one false flag. With exact question matching it dropped the 74-error invoice "Y" catch; per-cluster matching fixed that but lets a few more false flags through.
+- <b>SafetyWing (17 samples):</b> candidate context cleared Q26 (BIC already in transactions) for the first time in any run, and Q58. V31-added fields fell from 124–159 to 88; all 5 known-true flags were kept.
+
+<b>Held-out check (20 OEB documents not used in the analysis; stratified: 10 with 1,000–5,000 fields, 10 with 100–999):</b>
+
+| Arm (held-out) | Flags | Field P | Field R | V31-added (on gold errors) |
+| --- | --- | --- | --- | --- |
+| Endpoint as run | 154 | 11.7% | 4.3% | 129 (11) |
+| <code>v31-lite</code> rerun | 353 | 12.2% | 10.4% | 328 (36) |
+| Scoped2, first pass only | 223 | 13.9% | 7.5% | 198 (24) |
+| Scoped2 + re-ask, broad > 10 fields | 88 | 21.6% | 4.6% | 63 (12) |
+| <b>Scoped2 + re-ask, broad > 25 fields</b> (exact offline replay) | <b>158</b> | <b>19.6%</b> | <b>7.5%</b> | 133 (24) |
+| Scoped3 (candidate context), samples A / B | 84 / 81 | 22.6% / 16.0% | 4.6% / 3.1% | 59 (12) / 56 (6) |
+
+- <b>Held-out is a harder regime.</b> Every arm has low precision and recall (V31 adds 11–36 real catches on 20 documents), so the 29-document gains overstate what to expect, as section 6 warned.
+- <b>The 10-field "broad" line was too low.</b> A real 13-row concern (12 errors: CIN sourced from Section G) counted as broad, went to the re-ask and was rejected. The re-ask answers exist for every concern above 10 fields, so any higher line can be scored exactly offline. At 25: held-out 158 flags / 19.6% / 7.5% (vs 88 / 21.6% / 4.6% at 10). On the 29 documents: sample A 383 / 74.2% / 43.4% (vs 360 / 72.5% / 39.8%), sample B 452 / 66.6% / 46.0% (vs 428 / 64.7% / 42.3%). Recall returns to the single-sample level and most false flags stay removed. Caveat: 25 was chosen after seeing these numbers. A <code>--broad-fields</code> override was added; the presets keep 10 so saved runs replay exactly.
+- <b>Full-candidate context does not hold up on held-out OEB.</b> In two samples it cut recall to 4.6% and 3.1%, keeping only 12 and 6 of V31's real catches against 24 without it. Its precision gain was unstable (20.3% vs 10.7% on V31's additions). Its value is the sibling-field false flags (SafetyWing Q26/Q58, e439), so the next version should send related fields only to absence checks, not the whole candidate to every question.
+
+<b>Bottom line:</b> adopt scope + record queue + quoted-value narrowing + the targeted re-ask with a 25-field line. Against a fresh <code>v31-lite</code> rerun: on the 29 documents, field precision 10.9% → 67–74% at recall 43–46% (vs 49.5%); on held-out, 12.2% → 19.6% at recall 7.5% (vs 10.4%). V31 cost is about 1.01× the single pass. Do not adopt full-candidate context as is; fix the sibling-field case with targeted context for absence checks. Total spent on all experiments: about \$46 of the \$50 budget.
+
+### 8. Group-level view (the metric that matters)
+
+The precision and recall in sections 2 and 5–7 are <b>field-level</b>. That misleads both ways: one broad real catch (74 wrong cells) inflates precision, and one blanket over 500 correct cells crushes it. <b>Group level</b> below means one group per document and field path with indexes removed (for example <code>/line_items/*/amount</code>). A group counts as flagged if any field in it is flagged, and as a real error if any field in it has a gold error.
+
+| Set | Arm | Groups flagged | Group P | Group R | V18-only P | V31-only P |
+| --- | --- | --- | --- | --- | --- | --- |
+| Full OEB (536 docs, 1,166 error groups) | Endpoint as run | 1,146 | 27.5% | 27.0% | 51.6% (V18, any) | 20.8% |
+| 29 docs (126 error groups) | Endpoint as run | 183 | 27.3% | 39.7% | 71% | 21% |
+| 29 docs | <code>v31-lite</code> rerun | 139 | 27.3% | 30.2% | 71% | 19% |
+| 29 docs | Scoped2 + re-ask, 25-field line | 93 | 34–37% | 25–27% | 71% | 23–25% |
+| 29 docs | Two full samples, agree | 123 | 33.3% | 32.5% | 71% | 25% |
+| 29 docs | Scoped3 (candidate context) | 66 | 40.9% | 21.4% | 71% | 25% |
+| Held-out (20 docs, 48 error groups) | Endpoint as run | 48 | 29.2% | 29.2% | 75% | 20% |
+| Held-out | <code>v31-lite</code> rerun | 69 | 29.0% | 41.7% | 75% | 23% |
+| Held-out | Scoped2 + re-ask, 25-field line | 33 | 45.5% | 31.2% | 75% | 36% |
+| Held-out | Scoped3, samples A / B | 25 / 23 | 56.0% / 56.5% | 29.2% / 27.1% | 75% | 47% |
+
+<b>Reading:</b>
+
+- At group level the fixes help much less than the field numbers suggested. Precision goes from 27% to 34–37% on the 29 documents and from 29% to 46% held-out.
+- Group recall does not improve and is sometimes lower: the endpoint's blankets "caught" some error groups by luck.
+- V18's groups are 52–75% precise.
+- About three quarters of the groups only V31 flags are not gold errors in every arm. Those V31-only groups are the precision problem, and sections 5–7 mostly removed blankets, not this.
+
+<b>What the V31-only false groups are</b> (all 53 from the recommended arm on the 29 documents, read one by one):
+
+1. <b>About 40%: the instructions disagree with the form, and the value is right.</b> Examples: "the contract says Section III line 1 but the label matches Section II"; "the contract's threshold (\$517,200) conflicts with the printed \$583,750"; a field named for a 1959 checkbox on a 1960 form. One form produced 13 such groups and another 5. Gold scores only wrong values, so these never count, and the value would not change.
+2. <b>About 30%: missing evidence or redaction on empty fields</b>, one document-level question repeated per field. Examples: "check whether Schedule E page 1 exists before accepting null" ×10; "\[Redacted\]" phone, PIN and address vs null. The redaction ones are representation-only.
+3. <b>About 15%: real ambiguities that gold resolved the candidate's way.</b> Examples: a ZIP or price printed two different ways; a 7-day yield in a coupon field; a warrant expiry treated as a maturity date.
+4. <b>About 15%: wrong claims.</b> Examples: comparable ZIPs said not to match; a spelling "corrected" from OCR.
+
+<b>Things checked that do not fix it:</b>
+
+- Collapsing repeated-wording families (3+ fields in a document, same pass and question, similar reason) into one item gave +2–7 points of group precision. In one sample it also buried 6 real error groups.
+- By question code there is no consistent loser. C1 is 14% on the 29 documents (inflated by the schema-mismatch forms) but 47% held-out.
+
+<b>Actionables for group precision:</b>
+
+1. Give V31 a "the instructions themselves are inconsistent" outcome that is reported once per document and marks no values (like <code>record_or_document</code>).
+2. Route missing-page and redaction questions on empty fields to the same document-level channel.
+3. Require a field flag to name the value it should be, or the specific ambiguity between two printed values.
+4. Report group-level metrics first from now on.
+
+All four need a prompt run to test. A cheap first check is to have a model sort the existing V31 concerns into these classes, then score the routing offline.
+
+<b>Correction (after Ani's review): most "false" V31 groups are legitimate flags.</b> By the definition agreed at the start (a wrong value, a material ambiguity, or missing evidence), the first three classes above are legitimate:
+
+- the instructions disagree with the form: material ambiguity;
+- a missing page: missing evidence;
+- two printed values: ambiguity.
+
+Gold scores only wrong values, so gold-based group precision understates V31. The same applies to the "over-literal contract reading" bucket in section 3: where the instructions and the form disagree, the flag is legitimate even when the value is right. Splitting the non-gold V31 groups by class:
+
+| Non-gold V31 groups (29 docs) | Caused by our source excerpt | Representation / redaction | Ambiguity, contract-vs-form, missing evidence |
+| --- | --- | --- | --- |
+| Baseline rerun (77) | 14 | 8 | 55 |
+| Recommended, re-ask at 25 fields (53) | 0 | 6 | 47 |
+
+- Assume about 85% of the last column is legitimate. That share is a rough estimate, consistent with the source-checked sample in section 3; the remainder are wrong claims, such as an OCR-based spelling "correction". On that basis, V31-only group precision is roughly <b>70% for the baseline and roughly 82% for the recommended arm</b>, not 19% and 25%.
+- <b>The fixes cost some legitimate flags.</b> They removed 52 of the baseline's non-gold groups, about 30 of them legitimate (two filings in one PDF, a 55,374 vs 65,374 mileage conflict, tax lines whose arithmetic does not add up). Their new sample added 28, mostly legitimate. Net, the legitimate V31 groups fall from about 70 to about 58, so roughly 17% of legitimate recall is lost. Which legitimate questions get raised varies from run to run.
+- <b>What the fixes clearly did right:</b> they removed every excerpt-caused question, which are the truly false group flags, and the field-level blankets, which dominate a reviewer's workload but are invisible at group level.
+- <b>What this changes.</b> Gold labels cannot measure V31's main job (ambiguity and missing evidence). The next evaluation needs an adjudicated metric: a judge with source access labels each flagged group as legitimate or not under the agreed definition. Arms should then be compared on legitimate precision and legitimate recall, using the union of legitimate groups across arms as the reference.
+
+### 9. Which "false positives" are justified (full OEB run, group level)
+
+The committed system on 536 OEB documents scores, against gold: V18 248 groups (51.6% precision), V31-only 898 groups (20.8%), combined 1,146 groups at 27.5% precision and 27.0% recall. A judge (DeepSeek, reading the full document, schema, extracted and gold values, and the flag's reason) labelled a uniform random 150 of the 831 non-gold groups:
+
+- <b>65% are justified</b> (95% CI 57–72%; V31 67%, V18 50%):
+  - schema ambiguity 26%;
+  - the extraction is actually wrong per the schema and gold missed it 19%, including six cases of "" where the schema says null;
+  - missing evidence in the document 14%;
+  - conflicting printed values 6%.
+- <b>Not justified:</b> the flag is wrong 25%; representation-only 11%.
+
+With justified uncertainties counted, group precision is <b>about 74%</b>, not 27.5%.
+
+<b>The wrong flags</b> (37 in the sample):
+
+- 17 are record-pass questions painted onto fields. The record queue moves them off fields.
+- 10 are on documents where V31 saw only an excerpt. Fix: send the pages that hold each batch's values.
+- 10 are genuine misreadings: the schema, an image mark, or the period on a slide deck.
+
+The judge was checked by hand on two cases, both correct. A judge bug (empty page text for 9 long documents) was fixed and those documents re-judged. Artifacts: <code>confidence_fp_review_20261105/judge_fp/</code>.
+
+### 10. Why confidence costs more than Deep Extract v4c
+
+<b>Same 50 documents, same model, one rate card</b> (Modal accounting rates):
+
+| Per document | v4c extraction | V18 review |
+| --- | --- | --- |
+| Cost | \$0.028 | \$0.056 (2.0×) |
+| Model calls | 10.6 | 27.7 |
+| Cost per call | \$0.0026 | \$0.0020 |
+| Output tokens | 12.6K | 26.2K |
+
+- <b>Per call, V18 is no more expensive.</b> The gap is the number of turns.
+- <b>Why the extra turns:</b> V18 reads its inputs piece by piece with bash, writes and edits a script holding a verdict and an explanation for every field, and submits twice on average after validation.
+- <b>Each extra turn re-sends about 74K tokens.</b> 96% of that is cached, so each turn costs about \$0.002, and 17 extra turns account for the whole gap.
+
+<b>Production on OEB</b> (40 random documents): V18 \$0.064 per document; <b>V31 \$0.118 per document, about 65% of the confidence cost</b>. V31 makes about 20 calls per document and outputs 54K tokens, and only 38% of its prompt is cached on Modal (62–76% in the local runs). Caching as well as in the local runs would bring V31 to about \$0.08–0.09.
+
+<b>Levers:</b>
+
+- V18: give it its inputs up front, validate before submitting, and shorten explanations for accepted fields.
+- V31: fix prompt caching on Modal. The likely cause is that V31 calls lack session affinity; this is not verified in the production code.
+
+Script: <code>cost_compare_full50.py</code>.
+
+### 11. Fusion trial: a smart main agent with a cheap sidekick (2026-11-10)
+
+<b>Question.</b> Can a stronger model in the right place lift the DeepSeek V18 harness against OEB gold, at no more than V18-with-Sol cost? And can delegating to Qwen 27B keep DeepSeek's quality for less? (The design follows the request's description; the Cognition blog itself was not read.)
+
+<b>What was built</b> (branch <code>ani/confidence-fusion</code>, experimental, <code>src/hacky</code> only; existing sessions keep their identity):
+
+- <b>Models:</b> <code>terra</code> (GPT-6.1 Terra, half of Sol's price) and <code>qwen</code> (Qwen 3.8 27B on OpenRouter).
+- <b>Sidekick:</b> the main agent gets an <code>ask_sidekick</code> tool. The sidekick holds the full parsed document and answers lookups. Its calls go through the session gateway, so they are capped and priced.
+- <b>Planner:</b> before the review, Terra reads the schema contracts and the candidate values (never the document) and writes a checklist of suspect fields for the main agent.
+- <b>Runner:</b> <code>fusion_trial.py</code> with prepare, run and score.
+
+<b>Setup.</b> 24 random OEB documents from the validated subset (at most 1,000 fields each; 12 with 50–299 fields and 12 with 300–999). Policy V18 compact revision, one run per arm. Scoring is group level against gold, plus a judge (DeepSeek reading the source) that marks each non-gold flag justified or not under the agreed definition.
+
+<b>Results</b> (22 documents every arm completed; 38 error groups):
+
+| Arm | Flagged groups | Gold P | Justified P | Recall | Cost per doc | Main + helper calls per doc |
+| --- | --- | --- | --- | --- | --- | --- |
+| DeepSeek V18 (baseline), run 1 / run 2 | 7 / 29 | 71% / 21% | 100% / 38% | 13% / 16% | \$0.092 / \$0.085 | 31–34 |
+| <b>Terra main</b> | 79 | 19% | 76% | <b>40%</b> | \$0.174 | 8.1 |
+| <b>Terra main + DeepSeek sidekick</b> | 71 | 24% | <b>90%</b> | <b>45%</b> | \$0.176 | 8.1 + 1.7 |
+| DeepSeek main, Terra planner | 13 | 54% | 92% | 18% | \$0.143 | 34 + 1 |
+| DeepSeek main + Qwen sidekick | 7 | 43% | 71% | 8% | \$0.083 | 31.5 + 0 |
+| Sol main (cost ceiling) | 60 | 27% | 53% | 42% | \$0.390 | 13.6 |
+
+- <b>Excluding one incomplete tax return</b> (its 26 flags are legitimate missing-page questions repeated per field): Terra + sidekick 47% recall at 84% justified precision; Terra alone 42% and 64%; Sol 44% and 53%.
+- <b>Paired recall tests</b> (error groups caught by one arm and missed by the other):
+  - Terra + sidekick vs DeepSeek run 1: 12 vs 0 (p = 0.0005); vs run 2: 13 vs 2 (p = 0.007).
+  - Terra alone vs DeepSeek: 10 vs 0 (p = 0.002).
+  - Sidekick vs Terra alone: 2 vs 0 (p = 0.5). Planner vs DeepSeek: 2 vs 0 (p = 0.5). Terra + sidekick vs Sol: 3 vs 2.
+- <b>Qwen 3.8 27B as main agent</b> (10 small documents, 7 error groups): 0 of 7 caught at \$0.175 per document, 2.5× DeepSeek's \$0.070. DeepSeek also caught 0 of 7 there; Terra + sidekick and Sol each caught 3.
+
+<b>Findings:</b>
+
+1. <b>Goal 1 is met by putting Terra in the main seat.</b> Group recall rises from 13–16% to 40–45%, matching Sol, with more of the flags justified (76–90% vs 53%), at about 1.9× DeepSeek's cost and about 45% of Sol's on this set.
+   - Terra works in about 8 model calls per document against DeepSeek's 31–34, which offsets its higher token price.
+2. <b>The sidekick barely changes anything measurable.</b> Terra asks it about 2 questions per document. Recall moves 2 groups and unjustified flags drop from 17 to 5 at the same cost: suggestive, not significant. DeepSeek as main never calls the sidekick (0 calls in 24 sessions).
+3. <b>The planner is not worth it as built:</b> +2 groups (not significant) for +55% cost. The first version also sent duplicate 750K-character schemas and crashed its pool; both were fixed.
+4. <b>Goal 2 (cheaper than DeepSeek via Qwen 27B) is not reachable at API prices.</b>
+   - Qwen 3.8 27B lists at \$0.15/M input and \$1.875/M output; Qwen 3.6 27B at \$0.32/M and \$3.20/M. DeepSeek V4.1 Flash is cheaper per token on both.
+   - As main agent, Qwen cost 2.5× and caught nothing more. As sidekick, DeepSeek ignores it.
+   - Cutting cost needs self-hosted Qwen at high utilisation, or fewer DeepSeek turns (section 10).
+5. <b>Run-to-run noise is large.</b> Two identical DeepSeek runs flagged 7 vs 29 groups. Only differences that survive the paired test should be trusted.
+
+<b>Caveats:</b>
+
+- One run per arm, 22 documents, at most 1,000 fields each. Larger documents are untested, and both Terra's and Sol's costs grow with size.
+- The judge is DeepSeek; justified precision is a proxy, spot-checked by hand.
+- Some sessions in the main root started after mid-run code edits, so their <code>code_identity.json</code> hashes do not match the code that ran. The edits were additive and gated on the planner, so those arms' behaviour is unaffected.
+- Total spend for this trial: about \$37.70 of a \$50 cap. That includes an abandoned first planner root (\$4.60) and a Sol root killed by over-tight reservations (\$1.50).
+
+<b>Artifacts:</b> <code>/home/ubuntu/data/extract_confidence_model_codex/fusion_trial_20261110/</code> (roots, <code>judge_arms.py</code>, <code>final_main.txt</code>, <code>final_small_qwen.txt</code>).
+
+### 12. Follow-up: what the sidekick does, where Terra's cost goes, and a strict sidekick-only arm
+
+<b>Question (from the review of section 11).</b> Terra + sidekick costs as much as Terra alone. What does each model do, and does forcing all document reading through the cheap sidekick cut cost?
+
+<b>What each model did in section 11.</b> The design gives the sidekick the lookups and leaves every decision, explanation and submission to the main agent. In practice Terra read the document itself, about 4.6 page images and 2–3 parse reads per document. It asked the sidekick 1–3 cross-check questions per session, 40 in 24 sessions: K-1 box values, \$1,700 vs \$1,500, asset-category cells. The sidekick cost \$0.006 per document.
+
+<b>Where Terra's cost goes</b> (23 documents, from gateway receipts):
+
+- <b>Cache writes.</b> Terra writes about 95–99K tokens per document to the cache. At \$1.25/M that is about \$0.12 of its \$0.17. Every new token added to the context is written once.
+- <b>What fills the context is the review scaffolding, not the document</b> <i>(refined in section 13: the largest single item is the full schema inlined in the task prompt)</i>. Median tokens per document:
+  - <code>compact_targets.json</code>: 98K;
+  - <code>field_contracts.json</code>: 30K, of which 9K are hex IDs;
+  - <code>document_text</code>: 5K.
+- <b>One traced session:</b> the first call carried 13.5K tokens. Reading the three scaffold files added 45K, and all document reads together added under 5K.
+- <b>Implication:</b> a sidekick that takes over document reading can remove at most the document's share, roughly 15–20% of Terra's cache writes.
+
+<b>The strict sidekick-only arm</b> (commit <code>e5995679f7</code>). <i>Correction (see section 13): these runs still inlined the full parsed text and the page previews in Terra's task prompt, so Terra could read the parse throughout. What it lost was page images, the document tools and file access, so this was not a true sidekick-only test.</i> The arm's restrictions:
+
+- the page, parse and search tools are removed from its tool list;
+- the host refuses reads of the document files;
+- its bash runs under per-file Landlock grants that exclude them (tested: <code>cat</code>, a hard link and a copy are all refused).
+
+<code>ask_sidekick</code>, up to 60 questions, is its only access to the source.
+
+| Arm (23 docs) | Cost per doc | Main | Sidekick | Main calls | Sidekick calls | Cache writes per doc |
+| --- | --- | --- | --- | --- | --- | --- |
+| Terra | \$0.172 | \$0.172 | – | 8.1 | – | 99K |
+| Terra + sidekick | \$0.174 | \$0.168 | \$0.006 | 8.1 | 1.7 | 95K |
+| <b>Terra + sidekick, strict</b> | <b>\$0.154</b> | \$0.142 | \$0.011 | 11.2 | 4.3 | <b>64K</b> |
+| Sol | \$0.384 | \$0.384 | – | 13.6 | – | 89K |
+
+| Arm (22 docs, 38 error groups) | Flagged groups | Gold P | Justified P | Recall |
+| --- | --- | --- | --- | --- |
+| Terra | 79 | 19% | 76% | 40% |
+| Terra + sidekick | 71 | 24% | 90% | 45% |
+| Terra + sidekick, strict | 134 | 16% | 92% | 55% |
+| Sol | 60 | 27% | 53% | 42% |
+
+<b>The strict arm's higher recall is an artifact of one document.</b>
+
+- <b>One form holds 16 of the 38 error groups</b> (<code>3633b157</code>, a well-permit form). Its schema asks for reviewer ink, highlights and circled boxes, which the parse text does not carry.
+  - Strict Terra could not see them through the parse-only sidekick, so it flagged 95 of 98 groups with the same reason ("the parse … does not identify ink color"). That blanket caught 14 errors.
+  - The judge also reads only the parse, so it rated 75 of those flags as missing evidence.
+  - Non-strict Terra + sidekick looked at the page image and flagged 8 groups, all real errors.
+- <b>Without that document</b> (22 error groups), strict catches 7, Terra and Terra + sidekick catch 9 each, and Sol catches 10. Strict catches nothing the others miss and misses 2 they catch (p = 0.5).
+- <b>Both misses need the page image:</b> a table label wrapped over two lines, and a masked TIN printed <code>***-**-9999</code> where the parse has <code>[Redacted]-9999</code>. The sidekick reads the parse, so it inherits parse mistakes, which is where many extraction errors start.
+- <b>On the incomplete tax return,</b> strict raised none of the 26 legitimate missing-page flags. It asked the sidekick whether the pages were present but did not flag them.
+
+<b>Findings:</b>
+
+1. Forcing all reading through the sidekick cuts Terra's cost by 12%, from \$0.174 to \$0.154 per document. Cache writes fall by a third, partly offset by 3 more main turns and 2.6 more sidekick questions.
+2. It loses recall where the parse differs from the page, and it turns visual-only fields into blanket missing-evidence flags. A parse-only sidekick is the wrong reader for those.
+3. The ceiling on this lever is low, because the document is a small part of Terra's context. The larger lever is the scaffolding. <code>compact_targets</code> and <code>field_contracts</code> are 10–20× the size of the document, and they carry IDs, bounding boxes and a copy of the field definition for every target.
+
+<b>Next steps (not run):</b>
+
+- <b>Trim the scaffolding the main agent reads:</b> one line per target (pointer, value, contract), each definition once per contract, and no hex IDs or bounding-box hints. This targets about half of Terra's cache writes. Test: Terra on the same 24 documents, about \$4.
+- <b>If the sidekick route is kept:</b> give the sidekick page images through a cheap vision model, and let the main agent pull one page image when the sidekick says the parse is unclear.
+
+<b>Caveats:</b>
+
+- One strict run.
+- The first strict root hit the gateway's reservation cap after 7 documents. Six sessions failed, wasting \$0.87; the remaining 17 documents ran in a second root at lower concurrency.
+- Total trial spend is now \$41.25 of the \$50 cap: the strict arm \$4.62 including the failed sessions, and judging \$0.59 across all arms.
+
+<b>Artifacts</b> (in <code>fusion_trial_20261110/</code>):
+
+- run roots: <code>root_strict</code>, <code>root_strict2</code>;
+- results: <code>final_strict.txt</code>;
+- scripts: <code>cost_breakdown.py</code> (tokens and dollars per arm), <code>context_mix.py</code> (what each tool returns into the main agent's context).
+
+### 13. Lean scaffold arm, what actually fills Terra's context, and a strict-mode correction
+
+<b>Lean compact inputs</b> (commits <code>e9102a5573</code> and <code>d95eb7ff5b</code>, flag <code>SessionSpec.lean_inputs</code>):
+
+- <code>compact_targets.json</code> groups targets by contract, each target as one row <code>[index, pointer, value, pages]</code>, with each contract's citable source IDs listed once.
+- <code>field_contracts.json</code> keeps only the exact source texts.
+- The full contract pack is saved beside the workspace, outside the agent's reach, for the host validator. The first lean session crashed because the validator read the agent's file; that cost \$0.09.
+- Over the 24 documents, these two files shrink from 3.95M to 1.13M tokens.
+
+| Arm | Cost per doc (23 docs) | Recall (22 docs, 38 groups) | Justified P | Flagged groups | Peak context |
+| --- | --- | --- | --- | --- | --- |
+| Terra | \$0.172 | 39.5% | 76% | 79 | 105K |
+| <b>Terra, lean inputs</b> | <b>\$0.158</b> | 39.5% | <b>91%</b> | 69 | 96K |
+| Terra + sidekick | \$0.174 | 44.7% | 90% | 71 | – |
+| Sol | \$0.384 | 42.1% | 53% | 60 | – |
+
+- <b>Cost.</b> Lean inputs save 8% overall and 13% on the 21 ordinary documents (\$0.151 → \$0.131). They save nothing on the three documents with huge schemas.
+- <b>Quality.</b> Recall is unchanged. Unjustified flags fall from 17 to 5, but with one run each that may be noise.
+- <b>Why the saving is smaller than the files suggest.</b> The read tool returns at most 50KB per call, so Terra never read the big standard files in full. Its scaffold reads fell only from 60K to 39K characters per session.
+
+<b>What actually fills Terra's context</b> (each session's largest request, tokenized; the lean arm):
+
+| Item | Mean tokens | Share of peak context |
+| --- | --- | --- |
+| Full schema inlined in the task prompt | 23.6K (median 4.6K) | 25% |
+| Parsed document inlined in the task prompt | 11.5K | 12% |
+| Target and contract files (lean) | 14.5K | 15% |
+| Page images and page parses pulled by tools | about 11K text + about 12K image tokens | about 24% |
+| System prompt, tool schemas, submission schema | about 10K | 10% |
+| Candidate extraction | 3.2K | 3% |
+
+- <b>The document's share is larger than section 12 estimated.</b> Everything derived from the document, the inlined parse plus pulled pages and images, is about 36% of Terra's context. Section 12 counted only the document text file and put the ceiling at 15–20%. A true sidekick-only run could remove most of that 36%, but it would lose the page images, which the misses in section 12 needed.
+- Caching works: summed cache writes equal the peak prompt in both arms, with 0 cache misses across about 190 calls each. Cost therefore tracks how large the context finally grows.
+- The inlined schema is the largest item. On the three documents with huge schemas the task prompt alone is 170–186K tokens, and those documents carry 27–32% of Terra's spend.
+- <b>Next lever (not run; the budget is spent):</b> drop <code>&lt;full_schema&gt;</code> from the task prompt for compact variants, where the field contracts already carry each field's schema text. The agent can still read <code>inputs/schema.json</code>. Expected saving is up to about a quarter of Terra's cost; it needs a recall check, because the inline schema gives cross-field context.
+
+<b>Correction to section 12: the strict runs were not strict.</b>
+
+- All 30 strict sessions inlined the full parsed document and the page previews in Terra's task prompt. Terra could read the parse throughout; it lost page images, the page and search tools, and file access.
+- So the measured 12% saving came from not pulling page images and parse pages. The failures on the ink-mark form, the wrapped label and the masked TIN come from having no page images, which still holds.
+- A true sidekick-only run was not done.
+- <b>Fixed in </b><b><code>da71b4eb40</code></b><b>:</b> sidekick-only prompts now withhold both the parse and the index. A test checks that no document text reaches the prompt; plain prompts are byte-identical.
+
+<b>Spend:</b> total trial \$45.46 of the \$50 cap. The lean arm cost \$4.1 including the crashed first session; judging cost \$0.66 in total.
+
+<b>Artifacts</b> (in <code>fusion_trial_20261110/</code>): <code>root_lean2</code>, <code>final_lean.txt</code>, <code>cost_breakdown.py</code>, <code>context_mix.py</code>.
+
+### 14. Dropping the inline schema: Terra 26% cheaper with the same error-group recall
+
+<b>Change</b> (commit <code>7f6c6a0aed</code>, flag <code>SessionSpec.omit_inline_schema</code>, run with lean inputs). The task prompt's <code>&lt;full_schema&gt;</code> body is replaced by a pointer to <code>inputs/schema.json</code> and the field contracts. Plain prompts are byte-identical.
+
+<b>Run.</b> The 24 documents ran largest first under a \$4.20 cap. 17 completed before the cap stopped the run; the 7 smallest documents did not run. Comparisons use the 16 documents every compared arm completed, so they lean toward larger documents.
+
+| Arm (16 docs, 35 error groups) | Cost per doc | Recall | Justified P | Flagged groups | Cache writes per doc |
+| --- | --- | --- | --- | --- | --- |
+| Terra | \$0.196 | 40.0% | 78% | 68 | 119K |
+| Terra, lean inputs | \$0.190 | 40.0% | 90% | 61 | 114K |
+| <b>Terra, lean + no inline schema</b> | <b>\$0.146</b> | <b>40.0%</b> | 86% | 42 | <b>82K</b> |
+| Terra + sidekick | \$0.199 | 45.7% | 89% | 64 | – |
+| Sol | \$0.426 | 42.9% | 52% | 50 | – |
+| DeepSeek | \$0.104 | 14.3% | 100% | 6 | – |
+
+- <b>Cost:</b> 26% below Terra and 23% below lean inputs alone. This is the largest saving of any variant tried, and it puts Terra at 1.4× DeepSeek's cost (with 2.8× its recall) and about a third of Sol's.
+- <b>Error groups:</b> exactly the same ones as Terra and Terra-lean (0 gained, 0 lost). Terra + sidekick catches 2 more (p = 0.5).
+- <b>Fewer flags.</b> The drop from 61–68 to 42 is almost all one document, the incomplete tax return. The no-schema agent still noticed the missing Schedule E and Schedule 1 pages. It raised 3 flags instead of 26 and accepted null where the field's contract allows null when its page is absent. That matches the contract, and section 8 already recommended raising a missing page once per document rather than per field. Whether the 23 dropped flags count as lost legitimate flags depends on that routing decision.
+
+<b>Combined recommendation for the main-agent seat:</b> Terra with lean inputs and no inline schema. Against Sol it has about the same recall, more justified flags, and about a third of the cost. Against DeepSeek V18 it has 2.8× the recall at 1.4× the cost. The DeepSeek sidekick and planner do not earn their place.
+
+<b>Caveats:</b>
+
+- One run per arm.
+- 16 documents, skewed large. The saving will be smaller on small documents, where the median inline schema is 4.6K tokens.
+- The judge is a DeepSeek proxy.
+
+<b>Spend:</b> \$2.64 for this arm. The trial total is \$48.15 of the \$50 cap (runs \$47.43, judging \$0.72), so experiments stop here.
+
+<b>Artifacts:</b> <code>root_noschema</code> and <code>final_noschema.txt</code>, in <code>fusion_trial_20261110/</code>.
+
+<b>Update: all 24 documents.</b> The 7 smallest documents ran in a second root (<code>root_noschema2</code>, \$0.65), so the no-schema arm now covers every document.
+
+| Arm (23 docs, 39 error groups) | Cost per doc | Recall | Justified P | Flagged groups |
+| --- | --- | --- | --- | --- |
+| DeepSeek | \$0.091 | 12.8% | 100% | 7 |
+| Terra | \$0.172 | 38.5% | 76% | 79 |
+| Terra, lean inputs | \$0.158 | 38.5% | 91% | 69 |
+| <b>Terra, lean + no inline schema</b> | <b>\$0.129</b> | <b>38.5%</b> | 83% | 53 |
+| Terra + sidekick | \$0.174 | 43.6% | 90% | 71 |
+| Sol | \$0.384 | 41.0% | 53% | 60 |
+
+- <b>Cost:</b> 25% below Terra across all documents. That is 1.4× DeepSeek and a third of Sol.
+- <b>Paired error groups</b> (caught only by no-schema vs caught only by the other arm):
+  - vs DeepSeek: 10 vs 0 (p = 0.002);
+  - vs Terra and vs Terra-lean: 0 vs 0, so exactly the same error groups;
+  - vs Terra + sidekick: 0 vs 2 (p = 0.5);
+  - vs Sol: 1 vs 2 (p = 1).
+- <b>Unjustified flags:</b> 8, against 17 for Terra and 5 for lean.
+- <b>Final trial spend:</b> \$48.80 of the \$50 cap (runs \$48.06, judging \$0.74). Artifact: <code>final_noschema_all.txt</code>.
+
+<b>Judge spot-check (no-schema arm).</b> I read 9 of its 38 non-gold verdicts: 3 unjustified, 3 extraction-wrong, 3 schema-ambiguity. The judge's reasons are coherent in all 9.
+
+Two "the extraction is actually wrong" verdicts were checked against the parse:
+
+- The 1099-B "Short-Term Covered Total" prints a \$1,410.88 gain on page 6, which the null extraction and gold both miss.
+- Reference \[13\] is cited only in the Premessa on page 4 (and in the bibliography), not in the normative chapters 0–3.
+
+Both verdicts hold.
+
+<b>Held-out check, ready but not run.</b> It needs about \$9–10 of new budget; the \$50 cap is spent.
+
+- <b>Documents:</b> 24 <code>core440</code> documents never used in this trial or the FP review (<code>heldout_docs.json</code>, seed 20261111; 12 with 50–299 targets and 12 with 300–999).
+- <b>Script:</b> <code>run_heldout.sh</code> prepares the root and runs three arms: DeepSeek V18, Terra, and Terra with lean inputs and no inline schema.
+- <b>Judging:</b> the judge labels are already in <code>judge_arms.py</code>.
+
+### 15. Held-out check: the recommended main seat holds on new documents
+
+<b>Setup.</b>
+
+- <b>Documents:</b> 24 <code>core440</code> documents never used in this trial or the FP review (seed 20261111; 12 with 50–299 targets and 12 with 300–999), 51 error groups.
+- <b>Arms:</b> DeepSeek V18, Terra, and Terra with lean inputs and no inline schema. One run each; all 72 sessions completed.
+- <b>Spend:</b> \$10.59 for the runs plus about \$0.22 for judging, approved separately from the original \$50.
+
+| Arm (held-out, 24 docs) | Cost per doc | Recall | Justified P | Flagged groups |
+| --- | --- | --- | --- | --- |
+| DeepSeek V18 | \$0.089 | 3.9% (2 of 51) | 50% | 4 |
+| Terra | \$0.209 | 25.5% | 56.5% | 69 |
+| <b>Terra, lean + no inline schema</b> | <b>\$0.143</b> | <b>27.5%</b> | <b>83.3%</b> | 78 |
+
+- <b>Recall.</b> Held-out documents are harder for every arm, as in section 7, but the ranking holds.
+  - Terra with lean inputs and no inline schema vs DeepSeek, error groups caught by one arm only: 12 vs 0 (p = 0.0005).
+  - Plain Terra vs DeepSeek: 11 vs 0 (p = 0.001).
+  - Lean + no schema vs plain Terra: 2 vs 1 (equivalent).
+- <b>Cost.</b> The trim saves 31% on held-out documents (\$0.209 → \$0.143), against 25% on the trial documents. It is 1.6× DeepSeek's cost.
+- <b>Justified precision.</b> Most of the gap from 56% to 83% comes from one document, a Form 1116.
+  - Both Terra arms flagged the same 15 empty-row groups for the same issue. Plain Terra argued the row should not exist, and the judge called that unjustified. The trimmed arm framed it as a contradiction in the field contract, and the judge called that a schema ambiguity.
+  - Excluding that document: 72% vs 81%. The direction holds, but the size of the gap depends on how a flag's explanation is worded.
+
+<b>Conclusion.</b> The held-out documents confirm the trial. Terra with lean inputs and no inline schema catches far more errors than DeepSeek V18, matches plain Terra on error groups, and is about a third cheaper than plain Terra. It is ready to propose as the main-seat configuration.
+
+<b>Remaining caveats:</b>
+
+- One run per arm.
+- The judge is a DeepSeek proxy.
+- Run-to-run variance is unmeasured for Terra.
+
+<b>Artifacts:</b> <code>root_heldout</code>, <code>final_heldout.txt</code>, <code>run_heldout.sh</code> and <code>heldout_docs.json</code>, in <code>fusion_trial_20261110/</code>.
+
+<b>Run-to-run variance, bounded without new runs</b> (22 trial documents, 38 error groups). Four Terra arms differ only in input format or an almost unused sidekick: plain, lean, lean + no schema, and + sidekick. Their disagreement includes run noise, so it is an upper bound on Terra's run-to-run variance.
+
+- <b>Error groups caught:</b> 15–17 in every Terra arm. Any two disagree on at most 2 of 38. Plain, lean and lean + no schema catch the identical 15.
+- <b>Flagged groups:</b> the overlap (Jaccard) is 0.81–0.92 between plain, lean and + sidekick. Lean + no schema overlaps 0.46–0.63 with the others, mostly because of the incomplete tax return's per-field missing-page flags (26 → 3).
+- <b>DeepSeek, for comparison:</b> two identical runs overlap only 0.16 (7 vs 29 flagged groups) and disagree on 5 error groups.
+- <b>Reading:</b> Terra's recall is stable to about ±2 error groups on this set; DeepSeek's is not. A true repeat of the same Terra configuration was not run, because the approved held-out budget did not include repeats.
+
+<b>Judge check on held-out flags</b> (8 random verdicts from both Terra arms, excluding the Form 1116 document; checked against the parse and, where needed, the rendered page):
+
+- <b>4 of 4 verdicts counted as justified hold up:</b>
+  - a city given only as the new office's, while the schema conflates meeting city and headquarters;
+  - two attached Form 4952 copies feeding one schema object;
+  - a rate table whose first column is SIN, not labor category;
+  - rows with dots in every cell, which the schema's numeric-value rule excludes.
+- <b>The 4 verdicts counted as unjustified:</b>
+  - 1 holds up: an empty string vs null with no schema rule on the form.
+  - 1 is arguable: Initial vs INITIAL, where the schema's own description uses "Initial".
+  - <b>2 are wrong, and both flags rest on the page image:</b>
+    - In the paid-preparer block, a leading "2" of the firm address is legible before the redaction, and the field says to transcribe the legible characters.
+    - The first gas row's system-code cell is overprinted by a rotated "COMMISSION … COUNSEL" stamp.
+    - The judge reads only the parse, so it concluded "fully redacted" and "no stamp".
+- <b>Implication:</b> the judge systematically underrates flags based on the page image. Justified precision is a conservative estimate for the Terra arms, which pull page images. A judge with page images would be the next improvement to the metric.
+
+### 16. Exact repeat run and an image-aware judge
+
+Approved separately (about \$5); spent \$4.32: \$3.39 for the repeat, \$0.93 for image judging.
+
+<b>Exact repeat of the recommended setup</b> (Terra, lean inputs, no inline schema; a second run on the 24 trial documents; root <code>root_noschema_rep</code>):
+
+| 22 docs, 38 error groups | Error groups caught | Flagged groups | Cost per doc |
+| --- | --- | --- | --- |
+| Run 1 | 15 (39.5%) | 53 | \$0.130 |
+| Run 2 | 15 (39.5%) | 47 | \$0.136 |
+| DeepSeek run 1 / run 2 | 5 / 6 | 7 / 29 | \$0.092 / \$0.085 |
+
+- <b>Error groups:</b> the two Terra runs catch the identical 15 (0 differ).
+- <b>Flags:</b> the flagged sets overlap 0.82 (Jaccard). The differences sit on 4 documents, mostly a GSA rate table flagged as 10 vs 3 groups.
+- <b>DeepSeek, for comparison:</b> its two runs overlap only 0.16 and disagree on 5 error groups.
+- <b>Conclusion:</b> Terra's results are reproducible, so the recall figures in sections 11–15 are not one lucky sample.
+
+<b>Image-aware judge</b> (<code>judge_images.py</code>):
+
+- <b>Setup:</b> <code>google/gemini-3.8-flash</code>, because OpenRouter has no plain 3.1 Flash. It gets the same prompt and items as the text judge, plus rendered images of the pages the flagged fields cite and the reviewer's evidence pages (at most 8). It is told to trust the image when it disagrees with the parse.
+- <b>Re-judged:</b> the held-out flags of both Terra arms.
+
+| Held-out arm | Justified P, text judge | Justified P, image judge |
+| --- | --- | --- |
+| Terra | 56.5% | 60.9% |
+| Terra, lean + no inline schema | 83.3% | 64.1% |
+
+- <b>The image judge confirms the redaction case:</b> a "2" is legible before the mask, so the extraction is wrong.
+- <b>It calls the stamped gas cell blank,</b> so that flag is arguable, not a judge error as stated in section 15.
+- <b>It accepts plain Terra's Form 1116 flags too.</b> The 56% vs 83% gap in section 15 was a wording artifact of the text judge, not a real precision gain.
+- <b>The two judges disagree</b> on 29 of 56 (Terra) and 19 of 64 (trimmed arm) non-gold flags, mostly on 2–3 documents (the GSA rate table, the Form 1116). Justified precision is judge-dependent by up to about 20 points on held-out data. Treat it as a range, not a point estimate.
+
+<b>Revised conclusion.</b> Terra with lean inputs and no inline schema matches plain Terra on recall and on justified precision under the image judge, at about two thirds of the cost. Its benefit is cost, not precision. Against DeepSeek V18 it holds on every check:
+
+- 3× the recall, and 12 vs 0 error groups on held-out documents;
+- reproducible across runs;
+- 1.4–1.6× DeepSeek's cost and about a third of Sol's.
+
+### 17. Large documents (1,000–5,000 fields)
+
+<b>Setup.</b>
+
+- <b>Documents:</b> 10 OEB documents never used before, at most 50 pages each (seed 20261112). Five have 1,056–1,997 targets and five have 2,575–4,900. Their case files were fetched from S3 and checked against the manifest's SHA-256.
+- <b>Arms:</b> DeepSeek V18 and the recommended Terra setup (lean inputs, no inline schema); one run each.
+- <b>Spend:</b> \$4.50 of the approved \~\$10 (runs \$3.98, judging \$0.52).
+
+<b>Completion.</b> Terra completed all 10 documents, including the 4,900-target one. DeepSeek stopped with 2,797 of 4,697 targets reviewed on one document, when it reached the 60-call cap.
+
+| 9 docs both completed, 35 error groups | Cost per doc | Model calls | Recall | Flagged groups | Justified P (text / image judge) |
+| --- | --- | --- | --- | --- | --- |
+| DeepSeek V18 | \$0.136 | 43 | 5.7% (2) | 6 | 100% / 100% |
+| <b>Terra, lean + no inline schema</b> | \$0.256 | 14 | <b>20.0% (7)</b> | 27 | 78% / 59% |
+
+- <b>Recall:</b> Terra catches 5 error groups DeepSeek misses, and DeepSeek catches none Terra misses (p = 0.06 on 9 documents). The advantage over DeepSeek is about 3.5×, the same direction as on smaller documents. Across all 10 documents Terra catches 7 of 37.
+- <b>Cost:</b> the ratio grows with size, to 1.9× DeepSeek on these documents, against 1.4–1.6× on documents up to 1,000 fields. Sol was not run here; on the smaller sets it cost 2.5–3× more than trimmed Terra.
+- <b>Precision:</b> the image judge rejects some of Terra's missing-page flags on a long tax return. With the pages in view, the regular Form 8582 says to stop at line 3, and Form 4562 says "no amounts for page 2", so those grids are legitimately empty. The parse-only judge accepted these flags. Terra's large-document flags lean toward over-flagging absent sections.
+- <b>A judge-tooling note:</b> one image-judge response was malformed JSON on the first two tries. The script now asks for JSON mode, saves the raw output, and reports unjudged flags separately instead of counting them as unjustified.
+
+<b>Overall conclusion across sections 11–17</b> (trial, held-out, repeat and large documents). Terra with lean inputs and no inline schema:
+
+- catches 3–3.5× DeepSeek V18's error groups on every set, reproducibly;
+- costs 1.4–1.9× DeepSeek, rising with document size, and about a third of Sol;
+- completes very large documents that DeepSeek cannot finish within the call cap.
+
+Its main weakness is per-field missing-section flags on long tax returns. Routing those to one document-level item (section 8) would address most of them.
+
+### 18. Reasoning-trace doubts with decision models, vs DeepSeek V18 and Sol (2026-11-13)
+
+<b>Question.</b> A teammate's ambiguity scan (<code>s3://reducto-shared-ml-workspace/benchmarks/ambiguity-scan/extracteval-1111/</code>) found that agents' reasoning shows where they doubt a schema rule. Does flagging the fields an agent doubted, as judged by a decision model, recover the errors DeepSeek V18 misses? Three setups were compared, each against gold and against Sol V18: decision models only, DeepSeek V18 alone, and DeepSeek V18 plus doubt flags.
+
+<b>Setup.</b>
+
+- <b>Traces read:</b> the extractor trace (the Deep Extract run that produced the candidate), which exists only for Deep Extract output, and the reviewer trace (the DeepSeek V18 session's own reasoning).
+- <b>Decision models:</b>
+  - <b>PPLX:</b> <code>perplexity/pplx-decider-v1.2</code>, one call per reasoning step, one yes/no question per schema path (the teammate's n1 method). A field's score is the maximum probability over steps.
+  - <b>DeepSeek classifier:</b> reads the whole trace and lists doubts with a resolution (confident, uncertain or unresolved). "Not confident" means uncertain or unresolved.
+  - <b>Jev gate:</b> <code>typesafe/jev-1.13</code> was tried as a gate and dropped (AUC 0.61).
+- <b>Unit:</b> document × field type, with array indexes collapsed (as in section 8). A doubt on a parent object or array counts for every field under it; matching only exact leaves lowers AUC from 0.78 to 0.73 on the teammate's 517 held-out documents. Thresholds 0.5 and 0.8 were fixed in advance and not tuned on these documents.
+- <b>Datasets:</b>
+  - <b>Extract full-50 and Deep Extract full-50</b> (51 documents each): Sol reference only.
+  - <b>ExtractEval 1111:</b> 151 held-out documents from the teammate's test split, stratified by source. DeepSeek V18 and Sol V18 ran fresh; both completed 150. Gold is the per-field grades (any outcome other than pass is an error). Extractor doubts are the teammate's own scans (PPLX n1 and the DeepSeek reference ee2).
+  - <b>OEB:</b> the 48 fusion-trial documents (24 trial, 24 held-out), using the DeepSeek V18 traces from sections 11 and 15. Sol V18 ran fresh on the 24 held-out documents; 47 documents are scored against labels\_approx gold.
+  - <b>SafetyWing</b> was not used: it has no gold labels and no Sol run.
+
+<b>1. Signal quality: AUC of the decision-model (PPLX) score per field type.</b>
+
+| Dataset | Docs | Trace | vs gold | vs Sol V18 |
+| --- | --- | --- | --- | --- |
+| Extract full-50 | 51 | reviewer | — | 0.833 |
+| Deep Extract full-50 | 51 | extractor / reviewer | — | 0.797 / 0.786 |
+| ExtractEval 1111 held-out | 150 | extractor / reviewer | 0.810 / 0.763 | 0.791 / 0.802 |
+| OEB | 47 | reviewer | 0.813 | 0.825 |
+
+This is not a structural artefact. On ExtractEval, the extractor-trace AUC is 0.811 within scalar fields and 0.784 within array fields. A "flag every array field" rule gets P 31% / R 49%; PPLX ≥ 0.5 beats it by +0.17 F1 \[+0.10, +0.24\].
+
+<b>2. Against gold: ExtractEval, 150 documents, 533 error groups (base rate 22%).</b>
+
+| Arm | P | R | Flags/doc | Cost/doc |
+| --- | --- | --- | --- | --- |
+| DeepSeek V18 | 82.7% | 8.1% | 0.35 | \$0.042 |
+| Sol V18 | 65.8% | 32.5% | 1.75 | \$0.177 |
+| Only extractor-trace PPLX ≥ 0.5 | 42.8% | 75.2% | 6.2 | \$0.001 |
+| Only extractor-trace PPLX ≥ 0.8 | 48.3% | 60.6% | 4.5 | \$0.001 |
+| Only extractor-trace PPLX, top-k at Sol's volume | 62.7% | 31.0% | 1.75 | \$0.001 |
+| Only reviewer-trace PPLX ≥ 0.8 | 49.1% | 55.7% | 4.0 | V18 + \$0.003 |
+| DeepSeek V18 + extractor PPLX ≥ 0.8 | 49.0% | 62.7% | 4.5 | \$0.044 |
+| DeepSeek V18 + extractor PPLX ≥ 0.8 + reviewer DeepSeek "not confident" | 46.3% | 70.5% | 5.4 | \$0.052 |
+
+- <b>Bootstrap</b> (paired over documents, 95%): V18 + extractor PPLX ≥ 0.8 against Sol has recall +30 points \[+20, +43\], precision −17 \[−26, −8\] and F1 +0.12 \[+0.02, +0.22\]. Against V18 alone, recall is +55 points \[+43, +67\].
+- <b>By error kind:</b> Sol catches 27% of wrong values, 20% of omissions and 48% of hallucinations. Extractor PPLX ≥ 0.5 catches 70%, 92% and 70%. The extractor's doubt is most useful on omissions, where the reviewer is weakest.
+- <b>Both traces:</b> adding reviewer doubts to extractor doubts gives +8 points recall and −3 points precision, with no F1 change \[−0.02, +0.03\].
+- <b>Field-level check (added after review).</b> The table above counts a field type as one flag. A doubt flag covers every field of its type, so it understates how much a human has to check. Scored per field (6,677 graded fields, 19.1% failing):
+  - Sol V18: P 56.6% / R 27.6%, 4.1 fields per document.
+  - Extractor PPLX ≥ 0.8: P 32.0% / R 74.2%, 19.7 fields per document, about 5× Sol's review load.
+  - Matched volume per field: the top 620 fields by extractor PPLX score (Sol's count) get P 57.5% / R 28.0%. That ties Sol only because 476 graded fields are absent from the extraction (missing items, 82% failing), which Sol cannot flag and the ranking can.
+  - On fields present in the extraction, the ranking is below Sol: P 42.6% / R 30.0% against Sol's 56.6% / 39.8%.
+  - At field-type level, removing the 38 types absent from the extraction changes little: P 61.6% / R 32.7% against Sol's 65.8% / 34.9%.
+  - On OEB, whose labels cover only extracted fields, the reviewer-PPLX top 1,403 fields (Sol's count) get P 15.7% / R 70.5% against Sol's 9.6% / 43.3%.
+  - "Top-k at Sol's volume" is a global cut with Sol's count borrowed as k; on ExtractEval it touches 52 of 150 documents. A fixed threshold is the deployable form: PPLX ≥ 0.995 flags 3.6 extracted fields per document at P 51% / R 29%.
+  - The "Flags/doc" columns in these tables count field types, not fields.
+
+<b>3. Against gold: OEB, 47 documents, 90 error groups (base rate 2.7%).</b> Only reviewer traces exist here, since OEB candidates come from Extract.
+
+| Arm | P | R | Flags/doc | Cost/doc |
+| --- | --- | --- | --- | --- |
+| DeepSeek V18 | 63.6% | 7.8% | 0.23 | \$0.090 |
+| Sol V18 | 22.1% | 30.0% | 2.6 | \$0.455 |
+| Only reviewer PPLX ≥ 0.8 | 20.6% | 38.9% | 3.6 | V18 + \$0.032 |
+| Only reviewer PPLX, top-k at Sol's volume | 25.4% | 34.4% | 2.6 | V18 + \$0.032 |
+| DeepSeek V18 + reviewer PPLX ≥ 0.8 | 21.8% | 42.2% | 3.7 | \$0.122 |
+| DeepSeek V18 + reviewer DeepSeek "not confident" | 31.2% | 32.2% | 2.0 | \$0.104 |
+
+- <b>Bootstrap:</b> V18 + reviewer PPLX ≥ 0.8 against Sol has recall +12 points \[+1.5, +25\] at the same precision (±0 \[−13, +10\]). V18 + DeepSeek "not confident" is tied with Sol: precision +9 \[−4, +18\], recall +2 \[−10, +13\].
+- OEB gold is strict, and section 9 found many gold "false positives" justified, so these precisions are floors.
+
+<b>4. Against Sol V18 on the full-50 sets</b> (earlier runs).
+
+<table header-row="true">
+<tr>
+<td>
+Arm
+</td>
+<td>
+Extract (P / R)
+</td>
+<td>
+Deep Extract (P / R)
+</td>
+</tr>
+<tr>
+<td>
+DeepSeek V18
+</td>
+<td>
+95.7% / 32.7%
+</td>
+<td>
+100% / 18.2%
+</td>
+</tr>
+<tr>
+<td>
+Best decision-model-only arm
+</td>
+<td>
+reviewer PPLX ≥ 0.8: 63.8% / 62.9%
+</td>
+<td>
+DeepSeek "not confident", both traces: 48.2% / 70.9%
+</td>
+</tr>
+<tr>
+<td>
+Best V18 + doubts arm
+</td>
+<td>
+  • reviewer PPLX ≥ 0.8: 66.0% / 69.1%
+</td>
+<td>
+  • DeepSeek "not confident", both traces: 48.7% / 72.4%
+</td>
+</tr>
+<tr>
+<td>
+DeepSeek V18 + V31-lite
+</td>
+<td>
+75.4% / 80.1%
+</td>
+<td>
+72.2% / 57.6%
+</td>
+</tr>
+</table>
+
+On ExtractEval, the doubt flags recover 63–80% of Sol's flags at 20–30% precision. That precision is low because they also flag gold errors Sol misses. 152 of Sol's 173 correct flags (88%) fall on field types the extractor doubted.
+
+<b>Conclusions.</b>
+
+- <b>Ranking:</b> a cheap decision model reading reasoning traces ranks fields about as well as Sol. AUC is about 0.8 against gold and against Sol on all four sets. At Sol's flag volume it matches Sol's precision and recall against gold on both ExtractEval and OEB. On Deep Extract output the extractor trace already exists, so this costs about \$0.001 per document, against \$0.18 for Sol.
+- <b>DeepSeek V18 alone</b> flags too little: 8% gold recall on both gold sets. Adding doubt flags multiplies recall by 5–8× at 22–49% precision, and the bootstrap confirms the gain.
+- <b>Which trace:</b> use the extractor trace when it exists (Deep Extract) and the reviewer trace otherwise. The DeepSeek classifier's "not confident" is the higher-precision option. With PPLX, a threshold or top-k sets the operating point.
+- <b>V31-lite</b> (the existing second pass) still matches Sol best on the Extract set. Doubt flags complement it cheaply but do not replace it there.
+- <b>Next:</b>
+  - Choose the operating point as top-k per document (about 2–3 flags) instead of a fixed threshold.
+  - Pass extractor-doubted fields to V18 as review hints with the doubt quote, instead of flagging them directly; this should recover precision.
+  - Check SafetyWing once gold or Sol labels exist.
+
+<b>Spend.</b> \$54 of the \$500 budget:
+
+- ExtractEval V18 runs: \$33.22 (Sol \$26.78, DeepSeek \$6.44).
+- OEB Sol on the held-out documents: \$12.55.
+- Decision-model scans: \$6.47.
+- Jev: \$1.78.
+
+<b>Incidents.</b>
+
+- The shared OpenRouter key in Doppler <code>dev_apurv</code> hit its \$10,000 lifetime cap mid-run. Its daily usage was \$528, mostly other workloads. 16 DeepSeek sessions failed and were rerun after someone raised the limit to \$20,000.
+- One ExtractEval document stayed incomplete: its failed attempt used up the 60-call session cap.
+- The OpenRouter key in <code>dev_aniruddha</code> has no credits.
+
+<b>Artifacts.</b>
+
+- Code: <code>~/repos/daily_work/reasoning_doubts_v18_20261113/</code> (<code>ee_score.py</code>, <code>ee_boot.py</code>, <code>oeb_score.py</code>, <code>pplx_scan.py</code>, <code>classify.py</code>).
+- Data and result tables: <code>/home/ubuntu/data/extract_confidence_model_codex/reasoning_doubts_v18_20261113/</code> (<code>ee_score_final.txt</code>, <code>oeb_score_final.txt</code>, <code>compare_*.txt</code>), mirrored to <code>s3://reducto-shared-ml-workspace/ani/reasoning_doubts_v18_20261113/</code>.
+
+### 19. The packaged trace\_confidence scanner on the same 150 ExtractEval documents (2026-11-13)
+
+<b>What it is.</b> <code>reductoai/unified-extract-harness/trace_confidence</code> (commit 289faa1) is round 4 of the teammate's ambiguity scan. Section 18 used round 2 (<code>n1</code>). Both read the Deep Extract agent's reasoning with the same Decider (<code>pplx-decider-v1.2</code>). They differ in four ways:
+
+|  | Round 2 <code>n1</code> (section 18) | trace\_confidence (round 4) |
+| --- | --- | --- |
+| Request context | Full thought, up to 60,000 characters; every schema field asked in every step | 3,000-character windows with 300 characters of overlap; only fields the window names are asked |
+| Prompt | Rule and criteria only | Plus 11 labelled examples |
+| Per-field score | Highest step probability; a doubt on an array or object covers the fields inside it | <code>scan</code> = highest window; <code>doubt</code> = gradient-boosted combiner over steps, parent, children and siblings (fit on the tuning half against Sol/Gemini/judge doubt labels); <code>passed_down</code> = highest of the field and its containing arrays and objects |
+| Target it was tuned for | — | "The agent doubted this field" (detection F1 88.8 on the held-out half) |
+
+<b>Run.</b>
+
+- <b>Documents:</b> the same 150 held-out documents. All are in the scanner's held-out half, so the combiner never saw them.
+- <b>Scan:</b> fresh, 870 steps, 1,584 calls, \$0.38, no failures.
+- <b>Repeatability:</b> against the bundle's stored scan, probabilities differ by 0.006 on average, and 63 of 13,103 cross 0.5.
+- <b>Decider v1.3:</b> its stored scan gives the same picture (<code>passed_down</code> AUC 0.777 against gold).
+
+<b>Results</b> (field types; gold has 533 wrong of 2,424).
+
+| Score | AUC vs gold | AUC vs Sol V18 | P / R at 3.3 flags per doc | At Sol's volume (1.8 per doc) |
+| --- | --- | --- | --- | --- |
+| Round 2 <code>n1</code>, prefix | <b>0.810</b> | 0.791 | 49.8 / 46.7 | <b>62.1 / 30.6</b> |
+| trace\_confidence <code>scan</code> | 0.736 | 0.777 | 43.0 / 40.3 | 49.4 / 24.4 |
+| trace\_confidence <code>doubt</code> | 0.702 | 0.768 | 41.0 / 38.5 | 48.5 / 23.9 |
+| trace\_confidence <code>passed_down</code> | 0.785 | <b>0.803</b> | <b>50.5 / 47.4</b> | 50.8 / 25.1 |
+| Sol V18, for scale |  |  |  | 65.8 / 32.5 |
+
+- <b>By error kind,</b> at 3.3 flags per doc:
+  - <code>scan</code> and <code>doubt</code> catch more wrong values: 44–46%, against 34% for <code>n1</code>.
+  - They catch far fewer omissions: 30–34% against 69%.
+  - <code>passed_down</code> recovers the omissions (71%) through the arrays that contain the fields.
+- <b>Combiner:</b> it lowers the error AUC (0.702 against 0.736 for its own scan). It is tuned to match doubt labels, and its README says a better doubt detector did not become a better failure predictor.
+- <b>Combining with </b><b><code>n1</code></b><b>:</b> mean(<code>n1</code>, <code>passed_down</code>) gives AUC 0.802 against gold, no better than <code>n1</code> alone. Adding DeepSeek V18 to <code>passed_down</code> changes nothing.
+
+<b>Conclusion.</b> As an error flag, the packaged scanner is not better than the round-2 score. With <code>passed_down</code> it roughly ties at moderate volume and loses at Sol's volume. Its gains are in detecting doubt itself, in slightly closer agreement with Sol, and in catching more wrong values (not omissions) at small budgets. It is also the maintained version: windowing for long thoughts, resumable and locked outputs, tests and a fitted combiner. Cost is about \$0.0025 per document, against \$0.0011 for <code>n1</code>.
+
+<b>Artifacts.</b>
+
+- Scorer: <code>~/repos/daily_work/reasoning_doubts_v18_20261113/tc_score.py</code>.
+- Run and tables: <code>/home/ubuntu/data/extract_confidence_model_codex/reasoning_doubts_v18_20261113/trace_confidence/</code> (<code>run_v12/</code>, <code>stored_v12/</code>, <code>stored_v13/</code>, <code>tc_score_*.txt</code>).
+- Clone: <code>~/repos/daily_work/trace_confidence_run_20261113/</code>.
+
+### 20. Single-pass V18 harness optimization: latency and harness bugs (2026-11-17/18)
+
+<b>Goal (Ani).</b> Make the production V18 review (single pass, no V31) faster without losing accuracy, and remove harness bugs. Reference workloads: SafetyWing and GlossGenius-style intake forms. Budget \$200; spent <b>\$75.05</b> in OpenRouter calls, plus 6 production Deep Extract v4c jobs in the internal org to create the intake-form inputs.
+
+<b>Rig.</b>
+
+- The research harness reproduces production V18 (<code>review_agent_alpha</code>, origin/main): the frozen [system.md](http://system.md), the five-line task prompt, DeepSeek V4.1 Flash at reasoning high, and no call cap. It runs in <code>prod_mode</code>, branch <code>ani/confidence-harness-opt</code>.
+- Two hidden research limits were removed:
+  - a 60-call gateway cap;
+  - a 60-turn runner cap.
+- The bash working directory is the real <code>/workspace</code>, as in the production pod.
+- Datasets:
+  - SafetyWing (answer-key cells): 11 dev, 33 held-out.
+  - ExtractEval (gold groups): 6 dev, 10 held-out.
+  - Intake forms: 6 GlossGenius set-2 PDFs run through production Deep Extract v4c. No ground truth, so these are scored as agreement with the production V18 review of the same jobs.
+- Five parallel agent arms ran on the dev set. Winners were then confirmed on the held-out sets, 2 repeats per arm, all arms in the same pool.
+
+<b>Arm results (dev set).</b>
+
+| Arm | Change | Latency | Accuracy | Verdict |
+| --- | --- | --- | --- | --- |
+| Effort | Reasoning medium instead of high | Wall −18% SW, −28% EE (paired median); output tokens −22% / −32% | SW recall 13/37 vs 13/37; EE no loss | <b>Adopt</b> (low: unstable, one timeout) |
+| Turns | Target digest in the prompt + pre-filled draft output (variant C) | Calls −38%, wall −31% on SW | Within noise on SW/EE | <b>Hold</b>: fails on long forms (below) |
+| Images | Every image fits DeepSeek's \~1.72 MP limit (77–93% of control page views were silently downscaled) | Turns about −10%, EE wall −13% | No change | <b>Adopt "fit"</b>; strips/tiles did not pay off |
+| Bugs | Corrected tool names in [system.md](http://system.md), clearer submit-validation errors, whitespace-tolerant quote matching (+ research parity fixes) | SW turns −18%, failed tool calls −51%, cost −21% | No change | <b>Adopt</b> the three production fixes |
+| Recall | "Presence is not acceptance" value checklist | Calls +10% | Within noise | No |
+
+<b>Held-out confirmation</b> (pooled over 2 repeats). Arms: pc = production V18; cb = all adopted changes + digest/draft; cx = cb without the digest/draft.
+
+| Set | Arm | Median wall | Calls | Output tokens | Accuracy |
+| --- | --- | --- | --- | --- | --- |
+| SafetyWing, 33 samples | pc | 286 s | 43 | 44.9k | 11 caught / 4 wrong / 71 missed |
+|  | cb | 153 s | 17 | 29.6k | 13 / 2 / 69 |
+|  | cx | paired −19% / −27% | 35 | 32.4k | 11 / 5 / 71 |
+| ExtractEval, 10 docs | pc | 124 s | 23 | 25.0k | 21 / 0 / 95 |
+|  | cb | 68 s | 11 | 15.2k | 18 / 0 / 98 |
+|  | cx | 88 s | 19 | 16.5k | 15 / 0 / 101 |
+| Intake forms, 6 | pc | 214 s | 35 | 43.9k | 10 of 14 production flags matched; gg\_\_07 type errors 3, 3 |
+|  | cb | 153 s | 21 | 37.0k | <b>0 of 14; gg\_\_07 0, 0</b> |
+|  | cx | 144 s | 29 | 31.4k | 6 of 14; gg\_\_07 3, 3 |
+
+- <b>cb fails on long forms.</b> On the 670-field form (gg\_\_07), cb grouped all targets under 11–17 generic rule-level explanations (largest group 117 targets) and flagged nothing in either run. The control wrote 119 distinct checks and caught three single-line "name, address" prompts typed LONG\_TEXT next to an identically ruled SHORT\_TEXT field, the same as production. The per-contract draft invites group acceptance on large documents. On short documents cb is about 45–50% faster with no accuracy loss.
+- <b>cx keeps accuracy and is 14–30% faster</b> on every set: paired median wall SW −19/−27%, EE −18/−30%, forms −25/−14%. ExtractEval caught counts (cx 15 vs pc 21 of 116 over 2 runs) are within the control's own run-to-run swing (8 vs 13), but worth watching.
+
+<b>Recommendation (superseded by section 21: cx did not hold on production's Modal model).</b>
+
+1. <b>Ship cx</b>:
+   - medium effort: widen <code>Harness.reasoning</code> / <code>PolicyIdentity.reasoning</code> from <code>Literal["high"]</code> and add a release entry; the fingerprint changes. Confirm on the Modal shared endpoint that medium shortens reasoning.
+   - fitted images: agent-service image tools; draft diffs in <code>harness_opt_20261117/images_port/</code>. They send the smaller of PNG/JPEG q90 so a photo page stays under the 64 MiB request limit. Not yet type-checked.
+   - [system.md](http://system.md): lines 245/248 name <code>run_python</code>, <code>submit_reviews</code> and automatic validation, none of which exist in production. Production telemetry (873 sessions / 96 h) shows they are almost never attempted, so this is a correctness cleanup.
+   - TypeScript ports of clearer validation errors and whitespace-tolerant quotes.
+2. <b>Hold the digest/draft</b> until it has a large-document guard, for example a cap on targets per accepted group, no shared default explanation, or splitting skeletons by record. Then re-test on long forms.
+
+<b>Harness bugs found.</b>
+
+- Research-only:
+  - the advertised <code>/workspace</code> was not the bash cwd (about 1.6 wasted turns per session in every earlier research run, including the fusion trial and the Oct 29 full-50 traces);
+  - hidden 60-call/60-turn caps;
+  - a bash timeout reaching the model as a JavaScript TypeError;
+  - traces storing every full request body (quadratic growth, 100–500 MB per session; caused two disk-full incidents).
+- Production: the stale tool names above. About half of all submissions are rejected on first try (mostly a missing or too-short equivalence explanation); clearer errors plus the draft cut repair loops.
+
+<b>Other findings.</b>
+
+- Wall time on the OpenRouter rig is dominated by provider stalls: 1.6% of calls take 46% of model time, so turns and tokens are the reliable signals.
+- For GlossGenius, the biggest end-to-end delay is the per-org review throttle (2 concurrent; median wait about 20 minutes in their trial), not the harness.
+- Doubts the reviewer parks in <code>scope_notes</code> and then accepts are wrong about 8 times in 14: a cheap recall signal to surface (untested).
+
+<b>Artifacts.</b>
+
+- Scripts: <code>~/repos/daily_work/harness_opt_20261117/</code> ([BRIEF.md](http://BRIEF.md), run\_[arm.py](http://arm.py), [score.py](http://score.py), build\_[sw.py](http://sw.py), build\_[gg.py](http://gg.py), gg\_[prepare.py](http://prepare.py)).
+- Data and notes: <code>/home/ubuntu/data/extract_confidence_model_codex/harness_opt_20261117/</code> (per-arm <code>*_NOTES.md</code>, <code>conf_*</code> roots).
+- Intake-form data stays in <code>/home/ubuntu/data/glossgenius_review_misses_20261113/</code> (customer folder).
+- Branches: <code>ani/confidence-hopt-{effort,bugs,turns,images,recall,combined}</code>. The combined branch has the pc/cb/cx gates.
+
+### 21. Round 2 on production's model: section 20 did not transfer, and no harness change met the bar (2026-11-18)
+
+<b>Correction.</b> Production reviews call DeepSeek V4.1 Flash on our Modal Shared Endpoint (<code>ep-deep-extract-v4c-1017-shared</code>), not OpenRouter/Together. All section-20 numbers came from Together.
+
+- On Modal, <code>medium</code> behaves like <code>high</code>; only <code>low</code> and <code>max</code> change reasoning length.
+- The research gateway now targets production's model: <code>AGENTIC_REVIEW_DEEPSEEK_UPSTREAM=modal</code>, branch <code>ani/confidence-hopt-combined</code>. Every round-2 row used it.
+
+<b>Results.</b> Production's model, high effort unless noted, held-out SafetyWing 33, ExtractEval 10, intake forms 6 (GlossGenius flags judged by GPT-6.1 Sol). Paired vs a same-time control.
+
+| Arm | Change | SafetyWing | GlossGenius | Verdict |
+| --- | --- | --- | --- | --- |
+| medium | effort | wall +6% | true errors 9 vs 18 | No-op on Modal |
+| low | effort | wall −25%, true errors 6 vs 9, must-flag 44% vs 78% | true errors 14 vs 18 | Fastest, loses errors (1 repeat) |
+| pq | whitespace quotes + clearer errors | wall −10%, true errors 5 vs 9 | wall +6%, true errors 8 vs 19 | Loses errors |
+| pf | fitted images | wall −6%, true errors 11 vs 9 | true errors 10 vs 19 | Mixed |
+| hr / hq | host repair of near-miss references (Mercor exp03) | dev turns −16%; held-out hq wall +2%, turns +13% | hr false flags 3→29; hq wall +11% | Did not hold |
+| av / hv | 4×3 pre-rendered area views (Mercor exp06) | wall −1 to −9% | precision 48%→33% | Breaks photo crop loops; not a win |
+| es | evidence starter (Mercor exp04, no verdicts) | no speed-up, more reasoning | must-flag down | Rejected |
+| pa | procedure A: local pre-check, one complete submit, "batch your calls" | wall +2% (total) | 4 repeats: p50 286→216 s, mean −8%, true errors 18 vs 23, false flags 25 vs 17 | Forms-only gain, more false flags |
+| pb / pe | each half of A | pe partial −17% | pb +10%, 69 false flags; pe +6%, 41 false flags | Worse |
+
+<b>Why there is no improvement.</b>
+
+- On Modal a review is decode-bound: 66–83% of session time is token generation, mostly reasoning. Tool and host time is 4–9%, rejected submits are about 1 per session, and redundant output (rewrites) is about 4%.
+- Every lever that cut reasoning or turns lost true errors or added false flags.
+- The round-1 wins came from Together (where <code>medium</code> thinks less) and from bugs that existed only in the research rig.
+- Run-to-run noise is large: about ±10% wall, and GlossGenius true errors range 4–10 per repeat.
+
+<b>Where the speed is.</b> Modal decodes at about 190 tok/s, while Together runs the same model at about 285 tok/s. Matching it would cut about 25–30% with identical outputs. That is a serving change (Shared Endpoint, or our self-hosted <code>dsv41flash1017</code>, which already runs dspark speculative decoding). The endpoint ignores per-request thinking-budget parameters.
+
+<b>Shipped.</b>
+
+- Draft PR #15260: publication binds a review to the release that ran, so a V18 release change no longer fails in-flight reviews after their paid session.
+- Autoresearch viewer: [https://extract-confidence-internal.reducto.ai/harness-autoresearch/](https://extract-confidence-internal.reducto.ai/harness-autoresearch/) (all arms, latency percentiles, P/R, must-flag recall, per-doc traces).
+- Must-flag recall: recall over errors that independent baseline runs already catch (<code>mustflag.py</code>).
+
+<b>Open (Ani's call).</b>
+
+1. <code>low</code> effort with 2–3 more repeats, to decide whether its recall loss is real (about −25 to −30% if it holds).
+2. Serving speed (probe ready: <code>endpoint_speed.py</code>).
+3. The intake-form per-org throttle.
+4. Ship procedure A for forms despite its false flags.
+
+<b>Artifacts.</b> Full worklog: <code>~/repos/daily_work/harness_opt_20261117/WORKLOG.md</code>. Branch <code>ani/confidence-hopt-ideas</code>. Round-2 roots <code>modal*_</code> and <code>ideas_*</code> under the harness\_opt data folder; intake-form roots stay in the customer folder. Spend about \$76 of \$200.
+
+<page url="https://app.notion.com/p/41c4a78a1c8781518bfdf468caa6d4b6">
+V18 harness optimization: worklog (2026-11-17 → 2026-11-18)
+</page>
+</content>
+</page>

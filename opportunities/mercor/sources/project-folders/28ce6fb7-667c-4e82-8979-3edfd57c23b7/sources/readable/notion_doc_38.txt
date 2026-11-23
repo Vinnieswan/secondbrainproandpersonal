@@ -1,0 +1,373 @@
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/41e4a78a1c87811a8f3fd78ee1283021 as of 2026-11-20T00:10:19.832Z:
+<page url="https://app.notion.com/p/41e4a78a1c87811a8f3fd78ee1283021">
+<ancestor-path></ancestor-path>
+<properties>
+{"title":"Reasoning-compression training plan"}
+</properties>
+<iconMetadata>null</iconMetadata>
+<content>
+2026-11-19. Planning and feasibility only: no training runs, no GPU or Modal spend, no deploys and no repo changes. The read-only checks I ran are listed in the appendix.
+
+Model: DeepSeek V4.1 Flash 1017. Harness: V18 single pass with the S+C2 prompt (PR #15376). Accuracy unit: gold error group (doc x field path). Hard floor: must-flag retention.
+
+## TL;DR
+
+- <b>The prize is bounded and easy to state.</b>
+  - On the Shared Endpoint, a review costs about 5 s of wall per 1k output tokens.
+  - A median OEB review has 28 turns, 28.1k output tokens (18.2k of them reasoning) and 186 s of wall.
+  - Cutting reasoning by 50% saves about 45 s (-24%); cutting it by 75% saves about 68 s (-37%).
+  - <code>low</code> effort already bought -25 to -32% wall and lost true catches.
+  - So the bar for a fine-tune is <b>low-effort speed at high-effort must-flag recall</b>, not just "fewer tokens".
+- <b>It is plausible but unproven for this model.</b> Three points in favour:
+  - Sol shows the task does not need 18k reasoning tokens: about 1k per review at 3.5x DeepSeek's recall.
+  - Particle-1 cut about 45% of this base model's output tokens at the same pass rate (rank-64 LoRA, GSPO RL).
+  - Inside DeepSeek's own repeats, natural length variation barely tracks catches.
+
+  <p>
+  Against: every untrained shortening tried so far lost recall. The compression literature reports the largest losses on hard instances and on re-checking, which is what a reviewer does.
+  </p>
+- <b>Serving is the gating constraint.</b> The production endpoint <code>ep-deep-extract-v4c-1017-shared</code> is a <b>Modal-managed Shared Endpoint</b>: we choose only the model, so it cannot take a LoRA. The review path is hard-bound to it in code, Helm and tests.
+  - Shipping a fine-tune means moving reviews to our own Modal app. Precedents: <code>dsv41flash1017</code> already serves this base with a LoRA on vLLM 0.32, and <code>starling1029</code> is a merged SFT of the same base.
+  - One warm 4-GPU container costs about \$25-28/h, i.e. \$600-680 a day. Cold boots take 24-42 min.
+  - The handoff counts about 1,356 reviews per 30 days, about 45 a day. A dedicated app would cost <b>about \$13-15 per review</b>, against about \$0.07 nominal today.
+  - So a fine-tune only ships if one of these holds:
+    - review volume grows a lot;
+    - the adapter rides on an app that is warm anyway (runtime LoRA costs 23-29% of capacity);
+    - Modal's Shared Endpoint accepts adapters.
+  - For scale: at today's volume, Sol at \$0.36 per review is about \$16 a day. On the loaded endpoint Sol already ran at 0.64x wall with 3.5x recall. That comparison is out of this plan's scope, but it frames the business case.
+- <b>Recommended sequence:</b>
+  - <b>E0 (no training, 2-3 days).</b>
+    - Probe whether the Shared Endpoint honours <code>thinking_token_budget</code> or integer effort; a "yes" means a knob that ships with no serving change.
+    - On our vLLM 0.32 app, map the untrained frontier of tokens vs must-flag recall.
+  - <b>E1, approach (a).</b> SFT on DeepSeek's own S+C2 trajectories with the reasoning rewritten shorter, on public OEB only. This is the first decisive test of separability.
+  - <b>(c) RL</b> with a correctness-gated length bonus, starting from the SFT model, only if E1 passes and serving economics allow.
+  - <b>(b) Distilling Sol's actions</b> is not a standalone path. Use Sol as a recall labeler instead.
+- <b>E1:</b>
+  - Setup: a LoRA SFT pilot on about 400 compressed trajectories from about 200 OEB documents. It is evaluated against the base served at the same time from one server, on the 20-doc prod-rig set with 3 repeats.
+  - Cost and time: about \$0.7-1.3k, 2-3 weeks.
+  - <b>Go:</b> reasoning 0.6x of the base or less, true positives inside the base's repeat range, false positives at most the base's maximum, must-flag retention at least 75%, and better than E0's truncation at equal tokens.
+  - <b>No-go:</b> must-flag retention below 65% at a reduction of 40% or more.
+- <b>Approvals needed:</b>
+  - SafetyWing and GlossGenius are customer data: evaluation only, never training or third-party trainers, without Ani's and legal's OK per org.
+  - Training on Sol outputs needs legal's read of OpenAI's terms.
+  - ExtractEval's document provenance must be checked before training on it.
+
+## 0. What we would be optimizing
+
+<b>Where time goes.</b> Measured on the Shared Endpoint:
+
+- Sessions are 91-96% model time. Each call costs about 1-2 s of fixed overhead plus 5.0-5.5 ms per output token (<code>call_latency.py</code>).
+- A fit over 200 DeepSeek <code>cmp_oeb</code> sessions gives <b>4.97 s of wall per 1k output tokens</b> (R² 0.82; <code>/tmp/rc_plan/latency_model.py</code>).
+- Median <code>cmp_oeb</code> session: 28 turns, 28.1k output tokens, 18.2k reasoning tokens (63% of output), 186 s.
+- Production-identical rig control under S+C2 (next round, 60 sessions): 196 s median wall, 103 s of it deliberation.
+- Reasoning varies by dataset (inventory, DeepSeek Modal high, median): OEB 18.2k, SafetyWing 29.4k, ExtractEval 10.9k, GlossGenius 28.5k.
+
+| reasoning cut (OEB median 18.2k) | wall saved | share of 186 s |
+| --- | --- | --- |
+| 30% | 27 s | 15% |
+| 50% | 45 s | 24% |
+| 75% | 68 s | 37% |
+| A Sol-shaped policy at DeepSeek's decode speed (16 turns, 5.7k output) | about 130 s | about 70% (estimate) |
+
+<b>Why not double?</b> The limiter is decode: 151-190 tok/s per call on the loaded shared endpoint. Token count (training) and decode speed (serving, speculative decoding, load) multiply, and they are independent levers.
+
+<b>Bar to beat.</b>
+
+- <code>low</code> effort on the Shared Endpoint cut reasoning 21-36% and wall 25-32%, but lost true positives: SafetyWing must-flag retention 44% against a 78% control, and true positives 26 against 35.
+- Prompt arms A and B (prod rig, 20 docs x 3) ran at 0.94x and 0.90x wall and failed must-flag (64% and 58% against a 75% rule).
+
+<b>Is length tied to catches? Existing data, no new runs</b> (<code>/tmp/rc_plan/len_vs_catch*.py</code>):
+
+- <code>cmp_oeb</code> (92 docs with gold errors, 2 DeepSeek repeats each): the repeats caught different numbers of errors on 21 docs. The longer-reasoning repeat caught more on 12 of them, the shorter on 9.
+- Prod rig (20 docs; ctl, A and B pooled): the longer session caught more in 140 within-doc pairs and the shorter in 120.
+- Within a doc, the shortest of 3 control repeats is 0.84x the doc mean (p10 0.73).
+- Reading:
+  - Natural length is only weakly tied to catches.
+  - The natural spread is small, so "keep the shortest correct sample" self-training caps out near 15-25%. "Far fewer" tokens needs rewriting or RL.
+  - Caveat: this is observational. Finding an error can itself lengthen reasoning.
+
+<b>Overthinking analysis.</b> The separate redundancy analysis had not landed when this plan was written (<code>overthinking_analysis.md</code> absent; work in progress under <code>harness_opt_20261117/overthinking/</code>). Its redundant-token share should set E1's compression ratios, and its per-paragraph labels can guide the rewriter.
+
+## 1. Approaches
+
+|  | (d) no training: per-turn budget or integer effort | (a) SFT on own trajectories, reasoning rewritten shorter | (b) distil Sol's actions (reasoning hidden) | (c) RL (GSPO/GRPO), accuracy minus length |
+| --- | --- | --- | --- | --- |
+| Expected reasoning cut | Set by the cap; a cap near the median trims the 20-33% largest turns | 30-60%. TokenSkip -40% and CoT-Valve -70% on GSM8K at about 0 loss; self-training -30%. Thin agentic evidence | Largest: Sol's policy is 16 turns, about 1k reasoning, 5.7k output | 30-50%. Particle-1 about -45% output at the same pass rate (90% of it reasoning); HERO and DLER positive; Mercor saw length penalties neutral-to-negative |
+| Accuracy risk | High at tight caps: a bare <code></think></code> cut, and L1 shows budget forcing 20-25 pts below trained length control at tight budgets. Low effort already lost catches | Medium. Can't exceed the source's accuracy. Losses on hard and rare items and on re-checks (Leash: "rethink" words 9.4 -> 3.6) | High. Action-only distillation trails reasoning distillation (π-Distill: Retail 23.5 vs 29.1). Sol's beyond-gold schema flags (142/277 field FPs) shift precision | Medium-high. Reward hacking (shorter plus fewer flags), group-normalisation collapse, fewer re-checks. Highest ceiling |
+| Data | Eval sets only | 300-1,000 trajectories on public docs; rewrite about \$0.1-0.3 each | 1-2k Sol trajectories at \$0.36 (\$360-720); 100 exist on OEB (+24 S3) | 440-620 OEB docs with natural errors, plus <code>_corrupted</code>-style injections for dense reward |
+| Compute | A few dollars (Shared Endpoint probe) to about \$150 (dev app) | About \$350-800 a run (8x B300 for a few hours, or Tinker at \$4.98 per 1M train tokens for public data) | Like (a) | \$5-15k GPU (rough: about 25k rollouts of about 28 turns plus the trainer; verl V3-671B GRPO is about 45 GPU-h per step) |
+| Time | 2-3 days | 2-3 weeks pilot | 3-4 weeks plus legal | 4-8 weeks after (a) |
+| Blockers | Shared Endpoint support unknown; our vLLM 0.32 app supports both knobs | Render parity (template, interleaved reasoning, images, tools, prompt); access to the external V4.1 SFT stack | OpenAI terms | Harness-in-the-loop RL (agent-service Pi, TS validator, sandbox); in-house V4.1 RL not ready (Megatron-Bridge V4.1 PR open) |
+
+<b>Notes on each.</b>
+
+- <b>(d) Per-turn thinking budget.</b>
+  - vLLM has had a top-level <code>thinking_token_budget</code> field since v0.19. It needs <code>--reasoning-parser</code> or <code>--reasoning-config</code>; without them, v0.32 returns an error rather than ignoring the field.
+  - The budget is per request, so per turn in a tool loop.
+  - Our <code>dsv41flash1017</code> app (vLLM 0.32, <code>deepseek_v41</code> reasoning parser) should honour it. I read that in vLLM's source and did not run it.
+  - The earlier "ignored" probe hit the <b>managed Shared Endpoint</b>. Its engine and version are not in the repo; the older V4.1 shared endpoint is SGLang. The probe was n=1 on a puzzle prompt with no per-variant output saved.
+  - So "vLLM 0.32 ignores budgets" is unproven. The handoff and WORKLOG lines that say so should be read as "the Shared Endpoint ignored them".
+- <b>(d) Integer effort.</b>
+  - Self-hosted V4.1 takes an integer effort from 1 to 100 via <code>chat_template_kwargs.reasoning_effort</code> (low=50, high=75).
+  - It is rendered once at the start of the conversation: per session is fine, per turn loses the prefix cache.
+  - Per-phase effort schedules are dropped: 86% of reasoning sits in evidence turns, so a schedule behaves like plain <code>low</code>.
+  - The gateway passes no <code>chat_template_kwargs</code> today.
+- <b>(a) SFT on compressed trajectories.</b>
+  - A strong model rewrites each turn's reasoning to a target ratio. Every tool call, its arguments and the submission stay byte-identical, and every value, rule and verdict that later turns use is kept.
+  - A validator checks identical actions, the per-turn length ratio, that each decided field is still mentioned, and that no new facts appear (string match against observations).
+  - DeepSeek keeps earlier turns' <code>reasoning_content</code> in context in tool loops. So each training sequence carries the compressed reasoning in all earlier turns, exactly as the server renders it at inference.
+  - The traces hold full DeepSeek reasoning (Pi <code>thinking</code> parts; about 40k characters per session in the sample). Research-rig traces also hold the system prompt, tool schemas and inline page images. Prod-rig traces have the reasoning but no system message; it is fixed by the release fingerprint, so it can be re-rendered.
+- <b>(b) Sol distillation.</b>
+  - Sol's reasoning is encrypted: 688/688 thinking parts in the 100 OEB traces; 234 carry a short summary, about 1.3k characters per session. Only actions and outputs are trainable.
+  - Sol's value is recall: 102 vs 25-33 gold groups on the same 100 docs, keeping 79-91% of DeepSeek's catches.
+  - Use it as a labeler and DAgger-style corrector, not as action-only SFT targets.
+  - OpenAI's terms restrict using outputs to develop models. Whether an internal task-specific reviewer is OK is legal's call.
+- <b>(c) RL.</b>
+  - Reward: group-level true positives minus false positives, with must-flag as a floor. The brevity bonus applies only to rollouts at or above the group's accuracy (HERO, ACOER, Particle's per-task baseline).
+  - DeepSeek catches at least one gold group on only 26 of 92 error docs, so most rollout groups would have zero variance in true positives and learn "shorter and flag less".
+  - Dense, verifiable errors are needed: OEB all620's natural Deep Extract errors (core440: 1,704 error targets in 943 groups over 275 docs) plus injected errors.
+  - The extract RL stack (<code>src/hacky/extract_rl/deployment/</code>, Qwen3.8-27B: GRPO n=8, LoRA r32 all-linear, verl-reducto <code>ExtractAgentLoop</code>) is the template for harness-in-the-loop RL. It is not DeepSeek code.
+
+<b>Recommended sequence</b> (each step ends in a check):
+
+1. <b>Now, no training:</b>
+   - Ship end-at-acceptance on its own (-8.5 s per review; already identified).
+   - Run E0: probe the Shared Endpoint's knobs and map the untrained frontier on the self-hosted app.
+   - In parallel, get the serving answer: whether Modal Shared Endpoints take adapters, whether Deep Extract v4c moves to the self-hosted <code>dsv41flash1017</code> (the shadow is evaluating it), and a review-volume forecast.
+2. <b>E1</b>, the (a) pilot on public OEB with runtime LoRA on a dev app. It answers "separable for this model?" and costs little even if serving is unresolved.
+3. <b>If E1 goes and serving is viable:</b>
+   - Scale (a) to 1-2k trajectories, add Sol-guided recall corrections, and build the merged-checkpoint path.
+   - Then decide on (c) from the SFT initialisation if more than about 50% reduction is wanted.
+4. <b>If E1 fails:</b>
+   - Fund (c) only if E0 showed decisions survive truncation, meaning the reasoning is redundant but SFT did not learn to skip it.
+   - Otherwise stop training and pursue serving speed.
+
+## 2. Data inventory
+
+Counted read-only by a worker that reproduced the published <code>cmp_oeb_scores</code> and <code>fix_final_scores</code> numbers exactly. Per-session table: <code>/tmp/inv/scored.jsonl</code> (IDs and counts only); scripts in <code>/tmp/inv/</code>.
+
+<b>Gold and answer keys:</b>
+
+| set | docs | units | errors | train? |
+| --- | --- | --- | --- | --- |
+| OEB core440 (<code>omni_extract_bench_confidence_20261105/gt/*/labels_approx.json</code>) | 440, 6,140 pages | 50,747 targets, 20,610 groups | 1,704 error targets in 943 groups over 275 docs; 165 zero-error docs. Types: misread 774, unfound\_null 423, fabricated 383, invented\_item 124 | <b>Yes (public).</b> Gold is approximate; all 620 docs have <code>labels_approx</code> |
+| OEB cmp-100 subset | 100, 49 families | 14,548 targets | 381 error groups; 8 zero-error docs | Yes; holdout (section 4) |
+| ExtractEval (<code>reasoning_doubts…/ee_dataset</code>) | 151 (dev 6, held-out 10) | 2,436 field types | 542 error groups, 107 docs | <b>Check provenance first</b>: the answer key is a Deep Extract V4 key per the extract-evals dashboard README (model-made), and the dashboard has a withheld-ID mechanism |
+| ExtractEval 1111 grades (<code>extracteval_1111/grading/grades</code>) | 1,036 | 19,486 field types | 4,399 error types, 718 docs | Same check; needs new review runs |
+| SafetyWing (<code>harness_opt_20261117/sw_dataset/gt/*/cells.json</code>) | 50 (dev 11, held-out 33, other 6) | 244 cells | 61 wrong; every doc has one | <b>Customer: evaluation only</b> |
+| GlossGenius | 35 forms (6 held) | 209 answer-key errors on 13 forms, 91 on our 6 (not mapped to pointers) | 10 Sol-judge files: 258 doc/pointer verdicts (32 wrong, 163 correct, 63 judgment) | <b>Customer: evaluation only, stays in its folder</b> |
+| Other labelled sets | Nov 5 endpoint run 536 docs (422 core440 scored); <code>extract_gt_confidence</code> 1,057 EE-1024 docs / 136k targets; Astra per-field labels (44.8k train, 5k reporting, 1,120 val; Notion decider page) |  |  | Decisions or labels only, no trajectories. The decider labels are per-field and mostly from customer documents, so trainability per org must be checked |
+
+<b>Trajectories (completed V18 sessions):</b>
+
+| source | model and serving | prompt | sessions (docs) | reasoning text | use |
+| --- | --- | --- | --- | --- | --- |
+| research rig, harness\_opt + GG roots | DeepSeek, Shared Endpoint, high (1,455) / med / low | pre-S+C2 867, variants 662, <b>S+C2 36 (SafetyWing/GlossGenius only)</b> | SW 750 (50), EE 299 (151), GG 300 (6), OEB 216 (102) | yes, full conversation; about 39 GB local | OEB 216: (a) data if prompt mismatch is acceptable; SW/GG: no |
+| prod-identical rig <code>prodrig_oeb</code> | DeepSeek, Shared Endpoint, production code | <b>S+C2 78</b> (fxsd 16, nxctl 60, smoke 2); S+C2 + A/B 124; pre-S+C2 33 | OEB 235 (20) | yes, but no system message or reasoning-token split | <b>The best-matched data, but these 20 docs are the natural holdout.</b> Keep them for evaluation |
+| round 1 (Together), archived | DeepSeek, Together | control + variants | SW 537, EE 370 | S3 tars (48.8 GiB) | low value (different serving, rig bugs) |
+| <code>cmp_oeb_sol</code>  • reasoning\_doubts | Sol, medium | V18 | OEB 100 + 24, EE 151 | <b>encrypted</b> | (b) actions only; labeler |
+| <code>cmp_oeb_hy4</code>, <code>hy4_oeb_hy4</code> | HY4 Flash | V18 | OEB 201 (100) | yes | public only; not our model |
+| <code>fusion_trial</code>, <code>v18_full50</code> | DeepSeek, Together (+ Sol, Luna) | V18 | OEB 58 docs; full-50 68 doc IDs (no gold) | S3, calls or tars only | low |
+
+- <b>Unique docs with sessions.</b> OEB 140 local (112 in core440), plus 44 from fusion. SafetyWing 50, ExtractEval 151, GlossGenius 6.
+- <b>Gold-scorable sessions.</b> OEB 1,039, SafetyWing 1,287, ExtractEval 669. GlossGenius has 360, scorable against the judge only.
+- <b>Successful-trajectory candidates</b> (at least one gold error caught and 0 false flags; sessions, with docs in parentheses):
+  - OEB, DeepSeek Modal research: 35 (21).
+  - OEB, prod rig: 100 (15). Biased upward, because those docs were chosen for catches.
+  - ExtractEval, DeepSeek Modal: 37 (23).
+  - SafetyWing, DeepSeek Modal: 213 (24). Customer data.
+  - Zero-error docs with 0 flags: OEB 14 (6 docs).
+- <b>Implication for E1.</b> No public S+C2 trajectories exist outside the 20 holdout docs, so E1 generates new ones: about 400 on about 200 training-family OEB docs. Success-filtering would leave too few (about 15% of OEB sessions catch something cleanly). For pure compression, keep every completed, non-looping session: the decisions must not change, misses included.
+- <b>Disk.</b> 52 GB free (90% used). E1's new trajectories are about 0.1-0.5 GB on the prod rig (traces are small there: 235 sessions take 0.02-0.8 GB). Stage training data in S3 under a new prefix.
+
+<b>Customer-data constraints:</b>
+
+- SafetyWing and GlossGenius may be used, as now, for local evaluation with paired controls. They may not be used for:
+  - training, SFT data, or RL environments;
+  - a third-party trainer (Tinker);
+  - upload to the rig's S3 or to a dev app;
+
+  <p>
+  unless Ani approves, and for training also legal. Legal's check is per org: <code>src/utils/training.py::can_train_on_org</code>, the opt-out blocklist (ZDR orgs are non-trainable, and it fails closed), plus the contract.
+  </p>
+- GlossGenius data came through a trial (customer-shared forms and answer key). That needs its own OK, even if the org is trainable.
+- Derived trajectories contain document text and images, so they inherit the constraint.
+
+## 3. Serving
+
+<b>Facts</b> (from origin/main 4a892d537f):
+
+- <b>Production review and Deep Extract v4c both call one Modal-managed Shared Endpoint</b>, <code>deep-extract-v4c-1017-shared</code> (<code>ep-EcWa1oQBrdrvHqKlYSf2Sq</code>, US only).
+  - Runbook: <code>eng-docs/runbooks/agent-service-deep-extract-v4c-modal.md</code>. It says "Create a <b>Shared</b> Endpoint … Do not create a Dedicated Endpoint". See also <code>agent-service/AGENTS.md</code>.
+  - The repo holds only the URL (<code>helm-charts/values/prod-values.yaml:278-279</code>). Engine, version, GPUs, quantization, LoRA and autoscaling are not visible.
+  - Reviews run at effort high and v4c at low (<code>src/config/v3.py:1115-1124</code>).
+  - Per-token prices on file: \$0.25 input, \$1.00 output, \$0.005 cached per 1M (<code>manual-llm-costs.json</code>).
+- <b>Reviews cannot be re-pointed through config.</b>
+  - The gateway has one <code>base_urls.modal</code>.
+  - The Helm profile binds <code>extract_confidence</code> to provider <code>modal</code> and model <code>deepseek-ai/DeepSeek-V4.1-Flash-1017</code> (<code>helm-charts/reducto/values.yaml:815</code>), and <code>test_v4c_serving_region.py</code> enforces it.
+  - <code>review_session()</code> sets no <code>model_provider</code>, and <code>modal_dev</code> is not on the US residency route list.
+  - A review-only model is a production PR: provider or model id, profile bound, residency.
+- <b>We serve this base ourselves, with LoRA.</b>
+  - <code>src/reducto_modal/dsv41flash1017.py</code> and <code>registry/prod/dsv41flash1017.yaml</code>: vLLM 0.32.0, 4x B200/B300, TP4 + expert parallel, DSpark 5 (adaptive verification off), <code>deepseek_v41</code> parsers, <code>--enable-lora --max-loras 1 --max-lora-rank 32</code>.
+  - A 1,898-line runtime patch (<code>dsv41_lora_patch.py</code>) is needed because before vLLM v0.34, V4.1's kernels bypass LoRA layers (upstream fix: #57245, plus #64880 for silently dropped adapters).
+  - It serves Alex's <code>starling1029</code> SFT adapter: rank 32 on attention, indexer/compressor and shared expert. <code>starling1029</code> is also deployed as a merged app.
+  - The DeepSeek SFT and merge code lives in the external verl-reducto repo (<code>verl-reducto-dsv41-sft</code>). The api repo has only consumers (<code>src/hacky/alex/starling1029*</code>).
+- <b>Weights:</b> FP8 non-expert layers (32x32 blocks) and MXFP4 routed experts, about 510 GB. The model card gives a 552B backbone, 384 routed experts plus 1 shared with 6 active, and 3 MTP layers.
+
+<b>Options:</b>
+
+| option | Deep Extract | latency | cost | verdict |
+| --- | --- | --- | --- | --- |
+| Adapter on the Shared Endpoint | n/a | n/a | n/a | <b>Not available.</b> Managed product; ask Modal whether it can host adapters, but don't plan on it |
+| Runtime LoRA on a self-hosted base app (base + adapter) | none | Mixed base+LoRA traffic costs +23 to +29% capacity (<code>EXPERT_TWINS_PERF.md</code>, single runs). vLLM 0.32 refuses DSpark adaptive verification with LoRA. The MTP draft head is never adapted, so acceptance may fall | 4x B300 \$28.40/h | <b>For evaluation</b>: an exact same-time base control |
+| Merged checkpoint on a dedicated app (<code>starling1029</code> pattern) | none | Base kernels plus DSpark. Per-call decode at our load is unmeasured: the dev app reports ">100 tok/s per call at 48 in flight", the Shared Endpoint 151-190 | About \$25/h (4x B200) or \$28.40/h (4x B300). Warm: about \$600-680/day, \$18-20k/month. Cold boot 24-42 min, so scale-to-zero is not viable. Full use is about 0.2 reviews/s (about \$0.035 each); <b>at today's about 45 reviews/day it is about \$13-15 per review</b> | Production path <b>only</b> if volume grows about 100x or the app is warm for other traffic |
+| Review adapter on an app that is warm anyway (e.g. if v4c moves to self-hosted <code>dsv41flash1017</code>) | +23-29% mixed-traffic capacity cost on that app | as runtime LoRA | marginal | Best economics, if such an app exists |
+| Merged weights in place of the Shared Endpoint's base | changes Deep Extract |  |  | <b>No</b> |
+
+<b>The quantization-merge gotcha.</b>
+
+- A LoRA delta B·A·α/r is mostly below one FP8 or MXFP4 step, so a round-to-nearest merge loses most of the update. That happened in Alex's extract SFT; stochastic rounding (<code>-sr</code> merges) recovered it (+2 pp).
+- For non-expert modules, <code>starling1029/push_weights.py</code> stores the merged modules in BF16 and lists them in <code>quantization_config.ignored_layers</code>. No rounding loss, some memory.
+- Routed-expert adapters (Particle's layout) require MXFP4 re-quantisation with stochastic rounding, or the "expert twins" path, which doubled model memory to 143 GiB/GPU and halved KV capacity.
+- <b>Recommendation:</b>
+  - Start with Alex's proven layout. If it can't learn the behaviour, try expert LoRA ("LoRA Without Regret": MLP/MoE capacity matters most).
+  - Before any accuracy run, check parity: next-token KL or greedy agreement on about 50 held-out turns, merged vs bf16 base + adapter, and trainer vs server mean \|Δ logprob\| under 0.03 (the Mercor check).
+
+<b>Latency truth.</b> A shipped fine-tune means a model change plus a serving change. Run base on the dedicated app as well, so the two separate.
+
+## 4. Evaluation plan
+
+- <b>Cohorts, split by family.</b>
+  - Holdout: the prod-rig 20-doc set (3 control repeats exist; its must-flag set is 22 groups in 12 docs) and the rest of the <code>cmp_oeb</code> 100-doc set (49 families).
+  - Exclude every holdout family from training, including <code>_corrupted</code> twins and the W2, W14, H-12, P18 and valuation-report families.
+  - Training comes from other OEB all620 families only.
+  - Customer guard sets (SafetyWing held-out 33, GlossGenius 6) are evaluation only, local, with Ani's OK before they go to a dev app or rig S3.
+- <b>Metrics:</b>
+  - Group-level precision and recall per doc x field path.
+  - <b>Must-flag retention as a hard floor.</b> The denominator is gold-wrong groups flagged by a majority of at least 3 base repeats, on the same server; control leave-one-out is the noise reference (89% on the next round).
+  - False positives no higher than the base's maximum.
+  - Reasoning and visible tokens, turns, incomplete or looping sessions, rejected submits.
+  - <b>Per-type recall</b> (misread, unfound\_null, fabricated, invented\_item; plus glyph, competing-value and row-shift tags), so rare types are visible.
+- <b>Paired, same time.</b> Base and adapter run from one server (runtime LoRA, <code>--max-loras 2</code>) with an adjacent, rotated queue (the <code>next_round_driver.py</code> pattern). Noise reference: control vs control wall 0.99 \[0.93, 1.05\]; true positives 20-24 per repeat.
+- <b>Repeats.</b>
+  - At least 3 per arm per doc. 60 sessions per arm detects E1's target effects: a token change of 40% or more, and true positives outside the base range.
+  - Near a threshold, extend to 40 docs x 3, or 9+ runs per arm: 54% of agent-eval variance is run-to-run (lit review).
+- <b>Latency truth: the production-identical rig only</b> (Ani's rule).
+  - In E0 and E1, tokens are the outcome; dev-app wall is indicative only.
+  - Before shipping, run the prod rig paired in one window: (i) base on the Shared Endpoint, (ii) base on the target app, (iii) the fine-tune on the target app.
+  - Record DSpark accepted tokens per draft for (ii) vs (iii).
+- <b>Each run's decision rule is written before the run.</b>
+
+## 5. First experiment
+
+<b>Question:</b> can this model, with a LoRA, reach S+C2's accuracy at 60% or less of its reasoning tokens?
+
+<b>E0, a no-training screen and E1's control</b> (2-3 days; a few dollars on the Shared Endpoint plus about \$120-170 of dev-app GPU):
+
+1. <b>Shared Endpoint knob probe</b>, n=8 per arm on 2 real review turns, at concurrency of 4 or less:
+   - <code>thinking_token_budget</code> of 0 and 2000, and <code>chat_template_kwargs.reasoning_effort</code> of 35, 50 and 75 (75 is the high default).
+   - Readout: reasoning tokens vs high. A knob that works here ships with no serving change, through a gateway field plus a release change.
+2. <b>Self-hosted frontier.</b>
+   - Bring up the <code>dsv41flash1017</code> app on dev and confirm <code>thinking_token_budget: 0</code> cuts reasoning.
+   - Run the 20-doc set x 3 on the prod rig through a rig-only provider override (<code>model_provider=modal_dev</code>, as the v4c shadow uses). Arms: base high; per-turn budget of about 2k; effort 35.
+3. <b>Readout.</b>
+   - If an untrained arm meets E1's go rule, it ships wherever the knob works.
+   - If not, its tokens-vs-must-flag point is the bar E1 must beat at equal tokens.
+
+<b>E1, the SFT compression pilot.</b> Hypothesis: a rank-32 LoRA in Alex's layout, trained on DeepSeek's own S+C2 trajectories with reasoning rewritten to about 40% length, keeps must-flag recall and true positives within the base's range at 0.6x reasoning tokens or less.
+
+1. <b>Generate.</b>
+   - About 200 training-family OEB docs x 2 S+C2 runs on the prod rig against the Shared Endpoint (production-faithful), at concurrency 8 or less.
+   - About 3 h and about \$30 nominal.
+   - Keep completed, non-looping sessions.
+2. <b>Rewrite.</b>
+   - A strong model compresses each turn to about 40% and about 25%, with the validator from section 1 and 20 checked by hand.
+   - About \$60-120 at Sol list rates. Use the overthinking analysis's redundancy labels when they exist.
+3. <b>Render and parity.</b>
+   - Exact <code>deepseek_v41</code> chat template with interleaved reasoning kept, tool schemas, S+C2 system prompt (sha 57996427…) and page images. Image training through V4.1's vision path is a stack-readiness item.
+   - Unit check: one trajectory round-trips to the server tokenizer's ids, except the rewritten spans.
+4. <b>Train.</b>
+   - Two adapters (40% and 25%), loss on assistant tokens only, 2 epochs.
+   - In-house verl-reducto V4.1 SFT stack (external repo; owner Alex) on 8x B300 (about \$350-450 for both), or Tinker on this public data (about \$800 at about 160M train tokens; first check that its adapter layout loads in our server).
+5. <b>Serve.</b> Dev app with both adapters (<code>--max-loras 2</code>), runtime patch, and a per-adapter parity probe: the warmup's "logprobs differ from base" check plus KL on 50 held-out turns.
+6. <b>Evaluate.</b>
+   - 20 docs x 3 repeats x \{base, LoRA-40, LoRA-25, E0 matched-budget arm\}, in one window on one server.
+   - About 240 sessions, about 2 h at concurrency 8, about \$100-150 of GPU.
+
+<b>Go / no-go</b> (fixed now):
+
+- <b>GO</b> if every one of these holds for LoRA-40 or LoRA-25:
+  - Paired reasoning tokens 0.6x of the base or less (geo-mean, CI upper bound 0.7 or less).
+  - Mean true positives inside the base's repeat range.
+  - False positives no higher than the base's maximum.
+  - Must-flag retention of at least 75%.
+  - Incomplete or looping sessions no more than the base's.
+  - Must-flag retention at or above E0's matched-budget arm (training beats truncation).
+- <b>NO-GO</b> if, at a reduction of 40% or more, must-flag retention is below 65% or mean true positives fall below the base's range. That means the reasoning carries the accuracy for this model under SFT.
+- <b>Otherwise:</b> inconclusive; rerun at 40 docs x 3.
+
+<b>Cost and time:</b>
+
+- About \$0.7-1.3k in total: generation about \$30, rewrite about \$100, training about \$350-800, dev serving about \$250-350.
+- About 2-3 weeks for one engineer. The runs take about a day; the rest is render parity, the adapter through the rig, and access to the external V4.1 SFT stack, which is the main schedule risk.
+
+## 6. Risks
+
+- <b>Reward hacking, in (c) and in SFT.</b>
+  - The easiest way to be short is to flag less: arm B dropped false positives to about 1 while recall fell.
+  - Mitigations: must-flag floor and false-positive term in every comparison; correctness-gated length reward; read 10 traces per arm for early termination, empty submits and validator exploits.
+- <b>Recall loss on rare error types.</b>
+  - Catches are rare: 22 must-flag groups on the 20-doc set, and 25-35 gold groups per run on 100 docs.
+  - Compression trims re-checks first (Particle, Leash, LC-R1), and re-checks are what catch glyph and competing-value errors.
+  - No public study measures rare-case recall under compression, so report per-type recall.
+- <b>Distribution shift.</b>
+  - OEB is public forms, filings and reports, and 13 of every 100 docs are synthetic <code>_corrupted</code> twins. Customers are receipts and invoices (SafetyWing) and intake forms (GlossGenius); reasoning is about 1.6x longer on those.
+  - Customer guard sets stay evaluation-only.
+  - The S+C2 prompt is in the training input, so a V18 prompt release may need a retrain. The adapter id must enter the release fingerprint (the #15260 binding).
+- <b>Serving and parity.</b>
+  - Merge rounding (above).
+  - The unadapted MTP head can lower DSpark acceptance and give speed back. Measure it, and retrain the head if needed.
+  - The 1,898-line runtime patch until vLLM 0.34.
+  - Image inputs in V4.1 SFT.
+  - 24-42 min cold boots.
+- <b>Maintenance of a custom model.</b>
+  - The adapter is void if production leaves V4.1 Flash 1017.
+  - A dedicated app costs about \$18-20k a month warm, about \$13-15 per review at today's volume.
+  - It needs its own monitors, retraining and an owner, while the Shared Endpoint is run and sped up by Modal.
+- <b>Measurement.</b>
+  - Wall noise is ±10% control vs control, and true positives vary 20-24 per repeat.
+  - The research rig does not transfer (its validator rejects about 3x more).
+  - Dev-app load is not Shared Endpoint load. Every claim keeps its rig, run count and spread.
+- <b>Legal and data.</b> Customer data (section 2). Sol outputs and OpenAI's terms. ExtractEval provenance.
+
+## 7. Decisions for Ani
+
+1. Run E0: a few dollars on the Shared Endpoint plus about \$120-170 of dev-app GPU, and a rig-only provider override.
+2. Start E1's data work on public OEB. Who grants access to the V4.1 SFT stack (Alex, verl-reducto)? Or use Tinker for this public data?
+3. Serving direction, before E1 results matter for shipping: a Modal adapter question, whether v4c is moving to self-hosting, and the review-volume outlook. At today's volume, a dedicated app is about \$13-15 per review.
+4. Whether SafetyWing and GlossGenius may go to a self-hosted dev app for evaluation. Training on them stays a no without legal.
+
+## Appendix: evidence and sources
+
+- <b>Local reads:</b>
+  - <code>$DATA</code> (<code>/home/ubuntu/data/extract_confidence_model_codex/harness_opt_20261117</code>): <code>cmp_oeb_NOTES.md</code>, <code>next_round_NOTES.md</code>, <code>next_round_scores.{txt,json}</code>, <code>effort_NOTES.md</code>, <code>cmp_oeb_scores.json</code>, <code>cmp_oeb_perdoc.md</code>.
+  - <code>~/repos/daily_work/harness_opt_20261117/</code>: <code>WORKLOG.md</code>, <code>sc2_slowest10_waste.md</code>, <code>HANDOFF_reasoning_training.md</code>.
+  - <code>~/repos/daily_work/harness_lit_review_20261118/04_reasoning_efficiency.md</code>.
+  - Notion "Confidence Model -> Results" (decider track: PPLX 27B at 44.8k labels, 55.9% recall at 1% FPR or less on 5k).
+- <b>Scripts I ran</b> (read-only, in <code>/tmp/rc_plan/</code>): <code>latency_model.py</code>, <code>len_vs_catch.py</code>, <code>len_vs_catch_prodrig.py</code>.
+- <b>Inventory worker:</b> <code>/tmp/inv/</code> (scripts plus <code>scored.jsonl</code>). It reproduced <code>cmp_oeb_scores</code> ds\_r2 33/45/348, Sol 102/153/279, and <code>fix_final</code> pc 20/0/22.
+- <b>Repo</b> (origin/main 4a892d537f):
+  - Serving: <code>src/reducto_modal/dsv41flash1017.py</code>, <code>src/reducto_modal/dsv41_lora_patch.py</code>, <code>src/model_serving/registry/prod/{dsv41flash1017,starling1029}.yaml</code>, <code>eng-docs/runbooks/agent-service-deep-extract-v4c-modal.md</code>.
+  - LoRA work: <code>src/hacky/alex/starling1029_lora/{EXPERT_TWINS_PERF.md,a4_eval.py}</code>, <code>src/hacky/alex/starling1029/push_weights.py</code>.
+  - Review path: <code>src/super_agent/agents/extract_confidence/registry.py</code>, <code>src/super_agent/agent_service/model_spec.py</code>, <code>helm-charts/reducto/values.yaml:815</code>.
+  - Data rules and costs: <code>src/utils/training.py</code>, <code>src/hacky/extract_rl/deployment/README.md</code>, <code>.claude/skills/cogs/MODAL.md</code> (B200 \$6.25/h list, 2026-08).
+- <b>Public sources:</b>
+  - Particle-1: [https://particle.ai/blog/introducing-particle-1](https://particle.ai/blog/introducing-particle-1)
+  - Mercor SkyRL guide: [https://mercor.com/blog/training-frontier-knowledge-work-agents-a-397b-rl-training-guide-with-skyrl/](https://mercor.com/blog/training-frontier-knowledge-work-agents-a-397b-rl-training-guide-with-skyrl/)
+  - vLLM v0.32.0 source: <code>thinking_token_budget</code> (#20859, since v0.19); V4.1 LoRA #57245 and #64880 (v0.34); MoE-LoRA overhead #61979; V4.1 integer effort #58316
+  - DeepSeek V4.1 Flash model card: [https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)
+  - Tinker pricing (V4.1 Flash 1017 listed: \$4.98 per 1M train tokens): [https://thinkingmachines.ai/tinker/pricing/](https://thinkingmachines.ai/tinker/pricing/)
+  - LoRA Without Regret: [https://thinkingmachines.ai/blog/lora/](https://thinkingmachines.ai/blog/lora/)
+  - Papers (arXiv): HERO 2609.38885, DLER 2510.15110, ACOER 2606.22716, Leash 2512.21540, LC-R1 2506.14755, Concise RL 2504.05185, Self-Training 2502.20122, TokenSkip 2502.12067, CoT-Valve 2502.09601, π-Distill 2602.04942, TFPI 2509.26226, L1 2503.04697.
+</content>
+</page>

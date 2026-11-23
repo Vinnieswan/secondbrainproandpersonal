@@ -1,0 +1,131 @@
+=== THREAD PARENT MESSAGE ===
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-16 18:44:28 EST
+Message TS: 1794872668.865909
+<@U0A7B25RV7C|Alex Quach> <@U08P43XPCR0|Alvin Ryanputra> PR for adding a figure type for non-construction diagrams: <https://github.com/reductoai/api/pull/15023|github.com/reductoai/api/pull/15023>
+Reactions: eyes (1)
+
+=== THREAD REPLIES (20 total) ===
+
+--- Reply 1 of 20 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-16 18:45:13 EST
+Message TS: 1794872713.096379
+Alvin - one thing I think is most likely not needed (I think) is having only 8 workers running at a time - I feel like because it’s super fast and cheap, we can prob run multiple in parallel right.
+
+--- Reply 2 of 20 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-16 18:46:30 EST
+Message TS: 1794872790.199689
+do u mean the limit we set so we didn’t hit rate limits^?
+
+--- Reply 3 of 20 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-16 18:46:36 EST
+Message TS: 1794872796.165829
+Yes.
+
+--- Reply 4 of 20 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-16 18:46:47 EST
+Message TS: 1794872807.436599
+but they might send many documents that each have many pages
+
+--- Reply 5 of 20 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-16 18:47:19 EST
+Message TS: 1794872839.251759
+i believe we’ve 4.5x’d our TPM limit (40M → 180M) if we want to adjust by that
+
+--- Reply 6 of 20 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-16 18:47:54 EST
+Message TS: 1794872874.215749
+The decisions API model for the diagrams is Luna (so our rate limit there is already high)
+
+--- Reply 7 of 20 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-16 18:48:10 EST
+Message TS: 1794872890.605279
+And each crop is super low images (700 avg input tokens)
+
+--- Reply 8 of 20 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-16 18:48:46 EST
+Message TS: 1794872926.739549
+Wait the rate limits was for the construction agent’s model, we’re talking about Terra here right?
+
+--- Reply 9 of 20 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-16 18:49:43 EST
+Message TS: 1794872983.549959
+No I’m talking about the rate limiting of the decisions API in the PR above - basically the PR has it doin 8 figures at a time.
+
+--- Reply 10 of 20 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-16 18:50:28 EST
+Message TS: 1794873028.479769
+Oh i see, probably not necessary for decisions API
+
+--- Reply 11 of 20 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-16 18:50:30 EST
+Message TS: 1794873030.150969
+Also it seems like there are two major differences between the construction agent branch and the r-1 + watermarks branch:
+1. Construction agent currently makes `Signature` block while the r-1 branch does Figure
+2. For the r-1 branch, this PR adds an `other` value (barcode, icon, and so on) that the construction agent never writes
+
+
+--- Reply 12 of 20 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-16 18:51:09 EST
+Message TS: 1794873069.124899
+Yea ideally we standardize the types between the two approaches, like IMO we can add other to the agent’s types.
+
+--- Reply 13 of 20 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-16 18:51:29 EST
+Message TS: 1794873089.215779
+For consistency if we can change the construction agent branch to do the same output of Figure + tag I feel like thats just cleaner. and do we need the `other`?
+
+--- Reply 14 of 20 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-16 18:51:55 EST
+Message TS: 1794873115.986649
+Other is in case it’s something not in the current set right?
+
+--- Reply 15 of 20 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-16 18:52:15 EST
+Message TS: 1794873135.968479
+yeah seems like that, but what does the construction agent do in those cases?
+
+--- Reply 16 of 20 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-16 18:52:28 EST
+Message TS: 1794873148.414179
+It should also just mark it as other IMO.
+
+--- Reply 17 of 20 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-16 18:52:41 EST
+Message TS: 1794873161.417139
+Like if its a picture of random people, then it should mark it as other.
+
+--- Reply 18 of 20 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-16 18:53:33 EST
+Message TS: 1794873213.016619
+Yeah I think cleanest change is that both use `Figure` + tag (including other) and removing `Signature`
+
+--- Reply 19 of 20 ---
+From: Alvin Ryanputra <alvin@reducto.ai> (U08P43XPCR0)
+Time: 2026-11-16 18:55:28 EST
+Message TS: 1794873328.143339
+check the pr comments, but i think this works for now
+
+--- Reply 20 of 20 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-16 20:10:06 EST
+Message TS: 1794877806.108769
+<@U08P43XPCR0|Alvin Ryanputra> could we deploy? sorry didn’t see the <#C07BK3RKM1S|eng-deploys> channel earlier

@@ -1,0 +1,83 @@
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/4014a78a1c878007976bca6a69386adb as of 2026-10-22T19:33:13.661Z:
+<page url="https://app.notion.com/p/4014a78a1c878007976bca6a69386adb">
+<ancestor-path>
+<parent-data-source url="collection://3aa4a78a-1c87-80ad-9931-000b6460af8d" name="Product Docs"/>
+<ancestor-2-database url="https://app.notion.com/p/3aa4a78a1c8780599b6ce99019183ce4" title=""/>
+</ancestor-path>
+<properties>
+{"Created by":"user://395d872b-594c-8188-9667-00027564cdd3","Created time":"2026-10-22T18:04:49.984Z","Doc name":"Parse Citations OCR Confidence ","Last edited by":"user://395d872b-594c-8188-9667-00027564cdd3","Last updated time":"2026-10-22T19:33:13.661Z","url":"https://app.notion.com/p/4014a78a1c878007976bca6a69386adb"}
+</properties>
+<iconMetadata>null</iconMetadata>
+<content>
+<b>Analysis below. </b>
+
+<p>
+We do not need to support OCR confidence from non-gcloud providers. The biggest alternative one is textract. The main reason we support textract in legacy is because there were some customer regressions and some document types that were supported better by the OCR boxes and content that textract provided. There is minimal evidence that any customer relies specifically on OCR <b>confidence</b> from textract. The layout / document type reasons we relied on textract for should be alleviated with r-1 and r-1 does not even rely on OCR. So there is no specific reason to use textract when returning OCR confidence with r-1. 
+</p>
+
+| API | Setting | Default | Meaning |
+| --- | --- | --- | --- |
+| V3 | <code>settings.ocr_system</code> | <code>"standard"</code> | Resolves to <code>gcloud</code> / Google Cloud Vision |
+| V2 | <code>advanced_options.ocr_system</code> | <code>"highres"</code> | Logs internally as <code>textract</code>, but can actually use GCV or Textract |
+
+| Logged OCR configuration | Jobs | Share of jobs | Accounts¹ |
+| --- | --- | --- | --- |
+| <code>gcloud</code> | 23,650,851 | 59.05% | 1,627 |
+| <code>textract</code> | 10,800,198 | 26.97% | 232 |
+| <code>combined</code> | 90,980 | 0.23% | 6 |
+| <code>reducto-v3</code> | 5 | \<0.0001% | 1 |
+| <code>tesseract</code> | 4 | \<0.0001% | 1 |
+| <code>reducto-v2</code> | 4 | \<0.0001% | 1 |
+| Missing resolved setting | 5,510,214 | 13.76% | 152 |
+
+<b>96.48% of the </b><b><code>textract</code></b><b>-labeled jobs were V2’s default </b><b><code>highres</code></b><b> setting.</b> So I would not interpret the Slack thread’s approximately 10.86 million as jobs that actually used AWS Textract.
+
+<p>
+The concentration is very high: the top 10 account for <b>97.42% of observed Textract Parse jobs</b>, and the top 20 for <b>99.32%</b>. 
+</p>
+
+| Customer | Textract Parse jobs | % of total | OCR system configs¹ | Confidence mentioned or apparently used? |
+| --- | --- | --- | --- | --- |
+| Oyster Technologies / Cara | 442,749 | 44.22% | V2 <code>highres</code> | <b>No evidence found.</b> Checked both names and Cara’s customer channel; confidence matches were product announcements. |
+| SixFold | 167,472 | 16.73% | V3 <code>legacy</code> 99.99%; <code>standard</code> 0.01% | <b>No— but they useSplit confidence.</b> Asked about low segment scores and using confidence to break page-assignment ties. Parse/OCR-score use unconfirmed. [Discussion](slackMessage://reductoai.slack.com/C0799795G9H/1765238948.123879/1765238948.123879) |
+| <span color="purple_bg">Further AI</span> | <span color="purple_bg">139,262</span> | <span color="purple_bg">13.91%</span> | <span color="purple_bg">V2 </span><span color="purple_bg"><code>highres</code></span><span color="purple_bg"> 67.58%; </span><span color="purple_bg"><code>legacy</code></span><span color="purple_bg"> 32.29%; other/unknown 0.13%</span> | <b><span color="purple_bg">Yes—Parse/OCR + Extract.</span></b><span color="purple_bg"> Requested underlying </span>[<span color="purple_bg">OCR confidence</span>](slackMessage://reductoai.slack.com/C07DWC44BTL/1752706176.618939/1752706176.618939)<span color="purple_bg">, questioned </span><span color="purple_bg"><code>parse_confidence</code></span><span color="purple_bg">, and explicitly says it </span>[<span color="purple_bg">reads Extract-citation confidence</span>](slackMessage://reductoai.slack.com/C07DWC44BTL/1780995808.315519/1780995808.315519)<span color="purple_bg">.</span> |
+| Foundation / Pace | 127,961 | 12.78% | V2 <code>combined</code> 66.83%; unknown 33.17%; one V3 <code>standard</code> job | <b>Unconfirmed.</b> Requests OCR data on 66.8% of these jobs, but no evidence it consumes the scores. Qualitative coverage is sparse. |
+| Airtable | 45,660 | 4.56% | V2 <code>highres</code> 92.66%; unknown 7.34% | <b>No evidence found.</b> Technical calls discuss quality; confidence/self-verification appears in Reducto’s pitch, without customer-confirmed use. |
+| Anterior | 20,142 | 2.01% | V2 <code>highres</code> 99.93%; <code>multilingual</code> 0.07% | <b>Adjacent need only.</b> Discussed citations and accuracy evaluation, without establishing confidence-score consumption. [Call](https://circleback.ai/meetings/1921727) |
+| Mercor | 11,203 | 1.12% | V2 <code>highres</code> | <b>No evidence found</b> in customer-channel discussions or available Circleback material. |
+| Abstractive Health | 8,749 | 0.87% | V2 <code>highres</code> | <b>No evidence found.</b> Available calls concern deployment, handwriting and commercial terms. |
+| Tavrn | 7,267 | 0.73% | V2 <code>highres</code> 99.31%; V3 <code>standard</code> 0.65%, <code>legacy</code> 0.04% | <b>Unconfirmed.</b> Requests OCR data on 92.2% of these jobs, but no evidence it reads or acts on confidence scores. |
+| Blueflame | 4,949 | 0.49% | V3 <code>standard</code> 66.07%; unknown 33.93% | <b>No evidence found.</b> Discussed manual R-1 validation and output compatibility, without establishing score consumption. [Call](https://circleback.ai/meetings/YM8ow855vl9LfNqmc7xTf) |
+| <b>Total</b> | <b>975,414</b> | <b>97.42%</b> |  |  |
+
+<b>Within highres, what causes textract to run?</b>
+
+| What causes Textract to run? | Customer configured? | r-1 notes |
+| --- | --- | --- |
+| <b>Checkbox detection enabled</b> | Yes: <code>experimental_options.enable_checkboxes</code>. They requested checkboxes, not necessarily Textract. | this is handled by r-1 |
+| <b>Change tracking enabled</b>—underlines/strikethroughs | Yes: <code>advanced_options.enable_change_tracking</code>. Again, an indirect backend choice. | this is handled by r-1 |
+| <b>Account override</b>: <code>default_textract_ocr</code> | An internal account feature flag; the code alone doesn’t establish who requested it or why. | none of the top 10 use this |
+| <b>Tall, narrow text detected in GCV’s output</b> | No. Automatic routing based on the document. | this is handled by general r-1 improvements |
+
+<p />
+
+<p />
+</content>
+</page>
+
+<parent-data-source-schema url="collection://3aa4a78a-1c87-80ad-9931-000b6460af8d">
+The SQLite table definition for this page's parent data source. Use these column names and option values to set this page's properties, create sibling pages, or query the data source.
+These columns are read-only, so don't set them: "Last edited by", "Created by", "Created time", "Last updated time".
+<sqlite-table>
+CREATE TABLE IF NOT EXISTS "collection://3aa4a78a-1c87-80ad-9931-000b6460af8d" (
+	url TEXT UNIQUE,
+	createdTime TEXT, -- ISO-8601 datetime string, automatically set. This is the canonical time for when the page was created.
+	"Last edited by" TEXT,
+	"Created by" TEXT,
+	"Created time" TEXT NOT NULL, -- ISO-8601 datetime string, automatically set. This is the canonical time for when the page was created.
+	"Last updated time" TEXT NOT NULL, -- ISO-8601 datetime string, automatically set. This is the canonical time for when the page was last edited.
+	"Category" TEXT, -- JSON array with zero or more of ["Parse", "Extract", "Studio", "Atlas"]
+	"Doc name" TEXT
+)
+</sqlite-table>
+</parent-data-source-schema>

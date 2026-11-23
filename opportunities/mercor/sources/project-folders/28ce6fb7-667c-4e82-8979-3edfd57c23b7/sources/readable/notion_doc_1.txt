@@ -1,0 +1,46 @@
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/3804a78a1c8781d59d74c8fbd4f32bd8 as of 2026-06-25T18:15:51.543Z:
+<page url="https://app.notion.com/p/3804a78a1c8781d59d74c8fbd4f32bd8">
+<ancestor-path>
+<parent-data-source url="collection://37a4a78a-1c87-806a-8641-000b0d546458" name="Customer Reference Database"/>
+<ancestor-2-database url="https://app.notion.com/p/37a4a78a1c87804fa465fd4838b6135a" title=""/>
+<ancestor-3-page url="https://app.notion.com/p/37a4a78a1c87805788c7fb7b05f3ef33" title="Customer Stories - Reference tracker"/>
+<ancestor-4-page url="https://app.notion.com/p/34a4a78a1c87814bbe4dc08b503e36de" title="Marketing Team HQ"/>
+</ancestor-path>
+<properties>
+{"Customer Name":"Mercor","Customer Story":"Placeholder — logo/testimonial on the customers page; no published case study yet.","Document Challenges":"","End Customers Served":"","Last edited by":"user://347d872b-594c-8145-b2df-0002754da435","Last edited time":"2026-06-25T18:15:51.543Z","Logo":["https://cdn.reducto.ai/website_logos/mercor.svg"],"Public assets":"","Reducto POC":["user://347d872b-594c-811b-b38a-00027f450ab2"],"Reference Status":"Public - safe to share","Use Cases Reducto Enables":"","Website":"","date:Last reference check:is_datetime":0,"date:Last updated:is_datetime":0,"url":"https://app.notion.com/p/3804a78a1c8781d59d74c8fbd4f32bd8"}
+</properties>
+<iconMetadata>null</iconMetadata>
+<blank-page>This page is blank and has no content.</blank-page>
+</page>
+
+<parent-data-source-schema url="collection://37a4a78a-1c87-806a-8641-000b0d546458">
+The SQLite table definition for this page's parent data source. Use these column names and option values to set this page's properties, create sibling pages, or query the data source.
+These columns are read-only, so don't set them: "Last edited by", "Last edited time".
+<sqlite-table>
+CREATE TABLE IF NOT EXISTS "collection://37a4a78a-1c87-806a-8641-000b0d546458" (
+	url TEXT UNIQUE,
+	createdTime TEXT, -- ISO-8601 datetime string, automatically set. This is the canonical time for when the page was created.
+	"Document Challenges" TEXT,
+	"Reducto POC" TEXT, -- JSON array of zero or more user URLs
+	"Customer Story" TEXT,
+	"date:Last updated:start" TEXT, -- ISO-8601 date or datetime string. Use the expanded property (date:<column_name>:start) to set this value.
+	"date:Last updated:end" TEXT, -- ISO-8601 date or datetime string, can be empty. Must be NULL if the date is a single date, and must be present if the date is a range. Use the expanded property (date:<column_name>:end) to set this value.
+	"date:Last updated:is_datetime" INTEGER, -- 1 if the date is a datetime, 0 if it is a date, NULL defaults to 0. Use the expanded property (date:<column_name>:is_datetime) to set this value.
+	"date:Last reference check:start" TEXT, -- ISO-8601 date or datetime string. Use the expanded property (date:<column_name>:start) to set this value.
+	"date:Last reference check:end" TEXT, -- ISO-8601 date or datetime string, can be empty. Must be NULL if the date is a single date, and must be present if the date is a range. Use the expanded property (date:<column_name>:end) to set this value.
+	"date:Last reference check:is_datetime" INTEGER, -- 1 if the date is a datetime, 0 if it is a date, NULL defaults to 0. Use the expanded property (date:<column_name>:is_datetime) to set this value.
+	"Public assets" TEXT,
+	"Use Cases Reducto Enables" TEXT,
+	"Endpoints" TEXT, -- JSON array with zero or more of ["Edit", "Classify", "Split", "Extract", "Parse"]
+	"Reference Status" TEXT, -- one of ["Public - safe to share", "Semi Private - 1:1 / use discretion", "Private - do not share", "Unknown - ask before sharing", "Ask for written approval"]
+	"Industry" TEXT, -- JSON array with zero or more of ["Construction", "eCommerce / Retail", "Financial Services", "Government", "Healthcare", "Insurance", "Legal", "Logistics & Supply Chain", "x-industry / horizontal", "High-Tech"]
+	"Logo" TEXT, -- JSON array of zero or more file IDs, Notion Folder URLs, or <folder> tags copied from fetch output. Folders are stored as native Folder references.
+	"Last edited by" TEXT,
+	"Customer POC" TEXT, -- JSON array of zero or more user URLs
+	"Last edited time" TEXT NOT NULL, -- ISO-8601 datetime string, automatically set. This is the canonical time for when the page was last edited.
+	"Website" TEXT,
+	"End Customers Served" TEXT,
+	"Customer Name" TEXT
+)
+</sqlite-table>
+</parent-data-source-schema>

@@ -1,0 +1,69 @@
+# Reducto case-study map (for the prospecting sheet, column 12)
+
+Every stat here is copied from `reducto-account-pov/references/reducto-knowledge.md` §7 and §9, which is the source of truth. **Do not add a number to this file that is not in that file.** If a seller asks for a stat that is not here, the answer is "Reducto has not published one for that vertical," not an estimate.
+
+Format for the cell: **stat first**, then customer and context.
+
+## By industry bucket
+
+The seller's sheet uses six buckets. Primary is the default; use the alternate when the primary customer is a bad fit for the specific sub-vertical.
+
+### Finance
+- **Primary (diligence, investment platforms, PE/VC, hedge funds):**
+  `3.5M pages a year, IC material creation cut from a week to under 2 hours — Benchmark (investment diligence)`
+- **Alternate (wealth management, RIA back-office, custodial statements):**
+  `50% less manual data entry and 5 hours saved per client per month, live in under a week — LEA (RIA platform serving $10B+ AUM firms)`
+- **Alternate (lending, mortgage, banking, KYC):** no published metric. Use the benchmark line below and name the deployment: `90.2% on RD-TableBench vs 82.7% Azure, 80.9% Textract, 64.6% Google Document AI — deployed on loan workflows at a Fortune 10 enterprise`
+- Other named customers in the space, no metric: Rogo, Vise, a top-5 global hedge fund.
+
+### Healthcare
+- **Primary:**
+  `99.24% extraction accuracy vs about 85% for human review teams, under 0.1% of reviews flawed by ingestion — Anterior (prior authorization, 20,000+ clinical documents)`
+- **Alternate (throughput is the pain, not accuracy):**
+  `95% of documents parsed within a 1-minute SLA — Anterior (prior auth intake)`
+- Other named customer, no metric: Medallion.
+
+### Insurance
+- **Primary:**
+  `Claim audits up to 16x faster — Elysian, on claim files averaging over 5,400 pages`
+- Other named customer, no metric: Newfront.
+
+### Legal
+- No published metric. Use:
+  `90.2% on RD-TableBench, the open 1,000-table benchmark, vs 82.7% Azure and 80.9% Textract — the accuracy Harvey, Legora and Supio run on`
+- The qualitative proof, when accuracy numbers are not the hook: these teams used Reducto to crack the last 10–15% of scanned and multilingual documents that standard OCR could not reach.
+
+### Real Estate
+- No published metric for construction or property. Table accuracy is the relevant claim for takeoffs and rent rolls:
+  `90.2% on RD-TableBench vs 64.6% for Google Document AI — the table accuracy a takeoff or a rent roll depends on`
+- Named customer in commercial real estate, no metric: JLL.
+
+### General (horizontal platforms, workflow automation, AI infra, dev tools, agents)
+- **Primary:**
+  `5M+ documents processed — Stack AI (workflow automation across customer verticals)`
+- **Alternate (the buyer is weighing build vs buy):**
+  `"The most accurate document parsing solution we've evaluated" — Vanta`
+- **Alternate (government, defense, or anyone who cannot let data leave):**
+  `On-prem and air-gapped with zero egress — how Scale AI runs Reducto for public-sector work`
+- Other named customers, no metric: Mercor, Gumloop (teams at Instacart and Webflow), Airtable, Toast, Zip, Laurel, Levelpath.
+
+## The fallback line
+
+When no vertical customer fits, the benchmark stands on its own and is safe everywhere:
+
+`90.2% on RD-TableBench (1,000 complex tables) vs 82.7% Azure Document Intelligence, 80.9% AWS Textract, 64.6% Google Document AI`
+
+## Choosing within a bucket
+
+Match the stat to the pain named in that row's Priority Drop, not to the industry label alone:
+
+| The drop is about | Reach for |
+|---|---|
+| tables, merged cells, nested footnotes | RD-TableBench 90.2% |
+| handwriting, scans, a wrong clinical value | Anterior 99.24% |
+| volume, backlog, throughput | Benchmark 3.5M pages/yr, Elysian 16x, Stack AI 5M+ |
+| manual data entry, headcount | LEA 50% / 5 hrs per client per month |
+| audit trail, traceability, compliance | citations to sentence-level bounding boxes; Anterior under 0.1% flawed |
+| data cannot leave the building | Scale AI on-prem, air-gapped, zero egress |
+
+One stat per cell. Two numbers in one cell halves the weight of both.

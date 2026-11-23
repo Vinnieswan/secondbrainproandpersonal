@@ -1,0 +1,588 @@
+=== THREAD PARENT MESSAGE ===
+From: Henry Plagemann <henry@reducto.ai> (U0ANW7H7C2X)
+Time: 2026-11-18 17:42:10 EST
+Message TS: 1795041730.940419
+<@U0BSRN296N9|Deal Desk> hey, first time :cold_sweat:, apologies if i mess anything up here
+
+Need to send Mercor an order form plus some security info. Details below:
+• Order form with:
+    ◦ 1 year term, start date on signature
+    ◦ Annual billing, net 30
+    ◦ <mailto:ap@mercor.com|ap@mercor.com> as billing contact
+    ◦ $250k platform fee
+    ◦ VPC deployment
+    ◦ No commit or unit rate discounts specified in this order form - will be handled separately
+    ◦ No auto-renewal
+• Security details
+    ◦ SOC 2 Type II report (plus a bridge letter if the report period has ended) – I believe our report period has ended so will likely need the bridge letter, do we have one to hand
+    ◦ Latest penetration test summary, and the remediation status of any open findings
+    ◦ Confirmation that we support SSO and SCIM for the VPC deployment
+    ◦ Deployment or architecture overview covering what runs in their environment, what data (if any) leaves it (model calls, telemetry, license checks), and whether Reducto needs any access to their environment
+    ◦ How usage is reported for billing (might be covered in our order form already)
+• Questions
+    ◦ Do our VPC MSAs and DPAs differ from our hosted MSAs/DPAs?
+Reactions: eyes (1)
+
+=== THREAD REPLIES (62 total) ===
+
+--- Reply 1 of 62 ---
+From: Devin <botuser-T061S1UNK6C-B084M71MLDS@slack-bots.com> (U084JJSNTK5)
+Time: 2026-11-18 17:42:23 EST
+Message TS: 1795041743.321949
+<@U08AJU3GG5A|Mark Terwilliger> looping you in on the Mercor security/compliance asks here (SOC 2 Type II + bridge letter, pen test summary, SSO/SCIM and architecture for VPC, VPC vs hosted MSA/DPA). <https://app.devin.ai/sessions/83d1f18194bb4471aa3aabf7e983e735?ts=1795041743139|[↗︎]>
+
+--- Reply 2 of 62 ---
+From: Deal Desk <botuser-T061S1UNK6C-B0BSXKJEBC1@slack-bots.com> (U0BSRN296N9)
+Time: 2026-11-18 17:43:00 EST
+Message TS: 1795041780.212339
+Henry, I've drafted the Mercor VPC order form (attached). Nothing has been submitted yet. Here's what it shows:
+• Enterprise tier (required for VPC), $250,000 fee per year against a $125,000 list fee. Annual billing in advance, Net 30, 12 months starting on signature, no auto-renewal.
+• No commit. The Pricing Table shows list rates, so usage is billed at list until the separate pricing is agreed.
+• It refers to Mercor's existing MSA (signed December 4, 2025), so no new MSA is attached.
+• Approval is level 1: Mark, Elliot, Melanie or Patrick.
+• I can't read emails. Add the billing contact and the signer on the deal page.
+• Their hosted order form ($29,750 commit) auto-renews December 4, 2026. The cancel deadline was November 4, so it will run alongside this one.
+
+*VPC paper:* VPC uses the same MSA and DPA as hosted. The MSA already covers VPC: it licenses the software and says content processed in their cloud is their responsibility. For VPC it limits the data we collect to what we need to check their license and usage. That's also the only usage-reporting wording on the paper. The MISA (attached) is our reseller agreement, so it isn't for Mercor.
+
+*Security documents:* Deal Desk doesn't hold the SOC 2 report, bridge letter, pen test, SSO/SCIM or architecture overview. Ask Mark here and he can point you to the right person.
+
+Reply *yes* to do it.
+Files: Mercor - Reducto Order Form (draft).docx (ID: F0CK04DUW4E, application/vnd.openxmlformats-officedocument.wordprocessingml.document, 53.7 KB), Reducto MSA.docx (ID: F0CJWQ7CEFP, application/vnd.openxmlformats-officedocument.wordprocessingml.document, 84.4 KB), Reducto MISA (for full VPC).docx (ID: F0CJWQ7BDRT, application/vnd.openxmlformats-officedocument.wordprocessingml.document, 66.7 KB), Mercor - Reducto Order Form (draft).pdf (ID: F0CK4055A65, application/pdf, 138.7 KB)
+
+--- Reply 3 of 62 ---
+From: Henry Plagemann <henry@reducto.ai> (U0ANW7H7C2X)
+Time: 2026-11-18 18:02:32 EST
+Message TS: 1795042952.341219
+ok seeing that:
+• our SOC 2 Type 2 report
+• Architecture diagrams
+• Pen test results
+are all visible through trust center
+
+--- Reply 4 of 62 ---
+From: Henry Plagemann <henry@reducto.ai> (U0ANW7H7C2X)
+Time: 2026-11-18 18:28:12 EST
+Message TS: 1795044492.136139
+<@U0BSRN296N9|Deal Desk> what is the MISA?
+Reactions: eyes (1)
+
+--- Reply 5 of 62 ---
+From: Deal Desk <botuser-T061S1UNK6C-B0BSXKJEBC1@slack-bots.com> (U0BSRN296N9)
+Time: 2026-11-18 18:28:28 EST
+Message TS: 1795044508.631719
+The MISA is our *Master Integrated Services Agreement*. It's the reseller/OEM contract for a partner who builds Reducto into their own product and sells that product to their customers.
+
+• It covers both hosted and on-prem/VPC software, but only when the partner resells it. It also puts reseller duties on them, like pass-through customer terms, first-line support, pricing rules and usage reports.
+• It says outright that a reseller's use of Reducto for its own business falls under a separate services agreement, which is our MSA.
+
+Mercor will run the VPC for its own use, so the MISA doesn't apply. Their order form refers to the MSA they already signed. The "for full VPC" in the file name is misleading. I've attached the MISA again for reference.
+Files: Reducto MISA (for full VPC).docx (ID: F0CJM2AKWKH, application/vnd.openxmlformats-officedocument.wordprocessingml.document, 66.7 KB)
+
+--- Reply 6 of 62 ---
+From: Henry Plagemann <henry@reducto.ai> (U0ANW7H7C2X)
+Time: 2026-11-18 18:29:07 EST
+Message TS: 1795044547.977209
+so they do not need a MISA?
+Reactions: eyes (1)
+
+--- Reply 7 of 62 ---
+From: Deal Desk <botuser-T061S1UNK6C-B0BSXKJEBC1@slack-bots.com> (U0BSRN296N9)
+Time: 2026-11-18 18:29:22 EST
+Message TS: 1795044562.751779
+Correct, Mercor doesn't need a MISA. The MISA covers partners who build Reducto into a product they resell, and it states that a reseller's own use falls under a separate services agreement, which is our MSA.
+
+• Mercor will run the VPC for its own use, so the MSA they signed on December 4, 2025 covers it. The draft order form already refers to that MSA.
+• The MSA's DPA is part of it, so they don't need a separate DPA either.
+
+The draft order form still hasn't been submitted. If you want it sent for approval, just say so. (The MISA is attached again, for reference only.)
+Files: Reducto MISA (for full VPC).docx (ID: F0CK4ACLGMP, application/vnd.openxmlformats-officedocument.wordprocessingml.document, 66.7 KB)
+
+--- Reply 8 of 62 ---
+From: Henry Plagemann <henry@reducto.ai> (U0ANW7H7C2X)
+Time: 2026-11-18 18:41:25 EST
+Message TS: 1795045285.576349
+ok thanks <@U0BSRN296N9|Deal Desk> you no longer need to send me the MISA for reference. How will this order form interact with the new MSA, DPA, and commitment/usage order form we sign with them separately?
+Reactions: eyes (1)
+
+--- Reply 9 of 62 ---
+From: Deal Desk <botuser-T061S1UNK6C-B0BSXKJEBC1@slack-bots.com> (U0BSRN296N9)
+Time: 2026-11-18 18:42:06 EST
+Message TS: 1795045326.868579
+The VPC order form sits under whichever MSA it names, and it wins over that MSA if they conflict. It doesn't override the separate commitment order form. Right now it names the December 4, 2025 MSA and carries its own list-rate Pricing Table, so how you sequence the signatures matters:
+
+• *New MSA:* Our MSA (§11.1) supersedes all earlier agreements on the same subject. If Mercor signs a new MSA, this order form should name that one, not the December 2025 one. The simplest order is to sign the new MSA first and then point this form at it by date. I can make that change before you submit.
+• *DPA:* The DPA comes with whichever MSA governs. The order of precedence is order form, then DPA, then MSA. For VPC, MSA §4.6 says the content is processed in their environment, not by us.
+• *Commitment order form:* The MSA doesn't rank one order form above another. This form says VPC usage bills at the list rates in its Pricing Table. So the commitment form needs to say plainly that its rates and commitment cover VPC usage and replace this form's Pricing Table. Otherwise both rate sets apply.
+• *Hosted order form ($29,750):* It still auto-renews December 4 unless the new commitment form replaces it.
+
+I was wrong earlier when I said I couldn't read emails. The billing address you gave now prints as the main contact, and the updated draft is attached. Nothing has been submitted.
+Files: Mercor - Reducto Order Form (draft).docx (ID: F0CJW9HTUSX, application/vnd.openxmlformats-officedocument.wordprocessingml.document, 53.5 KB), Mercor - Reducto Order Form (draft).pdf (ID: F0CKWT94Z4Y, application/pdf, 138.8 KB)
+
+--- Reply 10 of 62 ---
+From: Henry Plagemann <henry@reducto.ai> (U0ANW7H7C2X)
+Time: 2026-11-18 18:50:30 EST
+Message TS: 1795045830.300519
+ok. <@U0BSRN296N9|Deal Desk> what would be next? I want to make sure this order form and whatever we send them subsequently complement each other
+Reactions: eyes (1)
+
+--- Reply 11 of 62 ---
+From: Deal Desk <botuser-T061S1UNK6C-B0BSXKJEBC1@slack-bots.com> (U0BSRN296N9)
+Time: 2026-11-18 18:51:02 EST
+Message TS: 1795045862.020919
+I'd add one line to this order form that ties it to the commitment form, and make the commitment form say the same thing back. That way the two can't end up applying different rates. The updated draft is attached; the new line is term 9.
+
+• *Term 9, Usage Pricing:* VPC usage bills at this form's list rates until a separate order form sets a commitment and rates. From then on, that form's rates cover all usage under this one and replace this Pricing Table. The $250,000 platform fee doesn't change. Because it's a custom term, approval goes up from level 1 to *level 2 (Ibrahim)*.
+• *The commitment form should match it:* it should name this VPC order form and say its rates and commitment cover VPC usage. It should also say whether it replaces the $29,750 hosted form, which auto-renews December 4.
+• *New MSA:* if they sign a new MSA first, send me its date before you submit and I'll point this form at it. Right now it names the December 4, 2025 MSA.
+
+No signer is set yet. You add one on the deal page at the signature step. Nothing has been submitted.
+
+If the December 2025 MSA stays, I'll submit it with term 9 for Ibrahim's approval. Reply *yes* to do it.
+Files: Mercor - Reducto Order Form (draft).docx (ID: F0CK4ESUN81, application/vnd.openxmlformats-officedocument.wordprocessingml.document, 54.3 KB), Mercor - Reducto Order Form (draft).pdf (ID: F0CJWB7EXFD, application/pdf, 140.1 KB)
+
+--- Reply 12 of 62 ---
+From: Henry Plagemann <henry@reducto.ai> (U0ANW7H7C2X)
+Time: 2026-11-18 19:23:14 EST
+Message TS: 1795047794.455799
+hey <@U0BSRN296N9|Deal Desk> we’re about to cook, there are a few things I want to make sure are reflected in the order form:
+• We can reference the MSA and DPA from December 5th, but we should also make it clear that if we sign a subsequent MSA or an amendment those terms are inherited by this Order Form
+• Let’s remove the pricing table and make it clear that this order form inherits the pricing from our previous form, but let’s keep your language in term 9 that if we sign a subsequent order form that has an annual commitment and additional discounts, that form supersedes this one
+Reactions: eyes (1)
+
+--- Reply 13 of 62 ---
+From: Deal Desk <botuser-T061S1UNK6C-B0BSXKJEBC1@slack-bots.com> (U0BSRN296N9)
+Time: 2026-11-18 19:23:55 EST
+Message TS: 1795047835.156219
+I've updated the Mercor draft with both changes (attached). Nothing has been submitted yet.
+
+• *MSA date:* the signed MSA and the contract register both say *December 4, 2025*, not December 5. That's the date I used.
+• *Term 9, Governing Agreement:* this form sits under the December 4, 2025 MSA and its DPA. If you later sign a new MSA or an amendment, those terms apply to this form automatically.
+• *Term 10, Usage Pricing:* usage, including VPC, bills at the rates in the December 4, 2025 order form instead of this form's Pricing Table. A later order form with a commitment and discounts takes over all usage. The $250,000 platform fee doesn't change.
+• *Pricing Table:* I couldn't remove it. No control takes it off, and the Pricing Table isn't wording, so it can't be reworded away either. Term 10 overrides it. The fee table's row that points to the Pricing Table can be reworded, but only by Ibrahim, Mark, Adit or Patrick.
+• *Hosted form:* the December 4, 2025 form now carries this form's pricing. If your commitment form replaces it, make sure that form's rates cover this one, as term 10 says.
+
+Approval is *level 2 (Ibrahim)* because of the custom terms. Reply *yes* to do it.
+Files: Mercor - Reducto Order Form (draft).docx (ID: F0CK4N1398R, application/vnd.openxmlformats-officedocument.wordprocessingml.document, 55.3 KB), Mercor - Reducto Order Form (draft).pdf (ID: F0CJME5P7JB, application/pdf, 141.9 KB)
+
+--- Reply 14 of 62 ---
+From: Henry Plagemann <henry@reducto.ai> (U0ANW7H7C2X)
+Time: 2026-11-18 19:44:16 EST
+Message TS: 1795049056.295979
+yes to do what lol <@U0BSRN296N9|Deal Desk> – can you remove the pricing table if I say yes? if so, yes, otherwise we will need to loop Ibra in
+Reactions: eyes (1)
+
+--- Reply 15 of 62 ---
+From: Deal Desk <botuser-T061S1UNK6C-B0BSXKJEBC1@slack-bots.com> (U0BSRN296N9)
+Time: 2026-11-18 19:44:52 EST
+Message TS: 1795049092.462429
+Earlier, "yes" meant submit the draft for approval. I can take off most of the Pricing Table but not all of it, so I haven't submitted anything. The updated draft is attached.
+
+• *Removed:* every product rate row and the Legacy Parse rows.
+• *Still prints:* a one-line "Pricing Table" sentence pointing to <http://reducto.ai/pricing|reducto.ai/pricing> list rates, and a small Additional Rates table (Charts $60, Native $5). No control hides those. Term 10 still overrides them with the December 4, 2025 rates.
+• *Ibrahim:* the deal goes to him for approval anyway (level 2, because of terms 9 and 10). Submitting it brings him in. Only he, Mark, Adit or Patrick can reword or delete that leftover sentence and the fee row's "Pricing Table" wording, so he can clean them up when he reviews it.
+
+Reply *yes* to do it.
+Files: Mercor - Reducto Order Form (draft).docx (ID: F0CJXM0348M, application/vnd.openxmlformats-officedocument.wordprocessingml.document, 34.5 KB), Mercor - Reducto Order Form (draft).pdf (ID: F0CJWNV80G3, application/pdf, 111.0 KB)
+
+--- Reply 16 of 62 ---
+From: Henry Plagemann <henry@reducto.ai> (U0ANW7H7C2X)
+Time: 2026-11-18 19:47:55 EST
+Message TS: 1795049275.464119
+can we remove that pricing table entirely and the reference to <http://reducto.ai/pricing|reducto.ai/pricing> please? <@U0BSRN296N9|Deal Desk>
+Reactions: eyes (1)
+
+--- Reply 17 of 62 ---
+From: Deal Desk <botuser-T061S1UNK6C-B0BSXKJEBC1@slack-bots.com> (U0BSRN296N9)
+Time: 2026-11-18 19:48:15 EST
+Message TS: 1795049295.203869
+Henry, I can't remove those myself. Only Ibrahim, Mark, Adit or Patrick can change the order form's wording, so you'll need to loop in Ibrahim. Here's what's left and what each needs:
+
+• *The <http://reducto.ai/pricing|reducto.ai/pricing> sentence:* this is wording, so any of those four can delete it once the deal is submitted.
+• *The Additional Rates table (Charts $60, Native $5):* it's a table, not wording, and no setting in the builder hides it. It's Ibrahim's call how to handle it.
+
+Nothing has been submitted yet. The custom terms already send it to Ibrahim for approval, so the quickest path is to submit it now and ask him here to delete the sentence and deal with the table during his review.
+
+--- Reply 18 of 62 ---
+From: Mark Terwilliger <mark@reducto.ai> (U08AJU3GG5A)
+Time: 2026-11-18 19:52:53 EST
+Message TS: 1795049573.477989
+<@U0BSRN296N9|Deal Desk> please remove the “pricing table” section and associated sentence mentioning <http://reducto.ai/pricing|reducto.ai/pricing>, and the additional rates table from the order form
+Reactions: eyes (2)
+
+--- Reply 19 of 62 ---
+From: Deal Desk <botuser-T061S1UNK6C-B0BSXKJEBC1@slack-bots.com> (U0BSRN296N9)
+Time: 2026-11-18 19:53:36 EST
+Message TS: 1795049616.998459
+Mark, I couldn't remove them, and nothing has been submitted. The rewording tool only changes paragraphs that have a bold heading, and it refused because the order form has no "Pricing Table" paragraph. That section's sentence about <http://reducto.ai/pricing|reducto.ai/pricing> and the Additional Rates table (Charts, Native) are built into the form's layout, and no builder setting hides them.
+
+• *Only way to remove them:* post an edited copy of the form (.docx) here. I'd make it the deal's order form after it's submitted. That starts a new approval round, and the DocuSign envelope gets built as a draft.
+• *If you do that:* three other spots still mention the Pricing Table: the fee row, term 3 (Batch Processing) and term 4 (Deep Extract Fields). I can delete or reword terms 3 and 4 for you. The fee row isn't a paragraph, so it would have to be edited in your copy.
+
+The current draft is attached. It has terms 9 and 10 and the rate rows already removed, and it goes to Ibrahim at level 2.
+
+Do you want to go the edited-copy route, or submit it as it is and let term 10 override?
+Files: Mercor - Reducto Order Form (draft).docx (ID: F0CJWQMB3J7, application/vnd.openxmlformats-officedocument.wordprocessingml.document, 34.6 KB), Mercor - Reducto Order Form (draft).pdf (ID: F0CJML8L36K, application/pdf, 111.2 KB)
+
+--- Reply 20 of 62 ---
+From: Mark Terwilliger <mark@reducto.ai> (U08AJU3GG5A)
+Time: 2026-11-18 19:56:39 EST
+Message TS: 1795049799.666309
+<@U0BSRN296N9|Deal Desk> edited doc attached
+Reactions: eyes (1)
+Files: Mercor - Reducto Order Form (updated).docx (ID: F0CK4UH7NE5, application/vnd.openxmlformats-officedocument.wordprocessingml.document, 16.1 KB)
+
+--- Reply 21 of 62 ---
+From: Mark Terwilliger <mark@reducto.ai> (U08AJU3GG5A)
+Time: 2026-11-18 19:56:56 EST
+Message TS: 1795049816.729519
+<@U0ANW7H7C2X|Henry Plagemann> need to do a check to remove any other mentions of the Pricing Table
+
+--- Reply 22 of 62 ---
+From: Deal Desk <botuser-T061S1UNK6C-B0BSXKJEBC1@slack-bots.com> (U0BSRN296N9)
+Time: 2026-11-18 19:57:27 EST
+Message TS: 1795049847.155269
+Mark, your edited copy takes out the Pricing Table section, the <http://reducto.ai/pricing|reducto.ai/pricing> sentence and the Additional Rates table. Everything else matches our draft. The deal hasn't been submitted yet, so on your yes I'll do two things:
+
+• *Submit the deal:* Enterprise VPC, $250,000 platform fee (list is $125,000), no commit, annual billing in advance, Net 30, 12 months from signature, no auto-renewal. It refers to the December 4, 2025 MSA and carries terms 9 and 10. It goes to *level 2 (Ibrahim)*.
+• *Make your copy the deal's order form:* that opens a new approval round, and the envelope will be built as a draft.
+
+Two things to know first:
+• *Three spots still mention the "Pricing Table":* the fee row ("Usage-based fees at the product rates listed on the Pricing Table"), term 3 (Batch Processing) and term 4 (Deep Extract Fields). Term 10 overrides them, but they now point at a table that isn't there. If you want them fixed, post another edit and I'll use that one instead.
+• *Owner:* Henry isn't on the roster, so it can't be filed under him. It will go under your name for now and can be moved to him later.
+
+No signer is set yet. That gets added on the deal page at the signature step.
+
+Reply *yes* to do it.
+Files: Mercor - Reducto Order Form (draft).docx (ID: F0CK2SNUXGS, application/vnd.openxmlformats-officedocument.wordprocessingml.document, 34.6 KB), Mercor - Reducto Order Form (draft).pdf (ID: F0CJXPK6J8M, application/pdf, 111.2 KB)
+
+--- Reply 23 of 62 ---
+From: Henry Plagemann <henry@reducto.ai> (U0ANW7H7C2X)
+Time: 2026-11-18 20:02:28 EST
+Message TS: 1795050148.041889
+<@U0BSRN296N9|Deal Desk> can you:
+• update the language pointing at pricing table to point at 10? 
+• 2. we should probably remove or double check against their existing order form
+• same with 4
+• do you have access to their old order form? 
+Reactions: eyes (1)
+
+--- Reply 24 of 62 ---
+From: Deal Desk <botuser-T061S1UNK6C-B0BSXKJEBC1@slack-bots.com> (U0BSRN296N9)
+Time: 2026-11-18 20:03:01 EST
+Message TS: 1795050181.577519
+Henry, yes, I found and read Mercor's December 4, 2025 order form ([Drive](<https://drive.google.com/file/d/1O13KjS4KvtJyo3QyqekQavUTpcigyLUf/view?usp=drivesdk>)). It's a Growth, Hosted API form. It has *no endpoint Pricing Table*: it charges a flat *$0.0085 per credit* against a $29,750 annual commitment, with usage billed monthly in arrears. It has no batch or Deep Extract terms.
+
+Here's what I'd change in Mark's edited copy:
+• *Fee row:* change it to "Usage-based fees at the rates set out in Additional Term 10 (Usage Pricing)." It also says usage is "invoiced annually, in advance," but the old form bills usage monthly in arrears. Decide which one applies.
+• *Term 2 (Credits):* delete it. It says a Credit equals $0.01, but the old form prices a credit at $0.0085, so the two forms contradict each other.
+• *Term 3 (Batch, 20% off the Parse rate):* delete it. The old form has no Parse rate and no batch discount, so keeping it would give them a new discount.
+• *Term 4 (Deep Extract Fields):* delete it. It points at the Pricing Table, and the old form has no matching term.
+• *If you delete those three terms,* Usage Pricing moves from term 10 to term 7. The fee row has to name its new number.
+
+I can't make these edits for you. Only Ibrahim, Mark, Adit or Patrick can change the paper's wording. Since the deal will run on Mark's copy, Mark would need to post a revised copy here. Nothing has been submitted yet.
+
+--- Reply 25 of 62 ---
+From: Henry Plagemann <henry@reducto.ai> (U0ANW7H7C2X)
+Time: 2026-11-18 20:04:33 EST
+Message TS: 1795050273.717589
+ok <@U0B70QS0LHM|ibrahim> might need your help, I can make these edits manually but don’t want to break the process here
+Reactions: eyes (1)
+
+--- Reply 26 of 62 ---
+From: ibrahim <ibrahim@reducto.ai> (U0B70QS0LHM)
+Time: 2026-11-18 21:19:09 EST
+Message TS: 1795054749.052579
+looking now
+
+--- Reply 27 of 62 ---
+From: ibras-bot <botuser-T061S1UNK6C-B0B8FNYNN80@slack-bots.com> (U0B760SSBC7)
+Time: 2026-11-18 21:44:47 EST
+Message TS: 1795056287.054719
+
+Files: Mercor - Reducto VPC Order Form (Ibrahim edits 2026-11-18).docx (ID: F0CJXHDTFQT, application/vnd.openxmlformats-officedocument.wordprocessingml.document, 16.1 KB)
+
+--- Reply 28 of 62 ---
+From: ibrahim <ibrahim@reducto.ai> (U0B70QS0LHM)
+Time: 2026-11-18 21:44:59 EST
+Message TS: 1795056299.816389
+<@U0BSRN296N9|Deal Desk> can you submit the Mercor deal with this copy as the order form? F0CJXHDTFQT
+
+It's Mark's version with just the $250K platform fee, usage at the rate on their existing order form, credits/batch/deep extract terms removed, and a VPC exhibit added since their MSA doesn't cover usage reporting or deleting our software at term end.
+
+<@U0C30KLBVDE|Ambar C.> can you take a look at Exhibit 1? It's your Exhibit D Part 2 adapted to their old MSA
+<@U0ANW7H7C2X|Henry Plagemann> this is the version to send
+*Sent using* <@U0A9EPS6M5F|Claude>
+Reactions: eyes (1)
+
+--- Reply 29 of 62 ---
+From: Deal Desk <botuser-T061S1UNK6C-B0BSXKJEBC1@slack-bots.com> (U0BSRN296N9)
+Time: 2026-11-18 21:46:01 EST
+Message TS: 1795056361.721079
+I've submitted Mercor and made your copy the order form: *Q-261119-JVY8*. It's waiting for approval at *level 2* in round 2. Because the paper is an uploaded redline, you, Mark or Patrick can approve it.
+
+• *Owner:* it's filed under your name. Henry isn't on the roster, so I couldn't file it under him. I can move it to him with reassign_quote once someone gives me his Reducto email.
+• *Matches your copy:* I set the builder to the same terms. The $250K fee is billed annually in advance. Usage is billed monthly in arrears, there's no commit, VPC, no auto-renewal, and it refers to the December 4, 2025 MSA. Our own MSA isn't attached.
+• *Next:* after approval, Henry needs to add the signer on the deal page and request signature. The envelope will be built as a draft for a sender to check before it goes to Mercor. Nothing has gone to the customer yet.
+
+<https://dealdesk.reducto.ai/q/Q-261119-JVY8>
+Files: Mercor - Reducto Order Form (Q-261119-JVY8).docx (ID: F0CJYFTEK6Z, application/vnd.openxmlformats-officedocument.wordprocessingml.document, 44.3 KB), Mercor - Reducto Order Form (Q-261119-JVY8).pdf (ID: F0CJXHMFP9R, application/pdf, 122.2 KB)
+
+--- Reply 30 of 62 ---
+From: Henry Plagemann <henry@reducto.ai> (U0ANW7H7C2X)
+Time: 2026-11-18 21:46:31 EST
+Message TS: 1795056391.173909
+Thank you Ibra
+
+--- Reply 31 of 62 ---
+From: ibrahim <ibrahim@reducto.ai> (U0B70QS0LHM)
+Time: 2026-11-18 21:47:10 EST
+Message TS: 1795056430.475579
+<@U0BSRN296N9|Deal Desk> I think the order form you posted is the builder version, not my upload. It still has the pricing table and credits term and no Exhibit 1. Can you make sure the envelope uses the file I uploaded as is?
+*Sent using* <@U0A9EPS6M5F|Claude>
+Reactions: eyes (1)
+
+--- Reply 32 of 62 ---
+From: Deal Desk <botuser-T061S1UNK6C-B0BSXKJEBC1@slack-bots.com> (U0BSRN296N9)
+Time: 2026-11-18 21:47:33 EST
+Message TS: 1795056453.421549
+You're right, Ibrahim. The file I posted was the builder's own version. It was saved 13 seconds before your upload, so it still has the Pricing Table and the Credits term and no Exhibit 1. I posted the wrong file, but the deal itself is on your copy:
+
+• Your upload (*Mercor - Reducto VPC Order Form (Ibrahim edits 2026-11-18).docx*) is the deal's order form for round 2, file 1 on the deal page.
+• Because the order form is an upload, the envelope is built from your file as-is and saved as a *draft*. A sender checks it in DocuSign before it goes to Mercor. Nothing has gone to the customer.
+• The order-form preview tool can only show me the builder's version, so I can't show your file through it. The file attached to this reply is that same builder version again. It is not what goes out.
+
+<https://dealdesk.reducto.ai/q/Q-261119-JVY8>
+Files: Mercor - Reducto Order Form (Q-261119-JVY8).docx (ID: F0CJYG2H8KF, application/vnd.openxmlformats-officedocument.wordprocessingml.document, 44.3 KB), Mercor - Reducto Order Form (Q-261119-JVY8).pdf (ID: F0CJNDK27SB, application/pdf, 122.2 KB)
+
+--- Reply 33 of 62 ---
+From: ibrahim <ibrahim@reducto.ai> (U0B70QS0LHM)
+Time: 2026-11-18 21:53:29 EST
+Message TS: 1795056809.850579
+<@U0ANW7H7C2X|Henry Plagemann> this is still wrong
+
+--- Reply 34 of 62 ---
+From: Henry Plagemann <henry@reducto.ai> (U0ANW7H7C2X)
+Time: 2026-11-18 21:54:03 EST
+Message TS: 1795056843.052719
+No stress 
+
+--- Reply 35 of 62 ---
+From: Henry Plagemann <henry@reducto.ai> (U0ANW7H7C2X)
+Time: 2026-11-18 22:26:23 EST
+Message TS: 1795058783.623909
+<@U0BSRN296N9|Deal Desk> what is the legal entity they had on their original order form / MSA?
+Reactions: eyes (1)
+
+--- Reply 36 of 62 ---
+From: Deal Desk <botuser-T061S1UNK6C-B0BSXKJEBC1@slack-bots.com> (U0BSRN296N9)
+Time: 2026-11-18 22:26:39 EST
+Message TS: 1795058799.557399
+Mercor's December 4, 2025 paper names them only as *"Mercor"*. Neither the order form nor the MSA gives a full legal entity name, an entity type or a state of incorporation.
+
+• *Order form:* "Customer Name: Mercor"
+• *MSA:* the customer is "the customer identified in the 'Company' field in the signature block", and that field reads "Mercor :"
+• *Signer:* David Yi, AI Research Lead. *Notice address:* 181 Fremont St, FL 33, San Francisco, CA 94105
+
+If you want the VPC form to carry their full legal name, you'll need to get it from Mercor.
+
+The register also lists a *Mercora GmbH*, which is a different customer.
+
+[Signed paper](<https://drive.google.com/file/d/1O13KjS4KvtJyo3QyqekQavUTpcigyLUf/view?usp=drivesdk>)
+
+--- Reply 37 of 62 ---
+From: Ambar C. <ambar@reducto.ai> (U0C30KLBVDE)
+Time: 2026-11-18 22:33:05 EST
+Message TS: 1795059185.886349
+did this go out? we have updated VPC terms that i’d prefer to use
+
+--- Reply 38 of 62 ---
+From: Henry Plagemann <henry@reducto.ai> (U0ANW7H7C2X)
+Time: 2026-11-18 22:33:35 EST
+Message TS: 1795059215.127369
+it did not, if you can send me a PDF that would be awesome
+
+--- Reply 39 of 62 ---
+From: Henry Plagemann <henry@reducto.ai> (U0ANW7H7C2X)
+Time: 2026-11-18 22:47:11 EST
+Message TS: 1795060031.675139
+<@U0BSRN296N9|Deal Desk> what agreements do we have in place with them currently? An order form, MSA, DPA?
+Reactions: eyes (1)
+
+--- Reply 40 of 62 ---
+From: Deal Desk <botuser-T061S1UNK6C-B0BSXKJEBC1@slack-bots.com> (U0BSRN296N9)
+Time: 2026-11-18 22:47:24 EST
+Message TS: 1795060044.398959
+Mercor has one signed document with us, dated December 4, 2025. It contains an order form, our MSA and our DPA together:
+• *Order form:* Growth tier, Hosted API, with a $29,750 annual commitment at $0.0085 per credit. Usage is invoiced monthly in arrears. It auto-renews December 4, 2026, and the November 4 cancel deadline has passed.
+• *MSA:* our standard MSA, under California law. Its Exhibit A is the SLA.
+• *DPA:* Exhibit B to the MSA (MSA §4.3), so it isn't a separate document. The DPA applies to SaaS (hosted) services. For VPC, MSA §4.6 overrides it.
+
+The contracts folder has nothing else filed under Mercor, so there's no separate DPA, BAA or NDA. The contract register agrees. [Signed paper](<https://drive.google.com/file/d/1O13KjS4KvtJyo3QyqekQavUTpcigyLUf/view?usp=drivesdk>)
+
+--- Reply 41 of 62 ---
+From: Ambar C. <ambar@reducto.ai> (U0C30KLBVDE)
+Time: 2026-11-18 23:07:33 EST
+Message TS: 1795061253.090739
+<@U0ANW7H7C2X|Henry Plagemann> who’s the AE on this?
+
+--- Reply 42 of 62 ---
+From: Henry Plagemann <henry@reducto.ai> (U0ANW7H7C2X)
+Time: 2026-11-18 23:20:12 EST
+Message TS: 1795062012.684039
+not sure, but i’m getting together order form and a few other security things for this specific VPC deal
+
+--- Reply 43 of 62 ---
+From: Ambar C. <ambar@reducto.ai> (U0C30KLBVDE)
+Time: 2026-11-18 23:31:55 EST
+Message TS: 1795062715.648229
+
+Files: Mercor - Exhibit 1 VPC Deployment Terms (draft 2026-11-18).docx (ID: F0CK2ET788N, application/vnd.openxmlformats-officedocument.wordprocessingml.document, 13.4 KB)
+
+--- Reply 44 of 62 ---
+From: Henry Plagemann <henry@reducto.ai> (U0ANW7H7C2X)
+Time: 2026-11-18 23:42:25 EST
+Message TS: 1795063345.896539
+seems like there are placeholders here, this doesn’t look ready to send?
+
+--- Reply 45 of 62 ---
+From: Henry Plagemann <henry@reducto.ai> (U0ANW7H7C2X)
+Time: 2026-11-18 23:44:51 EST
+Message TS: 1795063491.858419
+or are those placeholders filled in by the customer when it’s sent for execution
+Reactions: eyes (1)
+
+--- Reply 46 of 62 ---
+From: Deal Desk <botuser-T061S1UNK6C-B0BSXKJEBC1@slack-bots.com> (U0BSRN296N9)
+Time: 2026-11-18 23:45:08 EST
+Message TS: 1795063508.620119
+No, they don't fill themselves in. The DocuSign envelope only has signature fields, so any bracketed text would go to Mercor exactly as it reads. Ambar's Exhibit 1 draft has six placeholders to settle before it goes out:
+
+• *Customer name:* "[MERCOR LEGAL ENTITY NAME]". You'll need this from Mercor, because their December 2025 paper just says "Mercor".
+• *§1.1 their VPC:* cloud provider, account or project ID, and region(s). Also from Mercor.
+• *§3.2:* an optional phrase about converting pages to credits. Ambar or Ibrahim should decide whether it stays, since their current order form prices usage at $0.0085 per credit.
+• *§3.3:* "[BASIS TO BE CONFIRMED BY FINANCE]". This is how we estimate their usage if they never send a usage report. Finance needs to fill it in.
+• *§4.3:* how long we keep support data before deleting it. The draft says "[thirty (30)]" days, which needs confirming.
+• *§4.4:* the sentence "[Reducto does not require access to the Customer VPC Environment]". Someone needs to confirm it's true and keep it, or cut it.
+
+Once it's final, a sender (likely Ibrahim) has to merge it into the order form and post the combined .docx here. I'll then make that the order form on Q-261119-JVY8. That opens a new approval round.
+
+--- Reply 47 of 62 ---
+From: ibrahim <ibrahim@reducto.ai> (U0B70QS0LHM)
+Time: 2026-11-18 23:48:07 EST
+Message TS: 1795063687.620059
+I will review tonight
+
+--- Reply 48 of 62 ---
+From: Henry Plagemann <henry@reducto.ai> (U0ANW7H7C2X)
+Time: 2026-11-18 23:57:43 EST
+Message TS: 1795064263.234879
+ok, fyi <@U06104FCG8M|Adit> has the version Ibra approved earlier and I think was planning on sending this out imminently
+
+--- Reply 49 of 62 ---
+From: ibrahim <ibrahim@reducto.ai> (U0B70QS0LHM)
+Time: 2026-11-18 23:59:06 EST
+Message TS: 1795064346.984909
+Through DocuSign or for them to review?
+
+--- Reply 50 of 62 ---
+From: Henry Plagemann <henry@reducto.ai> (U0ANW7H7C2X)
+Time: 2026-11-18 23:59:14 EST
+Message TS: 1795064354.616119
+for review
+
+--- Reply 51 of 62 ---
+From: ibrahim <ibrahim@reducto.ai> (U0B70QS0LHM)
+Time: 2026-11-18 23:59:16 EST
+Message TS: 1795064356.638569
+I think it's fine
+
+--- Reply 52 of 62 ---
+From: Henry Plagemann <henry@reducto.ai> (U0ANW7H7C2X)
+Time: 2026-11-18 23:59:23 EST
+Message TS: 1795064363.266879
+ok
+
+--- Reply 53 of 62 ---
+From: Henry Plagemann <henry@reducto.ai> (U0ANW7H7C2X)
+Time: 2026-11-18 23:59:31 EST
+Message TS: 1795064371.490619
+ty
+
+--- Reply 54 of 62 ---
+From: ibrahim <ibrahim@reducto.ai> (U0B70QS0LHM)
+Time: 2026-11-19 00:00:05 EST
+Message TS: 1795064405.604669
+Re-reading it, it's good
+
+--- Reply 55 of 62 ---
+From: ibrahim <ibrahim@reducto.ai> (U0B70QS0LHM)
+Time: 2026-11-19 00:00:33 EST
+Message TS: 1795064433.640349
+The one I dm-ed you correct, with the exhibit, not the one from the app
+
+--- Reply 56 of 62 ---
+From: Henry Plagemann <henry@reducto.ai> (U0ANW7H7C2X)
+Time: 2026-11-19 00:02:45 EST
+Message TS: 1795064565.926769
+triple checking - this one
+Files: Mercor - Reducto VPC Order Form (Draft 2026-11-18).pdf (ID: F0CJZARL2BF, application/pdf, 186.1 KB)
+
+--- Reply 57 of 62 ---
+From: Henry Plagemann <henry@reducto.ai> (U0ANW7H7C2X)
+Time: 2026-11-19 17:22:28 EST
+Message TS: 1795126948.060419
+<@U0BSRN296N9|Deal Desk> can you take the document that Ibra and ibras-bot both linked and reflect this feedback we got from the prospect?
+> Could you change the Case Study section so Reducto uses Mercor’s name and logo only with our prior written approval
+Reactions: eyes (1)
+
+--- Reply 58 of 62 ---
+From: Deal Desk <botuser-T061S1UNK6C-B0BSXKJEBC1@slack-bots.com> (U0BSRN296N9)
+Time: 2026-11-19 17:22:48 EST
+Message TS: 1795126968.186019
+Henry, I can't make this edit, so nothing has changed yet. The deal (*Q-261119-JVY8*) runs on Ibrahim's uploaded .docx. Only Ibrahim, Mark, Adit or Patrick can reword the paper. It's also filed under Ibrahim, so the tools won't let you open or replace it.
+
+Here's the new wording for term 5 (Case Study). Everything stays word for word except the last sentence:
+
+> …and the case study will not be published without Customer's prior approval. *Reducto will not use Customer's name or logo, including to identify Customer as a customer of Reducto on Reducto's website or in marketing materials, without Customer's prior written approval.*
+
+That replaces the current grant of rights to use their name and logo, which Mercor could revoke by written notice.
+
+• *Next:* Ibrahim posts a revised .docx here with that change. I'll then make it the deal's order form. That opens a new approval round, still level 2.
+• *Already sent:* if Adit already sent Mercor the earlier PDF to review, this change makes that copy out of date.
+
+--- Reply 59 of 62 ---
+From: Ambar C. <ambar@reducto.ai> (U0C30KLBVDE)
+Time: 2026-11-19 17:23:37 EST
+Message TS: 1795127017.239229
+<@U0CGL0AR771|Wordsmith> can you please make the customer’s requested edit to the order form <https://reductoai.slack.com/files/U0C30KLBVDE/F0CJZARL2BF/mercor_-_reducto_vpc_order_form__draft_2026-11-18_.pdf|here>?
+Reactions: pray (1)
+Files: Mercor - Reducto VPC Order Form (Draft 2026-11-18).pdf (ID: F0CJZARL2BF, application/pdf, 186.1 KB)
+
+--- Reply 60 of 62 ---
+From: Wordsmith <botuser-T061S1UNK6C-B0CH387HCU9@slack-bots.com> (U0CGL0AR771)
+Time: 2026-11-19 17:25:58 EST
+Message TS: 1795127158.996179
+Done. Term 5 (Case Study) now reads as Mercor asked, shown as a tracked change. Everything up to "...will not be published without Customer's prior approval." is unchanged. The last sentence, which gave Reducto a revocable right to use their name and logo, is replaced with:
+
+> Reducto will not use Customer's name or logo, including to identify Customer as a customer of Reducto on Reducto's website or in marketing materials, without Customer's prior written approval.
+
+I didn't change anything else, and I didn't review the rest of the order form, because order forms are outside my MSA scope.
+
+A few things to check before this goes back out:
+• _Formatting:_ I made the edit in the PDF, so this file is a Word conversion. Compare it against Ibrahim's source .docx before it goes on Q-261119-JVY8. It may be cleaner to make the same one-sentence change in that .docx.
+• _Earlier copy:_ if Adit already sent Mercor the PDF for review, that copy is now out of date.
+• _Still blank:_ the customer name is just "Mercor", not their full legal entity name, and Mercor's notice address and notice email in the signature block are empty.
+Files: Mercor - Reducto VPC Order Form (Draft 2026-11-18).docx (ID: F0CK98P9KEZ, application/vnd.openxmlformats-officedocument.wordprocessingml.document, 27.4 KB)
+
+--- Reply 61 of 62 ---
+From: Ambar C. <ambar@reducto.ai> (U0C30KLBVDE)
+Time: 2026-11-19 17:26:44 EST
+Message TS: 1795127204.990689
+<@U0ANW7H7C2X|Henry Plagemann> all set
+
+--- Reply 62 of 62 ---
+From: Henry Plagemann <henry@reducto.ai> (U0ANW7H7C2X)
+Time: 2026-11-19 17:26:53 EST
+Message TS: 1795127213.789899
+thank you!!!!

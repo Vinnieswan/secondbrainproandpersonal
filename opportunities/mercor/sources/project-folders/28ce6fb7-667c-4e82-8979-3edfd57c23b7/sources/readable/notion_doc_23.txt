@@ -1,0 +1,125 @@
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/3a34a78a1c878136afe1fa40a81e0bb1 as of 2026-07-20T20:45:45.382Z:
+<page url="https://app.notion.com/p/3a34a78a1c878136afe1fa40a81e0bb1" icon="🔍">
+<ancestor-path></ancestor-path>
+<properties>
+{"title":"Billing & Revenue Leakage Audit — July 2026"}
+</properties>
+<iconMetadata>{"type":"emoji","emoji":"🔍"}</iconMetadata>
+<content>
+<i>Prepared by Ibrahim (via Claude), 2026-07-20. Working artifacts + reproducible SQL in </i><i><code>Financials/Billing Audit/</code></i><i>.</i>
+
+## What this is
+
+A reconciliation of <b>credit/usage consumption</b> against <b>actually collected billing</b> for every account with material usage in the last 90 days, to find accounts that are using the product without being billed correctly: never billed, billed below usage, wrong rate, or a trial/opportunity that never closed while consumption continued.
+
+## Method (why the numbers are trustworthy)
+
+- <b>Usage side:</b> <code>CORE.FINANCE.USAGE_REVENUE_DAILY</code> — credits × per-customer rate. Credits telemetry is authoritative from Mar-2026; the estimate is deliberately conservative (event credits run below billed quantity due to minimums / on-prem variants).
+- <b>Billing side = actually collected cash:</b> Metronome <b>FINALIZED</b> invoice totals <b>plus</b> Stripe-direct paid invoices (anti-joined on Metronome's <code>billing_provider_invoice_id</code> so we never double-count), mapped to account grain via <code>ingest_aliases → org_id → account_id</code>.
+- <b>Commit status / floor</b> from the ARR SSOT (<code>FCT_ARR_DAILY_SNAPSHOT</code>).
+- <b>Important correction:</b> the ARR snapshot's <code>invoiced_*</code> fields are usage-net-of-commit and <b>miss prepaid lump invoices</b>, so they falsely flag well-paid prepaid customers as "underbilled." Every finding below is verified against <b>raw finalized invoice cash + Stripe-direct</b>, not the snapshot field. This cleared Raycaster (\$1.78M finalized), Carlyle (\$6.19M), Luminai (\$7.56M), Bridgewater and Hebbia as false positives.
+
+---
+
+## 🔴 Priority 1 — aivc: \~\$2.5M annualized usage, \$0 ever collected
+
+| Metric | Value |
+| --- | --- |
+| Usage, last 90d | <b>\$620,698</b> (59.1M credits) — hosted, real |
+| Finalized billing, ever | <b>\$0</b> |
+| Voided invoices | <b>\$258,354</b> (2 invoices, May 12 & May 29) |
+| Commit | "prepaid" contract created <b>June 29</b>, floor ARR \$262,500 |
+
+Two invoices totaling \$258K were voided in May and <b>nothing has finalized since</b>. A prepaid commit was set up June 29 but appears never to have been invoiced. Even at the committed number, annualized usage (\~\$2.48M) dwarfs the \$262.5K commit — there is large unbilled overage on top of an uncollected commit.
+
+<b>Action:</b> Confirm with RevOps/Metronome whether the June 29 prepaid commit was invoiced, and why the May invoices were voided without replacement. Highest-dollar item in the audit.
+
+## 🔴 Priority 2 — ByteDance: enterprise running through a self-serve card
+
+| Metric | Value |
+| --- | --- |
+| Usage, last 90d | \$77,310 (\~\$309K annualized) |
+| Billed, TTM | <b>\$34,662</b> (\$13.3K Metronome + \$21.4K Stripe card) → \~11% coverage |
+| Contract / commit | none |
+
+The "[bytedance.com](http://bytedance.com)" account is an aggregate of several <b>personal self-serve signups</b> (Metronome customers <code>buteddd</code>, <code>cengyuansong</code>, <code>chenxiaobin_zju</code>), one on a Stripe card. ByteDance is running enterprise-scale volume through consumer self-serve billing.
+
+<b>Action:</b> This is a contract + rate-uplift opportunity worth \~\$250K/yr, not just a billing fix — hand to Sales/RevOps.
+
+## 🟠 Priority 3 — Prepaid commits that never collected cash (a process gap, not one-offs)
+
+Seven committed accounts have <b>prepaid-commit contracts in Metronome but \$0 finalized cash</b> — invoices are either all VOID or finalized at \$0, with no matched Stripe-direct payment:
+
+| Account | Usage 90d | Commit floor | Metronome invoice state | Note |
+| --- | --- | --- | --- | --- |
+| Cohesity | \$57,237 | \$35,000 | all void | trial→prepaid rollover, nothing collected |
+| Norm AI | \$3,390 | \$335,000 | 5 void / 3 at \$0 | large commit — likely wire/annual, verify |
+| sixthstreet | \$3,809 | \$41,000 | 2 void | prepaid created Jul 8 (timing?) |
+| Kita | \$5,250 | \$30,000 | 6 finalized at \$0 | prepaid created May 11 |
+| toasttab | \$2,234 | \$27,225 | 8 finalized at \$0 | prepaid created May 11 |
+| Alloovium | \$2,597 | \$12,000 | 10 void | — |
+
+The recurring signature — <i>prepaid commit exists → invoices void or \$0</i> — suggests the prepaid charge isn't being finalized/collected through Metronome (or is billed via an uncaptured channel like wire). Some are new-contract timing (Jul); Cohesity / Norm / Alloovium look like genuine gaps.
+
+<b>Action (finance/RevOps):</b> Confirm each prepaid commit was actually invoiced and collected; if the pattern is systemic, fix Metronome prepaid-invoice finalization. This is the most process-relevant finding for finance.
+
+## 🟠 Priority 4 — No-commit accounts using credits with \~\$0 collected
+
+Excluding obvious test/edu/demo accounts: <b>\~10 accounts, \~\$80K annualized usage, \~\$0 collected.</b> Small individually, pure leakage collectively. Notable:
+
+- <b>Ironclad</b> ([ironcladhq.com](http://ironcladhq.com)) — \$7,811/90d, \$0 collected, \$10,578 <b>voided</b> — invoices voided and abandoned.
+- <b>Riveter</b> — small usage but <b>\$417,807 voided</b> across 3 invoices — anomalous, worth a look.
+- Tail: AIFiesta, Sixonelabs, Mod AI, Oxus, Glidepath, realstack, The Grand Library. Some free-signup credit is expected; these exceed the trivial threshold.
+- Excluded as expected free usage: [harvard.edu](http://harvard.edu), [ucsc.edu](http://ucsc.edu) (academic), "<i>Test</i>"/"<i>DEMO</i>"-named accounts.
+
+## 🟠 Priority 5 — Trials / opportunities that never closed, still consuming (Attio × usage)
+
+Reducto has no separate "trial" stage — trials live inside <code>2. Scope</code> and <code>3. Technical & Business Validation</code>. Cross-referenced all 315 open + 326 Closed-Lost opps by domain to actual 90-day usage.
+
+<b>Closed Lost but STILL consuming credits:</b>
+
+| Account | Opp status | Usage 90d | Last usage | Read |
+| --- | --- | --- | --- | --- |
+| [<b>avallon.ai</b>](http://avallon.ai) | Closed Lost — to competitor (\$400k) | \$13,508 | 2026-07-20 | Marked lost, still using today with a \$30K commit — mis-tag or serving a churned account |
+| [<b>serval.com</b>](http://serval.com) | Closed Lost — PAYG, "timing" (\$218k) | \$11,648 | 2026-07-17 | Still-active PAYG marked lost — confirm we bill it / re-engage |
+| [neviswealth.com](http://neviswealth.com) | Closed Lost — "not a fit" | \$1,709 | 2026-05-27 | Tapering off, minor |
+
+(Properly stopped, \~\$0 usage: EvenUp, ModelML, Solve Intelligence, Melange, DeepL, Revolut, Citi, Geico, Context ✅)
+
+<b>Open POC actively consuming with \$0 collected:</b> <b>Cohesity</b> — \$57,237/90d, \$0 cash ever (ties to Priority 3). Top trial-leakage item.
+
+<b>Stalled renewals with heavy live usage (revenue-continuity risk):</b> committed customers drawing down while the renewal sits unsigned — [<b>mercor.com</b>](http://mercor.com) (\$491,407/90d! floor only \$29,750), [<b>furtherai.com</b>](http://furtherai.com) (\$181k/90d), [<b>metal.ai</b>](http://metal.ai) (\$137k/90d), [<b>prophecygov.com</b>](http://prophecygov.com) (\$98k/90d), [<b>parley.so</b>](http://parley.so) (\$45k/90d), [<b>prosights.co</b>](http://prosights.co) (\$33k/90d). <b>Zip</b> (flagged "NOT renewing") is already at \$0 usage — consistent with churn; just confirm off-boarding.
+
+## 🟡 Priority 6 — Rate check (verify vs contract, not asserting error)
+
+Realized \$/1k-credits (TTM), vs \~\$10/1k parse list price:
+
+| Account | \$/1k credits | Floor ARR |
+| --- | --- | --- |
+| Airtable | \$3.00 | \$2,100,000 |
+| Blueflame | \$3.00 | \$277,452 |
+| And AI | \$2.83 | \$21,900 |
+| Tavrn | \$3.82 | \$12,000 |
+| Hebbia | \$4.00 | \$600,000 |
+| Metal | \$4.00 | \$120,000 |
+| Prophecy Gov | \$4.00 | \$120,000 |
+
+Almost certainly negotiated enterprise/volume discounts, not errors — but these are the accounts to spot-check against signed rate cards to confirm we're realizing the contracted rate (Airtable especially, given the \$2.1M floor). One account is on a <code>blended_fallback</code> rate (no known contracted rate) with \$13.6K TTM usage — needs a rate assigned.
+
+---
+
+## Recommended next steps
+
+1. <b>aivc, ByteDance, Cohesity</b> — immediate RevOps review (biggest dollars / clearest gaps).
+2. <b>Prepaid-commit finalization</b> — determine whether the void/\$0 pattern is a Metronome config/process issue and fix at the source.
+3. <b>avallon & serval</b> — cut off or re-sign (lost but consuming).
+4. <b>Stalled renewals</b> (mercor first) — prioritize so we don't serve large usage on lapsed contracts.
+5. <b>Rate spot-check</b> the \$3–4/1k cohort against contracts.
+
+## Caveats
+
+- Usage \$ is a conservative estimate (credits × per-customer rate, authoritative Mar-2026+).
+- Stripe-direct is matched by customer-email domain — an account paying purely by wire with no Stripe/Metronome invoice would appear "unbilled" here (Norm AI is the likely such case).
+- The dollar-ranked flags are robust; the smaller committed items need a RevOps confirm before action.
+</content>
+</page>

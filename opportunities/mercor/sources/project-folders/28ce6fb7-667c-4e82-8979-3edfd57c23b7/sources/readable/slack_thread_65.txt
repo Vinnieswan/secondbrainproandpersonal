@@ -1,0 +1,44 @@
+=== THREAD PARENT MESSAGE ===
+From: Calix Huang <calix@mercor.com> (U09F3QHBBT9, external: Mercor)
+Time: 2025-10-15 21:34:55 EDT
+Message TS: 1760578495.223319
+does Reducto support "screenshotting" files? not sure if it's out of scope for you guys, but would be super helpful to have something like that (or if you can recommend an open-source alternative)
+
+=== THREAD REPLIES (6 total) ===
+
+--- Reply 1 of 6 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2025-10-16 00:25:58 EDT
+Message TS: 1760588758.699669
+are you referring to returning images of figures etc. within the source document? if so then, yes we support this for figures and tables at the moment!
+
+--- Reply 2 of 6 ---
+From: Calix Huang <calix@mercor.com> (U09F3QHBBT9, external: Mercor)
+Time: 2025-10-16 01:35:00 EDT
+Message TS: 1760592900.356119
+moreso talking about actually taking a screenshot of the view of a rendered spreadsheet or slide in a slide deck?
+
+--- Reply 3 of 6 ---
+From: Adit <adit@reducto.ai> (U06104FCG8M)
+Time: 2025-10-16 22:00:49 EDT
+Message TS: 1760666449.813579
+Ah, so we actually return a pdf url for everything besides spreadsheets, and that i think the easiest thing would be using a pdf to image library for rendering that
+
+--- Reply 4 of 6 ---
+From: Adit <adit@reducto.ai> (U06104FCG8M)
+Time: 2025-10-16 22:01:06 EDT
+Message TS: 1760666466.105359
+For spreadsheets, we ended up building our own spreadsheet rendering component that we’re planning to release to make this easier
+
+--- Reply 5 of 6 ---
+From: Calix Huang <calix@mercor.com> (U09F3QHBBT9, external: Mercor)
+Time: 2025-10-20 18:24:37 EDT
+Message TS: 1760999077.877089
+got it. anything for slides?
+
+--- Reply 6 of 6 ---
+From: Adit <adit@reducto.ai> (U06104FCG8M)
+Time: 2025-10-20 18:26:17 EDT
+Message TS: 1760999177.476499
+We do a native conversion from slides to pdf with a windows vm to properly export it. I’d recommend just using that returned pdf and doing the same image conversion
+Reactions: +1 (1)

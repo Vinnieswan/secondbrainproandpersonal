@@ -1,0 +1,612 @@
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/3e94a78a1c8781298825ee518a2a0aae as of 2026-10-05T08:35:58.763Z:
+<page url="https://app.notion.com/p/3e94a78a1c8781298825ee518a2a0aae" icon="🔥">
+<ancestor-path>
+<parent-data-source url="collection://2404a78a-1c87-808c-88f3-000bd2153892" name="Postmortems"/>
+<ancestor-2-database url="https://app.notion.com/p/2404a78a1c8780509920d46293922b28" title="Postmortems"/>
+<ancestor-3-page url="https://app.notion.com/p/2cd4a78a1c8780cab7a4f6548af54cc0" title=""/>
+<ancestor-4-page url="https://app.notion.com/p/2cd4a78a1c8780548d0ad8cd0e1a82ad" title=""/>
+<ancestor-5-page url="https://app.notion.com/p/1ec4a78a1c8780ea807ded6e58b3f7c2" title="Engineering Wiki"/>
+</ancestor-path>
+<properties>
+{"Created":"2026-09-28T03:47:49.053Z","Name":"US layout outage after the usw1 H200 node was lost (2026-09-27)","Tags":["Prod Impact","Critical"],"date:date:is_datetime":0,"date:date:start":"2026-09-27","url":"https://app.notion.com/p/3e94a78a1c8781298825ee518a2a0aae"}
+</properties>
+<iconMetadata>{"type":"emoji","emoji":"🔥"}</iconMetadata>
+<content>
+Status: draft. The job backlog was still draining at 20:42 PDT, so the impact numbers are preliminary.
+
+Author: Alvin Ryanputra.
+
+---
+
+# Summary
+
+At 12:37 PDT, AWS sent a hardware-retirement notice for the only H200 node in <code>prod-gpu-usw1</code>. The autoscaling group replaced the node at once, and every replacement launch failed. US layout (Qwen RF-DETR) then ran only on the Modal fallback. The fallback held normal load for 6.5 hours with no customer impact.
+
+At 19:15, a Levelpath burst (9,318 jobs, 43,911 pages) filled the Modal fallback. Modal could not place more than about 17 H200 containers in <code>us-west</code>, and client retries multiplied the load. From 19:58 to 20:23, no Modal container served requests. New work recovered at 20:30, after two changes:
+
+- We redeployed <code>triton-flash</code> with the compute region <code>us</code>, and Modal scaled from 17 to 189 containers.
+- We restored the usw1 node, and the router sent traffic to usw1 again from 20:33.
+
+<b>Impact (US, 19:15 to 20:42, preliminary):</b> 111 of 171 active orgs had jobs that took more than 5 minutes. In total, 72,071 jobs took more than 5 minutes, and about 41,800 jobs failed. Most of the failures (41,096) were Levelpath jobs that could not download their <code>document_url</code> (HTTP 400/403). The likely cause is that the presigned URLs expired while the jobs waited in the queue. Separately, 665 jobs across about 35 orgs failed with <code>Job timed out after 600s</code>.
+
+1. <b>Unrecoverable node replacement (primary):</b> the H200 launch template has a cluster placement group and a Capacity Block target. AWS rejects that combination, so the autoscaling group could not replace the node. Confirmed from the AWS launch error.
+2. <b>Single GPU node with immediate replacement:</b> the autoscaling group treats any scheduled event as unhealthy and replaces the instance at once. AWS would not have stopped the instance until 10/13. With one node, the replacement took all US Triton capacity to 0. Confirmed.
+3. <b>Modal fallback unable to absorb burst:</b> the fallback floor (15 min, 10 buffer) matched normal load, not a full failover plus a burst. Modal stayed at about 17 containers in <code>us-west</code> until we widened the compute region to <code>us</code>. Confirmed by the container count before and after the redeploy.
+
+---
+
+# Links
+
+- <b>Incidents:</b> INC-3515 "Parse 5xx burst across 3 organizations in US prod" ([#inc-3515](slackChannel://reductoai.slack.com/C0C4P4AG5PD)); INC-3516 "Parse 5xx job failures above threshold on prod" ([#inc-3516](slackChannel://reductoai.slack.com/C0C4TCAM24E)).
+- <b>Status page:</b> [https://status.reducto.ai/incidents/01M3JZK9TBCHZ8PP3G3RW0JDSK](https://status.reducto.ai/incidents/01M3JZK9TBCHZ8PP3G3RW0JDSK)
+- <b>AWS Health notice:</b> [#infra-aws-alerts thread](slackMessage://reductoai.slack.com/C0B17B9BCP3/1790537861.589609/1790537861.589609)
+- <b>Modal thread:</b> [#modal-reducto](slackMessage://reductoai.slack.com/C08U58HFRH6/1790565413.290509/1790565413.290509)
+- <b>Engineers on the incident:</b> Arth, Alvin
+
+---
+
+# Full Timeline
+
+<table header-row="true">
+<colgroup>
+<col />
+<col width="416.1079559326172" />
+<col width="403.99998474121094" />
+</colgroup>
+<tr>
+<td>
+Time (PDT)
+</td>
+<td>
+Event
+</td>
+<td>
+Source
+</td>
+</tr>
+<tr>
+<td>
+2026-06-18
+</td>
+<td>
+The H200 node group and its launch template (v1) are created with a placement group and a Capacity Block. The first node launches.
+</td>
+<td>
+AWS <code>describe-launch-templates</code>
+</td>
+</tr>
+<tr>
+<td>
+12:37:41
+</td>
+<td>
+AWS Health <code>AWS_EC2_PERSISTENT_INSTANCE_RETIREMENT_SCHEDULED</code> for <code>i-0bd52c8f13fe74859</code>: the host hardware is degraded, and AWS will stop the instance after 2026-10-13 00:00 UTC.
+</td>
+<td>
+[Slack](slackMessage://reductoai.slack.com/C0B17B9BCP3/1790537861.589609/1790537861.589609)
+</td>
+</tr>
+<tr>
+<td>
+12:38:09
+</td>
+<td>
+Devin triages the notice as "NOISE … a region we serve no traffic from … Not paging."
+</td>
+<td>
+[Slack](slackMessage://reductoai.slack.com/C0B17B9BCP3/1790537889.015889/1790537889.015889)
+</td>
+</tr>
+<tr>
+<td>
+12:38:43
+</td>
+<td>
+The autoscaling group takes the instance out of service "in response to an EC2 scheduled reboot".
+</td>
+<td>
+ASG activity log
+</td>
+</tr>
+<tr>
+<td>
+\~12:40
+</td>
+<td>
+The router stops sending layout calls to usw1 (0 Triton heads). All US layout goes to Modal.
+</td>
+<td>
+Tinybird <code>orchestrator.choose</code>
+</td>
+</tr>
+<tr>
+<td>
+12:54:59
+</td>
+<td>
+The autoscaling group terminates the instance.
+</td>
+<td>
+CloudTrail <code>TerminateInstances</code>
+</td>
+</tr>
+<tr>
+<td>
+12:54 → 20:06
+</td>
+<td>
+Replacement launches fail about every 32 min: <code>Launching instances with a Placement Group targeting a Capacity Block is not allowed.</code>
+</td>
+<td>
+ASG activity log, CloudTrail <code>RunInstances</code>
+</td>
+</tr>
+<tr>
+<td>
+12:40 → 19:10
+</td>
+<td>
+The Modal fallback serves all US layout calls with 16–19 containers. Client p50 is 0.32 s. Job latency and failure rates are normal.
+</td>
+<td>
+Tinybird (<code>pm_recovery.py</code>)
+</td>
+</tr>
+<tr>
+<td>
+19:10
+</td>
+<td>
+Levelpath Production starts a bulk submission: 9,318 jobs, 43,911 pages.
+</td>
+<td>
+Devin in #inc-3515
+</td>
+</tr>
+<tr>
+<td>
+<b>19:15</b>
+</td>
+<td>
+<b>Customer impact starts.</b> Qwen client p50 rises from 0.33 s to 17.7 s. US job p50 rises from 4 s to 19 s, then to 144 s at 19:20.
+</td>
+<td>
+Tinybird
+</td>
+</tr>
+<tr>
+<td>
+19:20:51
+</td>
+<td>
+The first parse latency alert fires (1-10p work-time p90 22.9 s). It does not page. #latency-alerts floods until 20:00.
+</td>
+<td>
+[Slack](slackMessage://reductoai.slack.com/C0A43RU4ZJL/1790562111.834889/1790562111.834889)
+</td>
+</tr>
+<tr>
+<td>
+19:25
+</td>
+<td>
+Triton on Modal returns <code>[503] Exceeds maximum queue size</code> (13,393 times in total). Client exceptions start (493 in 5 min).
+</td>
+<td>
+Tinybird, Devin
+</td>
+</tr>
+<tr>
+<td>
+19:30
+</td>
+<td>
+The qwen client p50 reaches its 1,200 s timeout. Client exceptions exceed 20,000 per 5 min until 20:25.
+</td>
+<td>
+Tinybird
+</td>
+</tr>
+<tr>
+<td>
+19:38
+</td>
+<td>
+The first Levelpath jobs fail with <code>Failed to download file from URL - received HTTP 400/403 response</code>.
+</td>
+<td>
+Tinybird
+</td>
+</tr>
+<tr>
+<td>
+19:52–19:58
+</td>
+<td>
+All 17 Modal containers stop accepting requests.
+</td>
+<td>
+Devin in #inc-3516
+</td>
+</tr>
+<tr>
+<td>
+<b>19:58 → 20:23</b>
+</td>
+<td>
+<b>No Modal container serves requests.</b> More than 99% of layout calls fail.
+</td>
+<td>
+Devin, Tinybird (<code>srv_n</code> ≈ 0 from 20:05 to 20:25)
+</td>
+</tr>
+<tr>
+<td>
+<b>20:01:10</b>
+</td>
+<td>
+<b>First page:</b> \[Parse\] 5xx burst org-breadth monitor → INC-3515. INC-3516 follows at 20:02:03.
+</td>
+<td>
+[Slack](slackMessage://reductoai.slack.com/C080XCR7MQT/1790564477.499349/1790564477.499349)
+</td>
+</tr>
+<tr>
+<td>
+20:01:33
+</td>
+<td>
+Arth opens the incident channel and tags Alvin and Jean.
+</td>
+<td>
+#inc-3515
+</td>
+</tr>
+<tr>
+<td>
+20:03:18
+</td>
+<td>
+Alvin takes the incident.
+</td>
+<td>
+#bug-reports
+</td>
+</tr>
+<tr>
+<td>
+20:04
+</td>
+<td>
+Arth scales up the Modal Qwen class (floor 20).
+</td>
+<td>
+#inc-3515
+</td>
+</tr>
+<tr>
+<td>
+20:07
+</td>
+<td>
+The status page is posted. Alvin: "something happened to our gpus on aws … scaling up modal".
+</td>
+<td>
+#bug-reports
+</td>
+</tr>
+<tr>
+<td>
+20:13:56
+</td>
+<td>
+Alvin starts to restore the usw1 node.
+</td>
+<td>
+#bug-reports
+</td>
+</tr>
+<tr>
+<td>
+20:16:53
+</td>
+<td>
+Arth tells Modal that the H200 function in <code>us-west</code> is "stuck at 17 live containers with roughly 2,570 scheduling tasks".
+</td>
+<td>
+[Slack](slackMessage://reductoai.slack.com/C08U58HFRH6/1790565413.290509/1790565413.290509)
+</td>
+</tr>
+<tr>
+<td>
+20:17:46
+</td>
+<td>
+Alvin posts the root cause: retirement notice, immediate replacement, placement group + Capacity Block.
+</td>
+<td>
+#inc-3516
+</td>
+</tr>
+<tr>
+<td>
+20:21–20:24
+</td>
+<td>
+Modal (Daniel): "I'm wondering if we're past the us-west capacity … can you loosen that restriction to us … for just the compute\_region not the routing\_region".
+</td>
+<td>
+[Slack](slackMessage://reductoai.slack.com/C08U58HFRH6/1790565687.090649/1790565687.090649)
+</td>
+</tr>
+<tr>
+<td>
+20:14–20:26
+</td>
+<td>
+Node fix: copy launch template v1 to v2 without <code>Placement</code>. The direct switch to v2 is rolled back. Scale the node group to 0, switch to v2, scale to 1.
+</td>
+<td>
+Alvin
+</td>
+</tr>
+<tr>
+<td>
+20:26
+</td>
+<td>
+The new usw1 instance launches into the Capacity Block and joins the cluster.
+</td>
+<td>
+Alvin, AWS
+</td>
+</tr>
+<tr>
+<td>
+<b>20:29</b>
+</td>
+<td>
+<b>Mitigation:</b> <code>triton-flash</code> v495 is deployed with <code>TRITON_FLASH_MODAL_REGION=us</code> (routing region stays <code>us-west</code>) and a Qwen floor of 30.
+</td>
+<td>
+<code>modal app history</code>
+</td>
+</tr>
+<tr>
+<td>
+20:29:35
+</td>
+<td>
+Alvin lowers Levelpath's throttle limits.
+</td>
+<td>
+#inc-3516
+</td>
+</tr>
+<tr>
+<td>
+<b>20:30</b>
+</td>
+<td>
+<b>New work recovers.</b> Modal serves with 189 containers (233 at 20:40). Client p50 is 0.66 s.
+</td>
+<td>
+Tinybird, [Slack](slackMessage://reductoai.slack.com/C08U58HFRH6/1790566380.150629/1790566380.150629)
+</td>
+</tr>
+<tr>
+<td>
+20:30 → 20:35
+</td>
+<td>
+The queued backlog flushes: 58,596 jobs finish in 5 min, and 38,915 of them fail. Most are Levelpath download 400/403 failures.
+</td>
+<td>
+Tinybird
+</td>
+</tr>
+<tr>
+<td>
+20:33
+</td>
+<td>
+The router sends layout calls to usw1 again.
+</td>
+<td>
+Alvin
+</td>
+</tr>
+<tr>
+<td>
+20:34
+</td>
+<td>
+All 8 Triton pods in <code>prod-gpu-usw1</code> are Running.
+</td>
+<td>
+Alvin
+</td>
+</tr>
+<tr>
+<td>
+20:35:27
+</td>
+<td>
+Alvin: "ok we are recovered".
+</td>
+<td>
+#inc-3516
+</td>
+</tr>
+<tr>
+<td>
+20:36
+</td>
+<td>
+The status page is set to "recovered and monitoring".
+</td>
+<td>
+#bug-reports
+</td>
+</tr>
+<tr>
+<td>
+20:42
+</td>
+<td>
+Old jobs still finish with durations near 4,700 s. The backlog is not fully drained.
+</td>
+<td>
+Tinybird
+</td>
+</tr>
+</table>
+
+<b>Customer impact windows:</b>
+
+- <b>12:40 to 19:15 (latent, no measured impact):</b> the US ran with 0 Triton heads, and Modal carried all layout calls. Job latency and failure rates stayed at baseline.
+- <b>19:15 to 20:30 (impact):</b> layout calls queued, then failed. Job p50 reached 544 s at 19:30. Among jobs that finished between 20:15 and 20:30, p50 was about 3,400 s.
+- <b>19:58 to 20:23 (total outage):</b> no Modal container served layout calls.
+- <b>20:30 onward (backlog drain):</b> new work ran at normal speed. Old queued jobs kept finishing late, and Levelpath jobs failed on expired URLs. Drain end: TBD.
+
+---
+
+# Impact
+
+US prod, jobs that reached a terminal state from 19:00 to 20:42 PDT (<code>parse.job_terminal</code>, <code>deployment.config = prod_kube2</code>). Baseline: at normal load, fewer than 10 jobs per 15 min take more than 5 min. On 9/26 over the same hours, 0 jobs failed with download 400/403.
+
+| Metric | Value |
+| --- | --- |
+| Jobs finished | 103,955 |
+| Jobs that took more than 5 min | 72,071 |
+| Jobs that took more than 1 min | 79,291 |
+| Failed: <code>document_url</code> HTTP 400/403 | 41,107 (Levelpath Production 41,096) |
+| Failed: <code>Job timed out after 600s</code> | 665 (about 35 orgs) |
+| Failed: <code>INTERNAL_ERROR</code> | 5 |
+| Orgs with a job over 5 min or an incident failure | 111 |
+
+Top affected orgs:
+
+| Org | Jobs | Over 5 min | Failed (download) | Failed (timeout) | p50 (s) |
+| --- | --- | --- | --- | --- | --- |
+| Levelpath Production | 57,121 | 51,535 | 41,096 | 5 | 3,526 |
+| Mercor | 14,426 | 9,448 | 0 | 26 | 801 |
+| Abstractive Health | 3,980 | 3,473 | 0 | 16 | 1,734 |
+| Blueflame\_Regular | 13,526 | 2,152 | 0 | 276 | 8 |
+| Airtable | 2,755 | 1,494 | 0 | 69 | 585 |
+| Mandolin AI | 737 | 316 | 0 | 3 | 76 |
+| cig | 233 | 229 | 0 | 36 | 1,823 |
+| Vecflow | 288 | 254 | 0 | 0 | 1,944 |
+| Further AI | 564 | 169 | 0 | 40 | 22 |
+| Vanta | 333 | 180 | 0 | 14 | 489 |
+
+Notes:
+
+- The Levelpath download failures are 4xx <code>INVALID_CONFIG</code> errors. They look like customer errors, but our queue delay probably caused them (probably presigned url expired)
+
+---
+
+# Root cause analysis
+
+## Failure mode 1 (primary): the H200 node could not be replaced
+
+The node group <code>prod-gpu-usw1-h200-…</code> uses a Capacity Block (<code>capacity_type = "CAPACITY_BLOCK"</code>, <code>market_type = "capacity-block"</code>, target <code>cr-0d9e87335cf324c07</code>). The same node group sets <code>enable_efa_support = true</code>. With EFA on, the terraform-aws-eks module (v21) creates a cluster placement group (<code>prod-gpu-usw1-prod-gpu-usw1-h200</code>) and puts it in the launch template.
+
+AWS does not allow a placement group together with a Capacity Block. Every replacement launch from 12:54 to 20:06 failed with this error:
+
+```txt
+Launching instances with a Placement Group targeting a Capacity Block is not allowed. Launching EC2 instance failed.
+```
+
+The Capacity Block stayed active with 1 free slot the whole time. The capacity existed, but the launch template blocked it.
+
+- <b>Confirmed:</b> the AWS launch error, 15 failed launches, and the launch template contents (<code>Placement.GroupName</code> plus <code>CapacityReservationTarget</code>).
+- <b>Nobody changed anything:</b> CloudTrail shows no node group, launch template, or autoscaling group changes in us-west-1 in the 2 weeks before the incident. Both launch templates are still version 1 from 2026-06-18. The last git change to the usw1 GPU cluster config was 9/14 (#11145, DNS only).
+- <b>Unknown:</b> why the first launch on 2026-06-18 worked with the same template. CloudTrail keeps only 90 days, so that launch is not visible. AWS may have started to enforce the rule later, or the first launch took a different path.
+
+## Failure mode 2: one node, and the autoscaling group replaces it at once
+
+The retirement notice gave 16 days. AWS would not stop the instance until 2026-10-13. But the EC2 Auto Scaling docs say: "If one of your instances is affected by a scheduled event, Amazon EC2 Auto Scaling considers the instance to be unhealthy and replaces it." So a routine notice became an immediate termination (12:38 out of service, 12:54 terminated).
+
+usw1 had one H200 node and no second node, so this took US Triton capacity to 0. <code>prod-gpu-2</code> (us-west-2) had no GPU nodes either: its B200 node group was scaled to 0/0/0 about 13 days before, with no Capacity Block in us-west-2.
+
+Devin triaged the notice as noise because it thought that we serve no traffic from us-west-1. That is wrong: <code>prod-gpu-usw1</code> is the main US Triton GPU cluster. Nobody was paged.
+
+## Failure mode 3: the Modal fallback was too small and capped to <code>us-west</code>
+
+From 12:40, Modal carried all US layout calls. It handled normal load well for 6.5 hours (client p50 0.32 s, 16–19 containers).
+
+The Qwen fallback floor is 15 min / 10 buffer (<code>src/rd/modal/qwen_rfdetr_flash_scaling.py</code>, mirrored by the hourly <code>triton_flash_autoscale</code> cron). That floor is sized for a fallback during normal load, not for a full failover plus a customer burst.
+
+When the Levelpath burst came at 19:10, Modal did not scale past about 17–19 containers. Arth reported "stuck at 17 live containers with roughly 2,570 scheduling tasks". The Qwen class had <code>compute_region = "us-west"</code> (<code>TRITON_FLASH_MODAL_REGION</code>, set in <code>src/rd/modal/flash_scaling.py</code>). Modal suggested that <code>us-west</code> H200 capacity was exhausted.
+
+After the redeploy with <code>TRITON_FLASH_MODAL_REGION=us</code> at 20:29, Modal placed 189 containers within 1 minute and 233 by 20:40. This strongly supports the capacity explanation: the only change was the region, and the 20:30 recovery came before the router sent traffic to usw1 at 20:33.
+
+- <b>Confirmed:</b> containers 17 → 189 after the region change.
+- <b>Plausible, not confirmed by Modal:</b> <code>us-west</code> H200 capacity was exhausted.
+- <b>Unexplained:</b> all 17 containers stopped accepting requests from 19:52 to 19:58, and Modal started no replacement for 25 min. The server span count drops to about 0 from 20:05 to 20:25.
+
+---
+
+---
+
+<h1>
+Action items 
+</h1>
+
+<p>
+<mention url="user://207d872b-594c-81e8-8fc8-000274b1e4d6/jean@reducto.ai">Jean Billa</mention> <mention url="user://1ecd872b-594c-812a-b5b9-000202daeb6e/alvin@reducto.ai">Alvin Ryanputra</mention> 
+</p>
+
+## Code fixes
+
+- [ ] <b>High — Remove the placement group from the H200 node group in Terraform.</b> Terraform still describes launch template v1, so the next apply puts the placement group back and breaks the next replacement. Set <code>enable_efa_support = false</code>, or turn off the module's placement group, in <code>terragrunt/reducto-aws/us-west-1/prod-gpu-usw1/eks/terragrunt.hcl</code>. Do the same in <code>us-west-2/prod-gpu</code>. This must merge before any apply.
+- [ ] <b>High — Commit the </b><b><code>us</code></b><b> compute region for prod Triton Flash.</b> v495 used a command-line override. The next CI or <code>rd modal deploy flash prod</code> deploy reverts to <code>us-west</code> and a Qwen floor of 15. Change <code>container_region</code> for <code>PROD</code> in <code>src/rd/modal/flash_scaling.py</code>, and keep <code>proxy_region = "us-west"</code>.
+- [ ] <b>High — Make the Qwen client stop retrying into a full queue.</b> On <code>[503] Exceeds maximum queue size</code>, back off with jitter, and cap the total retry time well below 20 min. Fail over to the next backend when the retries run out, so the retries do not amplify load.
+
+## Alerting
+
+- [ ] <b>High — Page when US Triton heads are 0.</b> Alert when the router reports <code>n_heads = 0</code> for more than 5 min, or when <code>prod-gpu-usw1</code> has 0 GPU nodes, or when Triton pods are Pending for more than 10 min.
+
+<todo checked="false">
+<b>High — Page when model routing to modal is 100% -</b> 
+</todo>
+
+- [x] <b>High — Give Devin's triage the right context.</b> <code>prod-gpu-usw1</code> is the main US GPU cluster. A retirement or scheduled event on a GPU instance must page the on-call engineer.
+- [ ] <b>Medium — Stop immediate replacement of GPU nodes.</b> Suspend <code>ReplaceUnhealthy</code> on the GPU autoscaling groups, and handle retirement notices with a planned drain before the AWS deadline.
+- [ ] <b>Medium — Page on the parse latency alert</b> when it holds for more than 10 min. It fired 40 min before the first page.
+
+---
+
+---
+
+# Appendix: the node fix (20:14–20:26)
+
+1. We copied launch template <code>lt-0b1abe28920f3cad8</code> v1 to a new v2 without the <code>Placement</code> field. The EFA interfaces and the Capacity Block target stayed.
+2. We tried to point the node group at v2 directly. EKS rolled that back, because the autoscaling group kept retrying launches with v1 during the update.
+3. So we ran three steps in order:
+   - Scaled the node group to 0, which stopped the failing launches.
+   - Switched the node group to v2. With no nodes, there was nothing to roll.
+   - Scaled the node group back to 1.
+4. The new instance launched into the Capacity Block and joined at 20:26. The 8 Triton pods were Running at 20:34, and the router sent traffic to usw1 again from 20:33.
+</content>
+</page>
+
+<parent-data-source-schema url="collection://2404a78a-1c87-808c-88f3-000bd2153892">
+The SQLite table definition for this page's parent data source. Use these column names and option values to set this page's properties, create sibling pages, or query the data source.
+These columns are read-only, so don't set them: "Created".
+<sqlite-table>
+CREATE TABLE IF NOT EXISTS "collection://2404a78a-1c87-808c-88f3-000bd2153892" (
+	url TEXT UNIQUE,
+	createdTime TEXT, -- ISO-8601 datetime string, automatically set. This is the canonical time for when the page was created.
+	"date:date:start" TEXT, -- ISO-8601 date or datetime string. Use the expanded property (date:<column_name>:start) to set this value.
+	"date:date:end" TEXT, -- ISO-8601 date or datetime string, can be empty. Must be NULL if the date is a single date, and must be present if the date is a range. Use the expanded property (date:<column_name>:end) to set this value.
+	"date:date:is_datetime" INTEGER, -- 1 if the date is a datetime, 0 if it is a date, NULL defaults to 0. Use the expanded property (date:<column_name>:is_datetime) to set this value.
+	"Internal Doc" TEXT, -- JSON array of page URLs relating to {{collection://2404a78a-1c87-808c-88f3-000bd2153892}} data source, you must "view" {{collection://2404a78a-1c87-808c-88f3-000bd2153892}} to query this column
+	"Tags" TEXT, -- JSON array with zero or more of ["Prod Impact", "Critical", "External"]
+	"Created" TEXT NOT NULL, -- ISO-8601 datetime string, automatically set. This is the canonical time for when the page was created.
+	"Customer Facing Doc" TEXT, -- JSON array of page URLs relating to {{collection://2404a78a-1c87-808c-88f3-000bd2153892}} data source, you must "view" {{collection://2404a78a-1c87-808c-88f3-000bd2153892}} to query this column
+	"Name" TEXT
+)
+</sqlite-table>
+</parent-data-source-schema>

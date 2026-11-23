@@ -1,0 +1,51 @@
+=== THREAD PARENT MESSAGE ===
+From: Calix Huang <calix@mercor.com> (U09F3QHBBT9, external: Mercor)
+Time: 2025-09-18 19:07:34 EDT
+Message TS: 1758236854.730349
+hey guys, dumb question, but when I run extraction on a .pptx or .xlsx, does it extract the content for all the slides and sheets at once? or can I specify which slide / sheet to extract content from?
+
+=== THREAD REPLIES (6 total) ===
+
+--- Reply 1 of 6 ---
+From: Adit <adit@reducto.ai> (U06104FCG8M)
+Time: 2025-09-18 19:10:50 EDT
+Message TS: 1758237050.878699
+We treat each slide or each sheet as its own page
+
+--- Reply 2 of 6 ---
+From: Adit <adit@reducto.ai> (U06104FCG8M)
+Time: 2025-09-18 19:11:15 EDT
+Message TS: 1758237075.408409
+You could either set the page range in your config if you don’t want us to parse/extract the rest of the content altogether
+
+--- Reply 3 of 6 ---
+From: Sid <sid@reducto.ai> (U07RRPB99L7)
+Time: 2025-09-18 19:12:49 EDT
+Message TS: 1758237169.531659
+Quick reference to the page range flag <https://docs.reducto.ai/api-reference/parse#body-advanced-options-page-range|here>!
+
+--- Reply 4 of 6 ---
+From: Calix Huang <calix@mercor.com> (U09F3QHBBT9, external: Mercor)
+Time: 2025-09-18 19:14:03 EDT
+Message TS: 1758237243.764049
+got it, so for selecting specific slides/sheet pages i need the index not the name? any suggestions on finding the index if i only have the name?
+
+--- Reply 5 of 6 ---
+From: Sid <sid@reducto.ai> (U07RRPB99L7)
+Time: 2025-09-18 19:17:47 EDT
+Message TS: 1758237467.152199
+In Python, for example, wrapping with another open source library like the following could work for this use case:
+```from openpyxl import load_workbook
+
+# Load the workbook from a file
+workbook = load_workbook('your_excel_file.xlsx')
+
+# Get a list of all sheet names
+sheet_names = workbook.sheetnames```
+You could then map this to sheet indices which can then be sent to the API!
+
+--- Reply 6 of 6 ---
+From: Calix Huang <calix@mercor.com> (U09F3QHBBT9, external: Mercor)
+Time: 2025-09-18 19:26:27 EDT
+Message TS: 1758237987.409369
+okay sweet

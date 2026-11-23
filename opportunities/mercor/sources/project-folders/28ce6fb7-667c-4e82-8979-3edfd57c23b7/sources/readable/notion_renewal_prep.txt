@@ -1,0 +1,213 @@
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/3e64a78a1c8781d0b7e3c2d3dcd8d27d as of 2026-09-25T02:57:47.749Z:
+<page url="https://app.notion.com/p/3e64a78a1c8781d0b7e3c2d3dcd8d27d" icon="📄">
+<ancestor-path></ancestor-path>
+<properties>
+{"title":"Mercor · Renewal Prep Packet (Sep 2026)"}
+</properties>
+<iconMetadata>{"type":"emoji","emoji":"📄"}</iconMetadata>
+<content>
+<callout icon="📅" color="gray_bg">
+<b>Prepared for Mercor · Renewal prep · Data through Sep 24, 2026.</b> Prepared by Grace Riley, Reducto. Questions before the call: [grace@reducto.ai](mailto:grace@reducto.ai)
+</callout>
+
+## 1. Your usage at a glance
+
+<table fit-page-width="true" header-row="true">
+<tr>
+<td>
+<b>Pages processed, current term</b> (Dec 2025 – Sep 24, 2026)
+</td>
+<td>
+<b>235M</b>
+</td>
+</tr>
+<tr>
+<td>
+Trailing 3 full months (Jun–Aug 2026), monthly average
+</td>
+<td>
+20.1M pages / month
+</td>
+</tr>
+<tr>
+<td>
+September 2026 so far (24 days)
+</td>
+<td>
+22.1M pages · 3.4M jobs
+</td>
+</tr>
+<tr>
+<td>
+Peak month
+</td>
+<td>
+December 2025 · 59.8M pages
+</td>
+</tr>
+<tr>
+<td>
+Endpoint mix
+</td>
+<td>
+Parse ≈ 100%. Extract, Split, Edit: not in production use
+</td>
+</tr>
+</table>
+
+<b>Monthly pages (millions)</b>
+
+| Sep 25 | Oct | Nov | Dec | Jan 26 | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep\* |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1.4 | 1.4 | 4.3 | 59.8 | 4.6 | 10.9 | 8.8 | 41.1 | 27.8 | 32.2 | 13.0 | 15.1 | 22.1 |
+
+\*Sep 2026 is partial (through Sep 24). Volume ramped from \~1.4M pages/month at the start of the relationship to a sustained 13–41M/month in 2026, with large batch spikes in December and April. Average document size in September: \~6.5 pages.
+
+## 2. Your current terms
+
+<table fit-page-width="true">
+<tr>
+<td>
+Plan
+</td>
+<td>
+Growth · Annual Minimum Spend contract (Hosted API / Hybrid VPC)
+</td>
+</tr>
+<tr>
+<td>
+Term start
+</td>
+<td>
+November 30, 2025
+</td>
+</tr>
+<tr>
+<td>
+Renewal date
+</td>
+<td>
+\[Grace to confirm from order form\]
+</td>
+</tr>
+<tr>
+<td>
+Annual minimum commitment
+</td>
+<td>
+\$29,750
+</td>
+</tr>
+<tr>
+<td>
+Pricing model
+</td>
+<td>
+Credit-based (legacy). Rate: \[Grace to confirm from order form\]
+</td>
+</tr>
+<tr>
+<td>
+Billing
+</td>
+<td>
+Usage invoiced in arrears. Invoiced since Jul 2025: \~\$938K, all paid. Last 90 days: \~\$369K
+</td>
+</tr>
+</table>
+
+Your usage has run well above the contracted minimum for the entire term. That is the main thing to work through at renewal: a commitment that reflects actual volume typically unlocks a better effective rate than the current arrangement.
+
+## 3. How Reducto pricing has changed
+
+On September 1, 2026 Reducto moved from <b>credits</b> to <b>price per 1,000 pages</b>.
+
+<b>What this means for you right now: nothing changes.</b> Your current credit-based pricing and discounts stay in place until your renewal. No existing customer pays more in their current term because of this change.
+
+<b>Why we changed it.</b> Under credits, the cost of a page depended on which model ran, which features were enabled, and a multiplier table most customers never wanted to read. The new model is one number per endpoint, quoted per 1,000 pages, with parsing included wherever it happens inside another endpoint.
+
+<b>New list pricing</b> (before any volume or commitment discounts)
+
+<table fit-page-width="true" header-row="true">
+<tr>
+<td>
+Endpoint
+</td>
+<td>
+List price
+</td>
+<td>
+Notes
+</td>
+</tr>
+<tr>
+<td>
+Parse (r-1)
+</td>
+<td>
+\$10 / 1,000 pages
+</td>
+<td>
+Optional add-ons priced separately: raw OCR data, custom prompts, advanced chart extraction
+</td>
+</tr>
+<tr>
+<td>
+Extract
+</td>
+<td>
+\$20 / 1,000 pages
+</td>
+<td>
+Parsing included. Dense extractions (100+ fields/page) may carry a per-field surcharge
+</td>
+</tr>
+<tr>
+<td>
+Deep Extract
+</td>
+<td>
+\$40 / 1,000 pages
+</td>
+<td>
+Parsing included
+</td>
+</tr>
+<tr>
+<td>
+Split / Deep Split
+</td>
+<td>
+\$20 / \$40 per 1,000 pages
+</td>
+<td>
+Parsing included
+</td>
+</tr>
+</table>
+
+<b>How to compare to what you pay today.</b> Take your last few invoices and divide total spend by total pages for the same period. That gives your effective cost per 1,000 pages under the credit model, which is directly comparable to the table above. We will bring this number to the call so we are working from the same figure.
+
+## 4. What has shipped since you signed
+
+<b>r-1 (Parse) — new default parsing model, in preview.</b> r-1 is a single model that handles text, tables, figures, layout, formatting, and grounding in one pass, replacing the multi-stage OCR pipeline. It is more accurate, faster, and lower cost than the pipeline your traffic runs on today. New Parse pipelines default to r-1; existing workloads switch by setting the model version. <b>Your September traffic is still on the legacy parse pipeline</b>, so this is the biggest unrealized gain in your account and worth a short pilot before renewal.
+
+<b>Extract v4 — now the default extraction model.</b> v4 is the current default for standard <code>/extract</code> requests; no <code>extract_model</code> parameter is needed. Extract v2 is deprecated and available by version pin until January 4, 2027. You are not using Extract in production today, but if schema-based extraction is on your roadmap, v4 plus the new parse-inclusive pricing changes the math.
+
+<b>Also relevant:</b> Classify endpoint (document classification, 0.5 credits/page under legacy pricing) and the batch queue for high-volume asynchronous jobs.
+
+## 5. For the call
+
+Please come with rough answers to these; they drive the renewal terms more than anything else.
+
+1. <b>Volume forecast for the next 12 months.</b> Monthly baseline and any known spikes (December and April were 3–4x your typical month).
+2. <b>What is driving the volume?</b> Which workflows or pipelines are in production, and what is planned. This helps us shape the pricing structure, not just the number.
+3. <b>r-1 pilot.</b> Are you open to running a slice of production traffic on r-1 before renewal so we can price on real numbers?
+4. <b>Extract / Split / Classify.</b> Any document types where you are doing structured extraction elsewhere today?
+5. <b>Term length and commitment level.</b> Annual vs multi-year; how much predictability you want in the monthly invoice.
+
+<callout icon="ℹ️" color="gray_bg">
+Sources: Reducto usage metering (pages billed to your organizations), invoice history, contract record, and the September 2026 pricing and model release notes. Figures are as of Sep 24, 2026.
+</callout>
+</content>
+</page>

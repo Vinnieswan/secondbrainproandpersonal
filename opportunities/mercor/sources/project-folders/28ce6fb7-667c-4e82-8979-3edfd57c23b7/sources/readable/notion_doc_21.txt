@@ -1,0 +1,2654 @@
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/3ad4a78a1c878070bf53d67c7ba88e5b as of 2026-11-16T20:30:24.980Z:
+<page url="https://app.notion.com/p/3ad4a78a1c878070bf53d67c7ba88e5b">
+<page-discussions discussion-count="20" url="pageDiscussions://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b">
+<example-discussions>
+<discussion id="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3b64a78a-1c87-806f-860e-de7a6bf53107/3ca4a78a-1c87-806a-a610-001c865d82b3" comment-count="2" resolved="false" type="comment" context="inline" text-context="publicly available">
+<comment id="3ca4a78a-1c87-80ac-b9f2-001db96a19a9" url="https://app.notion.com/p/3ad4a78a1c878070bf53d67c7ba88e5b?d=3ca4a78a1c87806aa610001c865d82b3&amp;pvs=42#3b64a78a1c87806f860ede7a6bf53107" user-url="user://3bfd872b-594c-818f-9589-0002c1f512c9" datetime="2026-08-28T23:14:25.975Z">try to find public data; can’t use customer data<br /><br />(could do synthetic as a last resort)</comment>
+<comment id="3ca4a78a-1c87-8038-aff9-001dd4795b65" url="https://app.notion.com/p/3ad4a78a1c878070bf53d67c7ba88e5b?d=3ca4a78a1c87806aa610001c865d82b3&amp;pvs=42#3b64a78a1c87806f860ede7a6bf53107" user-url="user://3bfd872b-594c-818f-9589-0002c1f512c9" datetime="2026-08-28T23:17:27.838Z">could assign 20 pdfs to each mle to get 200 hand-checked pdfs</comment>
+</discussion>
+<discussion id="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3b64a78a-1c87-80a0-a27c-f7b34d7270e6/3b94a78a-1c87-803b-ae45-001cbc874cf7" comment-count="1" resolved="false" type="comment" context="inline" text-context="e.g. 1 jud...or errors.">
+<comment id="3b94a78a-1c87-8048-951f-001da4ea8854" url="https://app.notion.com/p/3ad4a78a1c878070bf53d67c7ba88e5b?d=3b94a78a1c87803bae45001cbc874cf7&amp;pvs=42#3b64a78a1c8780a0a27cf7b34d7270e6" user-url="user://2dfd872b-594c-8147-bb88-0002f4dbb682/aniruddha@reducto.ai" datetime="2026-08-11T00:29:06.964Z">I think one issue with this is that it may evaluate error severity in the context of just that block instead of the whole page? <br />also not sure how this would work when regions are dropped.</comment>
+</discussion>
+<discussion id="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-80e8-85bf-f06152b73c55/3d74a78a-1c87-8057-bf7e-001cca2d874d" comment-count="2" resolved="false" type="comment" context="inline" text-context="Write inst...ric or UI.">
+<comment id="3d74a78a-1c87-80c7-92dd-001db8a077be" url="https://app.notion.com/p/3ad4a78a1c878070bf53d67c7ba88e5b?d=3d74a78a1c878057bf7e001cca2d874d&amp;pvs=42#3d64a78a1c8780e885bff06152b73c55" user-url="user://395d872b-594c-8188-9667-00027564cdd3" datetime="2026-09-10T19:16:29.017Z">This is the upfront work required to set up trustworthy human labelers</comment>
+<comment id="3d74a78a-1c87-80b2-8948-001dd3291c4b" url="https://app.notion.com/p/3ad4a78a1c878070bf53d67c7ba88e5b?d=3d74a78a1c878057bf7e001cca2d874d&amp;pvs=42#3d64a78a1c8780e885bff06152b73c55" user-url="user://395d872b-594c-8188-9667-00027564cdd3" datetime="2026-09-10T19:16:56.675Z">highest lift</comment>
+</discussion>
+</example-discussions>
+
+</page-discussions>
+
+<ancestor-path>
+<parent-data-source url="collection://3aa4a78a-1c87-80ad-9931-000b6460af8d" name="Product Docs"/>
+<ancestor-2-database url="https://app.notion.com/p/3aa4a78a1c8780599b6ce99019183ce4" title=""/>
+</ancestor-path>
+<properties>
+{"Created by":"user://395d872b-594c-8188-9667-00027564cdd3","Created time":"2026-07-30T19:36:28.063Z","Doc name":"External Parse Benchmark","Last edited by":"user://3bfd872b-594c-818f-9589-0002c1f512c9","Last updated time":"2026-11-16T20:30:24.980Z","url":"https://app.notion.com/p/3ad4a78a1c878070bf53d67c7ba88e5b"}
+</properties>
+<iconMetadata>null</iconMetadata>
+<content>
+<table-of-contents color="gray" />
+
+<b><u>Prev relevant docs</u></b>
+
+<p>
+<mention url="https://app.notion.com/p/3ac4a78a1c8780478ba5e09cf57ce254">Parse Benchmarking Product Doc</mention> 
+</p>
+
+<p>
+<mention url="https://app.notion.com/p/39a4a78a1c878052baafe456be2d020e">Parse Benchmark Project Eval Methodology Audit</mention> 
+</p>
+
+<mention url="https://app.notion.com/p/3a74a78a1c87802da62fe00af6083628">Parse Eval Judge (Rules, Error Categories, and Severity)</mention>  (new judge prompt)
+
+<toggle heading="h2">
+Goal
+
+We will release a public parse benchmark evaluating document-parsing systems on a large, diverse collection of enterprise-relevant documents.
+
+The release will combine:
+
+1. A real-world document corpus benchmark
+2. A rigorous LLM-based evaluation methodology
+3. Human auditing of a representative subset of results
+4. An app that shows parse benchmark results comparing Reducto to various other providers
+5. A reproducible report and evaluation package
+</toggle>
+
+<toggle heading="h2">
+Benchmark
+
+<b>Spec</b>
+
+<ol>
+<li>
+<span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3b64a78a-1c87-806f-860e-de7a6bf53107/3ca4a78a-1c87-80e0-bded-001c43781b33">At least 2,000 </span><span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3b64a78a-1c87-806f-860e-de7a6bf53107/3ca4a78a-1c87-806a-a610-001c865d82b3,discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3b64a78a-1c87-806f-860e-de7a6bf53107/3ca4a78a-1c87-80e0-bded-001c43781b33">publicly available</span><span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3b64a78a-1c87-806f-860e-de7a6bf53107/3ca4a78a-1c87-80e0-bded-001c43781b33"> and reusable, enterprise-relevant pages (across domains like finance, insurance, legal, government, healthcare, etc).</span>
+</li>
+<li>
+Aim for relatively equal distribution across domains: finance, insurance, legal, and health domains (can add to this). 
+</li>
+</ol>
+
+<b>We should reuse and augment the methodology used to construct our internal 10K benchmark:</b>
+
+<ul>
+<li>
+<b>Generate a broad candidate pool, balanced across domains and sources.</b> The internal benchmark used organization-balanced sampling; for a public benchmark, we should instead ensure that no domain, public dataset, organization, or website dominates the corpus.
+</li>
+<li>
+<b>Balance for layout diversity.</b> As with the internal benchmark, we can use page-level layout features and clustering to ensure coverage of simple pages, tables, forms, key-value regions, figures, handwriting, multi-column pages, and other structurally different documents. 
+</li>
+<li>
+<b>Use a VLM to generate document metadata.</b> Tag pages by domain, document type, language, visual quality, layout characteristics, etc. Use this metadata to select a final quota-balanced corpus, with some human auditing of the tags.
+</li>
+<li>
+<b>Add stronger external-benchmark controls.</b> Preserve licensing and provenance, deduplicate documents and rendered pages, and cap pages from individual sources.
+</li>
+</ul>
+</toggle>
+
+<toggle heading="h2">
+Evaluation Approach - justification
+
+<b><u>Evaluation methodology</u></b>
+
+<p>
+We will use an LLM as judge approach, validated by human labelers, to evaluate parse quality. This is the approach that balances extensibility and trustworthiness. With this approach, customers will be able to run the evaluation methodology on their own documents with minimal extra work. 
+</p>
+
+<p>
+The main problem with Parse evals is that ground truth is extremely onerous to collect for documents. Also, ground truth can be subjective, given a particular document can be parsed with all essential information shown in different but equally valid ways. 
+</p>
+
+<b><u>How do we justify this approach?</u></b>
+
+<ol>
+<li>
+The main alternative is deterministic rules that score parse quality. <b>Deterministic rules are extremely easy to game, penalize superficial differences in parsing, and cannot capture all important document elements.  <br /><br /></b>This is the approach that LlamaParse took with their Parse benchmark. They generated ground truth parses by using a combination of LLM parses along with human correction and auditing. They then used these parses to generate deterministic rules for different document / component types and pages. There are many huge problems with this — Ani has deep dived into these problems here —
+
+1. <mention url="https://app.notion.com/p/39a4a78a1c8780d6b904eb3fc95d936c">ParseBench evals</mention>
+2. <mention url="https://app.notion.com/p/3994a78a1c878093bac7f42cad9ec435">Parse Bench examples wise takedown</mention>
+</li>
+<li>
+Frontier models at high reasoning, with calibration through human auditing and careful system prompt construction, can do thorough human reasoning very well. We can validate judge-human agreement with human labelers, and use multi-model setups to generate more robust results and reduce judge variance. 
+</li>
+</ol>
+</toggle>
+
+<toggle heading="h2">
+Judge Setup — ideas and goals
+
+### GOALS
+
+1. <b>ACCURATE JUDGEMENTS </b>
+   1. Qualitative, based on our team’s sampling
+   2. Ranking order compared to Datalab, Extend, and LlamaParse, based on our ML team’s field knowledge
+   3. Alignment with our human data labelers
+2. <b>VARIANCE</b>
+   <ol>
+   <li>
+   <b>Priority to achieve stable numbers / low variance for:</b> 
+
+   1. Number of pages with high severity errors
+   2. Percentages across all error categories
+   3. Percentages and ranking across all providers
+   </li>
+   </ol>
+
+<p />
+
+---
+
+<p />
+
+<b><span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3b64a78a-1c87-8089-8883-d78ac85e7616/3c04a78a-1c87-801d-8e87-001ccd9c105f"><u>Reducing judge variance, increasing reproducibility likelihood </u></span></b>
+
+A single frontier model at high reasoning effort may perform well, but relying on one judgment per page creates two risks:
+
+1. <b>Random variance:</b> the same model may produce different judgments across repeated runs.
+2. <b>Systematic error:</b> the model may consistently misunderstand a page, overlook an error, or apply the rubric incorrectly.
+
+<p />
+
+<b><span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3b64a78a-1c87-808a-af29-e669c017bcda/3b64a78a-1c87-808e-ba1c-001cf8d2e07d">Ideas for how to do this</span></b>
+
+<ol>
+<li>
+<b>Independent reviewer judge(s): </b>A second judge reviews the decisions of the first judge and agrees or corrects them. It reviews the errors that were surfaced per page as well as pages that were judged to have no errors. This could be one second judge or two with separate responsibilities - <span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3b64a78a-1c87-8029-a28a-d51c8aa9a951/3b94a78a-1c87-8075-9a09-001c2c3bba8a">one to double check the clean pages and one to double check the errors. </span>
+</li>
+<li>
+<b>Use judge model(s) from different model families than the initial judge:</b> to reduce systematic bias
+</li>
+<li>
+<b>Run several iterations of the same judge prompt and filter by majority vote on errors</b>
+</li>
+<li>
+<b>Comparative Judge:</b> ML team already has a comparative judge that has GPT determine the best parse when comparing two parses. This is another way to verify leaderboard results. 
+</li>
+<li>
+<b>Split evaluation into multiple judge steps with separate responsibilities: </b><span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3b64a78a-1c87-80a0-a27c-f7b34d7270e6/3b94a78a-1c87-803b-ae45-001cbc874cf7">e.g. 1 judge identifies document components (table, figure, text, etc) and dedicated judges for each document component check for errors.</span> Or 1 judge identifies and categorizes errors, then a 2nd judge looks at each error, double checks it, and assigns severity. \~\~
+</li>
+</ol>
+
+<p />
+
+<b>Other Judge Robustness Tasks</b>
+
+<ol>
+<li>
+Measure variance over judge runs 
+
+1. Run this on the current setup to get a baseline.
+2. Run whatever we decide on as well
+3. <span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3b64a78a-1c87-80e9-820e-dffe0081a72c/3b94a78a-1c87-8098-98c6-001c1b6322b3">? what should target variance be? Needs to be low enough such that people can rerun and reliably get similar results within some margin of error - 1-3%? </span>
+</li>
+<li>
+Figure summary errors methodology
+
+<ol>
+<li>
+Detail: The current method of classifying figure precision errors works well, but we should add low vs high severity categories for it. The figure recall measure seems fairly unreliable since there is no ground truth for figure summaries. So this needs to be defined better or thrown away for a different category/metric. Figure summary precision ideally shouldn’t be the only figure summary error metric because it does not account for the failure mode where some providers give very little information about figures versus others do but might miss one small detail. 
+</li>
+<li>
+Also, eval: are we capturing figure errors for non-bounding box providers well enough? P1, not P0
+</li>
+</ol>
+</li>
+</ol>
+</toggle>
+
+<toggle heading="h2">
+<b>Human Validation</b>
+
+<ul>
+<li>
+Human labels are necessary to validate judge trustworthiness. High human x judge agreement will make our evaluation defensible to the public. We don’t need them to label every example; a meaningful subset should be fine — e.g. all errors across 1k pages out of a 3k page corpus.
+</li>
+<li>
+<b>Plan:</b> 
+
+<ul>
+<li>
+<b>Precision validation:</b> Humans label a meaningful subset of the parse evaluations — they should get a list of errors and descriptions of errors, and decide if they agree with the assigned error category and severity. 
+</li>
+<li>
+<b>Recall validation: </b>It doesn’t make much sense to use human data labelers for this, since it is difficult to get good results on a very open-ended task like identifying if there are any errors in document parses. 
+</li>
+</ul>
+</li>
+</ul>
+
+<b>External Data Labeling Vendor - No</b>
+
+We will not use Micro1, Mercor, or similar for a <b>fully managed process, including a 3P benchmark</b>. Why?
+
+<ol>
+<li>
+We already have several external 3P benchmarks/evaluations and the marginal impact of one more is low in terms of marketing and driving sales. 
+</li>
+<li>
+We want to release this as a fast follow after FPP launches in GA; there’s not enough time to engage with an external vendor given the iterations it takes.
+</li>
+<li>
+We can still use human data labelers to validate our evaluation methodology, using our own infra or contractors. 
+</li>
+</ol>
+
+<p>
+comment: we do not do anything if the two parses have made the exact same mistake 
+</p>
+
+### Labeling Plan
+
+<b>Task </b>
+
+<ol>
+<li>
+200 - 500 pages; a representative sample based on the overall benchmark set. 
+</li>
+<li>
+Use our current most up-to-date parse judge setup to generate errors. 
+</li>
+<li>
+<b>Task:</b> 
+
+<ol>
+<li>
+The labeler is given a bounding box, the associated full page, the actual parser output, and the proposed error description and category. They first determine whether the proposed error is real, then label agreement with the proposed category. Hide the judge-generated severity and any wording in the description or reasoning that reveals it. 
+</li>
+<li>
+If they disagree with the error category, they must provide the alternative error category they think fits or if there is no error. They must provide a rationale if they disagree with the given label. 
+</li>
+<li>
+For a confirmed error, the labeler independently selects severity: low or high, with an unsure option for cases requiring adjudication. Compare this human rating with the hidden judge rating afterward. If the labeler selects no error, leave severity unassigned. 
+</li>
+</ol>
+</li>
+<li>
+<b><span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-806a-8f87-edacab6be53a/3dc4a78a-1c87-80a7-ad02-001c2103ed81">Instructions to provide to label:</span></b><span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-806a-8f87-edacab6be53a/3dc4a78a-1c87-80a7-ad02-001c2103ed81"> Include category definitions, severity definitions, worked examples, and explicit precedence rules for overlapping categories. For example, a wrong value within an otherwise intact table cell is </span><span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-806a-8f87-edacab6be53a/3dc4a78a-1c87-80a7-ad02-001c2103ed81"><code>table_content</code></span><span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-806a-8f87-edacab6be53a/3dc4a78a-1c87-80a7-ad02-001c2103ed81">, rather than generic </span><span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-806a-8f87-edacab6be53a/3dc4a78a-1c87-80a7-ad02-001c2103ed81"><code>text_corruption</code></span><span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-806a-8f87-edacab6be53a/3dc4a78a-1c87-80a7-ad02-001c2103ed81">; incorrect row/column/header relationships are </span><span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-806a-8f87-edacab6be53a/3dc4a78a-1c87-80a7-ad02-001c2103ed81"><code>table_structure</code></span><span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-806a-8f87-edacab6be53a/3dc4a78a-1c87-80a7-ad02-001c2103ed81">. Use the most specific applicable category and do not count the same issue twice. Provide these general rules without exposing the judge's severity for the finding being reviewed. </span>
+</li>
+</ol>
+
+<b>How we will use these results:</b>
+
+<ul>
+<li>
+External defense of judge setup — we will publish these results as a way to validate our judge setup. <b><span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-8042-99f5-c0f60daaef12/3d64a78a-1c87-80ee-84fb-001c7b7106d6">Goal to achieve > 95% alignment.</span></b><b> </b>
+
+- Measure alignment on high pages —> <b>definitely goal > 95% </b>
+- Measure alignment on error categories per page
+- Measure alignment on error categories x severity per page <b>fine goal > 80%</b>
+</li>
+<li>
+Internal calibration of judge setup — use the human labels to calibrate judge behavior. 
+</li>
+</ul>
+
+<p />
+
+<b>Human Labeling Process Steps</b>
+
+1. <b><span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-805f-82aa-cc148c0415da/3d74a78a-1c87-80b2-9dc2-001c806e12c1">Recruit participants</span></b><span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-805f-82aa-cc148c0415da/3d74a78a-1c87-80b2-9dc2-001c806e12c1"> — define required document literacy, language ability, and expected time commitment.</span>
+2. <b><span color="yellow_bg" discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-8017-af0c-df180905667e/3d74a78a-1c87-8057-bf7e-001cca2d874d">Write instructions and examples</span></b><span color="yellow_bg" discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-8017-af0c-df180905667e/3d74a78a-1c87-8057-bf7e-001cca2d874d"> — include category definitions, severity rules, edge cases, and positive/negative examples.</span>
+3. <b><span color="yellow_bg" discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-800c-a631-d9ea37f4d210/3d74a78a-1c87-8057-bf7e-001cca2d874d">Build the labeling interface</span></b><span color="yellow_bg" discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-800c-a631-d9ea37f4d210/3d74a78a-1c87-8057-bf7e-001cca2d874d"> — randomize tasks and hide provider identity, the judge's severity, and any severity-revealing rationale. Show the proposed category for agreement/correction. Keep other reviewers' answers hidden until independent reviews are complete.</span>
+4. <b><span color="yellow_bg" discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-808f-ad54-c069e0e34099/3d74a78a-1c87-8057-bf7e-001cca2d874d">Create a gold-standard set</span></b><span color="yellow_bg" discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-808f-ad54-c069e0e34099/3d74a78a-1c87-8057-bf7e-001cca2d874d"> — internally adjudicated examples used for qualification and quality checks.</span>
+5. <b><span color="yellow_bg" discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-80fe-9ef1-e7b0c2ee4803/3d74a78a-1c87-8057-bf7e-001cca2d874d">Run a qualification/calibration exercise</span></b><span color="yellow_bg" discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-80fe-9ef1-e7b0c2ee4803/3d74a78a-1c87-8057-bf7e-001cca2d874d"> — filter out low-quality participants and explain mistakes before live labeling.</span>
+6. <b><span color="yellow_bg" discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-80e8-85bf-f06152b73c55/3d74a78a-1c87-8057-bf7e-001cca2d874d">Pilot the campaign</span></b><span color="yellow_bg" discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-80e8-85bf-f06152b73c55/3d74a78a-1c87-8057-bf7e-001cca2d874d"> — run 20–50 examples, inspect disagreements, and revise the rubric or UI.</span>
+7. <b><span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-80c4-9196-cbda324e63fa/3d74a78a-1c87-8007-b6c9-001cf57a5adc">Launch with overlapping labels</span></b><span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-80c4-9196-cbda324e63fa/3d74a78a-1c87-8007-b6c9-001cf57a5adc"> — assign 2–3 independent labelers to a meaningful subset of the same findings to measure agreement between humans. Retain individual labels before adjudication. The exact overlap percentage and allocation of two versus three reviewers remain to be confirmed based on quality requirements and vendor pricing.</span>
+8. <b><span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-8089-a61b-eba2ee3c29eb/3d74a78a-1c87-8007-b6c9-001cf57a5adc">Monitor quality during labeling</span></b><span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-8089-a61b-eba2ee3c29eb/3d74a78a-1c87-8007-b6c9-001cf57a5adc"> — use hidden gold questions, agreement rates, suspicious completion speeds, and periodic feedback.</span>
+9. <b><span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-800e-96aa-c410af98736e/3d74a78a-1c87-8007-b6c9-001cf57a5adc">Clean and audit the final dataset</span></b><span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-800e-96aa-c410af98736e/3d74a78a-1c87-8007-b6c9-001cf57a5adc"> — remove invalid submissions and confirm sample coverage.</span>
+10. <b><span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-8035-a0af-c4fa8c5e0014/3d74a78a-1c87-8007-b6c9-001cf57a5adc">Analyze results</span></b><span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d64a78a-1c87-8035-a0af-c4fa8c5e0014/3d74a78a-1c87-8007-b6c9-001cf57a5adc"> — compare independently assigned human severity with the judge's stored severity, and report category agreement separately. Report human–human agreement on the overlapping subset before adjudication, plus human–judge agreement overall and by category, severity, domain, provider, and page type, ideally with confidence intervals. </span>
+</toggle>
+
+<toggle heading="h2">
+Timeline
+
+<b>Aug 31 </b>week: Curate a preliminary dataset of 100 pages by Wednesday EoD, dataset of 300 pages EoW, go through parsebench.reducto.ai, get a feel for the data, estimate COGS. Do a small run on the 100 page dataset.
+
+<b>Sept 7</b> week: Experiment with judge set-up, play with different judges/model providers
+
+<b>Sept 14 </b>week: Get people to review data
+
+<p>
+<b>Sep 21: </b>Have the data all ideally done by Monday EoD. Spend the rest of the week ironing out little bits of “why is this this way?”, potentially re-running stuff, and 
+
+<b>Sept 25</b>: Benchmark set frozen, competitors run, etc.
+</p>
+
+<b>Deliverable</b>: Repo, HuggingFace, blog post (justify our approach), maybe paper?
+</toggle>
+
+<toggle heading="h2">
+Todos
+
+<ol>
+<li>
+Data collection strategy and benchmark curation
+</li>
+<li>
+Audit current judge. It should be aligned with the comparative judge.
+
+1. Look into rubric
+</li>
+<li>
+Figure summary judge [improvement](/p/3ad4a78a1c878070bf53d67c7ba88e5b?pvs=25#3b64a78a1c878079a82cfc6a3908d1a7) 
+</li>
+<li>
+Determine + experiment with judge methodology for external benchmark. 
+
+1. Goal to be as accurate as possible as consistently as possible (reduce variance).
+</li>
+<li>
+Human labeling validation 
+</li>
+</ol>
+
+<p />
+</toggle>
+
+<toggle heading="h2">
+\[WIP\] things to eventually publish
+
+- justify why we decided on a specific judge model, why certain models, despite being very good, are not good at this particular task, e.g. gemini models.
+</toggle>
+
+<p />
+
+## Cross-linked docs
+
+<mention url="https://app.notion.com/p/3a74a78a1c87802da62fe00af6083628">Parse Eval Judge (Rules, Error Categories, and Severity)</mention> (new judge)
+
+<p>
+<mention url="https://app.notion.com/p/3cd4a78a1c878065b471f773049b6c2f">notes about Parsebench from Ani</mention> 
+</p>
+
+<p>
+<mention url="https://app.notion.com/p/3824a78a1c8780d4a6adfdd00453011c">V2-dataset generation</mention> 
+</p>
+
+<toggle heading="h3">
+Notes from SE standup
+
+<ul>
+<li>
+What categories of data do our customers care about? Or rather, what specific type of documents do you see in these domains? Handwriting? Tables? Charts? Papers? Contracts? 
+
+<ul>
+<li>
+Healthcare/medical
+</li>
+<li>
+Legal
+</li>
+<li>
+Finance
+</li>
+<li>
+Insurance
+</li>
+<li>
+Engineering or architecture
+</li>
+<li>
+Nikil: UBS wanted a subset of 150-200 docs. Healthcare (referrals, claims). Finance (invoices, bills, payroll - line items - 1000+ rows across multiple pages (merge tables)).
+</li>
+<li>
+Legal: claim summaries, depositions, case documents (they have public docs), change tracking. 
+</li>
+<li>
+Asking Devin to generate/find public documents. Customers will say things like “here’s are the types of documents we generate,” and they can get public data.
+</li>
+</ul>
+</li>
+</ul>
+
+<p />
+</toggle>
+
+### GOALS FOR JUDGE SETUP
+
+March forward on…
+
+1. <b>ACCURATE JUDGEMENTS </b>
+   1. Qualitative, based on our team’s sampling
+   2. Ranking order compared to Datalab, Extend, and LlamaParse, based on our ML team’s field knowledge
+   3. Alignment with our human data labelers
+2. <b>VARIANCE</b>
+   <ol>
+   <li>
+   <b>Priority to achieve stable numbers / low variance for:</b> 
+
+   1. Number of pages with high severity errors
+   2. Percentages across all error categories
+   3. Percentages and ranking across all providers
+   </li>
+   </ol>
+
+<i>can we test with the judge setup on the current internal parsebench?</i>
+
+<p />
+
+# Meetings
+
+<toggle heading="h3">
+Weds Sept 2
+
+<ul>
+<li>
+We should measure alignment as
+
+1. top level metric errors - high and low
+2. for every given page, are we flagging the same errors?
+</li>
+<li>
+Benchmark distribution 
+
+<ul>
+<li>
+Layout blocks: table, text, etc 
+</li>
+<li>
+Domain blocks: healthcare, finance, etc… 
+</li>
+<li>
+Aim for 30% non-English 
+</li>
+</ul>
+</li>
+<li>
+Look into flipping the rubric so that we look at “high” errors first and then “low” errors; if none, then pass. 
+</li>
+</ul>
+
+<p />
+</toggle>
+
+<toggle heading="h3">
+Friday Sept 4
+
+#### What has been done:
+
+<ul>
+<li>
+Got a bit distracted with measuring competitors on Extract
+
+<ul>
+<li>
+Also DataLab did something to Extract because the W-2s now no longer fail (ie. doesn’t repeat needlessly), so the cost comes down (\$19.35 → \~\$4). 
+</li>
+</ul>
+
+<toggle>
+Also retried another hard table, and the cost went from 14 cents to 6 cents white the mistakes were the \~same (over-extraction). There’s no [documentation of this in their changelog](https://documentation.datalab.to/platform/changelog).
+
+28 line\_items both times, 123 predicted leaves both times, 9 then 10 of 12 gold leaves exact
+</toggle>
+</li>
+<li>
+Looked into flipping rubric (leading with high/low classification and then select a category); won’t implement because I’d have to duplicate all the categories and severity doesn’t make a lot of sense without a category. Makes more sense intuitively to me if we pick the category of the error, and then the severity. Also they model sees “high” first (if we go from high → low → none) if we flip rubric.
+</li>
+<li>
+Added a judge second pass (GPT-5.6-Sol) and we end up flagging more things as high than before. \<10% of flags get dropped. 
+
+- Sometimes I end up arguing with Claude about why an error is not high (trying to understand why certain things get flagged, and Claude always thinks that typos are very bad)
+</li>
+<li>
+Researched competitor benchmarks:
+
+<toggle>
+SurgeAI et al.<br />olmOCR
+
+<image source="notion-file-block://3d14a78a-1c87-8091-b332-d1c294d642d7/6409b20b-2c21-42db-b14c-85f4a7e2fc48?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=image.png" />
+
+<image source="notion-file-block://3d14a78a-1c87-80fc-87ec-c053df656b3d/11fb7297-7258-4910-8fa1-0311c4d966a1?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=image.png">
+SurgeAI GDP.PDF
+</image>
+
+OmniDoc Bench
+
+<image source="notion-file-block://3d14a78a-1c87-8023-b79d-ed35221d3f47/b2282296-199d-4ce4-ad07-0d25950f058e?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=image.png" />
+
+<image source="notion-file-block://3d14a78a-1c87-804b-b5b1-c3f9901b5d8d/b46ae7c9-eb77-4691-964e-7d66e7871ea0?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=9649b066-a0e6-43c4-b864-407ebe09740a.png" />
+</toggle>
+</li>
+<li>
+COGS estimate for final benchmark:
+
+<ul>
+<li>
+About \$0.08-\$0.11 per page for judging. So across 4 providers, it would be roughly \$800-\$1000 if we run it once with gpt-5.6-xhigh (flex). 
+</li>
+<li>
+From the 169 page set:
+</li>
+</ul>
+
+<image source="notion-file-block://3d14a78a-1c87-8051-84ce-f8e2603e9f88/3b7a3210-fae8-4025-b98d-1d13fd376d0f?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=image.png" />
+
+- Scaling to 2,000 pages, the competitor parses would be roughly \$8 for Mistral, \~\$20 for Datalab, and \$25 for LlamaParse.
+</li>
+</ul>
+
+#### Up for discussion / to-do:
+
+<ul>
+<li>
+Run ensemble judging. Run Claude Opus 5 (or maybe it’s quite blind?), Gemini. 
+
+- Variance should be relatively low
+</li>
+<li>
+We should have two matrices
+
+- Inter-judge / intra-judge agreement
+- Breakdown of proportions
+</li>
+<li>
+Tweak rubric more — I think it’s very hard to define what is an “irrecoverable” error
+</li>
+<li>
+Benchmark breakdown target (these categories can overlap)
+
+- Industries (each an even 12.5% → \~250 pages other than the last two)
+  - Healthcare
+    - FDA filings, EoB explanations, referrals (might be hard to find, can supplement with FDA documents and clinical trial protocols)
+  - Finance
+    - Invoices, SEC filings, taxes, bank statements
+  - Insurance
+    - Invoices, contracts, claims, policies
+  - Legal
+    - Depositions, case documents (court listener), change tracking
+  - Construction and manufacturing
+    - Technical reports, figures, detailed drawings.
+  - STEM/Research
+    - CC-BY licensed ArXiv papers, PubMed papers
+  - Government / <span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d14a78a-1c87-8010-940b-f57cf551e346/3d14a78a-1c87-80fd-85f8-001c584d2885">regulatory</span> (also includes schedules etc.)
+    - Government announcements, military procurement guidelines, txes
+  - Retail (7.5%)
+    - Receipts, packing lists
+  - Historical data (5%)
+    - Newspapers from [Chronicling America](https://www.loc.gov/newspapers/collections/), very old census data, very old bank accounting from archive.org
+- Document subsets:
+  - Simple pages (35%?)
+  - Charts & figures (10%)
+  - Tables (25%)
+  - Hand-writing (15%)
+  - Chemical formula, code\_snippets, equations? (5%)
+  - <s>Noisy pages (artificially add noise, rotation, compression, etc.) - 5-10%?</s>
+- Multilingual (15%)
+  - LlamaIndex ParseBench is only 3%; others do not state
+  - Multilingual could be from historic newspapers, government statistics, and regulatory announcements/instructions
+    <ul>
+    <li>
+    Would likely follow document subset and not industry as tightly perhaps
+    </li>
+    <li>
+    Chinese, Arabic, Spanish 
+    </li>
+    </ul>
+
+<b>Metrics to track</b>
+
+- Inter-judge variance
+- Intra-judge variance
+- Judge accuracy (do we agree with error categories? do we agree with severity?)
+</li>
+<li>
+<i><b>Make sure that we canary string the benchmark so it doesn’t get trained on, at least legally it’s not supposed to get trained on</b></i>
+</li>
+</ul>
+
+<b>TODOS</b>
+
+<ol>
+<li>
+Claude, Gemini, GPT judge models + variance testing 
+</li>
+<li>
+Set up human labeling plan 
+</li>
+</ol>
+</toggle>
+
+<toggle heading="h2">
+Tuesday, Sept 8
+
+- Part I of the dataset:
+
+<b>v1.0 of the dataset vs. the targets (2026-09-04, 181 pages, 55 documents)</b>
+
+Each page is assigned to one industry by source, so the Pages column sums to 100%. Document subsets are multi-label, so a row can exceed 100%. Row percentages in the subset columns are within that industry. Noisy pages, code, and chemistry are all zero and omitted. Form-grid pages are counted under Tables.
+
+| Industry | Pages | Simple | Charts/figs | Tables | Handwriting | Equations | Multilingual |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Government | 55 (30.4%) | 6 (11%) | 5 (9%) | 48 (87%) | 0 | 0 | 32 (58%) |
+| Healthcare | 31 (17.1%) | 5 (16%) | 5 (16%) | 22 (71%) | 0 | 0 | 0 |
+| STEM/Research | 28 (15.5%) | 4 (14%) | 9 (32%) | 9 (32%) | 0 | 17 (61%) | 0 |
+| Finance | 23 (12.7%) | 5 (22%) | 1 (4%) | 19 (83%) | 1 (4%) | 0 | 0 |
+| Legal | 18 (9.9%) | 9 (50%) | 0 | 6 (33%) | 3 (17%) | 0 | 0 |
+| Construction/mfg | 11 (6.1%) | 5 (45%) | 6 (55%) | 1 (9%) | 2 (18%) | 3 (27%) | 0 |
+| Historical | 10 (5.5%) | 4 (40%) | 0 | 3 (30%) | 5 (50%) | 0 | 2 (20%) |
+| Retail | 5 (2.8%) | 1 (20%) | 0 | 4 (80%) | 2 (40%) | 0 | 0 |
+| Insurance | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| All | 181 | 39 (21.5%) | 26 (14.4%) | 112 (61.9%) | 13 (7.2%) | 20 (11.0%) | 34 (18.8%) |
+
+- Industry mapping: Healthcare = CDC MMWR, Drugs@FDA labels, FDA 510(k). Finance = SEC exhibits, IRS 990s, IRS W-2 and Pub 4491-X, bankruptcy financial exhibits from RECAP. Legal = CUAD contracts, handwritten RECAP complaints. Construction/mfg = NASA technical reports. STEM = arXiv and PMC. Government = EUR-Lex, Bundestag, Canada Gazette, FEC paper filings, House and Senate disbursement reports, Japan/Korea/Taiwan statistical reports. Historical = 1900 census wage tables, Chronicling America front pages, NLM 19th-century medical manuscripts. Retail = invoice and receiving-log exhibits from RECAP.
+- Gaps vs. targets: insurance is empty, retail is at a third of target, handwriting is at half target, simple pages are under target, and tables are more than double target. Equations only appear in STEM and NASA, and multilingual is almost entirely government publications, both of which are expected.
+- Pair-wise comparison; resample 722 pairs 5000 times.
+  - <span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d54a78a-1c87-80f6-acfc-f3b6a5f15116/3d54a78a-1c87-80f7-97cb-001c32be029e">Not necessarily a great metric</span>
+
+<image source="notion-file-block://3d54a78a-1c87-8075-a09c-eb0a6a141e42/fd14de55-7223-4d2d-8de6-9f720c2020da?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=image.png" />
+
+<image source="notion-file-block://3d54a78a-1c87-80a2-912e-d2ee0b0098a5/506f2814-6680-4d8f-b45b-ff8a924d53c1?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=image.png" />
+
+- Interesting that Jaccard is way lower for DataLab (J(A, B) = \|A ∩ B\| / \|A ∪ B\|)
+  - This number is lower because it doesn’t take into account the pages that aren’t flagged
+
+<image source="notion-file-block://3d54a78a-1c87-8096-adcb-d9a94010e992/0c040f09-49e7-4728-bf55-af392400338c?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=image.png" />
+
+- Part II of the dataset (200 pages, according to the breakdown)
+
+<b>Dataset v1.1 vs. the targets (2026-09-08, 200 pages, 153 documents, at most two pages per document)</b>
+
+Each page is assigned to one industry, so the Pages column sums to 100%. Document subsets are multi-label, so a row can exceed 100%; row percentages in the subset columns are within that industry. Form-grid pages are counted under Tables. Targets: industries 12.5% each (retail 7.5%, historical 5%); simple 35%, charts 10%, tables 25%, handwriting 15%, equations 5%.
+
+| Industry | Pages | Simple | Charts/figs | Tables | Handwriting | Equations | Multilingual |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Healthcare | 25 (12.5%) | 9 (36%) | 3 (12%) | 13 (52%) | 1 (4%) | 0 | 0 |
+| Finance | 25 (12.5%) | 11 (44%) | 0 | 13 (52%) | 3 (12%) | 0 | 0 |
+| Insurance | 25 (12.5%) | 10 (40%) | 0 | 7 (28%) | 1 (4%) | 0 | 0 |
+| Legal | 25 (12.5%) | 9 (36%) | 0 | 11 (44%) | 11 (44%) | 0 | 0 |
+| Construction/mfg | 25 (12.5%) | 14 (56%) | 11 (44%) | 1 (4%) | 2 (8%) | 7 (28%) | 0 |
+| STEM/Research | 25 (12.5%) | 2 (8%) | 15 (60%) | 10 (40%) | 0 | 12 (48%) | 0 |
+| Government | 25 (12.5%) | 3 (12%) | 2 (8%) | 22 (88%) | 4 (16%) | 0 | 0 |
+| Retail | 15 (7.5%) | 3 (20%) | 0 | 13 (87%) | 2 (13%) | 0 | 0 |
+| Historical | 10 (5.0%) | 0 | 0 | 2 (20%) | 6 (60%) | 0 | 0 |
+| All | 200 | 61 (30.5%) | 31 (15.5%) | 92 (46.0%) | 30 (15.0%) | 19 (9.5%) | 0 |
+
+<ul>
+<li>
+<span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d54a78a-1c87-808a-b970-e10d48f46205/3d54a78a-1c87-8094-b8dc-001c2e86a28d">Gemini 3.7 Flash (high) is kinda blind. Does things like the publication year is 2021 not 2025 (when it’s clearly 2025).</span>
+</li>
+<li>
+Variance comparisons across judge:
+
+- Jacquard
+
+<image source="notion-file-block://3d54a78a-1c87-8075-895d-df4d2c4d0f01/87226826-4ecf-4703-b24c-28ad5c811976?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=image.png" />
+
+- Pairwise comparison
+
+<image source="notion-file-block://3d54a78a-1c87-80c7-a617-df8fcc94dfd9/f9b53fbc-a8ed-45c4-a224-5cadc9b9214f?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=image.png" />
+</li>
+<li>
+Variance across different GPT-5.6 runs:
+
+- Jacquard
+
+<image source="notion-file-block://3d54a78a-1c87-80c6-8758-f6572098dd05/d21c14b0-8873-455e-acb5-9e00609de716?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=image.png" />
+</li>
+<li>
+<b>v1.1 results.</b> We parsed the 200 pages with five parsers and had three judge models grade every parse with the same rubric (pilot-v2.1). The numbers cover the <b>198</b> pages that all five parsers managed to parse. 
+</li>
+</ul>
+
+Two numbers per cell: the share of pages where the judge found at least one serious (high-severity) error, then the share of pages with no error at all.
+
+| Parser | gpt-5.6-sol (serious / clean pages) | gemini-3.7-flash | claude-opus-5 |
+| --- | --- | --- | --- |
+| Reducto R-1, 600 dpi (highres) | 25% / 62% | 27% / 59% | 18% / 62% |
+| Reducto R-1, 288 dpi (offline) | 28% / 60% | 34% / 53% | 20% / 57% |
+| Datalab | 30% / 47% | 25% / 59% | 14% / 55% |
+| LlamaParse | 28% / 39% | 24% / 52% | 18% / 42% |
+| Mistral | 47% / 39% | 41% / 41% | 33% / 39% |
+
+Rendering at 600 dpi instead of 288 dpi makes R-1 better under all three judges. The default was 288 dpi. We pass the PDF to other providers; unclear how they downsample/compress.
+
+On serious errors the judges disagree about who is best: gpt says R-1 highres, Gemini says LlamaParse and Datalab by a hair, Opus says Datalab clearly. Mistral is last on every measure with every judge.
+
+- <b>How often do the judges agree?</b> For each of the 997 parses (198 pages times 5 parsers, minus the few that failed), each judge made one yes/no call: does this parse have a serious error? We compared judges two at a time and counted how often their calls matched. For the uncertainty range we redrew the 997 parses at random 5000 times and recomputed the match rate each time.
+
+| Judge pair | Calls that match | Likely range | Agreement beyond chance (kappa, 1 = perfect) |
+| --- | --- | --- | --- |
+| gpt vs gemini | 83% | 81% to 85% | 0.61 |
+| gpt vs opus | 85% | 83% to 87% | 0.62 |
+| gemini vs opus | 86% | 83% to 88% | 0.62 |
+
+The judges agree most on the two R-1 parsers (86% to 89% of calls match) and least on Datalab (78% to 84%). When only one judge sees a serious error it is almost always the stricter one: gpt flags a parse Opus lets pass 131 times, the reverse happens 19 times; Gemini over Opus is 122 to 23. gpt and Gemini are about equally strict (91 vs 78). Across all three: on 60% of parses nobody found a serious error, on 17% all three did, on the remaining 23% they split.
+
+<ul>
+<li>
+<b>Do they flag the same pages? (Jaccard)</b> This looks only at the parses that at least one of the two judges flagged, and asks what share of those both flagged. It ignores parses nobody flagged, so it is stricter than the match rate above. 
+</li>
+</ul>
+
+<image source="notion-file-block://3d54a78a-1c87-8036-82d0-fd22a45c663b/e2e896a8-3bef-46b7-8140-8921768ea805?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=image.png" />
+
+<ul>
+<li>
+Try: 
+
+- <i>Look into failure cases — why aren’t we first?</i>
+  - Failure at parsing handwriting
+  - Failure to handle tables with blanks—it somehow can’t count the tables correctly
+- Opus as reviewer judge
+- <span discussion-urls="discussion://3ad4a78a-1c87-8070-bf53-d67c7ba88e5b/3d54a78a-1c87-8099-b4e4-dc1004229316/3dc4a78a-1c87-8074-bf4a-001ccfc7b5a4">Only take ones where they both agree with errors</span>
+- Look more into variance measurements
+- low priority: third judge? Astra?
+</li>
+</ul>
+</toggle>
+
+<toggle heading="h2">
+Tues, Sept 15
+
+<ul>
+<li>
+If we want to start labeling data now—could ask people to start labeling the existing 200 samples with judging. 
+</li>
+<li>
+Moved to [https://parsebench-internal.reducto.ai/](https://parsebench-internal.reducto.ai/)
+</li>
+<li>
+Potentially going back to v1 judge?
+
+<ul>
+<li>
+v1 has different categories than v2 though…
+</li>
+<li>
+v1 has like a \~50% flip rate on whether errors are caught
+</li>
+<li>
+Jaccard might be a bad metric here because it only looks at pages that were flagged, and we have very low numbers of “high” flags in v1 
+
+<image source="notion-file-block://3dc4a78a-1c87-80a3-92d2-c8332a477a6f/0cce527e-55d0-477f-a47a-1a0e701c7047?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=image.png" />
+</li>
+</ul>
+</li>
+<li>
+Verbose figure summary judging currently isn’t good (prefers short summaries that omit things)
+</li>
+<li>
+Comparative judging?
+</li>
+<li>
+Maybe try multi-pass judging for recall
+
+- Could get rid of categories
+  <ul>
+  <li>
+  “if there’s an error, output a short description”
+  </li>
+  <li>
+  low / high 
+  </li>
+  </ul>
+- m Union of n runs
+</li>
+<li>
+Highest priority: reduce variance
+</li>
+</ul>
+
+<b>Archana x Palak</b>
+
+<ul>
+<li>
+Select data vendor this week
+</li>
+<li>
+Labeling blocked on choosing a judge prompt 
+</li>
+<li>
+Check: 
+
+<ul>
+<li>
+Label only English samples 
+</li>
+<li>
+Anything else from the labeling plan 
+</li>
+</ul>
+</li>
+</ul>
+
+<b>Notes</b>
+
+<ul>
+<li>
+worry about leaking too much IP 
+</li>
+<li>
+<b>judge prompt: try just low and high </b>
+</li>
+</ul>
+</toggle>
+
+<toggle heading="h2">
+Thurs, Sept 17
+
+- Comparative judge definitely makes it harder to hillclimb. Score is less interpretable. Seems more accurate and less nitpicky. Could miss things, but we can just run it 3 times and aggregate scores?
+  - Running the <code>rate out of 10</code> comparative judge for 3 times with GPT-6-xhigh catches \~all the errors, the 4th run doesn’t find anything new. Could get away with 2 times too probably
+  - Sometimes more runs means that it finds errors that aren’t there
+- Stack-ranking seems to preserve the rankings from comparative; the prompt is almost exactly the same except I ask the model to “Rank each parse from best (perfect extraction) to worst (completely wrong or empty), with 0 as the best.”
+  - Pairwise disagreement of 3.25% in stack-ranking with GPT-6-xhigh, Fable is at 10.53%
+    - Disagreement of 17-19% between Astra-xhigh and Fable-5.1-xhigh, depending on which runs you pick
+    - Strict reversal (which excludes tie → not-tie), is 1.64% (Astra), 1.92% (Fable), and 7.12% (between Astra and Fable)
+- Re: handwriting in legal
+  - We don’t have visibility into what Harvey uses us for; current speculation is mostly text; handwriting would be in signatures
+    - Going through their public benchmarks (they have 3)
+  - Complaints can be filed via handwriting (probably a tiny %)
+  - About 16% of Federal civil cases are prisoner pro se cases, estimated 50-80% are handwritten because they don’t have access to a computer
+- Flagging that we’re [running behind schedule](/p/3ad4a78a1c878070bf53d67c7ba88e5b?pvs=25#3b64a78a1c87809d9ad4e9712d1d8426), mostly because I was sick and out for an entire week. We’re one week out from Tulum. Target getting it done week of Oct 5th instead?
+  - Atlas is launching at the end of October, so we should try to announce before then
+- Upcoming:
+  - MLEs are all going to rank parses for an hour on Friday afternoon
+  - Meeting next Thursday moved to 3:30 pm?
+  - Scale up dataset. Thoughts on synthetic?
+
+<p />
+
+Archana Notes
+
+<ul>
+<li>
+Comparative judge 
+
+<ul>
+<li>
+change to pairwise comparative judge always against reducto 
+</li>
+</ul>
+</li>
+<li>
+Human labeling
+</li>
+</ul>
+</toggle>
+
+<toggle heading="h2">
+<date start="2026-09-22" /> 
+
+- Removing categories and using high/low flagged about as many cases as v2 diagnostic judge (\~33 pages with high errors)
+  - I did get the flag rate down to \~24 pages by moving high/low severity out of the diagnostic prompt, and stipulating that an error was only “high” if it was irrecoverable
+    - Still overflags sometimes + not super consistent across parses
+      <ul>
+      <li>
+      Going to try passing in <i>all</i> the parses and asking it to do 
+      </li>
+      </ul>
+
+<toggle>
+Exact pairwise human agreement is really bad without judge hints! We’re barely better than random at n=74 (51% for exact, 81% for compatible). For comparison, Astra vs. Fable is at 87% exact.
+
+<toggle>
+Main driver:  Tie mismatches (we tie when Astra picked, or we picked with Astra tied).
+
+- 229 misses split into 90 reversals, 65 where the human tied and Astra picked, and 74 where Astra tied and the human picked. So 61% of the misses are tie mismatches,
+</toggle>
+
+<ul>
+<li>
+Without Ray’s votes, we get to 56% exact agreement with Astra and 57% with Fable. 
+
+- But Ray had a lot of overlapping annotations (40 out of the 74), and without Ray human-human agreement drops to 41% while compatible stays at 82%
+  - Was planning to get 242 overlapping annotations on 41 overlapping pages
+</li>
+<li>
+We reverse for table\_structure, figure\_chart, and text\_corruption
+</li>
+<li>
+Table\_structure is probably a human error (whether the rows/columns are correct, whether spanning/merged rows are correct)
+</li>
+<li>
+Figure\_chart could be a lack of expertise
+
+- In our defense, most of these were engineering charts (ex. graph of heat flows at different temperatures) and we don’t have expertise here
+- [Example](https://parsebench-internal.reducto.ai/viewer/parsebench_v1_1_pdf_pages?entry=2026-09-17-35bgm0912-gm0912-extend-datalab-llamaparse-gpt6astra-xhigh-ranking200-r3&sample=sample_000353&q=sample_000353) (Datalab but should have been Reducto), [example 2](https://parsebench-internal.reducto.ai/viewer/parsebench_v1_1_pdf_pages?entry=2026-09-17-35bgm0912-gm0912-extend-datalab-llamaparse-gpt6astra-xhigh-ranking200-r3&sample=sample_000083&q=sample_000083) (LlamaParse but should have been Extend/Datalab), [example 3 ](https://parsebench-internal.reducto.ai/viewer/parsebench_v1_1_pdf_pages?entry=2026-09-17-35bgm0912-gm0912-extend-datalab-llamaparse-gpt6astra-xhigh-ranking200-r3&sample=sample_000159&q=sample_000159)(Datalab but should have been Reducto), [example 4](https://parsebench-internal.reducto.ai/viewer/parsebench_v1_1_pdf_pages?entry=2026-09-17-35bgm0912-gm0912-extend-datalab-llamaparse-gpt6astra-xhigh-ranking200-r3&sample=sample_000318&q=sample_000318) (Datalab but should have been Reducto)
+
+<image source="notion-file-block://3ea4a78a-1c87-8002-b6a8-e37222c02aa6/8f690153-0256-4bf2-9aef-220f8985d6f1?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=image.png" />
+</li>
+<li>
+Also we reverse a lot on key\_value pages (form grid and handwriting too—but handwriting is just hard and low n)
+
+- [Example](http://parsebench-internal.reducto.ai/viewer/parsebench_v1_1_pdf_pages?entry=2026-09-17-35bgm0912-gm0912-extend-datalab-llamaparse-gpt6astra-xhigh-ranking200-r3&sample=sample_000017&q=017) (Datalab but should have been Reducto), [Example 2](https://parsebench-internal.reducto.ai/viewer/parsebench_v1_1_pdf_pages?entry=2026-09-17-35bgm0912-gm0912-extend-datalab-llamaparse-gpt6astra-xhigh-ranking200-r3&sample=sample_000057&q=057) (Datalab but should have been Reducto), [Example 3](https://parsebench-internal.reducto.ai/viewer/parsebench_v1_1_pdf_pages?entry=2026-09-17-35bgm0912-gm0912-extend-datalab-llamaparse-gpt6astra-xhigh-ranking200-r3&sample=sample_000265&q=265) (Datalab but should have been Reducto)
+
+<image source="notion-file-block://3ea4a78a-1c87-8001-a53a-f61ebfe29c9c/3c5953b7-038c-441b-b2c9-dfbff560676d?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=image.png" />
+</li>
+</ul>
+</toggle>
+
+<toggle>
+More fun facts:
+
+- jean + ray have the highest agreement rate at 85%
+- Ray agreed 37% of the time with Astra and reversed 24% of the time lol
+- Yifei is the most consistent overall: 70% exact with other humans with zero reversals, and 67% exact with Astra with 8% reversals.
+- Jean and ray are the best-matched pair at 83% exact over 12 screens. Janna and jean are also closest to Astra after yifei, at 62% and 58% exact.
+- Ray sits at 60% exact with other humans, above average, yet 37% with Astra. Ray picks Reducto in only 39% of Reducto screens, versus jean at 64% and chuyi at 62%.
+  <image source="notion-file-block://3ea4a78a-1c87-800a-80be-f967217b94e9/5046874b-d569-459e-beda-8f588629b2d2?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=image.png" />
+</toggle>
+
+<toggle>
+Added judge hints: exact match with humans is at 53% out of 34 pairs, 62% without Alex (24 pairs). 88% compatible and 92% compatible.
+
+<image source="notion-file-block://3ea4a78a-1c87-8080-bc2e-f6c6d52e5fe6/7dfd7a01-d53b-47be-8e23-21cb6dee09a9?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=image.png" />
+</toggle>
+
+- LLM pairwise seems slightly worse for repeatability than doing stack-ranking and backing out the pair-wise from the stack-rank
+  - Mostly tends to penalize the structure of the parse rather than the overall noise of the parse
+  - Astra pairwise agreement with Astra stack-rank is 90%; Astra stack-ranking is 97% agreement between runs.
+  - Fable pairwise agreement with Fable stack-rank is 87.%; Fable stack-ranking has 90% agreement between runs
+    <toggle>
+    Agreement rate matrix
+
+    <image source="notion-file-block://3ea4a78a-1c87-80de-8840-cda53b9f57b5/ec4aa05c-f718-406a-9a03-4de9bef167c0?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=image.png" />
+    </toggle>
+
+    <toggle>
+    Flipped samples:
+
+    - 000025, 000032, 000037, 000040, 000067, 000073, 000103, 000117, 000134, 000139, [000202](https://parsebench-internal.reducto.ai/viewer/parsebench_v1_1_pdf_pages?entry=2026-09-21-35bgm0912-extend-datalab-llamaparse-gpt6astra-xhigh-pairwise200&sample=sample_000202&q=000202), 000207, 000212, 000228, 000266, 000272, 000273, 000302, 000305, 000312, 000317, 000320, 000333, 000339, 000341, 000350, 000366, 000367, 000368, 000376, 000383.
+    </toggle>
+  - Also pairwise is about \$100 per run (\$350 for Fable), while stack-ranking is only \$25 per run (\$60 for Fable) across 200 samples
+    - Could optimize pairwise pricing for caching, which would bring it down to \$50-\$70 for Astra and \$175 for Fable.
+  - Do pairwise going forward, look into repeats
+- Humans sometimes violate transitivity
+  - Weak violation: A > B, B = C, C > A; strict violation: A > B, B > C, C > A
+  - LLMs do this occasionally too with pair-wise ranking, but it’s like 0.4% of the three parses for strict and 0.8% for weak violations
+  - Human rate right now is 1.5% for strict and 7.7% for weak
+
+<p />
+
+<b>Final labeling task notes x Archana notes</b>
+
+<ul>
+<li>
+iMerit for data labeling
+</li>
+<li>
+Comparative judge, pairwise comparisons. with judge hints about what is different between the two parses and bounding box callouts. 
+</li>
+<li>
+Can we exclude or only have a small percentage of pages with figures? 
+</li>
+<li>
+Human instructions 
+
+<ul>
+<li>
+Badly scanned malformed text that is not legible should not be inferred by the model. 
+</li>
+</ul>
+</li>
+</ul>
+
+<p />
+
+<b>Overall next steps:</b>
+
+<ol>
+<li>
+Everyone to finish labeling the 30 pages with judge hints setup. Potentially more pages to compute better metrics. 
+</li>
+<li>
+Focus on 4 metrics — overall LLM agreement over 5-8 runs, human agreement, human agreement on LLM non-ties, 
+
+1. <b>Overall agreement rate</b> between human labels and the LLM judge
+2. <b>Agreement rate conditioned on humans picking a side</b> - currently this is around <b>61%</b>
+3. <b>Agreement rate conditioned on the judge picking a side </b>- currently agreement with Astra here was around <b>70%</b>
+4. <b>LLM agreement</b> over 5-8 runs<b> </b>
+</li>
+<li>
+Set up external vendor with labeling instructions + 100 pages to have humans label. We can continue calibrating the judge based on this. We also need to do this to develop better and better labeling instructions. 
+</li>
+</ol>
+</toggle>
+
+<toggle heading="h2">
+<date start="2026-09-24" /> 
+
+- Human labeling:
+  - Thank you for labeling!! :D We have 71 overlapping parses :)
+    <toggle>
+    Most of the disagreement comes from reducto versus some other parse
+
+    <image source="notion-file-block://3ea4a78a-1c87-805d-b1b8-ea7168810223/b48f080e-c420-4496-b152-b79c3ae029ac?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=image.png" />
+
+    Compatible treats ties as equivalent to picking a side
+
+    <image source="notion-file-block://3ea4a78a-1c87-8057-937a-d724c05d860a/dc918200-536a-4542-ae17-12d6fa271257?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=image.png" />
+    </toggle>
+  - If we take out all ties, human agreement goes to 71.4% (n=42)
+    <toggle>
+    Agreement is 60% across the board with LLMs if we condition on the human not picking “tie” (n=153). 62% agreement rate with Astra and 64% agreement rate with Fable if neither LLM nor human ties (n=145)
+
+    - 51-53% agreement rate if we condition on LLMs not picking “tie”
+    </toggle>
+
+    - Tried to taking out tables and figures, but we end up with only 6 pages and so agreement rate there is 50% across 36 parses (too small n though). If neither tied, then agreement rate is 78% (n=23)
+    - Also low n, but humans really can’t tell the difference of 1 point on the 10 point scale
+      <image source="notion-file-block://3ea4a78a-1c87-809c-a00e-fbb7bde0b58f/ce547d1a-5af4-40e0-aa5a-73062c9de75a?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=image.png" />
+  - Pseudo-pairwise against baseline for human agreement
+    <image source="notion-file-block://3ea4a78a-1c87-80a9-b470-c04d293cd0b1/f5236735-2863-434e-b23a-c14e35656315?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=image.png" />
+- Been using Astra default (medium) for comparative and pairwise grading; the results are similar to xhigh
+  - Variance across 3 different runs is 73% (xhigh) and 76% (medium) on comparative
+    - Variance defined as “across 3 runs, how many times did it give the same answer?”
+- Changing to pairwise baseline because we mostly care about how other parsers do relative to us
+  - Previously done by AlphcaEval and a derivative ChatBot Arena paper
+  - Astra medium agreement rate is 97% across 3 runs in pairwise baseline and 92% in pairwise-all
+    - Fable is 91% in pairwise baseline and 94% in pairwise-all
+  - Slight change to shuffling—currently the fixed seed randomization fixes the position of a provider parse which works for comparative but I’m added shuffling in each pairwise so the baseline doesn’t appear on left/right repeatedly in the same parse
+- Human data labeling with iMerit:
+  - Does the below make sense?<br />Human 1: A1/B1<br />Human 2: A1/C1<br />Human 3: A1/D1<br />Human 4: A1/B1 (repeat with human 1)<br />Human 5: A1/C1<br />Human 6: A1/D1<br />…
+- Next week:
+  <ul>
+  <li>
+  Human labeling
+
+  <ul>
+  <li>
+  Give them the ones that we labeled; take out the docs that we think are bad
+  </li>
+  <li></li>
+  </ul>
+  </li>
+  <li>
+  Scale up dataset 
+
+  - Maybe download <i>all</i> of RECAP?
+  </li>
+  </ul>
+</toggle>
+
+<toggle heading="h2">
+<date start="2026-10-06" /> 
+
+- Crawled 113k pages and 5k docs. Improved tagger for industries and categories.
+- Dataset decisions made:
+  - Reduced the number of handwriting pages from 15% to 10%
+  - Removed construction/manufacturing because that is hard to get figures for and hard to judge
+  - Removed government because it finance/healthcare/legal basically covers all of it
+  - Also signature = handwriting
+    - Handwriting distributed evenly across different categories; legal likely would be likely to be just signatures
+- Target breakdown (\~1350 docs)
+  <ul>
+  <li>
+  I low-key want to beat the number of docs that LlamaParse has (1211 docs and 2078 pages)
+  </li>
+  <li>
+  Chinese, German, Spanish, 10% of benchmark 
+  </li>
+  </ul>
+
+<table header-row="true">
+<colgroup>
+<col width="109" />
+<col width="65" />
+<col width="58" />
+<col width="67" />
+<col width="68" />
+<col width="71" />
+<col width="61" />
+<col width="63" />
+</colgroup>
+<tr>
+<td>
+Industry
+</td>
+<td>
+Simple
+</td>
+<td>
+Chart
+</td>
+<td>
+Table
+</td>
+<td>
+Handwriting
+</td>
+<td>
+Chem/code/eq
+</td>
+<td>
+Noisy
+</td>
+<td>
+Total
+</td>
+</tr>
+<tr>
+<td>
+Healthcare
+</td>
+<td>
+115
+</td>
+<td>
+60
+</td>
+<td>
+70
+</td>
+<td>
+35
+</td>
+<td>
+40
+</td>
+<td>
+20
+</td>
+<td>
+340
+</td>
+</tr>
+<tr>
+<td>
+Finance
+</td>
+<td>
+105
+</td>
+<td>
+65
+</td>
+<td>
+110
+</td>
+<td>
+20
+</td>
+<td>
+20
+</td>
+<td>
+20
+</td>
+<td>
+340
+</td>
+</tr>
+<tr>
+<td>
+Insurance
+</td>
+<td>
+150
+</td>
+<td>
+30
+</td>
+<td>
+95
+</td>
+<td>
+40
+</td>
+<td>
+0
+</td>
+<td>
+25
+</td>
+<td>
+340
+</td>
+</tr>
+<tr>
+<td>
+Legal
+</td>
+<td>
+195
+</td>
+<td>
+20
+</td>
+<td>
+60
+</td>
+<td>
+40
+</td>
+<td>
+0
+</td>
+<td>
+25
+</td>
+<td>
+340
+</td>
+</tr>
+<tr>
+<td>
+STEM/Research
+</td>
+<td>
+80
+</td>
+<td>
+100
+</td>
+<td>
+55
+</td>
+<td>
+0
+</td>
+<td>
+90
+</td>
+<td>
+15
+</td>
+<td>
+340
+</td>
+</tr>
+<tr>
+<td>
+Retail
+</td>
+<td>
+35
+</td>
+<td>
+5
+</td>
+<td>
+90
+</td>
+<td>
+25
+</td>
+<td>
+0
+</td>
+<td>
+25
+</td>
+<td>
+180
+</td>
+</tr>
+<tr>
+<td>
+Historical
+</td>
+<td>
+20
+</td>
+<td>
+20
+</td>
+<td>
+20
+</td>
+<td>
+40
+</td>
+<td>
+0
+</td>
+<td>
+20
+</td>
+<td>
+120
+</td>
+</tr>
+<tr>
+<td>
+Total
+</td>
+<td>
+700
+</td>
+<td>
+300
+</td>
+<td>
+500
+</td>
+<td>
+200
+</td>
+<td>
+150
+</td>
+<td>
+150
+</td>
+<td>
+2,000
+</td>
+</tr>
+</table>
+
+- Waiting for iMerit to get back on legal review
+- Will re-run the parses through the newest Reducto router + 35B model
+- Make filtering good so that I don’t have to manually review all 2000 pages right now
+</toggle>
+
+<toggle heading="h2">
+<date start="2026-10-15" /> 
+
+### Human labeling
+
+- Fixed bugs and added annotation and more robust time-tracking figures to external labeling benchmark
+- iMerit will get the 10 docs to us on Thursday (or Friday) : p
+- I looked at the labels that they already have done, and the human agreement rate is slightly better than within MLEs but still lower than LLMs (we were at 46%)
+  - They are spending an average of 6 minutes per screen though! (for comparison, we were averaging 30 seconds per screen)
+    - Tied votes have a median of 10 minutes, 6.2 median for non-tied
+
+  <image source="notion-file-block://3fa4a78a-1c87-80d9-8724-e8bc5aba1f96/529dd301-049b-4cb2-a614-44af0ff59341?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=image.png" />
+
+  - Right now we beat datalab and llamaparse pretty cleanly
+    <image source="notion-file-block://3fa4a78a-1c87-804c-8b0b-ce04afa00e93/a4f17e4a-8411-41b3-80bf-fd7315137172?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=image.png" />
+
+### Parse
+
+- Ran Datalab’s parse benchmark with their harness and replicated their scores; also ran the parses through our judging methodology and the conclusions are similar (as in the rankings are the same)
+- Revamped dataset tagging and filtering with Gemini 3.7 Flash (high)
+  <ul>
+  <li>
+  Industry tags now agree 99% across runs
+  </li>
+  <li>
+  Difficulty filter on how hard a page is (1-10 difficulty scale)
+  </li>
+  <li>
+  Only documents where the industry tags and difficulty filter agrees go into the dataset 
+  </li>
+  </ul>
+- Crawled more docs that got us to 125k pages and 5.5k docs
+- Candidate 2000 page dataset done, 1240 docs
+  - Cut down simple docs by a lot, moved docs around
+    - Simple 20%, table 40.5%, chart 14.5%, handwriting 10.75%, chem/code/eq 8.75%, noisy 5.5%, multilingual 10%.  Mean difficulty 6.27, 226 pages at level 8+
+  - [parsearena-dataset-internal.reducto.ai](https://parsearena-dataset-internal.reducto.ai/) ← page with all the samples
+  - [Retail + simple](https://parsearena-dataset-internal.reducto.ai/?industry=retail&subset=simple) is mostly older catalogs
+    <table header-row="true">
+    <colgroup>
+    <col width="109" />
+    <col width="65" />
+    <col width="58" />
+    <col width="67" />
+    <col width="68" />
+    <col width="71" />
+    <col width="61" />
+    <col width="63" />
+    </colgroup>
+    <tr>
+    <td>
+    Industry
+    </td>
+    <td>
+    Simple
+    </td>
+    <td>
+    Chart
+    </td>
+    <td>
+    Table
+    </td>
+    <td>
+    Handwriting
+    </td>
+    <td>
+    Chem/code/eq
+    </td>
+    <td>
+    Noisy
+    </td>
+    <td>
+    Total
+    </td>
+    </tr>
+    <tr>
+    <td>
+    Healthcare
+    </td>
+    <td>
+    65
+    </td>
+    <td>
+    70
+    </td>
+    <td>
+    115
+    </td>
+    <td>
+    35
+    </td>
+    <td>
+    40
+    </td>
+    <td>
+    15
+    </td>
+    <td>
+    340
+    </td>
+    </tr>
+    <tr>
+    <td>
+    Finance
+    </td>
+    <td>
+    55
+    </td>
+    <td>
+    75
+    </td>
+    <td>
+    155
+    </td>
+    <td>
+    20
+    </td>
+    <td>
+    15
+    </td>
+    <td>
+    20
+    </td>
+    <td>
+    340
+    </td>
+    </tr>
+    <tr>
+    <td>
+    Insurance
+    </td>
+    <td>
+    80
+    </td>
+    <td>
+    40
+    </td>
+    <td>
+    160
+    </td>
+    <td>
+    40
+    </td>
+    <td>
+    0
+    </td>
+    <td>
+    20
+    </td>
+    <td>
+    340
+    </td>
+    </tr>
+    <tr>
+    <td>
+    Legal
+    </td>
+    <td>
+    110
+    </td>
+    <td>
+    20
+    </td>
+    <td>
+    150
+    </td>
+    <td>
+    40
+    </td>
+    <td>
+    0
+    </td>
+    <td>
+    20
+    </td>
+    <td>
+    340
+    </td>
+    </tr>
+    <tr>
+    <td>
+    STEM/Research
+    </td>
+    <td>
+    40
+    </td>
+    <td>
+    85
+    </td>
+    <td>
+    85
+    </td>
+    <td>
+    0
+    </td>
+    <td>
+    120
+    </td>
+    <td>
+    10
+    </td>
+    <td>
+    340
+    </td>
+    </tr>
+    <tr>
+    <td>
+    Retail
+    </td>
+    <td>
+    30
+    </td>
+    <td>
+    0
+    </td>
+    <td>
+    105
+    </td>
+    <td>
+    30
+    </td>
+    <td>
+    0
+    </td>
+    <td>
+    15
+    </td>
+    <td>
+    180
+    </td>
+    </tr>
+    <tr>
+    <td>
+    Historical
+    </td>
+    <td>
+    20
+    </td>
+    <td>
+    0
+    </td>
+    <td>
+    40
+    </td>
+    <td>
+    50
+    </td>
+    <td>
+    0
+    </td>
+    <td>
+    10
+    </td>
+    <td>
+    120
+    </td>
+    </tr>
+    <tr>
+    <td>
+    Total
+    </td>
+    <td>
+    400
+    </td>
+    <td>
+    290
+    </td>
+    <td>
+    810
+    </td>
+    <td>
+    215
+    </td>
+    <td>
+    175
+    </td>
+    <td>
+    110
+    </td>
+    <td>
+    2,000
+    </td>
+    </tr>
+    </table>
+- Can we release this benchmark without human review? I expect iMerit to take until Oct 23 to finish all 100 parses, and another week or two if we get them to do \~300 parses
+  - Part of this is because I feel like the judge is pretty defensible?
+  - Also if we get them to do 100 parses now, they’ll be grading the older model as we’re still waiting on the final GA model
+
+<toggle>
+Is it reasonable to have this page in the benchmark?
+
+<image source="notion-file-block://3f94a78a-1c87-8077-839d-de952ea6a630/9ff8fa5a-e958-4997-b614-3c5766b7ac6c?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=image.png" />
+</toggle>
+
+- Dataset breakdown
+- Quota matrix for the 2,000-page set (parsearena\_v1\_1, frozen Oct 14): simple 20%, tables 40%, every handwriting page kept; the five big industries are 340 pages each, retail 180, historical 120.
+
+<table header-row="true">
+<colgroup>
+<col width="109" />
+<col width="65" />
+<col width="58" />
+<col width="67" />
+<col width="68" />
+<col width="71" />
+<col width="61" />
+<col width="63" />
+</colgroup>
+<tr>
+<td>
+Industry
+</td>
+<td>
+Simple
+</td>
+<td>
+Chart
+</td>
+<td>
+Table
+</td>
+<td>
+Handwriting
+</td>
+<td>
+Chem/code/eq
+</td>
+<td>
+Noisy
+</td>
+<td>
+Total
+</td>
+</tr>
+<tr>
+<td>
+Healthcare
+</td>
+<td>
+65
+</td>
+<td>
+70
+</td>
+<td>
+115
+</td>
+<td>
+35
+</td>
+<td>
+40
+</td>
+<td>
+15
+</td>
+<td>
+340
+</td>
+</tr>
+<tr>
+<td>
+Finance
+</td>
+<td>
+55
+</td>
+<td>
+75
+</td>
+<td>
+155
+</td>
+<td>
+20
+</td>
+<td>
+15
+</td>
+<td>
+20
+</td>
+<td>
+340
+</td>
+</tr>
+<tr>
+<td>
+Insurance
+</td>
+<td>
+80
+</td>
+<td>
+40
+</td>
+<td>
+160
+</td>
+<td>
+40
+</td>
+<td>
+0
+</td>
+<td>
+20
+</td>
+<td>
+340
+</td>
+</tr>
+<tr>
+<td>
+Legal
+</td>
+<td>
+110
+</td>
+<td>
+20
+</td>
+<td>
+150
+</td>
+<td>
+40
+</td>
+<td>
+0
+</td>
+<td>
+20
+</td>
+<td>
+340
+</td>
+</tr>
+<tr>
+<td>
+STEM/Research
+</td>
+<td>
+40
+</td>
+<td>
+85
+</td>
+<td>
+85
+</td>
+<td>
+0
+</td>
+<td>
+120
+</td>
+<td>
+10
+</td>
+<td>
+340
+</td>
+</tr>
+<tr>
+<td>
+Retail
+</td>
+<td>
+30
+</td>
+<td>
+0
+</td>
+<td>
+105
+</td>
+<td>
+30
+</td>
+<td>
+0
+</td>
+<td>
+15
+</td>
+<td>
+180
+</td>
+</tr>
+<tr>
+<td>
+Historical
+</td>
+<td>
+20
+</td>
+<td>
+0
+</td>
+<td>
+40
+</td>
+<td>
+50
+</td>
+<td>
+0
+</td>
+<td>
+10
+</td>
+<td>
+120
+</td>
+</tr>
+<tr>
+<td>
+Total
+</td>
+<td>
+400
+</td>
+<td>
+290
+</td>
+<td>
+810
+</td>
+<td>
+215
+</td>
+<td>
+175
+</td>
+<td>
+110
+</td>
+<td>
+2,000
+</td>
+</tr>
+</table>
+
+- Share of the set: simple 20%, table 40.5%, chart 14.5%, handwriting 10.75%, chem/code/eq 8.75%, noisy 5.5%. Mean difficulty 6.27, 226 pages at level 8+, 1,240 documents.
+
+<toggle>
+Where the documents come from:
+
+<table header-row="true">
+<colgroup>
+<col width="330" />
+<col width="55" />
+<col width="60" />
+<col width="55" />
+<col width="60" />
+</colgroup>
+<tr>
+<td>
+Source
+</td>
+<td>
+Docs
+</td>
+<td>
+Docs %
+</td>
+<td>
+Pages
+</td>
+<td>
+Pages %
+</td>
+</tr>
+<tr>
+<td>
+RECAP court filings on CourtListener (general crawl, forms, insurance and retail exhibits)
+</td>
+<td>
+412
+</td>
+<td>
+33.2%
+</td>
+<td>
+645
+</td>
+<td>
+32.2%
+</td>
+</tr>
+<tr>
+<td>
+FDA: Drugs@FDA prescribing labels
+</td>
+<td>
+95
+</td>
+<td>
+7.7%
+</td>
+<td>
+176
+</td>
+<td>
+8.8%
+</td>
+</tr>
+<tr>
+<td>
+US state insurance regulators: Connecticut 9, Florida 7, Texas 7, Vermont 7, Illinois 6, Idaho 5, South Dakota 5, Nebraska 4, Oregon 4, Hawaii 3, Indiana 3, North Dakota 3, Wisconsin 3, California 2, Kentucky 2, Maine 2, Maryland 2, Mississippi 2, Nevada 2, Alabama 1, Utah 1, Washington 1
+</td>
+<td>
+81
+</td>
+<td>
+6.5%
+</td>
+<td>
+135
+</td>
+<td>
+6.8%
+</td>
+</tr>
+<tr>
+<td>
+PubMed Central CC-BY articles
+</td>
+<td>
+79
+</td>
+<td>
+6.4%
+</td>
+<td>
+115
+</td>
+<td>
+5.8%
+</td>
+</tr>
+<tr>
+<td>
+SEC EDGAR (annual reports, investor presentations, pricing supplements)
+</td>
+<td>
+72
+</td>
+<td>
+5.8%
+</td>
+<td>
+129
+</td>
+<td>
+6.5%
+</td>
+</tr>
+<tr>
+<td>
+arXiv CC-BY papers (en, de, es)
+</td>
+<td>
+61
+</td>
+<td>
+4.9%
+</td>
+<td>
+100
+</td>
+<td>
+5.0%
+</td>
+</tr>
+<tr>
+<td>
+Surge GDP PDFs (original pilot corpus)
+</td>
+<td>
+55
+</td>
+<td>
+4.4%
+</td>
+<td>
+102
+</td>
+<td>
+5.1%
+</td>
+</tr>
+<tr>
+<td>
+FDA: 510(k) device summaries
+</td>
+<td>
+43
+</td>
+<td>
+3.5%
+</td>
+<td>
+60
+</td>
+<td>
+3.0%
+</td>
+</tr>
+<tr>
+<td>
+[archive.org](http://archive.org): historical handwriting, charts and tables, journals, US government scans
+</td>
+<td>
+41
+</td>
+<td>
+3.3%
+</td>
+<td>
+75
+</td>
+<td>
+3.8%
+</td>
+</tr>
+<tr>
+<td>
+NASA NTRS technical reports
+</td>
+<td>
+26
+</td>
+<td>
+2.1%
+</td>
+<td>
+42
+</td>
+<td>
+2.1%
+</td>
+</tr>
+<tr>
+<td>
+Taiwan: NHI Administration, Life Insurance Association, Insurance Bureau, Ministry of Health, Central Bank (zh)
+</td>
+<td>
+25
+</td>
+<td>
+2.0%
+</td>
+<td>
+43
+</td>
+<td>
+2.1%
+</td>
+</tr>
+<tr>
+<td>
+[archive.org](http://archive.org): books and journals (zh, de, es)
+</td>
+<td>
+22
+</td>
+<td>
+1.8%
+</td>
+<td>
+32
+</td>
+<td>
+1.6%
+</td>
+</tr>
+<tr>
+<td>
+Mainland China: People's Bank of China, cninfo filings, ChinaXiv, Journal of Software, World Bank (zh)
+</td>
+<td>
+21
+</td>
+<td>
+1.7%
+</td>
+<td>
+23
+</td>
+<td>
+1.1%
+</td>
+</tr>
+<tr>
+<td>
+[archive.org](http://archive.org): retail catalogues (mail-order, seed, Sears, Costco, Craftsman)
+</td>
+<td>
+20
+</td>
+<td>
+1.6%
+</td>
+<td>
+33
+</td>
+<td>
+1.7%
+</td>
+</tr>
+<tr>
+<td>
+PTB-Mitteilungen (de)
+</td>
+<td>
+20
+</td>
+<td>
+1.6%
+</td>
+<td>
+39
+</td>
+<td>
+1.9%
+</td>
+</tr>
+<tr>
+<td>
+CNMV, Spain (es, en)
+</td>
+<td>
+17
+</td>
+<td>
+1.4%
+</td>
+<td>
+28
+</td>
+<td>
+1.4%
+</td>
+</tr>
+<tr>
+<td>
+FDA: Form 483 inspection letters
+</td>
+<td>
+16
+</td>
+<td>
+1.3%
+</td>
+<td>
+27
+</td>
+<td>
+1.4%
+</td>
+</tr>
+<tr>
+<td>
+Hong Kong: Hospital Authority, Judiciary, HKMA, Insurance Authority, HKEX filings (zh, en)
+</td>
+<td>
+16
+</td>
+<td>
+1.3%
+</td>
+<td>
+20
+</td>
+<td>
+1.0%
+</td>
+</tr>
+<tr>
+<td>
+Robert Koch-Institut (de)
+</td>
+<td>
+12
+</td>
+<td>
+1.0%
+</td>
+<td>
+16
+</td>
+<td>
+0.8%
+</td>
+</tr>
+<tr>
+<td>
+Spanish gazettes and ministries: BOE, DOF México, DGSFP, Sanidad, AEMPS, Banco de España, SciELO México
+</td>
+<td>
+12
+</td>
+<td>
+1.0%
+</td>
+<td>
+18
+</td>
+<td>
+0.9%
+</td>
+</tr>
+<tr>
+<td>
+Banco de México (es)
+</td>
+<td>
+11
+</td>
+<td>
+0.9%
+</td>
+<td>
+15
+</td>
+<td>
+0.8%
+</td>
+</tr>
+<tr>
+<td>
+Other US government: govinfo, IRS, GAO, FEC, DFAS, CDC MMWR
+</td>
+<td>
+11
+</td>
+<td>
+0.9%
+</td>
+<td>
+16
+</td>
+<td>
+0.8%
+</td>
+</tr>
+<tr>
+<td>
+Library of Congress maps and charts
+</td>
+<td>
+10
+</td>
+<td>
+0.8%
+</td>
+<td>
+16
+</td>
+<td>
+0.8%
+</td>
+</tr>
+<tr>
+<td>
+Acta Automatica Sinica (zh)
+</td>
+<td>
+9
+</td>
+<td>
+0.7%
+</td>
+<td>
+12
+</td>
+<td>
+0.6%
+</td>
+</tr>
+<tr>
+<td>
+German finance and courts: BaFin, Bundesbank, FINMA, Bundesverfassungsgericht, Bundestag, Destatis, HU Berlin
+</td>
+<td>
+9
+</td>
+<td>
+0.7%
+</td>
+<td>
+11
+</td>
+<td>
+0.5%
+</td>
+</tr>
+<tr>
+<td>
+Texas Department of Insurance public filings
+</td>
+<td>
+8
+</td>
+<td>
+0.6%
+</td>
+<td>
+16
+</td>
+<td>
+0.8%
+</td>
+</tr>
+<tr>
+<td>
+GDV German insurers' association (de)
+</td>
+<td>
+6
+</td>
+<td>
+0.5%
+</td>
+<td>
+11
+</td>
+<td>
+0.5%
+</td>
+</tr>
+<tr>
+<td>
+Bundesgesundheitsministerium (de)
+</td>
+<td>
+4
+</td>
+<td>
+0.3%
+</td>
+<td>
+6
+</td>
+<td>
+0.3%
+</td>
+</tr>
+<tr>
+<td>
+Bancoldex (es)
+</td>
+<td>
+4
+</td>
+<td>
+0.3%
+</td>
+<td>
+4
+</td>
+<td>
+0.2%
+</td>
+</tr>
+<tr>
+<td>
+CMS ([medicare.gov](http://medicare.gov), MLN)
+</td>
+<td>
+4
+</td>
+<td>
+0.3%
+</td>
+<td>
+6
+</td>
+<td>
+0.3%
+</td>
+</tr>
+<tr>
+<td>
+California Department of Insurance public filings
+</td>
+<td>
+3
+</td>
+<td>
+0.2%
+</td>
+<td>
+6
+</td>
+<td>
+0.3%
+</td>
+</tr>
+<tr>
+<td>
+FEMA NFIP
+</td>
+<td>
+3
+</td>
+<td>
+0.2%
+</td>
+<td>
+6
+</td>
+<td>
+0.3%
+</td>
+</tr>
+<tr>
+<td>
+arXiv Chinese-language papers
+</td>
+<td>
+3
+</td>
+<td>
+0.2%
+</td>
+<td>
+4
+</td>
+<td>
+0.2%
+</td>
+</tr>
+<tr>
+<td>
+Chronicling America newspapers
+</td>
+<td>
+2
+</td>
+<td>
+0.2%
+</td>
+<td>
+2
+</td>
+<td>
+0.1%
+</td>
+</tr>
+<tr>
+<td>
+Maryland Insurance Administration public filings
+</td>
+<td>
+1
+</td>
+<td>
+0.1%
+</td>
+<td>
+2
+</td>
+<td>
+0.1%
+</td>
+</tr>
+<tr>
+<td>
+NLM Digital Collections
+</td>
+<td>
+1
+</td>
+<td>
+0.1%
+</td>
+<td>
+2
+</td>
+<td>
+0.1%
+</td>
+</tr>
+<tr>
+<td>
+Other small Chinese-language sites (one document each)
+</td>
+<td>
+5
+</td>
+<td>
+0.4%
+</td>
+<td>
+7
+</td>
+<td>
+0.4%
+</td>
+</tr>
+<tr>
+<td>
+Total
+</td>
+<td>
+1,240
+</td>
+<td>
+100%
+</td>
+<td>
+2,000
+</td>
+<td>
+100%
+</td>
+</tr>
+</table>
+</toggle>
+
+- To-do: Rename retail to business/business operations \[done\]
+  <ul>
+  <li>
+  Plan to GA r-1 next week. Can wait till the week after if we need to. 
+  </li>
+  </ul>
+
+Options:
+
+<ul>
+<li>
+Community benchmark / live benchmark release 
+
+- Concerns about people spamming the benchmark
+</li>
+<li>
+Standard 2k doc benchmark release + judge methodology 
+</li>
+<li>
+Scrap human labeling? Blog about it a month from now? 
+</li>
+</ul>
+
+<b>Options</b>
+
+<p>
+GA r-1 next week (what days are best for marketing) 
+</p>
+
+1. Community sourced / live benchmark release
+   1. Issue with spamming?
+
+<b>Marketing</b>
+
+<ul>
+<li>
+Slick website 
+</li>
+</ul>
+</toggle>
+
+<toggle heading="h2">
+<date start="2026-10-20" /> 
+
+### Parse
+
+- We beat all our competitors with pairwise baseline scoring, but lose to gemini 3.8 flash medium, and argon 4. [Results on website](https://parsebench-internal.reducto.ai/comparative)
+
+<image source="notion-file-block://3fe4a78a-1c87-8057-ab9c-cdaf41cd5f8f/aa0c8c36-8fda-43fa-9fd4-69240c74eaa3?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=image.png" />
+
+- Talked to Kaggle
+
+### iMerit
+
+<toggle>
+Calibration vs LLM judges (10 pages, 60 pairwise screens)
+
+- Human vs. human agreement rate: 60%
+
+| Comparison | gpt-6-astra medium | Fable 5.1 max | gpt-6-astra xhigh |
+| --- | --- | --- | --- |
+| LLM judge vs individual human vote | 56.4% | 57.0% | 57.5% |
+| LLM judge vs human majority | 64.8% | 66.7% | 64.8% |
+| LLM judge vs final human verdict | 70.6% | 70.6% | 73.5% |
+| LLM judge vs unanimous screens only | 77.8% | 74.1% | 81.5% |
+
+- Same comparison, tolerating ties (a Tie on either side counts as agreement; only an A-vs-B contradiction counts as disagreement)
+  - Human vs. human agreement rate: 84.3%
+
+| Comparison | gpt-6-astra medium | Fable 5.1 max | gpt-6-astra xhigh |
+| --- | --- | --- | --- |
+| LLM judge vs individual human vote | 79.3% | 81.6% | 80.4% |
+| LLM judge vs human majority | 83.3% | 87.0% | 83.3% |
+| LLM judge vs final human verdict | 88.2% | 91.2% | 91.2% |
+| LLM judge vs unanimous screens only | 92.6% | 92.6% | 96.3% |
+</toggle>
+</toggle>
+</content>
+</page>
+
+<parent-data-source-schema url="collection://3aa4a78a-1c87-80ad-9931-000b6460af8d">
+The SQLite table definition for this page's parent data source. Use these column names and option values to set this page's properties, create sibling pages, or query the data source.
+These columns are read-only, so don't set them: "Last edited by", "Created by", "Created time", "Last updated time".
+<sqlite-table>
+CREATE TABLE IF NOT EXISTS "collection://3aa4a78a-1c87-80ad-9931-000b6460af8d" (
+	url TEXT UNIQUE,
+	createdTime TEXT, -- ISO-8601 datetime string, automatically set. This is the canonical time for when the page was created.
+	"Last edited by" TEXT,
+	"Created by" TEXT,
+	"Created time" TEXT NOT NULL, -- ISO-8601 datetime string, automatically set. This is the canonical time for when the page was created.
+	"Last updated time" TEXT NOT NULL, -- ISO-8601 datetime string, automatically set. This is the canonical time for when the page was last edited.
+	"Category" TEXT, -- JSON array with zero or more of ["Parse", "Extract", "Studio", "Atlas"]
+	"Doc name" TEXT
+)
+</sqlite-table>
+</parent-data-source-schema>

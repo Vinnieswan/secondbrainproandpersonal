@@ -1,0 +1,47 @@
+=== THREAD PARENT MESSAGE ===
+From: Austin Mann <austin@mercor.com> (U09FE9ZF6F5, external: Mercor)
+Time: 2025-11-12 23:50:06 EST
+Message TS: 1763009406.141739
+Hey Reducto team, I wanted to check in and see if you have any stats on how you compare to 2.5 pro for OCR. The exact use case would be given some multimodal input (so say like some pdfs with both text spans, images, tables etc), I want to verify that a series of extractions were correct
+
+=== THREAD REPLIES (5 total) ===
+
+--- Reply 1 of 5 ---
+From: Adit <adit@reducto.ai> (U06104FCG8M)
+Time: 2025-11-12 23:55:15 EST
+Message TS: 1763009715.144789
+It ofcourse depends a bit on the distribution of data that you’re looking at, but we have a dataset that looks at parse -> structured extraction performance for measuring accuracy 
+
+On this top level accuracy for Reducto is 96.8 vs 91.6 for Gemini 2.5 pro and 87.3 for gpt 5. More importantly, of the 450 docs, Reducto gets ~361 with zero errors while 2.5 pro gets 269
+
+--- Reply 2 of 5 ---
+From: Austin Mann <austin@mercor.com> (U09FE9ZF6F5, external: Mercor)
+Time: 2025-11-13 00:03:21 EST
+Message TS: 1763010201.029789
+Thanks, this is helpful. 
+
+Do you have modality-specific numbers? I’m particularly interested in the delta between Reducto and 2.5 Pro on non-plaintext content inside PDFs (e.g., scanned text, tables rendered as images, charts etc)
+
+The use case relies heavily on verifying OCR correctness on mixed-modality documents.
+
+--- Reply 3 of 5 ---
+From: Austin Mann <austin@mercor.com> (U09FE9ZF6F5, external: Mercor)
+Time: 2025-11-13 00:03:49 EST
+Message TS: 1763010229.633659
+Or at least if you think your eval set was diverse in that regard
+
+--- Reply 4 of 5 ---
+From: Adit <adit@reducto.ai> (U06104FCG8M)
+Time: 2025-11-13 00:06:25 EST
+Message TS: 1763010385.677719
+So the dataset contains a lot of content like scanned handwriting, checkboxes, and tabular regions, but it doesn’t assess images and charts. 
+
+For regular images (e.g. a photo of a person) we actually just use multimodal models like 2.5 pro directly. 
+
+For graphs I think <@U090PAXSE03|Arth> and <@U09319C9RUZ|Evan> can share some comparative data although the gap is quite large 
+
+--- Reply 5 of 5 ---
+From: Evan <evan@reducto.ai> (U09319C9RUZ)
+Time: 2025-11-13 11:33:29 EST
+Message TS: 1763051609.509929
+Yep, <@U090PAXSE03|Arth> should be able to provide some comparative examples here and we are hoping to ship beta access to this feature in the coming days. Do you know what types of charts you are looking to extract data from? If you have some examples we can run them through the new pipeline and do a side by side for you between our new method and gemini 2.5 pro!

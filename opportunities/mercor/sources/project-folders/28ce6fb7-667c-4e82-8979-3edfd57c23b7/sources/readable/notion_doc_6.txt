@@ -1,0 +1,40 @@
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/0cfdd107b66c4547bdb1767830ba1079 as of 2024-01-11T00:55:57.640Z:
+<page url="https://app.notion.com/p/0cfdd107b66c4547bdb1767830ba1079">
+<ancestor-path>
+<parent-data-source url="collection://07e7fb43-9134-4f37-afca-5c25c0984a7b" name="[Deprecated] Sales CRM"/>
+<ancestor-2-database url="https://app.notion.com/p/a31eaecfd7ac4dcb8bb0debd67805780" title=""/>
+</ancestor-path>
+<properties>
+{"Account Owner":["user://4f2d478d-76a0-4a30-9205-38a7f077c7f3"],"Added":"2024-01-10T21:50:27.714Z","Developer Email":"","Name":"Mercor","Notes":"Raunak knows, Prod co","Phone":"","Status":"Uncontacted Lead","Website":"","date:Expected Close:is_datetime":0,"date:Last Contact:is_datetime":0,"url":"https://app.notion.com/p/0cfdd107b66c4547bdb1767830ba1079"}
+</properties>
+<iconMetadata>null</iconMetadata>
+<blank-page>This page is blank and has no content.</blank-page>
+</page>
+
+<parent-data-source-schema url="collection://07e7fb43-9134-4f37-afca-5c25c0984a7b">
+The SQLite table definition for this page's parent data source. Use these column names and option values to set this page's properties, create sibling pages, or query the data source.
+These columns are read-only, so don't set them: "Added".
+<sqlite-table>
+CREATE TABLE IF NOT EXISTS "collection://07e7fb43-9134-4f37-afca-5c25c0984a7b" (
+	url TEXT UNIQUE,
+	createdTime TEXT, -- ISO-8601 datetime string, automatically set. This is the canonical time for when the page was created.
+	"Priority" TEXT, -- one of ["Low", "Medium", "High"]
+	"Status" TEXT, -- one of ["Not Interested", "Uncontacted Lead", "Contacted (No Response)", "Bumped (No Response)", "Replied / In conversation", "Circle Back", "Meeting Scheduled", "Need to bump", "Need to send follow-up", "Trialing", "Customer!", "Paused"]
+	"Account Owner" TEXT, -- JSON array of zero or more user URLs
+	"date:Expected Close:start" TEXT, -- ISO-8601 date or datetime string. Use the expanded property (date:<column_name>:start) to set this value.
+	"date:Expected Close:end" TEXT, -- ISO-8601 date or datetime string, can be empty. Must be NULL if the date is a single date, and must be present if the date is a range. Use the expanded property (date:<column_name>:end) to set this value.
+	"date:Expected Close:is_datetime" INTEGER, -- 1 if the date is a datetime, 0 if it is a date, NULL defaults to 0. Use the expanded property (date:<column_name>:is_datetime) to set this value.
+	"Website" TEXT,
+	"Notes" TEXT,
+	"Contract Minimum" FLOAT,
+	"Added" TEXT NOT NULL, -- ISO-8601 datetime string, automatically set. This is the canonical time for when the page was created.
+	"Phone" TEXT,
+	"Estimated Value" FLOAT,
+	"Developer Email" TEXT,
+	"Name" TEXT,
+	"date:Last Contact:start" TEXT, -- ISO-8601 date or datetime string. Use the expanded property (date:<column_name>:start) to set this value.
+	"date:Last Contact:end" TEXT, -- ISO-8601 date or datetime string, can be empty. Must be NULL if the date is a single date, and must be present if the date is a range. Use the expanded property (date:<column_name>:end) to set this value.
+	"date:Last Contact:is_datetime" INTEGER -- 1 if the date is a datetime, 0 if it is a date, NULL defaults to 0. Use the expanded property (date:<column_name>:is_datetime) to set this value.
+)
+</sqlite-table>
+</parent-data-source-schema>

@@ -1,0 +1,46 @@
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/c0a4a78a1c878362bde1816bb8757cd0 as of 2026-10-09T17:39:48.240Z:
+<page url="https://app.notion.com/p/c0a4a78a1c878362bde1816bb8757cd0">
+<ancestor-path>
+<parent-data-source url="collection://0274a78a-1c87-820b-ac4a-078fa559c167" name="Customer Reference Database"/>
+<ancestor-2-database url="https://app.notion.com/p/3ba4a78a1c8782bbb687012e74b9910d" title=""/>
+<ancestor-3-page url="https://app.notion.com/p/3f44a78a1c8781899513ed884b411f0a" title="Customer Stories & Logo Rights = Contract Tracker"/>
+<ancestor-4-page url="https://app.notion.com/p/34a4a78a1c87814bbe4dc08b503e36de" title="Marketing Team HQ"/>
+</ancestor-path>
+<properties>
+{"Case study":"No clause found","Case study clause summary":"Juro follow-up: No. No case study clause. Approval: None. Source: [https://app.juro.com/contract/690ea5e7d4449ba1b53eed27](https://app.juro.com/contract/690ea5e7d4449ba1b53eed27)","Case study link":"","Contracts":["https://app.notion.com/p/3f44a78a1c878183847fc64bb904442e"],"Customer Name":"Mercor","Customer Story":"Placeholder — logo/testimonial on the customers page; no published case study yet.","Document Challenges":"","End Customers Served":"","Juro owner":"Mark Terwilliger","Last edited by":"user://2e6d872b-594c-8186-8c18-0002a87f01c1","Last edited time":"2026-10-09T17:39:48.240Z","Logo":["https://cdn.reducto.ai/website_logos/mercor.svg"],"Logo clause summary":"Juro follow-up: Yes. Source: [https://app.juro.com/contract/690ea5e7d4449ba1b53eed27](https://app.juro.com/contract/690ea5e7d4449ba1b53eed27)","Logo rights":"Granted - conditions apply","Public assets":"","Record type":"Customer","Reducto POC":["user://347d872b-594c-811b-b38a-00027f450ab2"],"Reference Status":"Public - safe to share","Rights questions":"","Rights review":"Juro summary imported","Use Cases Reducto Enables":"","Website":"","date:Last reference check:is_datetime":0,"date:Last updated:is_datetime":0,"date:Rights imported:is_datetime":0,"date:Rights imported:start":"2026-10-09","url":"https://app.notion.com/p/c0a4a78a1c878362bde1816bb8757cd0"}
+</properties>
+<iconMetadata>null</iconMetadata>
+<blank-page>This page is blank and has no content.</blank-page>
+</page>
+
+<parent-data-source-schema url="collection://0274a78a-1c87-820b-ac4a-078fa559c167">
+The SQLite table definition for this page's parent data source. Use these column names and option values to set this page's properties, create sibling pages, or query the data source.
+Some columns or options are omitted. Fetch collection://0274a78a-1c87-820b-ac4a-078fa559c167 for the full schema.
+<sqlite-table>
+CREATE TABLE IF NOT EXISTS "collection://0274a78a-1c87-820b-ac4a-078fa559c167" (
+	url TEXT UNIQUE,
+	createdTime TEXT, -- ISO-8601 datetime string, automatically set. This is the canonical time for when the page was created.
+	"Document Challenges" TEXT,
+	"Record type" TEXT, -- one of ["Customer", "Relationship check", "Existing directory entry"]
+	"Reducto POC" TEXT, -- JSON array of zero or more user URLs
+	"Customer Story" TEXT,
+	"Case study link" TEXT,
+	"Case study clause summary" TEXT,
+	"Case study" TEXT, -- one of ["Unknown - not reviewed", "Cooperation - approval required", "Cooperation - written approval required", "Cooperation - qualified approval", "Not granted in reviewed contract", "Outside cooperation term", "Needs review", "No clause found", "Prior approval required - no cooperation confirmed", "Not in export"]
+	"date:Last updated:start" TEXT, -- ISO-8601 date or datetime string. Use the expanded property (date:<column_name>:start) to set this value.
+	"date:Last updated:end" TEXT, -- ISO-8601 date or datetime string, can be empty. Must be NULL if the date is a single date, and must be present if the date is a range. Use the expanded property (date:<column_name>:end) to set this value.
+	"date:Last updated:is_datetime" INTEGER, -- 1 if the date is a datetime, 0 if it is a date, NULL defaults to 0. Use the expanded property (date:<column_name>:is_datetime) to set this value.
+	"Logo clause summary" TEXT,
+	"date:Last reference check:start" TEXT, -- ISO-8601 date or datetime string. Use the expanded property (date:<column_name>:start) to set this value.
+	"date:Last reference check:end" TEXT, -- ISO-8601 date or datetime string, can be empty. Must be NULL if the date is a single date, and must be present if the date is a range. Use the expanded property (date:<column_name>:end) to set this value.
+	"date:Last reference check:is_datetime" INTEGER, -- 1 if the date is a datetime, 0 if it is a date, NULL defaults to 0. Use the expanded property (date:<column_name>:is_datetime) to set this value.
+	"Public assets" TEXT,
+	"Use Cases Reducto Enables" TEXT,
+	"Rights questions" TEXT,
+	"Endpoints" TEXT, -- JSON array with zero or more of ["Edit", "Classify", "Split", "Extract", "Parse"]
+	"Reference Status" TEXT, -- one of ["Public - safe to share", "Semi Private - 1:1 / use discretion", "Private - do not share", "Unknown - ask before sharing", "Ask for written approval"]
+	"Logo rights" TEXT, -- one of ["Unknown - not reviewed", "Granted - revocable", "Granted - conditions apply", "Prior approval required", "Not granted in reviewed contract", "Revoked", "Needs review", "Not in export"]
+	"Industry" TEXT -- JSON array with zero or more of ["Construction", "eCommerce / Retail", "Financial Services", "Government", "Healthcare", "Insurance", "Legal", "Logistics & Supply Chain", "x-industry / horizontal", "High-Tech"]
+)
+</sqlite-table>
+</parent-data-source-schema>

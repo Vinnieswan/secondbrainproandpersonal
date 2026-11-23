@@ -1,0 +1,246 @@
+=== THREAD PARENT MESSAGE ===
+From: Abhi Kottamasu <abhi@mercor.com> (U09FE9X5JJF, external: Mercor)
+Time: 2025-10-10 13:58:11 EDT
+Message TS: 1760119091.588069
+Please share your suggested practices and configs for PDFs & CSVs
+
+=== THREAD REPLIES (24 total) ===
+
+--- Reply 1 of 24 ---
+From: Adit <adit@reducto.ai> (U06104FCG8M)
+Time: 2025-10-13 17:31:48 EDT
+Message TS: 1760391108.578299
+Hi! Here’s an overview to get started:
+• Keep ocr_mode as standard.  Agentic is more accurate / helpful for handwriting, but likely too much assistance based on what you described
+• Set extraction mode to hybrid. 
+• Figure summaries: depends on if you see this as helping the model too much or not, but imo i’d set to true
+• Table output format: dynamic will be a good balance of token efficiency while keeping merged cells for complex tables, but note that this will mean a mix of markdown + html tables
+• Enable change tracking
+• Enable highlight detection
+• Set layout model to beta
+Reactions: white_check_mark (1)
+
+--- Reply 2 of 24 ---
+From: Adit <adit@reducto.ai> (U06104FCG8M)
+Time: 2025-10-13 17:33:50 EDT
+Message TS: 1760391230.867159
+For csv/spreadsheets:
+• Table output format as dynamic 
+• Table clustering set to intelligent
+• Large table chunking: likely yes, but depends on if you think this is helping the model too much 
+• Include color information: Yes if your evals test understanding based on the color
+
+--- Reply 3 of 24 ---
+From: Abhi Kottamasu <abhi@mercor.com> (U09FE9X5JJF, external: Mercor)
+Time: 2025-10-14 16:57:22 EDT
+Message TS: 1760475442.738509
+<@U09FE9U7KK5|bo ma> let's use the above for our evals cc: <@U09FYGBBT41|Isaac Robinson> <@U09FJBFFYR0|Bertie Vidgen>
+
+--- Reply 4 of 24 ---
+From: bo ma <mikema@mercor.com> (U09FE9U7KK5, external: Mercor)
+Time: 2025-10-14 17:14:33 EDT
+Message TS: 1760476473.095359
+ok.
+
+--- Reply 5 of 24 ---
+From: Abhi Kottamasu <abhi@mercor.com> (U09FE9X5JJF, external: Mercor)
+Time: 2025-10-14 19:06:17 EDT
+Message TS: 1760483177.407109
+<@U0615F96QH2|Raunak>
+
+--- Reply 6 of 24 ---
+From: bo ma <mikema@mercor.com> (U09FE9U7KK5, external: Mercor)
+Time: 2025-10-14 19:35:18 EDT
+Message TS: 1760484918.907229
+```025-10-14 23:34:33,928-WARNING reducto_service.py:335 - Reducto parsing failed: Connection error.
+2025-10-14 23:34:33,933-ERROR reducto_service.py:336 - Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "/usr/local/lib/python3.12/site-packages/httpx/_transports/default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "/usr/local/lib/python3.12/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+    raise exc
+  File "/usr/local/lib/python3.12/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+    stream = self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+    with map_exceptions(exc_map):
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "/usr/local/lib/python3.12/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: Error connecting to SOCKS5 proxy localhost:1080: [Errno 111] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/reducto/_base_client.py", line 980, in request
+    response = self._client.send(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/httpx/_client.py", line 914, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/httpx/_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/httpx/_transports/default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "/usr/local/lib/python3.12/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: Error connecting to SOCKS5 proxy localhost:1080: [Errno 111] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/root/app/services/reducto_service.py", line 272, in _sync_reducto_parse
+    result = self.client.parse.run(
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/reducto/resources/parse.py", line 89, in run
+    return self._post(
+           ^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/reducto/_base_client.py", line 1242, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/reducto/_base_client.py", line 1012, in request
+    raise APIConnectionError(request=request) from err
+reducto.APIConnectionError: Connection error.```
+
+--- Reply 7 of 24 ---
+From: bo ma <mikema@mercor.com> (U09FE9U7KK5, external: Mercor)
+Time: 2025-10-14 19:35:27 EDT
+Message TS: 1760484927.757489
+here is the trace back the parsing issue
+
+--- Reply 8 of 24 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2025-10-14 19:36:15 EDT
+Message TS: 1760484975.764539
+hmm that’s odd taking a look! cc: <@U090PAXSE03|Arth> 
+
+could be a client side timeout on the sdk
+
+--- Reply 9 of 24 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2025-10-14 19:41:48 EDT
+Message TS: 1760485308.502059
+can you update the client initialization to use a timeout like this:
+```  client = Reducto(
+        api_key=API_KEY,
+        base_url=BASE_URL,
+        timeout=1200,
+    )```
+
+
+--- Reply 10 of 24 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2025-10-14 19:41:53 EDT
+Message TS: 1760485313.565079
+suspect that you're getting timed out here
+
+--- Reply 11 of 24 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2025-10-14 19:42:31 EDT
+Message TS: 1760485351.839549
+oh interesting this error is suspicious:
+```httpx.ConnectError: Error connecting to SOCKS5 proxy localhost:1080: [Errno 111] Connection refused```
+
+
+--- Reply 12 of 24 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2025-10-14 19:42:37 EDT
+Message TS: 1760485357.984179
+are you using modal proxy by chance?
+
+--- Reply 13 of 24 ---
+From: bo ma <mikema@mercor.com> (U09FE9U7KK5, external: Mercor)
+Time: 2025-10-14 19:43:38 EDT
+Message TS: 1760485418.194729
+yes.
+
+--- Reply 14 of 24 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2025-10-14 19:45:25 EDT
+Message TS: 1760485525.438729
+I think this might be a bug in their proxy
+
+--- Reply 15 of 24 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2025-10-14 19:45:43 EDT
+Message TS: 1760485543.625369
+we also reached out to modal to debug
+
+--- Reply 16 of 24 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2025-10-14 19:48:01 EDT
+Message TS: 1760485681.247799
+working with the modal team right now to get eyes on this! waiting to be connected to their proxy expert to ask this question
+
+--- Reply 17 of 24 ---
+From: Abhi Kottamasu <abhi@mercor.com> (U09FE9X5JJF, external: Mercor)
+Time: 2025-10-14 19:48:10 EDT
+Message TS: 1760485690.225869
+Ok thanks
+
+--- Reply 18 of 24 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2025-10-14 19:53:37 EDT
+Message TS: 1760486017.062579
+made a GC with modal team
+
+--- Reply 19 of 24 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2025-10-14 19:53:41 EDT
+Message TS: 1760486021.544009
+as I imagine the issue lies there!
+Reactions: +1 (1)
+
+--- Reply 20 of 24 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2025-10-14 20:14:17 EDT
+Message TS: 1760487257.830299
+Just summarizing from the thread with Modal, appears that you have a tailscale running on the container. I imagine you're sending enough concurrent requests to crash that instance and after that you see the connection refused errors.
+
+I believe this is unrelated to Reducto invocations!
+
+--- Reply 21 of 24 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2025-10-14 21:27:38 EDT
+Message TS: 1760491658.087669
+things resolved here? lmk if you need any additional help
+
+--- Reply 22 of 24 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2025-10-14 21:27:47 EDT
+Message TS: 1760491667.740329
+another option is to use our async endpoint if the long running requests are bricking your tailscale
+
+--- Reply 23 of 24 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2025-10-14 21:27:55 EDT
+Message TS: 1760491675.301099
+<https://docs.reducto.ai/async-invocation#async-invocation-pattern>
+
+--- Reply 24 of 24 ---
+From: Isaac Robinson <isaacrobinson@mercor.com> (U09FYGBBT41, external: Mercor)
+Time: 2025-10-14 21:35:44 EDT
+Message TS: 1760492144.427519
+<@U09FE9U7KK5|bo ma> <@U09FE9X5JJF|Abhi Kottamasu>

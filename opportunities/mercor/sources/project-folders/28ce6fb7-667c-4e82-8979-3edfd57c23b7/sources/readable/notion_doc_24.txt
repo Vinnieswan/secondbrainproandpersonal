@@ -1,0 +1,313 @@
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/3c94a78a1c87803da8fbce61516a9c7f as of 2026-09-01T17:19:16.280Z:
+<page url="https://app.notion.com/p/3c94a78a1c87803da8fbce61516a9c7f">
+<ancestor-path></ancestor-path>
+<properties>
+{"title":"Baseline ARR Methodology Update"}
+</properties>
+<iconMetadata>null</iconMetadata>
+<content>
+<p>
+<b>TL;DR:</b> 
+</p>
+
+<ul>
+<li>
+We're improving how <b>Baseline ARR</b> is calculated to match our new Finance-approved approach. 
+</li>
+<li>
+Since <b>Incremental ARR = Opp Value − Baseline ARR</b>, this changes the Incremental ARR reps get credit for on open deals. 
+</li>
+<li>
+Impact to open pipeline is -\$1.2M Incremental ARR, \~90% of which is concentrated in a few Expansion deals where we’ve been undercounting usage (Carlyle, Basis, August, Paxton)
+</li>
+</ul>
+
+<p />
+
+## 1. What's changing
+
+- <b>Baseline ARR</b> will now come straight from <b>Finance's official ARR number</b> instead of our own separate calculation.
+- Higher Baseline ARR means lower Incremental ARR (and vice-versa).
+- Only <b>open deals</b> are affected by this change. Any additional changes to <b>closed won </b>deals will be handled separately and require both ops + sales manager approval.
+
+## 2. Why
+
+Baseline ARR is meant to capture what an account is <b>already</b> running at, so reps get credit for the <i>net-new</i> they add. Today’s number is sometimes wildly off — here are three real deals in open pipeline, this is what we’re really solving for:
+
+<table header-row="true">
+<colgroup>
+<col />
+<col />
+<col width="119.79515075683594" />
+<col width="324.00001525878906" />
+</colgroup>
+<tr>
+<td>
+<b>Open Opportunity </b>
+</td>
+<td>
+<b>Current Baseline ARR</b>
+</td>
+<td>
+<b>What Finance Baseline Says</b>
+</td>
+<td>
+<b>Detail</b>
+</td>
+</tr>
+<tr>
+<td>
+[<b>Basis</b>](https://app.attio.com/reducto/custom/opportunities/record/5a17cdd6-63c6-4894-bf18-cf286799a13c)
+</td>
+<td>
+\$40,200
+</td>
+<td>
+\$1.1M
+</td>
+<td>
+Contracted for \$40K/yr but consuming at a much higher run-rate (28x). Current logic sees only the contract and ignores usage — so a \$360K expansion looks like \~\$320K of net-new on an account already generating \$1.1M.
+</td>
+</tr>
+<tr>
+<td>
+[<b>Mercor</b>](https://app.attio.com/reducto/custom/opportunities/record/17cee0ff-4bc1-4474-a773-aa97fc250657)
+</td>
+<td>
+\$29,750
+</td>
+<td>
+\$2.0M
+</td>
+<td>
+Only committed for <b>\~\$30K </b>annually, but has spent, on average, \$150k+ per month with Reducto the past few months. 
+</td>
+</tr>
+<tr>
+<td>
+[<b>ByzFunder</b>](https://app.attio.com/reducto/custom/opportunities/record/d609098e-aa6d-477e-b159-50dabbc30658)
+</td>
+<td>
+\$227,167
+</td>
+<td>
+\$41,744
+</td>
+<td>
+Error runs the other way too — baseline is <b>inflated \~5× </b>given this is a new customer with breakout usage. The finance approach is more conservative here, giving sales much more credit for converting this to an annual commit.
+</td>
+</tr>
+</table>
+
+<p />
+
+<b>Why now? </b>
+
+We created the initial baseline ARR / incremental ARR structure in March 2026 (see [decision doc](/p/3214a78a1c8780ffb532dba6e5c7fc79?pvs=25) and [rep-facing policy](/p/32d4a78a1c8780e5adacd68e916a2780?pvs=25)).
+
+As part of that discussion, we agreed to revisit it once a VP of Finance was in seat and we’d landed on a consistent, company-wide definition of ARR. We locked that definition in July, and since then we’ve been pressure-testing it, refining the methodology, and building out the data infrastructure behind it.
+
+At this point we trust the numbers and we’ve got the tooling to push them straight into the CRM, so there’s no real reason to wait. It’s cleaner to do it now than at quarter-end. If we hold off, we’re risking a bunch of confusion over what counts as incremental right when we’re trying to pay commissions.
+
+<p />
+
+## 3. Current vs. new logic for Baseline ARR in Attio
+
+|  | <b>Current</b> | <b>New</b> |
+| --- | --- | --- |
+| <b>Where it comes from</b> | Our own separate calculation | Finance's official ARR number |
+| <b>Committed accounts<br /></b>(e.g., Growth & Enterprise customers on annual contracts) | Contract commitment only — <b>ignores usage above the commit</b> | Whichever is higher: the commitment or actual recent usage (L90D) — <b>counts overage</b> |
+| <b>Pure usage-based accounts<br /></b>(e.g., Standard PAYG) | Recent invoiced revenue, annualized | Recent invoiced revenue, annualized (with a guardrail on brand-new accounts and additional qualifications before we annualize) |
+
+<b>In plain terms:</b> Baseline ARR = what the account is <i>already</i> running at. The new approach uses the account's <b>real recent run-rate</b> (including overage) instead of just the number on the contract.
+
+<p />
+
+<p>
+Additional details on Finance logic here: <mention url="https://app.notion.com/p/37c4a78a1c8781d2bea5c853c42ce9fb">ARR Logic & Methodology</mention> 
+</p>
+
+## 4. Impact
+
+<callout icon="👉" color="gray_bg">
+<p>
+ The full breakdown (every open opp and its impact) is in [this spreadsheet](https://docs.google.com/spreadsheets/d/15-XsLHJO-F30UDK8jHWCdMPG7Zl6MtfyVr4kXyL-ZJ0/edit?usp=sharing). <br /><br />Incremental ARR is floored at \$0 throughout; we exclude negative incremental values from the sizing.
+</p>
+</callout>
+
+<p />
+
+<b>Bottom line: open-pipeline Incremental ARR declines \~\$1.2M.</b> That’s \~\$1.4M of decreases across 22 deals, partly offset by \~\$164K of gains across 11.
+
+<p />
+
+The decline is highly concentrated — <b>four deals account for \~90% of it</b>, and every one is a case where our old logic ignored live usage on accounts already consuming well above their contract:
+
+<table header-row="true">
+<tr>
+<td>
+Opportunity
+</td>
+<td>
+<b>owner</b>
+</td>
+<td>
+<b>type</b>
+</td>
+<td>
+<b>stage</b>
+</td>
+<td>
+<b>Opportunity Value</b>
+</td>
+<td>
+<b>Current Incremental ARR </b>
+</td>
+<td>
+<b>New Incremental ARR</b>
+</td>
+<td>
+<b>Delta</b>
+</td>
+</tr>
+<tr>
+<td>
+[Carlyle - Project Tiburon Expand](https://app.attio.com/reducto/custom/opportunities/record/04085713-ee7b-48f3-afdb-8fccc27f88c1)
+</td>
+<td>
+sam@reducto.ai
+</td>
+<td>
+Upsell
+</td>
+<td>
+2. Scope
+</td>
+<td>
+\$1,400,000
+</td>
+<td>
+\$1,356,800
+</td>
+<td>
+\$928,000
+</td>
+<td>
+-\$428,800
+</td>
+</tr>
+<tr>
+<td>
+[Basis - Convert to Annual Contract](https://app.attio.com/reducto/custom/opportunities/record/5a17cdd6-63c6-4894-bf18-cf286799a13c)
+</td>
+<td>
+grace@reducto.ai
+</td>
+<td>
+Other
+</td>
+<td>
+1. Discovery
+</td>
+<td>
+\$360,000
+</td>
+<td>
+\$319,800
+</td>
+<td>
+\$0
+</td>
+<td>
+-\$319,800
+</td>
+</tr>
+<tr>
+<td>
+[August Law](https://app.attio.com/reducto/custom/opportunities/record/6e0f8d28-03ac-46c8-9b28-56ad4c892ad1)
+</td>
+<td>
+liam@reducto.ai
+</td>
+<td>
+Upsell
+</td>
+<td>
+3. Technical & Business Validation
+</td>
+<td>
+\$520,000
+</td>
+<td>
+\$520,000
+</td>
+<td>
+\$281,162
+</td>
+<td>
+-\$238,838
+</td>
+</tr>
+<tr>
+<td>
+[Paxton - Expansion](https://app.attio.com/reducto/custom/opportunities/record/72d22835-9ada-4a11-9872-cf0a630b7d53)
+</td>
+<td>
+morris@reducto.ai
+</td>
+<td>
+Upsell
+</td>
+<td>
+2. Scope
+</td>
+<td>
+\$200,000
+</td>
+<td>
+\$137,273
+</td>
+<td>
+\$0
+</td>
+<td>
+-\$137,273
+</td>
+</tr>
+<tr color="gray_bg">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td>
+<b>Totals:</b>
+</td>
+<td>
+<b>\$2.5M</b>
+</td>
+<td>
+<b>\$2.3M</b>
+</td>
+<td>
+<b>\$1.2M</b>
+</td>
+<td>
+<b>-\$1.1M</b>
+</td>
+</tr>
+</table>
+
+<p />
+
+The remaining decline is a long tail of smaller upsell and land deals. <b>The gains cut the other way:</b> mostly early-stage lands where our old run-rate estimate ran hotter than Finance’s, plus one larger account (byzfunder) whose usage has cooled since its baseline was last set.
+</content>
+</page>

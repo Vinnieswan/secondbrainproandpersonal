@@ -1,0 +1,27 @@
+=== THREAD PARENT MESSAGE ===
+From: Donald Wu (B06URLPQ8D7)
+Time: 2026-04-29 19:00:09 EDT
+Message TS: 1777503609.488499
+:wave: We've rolled out a new version of our base extraction model! This will become the default soon, but we want to give you a chance to try it out in advance. In our internal evals it shows meaningful improvements in accuracy and recall, especially on long schemas and long-context documents.
+
+To try it out, use the alpha flag:
+```result = client.extract.run(
+    input="https://example.com/document.pdf",
+    instructions={"schema": {...}},
+    settings={
+        "citations": {"enabled": True},   # required for v2
+        "alpha": {
+            "extract_model": "v2"
+        }
+    }
+)```
+For docs on how to pin model versions, check out <https://docs.reducto.ai/reference/version-pinning|https://docs.reducto.ai/reference/version-pinning> and <https://docs.reducto.ai/reference/model-versions|https://docs.reducto.ai/reference/model-versions>! Let us know how this goes, would love any feedback!
+
+
+=== THREAD REPLIES (1 total) ===
+
+--- Reply 1 of 1 ---
+From: Michael Haines <michaelhaines@mercor.com> (U09L2FK1HA6, external: Mercor)
+Time: 2026-04-29 19:09:31 EDT
+Message TS: 1777504171.559489
+<@U09FJEBNH38|Lucas Rothman> FYI!

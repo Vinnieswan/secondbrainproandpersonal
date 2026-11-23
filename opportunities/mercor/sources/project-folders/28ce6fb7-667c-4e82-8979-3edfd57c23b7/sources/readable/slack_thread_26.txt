@@ -1,0 +1,112 @@
+=== THREAD PARENT MESSAGE ===
+From: Alvin Ryanputra <alvin@reducto.ai> (U08P43XPCR0)
+Time: 2026-11-13 01:32:28 EST
+Message TS: 1794551548.691459
+<@U090PAXSE03|Arth> <@U0A7B25RV7C|Alex Quach> we doing ok?
+
+=== THREAD REPLIES (17 total) ===
+
+--- Reply 1 of 17 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 01:33:22 EST
+Message TS: 1794551602.908109
+I hate Fable 5.2 with a passion but yea doing okay. The numbers are good - the remaining optimizations we need to make are splitting pages (even though the numbers on that long document are actually good).
+Reactions: joy (1)
+
+--- Reply 2 of 17 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 01:33:36 EST
+Message TS: 1794551616.179969
+Going to ship something soon. By 11 hopefully :pray::skin-tone-4:
+
+--- Reply 3 of 17 ---
+From: Alvin Ryanputra <alvin@reducto.ai> (U08P43XPCR0)
+Time: 2026-11-13 01:33:55 EST
+Message TS: 1794551635.349339
+trust in fable
+
+--- Reply 4 of 17 ---
+From: Alvin Ryanputra <alvin@reducto.ai> (U08P43XPCR0)
+Time: 2026-11-13 01:34:03 EST
+Message TS: 1794551643.091139
+use medium if its taking too long
+
+--- Reply 5 of 17 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 01:39:22 EST
+Message TS: 1794551962.911119
+<https://github.com/reductoai/api/pull/14792|github.com/reductoai/api/pull/14792>
+
+cc. <@U0A7B25RV7C|Alex Quach> <@U08P43XPCR0|Alvin Ryanputra>
+
+--- Reply 6 of 17 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 01:39:30 EST
+Message TS: 1794551970.741189
+unfortunately might need a careful review on this
+
+--- Reply 7 of 17 ---
+From: Alvin Ryanputra <alvin@reducto.ai> (U08P43XPCR0)
+Time: 2026-11-13 01:52:25 EST
+Message TS: 1794552745.436639
+is 128 enough concurrency?
+
+--- Reply 8 of 17 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 01:53:59 EST
+Message TS: 1794552839.162539
+i don't think we're going to win the docx files purely from conversion, even with reducto office
+
+--- Reply 9 of 17 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 01:53:59 EST
+Message TS: 1794552839.556539
+max doc they send is 114
+
+--- Reply 10 of 17 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 01:54:12 EST
+Message TS: 1794552852.817439
+and they’re only gonna run this dataset i imagine
+
+--- Reply 11 of 17 ---
+From: Alvin Ryanputra <alvin@reducto.ai> (U08P43XPCR0)
+Time: 2026-11-13 01:55:28 EST
+Message TS: 1794552928.339289
+we can ship this first but i’d prefer to do the usual fan out (eg. 10 page batches) then each batch parallelizes w agent service
+
+--- Reply 12 of 17 ---
+From: Alvin Ryanputra <alvin@reducto.ai> (U08P43XPCR0)
+Time: 2026-11-13 01:56:03 EST
+Message TS: 1794552963.681869
+how are the docx files losing? what are we losing to
+
+--- Reply 13 of 17 ---
+From: Alvin Ryanputra <alvin@reducto.ai> (U08P43XPCR0)
+Time: 2026-11-13 01:56:12 EST
+Message TS: 1794552972.854139
+reducto office + render still didn’t work?
+
+--- Reply 14 of 17 ---
+From: Alvin Ryanputra <alvin@reducto.ai> (U08P43XPCR0)
+Time: 2026-11-13 01:56:14 EST
+Message TS: 1794552974.652379
+<@U0A7B25RV7C|Alex Quach>
+
+--- Reply 15 of 17 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 01:57:15 EST
+Message TS: 1794553035.803789
+no see image in main thread 
+
+--- Reply 16 of 17 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 01:57:41 EST
+Message TS: 1794553061.180459
+it's just libreoffice and reducto office export differently than whatever they did for their one GT docx file 
+
+--- Reply 17 of 17 ---
+From: Alvin Ryanputra <alvin@reducto.ai> (U08P43XPCR0)
+Time: 2026-11-13 02:06:35 EST
+Message TS: 1794553595.577139
+o that should be fine

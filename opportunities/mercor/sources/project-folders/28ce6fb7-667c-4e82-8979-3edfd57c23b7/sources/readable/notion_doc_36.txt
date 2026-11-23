@@ -1,0 +1,80 @@
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/4084a78a1c878122b768ce65d9486d0f as of 2026-11-02T05:59:23.180Z:
+<page url="https://app.notion.com/p/4084a78a1c878122b768ce65d9486d0f">
+<ancestor-path></ancestor-path>
+<properties>
+{"title":"r1 vs. Legacy: Rate Limit Risk and Wait Times"}
+</properties>
+<iconMetadata>null</iconMetadata>
+<content>
+## r1 vs. legacy: side-by-side
+
+<b>Simple version:</b> legacy already makes customers wait when they send a lot at once. For customers who have already moved, r1 mostly made the worst waits shorter, even though waits happen a bit more often. The customers likely to be worse off on r1 are the ones who barely wait on legacy today but send big bursts.
+
+All numbers cover the same 14 days (Oct 15–29). "Longest wait" means the longest any single piece of work sat in line. r1 numbers for customers who haven't moved yet are rough estimates of how long the line would get in their busiest burst.
+
+### Customers still mostly on legacy
+
+| Customer | Tier / r1 cap | Legacy: how often work waits | Legacy: longest wait | r1: expected longest wait | Better or worse on r1? |
+| --- | --- | --- | --- | --- | --- |
+| DashlyHR | Growth / 2,000 | Never | None | \~8 min | <span color="red">Worse</span> |
+| Mercor | Growth / 2,000 | 1% | \~1 min | \~6 min | <span color="red">Worse</span> |
+| Datasite\_priority (EU) | Ent / 2,000 | 6% | \~3 min | \~7 min, stays busy for an hour | <span color="red">Worse</span> |
+| Datasite\_priority (US) | Ent / 4,000 | \<1% | \~2 min | \~4 min | <span color="red">Worse</span> |
+| Sagard | Growth / 2,000 | 24% | \~6 sec | \~4 min | <span color="red">Worse</span> |
+| Town | Standard / 500 | 2% | \~18 sec | \~2 min | <span color="orange">Slightly worse</span> |
+| Airtable | Ent / 4,000 | 21% | \~20 min | \~14+ min | <span color="orange">About the same: heavy waits either way</span> |
+| Levelpath | Legacy (Ent) / 4,000 | 14% | \~1.6 min | \~2 min | <span color="orange">About the same</span> |
+| Instead (65% legacy) | Growth / 2,000 | 14% | \~6 min | Already on r1 for part: 33% wait, longest \~4 min | <span color="orange">About the same: waits more often, but shorter</span> |
+| Wordsmith AI (50% legacy) | Growth / 2,000 | 31% (17% over 1 min) | \~11 min | Already on r1 for part: 3% wait, longest \~1.3 min | <span color="green">Better</span> |
+| Standard Metrics, Patlexa, Blueflame, Deducta | various | Rarely | Under 1 min (Blueflame: a few rare \~7 min) | Under \~1 min | <span color="gray">No real change</span> |
+
+### Already moved to r1 (before vs. after)
+
+| Customer | Tier / r1 cap | Legacy: how often waited | Legacy: longest wait | r1: how often waited | r1: longest wait | Result |
+| --- | --- | --- | --- | --- | --- | --- |
+| Brilliant Harvest | Growth / 2,000 | 4% | \~85 min | 48% | \~24 min | <span color="orange">Waits much more often, but the worst wait is shorter</span> |
+| Paxton AI | Growth / 2,000 | 7% | \~19 min | 26% | \~1.5 min | <span color="green">Better</span> |
+| Volve | Standard / 500 | 29% | \~10 min | 35% | \~1.6 min | <span color="green">Better</span> |
+| Carlyle | Growth / 2,000 | 4% | \~8.5 min | 2% | \~1.6 min | <span color="green">Better</span> |
+| Basis | Legacy (Ent) / 4,000 | 16% | \~3.4 min | 13% | \~2.3 min | <span color="green">Slightly better</span> |
+| Profound | Standard / 500 | 1% | \~12 sec | 13% | \~12 sec | <span color="gray">No real change</span> |
+
+<b>Why they differ:</b> legacy's limit adjusts to each customer's recent traffic, so a sudden spike can wait a long time. r1 uses a fixed page cap for each tier, so work waits more often but the line clears faster. Expected r1 waits are rough: customers already on r1 sometimes wait more than this method predicts.
+
+## Details (raw numbers)
+
+Which customers are likely to queue when their legacy traffic moves to r1, compared with their actual wait times today.
+
+<b>How to read it:</b> r1 caps how many pages a customer can have processing at the same time (US r1: Standard 500 / Growth 2,000 / Enterprise 4,000; EU is half that). "Busiest 5 min vs r1 capacity" compares a customer's busiest 5 minutes of pages over the last 14 days with what r1 can process at their cap. Above 1× means pages would wait in line. "Today" covers midnight to noon PT on Oct 29, 2026.
+
+<b>Caveats:</b>
+
+- Assumes all legacy pages move to r1 at today's r1 speed.
+- Customers already on r1 sometimes wait at 0.2–0.7×, because of short bursts and the rule that one job can use only half the cap. Treat this list as the minimum set at risk.
+- Internal and test orgs are excluded.
+
+| Region | Customer | Tier | r1 page cap | Busiest 5 min vs r1 capacity (14d) | Busiest 60 min (14d) | Busiest 5 min today | Busiest 60 min today | Legacy tasks today | Legacy % waited | Legacy p90 wait (s) | Legacy max wait (s) | r1 tasks today | r1 % waited | r1 p90 wait (s) | r1 max wait (s) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| US | Airtable | Enterprise | 4000 | 3.77× | 0.46× | 2.50× | 0.46× | 384205 | 19 | 9.9 | 79 |  |  |  |  |
+| US | Brilliant Harvest | Growth | 2000 | 2.04× | 0.17× | 1.19× | 0.13× | 463 | 0 | 0 | 0 | 22406 | 71 | 842.6 | 1430.9 |
+| US | Instead | Growth | 2000 | 1.94× | 1.08× | 0.30× | 0.10× | 15663 | 11 | 18.1 | 171 | 12455 | 17 | 11.8 | 70.7 |
+| EU | Datasite\_priority | Enterprise | 2000 | 1.92× | 1.02× | 1.14× | 0.25× | 184979 | 6 | 0 | 13.1 |  |  |  |  |
+| US | Mercor | Growth | 2000 | 1.87× | 0.71× | 0.18× | 0.05× | 79998 | 1 | 0 | 21.8 |  |  |  |  |
+| US | DashlyHR | Growth | 2000 | 1.83× | 0.58× | 0.57× | 0.31× | 34615 | 0 | 0 | 0 |  |  |  |  |
+| US | Datasite\_priority | Enterprise | 4000 | 1.81× | 0.91× | 0.75× | 0.16× | 203434 | 0 | 0 | 0 |  |  |  |  |
+| US | Sagard | Growth | 2000 | 1.59× | 0.16× | 0.00× | 0.00× |  |  |  |  | 60 | 0 | 0 | 0 |
+| US | Profound | Standard | 500 | 1.45× | 0.45× | 1.45× | 0.44× |  |  |  |  | 10491 | 15 | 1.2 | 12.3 |
+| US | Levelpath Production | Legacy | 4000 | 1.33× | 0.22× | 0.01× | 0.00× | 4427 | 0 | 0 | 0 |  |  |  |  |
+| US | Volve | Standard | 500 | 1.07× | 0.15× | 0.24× | 0.03× |  |  |  |  | 2315 | 30 | 19.3 | 42.6 |
+| US | Basis | Legacy | 4000 | 1.04× | 0.12× | 0.18× | 0.04× |  |  |  |  | 49757 | 22 | 17.1 | 77.6 |
+| US | Town | Standard | 500 | 0.98× | 0.08× | 0.08× | 0.03× | 3527 | 0 | 0 | 0 |  |  |  |  |
+| US | Carlyle | Growth | 2000 | 0.97× | 0.20× | 0.34× | 0.15× | 16 | 0 | 0 | 0 | 180037 | 3 | 0 | 231.2 |
+| US | Standard Metrics | Growth | 2000 | 0.85× | 0.39× | 0.01× | 0.00× | 633 | 0 | 0 | 0 |  |  |  |  |
+| US | Blueflame\_Regular | Enterprise | 6000 | 0.83× | 0.44× | 0.68× | 0.07× | 74528 | 0 | 0 | 0 | 162 | 0 | 0 | 0 |
+| US | Patlexa Limited | Standard | 500 | 0.78× | 0.10× | 0.01× | 0.00× | 39 | 0 | 0 | 0 |  |  |  |  |
+| US | OurFirm AI | Growth | 2000 | 0.77× | 0.11× | 0.01× | 0.00× |  |  |  |  | 1880 | 0 | 0 | 0 |
+| US | Wordsmith AI | Growth | 2000 | 0.73× | 0.18× | 0.50× | 0.16× | 42414 | 58 | 96.6 | 429.5 | 85475 | 3 | 0 | 77 |
+| EU | Deducta | Growth | 1000 | 0.73× | 0.20× | 0.00× | 0.00× |  |  |  |  |  |  |  |  |
+| US | Paxton AI | Growth | 2000 | 0.72× | 0.11× | 0.72× | 0.06× |  |  |  |  | 26290 | 18 | 17.1 | 87 |
+</content>
+</page>

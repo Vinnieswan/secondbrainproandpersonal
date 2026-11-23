@@ -1,0 +1,70 @@
+=== THREAD PARENT MESSAGE ===
+From: Kanishka Sahu <kanishkasahu@mercor.com> (U09FYGDE4C9, external: Mercor)
+Time: 2025-11-10 23:36:40 EST
+Message TS: 1762835800.364259
+Hey Team,
+
+Previously we have reducto config like -
+```{
+            "options": {
+                "chunking": {
+                    "chunk_mode": "variable",
+                    "chunk_size": 900
+                },
+                "ignore_blocks": ["Header", "Footer", "PageNumber"]
+            },
+            "advanced_options": {
+                "table_output_format": "dynamic",
+                "large_table_chunking": {
+                    "enabled": True,
+                    "size": 40
+                },
+                "remove_text_formatting": True,
+                "filter_line_numbers": True,
+                "keep_line_breaks": False
+            },
+            "experimental_options": {
+                "return_table_images": True,
+                "return_figure_images": True,
+                "figure_summaries": True
+            }
+        }
+
+# Call reducto sdk 
+result = self.client.parse.run(
+                            document_url=upload_result.file_id,
+                            options=config.get("options"),
+                            advanced_options=config.get("advanced_options"),
+                            experimental_options=config.get("experimental_options")
+                        )```
+But now it does not work so we have to change according to the doc like -
+
+```result = client.parse.run(input=SAMPLE_URL)```
+Is reducto updated the sdk or api ?
+
+=== THREAD REPLIES (4 total) ===
+
+--- Reply 1 of 4 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2025-11-10 23:37:50 EST
+Message TS: 1762835870.182179
+you can pin the sdk version to v0.12.0 
+Reactions: white_check_mark (1)
+
+--- Reply 2 of 4 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2025-11-10 23:37:55 EST
+Message TS: 1762835875.355679
+api is backwards compatible
+
+--- Reply 3 of 4 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2025-11-10 23:38:02 EST
+Message TS: 1762835882.808669
+if you want to use the legacy config
+
+--- Reply 4 of 4 ---
+From: Kanishka Sahu <kanishkasahu@mercor.com> (U09FYGDE4C9, external: Mercor)
+Time: 2025-11-10 23:41:27 EST
+Message TS: 1762836087.394849
+Thanks <@U0615F96QH2|Raunak>

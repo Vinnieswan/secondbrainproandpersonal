@@ -1,0 +1,773 @@
+=== THREAD PARENT MESSAGE ===
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 01:50:44 EST
+Message TS: 1794552644.990559
+we might get cooked on files that need conversion if they compare directly against the exported images they had labeled, since we can’t recreate how they exported in our pipeline. We should just bring this up if they question bad F1@0.9 scores
+Reactions: +1 (1)
+Files: image.png (ID: F0CHE0V3HC2, image/png, 92.0 KB)
+
+=== THREAD REPLIES (100 total) ===
+
+--- Reply 1 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 03:51:39 EST
+Message TS: 1794559899.133679
+and give the mthe config
+
+--- Reply 2 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 03:56:12 EST
+Message TS: 1794560172.273209
+Hey all,
+
+Following up with our optimal parse configurations for construction diagrams & getting OCR from watermarks, figures. For each page, you should get the parsed content and all the OCR words (and bounding boxes) associated with them. Additionally, when we compared our results to Llamaparse on the 7 documents you provided ground truth for, we won at IOU 0.9 6/7 documents. The 1 document we lost, we had far higher text coverage & lost IOU due to having less tight bounding boxes.
+
+Attached is a website to view all the results and a script to repro!
+
+Arth
+
+--- Reply 3 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 03:56:19 EST
+Message TS: 1794560179.661759
+<@U0A7B25RV7C|Alex Quach> how does this look
+
+--- Reply 4 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 03:57:23 EST
+Message TS: 1794560243.922609
+wait we should mention the different rendering
+
+--- Reply 5 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 03:57:36 EST
+Message TS: 1794560256.713389
+can u edit it
+
+--- Reply 6 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 03:57:42 EST
+Message TS: 1794560262.249749
+do u have the website
+
+--- Reply 7 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 03:59:19 EST
+Message TS: 1794560359.563419
+the worst and slowest devin of all time
+
+--- Reply 8 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 03:59:25 EST
+Message TS: 1794560365.363539
+is cooking it up
+
+--- Reply 9 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:00:11 EST
+Message TS: 1794560411.470639
+
+Files: Screenshot 2026-11-13 at 1.00.05 AM.png (ID: F0CJ9HSFUMN, image/png, 134.1 KB)
+
+--- Reply 10 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:00:20 EST
+Message TS: 1794560420.756389
+nvm smart devin
+
+--- Reply 11 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:02:36 EST
+Message TS: 1794560556.243619
+<https://mercor-parse-external.reducto.ai/>
+
+--- Reply 12 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 04:02:38 EST
+Message TS: 1794560558.179909
+```Hey all,
+
+Following up with our parse configurations for construction diagrams, including OCR from watermarks and figures. For each page, you should get the parsed content and all the OCR words (and bounding boxes) associated with them. Additionally, when we compared our results to Llamaparse on the 7 documents you provided ground truth for, we won at IOU 0.9 6/7 documents. The last document had docx rendering mismatch between the labeled image and our rendered image, so we lost at IOU 0.9 yet still had higher coverage against the labeled image, but our rendering seemed to be 9px down so with this adjustment improves to win IOU 0.9.
+
+Attached is a website to view all the results and a script to repro!
+
+Arth```
+
+--- Reply 13 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 04:02:51 EST
+Message TS: 1794560571.499529
+Last sentence needs help and fact checking, can you ask ur devin for suggestions
+
+--- Reply 14 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:03:10 EST
+Message TS: 1794560590.477509
+Wait these are older results still
+
+--- Reply 15 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:03:13 EST
+Message TS: 1794560593.895789
+in the websie
+
+--- Reply 16 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:03:16 EST
+Message TS: 1794560596.795769
+ok ok sounds good
+
+--- Reply 17 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 04:05:20 EST
+Message TS: 1794560720.392349
+i’m looking at <https://mercor-parse-external.reducto.ai/#/gt/uniera-16-p1|mercor-parse-external.reducto.ai/#/gt/uniera-16-p1> and i think the viewer might have applied the adjustment to reducto’s boxes bc it actually looks good on the expert render but bad on reducto’s render
+
+--- Reply 18 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:06:09 EST
+Message TS: 1794560769.087829
+fire fire
+
+--- Reply 19 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:06:10 EST
+Message TS: 1794560770.648129
+reload
+
+--- Reply 20 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:06:14 EST
+Message TS: 1794560774.667339
+hard reload
+
+--- Reply 21 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:06:16 EST
+Message TS: 1794560776.649529
+we’re cookin
+
+--- Reply 22 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 04:07:20 EST
+Message TS: 1794560840.100339
+bro do u see how the reducto boxes are moving
+
+--- Reply 23 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 04:07:31 EST
+Message TS: 1794560851.125269
+even when i’m only clicking between render versions
+
+--- Reply 24 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 04:07:44 EST
+Message TS: 1794560864.139799
+that shouldn’t happen right
+
+--- Reply 25 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 04:08:03 EST
+Message TS: 1794560883.110149
+it should stay lower
+
+--- Reply 26 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:08:08 EST
+Message TS: 1794560888.093899
+im chalking it up to some weird docx magic
+
+--- Reply 27 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 04:08:41 EST
+Message TS: 1794560921.235609
+also ngl their render looks ass, the blue headings are top aligned, but ours are centered
+Files: image.png (ID: F0CHA0LG4BF, image/png, 639.8 KB)
+
+--- Reply 28 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 04:09:28 EST
+Message TS: 1794560968.576939
+> we’re cookin
+yeah the text on the first page is fire
+
+--- Reply 29 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:11:47 EST
+Message TS: 1794561107.040019
+```@Arth No shift wins uniera-16. I rescored it with every vertical shift from 0 to 16 px. The best is 8 px: 0.33 at IoU 0.9, against LlamaParse's 0.83. The lines in the two renders are a different number of pixels apart on each line, so one shift can't line them all up.```
+
+--- Reply 30 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:11:50 EST
+Message TS: 1794561110.305209
+fuck
+
+--- Reply 31 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 04:12:30 EST
+Message TS: 1794561150.985689
+oh yeah i think that tracks with what i saw
+
+--- Reply 32 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 04:12:34 EST
+Message TS: 1794561154.906559
+I think a soft suggestion that we can use whatever rendering service of their choice to get aligned results that is posed as a question could work
+
+--- Reply 33 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 04:14:25 EST
+Message TS: 1794561265.151089
+or even if they just send as PDF/images instead of docx
+
+--- Reply 34 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:15:06 EST
+Message TS: 1794561306.273279
+Hey all,
+
+Following up with our parse configurations for construction diagrams, including OCR from watermarks and figures. For each page, you should get the parsed content and all the OCR words (and bounding boxes) associated with them. Additionally, when we compared our results to LlamaParse on the 7 documents you provided ground truth for, we won at IOU 0.9 6/7 documents.
+
+The document in which we had a lower score had docx rendering mismatch between the labeled image and our rendered image, which is what caused a lower IOU score, but we still had higher text coverage. We showed this difference in the <https://mercor-parse-external.reducto.ai/#/gt/uniera-16-p1|viewer> if you toggle between renders; for future runs, we’re happy to use your rendering service to ensure alignment there.
+
+Here is the website with the complete set of <https://mercor-parse-external.reducto.ai/#/|results>. I’ve also attached a script you can use to repro these results!
+
+Arth
+
+--- Reply 35 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 04:16:22 EST
+Message TS: 1794561382.871579
+message looks good, but we still need to fix the fact that the reducto boxes go up and down with the changing of the export render
+
+--- Reply 36 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:16:42 EST
+Message TS: 1794561402.962639
+hmmm i think its a function of the renderer right
+
+--- Reply 37 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:16:45 EST
+Message TS: 1794561405.930689
+like thats literally wh
+
+--- Reply 38 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 04:17:02 EST
+Message TS: 1794561422.934669
+no the idea is that we generated the bboxes from the Reducto Render
+
+--- Reply 39 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:17:14 EST
+Message TS: 1794561434.965629
+yea but the website is using diff renders
+
+--- Reply 40 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:17:20 EST
+Message TS: 1794561440.204509
+renderers to show the pdf
+
+--- Reply 41 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:17:24 EST
+Message TS: 1794561444.485739
+as well as diff boudning boxes
+
+--- Reply 42 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 04:17:27 EST
+Message TS: 1794561447.868399
+and they’re taking those static fractions of bbox page height/width and applying it directly on the other expert label render, which causes us to have a low score
+
+--- Reply 43 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:17:28 EST
+Message TS: 1794561448.167249
+so two varaibles change
+
+--- Reply 44 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 04:18:26 EST
+Message TS: 1794561506.210769
+wait can i explain in huddle
+
+--- Reply 45 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:19:39 EST
+Message TS: 1794561579.811979
+ok ok
+
+--- Reply 46 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:25:13 EST
+Message TS: 1794561913.393569
+```@Arth That's my doing. On the experts' render I drew our boxes 9 px higher, the way the scorer moves them, and on our render I drew them with no shift. So the boxes jumped when you switched. The words move because the two renders really are different images. I'm changing it now so our boxes stay exactly where we returned them on both renders.```
+
+--- Reply 47 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:25:14 EST
+Message TS: 1794561914.084429
+lmao
+
+--- Reply 48 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:26:18 EST
+Message TS: 1794561978.279239
+fixed
+
+--- Reply 49 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 04:33:18 EST
+Message TS: 1794562398.574249
+i know a viewer bug when i see one
+
+--- Reply 50 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 04:38:01 EST
+Message TS: 1794562681.454429
+viewer looks good!
+Reactions: heart (1)
+
+--- Reply 51 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:39:13 EST
+Message TS: 1794562753.698989
+Hey _____, _______,
+
+We wanted to follow up with some exciting results & our parse configurations for construction diagrams (including recent improvements to OCR in watermarks and figures). When comparing our results to LlamaParse on the 7 documents you provided ground truth for, we won at IOU 0.7 6/7 documents & IOU 0.9 5/7.
+
+The document in which we had a lower score had docx rendering mismatch between the labeled image and our rendered image, which is what caused a lower IOU score, but we still had higher text coverage. We showed this difference in the <https://mercor-parse-external.reducto.ai/#/gt/uniera-16-p1|viewer> if you toggle between renders; for future runs, we’re happy to use your rendering service to ensure alignment there.
+
+We also ran our OSS parsing grader (PAIR), and Reducto averaged ___ and LlamaParse Agentic Plus averaged . We attached a CSV of the judge outputs in this message along with the raw outputs too!
+
+For each page, you should get the parsed content and all the OCR words (and bounding boxes) associated with them. Here is the website with the complete set of <https://mercor-parse-external.reducto.ai/#/|results>. I’ve also attached a script you can use to repro these results!
+
+Arth
+
+--- Reply 52 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 04:39:59 EST
+Message TS: 1794562799.605859
+recent improvements*
+
+--- Reply 53 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 04:40:32 EST
+Message TS: 1794562832.941549
+how did our IOU 0.9 go down :sob:
+
+--- Reply 54 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:41:00 EST
+Message TS: 1794562860.617979
+it didn’t
+
+--- Reply 55 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:41:04 EST
+Message TS: 1794562864.734759
+i realized i counted wrong
+
+--- Reply 56 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:41:06 EST
+Message TS: 1794562866.463669
+i need to sleep
+
+--- Reply 57 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:41:12 EST
+Message TS: 1794562872.961919
+the 1/7 is like basically the same
+
+--- Reply 58 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:41:18 EST
+Message TS: 1794562878.174429
+theres only one where we’re way lower
+
+--- Reply 59 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 04:41:53 EST
+Message TS: 1794562913.616539
+what if we do average IOU 0.9 over the 7 docs
+
+--- Reply 60 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:42:41 EST
+Message TS: 1794562961.284139
+```@Arth Averaged over the 7 pages, F1 at IoU 0.9 is 0.43 for Reducto and 0.29 for LlamaParse. That's the mean row in the site table. I'm also computing the plain average IoU of matched word boxes for both, and I'll send it in a few minutes.```
+
+--- Reply 61 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:42:43 EST
+Message TS: 1794562963.560879
+so low lmao
+
+--- Reply 62 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:43:21 EST
+Message TS: 1794563001.639519
+```Over all expert words, where a word nobody found counts as 0: Reducto 0.74, LlamaParse 0.32. We win on all 7 pages, uniera-16 included (0.79 vs 0.74).```
+
+--- Reply 63 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 04:46:03 EST
+Message TS: 1794563163.095099
+```Hey _____, _______,
+
+We wanted to follow up with some exciting results & our parse configurations for construction diagrams (including recent improvements to OCR in watermarks and figures). When comparing our results to LlamaParse on the 7 documents with ground truth, we won at IOU 0.7 6/7 documents & IOU 0.9 5/7.
+
+We noticed there was a rendering mismatch between the labeled image and our rendered image, which is what caused a lower IOU score, but we still had higher text coverage. We showed this difference in the viewer if you toggle between renders; for future runs, we're happy to use the same rendering engine to ensure consistency.
+
+We also ran our OSS parsing grader (PAIR), and Reducto averaged ___ and LlamaParse Agentic Plus averaged . We attached a CSV of the judge outputs in this message along with the raw outputs too!
+
+For each page, you should get the parsed content and all the OCR words (and bounding boxes) associated with them. Here is the website with the complete set of results. I've also attached a script you can use to repro these results!
+
+Arth```
+
+--- Reply 64 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:47:37 EST
+Message TS: 1794563257.657119
+Hey ____, ))))
+
+We wanted to follow up with some exciting results & our parse configurations for construction diagrams (including recent improvements to OCR in watermarks and figures). When comparing our results to LlamaParse on the 7 documents with ground truth, we won at IOU 0.7 6/7 documents & IOU 0.9 5/7.
+
+We noticed there was a rendering mismatch between the labeled image and our rendered image, which is what caused a lower IOU score, but we still had higher text coverage. We showed this difference in the viewer if you toggle between renders; for future runs, we’re happy to use the same rendering engine to ensure consistency.
+
+We also ran our OSS parsing grader (PAIR), and Reducto averaged 8.18 and LlamaParse Agentic Plus averaged 6.68. We attached a CSV of the judge outputs in this message along with the raw outputs too. Additionally, the page numbers in the outputs of LlamaParse versus Reducto differed across 3 documents (page numbering disagreement downstream of docx rendering) which were excluded in scoring (`field-network-13` , `uniera-14`,and `uniera-15`).
+
+For each page, you should get the parsed content and all the OCR words (and bounding boxes) associated with them. Here is the website with the complete set of <https://mercor-parse-external.reducto.ai/#/|results>. I’ve also attached a script you can use to repro these results!
+
+Arth
+
+--- Reply 65 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:48:22 EST
+Message TS: 1794563302.385519
+the pair thing is weird
+
+--- Reply 66 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 04:48:44 EST
+Message TS: 1794563324.850489
+page numbering disagreement is downstream of docx rendering
+
+--- Reply 67 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 04:49:27 EST
+Message TS: 1794563367.780209
+```(btw, the page numbers in the outputs of LlamaParse versus Reducto disagreed across 3 documents, which were excluded in scoring (field-network-13 , uniera-14 ,and uniera-15)```
+theres an unclosed paranthesis
+
+--- Reply 68 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 04:49:30 EST
+Message TS: 1794563370.813009
+but directionally good
+
+--- Reply 69 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 04:49:38 EST
+Message TS: 1794563378.729269
+lets fix this and ship
+
+--- Reply 70 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:50:07 EST
+Message TS: 1794563407.852299
+
+Files: mercor-results-2026-11-13.zip (ID: F0CH9CGNW2X, application/zip, 48.8 MB)
+
+--- Reply 71 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:50:18 EST
+Message TS: 1794563418.446839
+Ok edited message above
+
+--- Reply 72 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:50:21 EST
+Message TS: 1794563421.176329
+need sanity check
+
+--- Reply 73 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 04:53:09 EST
+Message TS: 1794563589.175369
+wow we’re so close on field-network-05 p2
+
+--- Reply 74 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 04:53:55 EST
+Message TS: 1794563635.112699
+it looks good to me
+
+--- Reply 75 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-13 04:53:57 EST
+Message TS: 1794563637.285819
+:ship:
+
+--- Reply 76 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-13 04:54:10 EST
+Message TS: 1794563650.129639
+:ship:
+
+--- Reply 77 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-16 23:45:11 EST
+Message TS: 1794890711.857059
+<@U084JJSNTK5|Devin> what were our COGS on the terra run? Like cost/page for construction
+
+--- Reply 78 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-16 23:45:24 EST
+Message TS: 1794890724.806309
+like including everything
+
+--- Reply 79 of 100 ---
+From: Devin <botuser-T061S1UNK6C-B084M71MLDS@slack-bots.com> (U084JJSNTK5)
+Time: 2026-11-16 23:46:21 EST
+Message TS: 1794890781.578769
+Construction pages on the Terra run (Nov 13, 11pm–1am PT) cost about $0.29 per completed page all-in. That counts the $47.80 we spent on jobs that failed or never finished. Source: Tinybird `llm_costs`, from the earlier cost sessions.
+
+
+
+| Basis | Cost/page |
+| --- | --- |
+| All-in, per completed page (incl. failed-job spend) | $0.29 |
+| All-in, per attempted page (about 896 pages) | $0.145 |
+| Completed jobs only | $0.18 (Terra $0.178, OCR $0.0035, Decision API under $0.0001) |
+
+• Run total: $133.38. Terra sessions were $127.99 (96%), GCV OCR $5.09, Decision API $0.29. R-1 GPU adds about $2.60 for the 1,192 non-construction pages.
+• 1,034 Terra sessions produced only 451 completed construction pages. Completed jobs alone used 589 sessions, so some pages got reruns.
+• Not counted: agent-service sandbox compute and Modal/CPU time. The real number is a little higher.
+• Compare: the Luna rerun came to $0.041 per completed page, and the R-1 route to $0.0046 per page including GPU. <https://app.devin.ai/sessions/26fe49cd41f640d5be15f4706d2c5ed7?ts=1794890777045&event=AaHn08HVeLOLlv-n|[↗︎]>
+
+--- Reply 80 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-17 00:08:58 EST
+Message TS: 1794892138.043939
+cc. <@U0A7B25RV7C|Alex Quach>
+
+--- Reply 81 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-17 16:20:19 EST
+Message TS: 1794950419.814769
+<@U084JJSNTK5|Devin> what are full cogs breakdown of non construcito ndaigrams
+
+--- Reply 82 of 100 ---
+From: Devin <botuser-T061S1UNK6C-B084M71MLDS@slack-bots.com> (U084JJSNTK5)
+Time: 2026-11-17 16:20:44 EST
+Message TS: 1794950444.086739
+Non-construction pages, which go through the R-1 route, cost about $0.0046 per page ($4.55 per 1k pages).
+
+
+
+| Item | Per 1k pages | Share |
+| --- | --- | --- |
+| R-1 GPU (estimated fleet share) | $2.20 | 48% |
+| GCV OCR (tiled, watermark pages only) | $2.08 | 46% |
+| Decision API, watermark check (per page) | about $0.20 | 4% |
+| Decision API, route check (page 1 per job) | about $0.07 | 2% |
+| *Total* | *$4.55* |  |
+
+• The OCR and Decision API costs are measured from Tinybird `llm_costs`.
+• The GPU cost is an estimate, not a measurement: about 62 B200s at $7.09/GPU-hour (the June rate), divided by about 4.9M R-1 calls/day. The likely range is $2.00–2.40 per 1k pages. It is an average at today's utilization, not a marginal cost.
+• Not counted: Gemini fallbacks (about $0.05 for the whole run), Modal overflow GPU, and CPU worker time.
+• On the Terra run's 1,192 R-1 pages, this comes to about $5.40 in total. <https://app.devin.ai/sessions/26fe49cd41f640d5be15f4706d2c5ed7?ts=1794950440064&event=AaHrYiSAfiOfdZ7e|[↗︎]>
+
+--- Reply 83 of 100 ---
+From: Alvin Ryanputra <alvin@reducto.ai> (U08P43XPCR0)
+Time: 2026-11-17 16:21:28 EST
+Message TS: 1794950488.945219
+if we use our own ocr model which costs around $0.05/1k pages, what would this cost?
+
+--- Reply 84 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-17 16:21:29 EST
+Message TS: 1794950489.711069
+For the nonconstruction set how many OCR calls were we making per page on avg.
+
+--- Reply 85 of 100 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-17 16:21:36 EST
+Message TS: 1794950496.128809
+<@U084JJSNTK5|Devin> answer both
+
+--- Reply 86 of 100 ---
+From: Devin <botuser-T061S1UNK6C-B084M71MLDS@slack-bots.com> (U084JJSNTK5)
+Time: 2026-11-17 16:22:22 EST
+Message TS: 1794950542.635019
+*OCR calls per page:* about 3.3 GCV images per page on average. I measured this on the Terra run's 1,192 non-construction pages (70 jobs). That came to 3,916 GCV images in 1,471 OCR calls, for $2.35, which is $1.97 per 1k pages. The images are watermark tiles, so the average is spread over all pages, including pages that had no tiles.
+
+*With our own OCR at $0.05 per 1k:* about $2.5 per 1k pages, down from $4.38.
+
+
+
+| Item | Now, per 1k pages | Own OCR, per 1k pages |
+| --- | --- | --- |
+| R-1 GPU (estimate) | $2.20 | $2.20 |
+| OCR | $1.97 | $0.05–0.16 |
+| Watermark Decision API | $0.20 | $0.20 |
+| Route Decision API | $0.01 | $0.01 |
+| *Total* | *$4.38* | *$2.46–2.57* |
+
+• The OCR range depends on how the $0.05 is counted. $0.05 is the cost if it is per page. If it is per image like GCV, the cost is 3.3 images × $0.05 per 1k = $0.16.
+• Two corrections to my last message, now measured on this run alone: OCR is $1.97 per 1k pages, not $2.08, and the route decision is $0.01, not $0.07. My earlier numbers mixed in the Luna run.
+• The OCR step is then only 2–6% of the cost, and the R-1 GPU is about 88%. <https://app.devin.ai/sessions/26fe49cd41f640d5be15f4706d2c5ed7?ts=1794950539970&event=AaHrY6rCcKKucpXu|[↗︎]>
+
+--- Reply 87 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-17 16:23:43 EST
+Message TS: 1794950623.823779
+^0.05/1k crops (we call OCR for every figure + 6 tiled calls for non construction docs)
+
+--- Reply 88 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-17 16:24:14 EST
+Message TS: 1794950654.940599
+!fast shouldn’t the watermark tiling do at least 6? how do we get 3.3 GCV images per page on average?
+
+--- Reply 89 of 100 ---
+From: Devin <botuser-T061S1UNK6C-B084M71MLDS@slack-bots.com> (U084JJSNTK5)
+Time: 2026-11-17 16:25:09 EST
+Message TS: 1794950709.405819
+Six tiles only happen on pages where the watermark check says yes. In the run, that check said yes on about 67 of the 1,192 pages (about 6%). The other pages get no tiles, so averaged over all pages the tiles add about 0.34 crops per page.
+
+Here is how the 3,916 GCV crops (3.3 per page) split up, grouped by images per OCR call for the 70 R-1 jobs:
+
+
+
+| Source | Calls | Crops | Per page |
+| --- | --- | --- | --- |
+| Page OCR for the OCR words: one call per page, 1 image each | 1,210 | 1,210 | about 1.0 |
+| Watermark tiles: one call per row of tiles (3 per row on landscape pages, 2 on portrait), 6 tiles per page | about 146 | about 400 | about 0.34 |
+| Figure OCR: crops of each page's figures, grouped into one call | about 115 | about 2,300 | about 1.9 |
+| *Total* | *1,471* | *3,916* | *3.3* |
+
+• The telemetry doesn't record which step made each call. I matched calls to steps by images per call, so the tile and figure counts are estimates. The 1-image calls matching the page count almost exactly makes the page OCR row solid.
+• One job alone sent 1,160 figure crops (20 calls of 58 images), so figure crops are uneven across jobs.
+• Per page, our own OCR at $0.05 per 1k crops still works out to 3.3 × $0.05 = about $0.16 per 1k pages. That makes the R-1 total about $2.57 per 1k pages, down from $4.38. On a set where every page has a watermark, tiles add 6 crops per page, about $0.30 more per 1k pages. <https://app.devin.ai/sessions/26fe49cd41f640d5be15f4706d2c5ed7?ts=1794950707018&event=AaHrZjdKfJGI7wIa|[↗︎]>
+
+--- Reply 90 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-17 16:31:13 EST
+Message TS: 1794951073.484219
+can you recreate this table with $0.2 for r-1 GPU estimate
+
+--- Reply 91 of 100 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-17 16:31:15 EST
+Message TS: 1794951075.046629
+*With our own OCR at $0.05 per 1k:* about $2.5 per 1k pages, down from $4.38.
+
+| Item | Now, per 1k pages | Own OCR, per 1k pages |
+| --- | --- | --- |
+| R-1 GPU (estimate) | $2.20 | $2.20 |
+| OCR | $1.97 | $0.05–0.16 |
+| Watermark Decision API | $0.20 | $0.20 |
+| Route Decision API | $0.01 | $0.01 |
+| *Total* | *$4.38* | *$2.46–2.57* |
+
+--- Reply 92 of 100 ---
+From: Devin <botuser-T061S1UNK6C-B084M71MLDS@slack-bots.com> (U084JJSNTK5)
+Time: 2026-11-17 16:31:33 EST
+Message TS: 1794951093.129909
+With the R-1 GPU at $0.20 per 1k pages, our own OCR brings the R-1 route to about $0.57 per 1k pages, down from $2.38. OCR is then the second-largest item instead of the largest.
+
+
+
+| Item | Now (GCV), per 1k pages | Own OCR at $0.05 per 1k crops, per 1k pages |
+| --- | --- | --- |
+| R-1 GPU (estimate) | $0.20 | $0.20 |
+| OCR (3.3 crops per page) | $1.97 | $0.16 |
+| Watermark Decision API | $0.20 | $0.20 |
+| Route Decision API | $0.01 | $0.01 |
+| *Total* | *$2.38* | *$0.57* |
+
+With our own OCR, the watermark Decision API ($0.20) and the GPU ($0.20) are each about 35% of the total, and OCR is about 28%.
+
+The attached HTML calculator has sliders for the GPU price, the OCR price per crop, the share of pages with a watermark, figure crops per page, and the Decision API costs. <https://app.devin.ai/sessions/26fe49cd41f640d5be15f4706d2c5ed7?ts=1794951091461&event=AaHrbBUFfhOer1Ws|[↗︎]>
+
+--- Reply 93 of 100 ---
+From: Devin <botuser-T061S1UNK6C-B084M71MLDS@slack-bots.com> (U084JJSNTK5)
+Time: 2026-11-17 16:31:33 EST
+Message TS: 1794951093.920139
+
+Files: r1-cogs-calculator.html (ID: F0CKG27H5T2, text/plain, 4.0 KB)
+
+--- Reply 94 of 100 ---
+From: Alvin Ryanputra <alvin@reducto.ai> (U08P43XPCR0)
+Time: 2026-11-17 16:32:01 EST
+Message TS: 1794951121.130079
+i want you to highlight ‘at saturation’ for r-1 gpu. make a column where in reality (non saturated) it’s at x 3
+
+--- Reply 95 of 100 ---
+From: Alvin Ryanputra <alvin@reducto.ai> (U08P43XPCR0)
+Time: 2026-11-17 16:32:14 EST
+Message TS: 1794951134.791139
+same for OCR
+
+--- Reply 96 of 100 ---
+From: Devin <botuser-T061S1UNK6C-B084M71MLDS@slack-bots.com> (U084JJSNTK5)
+Time: 2026-11-17 16:32:24 EST
+Message TS: 1794951144.837279
+Today, with the R-1 GPU and our own OCR each at 3× their at-saturation cost, our own OCR brings the R-1 route to about $1.30 per 1k pages, down from $2.78. At saturation it is $0.57, down from $2.38.
+
+
+
+| Item, per 1k pages | GCV, *at saturation* | GCV, real (non-saturated) | Own OCR, *at saturation* | Own OCR, real (3×) |
+| --- | --- | --- | --- | --- |
+| R-1 GPU (estimate) | *$0.20* | $0.60 | *$0.20* | $0.60 |
+| OCR (3.3 crops per page) | $1.97 | $1.97 | *$0.16* | $0.49 |
+| Watermark Decision API | $0.20 | $0.20 | $0.20 | $0.20 |
+| Route Decision API | $0.01 | $0.01 | $0.01 | $0.01 |
+| *Total* | *$2.38* | *$2.78* | *$0.57* | *$1.30* |
+
+• The bold figures are the at-saturation prices: $0.20 per 1k pages for the GPU and $0.05 per 1k crops for our own OCR. The real columns multiply each by 3, so our own OCR becomes $0.15 per 1k crops.
+• GCV is a fixed vendor price, so it gets no 3× in the real columns.
+I updated the attached calculator to show all four columns, with a slider for the multiplier. <https://app.devin.ai/sessions/26fe49cd41f640d5be15f4706d2c5ed7?ts=1794951141869&event=AaHrbNntdhOTtYXM|[↗︎]>
+
+--- Reply 97 of 100 ---
+From: Devin <botuser-T061S1UNK6C-B084M71MLDS@slack-bots.com> (U084JJSNTK5)
+Time: 2026-11-17 16:32:26 EST
+Message TS: 1794951146.728199
+
+Files: r1-cogs-calculator.html (ID: F0CJKMWAM8W, text/plain, 4.5 KB)
+
+--- Reply 98 of 100 ---
+From: Alvin Ryanputra <alvin@reducto.ai> (U08P43XPCR0)
+Time: 2026-11-17 16:33:11 EST
+Message TS: 1794951191.857009
+label it as r-1 GPU (b200, $5.5/h)
+OCR (h100, $2.95/h, 3.3 crops per page)
+
+--- Reply 99 of 100 ---
+From: Devin <botuser-T061S1UNK6C-B084M71MLDS@slack-bots.com> (U084JJSNTK5)
+Time: 2026-11-17 16:33:19 EST
+Message TS: 1794951199.592539
+
+| Item, per 1k pages | GCV, *at saturation* | GCV, real (non-saturated) | Own OCR, *at saturation* | Own OCR, real (3×) |
+| --- | --- | --- | --- | --- |
+| R-1 GPU (B200, $5.5/h) | *$0.20* | $0.60 | *$0.20* | $0.60 |
+| OCR (H100, $2.95/h, 3.3 crops per page) | $1.97 | $1.97 | *$0.16* | $0.49 |
+| Watermark Decision API | $0.20 | $0.20 | $0.20 | $0.20 |
+| Route Decision API | $0.01 | $0.01 | $0.01 | $0.01 |
+| *Total* | *$2.38* | *$2.78* | *$0.57* | *$1.30* |
+
+In the two GCV columns, the OCR row is the Google Cloud Vision API at $0.60 per 1k crops, not the H100. The calculator has the same labels. <https://app.devin.ai/sessions/26fe49cd41f640d5be15f4706d2c5ed7?ts=1794951197238&event=AaHrbbI2dwGCGRGc|[↗︎]>
+
+--- Reply 100 of 100 ---
+From: Devin <botuser-T061S1UNK6C-B084M71MLDS@slack-bots.com> (U084JJSNTK5)
+Time: 2026-11-17 16:33:20 EST
+Message TS: 1794951200.305839
+
+Files: r1-cogs-calculator.html (ID: F0CJGCJGVS9, text/plain, 4.6 KB)

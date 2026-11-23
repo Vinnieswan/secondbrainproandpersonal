@@ -1,0 +1,256 @@
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/41c4a78a1c8781518bfdf468caa6d4b6 as of 2026-11-20T00:10:02.750Z:
+<page url="https://app.notion.com/p/41c4a78a1c8781518bfdf468caa6d4b6" icon="⏱️">
+<ancestor-path></ancestor-path>
+<properties>
+{"title":"V18 harness optimization: worklog (2026-11-17 → 2026-11-18)"}
+</properties>
+<iconMetadata>{"type":"emoji","emoji":"⏱️"}</iconMetadata>
+<content>
+## Goal
+
+Single-pass V18 extraction-confidence review (no second pass). Two targets from Ani:
+
+1. Faster (fewer turns, less thinking, fewer mistaken calls) <b>without hurting accuracy</b>, with SafetyWing (SW) and GlossGenius (GG) as the reference workloads.
+2. Better recall / remove harness bugs.
+
+Budget \$200; up to 5 parallel arms; iterate on small doc sets.
+
+## Outcome (short)
+
+- <b>No harness change met target 1 on prod's model, and none improved recall.</b> Every change that made sessions faster also cost accuracy (fewer true errors or more false flags). The rest were flat or mixed.
+- <b>Why:</b> prod runs DeepSeek V4.1 Flash on our Modal Shared Endpoint. There a review is decode-bound: 66–83% of session time is token generation, mostly reasoning, which is what carries accuracy. Host and tool time is 4–9%, rejected submits about 1 per session, and redundant output about 4%. The large round-1 wins came from OpenRouter/Together, where <code>medium</code> really does think less, and from waste that existed only in the research rig.
+- <b>Where the speed is:</b> the Modal endpoint decodes at about 190 tok/s vs Together's about 285 tok/s on the same model. Matching it would cut about 25–30% with identical outputs. That is a serving change, not a harness change.
+- <b>Shipped:</b> draft PR #15260 (a deploy-safety fix; any V18 release change no longer fails in-flight reviews after their paid session). Also the autoresearch viewer, the must-flag metric, and a research rig that runs on prod's model.
+- <b>Spend:</b> about \$76 of \$200 (OpenRouter round 1 plus judge calls; Modal calls are not billed per token).
+
+## Setup and metrics
+
+- <b>Datasets</b>
+  - SW: 11 dev and 33 held-out docs; accuracy unit = answer-key cell.
+  - ExtractEval (EE): 6 dev and 10 held-out docs; unit = field group (doc × path, list positions collapsed).
+  - GG: 6 intake forms (customer data, stays in <code>glossgenius_review_misses_20261113/</code>); flags judged by GPT-6.1 Sol (<code>gg_judged_flags*.json</code>).
+- <b>Must-flag recall (Ani's idea):</b> the denominator is gold-wrong units that independent baseline runs already flag ("any" or "majority"), so a variant is judged on keeping known catches (<code>mustflag.py</code>).
+- <b>Viewer:</b> [https://extract-confidence-internal.reducto.ai/harness-autoresearch/](https://extract-confidence-internal.reducto.ai/harness-autoresearch/) shows every (root, tag) with latency p10/p50/p90, turns, tokens, P/R, must-flag, paired comparison and per-doc traces. Code: <code>~/repos/daily_work/harness_autoresearch_viewer/</code>.
+- <b>Noise:</b> control vs control swings about ±10% in wall time. EE accuracy is nearly uninformative, since only 0–2 of 10 docs get flagged per run. GG true positives vary 4–10 per repeat.
+
+## Round 1 (2026-11-17, research rig on OpenRouter → Together, production-mode prompt and tools)
+
+Arms: effort, bugs, images, turns, recall (notes in <code>$DATA/*_NOTES.md</code>).
+
+| finding | result on Together | held on prod's Modal model? |
+| --- | --- | --- |
+| <code>medium</code> effort | −18 to −28% wall, reasoning −28%, accuracy equal | <b>No.</b> medium = high on Modal |
+| Rig bugs: bash cwd ≠ /workspace (≈1.6 wasted turns per session), hidden 60-call and 60-turn caps, full request bodies in traces (disk-full twice) | fixed in the rig | rig-only; prod never had them |
+| Prod-relevant fixes: quote whitespace tolerance (<code>quote_ws</code>), clearer validation errors (<code>clear_errors</code>), stale tool names in [system.md](http://system.md) | SW turns −18% (fp vs fr) | <b>No.</b> See pq below; the tool-name fix has no effect |
+| Fitted images (≤1.72 MP, DeepSeek's cap) | EE turns −10%, SW mixed | mixed (pf below) |
+| Turns arm: procedure A, B (inline digest), C (B + pre-filled draft) | C: −24% wall but rubber-stamps long GG forms; A: −10% wall, −11% turns | A partly (below); C rejected |
+| Recall arm: rcA "presence is not acceptance", rcB, rcC | within noise; rcA +10% turns | not retested |
+| Recommendation then: "cx" = medium + fitted images + 3 prod fixes | −14 to −30% wall | <b>withdrawn</b> |
+
+## Correction: prod is not Together
+
+- Prod's review calls go to <code>ep-deep-extract-v4c-1017-shared</code> (Modal Shared Endpoint) with top-level <code>reasoning_effort</code>.
+- Direct probes (<code>~/.claude/jobs/a4ca5374/tmp/effort_probe/</code>), n=16 per level, interleaved: <code>medium</code> ≈ <code>high</code> (−16% on one prompt, +3% on the other, ≈ on a puzzle); <code>low</code> gives −21 to −36% reasoning; <code>max</code> gives +70%. The template only distinguishes low and max from high.
+- The research gateway can now target prod's model: <code>AGENTIC_REVIEW_DEEPSEEK_UPSTREAM=modal</code> (branch <code>ani/confidence-hopt-combined</code> @38d9d46bc0). Every round-2 run used it.
+
+## Round 2 (2026-11-18, prod's Modal model, high effort unless noted, held-out SW 33 / EE 10 / GG 6 forms)
+
+| arm | what | SW | GG | EE | verdict |
+| --- | --- | --- | --- | --- | --- |
+| medium | effort | wall +6%, tp 10 vs 9 | tp 9 vs 18 (one repeat flagged 0 forms) | +2% | no-op on Modal |
+| low | effort | wall −25%, tp 6 vs 9, must-flag 44% vs 78% | tp 14 vs 18 | wall −32%, tp 6 vs 8 | fastest; loses errors (1 repeat) |
+| pq | quote\_ws + clear\_errors | wall −10%, tp 5 vs 9 | wall +6%, tp 8 vs 19 | −3% | loses errors |
+| pf | fitted images | wall −6%, tp 11 vs 9 | +1%, tp 10 vs 19 | +5% | mixed |
+| hr (Mercor exp03) | host repairs near-miss references | dev: turns −16%, wall −13% | turns −14%, false positives 3→29 | +12% | false flags |
+| hq | hr without context-target widening | held-out: wall +2%, turns +13% | wall +11% | +3% | did not hold |
+| av (Mercor exp06) | 4×3 pre-rendered area views | wall −7 to −9%, turns flat | −12 to −16%, precision 48→33% (as hv) | mixed | breaks photo crop loops; not a win |
+| es (Mercor exp04) | evidence starter (pre-located quotes, no verdicts) | no speed-up, more reasoning | must-flag down | — | rejected |
+| pa | procedure A: pre-check + one complete submit + "batch your calls" | wall +2% total (+9% paired) | 4 repeats: p50 286→216 s, mean −8%, turns −17%, tp 18 vs 23, fp 25 vs 17 | mean −9% | GG-only gain, more false flags |
+| pb | A's pre-check + single submit only | partial: +1% | +10% total, fp 69 vs 18 | — | worse |
+| pe | A's efficiency paragraph only | partial: −17%, fp 3 vs 0 | +6% total, fp 41 vs 18 | — | false flags |
+
+Diagnostics (prod's model; scripts in <code>~/repos/daily_work/harness_opt_20261117/</code>):
+
+- <code>call_latency.py</code>: per call, about 1–2 s fixed overhead plus 5.0–5.5 ms/token (180–200 tok/s; Together 3.4–3.6 ms/token, 275–295 tok/s). Session time is 91–96% model time.
+- <code>reasoning_by_phase.py</code>: 86% of reasoning is in evidence-reading turns. The first 5 turns hold 0–5%; the largest single turn is 20–33%. Lowering effort per phase would behave like plain <code>low</code>.
+- <code>visible_output.py</code>: 7–12k visible tokens per session; 48–69% of them write the review itself, about 3k are rewrites (≈4%).
+- Thinking budget: the endpoint (vLLM 0.32) ignores every per-request budget parameter tried.
+- <code>submits</code> (ideas arm): about 2.5 submits per SW session, 1.5 rejected. The top rejection cause is a governing source outside the contracts.
+
+## Redundancy view (2026-11-18 evening)
+
+Viewer: each document page now has rule-based redundancy markers, a summary with clickable turn ranges, and per-turn reasoning/text/arguments/results (SW/EE only; GG redacted). Code: <code>harness_autoresearch_viewer/redundancy.py</code>. Example page: [https://extract-confidence-internal.reducto.ai/harness-autoresearch/#exp=modal\_sw\_h.pc7&doc=sw\_\_00285a6cb9e076ee](https://extract-confidence-internal.reducto.ai/harness-autoresearch/#exp=modal_sw_h.pc7&doc=sw__00285a6cb9e076ee)
+
+- <b>Markers.</b>
+  - repeat: same call and same result.
+  - re-read: ≥50% of the lines already returned.
+  - crop loop: 3+ consecutive image-only turns on one page.
+  - rejected submit → rewrite: until the next accepted submit.
+  - probe: pwd/ls/find only.
+  - heavy reasoning: more than 3× the session median. Shown, not counted as waste.
+- <b>Controls on prod's model</b> (mean per review): SW 7.5–11.8 redundant turns, 52–83 s, 15–21% of turn time, mostly crop loops (39–63 s) plus rejected-submit rewrites (12–25 s). GG 6.8 turns, 30 s, ≈11%, almost all rewrites. Repeats, re-reads and probes are ≈0, so the /workspace issue is gone.
+- <b>Example:</b> <code>modal_sw_h.pc7/sw__00285a6cb9e076ee</code> has 41 of 78 turns (263 of 546 s) redundant: 37 crop-loop turns (229 s) cropping one prescription number, which it still got wrong.
+
+Per arm, SW mean seconds per review, control → variant (same-time pairs):
+
+| arm | crop loops | rejected → rewrite | total redundant | heavy reasoning | accuracy |
+| --- | --- | --- | --- | --- | --- |
+| bug fixes (pq) | 63 → 40 | 20 → 16 | 83 → 57 | 237 → 234 | tp 9 → 5 (worse) |
+| fitted images (pf) | 63 → 58 | 20 → 23 | 83 → 81 | 237 → 247 | mixed |
+| host repair (hq) | 48 → 46 | 23 → 16 | 71 → 63 | 214 → 215 | did not hold |
+| host repair + area views (hv) | 48 → 56 | 23 → 20 | 71 → 76 | 214 → 221 | GG precision down |
+| procedure A (pa) | 39 → 40 | 12 → 8 | 52 → 48 | 217 → 238 | GG false flags up |
+| low effort | 45 → 34 | 25 → 14 | 70 → 48 | 206 → 158 | loses errors |
+
+Read:
+
+- Area views did not reduce crop loops on held-out data, so the dev-set crop wins were noise.
+- Procedure A's savings moved into reasoning.
+- Only the bug fixes cut crop loops, and they lost accuracy.
+- The removable prize is bounded at about 50–80 s per SW review and 30 s per GG review.
+- <b>Next target: crop loops.</b> Each zoom costs 2 turns (PIL crop in bash, then read). Candidates: a single <code>zoom(page, box)</code> tool, higher-resolution block images up front, or a stop rule after 3 failed zooms. Measure the crop-loop seconds directly, together with accuracy.
+
+## Why there is no improvement yet
+
+1. The latency on prod is token generation, and the tokens are mostly reasoning that carries accuracy. Every lever that reduced reasoning or turns (low effort, procedure A and its halves, host repair) reduced true positives or raised false flags.
+2. The waste the harness can remove (tool time, rejected submits, rewrites) is about 10% of a review at most, and the fixes for it changed flagging behaviour.
+3. The round-1 numbers were measured on a different serving stack (Together) and a rig with its own bugs, so they overstated the opportunity.
+4. Noise is large (±10% wall; GG tp 4–10 per repeat). Small real effects need 3+ repeats to see.
+
+## Open options (need Ani's decision)
+
+1. <b><code>low</code></b><b> effort with 2–3 more repeats</b> (SW + GG, Modal, about 1.5–2 h, no cost): decides whether the recall loss from the single repeat is real. If it holds, a one-line release change gives about −25 to −30% (land #15260 first).
+2. <b>Serving speed:</b> get the Shared Endpoint to Together-level decode, or route reviews to our self-hosted <code>dsv41flash1017</code> (Modal dev; already runs dspark speculative decoding). Probe ready: <code>~/.claude/jobs/a4ca5374/tmp/effort_probe/endpoint_speed.py</code>. It needs the dev Modal proxy token, which the classifier blocked for the agent.
+3. GG per-org concurrency throttle (2): likely the biggest wall-clock lever for GG itself.
+4. Ship procedure A for GG anyway (mean −8%, more false flags).
+
+## Artifacts
+
+- PR #15260 (draft): <code>ani/review-alpha-publish-release-that-ran</code>.
+- Research branches:
+  - <code>ani/confidence-hopt-combined</code>: round-1 gates pc/cb/cx/pf/pq, Modal gateway.
+  - <code>ani/confidence-hopt-ideas</code>: av/es/hr/hq/hv/pa/pb/pe; worktree <code>/home/ubuntu/data/extract_confidence_model_codex/api_confidence_hopt_ideas</code>.
+  - Round-1 arms: <code>ani/confidence-hopt-{effort,bugs,turns,images,recall}</code>.
+- Data: <code>$DATA=/home/ubuntu/data/extract_confidence_model_codex/harness_opt_20261117</code>.
+  - Round 1 roots: root\_dev\_<i>, conf\_</i>, <i>\_sw/</i>\_ee.
+  - Round 2 roots: <code>modal_{sw,ee}_{h,m,l}</code>, <code>modal2_*</code>, <code>modal3_*</code>, <code>modal4_*</code>, <code>modal5_*</code>, <code>ideas_*</code>.
+  - GG roots: <code>glossgenius_review_misses_20261113/{modal_gg_*,modal2_gg..modal5_gg,ideas_gg*}</code>.
+- Notes: <code>BRIEF.md</code>, <code>BRIEF_round2.md</code>, <code>$DATA/{effort,bugs,images,turns,recall,ideas}_NOTES.md</code>.
+- Scripts: <code>run_arm.py</code>, <code>score.py</code>, <code>modal_score.py</code>, <code>gg_modal_score.py</code>, <code>gg_judge*.py</code>, <code>mustflag.py</code>, <code>call_latency.py</code>, <code>reasoning_by_phase.py</code>, <code>visible_output.py</code>.
+- Local copy of this page: <code>~/repos/daily_work/harness_opt_20261117/WORKLOG.md</code>.
+
+## HY4 Flash vs DeepSeek on OmniDoc (2026-11-18 night)
+
+22 public OEB docs (17 extractbench, 5 internal; 3,208 targets), all arms run at the same time, production prompt and tools. Notes and scores: <code>$DATA/hy4_NOTES.md</code>, <code>hy4_scores.txt</code>. Model wiring: commit 3738d7c3dd (a public-only guard refuses non-<code>oeb__</code> documents). Spend \$2.02.
+
+| arm | wall p50 / p90 | turns | group P / R vs gold | \$ per review |
+| --- | --- | --- | --- | --- |
+| DeepSeek, Modal (production) | 148 / 251 s | 26 | 40% / 6% | not billed (\$0.065 at Together rates) |
+| DeepSeek, OpenRouter (Together) | 155 / 235 s | 30 | 50% / 9% | \$0.068 |
+| HY4 Flash, repeat 1 | 282 / 388 s | 32 | 44% / 10% | \$0.012 |
+| HY4 Flash, repeat 2 | 272 / 477 s | 32 | 33% / 6% | \$0.012 |
+
+Verdict:
+
+- Not faster. HY4 is about 1.8× slower than production DeepSeek: Tencent serving has a 3.7 s first token and slower decode, plus about 30 s per review of rejected-submit rewrites.
+- Accuracy is within DeepSeek's run-to-run noise. In one repeat, the bank statement got stuck in 12 rejected submits and was accepted with no findings.
+- About 5.6× cheaper per token, which doesn't matter in production.
+- The only provider is Tencent, with no data agreement, so it can't be used for customer documents.
+
+<b>Correction:</b> under real review load on these documents, DeepSeek on Together decoded 276 vs 253 tok/s on Modal (paired wall about 1.1×). The earlier "Modal is 1.25–1.55× slower" came from short isolated probes and receipts from different days, so faster serving is a smaller lever than first estimated.
+
+## Method principle: GEPA-style reflective optimization
+
+We follow GEPA's loop by hand (Agrawal et al. 2025, "Reflective Prompt Evolution Can Outperform RL"; <code>dspy.GEPA</code>, standalone <code>gepa</code> adapters):
+
+1. Read traces together with metric feedback: redundancy markers, gold diffs, Ani's manual review.
+2. Propose targeted edits to text components: [system.md](http://system.md) sections, tool descriptions, host messages.
+3. Test each edit against a paired, same-time control.
+4. Keep the candidates that win on some instances without losing accuracy (Pareto).
+
+Automating it is a later step, once:
+
+- the fixed \~200-doc set is split into search and held-out;
+- every comparison is paired with repeats (noise is about ±10% wall);
+- must-flag recall is a hard floor and wall time is the objective;
+- the levers that change the harness itself, such as the submission format, are already in place.
+
+Keep the search to the prompt sections our manual analysis flagged. Use a strong reflection model; DeepSeek runs the rollouts. Confirm winners on the production-identical rig.
+
+## Backlog from an outside trace read (<date start="2026-11-19" />, about 01:00 UTC)
+
+A trace analysis Ani pasted (SW doc with the Thai line, 28 of 55 calls on two characters) suggested five fixes. Mapping:
+
+- <b>Stop point on a doubtful glyph:</b> testing as S (prompt, max 3 zooms then flag) and G1 (<code>tool_call</code> hook) in <code>fix_sw</code> round 2.
+- <b>Python pixel work:</b> S points it at the image tools. Tool-side enlargement was tried as fitted images (pf) and area views (av); neither was a net win. Untested: telling the model that saved PNGs can be opened.
+- <b>Re-reading setup:</b> the pre-built digest with a pre-filled draft (cb) rubber-stamped long GG forms; the evidence starter (es) was rejected. Untested: a per-target table (value, schema, rules, allowed sources) without pre-filled verdicts. Mainly a prompt-token (cost) lever.
+- <b>Untested, worth doing:</b> validate the draft on every write and grade the latest draft on timeout (a run that saves first at call 54 of 55 leaves nothing on a timeout). Robustness, not latency.
+- <b>Prompt drift:</b> tool names fixed in PR #15334 (draft); a section-by-section prompt ablation was proposed and parked by Ani.
+
+## Fixes from the manual trace review: final (<date start="2026-11-19" />)
+
+<b>Bottom line:</b> one change passes everywhere. <b>S+C2</b> (cap zooms at three per item, then flag; check competing printed values and flag when the rules disagree) is prompt-only. It cuts V18 review time by about 17–22% against same-time controls, with no measurable loss in catches and no rise in false flags.
+
+| test | speed (paired vs same-time control) | accuracy |
+| --- | --- | --- |
+| SafetyWing, 12 docs × 2 repeats, production model (research rig) | <b>−22%</b> median wall; mean 396 → 276 s; turns 40 → 29 | caught 10 vs 11; 0 false flags |
+| GlossGenius guard, 6 forms × 2 (Sol judge) | −7% | false flags 13 vs 13; true flags 17 vs 18 |
+| Production-identical rig, 8 OEB docs × 2, replayed side by side | <b>−16%</b> (12 of 16 pairs faster); mean 197 → 168 s | caught 5 vs 6; 0 false flags |
+
+<b>Dropped:</b>
+
+- <b>W</b> (host attaches governing citations): −20%, but it kept only half the must-flag cells. Hunting for schema quotes seems to be when the model re-reads the rules that surface ambiguity.
+- <b>S alone:</b> lost recall.
+- <b>G2</b> (model-decided zoom gate): lost recall, and half its decisions were truncated.
+- <b>G1</b> (rule-based zoom gate, a Pi <code>tool_call</code> hook): passes at the floor, but its speed-up is within noise.
+
+<b>Caveats:</b>
+
+- About ±12% noise on a 12-pair median, and control vs control across time windows differed by 16%, so only same-time pairs count.
+- On the rig, oeb\_\_b1565's 44-flag debit/credit group dropped in one of the two S+C2 repeats.
+- Ani's problem cells are still missed by every arm: the fed7 and a3b7 issuers, b4de's handwritten name, 33590's date.
+
+<b>To ship:</b> add the two rule blocks to v18/[system.md](http://system.md). This changes the release fingerprint, so PR #15260 must deploy first; the change stacks on #15334.
+
+<b>Next:</b>
+
+- S+C2 on SafetyWing and GlossGenius on the production rig, once uploading those PDFs is approved.
+- G1 as a Pi extension: agent-service's host.ts loads with <code>noExtensions: true</code>.
+
+<b>Code:</b> merged as hacky PR #15372, under <code>src/hacky/confidence/agentic_review</code> and <code>src/hacky/confidence/harness_opt</code>. Notes are in <code>harness_opt_20261117/fix_NOTES.md</code>.
+
+<b>Ops note:</b> the run roots filled the disk and the local k3d rig stopped scheduling pods. The round-1 traces were archived to S3, verified, and deleted locally (45.9 GB). The record is in <code>/home/ubuntu/data/ARCHIVE_CLEANUP_HARNESS_ROUND1_20261119.md</code>.
+
+<b>Production PR (</b><b><date start="2026-11-19" /></b><b>):</b> [#15376](https://github.com/reductoai/api/pull/15376) is a draft, stacked on #15334 and #15260. It adds the two S+C2 blocks to v18/[system.md](http://system.md). The write-up is on the “Faster V18 review: stop-and-flag + competing values” page. Code review left one open question: neither block restates the prompt's exception for explicit permissions or permitted nulls. Adding it changes the measured text and needs one more paired SafetyWing + GlossGenius round.
+
+## Next round, production-identical rig only (<date start="2026-11-19" />): both arms fail
+
+20 OEB docs × 3 repeats × 3 arms, all paired against S+C2 at the same time. All 180 reviews completed.
+
+| arm | paired wall (geo-mean, 95% CI) | true catches per repeat (control 20–24) | must-flag kept | verdict |
+| --- | --- | --- | --- | --- |
+| A: end at acceptance + no "experiment" framing + no plan file | 0.94 \[0.88, 1.01\] | 17.7 | 64% | fail |
+| B: A + settle once, no planted-error hunt, glyph one-liner | 0.90 \[0.84, 0.96\] | 15.3 | 58% | fail |
+| noise: control vs control | 0.99 \[0.93, 1.05\] |  |  |  |
+
+- <b>Each change did what it was meant to:</b> no post-acceptance turn (120/120), no plan file, drafting −16 s, "experiment" talk 34/60 → 3/60.
+- <b>What stayed the same:</b> deliberation, about 103 s per review, and the model kept hunting for "planted" errors.
+- <b>Read:</b> the prompt edits cost recall.
+- <b>End at acceptance alone:</b> it can't change a published review (1 in 60 controls resubmitted after acceptance) and saves about 8.5 s per review. It is the one piece worth shipping by itself, as an agent-service change.
+- <b>What's left:</b> mostly genuine model reasoning, so further gains likely need serving-side speed (decode), not prompt edits.
+
+## Reasoning compression: overthinking analysis + training plan (<date start="2026-11-19" />, late)
+
+- <b>Overthinking analysis:</b> <mention url="https://app.notion.com/p/41e4a78a1c8781c682d4fe139d48735e">Is the V18 reviewer overthinking? (analysis)</mention>; scripts in <code>overthinking/</code>.
+  - <b>It overthinks.</b> Reasoning volume doesn't buy catches within a doc (slope CIs span 0).
+  - <b>Misses are decisions:</b> 87–88% of missed gold groups were discussed and then accepted. DeepSeek mentions 93% of Sol's extra catches and argues them away.
+  - <b>Low effort</b> lost catches by lowering flag readiness, not by skipping targets.
+  - <b>The waste</b> is spread inside long pre-read/zoom blocks: restated verdicts, planted-error sweeps, pixel re-checks, citation waffle. It is not a tail after the decision.
+  - <b>Load-bearing:</b> the first careful value-vs-contract-vs-second-source comparison (\~30% into the session).
+  - <b>Training implication:</b> accuracy and length are separable, but a plain length penalty reproduces low effort. Target flag decisions plus less restating.
+- <b>Training plan:</b> <mention url="https://app.notion.com/p/41e4a78a1c87811a8f3fd78ee1283021">Reasoning-compression training plan</mention> (scripts in <code>rc_plan_scripts/</code>).
+  - <b>Serving is the gate:</b> the Shared Endpoint can't take a LoRA. Our own <code>dsv41flash1017</code> app costs \~\$600–680/day warm, ≈ \$13–15/review at \~45 reviews/day.
+  - <b>Sequence:</b> E0 (probe <code>thinking_token_budget</code> / integer effort on the Shared Endpoint, \~\$150, 2–3 days) → E1 (LoRA SFT on rewritten OEB trajectories, \~\$1k, 2–3 weeks; go if reasoning ≤0.6× with accuracy in range) → RL only if E1 passes and serving is viable.
+- <b>Handoff for the GPU machine:</b> <mention url="https://app.notion.com/p/41e4a78a1c8781318a1ef824d4a828ca">Handoff: train the V18 review model to reason less</mention> (section 9 holds both summaries).
+</content>
+</page>

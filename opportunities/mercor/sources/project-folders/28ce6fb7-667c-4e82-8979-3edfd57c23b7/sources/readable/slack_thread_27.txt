@@ -1,0 +1,128 @@
+=== THREAD PARENT MESSAGE ===
+From: Alvin Ryanputra <alvin@reducto.ai> (U08P43XPCR0)
+Time: 2026-11-12 20:55:34 EST
+Message TS: 1794534934.737049
+<@U0A7B25RV7C|Alex Quach> <@U090PAXSE03|Arth>
+• agent service ocr tool <https://github.com/reductoai/api/pull/14744|github.com/reductoai/api/pull/14744> 
+• wiring up alpha flag + decision api and scaffolding <https://github.com/reductoai/api/pull/14752|github.com/reductoai/api/pull/14752>
+App notification from App (https://github.com/reductoai/api/pull/14744): #14744 agent-service: add the ocr_image tool (Google Cloud Vision), with no feature that uses it yet
+App notification from App (https://github.com/reductoai/api/pull/14752): #14752 Parse: construction_mode alpha with a first-page decision (route scaffold)
+
+=== THREAD REPLIES (17 total) ===
+
+--- Reply 1 of 17 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-12 21:44:31 EST
+Message TS: 1794537871.312879
+Figure OCR: <https://github.com/reductoai/api/pull/14762|github.com/reductoai/api/pull/14762>
+
+--- Reply 2 of 17 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-12 22:44:08 EST
+Message TS: 1794541448.153219
+Luna :wilted_flower: <https://github.com/reductoai/api/pull/14770|https://github.com/reductoai/api/pull/14770> 
+App notification from App (https://github.com/reductoai/api/pull/14770): *Summary*
+
+The `construction_parse` session (added in <https://github.com/reductoai/api/pull/14763|#14763>) had no model. The caller picks the model when it starts a session, and there is no caller yet. This PR names the model, `gpt-6-luna`, and makes the service profile allow only that model.
+
+# src/super_agent/agents/construction_parse/session.py
+CONSTRUCTION_PARSE_MODEL: Final = "pi/gpt-6-luna"
+
+# helm-charts/reducto/values.yaml
+construction_parse: { ..., harness: pi, providers: [openai], models: [gpt-6-luna] }
+
+• `gpt-6-luna` is already in the model list of `pi_runner.py`, so there is no new model to register.
+• With `providers` and `models` set, the service answers `422 model_not_allowed` to a `construction_parse` session that asks for a different model. `chart_agent` is bound the same way.
+• A new test renders the chart for each cluster and checks that the profile's model is `CONSTRUCTION_PARSE_MODEL`. It fails if one changes and the other does not.
+• Nothing calls the se...
+
+--- Reply 3 of 17 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-12 22:45:17 EST
+Message TS: 1794541517.025839
+E2E production run has commenced 
+
+--- Reply 4 of 17 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-12 22:45:42 EST
+Message TS: 1794541542.690959
+wait its not wired yet
+Reactions: skull (1)
+
+--- Reply 5 of 17 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-12 22:45:46 EST
+Message TS: 1794541546.235949
+im making a pr
+
+--- Reply 6 of 17 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-12 22:49:09 EST
+Message TS: 1794541749.166429
+WHAT?
+
+--- Reply 7 of 17 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-12 22:49:14 EST
+Message TS: 1794541754.766569
+Oops I started an end to end run
+
+--- Reply 8 of 17 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-12 22:49:19 EST
+Message TS: 1794541759.724679
+Idk what it's gonna do lmao
+
+--- Reply 9 of 17 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-12 22:49:32 EST
+Message TS: 1794541772.382609
+i started one it fails The construction diagram ones, but it passes the other ones
+
+--- Reply 10 of 17 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-12 22:49:46 EST
+Message TS: 1794541786.209539
+All good can u send pr and start benchmark once done?
+
+--- Reply 11 of 17 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-12 22:49:49 EST
+Message TS: 1794541789.999429
+Will tal when back
+
+--- Reply 12 of 17 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-12 22:49:51 EST
+Message TS: 1794541791.397419
+dw we got it
+
+--- Reply 13 of 17 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-12 23:16:42 EST
+Message TS: 1794543402.767119
+Done w dinner otw back
+
+--- Reply 14 of 17 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-12 23:20:29 EST
+Message TS: 1794543629.023009
+<@U08P43XPCR0|Alvin Ryanputra> Watermarks path with alpha flag  <https://github.com/reductoai/api/pull/14771/changes|github.com/reductoai/api/pull/14771/changes>
+
+--- Reply 15 of 17 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-12 23:26:21 EST
+Message TS: 1794543981.398019
+Are we hooked up end to end after this?
+
+--- Reply 16 of 17 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-12 23:27:54 EST
+Message TS: 1794544074.101129
+it's more complicated than expected few more changes 
+
+--- Reply 17 of 17 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-12 23:29:06 EST
+Message TS: 1794544146.504019
+Alr alr am a minute out 

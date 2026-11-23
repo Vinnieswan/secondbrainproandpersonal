@@ -1,0 +1,568 @@
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/4054a78a1c87800e9fd8c40b11b5cf04 as of 2026-11-04T23:04:52.109Z:
+<page url="https://app.notion.com/p/4054a78a1c87800e9fd8c40b11b5cf04">
+<page-discussions discussion-count="3" url="pageDiscussions://4054a78a-1c87-800e-9fd8-c40b11b5cf04">
+<example-discussions>
+<discussion id="discussion://4054a78a-1c87-800e-9fd8-c40b11b5cf04/4084a78a-1c87-8019-917f-c45d7d8702e6/4084a78a-1c87-8050-9649-001c7dc1011d" comment-count="1" resolved="false" type="comment" context="inline" text-context="Confidence Model">
+<comment id="4084a78a-1c87-806b-8a71-001df459406f" url="https://app.notion.com/p/4054a78a1c87800e9fd8c40b11b5cf04?d=4084a78a1c8780509649001c7dc1011d&amp;pvs=42#4084a78a1c878019917fc45d7d8702e6" user-url="user://2e1d872b-594c-8179-a4d5-0002af294bab" datetime="2026-10-29T17:13:33.648Z">Raunak: we can make confidence higher cost for upmost accuracy (since it enables human review). Raunak said up to \$50/1k pages</comment>
+</discussion>
+<discussion id="discussion://4054a78a-1c87-800e-9fd8-c40b11b5cf04/4054a78a-1c87-8073-9da3-daec70f42a03/4054a78a-1c87-8020-993c-001c9e6b571c" comment-count="1" resolved="false" type="comment" context="inline" text-context="Shipping Plan?">
+<comment id="4054a78a-1c87-8036-bf76-001d9d12da4e" url="https://app.notion.com/p/4054a78a1c87800e9fd8c40b11b5cf04?d=4054a78a1c878020993c001c9e6b571c&amp;pvs=42#4054a78a1c8780739da3daec70f42a03" user-url="user://2e1d872b-594c-8179-a4d5-0002af294bab" datetime="2026-10-26T18:01:37.596Z">work with <mention url="user://395d872b-594c-8188-9667-00027564cdd3/archana@reducto.ai">Archana Ahlawat</mention> </comment>
+</discussion>
+<discussion id="discussion://4054a78a-1c87-800e-9fd8-c40b11b5cf04/4054a78a-1c87-80ab-b49f-c59d0af1ad72/4054a78a-1c87-80a0-b9f0-001c7c9424fd" comment-count="1" resolved="false" type="comment" context="inline" text-context="Luna-medium">
+<comment id="4054a78a-1c87-8058-a394-001db4342bee" url="https://app.notion.com/p/4054a78a1c87800e9fd8c40b11b5cf04?d=4054a78a1c8780a0b9f0001c7c9424fd&amp;pvs=42#4054a78a1c8780abb49fc59d0af1ad72" user-url="user://2dfd872b-594c-8147-bb88-0002f4dbb682/aniruddha@reducto.ai" datetime="2026-10-26T17:01:03.060Z">Sol too expensive</comment>
+</discussion>
+</example-discussions>
+
+</page-discussions>
+
+<ancestor-path></ancestor-path>
+<properties>
+{"title":"Week of Oct 26"}
+</properties>
+<iconMetadata>null</iconMetadata>
+<content>
+<toggle heading="h1">
+<date start="2026-10-29" /> 
+
+## Extract
+
+<ul>
+<li>
+COGS <mention url="https://app.notion.com/p/4064a78a1c8780a7aeffcb544fa613ce">Q4 Extract Pricing</mention> 
+</li>
+<li>
+Deep Extract Deepseek
+
+- Get into alpha + gather 10 customer datapoints from SE’s
+- Derisk inference, this is a concern going from the API model
+  - Modal for serverless endpoint (accuracy, latency, cost)
+  - Investigate Modal for serving on multiple GPUs
+</li>
+<li>
+Base Extract / Citations
+
+- Magpie v2 in Autoeval
+- Peregrine v3 in Autoeval
+
+<toggle>
+LoRA SFT Deepseek 4.1 Flash for no-harness on extract\_1024 benchmark
+
+<image source="notion-file-block://4084a78a-1c87-8086-aa62-d57701bfae47/6a17501d-d622-4b40-8c81-3498083a21fe?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=image.png" />
+</toggle>
+</li>
+<li>
+Test new effect of new r-1 parses?
+</li>
+<li>
+Current prod is Extract with bad data?
+</li>
+</ul>
+
+## <span discussion-urls="discussion://4054a78a-1c87-800e-9fd8-c40b11b5cf04/4084a78a-1c87-8019-917f-c45d7d8702e6/4084a78a-1c87-8050-9649-001c7dc1011d">Confidence+ Model</span>
+
+<ul>
+<li>
+4B model trained - recall notably worse than 27B, not a useful alternative
+</li>
+<li>
+Updated \~cost for running 27B + Luna \~ 8\$/1k pages
+
+<toggle>
+Image
+
+<image source="notion-file-block://4084a78a-1c87-8085-89b4-d3f6282fdc98/552cfcab-80bd-4c2f-875b-139f8c38d6d9?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=image.png" />
+</toggle>
+</li>
+<li>
+Can hit e2e confidence on dev to test out (Extract ⇒ PPLX ⇒ Luna), not merged yet 
+</li>
+<li>
+YOLO runs:
+
+- Using PPLX + Luna as signal for schema optimization
+- Initial runs - return confidence along with extract output (overfit tests using internal representation/LoRA on main model to predict confidence per field,may be faster than separate model)
+</li>
+</ul>
+
+## Infra
+
+<ul>
+<li>
+r1/r1-mini release 
+
+- \[WIP\] New R-1 drafts for 2B and 35B: quality at parity, +2–4% pages/s. Should be merged today.
+- Explorations
+  - Speeding up 35b on B200 even more, (got a version that went from 11pg/s to 14pg/s), more work with Overshoot.
+  - r-1 on different hardware (aws, tpu)
+</li>
+<li>
+Inference router
+
+- [Shadowing](https://us3.datadoghq.com/dashboard/jhy-7wx-adw/inference-router?fromUser=true&refresh_mode=sliding&tab_id=d66e60b7-06fe-49ae-8b85-9ffcad449d47&from_ts=1793274762765&to_ts=1793289162765&live=true) 100% of trainable traffic, can move >50% of the pages we send to Modal back on our GPUs and control scaling better and have better latency.
+- Next: Rolling out to some prod trainable traffic tomorrow.
+</li>
+<li>
+Security: patched some dynamo images we use on our cluster
+</li>
+<li>
+GPU procurement
+</li>
+<li>
+Others
+
+- Sleep mode?
+</li>
+</ul>
+
+## External Parse Benchmark
+
+<ul>
+<li>
+iMerit is almost completely done labeling (682/720 done, about 100 need to be reviewed)
+</li>
+<li>
+Overleaf acquired, will make edits
+</li>
+<li>
+Using GPT-6.1-Sol low 
+</li>
+<li>
+To-do:
+
+<ul>
+<li>
+Run layout 
+</li>
+</ul>
+</li>
+</ul>
+
+## FPP
+
+- Checkpoints done, inspected, ran replays, vibe check sent out
+- <s>Prep for R1-mini launch</s> done
+  - <s>Comparisons/evals with </s><s><mention url="user://3bfd872b-594c-818f-9589-0002c1f512c9/janna@reducto.ai">Janna Lu</mention></s><s> </s>
+  - <s>Work with </s><s><mention url="user://2dfd872b-594c-8147-bb88-0002f4dbb682/aniruddha@reducto.ai">Aniruddha Deshpande</mention></s><s> </s><s><mention url="user://39ed872b-594c-81a9-bc71-0002d937d1d1/xinxin@reducto.ai">Xinxin Dai</mention></s><s> for autoeval</s>
+  - <s>Work with </s><s><mention url="user://207d872b-594c-81e8-8fc8-000274b1e4d6/jean@reducto.ai">Jean Billa</mention></s><s> for inference</s>
+  - <s>Main framing / talking points for sales. Some questions:</s>
+
+<b>Development</b>
+
+- Explore improved RL for training — today
+- Better synthetic data
+  - Construction diagrams? Could be useful for visual extract?
+  - Multilingual data — next area of priority — japanese, arabic, all languages
+  - Handwriting — only got to test 1 try so far. Haven’t finished full eval — we could have room to improve here
+
+## Product Updates
+</toggle>
+
+<toggle heading="h1">
+<date start="2026-10-26" /> 
+
+<h2>
+Infra 
+</h2>
+
+<ul>
+<li>
+\[WIP\] R1-mini launch 
+
+- Deploy the current setup in prod (\~31 pg/s on B200)
+- Update with the new weights when they are done training (cc <mention url="user://387d872b-594c-819b-91a0-00021d88f272/chuyi@reducto.ai">chuyi</mention>)
+- Update weights for 35b (cc <mention url="user://387d872b-594c-819b-91a0-00021d88f272/chuyi@reducto.ai">chuyi</mention>)
+  - Possibly get an even faster setup, but not a priority because we are already launch-ready
+- \[FYI\] [Tuning numbers ](https://apps.reducto.ai/internal/r1mini-deployment-config)for r1-mini
+</li>
+<li>
+\[WIP\] Inference router
+
+- Tie up some things and putting it in shadow.
+</li>
+</ul>
+
+## Extract
+
+- Unifying Extract and Deep Extract under one agentic framework
+  - see <link-preview url="https://app.notion.com/p/4054a78a1c87800e9fd8c40b11b5cf04#4054a78a1c8780bebad9efe5a00573b4" source="https://reductoai.slack.com/archives/C08NP43TAKT/p1792711429115849" /> for details
+  - Already discussed with different team members
+  - Derisk latency for small/easy docs
+- Trying to figure out why recent evaluations runs have had lower scores than previously in August (0.4 point drop when you pass the parse through)
+  <ul>
+  <li>
+  Not judge noise
+  </li>
+  <li>
+  Ablations with judging magpie against old ground truth (deep extract v3) with deepseek v4.1 flash 1017, running magpie against new ground truth (deep extract v4) with deepseek v4.1 flash 0731; both change f1 by a little (less than 0.1) but not enough to explain a 0.4 point drop. 
+  </li>
+  </ul>
+- <span discussion-urls="discussion://4054a78a-1c87-800e-9fd8-c40b11b5cf04/4054a78a-1c87-8073-9da3-daec70f42a03/4054a78a-1c87-8020-993c-001c9e6b571c">Shipping Plan?</span>
+  - Filtered + Retrained Magpie / Peregrine
+    - Need to put both of these in autoeval
+  - Peregrine (not filtered)
+    <toggle>
+    +8.7% on citation judge (pi 4 argon) over 525 pairs and 156 orgs over 7days
+
+    <image source="notion-file-block://4054a78a-1c87-8083-82c5-f4feac738bc3/0f75bf74-e7c9-4e57-9a7a-d2f56b57792a?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=image.png" />
+    </toggle>
+  - Extract using r-1 by default shipping plan? (40% of prod traffic)
+  - DeepExtract v4 default
+  - Token based pricing for Extract? Meeting on Tuesday
+- Modal for Deepseek Lora RL on 2 8xB300, 30 min steps
+  - working on accuracy tests
+
+## Parse Citations
+
+- Metadata as OCR routing for Hebbia
+  - 47% at 0.95 threshold
+  - 39% at 1.0 threshold
+- Launch / Demos
+
+## External Parse Benchmark
+
+- iMerit labeling underway (7/720 annotations submitted)
+- [Paper drafted](slackMessage://reductoai.slack.com/C0C8Y03DC3G/1792800875.634359/1792800875.634359), please review
+  - Requested funds for overleaf
+  - Put in Databricks, open-source OCR models (Nemotron), TeXTract, AWS
+    - Remove Argon, put in Astra perhaps
+- Probably would do our own version of “send us your worst PDFs”
+
+## Confidence Model
+
+<ul>
+<li>
+Identified an issue with Sol GT labelling for cases where there are multiple similar array entries in a given page ([example](https://confidence-labels-internal.reducto.ai/extract150/deepseek?offset=100&view=image&gt=flag&cohort=all&model=pplx700&decision=all&outcome=all&cutoff=fpr_0.01&pplx_margin=2.4375&d3_margin=1.7217388153076172&leaf=d399586307707389cbd3d596cccf3d693158318ab9a30331feef776192b9b133&page=3)) — Additional context fixes it, relabelled train and val sets with this 
+</li>
+<li>
+Ran the full system (PPLX with threshold ⇒ Send flagged cases to <span discussion-urls="discussion://4054a78a-1c87-800e-9fd8-c40b11b5cf04/4054a78a-1c87-80ab-b49f-c59d0af1ad72/4054a78a-1c87-80a0-b9f0-001c7c9424fd"><u>Luna-medium</u></span> for second pass) <mention url="https://app.notion.com/p/4024a78a1c878072b3abd99113562a61">Full doc testing of PPLX + Luna system</mention> — still going through samples
+
+Next Steps:
+
+- Go through samples and do more qualitative eval — if needed add more samples to this test ⇒ Test with customers
+- PPLX inference optimization + cost analysis
+- Help with Deep Extract confidence?
+</li>
+</ul>
+
+## FPP
+
+- Checkpoints done, need to inspect / evaluate to see if we need to make any fixes
+- Prep for R1-mini launch
+  <ul>
+  <li>
+  Comparisons/evals with <mention url="user://3bfd872b-594c-818f-9589-0002c1f512c9/janna@reducto.ai">Janna Lu</mention> 
+  </li>
+  <li>
+  Work with <mention url="user://2dfd872b-594c-8147-bb88-0002f4dbb682/aniruddha@reducto.ai">Aniruddha Deshpande</mention> <mention url="user://39ed872b-594c-81a9-bc71-0002d937d1d1/xinxin@reducto.ai">Xinxin Dai</mention> for autoeval
+  </li>
+  <li>
+  Work with <mention url="user://207d872b-594c-81e8-8fc8-000274b1e4d6/jean@reducto.ai">Jean Billa</mention> for inference
+  </li>
+  <li>
+  Help review Benchmark Paper
+  </li>
+  <li>
+  Main framing / talking points for sales. Some questions:
+
+  - Offering agentic features with R1-mini? E.g. agentic figure summary, agentic text
+  - Fallback path? Do we do 2B → 35B → Gemini? Or 2B → Throw Error?
+  - What % of customers might shift majority of traffic to R1-mini? And what is estimate on net new customers/revenue from R1-mini?
+  </li>
+  </ul>
+
+<b>Development</b>
+
+- Explore improved RL for training
+- Better synthetic data
+  - Construction diagrams? Could be useful for visual extract?
+  - Multilingual data — next area of priority
+  - Handwriting — only got to test 1 try so far. Haven’t finished full eval — we could have room to improve here
+
+## Product Updates
+
+#### Major ML-related todos this week
+
+<ol>
+<li>
+r-1 mini launch / r-1 GA / parse benchmark — final steps; GTM enablement; docs
+</li>
+<li>
+Extract decisions — unification
+</li>
+<li>
+Confidence - 
+
+<ol>
+<li>
+Archana + Omar label Sol outputs 
+</li>
+<li>
+Customer reachouts + plan to start testing newest confidence model 
+</li>
+<li>
+More scoping of behavior based on testing results \^ 
+</li>
+</ol>
+</li>
+</ol>
+
+<p />
+
+<mention url="https://app.notion.com/p/3fe4a78a1c8780a78021d2c70e6c1858">Parse Prioritization Q4</mention> —> multilingual, CAD / visual extract
+
+<p>
+<mention url="https://app.notion.com/p/3f24a78a1c8780948de9fc8febc47e2c">Extract Q4</mention> —> first TLDR section has pris. There’s also loss analysis in here. 
+</p>
+
+<p />
+
+<toggle heading="h3">
+parse / r-1 deals and what customers care about 
+
+<table header-row="true">
+<colgroup>
+<col width="115.88369750976562" />
+<col width="276.00001525878906" />
+<col width="346.6111145019531" />
+</colgroup>
+<tr>
+<td>
+Account
+</td>
+<td>
+Latest status
+</td>
+<td>
+Notes — MLE relevance
+</td>
+</tr>
+<tr>
+<td>
+<b>Hebbia</b>
+</td>
+<td>
+Last offer <b>\$4.1M</b>; customer countered at \$1.5M. Sam sees roughly \$3.5M as a possible landing point. [Source](slackMessage://reductoai.slack.com/C0AQ3QR7N3H/1792731010.187509/1792731010.187509)
+</td>
+<td>
+Testing <b>R-1 Mini + metadata routing with selective OCR</b> to improve economics. Weekend shadow results being reviewed today; validate quality and latency tradeoffs. [Technical plan](slackMessage://reductoai.slack.com/C0AQ3QR7N3H/1792801327.340159/1792801327.340159)
+</td>
+</tr>
+<tr>
+<td>
+<b>Basis</b>
+</td>
+<td>
+Discussing <b>\$2.5M commitment</b>; volume forecast and terms remain open. Reducto is the preferred primary vendor. [Source](slackMessage://reductoai.slack.com/C0BQD7VM1V0/1792696468.532299/1792696468.532299)
+</td>
+<td>
+Extend edged ahead on a <b>small dense-table tax-document test</b>. Need customer documents and evaluation methodology; capacity and uptime are critical for tax season.
+</td>
+</tr>
+<tr>
+<td>
+<b>Eve Legal</b>
+</td>
+<td>
+Broader ADI migration proposals rejected over reliability concerns. Proposed existing commitment increase from <b>\$225K to \~\$400K</b>; OCR + DocX order form requested October 19. [Deal review](https://circleback.ai/meetings/ZaC2NkwD4kOmPypXO46Ur) · [Order form](slackMessage://reductoai.slack.com/C06URUC67MX/1792445447.117129/1792445447.117129)
+</td>
+<td>
+Reliability and migration confidence are central. Earlier <b>\$2.5M figure remains unverified</b>; current discussion supports a substantially smaller expansion.
+</td>
+</tr>
+<tr>
+<td>
+<b>Mercor</b>
+</td>
+<td>
+<b>\$1.4M best-case renewal</b>, with \$2M growth option. Proposal submitted to procurement October 19. [Proposal](slackMessage://reductoai.slack.com/C0C6FRF1G4B/1792074652.240989/1792074652.240989) · [Status](slackMessage://reductoai.slack.com/C0C6FRF1G4B/1792473656.986179/1792473656.986179)
+</td>
+<td>
+Lower per-page economics could unlock additional workloads. R-1 Mini is relevant to expansion.
+</td>
+</tr>
+<tr>
+<td>
+<b>Maximus</b>
+</td>
+<td>
+Pursuing signature before VA approval; legal remains the main uncertainty. SOW timing discussed around <b>November 10</b>. [Source](https://circleback.ai/meetings/ZaC2NkwD4kOmPypXO46Ur)
+</td>
+<td>
+Current gate is contracting/deployment assurance, rather than a newly reported accuracy failure.
+</td>
+</tr>
+<tr>
+<td>
+<b>Trafigura — Parse + Extract</b>
+</td>
+<td>
+POC scoped around <b>50–100M pages/year</b>, replacing Textract; planned completion in mid-November. Contracting timeline remains open. [Source](https://circleback.ai/meetings/ZaC2NkwD4kOmPypXO46Ur)
+</td>
+<td>
+Bills-of-lading parsing and invoice extraction. Establish trusted ground truth and explicit success criteria.
+</td>
+</tr>
+<tr>
+<td>
+<b>Optiver — Parse + Deep Extract</b>
+</td>
+<td>
+Sales reported a lower proposed commitment after comparable Gemini results. Joseph still describes a technical win. [Source](slackMessage://reductoai.slack.com/C09UM59D9DY/1792435283.379619/1792435283.379619)
+</td>
+<td>
+Needs quality/cost evidence on <b>Optiver’s own documents</b> and a credible improvement roadmap.
+</td>
+</tr>
+<tr>
+<td>
+<b>Servus — Parse + Extract</b>
+</td>
+<td>
+Active credit-file POC; first schemas reviewed October 23. Customer feedback expected October 27. [Source](https://circleback.ai/meetings/AcwWabEAumCyKkknE432y)
+</td>
+<td>
+<b>95% accuracy target</b>, not achieved result. Test financial-label mapping, handwritten corrections and collateral relationships.
+</td>
+</tr>
+<tr>
+<td>
+<b>Dodge — Parse + Extract</b>
+</td>
+<td>
+Evaluating replacement of Landing AI; initial feedback positive. [Source](https://circleback.ai/meetings/VIbceBBXwC13aFe7aTHCR)
+</td>
+<td>
+Dense schedule/index tables matter. Goal is to improve today’s <b>55–60% auto-accept rate without increasing errors</b>.
+</td>
+</tr>
+<tr>
+<td>
+<b>Commure — Parse + Extract</b>
+</td>
+<td>
+Expansion follow-through and technical validation continue; <b>current signing status not reverified</b>. [Source](slackMessage://reductoai.slack.com/C08NP43TAKT/1792187367.223759/1792187367.223759)
+</td>
+<td>
+Fresh activity focuses on Deep Extract validation, schema optimization and eval tooling.
+</td>
+</tr>
+</table>
+</toggle>
+
+<toggle heading="h3">
+extract deals and what customers care about
+
+<table header-row="true">
+<colgroup>
+<col width="146.8229217529297" />
+<col width="271.328125" />
+<col width="286.3350830078125" />
+</colgroup>
+<tr>
+<td>
+Account
+</td>
+<td>
+Latest status
+</td>
+<td>
+Notes — MLE relevance
+</td>
+</tr>
+<tr>
+<td>
+<b>Commure — Parse + Extract</b>
+</td>
+<td>
+Positive Deep Extract v4 feedback; broader validation and eval onboarding are next. Signing status not reverified. [Source](slackMessage://reductoai.slack.com/C08NP43TAKT/1792187367.223759/1792187367.223759)
+</td>
+<td>
+Customer reported <b>15/16 with v4 vs. 10/16 with v3</b> on a small test. Schema optimization also changed, so this is not an isolated model comparison.
+</td>
+</tr>
+<tr>
+<td>
+<b>Optiver — Parse + Deep Extract</b>
+</td>
+<td>
+Commitment pressure after comparable Gemini results; commercial/roadmap discussion ongoing. [Source](slackMessage://reductoai.slack.com/C09UM59D9DY/1792435283.379619/1792435283.379619)
+</td>
+<td>
+Run a customer-specific quality/cost comparison. Unrelated benchmark numbers circulated in the thread were rejected by the AE.
+</td>
+</tr>
+<tr>
+<td>
+<b>Trafigura — Parse + Extract</b>
+</td>
+<td>
+High-volume POC scoped; planned mid-November completion, with contracting timeline uncertain. [Source](https://circleback.ai/meetings/ZaC2NkwD4kOmPypXO46Ur)
+</td>
+<td>
+Invoice extraction alongside bills-of-lading parsing. Ground truth and agreed success criteria are essential.
+</td>
+</tr>
+<tr>
+<td>
+<b>Servus — Parse + Extract</b>
+</td>
+<td>
+Schema refinement and customer validation underway; feedback expected October 27. [Source](https://circleback.ai/meetings/AcwWabEAumCyKkknE432y)
+</td>
+<td>
+Financial statements and credit applications; <b>95% target</b>. Validate label normalization, corrected values and relationships between fields.
+</td>
+</tr>
+<tr>
+<td>
+<b>Dodge — Parse + Extract</b>
+</td>
+<td>
+Active Landing AI replacement evaluation; customer discipline rules still needed. [Source](https://circleback.ai/meetings/VIbceBBXwC13aFe7aTHCR)
+</td>
+<td>
+<b>Confidence calibration drives value:</b> correct extractions must clear acceptance thresholds to reduce human review.
+</td>
+</tr>
+<tr>
+<td>
+<b>Revantage</b>
+</td>
+<td>
+Utility-bill evaluation starting with <b>untuned output</b>; follow-up proposed for this week. [Source](https://circleback.ai/meetings/G3vh52fUsVAd3ovLBqaaw)
+</td>
+<td>
+Customer targets <b>\~99.9% accuracy</b> and fewer LLM/manual correction passes. Test generalization to new providers and Danish/Dutch bills.
+</td>
+</tr>
+<tr>
+<td>
+<b>Hexaware — Atlas extraction workflow</b>
+</td>
+<td>
+POC blocked by inconsistent business-rule decisions; ground truth needed for five packages before broader testing. [Source](https://circleback.ai/meetings/h09230cphjn4EchwaSffP)
+</td>
+<td>
+<b>Extraction meets customer standards.</b> Current gap is repeatability of downstream pass/fail/not-evaluated decisions.
+</td>
+</tr>
+<tr>
+<td>
+<b>Thirdpath</b>
+</td>
+<td>
+Wants Reducto and rollout within roughly a month; pricing is the primary blocker. [Source](https://circleback.ai/meetings/gqP7SMTpTMuTZBqAI5G08)
+</td>
+<td>
+Determine standard-versus-Deep Extract mix and realistic volumes to support the cost/quality tradeoff.
+</td>
+</tr>
+</table>
+</toggle>
+
+<p />
+</toggle>
+
+<p />
+</content>
+</page>

@@ -1,0 +1,115 @@
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/3fe4a78a1c87815ea020c0079ef297ce as of 2026-10-19T18:25:45.990Z:
+<page url="https://app.notion.com/p/3fe4a78a1c87815ea020c0079ef297ce" icon="icons/list_gray">
+<ancestor-path></ancestor-path>
+<properties>
+{"title":"Trajectory - Churn Retrospective"}
+</properties>
+<iconMetadata>{"type":"icon","icon":{"name":"list","color":"gray"}}</iconMetadata>
+<content>
+<b>Status:</b> Heavy usage stopped 5/27/2026 with no notice, no contract, and no formal close. Small traffic returned 10/13-14 (121K pages, \$1.9K), so this is presumed lost, not confirmed lost. Nothing is outstanding on collections, and nobody owns the account.
+
+<b>Admin:</b> [ac\_47ma2DwV2Oz](https://admin.reducto.ai/ac_47ma2DwV2Oz)
+
+---
+
+## Context
+
+<table>
+<tr>
+<td>
+Contract
+</td>
+<td>
+n/a - self-serve PAYG, freemium rate card, no commit or credits
+</td>
+</tr>
+<tr>
+<td>
+Spend
+</td>
+<td>
+\$198.3K billed, \$198.3K collected (2,327 invoices, all paid). Run rate lost \$728K (trailing 90 days to 5/27: \$182.1K x 4)
+</td>
+</tr>
+<tr>
+<td>
+Replaced by
+</td>
+<td>
+Unknown - nothing found
+</td>
+</tr>
+<tr>
+<td>
+People
+</td>
+<td>
+Single user ([ronak@trajectory.ai](mailto:ronak@trajectory.ai)), no notice given, no decision-maker identified
+</td>
+</tr>
+<tr>
+<td>
+Last touch
+</td>
+<td>
+Attio logs a calendar interaction 3/26 and last email 4/8; no notes behind either. Next step: none scheduled
+</td>
+</tr>
+</table>
+
+---
+
+## What happened
+
+- <b>2/20:</b> Signs up on PAYG freemium, spends 3 minutes in Studio, skips the tutorials, creates an API key, and never returns to the UI ([Hex](slackMessage://reductoai.slack.com/C0ACZKZMPUH/1772824318.661279/1772824318.661279)).
+- <b>2/21 - 3/3:</b> About \$15K spent in the first two days, then #1 PAYG account by usage and nearly \$80K billed per Stripe by 3/3 ([thread](slackMessage://reductoai.slack.com/C08JK7TUGRY/1772582623.459829/1772582623.459829)). Peak day is 3/2 with 5.2M pages.
+- <b>3/3:</b> Adit wants them on the phone and the use case confirmed. His read is training data. David and Vibha reach out under the startup program, and Vibha had already sent a Growth upgrade email the Friday before ([thread](slackMessage://reductoai.slack.com/C08JK7TUGRY/1772582623.459829/1772582623.459829)).
+- <b>3/6:</b> Usage falls from millions of pages a day to tens of thousands. Adit gets an intro through an investor, and Vibha notes the contact opens emails but doesn't reply ([thread](slackMessage://reductoai.slack.com/C08JK7TUGRY/1772836918.366729/1772836918.366729)).
+- <b>3/26 - 4/8:</b> Attio logs one calendar interaction and a last email. I couldn't find the content of either.
+- <b>4/22 - 5/14:</b> Usage and invoices both pause ([Hex](https://app.hex.tech/019b578f-ead2-7000-9ee5-120b7ee8690f/thread/01a15564-03bd-7081-b283-33e14304f319)).
+- <b>5/15 - 5/27:</b> Usage returns and peaks at 535K-935K pages a day on 5/23-26, drops to 30K on 5/27, and stops. Vibha notes the same day that they announced their raise and went live ([comment](slackMessage://reductoai.slack.com/C08JK7TUGRY/1779928596.341879/1772582623.459829)).
+- <b>6/1 - 9/30:</b> 2.6K pages in June, none in July or August, 3.5K in September, with one small invoice a month.
+- <b>10/13 - 10/14:</b> 121K pages and \$1.9K billed across 33 invoices after four and a half months quiet.
+
+---
+
+## Why we lost
+
+- <b>We don't know why usage stopped.</b> There's no notice, no call, and no customer words in Slack, Circleback, Granola, Gmail or Attio. The points below are about what we had in place, not their reason.
+- <b>We never put a \$198K PAYG account on a contract.</b> The only thing on the account is the freemium rate card, with no commit and no credits ([Hex](https://app.hex.tech/019b578f-ead2-7000-9ee5-120b7ee8690f/thread/01a15564-03bd-7081-b283-33e14304f319)). It billed as 2,327 auto top-ups of \$50-260, so nothing held the volume once they stopped.
+- <b>We never got a working conversation with the buyer.</b> The contact opened our emails and didn't answer, and the one intro came through an investor ([thread](slackMessage://reductoai.slack.com/C08JK7TUGRY/1772836918.366729/1772836918.366729)). The Growth upgrade email went out before the spike was understood.
+- <b>The usage was burst-shaped, so we couldn't tell a pause from an exit.</b> It was 100% parse, 24/7 and automated, with 87% of pages from 100+ page documents ([Hex](slackMessage://reductoai.slack.com/C0ACZKZMPUH/1772824318.661279/1772824318.661279)). The 4/22 - 5/14 gap ended on its own, and the 5/27 stop looked the same until it didn't.
+- <b>No usage-drop alert and no loss record.</b> Attio still shows Freemium at \$0, so this loss appears in no churn number (wouldn't have saved Trajectory; just surfacing a gap).
+
+---
+
+## What I'd change
+
+<b>Trigger a contract conversation at a spend threshold on PAYG.</b> Trajectory crossed about \$15K in two days and about \$80K within two weeks, and the response was a startup-program email. A named owner and a cutoff would have turned that flag into a call.
+
+<b>Give high-spend PAYG accounts a real record in Attio.</b> A \$198K account sat at Freemium and \$0, with no stage that can close lost. Value and stage should follow billed spend so a stop shows up somewhere.
+
+<b>Alert on sustained usage drops for PAYG accounts above a spend floor.</b> The CS team already treats 14+ days of sustained drop as a leading signal ([Granola](https://notes.granola.ai/d/c12994a2-3168-4876-addb-04c13d6dc4dd)), but nothing fires for PAYG. For burst-shaped accounts the window needs to be longer than the gaps they've shown.
+
+---
+
+## Claude confidence notes
+
+<i>This section is Claude's assessment of the evidence behind the doc, not the author's.</i>
+
+I'm confident in the billing and usage facts: the invoice count, monthly pages, the single freemium contract, and that every invoice is paid all come from one [Hex thread](https://app.hex.tech/019b578f-ead2-7000-9ee5-120b7ee8690f/thread/01a15564-03bd-7081-b283-33e14304f319), and the monthly invoice totals sum to \$198,318.25. I'm also confident the Slack timeline from 3/3 to 3/6 is accurate, since I read those threads in full.
+
+I'm least sure that this is a loss at all. Usage returned on 10/13-14, the account has paused and resumed before, and I have no customer statement either way. Grace should challenge the "presumed lost" framing before this goes to leadership, because it decides whether this belongs in the churn index or in a win-back list.
+
+Unverified or conflicting:
+
+- Attio shows Freemium and \$0 against \$198.3K billed and collected in Stripe, so the systems disagree on whether this was ever a revenue account.
+- Attio logs a calendar interaction on 3/26 and a last email on 4/8, which sits oddly with Grace's understanding that nobody has worked this account. I found no notes, transcripts or emails behind either, so someone may have history I can't see.
+- A 3/6 Hex answer said 10.6M pages in the first 14 days, while the current Hex pull shows 1.70M in February and 6.46M in March. It is probably a page-normalization difference, but I didn't confirm that.
+- The training-data use case is Adit's guess on 3/3 and was never confirmed with the customer.
+- Vibha's 5/27 comment about the raise lines up with the last heavy usage day, but I have no evidence it's related.
+- The 90-day figure includes the account's ramp (March alone was \$103.4K), so \$728K is a ramp-period run rate, not a steady one. Hex's own annualization used 365/90 and gave \$738.6K.
+- A 7/14 DM mentions "Mercor/Trajectory" as a research vendor, which is probably a different company, and I didn't use it.
+- I searched Slack (public and private), Attio (companies, deals, notes, emails), Circleback, Granola, Gmail and Hex. I did not search Pylon, Gong or Salesforce, and the Gmail search returned nothing for [trajectory.ai](http://trajectory.ai).
+</content>
+</page>

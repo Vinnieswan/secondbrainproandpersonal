@@ -35,3 +35,5 @@ The desktop Prospecting folder (`/Users/vinniesfolder/Documents/ChatGPT/Prospect
 - [November 11 Group 1001 drafts and Arguijo call preparation](transcripts/codex/01a15f26-59fb-7ff1-af7e-c0274d7d9c89.md) — shared conversation retained; neither account has a canonical mapping in migration/accounts.json. Drafts remain unsent; deal and activity claims are attributed to the source chat.
 
 - [November 17 MTM label-validation review, pending account routing](deliverables/2026-11-17-mtm-label-validation-pending-routing.md) — exact destination mismatches verified; no patient data or external communication; MTM project mapping unresolved.
+
+- [Mercor canonical account archive](../../opportunities/mercor/INDEX.md) — mapped November 22, 2026; earlier shared conversation export retained.

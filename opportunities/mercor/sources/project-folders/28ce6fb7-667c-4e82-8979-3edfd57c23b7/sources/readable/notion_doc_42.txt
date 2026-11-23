@@ -1,0 +1,481 @@
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/36c4a78a1c8780a58490e255f9d3f87a as of 2026-09-05T18:51:45.095Z:
+<page url="https://app.notion.com/p/36c4a78a1c8780a58490e255f9d3f87a" icon="〰️">
+<ancestor-path></ancestor-path>
+<properties>
+{"title":"<date start=\"2026-05-26\" />.Change tracking"}
+</properties>
+<iconMetadata>{"type":"emoji","emoji":"〰️"}</iconMetadata>
+<content>
+<toggle heading="h1">
+Gameplan
+
+## Data annotation
+
+<p>
+<mention url="user://1ecd872b-594c-818a-9df6-000212eb4657/yifei@reducto.ai">Yifei Hu</mention> has worked on a comprehensive [annotation plan](/36c4a78a1c878000bd57cf45fbfcde3b?pvs=25) for change-tracking data, detailing what counts as change tracking or not. The TL;DR is that over our iterations of the model, the change tracking model has become the model to identify any underline/strikethrough or highlight. The original goal of change tracking is to actually identify underline/strikethrough or highlight related to an <b>edit</b>. This is what this new model will accomplish. 
+</p>
+
+<p>
+We will spend a bit of time and work with gtm and the rest of the team understanding whether this new output for change-tracking is okay for customers. 
+</p>
+
+<p>
+In any case, the new annotation strategy will require a overhaul of our current dataset, and a new way to annotate future datasets. The current annotations we have have maximum recall (annotated underline/strikethrough) not actually related to a change. We will go from these datasets and increase precision by removing extraneous annotations and limiting to what actually counts as change tracking, using an annotation agent. 
+</p>
+
+<p>
+For new datasets, we will collect a lot of data from finepdfs/auto-eval data using the router <mention url="user://2e1d872b-594c-8179-a4d5-0002af294bab/alex@reducto.ai">Alex Quach</mention> worked on. For annotating that data, we can (1) use our annotation agent to generate labels, or (2) use the gemini annotation pipeline we have (which is known to have [high recall](/31a4a78a1c878035bf73eeb02b03b180?pvs=25)), and clean up with our agent, or (3)have the annotators do a first pass with high recall, and clean up with our agent. 
+</p>
+
+<p>
+The final dataset will be a large detection dataset which we can convert to an OCR dataset for training. 
+</p>
+
+## Model training
+
+<p>
+While training [Maverick](/35f4a78a1c87800e9644de9a220bcff3?pvs=25), we realize that the model had internalized how to do bold/italics for free. We plan to use this finding to train a VLM to place change tracking tags on OCR data in-place without modifying the OCR. The model will be warmed up with SFT and then we will use RL with simple rewards: precision and recall of the tags + penalty when modifying existing text. 
+</p>
+
+<image source="notion-file-block://36c4a78a-1c87-8016-8645-d2f4dbfc8a0e/13ba5045-a9be-48fd-9609-13feca11ea53?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=Screenshot_2026-05-26_at_9.58.33_AM.png" />
+
+#### Block expansion
+
+<p>
+To give the most context to the model, we will expand the block given to the model to include context around the block — how much we should expand is not clear for now. 
+</p>
+
+<p>
+<b><u>Example</u></b>: 
+</p>
+
+<image source="notion-file-block://36c4a78a-1c87-8009-b4ab-e5b84cf46b5f/023c2a95-3a07-4470-9a00-8d48dd496de0?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=Screenshot_2026-05-26_at_1.59.07_PM.png" />
+
+In this document, an entire paragraph was replaced. These paragraphs would however each have a text block. Seen separately, the underlined paragraph would not be marked as change-tracking
+
+### Why a VLM?
+
+Semantic change-tracking is not obvious. From the annotation guide, one can notice that there are multiple edge cases the model should understand (avoiding URLs, headers, form fields). We believe a smarter model will be necessary to avoid such edge cases.
+
+## Inference
+
+It will be a small model, that will be running fast on all the blocks in a page simultaneously. We will use the logprobs trick to first identify whether an OCR block even needs change tracking. We will then complete anything where the model indicates low enough logprobs.
+
+<p>
+We expect that this iteration of change tracking will run slower than the current one. We will be trading off latency for accuracy. 
+</p>
+
+<p />
+</toggle>
+
+# Change-tracking users
+
+<b>Top 10 by total jobs (either feature):</b>
+
+| Account | Change Tracking Jobs | Highlight Jobs | Total Pages |
+| --- | --- | --- | --- |
+| <b>Prophecy Gov</b> | 285,113 | 8 | 20.3M |
+| <b>Hebbia</b> | 17,672 | 868,137 | 16.6M |
+| <b>GC AI</b> | 75,839 | 32,303 | 12.7M |
+| <b>Mercor</b> | 0 | 56,299 | 851K |
+| <b>SixFold</b> | 156,527 | 305 | 3.9M |
+| <b>Spellbook</b> | 10,253 | 10,253 | 2.0M |
+| <b>Wordsmith AI</b> | 40,106 | 4 | 5.8M |
+| <b>avallon</b> | 5,433 | 5,433 | 401K |
+| <b>Mason AI</b> | 4,359 | 4,359 | 171K |
+| <b>Vecflow</b> | 12,314 | 2 | 2.2M |
+
+Data source: <code>EXTERNAL_APPS.FIREHOSE.ANALYTICS_EVENTS_RAW_V2</code> job completions, prod environments only, test accounts excluded.
+
+## How do our current customers use change tracking?
+
+## Change tracking/Redlining software
+
+- Litera: Most popular — outputs underlines and strikethroughs in red and blue, (easy)
+
+## Customer lessons —> Annotation guideline
+
+### Strikethoughs
+
+<ul>
+<li>
+Any strikethrough should be marked. 
+</li>
+</ul>
+
+### Underline
+
+- An underline next to a strikethrough is considered change tracking
+
+<toggle>
+An underline next to brackets is considered change tracking: [https://chatgpt.com/s/t\_6a1635a8b028819189b84f476a8f0b5d](https://chatgpt.com/s/t_6a1635a8b028819189b84f476a8f0b5d)
+
+<image source="notion-file-block://36c4a78a-1c87-8017-81a6-effc7c5fbf89/a6ff1e24-b15c-4c7d-8f48-50bc97dc8d11?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=Screenshot_2026-05-26_at_4.58.33_PM.png" />
+
+<image source="notion-file-block://36d4a78a-1c87-80b9-aaa4-f852b76ec063/0da22087-9a29-49c2-8b89-903431a4a338?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=Screenshot_2026-05-26_at_5.08.14_PM.png" />
+</toggle>
+
+### Highlight
+
+<toggle>
+We do get examples with search highlight, it feels important? 
+
+<image source="notion-file-block://36d4a78a-1c87-8029-9842-c7930003debc/876d6965-b56d-4690-93e8-9acabf4fdb26?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=Screenshot_2026-05-26_at_5.12.43_PM.png" />
+</toggle>
+
+<toggle>
+Is text highlighted without any edit be annotated? No 
+
+<image source="notion-file-block://36d4a78a-1c87-80a1-b15a-fe5bc90d3528/13dd154b-5a2a-4629-bf5a-9a9634dd62de?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=Screenshot_2026-05-26_at_5.21.15_PM.png" />
+</toggle>
+
+<unknown url="https://app.notion.com/p/36c4a78a1c8780a58490e255f9d3f87a#36d4a78a1c8780cf8962d3b22abef87e" alt="external_object_instance" />
+
+### Data collection
+
+[https://change-tracking-data.reducto.ai/](https://change-tracking-data.reducto.ai/)
+
+# Logs
+
+Weaknesses of the current model
+
+- Multilingual data: we know we have some trouble with CJK and arabic since the lines
+- Still some “obvious” misses in change-tracking: I believe more training data shall help there
+
+<tabs>
+<tab>
+Data
+
+<table>
+<colgroup>
+<col width="379.6666666666667" />
+<col width="379.6666666666667" />
+<col width="379.6666666666667" />
+</colgroup>
+<tr>
+<td>
+Dataset 
+</td>
+<td>
+size + stats
+</td>
+<td>
+Paths
+</td>
+</tr>
+<tr>
+<td>
+<code>cd_prod_data</code> : Production data collected since the previous release of the model
+</td>
+<td>
+<b>1672</b> images, 1137 negative images<br />1900 underline, 87 strikethrough, 82 highlight
+</td>
+<td>
+[https://change-tracking-data.reducto.ai/d/cd\_prod\_approved/](https://change-tracking-data.reducto.ai/d/cd_prod_approved/)<br /><code>s3://reducto-shared-ml-workspace/20260526.change-tracking/data/cd_prod_approved/</code>
+</td>
+</tr>
+<tr>
+<td>
+<code>artificial</code> : Alexandria data
+</td>
+<td>
+221 images, 113 negative<br />803 underline, 861 strikethrough, 103 highlight
+</td>
+<td>
+[https://change-tracking-data.reducto.ai/d/artificial/](https://change-tracking-data.reducto.ai/d/artificial/)<br /><code>s3://reducto-shared-ml-workspace/20260526.change-tracking/data/artificial/</code>
+</td>
+</tr>
+<tr>
+<td>
+<code>litera_images</code> : Generated using the litera tool for change-tracking 
+</td>
+<td>
+1276 images, 34 negative<br />10818 underlines, 18054 strikethrough, 0 highlight
+</td>
+<td>
+[https://change-tracking-data.reducto.ai/d/litera\_images/](https://change-tracking-data.reducto.ai/d/litera_images/)<br /><code>s3://reducto-shared-ml-workspace/20260526.change-tracking/data/litera_images/</code>
+</td>
+</tr>
+<tr>
+<td>
+<code>old-change-detection-converted</code> : a mix of change-tracking data collected over the past few months
+</td>
+<td>
+6773 images, 0 negative, <br />41084 underline, 49827 strikethrough, 12025 highlight
+</td>
+<td>
+[https://change-tracking-data.reducto.ai/d/old-change-detection-converted/](https://change-tracking-data.reducto.ai/d/old-change-detection-converted/)<br /><code>s3://reducto-shared-ml-workspace/20260526.change-tracking/data/autoeval_data/</code>
+</td>
+</tr>
+</table>
+
+The goal of this dataset is to maximize diversity org-wise, and document-wise. We compute features for every image, the most important are <code>org</code>, count of <code>highlight</code>, <code>underline</code>, <code>strikethrough</code> , image embedding using <code>google/siglip-so400m-patch14-384</code> and layout features (<code>num_blocks</code> , <code>total_area_ratio</code>, top/bottom/left/right half ratios, 3x3 grid occupancy ratios, layout block type proportions, for each layout type, we have <code>count_ratio</code>, (as ratios of the page size)<code>total_area</code> , <code>area percentiles</code> , <code>width_percentiles</code> . Geometry from different block types is never averaged together. For example, <code>table.width_ratio_p50</code> and <code>list_item.width_ratio_p50</code> are separate features.)
+
+Our splitting methodology is as follows:
+
+<ul>
+<li>
+Using a similarity threshold of 0.97, we dedupe all images
+</li>
+<li>
+We cluster examples per org. 
+</li>
+<li>
+Within each org, we aim for a quota of 20% in val and we greedily select validation rows
+
+- Visit orgs in ascending order of org\_size. We rank candidate rows by a candidate score that favors label balance, with high weight for labels still below their target, image embedding clusters not yet represented in validation, layout clusters not yet represented in validation, a tiny deterministic jitter from <code>seed</code> and row id to break ties reproducibly.
+- After the greedy pass, <code>improve_with_swaps</code> optionally tries train/val swaps within each org. A swap is accepted only if it improves <code>split_objective_score</code>, which combines label balance, org coverage, embedding cluster coverage, layout cluster coverage, label bucket coverage, and closeness to the target validation ratio.
+</li>
+</ul>
+
+# Notes
+
+- “Real data” from production is mostly negative examples and tends to be heavily skewed towards underlines.
+</tab>
+<tab>
+Small experiments
+
+<toggle heading="h1">
+<date start="2026-05-27" />.Building a flagger to classify existing annotations
+
+<callout icon="👀" color="gray_bg">
+We evaluated Gemini 3.1 Pro and GPT-5.5 xhigh as judge models for existing underline, strikethrough, and highlight annotations, with a verifier step for proposed missing annotations because VLMs tend to overpredict additions. On the current hand-labeled calibration set, Gemini is the strongest triage model: it reached <b>100% issue recall</b> and <b>100% OK precision</b>, meaning <b>it caught every reviewed faulty annotation and every example it marked OK was actually OK</b>, though flagged examples still need review because issue precision is 81.8%. We should use the flagger to prioritize review and quickly approve likely-clean training examples, then use the resulting clean data to train a cheaper in-house VLM.
+</callout>
+
+## Problem
+
+<ul>
+<li>
+We have a lot of training data to go through and can always have more. 
+</li>
+<li>
+Ground truth generation with API models has not been reliable.
+</li>
+</ul>
+
+## Hypothesis
+
+Using these models as LLM as a judge might at least be able to give us good triaging — flagging examples the annotators should still look at and greenligthing examples that look good. We use gemini 3.1 pro and gpt 5.5 thinking xhigh
+
+## Method
+
+Prompt the model to identify problems with a base annotation. The model can answer that the annotation is good, or flag it and advise to add/remove annotations. Due to past experiments showing that these models tend to overpredict annotations, we add a verifier step for each of the annotations the VLM tries to add. We hand label each of the model’s predictions as correct or not.
+
+<image source="notion-file-block://3744a78a-1c87-8027-af19-cce2ad8646d0/f2be0ab3-9a2c-47d3-859f-f824cf8a97aa?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=Screenshot_2026-06-03_at_2.11.47_PM.png" />
+
+## Results
+
+<image source="notion-file-block://36d4a78a-1c87-80bb-93e3-e2331b159b8f/439049f8-11a3-4623-8dfd-1a1d6a5be84a?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=Screenshot_2026-05-27_at_4.40.32_PM.png" />
+
+## Interpretation
+
+Using these models to flag examples with faulty annotations has good 100% for gemini but the precision is still not good enough for our use case. This means Gemini can be used as a wide net that will overpredict errors, which remains good for filtering.
+
+<p>
+Gemini has strong negative predictive value. 
+</p>
+
+All in all, this supports using Gemini as both a wide triage net and a high-confidence “looks clean” signal.
+
+## Next steps
+
+We will use the flagger as a quick way to reassign annotators’ work, as well as approve data points that are good.
+
+<p>
+We will run the flagger on existing data we have and make sure it is mighty clean. 
+</p>
+
+The flagger is obviously not cheap. When we have enough clean data, we should train a good VLM that can generate bounding boxes. <mention url="user://1ecd872b-594c-818a-9df6-000212eb4657/yifei@reducto.ai">Yifei Hu</mention> has found good preliminary results with this. This will allow us to quickly bootstrap data and as we improve that ground truth model, we improve our in-house model. Actually alignment with the flagger should be a good metric for the in-house model, as it will inevitably struggle on OOD data.
+
+## Extra info
+
+Flagger cost \~\$400 for about 3000 datapoints.
+
+Although Gemini gives good judgements, I still wouldn’t trust it to give precise bounding boxes. In this example, Gemini flagged the underlined boxes (in blue) as wrong, and proposed to make the boxes smaller (in purple), which is obviously wrong:
+
+<image source="notion-file-block://36e4a78a-1c87-8014-9039-c0e44d02f055/7e6be627-db68-431c-9346-aaa6ccca8169?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=image.png" />
+</toggle>
+</tab>
+<tab>
+Tab 3
+</tab>
+</tabs>
+
+---
+
+<toggle heading="h1">
+Training
+
+<p />
+
+<p />
+
+<toggle heading="h2">
+Hill climb
+
+All the metrics are <b>page-wise</b>
+
+<table>
+<colgroup>
+<col width="123.6640625" />
+<col width="89.6640625" />
+<col width="108.6640625" />
+<col />
+<col />
+<col />
+<col />
+<col />
+<col />
+<col />
+<col />
+</colgroup>
+<tr>
+<td>
+Model
+</td>
+<td>
+Underline precision
+</td>
+<td>
+Underline recall
+</td>
+<td>
+Underline F1
+</td>
+<td>
+Strikethrough P
+</td>
+<td>
+Strikethrough R
+</td>
+<td>
+Strikethrough F1
+</td>
+<td>
+Highlight P
+</td>
+<td>
+Highlight R
+</td>
+<td>
+Highlight F1
+</td>
+<td>
+Metric type
+</td>
+</tr>
+<tr>
+<td>
+Baseline 
+</td>
+<td>
+0.929
+</td>
+<td>
+0.932
+</td>
+<td>
+0.927
+</td>
+<td>
+0.972
+</td>
+<td>
+0.970
+</td>
+<td>
+0.969
+</td>
+<td>
+0.945
+</td>
+<td>
+0.930
+</td>
+<td>
+0.932
+</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+
+<p />
+</toggle>
+
+---
+
+<toggle heading="h2">
+Experiments
+
+<toggle heading="h3">
+Segformer 3-heads
+
+<toggle heading="h4">
+Size sweep
+
+What model to choose — b0 to b5?
+
+Do we have a separate neck per class or do we share the neck?
+
+| Model | Underline precision | Underline recall | Underline F1 | Strikethrough precision | Strikethrough recall | Strikethrough F1 | Highlight precision | Highlight recall | Highlight F1 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| mit-b0-baseline | 0.882 | 0.897 | 0.881 | 0.922 | 0.919 | 0.919 | 0.881 | 0.890 | 0.878 |
+| mit-b0-shared-neck | 0.914 | <i>0.912</i> | 0.907 | 0.959 | 0.947 | 0.950 | <b>0.934</b> | 0.915 | 0.917 |
+| mit-b1-baseline | <b>0.930</b> | 0.910 | <i>0.913</i> | 0.929 | 0.927 | 0.926 | 0.861 | 0.869 | 0.858 |
+| mit-b1-shared-neck | 0.914 | 0.908 | 0.905 | 0.957 | 0.950 | 0.951 | 0.887 | 0.888 | 0.881 |
+| mit-b2-baseline | 0.921 | <b>0.924</b> | <b>0.916</b> | 0.959 | 0.955 | 0.955 | 0.918 | 0.915 | 0.909 |
+| mit-b2-shared-neck | 0.919 | 0.912 | 0.909 | 0.934 | 0.931 | 0.930 | 0.924 | 0.918 | 0.914 |
+| mit-b3-baseline | <i>0.927</i> | 0.908 | 0.911 | <b>0.969</b> | <i>0.957</i> | <b>0.960</b> | 0.930 | <i>0.926</i> | <i>0.922</i> |
+| mit-b3-shared-neck | 0.885 | 0.897 | 0.884 | 0.931 | 0.928 | 0.928 | 0.915 | 0.917 | 0.910 |
+| mit-b4-baseline | 0.921 | 0.893 | 0.900 | <i>0.965</i> | <b>0.957</b> | <i>0.959</i> | <i>0.933</i> | <b>0.936</b> | <b>0.931</b> |
+| mit-b4-shared-neck | 0.901 | 0.907 | 0.897 | 0.922 | 0.920 | 0.919 | 0.900 | 0.905 | 0.896 |
+| mit-b5-baseline | 0.887 | 0.898 | 0.886 | 0.914 | 0.911 | 0.911 | 0.857 | 0.870 | 0.857 |
+| mit-b5-shared-neck | 0.880 | 0.899 | 0.883 | 0.921 | 0.920 | 0.918 | 0.922 | 0.914 | 0.910 |
+
+## 
+</toggle>
+</toggle>
+
+---
+
+<toggle heading="h3">
+Segformer 1-head
+
+<p />
+</toggle>
+
+---
+
+<toggle heading="h3">
+Qwen-encoder model
+
+<p />
+</toggle>
+</toggle>
+</toggle>
+
+# Todo
+
+- Alignment on the annotation guide
+- Data collection 🏃
+  - Understanding the production change tracking needs 🏃
+    <ul>
+    <li>
+    Add back change tracking auto-eval 
+    </li>
+    </ul>
+</content>
+</page>

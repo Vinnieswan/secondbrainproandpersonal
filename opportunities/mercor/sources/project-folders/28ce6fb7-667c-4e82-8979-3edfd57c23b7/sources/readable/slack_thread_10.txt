@@ -1,0 +1,179 @@
+=== THREAD PARENT MESSAGE ===
+From: apurv <apurv@reducto.ai> (U0AQP3BGTKR)
+Time: 2026-11-17 17:54:55 EST
+Message TS: 1794956095.585589
+<@U090PAXSE03|Arth> this also means we’ll ship them a harness for the construction diagrams agent. Do you already have a standalone repo for this? We’re gonna need some optimizations on top of pi/v4c
+
+=== THREAD REPLIES (28 total) ===
+
+--- Reply 1 of 28 ---
+From: Alvin Ryanputra <alvin@reducto.ai> (U08P43XPCR0)
+Time: 2026-11-17 17:58:45 EST
+Message TS: 1794956325.439729
+is pi not good enough here? don’t know if we should be doing another repo
+
+--- Reply 2 of 28 ---
+From: apurv <apurv@reducto.ai> (U0AQP3BGTKR)
+Time: 2026-11-17 17:59:08 EST
+Message TS: 1794956348.011859
+out of the box pi is not optimized for this task
+
+--- Reply 3 of 28 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-17 17:59:09 EST
+Message TS: 1794956349.664799
+Why do we need to ship a different harness on top of pi. We’ve been using pi out of the box so far?
+
+--- Reply 4 of 28 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-17 17:59:22 EST
+Message TS: 1794956362.826739
+We can do that pretty easil if there are additional optimization
+
+--- Reply 5 of 28 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-17 17:59:27 EST
+Message TS: 1794956367.726379
+Let’s grab 20 to chat w/ <@U0A7B25RV7C|Alex Quach>
+
+--- Reply 6 of 28 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-17 17:59:48 EST
+Message TS: 1794956388.203629
+its already in api
+
+--- Reply 7 of 28 ---
+From: apurv <apurv@reducto.ai> (U0AQP3BGTKR)
+Time: 2026-11-17 17:59:58 EST
+Message TS: 1794956398.764309
+if pi & deepseek are good enough, then there’s no optimizations to be done right?
+
+--- Reply 8 of 28 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-17 18:00:10 EST
+Message TS: 1794956410.005129
+No no we definitely need optimizations
+
+--- Reply 9 of 28 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-17 18:00:31 EST
+Message TS: 1794956431.438409
+we have prompts/skills that already live in api right
+
+--- Reply 10 of 28 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-17 18:00:33 EST
+Message TS: 1794956433.909819
+We just haven’t scoped those out yet - so we definitely need them, we should sync on what exactly those harness changes are.
+
+--- Reply 11 of 28 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-17 18:00:56 EST
+Message TS: 1794956456.630419
+I would prefer to just do it in staging if agent service works well for debugging agents
+
+--- Reply 12 of 28 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-17 18:01:12 EST
+Message TS: 1794956472.313679
+that way we know we are using the same infra that we deploy on
+
+--- Reply 13 of 28 ---
+From: Alex Quach <alex@reducto.ai> (U0A7B25RV7C)
+Time: 2026-11-17 18:01:28 EST
+Message TS: 1794956488.894349
+I think Apurv means we add the skills + tools as the harness, but it’ll still be pi
+
+--- Reply 14 of 28 ---
+From: apurv <apurv@reducto.ai> (U0AQP3BGTKR)
+Time: 2026-11-17 18:01:31 EST
+Message TS: 1794956491.613839
+sure, it can be in api/
+
+--- Reply 15 of 28 ---
+From: apurv <apurv@reducto.ai> (U0AQP3BGTKR)
+Time: 2026-11-17 18:01:44 EST
+Message TS: 1794956504.191759
+but if this is a custom use case, wasn’t sure that needs to go in main/
+
+--- Reply 16 of 28 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-17 18:02:03 EST
+Message TS: 1794956523.611879
+Absolutely agree w/ ur Apurv - I just wanna make sure we all sync on the benchmark we’re gonna test the harness on, how we’re changing the harness, etc.
+
+--- Reply 17 of 28 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-17 18:02:14 EST
+Message TS: 1794956534.283979
+Cuz they had quite strict IOU requirements and we have to make sure we don’t regress
+
+--- Reply 18 of 28 ---
+From: apurv <apurv@reducto.ai> (U0AQP3BGTKR)
+Time: 2026-11-17 18:02:58 EST
+Message TS: 1794956578.666789
+yeah, we shouldn’t regress
+
+--- Reply 19 of 28 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-17 18:03:04 EST
+Message TS: 1794956584.579709
+Put 15 on the cal w u guys
+
+--- Reply 20 of 28 ---
+From: apurv <apurv@reducto.ai> (U0AQP3BGTKR)
+Time: 2026-11-17 18:04:50 EST
+Message TS: 1794956690.553959
+my proposal for evaluating quality:
+
+1. PAIR against Terra
+2. IoU against Terra boxes
+
+--- Reply 21 of 28 ---
+From: apurv <apurv@reducto.ai> (U0AQP3BGTKR)
+Time: 2026-11-17 21:20:44 EST
+Message TS: 1794968444.487509
+Making progress here: <https://apps.reducto.ai/internal/mercor-pi-autoresearch/#run=exp04b&page=construction-02-p1|apps.reducto.ai/internal/mercor-pi-autoresearch#run=exp04b&page=construction-02-p1>
+
+--- Reply 22 of 28 ---
+From: apurv <apurv@reducto.ai> (U0AQP3BGTKR)
+Time: 2026-11-17 21:21:15 EST
+Message TS: 1794968475.795959
+New parse quality actually beats Terra using our PAIR judge method
+
+--- Reply 23 of 28 ---
+From: apurv <apurv@reducto.ai> (U0AQP3BGTKR)
+Time: 2026-11-17 21:21:46 EST
+Message TS: 1794968506.024869
+
+Files: image.png (ID: F0CJMS70K3Q, image/png, 406.3 KB)
+
+--- Reply 24 of 28 ---
+From: Alvin Ryanputra <alvin@reducto.ai> (U08P43XPCR0)
+Time: 2026-11-17 21:25:59 EST
+Message TS: 1794968759.293799
+<@U090PAXSE03|Arth> had a version that tiles + rotates and it seems to work well, wanna check here
+
+--- Reply 25 of 28 ---
+From: Arth <arth@reducto.ai> (U090PAXSE03)
+Time: 2026-11-17 21:26:14 EST
+Message TS: 1794968774.864809
+Mine is for non construction docs 
+
+--- Reply 26 of 28 ---
+From: Alvin Ryanputra <alvin@reducto.ai> (U08P43XPCR0)
+Time: 2026-11-17 21:26:15 EST
+Message TS: 1794968775.774079
+oh this is for construction parse?
+
+--- Reply 27 of 28 ---
+From: Alvin Ryanputra <alvin@reducto.ai> (U08P43XPCR0)
+Time: 2026-11-17 21:26:18 EST
+Message TS: 1794968778.252119
+okok mb
+
+--- Reply 28 of 28 ---
+From: apurv <apurv@reducto.ai> (U0AQP3BGTKR)
+Time: 2026-11-17 21:27:11 EST
+Message TS: 1794968831.867899
+Yes construction. You can see the edits my agent is making to Pi as it works. I just steer it a bit

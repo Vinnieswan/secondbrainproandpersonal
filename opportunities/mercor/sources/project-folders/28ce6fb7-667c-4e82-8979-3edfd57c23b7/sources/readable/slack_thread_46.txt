@@ -1,0 +1,186 @@
+=== THREAD PARENT MESSAGE ===
+From: siva vallabhani <sivavallabhani@mercor.com> (U09GBKU9TEU, external: Mercor)
+Time: 2026-01-27 00:07:29 EST
+Message TS: 1769490449.588299
+Noticing an issue where Reducto v3 isn’t extracting PDF content properly, but v2 works fine on the same files.
+
+=== THREAD REPLIES (20 total) ===
+
+--- Reply 1 of 20 ---
+From: siva vallabhani <sivavallabhani@mercor.com> (U09GBKU9TEU, external: Mercor)
+Time: 2026-01-27 00:08:34 EST
+Message TS: 1769490514.072579
+here is the response from V3 it is giving all dots without actual content that is there in pdf
+Files: image.png (ID: F0AB8D5E5A8, image/png, 98.3 KB)
+
+--- Reply 2 of 20 ---
+From: siva vallabhani <sivavallabhani@mercor.com> (U09GBKU9TEU, external: Mercor)
+Time: 2026-01-27 00:08:58 EST
+Message TS: 1769490538.909179
+V2 : response
+Files: image.png (ID: F0AAPBVUU6T, image/png, 198.8 KB)
+
+--- Reply 3 of 20 ---
+From: siva vallabhani <sivavallabhani@mercor.com> (U09GBKU9TEU, external: Mercor)
+Time: 2026-01-27 00:10:09 EST
+Message TS: 1769490609.852359
+<@U08L96K34AJ|Adel> could you please let us know if there is any config we have to enable for this to extract properly.
+
+--- Reply 4 of 20 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-01-27 00:21:03 EST
+Message TS: 1769491263.095569
+hmm I suspect this is a metadata issue:
+<https://docs.reducto.ai/api-reference/parse#body-one-of-0-settings-extraction-mode>
+
+can you try setting extraction_mode = ocr here (this is default in v2)
+
+--- Reply 5 of 20 ---
+From: siva vallabhani <sivavallabhani@mercor.com> (U09GBKU9TEU, external: Mercor)
+Time: 2026-01-27 00:22:01 EST
+Message TS: 1769491321.878479
+yes i tried with OCR but it didnt improve
+
+--- Reply 6 of 20 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-01-27 00:22:15 EST
+Message TS: 1769491335.660449
+can you share your v3 and v2 configs as JSON?
+
+--- Reply 7 of 20 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-01-27 00:22:33 EST
+Message TS: 1769491353.263199
+both hit the same underlying API so there is some difference in configuration that would be helpful to isolate here
+
+--- Reply 8 of 20 ---
+From: siva vallabhani <sivavallabhani@mercor.com> (U09GBKU9TEU, external: Mercor)
+Time: 2026-01-27 00:26:56 EST
+Message TS: 1769491616.251629
+V3 config:
+```{
+  "input": "<<reducto://file_id>>",
+  "settings": {
+    "ocr_system": "standard",
+    "force_url_result": false,
+    "return_images": ["figure"],
+    "extraction_mode": "ocr"
+  },
+  "formatting": {
+    "include": ["highlight", "hyperlinks"],
+    "table_output_format": "md"
+  },
+  "retrieval": {
+    "chunking": {"chunk_mode": "disabled"}
+  },
+  "async_": {
+    "priority": true
+  }
+}```
+v2 config:
+```{
+  "document_url": "<uploaded_file_url>",
+  "options": {
+    "force_url_result": false,
+    "ocr_mode": "standard",
+    "extraction_mode": "ocr",
+    "chunking": {"chunk_mode": "disabled"}
+  },
+  "advanced_options": {
+    "enable_change_tracking": false,
+    "table_output_format": "md"
+  },
+  "experimental_options": {
+    "danger_filter_wide_boxes": false
+  },
+  "priority": true
+}```
+
+--- Reply 9 of 20 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-01-27 00:28:38 EST
+Message TS: 1769491718.985479
+could you share the document in question here as well? would be helpful!
+
+--- Reply 10 of 20 ---
+From: siva vallabhani <sivavallabhani@mercor.com> (U09GBKU9TEU, external: Mercor)
+Time: 2026-01-27 00:42:09 EST
+Message TS: 1769492529.207869
+
+Files: page_2.pdf (ID: F0AAYHY5PFV, application/pdf, 27.2 KB)
+
+--- Reply 11 of 20 ---
+From: siva vallabhani <sivavallabhani@mercor.com> (U09GBKU9TEU, external: Mercor)
+Time: 2026-01-27 10:15:19 EST
+Message TS: 1769526919.430539
+<@U0615F96QH2|Raunak> could you please check this
+
+--- Reply 12 of 20 ---
+From: siva vallabhani <sivavallabhani@mercor.com> (U09GBKU9TEU, external: Mercor)
+Time: 2026-01-27 12:37:12 EST
+Message TS: 1769535432.083849
+Hey <@U0615F96QH2|Raunak>, just circling back on the this could you please check when you get a chance.
+
+--- Reply 13 of 20 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-01-27 15:30:43 EST
+Message TS: 1769545843.569239
+looking into it now, thanks
+Reactions: ty-thankyou (1)
+
+--- Reply 14 of 20 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-01-27 16:15:16 EST
+Message TS: 1769548516.909589
+this is an issue with the new layout model that's defaulted to in v3 pairing with an issue with our key value model.
+
+turning on agentic text resolves the issue by using a stronger model for the key value step:
+<https://studio.reducto.ai/share/md7c6x40y74neabhn45c1g7khn800nkt>
+
+--- Reply 15 of 20 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-01-27 16:15:39 EST
+Message TS: 1769548539.324149
+```enhance = {
+  "agentic": [
+    {
+      "scope": "text"
+    }
+  ],
+  "summarize_figures": False
+}```
+
+
+--- Reply 16 of 20 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-01-27 16:15:54 EST
+Message TS: 1769548554.377249
+would recommend enabling that for now if you're able to
+
+--- Reply 17 of 20 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-01-27 16:16:10 EST
+Message TS: 1769548570.218139
+in parallel we're working to fix the fundamental issues on the key value model side
+Reactions: ty-thankyou (1)
+
+--- Reply 18 of 20 ---
+From: siva vallabhani <sivavallabhani@mercor.com> (U09GBKU9TEU, external: Mercor)
+Time: 2026-01-27 22:42:43 EST
+Message TS: 1769571763.473519
+Thanks for the update <@U0615F96QH2|Raunak> wanted to know if turning on this flag will increase api pricing
+
+--- Reply 19 of 20 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-01-27 23:07:44 EST
+Message TS: 1769573264.750419
+<https://docs.reducto.ai/reference/credit-usage>
+yep! credit usage documented here
+Reactions: ty-thankyou (1)
+
+--- Reply 20 of 20 ---
+From: Ani <aniruddha@reducto.ai> (U0A6RQTPZ3P)
+Time: 2026-01-28 18:03:42 EST
+Message TS: 1769641422.031469
+<https://studio.reducto.ai/share/md78qnjxa25tmv7sc3248w3m89802y1a>
+<@U09GBKU9TEU|siva vallabhani> We have deployed a new key value model which fixes this issue without having to turn on agentic mode

@@ -1,0 +1,165 @@
+=== THREAD PARENT MESSAGE ===
+From: bo ma <mikema@mercor.com> (U09FE9U7KK5, external: Mercor)
+Time: 2026-01-15 13:35:08 EST
+Message TS: 1768502108.894569
+Hey Folks, do you know why I have docx with the following error?
+Error code: 400 - {'detail': '400 converting docx to pdf - bad document'}
+```{
+  "input": "<reducto://a4d66473-2304-44d5-887d-551ad77655a9.docx>",
+  "enhance": {
+    "agentic": [],
+    "summarize_figures": true
+  },
+  "retrieval": {
+    "chunking": {
+      "chunk_mode": "disabled",
+      "chunk_size": null
+    },
+    "filter_blocks": [],
+    "embedding_optimized": false
+  },```
+
+=== THREAD REPLIES (22 total) ===
+
+--- Reply 1 of 22 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-01-15 13:35:43 EST
+Message TS: 1768502143.032969
+source document would be helpful here!
+
+--- Reply 2 of 22 ---
+From: bo ma <mikema@mercor.com> (U09FE9U7KK5, external: Mercor)
+Time: 2026-01-15 13:36:45 EST
+Message TS: 1768502205.837479
+I find this log in the reduco log , "input": "<reducto://a4d66473-2304-44d5-887d-551ad77655a9.docx>",
+
+--- Reply 3 of 22 ---
+From: bo ma <mikema@mercor.com> (U09FE9U7KK5, external: Mercor)
+Time: 2026-01-15 13:50:34 EST
+Message TS: 1768503034.626859
+you can retrieve it with the above input lin right?d
+
+--- Reply 4 of 22 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-01-15 16:34:47 EST
+Message TS: 1768512887.253279
+<https://studio.reducto.ai/share/md79pcqq85ny9dk41z62e054p97z9ynf>
+parsed it here! can you retry on your side? I think we had some recent fixes for some docx parsing edge cases that <@U07B5FYC38E|Erica> worked on that have now landed so that probably also fixed this issue
+
+--- Reply 5 of 22 ---
+From: bo ma <mikema@mercor.com> (U09FE9U7KK5, external: Mercor)
+Time: 2026-01-16 15:15:53 EST
+Message TS: 1768594553.029889
+try this doc we have`Error code: 400 - {'detail': '400 converting docx to pdf - bad document'}`
+Files: 90062ea4-87fd-4535-afee-77a3581992b5.docx (ID: F0A95K299JR, application/vnd.openxmlformats-officedocument.wordprocessingml.document, 25.8 KB)
+
+--- Reply 6 of 22 ---
+From: bo ma <mikema@mercor.com> (U09FE9U7KK5, external: Mercor)
+Time: 2026-01-16 17:19:14 EST
+Message TS: 1768601954.355159
+<@U0615F96QH2|Raunak>
+
+--- Reply 7 of 22 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-01-16 17:54:09 EST
+Message TS: 1768604049.419889
+taking a look thanks for the flag!
+
+--- Reply 8 of 22 ---
+From: bo ma <mikema@mercor.com> (U09FE9U7KK5, external: Mercor)
+Time: 2026-01-19 13:30:19 EST
+Message TS: 1768847419.121749
+<@U0615F96QH2|Raunak> do you know what is the reason for this? I have several docs have the same issue
+
+--- Reply 9 of 22 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-01-19 13:32:16 EST
+Message TS: 1768847536.532489
+yep, have a PR out to fix, will get it deployed in the next few hours and ping you.
+
+TLDR on root cause and workaround:
+The docx file was created with a very recent version of Microsoft Word that uses namespace prefixes in `[Content_Types].xml` (e.g., `ns0:Types` instead of `Types`). LibreOffice 7.3 (the version we use in production) can't parse this format and fails with "source file could not be loaded".
+
+_Workaround_: Re-saving the document with python-docx fixes the issue - it normalizes the XML to use default namespaces instead of prefixes. After re-saving, LibreOffice successfully converts it to PDF.
+
+--- Reply 10 of 22 ---
+From: bo ma <mikema@mercor.com> (U09FE9U7KK5, external: Mercor)
+Time: 2026-01-19 13:34:08 EST
+Message TS: 1768847648.126819
+Thanks
+
+--- Reply 11 of 22 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-01-19 14:18:02 EST
+Message TS: 1768850282.451879
+deployed! can you test the set of docs on your end and lmk if you're still running into any issues?
+
+--- Reply 12 of 22 ---
+From: bo ma <mikema@mercor.com> (U09FE9U7KK5, external: Mercor)
+Time: 2026-01-19 14:21:06 EST
+Message TS: 1768850466.686059
+ok. Thanks
+
+--- Reply 13 of 22 ---
+From: bo ma <mikema@mercor.com> (U09FE9U7KK5, external: Mercor)
+Time: 2026-01-20 21:35:04 EST
+Message TS: 1768962904.360349
+<@U0615F96QH2|Raunak> I still have this kind of error.
+I have around 50 cases of failure because of this error, I can give you 3 docs for debug.
+Files: 9c9fe72c-3177-4f18-b536-8734c4eb9149.docx (ID: F0A9YLBD82E, application/vnd.openxmlformats-officedocument.wordprocessingml.document, 75.7 KB), a12e21dc-352f-43bc-b375-8f4d91ce2021.docx (ID: F0A9WK96B9C, application/vnd.openxmlformats-officedocument.wordprocessingml.document, 26.9 KB), 2a6c3abe-a24c-4f16-a894-5afeba10a361.docx (ID: F0AAT03GX5E, application/vnd.openxmlformats-officedocument.wordprocessingml.document, 6.7 KB)
+
+--- Reply 14 of 22 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-01-20 22:22:34 EST
+Message TS: 1768965754.359199
+taking a look! these files don't open in the pages editor on my computer. are you sure they're valid docx?
+
+--- Reply 15 of 22 ---
+From: bo ma <mikema@mercor.com> (U09FE9U7KK5, external: Mercor)
+Time: 2026-01-21 00:31:34 EST
+Message TS: 1768973494.881479
+yes
+
+--- Reply 16 of 22 ---
+From: bo ma <mikema@mercor.com> (U09FE9U7KK5, external: Mercor)
+Time: 2026-01-21 13:08:56 EST
+Message TS: 1769018936.656739
+
+Files: image.png (ID: F0A9Y407UCB, image/png, 150.3 KB)
+
+--- Reply 17 of 22 ---
+From: bo ma <mikema@mercor.com> (U09FE9U7KK5, external: Mercor)
+Time: 2026-01-23 14:23:10 EST
+Message TS: 1769196190.098709
+<@U0615F96QH2|Raunak> any update ? I have 103 failed cases like this
+
+--- Reply 18 of 22 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-01-23 16:55:17 EST
+Message TS: 1769205317.976359
+apologies! was able to identify the issue (the documents were in fact malformed in terms of their XML so had to apply some patching to fix this).
+
+--- Reply 19 of 22 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-01-23 16:55:26 EST
+Message TS: 1769205326.177349
+have a patch out, let me test to verify it's working
+
+--- Reply 20 of 22 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-01-23 16:59:11 EST
+Message TS: 1769205551.700309
+ok verified the fix on 2a6c and 9c9f
+
+--- Reply 21 of 22 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-01-23 16:59:23 EST
+Message TS: 1769205563.795459
+working on a fix for a12e
+
+--- Reply 22 of 22 ---
+From: Raunak <raunak@reducto.ai> (U0615F96QH2)
+Time: 2026-01-27 14:47:11 EST
+Message TS: 1769543231.332289
+<@U09FE9U7KK5|bo ma> apologies for the delay can confirm all of the above are working now:
+<https://studio.reducto.ai/share/md7b4sktzxw8xv8yhkkas88555801m3d>

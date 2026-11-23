@@ -1,0 +1,35 @@
+=== THREAD PARENT MESSAGE ===
+From: siva vallabhani <sivavallabhani@mercor.com> (U09GBKU9TEU, external: Mercor)
+Time: 2026-01-10 13:56:17 EST
+Message TS: 1768071377.769479
+Hi <@U06104FCG8M|Adit>! Quick question - when extracting content from PPTX files, does Reducto return embedded images (charts, diagrams, photos) as image_url in the response? We're seeing 0 images returned for slides that contain charts/images. Is this expected, or is there a configuration we're missing to get images from presentations?
+
+=== THREAD REPLIES (4 total) ===
+
+--- Reply 1 of 4 ---
+From: Adit <adit@reducto.ai> (U06104FCG8M)
+Time: 2026-01-10 23:23:14 EST
+Message TS: 1768105394.734639
+Hey, this isn’t expected behavior assuming you have return_images set to true: <https://docs.reducto.ai/api-reference/parse#body-one-of-0-settings-return-images>
+
+Do you have a job id we could take a look at?
+
+--- Reply 2 of 4 ---
+From: siva vallabhani <sivavallabhani@mercor.com> (U09GBKU9TEU, external: Mercor)
+Time: 2026-01-11 12:29:21 EST
+Message TS: 1768152561.130939
+Is it supported in V2
+
+--- Reply 3 of 4 ---
+From: Adit <adit@reducto.ai> (U06104FCG8M)
+Time: 2026-01-11 21:54:43 EST
+Message TS: 1768186483.542749
+<https://docs.reducto.ai/api-reference/legacy/parse#body-experimental-options-return-figure-images>
+
+for V2 ^
+
+--- Reply 4 of 4 ---
+From: siva vallabhani <sivavallabhani@mercor.com> (U09GBKU9TEU, external: Mercor)
+Time: 2026-01-12 01:32:49 EST
+Message TS: 1768199569.976719
+Thank you

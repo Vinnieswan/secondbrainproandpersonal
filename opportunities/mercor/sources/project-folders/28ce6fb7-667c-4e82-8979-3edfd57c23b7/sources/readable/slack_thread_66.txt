@@ -1,0 +1,117 @@
+=== THREAD PARENT MESSAGE ===
+From: Bertie Vidgen <bertie@mercor.com> (U09FJBFFYR0, external: Mercor)
+Time: 2025-10-15 18:00:23 EDT
+Message TS: 1760565623.631639
+<@U0615F96QH2|Raunak> separate project to the work Isaac and Abhi have been discussing with you -- we need a good solution for parsing PDFs with lots of text + images, e.g., 10Qs and other business docs. Do you offer anything there?
+
+=== THREAD REPLIES (15 total) ===
+
+--- Reply 1 of 15 ---
+From: Adit <adit@reducto.ai> (U06104FCG8M)
+Time: 2025-10-15 18:01:45 EDT
+Message TS: 1760565705.287449
+Yup! This is our bread and butter
+
+Abhi told me he didn’t want to give _too_  much context to the model so we’d discussed disabling some of the reducto features to improve accuracy. Does that apply for your use case too?
+Reactions: heart (1)
+
+--- Reply 2 of 15 ---
+From: Adit <adit@reducto.ai> (U06104FCG8M)
+Time: 2025-10-15 18:02:12 EDT
+Message TS: 1760565732.057179
+Also anything we should know about latency requirements etc?
+
+--- Reply 3 of 15 ---
+From: Bertie Vidgen <bertie@mercor.com> (U09FJBFFYR0, external: Mercor)
+Time: 2025-10-15 18:59:01 EDT
+Message TS: 1760569141.474339
+No, this one is a bit different -- and latency requirements are not super stringent here as it's a fairly low N project.
+
+cc <@U09FE9ZF6F5|Austin Mann>
+Reactions: +1 (1)
+
+--- Reply 4 of 15 ---
+From: Bertie Vidgen <bertie@mercor.com> (U09FJBFFYR0, external: Mercor)
+Time: 2025-10-15 18:59:25 EDT
+Message TS: 1760569165.664919
+We might also want to use this for another project called apex-v2 (cc <@U09F3QHBBT9|Calix Huang>)
+
+--- Reply 5 of 15 ---
+From: Calix Huang <calix@mercor.com> (U09F3QHBBT9, external: Mercor)
+Time: 2025-10-15 19:42:30 EDT
+Message TS: 1760571750.601649
+^ wanted to check if this works well for sheets/slides, and if the positioning of parsed images is also preserved in the extraction?
+
+--- Reply 6 of 15 ---
+From: kirthi (B06URLPQ8D7)
+Time: 2025-10-15 20:28:44 EDT
+Message TS: 1760574524.700749
+We process lots of spreadsheets, across formats like `.pptx` , `.key` , `.pdf` ! We have flags for returning figure images and also summarizing them with vision models and we pass down the figure coordinates back in our parsed response.
+
+If you can share any sample documents happy to run them through and share example outputs.
+
+
+--- Reply 7 of 15 ---
+From: Calix Huang <calix@mercor.com> (U09F3QHBBT9, external: Mercor)
+Time: 2025-10-15 21:17:45 EDT
+Message TS: 1760577465.364749
+what would this extracted output look like?
+Files: 20250917 - U of T Expansion - SteerCo #1 vS.pptx (ID: F09LPBJP145, application/vnd.openxmlformats-officedocument.presentationml.presentation, 18.8 MB)
+
+--- Reply 8 of 15 ---
+From: Calix Huang <calix@mercor.com> (U09F3QHBBT9, external: Mercor)
+Time: 2025-10-16 15:38:40 EDT
+Message TS: 1760643520.824229
+bump on this ^ cc <@U0615F96QH2|Raunak>
+
+--- Reply 9 of 15 ---
+From: kirthi (B06URLPQ8D7)
+Time: 2025-10-16 20:35:03 EDT
+Message TS: 1760661303.626539
+Hi Calix, sorry for the delay - here's a sample of the output: <https://studio.reducto.ai/share/md73dj4r1hmw0ands1xb5w540h7sm26k|https://studio.reducto.ai/share/md73dj4r1hmw0ands1xb5w540h7sm26k>, let us know what you think!
+
+
+--- Reply 10 of 15 ---
+From: Adit <adit@reducto.ai> (U06104FCG8M)
+Time: 2025-10-16 22:00:09 EDT
+Message TS: 1760666409.246269
+Things that are relevant for your use case if you just want really high accuracy btw:
+• agentic figure extraction
+• intelligent table clustering for spreadsheets
+• agentic tables 
+
+--- Reply 11 of 15 ---
+From: Bertie Vidgen <bertie@mercor.com> (U09FJBFFYR0, external: Mercor)
+Time: 2025-10-17 14:39:32 EDT
+Message TS: 1760726372.008319
+<@U09FE9ZF6F5|Austin Mann> and I have a project where we are pulling out snippets from source files (e.g., pdf, pptx) to generate queries.
+
+We are currently turning the source page into an image and then using a VLM over the top. But I think it would be better to have full extraction and use that, as our current solution can introduce a few hallucinations if e.g., a table or graph is read incorrectly.
+
+<@U06104FCG8M|Adit> can you recommend the best solution you have to help solve this problem, ideally with some sample code, and then <@U09FE9ZF6F5|Austin Mann> can you test it out next week?
+
+--- Reply 12 of 15 ---
+From: Adit <adit@reducto.ai> (U06104FCG8M)
+Time: 2025-10-17 14:45:39 EDT
+Message TS: 1760726739.065599
+<@U09CADJJE3U|josh> can you take a pass at writing a snippet for Bertram and Austin today
+Reactions: eyes (1)
+
+--- Reply 13 of 15 ---
+From: josh <josh@reducto.ai> (U09CADJJE3U)
+Time: 2025-10-17 14:50:07 EDT
+Message TS: 1760727007.628909
+<@U06104FCG8M|Adit> for sure; *<@U09FJBFFYR0|Bertie Vidgen>* *<@U09FE9ZF6F5|Austin Mann>* do you have a sense of which most important fields you'd generally like extracted for these types of documents? I can build and test an extraction schema that would further minimize any hallucinations :eyes:
+Reactions: heart (1)
+
+--- Reply 14 of 15 ---
+From: Austin Mann <austin@mercor.com> (U09FE9ZF6F5, external: Mercor)
+Time: 2025-10-17 14:54:29 EDT
+Message TS: 1760727269.627849
+I can link a doc to some examples of workflows showing these extractions
+
+--- Reply 15 of 15 ---
+From: josh <josh@reducto.ai> (U09CADJJE3U)
+Time: 2025-10-17 14:56:20 EDT
+Message TS: 1760727380.670149
+That works perfectly!

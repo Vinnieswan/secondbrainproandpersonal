@@ -1,0 +1,113 @@
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/4014a78a1c878141a60cc46886aebb91 as of 2026-10-22T22:19:05.155Z:
+<page url="https://app.notion.com/p/4014a78a1c878141a60cc46886aebb91">
+<ancestor-path></ancestor-path>
+<properties>
+{"title":"r1-mini: Throttle numbers"}
+</properties>
+<iconMetadata>null</iconMetadata>
+<content>
+- Fixed limit per org: pages in flight
+  - A single-batch job counts as 3 pages (the median job), whatever its true page count
+  - A job that fans out into more than one batch updates to its true page count
+  - 1 batch slot carries the same pages/min as about 7.4 pages at today's job mix. 500 / 1,000 / 2,000 / 5,000 pages = about 68 / 135 / 270 / 680 slots
+
+## Proposed Throttles
+
+| Tier | Prod parse today (dynamic: floor to ceiling) | <b>Proposed r1-mini (fixed)</b> | Alternative (fixed) |
+| --- | --- | --- | --- |
+| Free | 200 to 500 batches | <b>500 pages</b> | 1,000 pages |
+| Standard | 200 to 500 batches | <b>1000 pages</b> | 2,000 pages |
+| Growth | 350 to 1,200 batches | <b>2000 pages</b> | 3,000 pages |
+| Enterprise | 500 to 2,000 batches | <b>5000 pages</b> | 5,000 pages |
+| Paid upgrade | per-org override | <b>+1000 page steps</b> | per-org override |
+
+## Effect at the selected fleet (27 / 16 / 14 B200, \$0.23 per 1k, 100% traffic)
+
+|  | <b>Proposed 500 / 1,000 / 2,000 / 5,000</b> | Alternative 1,000 / 2,000 / 3,000 / 5,000 |
+| --- | --- | --- |
+| Free: full latency p50 / p90 / p99; queue wait p99 | 3.8 s / 15 s / 16 min; 16 min | 3.8 s / 15 s / 6.3 min; 6.1 min |
+| Standard | 4.3 s / 14 s / 36 s; 10 s | 4.3 s / 13 s / 35 s; 4 s |
+| Growth | 6.9 s / 23 s / 1.6 min; 75 s | 6.8 s / 22 s / 60 s; 33 s |
+| Enterprise | 8.9 s / 25 s / 3.0 min; 2.8 min | 8.9 s / 25 s / 3.0 min; 2.8 min |
+| Orgs with p99 wait over 5 min | 3 | 3 |
+| Pages shed (429) | 0.25% | 0% |
+| Orgs over their limit (upsell candidates) | 14 | 10 |
+
+## Orgs over the proposed limit (pages in flight needed in their busiest 5 min)
+
+<table header-row="true">
+<colgroup>
+<col />
+<col width="580.9999847412109" />
+</colgroup>
+<tr>
+<td>
+Tier (limit)
+</td>
+<td>
+Orgs
+</td>
+</tr>
+<tr>
+<td>
+Enterprise (5,000)
+</td>
+<td>
+Airtable 15,349; Levelpath 11,946; Blueflame 7,242; Blueflame 7,033
+</td>
+</tr>
+<tr>
+<td>
+Growth (2,000)
+</td>
+<td>
+Draftwise 17,255; Wordsmith AI 6,535; Basis 4,733; Mercor 4,007; Cobbery 3,687; Standard Metrics 2,558; Bretton AI 2,478; Carlyle 2,193
+</td>
+</tr>
+<tr>
+<td>
+Standard (1,000)
+</td>
+<td>
+Andera 1,971
+</td>
+</tr>
+<tr>
+<td>
+Free (500)
+</td>
+<td>
+1 org, 4,045
+</td>
+</tr>
+</table>
+
+## Pricing each +1,000 pages of concurrency
+
+- +1,000 pages in flight = about +6,100 pages/min for that org (about +135 batch slots)
+
+| Upgrade type, per +1,000 pages | GPUs we add | Our GPU cost / month (B200) |
+| --- | --- | --- |
+| Best effort (shared fleet, no guarantee) | about 0.13 B200 at peak | about \$350 |
+| Guaranteed at peak (weekday 04:00 to 19:00 PT) | 5.1 B200 | about \$9,100 |
+| Guaranteed 24/7 | 5.1 B200 | about \$20,500 |
+
+<p />
+
+## Example: a throttled Growth org (Mercor) buys +1,000, +2,000, or +3,000
+
+Mercor: 6.5M pages and 589K jobs in 14 days (about 14M pages per month). Its busiest 5 minutes need about 4,000 pages in flight, twice the Growth limit. Fleet 27 / 16 / 14 B200, 100% traffic, best effort (no added GPUs).
+
+|  | 2,000 (Growth default) | 3,000 (+1,000) | 4,000 (+2,000) | 5,000 (+3,000) |
+| --- | --- | --- | --- | --- |
+| Mercor full latency p50 / p90 / p99 | 10 s / 26 s / 3.3 min | 10 s / 25 s / 1.6 min | 10 s / 24 s / 53 s | 10 s / 23 s / 43 s |
+| Mercor queue wait p99 | 3.0 min | 82 s | 34 s | 20 s |
+| Other orgs full latency p99: Standard / Growth / Enterprise | 36 s / 75 s / 3.0 min | 36 s / 75 s / 3.0 min | 36 s / 75 s / 3.0 min | 36 s / 75 s / 3.0 min |
+| Our extra GPU cost / month | — | about \$350 | about \$700 | about \$1,050 |
+
+- The first two steps each halve Mercor's p99 (3.3 min to 1.6 min to 53 s). The third adds little (43 s): the rest is GPU and CPU time on its jobs
+- Other orgs do not notice. Mercor's bursts fit in the shared fleet, so best effort is enough
+
+<p />
+</content>
+</page>

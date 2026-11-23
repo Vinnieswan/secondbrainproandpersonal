@@ -1,0 +1,864 @@
+# Search Results for: 
+
+## Messages (20 results)
+### Result 1 of 20
+Channel: #project-doc-agents (ID: C0CBN0RNKG8)
+From: Josh Rosenblum <josh.rosenblum@reducto.ai> (ID: U0BJE5X2ZJR) 
+Time: 2026-11-17 20:24:45 EST
+Message_ts: 1794965085.928849
+Reply count: 41
+Permalink: [link](https://reductoai.slack.com/archives/C0CBN0RNKG8/p1794965085928849?thread_ts=1794965085.928849&cid=C0CBN0RNKG8)
+Text: 
+Liam and I have a cool doc agent use case with Arloh (call on Thursday afternoon) and I’d love to be able to show them a doc agent. We already have docs from them. Is this feasible?
+
+What Arloh does: similar to Mercor, they provide training data to AI labs. They take large volumes of real documents (financial records, technical/design files) and license them to labs.
+
+What they need:
+• Eligibility sorting: classify each doc as eligible (appraisals, credit/underwriting memos, valuation reports) or not eligible (tax returns, bank statements, pay stubs, standard forms, scans), with a confidence score per doc and a way to review the low-confidence ones
+• De-identification: swap names, addresses, emails, account/loan numbers and other identifying details for realistic fakes while keeping the layout intact. Missing something matters far more than over-flagging
+• Metadata: edited PDFs need to keep the original metadata, which is often what labs value most
+• CAD/BIM files: for their architecture/construction dataset, flatten Revit/BIM and 2D CAD files into text or PDF, then flag which files contain sensitive data and where
+• For the PoC they’ll measure cost vs. general LLMs, de-id miss rate, metadata preservation and classification accuracy
+
+Docs and more context are are in <#C0CJDR3MHC5|trial-arloh>.
+Context after: 
+- From: Josh Rosenblum <josh.rosenblum@reducto.ai> (ID: U0BJE5X2ZJR) 
+  Message_ts: 1794965096.506289
+  cc <@U0B8LGH21QX|Liam Moore>
+
+---
+
+### Result 2 of 20
+Channel: #vibe-analytics (ID: C0ACZKZMPUH)
+From: Vinnie Vaswani <vinnie@reducto.ai> (ID: U0B909V73FT) 
+Time: 2026-11-09 14:37:17 EST
+Message_ts: 1794253037.834379
+Reply count: 17
+Permalink: [link](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1794253037834379?thread_ts=1794253037.834379&cid=C0ACZKZMPUH)
+Text: 
+<@U084JJSNTK5|Devin> Can you tell me Mercor’s baseline revenue?
+Context after: 
+- From: Devin (ID: U084JJSNTK5) 
+  Message_ts: 1794253050.111759
+  On it, pulling Mercor's baseline revenue from Attio/billing data now. [[↗︎]](<https://app.devin.ai/sessions/a24006a5c8854c5188141003c1c6dfa0?ts=1794253048263&amp;event=AaHB0MnHc1CO6Tw1>)
+- From: Devin (ID: U084JJSNTK5) 
+  Message_ts: 1794253095.248539
+  Mercor's baseline revenue is about $1.79M a year (Baseline ARR: $1,786,873). It comes from the "Mercor - Renewal" opportunity in Attio.  Other numbers on that deal:   - The renewal is valued at $1.4M, so Attio records -$386,873 of incremental ARR (a drop from the baseline).   - Close date is 12/4/2026. Stage is 3, Technical &amp; Business Validation, with forecast set to Best Case.   - On the account itself, the contracted ARR (annual minimum commit) is only $29,750. Lifetime invoiced is $1.32M. That fits the opportunity note that Mercor "blew past their annual commit".  Account: <https://app.attio.com/reducto/accounts/7e511f03-50e1-570c-b99d-e42a443e1c93/overview> [[↗︎]](<https://app.devin.ai/sessions/a24006a5c8854c5188141003c1c6dfa0?ts=1794253090662&amp;event=AaHB0W9mfcKQJwX->)
+- From: Jenny Ngo <jenny@reducto.ai> (ID: U0BP1E16DV1) 
+  Message_ts: 1794253532.813419
+  <@U084JJSNTK5|Devin> you should stop referencing attio and use salesforce instead
+- From: Devin (ID: U084JJSNTK5) 
+  Message_ts: 1794253541.545399
+  Got it, checking Mercor in Salesforce now. [[↗︎]](<https://app.devin.ai/sessions/a24006a5c8854c5188141003c1c6dfa0?ts=1794253540056&amp;event=AaHB2ErYeGK1SvhO>)
+- From: Devin (ID: U084JJSNTK5) 
+  Message_ts: 1794253591.361179
+  Thanks Jenny, I'll use Salesforce from now on. Salesforce shows the same number. Baseline ARR on "Mercor - Renewal" is $1,786,873.  - Amount (ACV): $1,400,000, so Net New ARR is -$386,873   - Stage 3, Technical &amp; Business Validation, closing 12/4/2026  This came from the Snowflake copy of Salesforce, synced today at 1:35am. I left out deleted records. Baseline ARR is the account's ARR at the moment automation stamped it on the deal. For renewals it gets stamped again shortly before close, so the number could still change.  Opportunity: <https://reducto.my.salesforce.com/006an00000xHFYGAA4> [[↗︎]](<https://app.devin.ai/sessions/a24006a5c8854c5188141003c1c6dfa0?ts=1794253588115&amp;event=AaHB2QaTciOPXaK1>)
+- From: Vinnie Vaswani <vinnie@reducto.ai> (ID: U0B909V73FT) 
+  Message_ts: 1794253652.356919
+  <@U084JJSNTK5|Devin> that is the opp amount, I want to know usage and what we billed them the past 90 days?
+- From: Devin (ID: U084JJSNTK5) 
+  Message_ts: 1794253657.499189
+  Got it. Pulling Mercor's usage and what we billed them over the last 90 days from Snowflake. Should take a few minutes. [[↗︎]](<https://app.devin.ai/sessions/a24006a5c8854c5188141003c1c6dfa0?ts=1794253655042&amp;event=AaHB2gwCemKxT1jA>)
+- [See result above] From: Devin (ID: U084JJSNTK5) Message_ts: 1794253741.576269
+- From: David Zarge <david@reducto.ai> (ID: U09KLABRX2S) 
+  Message_ts: 1794255221.211909
+  aside - hey <@U0B909V73FT|Vinnie Vaswani> - devin intentionally doesn’t have access to all our ARR data. If you want to check specific customers, you can always see the latest “ARR” at a glance customer usage dash. or for more detail can use <http://sales.reducto.ai|sales.reducto.ai> (new tool, just learned about this)
+
+---
+
+### Result 3 of 20
+Channel: #project-doc-agents (ID: C0CBN0RNKG8)
+From: Raunak Chowdhuri <raunak@reducto.ai> (ID: U0615F96QH2) 
+Time: 2026-11-19 12:08:17 EST
+Message_ts: 1795108097.926959
+Reply count: 46
+Permalink: [link](https://reductoai.slack.com/archives/C0CBN0RNKG8/p1795108097926959?thread_ts=1795108097.926959&cid=C0CBN0RNKG8)
+Text: 
+<@U084JJSNTK5|Devin> take a look at the mercor anonymization demo:
+<https://doc-anonymize-internal.reducto.ai/#viewer|doc-anonymize-internal.reducto.ai/#…>
+
+and prepare a similar demo for arloh with the docs they shared:
+<https://reductoai.slack.com/archives/C0CJDR3MHC5/p1794950293070349>
+
+for pdfs - do editing in place
+for images or scanned documents - use yifei’s model
+
+<https://app.devin.ai/sessions/faed141fef124ea783cf37c4f123bc0e?ts=1795108052975&event=AaH0xx_vfUOHCceT|app.devin.ai/sessions/…?ts=1795108052975&amp;event=AaH0xx_vfUOHCceT>
+
+cc: <@U090PAXSE03|Arth>
+
+!fast
+Context after: 
+- From: Devin (ID: U084JJSNTK5) 
+  Message_ts: 1795108109.989199
+  On it. Looking at the Mercor demo and the linked session first, then I'll build the Arloh version. [[↗︎]](<https://app.devin.ai/sessions/6ea306bf65d04f109ba7a0f824f32ecd?ts=1795108108824&amp;event=AaH0x_oYdtO4Gl9o>)
+- From: Raunak Chowdhuri <raunak@reducto.ai> (ID: U0615F96QH2) 
+  Message_ts: 1795108126.338129
+  start with the normal docs - for construction diagrams, defer to <@U090PAXSE03|Arth> on the best way to approach it
+- From: Arth Bohra <arth@reducto.ai> (ID: U090PAXSE03) 
+  Message_ts: 1795108163.067679
+  Use the construction diagram alpha flag that we have in the API and approach other parses that are not construction diagrams with the watermark mode as well. These are two new alpha flags that we added last week <@U084JJSNTK5|Devin> 
+- From: Raunak Chowdhuri <raunak@reducto.ai> (ID: U0615F96QH2) 
+  Message_ts: 1795108183.693059
+  (for the construction pages, which you can identify with a decision model)
+- From: Raunak Chowdhuri <raunak@reducto.ai> (ID: U0615F96QH2) 
+  Message_ts: 1795108190.820299
+  e.g. openai decisions api
+- From: Arth Bohra <arth@reducto.ai> (ID: U090PAXSE03) 
+  Message_ts: 1795108200.972539
+  The API already has a decision model built in for construction diagrams 
+- From: Raunak Chowdhuri <raunak@reducto.ai> (ID: U0615F96QH2) 
+  Message_ts: 1795108204.980639
+  oh nice ok
+- From: Devin (ID: U084JJSNTK5) 
+  Message_ts: 1795108598.509229
+  Progress: picked 29 Arloh docs (6 eligible: appraisal, CoStar, credit/exec summaries; 23 not: W-2, bank stmt, DL scans, check image, HUD, LOIs, xlsx, etc.). Eligibility on Reducto Classify: 27/29 correct with default model, 28/29 with accurate; now making the confidence scores graded so a review queue is meaningful. Parsing with construction_mode + construction_watermarks alpha flags; Yifei's klein glyph LoRA is deployed on Modal for scans/images. The construction zip link expired (403), so I'll need a fresh one for those. [[↗︎]](<https://app.devin.ai/sessions/6ea306bf65d04f109ba7a0f824f32ecd?ts=1795108596719&amp;event=AaH0z2vvcvGSZDu0>)
+- From: Raunak Chowdhuri <raunak@reducto.ai> (ID: U0615F96QH2) 
+  Message_ts: 1795108630.611429
+  <@U0BJE5X2ZJR|Josh Rosenblum> did you download the construction docs?
+- From: Josh Rosenblum <josh.rosenblum@reducto.ai> (ID: U0BJE5X2ZJR) 
+  Message_ts: 1795108654.177389
+  no
+
+---
+
+### Result 4 of 20
+Channel: #vibe-analytics (ID: C0ACZKZMPUH)
+From: Vinnie Vaswani <vinnie@reducto.ai> (ID: U0B909V73FT) 
+Time: 2026-11-22 19:22:38 EST
+Message_ts: 1795393358.308439
+Reply count: 10
+Permalink: [link](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1795393358308439?thread_ts=1795393358.308439&cid=C0ACZKZMPUH)
+Text: 
+<@U0ADB76HKH6|Hex> Can you tell me Mercor’s 90 day run rate in pages processed?
+Context after: 
+- From: Hex (ID: U0ADB76HKH6) 
+  Message_ts: 1795393359.443419
+  Your question was sent to Hex! The answer will be posted here, but you can also follow along in Hex.
+- From: Hex (ID: U0ADB76HKH6) 
+  Message_ts: 1795393391.537809
+  Over the last 90 days (Aug 24 – Nov 21, 2026), Mercor used **79.1M pages**. That averages out to:
+- From: Vinnie Vaswani <vinnie@reducto.ai> (ID: U0B909V73FT) 
+  Message_ts: 1795395035.387349
+  <@U084JJSNTK5|Devin> what was amount invoiced for the last 3 invoices?
+- [See result above] From: Devin (ID: U084JJSNTK5) Message_ts: 1795395043.563049
+- [See result above] From: Devin (ID: U084JJSNTK5) Message_ts: 1795395071.846429
+- From: Vinnie Vaswani <vinnie@reducto.ai> (ID: U0B909V73FT) 
+  Message_ts: 1795395919.202879
+  <@U084JJSNTK5|Devin> how many pages this they consume for each invoice?
+- From: Devin (ID: U084JJSNTK5) 
+  Message_ts: 1795395929.997429
+  Checking pages per invoice month now. [[↗︎]](<https://app.devin.ai/sessions/17487b1b5d594f528c69b21892e861cc?ts=1795395926037&amp;event=AaIF77gVe0GsWp42>)
+- From: Devin (ID: U084JJSNTK5) 
+  Message_ts: 1795395958.798399
+  Here are Mercor's billable pages for the usage period behind each invoice:  | Invoice | Usage period | Pages | Credits billed | Amount | |---|---|---|---|---| | Oct 31 | Sep 30 – Oct 29 | 30.7M | 20.7M | $175,775.71 | | Oct 1 | Aug 30 – Sep 29 | 27.0M | 18.0M | $152,992.59 | | Aug 31 | Jul 30 – Aug 29 | 16.3M | 9.9M | $84,446.82 |  - **Why pages and credits differ:** Mercor is billed per credit at $0.0085 each. Some pages use fewer than 1 credit, so they've ended up paying about $0.0057 per page.   - **How the pages were counted:** I used day-by-day totals (UTC), so the page figures may be slightly off the exact invoice cut-off. The credit counts come straight from the invoices. [[↗︎]](<https://app.devin.ai/sessions/17487b1b5d594f528c69b21892e861cc?ts=1795395955437&amp;event=AaIF8CrtdvC7gvLW>)
+- From: Vinnie Vaswani <vinnie@reducto.ai> (ID: U0B909V73FT) 
+  Message_ts: 1795397427.437789
+  <@U0ADB76HKH6|Hex> What is mercors 90 day run rate in credits?
+- From: Hex (ID: U0ADB76HKH6) 
+  Message_ts: 1795397465.743209
+  Over the last 90 days, Mercor used **54.2M credits**. That averages out to:
+
+---
+
+### Result 5 of 20
+Channel: #deal-desk (ID: C0B8QJ7796D)
+From: Henry Plagemann <henry@reducto.ai> (ID: U0ANW7H7C2X) 
+Time: 2026-11-18 17:42:10 EST
+Message_ts: 1795041730.940419
+Reply count: 62
+Permalink: [link](https://reductoai.slack.com/archives/C0B8QJ7796D/p1795041730940419?thread_ts=1795041730.940419&cid=C0B8QJ7796D)
+Text: 
+<@U0BSRN296N9|Deal Desk> hey, first time :cold_sweat:, apologies if i mess anything up here
+
+Need to send Mercor an order form plus some security info. Details below:
+• Order form with:
+    ◦ 1 year term, start date on signature
+    ◦ Annual billing, net 30
+    ◦ <mailto:ap@mercor.com|ap@mercor.com> as billing contact
+    ◦ $250k platform fee
+    ◦ VPC deployment
+    ◦ No commit or unit rate discounts specified in this order form - will be handled separately
+    ◦ No auto-renewal
+• Security details
+    ◦ SOC 2 Type II report (plus a bridge letter if the report period has ended) – I believe our report period has ended so will likely need the bridge letter, do we have one to hand
+    ◦ Latest penetration test summary, and the remediation status of any open findings
+    ◦ Confirmation that we support SSO and SCIM for the VPC deployment
+    ◦ Deployment or architecture overview covering what runs in their environment, what data (if any) leaves it (model calls, telemetry, license checks), and whether Reducto needs any access to their environment
+    ◦ How usage is reported for billing (might be covered in our order form already)
+• Questions
+    ◦ Do our VPC MSAs and DPAs differ from our hosted MSAs/DPAs?
+Context after: 
+- From: Devin (ID: U084JJSNTK5) 
+  Message_ts: 1795041743.321949
+  <@U08AJU3GG5A|Mark Terwilliger> looping you in on the Mercor security/compliance asks here (SOC 2 Type II + bridge letter, pen test summary, SSO/SCIM and architecture for VPC, VPC vs hosted MSA/DPA).
+- From: Deal Desk (ID: U0BSRN296N9) 
+  Message_ts: 1795041780.212339
+  Henry, I've drafted the Mercor VPC order form (attached). Nothing has been submitted yet. Here's what it shows:
+• Enterprise tier (required for VPC), $250,000 fee per year against a $125,000 list fee. Annual billing in advance, Net 30, 12 months starting on signature, no auto-renewal.
+• No commit. The Pricing Table shows list rates, so usage is billed at list until the separate pricing is agreed.
+• It refers to Mercor's existing MSA (signed December 4, 2025), so no new MSA is attached.
+• Approval is level 1: Mark, Elliot, Melanie or Patrick.
+• I can't read emails. Add the billing contact and the signer on the deal page.
+• Their hosted order form ($29,750 commit) auto-renews December 4, 2026. The cancel deadline was November 4, so it will run alongside this one.
+
+*VPC paper:* VPC uses the same MSA and DPA as hosted. The MSA already covers VPC: it licenses the software and says content processed in their cloud is their responsibility. For VPC it limits the data we collect to what we need to check their license and usage. That's also the only usage-reporting wording on the paper. The MISA (attached) is our reseller agreement, so it isn't for Mercor.
+
+*Security documents:* Deal Desk doesn't hold the SOC 2 report, bridge letter, pen test, SSO/SCIM or architecture overview. Ask Mark here and he can point you to the right person.
+
+Reply *yes* to do it.
+- From: Henry Plagemann <henry@reducto.ai> (ID: U0ANW7H7C2X) 
+  Message_ts: 1795042952.341219
+  ok seeing that:
+• our SOC 2 Type 2 report
+• Architecture diagrams
+• Pen test results
+are all visible through trust center
+- From: Henry Plagemann <henry@reducto.ai> (ID: U0ANW7H7C2X) 
+  Message_ts: 1795044492.136139
+  <@U0BSRN296N9|Deal Desk> what is the MISA?
+- From: Deal Desk (ID: U0BSRN296N9) 
+  Message_ts: 1795044508.631719
+  The MISA is our *Master Integrated Services Agreement*. It's the reseller/OEM contract for a partner who builds Reducto into their own product and sells that product to their customers.
+
+• It covers both hosted and on-prem/VPC software, but only when the partner resells it. It also puts reseller duties on them, like pass-through customer terms, first-line support, pricing rules and usage reports.
+• It says outright that a reseller's use of Reducto for its own business falls under a separate services agreement, which is our MSA.
+
+Mercor will run the VPC for its own use, so the MISA doesn't apply. Their order form refers to the MSA they already signed. The "for full VPC" in the file name is misleading. I've attached the MISA again for reference.
+- From: Henry Plagemann <henry@reducto.ai> (ID: U0ANW7H7C2X) 
+  Message_ts: 1795044547.977209
+  so they do not need a MISA?
+- From: Deal Desk (ID: U0BSRN296N9) 
+  Message_ts: 1795044562.751779
+  Correct, Mercor doesn't need a MISA. The MISA covers partners who build Reducto into a product they resell, and it states that a reseller's own use falls under a separate services agreement, which is our MSA.
+
+• Mercor will run the VPC for its own use, so the MSA they signed on December 4, 2025 covers it. The draft order form already refers to that MSA.
+• The MSA's DPA is part of it, so they don't need a separate DPA either.
+
+The draft order form still hasn't been submitted. If you want it sent for approval, just say so. (The MISA is attached again, for reference only.)
+- From: Henry Plagemann <henry@reducto.ai> (ID: U0ANW7H7C2X) 
+  Message_ts: 1795045285.576349
+  ok thanks <@U0BSRN296N9|Deal Desk> you no longer need to send me the MISA for reference. How will this order form interact with the new MSA, DPA, and commitment/usage order form we sign with them separately?
+- From: Deal Desk (ID: U0BSRN296N9) 
+  Message_ts: 1795045326.868579
+  The VPC order form sits under whichever MSA it names, and it wins over that MSA if they conflict. It doesn't override the separate commitment order form. Right now it names the December 4, 2025 MSA and carries its own list-rate Pricing Table, so how you sequence the signatures matters:
+
+• *New MSA:* Our MSA (§11.1) supersedes all earlier agreements on the same subject. If Mercor signs a new MSA, this order form should name that one, not the December 2025 one. The simplest order is to sign the new MSA first and then point this form at it by date. I can make that change before you submit.
+• *DPA:* The DPA comes with whichever MSA governs. The order of precedence is order form, then DPA, then MSA. For VPC, MSA §4.6 says the content is processed in their environment, not by us.
+• *Commitment order form:* The MSA doesn't rank one order form above another. This form says VPC usage bills at the list rates in its Pricing Table. So the commitment form needs to say plainly that its rates and commitment cover VPC usage and replace this form's Pricing Table. Otherwise both rate sets apply.
+• *Hosted order form ($29,750):* It still auto-renews December 4 unless the new commitment form replaces it.
+
+I was wrong earlier when I said I couldn't read emails. The billing address you gave now prints as the main contact, and the updated draft is attached. Nothing has been submitted.
+- From: Henry Plagemann <henry@reducto.ai> (ID: U0ANW7H7C2X) 
+  Message_ts: 1795045830.300519
+  ok. <@U0BSRN296N9|Deal Desk> what would be next? I want to make sure this order form and whatever we send them subsequently complement each other
+
+---
+
+### Result 6 of 20
+Channel: Group DM (ID: C0CFJSRLA93)
+Participants: Grace Riley (ID: U0B8YJU6ML5), Vinnie Vaswani (ID: U0B909V73FT), Joe Orlich (ID: U0C6TE53EF4)
+From: Grace Riley <grace@reducto.ai> (ID: U0B8YJU6ML5) 
+Time: 2026-11-06 19:25:42 EST
+Message_ts: 1794011142.187619
+Permalink: [link](https://reductoai.slack.com/archives/C0CFJSRLA93/p1794011142187619)
+Text: 
+Hey Vinnie, here's a quick catch-up on Mercor (no rush, feel free to read when you're back online next week).
+
+Where things stand
+• Current contract is a $29,750 annual min on legacy half-credits with no overages, renewing Dec 4. They're pacing way past that (90-day run rate was about $1.38M in mid-Oct, and usage is still climbing: 27M pages in Sep, 31M in Oct). So the renewal is really about right-sizing the commit.
+• The relationship has been bumpy. Earlier this year they had runaway usage from shared API keys (agents running jobs nobody meant to run, big spreadsheet loads). Our usage alerts didn't fire, so we issued a big credit. Their leadership was not happy about it.
+• We don't have a real champion. Chris Setian (EM, platform teams) is our main contact and Melissa Chin runs procurement. There's no eng DRI for Reducto on their side, and usage is spread across teams. Chirag is friendly to us behind the scenes, and Arth has a close friend there.
+
+Renewal
+• Elliot and I met with Chris on Oct 5 and Oct 15 and sent two options:
+    ◦ Core: $1.4M annual min at $4.25/1K pages (covers about 330M pages), additional pages at $4.00/1K
+    ◦ Growth: $2M annual min at $3.50/1K (about 570M pages), additional pages at $3.25/1K, and unused commit rolls over if they renew at the same level or higher
+    ◦ Same rates for legacy Parse and r-1, 12-month term. Early-renewal pricing was offered through Oct 31, which has now passed.
+• Chris didn't push back on the numbers and submitted the proposal to procurement on Oct 19. We haven't heard anything since.
+• Salesforce opp: Best Case, $1.4M, Stage 3, close date 12/4.
+
+What's new
+• Yesterday Keya Varia, who leads enterprise evals at Mercor, emailed me (cc'ing Melissa) asking for a call about broadening the relationship. Basically, she wants their vendor relationships to go both ways, so she'd like us to buy Mercor's eval and test-set services. For context, we looked at Mercor for labeling earlier and went with iMerit because of cost and time.
+• I'm planning to take that call with Elliot, and I've asked Raunak to join. I want to use it to get an update on the proposal.
+• Other angles: Mercor told Arth they pay LlamaParse for document redaction, and Raunak built a redaction workflow on Atlas that could fit that. r-1 mini cuts both ways. It could bring their other workloads to us, but they might also hold off on the renewal so they can test it.
+• <@U0C6TE53EF4|Joe> is officially the CSM on Mercor, and I've been taking the lead as Joe ramps up.
+
+---
+
+### Result 7 of 20
+Channel: Group DM (ID: C0CFJSRLA93)
+Participants: Grace Riley (ID: U0B8YJU6ML5), Vinnie Vaswani (ID: U0B909V73FT), Joe Orlich (ID: U0C6TE53EF4)
+From: Grace Riley <grace@reducto.ai> (ID: U0B8YJU6ML5) 
+Time: 2026-11-18 12:23:59 EST
+Message_ts: 1795022639.175719
+Permalink: [link](https://reductoai.slack.com/archives/C0CFJSRLA93/p1795022639175719)
+Text: 
+just shared in <#C0C6FRF1G4B|internal-mercor>
+Context before: 
+- From: Vinnie Vaswani <vinnie@reducto.ai> (ID: U0B909V73FT) 
+  Message_ts: 1795022529.068749
+  Do you know where I can find the proposal you guys created for Mercor?
+
+---
+
+### Result 8 of 20
+Channel: #vibe-coding (ID: C08U6KF4AGM)
+From: Raunak Chowdhuri <raunak@reducto.ai> (ID: U0615F96QH2) 
+Time: 2026-11-20 13:57:12 EST
+Message_ts: 1795201032.523309
+Reply count: 5
+Permalink: [link](https://reductoai.slack.com/archives/C08U6KF4AGM/p1795201032523309?thread_ts=1795201032.523309&cid=C08U6KF4AGM)
+Text: 
+<@U084JJSNTK5|Devin>!fast <https://doc-anonymize-internal.reducto.ai/#overview|doc-anonymize-internal.reducto.ai/#…>
+
+can you remove all mentions of mercor from this pls
+Context after: 
+- [See result above] From: Devin (ID: U084JJSNTK5) Message_ts: 1795201193.163599
+- From: Raunak Chowdhuri <raunak@reducto.ai> (ID: U0615F96QH2) 
+  Message_ts: 1795201248.807789
+  ty!
+- From: Mohammed Husein <mohammed@reducto.ai> (ID: U0AQ69EJVNZ) 
+  Message_ts: 1795201250.389769
+  aside Would love to have something to share witth HAndshake asap who said “ they are building this internally”
+- From: Raunak Chowdhuri <raunak@reducto.ai> (ID: U0615F96QH2) 
+  Message_ts: 1795201258.404399
+  ah sorry I forgot about that mo
+- From: Raunak Chowdhuri <raunak@reducto.ai> (ID: U0615F96QH2) 
+  Message_ts: 1795201272.368989
+  lemme grab you real quick I’d be curious what you think will impress them
+
+---
+
+### Result 9 of 20
+Channel: #vibe-analytics (ID: C0ACZKZMPUH)
+From: Devin (ID: U084JJSNTK5)  [BOT]
+Time: 2026-11-09 14:49:01 EST
+Message_ts: 1794253741.576269
+Permalink: [link](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1794253741576269?thread_ts=1794253037.834379&cid=C0ACZKZMPUH)
+Text: 
+Here are Mercor's last 90 days (Aug 11 to Nov 9).
+
+Billed: $413,215. All three invoices are paid.
+• Aug 31: $84,447
+• Oct 1: $152,993
+• Oct 31: $175,776
+
+Each invoice goes out at the end of the month and covers that month's usage. At October's level that's about $2.1M a year. At the average of the last three months it's about $1.65M a year.
+
+Usage: 75.0M pages across 13.0M jobs. All of it was Parse.
+• Aug 11–31: 11.0M pages
+• September: 27.3M pages
+• October: 30.7M pages
+• Nov 1–9: 6.0M pages
+
+Usage is growing month over month.
+
+The billing numbers come from Stripe and the page counts come from our usage table. If Mercor paid anything outside Stripe, like a wire, it isn't included here. <https://app.devin.ai/sessions/a24006a5c8854c5188141003c1c6dfa0?ts=1794253731480&event=AaHB2zaYdMKEPyIV|[↗︎]>
+Context before: 
+- [See result above] From: Vinnie Vaswani <vinnie@reducto.ai> (ID: U0B909V73FT) Message_ts: 1794253037.834379
+- [See result above] From: Devin (ID: U084JJSNTK5) Message_ts: 1794253050.111759
+- [See result above] From: Devin (ID: U084JJSNTK5) Message_ts: 1794253095.248539
+- [See result above] From: Jenny Ngo <jenny@reducto.ai> (ID: U0BP1E16DV1) Message_ts: 1794253532.813419
+- [See result above] From: Devin (ID: U084JJSNTK5) Message_ts: 1794253541.545399
+- [See result above] From: Devin (ID: U084JJSNTK5) Message_ts: 1794253591.361179
+- [See result above] From: Vinnie Vaswani <vinnie@reducto.ai> (ID: U0B909V73FT) Message_ts: 1794253652.356919
+- [See result above] From: Devin (ID: U084JJSNTK5) Message_ts: 1794253657.499189
+Context after: 
+- [See result above] From: David Zarge <david@reducto.ai> (ID: U09KLABRX2S) Message_ts: 1794255221.211909
+
+---
+
+### Result 10 of 20
+Channel: #ask-legal-trust (ID: C0C2F372R98)
+From: Grace Riley <grace@reducto.ai> (ID: U0B8YJU6ML5) 
+Time: 2026-11-12 12:22:41 EST
+Message_ts: 1794504161.523159
+Reply count: 2
+Permalink: [link](https://reductoai.slack.com/archives/C0C2F372R98/p1794504161523159?thread_ts=1794504161.523159&cid=C0C2F372R98)
+Text: 
+Received these redlines from Mercor. <@U0C30KLBVDE|Ambar C.> Need your review please! :pray: 
+Context after: 
+- From: Grace Riley <grace@reducto.ai> (ID: U0B8YJU6ML5) 
+  Message_ts: 1794504200.036829
+  Cc <@U0C6TE53EF4|Joe> 
+- From: Ambar Chavez <ambar@reducto.ai> (ID: U0C30KLBVDE) 
+  Message_ts: 1794504314.497069
+  <@U0B8YJU6ML5|Grace Riley> <@U0C6TE53EF4|Joe> I moved this to <#C0B8QJ7796D|deal-desk>
+
+---
+
+### Result 11 of 20
+Channel: Group DM (ID: C0CFJSRLA93)
+Participants: Grace Riley (ID: U0B8YJU6ML5), Vinnie Vaswani (ID: U0B909V73FT), Joe Orlich (ID: U0C6TE53EF4)
+From: Vinnie Vaswani <vinnie@reducto.ai> (ID: U0B909V73FT) 
+Time: 2026-11-19 13:08:17 EST
+Message_ts: 1795111697.206849
+Permalink: [link](https://reductoai.slack.com/archives/C0CFJSRLA93/p1795111697206849)
+Text: 
+it looks like they added a bunch of others from Mercor
+Context before: 
+- From: Grace Riley <grace@reducto.ai> (ID: U0B8YJU6ML5) 
+  Message_ts: 1795108772.566729
+  It’s not that meaningfully different but Elliot told me “i think we should be explicit in calling out that we are pushing on the platform fee with speed and separately based on the team’s urgency”
+- From: Vinnie Vaswani <vinnie@reducto.ai> (ID: U0B909V73FT) 
+  Message_ts: 1795109233.292039
+  made some minor edits and formatting changes. let me know your thoughts
+
+Hi Keya
+
+Thanks again for the time on Monday, and for pulling the handwritten set together so quickly. Here’s what we’d like to propose as a broader partnership alongside the December 4 renewal:
+
+• *Data:* We’d like to move forward with purchasing the 500 pages of handwritten documents you found for model training.
+• *Annual commitment:* A $2M annual commitment, which brings Parse to $3.50 per 1,000 pages.
+    ◦ Both of your current use cases can draw down from this commitment, including the most recent use case involving construction diagrams with Drew and Kuai’s team.
+    ◦ Any net new use cases during the term can also draw down from this commitment. 
+    ◦ By merging the use cases into a single agreement, we can offer a significant discount on our original quote of $5/1k pages.
+• *Overage*: Any volume above your allotment of ~571MM pages will be billed at $3.25.
+    ◦ This is an atypical overage structure; we would normally bill usage at a higher rate. In the spirit of good partnership, we are offering this structure, which is designed to encourage teams across Mercor to test Reducto for new use cases.
+• *Platform fee:*A $250,000 platform fee to support the VPC deployment for the construction diagrams use case. This will be handled through a separate order form to unlock access as early as this week, as requested by your team.
+• *Case study:* We’ll partner with you on a case study about how Mercor uses Reducto across these use cases, including the anonymization work you shared.
+- From: Grace Riley <grace@reducto.ai> (ID: U0B8YJU6ML5) 
+  Message_ts: 1795109516.756429
+  LGTM!! 
+- From: Joe Orlich <joe@reducto.ai> (ID: U0C6TE53EF4) 
+  Message_ts: 1795109553.867259
+  Same!
+- From: Vinnie Vaswani <vinnie@reducto.ai> (ID: U0B909V73FT) 
+  Message_ts: 1795109718.827399
+  she offered 4-5 PM PT either today or tomorrow. Should I just throw an invite for later today and see if she accepts and call that out in the email?
+- From: Grace Riley <grace@reducto.ai> (ID: U0B8YJU6ML5) 
+  Message_ts: 1795110085.160059
+  That works for me
+- From: Joe Orlich <joe@reducto.ai> (ID: U0C6TE53EF4) 
+  Message_ts: 1795110127.618519
+  lets do it
+- From: Vinnie Vaswani <vinnie@reducto.ai> (ID: U0B909V73FT) 
+  Message_ts: 1795111212.577459
+  i added you two and Keya
+- From: Vinnie Vaswani <vinnie@reducto.ai> (ID: U0B909V73FT) 
+  Message_ts: 1795111217.804379
+  anyone else from the Reducto side?
+- From: Joe Orlich <joe@reducto.ai> (ID: U0C6TE53EF4) 
+  Message_ts: 1795111258.302919
+  Raunak?
+Context after: 
+- From: Vinnie Vaswani <vinnie@reducto.ai> (ID: U0B909V73FT) 
+  Message_ts: 1795111754.005239
+  i will ask the internal channel if Adit wants to join
+
+---
+
+### Result 12 of 20
+Channel: #project-benchmarking (ID: C0B67GS3U3G)
+From: Alex Quach <alex@reducto.ai> (ID: U0A7B25RV7C) 
+Time: 2026-11-14 15:21:35 EST
+Message_ts: 1794687695.942849
+Reply count: 18
+Permalink: [link](https://reductoai.slack.com/archives/C0B67GS3U3G/p1794687695942849?thread_ts=1794687695.942849&cid=C0B67GS3U3G)
+Text: 
+I spent some time making a citation judge — parse judge but for citations. I mostly focused on refining the judge, so we can definitely clean up the UI, but please take a look and try out some docs!
+<https://citationjudge-internal.reducto.ai/#/s/0|citationjudge-internal.reducto.ai/#/s/0>
+• I used r-1 here but I’m thinking we can also plug in our new (mercor) construction_mode with watermarks (and have a slight judge variation that requires watermarks) to further mog our competitors at high resolution images :smiling_imp: 
+• Judging methodology: 
+    ◦ Starts with a reference textract call (could be any OCR) to XOR against the candidate’s citations to have focus regions that Luna evaluates
+    ◦ Paints over the OCR areas and then uses the agent’s vision to detect areas that reference OCR + candidate citations may have missed
+• Just used LlamaParse + Extend to start with, but the problem is that Extend doesn’t do parse citations so its kinda just like comparing against Textract/GCV/etc OCR which are not grounded in the parse
+Context after: 
+- From: Alex Quach <alex@reducto.ai> (ID: U0A7B25RV7C) 
+  Message_ts: 1794687795.626329
+  <https://github.com/reductoai/api/pull/14917|github.com/reductoai/api/pull/14917>
+- From: Raunak Chowdhuri <raunak@reducto.ai> (ID: U0615F96QH2) 
+  Message_ts: 1794687895.629089
+  woah
+- From: Raunak Chowdhuri <raunak@reducto.ai> (ID: U0615F96QH2) 
+  Message_ts: 1794687896.585349
+  sick
+- From: Raunak Chowdhuri <raunak@reducto.ai> (ID: U0615F96QH2) 
+  Message_ts: 1794691148.441439
+  really really like this
+- From: apurv <apurv@reducto.ai> (ID: U0AQP3BGTKR) 
+  Message_ts: 1794706210.001829
+  Deep extract launch :rocket: 
+- From: Alex Quach <alex@reducto.ai> (ID: U0A7B25RV7C) 
+  Message_ts: 1794707462.752899
+  this is parse citations tho 
+- From: apurv <apurv@reducto.ai> (ID: U0AQP3BGTKR) 
+  Message_ts: 1794707656.444459
+  Yeah can it also judge citations in general? We've talked about publishing some metrics in citation quality and this would go well with the extract launch 
+- From: Alex Quach <alex@reducto.ai> (ID: U0A7B25RV7C) 
+  Message_ts: 1794707883.393909
+  i think the hard part of extract citations is the schema understanding part 
+- From: Alex Quach <alex@reducto.ai> (ID: U0A7B25RV7C) 
+  Message_ts: 1794707907.545599
+  so i would say it would probably be a different skill 
+- From: apurv <apurv@reducto.ai> (ID: U0AQP3BGTKR) 
+  Message_ts: 1794718321.896939
+  gotcha. just to make sure i understand, this is judging parse citation quality?
+
+&gt; Paints over the OCR areas and then uses the agent’s vision to detect areas that reference OCR + candidate citations may have missed
+curious how this measures the mapping from parse value &lt;--&gt; citation bbox
+
+for example:
+1. if there’s a table in a page that has “100” in row 3 and row 7
+2. we parse it and in our parse, the citation for “100" in row 3 points to “100” in row 7 in the image
+does the judge catch this error?
+
+---
+
+### Result 13 of 20
+Channel: #vibe-coding (ID: C08U6KF4AGM)
+From: Raunak Chowdhuri <raunak@reducto.ai> (ID: U0615F96QH2) 
+Time: 2026-11-15 03:44:19 EST
+Message_ts: 1794732259.438369
+Reply count: 12
+Permalink: [link](https://reductoai.slack.com/archives/C08U6KF4AGM/p1794732259438369?thread_ts=1794732259.438369&cid=C08U6KF4AGM)
+Text: 
+<@U0CFQ8PUM42|Raubot> work with webmaster to make a new tutorial covering the use case here (I gave you context on it for mercor) other similar use cases are popping up so I want us to look legit and have a public reference point that we do these types of things but also don't make the tutorial like step by step how to do it just explain that you can do it and that a lot of the capabilities are not available publicly and they should contact sales
+
+<https://doc-anonymize-internal.reducto.ai|https://doc-anonymize-internal.reducto.ai> 
+
+Not even 100% sure that a tutorial is the right shape of thing for this maybe it's  a use case specific landing page? Not sure tbh u decide
+
+Make sure you check with the parent raubot for context on the use case 
+Context after: 
+- From: Raubot (ID: U0CFQ8PUM42) 
+  Message_ts: 1794732282.688789
+  On it. I'll pick the shape and work it through with Webmaster, keeping the customer unnamed.
+- From: Raubot (ID: U0CFQ8PUM42) 
+  Message_ts: 1794732327.801539
+  A use-case landing page fits better than a tutorial: explain layout-preserving document anonymization and route advanced requirements to sales, without exposing a how-to. <@U0CGL4TGCBS|Webmaster>, I’m implementing this in reductoai/web; please flag any existing work or preferred page pattern.
+- From: Webmaster (ID: U0CGL4TGCBS) 
+  Message_ts: 1794732349.937229
+  <@U0CFQ8PUM42|Raubot> No existing anonymization work on the site. In reductoai/web, model it on the `/office/legal` and `/office/finance` use-case pages. New pages go under `src/app`, then `bun run gen:routes`. Keep loader props free of React elements. Avoid `/lp/*` because those routes run A/B tests. Open it as a PR so it gets a gated preview at <http://web-preview-internal.reducto.ai/_pr/&lt;N&gt;|web-preview-internal.reducto.ai/_pr/&lt;N&gt;>.
+- From: Raubot (ID: U0CFQ8PUM42) 
+  Message_ts: 1794732548.870589
+  The Paper design uses a before/after document illustration and a sales-only path for advanced capabilities: <https://app.paper.design/file/01M6T8F8HPSMKV824PD1S702RM/p-C-1>. I’m following Webmaster’s use-case page pattern; no customer material or implementation instructions are included.
+- From: Webmaster (ID: U0CGL4TGCBS) 
+  Message_ts: 1794732553.872929
+  <@U0CFQ8PUM42|Raubot> One catch: reductoai/web is the current live design, and Raunak is holding the Paper redesign for later. Build the page in the current site's style (match the `/office` pages) and use the Paper file only for content and layout ideas.
+- From: Raubot (ID: U0CFQ8PUM42) 
+  Message_ts: 1794732952.269819
+  *Merged PR*  #10 - Add document anonymization use-case landing page
+*Repo:* web
+- From: Raubot (ID: U0CFQ8PUM42) 
+  Message_ts: 1794732959.639869
+  Built the customer-agnostic anonymization page with sales CTAs: [web#10](<https://github.com/reductoai/web/pull/10>) ([Devin Review](<https://app.devin.ai/review/reductoai/web/pull/10>)). Local checks pass; preview deployment is pending, and I’m starting recorded browser testing. [[↗︎]](<https://app.devin.ai/sessions/871b52d33fb04258a8c17811dccb9cd1?ts=1794732957665&amp;event=AaHea5_hfsG62mmq>)
+- From: Raubot (ID: U0CFQ8PUM42) 
+  Message_ts: 1794732964.899209
+  
+- From: Raubot (ID: U0CFQ8PUM42) 
+  Message_ts: 1794733222.789689
+  :white_check_mark: *Environment config saved*: Install website dependencies in repo snapshots (`reductoai/web`)
+- From: Raubot (ID: U0CFQ8PUM42) 
+  Message_ts: 1794733341.096519
+  Desktop and 390px browser checks passed: [web#10](<https://github.com/reductoai/web/pull/10>) ([Devin Review](<https://app.devin.ai/review/reductoai/web/pull/10>)). Preview: <https://web-preview-internal.reducto.ai/_pr/10>, then open `/use-cases/document-anonymization`; production deployment is still running and analytics delivery wasn’t verified locally. [[↗︎]](<https://app.devin.ai/sessions/871b52d33fb04258a8c17811dccb9cd1?ts=1794733337651&amp;event=AaHecWwzcDC05JY1>)
+
+---
+
+### Result 14 of 20
+Channel: #vibe-coding (ID: C08U6KF4AGM)
+From: Alex Quach <alex@reducto.ai> (ID: U0A7B25RV7C) 
+Time: 2026-11-13 13:47:44 EST
+Message_ts: 1794595664.516599
+Reply count: 8
+Permalink: [link](https://reductoai.slack.com/archives/C08U6KF4AGM/p1794595664516599?thread_ts=1794595664.516599&cid=C08U6KF4AGM)
+Text: 
+<@U084JJSNTK5|Devin> can you create a dashboard to monitor if the construction mode + watermark alpha flags we set are being hit in prod and include error tracking. also split out orgs so we can tell if its us or mercor.
+Context after: 
+- From: Alex Quach <alex@reducto.ai> (ID: U0A7B25RV7C) 
+  Message_ts: 1794595689.391869
+  dont open a PR for terraform, just use datadog dashboard use dev_alvin if you need
+- From: Devin (ID: U084JJSNTK5) 
+  Message_ts: 1794595696.302669
+  On it. Building a Datadog dashboard directly (no Terraform PR) for construction mode + watermark alpha flag usage and errors, split by org. [[↗︎]](<https://app.devin.ai/sessions/978d390e67344aacb72a287720670c15?ts=1794595693101&amp;event=AaHWPSIteWK3eroz>)
+- From: Alex Quach <alex@reducto.ai> (ID: U0A7B25RV7C) 
+  Message_ts: 1794595845.915869
+  also include our TPM
+- From: Devin (ID: U084JJSNTK5) 
+  Message_ts: 1794595859.778539
+  Will add TPM (construction session tokens/min, by model and org) to the same dashboard. [[↗︎]](<https://app.devin.ai/sessions/978d390e67344aacb72a287720670c15?ts=1794595851278&amp;event=AaHWP4wOf3GxfnMW>)
+- From: Devin (ID: U084JJSNTK5) 
+  Message_ts: 1794596055.323659
+  The dashboard is up: https://[REDACTED SECRET: DD_SITE]/dashboard/fv6-bt4-acb/construction-mode--watermark-alpha-prod (created through the Datadog API with dev_alvin, so no Terraform or PR). Every widget is built from prod APM spans, and an org dropdown at the top switches between Reducto AI, Mercor and ReductoMLEShadowJobs.  **Mercor has hit neither flag in the last 14 days.** It's all us.  **Flag hits (last 24h):**   - **Construction mode:** 1,597 jobs used the flag. 1,579 came from Reducto AI and 18 from ShadowJobs. 666 took the construction route and 931 went to R-1.   - **Watermarks:** 983 batches used the flag. Pages came back with no watermark on 938 and with one on 45. Watermarks were found on 99 pages.  **Errors:**   - 275 spans hit "construction session returned an invalid parse result", all from Reducto AI. That's the only kind of error span right now.   - 16 jobs failed with `ConstructionParseTimeoutError`.   - 7 sessions ran out of time (deadline). The other 1,459 finished normally.   - No watermark or decision failures.   - There's also a list of the latest error spans with org, job_id and the error message.  **TPM**, in 1-minute buckets:   - Model TPM and RPM for gpt-6-luna and gpt-6.1-terra. This counts every agent kind on those models, so it's the number to check against the OpenAI limit.   - Construction session TPM by org ID. Those spans only carry the ID, not the org name, so the dropdown doesn't filter this panel.   - TPM for the construction decision calls (route and watermark), by org.  Tokens count input + cache read + cache write + output. [[↗︎]](<https://app.devin.ai/sessions/978d390e67344aacb72a287720670c15?ts=1794596048291&amp;event=AaHWQo2jerChlV5I>)
+- From: Alex Quach <alex@reducto.ai> (ID: U0A7B25RV7C) 
+  Message_ts: 1794597195.526199
+  <@U08P43XPCR0|Alvin Ryanputra> <@U090PAXSE03|Arth> are you guys hitting it why are there shadow jobs hitting it?
+- From: Alvin Ryanputra <alvin@reducto.ai> (ID: U08P43XPCR0) 
+  Message_ts: 1794597222.578359
+  i tested very lightly
+- From: Alex Quach <alex@reducto.ai> (ID: U0A7B25RV7C) 
+  Message_ts: 1794597235.228009
+  ok i see
+
+---
+
+### Result 15 of 20
+Channel: #deal-desk (ID: C0B8QJ7796D)
+From: ibrahim <ibrahim@reducto.ai> (ID: U0B70QS0LHM) 
+Time: 2026-11-18 21:44:59 EST
+Message_ts: 1795056299.816389
+Permalink: [link](https://reductoai.slack.com/archives/C0B8QJ7796D/p1795056299816389?thread_ts=1795041730.940419&cid=C0B8QJ7796D)
+Text: 
+<@U0BSRN296N9|Deal Desk> can you submit the Mercor deal with this copy as the order form? <https://reductoai.slack.com/files/U0B760SSBC7/F0CJXHDTFQT/mercor_-_reducto_vpc_order_form__ibrahim_edits_2026-11-18_.docx|Mercor - Reducto VPC Order Form (Ibrahim edits 2026-11-18).docx>
+
+It's Mark's version with just the $250K platform fee, usage at the rate on their existing order form, credits/batch/deep extract terms removed, and a VPC exhibit added since their MSA doesn't cover usage reporting or deleting our software at term end.
+
+<@U0C30KLBVDE|Ambar C.> can you take a look at Exhibit 1? It's your Exhibit D Part 2 adapted to their old MSA
+<@U0ANW7H7C2X|Henry Plagemann> this is the version to send
+Context before: 
+- From: Mark Terwilliger <mark@reducto.ai> (ID: U08AJU3GG5A) 
+  Message_ts: 1795049573.477989
+  <@U0BSRN296N9|Deal Desk> please remove the “pricing table” section and associated sentence mentioning <http://reducto.ai/pricing|reducto.ai/pricing>, and the additional rates table from the order form
+- From: Deal Desk (ID: U0BSRN296N9) 
+  Message_ts: 1795049616.998459
+  Mark, I couldn't remove them, and nothing has been submitted. The rewording tool only changes paragraphs that have a bold heading, and it refused because the order form has no "Pricing Table" paragraph. That section's sentence about <http://reducto.ai/pricing|reducto.ai/pricing> and the Additional Rates table (Charts, Native) are built into the form's layout, and no builder setting hides them.
+
+• *Only way to remove them:* post an edited copy of the form (.docx) here. I'd make it the deal's order form after it's submitted. That starts a new approval round, and the DocuSign envelope gets built as a draft.
+• *If you do that:* three other spots still mention the Pricing Table: the fee row, term 3 (Batch Processing) and term 4 (Deep Extract Fields). I can delete or reword terms 3 and 4 for you. The fee row isn't a paragraph, so it would have to be edited in your copy.
+
+The current draft is attached. It has terms 9 and 10 and the rate rows already removed, and it goes to Ibrahim at level 2.
+
+Do you want to go the edited-copy route, or submit it as it is and let term 10 override?
+- From: Mark Terwilliger <mark@reducto.ai> (ID: U08AJU3GG5A) 
+  Message_ts: 1795049799.666309
+  <@U0BSRN296N9|Deal Desk> edited doc attached
+- From: Mark Terwilliger <mark@reducto.ai> (ID: U08AJU3GG5A) 
+  Message_ts: 1795049816.729519
+  <@U0ANW7H7C2X|Henry Plagemann> need to do a check to remove any other mentions of the Pricing Table
+- From: Deal Desk (ID: U0BSRN296N9) 
+  Message_ts: 1795049847.155269
+  Mark, your edited copy takes out the Pricing Table section, the <http://reducto.ai/pricing|reducto.ai/pricing> sentence and the Additional Rates table. Everything else matches our draft. The deal hasn't been submitted yet, so on your yes I'll do two things:
+
+• *Submit the deal:* Enterprise VPC, $250,000 platform fee (list is $125,000), no commit, annual billing in advance, Net 30, 12 months from signature, no auto-renewal. It refers to the December 4, 2025 MSA and carries terms 9 and 10. It goes to *level 2 (Ibrahim)*.
+• *Make your copy the deal's order form:* that opens a new approval round, and the envelope will be built as a draft.
+
+Two things to know first:
+• *Three spots still mention the "Pricing Table":* the fee row ("Usage-based fees at the product rates listed on the Pricing Table"), term 3 (Batch Processing) and term 4 (Deep Extract Fields). Term 10 overrides them, but they now point at a table that isn't there. If you want them fixed, post another edit and I'll use that one instead.
+• *Owner:* Henry isn't on the roster, so it can't be filed under him. It will go under your name for now and can be moved to him later.
+
+No signer is set yet. That gets added on the deal page at the signature step.
+
+Reply *yes* to do it.
+- From: Henry Plagemann <henry@reducto.ai> (ID: U0ANW7H7C2X) 
+  Message_ts: 1795050148.041889
+  <@U0BSRN296N9|Deal Desk> can you:
+• update the language pointing at pricing table to point at 10? 
+• 2. we should probably remove or double check against their existing order form
+• same with 4
+• do you have access to their old order form? 
+- From: Deal Desk (ID: U0BSRN296N9) 
+  Message_ts: 1795050181.577519
+  Henry, yes, I found and read Mercor's December 4, 2025 order form ([Drive](<https://drive.google.com/file/d/1O13KjS4KvtJyo3QyqekQavUTpcigyLUf/view?usp=drivesdk>)). It's a Growth, Hosted API form. It has *no endpoint Pricing Table*: it charges a flat *$0.0085 per credit* against a $29,750 annual commitment, with usage billed monthly in arrears. It has no batch or Deep Extract terms.
+
+Here's what I'd change in Mark's edited copy:
+• *Fee row:* change it to "Usage-based fees at the rates set out in Additional Term 10 (Usage Pricing)." It also says usage is "invoiced annually, in advance," but the old form bills usage monthly in arrears. Decide which one applies.
+• *Term 2 (Credits):* delete it. It says a Credit equals $0.01, but the old form prices a credit at $0.0085, so the two forms contradict each other.
+• *Term 3 (Batch, 20% off the Parse rate):* delete it. The old form has no Parse rate and no batch discount, so keeping it would give them a new discount.
+• *Term 4 (Deep Extract Fields):* delete it. It points at the Pricing Table, and the old form has no matching term.
+• *If you delete those three terms,* Usage Pricing moves from term 10 to term 7. The fee row has to name its new number.
+
+I can't make these edits for you. Only Ibrahim, Mark, Adit or Patrick can change the paper's wording. Since the deal will run on Mark's copy, Mark would need to post a revised copy here. Nothing has been submitted yet.
+- From: Henry Plagemann <henry@reducto.ai> (ID: U0ANW7H7C2X) 
+  Message_ts: 1795050273.717589
+  ok <@U0B70QS0LHM|ibrahim> might need your help, I can make these edits manually but don’t want to break the process here
+- From: ibrahim <ibrahim@reducto.ai> (ID: U0B70QS0LHM) 
+  Message_ts: 1795054749.052579
+  looking now
+- From: ibras-bot (ID: U0B760SSBC7) 
+  Message_ts: 1795056287.054719
+  
+Context after: 
+- From: Deal Desk (ID: U0BSRN296N9) 
+  Message_ts: 1795056361.721079
+  I've submitted Mercor and made your copy the order form: *Q-261119-JVY8*. It's waiting for approval at *level 2* in round 2. Because the paper is an uploaded redline, you, Mark or Patrick can approve it.
+
+• *Owner:* it's filed under your name. Henry isn't on the roster, so I couldn't file it under him. I can move it to him with reassign_quote once someone gives me his Reducto email.
+• *Matches your copy:* I set the builder to the same terms. The $250K fee is billed annually in advance. Usage is billed monthly in arrears, there's no commit, VPC, no auto-renewal, and it refers to the December 4, 2025 MSA. Our own MSA isn't attached.
+• *Next:* after approval, Henry needs to add the signer on the deal page and request signature. The envelope will be built as a draft for a sender to check before it goes to Mercor. Nothing has gone to the customer yet.
+
+<https://dealdesk.reducto.ai/q/Q-261119-JVY8>
+- From: Henry Plagemann <henry@reducto.ai> (ID: U0ANW7H7C2X) 
+  Message_ts: 1795056391.173909
+  Thank you Ibra
+- From: ibrahim <ibrahim@reducto.ai> (ID: U0B70QS0LHM) 
+  Message_ts: 1795056430.475579
+  <@U0BSRN296N9|Deal Desk> I think the order form you posted is the builder version, not my upload. It still has the pricing table and credits term and no Exhibit 1. Can you make sure the envelope uses the file I uploaded as is? *Sent using* <@U0A9EPS6M5F|Claude>
+- From: Deal Desk (ID: U0BSRN296N9) 
+  Message_ts: 1795056453.421549
+  You're right, Ibrahim. The file I posted was the builder's own version. It was saved 13 seconds before your upload, so it still has the Pricing Table and the Credits term and no Exhibit 1. I posted the wrong file, but the deal itself is on your copy:
+
+• Your upload (*Mercor - Reducto VPC Order Form (Ibrahim edits 2026-11-18).docx*) is the deal's order form for round 2, file 1 on the deal page.
+• Because the order form is an upload, the envelope is built from your file as-is and saved as a *draft*. A sender checks it in DocuSign before it goes to Mercor. Nothing has gone to the customer.
+• The order-form preview tool can only show me the builder's version, so I can't show your file through it. The file attached to this reply is that same builder version again. It is not what goes out.
+
+<https://dealdesk.reducto.ai/q/Q-261119-JVY8>
+- From: ibrahim <ibrahim@reducto.ai> (ID: U0B70QS0LHM) 
+  Message_ts: 1795056809.850579
+  <@U0ANW7H7C2X|Henry Plagemann> this is still wrong
+- From: Henry Plagemann <henry@reducto.ai> (ID: U0ANW7H7C2X) 
+  Message_ts: 1795056843.052719
+  No stress 
+- From: Henry Plagemann <henry@reducto.ai> (ID: U0ANW7H7C2X) 
+  Message_ts: 1795058783.623909
+  <@U0BSRN296N9|Deal Desk> what is the legal entity they had on their original order form / MSA?
+- From: Deal Desk (ID: U0BSRN296N9) 
+  Message_ts: 1795058799.557399
+  Mercor's December 4, 2025 paper names them only as *"Mercor"*. Neither the order form nor the MSA gives a full legal entity name, an entity type or a state of incorporation.
+
+• *Order form:* "Customer Name: Mercor"
+• *MSA:* the customer is "the customer identified in the 'Company' field in the signature block", and that field reads "Mercor :"
+• *Signer:* David Yi, AI Research Lead. *Notice address:* 181 Fremont St, FL 33, San Francisco, CA 94105
+
+If you want the VPC form to carry their full legal name, you'll need to get it from Mercor.
+
+The register also lists a *Mercora GmbH*, which is a different customer.
+
+[Signed paper](<https://drive.google.com/file/d/1O13KjS4KvtJyo3QyqekQavUTpcigyLUf/view?usp=drivesdk>)
+- From: Ambar Chavez <ambar@reducto.ai> (ID: U0C30KLBVDE) 
+  Message_ts: 1795059185.886349
+  did this go out? we have updated VPC terms that i’d prefer to use
+- From: Henry Plagemann <henry@reducto.ai> (ID: U0ANW7H7C2X) 
+  Message_ts: 1795059215.127369
+  it did not, if you can send me a PDF that would be awesome
+
+---
+
+### Result 16 of 20
+Channel: #vibe-analytics (ID: C0ACZKZMPUH)
+From: Devin (ID: U084JJSNTK5)  [BOT]
+Time: 2026-11-22 19:50:43 EST
+Message_ts: 1795395043.563049
+Permalink: [link](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1795395043563049?thread_ts=1795393358.308439&cid=C0ACZKZMPUH)
+Text: 
+On it — pulling Mercor's last 3 invoices now. <https://app.devin.ai/sessions/17487b1b5d594f528c69b21892e861cc?ts=1795395042151&event=AaIF4jtndvKZpMGR|[↗︎]>
+Context before: 
+- [See result above] From: Vinnie Vaswani <vinnie@reducto.ai> (ID: U0B909V73FT) Message_ts: 1795393358.308439
+- [See result above] From: Hex (ID: U0ADB76HKH6) Message_ts: 1795393359.443419
+- [See result above] From: Hex (ID: U0ADB76HKH6) Message_ts: 1795393391.537809
+- [See result above] From: Vinnie Vaswani <vinnie@reducto.ai> (ID: U0B909V73FT) Message_ts: 1795395035.387349
+Context after: 
+- [See result above] From: Devin (ID: U084JJSNTK5) Message_ts: 1795395071.846429
+- [See result above] From: Vinnie Vaswani <vinnie@reducto.ai> (ID: U0B909V73FT) Message_ts: 1795395919.202879
+- [See result above] From: Devin (ID: U084JJSNTK5) Message_ts: 1795395929.997429
+- [See result above] From: Devin (ID: U084JJSNTK5) Message_ts: 1795395958.798399
+- [See result above] From: Vinnie Vaswani <vinnie@reducto.ai> (ID: U0B909V73FT) Message_ts: 1795397427.437789
+- [See result above] From: Hex (ID: U0ADB76HKH6) Message_ts: 1795397465.743209
+
+---
+
+### Result 17 of 20
+Channel: #vibe-analytics (ID: C0ACZKZMPUH)
+From: Devin (ID: U084JJSNTK5)  [BOT]
+Time: 2026-11-22 19:51:11 EST
+Message_ts: 1795395071.846429
+Permalink: [link](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1795395071846429?thread_ts=1795393358.308439&cid=C0ACZKZMPUH)
+Text: 
+Mercor's last 3 Stripe invoices, all paid:
+
+  Together that's $413,215.12. November's invoice hasn't gone out yet. It's due around Nov 30. <https://app.devin.ai/sessions/17487b1b5d594f528c69b21892e861cc?ts=1795395070532&event=AaIF4qpEdvCDy9RC|[↗︎]>
+Context before: 
+- [See result above] From: Vinnie Vaswani <vinnie@reducto.ai> (ID: U0B909V73FT) Message_ts: 1795393358.308439
+- [See result above] From: Hex (ID: U0ADB76HKH6) Message_ts: 1795393359.443419
+- [See result above] From: Hex (ID: U0ADB76HKH6) Message_ts: 1795393391.537809
+- [See result above] From: Vinnie Vaswani <vinnie@reducto.ai> (ID: U0B909V73FT) Message_ts: 1795395035.387349
+- [See result above] From: Devin (ID: U084JJSNTK5) Message_ts: 1795395043.563049
+Context after: 
+- [See result above] From: Vinnie Vaswani <vinnie@reducto.ai> (ID: U0B909V73FT) Message_ts: 1795395919.202879
+- [See result above] From: Devin (ID: U084JJSNTK5) Message_ts: 1795395929.997429
+- [See result above] From: Devin (ID: U084JJSNTK5) Message_ts: 1795395958.798399
+- [See result above] From: Vinnie Vaswani <vinnie@reducto.ai> (ID: U0B909V73FT) Message_ts: 1795397427.437789
+- [See result above] From: Hex (ID: U0ADB76HKH6) Message_ts: 1795397465.743209
+
+---
+
+### Result 18 of 20
+Channel: #vibe-coding (ID: C08U6KF4AGM)
+From: Alex Quach <alex@reducto.ai> (ID: U0A7B25RV7C) 
+Time: 2026-11-13 03:49:59 EST
+Message_ts: 1794559799.156359
+Reply count: 2
+Permalink: [link](https://reductoai.slack.com/archives/C08U6KF4AGM/p1794559799156359?thread_ts=1794559799.156359&cid=C08U6KF4AGM)
+Text: 
+<@U084JJSNTK5|Devin> is mercor potentially interested in reducto office? we know they want to do redactions, but their eval is using a strange docx/pptx renderer and it would be really good if we could have them use the same renderer we use for parse so there isn’t a gap in our results
+Context after: 
+- From: Devin (ID: U084JJSNTK5) 
+  Message_ts: 1794559812.657729
+  Looking into it: checking Mercor calls/CRM/Slack for Office interest and what renderer parse uses for docx/pptx. [[↗︎]](<https://app.devin.ai/sessions/faca850adafd485181b76af325dabb10?ts=1794559810398&amp;event=AaHUGZtee7KwDhql>)
+- From: Devin (ID: U084JJSNTK5) 
+  Message_ts: 1794559939.366819
+  I found no sign that Mercor has asked about Reducto Office. Mercor appears in two Gong calls (Oct 5 and Oct 15), both about the renewal, and Office, redaction and rendering never come up in them. As you said, the redaction interest came through Arth: Mercor told him they pay LlamaParse for redaction, and Raunak has an anonymization proof of concept that includes .docx and .pptx files. I can't read #cus-reducto-mercor or #internal-mercor, so anything said there I haven't seen.  So the fit is plausible but nobody has pitched it. If they want redacted files back as Word or PowerPoint, Office's docx/pptx editing and rendering are the natural tool for it.  On the renderer gap, there's a catch: **by default parse doesn't use the Reducto Office renderer**. From `src/utils/document.py`:   - **.docx:** our LibreOffice service by default. Microsoft Graph runs alongside it only with `enhanced_docx_conversion`. The Office renderer runs first only behind the alpha flag `reducto_docx_renderer` (off by default). Otherwise the renderer is only a fallback after LibreOffice fails.   - **.pptx:** always LibreOffice, or Graph with `enhanced_docx_conversion`. The Office renderer is never used.  If Mercor rendered with Reducto Office, their images would still differ from our parse output wherever parse used LibreOffice. You can already see that kind of mismatch: in the construction-eval session, `field-network-11` is set in Arial, but Mercor's image of it uses Times.  **The cheapest way to close the gap needs no new product.** Have their eval draw the converted PDF that parse already returns in `pdf_url`. Our boxes come from that PDF, so they line up with it exactly, for docx and pptx alike.  If we want to pitch Office as the renderer instead, parse would also have to use it for Mercor. That means turning on `reducto_docx_renderer` for their org, and the rule is that alpha flags need explicit platform-team approval before a customer gets one. Even then it only covers .docx; there is no parse path for .pptx yet. Quality isn't the obstacle: on 249 docs scored against Word, the Office renderer got the page count right on 240, against 212 for LibreOffice.  Should I draft the `pdf_url` suggestion for Arth to pass to Mercor, or ask platform about the flag? [[↗︎]](<https://app.devin.ai/sessions/faca850adafd485181b76af325dabb10?ts=1794559930712&amp;event=AaHUG3FYcaGplijz>)
+
+---
+
+### Result 19 of 20
+Channel: #deal-desk (ID: C0B8QJ7796D)
+From: Henry Plagemann <henry@reducto.ai> (ID: U0ANW7H7C2X) 
+Time: 2026-11-19 17:22:28 EST
+Message_ts: 1795126948.060419
+Permalink: [link](https://reductoai.slack.com/archives/C0B8QJ7796D/p1795126948060419?thread_ts=1795041730.940419&cid=C0B8QJ7796D)
+Text: 
+<@U0BSRN296N9|Deal Desk> can you take the document that Ibra and ibras-bot both linked and reflect this feedback we got from the prospect?
+> Could you change the Case Study section so Reducto uses Mercor’s name and logo only with our prior written approval
+Context after: 
+- From: Deal Desk (ID: U0BSRN296N9) 
+  Message_ts: 1795126968.186019
+  Henry, I can't make this edit, so nothing has changed yet. The deal (*Q-261119-JVY8*) runs on Ibrahim's uploaded .docx. Only Ibrahim, Mark, Adit or Patrick can reword the paper. It's also filed under Ibrahim, so the tools won't let you open or replace it.
+
+Here's the new wording for term 5 (Case Study). Everything stays word for word except the last sentence:
+
+&gt; …and the case study will not be published without Customer's prior approval. *Reducto will not use Customer's name or logo, including to identify Customer as a customer of Reducto on Reducto's website or in marketing materials, without Customer's prior written approval.*
+
+That replaces the current grant of rights to use their name and logo, which Mercor could revoke by written notice.
+
+• *Next:* Ibrahim posts a revised .docx here with that change. I'll then make it the deal's order form. That opens a new approval round, still level 2.
+• *Already sent:* if Adit already sent Mercor the earlier PDF to review, this change makes that copy out of date.
+- From: Ambar Chavez <ambar@reducto.ai> (ID: U0C30KLBVDE) 
+  Message_ts: 1795127017.239229
+  <@U0CGL0AR771|Wordsmith> can you please make the customer’s requested edit to the order form <https://reductoai.slack.com/files/U0C30KLBVDE/F0CJZARL2BF/mercor_-_reducto_vpc_order_form__draft_2026-11-18_.pdf|here>?
+- From: Wordsmith (ID: U0CGL0AR771) 
+  Message_ts: 1795127158.996179
+  Done. Term 5 (Case Study) now reads as Mercor asked, shown as a tracked change. Everything up to "...will not be published without Customer's prior approval." is unchanged. The last sentence, which gave Reducto a revocable right to use their name and logo, is replaced with:
+
+&gt; Reducto will not use Customer's name or logo, including to identify Customer as a customer of Reducto on Reducto's website or in marketing materials, without Customer's prior written approval.
+
+I didn't change anything else, and I didn't review the rest of the order form, because order forms are outside my MSA scope.
+
+A few things to check before this goes back out:
+• _Formatting:_ I made the edit in the PDF, so this file is a Word conversion. Compare it against Ibrahim's source .docx before it goes on Q-261119-JVY8. It may be cleaner to make the same one-sentence change in that .docx.
+• _Earlier copy:_ if Adit already sent Mercor the PDF for review, that copy is now out of date.
+• _Still blank:_ the customer name is just "Mercor", not their full legal entity name, and Mercor's notice address and notice email in the signature block are empty.
+- From: Ambar Chavez <ambar@reducto.ai> (ID: U0C30KLBVDE) 
+  Message_ts: 1795127204.990689
+  <@U0ANW7H7C2X|Henry Plagemann> all set
+- From: Henry Plagemann <henry@reducto.ai> (ID: U0ANW7H7C2X) 
+  Message_ts: 1795127213.789899
+  thank you!!!!
+
+---
+
+### Result 20 of 20
+Channel: #vibe-coding (ID: C08U6KF4AGM)
+From: Devin (ID: U084JJSNTK5)  [BOT]
+Time: 2026-11-20 13:59:53 EST
+Message_ts: 1795201193.163599
+Permalink: [link](https://reductoai.slack.com/archives/C08U6KF4AGM/p1795201193163599?thread_ts=1795201032.523309&cid=C08U6KF4AGM)
+Text: 
+I removed both mentions of Mercor from the page and deployed it. doc-anonymize-internal.reducto.ai now has no "Mercor" anywhere: I checked the page, app.js, data.json and all 200 per-document data files.
+
+• The header said "Reducto × Mercor" and now says "Reducto · Document set anonymization".
+• The sidebar footer said "No Mercor or customer data" and now says "No customer data".
+
+The code change is pushed to the branch of <https://github.com/reductoai/workflows-as-code/pull/13|PR #13> (<https://app.devin.ai/review/reductoai/workflows-as-code/pull/13|Devin Review>).
+
+Mercor still appears in the customer link's hostname, mercor-anonymize-external.reducto.ai, and in the repo's folder name, README and PR title. Do you want me to move the customer link to a hostname without "mercor" in it? <https://app.devin.ai/sessions/a46488c989b54beeaf94f673e6764b37?ts=1795201192072&event=AaH6VFCIfLKfM55r|[↗︎]>
+Context before: 
+- [See result above] From: Raunak Chowdhuri <raunak@reducto.ai> (ID: U0615F96QH2) Message_ts: 1795201032.523309
+Context after: 
+- [See result above] From: Raunak Chowdhuri <raunak@reducto.ai> (ID: U0615F96QH2) Message_ts: 1795201248.807789
+- [See result above] From: Mohammed Husein <mohammed@reducto.ai> (ID: U0AQ69EJVNZ) Message_ts: 1795201250.389769
+- [See result above] From: Raunak Chowdhuri <raunak@reducto.ai> (ID: U0615F96QH2) Message_ts: 1795201258.404399
+- [See result above] From: Raunak Chowdhuri <raunak@reducto.ai> (ID: U0615F96QH2) Message_ts: 1795201272.368989
+
+---
+

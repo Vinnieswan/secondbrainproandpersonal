@@ -1,0 +1,363 @@
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/3ac4a78a1c8780309b93c41c0c50a541 as of 2026-07-29T18:26:26.848Z:
+<page url="https://app.notion.com/p/3ac4a78a1c8780309b93c41c0c50a541" icon="🗄️">
+<ancestor-path></ancestor-path>
+<properties>
+{"title":"Collecting Sample Documents"}
+</properties>
+<iconMetadata>{"type":"emoji","emoji":"🗄️"}</iconMetadata>
+<content>
+This is a cross-reference of the website's public industry/use-case segments, the actual Snowflake customer base, and the current Studio sample-document catalog. It is meant to inform the sample-doc redesign you sketched.
+
+---
+
+## 1. Website-facing segments (what we show)
+
+The marketing site currently publishes dedicated industry pages for \<ref\_file file="/home/ubuntu/repos/frontend/apps/website/src/components/industries/config/index.ts" />:
+
+| Website industry | Hero positioning | Typical documents mentioned |
+| --- | --- | --- |
+| <b>Finance</b> | Financial documents to structured data | research reports, filings, statements, spreadsheets, charts |
+| <b>Healthcare</b> | Healthcare documents to structured data | clinical notes, medical records, claims, regulatory forms |
+| <b>Insurance</b> | Insurance documents to structured data | policies, claims, ACORD forms, surveys |
+| <b>Legal</b> | Legal documents to structured data | contracts, NDAs, filings, depositions, redlined docs |
+| <b>Government</b> | Government records to structured data | forms, permits, intelligence reports, regulatory filings |
+| <b>Logistics & Supply Chain</b> | Logistics documents to structured data | bills of lading, customs forms, invoices, shipping manifests |
+| <b>Construction</b> | Construction documents to structured data | blueprints, contracts, bids, invoices, submittals |
+
+The homepage use-case tabs and product pages lead with the four processors: <b>Parse, Split, Extract, Edit</b> \<ref\_file file="/home/ubuntu/repos/frontend/apps/website/src/app/(noncms)/homepage" />.
+
+---
+
+## 2. Snowflake customer reality (what lives in the warehouse)
+
+Data pulled from <code>CORE.CORE.ACCOUNT_ROLLUP_FOR_ATTIO_SYNC</code> and <code>EXTERNAL_APPS.METRONOME.EVENTS</code> (last 30 days).
+
+### 2.1 Customer base by commercial plan
+
+| Plan segment | Accounts | Active L30d | L30d pages | Lifetime pages | Notes |
+| --- | --- | --- | --- | --- | --- |
+| Standard | 6,329 | 1,366 | 7.6 M | 81 M | Long tail, mostly low/no usage |
+| None (no contract) | 6,104 | 21 | 19 k | 15 M | Signups / self-serve / trials |
+| Growth | 185 | 141 | 129.6 M | 607 M | Mid-market, high activity |
+| Legacy | 146 | 132 | 51.9 M | 440 M | Older contract structures |
+| Enterprise | 36 | 34 | 616.6 M | 3.35 B | Drives the majority of page volume |
+| Other | 1 | 0 | 0 | 1.3 k | — |
+
+<b>Takeaway:</b> \~13 % of accounts (1,694) are active in the last 30 days. Volume is heavily concentrated: the 36 Enterprise accounts processed 77 % of L30d pages; Growth + Legacy add another 22 %. Standard/None are numerous but low-volume.
+
+### 2.2 Usage distribution by L30d page volume
+
+| L30d bucket | Accounts | % of base |
+| --- | --- | --- |
+| 0 pages | 3,413 | 27 % |
+| NULL (no events) | 7,694 | 60 % |
+| 1 – 1k | 982 | 8 % |
+| 1k – 10k | 398 | 3 % |
+| 10k – 100k | 198 | 1.5 % |
+| 100k – 1M | 75 | 0.6 % |
+| 1M+ | 41 | 0.3 % |
+
+### 2.3 Endpoint mix (last 30 days)
+
+| Event type | Events | Actual pages | Orgs |
+| --- | --- | --- | --- |
+| parse\_document | 31.5 M | 252.7 M | 1,765 |
+| extract\_document | 3.4 M | 15.7 M | 784 |
+| split\_document | 351 k | 2.5 M | 119 |
+| classify\_document | 220 k | 514 k | 74 |
+| edit\_document | 84 k | 128 k | 73 |
+
+<b>Takeaway:</b> Studio samples should heavily weight <b>Parse</b> and <b>Extract</b>, with a smaller number of <b>Split / Edit / Classify</b> demos.
+
+### 2.4 Endpoint mix by plan
+
+| Plan | Top endpoint (pages) | Second endpoint | Smaller endpoints |
+| --- | --- | --- | --- |
+| Enterprise | parse (77.6 M) | extract (4.9 M) | split, edit, classify |
+| Growth | parse (107.9 M) | extract (2.3 M) | classify, split, edit |
+| Legacy | parse (51.2 M) | extract (3.2 M) | split, classify, edit |
+| Standard | parse (7.0 M) | extract (2.2 M) | split, classify, edit |
+| None | parse (19 k) | extract (16 k) | split, classify, edit |
+
+### 2.5 Top active accounts by L30d volume
+
+These are the highest-volume accounts that should probably see themselves reflected in the sample catalog:
+
+| Account | Domain | Plan | L30d pages | Inferred vertical |
+| --- | --- | --- | --- | --- |
+| Harvey | [harvey.ai](http://harvey.ai/) | Enterprise | 436 M | Legal AI |
+| Legora | [legora.com](http://legora.com/) | Enterprise | 70 M | Legal AI |
+| AIVC | [aivc.com](http://aivc.com/) | Growth | 49 M | Financial / investment analysis |
+| Blueflame | [blueflame.ai](http://blueflame.ai/) | Growth | 27 M | AI infrastructure |
+| Airtable | [airtable.com](http://airtable.com/) | Enterprise | 24 M | SaaS / workplace |
+| Ziphq | [ziphq.com](http://ziphq.com/) | Enterprise | 17 M | SaaS / procurement |
+| RogoAI | [rogo.ai](http://rogo.ai/) | Enterprise | 16 M | Financial research |
+| Mercor | [mercor.com](http://mercor.com/) | Growth | 11.5 M | HR / hiring |
+| Bridgewater | [bwater.com](http://bwater.com/) | Enterprise | 9.4 M | Finance |
+| Metal | [metal.ai](http://metal.ai/) | Enterprise | 8.6 M | Manufacturing / industrial AI |
+| Tavrn | [tavrn.ai](http://tavrn.ai/) | Legacy | 8.5 M | Construction / legal? |
+| Carlyle | [carlyle.com](http://carlyle.com/) | Legacy | 8.2 M | Finance / PE |
+| Basis | [ofbasis.com](http://ofbasis.com/) | Legacy | 8.2 M | Finance |
+| Hebbia | [hebbia.ai](http://hebbia.ai/) | Enterprise | 8.1 M | Legal / research AI |
+| GC AI | [getgc.ai](http://getgc.ai/) | Legacy | 5.3 M | Construction / submittals |
+| Wordsmith AI | [wordsmith.ai](http://wordsmith.ai/) | Growth | 5.0 M | Legal |
+| SixFold | [sixfold.ai](http://sixfold.ai/) | Growth | 4.6 M | Insurance / underwriting |
+| Brilliant Harvest | [brilliantpowered.com](http://brilliantpowered.com/) | Growth | 4.0 M | Energy / utilities |
+| Vanta | [vanta.com](http://vanta.com/) | Enterprise | 4.0 M | Security / compliance SaaS |
+| Further AI | [furtherai.com](http://furtherai.com/) | Enterprise | 3.7 M | Insurance / finance |
+| Spellbook | spellbook.legal | Enterprise | 3.3 M | Legal |
+| eve | eve.legal | Enterprise | 3.0 M | Legal |
+| Paxton AI | [paxton.ai](http://paxton.ai/) | Growth | 3.0 M | Legal |
+| Linq | [linqalpha.com](http://linqalpha.com/) | Enterprise | 2.6 M | Finance |
+| Levelpath | [levelpath.com](http://levelpath.com/) | Legacy | 2.5 M | Procurement / SaaS |
+| Finch | [finchlegal.com](http://finchlegal.com/) | Legacy | 2.3 M | Legal |
+| Foundation | [tryfoundation.ai](http://tryfoundation.ai/) | Legacy | 2.3 M | Construction / insurance |
+| Prophecy Gov | [prophecygov.com](http://prophecygov.com/) | Enterprise | 2.3 M | Government / public safety |
+| Turquoise Health | turquoise.health | Growth | 1.4 M | Healthcare / price transparency |
+| Abstractive Health | [abstractivehealth.com](http://abstractivehealth.com/) | Legacy | 1.4 M | Healthcare |
+| Cohesity | [cohesity.com](http://cohesity.com/) | Enterprise | 1.4 M | Data / SaaS |
+| Kubera Health | [kuberahealth.com](http://kuberahealth.com/) | Legacy | 0.76 M | Healthcare |
+| Codes Health | [getcodeshealth.com](http://getcodeshealth.com/) | Legacy | 0.65 M | Healthcare |
+| Mandolin AI | [mandolin.com](http://mandolin.com/) | Enterprise | 0.64 M | Insurance / claims |
+
+<b>Inferred vertical breakdown of top 50 active accounts:</b>
+
+- Legal / legal-tech: \~12
+- Finance / fintech / PE: \~8
+- Healthcare / health-tech: \~6
+- Insurance / insurtech: \~4
+- SaaS / productivity / data: \~6
+- Construction / real estate / procurement: \~4
+- Government / public sector: \~1
+- Energy / industrial / manufacturing: \~2
+- HR / hiring: \~1
+
+### 2.6 Inbound form intent (last 12 months)
+
+From <code>EXTERNAL_APPS.ATTIO_CRM.FORMS</code>:
+
+| Volume bucket | Submissions | Meetings booked |
+| --- | --- | --- |
+| 0 pages | 49 | 8 |
+| 0–15k pages | 720 | 232 |
+| 15–50k pages | 282 | 134 |
+| 50–150k pages | 186 | 98 |
+| 150k–300k pages | 94 | 41 |
+| 300k–1M pages | 85 | 64 |
+| 1M+ pages | 85 | 59 |
+
+| Entry point | Submissions | Meetings booked |
+| --- | --- | --- |
+| Contact Sales | 346 | 156 |
+| Request a Demo | 119 | 62 |
+| Get Started — Growth | 158 | 60 |
+| Get Started — Enterprise | 27 | 20 |
+| Other / None / Billing | 885 | 309 |
+
+<b>Takeaway:</b> Inbound intent is skewed toward high-volume (15k+ pages) and enterprise/contact-sales motion. The sample catalog should make high-complexity, multi-page docs look credible.
+
+### 2.7 AI Native / AI lab segment
+
+This is the largest single segment in the customer base and the biggest driver of page volume.
+
+| Criterion | Active accounts | L30d pages | Share of L30d pages |
+| --- | --- | --- | --- |
+| <code>.ai</code> domain only | 336 | 541.5 M | 67 % |
+| <code>.ai</code> domain OR name contains "AI"/"Labs" | 471 | 623.7 M | 77 % |
+
+Top AI-native / lab accounts include Harvey, Blueflame, RogoAI, Hebbia, Legora, Metal, SixFold, Further AI, Paxton AI, GC AI, Wordsmith AI, VectorShift, Mandolin AI, Luminai, Powerbroker AI, Andy AI, Coral AI, Claimsorted, PAVUS AI, Mineflow, Cadastral, Andera, And AI, Argon AI, Norm AI, Sola AI, HappyRobot, Capitol AI, DD8, Sema4AI, Endex, and many more.
+
+<b>What they process:</b> Legal briefs and case law, financial research and SEC filings, insurance claims and underwriting docs, healthcare records, government forms, construction submittals, engineering datasheets, and research papers.
+
+<b>What they care about (wow moments):</b>
+
+- Citation-level accuracy: every extracted figure linked back to a page, table, or bounding box.
+- Complex layout: multi-column, mixed text/tables/charts, scanned + digital.
+- Scalability: high volume with low latency.
+- Structured output that feeds downstream RAG / agents.
+
+<b>Implication for Studio samples:</b> The AI-native segment is not a separate vertical — it cuts across Finance, Legal, Healthcare, Insurance, Government, Construction, and Research. The sample catalog should therefore include <b>1–2 research/AI-oriented hero docs</b> that speak to multi-page, mixed-format, citation-heavy extraction.
+
+---
+
+## 3. Hex context
+
+Hex notebooks draw from the same Snowflake tables documented in \<ref\_file file="/home/ubuntu/repos/api/data/analytics/CLAUDE.md" /> (<code>CORE.CORE.ACCOUNTS</code>, <code>EXTERNAL_APPS.METRONOME.EVENTS</code>, <code>EXTERNAL_APPS.ATTIO_CRM.*</code>). I did not find a separate Hex-native dataset; the canonical customer segmentation is therefore the Snowflake account/usage rollup above.
+
+---
+
+## 4. Current Studio sample catalog
+
+The Studio template gallery is populated from <code>studio/demos/{slug}_demo.json</code> in the <code>cdn</code> R2 bucket \<ref\_file file="/home/ubuntu/repos/frontend/apps/studio/convex/samplePipelines/sync.ts" />. As of today there are <b>12 published demos</b>, balanced 3 per industry:
+
+| Slug | Name | Category | Description highlights |
+| --- | --- | --- | --- |
+| acord-form | ACORD Form | Insurance | Edit ACORD insurance form fields |
+| brokerage-statement | Brokerage Statement | Finance | Parse holdings / portfolio value |
+| clinical-laboratory-extract | Clinical Laboratory Extract | Healthcare | Extract patient demographics, test results |
+| financial-update | Financial Update | Finance | Parse multi-page financial updates with charts/tables |
+| healthcare-parse | Healthcare Parse | Healthcare | Parse medical forms with printed/handwritten content |
+| immunization-record-edit | Immunization Record Edit | Healthcare | Fill school immunization record form |
+| law-review-article | Law Review Article | Legal | Parse/split long-form legal articles |
+| legal-deposition | Legal Deposition | Legal | Parse case metadata from depositions |
+| life-insurance-policy | Life Insurance Policy | Insurance | Parse/split sectioned life insurance policy |
+| proof-of-loss-form | Proof of Loss Form | Insurance | Parse insurance proof-of-loss claim forms |
+| prospectus-extraction | Prospectus Extraction | Finance | Extract fund info from prospectuses |
+| redlined-regulation | Redlined Regulation | Legal | Parse redlined legal/regulatory docs with change tracking |
+
+Observations vs. your feedback:
+
+- There are already 12 samples, not 6 — but they are tightly clustered in Finance/Healthcare/Insurance/Legal.
+- There is <b>no</b> sample for Government, Logistics/Supply Chain, or Construction despite dedicated website pages.
+- There is <b>no</b> sample for SaaS, ops, retail, research, HR, IDs/forms, receipts, engineering datasheets — the "weak industries" you flagged.
+- Names are still mostly "Industry" or "Pipeline-centric" (<code>Prospectus Extraction</code>, <code>Clinical Laboratory Extract</code>) rather than document-first (<code>Fund prospectus</code>, <code>Brokerage statement PDF</code>).
+- The LLM recommendation prompt currently picks <b>up to 3</b> samples and can return an orphan card; fallback slugs are <code>healthcare-parse</code>, <code>brokerage-statement</code>, <code>law-review-article</code>, <code>acord-form</code> \<ref\_file file="/home/ubuntu/repos/frontend/apps/studio/src/lib/utils/template-gallery.ts" />.
+
+---
+
+## 5. Crosswalk: website segments vs. customer reality vs. samples
+
+| Website / target segment | Customer signal (top accounts + form intent) | Current sample coverage | Gap |
+| --- | --- | --- | --- |
+| Finance | Bridgewater, Carlyle, Basis, Linq, RogoAI, AIVC | 3 samples | OK; rename to document-first |
+| Legal | Harvey, Legora, Spellbook, eve, Paxton, Wordsmith, Hebbia | 3 samples | OK; add redlined/deposition is good |
+| Insurance | Further AI, SixFold, Mandolin AI | 3 samples | OK; ACORD + proof-of-loss + life policy cover forms/claims |
+| Healthcare | Turquoise, Abstractive Health, Kubera, Codes Health | 3 samples | OK; heavy on forms/extract |
+| Government | Prophecy Gov | <b>0 samples</b> | High gap — website has dedicated page |
+| Construction | GC AI, Foundation, Tavrn | <b>0 samples</b> | High gap — website has dedicated page |
+| Logistics / Supply Chain | Levelpath, Finch (some legal), Ziphq | <b>0 samples</b> | Medium gap — manifests, bills of lading, invoices |
+| SaaS / Productivity | Airtable, Vanta, Ziphq, Levelpath | <b>0 samples</b> | Medium gap — many Enterprise/Growth accounts are SaaS platforms processing docs |
+| AI Native / Research | Harvey, Hebbia, RogoAI, Legora, Metal | <b>0 dedicated samples</b> | High gap — this segment drives 67–77 % of L30d volume; needs research/AI hero docs |
+| HR / Hiring | Mercor | <b>0 samples</b> | Low gap — single large account |
+| Retail / Receipts | — | <b>0 samples</b> | Low gap — useful for quick evals |
+
+---
+
+## 6. Hero documents per field (the "wow moment")
+
+For each target vertical, the hero doc should be the one that makes a new user say <i>"this is built for my documents."</i> The wow moment is usually a combination of: complex layout preserved, tables/charts extracted accurately, and citations tied back to the page.
+
+| Field | Hero document | Why it is the hero | Wow moment |
+| --- | --- | --- | --- |
+| <b>Finance</b> | <b>Fund prospectus</b> (current <code>prospectus-extraction</code>) | Multi-page, mixed text + tables + charts, and a very common high-value finance doc. | Extract fund facts, performance tables, and fee schedules with page-level citations. |
+| <b>Legal</b> | <b>Redlined regulation</b> (current <code>redlined-regulation</code>) | Unique to Reducto: tracked changes, additions, deletions preserved. | Show strikethrough/underline/insertion markup preserved and structured. |
+| <b>Healthcare</b> | <b>Clinical lab report</b> (current <code>clinical-laboratory-extract</code>) | Dense tables, flags, reference ranges, mixed printed/digital. | Extract every test result with its flag and reference range, cited to the table cell. |
+| <b>Insurance</b> | <b>ACORD form</b> (current <code>acord-form</code>) | Standard, structured form; showcases extraction + form-fill. | Pull every field from a scanned/handwritten insurance form and auto-fill it. |
+| <b>Government</b> | <b>Government permit application</b> (new) | Public-sector forms are mixed-format and often scanned. | Extract typed and handwritten fields from a multi-page government form. |
+| <b>Construction</b> | <b>Construction submittal</b> (new) | Product data sheets, cutsheets, and submittal logs are table-heavy and project-critical. | Pull product specs, model numbers, and compliance data from a submittal package. |
+| <b>Logistics</b> | <b>Bill of lading</b> (new) | High-density shipping doc with tables, signatures, and codes. | Extract shipper/consignee, container IDs, and line items with table structure preserved. |
+| <b>SaaS / Operations</b> | <b>SaaS invoice</b> (new) | Every ops team processes invoices; good self-serve demo. | Line items, totals, tax, and vendor info extracted from a PDF invoice. |
+| <b>AI Native / Research</b> | <b>Research paper</b> (new) | Multi-column, figures, tables, references — exactly what AI RAG pipelines ingest. | Split a research paper by section and extract figures/tables with captions and citations. |
+| <b>General / First doc</b> | <b>ID / license card</b> (new) | Fast, visual, simple — the ideal first document to open. | Extract name, date, ID number from a scanned card in one click. |
+| <b>Retail / Quick eval</b> | <b>Retail receipt</b> (new) | Visual, fast, relatable. | Extract merchant, items, totals, and tax from a crumpled receipt. |
+| <b>Manufacturing / Engineering</b> | <b>Engineering datasheet</b> (new) | Spec tables, tolerances, part numbers — industrial AI use case. | Extract part numbers, dimensions, and material specs from a technical datasheet. |
+
+<b>Hero selection principles:</b>
+
+1. <b>Document-first name</b> — lead with the document type, not the pipeline verb.
+2. <b>Visual first page</b> — a clear title, structure, tables, or form fields.
+3. <b>Citations visible</b> — the output should show bounding boxes/page references.
+4. <b>Diversity across processors</b> — most heroes are Parse/Extract; reserve 1–2 for Split (research paper, law review article) and 1–2 for Edit/Classify (ACORD form, ID card).
+
+---
+
+## 7. Recommended sample-document set
+
+Keep the catalog at <b>12–16 samples</b> so the LLM recommender has enough diversity without diluting quality. The set below is built around the hero docs above, plus supporting samples.
+
+### 7.1 Core heroes (must have, document-first rewrite)
+
+| Current slug | Proposed name | Proposed one-line description |
+| --- | --- | --- |
+| prospectus-extraction | <b>Fund prospectus</b> | Fund facts, performance, and fee tables from a multi-page investment prospectus. |
+| redlined-regulation | <b>Redlined regulation</b> | Regulatory document with tracked changes, additions, and deletions preserved. |
+| clinical-laboratory-extract | <b>Clinical lab report</b> | Patient demographics, test results, flags, and reference ranges from a lab report. |
+| acord-form | <b>ACORD form</b> | Standard insurance form ready for extraction and automated form-fill. |
+| brokerage-statement | <b>Brokerage statement</b> | Holdings, cash, and account summary from a customer brokerage PDF. |
+| healthcare-parse | <b>Medical intake form</b> | Mixed printed/handwritten form with vitals, body diagrams, and patient info. |
+| law-review-article | <b>Law review article</b> | Long-form legal article with abstract, table of contents, and sections. |
+| legal-deposition | <b>Legal deposition</b> | Deposition transcript with caption, deponent, jurisdiction, and date. |
+| life-insurance-policy | <b>Life insurance policy</b> | Sectioned policy with coverage, definitions, and benefits. |
+| proof-of-loss-form | <b>Proof-of-loss form</b> | Insurance claim form with mixed printed and handwritten content. |
+
+### 7.2 New samples to close gaps
+
+| Proposed slug | Proposed name | Field | Why |
+| --- | --- | --- | --- |
+| government-permit | <b>Government permit application</b> | Government | Prophecy Gov is active; matches website page. |
+| construction-submittal | <b>Construction submittal</b> | Construction | GC AI, Foundation are active; matches website page. |
+| bill-of-lading | <b>Bill of lading</b> | Logistics | Matches website page; high-density table doc. |
+| saas-invoice | <b>SaaS invoice</b> | SaaS/Ops | Airtable/Vanta/Ziphq class; strong self-serve eval doc. |
+| research-paper | <b>Research paper</b> | AI/Research | Harvey/Hebbia/RogoAI ingest research; ideal for RAG demos. |
+| id-card | <b>ID / license card</b> | General | Fast first-doc experience; simple and visual. |
+| retail-receipt | <b>Retail receipt</b> | Retail | Fast, visual, relatable low-volume eval. |
+| engineering-datasheet | <b>Engineering datasheet</b> | Manufacturing | Metal / industrial AI customers; technical specs. |
+
+That gives <b>18</b> candidates. For a tight first pass, prioritize the <b>6 new heroes</b> marked in the table above (government, construction, bill of lading, SaaS invoice, research paper, ID card) to reach <b>16</b> total. Add retail receipt and engineering datasheet as P1 stretch.
+
+### 7.3 Recommendation logic changes (P0–P1)
+
+Current logic in \<ref\_file file="/home/ubuntu/repos/frontend/apps/studio/convex/onboarding/generateRecommendations.ts" /> and \<ref\_file file="/home/ubuntu/repos/frontend/apps/studio/convex/onboarding/helpers.ts" />:
+
+- Picks <b>up to 3</b> indices.
+- <code>mapIndicesToSlugs</code> caps at 3.
+- <code>pickFallbackSlugs</code> returns up to 4.
+- Industry is chosen from <code>INDUSTRIES</code> list but not surfaced to the user as a reason.
+
+Proposed changes:
+
+1. <b>Always return 3 or 4 recommendations.</b> Update <code>mapIndicesToSlugs</code> to <code>4</code>, and change the prompt to ask for exactly 3–4 diverse picks.
+2. <b>Add a "reason" field.</b> The LLM should return <code>reason</code> like "Common for finance teams" or "Good starter documents" so the UI can show it instead of "Suggested for Other".
+3. <b>Curated fallback for personal/consumer domains.</b> For gmail/yahoo/hotmail/etc., bypass the industry classifier and return a fixed "great first docs" set (e.g., <code>id-card</code>, <code>saas-invoice</code>, <code>research-paper</code>, <code>brokerage-statement</code>).
+4. <b>Bias for first-document experience.</b> Prompt the LLM to pick at least one sample that is visually simple and one that shows tables/forms.
+5. <b>Surface the industry as a subtitle, not the section title.</b> Section title: "Suggested for you" / "Common starting points".
+6. <b>Diversity guardrail.</b> Prompt the LLM to avoid returning 3 samples from the same industry; enforce at most 2 per industry in <code>mapIndicesToSlugs</code>.
+
+### 7.4 UI changes (P0)
+
+Current UI in \<ref\_file file="/home/ubuntu/repos/frontend/apps/studio/src/components/home/TemplateGalleryModal.tsx" />:
+
+- Section title is "Template Gallery" with subhead "Select from our gallery of sample pipelines".
+- Cards are compact <code>ResourceCard</code>s with a thumbnail already present.
+- "Create from Scratch" is a secondary footer button.
+- Tabs list categories including "Suggested".
+
+Proposed P0 changes:
+
+1. Rename modal header to <b>"Suggested for you"</b> with subtitle <b>"Based on your workspace"</b> or <b>"Common starting points for \{industry\} teams"</b>.
+2. Move the industry label from the card tag to a subtitle under each card title.
+3. Ensure the <b>Suggested tab always renders 3 or 4 cards</b> (not 1 or 2). Pad with curated fallback slugs if the LLM returns fewer.
+4. Keep upload as primary; samples as a clear secondary path (already mostly true with the footer button).
+5. Fix the 2-col/last-row unevenness by using a consistent grid or horizontal scroll (the current <code>GalleryGrid</code> is <code>flex overflow-x-auto</code>, which is already horizontal scroll; just ensure equal widths).
+
+---
+
+## 8. Sequencing
+
+### P0 — this week
+
+- Rewrite sample names + one-line descriptions in the 12 existing <code>_demo.json</code> files (document-first, one line).
+- Update <code>TemplateGalleryModal.tsx</code> header, subtitle, and fallback behavior to always show 3–4 cards.
+- Update <code>buildRecommendationPrompt</code> and <code>LLM_RESPONSE_SCHEMA</code> in <code>convex/onboarding/helpers.ts</code> to return 3–4 indices, a <code>reason</code>, and a curated personal-domain fallback.
+
+### P1 — catalog expansion
+
+- Create the 6–8 new demo JSONs + PDFs (government permit, construction submittal, bill of lading, SaaS invoice, research paper, ID card, retail receipt, engineering datasheet).
+- Re-run the sample sync and verify the LLM picks diverse docs.
+
+### P2 — smarter recs
+
+- Add conversion tracking from sample click → first page success.
+- Add optional onboarding question ("What do you process most?") to enrich the recommendation signal.
+
+---
+
+## 9. SQL reference
+
+The key queries used are attached in <code>sample-docs-queries.sql</code>.
+
+<file source="notion-file-block://3ac4a78a-1c87-8064-a79b-eb5a9ae653d4/8ec2d435-e2b9-473b-9e92-c2c9691a48de?space_id=4bcae9ff-d0ea-416d-b2f5-a9d6be0a2ecc&name=sample-docs-queries.sql" />
+
+<p />
+</content>
+</page>
