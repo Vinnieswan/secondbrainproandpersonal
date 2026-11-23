@@ -91,3 +91,8 @@ The latest explanation distinguishes 90-day observations from an annual commitme
 The user clarified the concern is whether existing usage plus Kuai’s workload exceeds annual coverage and confirmed no actual Kuai volume estimate is available. The source chat reverse-engineered $1.5M: at $4.25/1K it leaves about 32M annual pages above the 320.9M existing pace; at $3.50 it leaves about 108M. Treat the idea that Chris added $100K for Kuai to original Core as a hypothesis only, not customer evidence. Original Core with $4 overage is distinct from a new $1.5M minimum at $4.25.
 
 Internal and Chris-facing drafts ask for team-level annual page forecasts, assumed rate and ramp timing. The final Chris draft uses 353M annual pages and 32M headroom only as sizing references and reiterates that $3.50 was tied to $2M. Drafts are not verified sent messages, pricing acceptance or order-form commitments. [Preserved conversation](transcripts/codex/01a20608-dc87-7150-9bd0-e5acc977c1e0.md).
+
+
+## November 23, 2026 — Mel coaching translated into Chris questions
+
+Preserved the full available November 18 Vinnie/Mel 1:1 transcript and a [ten-question Chris draft](deliverables/2026-11-23-chris-deal-risk-questions.md). Mel’s Mercor-specific coaching focused on signer engagement, procurement, security confirmation and a feasible December 4 signature plan. The draft also incorporates the newer $1.5M usage request, unconfirmed rate/volume assumptions, separate VPC budget/review, technical acceptance and independence from data purchasing. These are questions to validate current state, not evidence that every possible issue is a blocker. No outbound message, accepted terms or executed agreement established.
