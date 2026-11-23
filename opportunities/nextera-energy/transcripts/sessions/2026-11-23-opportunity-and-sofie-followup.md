@@ -9,3 +9,5 @@ Created and read back Salesforce opportunity 006an000012aO2AAAU under Nexteraene
 Prepared the unsent follow-up to Sofie, asking for PM/technical lead introduction and public manuals, with a proposed 15–20 minute evaluation-scoping session. No email sent and no external email draft created.
 
 Full visible chat snapshot is saved under transcripts/codex/01a209c7-b982-7f20-95df-2429c67f5d27.{json,md}; captured while task was active. This session record covers the later result. Future final chat text is not yet available in that snapshot.
+
+November 23 follow-up: user requested “put that in my drafts”. Created Gmail reply draft r3807006306328907528, message 1a209cfa478d739a, in the original Sofie thread 1a1ebe72463f241e, replying to the November 20 email and retaining its To/CC recipients. Gmail returned the DRAFT label; not sent. The earlier statement that no external draft was created describes the initial drafting step and is superseded by this explicit request. Assistant completion: Saved in your Gmail drafts as a reply to Sofie.
