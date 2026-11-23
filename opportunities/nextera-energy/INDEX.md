@@ -64,3 +64,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Bid comparison workflow summary](deliverables/2026-11-10-atlas-bid-demo/ceo-workflow-summary.md).
 
 - [November 12 Adit follow-up draft](deliverables/2026-11-12-adit-meeting-followup.md) — Excel/PowerPoint working session, proposed Chakra participation; unsent.
+
+- [November 23 Sofie follow-up](deliverables/2026-11-23-sofie-followup.md) — unsent reply to November 20 email; [new Salesforce opportunity evidence](sources/salesforce/2026-11-23-opportunity-created.json), closing March 10, 2027.
