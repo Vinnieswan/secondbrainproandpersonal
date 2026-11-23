@@ -60,3 +60,8 @@ Latest project versions: [README.md](sources/project-folders/28ce6fb7-667c-4e82-
 The completed source chat explains headline ARR as the higher of annual commitment or trailing 90-day revenue annualized by 365/90, citing Finance methodology and its ARR data model. The displayed $1,786,654 implies $440,544.82 in 90-day revenue; this input was inferred, not independently verified. The displayed $413,215 invoiced total annualizes to about $1,675,816, so the underlying revenue measure and cutoff still require reconciliation. Core reprices page volume under proposed rates and is a different measure. This clarification does not change Chris’s $1.5M counterproposal, unsigned status or unresolved platform fee treatment. [Preserved conversation and cited sources](transcripts/codex/01a20608-dc87-7150-9bd0-e5acc977c1e0.md).
 
 The four subsequent completed chat turns are now archived. The original research turn remains too large for full export; its source documents and prior snapshot remain preserved.
+
+
+## November 22, 2026 — Chris reply draft revised
+
+The user requested a Chris reply grounded in Grace/Joe feedback, then explicitly removed language implying an order form would be supplied or the requested commitment accepted. The final draft asks for projected annual page volumes by existing use cases and Kuai’s team, ramp timing, and which unit rate produced the $1.5M request. It distinguishes Core $4.25/1K from $3.50/1K tied to $2M. This is a draft only; no sent reply, accepted $1.5M terms or order-form commitment is established. [Preserved conversation](transcripts/codex/01a20608-dc87-7150-9bd0-e5acc977c1e0.md).
