@@ -76,3 +76,5 @@ Vinnie sent the technical walkthrough request at 16:17:59 ET to Shubhodeep, Loke
 - [November 20 Lokesh signup and access check](sources/2026-11-20-lokesh-signup-access-check.md) — signup reported; organization membership and viewer access not verified.
 
 - [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.
+
+- [November 23 WPP status, MEDPICC and deal-risk conversation](transcripts/codex/6b047ed7-8ac4-83e9-ab3a-a7f98386a0cd.md) — source-chat synthesis with Salesforce and November 20 kickoff references; approval and signing gaps remain open.

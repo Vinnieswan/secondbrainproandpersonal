@@ -36,3 +36,6 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 23 Closed / Commit / Most Likely forecast](updates/2026-11-23-forecast/forecast.md) — fresh Q4 Salesforce totals, zero change versus November 20, and WPP customer evidence.
 
 - [November 23 Mercor Most Likely writeback](../../opportunities/mercor/updates/2026-11-23-most-likely/update.md) — both records verified; owned Q4 $176K unchanged and Q1 $250K.
+
+- [November 23 Stage 1 update conversation](transcripts/codex/6b047ba2-9178-83ea-ab41-193f2b94e0e7.md) — source chat reports five DHL/EXL opportunities moved to Discovery.
+- [Forecast and Mercor category conversation](transcripts/codex/6b00b354-2e58-83e8-be0f-35a8bc3f60cc.md) — preserved November 23 follow-ups alongside the original MEDPICC history.
