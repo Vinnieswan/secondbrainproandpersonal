@@ -134,3 +134,32 @@ Gong-indexed next steps (historical; completion unverified):
 - Boyan will work with the Frontline team to source 5-10 additional financial statement files for the evaluation. — source seconds [2918.3701171875, 2929.330078125]
 - Boyan and Quamran will conduct the evaluation (bake-off) between Reducto and the Azure/Sonnet pipeline using the expanded set of files by the end of next week. — source seconds [2918.3701171875, 2937.7099609375]
 - Quamran will review the Reducto documentation and links provided by Vinnie. — source seconds [2705.679931640625]
+
+<!-- gong-archive-revision:ee1bf79ac1fd43f135ef447f98a984f90db409f770a5da31d9ace1bccbbf52f5 -->
+# Servus Credit Union — historical Gong source context
+
+Imported 2026-11-23T22:35:55.877939+00:00. These are Gong-generated summaries, not newly verified deal status. Later customer evidence takes precedence. Seller product/pricing claims are historical statements, not validated commitments. Follow the full transcripts for speaker attribution and timestamps. An action mentioned on a call is not evidence it was completed.
+
+## 2026-11-23T13:30:02-08:00 — Servus<>Reducto Sync on Testing Results
+
+[Full available transcript](../transcripts/meetings/gong/4619916970314337916.md) · [Original Gong call](https://us02-20917.app.gong.io/call?id=4619916970314337916)
+
+Gong-generated summary: Vinnie from Reducto, along with H, Muhammad and Boyan from Servus, discussed the performance and cost-effectiveness of Reducto versus Sonnet 5.5 for document extraction. The parties agreed to review a presentation deck tomorrow at 4:00 PM ET to address Databricks integration and pricing structures before Boyan and Kuang present the findings to an IT committee this Friday.
+
+- Meeting Objective: Vinnie Vaswani and the Servus team met to compare the results of Reducto's document extraction against their internal Sonnet 5.5 model.
+- Performance Comparison: Boyan Marinov reported that both models performed strongly with similar accuracy, noting that the determining factor for selection will be architectural integration rather than output accuracy.
+- Integration Requirements: Servus requires seamless integration with Databricks, including communication between raw data, extraction, and human validation steps, which Boyan Marinov identified as a "must-have" requirement.
+- Pricing and Model Updates: Vinnie Vaswani proposed a new, unannounced model called V4 C at a rate of two cents per page, noting that while currently slightly slower, it offers better accuracy and is expected to improve in speed.
+- Cost Analysis: H M QUAMRAN HASAN noted that the cost of their current internal solution is not strictly linear based on page count, as some documents with higher page counts incurred lower costs than shorter ones.
+- Platform Fee Structure: Vinnie Vaswani outlined three deployment options—SaaS, hybrid VPC, and on-premises—explaining that platform fees vary based on the level of implementation required, with a $50,000 option available for hybrid VPC.
+- Document Processing Strategy: Vinnie Vaswani and Boyan Marinov discussed the potential cost-effectiveness of using a split function for larger documents to isolate relevant pages, though they noted this is currently not cost-effective at the two-cent-per-page rate.
+- Upcoming Presentation: Boyan Marinov is scheduled to present the findings to a committee of technical and business executives on Friday to determine the path forward for the organization.
+- Preparation for Committee: Vinnie Vaswani agreed to create a working deck for Boyan Marinov to use during the presentation, which will include information on Databricks integration and the product roadmap.
+- Follow-up Meeting: The team scheduled a follow-up call for tomorrow at 4 PM ET to review the presentation deck and allow Kuang to ask questions regarding the integration mechanisms.
+
+Gong-indexed next steps (historical; completion unverified):
+
+- Vinnie will update the presentation deck with a slide regarding Databricks integration and share it with Boyan. — source seconds [892.3259887695312, 1509.3360595703125, 1677.5760498046875]
+- Vinnie will model the cost impact of using a split function for documents exceeding 20 pages. — source seconds [753.176025390625]
+- Vinnie, Boyan, and Kuang will meet tomorrow at 4 PM ET to review the updated deck and discuss integration mechanisms. — source seconds [1677.5760498046875, 1760.446044921875]
+- Boyan will ensure Kwong, Gary, and Yixuan are invited to the meeting tomorrow to discuss integration mechanisms. — source seconds [1699.4560546875]

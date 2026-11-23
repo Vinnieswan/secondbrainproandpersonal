@@ -288,3 +288,25 @@ Boyan accepted the “Servus<>Reducto Sync on Testing Results” invitation. The
 
 
 Quamran Hasan accepted the testing-results sync on November 22. This confirms participant attendance only; no decision, result or added commitment was stated. [Source](sources/email/2026-11-22-quamran-testing-results-sync-accepted.md).
+
+<!-- gong-archive-revision:ee1bf79ac1fd43f135ef447f98a984f90db409f770a5da31d9ace1bccbbf52f5 -->
+## November 23, 2026 — Gong archive evidence added
+
+Preserved 6 verified matching call transcripts, dated 2026-09-24 through 2026-11-23. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [Servus<>Reducto Sync on Testing Results](transcripts/meetings/gong/4619916970314337916.md), provider date 2026-11-23T13:30:02-08:00.
+
+Gong-generated historical summary: Vinnie from Reducto, along with H, Muhammad and Boyan from Servus, discussed the performance and cost-effectiveness of Reducto versus Sonnet 5.5 for document extraction. The parties agreed to review a presentation deck tomorrow at 4:00 PM ET to address Databricks integration and pricing structures before Boyan and Kuang present the findings to an IT committee this Friday.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+
+
+## November 23, 2026 — results parity, architecture and commercial gates
+
+[Full available 30-minute call](transcripts/meetings/gong/4619916970314337916.md) preserved and verified against all 16 source chunks. At 02:37–04:40 Boyan describes strong outputs on both sides, with a minor internal-model advantage; accuracy is not the decisive differentiator. Databricks integration, security and the extraction → human validation → database workflow require architecture review by Kwong and Yixuan. At 18:54 he calls integration mandatory and says final validation remains open; seller statements that integration is possible are not completed acceptance.
+
+At 05:27–07:46 Quamran corrects internal cost to roughly $0.40–$0.60 per document, not the earlier five-cent figure. At 15:34 Boyan compares eight documents averaging 24 pages: usage costs are roughly similar overall, with Reducto favorable on short files and unfavorable on the 89-page file. This is a small sample, not total cost of ownership. Quamran says orchestration makes internal costs nonlinear (20:30). The spoken model version is preserved as source wording, not independently verified product identity.
+
+Vinnie reiterates $20/1,000 pages and says the rate persists beyond year one (08:04–09:44); the discussed pricing is explicitly USD (11:25–11:30). These are seller statements, not an executed contract. The $50K flat/platform fee is challenged at 22:01–23:25; deployment-specific terms need a clear written proposal. Boyan notes splitting at the same two-cent page rate does not save money (13:16), so savings must not be assumed.
+
+Friday November 27 is a technical/business committee presentation for infrastructure direction, not a confirmed purchase. Boyan and Kwong expect to present; Muhammad says he will not attend. At 27:57–29:30 the team agrees to a November 24, 4 p.m. ET deck/integration review, with Kwong, Gary and Yixuan to be included; invitation delivery and attendance remain unverified. Next steps: add the Databricks integration slide, clarify three deployment options and fixed fees, review roadmap and sample economics, and equip the presenters. No vendor selection, budget approval or signature is established.

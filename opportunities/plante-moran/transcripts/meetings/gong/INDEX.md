@@ -1,0 +1,6 @@
+# Plante Moran — Gong call archive
+
+Checked 2026-11-23T22:35:55.877939+00:00. 0 verified matching calls. Full text is stored in this private repository.
+
+No verified match is not proof no calls exist. Unlinked records with insufficient identity and calls absent from the source archive cannot be assigned.
+

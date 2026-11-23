@@ -1,11 +1,12 @@
 # Servus Credit Union — Gong call archive
 
-Checked 2026-11-10T17:45:23.320252+00:00. 5 verified matching calls. Full text is stored in this private repository.
+Checked 2026-11-23T22:35:55.877939+00:00. 6 verified matching calls. Full text is stored in this private repository.
 
 No verified match is not proof no calls exist. Unlinked records with insufficient identity and calls absent from the source archive cannot be assigned.
 
 | Provider date | Call | Coverage |
 | --- | --- | --- |
+| 2026-11-23 | [Servus<>Reducto Sync on Testing Results](4619916970314337916.md) | Complete available archive text |
 | 2026-11-09 | [Servus <> Reducto: mapping and validation working session](1184223782039180158.md) | Complete available archive text |
 | 2026-11-03 | [Vinnie/Muhammad discuss Reducto Exec Briefing and Roadmap](6469135871897944105.md) | Complete available archive text |
 | 2026-10-28 | [Boyan / Ryan - Reducto Extraction Schema Sync](3741759506428605608.md) | Complete available archive text |

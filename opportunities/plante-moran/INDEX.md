@@ -18,3 +18,5 @@ Plante Moran is at initial discovery. The scheduled conversation is for qualifyi
 - [November 23 meeting-preparation conversation](transcripts/codex/01a209c7-01e5-7fb1-8708-1cde7264ef12.md) — full available visible history; booking-call full transcript unavailable. Custom Gong full-history account and participant searches returned no matching calls on November 23.
 
 - [Completed November 23 stakeholder and AI-initiative dossier conversation](transcripts/codex/01a20a36-6ea3-7702-8e3f-b48bcd0b16ab.md) — source-chat evidence and explicit assumptions; no new buyer commitment.
+
+- [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)
