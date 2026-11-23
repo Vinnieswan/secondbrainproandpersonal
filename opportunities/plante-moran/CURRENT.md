@@ -1,5 +1,15 @@
 # Plante Moran — current context
 
+## November 23, 2026 | Meeting preparation verified against live sources
+
+Prepared the [November 24 meeting brief](outputs/2026-11-24-meeting-brief.md) with an opener, a 30-minute agenda, prioritized discovery questions, demo branches, pricing distinctions and a proposed comparison. Live calendar confirms November 24, 3:00–3:30 p.m. ET; Frederique, Vinnie and James show accepted. The existing Salesforce-sourced Nooks contact and Frederique's own public announcement support a Data, Analytics & AI leadership remit. James's “CDAIO” label does not establish an exact executive title or buying authority.
+
+The [original November 12 Nooks note](sources/nooks/2026-11-12-booking-call.md) is an AI summary: satisfied incumbent, lower-cost model introduced by James, later meeting agreed. James's [November 13 SDR readout](sources/email/1a1d6f6003185f1f.md) supplies the stronger “flawless for complex documents” characterization. Neither is a verbatim customer transcript. Three Nooks call records exist; full transcript retrieval failed because the tool backend reported `Tool getCallTranscript not found`. The custom Gong archive returned no calls for the account or attendee filters. Full transcript access remains pending.
+
+Gmail searches returned four matching messages and no customer reply or sample; three relevant threads were read and preserved. Unknowns remain incumbent name/rate, actual workflow and output, monthly volume, review effort, buying process and evaluation owner. The invitation's 90% savings expectation is unverified. Current published rates distinguish r-1 mini Parse ($1/1,000 pages), its OCR/citation option (another $1/1,000 pages), and Extract ($20/1,000 pages). Price the equivalent configured output, then measure review and implementation cost. [Pricing](https://docs.reducto.ai/reference/credit-usage).
+
+Public [Northstar](https://www.plantemoran.com/northstar) and the firm's June 30 [AI-value article](https://plantemoran.com/explore-our-thinking/insight/2026/06/from-ai-excitement-to-ai-value) add useful discovery context. They do not establish Northstar ownership, architecture, a document need or buying intent. Proposed next step, subject to buyer interest: one approved representative workflow, equivalent outputs, explicit quality/review/cost criteria, a technical owner and a review date. No evaluation was agreed or demo run during preparation. [Source registry](sources/meeting-prep-2026-11-23.json).
+
 ## November 23, 2026 | Prepare for initial discovery
 
 [Calendar](https://www.google.com/calendar/event?eid=Nmtlczc2bmE2b3JoM20wOWNoc3BycjBvaHAgdmlubmllQHJlZHVjdG8uYWk) lists November 24, 3:00–3:30 p.m. ET with Frederique De Letter, Vinnie Vaswani and James Gashi accepted at the November 23 check. The November 12 SDR call summary says Frederique is satisfied with the current provider and is open to discussing cost. This is a call-summary attribution, not a verified verbatim transcript. No approved sample, incumbent rate or buyer-owned evaluation was verified. [Brief sent to Vinnie on November 21](https://reductoai.slack.com/archives/C0CJKBA4RPT/p1795263844284149).
