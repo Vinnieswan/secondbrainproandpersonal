@@ -79,4 +79,4 @@ Vinnie sent the technical walkthrough request at 16:17:59 ET to Shubhodeep, Loke
 
 - [November 23 WPP status, MEDPICC and deal-risk conversation](transcripts/codex/6b047ed7-8ac4-83e9-ab3a-a7f98386a0cd.md) — source-chat synthesis with Salesforce and November 20 kickoff references; approval and signing gaps remain open.
 
-- [November 23 Shubhodeep follow-up draft; no send verified](transcripts/codex/6b048d5e-0898-83e9-8872-52bc1e8790d3.md).
+- [November 23 sample request sent](CURRENT.md#november-23-2026--wednesday-sample-request-sent); [earlier draft history](transcripts/codex/6b048d5e-0898-83e9-8872-52bc1e8790d3.md).
