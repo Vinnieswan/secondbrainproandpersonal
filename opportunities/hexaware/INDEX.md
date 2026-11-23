@@ -57,3 +57,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 19 management diligence and Atlas response constraints](sources/email/2026-11-19-management-diligence.md) — promising evaluation; GA/SDK, support and Europe questions remain to answer.
 
 - [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.
+
+- [November 23 Harshit response critique and revised question/answer draft](transcripts/codex/6b0484fe-c874-83e9-ad17-ad02e91de0ca.md) — user-supplied product claims; release, support and regional details still require verification. No send confirmed.

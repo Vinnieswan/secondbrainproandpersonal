@@ -136,3 +136,7 @@ Important response constraint: Abhi said Atlas is US-only on October 5; November
 ## November 20, 2026 — Salesforce MEDPICC refresh verified
 
 Updated 1 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.
+
+## November 23, 2026 — Harshit response drafted
+
+The user supplied proposed Atlas answers and explicitly requested Slack and Teams as support channels. The completed chat preserves critique and revised answers to Harshit’s three questions, targeting mid-January 2027 GA and broader regional availability. These remain draft/user-supplied claims, not independently verified product dates, European residency availability or contractual entitlements. Existing November 19 product evidence and verification gaps remain applicable. Coverage hours, response commitments, SDK milestones and Atlas-specific compliance scope remain unresolved. No email send verified. [Full available conversation](transcripts/codex/6b0484fe-c874-83e9-ad17-ad02e91de0ca.md).
