@@ -1,4 +1,4 @@
-# November 20, 2026 — WPP evaluation kickoff completed; reply draft verified
+# November 20, 2026 — WPP evaluation kickoff completed; recap sent
 
 Reviewed 2026-11-20T15:01:44.139Z. Source: [complete Granola transcript](../transcripts/meetings/granola/2026-11-20-eval-kickoff.md) ([Granola](https://notes.granola.ai/d/305e975a-0ef9-49e1-a85e-42ec56bdc6b7)); Calendar event `5h5ohdekuf8sc0rjov2msm22e3`; targeted Gmail correspondence and all draft pages reviewed before creation. Gong did not yet list this call at initial check. Circleback sent its note notification at 09:53 Eastern; this record uses Granola verbatim evidence, not the notification, as the basis.
 
@@ -12,11 +12,21 @@ Reviewed 2026-11-20T15:01:44.139Z. Source: [complete Granola transcript](../tran
 - WPP estimated 2–4 weeks. December 11 is the last code-deployment date before freeze. Vinnie floated a directional read by then; Shubhodeep called the third week of December the safer technical evaluation window. No firm decision date, deployment, production approval, economic buyer sign-off or paid commitment.
 - Reducto to compile applicable support, data hops/residency/retention and deletion, regional endpoint and deployment options (on-prem only a question), request caps, usage pricing and costs. Keep private pricing assumptions, regional compliance assertions and unverified SLAs out of external copy. The customer’s ACU cost estimate was explicitly not evaluated; do not treat it as a bill. The call references an NDA signed and MSA reviewed; no MSA execution was verified here.
 
-## Gmail draft receipt
+## Sent recap and historical draft receipt
 
-**Unsent**, native reply; draft ID `r-4783300566967458955`, message ID `1a1f978bc13aba87`, thread ID `1a1eb2f1e929a15d`, reply anchor `1a1eb5fb54b77638`. [Open Gmail thread](https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a1eb2f1e929a15d).
+**Verified send:** Vinnie sent the recap on November 20 at 3:59 p.m. ET. [Sent message and action owners](../sources/email/2026-11-20-eval-kickoff-sent.md). The separate November 19 Tom follow-up remains a distinct draft. The recap asks for the first sample/schema ETA and commits Reducto to compile deployment, regional data handling and retention, limits, pricing and support details; it does not establish any of those answers or a committed date.
+
+**Historical draft, superseded for delivery status.** At the initial check this was an unsent native reply; draft ID `r-4783300566967458955`, message ID `1a1f978bc13aba87`, thread ID `1a1eb2f1e929a15d`, reply anchor `1a1eb5fb54b77638`. [Open Gmail thread](https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a1eb2f1e929a15d).
 
 - Subject: Re: WPP / Reducto technical walkthrough.
 - To: shubhodeep.mukherjee@wppmedia.com, lokesh.palaparthi@wppmedia.com, v-hemant.singh@wpp.com. Cc: tom.kelshaw@wpp.com, ryan.clymer@reducto.ai. Exact audience matches the verified technical-walkthrough message. Suresh's email was not established from that audience and was not guessed.
 - Verified by Gmail read-back: DRAFT label, thread, reply headers, recipient headers and body. No post-kickoff equivalent found in checked team correspondence, and the earlier draft to Tom was not altered. Existing morning note describes a prior Tom follow-up; whether there is a separate sent message does not change the verified draft status here.
-- Draft recaps inputs, checklist and scoring, Teams/Studio access, and the regional/commercial details to assemble. It asks when the first samples and schemas will be ready and does not state unverified terms as commitments. No mail sent, no access granted, and no CRM change.
+- Draft recaps inputs, checklist and scoring, Teams/Studio access, and the regional/commercial details to assemble. It asks when the first samples and schemas will be ready and does not state unverified terms as commitments. The initial drafting step did not send mail, grant access, or change CRM.
+
+## November 23 internal preparation: matched-invoice scorecard
+
+Proposed for Ryan to prepare and Suresh to review, not a customer-approved test. Build on the [paired-run measurement note](2026-11-21-azure-content-understanding-measurement.md) and [December 7 version controls](2026-11-20-eval-model-version-control.md). No later reply, checklist, matched references or next session was verified in scoped Gmail and Calendar checks; Teams and WPP's shared folder were not verified.
+
+- Use identical approved invoices, buyer-owned references and market rules for each engine. Label calibration vs. held-out rows. Record a de-identified pair ID, schema/reference revision, effective engine/model and citation versions, applicability, per-field and matched-line results, provenance (direct, rule-derived or ERP-enriched), and adjudication. For a derived value, retain source evidence and the rule version. Separate missing applicable values, not applicable values, unsupported values and wrong values.
+- At comparable review workload (review share and minutes), compare **auto-accepted invoices with at least one adjudicated critical error ÷ all auto-accepted invoices**. Show denominators per market; report missed/false invoices separately so a missed invoice cannot disappear in the rate. Provider confidence scores are not directly comparable. Illustrative only: 8 of 40 reviewed is 20%; 2 critical errors on distinct invoices among 32 auto-accepted is 6.25%. Tune thresholds separately from scoring; call small sets directional, and label results exploratory when no independent set exists.
+- Proposed internal next step: Ryan prepares the blank rubric and verifies pipeline versions and limits. Vinnie aligns owners and dates for the responses already promised; Product/Security validates deployment and data handling, and Deal Desk and the support owner validate commercial and support terms. December 11 is the code freeze; the third week is WPP's safer technical window, not a purchase deadline. No outreach, configuration change or test was performed for this update.
