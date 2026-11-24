@@ -1,5 +1,7 @@
 # Servus Credit Union
 
+- [November 24 presentation cost curve: $25K annual fee + $0.02/page](outputs/2026-11-24-cost-curve/README.md) — PNG, SVG, PDF and source data; illustrative pricing scenario. Internal annual comparison amount is pending, so no break-even point is asserted.
+
 - [November 23 call critique](outputs/2026-11-24-last-call-critique.md) — competitive discovery, pricing mistakes, fixed-fee economics and specific coaching.
 - [Today: November 24, 4:00–4:45 PM ET Boyan presentation-review plan](outputs/2026-11-24-boyan-presentation-review-plan.md) — architecture validation, committee ask, security, full cost and closing questions.
 - [November 24 update and coverage](updates/2026-11-24-call-critique-and-presentation-prep.md) · [Full exposed Granola transcript of the November 23 call](transcripts/meetings/granola/2026-11-23-testing-results.md) · [Evidence registry](sources/2026-11-24-call-critique-evidence.json).

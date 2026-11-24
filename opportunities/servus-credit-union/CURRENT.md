@@ -1,5 +1,9 @@
 # Servus Credit Union — workspace context
 
+## November 24, 2026 — illustrative $25K annual-fee cost visual
+
+Vinnie requested a presentation chart of total cost versus extracted pages, using a $25,000 annual platform fee. Created the [annual cost curve and vector exports](outputs/2026-11-24-cost-curve/README.md) at the previously discussed $0.02/page: $32,800 at 390k annual pages, $45,000 at 1M, $65,000 at 2M. The reduced fee is an illustrative requested assumption; approval, offer and customer acceptance are not established. Vinnie selected annual total cost as the comparison basis, but the internal solution's annual dollar amount is still pending. No break-even point is fabricated. The existing $50K historical discussion and earlier evidence remain preserved below.
+
 ## November 24, 2026 — call critique and today's presentation-review plan
 
 [Critique of the November 23 call](outputs/2026-11-24-last-call-critique.md) · [November 24 call plan](outputs/2026-11-24-boyan-presentation-review-plan.md) · [Dated update](updates/2026-11-24-call-critique-and-presentation-prep.md).
