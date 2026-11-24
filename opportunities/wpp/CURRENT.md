@@ -1,5 +1,9 @@
 # WPP — workspace context
 
+## November 24, 2026: Friday target acknowledged
+
+[Vinnie acknowledged Lokesh’s Friday target](https://mail.google.com/mail/u/0/#all/1a20e4366c3bebb7), with Hemant and Ryan copied. This did not include delivery of samples or schemas, answer the Teams access question, or reschedule Tom’s procurement discussion. Keep the Friday check focused on the files, access and reference values. Follow up with Tom separately on commercial timing and ownership rather than re-asking for the initial delivery date.
+
 ## November 24, 2026 — Teams access unresolved; use SharePoint for Friday if needed
 
 [Hemant emailed Vinnie directly at 3:30 a.m. ET](https://mail.google.com/mail/u/0/#all/1a20cada515844c8): he created a Teams channel, could not find Vinnie’s work address in the invite picker, and asked whether Vinnie and Ryan have Teams accounts. As of this check no reply surfaced. Their Teams sign-in identities and the channel type are unverified. For Friday’s samples and market schemas, recommend asking Hemant for a fresh recipient-restricted SharePoint link for Vinnie and Ryan. [Vinnie confirmed the November 11 link opened](https://mail.google.com/mail/u/0/#all/1a1cb501e5e4e8ff); [Hemant granted Ryan access](https://mail.google.com/mail/u/0/#all/1a1cb87cc7c2cd03), but Ryan has not independently confirmed opening it. Verify access on both accounts before handoff. No reply was sent in this check.
