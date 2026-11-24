@@ -1,5 +1,9 @@
 # Plante Moran — current context
 
+## November 24, 2026 | Discovery moved to December 1
+
+The [same calendar event](https://www.google.com/calendar/event?eid=Nmtlczc2bmE2b3JoM20wOWNoc3BycjBvaHAgdmlubmllQHJlZHVjdG8uYWk) moved to **Tuesday, December 1, 3:30–4:00 p.m. ET**. Vinnie is the organizer; Frederique and James accepted. No meeting took place in the original slot based on the calendar change. Reuse the [updated meeting brief](outputs/2026-11-24-meeting-brief.md) and equivalent-output comparator. Recheck for an approved customer sample before the call. Earlier dates below are historical.
+
 ## November 23, 2026 | Deep account analysis
 
 Completed the [deep dossier](outputs/2026-11-23-deep-account-dossier.md) using 29 public sources plus existing account evidence and fresh email/Gong checks. Public signals include a June 30 statement of more than $500 million in planned technology investment over several years, the CIO's August discussion of AI cost governance, current Fabric/Azure data engineering and Copilot Studio consulting roles, AI-enabled audit delivery, and tax workflow modernization. The investment is not an AI budget or a Reducto allocation. The May international-expansion release describes 4,500-plus professionals, superseding older 3,800-person context. [Source registry](sources/deep-dossier-2026-11-23.json).
