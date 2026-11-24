@@ -1,5 +1,9 @@
 # Servus Credit Union — workspace context
 
+## November 24, 2026 — Boyan discovery priorities
+
+Vinnie explicitly states that Reducto’s vendor-of-choice status and whether Boyan/Cuong will recommend Reducto on Friday are unknown. [Saved questions and visible task record](outputs/2026-11-24-boyan-discovery-priorities.md) prioritize the recommendation, exact committee decision, final decision/spend authority, remaining technical/security acceptance, buy-versus-build rationale and urgency, procurement/legal/onboarding path, and a booked post-Friday checkpoint. Paper-process steps are proposed discovery, not established Servus requirements. No new buyer commitment or source-system change. Latest GitHub context was read; local execution/sync remained unavailable because the executor rejected the symlinked writable root.
+
 ## November 24, 2026 — median processing-cost comparison visual
 
 Vinnie requested a presentation comparison of Azure's 5.13¢ median cost/page and Reducto's quoted 2¢/page. Created [standalone slide exports and a Claude Design prompt](outputs/2026-11-24-median-cost-slide/README.md), not an edit to the current presentation. The supported callout is 61% below the sample median of document-level rates. The readable footnote preserves Azure's 1.97¢ aggregate sample cost/page and excludes Reducto's annual fee/additional charges. It does not assert 61% lower total spend. [Transcribed screenshot observations and calculations](outputs/2026-11-24-median-cost-slide/calculations.json) preserve all eight data points; source costs are rounded. Earlier cost/deal evidence remains below.
