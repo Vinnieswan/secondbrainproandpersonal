@@ -1,5 +1,9 @@
 # Servus Credit Union — workspace context
 
+## November 24, 2026 — median processing-cost comparison visual
+
+Vinnie requested a presentation comparison of Azure's 5.13¢ median cost/page and Reducto's quoted 2¢/page. Created [standalone slide exports and a Claude Design prompt](outputs/2026-11-24-median-cost-slide/README.md), not an edit to the current presentation. The supported callout is 61% below the sample median of document-level rates. The readable footnote preserves Azure's 1.97¢ aggregate sample cost/page and excludes Reducto's annual fee/additional charges. It does not assert 61% lower total spend. [Transcribed screenshot observations and calculations](outputs/2026-11-24-median-cost-slide/calculations.json) preserve all eight data points; source costs are rounded. Earlier cost/deal evidence remains below.
+
 ## November 24, 2026 — Databricks/Copilot integration assessment and chart-slide prompt
 
 Reviewed the complete [Devin Slack thread](sources/slack/2026-11-24-devin-databricks-thread.md) and verified the Microsoft/Reducto docs. [Assessment and corrections](outputs/2026-11-24-databricks-copilot-assessment.md): Copilot Studio/Power Automate has supported Databricks SQL and job-trigger routes. A per-record SQL INSERT path is not mandatory; a proposed storage-plus-job route can write Delta using Databricks compute. Existing entitlements, private networking, identity, and human review determine remaining effort. No Servus-specific timing or complexity advantage is measured. The proposed hosted Reducto route calls an external API from a Databricks job; it does not run entirely within Databricks. Avoid the unbalanced three-versus-eight-step comparison, unverified production references and unconditional same-day production claims.
