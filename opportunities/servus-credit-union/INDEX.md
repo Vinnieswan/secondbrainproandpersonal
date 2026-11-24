@@ -81,3 +81,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.
 
 - [November 23 results-discussion preparation questions](transcripts/codex/6b04aedc-6168-83e9-bbfb-9b7d1082f0e3.md) — source-chat evidence and explicit assumptions; no new buyer commitment.
+
+- [November 24 expansion evidence and stakeholder-path conversation](transcripts/codex/6b05ad2c-350c-83e9-a847-88e50c7e60f8.md) — November 3 source quotations, conditional expansion path and explicitly uncommitted spend/volume/timing.
