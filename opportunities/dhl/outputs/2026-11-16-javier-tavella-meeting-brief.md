@@ -86,3 +86,7 @@ Ask what they already automate, where people still intervene, and whether the do
 **Close with:**
 
 > “If we can reduce preparation and review effort while maintaining your required quality, which country would be the best place to prove it, and who should help us measure the result?”
+
+## November 24, 2026 — baseline for a rescheduled discussion
+
+[DHL Global Forwarding’s public customs overview](https://www.dhl.com/ar-en/home/global-forwarding/freight-forwarding-education-center/ai-supporting-better-customs-outcomes.html) already describes checking for missing documents and reconciling invoice, transport, and supporting records before declaration with specialist oversight. The Argentina page uses global wording; it does not show which controls Javier's country teams use. Before demoing, ask: **In the first country you’d test, what still goes to manual review after your current checks, and which recurring exception delays accepted entries?** If a material gap surfaces, compare one approved representative packet with their current path on reviewer effort, missed discrepancies and time to accepted entry. Keep broker sign-off in scope. No buyer gap, test, or purchasing commitment is verified.
