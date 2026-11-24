@@ -94,3 +94,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 24 expansion evidence and stakeholder-path conversation](transcripts/codex/6b05ad2c-350c-83e9-a847-88e50c7e60f8.md) — November 3 source quotations, conditional expansion path and explicitly uncommitted spend/volume/timing.
 
 - [November 24 internal stack clarification](transcripts/codex/01a20e9c-6add-7d11-ba4c-4735e7048ba6.md) — Azure/Copilot Studio and Sonnet; exact version and current Azure Document Intelligence component remain unconfirmed.
+
+- [November 24 Boyan discovery preparation conversation](transcripts/codex/01a20f40-cda1-7810-9939-65d6dfaa4a3d.md) — recommendation, committee authority, technical acceptance and paper-process questions; no buyer answers inferred.
