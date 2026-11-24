@@ -1,5 +1,9 @@
 # WPP — workspace context
 
+## November 24, 2026 — WPP targets Friday for initial evaluation inputs
+
+[Lokesh replied](https://mail.google.com/mail/u/0/#all/1a20bcb49977be73) that his team is collecting invoice samples and market schemas and expects to share details by Friday, November 27. This supersedes the requested Wednesday, November 25 handoff. The reply did not include files or specify a time, markets, expected answers or Azure outputs. Check received artifacts by market before starting a paired run. Ryan can verify access and pin model and citation versions in advance. Tom’s canceled procurement checkpoint is separate; no replacement or commercial commitment was established.
+
 ## November 20, 2026 — evaluation reproducibility
 
 December 7 Parse and citation defaults can affect a side-by-side test that spans the change. [Internal version-control note](updates/2026-11-20-eval-model-version-control.md) distinguishes an inspected non-deployed baseline from the unverified active evaluation setup and rollout status.
