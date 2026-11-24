@@ -55,6 +55,10 @@ For parsing, inspect table structure, reading order and source evidence. For ext
 
 The existing synthetic invoice/credit-memo idea in [CURRENT.md](../CURRENT.md) remains a fallback illustration. It has not been created or run. Label it synthetic, explain the mechanics briefly, then return to their documents. Do not imply invoices are a confirmed Plante Moran requirement.
 
+### Optional discovery example: benefits audit only
+
+If Frederique identifies benefits or assurance intake, [Plante Moran’s own Form 5500 article](https://www.plantemoran.com/explore-our-thinking/insight/2026/08/form-5500-filings-in-the-age-of-ai) describes a useful quality test: source figures can each be accurate yet conflict across the filing and audit report. In a fictional, unrun packet, [Schedule H](https://www.dol.gov/sites/dolgov/files/ebsa/employers-and-advisers/plan-administration-and-compliance/reporting-and-filing/form-5500/2025-schedule-h.pdf) shows $1.25M in year-end total assets and $1.15M at the beginning of the year. The audited statement shows $1.23M for the same plan, year-end date, currency and asset scope. Preserve both year-end figures and their source locations, flag the $20,000 difference for review, and do not compare the opening balance or differently scoped net assets. Ask: “What would the reviewer need to see to clear this, and who signs off?” This is not a confirmed Plante Moran workflow or a tested Reducto result. If the use case differs, stay with the general comparison.
+
 ## Price and business-case guardrails
 
 As checked November 23, [published pricing](https://docs.reducto.ai/reference/credit-usage) lists r-1 mini Parse at **$1/1,000 pages**, with OCR data and/or Parse citations at **another $1/1,000 pages**. Extract is **$20/1,000 pages** and Deep Extract **$40/1,000 pages**, with no additional Parse charge for those endpoints. Contracts govern actual rates; options can change cost. r-1 mini does not process spreadsheets.
