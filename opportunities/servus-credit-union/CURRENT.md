@@ -1,5 +1,11 @@
 # Servus Credit Union — workspace context
 
+## November 24, 2026 — Databricks/Copilot integration assessment and chart-slide prompt
+
+Reviewed the complete [Devin Slack thread](sources/slack/2026-11-24-devin-databricks-thread.md) and verified the Microsoft/Reducto docs. [Assessment and corrections](outputs/2026-11-24-databricks-copilot-assessment.md): Copilot Studio/Power Automate has supported Databricks SQL and job-trigger routes. A per-record SQL INSERT path is not mandatory; a proposed storage-plus-job route can write Delta using Databricks compute. Existing entitlements, private networking, identity, and human review determine remaining effort. No Servus-specific timing or complexity advantage is measured. The proposed hosted Reducto route calls an external API from a Databricks job; it does not run entirely within Databricks. Avoid the unbalanced three-versus-eight-step comparison, unverified production references and unconditional same-day production claims.
+
+Prepared the requested [Claude Design prompt](outputs/2026-11-24-cost-curve/claude-design-slide-prompt.md) to add one chart slide without altering existing colors, formatting or slide content. It preserves the illustrative $25K annual fee + $0.02/page curve and does not invent break-even. No deck or external messages were modified.
+
 ## November 24, 2026 — illustrative $25K annual-fee cost visual
 
 Vinnie requested a presentation chart of total cost versus extracted pages, using a $25,000 annual platform fee. Created the [annual cost curve and vector exports](outputs/2026-11-24-cost-curve/README.md) at the previously discussed $0.02/page: $32,800 at 390k annual pages, $45,000 at 1M, $65,000 at 2M. The reduced fee is an illustrative requested assumption; approval, offer and customer acceptance are not established. Vinnie selected annual total cost as the comparison basis, but the internal solution's annual dollar amount is still pending. No break-even point is fabricated. The existing $50K historical discussion and earlier evidence remain preserved below.

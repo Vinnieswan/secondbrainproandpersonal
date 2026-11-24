@@ -1,5 +1,8 @@
 # Servus Credit Union
 
+- [Databricks/Copilot integration assessment](outputs/2026-11-24-databricks-copilot-assessment.md) — verified capabilities, corrections to Devin's slide and questions for the architects. [Original Slack thread](sources/slack/2026-11-24-devin-databricks-thread.md).
+- [Claude Design prompt: add the cost chart on one new slide](outputs/2026-11-24-cost-curve/claude-design-slide-prompt.md) — preserves the existing deck's theme and formatting.
+
 - [November 24 presentation cost curve: $25K annual fee + $0.02/page](outputs/2026-11-24-cost-curve/README.md) — PNG, SVG, PDF and source data; illustrative pricing scenario. Internal annual comparison amount is pending, so no break-even point is asserted.
 
 - [November 23 call critique](outputs/2026-11-24-last-call-critique.md) — competitive discovery, pricing mistakes, fixed-fee economics and specific coaching.
