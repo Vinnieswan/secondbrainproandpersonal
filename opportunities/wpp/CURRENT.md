@@ -1,5 +1,11 @@
 # WPP — workspace context
 
+## November 24, 2026 — Teams access unresolved; use SharePoint for Friday if needed
+
+[Hemant emailed Vinnie directly at 3:30 a.m. ET](https://mail.google.com/mail/u/0/#all/1a20cada515844c8): he created a Teams channel, could not find Vinnie’s work address in the invite picker, and asked whether Vinnie and Ryan have Teams accounts. As of this check no reply surfaced. Their Teams sign-in identities and the channel type are unverified. For Friday’s samples and market schemas, recommend asking Hemant for a fresh recipient-restricted SharePoint link for Vinnie and Ryan. [Vinnie confirmed the November 11 link opened](https://mail.google.com/mail/u/0/#all/1a1cb501e5e4e8ff); [Hemant granted Ryan access](https://mail.google.com/mail/u/0/#all/1a1cb87cc7c2cd03), but Ryan has not independently confirmed opening it. Verify access on both accounts before handoff. No reply was sent in this check.
+
+For scoring, [Vinnie reported five years of human-corrected invoice data](https://reductoai.slack.com/archives/D0C826PRVT8/p1794848282411519). If WPP can share a matched subset, pair each invoice with buyer-corrected values and distinguish source-field corrections from downstream enrichment. Availability and alignment are unverified.
+
 ## November 24, 2026 — WPP targets Friday for initial evaluation inputs
 
 [Lokesh replied](https://mail.google.com/mail/u/0/#all/1a20bcb49977be73) that his team is collecting invoice samples and market schemas and expects to share details by Friday, November 27. This supersedes the requested Wednesday, November 25 handoff. The reply did not include files or specify a time, markets, expected answers or Azure outputs. Check received artifacts by market before starting a paired run. Ryan can verify access and pin model and citation versions in advance. Tom’s canceled procurement checkpoint is separate; no replacement or commercial commitment was established.
