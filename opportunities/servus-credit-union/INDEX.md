@@ -1,5 +1,9 @@
 # Servus Credit Union
 
+- [November 23 call critique](outputs/2026-11-24-last-call-critique.md) — competitive discovery, pricing mistakes, fixed-fee economics and specific coaching.
+- [Today: November 24, 4:00–4:45 PM ET Boyan presentation-review plan](outputs/2026-11-24-boyan-presentation-review-plan.md) — architecture validation, committee ask, security, full cost and closing questions.
+- [November 24 update and coverage](updates/2026-11-24-call-critique-and-presentation-prep.md) · [Full exposed Granola transcript of the November 23 call](transcripts/meetings/granola/2026-11-23-testing-results.md) · [Evidence registry](sources/2026-11-24-call-critique-evidence.json).
+
 - [Executive PowerPoint](outputs/executive-deck/servus-document-infrastructure-working-draft.pptx) — Reducto Office draft for Adit and Vinnie; 10 main slides plus 6 appendix slides covering all 22 areas.
 - [Muhammad review guide](outputs/executive-deck/muhammad-review-guide.md) · [Deck source / verification ledger](outputs/executive-deck/author-source-ledger.md) · [Creation update](updates/2026-11-02-executive-deck-created.md).
 

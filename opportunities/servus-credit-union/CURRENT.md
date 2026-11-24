@@ -1,5 +1,19 @@
 # Servus Credit Union — workspace context
 
+## November 24, 2026 — call critique and today's presentation-review plan
+
+[Critique of the November 23 call](outputs/2026-11-24-last-call-critique.md) · [November 24 call plan](outputs/2026-11-24-boyan-presentation-review-plan.md) · [Dated update](updates/2026-11-24-call-critique-and-presentation-prep.md).
+
+**Next meeting:** November 24, **4:00–4:45 PM America/New_York**, confirmed in connected Granola calendar metadata. Invitees include Boyan, Cuong, Yichuan, Gary, Ryan and Vinnie; actual attendance is not established. Existing mailbox evidence records Boyan/Yichuan accepted and Quamran tentative. Boyan and Cuong are expected to present to the November 27 infrastructure committee; clarify whether its requested action is guidance, architecture validation, pilot authorization or vendor selection. No purchase approval is established.
+
+**Coaching assessment:** the direct question about why Servus would choose Reducto and the follow-up with technical evaluators advanced discovery. Offering a lower price before resolving integration effort, operating costs and the fixed fee weakened the case. Reconcile USD, pages versus documents, included endpoints and fixed-fee terms in writing. At the discussed equal two-cent Split/Extract page rates, splitting does not inherently save money.
+
+**Economics, conditional planning analysis:** Boyan's November 18 rough Treasury assumptions are 300k upfront pages and 90k annually, including financial statements and credit applications. At the discussed $0.02/page, usage would be $6,000 upfront and $1,800 recurring annually, or $7,800 combined. If $50K applies each year, combined year-one total is $57,800 and subsequent annual total $51,800 before extras. Fee recurrence, endpoint coverage, deployment applicability and inclusions remain unverified; these are not quotes or committed consumption. The eight-file financial-statement comparison does not establish credit-application economics or production acceptance. Broader funded workloads are not yet established.
+
+**Today's proposed outcomes:** agree a target extraction / human validation / Databricks design with the architects and a named validation task; resolve mandatory deployment/security constraints with Gary; prepare a comparable total-cost view; identify Friday's exact decision and subsequent approval path. Ryan/Vinnie should prepare engineering-verified integration material and internally confirmed written terms. Proposed owners and dates must be agreed during the call. Current deck delivery remains unverified; the targeted fresh Gmail search returned seller drafts only.
+
+**Evidence:** reviewed the existing [full available Gong transcript](transcripts/meetings/gong/4619916970314337916.md) and preserved all 39,517 exposed characters of an independently retrieved [Granola transcript](transcripts/meetings/granola/2026-11-23-testing-results.md), plus [fresh notes/calendar metadata](sources/granola/2026-11-24-testing-review-and-calendar.json). [Source registry and coverage](sources/2026-11-24-call-critique-evidence.json). No live CRM read/write, external communication, pricing approval or presentation edit occurred in this task. Earlier dated evidence remains below.
+
 ## November 3, 2026 — Muhammad executive briefing review
 
 [Full available Gong transcript](transcripts/meetings/gong/6469135871897944105.md), 29,814 characters verified against all 19 source chunks. This is the customer review of the draft executive deck, not a completed broader executive session.
