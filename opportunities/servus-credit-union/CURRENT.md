@@ -345,3 +345,9 @@ For the scheduled November 24, 4:00–4:45 p.m. ET presentation/integration revi
 ## November 24, 2026 — fixed-fee interpretation clarified
 
 The follow-up critique explicitly corrects its earlier confidence: the platform fee drew scrutiny and Muhammad welcomed revised pricing, but the evidence does not establish that the fee blocks purchase. The amount, value explanation and negotiation flexibility remain separate possibilities; Databricks integration is still a must-have. An internal request to Dan and Mel for fee flexibility is drafted, not approved or sent. Boyan and Muhammad are described as advocates rather than validated champions. [Full critique and revision conversation](transcripts/codex/6b059e76-7218-83ea-af97-e889dccf50e0.md).
+
+## November 24, 2026 — sample economics and integration positioning
+
+The [preserved presentation conversation](transcripts/codex/6b059e76-7218-83ea-af97-e889dccf50e0.md) calculates $3.78 across 192 pages from eight rounded screenshot rows: 1.97 cents per page weighted, versus 5.13 cents median document-level rate. The median is not a universal usage rate. The $25,000 annual platform fee plus $0.02/page chart is illustrative, not approved pricing; internal annual total cost and break-even remain unknown.
+
+The same source conversation records a full Devin Slack-thread review and documentation checks: Copilot/Power Automate can trigger Databricks jobs as well as SQL; Reducto hosted extraction is an external API call from a notebook. Three-versus-eight-step comparisons cover different scopes. Private networking, permissions, review workflow and production reliability require validation on both sides; implementation savings remain unmeasured. These are attributed source-chat findings, not a new integration test. The [internal-stack clarification](transcripts/codex/01a20e9c-6add-7d11-ba4c-4735e7048ba6.md) retains uncertainty about exact Sonnet version and Azure DI role.
