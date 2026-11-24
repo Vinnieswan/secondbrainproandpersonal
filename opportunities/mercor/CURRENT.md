@@ -1,5 +1,9 @@
 # Mercor current context
 
+## November 24, 2026 — round 2 preview awaits confirmation
+
+[Deal Desk preview](https://reductoai.slack.com/archives/C0B8QJ7796D/p1795549473884029) for Q-261123-A3UC has not been submitted as of the checked thread. Exact attached DOCX reviewed: §2 has quarterly advance installments and end-of-quarter true-ups at table rates; §9 describes monthly in-arrears annual-commit overage at $4.00 per 1,000 Parse R-1 pages versus $4.25 per 1,000 in the table. Chris asked for table rates. Confirm the intended rate and reconcile timing and offsets so the same usage is not invoiced twice. The preview carries unused quarterly amounts forward within the term, applies unused prior prepaid credits from the first invoice, and includes a separate 30-day post-expiry notice. New entity/address and case-study removal were present. Confirm signer and clarify whether the table’s non-Parse products are in scope before routing. Vinnie owns confirmation; submission would reset Ibrahim’s level 2 approval. Grace leads buyer follow-up. No quote approval, amendment, or external send was performed in this check.
+
 ## November 24, 2026 — procurement feedback on the hosted $1.5M recommit
 
 [Vinnie shared the hosted PDF](https://reductoai.slack.com/archives/C0CHFH2399S/p1795464638276099) November 23 at 3:10 p.m. ET. [Chris replied](https://reductoai.slack.com/archives/C0CHFH2399S/p1795512696777569) November 24 at 4:31 a.m. ET after Mercor’s internal review: bill the existing $1.5M annual minimum quarterly, apply order-form overage rates after consuming the annual commit during the term, correct the Mercor.io Corporation entity/address as supplied, and remove the case-study clause. These are buyer requests, not accepted terms. No later buyer response, named signer or procurement turnaround surfaced in the November 24 morning check. This is the active hosted paper, not the historical $2M broader proposal below.
