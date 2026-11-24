@@ -1,5 +1,7 @@
 # Servus Credit Union
 
+- [Boyan discovery priorities before Friday](outputs/2026-11-24-boyan-discovery-priorities.md) — vendor recommendation, committee authority, acceptance gates, business case, paper process and dated follow-through; visible session record included.
+
 - [Median cost comparison slide: Azure 5.13¢ vs. Reducto 2¢](outputs/2026-11-24-median-cost-slide/README.md) — visual exports, source calculations and a Claude Design prompt; 61% below the sample median, with aggregate-cost and platform-fee context.
 
 - [Databricks/Copilot integration assessment](outputs/2026-11-24-databricks-copilot-assessment.md) — verified capabilities, corrections to Devin's slide and questions for the architects. [Original Slack thread](sources/slack/2026-11-24-devin-databricks-thread.md).
