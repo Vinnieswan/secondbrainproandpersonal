@@ -6,6 +6,8 @@
 
 [Classify](https://docs.reducto.ai/classify/overview) takes named categories with natural-language criteria and returns the best match. Ask for Thomas’s list and whether he needs one label per file or multiple labels inside a packet. For a small approved test, include an out-of-set sample to check a defined review category rather than assume unknown documents will be rejected automatically. [Joseph knows the production redaction setup](https://mail.google.com/mail/u/0/#all/1a082896ea66ef8c). No customer outreach or commercial changes were made in this check.
 
+**Usage check to run before discussing savings:** [Internal invoice analysis](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1795546080929019) suggests checking for duplicate parsing, not that it happened. Have Joseph trace one approved file: identify whether Extract receives the original file or an existing Parse job ID, whether the separate Parse output is needed, and which operations meter on that contract. Reuse can avoid a second parse where applicable; it does not remove the original Parse charge. Do not quote the internal percentage until the workflow and actual metering are verified.
+
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
 
 | File | Purpose |
