@@ -310,3 +310,10 @@ At 05:27–07:46 Quamran corrects internal cost to roughly $0.40–$0.60 per doc
 Vinnie reiterates $20/1,000 pages and says the rate persists beyond year one (08:04–09:44); the discussed pricing is explicitly USD (11:25–11:30). These are seller statements, not an executed contract. The $50K flat/platform fee is challenged at 22:01–23:25; deployment-specific terms need a clear written proposal. Boyan notes splitting at the same two-cent page rate does not save money (13:16), so savings must not be assumed.
 
 Friday November 27 is a technical/business committee presentation for infrastructure direction, not a confirmed purchase. Boyan and Kwong expect to present; Muhammad says he will not attend. At 27:57–29:30 the team agrees to a November 24, 4 p.m. ET deck/integration review, with Kwong, Gary and Yixuan to be included; invitation delivery and attendance remain unverified. Next steps: add the Databricks integration slide, clarify three deployment options and fixed fees, review roadmap and sample economics, and equip the presenters. No vendor selection, budget approval or signature is established.
+
+
+## November 24, 2026 — presentation-review responses verified
+
+The November 23 testing-results call is independently evidenced by the preserved Gong/Circleback meeting record and Gmail recording notifications. The earlier detailed findings remain current: in the tested set, Servus described broadly comparable output quality and aggregate costs; architecture, Databricks integration, deployment/security and fixed-fee treatment remain decision gates. No selection, budget approval or purchase commitment is established.
+
+For the scheduled November 24, 4:00–4:45 p.m. ET presentation/integration review, **Boyan Marinov and Yichuan Cao accepted** the invitation, while **Quamran Hasan is tentative**. These are calendar responses, not proof of attendance or an outcome. The review is intended to prepare Boyan and Kwong for the November 27 technical/business committee discussion; it does not itself establish a committee decision. [Preserved mailbox evidence](sources/email/2026-11-23-testing-results-and-presentation-review.md).
