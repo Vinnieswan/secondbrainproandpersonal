@@ -50,3 +50,15 @@ Next: complete NDA routing, obtain representative allowed/disallowed documents p
 ## November 20 MEDPICC reconciliation
 
 Salesforce qualification is now aligned to the archived technical evidence. Remaining gates: mutual NDA and approved samples/ground truth, agreed classification/extraction scorecard, architecture ownership, economic buyer and a customer-confirmed buying milestone. [Verified receipt](updates/2026-11-20-medpicc-sfdc-refresh.md).
+
+## November 24, 2026 — optional self-serve Classify handoff
+
+**First gate:** Verify NDA receipt with Mark at the next account review. [Mark asked to include Vinnie](https://reductoai.slack.com/archives/C0B8QJ7796D/p1793739803970899); [Vinnie gave Prabhash the routing instructions on November 11](https://mail.google.com/mail/u/0/#all/1a1cb21842a27756). Scoped checks found no later verified receipt, approved sample or replacement meeting. Mark’s mailbox was not checked. No outreach from this prep. Year-end was Prabhash’s architecture/vendor-list target, not an order deadline.
+
+**When Prabhash reengages:** [He described using Claude to try APIs; Ryan confirmed Classify access at the time](transcripts/meetings/gong/5983182100209660226.md#L103). Offer the [agent guide](https://docs.reducto.ai/agent-guide) and [Classify API reference](https://docs.reducto.ai/api-reference/api/sections/classify/operations/classify). [Classify chooses the closest configured category](https://docs.reducto.ai/classify/best-practices), so add an explicit `other` category and test that it cannot silently pass an upload. Run the fictional cases only if the evaluation resumes:
+
+- Unrelated photo in an ID slot: expected `other` or mismatch; request the right upload.
+- Readable fictional ID that fails an agreed mock issuing-authority rule: preserve the detected type; record the caller’s document-policy result separately and request an alternative or review, per Regional’s rule.
+- Unreadable fictional ID: do not treat the chosen category as sufficient; request recapture or send to manual review according to the agreed rule.
+
+Record expected versus observed class, criterion signals, policy disposition, reason and review route. Measure phone-upload-to-visible-feedback time apart from API duration; score wrong-upload passes, reviewer routing and required-field accuracy. Ryan can review schema setup. Regional owns allowed documents, any threshold and reviewer handling; classification is not authenticity, identity verification or a lending decision. No real samples, benchmark results or implementation are implied.
