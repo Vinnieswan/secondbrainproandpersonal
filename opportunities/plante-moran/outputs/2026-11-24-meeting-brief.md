@@ -1,10 +1,10 @@
-# Plante Moran meeting brief — November 24, 2026
+# Plante Moran meeting brief: December 1, 2026
 
-Prepared November 23, 2026. Internal sales preparation; hypotheses and proposed tests are not customer commitments.
+Prepared November 23, 2026; updated November 24 after the calendar change. Internal sales preparation; hypotheses and proposed tests are not customer commitments.
 
 **Approach:** Earn a comparison on one real workflow by showing how Reducto could preserve their existing quality while reducing total processing cost. Their incumbent is working well according to the booking-call summary. Establish the output and economics before choosing a demo.
 
-**Meeting:** Tuesday, November 24, 3:00–3:30 p.m. ET. Frederique De Letter, Vinnie Vaswani and James Gashi all show accepted in the [calendar event](https://www.google.com/calendar/event?eid=Nmtlczc2bmE2b3JoM20wOWNoc3BycjBvaHAgdmlubmllQHJlZHVjdG8uYWk). Use the event for joining details.
+**Meeting:** Tuesday, December 1, 3:30–4:00 p.m. ET. Vinnie is the organizer. Frederique De Letter, Vinnie Vaswani and James Gashi all show accepted in the [calendar event](https://www.google.com/calendar/event?eid=Nmtlczc2bmE2b3JoM20wOWNoc3BycjBvaHAgdmlubmllQHJlZHVjdG8uYWk). Use the event for joining details.
 
 ## What we know
 
