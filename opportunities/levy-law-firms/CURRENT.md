@@ -1,5 +1,11 @@
 # LevyLaw Firms — workspace context
 
+## November 24, 2026: billing, usage and classification call requested
+
+[Thomas Michael asked for a quick call](https://mail.google.com/mail/u/0/#all/1a20eab0c59c3fbb). He sees invoices marked unpaid, says volume is growing with more coming, and wants classification against a fixed list of labels. No later reply or invite was verified. Vinnie already requested [internal usage analysis](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1795542564857289). Parse and Extract can count the same inputs, so summed endpoint counts are not unique documents or payable units. Before quoting a balance or overage, reconcile invoice IDs, remittances or credits, contract usage units, and the overage rule with Finance.
+
+[Classify](https://docs.reducto.ai/classify/overview) takes named categories with natural-language criteria and returns the best match. Ask for Thomas’s list and whether he needs one label per file or multiple labels inside a packet. For a small approved test, include an out-of-set sample to check a defined review category rather than assume unknown documents will be rejected automatically. [Joseph knows the production redaction setup](https://mail.google.com/mail/u/0/#all/1a082896ea66ef8c). No customer outreach or commercial changes were made in this check.
+
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
 
 | File | Purpose |
