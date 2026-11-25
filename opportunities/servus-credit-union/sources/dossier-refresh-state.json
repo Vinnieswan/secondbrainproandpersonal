@@ -4,8 +4,8 @@
   "company_domain": "servus.ca",
   "dossier_path": "outputs/dossier/dossier.md",
   "baseline_created_at": "2026-11-03T03:30:22Z",
-  "last_attempt_at": "2026-11-24T14:07:00Z",
-  "last_complete_check_at": "2026-11-24T14:07:00Z",
+  "last_attempt_at": "2026-11-25T14:05:00Z",
+  "last_complete_check_at": "2026-11-25T14:05:00Z",
   "scope": "both",
   "sources": {
     "company-news": {
@@ -32,13 +32,13 @@
     },
     "gmail": {
       "query_scope": "Servus/Boyan/Rajat/Muhammad Gmail overlap after November 4",
-      "last_attempt_at": "2026-11-24T14:07:00Z",
-      "last_successful_through": "2026-11-24T14:07:00Z",
+      "last_attempt_at": "2026-11-25T14:05:00Z",
+      "last_successful_through": "2026-11-25T14:05:00Z",
       "status": "checked",
-      "window_start": "2026-11-22T13:59:17Z",
-      "window_end": "2026-11-24T14:07:00Z",
+      "window_start": "2026-11-23T14:59:17Z",
+      "window_end": "2026-11-25T14:05:00Z",
       "resume_cursor": null,
-      "coverage": "Recording/notes notifications confirm the November 23 testing-results meeting; Boyan and Yichuan accepted the November 24 presentation review, while Quamran is tentative. Calendar responses do not establish attendance or an outcome.",
+      "coverage": "Presentation review occurred November 24; Gary Leung sent a written ten-question security/integration diligence request attributed to Servus security architect Richard. Seller drafts excluded.",
       "failure_fingerprint": null
     },
     "calendar": {
@@ -65,13 +65,13 @@
     },
     "gong": {
       "query_scope": "Three saved full available exports reused; no fresh full archive scan",
-      "last_attempt_at": "2026-11-24T14:07:00Z",
+      "last_attempt_at": "2026-11-25T14:05:00Z",
       "last_successful_through": null,
       "status": "partial",
       "window_start": null,
       "window_end": "2026-11-03T03:30:22Z",
       "resume_cursor": null,
-      "coverage": "Live Gong account query returned INVALID_ARGUMENT. A full supported November 23 transcript was retrieved through Circleback and matches the existing repository Gong-preserved transcript; direct live Gong completeness remains unestablished.",
+      "coverage": "Live Gong account query remains unavailable. November 24 Gong recording notification exists, but the full transcript has not yet been published to the repository; direct live Gong completeness remains unestablished.",
       "failure_fingerprint": "gong-account-query-invalid-argument"
     },
     "codex": {
@@ -164,14 +164,25 @@
     },
     "circleback": {
       "query_scope": "Servus testing-results meeting, November 23",
-      "last_attempt_at": "2026-11-24T14:07:00Z",
-      "last_successful_through": "2026-11-24T14:07:00Z",
+      "last_attempt_at": "2026-11-25T14:05:00Z",
+      "last_successful_through": "2026-11-25T14:05:00Z",
       "status": "checked",
       "window_start": "2026-11-22T13:59:17Z",
-      "window_end": "2026-11-24T14:07:00Z",
+      "window_end": "2026-11-25T14:05:00Z",
       "resume_cursor": null,
-      "coverage": "Full supported transcript retrieved for Servus<>Reducto Sync on Testing Results (meeting 5yqulFSB01621UEVWJQ9Q); preserved Gong transcript already present in repository.",
-      "failure_fingerprint": null
+      "coverage": "The November 24 presentation-review record was found, but its available transcript contains only the opening exchange; it cannot support an outcome summary.",
+      "failure_fingerprint": "circleback-presentation-review-transcript-incomplete"
+    },
+    "zoom": {
+      "query_scope": "Servus Credit Union<>Reducto Presentation Review, November 24",
+      "last_attempt_at": "2026-11-25T14:05:00Z",
+      "last_successful_through": "2026-11-25T14:05:00Z",
+      "status": "partial",
+      "window_start": "2026-11-23T14:59:17Z",
+      "window_end": "2026-11-25T14:05:00Z",
+      "resume_cursor": null,
+      "coverage": "Zoom confirms a 45:38 meeting and named attendees. It exposes neither recording nor transcript content with read permission.",
+      "failure_fingerprint": "zoom-presentation-review-transcript-unavailable"
     }
   },
   "seen_evidence": [
@@ -270,15 +281,39 @@
       "event_date": "2026-11-23",
       "first_seen_at": "2026-11-24T14:07:00Z",
       "evidence_path": "transcripts/meetings/gong/4619916970314337916.md"
+    },
+    {
+      "provider": "Gmail",
+      "id_or_url": "1a20f8654b99fa03",
+      "content_hash": null,
+      "event_date": "2026-11-24",
+      "first_seen_at": "2026-11-25T14:05:00Z",
+      "evidence_path": "sources/email/2026-11-24-gary-security-architecture-questions.md"
+    },
+    {
+      "provider": "Gmail",
+      "id_or_url": "1a20f975c0708898",
+      "content_hash": null,
+      "event_date": "2026-11-24",
+      "first_seen_at": "2026-11-25T14:05:00Z",
+      "evidence_path": "sources/email/2026-11-24-gary-security-architecture-questions.md"
+    },
+    {
+      "provider": "Zoom",
+      "id_or_url": "C100D623-0517-4467-B3C3-9D42C5C65906",
+      "content_hash": null,
+      "event_date": "2026-11-24",
+      "first_seen_at": "2026-11-25T14:05:00Z",
+      "evidence_path": "sources/email/2026-11-24-gary-security-architecture-questions.md"
     }
   ],
   "last_run": {
-    "run_id": "daily-dossiers-20261124T140700Z",
+    "run_id": "daily-dossiers-20261125T140500Z",
     "mode": "refresh",
     "status": "material_change",
     "material_change_count": 1,
     "report_path": null,
-    "notification_fingerprint": "servus-presentation-review-acceptances-20261124"
+    "notification_fingerprint": "servus-security-questions-20261125"
   },
   "notes": "The requested dossier is complete. Source status remains partial because live all-platform chat/Slack/Gong completeness was not established. This state does not create or modify a schedule."
 }
