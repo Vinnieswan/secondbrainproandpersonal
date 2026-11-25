@@ -163,3 +163,33 @@ Gong-indexed next steps (historical; completion unverified):
 - Vinnie will model the cost impact of using a split function for documents exceeding 20 pages. — source seconds [753.176025390625]
 - Vinnie, Boyan, and Kuang will meet tomorrow at 4 PM ET to review the updated deck and discuss integration mechanisms. — source seconds [1677.5760498046875, 1760.446044921875]
 - Boyan will ensure Kwong, Gary, and Yixuan are invited to the meeting tomorrow to discuss integration mechanisms. — source seconds [1699.4560546875]
+
+<!-- gong-archive-revision:afc8909c88b7b447f216a5e535e0d06ae08941254c49b56d37296ce789be605f -->
+# Servus Credit Union — historical Gong source context
+
+Imported 2026-11-25T13:36:28.166283+00:00. These are Gong-generated summaries, not newly verified deal status. Later customer evidence takes precedence. Seller product/pricing claims are historical statements, not validated commitments. Follow the full transcripts for speaker attribution and timestamps. An action mentioned on a call is not evidence it was completed.
+
+## 2026-11-24T13:00:26-08:00 — Servus Credit Union<>Reducto Presentation Review
+
+[Full available transcript](../transcripts/meetings/gong/9037099527904132160.md) · [Original Gong call](https://us02-20917.app.gong.io/call?id=9037099527904132160)
+
+Gong-generated summary: Vinnie from Reducto, along with Boyan, Gary and Cuong from Servus, discussed deployment strategies, security integration, and cost structures for document processing. Vinnie confirmed a reduced annual platform fee of $25,000 and committed to providing documentation on hybrid VPC security and Databricks integration. The team plans to finalize their vendor recommendation following an upcoming internal council meeting.
+
+- Security Questions: Gary Leung will email a list of security questions from the architect, Richard, to Vinnie Vaswani for async communication.
+- Deployment Options: Vinnie Vaswani clarified that Reducto supports both SaaS and hybrid VPC deployments, with processing occurring in the U.S. and storage options available in Canada.
+- Databricks Integration: The team discussed integrating Reducto with Databricks, noting that while there is no pre-built connector, the process involves calling the API and writing JSON output to a Delta notebook.
+- Azure Private Link: Yichuan Cao inquired about Azure private link support for Databricks and Azure Data Lake, which Vinnie Vaswani committed to investigating and confirming via email.
+- Pricing Proposal: Vinnie Vaswani proposed a reduced $25,000 annual platform fee for both SaaS and hybrid VPC deployments, with a processing cost of $0.02 per page.
+- Evaluation Process: Servus must present a formal evaluation to the SGAC council, comparing Reducto, Azure Document AI, and potentially Databricks' built-in features to justify the vendor selection.
+- Project Timeline: Boyan Marinov emphasized the need for a quick decision due to a one-year project timeline, while Vinnie Vaswani estimated a 30-day timeframe to get the platform up and running.
+- Data Architecture: The team discussed the medallion architecture for Databricks, where Reducto would feed data into the bronze and silver layers, with gold layers reserved for derived financial metrics.
+- Access Issues: Gary Leung reported an issue accessing the Reducto deployment page, which Vinnie Vaswani agreed to investigate and resolve after the call.
+- Follow-up Actions: Vinnie Vaswani will provide the meeting recording and slides to the team, while the Servus team will continue their internal evaluation and prepare for the SGAC presentation.
+
+Gong-indexed next steps (historical; completion unverified):
+
+- Gary will email the list of security questions from the architect, Richard, to the Reducto team. — source seconds [150.79600524902344]
+- Vinnie will send the presentation slides, Databricks integration documentation, and recordings of this and yesterday's meeting to the team. — source seconds [285.4460144042969, 586.7960205078125, 1271.7559814453125, 2670.785888671875]
+- Vinnie will provide a confirmed answer regarding Azure private links and write responses to the security questions from Richard via email. — source seconds [196.00599670410156, 411.58599853515625]
+- Vinnie will consult the FDA team to provide a range for the hybrid platform spin-up time. — source seconds [1788.0260009765625]
+- Vinnie will investigate Gary's access issue for the internal app and follow up via email. — source seconds [2640.0859375]

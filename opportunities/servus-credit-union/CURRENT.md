@@ -367,3 +367,22 @@ The same source conversation records a full Devin Slack-thread review and docume
 ## November 24, 2026 — median scenario interpretation corrected
 
 The [presentation conversation](transcripts/codex/6b059e76-7218-83ea-af97-e889dccf50e0.md) explicitly clarifies that the roughly 798K-page break-even assumes the document-level median is a flat rate; it is only a hypothetical sensitivity scenario, not a validated forecast or customer cost threshold. Applying that median to the actual 192-page sample would imply $9.86 versus the observed $3.78. Five of eight documents were under both 10 and 20 pages, totaling 36 pages (18.75% of pages); Reducto processing was approximately 70% cheaper on those five, offset by higher cost on longer files. Future economics require production document mix and measurable implementation/operating benefits; the proposed $25K fee remains unapproved.
+
+<!-- gong-archive-revision:afc8909c88b7b447f216a5e535e0d06ae08941254c49b56d37296ce789be605f -->
+## November 25, 2026 — Gong archive evidence added
+
+Preserved 7 verified matching call transcripts, dated 2026-09-24 through 2026-11-24. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [Servus Credit Union<>Reducto Presentation Review](transcripts/meetings/gong/9037099527904132160.md), provider date 2026-11-24T13:00:26-08:00.
+
+Gong-generated historical summary: Vinnie from Reducto, along with Boyan, Gary and Cuong from Servus, discussed deployment strategies, security integration, and cost structures for document processing. Vinnie confirmed a reduced annual platform fee of $25,000 and committed to providing documentation on hybrid VPC security and Databricks integration. The team plans to finalize their vendor recommendation following an upcoming internal council meeting.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+
+## November 24, 2026 — completed presentation review: proposal and decision gates
+
+[Full 44-minute presentation review](transcripts/meetings/gong/9037099527904132160.md) preserved with all 23 source chunks verified. At 18:42–20:41 Vinnie offers a $25K annual platform fee for SaaS and hybrid VPC, superseding the earlier hypothetical-only status as a seller proposal; Boyan appreciates it, but no executed agreement is established. At 37:05–37:37 Boyan identifies a dedicated project budget and calls pricing very reasonable; he does not confirm a budget owner or buying commitment.
+
+At 31:19–35:35 Boyan remains an unbiased evaluator and has not selected Reducto. He needs internal implementation timing and Databricks answers; final decision authority remains unknown. SGAC requires a formal comparative evaluation; a third Databricks option or standard assessment template may delay the process. At 38:03–40:40 purchasing follows approval, but owners and timing are unknown. December 23 is a seller-proposed signature target with conditional optimism, not a committed close date.
+
+At 28:17 Boyan estimates the financial-statement schema only 50–70% complete; credit applications need substantial work. At 29:39–30:52 hybrid setup timing remains a follow-up: 30 days is a seller estimate, not an accepted delivery commitment. At 26:15 Boyan challenges the eight-file sample size; the median-derived break-even remains a hypothetical scenario. At 41:20–43:06 private-network/security answers require written engineering confirmation; seller descriptions of allowlisting and managed identity are not verified architecture acceptance. Gary reports deployment-page access failure at 43:30. Follow-ups: security questions from Richard via Gary, confirmed networking and setup guidance, slides and both call recordings, and access repair. No outbound actions were performed by this archive sync.
