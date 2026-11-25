@@ -20,3 +20,5 @@
 - [November 19 Steve commitments recap](transcripts/codex/6aff4597-7308-8191-9190-34f4e3f170ee.md) — preserved chat citing seller email and invitation; scoping discussion, not an agreed test or sample delivery.
 
 - [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.
+
+- [December 3 routing prep, three synthetic packets and answer key](outputs/2026-11-25-dec3-routing-prep.md) — verified invite and recap, pending buyer RSVP; fixture not run.
