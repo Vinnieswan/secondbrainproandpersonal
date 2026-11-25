@@ -9,3 +9,7 @@ User approved the substance and requested a recap and next steps only. [Revised 
 ## Complete combined draft
 
 User approved the concise recap and requested all of Ryan's supplied response be added. [Complete combined unsent draft](../outputs/2026-11-25-boyan-complete-followup-draft.md) retains the recap/recommendation/debrief asks, then includes the full supplied technical substance with headings and paragraph spacing. Ryan's separate greeting and sign-off are integrated into Vinnie's email. No email, attachments or calendar action performed.
+
+## Gmail draft created at user request
+
+Updated existing reply draft, verified full approved formatted text, all current recipients including Richard, reply context and DRAFT status. No send. Attachments pending. See sources/email/2026-11-25-boyan-gmail-draft-receipt.json.

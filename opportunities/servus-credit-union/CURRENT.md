@@ -1,5 +1,9 @@
 # Servus Credit Union — workspace context
 
+## November 25, 2026 — Gmail reply-all draft verified
+
+At user request, updated existing Gmail draft r1030564931405803645 in thread 1a18520d16844a39 with the complete approved recap and Ryan technical response. To Boyan; cc Ryan, Cuong, Yichuan, Gary, Quamran and Richard, matching current participants. Reply headers point to Gary's security-question message. Full HTML body, DRAFT status and thread verified by read-back. No send. Deck and recording files remain unattached. [Receipt](sources/email/2026-11-25-boyan-gmail-draft-receipt.json) · [Saved HTML](outputs/2026-11-25-boyan-gmail-draft.html).
+
 ## November 25, 2026 — complete combined Boyan follow-up
 
 User approved the concise recap and requested Ryan's complete technical response be incorporated. [Latest unsent combined draft](outputs/2026-11-25-boyan-complete-followup-draft.md) includes the recap, Friday recommendation question, debrief proposal and full supplied technical substance. No source send, attachments or meeting booking performed; no buyer acceptance inferred.
