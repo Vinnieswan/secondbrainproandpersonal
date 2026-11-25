@@ -1,5 +1,9 @@
 # Servus Credit Union — workspace context
 
+## November 25, 2026 — before sharing the Treasury deck
+
+[Cost-basis reconciliation and council gates](updates/2026-11-25-cost-basis-and-council-gates.md). On the Nov 24 call, $700–$800 at 2¢/page implied 35K–40K first-year pages, versus the wider internal 390K/$7.8K usage model. Verify the presented deck, both scopes and written $25K deployment terms before sharing. The ~798K-page crossover uses the eight-file median and disappears under the same sample's aggregate per-page rate. Boyan's recommendation is conditional, Friday may lead to Purchasing or more assessment, and Dec 23 is a seller proposal. The buyer draft remains unsent and omits pricing.
+
 ## November 24, 2026 — Boyan discovery priorities
 
 Vinnie explicitly states that Reducto’s vendor-of-choice status and whether Boyan/Cuong will recommend Reducto on Friday are unknown. [Saved questions and visible task record](outputs/2026-11-24-boyan-discovery-priorities.md) prioritize the recommendation, exact committee decision, final decision/spend authority, remaining technical/security acceptance, buy-versus-build rationale and urgency, procurement/legal/onboarding path, and a booked post-Friday checkpoint. Paper-process steps are proposed discovery, not established Servus requirements. No new buyer commitment or source-system change. Latest GitHub context was read; local execution/sync remained unavailable because the executor rejected the symlinked writable root.
