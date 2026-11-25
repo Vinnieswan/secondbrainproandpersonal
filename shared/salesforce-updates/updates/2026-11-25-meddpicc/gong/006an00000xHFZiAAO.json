@@ -1,0 +1,274 @@
+{
+  "taskId": "986ded0e-432a-4177-b50e-3a53f2185d55",
+  "status": "completed",
+  "statusMessage": "Done: the answer is in result.",
+  "createdAt": "2026-11-25T19:01:26.732509+00:00",
+  "lastUpdatedAt": "2026-11-25T19:02:28.795309+00:00",
+  "ttlMs": 3600000,
+  "pollIntervalMs": 10000,
+  "result": {
+    "answer": "**MEDDPICC Qualification for GW Inc - Land (Q4 2026 through November 25)**\n\n**Metrics**\n*   **Seller Claim (9-Nov-2026):** Reducto achieved perfect data extraction consistency across all five runs for identifying Co-Managers and specific signers without duplication. The system successfully resolved extraction issues for notaries and specific parties, achieving a five out of five success rate in test cases. Specific fixes include Co-Managers of K2 (Kushner and Rappaport) now coming back as Co-Managers in every run (previously 0 of 5), notaries always included with a `role_in_document` tag (5 of 5 success on two files), \"the certain Mortgage\" as a party and European American Bank fixed (5 of 5 success), and Harold G. Weidman now showing up as a signer in every run.\n\n**Economic Buyer**\n*   **Customer Statement (Aram Mog, 30-Sep-2026):** Aram Mog is evaluating Reducto's business feasibility against alternatives like Opus. His primary concerns are high pricing that is not economically viable for their volume, and quality issues related to missing information during document extraction. He indicated a pressing need to process 1,000,000 pages in the next few days. He mentioned using Reducto through self-serve for about 20,000 credits but at current economics, it doesn't make sense for their high-volume use case. He believes quality seems decent but cost is even more expensive than running Opus manually.\n\n**Decision Criteria/Process**\n*   **Customer Statement (Aram Mog, 30-Sep-2026):** The customer is evaluating Reducto against alternatives like Opus and Extend AI to see if it is an economically feasible, long-term solution. The evaluation process uses a fixed test set from New York to benchmark and compare new vendors. The immediate priority is to improve data extraction quality and schema optimization before committing to processing 1,000,000 pages. Volume discounts will require committing to an annual subscription based on projected usage. They want to start with low-hanging fruit and once easy stuff is buffed out, then run the 1,000,000 pages.\n\n**Paper Process**\n*   **Unknown:** No information found regarding the paper or contracting process.\n\n**Pain**\n*   **Customer Statement (9-Nov-2026, implied from feedback addressed by seller):** The client experienced data extraction inaccuracies, specifically with the model failing to identify Co-Managers and inconsistent handling of notaries across documents. They also encountered issues with document components being incorrectly classified as parties and missed critical signer information on specific tax forms. Additionally, they faced ambiguity regarding how to process the Master Deed book/page when it was cited alongside the By-Laws.\n\n**Champion**\n*   **Unknown:** No information found regarding a champion.\n\n**Competition**\n*   **Customer Statement (Aram Mog, 30-Sep-2026):** The customer is evaluating off-the-shelf frontier models. Opus seems to be cheaper per page than Reducto. They have also tried other PDF companies like Extend AI. They are considering fine-tuning their own model if forced to.",
+    "evidence": [
+      {
+        "evidenceSourceType": "email",
+        "snippetText": "Hi Guy,\n\nThanks you for your patience and feedback. We worked through each issue, and the short answer is that they came from the schema, not the model. Where the schema was ambiguous, the model picked a different reasonable answer from one run to the next. You don't need Deep Extract for this. Everything below runs on standard Extract.\n\nWhat we found and fixed:\n1. Co-Managers of K2 (1528599): the schema only gave ownership examples for relationships, and the Co-Manager titles only appear in the signature blocks. Kushner and Rappaport now come back as Co-Managers in every run (previously 0 of 5)..\n\n2. Notaries included in one file but not another (3499035 / 4437944): the schema never said whether notaries count as individuals. They are now always included, and each person gets a new role_in_document tag (signer, notary, witness, attorney, etc.) so you can filter people out yourselves. 5 of 5 on both files..\n\n3. \"the certain Mortgage\" as a party, and European American Bank on both sides (FT_3000005695700): we added rules that a party must be a person or organization, never a document, and that an entity can't be related to itself. 5 of 5..\n\n4. Harold G. Weidman missing as a signer (2012032701127001): he signs the NYC transfer-tax affidavit, not the deed itself. Signatures are now in two lists: signature_blocks for the main document and its riders, and a new affidavit_signature_blocks for attached affidavits and tax forms. Harold shows up in every run, and no one is listed twice in the same list. If you prefer one list, just combine the two..\n\n5. Master Deed book/page (1528599): the document cites \"Master Deed and By-Laws ... Book 8667 page 750\" together. In some runs the book/page is attached to that combined entry instead of a separate Master Deed entry. We'd like your feedback on how you want this case handled..\n\nOne thing a schema can't fully fix: names that only appear in handwriting (for example the \"Record and Return To\" box on the FT file) can come back misspelled, because the handwriting itself is hard to read. We'd suggest checking handwritten-only names against the typed parties.\n\nAttached are the revised schema, the system prompt, a line-by-line diff from your original schema, and the test results. Let us know how it does on your wider set of documents.\n\nAram and Guy, are you open to chatting further about the results and how Reducto could support your document processing initiatives specifically as it pertains",
+        "emailId": "mnuh8p3ujbbu0cpp8hna30qve4sryzf",
+        "emailSubject": "Re: Data Extraction Schema",
+        "emailDateTime": "9-Nov-2026 18:43",
+        "emailFrom": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "emailTo": [
+          {
+            "personName": "Aram Moghaddassi",
+            "personCompanyName": "Gw 2",
+            "personEmail": "aram@gw.inc",
+            "affiliation": "NON_COMPANY"
+          },
+          {
+            "personName": "Guy Burstein",
+            "personCompanyName": "Gw 2",
+            "personEmail": "guy@gw.inc",
+            "affiliation": "NON_COMPANY"
+          }
+        ],
+        "accounts": [
+          {
+            "gongAccountId": "6866921306516609089",
+            "accountName": "Gw 2"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "we've been using you guys. Oh, that's good. Yeah, I was using you guys through the self serve and went… through about, I guess like 20,000 credits Ish. And I… think we have like basically quite a high volume use case that we want to run through. But at the current economics, it doesn't really make sense for us. We just wanted to see what the best practices are, how you guys handle this stuff for context. We're a New York based real estate technology company doing a lot of processing around mortgages, deeds, our customers look like real estate brokers and investment firms.",
+        "callId": "6897834012275712932",
+        "callTitle": "GW inc + Reducto",
+        "callDateTime": "30-Sep-2026 22:30",
+        "speaker": {
+          "personName": "Aram Mog",
+          "personCompanyName": "Gw 2",
+          "personEmail": "aram@gw.inc",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "6866921306516609089",
+            "accountName": "Gw 2"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Yeah, I think it's just like a… I think we've got decent quality Guy will know more details about like the specific killing roads. But my rough read is like quality seems decent. But the cost is like, I think even more expensive than like running opus manually through when we're doing like extraction mode. So I think, yeah, we're just trying to square like if we want to do a high volume use case, like what is the economic way to do?",
+        "callId": "6897834012275712932",
+        "callTitle": "GW inc + Reducto",
+        "callDateTime": "30-Sep-2026 22:30",
+        "speaker": {
+          "personName": "Aram Mog",
+          "personCompanyName": "Gw 2",
+          "personEmail": "aram@gw.inc",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "6866921306516609089",
+            "accountName": "Gw 2"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "To do is, you know, we have long mortgages and various things like that. And we're trying to extract, you know, entities out of there, signing for entities, things like that. We've found it's generally speaking, we're getting it's not like giving us incorrect information for the most part, but",
+        "callId": "6897834012275712932",
+        "callTitle": "GW inc + Reducto",
+        "callDateTime": "30-Sep-2026 22:30",
+        "speaker": {
+          "personName": "Guy Burstein",
+          "personCompanyName": "Gw 2",
+          "personEmail": "guy@gw.inc",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "6866921306516609089",
+            "accountName": "Gw 2"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "With them, we're evaluating, I think like off the shelf frontier models, like I mentioned, opus actually seems to be cheaper per page than reducto extract. At the moment. We've tried other PDF companies like extend, AI… we, if forced to, we'll fine tune our own model. I hope it doesn't come to that, but yeah, we're kind of like we have a very, just direct problem right now which is like, how do we get through about a 1,000,000 pages worth of stuff on, yeah… a 1,000,000 pages in like the next few days is kind of our like pressing issue. And so, we're just like scraping for anything that's going to get us there.",
+        "callId": "6897834012275712932",
+        "callTitle": "GW inc + Reducto",
+        "callDateTime": "30-Sep-2026 22:30",
+        "speaker": {
+          "personName": "Aram Mog",
+          "personCompanyName": "Gw 2",
+          "personEmail": "aram@gw.inc",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "6866921306516609089",
+            "accountName": "Gw 2"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "HW. Inc.",
+        "callId": "6897834012275712932",
+        "callTitle": "GW inc + Reducto",
+        "callDateTime": "30-Sep-2026 22:30",
+        "speaker": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "6866921306516609089",
+            "accountName": "Gw 2"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Yeah, I think it's just like a… I think we've got decent quality Guy will know more details about like the specific killing roads. But my rough read is like quality seems decent. But the cost is like, I think even more expensive than like running opus manually through when we're doing like extraction mode. So I think, yeah, we're just trying to square like if we want to do a high volume use case, like what is the economic way to do?",
+        "callId": "6897834012275712932",
+        "callTitle": "GW inc + Reducto",
+        "callDateTime": "30-Sep-2026 22:30",
+        "speaker": {
+          "personName": "Aram Mog",
+          "personCompanyName": "Gw 2",
+          "personEmail": "aram@gw.inc",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "6866921306516609089",
+            "accountName": "Gw 2"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "With them, we're evaluating, I think like off the shelf frontier models, like I mentioned, opus actually seems to be cheaper per page than reducto extract. At the moment. We've tried other PDF companies like extend, AI… we, if forced to, we'll fine tune our own model. I hope it doesn't come to that, but yeah, we're kind of like we have a very, just direct problem right now which is like, how do we get through about a 1,000,000 pages worth of stuff on, yeah… a 1,000,000 pages in like the next few days is kind of our like pressing issue. And so, we're just like scraping for anything that's going to get us there.",
+        "callId": "6897834012275712932",
+        "callTitle": "GW inc + Reducto",
+        "callDateTime": "30-Sep-2026 22:30",
+        "speaker": {
+          "personName": "Aram Mog",
+          "personCompanyName": "Gw 2",
+          "personEmail": "aram@gw.inc",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "6866921306516609089",
+            "accountName": "Gw 2"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "On it. Yeah, we have like, I mean, just how real estate works. It's you know, we pick like one geography in our case, New York that we kind of have like very good data coverage on. And, you know, when we're evaluating new, like data vendors, for example, that's just, we have like a fixed test set that, we put everything through. So, this 1,000,000 would just be from like, that specific geography just like get a baseline.",
+        "callId": "6897834012275712932",
+        "callTitle": "GW inc + Reducto",
+        "callDateTime": "30-Sep-2026 22:30",
+        "speaker": {
+          "personName": "Aram Mog",
+          "personCompanyName": "Gw 2",
+          "personEmail": "aram@gw.inc",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "6866921306516609089",
+            "accountName": "Gw 2"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Yeah. Maybe that's already like let's start with like low hanging fruit and then exactly, you know, well, once like the easy stuff is buffed out, then we'll want to run the 1,000,000 and.",
+        "callId": "6897834012275712932",
+        "callTitle": "GW inc + Reducto",
+        "callDateTime": "30-Sep-2026 22:30",
+        "speaker": {
+          "personName": "Aram Mog",
+          "personCompanyName": "Gw 2",
+          "personEmail": "aram@gw.inc",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "6866921306516609089",
+            "accountName": "Gw 2"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "email",
+        "snippetText": "Hi Guy,\n\nThanks you for your patience and feedback. We worked through each issue, and the short answer is that they came from the schema, not the model. Where the schema was ambiguous, the model picked a different reasonable answer from one run to the next. You don't need Deep Extract for this. Everything below runs on standard Extract.\n\nWhat we found and fixed:\n1. Co-Managers of K2 (1528599): the schema only gave ownership examples for relationships, and the Co-Manager titles only appear in the signature blocks. Kushner and Rappaport now come back as Co-Managers in every run (previously 0 of 5)..\n\n2. Notaries included in one file but not another (3499035 / 4437944): the schema never said whether notaries count as individuals. They are now always included, and each person gets a new role_in_document tag (signer, notary, witness, attorney, etc.) so you can filter people out yourselves. 5 of 5 on both files..\n\n3. \"the certain Mortgage\" as a party, and European American Bank on both sides (FT_3000005695700): we added rules that a party must be a person or organization, never a document, and that an entity can't be related to itself. 5 of 5..\n\n4. Harold G. Weidman missing as a signer (2012032701127001): he signs the NYC transfer-tax affidavit, not the deed itself. Signatures are now in two lists: signature_blocks for the main document and its riders, and a new affidavit_signature_blocks for attached affidavits and tax forms. Harold shows up in every run, and no one is listed twice in the same list. If you prefer one list, just combine the two..\n\n5. Master Deed book/page (1528599): the document cites \"Master Deed and By-Laws ... Book 8667 page 750\" together. In some runs the book/page is attached to that combined entry instead of a separate Master Deed entry. We'd like your feedback on how you want this case handled..\n\nOne thing a schema can't fully fix: names that only appear in handwriting (for example the \"Record and Return To\" box on the FT file) can come back misspelled, because the handwriting itself is hard to read. We'd suggest checking handwritten-only names against the typed parties.\n\nAttached are the revised schema, the system prompt, a line-by-line diff from your original schema, and the test results. Let us know how it does on your wider set of documents.\n\nAram and Guy, are you open to chatting further about the results and how Reducto could support your document processing initiatives specifically as it pertains",
+        "emailId": "mnuh8p3ujbbu0cpp8hna30qve4sryzf",
+        "emailSubject": "Re: Data Extraction Schema",
+        "emailDateTime": "9-Nov-2026 18:43",
+        "emailFrom": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "emailTo": [
+          {
+            "personName": "Aram Moghaddassi",
+            "personCompanyName": "Gw 2",
+            "personEmail": "aram@gw.inc",
+            "affiliation": "NON_COMPANY"
+          },
+          {
+            "personName": "Guy Burstein",
+            "personCompanyName": "Gw 2",
+            "personEmail": "guy@gw.inc",
+            "affiliation": "NON_COMPANY"
+          }
+        ],
+        "accounts": [
+          {
+            "gongAccountId": "6866921306516609089",
+            "accountName": "Gw 2"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "With them, we're evaluating, I think like off the shelf frontier models, like I mentioned, opus actually seems to be cheaper per page than reducto extract. At the moment. We've tried other PDF companies like extend, AI… we, if forced to, we'll fine tune our own model. I hope it doesn't come to that, but yeah, we're kind of like we have a very, just direct problem right now which is like, how do we get through about a 1,000,000 pages worth of stuff on, yeah… a 1,000,000 pages in like the next few days is kind of our like pressing issue. And so, we're just like scraping for anything that's going to get us there.",
+        "callId": "6897834012275712932",
+        "callTitle": "GW inc + Reducto",
+        "callDateTime": "30-Sep-2026 22:30",
+        "speaker": {
+          "personName": "Aram Mog",
+          "personCompanyName": "Gw 2",
+          "personEmail": "aram@gw.inc",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "6866921306516609089",
+            "accountName": "Gw 2"
+          }
+        ]
+      }
+    ]
+  },
+  "requestId": "1zs8bkj8qsl38wb68pa"
+}

@@ -1,0 +1,811 @@
+{
+  "taskId": "70e94b87-13d4-4cfe-ba35-180ab4525e26",
+  "status": "completed",
+  "statusMessage": "Done: the answer is in result.",
+  "createdAt": "2026-11-25T19:01:18.543609+00:00",
+  "lastUpdatedAt": "2026-11-25T19:02:34.071109+00:00",
+  "ttlMs": 3600000,
+  "pollIntervalMs": 10000,
+  "result": {
+    "answer": "**MEDDPICC Qualification for Sensiba (Q4 2026 through Nov 25, 2026)**\n\n**Metrics**\n*   **Customer Statement (9-Oct-2026):** Sensiba estimates processing 500,000 pages per month, which would equate to approximately $10,000 monthly with Reducto's pricing model.\n*   **Seller Claim (12-Oct-2026):** Reducto's Deep Extract achieved 99.6% precision and recall on 225 complex documents in the micro1 LongExtractionBench. Harvey integrated Reducto and reached full production in about six weeks. Reducto has processed over 6 billion documents in the last two years. Pricing is 1 cent per page for parsing and 2 cents per page for extraction.\n\n**Economic Buyer**\n*   **Customer Statement (9-Oct-2026):** The Chief Product Officer (CPO) of Sensiba, James (based in Australia), is the decision-maker for platform integration and development. Their priority is to offload heavy document processing to Reducto, allowing their team to focus on core platform development. They envision Reducto as a backend processor and API partner for audits, GRC, and work paper processing.\n\n**Decision Criteria/Process**\n*   **Customer Statement (9-Oct-2026):** Izaika is coordinating the process and needs to consult with the CPO, James, who holds the final decision-making authority.\n*   **Seller Claim (12-Oct-2026):** Key criteria include Reducto's ability to serve as an API-driven processor to offload document processing. Sensiba is seeking a more efficient solution than their current LLM-and-token approach for accounting, audits, and GRC. Evaluation will involve a technical integration architecture session and benchmarking with representative documents.\n\n**Paper Process**\n*   **Unknown:** No formal procurement or paper process has been discussed. The decision relies on internal alignment and approval from the CPO.\n\n**Pain**\n*   **Customer Statement (9-Oct-2026):** Sensiba faces significant engineering effort and \"heavy lifting\" to maintain internal document-processing pipelines, potentially incurring high token usage or using inefficient AI/vision extraction methods. They struggle with accurate data extraction from diverse and complex financial documents (tax returns, financial statements, valuations, evidence documents, screenshots) that contain tables, figures, and noise. They need to offload this document processing burden to focus on core platform capabilities and enhance their engagement platform for audits, GRC, and accounting processes.\n\n**Champion**\n*   **Customer Statement (9-Oct-2026):** Igor (Izaika) is acting as an internal champion, expressing strong interest in the platform and describing it as \"cool\" for Sensiba's needs.\n*   **Seller Claim (12-Oct-2026):** His influence is supportive but limited as he is not on the product side and lacks final decision-making authority. His commitment is demonstrated by facilitating communication, sharing Reducto's architecture and API details, and connecting with James, the CPO.\n\n**Competition**\n*   **Customer Statement (9-Oct-2026):** No specific competitor products were named. Sensiba is currently building its own internal platform for data extraction and document processing, utilizing LLMs for this purpose.",
+    "evidence": [
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "So let's kind of discuss a few examples here. One thing I want you to take away from this like this is never a situation where you're going to have to retrain or reconfigure or retool your existing pipelines. It does not matter if the document type looks different, we are able to allow our customers to create one pipeline for one document type or one set of documents if you will. So as you can see here, like I'll give you an example like po's quotes and order confirmations, right? What we're effectively looking at here is just a bunch of tables, right? With a lot of like noise in the tables, and we don't actually care about any of this, right? So some of them have gridlines, some of them don't right? Our platform is intelligent enough to recognize like these are po's orders and confirmation. So what we're looking at today is simply a visual representation of our API endpoints. And this right now we're looking at parse and parsing is really critical because to get good extraction, you need to have good parsed outputs. So historically, what we have always done is decompose the entire document and for, to understand if it's like a key value? Is it a text? Is a title? Is it a merged table? Is there a table here, figure, etc? And historically all of these regions on this document would have been orchestrated to a dedicated vision language model for that type of region. So there was a table model, there was a text. There was a figure model. Now more recently after taking the outputs and processing north of 6,000,000,000 documents, you know, the last two years, we've created a singular model called R, one that's faster, significantly more accurate and much cheaper as a result. So that allows us to continuously train the model in a much seamless manner. So I'll just kind of show you some examples here, right there's figures. There's key values there's tables here. And despite not having like any grid lines, we can keep the semantic context… intact. Now, you talked about extraction, right? Extraction is done through schemas, right? So schemas are either, you know, pre built, you can create one using natural language, right or without a schema in place. The pipeline's intelligent enough to infer the values that would need to be extracted for this type of document. And of course, over time will help, you know, create the schemas to get the outputs you need. So we essentially went from a parsed output with everything on the document and been able to remove all the noise. And as you could see, this particular schema is trying to see document type, number, job, name, account number and be able to take all the values here, right? And just remove everything here. So when you think about like, you know, accounting documents that are going to be coming into your pipeline, it's really important to understand like, hey, am I getting the good parsed outputs? And then secondly, are my schemas built to be able to support a variety of document types? And what I mean by that is that, you know, many customers will look at schemas as a very static thing. And yes, this is a static schema, but it can't be overfitted so that it doesn't support a unique format for example or something comes in the pipeline that looks different from, you know, the seven other ones you saw prior. And this is why treating this like a human, the way would read, it is, really important when you think about, you know, a document ingestion platform, Igor, thoughts questions on your end, pretty cool to be.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "So we charge per page. So it's one cent per page to parse and two cents to extract. And of course, right, the larger the volume of documents you intend to process on a monthly basis, the lower the cost tends to be. Yeah, I guess I don't expect you to know the answer off the top of your head, But do you have a general range of the number of pages document? Yeah, I mean.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Can try to see if I can get that information to at least understand. But, yeah, Yeah, I mean, let's say 500,000 a month? Yeah.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Two, one cent to parse two cents for extraction, right?",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "email",
+        "snippetText": "Hi Igor,\nThanks for the conversation on Friday. As requested, here’s a brief overview you can share with James.\nThe opportunity we discussed is to use Reducto as the document-processing backend within Sensiba’s engagement platform, so your team can focus on audit workflows, GRC, and analytics while we handle document parsing and extraction.\nHow it would fit:\nSensiba’s document intake → Reducto’s parsing/extraction APIs → structured JSON returned to your platform → your existing analytics and audit workflows.\nOur Parse API converts documents into structured content while preserving tables, layout, and context. Our Extract API pulls the fields your team needs using defined schemas and returns structured JSON with confidence scores. This is relevant to the tax returns, financial statements, valuations, evidence documents, and screenshots you mentioned.\nFor Sensiba, the potential value is reducing the engineering effort required to maintain document-processing pipelines, improving the inputs to your downstream AI workflows, and reducing the need for general-purpose models to handle the full document-processing workload. We can assess those benefits against your current approach using representative documents.\nFor additional technical and customer context, here are two resources for you and James:\nmicro1’s LongExtractionBench — a benchmark of structured extraction from long, table-heavy documents. Reducto Deep Extract completed all 225 documents with 99.6% precision and recall on this benchmark.How Harvey Turned OCR Quality Into Customer Confidence with Reducto — how Harvey integrated Reducto into its platform to improve OCR quality on complex documents, reaching full production in roughly six weeks.Once you’ve connected with James, would it make sense to arrange a technical session with him and the product team? We can walk through the integration architecture, review sample inputs and outputs, and identify a focused workflow to evaluate.\nBest,\nVinnie",
+        "emailId": "4pmudpaj31uto4ilkwrrd3wlib3knol",
+        "emailSubject": "Sensiba + Reducto ",
+        "emailDateTime": "12-Oct-2026 15:56",
+        "emailFrom": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "emailTo": [
+          {
+            "personCompanyName": "Sensiba",
+            "personEmail": "izaika@sensiba.com",
+            "affiliation": "NON_COMPANY"
+          }
+        ],
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "No. Again, I mean, like I'm not on the product side For the product side conversation, we might need to bring in another team and they're actively developing redeveloping our platform for, you know, C and a bunch of other things. So the conversation about Reducto is ability for us to, if I understand correctly, right? You guys are dealing with a document intake cleanup, you know, and extraction, Yes. And… I know we're doing a lot of, a lot of data extraction into document and we might doing it to our own. You know, I mean you can easily create all these flow segments, you know, extraction points, but, what you guys would, the selling point of the selling point? The conversation starter was the fact that you have a back end license that instead of using a front end solution, we can partner with you guys potentially and use your platform to take the, you know, the heavy load of what we need. So our platform focus on our core and you guys can take care of what you do best, you know, and that synergy. And, that partnership where we basically use you guys as a process, you know, a processor side and APIs and connect That's what prompted me, to discuss? Yeah.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Well, that's why I need to have a conversation, with the product team and bring them on board. And, you know, because they're in a different part than Australia? Yeah. So I need to see, I'll ping our product lead CPO, chief product officer, and see if we, I mean, again, if you guys are a client, then this should be a great conversation.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Can try to see if I can get that information to at least understand. But, yeah, Yeah, I mean, let's say 500,000 a month? Yeah.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "ping, you know, they're in Australia, so they're in different time zones, But I'll ping him and I'll see if he's going to be interested of continuing the conversation because I think this is A really interesting way to offload a lot of things that's going on in the platform, But he is still, he is the product officer. He's the one that makes a decision on how they integrate and how they build. But this is a cool platform for us especially in what we're trying to do.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "It's just an engagement platform for the organization. So it has a lot of analytics. It has a lot of, I mean AI is at the center of it, of course, but it processes work papers. It works on concepts. Again. I mean, it's a force multiplier tool with a huge amount of innovation for the accounting industry.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "GRC work everything.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "what we're building The automation and ability for us to force multiply, ability to do audits and process and spot. And, yeah, so that's really cool. I think that's also really interesting. Okay, cool. So I'll",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "No. Again, I mean, like I'm not on the product side For the product side conversation, we might need to bring in another team and they're actively developing redeveloping our platform for, you know, C and a bunch of other things. So the conversation about Reducto is ability for us to, if I understand correctly, right? You guys are dealing with a document intake cleanup, you know, and extraction, Yes. And… I know we're doing a lot of, a lot of data extraction into document and we might doing it to our own. You know, I mean you can easily create all these flow segments, you know, extraction points, but, what you guys would, the selling point of the selling point? The conversation starter was the fact that you have a back end license that instead of using a front end solution, we can partner with you guys potentially and use your platform to take the, you know, the heavy load of what we need. So our platform focus on our core and you guys can take care of what you do best, you know, and that synergy. And, that partnership where we basically use you guys as a process, you know, a processor side and APIs and connect That's what prompted me, to discuss? Yeah.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Well, that's why I need to have a conversation, with the product team and bring them on board. And, you know, because they're in a different part than Australia? Yeah. So I need to see, I'll ping our product lead CPO, chief product officer, and see if we, I mean, again, if you guys are a client, then this should be a great conversation.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "It's internal, it's in development. It's in production on different side of the company. But yeah, let me again, I mean, like I need to better understand, I need to sync up with James and see what he's doing on this. But this is very good information. You know, Vinny, if you can send me Again, don't send me a presentation, but send me an overview.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "ping, you know, they're in Australia, so they're in different time zones, But I'll ping him and I'll see if he's going to be interested of continuing the conversation because I think this is A really interesting way to offload a lot of things that's going on in the platform, But he is still, he is the product officer. He's the one that makes a decision on how they integrate and how they build. But this is a cool platform for us especially in what we're trying to do.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "It's just an engagement platform for the organization. So it has a lot of analytics. It has a lot of, I mean AI is at the center of it, of course, but it processes work papers. It works on concepts. Again. I mean, it's a force multiplier tool with a huge amount of innovation for the accounting industry.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "GRC work everything.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Mostly the architecture and the API information and the value.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "email",
+        "snippetText": "Hi Igor,\nThanks for the conversation on Friday. As requested, here’s a brief overview you can share with James.\nThe opportunity we discussed is to use Reducto as the document-processing backend within Sensiba’s engagement platform, so your team can focus on audit workflows, GRC, and analytics while we handle document parsing and extraction.\nHow it would fit:\nSensiba’s document intake → Reducto’s parsing/extraction APIs → structured JSON returned to your platform → your existing analytics and audit workflows.\nOur Parse API converts documents into structured content while preserving tables, layout, and context. Our Extract API pulls the fields your team needs using defined schemas and returns structured JSON with confidence scores. This is relevant to the tax returns, financial statements, valuations, evidence documents, and screenshots you mentioned.\nFor Sensiba, the potential value is reducing the engineering effort required to maintain document-processing pipelines, improving the inputs to your downstream AI workflows, and reducing the need for general-purpose models to handle the full document-processing workload. We can assess those benefits against your current approach using representative documents.\nFor additional technical and customer context, here are two resources for you and James:\nmicro1’s LongExtractionBench — a benchmark of structured extraction from long, table-heavy documents. Reducto Deep Extract completed all 225 documents with 99.6% precision and recall on this benchmark.How Harvey Turned OCR Quality Into Customer Confidence with Reducto — how Harvey integrated Reducto into its platform to improve OCR quality on complex documents, reaching full production in roughly six weeks.Once you’ve connected with James, would it make sense to arrange a technical session with him and the product team? We can walk through the integration architecture, review sample inputs and outputs, and identify a focused workflow to evaluate.\nBest,\nVinnie",
+        "emailId": "4pmudpaj31uto4ilkwrrd3wlib3knol",
+        "emailSubject": "Sensiba + Reducto ",
+        "emailDateTime": "12-Oct-2026 15:56",
+        "emailFrom": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "emailTo": [
+          {
+            "personCompanyName": "Sensiba",
+            "personEmail": "izaika@sensiba.com",
+            "affiliation": "NON_COMPANY"
+          }
+        ],
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Well, that's why I need to have a conversation, with the product team and bring them on board. And, you know, because they're in a different part than Australia? Yeah. So I need to see, I'll ping our product lead CPO, chief product officer, and see if we, I mean, again, if you guys are a client, then this should be a great conversation.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "It's internal, it's in development. It's in production on different side of the company. But yeah, let me again, I mean, like I need to better understand, I need to sync up with James and see what he's doing on this. But this is very good information. You know, Vinny, if you can send me Again, don't send me a presentation, but send me an overview.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "ping, you know, they're in Australia, so they're in different time zones, But I'll ping him and I'll see if he's going to be interested of continuing the conversation because I think this is A really interesting way to offload a lot of things that's going on in the platform, But he is still, he is the product officer. He's the one that makes a decision on how they integrate and how they build. But this is a cool platform for us especially in what we're trying to do.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Mostly the architecture and the API information and the value.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "No. Again, I mean, like I'm not on the product side For the product side conversation, we might need to bring in another team and they're actively developing redeveloping our platform for, you know, C and a bunch of other things. So the conversation about Reducto is ability for us to, if I understand correctly, right? You guys are dealing with a document intake cleanup, you know, and extraction, Yes. And… I know we're doing a lot of, a lot of data extraction into document and we might doing it to our own. You know, I mean you can easily create all these flow segments, you know, extraction points, but, what you guys would, the selling point of the selling point? The conversation starter was the fact that you have a back end license that instead of using a front end solution, we can partner with you guys potentially and use your platform to take the, you know, the heavy load of what we need. So our platform focus on our core and you guys can take care of what you do best, you know, and that synergy. And, that partnership where we basically use you guys as a process, you know, a processor side and APIs and connect That's what prompted me, to discuss? Yeah.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "We have a variety of data we need to analyze it. We need to extract them. And again, right now, we're doing it all on the platform, right? That we're building, But I don't know yet what's doing the heavy lifting because, this could be heavy lifting used by, you know, by AI, by tokens, by, you know, essentially a vision that's running in it or, and we could be burning a lot of, you know, a lot of token in that or you guys can do it better more efficient and more effective. And, you just become a better focused lens, Exactly Give us exactly what we need.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "I mean, the extraction of data, Right? Ability for us. This is financial data, tax returns, you know, because we deal with that evidence documents, Right? Samples of screenshots, you know, tax returns, financial statements, you know, valuations, Yeah, absolutely. Yeah.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "So, this is just the visual formatting. Yeah, right. And this is ultimately the Json output that your, our apis would be able to send to your platform downstream. And as you could see here, like we give you a parse, confidence score, an extraction confidence score. And this is actually a unique example here. I, this is an investor presentation and I'm sure you probably see figures but, for example, right? Like this is, really cool that I love to show. There's a lot of figures on this with a ton of noise. But as you could see here, where was this… here? It is able to extract, right? All of the data points on this figure and put it in a table format, right of the service portfolio mix. Yeah, right. And here, for example, right? It's able to do that with this. And here, sorry, this bounding box is a bit off, right? Over here. It takes this bar graph and showcases like what the revenue was across, you know, different providers in the industry. And this is where an LLM might mix it up, right? It will just read this from left to right and not keep this in a tabulated format because this is what you need. Ultimately, right? You need this to be in a structured format to support those LLM outputs. Yeah, Igor thoughts, questions on your end.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "It's just an engagement platform for the organization. So it has a lot of analytics. It has a lot of, I mean AI is at the center of it, of course, but it processes work papers. It works on concepts. Again. I mean, it's a force multiplier tool with a huge amount of innovation for the accounting industry.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "what we're building The automation and ability for us to force multiply, ability to do audits and process and spot. And, yeah, so that's really cool. I think that's also really interesting. Okay, cool. So I'll",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "email",
+        "snippetText": "Hi Igor,\nThanks for the conversation on Friday. As requested, here’s a brief overview you can share with James.\nThe opportunity we discussed is to use Reducto as the document-processing backend within Sensiba’s engagement platform, so your team can focus on audit workflows, GRC, and analytics while we handle document parsing and extraction.\nHow it would fit:\nSensiba’s document intake → Reducto’s parsing/extraction APIs → structured JSON returned to your platform → your existing analytics and audit workflows.\nOur Parse API converts documents into structured content while preserving tables, layout, and context. Our Extract API pulls the fields your team needs using defined schemas and returns structured JSON with confidence scores. This is relevant to the tax returns, financial statements, valuations, evidence documents, and screenshots you mentioned.\nFor Sensiba, the potential value is reducing the engineering effort required to maintain document-processing pipelines, improving the inputs to your downstream AI workflows, and reducing the need for general-purpose models to handle the full document-processing workload. We can assess those benefits against your current approach using representative documents.\nFor additional technical and customer context, here are two resources for you and James:\nmicro1’s LongExtractionBench — a benchmark of structured extraction from long, table-heavy documents. Reducto Deep Extract completed all 225 documents with 99.6% precision and recall on this benchmark.How Harvey Turned OCR Quality Into Customer Confidence with Reducto — how Harvey integrated Reducto into its platform to improve OCR quality on complex documents, reaching full production in roughly six weeks.Once you’ve connected with James, would it make sense to arrange a technical session with him and the product team? We can walk through the integration architecture, review sample inputs and outputs, and identify a focused workflow to evaluate.\nBest,\nVinnie",
+        "emailId": "4pmudpaj31uto4ilkwrrd3wlib3knol",
+        "emailSubject": "Sensiba + Reducto ",
+        "emailDateTime": "12-Oct-2026 15:56",
+        "emailFrom": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "emailTo": [
+          {
+            "personCompanyName": "Sensiba",
+            "personEmail": "izaika@sensiba.com",
+            "affiliation": "NON_COMPANY"
+          }
+        ],
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "No. Again, I mean, like I'm not on the product side For the product side conversation, we might need to bring in another team and they're actively developing redeveloping our platform for, you know, C and a bunch of other things. So the conversation about Reducto is ability for us to, if I understand correctly, right? You guys are dealing with a document intake cleanup, you know, and extraction, Yes. And… I know we're doing a lot of, a lot of data extraction into document and we might doing it to our own. You know, I mean you can easily create all these flow segments, you know, extraction points, but, what you guys would, the selling point of the selling point? The conversation starter was the fact that you have a back end license that instead of using a front end solution, we can partner with you guys potentially and use your platform to take the, you know, the heavy load of what we need. So our platform focus on our core and you guys can take care of what you do best, you know, and that synergy. And, that partnership where we basically use you guys as a process, you know, a processor side and APIs and connect That's what prompted me, to discuss? Yeah.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Well, that's why I need to have a conversation, with the product team and bring them on board. And, you know, because they're in a different part than Australia? Yeah. So I need to see, I'll ping our product lead CPO, chief product officer, and see if we, I mean, again, if you guys are a client, then this should be a great conversation.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "It's internal, it's in development. It's in production on different side of the company. But yeah, let me again, I mean, like I need to better understand, I need to sync up with James and see what he's doing on this. But this is very good information. You know, Vinny, if you can send me Again, don't send me a presentation, but send me an overview.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "ping, you know, they're in Australia, so they're in different time zones, But I'll ping him and I'll see if he's going to be interested of continuing the conversation because I think this is A really interesting way to offload a lot of things that's going on in the platform, But he is still, he is the product officer. He's the one that makes a decision on how they integrate and how they build. But this is a cool platform for us especially in what we're trying to do.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "email",
+        "snippetText": "Hi Igor,\nThanks for the conversation on Friday. As requested, here’s a brief overview you can share with James.\nThe opportunity we discussed is to use Reducto as the document-processing backend within Sensiba’s engagement platform, so your team can focus on audit workflows, GRC, and analytics while we handle document parsing and extraction.\nHow it would fit:\nSensiba’s document intake → Reducto’s parsing/extraction APIs → structured JSON returned to your platform → your existing analytics and audit workflows.\nOur Parse API converts documents into structured content while preserving tables, layout, and context. Our Extract API pulls the fields your team needs using defined schemas and returns structured JSON with confidence scores. This is relevant to the tax returns, financial statements, valuations, evidence documents, and screenshots you mentioned.\nFor Sensiba, the potential value is reducing the engineering effort required to maintain document-processing pipelines, improving the inputs to your downstream AI workflows, and reducing the need for general-purpose models to handle the full document-processing workload. We can assess those benefits against your current approach using representative documents.\nFor additional technical and customer context, here are two resources for you and James:\nmicro1’s LongExtractionBench — a benchmark of structured extraction from long, table-heavy documents. Reducto Deep Extract completed all 225 documents with 99.6% precision and recall on this benchmark.How Harvey Turned OCR Quality Into Customer Confidence with Reducto — how Harvey integrated Reducto into its platform to improve OCR quality on complex documents, reaching full production in roughly six weeks.Once you’ve connected with James, would it make sense to arrange a technical session with him and the product team? We can walk through the integration architecture, review sample inputs and outputs, and identify a focused workflow to evaluate.\nBest,\nVinnie",
+        "emailId": "4pmudpaj31uto4ilkwrrd3wlib3knol",
+        "emailSubject": "Sensiba + Reducto ",
+        "emailDateTime": "12-Oct-2026 15:56",
+        "emailFrom": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "emailTo": [
+          {
+            "personCompanyName": "Sensiba",
+            "personEmail": "izaika@sensiba.com",
+            "affiliation": "NON_COMPANY"
+          }
+        ],
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Worries. I mean, we looked at like a Zoom ZRA, right Where they have the solution for recording the meeting. It's a pretty cool system actually And connects to Salesforce and a bunch of other things. Cool.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "No. Again, I mean, like I'm not on the product side For the product side conversation, we might need to bring in another team and they're actively developing redeveloping our platform for, you know, C and a bunch of other things. So the conversation about Reducto is ability for us to, if I understand correctly, right? You guys are dealing with a document intake cleanup, you know, and extraction, Yes. And… I know we're doing a lot of, a lot of data extraction into document and we might doing it to our own. You know, I mean you can easily create all these flow segments, you know, extraction points, but, what you guys would, the selling point of the selling point? The conversation starter was the fact that you have a back end license that instead of using a front end solution, we can partner with you guys potentially and use your platform to take the, you know, the heavy load of what we need. So our platform focus on our core and you guys can take care of what you do best, you know, and that synergy. And, that partnership where we basically use you guys as a process, you know, a processor side and APIs and connect That's what prompted me, to discuss? Yeah.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "We have a variety of data we need to analyze it. We need to extract them. And again, right now, we're doing it all on the platform, right? That we're building, But I don't know yet what's doing the heavy lifting because, this could be heavy lifting used by, you know, by AI, by tokens, by, you know, essentially a vision that's running in it or, and we could be burning a lot of, you know, a lot of token in that or you guys can do it better more efficient and more effective. And, you just become a better focused lens, Exactly Give us exactly what we need.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Okay. Yeah, I think so.",
+        "callId": "745889385915703744",
+        "callTitle": "Sensiba <> Reducto",
+        "callDateTime": "9-Oct-2026 18:00",
+        "speaker": {
+          "personName": "Izaika",
+          "personCompanyName": "Sensiba",
+          "personEmail": "izaika@sensiba.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "1806197503651596435",
+            "accountName": "Sensiba"
+          }
+        ]
+      }
+    ]
+  },
+  "requestId": "3h4uj7c57u3awndqmb"
+}

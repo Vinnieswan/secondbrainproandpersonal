@@ -30,3 +30,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.
 
 - [November 25 sent receipt and word-highlight retest plan](CURRENT.md#november-25-sent-follow-up-and-word-highlight-retest-plan).
+
+- [November 25 verified open-opportunity MEDDPICC refresh](updates/2026-11-25-open-medpicc-sfdc-refresh.md) — exact field changes, source evidence and read-back.

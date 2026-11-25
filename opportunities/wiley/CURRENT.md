@@ -65,3 +65,7 @@ The planner repeats a planning-season pause and estimates an update around Novem
 ## November 20, 2026 — Salesforce MEDPICC refresh verified
 
 Updated 1 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.
+
+## November 25, 2026 — open-opportunity MEDDPICC verified
+
+Updated 1 MEDDPICC narrative fields in Salesforce and verified them by read-back. [Field-level receipt and sources](updates/2026-11-25-open-medpicc-sfdc-refresh.md). Qualification gaps remain explicit; no new contract, buyer approval or technical acceptance is inferred.

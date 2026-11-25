@@ -35,3 +35,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.
 
 - November 21, 2026: [Living-context refresh](sources/refresh/2026-11-21.json) and [November 20 ParseJudge follow-up source](sources/email/2026-11-20-parsejudge-followup.md); verified Attio context updates, with buyer outcome and meeting still pending.
+
+- [November 25 verified open-opportunity MEDDPICC refresh](updates/2026-11-25-open-medpicc-sfdc-refresh.md) — exact field changes, source evidence and read-back.

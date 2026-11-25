@@ -98,3 +98,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 24 internal stack clarification](transcripts/codex/01a20e9c-6add-7d11-ba4c-4735e7048ba6.md) — Azure/Copilot Studio and Sonnet; exact version and current Azure Document Intelligence component remain unconfirmed.
 
 - [November 24 Boyan discovery preparation conversation](transcripts/codex/01a20f40-cda1-7810-9939-65d6dfaa4a3d.md) — recommendation, committee authority, technical acceptance and paper-process questions; no buyer answers inferred.
+
+- [November 25 verified open-opportunity MEDDPICC refresh](updates/2026-11-25-open-medpicc-sfdc-refresh.md) — exact field changes, source evidence and read-back.

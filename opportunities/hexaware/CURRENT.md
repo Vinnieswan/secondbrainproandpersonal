@@ -144,3 +144,7 @@ The user supplied proposed Atlas answers and explicitly requested Slack and Team
 ## November 23, 2026 — Harshit Gmail draft and Santhosh text preparation
 
 The source chat reports saving the combined introduction and three answers as a Gmail reply draft, then recreating it after the user could not find the original. Latest reported draft link: https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a209b7a46314cbd. Source chat explicitly says nothing was sent. A separate Santhosh text draft asks to prepare the Jith presentation and establish remaining approvals and whether Q4 completion is realistic. User reports a Wednesday invite; attendance, buyer approval and close timing are not verified. Existing product/support/regional verification limits remain. [Full visible conversation](transcripts/codex/6b0484fe-c874-83e9-ad17-ad02e91de0ca.md).
+
+## November 25, 2026 — open-opportunity MEDDPICC verified
+
+Updated 8 MEDDPICC narrative fields in Salesforce and verified them by read-back. [Field-level receipt and sources](updates/2026-11-25-open-medpicc-sfdc-refresh.md). Qualification gaps remain explicit; no new contract, buyer approval or technical acceptance is inferred.

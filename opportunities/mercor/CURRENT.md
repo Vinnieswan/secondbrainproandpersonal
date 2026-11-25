@@ -110,3 +110,7 @@ Preserved the full available November 18 Vinnie/Mel 1:1 transcript and a [ten-qu
 ## November 23, 2026 — Most Likely forecast categories verified
 
 At Vinnie’s explicit request, changed Mercor - Renewal (006an00000xHFYGAA4) from Best Case to Most Likely and Mercor Expansion Q1 2027 (006an000011MTP5AAO) from Pipeline to Most Likely. Fresh Salesforce readback verified both and unchanged owners, stages, amounts and dates. Renewal remains owned by 005fn000007yMw5AAE with December 4 close; Vinnie’s expansion remains March 31, 2027. This classification does not establish accepted commercial terms. [Before/after audit and personal forecast impact](updates/2026-11-23-most-likely/update.md).
+
+## November 25, 2026 — open-opportunity MEDDPICC verified
+
+Updated 8 MEDDPICC narrative fields in Salesforce and verified them by read-back. [Field-level receipt and sources](updates/2026-11-25-open-medpicc-sfdc-refresh.md). Qualification gaps remain explicit; no new contract, buyer approval or technical acceptance is inferred.

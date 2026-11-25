@@ -50,3 +50,7 @@ Fresh Q4 Salesforce read confirms $26,000 closed won (Ascent), $26,000 cumulativ
 ## November 23, 2026 — Mercor moved to Most Likely
 
 Per explicit user request, both Mercor opportunities now have verified Most Likely categories. Renewal ($213,127 net new ARR; $2M Amount; December 4) is owned by another rep, so Vinnie’s Q4 cumulative Most Likely stays $176,000. His $250,000 expansion closes March 31, 2027 and raises owned Q1 cumulative Most Likely to $250,000. No ownership, amount, stage or close-date change. [Verified writeback and source snapshots](../../opportunities/mercor/updates/2026-11-23-most-likely/update.md).
+
+## November 25, 2026 — open-opportunity MEDDPICC verified
+
+[Verified review and change log](updates/2026-11-25-meddpicc/report.md): 30 open opportunities reviewed, 52 supported changes across 13 records, all 330 MEDDPICC values checked. Closed opportunities excluded; unresolved buyer/champion and approval gaps retained.

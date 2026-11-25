@@ -205,3 +205,7 @@ Updated 1 Salesforce opportunity record(s) from available dated evidence, with u
 ## November 23, 2026 — Tom commercial checkpoint canceled
 
 The November 24 10:30 a.m. ET [booking](https://mail.google.com/mail/u/0/#all/1a20a2a5ad246c57) was meant to discuss testing and procurement deliverables if technical fit is validated. Tom’s booking system sent a [cancellation](https://mail.google.com/mail/u/0/#all/1a20a548cd2f22d0) at 4:33 p.m. ET November 23. No reason or replacement was found in the checked correspondence. Keep evaluation inputs on their separate track. Get a new buyer-confirmed checkpoint and named commercial/procurement ownership with Tom, Matt or their delegates; do not interpret cancellation as a lost evaluation.
+
+## November 25, 2026 — open-opportunity MEDDPICC verified
+
+Updated 5 MEDDPICC narrative fields in Salesforce and verified them by read-back. [Field-level receipt and sources](updates/2026-11-25-open-medpicc-sfdc-refresh.md). Qualification gaps remain explicit; no new contract, buyer approval or technical acceptance is inferred.

@@ -1,0 +1,147 @@
+# Hexaware — workspace context
+
+[Recovered cloud work and original deliverables](RECOVERED-WORK.md)
+
+This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
+
+| File | Purpose |
+| --- | --- |
+| [HEXAWARE_MEMORY.md](HEXAWARE_MEMORY.md) | Existing account work; check its date and sources |
+| [hexaware_atlas_poc_devin_prompt.md](hexaware_atlas_poc_devin_prompt.md) | Existing account work; check its date and sources |
+
+## Recent conversations
+
+- [Draft exec notes for Rob and Jith](transcripts/codex/01a17e53-b150-7432-b3ee-0ef1e3eb10e0.md)
+- [Plan Carlyle endorsement email](transcripts/codex/01a1797f-7f52-7790-9056-062b3b30f0c2.md)
+- [](transcripts/codex/01a161b6-9f2d-7582-b98e-b88cb201d426.md)
+- [Evaluate the most recent call. I think it was a bit unstructured, but we got valuable feedback.
+
+Please draft a follow‑up that expresses excitement, outlines our next steps, and informs them that I will be meeting with Abby, who will provide API access shortly. Mention that we have just completed this feature, which enables headless workflow creation and offers a much better experience. Also apologize for the delay, noting that our engineering team has been revising it to deliver a significantly improved experience.](transcripts/codex/01a161b2-d635-7bf0-947b-ce1c49964cb3.md)
+- [Reevaluate Hexaware deal](transcripts/codex/01a15580-282f-71d0-a922-4ba7a5655dd9.md)
+
+## Next update
+
+Read the latest dated account materials and evidence, reconcile changes, then maintain the current status, decisions, open questions and next steps here. Preserve supporting emails and full available meeting transcripts separately.
+
+## October 28, 2026 — Python workflow follow-up
+
+Abhi shared Python SDK support and mortgage workflow definitions in the October 27 email (October 28 UTC). Vinnie’s revised follow-up was sent October 28 at 11:23 a.m. Eastern, asking the team to test against expected mortgage-rule outcomes and reconnect Friday or next Tuesday. Customer validation, repeatability, setup confirmation, and a meeting time remain open. The seller’s confidence does not establish validated customer outcomes.
+
+- [Saved draft and open actions](outputs/2026-10-28-abhi-python-workflow-follow-up.md)
+- [Email bodies and provenance](sources/email/2026-10-28-atlas-feedback-thread.md)
+- [Draft Hexaware email follow-up — conversation](transcripts/codex/01a1830e-4206-71b5-b81f-357b5b4fb0c1.md)
+
+<!-- gong-archive:begin -->
+## October 28, 2026 — Gong archive evidence added
+
+Preserved 7 verified matching call transcripts, dated 2026-07-16 through 2026-10-21. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Latest source: [Hexaware<>Reducto Atlas Workflow Feedback](transcripts/meetings/gong/754443148833359841.md), provider date 2026-10-21T06:05:31-07:00.
+
+Gong-generated historical summary: Ryan, Vinnie and Josh from Reducto, along with Santhosh from Hexaware, discussed resolving workflow inconsistencies and business rule execution challenges for a mortgage use case. Santhosh agreed to provide ground truth data to help the team refine prompts and validate performance. Vinnie proposed running procurement and technical tracks in parallel to prepare the workflow for a JIT review.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+<!-- gong-archive:end -->
+
+<!-- planner-report:2026-10-28-evening -->
+## October 28, 2026 — evening planner report (secondary evidence)
+
+The planner reports the customer-facing Python/TypeScript/API handoff was sent and testing is with Santhosh’s team. Overnight code artifacts were separated from today’s accomplishments. The handoff email and technical artifacts were not independently retrieved by this sync. [Preserved report and source excerpts](sources/slack/2026-10-28-evening-planner-report.md). The full recap is archived in shared daily planning; these reports do not replace independently verified account evidence.
+
+## Latest daily source check
+**2026-10-29, 08:59 Eastern:** Gmail, Attio and Gong searched with overlap from October 27, pagination exhausted; no new customer response, call or scheduled meeting. October 28 follow-up remains sent; proposed October 30/November 3 session is not confirmed. Python installation, end-to-end execution, scored rules/repeatability and commercial qualification remain open. [Coverage record](sources/2026-10-29-refresh.json).
+
+## October 29, 2026 — Santhosh text draft and email recheck
+
+The [unsent text draft](outputs/2026-10-29-santhosh-reengagement-text.md) proposes a 20-minute November 3 review with Santhosh, Harshit and Abhi, without requiring testing to be finished first. No text was sent and no appointment is established. The [source email recheck](sources/email/2026-10-29-atlas-thread-recheck.md) returns the same seven messages through October 28, now preserved with all 14 available plain-text/HTML bodies and access/download links redacted. Abhi reports the rebuild and Python SDK handoff; installation, successful execution, rule correctness, repeatability and customer acceptance remain unverified. No later reply appears in this returned thread; this is not an account-wide activity search. The earlier plain-text archive remains unchanged.
+
+## October 30 — verified Salesforce MEDDPICC and next-step refresh
+
+Read back in Salesforce: 2. Scope, $100,000, Most Likely, close 2026-10-17. Next step: 11/2: Vinnie confirm Harshit's requested walkthrough (10am ET proposed, not booked). Ryan verify 5-packet results; Abhi lead SDK/rule setup. Agree repeatability/ground truth and Jith commercial review; reset overdue close-date plan. Next-step date 2026-11-02 is the planned action date; see evidence for confirmed versus proposed meetings.
+
+All eight MEDDPICC narrative fields and source notes were refreshed; buyer/champion contact lookups remain blank where qualification is unverified. This dated refresh supersedes older current-status statements in this file while preserving their history. [Full updated fields and sources](updates/2026-10-30-medpicc-refresh.md). [Shared forecast handoff](../../shared/salesforce-updates/updates/2026-10-30-medpicc-forecast/forecast.md): Gong submission remains blocked because this session has no Gong write/browser capability.
+
+## October 30, 2026 — Monday walkthrough invited; reply saved in Gmail Drafts
+
+Harshit’s October 30 email confirms attempted testing and asks for an end-to-end walkthrough because the team may not be using Atlas correctly; he specifically wants help navigating results and identifying key outputs to validate. Calendar now shows **Monday, November 2, 10:00–10:45 a.m. Eastern** for “Hexaware<>Reducto Atlas Session and Testing,” superseding the earlier “proposed, not booked” status. Customer RSVP is not verified.
+
+Saved an **unsent reply draft** to Harshit, copying Abhi, Santhosh, Deepika and Ryan in the existing “Atlas feedback and next steps” thread. Draft `r8810545979890040730`, message `1a18eba66d27d298`, thread `1a161c2f5b11ff2a`; Gmail DRAFT label and thread placement independently verified. No email sent.
+
+Proposed agenda: Atlas API/Python SDK and setup, rule-level outputs/citations and expected-outcome validation, repeatability/reporting, integration/deployment gaps, and clear owners/next steps. These are agenda proposals, not agreed acceptance criteria or proof of production readiness. Ask Harshit to bring unclear/unexpected examples and available expected rule outcomes. Remaining work: use the walkthrough to validate an end-to-end run, establish scored repeated-run results and a concrete plan for remaining gaps.
+
+- [Exact email draft](outputs/2026-10-30-harshit-monday-walkthrough-reply.md)
+- [Customer email and calendar evidence](sources/email/2026-10-30-harshit-walkthrough-request.md)
+
+## October 30 — draft visibility follow-up
+
+Vinnie later reported he could not see the reply in Gmail Drafts and requested copy/paste text. Both chat views preserve the response. This does not establish deletion or sending; the prior verification is historical, and current Gmail draft visibility was not rechecked by this sync.
+
+<!-- gong-archive-revision:95f6a808e19b3bc3e19f0c30c2948b60ab913082cf2b89ccd4c61b549026be63 -->
+## November 2, 2026 — Gong archive evidence added
+
+Preserved 8 verified matching call transcripts, dated 2026-07-16 through 2026-11-02. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [Hexaware<>Reducto Atlas Session and Testing](transcripts/meetings/gong/1967285884309585802.md), provider date 2026-11-02T07:01:04-08:00.
+
+Gong-generated historical summary: Ryan, Abhi and Vinnie from Reducto, along with Harshit from Hexaware, discussed resolving technical UI errors and workflow processing delays. Vinnie agreed to replenish account credits to enable further testing, while Abhi committed to refining the UI to better display rule outcomes and extracted data. The parties agreed to reconvene later in the week to review these improvements and progress on the mortgage use case.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+
+
+## November 16, 2026 — forecast call reconciled against Salesforce
+
+Salesforce read verifies Hexaware Land (`006an00000xGpyUAAS`): $100,000 Amount, Best Case, 3. Technical & Business Validation, close December 16, 2026. Vinnie said in the November 16 internal forecast call that he moved Hexaware into Best Case and that Most Likely fell by $150,000. The current category supports his stated move, but the current $100,000 Amount does not reconcile to the $150,000 movement claim. Preserve the discrepancy until opportunity history and actual forecast-board components establish the explanation. Do not change the deal amount or report $150,000 as Hexaware's current value based on this statement.
+
+[Original transcript excerpt and Salesforce snapshot](sources/2026-11-16-forecast-reconciliation.md).
+
+
+## November 16, 2026 — afternoon email follow-up verified
+
+Vinnie sent Harshit the Atlas testing follow-up at 3:47 p.m. Eastern. Santhosh (not Harshit) automatically replied at 3:48 p.m. that he is out of office and replies may be delayed; no return date was provided. The targeted Gmail search at 4:36 p.m. Eastern found no later substantive customer reply. Updated-runtime/republish completion, actual testing, expected-outcome comparison and a review time remain unconfirmed. Santhosh's availability is an additional uncertainty, not proof the full evaluation is blocked. Existing Salesforce status and forecast discrepancy above remain unchanged; no CRM/board write or new outreach occurred.
+
+[Email excerpts, provenance, coverage and open dependencies](sources/email/2026-11-16-followup-and-ooo.md).
+
+
+## November 17, 2026 — active testing confirmed; UI run-history impediment
+
+Harshit reports the workflow is updated, testing is underway across several packages, and UI/outputs are clearer. He reports only the latest execution remains visible, impeding testing. This supersedes the earlier no-testing-confirmation status, but does not establish accuracy acceptance or a reproduced defect. A November 16 internal usage report estimated 28,400 credits (~$426) remaining and expiry November 19; neither exact current balance nor expiry timestamp/timezone is independently verified. Its weekday label conflicts with the calendar (November 19 is Thursday). Seek run-history triage and precise trial terms without promising a fix/extension. Preserve prior forecast snapshot and discrepancy; no CRM/board changes.
+
+[Customer email, usage-report provenance, evidence limits and proposed acknowledgment](sources/email/2026-11-17-testing-ui-and-trial-risk.md). No Gmail draft or email sent.
+
+
+## November 17, 2026 — Ryan's viewer update; customer confirmation pending
+
+Ryan reports the viewer now lists all workflow runs; first-open history may take about a minute to populate. Harshit has been asked to refresh and confirm. No subsequent Hexaware reply found in the exhausted November 17 account-domain Gmail search. Treat the fix as seller-reported, not customer-verified. Accuracy acceptance, exact current trial balance and expiry timestamp remain unverified. This supersedes the earlier request to triage the run-history issue: the immediate next step is customer confirmation, not another initial bug escalation. Preserve the November 16 forecast snapshot; no category promotion or amount change follows from a seller-reported fix.
+
+[Original email and verification coverage](sources/email/2026-11-17-ryan-run-history-update.md).
+
+
+## November 18, 2026 — trial extension evidence resolves earlier expiry concern
+
+Devin reported November 17 at 10:03 a.m. Eastern that Hexaware's trial credit was extended through the end of November 30 Pacific and that he checked the change in Metronome. This dated report supersedes the older November 19 expiry estimate above; it is not an independent live billing verification. The approximately 20,000-credit balance was a November 17 snapshot, not a current balance. Two later loan-audit-rules v1 completions are directly verified in November 18 Atlas logs; their credit debit is unavailable, so current balance cannot be calculated from these logs.
+
+The latest account-domain Gmail search still finds no customer response after Ryan's November 17 viewer fix email. Continued execution does not prove run-list acceptance, accuracy acceptance or production readiness. Next steps remain customer confirmation and scored results, not another initial bug escalation or duplicate chase. Verify live balance and exact expiry timestamp before any new trial commitment. No outreach, billing or CRM changes performed.
+
+[Original expiry report, later usage evidence and coverage](sources/slack/2026-11-18-trial-extension-and-usage.md).
+
+
+## November 19, 2026 — promising evaluation reaches management diligence
+
+Harshit reports significant evaluation progress and promising outcomes, with findings shared with Jith and interest in exploring the next phase. Internal review and documentation remain underway; this is not Jith approval or a purchase commitment. He requests Atlas GA/Python SDK roadmap, support hours/channels/response commitments, and global availability including Europe/residency/compliance. No reply to this request found in the targeted mailbox search; no relevant current draft found.
+
+Important response constraint: Abhi said Atlas is US-only on October 5; November 18 platform-to-Atlas rollout scope still explicitly excludes EU/AU/PrivateLink. Generic API EU/ZDR documentation does not establish Atlas coverage. No approved Atlas GA date, official SDK release roadmap, EU delivery date or Hexaware-specific support entitlement verified. Obtain product-approved wording from Abhi/Raunak, applicable support terms from Samuel, and Atlas-specific residency/retention/compliance scope from Palis/Ambar before committing. Ask whether EU-only residency is required for the initial deployment or later expansion. No outreach, Gmail draft, CRM or billing changes.
+
+[Customer source, product/support verification, limits and suggested acknowledgment](sources/email/2026-11-19-management-diligence.md).
+
+## November 20, 2026 — Salesforce MEDPICC refresh verified
+
+Updated 1 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.
+
+## November 23, 2026 — Harshit response drafted
+
+The user supplied proposed Atlas answers and explicitly requested Slack and Teams as support channels. The completed chat preserves critique and revised answers to Harshit’s three questions, targeting mid-January 2027 GA and broader regional availability. These remain draft/user-supplied claims, not independently verified product dates, European residency availability or contractual entitlements. Existing November 19 product evidence and verification gaps remain applicable. Coverage hours, response commitments, SDK milestones and Atlas-specific compliance scope remain unresolved. No email send verified. [Full available conversation](transcripts/codex/6b0484fe-c874-83e9-ad17-ad02e91de0ca.md).
+
+## November 23, 2026 — Harshit Gmail draft and Santhosh text preparation
+
+The source chat reports saving the combined introduction and three answers as a Gmail reply draft, then recreating it after the user could not find the original. Latest reported draft link: https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a209b7a46314cbd. Source chat explicitly says nothing was sent. A separate Santhosh text draft asks to prepare the Jith presentation and establish remaining approvals and whether Q4 completion is realistic. User reports a Wednesday invite; attendance, buyer approval and close timing are not verified. Existing product/support/regional verification limits remain. [Full visible conversation](transcripts/codex/6b0484fe-c874-83e9-ad17-ad02e91de0ca.md).
+

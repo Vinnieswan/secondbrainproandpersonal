@@ -376,3 +376,7 @@ The 4:00–4:45 p.m. ET presentation review occurred: Zoom records a 45:38 sessi
 Immediately after the meeting, **Gary Leung, Information Security Risk Lead | Cybersecurity**, sent ten written questions attributed to **Richard, Servus security architect**, covering secure enterprise ingestion; Entra ID/Conditional Access/SCIM/RBAC; OAuth client credentials; Azure Private Link/private endpoints/IP allowlisting; encryption; Canadian data residency; zero data retention and subprocessors; third-party models/training; malware and prompt-injection safeguards; and Splunk ES audit logs. This makes security/integration diligence an active explicit gate alongside Databricks integration and commercial structure. The message asks for written answers; it establishes no security approval, deployment choice, Canada-residency commitment, or product capability. [Original customer email](sources/email/2026-11-24-gary-security-architecture-questions.md).
 
 The planned November 27 technical/business committee presentation remains a decision-process milestone, not a confirmed selection or purchase. No customer reply or source-system change was made by this refresh.
+
+## November 25, 2026 — open-opportunity MEDDPICC verified
+
+Updated 8 MEDDPICC narrative fields in Salesforce and verified them by read-back. [Field-level receipt and sources](updates/2026-11-25-open-medpicc-sfdc-refresh.md). Qualification gaps remain explicit; no new contract, buyer approval or technical acceptance is inferred.

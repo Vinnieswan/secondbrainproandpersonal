@@ -55,3 +55,5 @@ Canonical account archive established November 22, 2026 from the app Mercor proj
 - [November 23 Chris-facing deal-risk questions](deliverables/2026-11-23-chris-deal-risk-questions.md), grounded in [November 18 Mel 1:1](transcripts/meetings/granola/2026-11-18-vinnie-mel-1on1/transcript.md) and later account evidence. Draft only.
 
 - [November 23 verified Most Likely category updates](updates/2026-11-23-most-likely/update.md) — renewal and expansion, exact before/after values and owner/quarter distinctions.
+
+- [November 25 verified open-opportunity MEDDPICC refresh](updates/2026-11-25-open-medpicc-sfdc-refresh.md) — exact field changes, source evidence and read-back.
