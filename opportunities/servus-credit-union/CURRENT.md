@@ -1,5 +1,9 @@
 # Servus Credit Union — workspace context
 
+## November 25, 2026 — missing Gmail draft recreated
+
+User reported prior draft absent. Fresh Gmail thread and draft list confirmed it was missing; cause unknown. Created a NEW reply-all draft r-2755792207680758729, message 1a213780dffe626a, in existing Servus thread 1a18520d16844a39. Confirmed complete approved HTML followed by quoted reply history, DRAFT status, all intended recipients, and presence at top of Drafts on two separate reads. Not sent. Attachments still pending. This supersedes the prior draft identifier. [Receipt](sources/email/2026-11-25-boyan-gmail-draft-recreated.json). Browser inspection was unavailable due to executor symlink configuration; verification used Gmail tools.
+
 ## November 25, 2026 — Gmail reply-all draft verified
 
 At user request, updated existing Gmail draft r1030564931405803645 in thread 1a18520d16844a39 with the complete approved recap and Ryan technical response. To Boyan; cc Ryan, Cuong, Yichuan, Gary, Quamran and Richard, matching current participants. Reply headers point to Gary's security-question message. Full HTML body, DRAFT status and thread verified by read-back. No send. Deck and recording files remain unattached. [Receipt](sources/email/2026-11-25-boyan-gmail-draft-receipt.json) · [Saved HTML](outputs/2026-11-25-boyan-gmail-draft.html).
