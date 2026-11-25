@@ -1,5 +1,9 @@
 # Servus Credit Union — workspace context
 
+## November 25, 2026 — Friday follow-up and supplied technical answers
+
+[Unsent follow-up draft](outputs/2026-11-25-boyan-friday-followup-draft.md) asks about the intended Friday recommendation and proposes a debrief. Ryan's full user-supplied technical answer is [preserved](sources/email/2026-11-25-ryan-hybrid-vpc-user-supplied.txt); source email status and customer acceptance were not independently verified. Draft preserves public Azure blob access, US processing/job metadata, retention exceptions, no Azure Private Link/SIEM feed, SCIM confirmation and internal-approval timing caveats. No attachments, external draft, send or calendar action performed. [Update](updates/2026-11-25-boyan-friday-followup-draft.md).
+
 ## November 25, 2026 — manager forecast review
 
 [Call recap and manager assessment](outputs/2026-11-25-boyan-call-manager-review.md): Q4 upside, not commit; current judgment favors a slip. Boyan remains conditional, final authority and Purchasing timing are unknown, and Richard's security acceptance is open. Project budget and reasonable pricing support a real opportunity. Dec 23 is seller proposed. Fresh Gong at 24:33 says $7,800 usage, conflicting with the earlier Granola-based $700–$800 note; reconcile actual deck/scope. [Dated update](updates/2026-11-25-manager-forecast-review.md). No CRM or outbound change.

@@ -1,5 +1,7 @@
 # Servus Credit Union
 
+- [November 25 Boyan Friday follow-up draft](outputs/2026-11-25-boyan-friday-followup-draft.md) — recommendation/debrief asks and Ryan's formatted technical answers; unsent.
+
 - [November 25 manager review of Boyan call](outputs/2026-11-25-boyan-call-manager-review.md) — recap, ranked risks, Q4 forecast and proposed decision gates.
 
 - [November 25 cost-basis reconciliation and council gates](updates/2026-11-25-cost-basis-and-council-gates.md) — check first-year scopes, crossover sensitivity, and the next decision after the Nov 27 council before sharing the presentation.

@@ -1,0 +1,3 @@
+# November 25 — Boyan Friday follow-up draft
+
+[Unsent email draft](../outputs/2026-11-25-boyan-friday-followup-draft.md) asks whether Boyan/Cuong are leaning toward recommending Reducto and proposes a 15-minute Friday-afternoon or Monday debrief. Incorporates the user-supplied Ryan technical response with formatting; preserves Azure public-endpoint, US processing/job-record, retention, authentication, SCIM and audit-log caveats. Typical one-week hands-on setup is attributed source guidance, not a promised total deployment time. Source preserved verbatim with provenance. Draft mentions deck and call recordings as the user requested; no files attached, email sent, external draft created or meeting booked. No new customer acceptance is established.
