@@ -1,5 +1,7 @@
 # Servus Credit Union
 
+- [Complete Boyan follow-up with Ryan’s answers](outputs/2026-11-25-boyan-complete-followup-draft.md) — latest approved-direction draft, unsent.
+
 - [Concise Boyan recap and next steps](outputs/2026-11-25-boyan-friday-followup-recap-draft.md) — latest unsent revision.
 
 - [November 25 Boyan Friday follow-up draft](outputs/2026-11-25-boyan-friday-followup-draft.md) — recommendation/debrief asks and Ryan's formatted technical answers; unsent.

@@ -5,3 +5,7 @@
 ## User revision — concise recap
 
 User approved the substance and requested a recap and next steps only. [Revised unsent draft](../outputs/2026-11-25-boyan-friday-followup-recap-draft.md) retains deck/recording attachment language, initial integration-test status, the seller-proposed $25K annual fee, a brief reference to Ryan's prepared answers, a neutral Friday recommendation question and a proposed debrief. Detailed technical answers and the prior draft remain preserved. No send, external draft, attachments or meeting action.
+
+## Complete combined draft
+
+User approved the concise recap and requested all of Ryan's supplied response be added. [Complete combined unsent draft](../outputs/2026-11-25-boyan-complete-followup-draft.md) retains the recap/recommendation/debrief asks, then includes the full supplied technical substance with headings and paragraph spacing. Ryan's separate greeting and sign-off are integrated into Vinnie's email. No email, attachments or calendar action performed.

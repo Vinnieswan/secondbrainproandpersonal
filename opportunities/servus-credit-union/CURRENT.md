@@ -1,5 +1,9 @@
 # Servus Credit Union — workspace context
 
+## November 25, 2026 — complete combined Boyan follow-up
+
+User approved the concise recap and requested Ryan's complete technical response be incorporated. [Latest unsent combined draft](outputs/2026-11-25-boyan-complete-followup-draft.md) includes the recap, Friday recommendation question, debrief proposal and full supplied technical substance. No source send, attachments or meeting booking performed; no buyer acceptance inferred.
+
 ## November 25, 2026 — concise Boyan recap draft
 
 User approved the prior substance and requested a shorter call recap and next steps. [Revised unsent email](outputs/2026-11-25-boyan-friday-followup-recap-draft.md) references Ryan's prepared answers without reproducing them, asks what Boyan/Cuong plan to recommend Friday, and proposes a debrief. No customer response or outbound action established.
