@@ -1,5 +1,12 @@
 # Regional Management next steps
 
+## November 25, 2026 — NDA and pilot evidence gates
+
+1. **Verify NDA routing first.** [Mark’s Nov 3 Deal Desk reply](https://reductoai.slack.com/archives/C0B8QJ7796D/p1793735278752189) says he had not received it and asked that Vinnie be included for internal routing. [Vinnie’s Nov 11 reminder](https://mail.google.com/mail/u/0/#all/1a1cb21842a27756) is the last verified send in scoped checks. Confirm receipt/clearance internally before another customer touch or processing customer files. No new reply, NDA clearance, or booked follow-up verified.
+2. **Make a small Classify pilot scorable.** [Prabhash on Nov 3, 3:10 p.m. ET](https://notes.granola.ai/d/3b55659b-e120-4358-9c1c-6c0e75902cd7) said acceptability policy is broad, detailed judgments sit with people, and he does not want bespoke rules per issuer or geography. With clearance and approved samples, have two Regional reviewers independently label a small set of clear accepted, wrong category, explicitly ineligible, unreadable and borderline examples. Have a Regional policy owner resolve disagreements and capture reasons. For anything still ambiguous, route to human review; report these cases separately rather than inventing ground truth. Track reviewer agreement, wrong-document acceptance, false rejections, review share and time; score extraction separately. Scope post-upload document triage only, not underwriting or fraud/authenticity. Proposed: no reviewers, thresholds or start date agreed.
+3. **Size only the proposed channel.** [Dossier](outputs/dossier/dossier.md): intake 50K–150K pages/month vs discovery about 700K loans/year and a rough 5–6 documents/loan. Do not merge figures or quote off them. Ask for one recent month of the pilot channel’s starts, upload attempts, unique accepted documents, pages and repeats (and whether retries are metered). Separate actual usage and any rollout projection.
+4. **Separate CRM forecast from buyer timing.** [Salesforce](https://reducto.my.salesforce.com/lightning/r/Opportunity/006an00000zI5PVAA0/view) currently shows $100K Best Case/Scope, Dec 15 seller close date and stale Nov 3 Next Step. Prabhash’s stated target was architecture/vendor-list finalization by year-end, not signature. Keep this as a forecast qualification issue until a buyer-owned next step and dates are verified. No CRM action or outreach.
+
 Updated October 30, 2026 after discovery. Agreed actions below come from the call; recommendations are explicitly marked.
 
 | Status | Action | Owner | Timing / completion condition |
