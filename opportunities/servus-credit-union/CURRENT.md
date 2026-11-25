@@ -1,5 +1,9 @@
 # Servus Credit Union — workspace context
 
+## November 25, 2026 — manager forecast review
+
+[Call recap and manager assessment](outputs/2026-11-25-boyan-call-manager-review.md): Q4 upside, not commit; current judgment favors a slip. Boyan remains conditional, final authority and Purchasing timing are unknown, and Richard's security acceptance is open. Project budget and reasonable pricing support a real opportunity. Dec 23 is seller proposed. Fresh Gong at 24:33 says $7,800 usage, conflicting with the earlier Granola-based $700–$800 note; reconcile actual deck/scope. [Dated update](updates/2026-11-25-manager-forecast-review.md). No CRM or outbound change.
+
 ## November 25, 2026 — before sharing the Treasury deck
 
 [Cost-basis reconciliation and council gates](updates/2026-11-25-cost-basis-and-council-gates.md). On the Nov 24 call, $700–$800 at 2¢/page implied 35K–40K first-year pages, versus the wider internal 390K/$7.8K usage model. Verify the presented deck, both scopes and written $25K deployment terms before sharing. The ~798K-page crossover uses the eight-file median and disappears under the same sample's aggregate per-page rate. Boyan's recommendation is conditional, Friday may lead to Purchasing or more assessment, and Dec 23 is a seller proposal. The buyer draft remains unsent and omits pricing.

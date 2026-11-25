@@ -1,5 +1,7 @@
 # Servus Credit Union
 
+- [November 25 manager review of Boyan call](outputs/2026-11-25-boyan-call-manager-review.md) — recap, ranked risks, Q4 forecast and proposed decision gates.
+
 - [November 25 cost-basis reconciliation and council gates](updates/2026-11-25-cost-basis-and-council-gates.md) — check first-year scopes, crossover sensitivity, and the next decision after the Nov 27 council before sharing the presentation.
 
 - [Boyan discovery priorities before Friday](outputs/2026-11-24-boyan-discovery-priorities.md) — vendor recommendation, committee authority, acceptance gates, business case, paper process and dated follow-through; visible session record included.
