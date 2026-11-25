@@ -1,5 +1,7 @@
 # Servus Credit Union
 
+- [Concise Boyan recap and next steps](outputs/2026-11-25-boyan-friday-followup-recap-draft.md) — latest unsent revision.
+
 - [November 25 Boyan Friday follow-up draft](outputs/2026-11-25-boyan-friday-followup-draft.md) — recommendation/debrief asks and Ryan's formatted technical answers; unsent.
 
 - [November 25 manager review of Boyan call](outputs/2026-11-25-boyan-call-manager-review.md) — recap, ranked risks, Q4 forecast and proposed decision gates.

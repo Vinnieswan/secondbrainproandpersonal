@@ -1,5 +1,9 @@
 # Servus Credit Union — workspace context
 
+## November 25, 2026 — concise Boyan recap draft
+
+User approved the prior substance and requested a shorter call recap and next steps. [Revised unsent email](outputs/2026-11-25-boyan-friday-followup-recap-draft.md) references Ryan's prepared answers without reproducing them, asks what Boyan/Cuong plan to recommend Friday, and proposes a debrief. No customer response or outbound action established.
+
 ## November 25, 2026 — Friday follow-up and supplied technical answers
 
 [Unsent follow-up draft](outputs/2026-11-25-boyan-friday-followup-draft.md) asks about the intended Friday recommendation and proposes a debrief. Ryan's full user-supplied technical answer is [preserved](sources/email/2026-11-25-ryan-hybrid-vpc-user-supplied.txt); source email status and customer acceptance were not independently verified. Draft preserves public Azure blob access, US processing/job metadata, retention exceptions, no Azure Private Link/SIEM feed, SCIM confirmation and internal-approval timing caveats. No attachments, external draft, send or calendar action performed. [Update](updates/2026-11-25-boyan-friday-followup-draft.md).
