@@ -32,8 +32,18 @@ All eight MEDDPICC narrative fields and source notes were refreshed; buyer/champ
 
 ## November 10, 2026 — Project-status follow-up draft
 
-Preserved an [unsent follow-up to Nitin](deliverables/2026-11-10-nitin-project-status-followup.md), asking whether evaluation remains active or follow-ups should pause and incorporating user-supplied product announcements. Prior citation-highlighting requirements and product claims are attributed to the drafting conversation; no new customer response, send, or independently verified deal-stage change. Full available visible history is preserved in both ChatGPT and execution-chat exports.
+Preserved the [draft version of the follow-up to Nitin](deliverables/2026-11-10-nitin-project-status-followup.md), asking whether evaluation remains active or follow-ups should pause and incorporating user-supplied product announcements. Prior citation-highlighting requirements and product claims are attributed to the drafting conversation; no new customer response or independently verified deal-stage change. The final email was later verified as sent; see the November 25 update. Full available visible history is preserved in both ChatGPT and execution-chat exports.
 
 ## November 20, 2026 — Salesforce MEDPICC refresh verified
 
 Updated 1 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.
+
+## November 25: sent follow-up and word-highlight retest plan
+
+[Vinnie sent the restart-or-pause follow-up](https://mail.google.com/mail/u/0/#all/1a1c74cca709395a) on November 10 at 4:11 p.m. ET. The later item was a reminder, not a new buyer response. Scoped checks found no restart or meeting. [Joseph supplied the alpha config and script September 11](https://mail.google.com/mail/u/0/#all/1a0928a79ffeb2be); no buyer validation or internal demo outcome is verified.
+
+In the [September 8 discussion](transcripts/meetings/gong/7404775354762942614.md), Nitin led the technical proof of concept but said implementation could move to a different team. The outstanding workflow requirement is searching mixed faxes, finding each exact occurrence and opening the right page with a box on the precise printed or handwritten word. It is not an Extract field-citation or downstream FHIR mapping test.
+
+**Regression plan if they reengage.** In a fully synthetic two-page packet, put the same word in print, handwriting, a table cell and a rotated image. Add a longer substring decoy. Record page and expected box for each match, then score OCR recognition, exact match, correct page and visible box/scroll position separately. A null box must be reported as unlocated, not displayed on the wrong word or at the top of the page. Compare the existing viewer mapping against [documented Parse word citations](https://docs.reducto.ai/api-reference/api/sections/parse/operations/parse-async) for an applicable model. Test cell citations separately if the exact word inside a table matters, and check rotation, page indexing and text offsets. Word citations differ from [raw OCR geometry](https://docs.reducto.ai/configs/parse/settings#return-ocr-data); merged-table formatting is not supported with word citations. No test run or fix verified.
+
+If Nitin reopens the project, ask for the demo outcome, a named implementation owner and sponsor, and a dated buyer milestone. The $40K March Best Case is a sensitivity, not a committed evaluation or buying date. No new outreach, forecast change or CRM update.
