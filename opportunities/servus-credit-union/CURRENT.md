@@ -367,3 +367,12 @@ The same source conversation records a full Devin Slack-thread review and docume
 ## November 24, 2026 — median scenario interpretation corrected
 
 The [presentation conversation](transcripts/codex/6b059e76-7218-83ea-af97-e889dccf50e0.md) explicitly clarifies that the roughly 798K-page break-even assumes the document-level median is a flat rate; it is only a hypothetical sensitivity scenario, not a validated forecast or customer cost threshold. Applying that median to the actual 192-page sample would imply $9.86 versus the observed $3.78. Five of eight documents were under both 10 and 20 pages, totaling 36 pages (18.75% of pages); Reducto processing was approximately 70% cheaper on those five, offset by higher cost on longer files. Future economics require production document mix and measurable implementation/operating benefits; the proposed $25K fee remains unapproved.
+
+
+## November 24, 2026 — presentation review held; written security review opened
+
+The 4:00–4:45 p.m. ET presentation review occurred: Zoom records a 45:38 session with Vinnie, Ryan, Boyan, Cuong, Yichuan and Gary (plus the notetaker). Gmail recording notifications independently identify it as a 44-minute call. The available Circleback transcript contains only the opening exchange, and Zoom exposed neither a recording nor a transcript with read permission in this refresh; no substantive meeting outcome is inferred from attendance, notifications, or seller drafts.
+
+Immediately after the meeting, **Gary Leung, Information Security Risk Lead | Cybersecurity**, sent ten written questions attributed to **Richard, Servus security architect**, covering secure enterprise ingestion; Entra ID/Conditional Access/SCIM/RBAC; OAuth client credentials; Azure Private Link/private endpoints/IP allowlisting; encryption; Canadian data residency; zero data retention and subprocessors; third-party models/training; malware and prompt-injection safeguards; and Splunk ES audit logs. This makes security/integration diligence an active explicit gate alongside Databricks integration and commercial structure. The message asks for written answers; it establishes no security approval, deployment choice, Canada-residency commitment, or product capability. [Original customer email](sources/email/2026-11-24-gary-security-architecture-questions.md).
+
+The planned November 27 technical/business committee presentation remains a decision-process milestone, not a confirmed selection or purchase. No customer reply or source-system change was made by this refresh.
