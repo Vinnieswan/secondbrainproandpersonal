@@ -380,3 +380,12 @@ The planned November 27 technical/business committee presentation remains a deci
 ## November 25, 2026 — open-opportunity MEDDPICC verified
 
 Updated 8 MEDDPICC narrative fields in Salesforce and verified them by read-back. [Field-level receipt and sources](updates/2026-11-25-open-medpicc-sfdc-refresh.md). Qualification gaps remain explicit; no new contract, buyer approval or technical acceptance is inferred.
+
+
+## November 25, 2026 — deck and written security response sent
+
+Vinnie sent Boyan and the active Servus technical/security group the evaluation deck plus November 23 and November 24 call-recording links. The message states that the evaluation now turns on integration, security, overall cost and project-support speed, and reports that Cuong’s initial Databricks test showed the proposed flow working but needs another validation pass. These are seller statements; Servus has not accepted the flow, the deck, any pricing, or the security responses.
+
+The same sent message puts concrete diligence boundaries on the table: it says Hybrid VPC is not Canada-only processing, does not use Azure Private Link or API IP allowlisting, and has no malware scan, embedded-instruction filter, or SIEM/audit-log export. It presents Full VPC as a separately scoped path for all-private or Canada-only processing. These are material architecture/security questions to validate with the appropriate teams, not confirmed product commitments or a deployment recommendation. It also describes a **discussed** $25K annual SaaS/Hybrid VPC platform fee plus usage; the fee is unapproved and not a customer agreement. [Preserved sent message, attachment manifest and boundaries](sources/email/2026-11-25-sent-deck-and-security-response.md).
+
+The files were retained in Gmail; no Drive route was invented and no attachment content was represented as reviewed. The November 27 SGAC discussion remains a decision-process milestone, not an outcome.
