@@ -6,6 +6,12 @@
 
 **One illustrative cost comparison, not a quote.** At 100,000 input pages/month and an actual 20% standard Extract page share, mini Parse plus targeted Extract models $500 synchronous vs. $400 with both stages fully eligible for batch. One dependent batch step can follow another, so each may take up to 12 hours before review. Test single-stage batching against the actual deadline; Split and Deep Extract are excluded. Review, infrastructure, optional fields and contract rates are not included. [Batch queue](https://docs.reducto.ai/workflows/batch-queue) · [Usage and pricing](https://docs.reducto.ai/reference/credit-usage#batch-processing)
 
+## December 3 discussion: measure where reviewers find evidence
+
+Ask Steve: “For a small set of completed lookups, can your team count how many original pages someone reviewed, which pages actually supported the answer, and how often that evidence was on separate pages?” Start from source citations already available in the current workflow. If citations are incomplete, ask a reviewer to label a small approved set inside Blue Cross's own environment. For this discovery step, request aggregate counts only, not medical records or source excerpts. Keep reviewed pages, evidence pages, and packets with nonadjacent or missing evidence as separate counts. No buyer baselines have been measured.
+
+Use the existing synthetic packets for the live walkthrough. Grade two checkpoints separately: (1) did the route select the correct original pages and associate them with the correct encounter, and (2) did the receiving system interpret the cited date and encounter correctly or send an incomplete record to review? Record expected original pages, candidate pages, interpretation and review disposition. A parse success alone cannot count as a correct end-to-end result, and a confident wrong association is not a valid route. This is a proposed test, not a result.
+
 ## Synthetic routing packets
 
 Save the HTML block below as `simulated-records.html`. Open it in a browser and print each of A, B and C to PDF, Letter size, default scale, with browser headers and footers off. Use neutral PDF filenames and keep the key below outside the test input. Confirm ten pages per PDF in print preview. The page selection and text were checked for all three variants. Browser print pagination and processing were not tested in this run. These invented packets have searchable text and do not simulate fax image quality.
