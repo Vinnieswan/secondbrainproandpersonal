@@ -1,6 +1,6 @@
 # Plante Moran meeting brief: December 1, 2026
 
-Prepared November 23, 2026; updated November 24 after the calendar change. Internal sales preparation; hypotheses and proposed tests are not customer commitments.
+Prepared November 23, 2026; updated November 24 after the calendar change and November 27 with a proposed fallback test. Internal sales preparation; hypotheses and proposed tests are not customer commitments.
 
 **Approach:** Earn a comparison on one real workflow by showing how Reducto could preserve their existing quality while reducing total processing cost. Their incumbent is working well according to the booking-call summary. Establish the output and economics before choosing a demo.
 
@@ -58,6 +58,16 @@ The existing synthetic invoice/credit-memo idea in [CURRENT.md](../CURRENT.md) r
 ### Optional discovery example: benefits audit only
 
 If Frederique identifies benefits or assurance intake, [Plante Moran’s own Form 5500 article](https://www.plantemoran.com/explore-our-thinking/insight/2026/08/form-5500-filings-in-the-age-of-ai) describes a useful quality test: source figures can each be accurate yet conflict across the filing and audit report. In a fictional, unrun packet, [Schedule H](https://www.dol.gov/sites/dolgov/files/ebsa/employers-and-advisers/plan-administration-and-compliance/reporting-and-filing/form-5500/2025-schedule-h.pdf) shows $1.25M in year-end total assets and $1.15M at the beginning of the year. The audited statement shows $1.23M for the same plan, year-end date, currency and asset scope. Preserve both year-end figures and their source locations, flag the $20,000 difference for review, and do not compare the opening balance or differently scoped net assets. Ask: “What would the reviewer need to see to clear this, and who signs off?” This is not a confirmed Plante Moran workflow or a tested Reducto result. If the use case differs, stay with the general comparison.
+
+### If the workflow is PDF parsing: test the fallback
+
+If Frederique is open to a comparison, agree on one approved batch of the same PDFs for both systems. Include ordinary pages and the complex tables his incumbent handles well. Ask his team to name one critical failure (for example, a value tied to the wrong row or a dropped minus sign), set the acceptable error threshold, and identify who will score both outputs and when to review the results.
+
+- Agree what can be spotted at intake and what only shows up after parsing. Define when to use full r-1, keep the incumbent, or flag a document for a person. Check a sample of outputs that were not flagged for fallback as well, so silent errors are counted.
+- For each document, log the critical errors, route, billed pages and reruns, reviewer minutes, and whether the final output was accepted. Compare critical errors and total cost per accepted output to the incumbent on that same batch.
+- Ask: “Which failures would make you keep the incumbent for that document, and who on your team could score one batch with us next week?”
+
+At [published standard rates](https://docs.reducto.ai/reference/credit-usage#parse-endpoint), 1,000 pages through r-1 mini plus 100 of those pages rerun through r-1 costs **$2 in base Parse usage**. If those 100 pages go directly to r-1, it costs **$1.90**. Both are illustrations, not a quote or an observed fallback rate; neither includes add-ons, incumbent fees, or review. If he needs schema-defined fields, compare Extract on equivalent outputs instead. No buyer-approved sample, measured result, or savings baseline is available in the prep evidence.
 
 ## Price and business-case guardrails
 
