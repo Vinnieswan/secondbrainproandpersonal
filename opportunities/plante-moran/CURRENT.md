@@ -1,5 +1,9 @@
 # Plante Moran — current context
 
+## November 27, 2026 | Conditional PDF fallback test
+
+The December 1 [meeting brief](outputs/2026-11-24-meeting-brief.md#if-the-workflow-is-pdf-parsing-test-the-fallback) now includes a test for the case where Frederique confirms a PDF parsing workflow. On one approved batch, define which errors trigger a rerun with full r-1, use of the incumbent, or human review. Agree on the buyer's reviewer and a review date. Compare critical errors, fallback share, reviewer minutes and total cost per accepted output. The [public rates](https://docs.reducto.ai/reference/credit-usage#parse-endpoint) illustrate why reruns matter; they do not substantiate the invitation's savings claim. No new buyer commitment, approved sample, or measured result was verified.
+
 ## November 24, 2026 | Discovery moved to December 1
 
 The [same calendar event](https://www.google.com/calendar/event?eid=Nmtlczc2bmE2b3JoM20wOWNoc3BycjBvaHAgdmlubmllQHJlZHVjdG8uYWk) moved to **Tuesday, December 1, 3:30–4:00 p.m. ET**. Vinnie is the organizer; Frederique and James accepted. No meeting took place in the original slot based on the calendar change. Reuse the [updated meeting brief](outputs/2026-11-24-meeting-brief.md) and equivalent-output comparator. Recheck for an approved customer sample before the call. Earlier dates below are historical.
