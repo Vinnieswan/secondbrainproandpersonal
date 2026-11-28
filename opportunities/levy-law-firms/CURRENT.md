@@ -1,5 +1,9 @@
 # LevyLaw Firms — workspace context
 
+## November 28, 2026: Monday billing and classification call proposed
+
+Vinnie’s [November 25 sent reply](https://mail.google.com/mail/u/0/#all/1a213fd54c284b9b) proposed Monday, November 30 at **3 p.m. ET** for Thomas Michael’s billing, usage and classification questions. The November 28 review of the thread, scoped mailbox and calendar found no buyer confirmation or event. Treat it as proposed, not booked. Friday’s reminder repeated the proposal; the separate [confirmation draft](https://mail.google.com/mail/u/0/#all/1a21d1847802ff8d) is unsent. Recheck the thread and calendar before using it; do not duplicate it. The finance reconciliation and classifier plan below remain relevant if the call is confirmed.
+
 ## November 25, 2026: payment setup check and case-routing test
 
 **Finance:** [Debbie’s September 3 vendor setup email](https://mail.google.com/mail/u/0/#all/1a0678ad7f865e33) requested documents for compliance and payment processing, including a vendor payment setup form. She followed up October 2; [Vinnie expected to return the packet October 5](https://mail.google.com/mail/u/0/#all/1a0fdb7e84806756). The five-message thread and scoped Gmail checks show no completed return or activation receipt; portal or offline completion remains possible. Have Finance check vendor activation and remittance routing alongside invoice IDs, credits and payment status. No evidence this caused the unpaid labels. Thomas’s November 24 request still has no later reply in the original thread as of this check.
