@@ -1,5 +1,9 @@
 # Servus Credit Union — workspace context
 
+## November 27, 2026 — internal Security Assessment is the next gate
+
+Boyan’s [November 27, 9:27 p.m. ET update](https://mail.google.com/mail/u/0/#all/1a21ffafc45f6d4b) confirms the materials helped Servus prepare its presentation. The next step is Servus’s internal Security Assessment, and any decision depends on its outcome. Servus may send security or architecture questions. No assessment date, vendor selection, or purchasing approval was stated. Keep the existing architecture answers ready for Ryan to validate if questions arrive; do not treat the seller’s December target as a buyer milestone.
+
 ## November 25, 2026 — before sharing the Treasury deck
 
 [Cost-basis reconciliation and council gates](updates/2026-11-25-cost-basis-and-council-gates.md). On the Nov 24 call, $700–$800 at 2¢/page implied 35K–40K first-year pages, versus the wider internal 390K/$7.8K usage model. Verify the presented deck, both scopes and written $25K deployment terms before sharing. The ~798K-page crossover uses the eight-file median and disappears under the same sample's aggregate per-page rate. Boyan's recommendation is conditional, Friday may lead to Purchasing or more assessment, and Dec 23 is a seller proposal. The buyer draft remains unsent and omits pricing.
