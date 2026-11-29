@@ -1,5 +1,13 @@
 # WPP — workspace context
 
+## November 27, 2026 — Additional samples reported; procurement checkpoint still open
+
+[Hemant’s November 27 email](https://mail.google.com/mail/u/0/#all/1a21d5d7f7f4b0df) says WPP uploaded additional invoice samples to SharePoint. Gmail shows three schema attachments: `IDP_Nordics_Schema.json`, `IDP_NL_Schema.json`, and `IDP_India_Schema.json`. Hemant explicitly says the NL schema also applies to France and Spain. Attachment contents, SharePoint access for Ryan, invoice counts and markets, UK schema coverage, buyer-confirmed field values, and Azure outputs for the same files are not verified. Do not infer that Nordics equals NMS or that the evaluation is ready to score.
+
+**Technical next step:** Ryan checks access and inventories the usable invoices and schema version by market before asking WPP for gaps. Confirm buyer-corrected reference values, same-invoice Azure results, and the reviewer before scoring. WPP reported that its Teams channel cannot invite external participants. No Teams setup, access request, restricted files, or attachment contents are part of this update.
+
+**Commercial next step (separate):** [Tom canceled the November 24 checkpoint](https://mail.google.com/mail/u/0/#all/1a20a548cd2f22d0). No replacement surfaced in the November 29 scoped mail and calendar checks. The [procurement follow-up](https://mail.google.com/mail/u/0/#all/1a20e528b38dc0a5) remains an unsent draft. If still open before Monday forecast, the proposed internal leadership ask is help getting Tom and Matt (or a delegate) into a dated discussion covering the procurement owner, outstanding approvals and earliest feasible signature. This is a proposed ask, not a buyer commitment or forecast date.
+
 ## November 24, 2026: Friday target acknowledged
 
 [Vinnie acknowledged Lokesh’s Friday target](https://mail.google.com/mail/u/0/#all/1a20e4366c3bebb7), with Hemant and Ryan copied. This did not include delivery of samples or schemas, answer the Teams access question, or reschedule Tom’s procurement discussion. Keep the Friday check focused on the files, access and reference values. Follow up with Tom separately on commercial timing and ownership rather than re-asking for the initial delivery date.
