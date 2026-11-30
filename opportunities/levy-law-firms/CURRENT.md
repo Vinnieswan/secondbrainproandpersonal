@@ -1,5 +1,9 @@
 # LevyLaw Firms — workspace context
 
+## November 30, 2026 — billing and classification call booked
+
+[Thomas confirmed 3 p.m. ET by email](https://mail.google.com/mail/u/0/#all/1a22d059dc876217), and Vinnie sent the [November 30, 3–3:30 p.m. ET invite](https://www.google.com/calendar/event?eid=Nm92dml1aWt1aHJkOHFtN2s3aWMyN2k0M3IgdmlubmllQHJlZHVjdG8uYWk) with Joseph Hartono and optional Nabyl Bennouri. Guest calendar RSVPs remain pending; attendance not yet verified. The older confirmation draft is superseded; do not send it. For the call, obtain invoice IDs and a Finance reconciliation owner, then agree the exact labels and when to route ambiguous case matches for review. Score category errors separately from incorrect case links. Payment status and production accuracy remain unverified.
+
 ## November 28, 2026: Monday billing and classification call proposed
 
 Vinnie’s [November 25 sent reply](https://mail.google.com/mail/u/0/#all/1a213fd54c284b9b) proposed Monday, November 30 at **3 p.m. ET** for Thomas Michael’s billing, usage and classification questions. The November 28 review of the thread, scoped mailbox and calendar found no buyer confirmation or event. Treat it as proposed, not booked. Friday’s reminder repeated the proposal; the separate [confirmation draft](https://mail.google.com/mail/u/0/#all/1a21d1847802ff8d) is unsent. Recheck the thread and calendar before using it; do not duplicate it. The finance reconciliation and classifier plan below remain relevant if the call is confirmed.
