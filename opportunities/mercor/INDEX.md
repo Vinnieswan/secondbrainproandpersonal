@@ -1,5 +1,7 @@
 # Mercor
 
+- [November 30 expansion owner transfer to Joe Orlich](updates/2026-11-30-owner-transfer.json) — verified OwnerId change and Vinnie's updated Q1 forecast.
+
 Canonical account archive established November 22, 2026 from the app Mercor project.
 
 - [Current context](CURRENT.md)

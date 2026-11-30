@@ -1,5 +1,7 @@
 # Q1 2027 forecast — November 30, 2026
 
+**Superseded by ownership change at 11:25 a.m. ET:** Mercor's $250,000 expansion was transferred to Joe Orlich at the user's request. Vinnie's fresh Q1 totals are Closed Won $0, Commit $0, Most Likely $0 and Best Case $705,000. [Verified transfer and complete post-transfer query](../../../../opportunities/mercor/updates/2026-11-30-owner-transfer.json). The original pre-transfer snapshot follows for historical comparison.
+
 Salesforce owner: Vinnie Vaswani (005fn000007yK7DAAU). Scope: January 1–March 31, 2027, using Salesforce Amount. Retrieved November 30 at approximately 11:22 a.m. America/New_York. All 13 matching rows returned (done=true). Calendar-quarter configuration was verified earlier in this conversation. No CRM changes or outbound messages.
 
 Applied skill: ../../../../.agents/skills/reducto-sales-forecast/SKILL.md.
