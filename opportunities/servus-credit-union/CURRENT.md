@@ -1,5 +1,11 @@
 # Servus Credit Union — workspace context
 
+## November 30, 2026 — Servus docs access reported; reviewer readback pending
+
+In the [same-thread reply](https://mail.google.com/mail/u/0/#all/1a22e8e6abd6d924), Vinnie told Cuong he enabled on-prem and hybrid VPC documentation for the Servus organization and provided sign-in instructions for Cuong, Gary and Richard. This is a verified sent statement, not independent verification that the permission took effect or that the three reviewers opened the page. It supersedes the earlier unanswered access request below. Do not describe the access issue as resolved until the reviewers confirm or access is independently verified.
+
+Vinnie also asked Boyan whether a preferred option emerged versus internal Azure, the expected Security Assessment timeline, and which decisions or approvals remain afterward. No buyer answer appeared in the checked thread. Do not infer vendor selection, security approval or a signature date.
+
 ## November 30, 2026 — decision authority, signature and timing risks made explicit
 
 [Exact decision/signature exchange and visible follow-up record](updates/2026-11-30-decision-signature-and-timing-risks.md). At 32:46 Vinnie asks who makes the final vendor decision; Boyan explicitly says he does not know and says organizational priorities can override his recommendation. At 37:40 Vinnie asks the steps to a signed agreement, Boyan defers to Cuong, and Cuong only identifies a likely move to Purchasing after SGAC, with subsequent steps unknown. No signatory is identified; do not imply Boyan was directly asked to name the signer. Decision authority and the path to signature are a major independent risk. Timing is also a major independent risk: no assessment completion or purchasing schedule is confirmed, a third-product evaluation could delay selection, and the one-year project horizon is not a buyer-committed purchase deadline. Establish the selection owner, spend approval, authorized signatory, purchasing steps, accountable owners and dates. These are discovery gaps, not new buyer commitments.
