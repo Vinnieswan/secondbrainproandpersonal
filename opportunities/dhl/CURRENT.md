@@ -1,5 +1,11 @@
 # DHL — workspace context
 
+## November 30, 2026 — DHL Supply Chain: POC criteria and commercial discussion
+
+[Filipe shared a success-criteria attachment](https://mail.google.com/mail/u/0/#all/1a22cd1674295399), asked to revisit cost per transaction and commercial dependencies, and said Antonella can provide a larger test batch. Attachment contents were not reviewed in this update. In the [same-thread reply](https://mail.google.com/mail/u/0/#all/1a22e81ba3660446), Vinnie asked for separate monthly page estimates for POD and Packing List/Invoice and proposed Wednesday, December 2 at 11 a.m. or noon ET for 30 minutes with Filipe and Alexandre, with Ryan. No later buyer confirmation in that thread; times are proposed, not booked by this evidence.
+
+Before presenting a cost per transaction, align on the transaction definition, page mix, evaluation batch and how success will be scored; do not infer agreed rates or a passed POC. This is Supply Chain, not the separate Dec 2 Global Forwarding LATAM call.
+
 ## November 20, 2026 — latest earnings initiatives summarized
 
 Prepared [eight initiative bullets](deliverables/2026-11-20-latest-earnings-key-initiatives.md) from the November 5 Q3 call’s accessible transcript and official CFO presentation, with division labels and direct citations. [Source coverage](sources/2026-11-20-latest-earnings-initiatives-evidence.json). Earnings context includes AI/productivity, continued cost discipline, DGF profit conversion and specialized/digital capabilities, integrated data-center logistics, industrial Express and selective growth investment. Corporate priorities are not Ivan’s verified KPIs or operating gaps. Public transcript is partial; no full audio review claimed. No outreach or source-system change.
