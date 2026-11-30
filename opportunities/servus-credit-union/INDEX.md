@@ -1,6 +1,6 @@
 # Servus Credit Union
 
-- [November 30 Boyan status clarification email](outputs/2026-11-30-boyan-status-clarification-email.md) — unsent; three questions on preference, assessment ownership/timing and remaining approvals.
+- [November 30 Boyan status clarification email](outputs/2026-11-30-boyan-status-clarification-email.md) — unsent; three questions on preference, assessment timing and remaining approvals.
 
 - [Complete Boyan follow-up with Ryan’s answers](outputs/2026-11-25-boyan-complete-followup-draft.md) — latest approved-direction draft, unsent.
 
