@@ -1,5 +1,9 @@
 # Salesforce Updates — workspace context
 
+## November 30, 2026, 11:55 a.m. ET — Kroll removed from Best Case
+
+User explicitly requested Kroll + Land move from Best Case to Pipeline. The single-field Salesforce write and fresh record query verified the change. Full 12-row Vinnie-owned Q1 query now yields cumulative Closed Won $0; Commit $0; Most Likely $0; Best Case $655,000 across seven open Best Case deals. This supersedes the $705,000 post-Mercor-transfer total below. Kroll remains open at $50,000 / Scope / January 16, 2027. Additional raw Pipeline is $550,000 and Omitted is $450,000; EQ Collab was observed Omitted in this read and was not changed by this task. [Verified receipt and full queried rows](../../opportunities/kroll/updates/2026-11-30-pipeline.json).
+
 ## November 30, 2026, 11:25 a.m. ET — Q1 ownership change supersedes earlier forecast
 
 Vinnie explicitly transferred the $250,000 Mercor Q1 expansion to Joe Orlich. Fresh Salesforce readback verified Joe's owner ID; complete Vinnie-owned Q1 query returned 12 rows. Vinnie's cumulative Q1 totals are now Closed Won $0, Commit $0, Most Likely $0 and Best Case $705,000. The earlier $250,000 Most Likely / $955,000 Best Case snapshot below is historical and predates this transfer. [Verified before/after and Q1 rows](../../opportunities/mercor/updates/2026-11-30-owner-transfer.json).
