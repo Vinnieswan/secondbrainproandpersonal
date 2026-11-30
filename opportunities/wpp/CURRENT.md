@@ -1,5 +1,11 @@
 # WPP — workspace context
 
+## November 30, 2026 — comparison plan sent; scoring inputs still pending
+
+[Ryan’s November 30 email](https://mail.google.com/mail/u/0/#all/1a22e0e7f159d59e) proposes 10 France and 10 UK invoices from the existing set, with NMS and US requested separately and Nordic/India inclusion to be decided by WPP. France/UK can start first if other markets lag; Nordics is not NMS. Ryan reported that the first test reproduced the NL schema’s structure and returned source locations; it was not an accuracy result. He proposed Amount and CurrencyCode for the SubTotalAmount placeholder and asked WPP to confirm UK and US/NMS schemas.
+
+To score, obtain buyer-validated header and line-item values, Content Understanding output for those same invoices, and the IDP V4 checklist when available. Tune on the first set and hold out unseen invoices for a fixed-config test. The December 11 code freeze is a planning constraint, not a committed delivery, accuracy result, or signature date. No later buyer confirmation in the checked thread. The technical exchange does not resolve the separate procurement checkpoint below.
+
 ## November 27, 2026 — Additional samples reported; procurement checkpoint still open
 
 [Hemant’s November 27 email](https://mail.google.com/mail/u/0/#all/1a21d5d7f7f4b0df) says WPP uploaded additional invoice samples to SharePoint. Gmail shows three schema attachments: `IDP_Nordics_Schema.json`, `IDP_NL_Schema.json`, and `IDP_India_Schema.json`. Hemant explicitly says the NL schema also applies to France and Spain. Attachment contents, SharePoint access for Ryan, invoice counts and markets, UK schema coverage, buyer-confirmed field values, and Azure outputs for the same files are not verified. Do not infer that Nordics equals NMS or that the evaluation is ready to score.
