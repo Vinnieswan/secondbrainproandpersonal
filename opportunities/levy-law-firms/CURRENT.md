@@ -1,5 +1,11 @@
 # LevyLaw Firms — workspace context
 
+## November 30, 2026 — reconnect held briefly without Thomas
+
+[Granola capture](https://notes.granola.ai/d/85b7bfcd-dc2e-4ac7-98fb-24f63be2f0ea) (15:00 ET scheduled; discussion ended about 15:11 ET) verifies Vinnie and Joseph connected with Nabyl Bennouri of Rosewood Advisors. Thomas Michael did not join. No billing or usage reconciliation, demo, new terms, or new date was agreed. Nabyl will check with Thomas for a time that works for both; Vinnie and Joseph can coordinate once they hear back. No post-call draft or send: the intended buyer discussion did not take place.
+
+Nabyl described a distinct post-extraction use case: classify selected extracted text against a fixed label set, even when the label is not written in the source document. The label then drives downstream routing, for example to object storage or an outbound email. Treat this description as Nabyl’s account, pending confirmation with Thomas. For the rescheduled discussion, confirm what input they can supply, the exact labels, the destination rules, what falls to manual review, and which approach supports the intended input. No specific endpoint behavior, feature entitlement, or integration was independently verified in this call. Keep the open billing questions separate.
+
 ## November 30, 2026 — billing and classification call booked
 
 [Thomas confirmed 3 p.m. ET by email](https://mail.google.com/mail/u/0/#all/1a22d059dc876217), and Vinnie sent the [November 30, 3–3:30 p.m. ET invite](https://www.google.com/calendar/event?eid=Nm92dml1aWt1aHJkOHFtN2s3aWMyN2k0M3IgdmlubmllQHJlZHVjdG8uYWk) with Joseph Hartono and optional Nabyl Bennouri. Guest calendar RSVPs remain pending; attendance not yet verified. The older confirmation draft is superseded; do not send it. For the call, obtain invoice IDs and a Finance reconciliation owner, then agree the exact labels and when to route ambiguous case matches for review. Score category errors separately from incorrect case links. Payment status and production accuracy remain unverified.
