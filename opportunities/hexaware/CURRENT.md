@@ -1,5 +1,11 @@
 # Hexaware — workspace context
 
+## November 30, 2026 — DocAI walkthrough and follow-up draft
+
+Hexaware walked through its mortgage-package review in Atlas and raised checkbox/radio-button handling and questions about adding more rules. Next steps: ask Santhosh for expected monthly pages and peak volume, identify a 30-minute slot with Jith next week, and review a current-vs-roadmap deck with Santhosh first. Reducto to follow up on workflow limits and error handling, workflow-level cost visibility, and customer model keys for agent steps. The failed-transaction email-to-ticket example is a possible demo, not a production commitment. No pricing, meeting date, release date, or signature date confirmed.
+
+Sources: [November 30 Granola call](https://notes.granola.ai/d/70f18bd2-46e2-4532-a8f2-c7482d99a178) (10:30–11:15 a.m. ET calendar window; completed call verified) and [Abhi’s internal recap](https://reductoai.slack.com/archives/C0BHV7N3A1L/p1796056039337669). [Gmail reply draft](https://mail.google.com/mail/u/0/#all/1a22d50d10121484) saved in the Atlas feedback thread; not sent. No change to meeting, credits, or CRM.
+
 [Recovered cloud work and original deliverables](RECOVERED-WORK.md)
 
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
