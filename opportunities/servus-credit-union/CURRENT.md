@@ -1,5 +1,9 @@
 # Servus Credit Union — workspace context
 
+## November 30, 2026 — risk assessment and recommendation clarification
+
+[Risk analysis and Boyan’s exact recommendation context](outputs/2026-11-30-key-risks-and-boyan-recommendation.md). Boyan says he cannot recommend from accuracy alone while the competing outputs are similar and technical-team answers are missing. His willingness to recommend Reducto if Azure needs six months or cannot meet Databricks needs is conditional; neither shortcoming is established. His ability to recommend and his lack of final authority are distinct. Treat him as an engaged business sponsor with conditional advocacy, not a validated committed champion. Main risks: security requirements may require separately scoped deployment/economics; internal-option total cost and delivery remain unproven; authority and process are unclear; schemas/integration are unfinished; assessment and procurement timing are unconfirmed. Next discovery should obtain a comparative remaining-work plan and security acceptance criteria, then establish Boyan’s recommendation and final approval owner. No new buyer commitment or source-system action.
+
 ## November 30, 2026 — latest-call and email account update
 
 [Internal account update](outputs/2026-11-30-servus-account-update.md) drafted from the now-retrieved [complete available November 24 Gong transcript](transcripts/meetings/gong/9037099527904132160.md) and [original latest buyer messages](sources/email/2026-11-30-update-source-messages.md). The full Gong text supersedes the earlier coverage gap for this call; the earlier Circleback/Zoom limitation remains historical provenance.
