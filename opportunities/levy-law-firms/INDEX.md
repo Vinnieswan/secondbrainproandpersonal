@@ -24,3 +24,7 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 [Project mappings and source folders](../../migration/PROJECTS.md)
 
 - [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.
+
+- [November 30 classification call recap](outputs/2026-11-30-classification-slack-recap.md) — Nabyl’s use case and follow-up; Thomas did not attend.
+
+- [November 30 later Thomas call: field normalization](outputs/2026-11-30-thomas-field-normalization-slack-recap.md) — correct source for requested use-case recap; full Granola transcript preserved.

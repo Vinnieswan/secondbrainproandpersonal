@@ -181,3 +181,7 @@ November 23 follow-up: user requested “put that in my drafts”. Created Gmail
 ## November 23, 2026 — Sofie reply saved to Gmail drafts
 
 The user requested the prepared follow-up be put in Drafts. The source chat reports saving it as a reply to Sofie with existing CCs preserved, not sent. This supersedes the earlier no-external-draft status for this follow-up; no customer response or meeting commitment is established. [Visible request and confirmation](transcripts/codex/01a209c7-b982-7f20-95df-2429c67f5d27.md).
+
+## November 25, 2026 — open-opportunity MEDDPICC verified
+
+Updated 8 MEDDPICC narrative fields in Salesforce and verified them by read-back. [Field-level receipt and sources](updates/2026-11-25-open-medpicc-sfdc-refresh.md). Qualification gaps remain explicit; no new contract, buyer approval or technical acceptance is inferred.

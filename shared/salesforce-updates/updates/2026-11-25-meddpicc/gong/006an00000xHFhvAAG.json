@@ -1,0 +1,863 @@
+{
+  "taskId": "dd3ed787-c211-4966-9fdd-df831c7e96ea",
+  "status": "completed",
+  "statusMessage": "Done: the answer is in result.",
+  "createdAt": "2026-11-25T19:01:16.769905+00:00",
+  "lastUpdatedAt": "2026-11-25T19:02:27.694949+00:00",
+  "ttlMs": 3600000,
+  "pollIntervalMs": 10000,
+  "result": {
+    "answer": "**MEDDPICC Qualification for Russell Investments (Q4 2026 through November 25)**\n\n**Metrics**\n*   **Customer Statement (Rahul Jayakumar, AI Engineer, 6-Oct-2026):** Accuracy and the ability to maintain complex layouts, table structures, and semantic context (like charts) are critical. Context quality is prioritized over the specific LLM model. Cost efficiency is highly important, as they currently pay for Azure Document Intelligence on a per-page, per-call basis and seek to optimize this spending.\n*   **Seller Claim (Vinnie Vaswani, Enterprise Account Executive, 6-Oct-2026):** Reducto has demonstrated strong accuracy, recall, and leaf accuracy in benchmarks against competitors like Gemini, Claude Opus, and GPT 5.5. Reducto's cost is a penny per page, significantly lower than the estimated five cents per page for token costs with Claude or GPT.\n\n**Economic Buyer**\n*   **Customer Statement (Rahul Jayakumar, AI Engineer, 6-Oct-2026):** There is no single person who owns the document parsing problem; individual developers own their projects end-to-end. Rahul's manager handles billing and cloud costs.\n*   **Unknown:** A specific economic buyer has not been identified.\n\n**Decision Criteria/Process**\n*   **Customer Statement (Rahul Jayakumar, AI Engineer, 6-Oct-2026):** Decision-making is decentralized, with individual developers selecting tools through trial-and-error based on project requirements. They use PyMuPDF for straightforward content and Azure Document Intelligence for complex documents (tables, forms, layouts). They are open to testing a small set of difficult documents to compare performance against their current approach.\n*   **Seller Claim (Vinnie Vaswani, Enterprise Account Executive, 27-Oct-2026):** Proposed testing a small set of difficult documents to provide a concrete comparison without requiring broader architectural changes.\n\n**Paper Process**\n*   **Unknown:** No information regarding the paper or contracting process was found in the conversations.\n\n**Pain**\n*   **Customer Statement (Rahul Jayakumar, AI Engineer, 6-Oct-2026):** Russell Investments experiences a lack of unified structure, leading to siloed projects and custom solutions. They constantly balance the costs of Azure Document Intelligence against free libraries. Manual, inefficient trial-and-error workflows exist without automated routing. Poor parsing quality directly threatens their LLM-based projects, as inaccurate data inputs compromise the performance of their RAG agents and chatbots.\n\n**Champion**\n*   **Customer Statement (Rahul Jayakumar, AI Engineer, 6-Oct-2026):** Rahul is the primary contact and has provided transparency on current document processing workflows, emphasizing that \"context is king.\" He agreed to share Reducto's deck and examples of complex extraction with teammates who face document processing challenges.\n*   **Seller Claim (Vinnie Vaswani, Enterprise Account Executive, 27-Oct-2026):** Followed up by sending the requested materials to Rahul for sharing with his team.\n\n**Competition**\n*   **Customer Statement (Rahul Jayakumar, AI Engineer, 6-Oct-2026):** Russell Investments currently utilizes Azure Document Intelligence and PyMuPDF. Other technologies mentioned as potential alternatives for document parsing include Cloud AI, ChatGPT, GPT Astra, and Office 5.5.",
+    "evidence": [
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "We don't actually use Azure Doc Intelligence straight away for every single project that we do. So the first step was to use any free library that we have and the entire team codes in Python. So, pretty much we use by new PDF, you know, fits or some similar library to extract. And that works pretty well for most of the use cases only when the PDFS are a little complex or maybe there's a table or there's a checkbox, or there's a radio button, or there's some complex thing, you know, configuration inside the PDF. Then we go for Azure Doc Intelligence because it's we have to pay for it, Like for every single call that you make and every single page you'll have to pay for it. And that's the reason why we don't prefer Azure Di, you know, as the first option but it has been doing pretty well. Like I don't think I have any issues or, you know, anything off on that regard. So.",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "No, not really. Because we don't have that automated yet. How it goes is for individual projects, you know, the developer tries to test out different input documents with first PyME PDF. And if they don't get a good result, they switch to Azure Di, That's how it works. We don't have any automated way of, you know, rerouting it to Azure Di, you know, when we track a lack of accuracy That we don't have that.",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "For example, the page that you're showing me right now on screen, if I throw this to PyMu PDF, it's just gonna do a very shitty job. I know that for sure. Yeah. What Azure Di does for me is retain the table as a table and give it to me. And that's a win for me?",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "that's when we decide whether, you know, are we going to go with PyMeo PDF for Azure Di? What type of data we are looking at? If it's complex, if it's just paragraphs, and if it's just topic followed by paragraph followed by some bullets. I don't really need Azure Di. But if the kind of document that you're showing right now on screen is the one that I'm dealing with, I would prefer going ahead with Azure Di.",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "They do. Yeah, micro one is a big research lab. Think of them as like ScaleAI, Mercore, They're selling a lot of research to OpenAI, and Anthropic, right? So, they're like a third party reviewer and they did a Benchmark of their own across 225 documents. I'll send you this after the call In short, right, Aside from having really good accuracy, we had some of the best recall and leaf accuracy across a set of 225 documents. In comparison. Let's say Gemini Claude Opus GPT, five point five. And I think it kind of just, You know, leads to the fact that, you know, we have a great team that has spent a lot of time researching this data set. Sorry this problem and how it pertains to processing documents and why, you know, using some of the hardest documents to train models is actually the best method and not sticking to one industry, but different types, right? For example, we'll use unique pictures, really hard scanned copies Because if you're able to parse those, you're able to successfully extract those that also feeds into the model. But in short, right, I'll send this to you. This is kind of gives you an understanding of how this compares. I always tell customers, right? I can tell you we're the best I can give you all the benchmarks, but it's always best to test on your set of documents and ones that you see commonly, that are really difficult for your team to correctly parse and extract today. Because ultimately, that's the most important benchmark, right? And then in conjunction with all of that, you have to consider cost, You know, we, at base rate, right? Of course, like that price decreases as volumes start to increase. Like to parse one page, it's only a Penny a page. I think the token costs right now to parse with Claude or even GPT. The latest models would cost you around five cents a page, maybe more, right? Depending on the complexity of the document. So that's something to consider too, right? And of course, right now, it sounds like cost or of course, something top of mind, if your team is constantly evaluating whether or not to use PyPDF or Azure Doc Intelligence. Curious, how much are you guys currently spending per page with Azure Doc Intelligence?",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Thank you. Difficult to put it in one sentence. I would say, Of course, crash in, crash out is what LLMs do. So we pretty much try to get good data into the model as context. So that's one of the top priorities anyways. Right? I personally believe that context is king, not the model. So I could take a GPT forum model from two years back and then give good context Versus take GPT Six Astra and give bad context. I would rather take the first one home, right? So context is king. So which means good parsing is really required. So it is pretty much higher up in the priorities.",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "email",
+        "snippetText": "Hi Rahul,\nThanks again for the candid walkthrough of how Russell handles document processing.\nYour point that “context is king, not the model” stayed with me. The current project-by-project approach makes sense: PyMuPDF for straightforward content and Azure Document Intelligence when tables, forms, or layouts become more complex. Longer term, the shared platform you described could make a dependable parsing layer more important.\nHere are the materials you asked for:\nReducto overview: attachedIndependent micro1 extraction benchmarkChart-extraction examplesThe chart piece should be particularly relevant to teammates working with complex tables, graphs, and image-heavy PDFs.\nIf one of the RFP or other PDF-heavy teams sees a potential fit, we would be happy to test a small set of difficult documents against the current approach. That would give the team a concrete comparison without requiring a broader architecture change.\nBest,\nVinnie",
+        "emailId": "a5ssjsomcfrrezik3j89s6saafdlopz",
+        "emailSubject": "Complex tables and chart extraction for Russell",
+        "emailDateTime": "27-Oct-2026 19:23",
+        "emailFrom": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "emailTo": [
+          {
+            "personTitle": "AI Engineer",
+            "personCompanyName": "Russell Investments",
+            "personEmail": "rahj@russellinvestments.com",
+            "affiliation": "NON_COMPANY"
+          }
+        ],
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "I don't have much of an idea. I'm not really sure about that because cloud is being handled by a different team. So we don't really look at the billing. I mean, my manager looks at the billing, but I don't really have much idea but should not be a lot. Yeah.",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "not a single person who owns this problem. So Russell works pretty much like you own your project end to end. You own your project end to end. So it's your own problem. It's not like one person owns this parsing problem. One owns the inference problem? It's not like that.",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Short term Right now, I'm not dealing with a lot of PDFS or unstructured data. My data largely comes from SQL Server and Snowflake and Salesforce and stuff for the time being. Yeah, very structured. Not a lot of images to be honest. So that's the reason why I'm not facing it rightly? But some of my teammates are really using a lot of PDFS and they would be, They might probably be inclined to look at this, Yeah.",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "email",
+        "snippetText": "Hi Rahul,\nThanks again for the candid walkthrough of how Russell handles document processing.\nYour point that “context is king, not the model” stayed with me. The current project-by-project approach makes sense: PyMuPDF for straightforward content and Azure Document Intelligence when tables, forms, or layouts become more complex. Longer term, the shared platform you described could make a dependable parsing layer more important.\nHere are the materials you asked for:\nReducto overview: attachedIndependent micro1 extraction benchmarkChart-extraction examplesThe chart piece should be particularly relevant to teammates working with complex tables, graphs, and image-heavy PDFs.\nIf one of the RFP or other PDF-heavy teams sees a potential fit, we would be happy to test a small set of difficult documents against the current approach. That would give the team a concrete comparison without requiring a broader architecture change.\nBest,\nVinnie",
+        "emailId": "a5ssjsomcfrrezik3j89s6saafdlopz",
+        "emailSubject": "Complex tables and chart extraction for Russell",
+        "emailDateTime": "27-Oct-2026 19:23",
+        "emailFrom": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "emailTo": [
+          {
+            "personTitle": "AI Engineer",
+            "personCompanyName": "Russell Investments",
+            "personEmail": "rahj@russellinvestments.com",
+            "affiliation": "NON_COMPANY"
+          }
+        ],
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "We don't actually use Azure Doc Intelligence straight away for every single project that we do. So the first step was to use any free library that we have and the entire team codes in Python. So, pretty much we use by new PDF, you know, fits or some similar library to extract. And that works pretty well for most of the use cases only when the PDFS are a little complex or maybe there's a table or there's a checkbox, or there's a radio button, or there's some complex thing, you know, configuration inside the PDF. Then we go for Azure Doc Intelligence because it's we have to pay for it, Like for every single call that you make and every single page you'll have to pay for it. And that's the reason why we don't prefer Azure Di, you know, as the first option but it has been doing pretty well. Like I don't think I have any issues or, you know, anything off on that regard. So.",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "No, not really. Because we don't have that automated yet. How it goes is for individual projects, you know, the developer tries to test out different input documents with first PyME PDF. And if they don't get a good result, they switch to Azure Di, That's how it works. We don't have any automated way of, you know, rerouting it to Azure Di, you know, when we track a lack of accuracy That we don't have that.",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Correct. It is completely based on the use case that we are trying to solve and we have not seen… a need to automate it yet That's not in the cards right now. Okay. Got.",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "I would actually say maybe in the beginning of the project, I would say not something that happens every month or every week… Like we were discussing like a lot of trial and error happens. And then based on that, we'll be able to decide which one to use.",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "AI adoption is one thing. And right now, like most of the projects are in silos, right? Like every single product lives in its own small environment and everything is just custom made either Be it for, you know, like different teams have their own different, and that's how it works. What I feel could happen in the next year is maybe we could have one grand pipeline, you know, for the bunch of MCP servers here and there, where you could have one platform that does all or maybe like 75 percent of U. S cases get done with one platform. And maybe for that kind of a platform, it's just me thinking out broadly. Maybe for that kind of a platform, you might need such a complex parsing tool That's how I feel. I mean, I'm not really sure, but this is how I would put it.",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "not a single person who owns this problem. So Russell works pretty much like you own your project end to end. You own your project end to end. So it's your own problem. It's not like one person owns this parsing problem. One owns the inference problem? It's not like that.",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Short term Right now, I'm not dealing with a lot of PDFS or unstructured data. My data largely comes from SQL Server and Snowflake and Salesforce and stuff for the time being. Yeah, very structured. Not a lot of images to be honest. So that's the reason why I'm not facing it rightly? But some of my teammates are really using a lot of PDFS and they would be, They might probably be inclined to look at this, Yeah.",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Of, yeah, Like different people have different kinds of PDFS. For example, there's the RFP team for which I'm doing a project. Of course, it involves PDF passing That's where I was using Azure Di, But with Azure Di, I was getting decent results. So every project differs from one another. Every document differs from Every bunch of documents differs from one another. So… And,",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "email",
+        "snippetText": "Hi Rahul,\nThanks again for the candid walkthrough of how Russell handles document processing.\nYour point that “context is king, not the model” stayed with me. The current project-by-project approach makes sense: PyMuPDF for straightforward content and Azure Document Intelligence when tables, forms, or layouts become more complex. Longer term, the shared platform you described could make a dependable parsing layer more important.\nHere are the materials you asked for:\nReducto overview: attachedIndependent micro1 extraction benchmarkChart-extraction examplesThe chart piece should be particularly relevant to teammates working with complex tables, graphs, and image-heavy PDFs.\nIf one of the RFP or other PDF-heavy teams sees a potential fit, we would be happy to test a small set of difficult documents against the current approach. That would give the team a concrete comparison without requiring a broader architecture change.\nBest,\nVinnie",
+        "emailId": "a5ssjsomcfrrezik3j89s6saafdlopz",
+        "emailSubject": "Complex tables and chart extraction for Russell",
+        "emailDateTime": "27-Oct-2026 19:23",
+        "emailFrom": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "emailTo": [
+          {
+            "personTitle": "AI Engineer",
+            "personCompanyName": "Russell Investments",
+            "personEmail": "rahj@russellinvestments.com",
+            "affiliation": "NON_COMPANY"
+          }
+        ],
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "We don't actually use Azure Doc Intelligence straight away for every single project that we do. So the first step was to use any free library that we have and the entire team codes in Python. So, pretty much we use by new PDF, you know, fits or some similar library to extract. And that works pretty well for most of the use cases only when the PDFS are a little complex or maybe there's a table or there's a checkbox, or there's a radio button, or there's some complex thing, you know, configuration inside the PDF. Then we go for Azure Doc Intelligence because it's we have to pay for it, Like for every single call that you make and every single page you'll have to pay for it. And that's the reason why we don't prefer Azure Di, you know, as the first option but it has been doing pretty well. Like I don't think I have any issues or, you know, anything off on that regard. So.",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "No, not really. Because we don't have that automated yet. How it goes is for individual projects, you know, the developer tries to test out different input documents with first PyME PDF. And if they don't get a good result, they switch to Azure Di, That's how it works. We don't have any automated way of, you know, rerouting it to Azure Di, you know, when we track a lack of accuracy That we don't have that.",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Right now, everything is driven based on the project requirement. There's no single platform per SE where we just send in all the documents that we have like send in thousands and thousands of documents. We don't have that yet. And we don't have any use case to cater to that. And that's the reason why we are using that at this moment. That's the reason why we are trying to do trial and error, see if any of the open source libraries fit our use case. And if not go ahead with Azure Di. But the way I think you mentioned it, is there's a tool, I assume it's Reducto's tool and you feed in any document first, it goes and uses a free parser. If there's bad accuracy, then automatically routes it to a robust parser, right?",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "For example, the page that you're showing me right now on screen, if I throw this to PyMu PDF, it's just gonna do a very shitty job. I know that for sure. Yeah. What Azure Di does for me is retain the table as a table and give it to me. And that's a win for me?",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "that's when we decide whether, you know, are we going to go with PyMeo PDF for Azure Di? What type of data we are looking at? If it's complex, if it's just paragraphs, and if it's just topic followed by paragraph followed by some bullets. I don't really need Azure Di. But if the kind of document that you're showing right now on screen is the one that I'm dealing with, I would prefer going ahead with Azure Di.",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "I would actually say maybe in the beginning of the project, I would say not something that happens every month or every week… Like we were discussing like a lot of trial and error happens. And then based on that, we'll be able to decide which one to use.",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "AI adoption is one thing. And right now, like most of the projects are in silos, right? Like every single product lives in its own small environment and everything is just custom made either Be it for, you know, like different teams have their own different, and that's how it works. What I feel could happen in the next year is maybe we could have one grand pipeline, you know, for the bunch of MCP servers here and there, where you could have one platform that does all or maybe like 75 percent of U. S cases get done with one platform. And maybe for that kind of a platform, it's just me thinking out broadly. Maybe for that kind of a platform, you might need such a complex parsing tool That's how I feel. I mean, I'm not really sure, but this is how I would put it.",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Thank you. Difficult to put it in one sentence. I would say, Of course, crash in, crash out is what LLMs do. So we pretty much try to get good data into the model as context. So that's one of the top priorities anyways. Right? I personally believe that context is king, not the model. So I could take a GPT forum model from two years back and then give good context Versus take GPT Six Astra and give bad context. I would rather take the first one home, right? So context is king. So which means good parsing is really required. So it is pretty much higher up in the priorities.",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Of, yeah, Like different people have different kinds of PDFS. For example, there's the RFP team for which I'm doing a project. Of course, it involves PDF passing That's where I was using Azure Di, But with Azure Di, I was getting decent results. So every project differs from one another. Every document differs from Every bunch of documents differs from one another. So… And,",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "email",
+        "snippetText": "Hi Rahul,\nThanks again for the candid walkthrough of how Russell handles document processing.\nYour point that “context is king, not the model” stayed with me. The current project-by-project approach makes sense: PyMuPDF for straightforward content and Azure Document Intelligence when tables, forms, or layouts become more complex. Longer term, the shared platform you described could make a dependable parsing layer more important.\nHere are the materials you asked for:\nReducto overview: attachedIndependent micro1 extraction benchmarkChart-extraction examplesThe chart piece should be particularly relevant to teammates working with complex tables, graphs, and image-heavy PDFs.\nIf one of the RFP or other PDF-heavy teams sees a potential fit, we would be happy to test a small set of difficult documents against the current approach. That would give the team a concrete comparison without requiring a broader architecture change.\nBest,\nVinnie",
+        "emailId": "a5ssjsomcfrrezik3j89s6saafdlopz",
+        "emailSubject": "Complex tables and chart extraction for Russell",
+        "emailDateTime": "27-Oct-2026 19:23",
+        "emailFrom": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "emailTo": [
+          {
+            "personTitle": "AI Engineer",
+            "personCompanyName": "Russell Investments",
+            "personEmail": "rahj@russellinvestments.com",
+            "affiliation": "NON_COMPANY"
+          }
+        ],
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Personally, for me, it is not. I'm not the one facing this problem, but some of my teammates might be facing this problem. So I would take this back to them, probably have a chat with them for which if you could give me some document or something that I could show them visually and say that this is what the accuracy that you could get with this tool, then maybe it would be a better pitch for me to show to them. Yeah.",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Short term Right now, I'm not dealing with a lot of PDFS or unstructured data. My data largely comes from SQL Server and Snowflake and Salesforce and stuff for the time being. Yeah, very structured. Not a lot of images to be honest. So that's the reason why I'm not facing it rightly? But some of my teammates are really using a lot of PDFS and they would be, They might probably be inclined to look at this, Yeah.",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "I think we are good. I'm looking forward to the deck and some more reading items that you could send me so that I could show it to my team probably this week and then maybe I can get in touch with James or you or email and then maybe that's how it goes.",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "email",
+        "snippetText": "Hi Rahul,\nThanks again for the candid walkthrough of how Russell handles document processing.\nYour point that “context is king, not the model” stayed with me. The current project-by-project approach makes sense: PyMuPDF for straightforward content and Azure Document Intelligence when tables, forms, or layouts become more complex. Longer term, the shared platform you described could make a dependable parsing layer more important.\nHere are the materials you asked for:\nReducto overview: attachedIndependent micro1 extraction benchmarkChart-extraction examplesThe chart piece should be particularly relevant to teammates working with complex tables, graphs, and image-heavy PDFs.\nIf one of the RFP or other PDF-heavy teams sees a potential fit, we would be happy to test a small set of difficult documents against the current approach. That would give the team a concrete comparison without requiring a broader architecture change.\nBest,\nVinnie",
+        "emailId": "a5ssjsomcfrrezik3j89s6saafdlopz",
+        "emailSubject": "Complex tables and chart extraction for Russell",
+        "emailDateTime": "27-Oct-2026 19:23",
+        "emailFrom": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "emailTo": [
+          {
+            "personTitle": "AI Engineer",
+            "personCompanyName": "Russell Investments",
+            "personEmail": "rahj@russellinvestments.com",
+            "affiliation": "NON_COMPANY"
+          }
+        ],
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Not really sure where he got that from, but we do have some OCR stuff happening in Dressel. We mostly use Azure Doc Intelligence and Got it, You know, converting an image into, I think it's called Base XT4 encoding and then directly passing it to the LLM That's how we do it Pretty simple.",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "We don't actually use Azure Doc Intelligence straight away for every single project that we do. So the first step was to use any free library that we have and the entire team codes in Python. So, pretty much we use by new PDF, you know, fits or some similar library to extract. And that works pretty well for most of the use cases only when the PDFS are a little complex or maybe there's a table or there's a checkbox, or there's a radio button, or there's some complex thing, you know, configuration inside the PDF. Then we go for Azure Doc Intelligence because it's we have to pay for it, Like for every single call that you make and every single page you'll have to pay for it. And that's the reason why we don't prefer Azure Di, you know, as the first option but it has been doing pretty well. Like I don't think I have any issues or, you know, anything off on that regard. So.",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "For example, the page that you're showing me right now on screen, if I throw this to PyMu PDF, it's just gonna do a very shitty job. I know that for sure. Yeah. What Azure Di does for me is retain the table as a table and give it to me. And that's a win for me?",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "On that same front, I would like to ask, how does this compare with? Let's say I put this document into cloud AI or chat GPT and I ask GPT Astra, or maybe Office five point five or whatever, you know, the top models to ask it to pass the document for me, give it as an endpoint, like give it as a Json or whatever. Have you guys done a comparison of how, you know, the top players out there? Do, you know, compared to yours? Yeah.",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Of, yeah, Like different people have different kinds of PDFS. For example, there's the RFP team for which I'm doing a project. Of course, it involves PDF passing That's where I was using Azure Di, But with Azure Di, I was getting decent results. So every project differs from one another. Every document differs from Every bunch of documents differs from one another. So… And,",
+        "callId": "2404346229824265495",
+        "callTitle": "Russell Investments <> Reducto",
+        "callDateTime": "6-Oct-2026 14:30",
+        "speaker": {
+          "personName": "Rahul Jayakumar",
+          "personTitle": "AI Engineer",
+          "personCompanyName": "Russell Investments",
+          "personEmail": "rahj@russellinvestments.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "email",
+        "snippetText": "Hi Rahul,\nThanks again for the candid walkthrough of how Russell handles document processing.\nYour point that “context is king, not the model” stayed with me. The current project-by-project approach makes sense: PyMuPDF for straightforward content and Azure Document Intelligence when tables, forms, or layouts become more complex. Longer term, the shared platform you described could make a dependable parsing layer more important.\nHere are the materials you asked for:\nReducto overview: attachedIndependent micro1 extraction benchmarkChart-extraction examplesThe chart piece should be particularly relevant to teammates working with complex tables, graphs, and image-heavy PDFs.\nIf one of the RFP or other PDF-heavy teams sees a potential fit, we would be happy to test a small set of difficult documents against the current approach. That would give the team a concrete comparison without requiring a broader architecture change.\nBest,\nVinnie",
+        "emailId": "a5ssjsomcfrrezik3j89s6saafdlopz",
+        "emailSubject": "Complex tables and chart extraction for Russell",
+        "emailDateTime": "27-Oct-2026 19:23",
+        "emailFrom": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "emailTo": [
+          {
+            "personTitle": "AI Engineer",
+            "personCompanyName": "Russell Investments",
+            "personEmail": "rahj@russellinvestments.com",
+            "affiliation": "NON_COMPANY"
+          }
+        ],
+        "accounts": [
+          {
+            "gongAccountId": "4361565273010607241",
+            "accountName": "Russell Investments"
+          }
+        ]
+      }
+    ]
+  },
+  "requestId": "3jcj22ftrd339a12p81"
+}

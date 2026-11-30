@@ -9,6 +9,7 @@ These skills and supporting files travel with the private sales repository.
 | [reducto-lead-hunting](reducto-lead-hunting/SKILL.md) | Prospect and contact research |
 | [project-kickoff-research](project-kickoff-research/SKILL.md) | Initial opportunity dossiers and daily/weekly refreshes with contact KPI evidence, enrichment and source checkpoints |
 | [opportunity-persistence](opportunity-persistence/SKILL.md) | Preserve account results, sources, and conversation context |
+| [reducto-sales-forecast](reducto-sales-forecast/SKILL.md) | Quarterly and weekly forecasts using cumulative totals that include Closed Won |
 
 ## New skills and updates
 

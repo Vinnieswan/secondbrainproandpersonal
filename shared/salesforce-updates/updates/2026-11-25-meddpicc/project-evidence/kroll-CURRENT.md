@@ -1,0 +1,37 @@
+# Kroll (2026-07-07) — workspace context
+
+This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
+
+## Recent conversations
+
+
+
+## Next update
+
+Read the latest dated account materials and evidence, reconcile changes, then maintain the current status, decisions, open questions and next steps here. Preserve supporting emails and full available meeting transcripts separately.
+
+<!-- gong-archive:begin -->
+## October 28, 2026 — Gong archive evidence added
+
+Preserved 1 verified matching call transcripts, dated 2026-08-21 through 2026-08-21. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Latest source: [Kroll <> Reducto Connect ](transcripts/meetings/gong/6873849631352340561.md), provider date 2026-08-21T11:01:05-07:00.
+
+Gong-generated historical summary: Reducto team members discussed their "agentic document platform" with Crow, demonstrating its ability to process and extract unstructured data at scale from various financial documents, including credit agreements, by converting it into a structured format for downstream applications. Crow expressed interest in Reducto's capabilities for automating manual workflows and improving data extraction for their private capital markets platform, particularly for private credit and financials, while also raising questions about handling complex document structures and data retention. The Reducto team proposed creating pipelines with Crow's problematic documents to further demonstrate the platform's effectiveness and discuss next steps.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+<!-- gong-archive:end -->
+
+## November 10, 2026 — local project archive
+
+[Deal brief](sources/project-folders/80b36fdb-1b5b-4312-b731-35b492458b39/DEAL_BRIEF.md) and [source register](sources/project-folders/80b36fdb-1b5b-4312-b731-35b492458b39/SOURCE_REGISTER.md) preserve the originating task’s CRM and correspondence review. Reported snapshot: $50,000, Scope, Best Case, January 16, 2027 close; evaluation, budget and next meeting unconfirmed. This sync preserved files without independently requerying CRM.
+
+## November 20, 2026 — Salesforce MEDPICC refresh verified
+
+Updated 1 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.
+
+## November 22, 2026 — sent-mail reconciliation and restart preparation
+
+- The archived November 10 brief’s September 23 outbound cutoff is superseded by [Vinnie’s November 10 send](https://mail.google.com/mail/u/0/#all/1a1c70b3823f1cbe), verified in Gmail. It proposed a conversation about source-traceable work product in Databricks and a meeting the week of November 16. That window has passed. The later reminder is not a customer reply. No later buyer reply or meeting surfaced in the scoped check; no new outreach or buyer commitment.
+- If Kroll reengages, confirm the first use case before pitching a broader rollout. For a public rehearsal, [Stantec’s Amendment No. 3](https://www.sec.gov/Archives/edgar/data/1131383/000117184326004682/exh_991.htm) has three distinct facility changes in §§2.1–2.3. Ask for Tranche B only and require the original and replacement dates with the correct clause. Ask separately for the §2.5 threshold and expect an explicit redaction, not a guessed amount. Score facility identity, prior/replacement status and evidence separately. Section 4.1 conditions effectiveness. This is a public fixture, not Kroll portfolio evidence, a rate benchmark, or a current legal determination. No test was run.
+

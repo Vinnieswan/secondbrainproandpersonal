@@ -8,6 +8,6 @@ Identity: user explicitly identified Twitch and Yao Xie in the November 9 conver
 
 - [Devin prompt for Twitch demonstration pipelines](deliverables/2026-11-09-devin-studio-pipeline-prompt.md) — November 9 draft.
 
-- [November 9 Gong call metadata — transcript pending](sources/gong-pending-1340184002411262234.json).
+- [November 9 Gong call metadata](sources/gong-pending-1340184002411262234.json) (historical); [November 29 verification](CURRENT.md#november-29-2026--november-9-no-show-verified-no-transcript-to-retry) closed the transcript retry. The discovery was a no-show.
 
 - [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.

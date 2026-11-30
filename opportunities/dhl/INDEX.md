@@ -495,3 +495,12 @@ The U.S. copy retains the NZ workflow's agent dispositions, DHL review report an
 [Verified call context and follow-up preparation](updates/2026-11-18-bernardo-gsc-discovery.md). Bernardo prioritized automation/man-hours and reported existing document splitting/enrichment; incumbent and accuracy remain unverified. He will ask internally for the appropriate OPEX/process owner. Follow-up saved unsent with written Supply Chain examples, but the promised exact presentation remains missing and is visibly marked before-send. No duplicate, no send, no agreed POC or next meeting. Full Granola transcript preserved; keep GSC separate from DSC/NZ.
 
 - [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.
+
+- [November 25 verified open-opportunity MEDDPICC refresh](updates/2026-11-25-open-medpicc-sfdc-refresh.md) — exact field changes, source evidence and read-back.
+
+
+## November 30, 2026 — Filipe criteria and evaluation reply
+
+Filipe supplied proposed criteria, requested commercial/dependency and transaction-cost discussion, and reports Antonella can provide more samples. [Draft reply and evidence](updates/2026-11-30-filipe-evaluation-reply.md) asks for a date this week to align testing/evaluation and commercials. No criteria/terms accepted or meeting booked; attachment not reviewed. Draft only; no email sent. Sync blocked by existing merge conflicts.
+
+November 30 reply revision: asks Filipe for expected monthly page volumes for POD and Packing List/Invoice to inform the transaction-cost discussion. No volumes or prices established; draft only.

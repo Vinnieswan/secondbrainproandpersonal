@@ -1,5 +1,7 @@
 # Mercor
 
+- [November 30 expansion owner transfer to Joe Orlich](updates/2026-11-30-owner-transfer.json) — verified OwnerId change and Vinnie's updated Q1 forecast.
+
 Canonical account archive established November 22, 2026 from the app Mercor project.
 
 - [Current context](CURRENT.md)
@@ -55,3 +57,5 @@ Canonical account archive established November 22, 2026 from the app Mercor proj
 - [November 23 Chris-facing deal-risk questions](deliverables/2026-11-23-chris-deal-risk-questions.md), grounded in [November 18 Mel 1:1](transcripts/meetings/granola/2026-11-18-vinnie-mel-1on1/transcript.md) and later account evidence. Draft only.
 
 - [November 23 verified Most Likely category updates](updates/2026-11-23-most-likely/update.md) — renewal and expansion, exact before/after values and owner/quarter distinctions.
+
+- [November 25 verified open-opportunity MEDDPICC refresh](updates/2026-11-25-open-medpicc-sfdc-refresh.md) — exact field changes, source evidence and read-back.

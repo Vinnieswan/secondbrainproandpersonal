@@ -1,0 +1,613 @@
+{
+  "taskId": "83301f49-f950-4665-85d6-7f60d89e7fc9",
+  "status": "completed",
+  "statusMessage": "Done: the answer is in result.",
+  "createdAt": "2026-11-25T19:01:18.679988+00:00",
+  "lastUpdatedAt": "2026-11-25T19:03:25.626652+00:00",
+  "ttlMs": 3600000,
+  "pollIntervalMs": 10000,
+  "result": {
+    "answer": "**MEDDPICC Qualification for Dhl | GSC Americas | Q1 2027 (Q4 2026 through November 25)**\n\n**Metrics**\n*   **Customer Statement (Belondon, 18-Nov-2026):** Automation is a core target, aiming for cost reduction by decreasing man-hours. They have a solution with high accuracy (96-98%), but exact numbers are not readily available.\n*   **Seller Claim (Vinnie Vaswani, 18-Nov-2026):** The goal is to balance accuracy, latency, and cost. Current benchmarks include 96-98% accuracy and a page processing cost of 4-8 cents. Reducto can significantly reduce this cost (by almost 4x) and potentially improve accuracy compared to alternatives.\n\n**Economic Buyer**\n*   **Unknown:** The specific economic buyer is not identified in the conversations.\n*   **Customer Statement (Belondon, 18-Nov-2026):** Belondon, a business leader at GSC Americas, is focused on automation and cost reduction. He is business-oriented, not process/operations-oriented, and plans to connect the seller with his OPEX head for technical evaluation, as he is not the owner of the process.\n\n**Decision Criteria/Process**\n*   No explicit information found in the conversations.\n\n**Paper Process**\n*   No explicit information found in the conversations.\n\n**Pain**\n*   **Customer Statement (Belondon, 18-Nov-2026):** Strong targets exist for processing documents, reviewing information, and interacting with web pages to pull and provide data.\n*   **Customer Statement (Alexandre Shihonmatsu, 6-Nov-2026):** Existing technologies (AI Builder, UiPath IXP, Abbey) are \"a bit strict,\" require specific configurations, and \"doesn't always work.\" There is a need for user notification regarding mistakes or business exceptions.\n*   **Customer Statement (Filipe Franco, 6-Nov-2026):** Issues include duplicate BarcodeIDs, missing separator pages, and invoices filed in wrong packs. The current solution doesn't check/split documents based on the customer, even when different customers are merged in the same scanned documents.\n*   **Seller Claim (Vinnie Vaswani, 18-Nov-2026):** Manual labor is involved in processing document packets that come in various formats, document types, sometimes poorly scanned or in different languages. Challenges include fragmented data and the high cost of AI/LLMs for processing, requiring a balance of accuracy, latency, and cost. Current solutions like UiPath are costly (4-8 cents per page) and process entire packets even when only a few pages are relevant.\n\n**Champion**\n*   No explicit information found in the conversations.\n\n**Competition**\n*   **Customer Statement (Alexandre Shihonmatsu, 6-Nov-2026):** Mentions using AI Builder, UiPath's IXP, and Abbey, noting that Abbey is \"a bit strict\" and \"doesn't always work.\"\n*   **Seller Claim (Vinnie Vaswani, 18-Nov-2026):**\n    *   **UiPath:** Used by the supply chain team, but is costly (4-8 cents per page) and inefficient as it processes entire document packets instead of only relevant pages.\n    *   **Legacy OCR providers:** Good at addressing homogenous document sets but struggle with real-world variations like poorly scanned, non-standard, or multi-lingual documents.\n    *   **Frontier/Open Source AI/LLM models:** Utilized but suffer from high token costs, difficulty balancing accuracy, latency, and cost, and lower relative accuracy compared to Reducto.",
+    "evidence": [
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Us, of course, automation is at the top of our list, right? I mean, that's You know, one of our core targets is to automate a process, right? We do a lot of automations, you know, inside within our own teams and we produce that. But of course, with the automations, the following will be the cost reduction because as you automate the cost will be reduced, But automation is of course, at the top of my list and at the top of my target priorities for.",
+        "callId": "9154717036725235003",
+        "callTitle": "DHL GSC | Reducto - Cutting Manual Review",
+        "callDateTime": "18-Nov-2026 20:00",
+        "speaker": {
+          "personName": "Belondon",
+          "affiliation": "UNCLASSIFIED"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "210368014989897941",
+            "accountName": "Dhl"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "No, reducing the number of man hours?",
+        "callId": "9154717036725235003",
+        "callTitle": "DHL GSC | Reducto - Cutting Manual Review",
+        "callDateTime": "18-Nov-2026 20:00",
+        "speaker": {
+          "personName": "Belondon",
+          "affiliation": "UNCLASSIFIED"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "210368014989897941",
+            "accountName": "Dhl"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "So the reason I was talking about document processing and this is kind of the projects we're working on. But what I've been hearing over and over again across, you know, the business and some of your peers is that Today, right? When you get a packet of documents, whether that comes in inbound, whether that's pertaining to global forwarding or supply chain, ultimately, there's always some form of manual labor that's involved at looking at that piece of information, right? And it comes in a variety of formats. It comes in a variety of document type, sometimes poorly scanned, sometimes in a different language. And to your point, you mentioned earlier customers need really good information to ensure that their shipments are being sent to the right place at the right time. And of course, you have a fragmented amount of data, whether that's the tracking number, the type of shit, the cargo, what's point A, what's point B, And some of your peers are leveraging a variety of solutions, whether that's leveraging ICAP solutions, whether that's looking at some of the frontier models and specifically, as it pertains to frontier models, We can throw AI and LLMs at the problem. But that of course, increased a lot of costs. And with the initiative across the board at DHL with cost reduction, it will only get to a point where you're trying to consistently balance accuracy, latency and cost before you have a really expensive token bill. So, the idea is like, how do we get the total cost per correctly processed packet at an agreed quality standard, right? So I'll stop you. I guess Bernardo, does that resonate at all? And is that how you're thinking about things in 20 27. Yeah. Cool. So when you Here's what some of your folks and your peers at DHL are saying, right? They looked at some of our examples and I think across the board, they've been incredibly impressed with the outcomes And I'll explain why, and show you specifically what they were actually impressed with and why we've made so much engagement With the supply chain team as of now. But what Reducto is fundamentally, right? Bernardo is we are an agentic document platform for world class AI teams, but just businesses in general that do a lot of document work, right? Working with some of the fastest growing AI native companies. Are you familiar with Harvey or Legor? Of any chance?",
+        "callId": "9154717036725235003",
+        "callTitle": "DHL GSC | Reducto - Cutting Manual Review",
+        "callDateTime": "18-Nov-2026 20:00",
+        "speaker": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "210368014989897941",
+            "accountName": "Dhl"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "I don't know how accurate I don't have the numbers of the accuracy of the solution, But I'm pretty sure that it's way up high higher than 98 or 96, something like that. I mean, it's a pretty accurate. Again, I don't know the numbers on the top of my mind, but it's pretty up there. So I think that we do have this solution. However, what I'm going to do Vini, is I'm going to put you in contact with my OPEX head. He will know better in terms of the numbers and the type of technology that we have. So he can tell you, I mean if this is done or not, if this is something that we're already doing with another type of technology or whatever, or we see a potential here?",
+        "callId": "9154717036725235003",
+        "callTitle": "DHL GSC | Reducto - Cutting Manual Review",
+        "callDateTime": "18-Nov-2026 20:00",
+        "speaker": {
+          "personName": "Belondon",
+          "affiliation": "UNCLASSIFIED"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "210368014989897941",
+            "accountName": "Dhl"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "It UiPath by any chance? Are you guys leveraging UiPath? Yeah. So supply chain is also using UiPath. And part of the reason why they're engaging with us is, I believe if I'm not mistaken, it's about four to eight cents to process one page versus we are a fraction of that amount. In conjunction with the objection that I heard from some folks in supply chain was, Why would I pay to process every page if I only care about five of the let's say 100 pages I receive, right? All the details are in the five pages out of this pack of 100. So That was one argument to be made. It's like, you know, we could split the whole entire pack and then give you the values you only care about from those five, for example, in conjunction with, of course, reducing the cost significantly by a factor of almost four X, given that you're spending four to eight X, four to eight cents per page. And look, I don't want to suggests that they're inaccurate, but I have worked with different customers where the accuracy has been, has fallen short in relation to some of the accuracy that we've been able to provide for some of our other customers. Do you?",
+        "callId": "9154717036725235003",
+        "callTitle": "DHL GSC | Reducto - Cutting Manual Review",
+        "callDateTime": "18-Nov-2026 20:00",
+        "speaker": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "210368014989897941",
+            "accountName": "Dhl"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Us, of course, automation is at the top of our list, right? I mean, that's You know, one of our core targets is to automate a process, right? We do a lot of automations, you know, inside within our own teams and we produce that. But of course, with the automations, the following will be the cost reduction because as you automate the cost will be reduced, But automation is of course, at the top of my list and at the top of my target priorities for.",
+        "callId": "9154717036725235003",
+        "callTitle": "DHL GSC | Reducto - Cutting Manual Review",
+        "callDateTime": "18-Nov-2026 20:00",
+        "speaker": {
+          "personName": "Belondon",
+          "affiliation": "UNCLASSIFIED"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "210368014989897941",
+            "accountName": "Dhl"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "No, reducing the number of man hours?",
+        "callId": "9154717036725235003",
+        "callTitle": "DHL GSC | Reducto - Cutting Manual Review",
+        "callDateTime": "18-Nov-2026 20:00",
+        "speaker": {
+          "personName": "Belondon",
+          "affiliation": "UNCLASSIFIED"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "210368014989897941",
+            "accountName": "Dhl"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "I don't know how accurate I don't have the numbers of the accuracy of the solution, But I'm pretty sure that it's way up high higher than 98 or 96, something like that. I mean, it's a pretty accurate. Again, I don't know the numbers on the top of my mind, but it's pretty up there. So I think that we do have this solution. However, what I'm going to do Vini, is I'm going to put you in contact with my OPEX head. He will know better in terms of the numbers and the type of technology that we have. So he can tell you, I mean if this is done or not, if this is something that we're already doing with another type of technology or whatever, or we see a potential here?",
+        "callId": "9154717036725235003",
+        "callTitle": "DHL GSC | Reducto - Cutting Manual Review",
+        "callDateTime": "18-Nov-2026 20:00",
+        "speaker": {
+          "personName": "Belondon",
+          "affiliation": "UNCLASSIFIED"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "210368014989897941",
+            "accountName": "Dhl"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Yeah, that's a good point. I feel that if we can maybe touch base with that, I can point you in the right direction or at least I can say, look, this is something that we could potentially look at. I'm not the expert as you can tell, I'm not the expert in the technology and I don't have all the numbers in my mind. I'm more of a business oriented rather than process and operations oriented. But if you can share an email with me with that presentation. Yeah, absolutely. And curious.",
+        "callId": "9154717036725235003",
+        "callTitle": "DHL GSC | Reducto - Cutting Manual Review",
+        "callDateTime": "18-Nov-2026 20:00",
+        "speaker": {
+          "personName": "Belondon",
+          "affiliation": "UNCLASSIFIED"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "210368014989897941",
+            "accountName": "Dhl"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Yeah. I don't know. I have to ask a couple of people to see who will be the proper person. I don't want to point you in the wrong direction. Let me ask a couple of questions in a couple of meetings and I will make sure that you're pointed because DHL is massive, right? I mean, I don't know how you get, I know how you end up getting my name. Probably somebody said look Bernardo in the Americas at the GC that's the person to talk with. But this is a clear example. You could point out to the wrong person, right? I mean, I'm aware of that. I'm aware of the automations. I'm a user of AI actively as part of my business, but I'm not the owner of the process. And this discussion, I feel that needs to be happening with somebody with more of a technical background than what I have.",
+        "callId": "9154717036725235003",
+        "callTitle": "DHL GSC | Reducto - Cutting Manual Review",
+        "callDateTime": "18-Nov-2026 20:00",
+        "speaker": {
+          "personName": "Belondon",
+          "affiliation": "UNCLASSIFIED"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "210368014989897941",
+            "accountName": "Dhl"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "All right, cool. Well, thank you so much for connecting. I know my colleague James had reached out And part of the reason why he reached out is, you know, we're actively engaged with DHL supply chain and Hanging around from different parts of the business unit. Some of the top concerns and priorities from leaders like yourself are cost reduction as it pertains to document processing and automation as a whole. But I'm curious, Bernardo. Is there anything specific you wanted to talk about today?",
+        "callId": "9154717036725235003",
+        "callTitle": "DHL GSC | Reducto - Cutting Manual Review",
+        "callDateTime": "18-Nov-2026 20:00",
+        "speaker": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "210368014989897941",
+            "accountName": "Dhl"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Got it. Absolutely. And so that I can Have this conversation a little more pointed for you and your specific problems you're trying to solve for today. I'm curious, is there anything top of mind within GSC that you're trying to solve for as it pertains to either cost reduction, document processing, automation? I know a lot of leaders are thinking about AI That'll help me kind of contextualize this conversation for you For.",
+        "callId": "9154717036725235003",
+        "callTitle": "DHL GSC | Reducto - Cutting Manual Review",
+        "callDateTime": "18-Nov-2026 20:00",
+        "speaker": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "210368014989897941",
+            "accountName": "Dhl"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Yeah. There are a lot of things that I'm trying to automate. If you ask me, I have really strong targets when it comes to process documents, when it comes to… Reviewing piles of information, right? When it comes to interacting with different web pages, pulling information from somewhere, putting that information somewhere else, right? Providing that information for somebody. So, I mean, for me, it's a little bit difficult to actually pinpoint right now in a specific topic. But in general terms, that's what's really my target.",
+        "callId": "9154717036725235003",
+        "callTitle": "DHL GSC | Reducto - Cutting Manual Review",
+        "callDateTime": "18-Nov-2026 20:00",
+        "speaker": {
+          "personName": "Belondon",
+          "affiliation": "UNCLASSIFIED"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "210368014989897941",
+            "accountName": "Dhl"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Okay. Got it. And, you know, when it comes to The work you're doing, right? And as it pertains to like automating human work, essentially, Would you say that document processing is the top priority today? Like, is that something Because you mentioned something, a packet of documents, right? Or a packet, a pile of docs? And that kind of sparked my interest here to kind of like pull that thread a little bit, right? Yeah. Is it specific to like customs clearance? You know, taking a bill of lading and putting that information somewhere?",
+        "callId": "9154717036725235003",
+        "callTitle": "DHL GSC | Reducto - Cutting Manual Review",
+        "callDateTime": "18-Nov-2026 20:00",
+        "speaker": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "210368014989897941",
+            "accountName": "Dhl"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "So the reason I was talking about document processing and this is kind of the projects we're working on. But what I've been hearing over and over again across, you know, the business and some of your peers is that Today, right? When you get a packet of documents, whether that comes in inbound, whether that's pertaining to global forwarding or supply chain, ultimately, there's always some form of manual labor that's involved at looking at that piece of information, right? And it comes in a variety of formats. It comes in a variety of document type, sometimes poorly scanned, sometimes in a different language. And to your point, you mentioned earlier customers need really good information to ensure that their shipments are being sent to the right place at the right time. And of course, you have a fragmented amount of data, whether that's the tracking number, the type of shit, the cargo, what's point A, what's point B, And some of your peers are leveraging a variety of solutions, whether that's leveraging ICAP solutions, whether that's looking at some of the frontier models and specifically, as it pertains to frontier models, We can throw AI and LLMs at the problem. But that of course, increased a lot of costs. And with the initiative across the board at DHL with cost reduction, it will only get to a point where you're trying to consistently balance accuracy, latency and cost before you have a really expensive token bill. So, the idea is like, how do we get the total cost per correctly processed packet at an agreed quality standard, right? So I'll stop you. I guess Bernardo, does that resonate at all? And is that how you're thinking about things in 20 27. Yeah. Cool. So when you Here's what some of your folks and your peers at DHL are saying, right? They looked at some of our examples and I think across the board, they've been incredibly impressed with the outcomes And I'll explain why, and show you specifically what they were actually impressed with and why we've made so much engagement With the supply chain team as of now. But what Reducto is fundamentally, right? Bernardo is we are an agentic document platform for world class AI teams, but just businesses in general that do a lot of document work, right? Working with some of the fastest growing AI native companies. Are you familiar with Harvey or Legor? Of any chance?",
+        "callId": "9154717036725235003",
+        "callTitle": "DHL GSC | Reducto - Cutting Manual Review",
+        "callDateTime": "18-Nov-2026 20:00",
+        "speaker": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "210368014989897941",
+            "accountName": "Dhl"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "So, I'm going to break this demonstration out to two parts, right? Speaking about our document apis and our agents. Okay? And they're really important to distinguish because what is power our agents are powered by the apis and you've asked a really good question like, you know, does the document have to be really structured? Does it have to essentially look perfect? And that's the problem we're fundamentally trying to solve for, right? I'm sure you're familiar with OCR, correct? Bernardo? Yep. Yeah. So OCR has been around for a, really long time and OCR and with some of the legacy providers have done a really good job at, you know, addressing homogenous set of documents, right? If the documents tend to look the same. I'm able to then understand what is on that document and pull, you know, characters, text into structured format and that's simply just not indicative of the real world, right? You get multi lingual documents, you get things that of course, get sent like this that come sideways, poorly scanned. And, and more often than not, you simply just want a few key values and fields from those document types. So our models are intelligent enough to understand what document is that type of document essentially, and read it like a human would, and be able to extract those values. So allow me to kind of explain here, right? So as you can see, the first thing that's happening is it's parsing the document? And what does that mean? It's essentially understanding, like is this a table? Is this a key value? Is it, you know, is this a text is a footer, and this is important because parsing is the foundation for everything else to work downstream. You have to understand what is on that document, lay it out, decompose it. And these models are intelligent enough to read as a human would, right? So you can see here, I can barely read this with my own eyes, but even if it comes in sideways, we could see it's the Kellogg company of South Africa and the respective details for that specific warehouse, keeping the tables intact, handwriting, handwritten documents, even something like this, right? Again, this is a very faint font. And keep in mind these are actual DHL documents that were received by the supply chain team. So the specific use case they're looking at is a proof of delivery, right? They get a packet of documents. And the solution to this was all I care about is pulling out the barcode, right? So that it can go back to mysupplychain com. And to solve for that, they put a separator in between each of the documents. To indicate that this is a barcode they need to pull out. And today, it's either someone reviews this manually or they have some fragmented solution that could barely capture these. So the first thing that's happening here is we're able to parse this and as you can see, pull out all of, the details and so that we can keep the semantic context intact for any downstream use case, split the document to understand. Okay, I get a packet of 52 pages, what is on each page? And then with the use of schemas that we've configured and you can do that using natural language, pull out the various results. Sorry the values In this case, all we care about is barcode and the first page document. As you can see here, we're able to pull out each barcode across an entire set of this is proof of delivery documents. And again, this is no, re, this had required zero training on our end, right? The models are built to read the document like a human. Like even with this particular use case, you could see I could barely read this, but we would pull out seven two, one, one, one, seven, eight, nine. So you could see like this removes the human element. And this is significantly cheaper than some of the alternatives that they've tried with essentially using an open source model. And then, you know, judging the outputs using a frontier model like Anthropic, or OpenAI, I'll stop you. Any thoughts. Questions on your end? Fernando? Nope.",
+        "callId": "9154717036725235003",
+        "callTitle": "DHL GSC | Reducto - Cutting Manual Review",
+        "callDateTime": "18-Nov-2026 20:00",
+        "speaker": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "210368014989897941",
+            "accountName": "Dhl"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "So, and this is another use case, right? Inbound delivery, right? So in essence, right, same type of use case, parse the documents, split the whole thing and then align it with internal schemas of like, all right, what is the description, the quantity, the supplier code, and the respective, you know, items that's actually being received inbound. Because of course, right? If you're trying to warehouse these items, you need to understand the description and quantity. We're able to do that successfully. As you can see here, none of these documents look the same. None of them are perfectly formatted, and these tables are incredibly hard to read because half of them don't even have any sort of grid lines and many of these actually include nested tables, right? So this is essentially, I would say our document primitives, right? Our APIs that are powering a lot of our agents. And if you think about contextualizing this in actual work, let's take for example, you have a shipment document reconciliation. So you have bill of lading and the respective shipment, Of course, you need a packing list, the invoice and the bill of lading. Does that sound familiar? Bernardo? Yeah. Okay. So today, I guess let me ask you for most of the business units you're working with. Are they using a solution or is this done primarily manual?",
+        "callId": "9154717036725235003",
+        "callTitle": "DHL GSC | Reducto - Cutting Manual Review",
+        "callDateTime": "18-Nov-2026 20:00",
+        "speaker": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "210368014989897941",
+            "accountName": "Dhl"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "It UiPath by any chance? Are you guys leveraging UiPath? Yeah. So supply chain is also using UiPath. And part of the reason why they're engaging with us is, I believe if I'm not mistaken, it's about four to eight cents to process one page versus we are a fraction of that amount. In conjunction with the objection that I heard from some folks in supply chain was, Why would I pay to process every page if I only care about five of the let's say 100 pages I receive, right? All the details are in the five pages out of this pack of 100. So That was one argument to be made. It's like, you know, we could split the whole entire pack and then give you the values you only care about from those five, for example, in conjunction with, of course, reducing the cost significantly by a factor of almost four X, given that you're spending four to eight X, four to eight cents per page. And look, I don't want to suggests that they're inaccurate, but I have worked with different customers where the accuracy has been, has fallen short in relation to some of the accuracy that we've been able to provide for some of our other customers. Do you?",
+        "callId": "9154717036725235003",
+        "callTitle": "DHL GSC | Reducto - Cutting Manual Review",
+        "callDateTime": "18-Nov-2026 20:00",
+        "speaker": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "210368014989897941",
+            "accountName": "Dhl"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Yeah, absolutely. For sure. Yeah, for sure. And just to kind of contextualize this, these are kind of workflows and agents that we've built. But in essence, you would get a packet of docs In this particular use case. It's being able to reconcile each shipment for the relevant documents. So you can actually go back and see the actual values that it pulled out from with actual citations so that you can actually audit this. But more importantly aggregating all this information And creating let's say again this could all be customizable. But in short, giving you A full report as to why this specific shipment based off of all of those documents that came from that relevant shipment, right? Why was it approved? Why were the discrepancies found, right? And what to do next? So this is taking a lot of our document API imperatives and actually giving you the opportunity to do some downstream work that I find that a lot of your colleagues today are doing manually today.",
+        "callId": "9154717036725235003",
+        "callTitle": "DHL GSC | Reducto - Cutting Manual Review",
+        "callDateTime": "18-Nov-2026 20:00",
+        "speaker": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "210368014989897941",
+            "accountName": "Dhl"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Yeah, I'm still going through the documentation and I'll try, I'll start maybe running some tests and uploading some documents just to see how it works. But yeah, I'm still working on this part and going through the API part and the studio Apparently, the feedback was very positive from the business as we could see from Felipe's email. And I think the only question from then would be the, regarding… informing, notifying the user about any kind of mistakes or business exceptions. I think the third one regarding the, yeah… the",
+        "callId": "1113456684597104921",
+        "callTitle": "Reducto <> DHL | Results Review & Questions",
+        "callDateTime": "6-Nov-2026 15:30",
+        "speaker": {
+          "personName": "Alexandre Shihonmatsu",
+          "personCompanyName": "Dhl",
+          "personEmail": "alexandre.toshio@dhl.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "210368014989897941",
+            "accountName": "Dhl"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "Yeah. The other three main technologies we currently use are AI Builder. Now, we are exploring a bit more about the IXP from UriPath and Abbey, We've used Abbey a lot in the past, but my personal opinion they're a bit strict. You need to specify where to look for. And yeah, it doesn't always work. And that's why that's most probably why we are asking for your help.",
+        "callId": "1113456684597104921",
+        "callTitle": "Reducto <> DHL | Results Review & Questions",
+        "callDateTime": "6-Nov-2026 15:30",
+        "speaker": {
+          "personName": "Alexandre Shihonmatsu",
+          "personCompanyName": "Dhl",
+          "personEmail": "alexandre.toshio@dhl.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "210368014989897941",
+            "accountName": "Dhl"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "No, I think that's it. I'll check with Felipe about these other questions. I don't think he saw them. Thank you so much for the work And this demonstration. And I'm also really impressed with the results because it was able to identify. Yeah… I mean, it was already mentioned before but it's possible to merge to identify and localize merge files in separate positions inside of the same file. It's great. Really great.",
+        "callId": "1113456684597104921",
+        "callTitle": "Reducto <> DHL | Results Review & Questions",
+        "callDateTime": "6-Nov-2026 15:30",
+        "speaker": {
+          "personName": "Alexandre Shihonmatsu",
+          "personCompanyName": "Dhl",
+          "personEmail": "alexandre.toshio@dhl.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "210368014989897941",
+            "accountName": "Dhl"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "email",
+        "snippetText": "Hey Bernardo, great talking over the phone.\n\nTo provide more context on how exactly Reducto can help automate bills of lading and customs documents, I created the following webpage to illustrate the entire pipeline.\n\nI've also looped in my colleague and your account manager Vinnie. He's an expert in logistics document automation and will help lead the call.\n\nI sent a calendar invite for November 11th, 11:30am, and I look forward to talking more.\n\nBest,\n\nJames\n\n\nJames Gashi\n\nAI @ Reducto\n\njames@reducto.ai | 973-873-0934",
+        "emailId": "md9gkyxt4ttr18lsrofjodp9kaxjtk2",
+        "emailSubject": "Reducto for DHL GSC",
+        "emailDateTime": "6-Nov-2026 17:54",
+        "emailFrom": {
+          "personName": "James Gashi",
+          "personTitle": "SDR",
+          "personCompanyName": "Reducto",
+          "personEmail": "james@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "emailTo": [
+          {
+            "personTitle": "Director, GSC Americas",
+            "personCompanyName": "Dhl",
+            "personEmail": "bernardo.londono@dhl.com",
+            "affiliation": "NON_COMPANY"
+          },
+          {
+            "personName": "Vinnie Vaswani",
+            "personTitle": "Enterprise Account Executive",
+            "personCompanyName": "Reducto",
+            "personEmail": "vinnie@reducto.ai",
+            "affiliation": "COMPANY"
+          }
+        ],
+        "accounts": [
+          {
+            "gongAccountId": "210368014989897941",
+            "accountName": "Dhl"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "email",
+        "snippetText": "Hi Ryan,\n\nOur regional team was quite impressed by the outcomes generated 😊\n\nHere is some feedback to the queries around POD:\n\n2352_001_Antonella.pdf, pages 18–22 and 32–36: both carry barcode 02371833 (Mars), so we treat them as one POD, as if scanned twice. --> it might happens that Ops have 2 docs with the same BarcodeID, and this might be found also on different source documents or it might be uploaded on later stage respect to the previous one. In this case, we currently agreed to keep them separated, so I expect as well in this case. More in general, I can understand that this tool potentially can merge both documents if necessary.POD Scan Example.pdf, pages 10–15: two delivery notes under one separator. We split them into 00096543 (pages 10, 13–15) and 00098764 (pages 11–12). --> Yes, that's correct. Ops missed to insert the separator page.2352_001_Antonella.pdf, page 7: a Reckitt invoice (PO 4500289497, delivery 8014105076) is filed in the Kellogg pack (pages 5–7). It matches the Reckitt delivery note on page 9 (02399374): same delivery, PO and lines. We’ve grouped it with page 9, across the separator on page 8. Should a page move across a separator like this, or should the separator always decide? --> It seems to be a mistake of the person that prepared the docs to scan. Interesting use case that I think need to be notified to the responsible person in order to check and take an action by confirming the docs to merge/include in the same POD. Would this be possible? Some good feedback around the outcome itself:\nI'm really surprised of the obtained result. Also, looking at the documents I can see they merge different customers on the same scanned docs, so with the current solution we have to ask them to pay attention before to scan documents as we are not checking/splitting docs based on customer.\n\nIt might be a critical point to add customer control. I did not think it would be a matter, but looks like it got well identified.\n\nMany thanks,\nFilipe Macias Franco\nContinuous Improvement and Innovation Lead\n\nUpcoming events:\nUpcoming vacation:",
+        "emailId": "1djnuz1qziyl8gv0p0ya8om14wdped5",
+        "emailSubject": "RE: DHL / Reducto — POC scope and next steps",
+        "emailDateTime": "6-Nov-2026 09:31",
+        "emailFrom": {
+          "personName": "Filipe Franco (DHL Supply Chain)",
+          "personTitle": "Continuous Improvement and Innovation Lead",
+          "personCompanyName": "Dhl",
+          "personEmail": "filipe.franco@dhl.com",
+          "affiliation": "NON_COMPANY"
+        },
+        "emailTo": [
+          {
+            "personName": "Ryan Clymer",
+            "personTitle": "Sales Engineer",
+            "personCompanyName": "Reducto",
+            "personEmail": "ryan.clymer@reducto.ai",
+            "affiliation": "COMPANY"
+          }
+        ],
+        "accounts": [
+          {
+            "gongAccountId": "210368014989897941",
+            "accountName": "Dhl"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "email",
+        "snippetText": "Hi Filipe,\nThank you, and great to hear the regional team was impressed. Thanks also for the quick answers. We’ve updated the results page with them:\nhttps://apps.reducto.ai/external/dhl-poc-results/\nSame barcode in two places (2352_001_Antonella.pdf, pages 18–22 and 32–36): now kept as separate PODs, as Ops agreed. The setup handles this itself.POD Scan Example, pages 10–15: split into 00096543 and 00098764, as you confirmed.Page 7 filed in the wrong pack: yes, this is possible. The page is grouped with its delivery (page 9) and flagged for the responsible person to confirm. Each POD also carries a review flag when a barcode check disagrees with the printed number or no ID is found.Different customers in the same scan: good catch. We can identify the customer on each POD and flag any POD that mixes them. There’s a short question about how you’d like this handled on the page.Alexandre and I met today. He now has a new Downloads tab with the POD and delivery-note schemas and the details for calling the API, including the EU endpoint (https://eu.platform.reducto.ai). For our next session, I’ll mock up a workflow on your documents that brings extraction, review flags and exception handling into one place. We’ll get that session scheduled early next week.\nHappy to create more temporary links whenever you’d like to share the updated page more widely in the business.\nBest,\nRyan",
+        "emailId": "3kvabp3s0jw0n2k7562g3hl273og44i",
+        "emailSubject": "Re: DHL / Reducto — POC scope and next steps",
+        "emailDateTime": "6-Nov-2026 18:00",
+        "emailFrom": {
+          "personName": "Ryan Clymer",
+          "personTitle": "Sales Engineer",
+          "personCompanyName": "Reducto",
+          "personEmail": "ryan.clymer@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "emailTo": [
+          {
+            "personName": "Filipe Franco (DHL Supply Chain)",
+            "personTitle": "Continuous Improvement and Innovation Lead",
+            "personCompanyName": "Dhl",
+            "personEmail": "filipe.franco@dhl.com",
+            "affiliation": "NON_COMPANY"
+          }
+        ],
+        "accounts": [
+          {
+            "gongAccountId": "210368014989897941",
+            "accountName": "Dhl"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "email",
+        "snippetText": "Hi Bernardo,\n\nI've attached a webpage detailing how Reducto could help with your use case of automating bills of lading, customs documents and more.\n\nWe currently have a meeting set for this Wednesday at 11:30am ET. Let me know if that time still works for you.\n\nBest,\n\nJames\n\n\nJames Gashi\n\nAI @ Reducto\n\njames@reducto.ai | 973-873-0934",
+        "emailId": "il6dgpbl5tndj01rqisl7do1qiry7es",
+        "emailSubject": "Re: Reducto for DHL GSC",
+        "emailDateTime": "9-Nov-2026 15:48",
+        "emailFrom": {
+          "personName": "James Gashi",
+          "personTitle": "SDR",
+          "personCompanyName": "Reducto",
+          "personEmail": "james@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "emailTo": [
+          {
+            "personTitle": "Director, GSC Americas",
+            "personCompanyName": "Dhl",
+            "personEmail": "bernardo.londono@dhl.com",
+            "affiliation": "NON_COMPANY"
+          },
+          {
+            "personName": "Vinnie Vaswani",
+            "personTitle": "Enterprise Account Executive",
+            "personCompanyName": "Reducto",
+            "personEmail": "vinnie@reducto.ai",
+            "affiliation": "COMPANY"
+          }
+        ],
+        "accounts": [
+          {
+            "gongAccountId": "210368014989897941",
+            "accountName": "Dhl"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "So the reason I was talking about document processing and this is kind of the projects we're working on. But what I've been hearing over and over again across, you know, the business and some of your peers is that Today, right? When you get a packet of documents, whether that comes in inbound, whether that's pertaining to global forwarding or supply chain, ultimately, there's always some form of manual labor that's involved at looking at that piece of information, right? And it comes in a variety of formats. It comes in a variety of document type, sometimes poorly scanned, sometimes in a different language. And to your point, you mentioned earlier customers need really good information to ensure that their shipments are being sent to the right place at the right time. And of course, you have a fragmented amount of data, whether that's the tracking number, the type of shit, the cargo, what's point A, what's point B, And some of your peers are leveraging a variety of solutions, whether that's leveraging ICAP solutions, whether that's looking at some of the frontier models and specifically, as it pertains to frontier models, We can throw AI and LLMs at the problem. But that of course, increased a lot of costs. And with the initiative across the board at DHL with cost reduction, it will only get to a point where you're trying to consistently balance accuracy, latency and cost before you have a really expensive token bill. So, the idea is like, how do we get the total cost per correctly processed packet at an agreed quality standard, right? So I'll stop you. I guess Bernardo, does that resonate at all? And is that how you're thinking about things in 20 27. Yeah. Cool. So when you Here's what some of your folks and your peers at DHL are saying, right? They looked at some of our examples and I think across the board, they've been incredibly impressed with the outcomes And I'll explain why, and show you specifically what they were actually impressed with and why we've made so much engagement With the supply chain team as of now. But what Reducto is fundamentally, right? Bernardo is we are an agentic document platform for world class AI teams, but just businesses in general that do a lot of document work, right? Working with some of the fastest growing AI native companies. Are you familiar with Harvey or Legor? Of any chance?",
+        "callId": "9154717036725235003",
+        "callTitle": "DHL GSC | Reducto - Cutting Manual Review",
+        "callDateTime": "18-Nov-2026 20:00",
+        "speaker": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "210368014989897941",
+            "accountName": "Dhl"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "So, I'm going to break this demonstration out to two parts, right? Speaking about our document apis and our agents. Okay? And they're really important to distinguish because what is power our agents are powered by the apis and you've asked a really good question like, you know, does the document have to be really structured? Does it have to essentially look perfect? And that's the problem we're fundamentally trying to solve for, right? I'm sure you're familiar with OCR, correct? Bernardo? Yep. Yeah. So OCR has been around for a, really long time and OCR and with some of the legacy providers have done a really good job at, you know, addressing homogenous set of documents, right? If the documents tend to look the same. I'm able to then understand what is on that document and pull, you know, characters, text into structured format and that's simply just not indicative of the real world, right? You get multi lingual documents, you get things that of course, get sent like this that come sideways, poorly scanned. And, and more often than not, you simply just want a few key values and fields from those document types. So our models are intelligent enough to understand what document is that type of document essentially, and read it like a human would, and be able to extract those values. So allow me to kind of explain here, right? So as you can see, the first thing that's happening is it's parsing the document? And what does that mean? It's essentially understanding, like is this a table? Is this a key value? Is it, you know, is this a text is a footer, and this is important because parsing is the foundation for everything else to work downstream. You have to understand what is on that document, lay it out, decompose it. And these models are intelligent enough to read as a human would, right? So you can see here, I can barely read this with my own eyes, but even if it comes in sideways, we could see it's the Kellogg company of South Africa and the respective details for that specific warehouse, keeping the tables intact, handwriting, handwritten documents, even something like this, right? Again, this is a very faint font. And keep in mind these are actual DHL documents that were received by the supply chain team. So the specific use case they're looking at is a proof of delivery, right? They get a packet of documents. And the solution to this was all I care about is pulling out the barcode, right? So that it can go back to mysupplychain com. And to solve for that, they put a separator in between each of the documents. To indicate that this is a barcode they need to pull out. And today, it's either someone reviews this manually or they have some fragmented solution that could barely capture these. So the first thing that's happening here is we're able to parse this and as you can see, pull out all of, the details and so that we can keep the semantic context intact for any downstream use case, split the document to understand. Okay, I get a packet of 52 pages, what is on each page? And then with the use of schemas that we've configured and you can do that using natural language, pull out the various results. Sorry the values In this case, all we care about is barcode and the first page document. As you can see here, we're able to pull out each barcode across an entire set of this is proof of delivery documents. And again, this is no, re, this had required zero training on our end, right? The models are built to read the document like a human. Like even with this particular use case, you could see I could barely read this, but we would pull out seven two, one, one, one, seven, eight, nine. So you could see like this removes the human element. And this is significantly cheaper than some of the alternatives that they've tried with essentially using an open source model. And then, you know, judging the outputs using a frontier model like Anthropic, or OpenAI, I'll stop you. Any thoughts. Questions on your end? Fernando? Nope.",
+        "callId": "9154717036725235003",
+        "callTitle": "DHL GSC | Reducto - Cutting Manual Review",
+        "callDateTime": "18-Nov-2026 20:00",
+        "speaker": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "210368014989897941",
+            "accountName": "Dhl"
+          }
+        ]
+      },
+      {
+        "evidenceSourceType": "call",
+        "snippetText": "It UiPath by any chance? Are you guys leveraging UiPath? Yeah. So supply chain is also using UiPath. And part of the reason why they're engaging with us is, I believe if I'm not mistaken, it's about four to eight cents to process one page versus we are a fraction of that amount. In conjunction with the objection that I heard from some folks in supply chain was, Why would I pay to process every page if I only care about five of the let's say 100 pages I receive, right? All the details are in the five pages out of this pack of 100. So That was one argument to be made. It's like, you know, we could split the whole entire pack and then give you the values you only care about from those five, for example, in conjunction with, of course, reducing the cost significantly by a factor of almost four X, given that you're spending four to eight X, four to eight cents per page. And look, I don't want to suggests that they're inaccurate, but I have worked with different customers where the accuracy has been, has fallen short in relation to some of the accuracy that we've been able to provide for some of our other customers. Do you?",
+        "callId": "9154717036725235003",
+        "callTitle": "DHL GSC | Reducto - Cutting Manual Review",
+        "callDateTime": "18-Nov-2026 20:00",
+        "speaker": {
+          "personName": "Vinnie Vaswani",
+          "personTitle": "Enterprise Account Executive",
+          "personCompanyName": "Reducto",
+          "personEmail": "vinnie@reducto.ai",
+          "affiliation": "COMPANY"
+        },
+        "accounts": [
+          {
+            "gongAccountId": "210368014989897941",
+            "accountName": "Dhl"
+          }
+        ]
+      }
+    ]
+  },
+  "requestId": "49be85slxood2jnfrva"
+}

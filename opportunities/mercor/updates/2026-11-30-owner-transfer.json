@@ -1,0 +1,248 @@
+{
+  "provider": "Salesforce",
+  "event_time": "2026-11-30T16:25:57Z",
+  "user_request": "put the mercor expansion opp in Joe Orlich's name",
+  "coverage": "Exact owner update, fresh record readback, and complete 12-row Vinnie-owned Q1 query",
+  "user_resolution": {
+    "totalSize": 1,
+    "done": true,
+    "records": [
+      {
+        "attributes": {
+          "type": "User",
+          "url": "/services/data/v64.0/sobjects/User/005fn000008U6L7AAK"
+        },
+        "Id": "005fn000008U6L7AAK",
+        "Name": "Joe Orlich",
+        "Email": "joe@reducto.ai",
+        "IsActive": true
+      }
+    ]
+  },
+  "before": {
+    "totalSize": 1,
+    "done": true,
+    "records": [
+      {
+        "attributes": {
+          "type": "Opportunity",
+          "url": "/services/data/v64.0/sobjects/Opportunity/006an000011MTP5AAO"
+        },
+        "Id": "006an000011MTP5AAO",
+        "Name": "Mercor | Expansion | Q1 2027",
+        "OwnerId": "005fn000007yK7DAAU",
+        "Amount": 250000,
+        "CloseDate": "2027-03-31",
+        "StageName": "1. Discovery",
+        "ForecastCategoryName": "Most Likely"
+      }
+    ]
+  },
+  "write": {
+    "object": "Opportunity",
+    "recordId": "006an000011MTP5AAO",
+    "fields": {
+      "OwnerId": "005fn000008U6L7AAK"
+    },
+    "responseOwnerId": "005fn000008U6L7AAK"
+  },
+  "after": {
+    "totalSize": 1,
+    "done": true,
+    "records": [
+      {
+        "attributes": {
+          "type": "Opportunity",
+          "url": "/services/data/v64.0/sobjects/Opportunity/006an000011MTP5AAO"
+        },
+        "Id": "006an000011MTP5AAO",
+        "Name": "Mercor | Expansion | Q1 2027",
+        "OwnerId": "005fn000008U6L7AAK",
+        "Amount": 250000,
+        "CloseDate": "2027-03-31",
+        "StageName": "1. Discovery",
+        "ForecastCategoryName": "Most Likely"
+      }
+    ]
+  },
+  "q1_after": {
+    "totalSize": 12,
+    "done": true,
+    "records": [
+      {
+        "attributes": {
+          "type": "Opportunity",
+          "url": "/services/data/v64.0/sobjects/Opportunity/006an0000104UlNAAU"
+        },
+        "Id": "006an0000104UlNAAU",
+        "Name": "Dhl | Global Forwarding | NZ & Fiji",
+        "OwnerId": "005fn000007yK7DAAU",
+        "Amount": 100000,
+        "CloseDate": "2027-01-03",
+        "ForecastCategoryName": "Omitted",
+        "IsWon": false,
+        "IsClosed": false
+      },
+      {
+        "attributes": {
+          "type": "Opportunity",
+          "url": "/services/data/v64.0/sobjects/Opportunity/006an000010MAY5AAO"
+        },
+        "Id": "006an000010MAY5AAO",
+        "Name": "Dhl | GSC Americas | Q1 2027",
+        "OwnerId": "005fn000007yK7DAAU",
+        "Amount": 100000,
+        "CloseDate": "2027-01-05",
+        "ForecastCategoryName": "Omitted",
+        "IsWon": false,
+        "IsClosed": false
+      },
+      {
+        "attributes": {
+          "type": "Opportunity",
+          "url": "/services/data/v64.0/sobjects/Opportunity/006an00000xGpyvAAC"
+        },
+        "Id": "006an00000xGpyvAAC",
+        "Name": "Wiley Online Library",
+        "OwnerId": "005fn000007yK7DAAU",
+        "Amount": 500000,
+        "CloseDate": "2027-01-15",
+        "ForecastCategoryName": "Pipeline",
+        "IsWon": false,
+        "IsClosed": false
+      },
+      {
+        "attributes": {
+          "type": "Opportunity",
+          "url": "/services/data/v64.0/sobjects/Opportunity/006an00000xHFYiAAO"
+        },
+        "Id": "006an00000xHFYiAAO",
+        "Name": "WPP Land",
+        "OwnerId": "005fn000007yK7DAAU",
+        "Amount": 150000,
+        "CloseDate": "2027-01-15",
+        "ForecastCategoryName": "Best Case",
+        "IsWon": false,
+        "IsClosed": false
+      },
+      {
+        "attributes": {
+          "type": "Opportunity",
+          "url": "/services/data/v64.0/sobjects/Opportunity/006an00000xHFa4AAG"
+        },
+        "Id": "006an00000xHFa4AAG",
+        "Name": "hmhn.org",
+        "OwnerId": "005fn000007yK7DAAU",
+        "Amount": 50000,
+        "CloseDate": "2027-01-15",
+        "ForecastCategoryName": "Best Case",
+        "IsWon": false,
+        "IsClosed": false
+      },
+      {
+        "attributes": {
+          "type": "Opportunity",
+          "url": "/services/data/v64.0/sobjects/Opportunity/006an00000zI5PVAA0"
+        },
+        "Id": "006an00000zI5PVAA0",
+        "Name": "Regional Management | New Business | Q1 2027",
+        "OwnerId": "005fn000007yK7DAAU",
+        "Amount": 100000,
+        "CloseDate": "2027-01-15",
+        "ForecastCategoryName": "Best Case",
+        "IsWon": false,
+        "IsClosed": false
+      },
+      {
+        "attributes": {
+          "type": "Opportunity",
+          "url": "/services/data/v64.0/sobjects/Opportunity/006an00000xHFhmAAG"
+        },
+        "Id": "006an00000xHFhmAAG",
+        "Name": "Kroll + Land",
+        "OwnerId": "005fn000007yK7DAAU",
+        "Amount": 50000,
+        "CloseDate": "2027-01-16",
+        "ForecastCategoryName": "Best Case",
+        "IsWon": false,
+        "IsClosed": false
+      },
+      {
+        "attributes": {
+          "type": "Opportunity",
+          "url": "/services/data/v64.0/sobjects/Opportunity/006an00000xHFgpAAG"
+        },
+        "Id": "006an00000xHFgpAAG",
+        "Name": "Group 1001 + Land",
+        "OwnerId": "005fn000007yK7DAAU",
+        "Amount": 100000,
+        "CloseDate": "2027-02-12",
+        "ForecastCategoryName": "Best Case",
+        "IsWon": false,
+        "IsClosed": false
+      },
+      {
+        "attributes": {
+          "type": "Opportunity",
+          "url": "/services/data/v64.0/sobjects/Opportunity/006an00000xHFZ8AAO"
+        },
+        "Id": "006an00000xHFZ8AAO",
+        "Name": "EQ Collab- Partnership Land",
+        "OwnerId": "005fn000007yK7DAAU",
+        "Amount": 250000,
+        "CloseDate": "2027-02-13",
+        "ForecastCategoryName": "Pipeline",
+        "IsWon": false,
+        "IsClosed": false
+      },
+      {
+        "attributes": {
+          "type": "Opportunity",
+          "url": "/services/data/v64.0/sobjects/Opportunity/006an000012aO2AAAU"
+        },
+        "Id": "006an000012aO2AAAU",
+        "Name": "Nexteraenergy | New Business | Q1 2027",
+        "OwnerId": "005fn000007yK7DAAU",
+        "Amount": 50000,
+        "CloseDate": "2027-03-10",
+        "ForecastCategoryName": "Best Case",
+        "IsWon": false,
+        "IsClosed": false
+      },
+      {
+        "attributes": {
+          "type": "Opportunity",
+          "url": "/services/data/v64.0/sobjects/Opportunity/006an00000xGpyxAAC"
+        },
+        "Id": "006an00000xGpyxAAC",
+        "Name": "Dodge Construction",
+        "OwnerId": "005fn000007yK7DAAU",
+        "Amount": 120000,
+        "CloseDate": "2027-03-23",
+        "ForecastCategoryName": "Best Case",
+        "IsWon": false,
+        "IsClosed": false
+      },
+      {
+        "attributes": {
+          "type": "Opportunity",
+          "url": "/services/data/v64.0/sobjects/Opportunity/006an00000xHFgjAAG"
+        },
+        "Id": "006an00000xHFgjAAG",
+        "Name": "Revantage",
+        "OwnerId": "005fn000007yK7DAAU",
+        "Amount": 85000,
+        "CloseDate": "2027-03-23",
+        "ForecastCategoryName": "Best Case",
+        "IsWon": false,
+        "IsClosed": false
+      }
+    ]
+  },
+  "vinnie_q1_cumulative": {
+    "closedWon": 0,
+    "commit": 0,
+    "mostLikely": 0,
+    "bestCase": 705000
+  }
+}

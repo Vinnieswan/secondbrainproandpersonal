@@ -1,0 +1,379 @@
+# Servus Credit Union — workspace context
+
+## November 25, 2026 — before sharing the Treasury deck
+
+[Cost-basis reconciliation and council gates](updates/2026-11-25-cost-basis-and-council-gates.md). On the Nov 24 call, $700–$800 at 2¢/page implied 35K–40K first-year pages, versus the wider internal 390K/$7.8K usage model. Verify the presented deck, both scopes and written $25K deployment terms before sharing. The ~798K-page crossover uses the eight-file median and disappears under the same sample's aggregate per-page rate. Boyan's recommendation is conditional, Friday may lead to Purchasing or more assessment, and Dec 23 is a seller proposal. The buyer draft remains unsent and omits pricing.
+
+## November 24, 2026 — Boyan discovery priorities
+
+Vinnie explicitly states that Reducto’s vendor-of-choice status and whether Boyan/Cuong will recommend Reducto on Friday are unknown. [Saved questions and visible task record](outputs/2026-11-24-boyan-discovery-priorities.md) prioritize the recommendation, exact committee decision, final decision/spend authority, remaining technical/security acceptance, buy-versus-build rationale and urgency, procurement/legal/onboarding path, and a booked post-Friday checkpoint. Paper-process steps are proposed discovery, not established Servus requirements. No new buyer commitment or source-system change. Latest GitHub context was read; local execution/sync remained unavailable because the executor rejected the symlinked writable root.
+
+## November 24, 2026 — median processing-cost comparison visual
+
+Vinnie requested a presentation comparison of Azure's 5.13¢ median cost/page and Reducto's quoted 2¢/page. Created [standalone slide exports and a Claude Design prompt](outputs/2026-11-24-median-cost-slide/README.md), not an edit to the current presentation. The supported callout is 61% below the sample median of document-level rates. The readable footnote preserves Azure's 1.97¢ aggregate sample cost/page and excludes Reducto's annual fee/additional charges. It does not assert 61% lower total spend. [Transcribed screenshot observations and calculations](outputs/2026-11-24-median-cost-slide/calculations.json) preserve all eight data points; source costs are rounded. Earlier cost/deal evidence remains below.
+
+## November 24, 2026 — Databricks/Copilot integration assessment and chart-slide prompt
+
+Reviewed the complete [Devin Slack thread](sources/slack/2026-11-24-devin-databricks-thread.md) and verified the Microsoft/Reducto docs. [Assessment and corrections](outputs/2026-11-24-databricks-copilot-assessment.md): Copilot Studio/Power Automate has supported Databricks SQL and job-trigger routes. A per-record SQL INSERT path is not mandatory; a proposed storage-plus-job route can write Delta using Databricks compute. Existing entitlements, private networking, identity, and human review determine remaining effort. No Servus-specific timing or complexity advantage is measured. The proposed hosted Reducto route calls an external API from a Databricks job; it does not run entirely within Databricks. Avoid the unbalanced three-versus-eight-step comparison, unverified production references and unconditional same-day production claims.
+
+Prepared the requested [Claude Design prompt](outputs/2026-11-24-cost-curve/claude-design-slide-prompt.md) to add one chart slide without altering existing colors, formatting or slide content. It preserves the illustrative $25K annual fee + $0.02/page curve and does not invent break-even. No deck or external messages were modified.
+
+## November 24, 2026 — illustrative $25K annual-fee cost visual
+
+Vinnie requested a presentation chart of total cost versus extracted pages, using a $25,000 annual platform fee. Created the [annual cost curve and vector exports](outputs/2026-11-24-cost-curve/README.md) at the previously discussed $0.02/page: $32,800 at 390k annual pages, $45,000 at 1M, $65,000 at 2M. The reduced fee is an illustrative requested assumption; approval, offer and customer acceptance are not established. Vinnie selected annual total cost as the comparison basis, but the internal solution's annual dollar amount is still pending. No break-even point is fabricated. The existing $50K historical discussion and earlier evidence remain preserved below.
+
+## November 24, 2026 — call critique and today's presentation-review plan
+
+[Critique of the November 23 call](outputs/2026-11-24-last-call-critique.md) · [November 24 call plan](outputs/2026-11-24-boyan-presentation-review-plan.md) · [Dated update](updates/2026-11-24-call-critique-and-presentation-prep.md).
+
+**Next meeting:** November 24, **4:00–4:45 PM America/New_York**, confirmed in connected Granola calendar metadata. Invitees include Boyan, Cuong, Yichuan, Gary, Ryan and Vinnie; actual attendance is not established. Existing mailbox evidence records Boyan/Yichuan accepted and Quamran tentative. Boyan and Cuong are expected to present to the November 27 infrastructure committee; clarify whether its requested action is guidance, architecture validation, pilot authorization or vendor selection. No purchase approval is established.
+
+**Coaching assessment:** the direct question about why Servus would choose Reducto and the follow-up with technical evaluators advanced discovery. Offering a lower price before resolving integration effort, operating costs and the fixed fee weakened the case. Reconcile USD, pages versus documents, included endpoints and fixed-fee terms in writing. At the discussed equal two-cent Split/Extract page rates, splitting does not inherently save money.
+
+**Economics, conditional planning analysis:** Boyan's November 18 rough Treasury assumptions are 300k upfront pages and 90k annually, including financial statements and credit applications. At the discussed $0.02/page, usage would be $6,000 upfront and $1,800 recurring annually, or $7,800 combined. If $50K applies each year, combined year-one total is $57,800 and subsequent annual total $51,800 before extras. Fee recurrence, endpoint coverage, deployment applicability and inclusions remain unverified; these are not quotes or committed consumption. The eight-file financial-statement comparison does not establish credit-application economics or production acceptance. Broader funded workloads are not yet established.
+
+**Today's proposed outcomes:** agree a target extraction / human validation / Databricks design with the architects and a named validation task; resolve mandatory deployment/security constraints with Gary; prepare a comparable total-cost view; identify Friday's exact decision and subsequent approval path. Ryan/Vinnie should prepare engineering-verified integration material and internally confirmed written terms. Proposed owners and dates must be agreed during the call. Current deck delivery remains unverified; the targeted fresh Gmail search returned seller drafts only.
+
+**Evidence:** reviewed the existing [full available Gong transcript](transcripts/meetings/gong/4619916970314337916.md) and preserved all 39,517 exposed characters of an independently retrieved [Granola transcript](transcripts/meetings/granola/2026-11-23-testing-results.md), plus [fresh notes/calendar metadata](sources/granola/2026-11-24-testing-review-and-calendar.json). [Source registry and coverage](sources/2026-11-24-call-critique-evidence.json). No live CRM read/write, external communication, pricing approval or presentation edit occurred in this task. Earlier dated evidence remains below.
+
+## November 3, 2026 — Muhammad executive briefing review
+
+[Full available Gong transcript](transcripts/meetings/gong/6469135871897944105.md), 29,814 characters verified against all 19 source chunks. This is the customer review of the draft executive deck, not a completed broader executive session.
+
+- **Expansion gate (19:54–23:26; 27:11):** Muhammad recommends broader leadership discussions after a successful Treasury POC with Rajat and Boyan. Rajat's visible sponsorship of a successful result is the proposed entry to wider Servus. Muhammad explicitly says expansion remains contingent on POC delivery; no rollout, budget or purchase is committed.
+- **Stakeholders (22:26–23:26):** Muhammad identifies Thomas for data infrastructure, Kathleen for distribution-strategy triage and Robert for a large team with manual processes. These are his role descriptions, not verified signing authority. He also references Dave Mukherjee and business insights. Resolve names/titles before outreach.
+- **Candidate workflows (12:00–13:00; 21:29):** equipment/Stride and credit-card backend processing are expansion possibilities. Muhammad reports roughly 70% of wire-application documents returning due to missing validation; this is an attributed estimate, not an audited baseline. His comments about protectionism are opinion, not established motive.
+- **Deck direction (19:23–21:22; 25:08):** Vinnie will condense the deck and send it for Muhammad's review, targeting end of week or Monday November 9. Muhammad cannot review before next week and wants high-sensitivity customer examples such as Harvey. Delivery is not verified; retain the existing deck as a draft.
+- **POC next step (23:26–25:08):** Vinnie proposes another one or two weeks and reconvening on exact success criteria/Databricks schema, with a possible 1,000–2,000-document test. These are seller proposals, not an agreed test volume or completion date. His report of Boyan's favorable current-liability feedback is secondhand in this call; ground truth, scorecard and acceptance remain open.
+- **Commercials (19:54–20:17):** pricing has not yet been discussed according to this exchange. Previous CRM amounts/close dates remain seller forecasts.
+- **Separate introduction (17:01–18:19):** Muhammad offers an introduction to David Raju, described by him as CEO of People's Trust; Vinnie welcomes it. Introduction completion and current external title are not verified, and this is not Servus expansion revenue.
+
+Source transcription may contain name errors. The available text ends at 28:00 while provider duration is 1,947 seconds; all exposed chunks were preserved, but that does not establish complete audio coverage. No messages, CRM edits or outreach were performed by this sync. Earlier dated evidence remains below.
+
+## November 2, 2026 late evening — executive PowerPoint created
+
+Created the [editable executive PowerPoint](outputs/executive-deck/servus-document-infrastructure-working-draft.pptx) through Reducto Office, using the dossier, prior prompt and newly installed presentation-specific Reducto design skill. It contains 10 main slides, 6 appendix slides covering all 22 offering areas, and presenter notes for Adit and Vinnie. The supplied logo and embedded Roobert fonts are included. All slides were rendered and inspected; export integrity and object bounds were verified.
+
+The [separate Muhammad review guide](outputs/executive-deck/muhammad-review-guide.md) supports choosing the executive audience, themes, relevant examples and agenda. The [source / verification ledger](outputs/executive-deck/author-source-ledger.md) records factual boundaries and the brand update from the earlier prompt. [Dated task update](updates/2026-11-02-executive-deck-created.md). Next: review with Muhammad and revise before Adit presents. No broader executive session, evaluation outcome or expansion project was confirmed by creating the deck.
+
+## November 2, 2026 late evening — executive deck for Muhammad's feedback
+
+Vinnie confirmed the active relationship with **Muhammad Shalwani, Head of Partnerships** and clarified the presentation goal: prepare **the first draft of the actual executive deck Adit and Vinnie will ultimately present**, then review it informally with Muhammad. Muhammad should help choose **the executive audience, themes and agenda**; the draft should be polished enough to circulate. Adit should present Reducto's product/vision and potential role as shared document infrastructure across Servus's use cases and business lines.
+
+Created the [Claude Design prompt](outputs/2026-11-02-servus-executive-deck-claude-design-prompt.md), using the dossier and Reducto design guidance. It proposes ten core slides plus six appendix slides covering all 22 offering areas, separate reviewer notes/questions, draft speaking roles and a proposed 40-minute agenda. These are editable draft choices. The prompt is the deliverable; no slide deck or executive meeting was created. [Direction and source coverage](updates/2026-11-02-executive-deck-direction.md), [visible request/clarification capture](sources/session-history/2026-11-02-executive-deck-prompt.json).
+
+## November 2, 2026 evening — business line dossier and live state reconciled
+
+Created the [Markdown dossier](outputs/dossier/dossier.md) for all identified customer businesses, disclosed subsidiaries, partner offerings and institutional services: 22 offering areas, plus indirect interests and shared functions. Each has a proposed Reducto application, fixed Atlas workflow, document-agent task, benefit and validation measure. It applies Vinnie's supplied product model and distinguishes fixed orchestration from guaranteed identical AI outputs. Business-line expansion is proposed; the current Treasury/credit extraction use case remains the supported starting point. [Update and source coverage](updates/2026-11-02-business-line-dossier.md).
+
+**New live evidence supersedes the older stage statement below:** Salesforce now reports **3. Technical & Business Validation**, amount 80,000 in unverified CRM currency, Best Case, expected close January 15, 2027. Economic-buyer/champion contact lookups remain empty. Vinnie owns the account/opportunity; Elliot Goldwater owns the four relevant existing contact records. [Fresh bounded CRM reads](sources/salesforce/2026-11-02-dossier-live-read.json). No CRM fields changed in this research.
+
+**Calendar checked:** the November 3 Vinnie/Muhammad executive-briefing/roadmap event is confirmed for **1:30–1:45 PM America/New_York**. This is the current booked 15-minute slot, distinct from older email requests for 30 minutes; it does not establish a broader CEO session. [Calendar evidence](sources/calendar/2026-11-02-muhammad-event.json).
+
+Ryan's [October 30 sent reply](sources/email/2026-10-30-ryan-configuration-reply.json) was freshly retrieved in full available plain text. V2 maps during extraction; V3 extracts printed lines then proposes a separate rules-based mapping step intended for Servus Databricks. Both are working drafts, not held-out benchmark wins. His hierarchy-agent idea is a proposal; Parse/Extract alone do not produce that hierarchy. Attachments were identified but not fetched. Ground truth completion, security approval, accepted scorecard and funded buyer remain unconfirmed.
+
+Public research confirms conversion completed October 2–4 and distinguishes current partner-delivered insurance/trust/payment/workplace services from owned businesses. Registry operating scope, legacy Concentra-versus-Stride routing and indirect-interest workloads need validation. Source coverage is recorded without claiming complete live all-platform history or archive sweeps. [Registry](sources/research/2026-11-02-dossier-source-registry.json), [sanitized visible chat export](transcripts/codex/01a19f6b-3f3c-73da-889a-66ef9bc9b0de.md).
+
+## November 2, 2026 — Salesforce MEDPICC and next steps verified
+
+[Update report](updates/2026-11-02-medpicc-refresh.md) and [before/after source record](sources/salesforce/2026-11-02-medpicc-refresh.json). Updated Servus Credit Union Land, including all eight MEDPICC narrative fields, immediate next step/date, Mutual Action Plan and Deal Notes; all 12 changed fields verified by read-back. Next Step Date: November 3. Budget authority, qualified buying champion, security clearance, accepted scorecard and POC kickoff remain unconfirmed; their uncertainty is recorded.
+
+Current Salesforce activity adds evidence beyond the older October 30 account notes: Ryan's configuration response was sent October 30 (Task 00Tan00001YWq5sEAD), and Vinnie's November 3 sponsor-discussion invite confirmation plus acceptance are logged (00Tan00001YR3QuEAL / 00Tan00001YSdGwEAL). These supersede the earlier unsent/unconfirmed status for those specific actions. No fresh calendar timezone verification was performed. Muhammad's direct signature identifies Head of Partnerships, correcting the older CRM CFO description. Azure Document Intelligence is the named comparison. Boyan's ground-truth progress update is expected in the first half of this week (November 2–4); no completed dataset or evaluation start is established. Stage remains 2. Scope.
+
+
+## October 28, 2026 — proposed CEO vision session
+
+Vinnie requested an [unsent email to Muhammad](outputs/2026-10-28-muhammad-ceo-vision-email.md) proposing a 30-minute session with Reducto's CEO about product vision, roadmap and broader document workflows at Servus. The draft positions Rajat's use case as a starting point and suggests business-logic-driven document review, lending support, memos and customer communications with human oversight. These are proposed possibilities, not confirmed implementation scope, product commitments or a booked meeting. The drafting chat relied on Vinnie's supplied context; no new customer email or meeting source was retrieved. [Conversation and coverage](transcripts/codex/01a183bb-4259-79d1-8b1a-1ad30bd253ee.md).
+
+## October 28, 2026 — extraction schema and evaluation discussion
+
+Source: [Boyan / Ryan — Reducto Extraction Schema Sync, noon Eastern](transcripts/meetings/gong/3741759506428605608.md). The complete available Gong text is preserved with speakers and timestamps. The October 28 archive backfill independently refetched this call and found three verified Servus calls; the earlier export remains archived. Participants: Boyan Marinov, Yichuan Cao, Cuong (Gong label “Clieu”), Ryan Clymer and Vinnie Vaswani. The absent security reviewer was referred to as Gary near the end; his approval is not established.
+
+- **Evaluation scope:** Boyan described samples for 10 members: 11 credit applications and 19 financial statements (11:22–11:50). Ryan described two reusable schemas and no document-specific tuning; that is a seller statement, not measured validation (13:29). Boyan wants hands-on configuration access and development effort included in evaluation (07:30).
+- **Proposed benchmark:** Boyan proposed ground truth for the initial 10 member examples and a separate 10-example holdout, comparing Reducto with Azure Document Intelligence (45:17–49:53). He explicitly said the process still needs internal technical-team agreement. Security is a gate; if both tools pass, he identified accuracy, time to output, functionality and product capability as comparison factors (48:17). No winner, approved POC start date or acceptance threshold was agreed on this call.
+- **Mapping and architecture:** Servus wants existing financial-statement labels mapped to standard labels, with new labels flagged for review and approval (34:34–35:35). Ryan said the base API can use static mappings and flag new values; downstream approvals and schema updates require Servus logic or a separate Atlas design (39:21). Boyan proposed separate core API and Atlas evaluations (40:38). Atlas scope, cost and data handling remain open.
+- **Volume and integration:** Boyan used approximately 50,000 existing documents as a planning example, followed by a live ingestion service feeding a database (41:23–43:46). This is not a contracted volume or forecast of recurring monthly usage. Databricks ingestion logic was described as Servus-owned for the API approach (26:31–27:14).
+- **Security questions remain open:** The team asked about subprocessors, frontier-model use and future model changes (27:20–30:21). Ryan described feature-dependent subprocessors; Vinnie's later general retention/data-sharing statement did not resolve those specifics. Obtain written, feature-specific clarification for the security reviewer rather than treating the call as security approval. Atlas data retention/residency was explicitly identified as a separate consideration (38:13).
+
+### Owners and next actions from the call
+
+- **Boyan:** Review current outputs, prepare ground-truth Excel linked to source filenames, clarify mapping examples, align the internal evaluation plan, and return with a rough next-step timeline that week (44:24–45:17, 47:30, 50:12). No later completion is established here.
+- **Ryan:** Provide two or three illustrative architecture diagrams; Boyan and Cuong accepted the offer (43:46–44:18). Send remaining schema questions and refine the schema after feedback (44:24).
+- **Vinnie:** Share this and requested earlier recordings, plus the trust-center link, for the technical/security team (00:13–00:36, 51:40–52:03). These are recorded commitments; this sync did not send anything.
+- **Servus technical team:** Review API versus Atlas architecture, confirm the evaluation method, obtain security review, and establish timing. Boyan planned to forward the Studio access email to Cuong and Yichuan (50:12–51:14).
+
+Commercial terms, buyer/signing authority, approved success thresholds and a firm evaluation date remain unconfirmed by this call. Preserve the older business-driver and deadline evidence in the historical conversations below; this update does not replace it.
+
+This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
+
+## Recent conversations
+
+- [Refine Servus vision email](transcripts/codex/01a183bb-4259-79d1-8b1a-1ad30bd253ee.md)
+
+- [Check Gong MCP transcript access](transcripts/codex/01a183ac-1eb9-7d42-be49-dd4615401a1c.md)
+
+- [why is Servus considering Reducto in the first place?](transcripts/codex/01a17974-c75f-7831-9336-c1b9ffcced0a.md)
+- [meetign with Rajat and Boyan today to kickoff the POC, they gave us a rough understanding of what they want the schema to look like. what do I need to find out to progress this deal? 
+
+Act like you are a seasones sales leader coaching me on how to get the deal done](transcripts/codex/01a1693a-82a3-7eb0-a1cc-5766805d248a.md)
+- [I am meeting with Arth Bora on my team. He is an engineer at Reducto and I invited him to the call on Friday with Rajat and Boyan. 
+
+Please recap the opportunity so I can have bullet points to talk about and then provide me with things he should know to help prepare for this call. The customer will obviously need help with getting their schemas right and being able to confidently extract values from their docs, and Arth is the best guy for the job.](transcripts/codex/01a1648e-244f-7af1-8608-2d09e4b7d36f.md)
+- [Clarify 50-75K file volume](transcripts/codex/01a0d9b8-cffc-7b01-8ce2-ed06592d80c5.md)
+- [Create Servus one-pager prompt](transcripts/codex/01a0d8b7-4c76-71c1-8f8a-1ac753acce9f.md)
+
+## Next update
+
+Read the latest dated account materials and evidence, reconcile changes, then maintain the current status, decisions, open questions and next steps here. Preserve supporting emails and full available meeting transcripts separately.
+
+<!-- gong-archive:begin -->
+## October 28, 2026 — Gong archive evidence added
+
+Preserved 3 verified matching call transcripts, dated 2026-09-24 through 2026-10-28. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Latest source: [Boyan / Ryan - Reducto Extraction Schema Sync](transcripts/meetings/gong/3741759506428605608.md), provider date 2026-10-28T09:00:51-07:00.
+
+Gong-generated historical summary: Vinnie and Ryan from Reducto, along with Boyan from Servus, discussed a potential proof of concept for document extraction. The parties agreed to conduct a comparative evaluation against Azure Document Intelligence once security requirements are met. Boyan committed to providing ground truth data for 20 files to facilitate this assessment, while Vinnie agreed to share Reducto’s Trust Center documentation.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+<!-- gong-archive:end -->
+
+<!-- planner-report:2026-10-28-evening -->
+## October 28, 2026 — evening planner report (secondary evidence)
+
+The planner reports the noon meeting occurred and that security gates the technical evaluation. Boyan is to provide ground truth and timing; Trust Center/recordings and pricing/Atlas/Harvey follow-through were still listed as open. [Preserved report and source excerpts](sources/slack/2026-10-28-evening-planner-report.md). The full recap is archived in shared daily planning; these reports do not replace independently verified account evidence.
+
+<!-- planner-report:2026-10-29-morning -->
+## October 29, 2026 — morning planner report (secondary evidence)
+
+The planner reports security and commercial follow-through still open, and directs open security reviews to Ibra following Palis's departure. This routing statement is secondary evidence. Ryan's separately preserved email directly confirms he sent the mapping-architecture follow-up and requested ground truth; it does not establish security approval, agreed commercial terms or an accepted accuracy threshold. [Preserved report](sources/slack/2026-10-29-morning-planner-report.md).
+
+<!-- meeting-prep-archive:2026-10-28 -->
+## October 29, 2026 — dated meeting preparation preserved
+
+The October 28 preparation packet preserves pre-meeting discovery questions and a historical capital-reporting demo. It explicitly says that demo does not implement the borrower-specific changes in the meeting agenda. The later full Gong transcript and Ryan’s follow-up email provide more recent direct evidence. [Preserved account section](sources/meeting-prep/2026-10-28-preparation-report.md).
+
+<!-- direct-email:1a18520d16844a39 -->
+## October 29, 2026 — Ryan’s mapping follow-up verified
+
+[Ryan’s email to Boyan, Cuong and Yichuan, October 28 at 8:47 PM Eastern](sources/email/1a18520d16844a39.md) directly confirms the follow-up message and an architecture PDF attachment. Its text describes an Azure-to-Databricks flow with cited bronze output, silver mapping-table resolution and reviewer-approved labels. This is Ryan’s proposed architecture; the attachment contents and implemented system were not inspected.
+
+He asks whether the proposed 95% target measures extracted values alone or mapping too, and whether the reference should be the printed statement or analyst spreads. He requests the standard-item hierarchy and approval owner, regulatory-capital collateral categories, and confirmation of consolidated annual-sales scope. Ground truth should use one row per statement or application, with required fields as columns, plus unseen held-out files. His email describes the prior 30 files as tuned on; retain that seller description without treating it as independent verification of tuning methodology. No customer response, accepted threshold, security approval or evaluation start date is established by this one-message thread. Full returned plain-text and HTML bodies are preserved; PDF attachment metadata is retained and attachment bytes remain a coverage gap.
+
+## October 29, 2026 — Muhammad reply and proposed discussion times
+
+The [direct email thread](sources/email/1a183be91069b22e.md) verifies that Vinnie sent the broader-document-strategy invitation on October 28 at 2:22 PM ET. The sent message proposed a 30–45 minute CEO session and a short agenda discussion beforehand; the earlier 30-minute draft remains historical. Product vision and possible additional workflows remain seller proposals, not agreed implementation scope.
+
+Muhammad Shalwani replied October 29 at 9:28 AM ET, asking to connect the following week and requesting time options. He also said it would help to advance the existing use case before the broader meeting, so it can serve as a POC for that conversation. This supports a next discussion, not a confirmed CEO session or completed POC.
+
+Vinnie's October 29 email at 12:33 PM ET has Gmail's SENT label and offers November 2 at 9:00–9:30, 11:00–11:30 or 2:00–2:30, and November 3 at 9:00–9:30, 12:30–1:00 or 2:00–2:30, all **MST**. No slot acceptance or invite appears in the three returned messages. Availability was not independently rechecked by this sync. The [draft](outputs/2026-10-29-muhammad-mst-options.md) contains the same six options with different surrounding wording.
+
+Both three-page chat views are preserved: six visible ChatGPT messages and seven Codex execution messages. They are two views of the same scheduling conversation. The full available plain-text and HTML email bodies are saved separately with source IDs and timestamps. No new email, calendar invitation or source-system update was made by this sync.
+
+## October 29, 2026 — recording links requested for external sharing
+
+Vinnie requested all Servus Gong recordings with meeting titles and dates in a single customer-shareable link. A fresh archive account lookup and untruncated cross-check by account, title and participant email returned the same three calls: September 24, October 20 and October 28. [Verified list and sharing status](outputs/2026-10-29-gong-recordings.md). These are internal Gong URLs; external customer access remains unverified and no external collection was created. Gong connectors are read-only, and browser sharing controls were unavailable in this session. No email was sent and no Gong sharing settings changed. The next step is to generate and verify Gong external-share URLs, then package them in one customer-facing link. Existing complete available transcripts remain preserved.
+
+<!-- planner-report:2026-10-29-evening -->
+## October 29, 2026 — evening planner report (secondary evidence)
+
+The planner reports strategy-session options sent and security, recordings and commercial follow-through still open. The already preserved sent scheduling thread separately supports the proposed options; it does not establish slot acceptance. Trust Center delivery, external recording access, security approval and pricing/Atlas/Harvey completion remain unverified. [Preserved report](sources/slack/2026-10-29-evening-planner-report.md).
+
+## October 30 — Muhammad scheduling reply
+
+[Full email](sources/email/2026-10-30-muhammad-scheduling.md): Muhammad requested Tuesday 12:30–1:00 PM, wrote “MST,” and flagged Alberta timezone changes. The archived scheduling chat interprets this as November 3, 1:30–2:00 PM New York time; this sync has not independently verified the timezone guidance or a sent/accepted invitation. Quoted October 29 reply asks to advance the existing use case before a broader meeting. No calendar or email changes made.
+
+## October 30 — Boyan technical follow-up received
+
+[Direct email, 12:11 PM Eastern](sources/email/1a18d95358c38c0e.md) clarifies that Servus owns approvals in Databricks and annual-sales business rules. Current scope is feasibility and architecture discussion, not building the full approval process. Boyan asks whether existing files can seed a proposed hierarchy, how contextual debt classification and standard_item_id/match_type/mapping_note are configured, and to see the actual configuration. Collateral priorities are value, type, collateral–facility relationships (including many-to-many), total lending secured by each collateral item and LTV. Label scoring may need flexibility unless Servus supplies an explicit mapping table; this does not establish tolerance for incorrect extracted values.
+
+Boyan promises a ground-truth progress update in the first half of next week, not a completed dataset. Inline example images remain uncollected. The [proposed Ryan response](outputs/2026-10-30-ryan-reply-draft.md) is an unsent draft; implementation/configuration claims remain for Ryan to validate. No security approval, accepted scoring threshold or completed configuration delivery is established.
+
+## November 2, 2026 — customer recording page published
+
+Vinnie supplied external Gong share URLs for the three previously verified calls (September 24, October 20 and October 28). A [customer-facing recording page](https://servus-reducto-recordings-2026.reducto-5675.chatgpt.site) was published successfully with public link access, containing only meeting titles, dates and those supplied URLs. [Deliverable and provenance](outputs/2026-11-02-gong-recordings-customer-link.md). This resolves the October 29 collection-link blocker. It does not establish delivery to the customer, verified playback, link expiry or a changed Gong access policy. No message was sent. The page HTML and exact URL/date mapping were checked, and local preview returned HTTP 200; browser layout and Gong playback remained unverified due to tool limitations.
+
+<!-- gong-archive-revision:dde68ae3c767ed4931833215c31926f0de9accabfa4c042fd649f85adc99f441 -->
+## November 3, 2026 — Gong archive evidence added
+
+Preserved 4 verified matching call transcripts, dated 2026-09-24 through 2026-11-03. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [Vinnie/Muhammad discuss Reducto Exec Briefing and Roadmap](transcripts/meetings/gong/6469135871897944105.md), provider date 2026-11-03T10:32:19-08:00.
+
+Gong-generated historical summary: Vinnie from Reducto, along with Muhammad from Servus, discussed leveraging Reducto’s document automation platform to address manual operational inefficiencies. Muhammad confirmed that expanding their partnership is contingent upon the successful completion of the current proof of concept with Rajat and Boyan. Vinnie agreed to refine his presentation deck for Muhammad’s review, focusing on high-sensitivity use cases to demonstrate potential value across Servus.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+
+
+## November 4–6, 2026 — Financial Statement validation narrowed; source files pending
+
+[Boyan’s Nov. 4 email](sources/email/2026-11-04-boyan-ground-truth-and-schema.md) narrows deeper validation to **Financial Statements** to prevent scope creep. He reports two completed source-of-truth files and says a Financial Statement mapping file plus the two source-of-truth files will be sent through Servus Secure File Transfer. The protected-transfer notices confirm a message was issued but the files themselves were not accessible in this cloud refresh; no customer documents were downloaded or added.
+
+Boyan proposed additional schema fields for assurance level, audit opinion, matching status, constrained match types, source headings/section/type, inferred context, and final-total operator. Ryan’s Nov. 5 response says V4 uses the Nov. 4 data model and matches both supplied keys; that remains a seller assertion pending joint, field-level validation. No holdout result, agreed threshold, accepted scorecard, security approval, or POC completion is established. [Dated refresh report](updates/dossier/2026-11-06T140026Z.md).
+
+<!-- gong-archive-revision:7c66e7da4d022b1bcb2b640b283dc8d34391d97d337f0b6c20a44e947fc1fb77 -->
+## November 9, 2026 — Gong archive evidence added
+
+Preserved 5 verified matching call transcripts, dated 2026-09-24 through 2026-11-09. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [Servus <> Reducto: mapping and validation working session](transcripts/meetings/gong/1184223782039180158.md), provider date 2026-11-09T08:00:20-08:00.
+
+Gong-generated historical summary: Vinnie from Reducto, along with Boyan from Servus, discussed security protocols and the evaluation process for document extraction pipelines. Vinnie confirmed Reducto’s zero data retention policy, and the parties agreed to conduct an apples-to-apples comparison of Reducto and Azure-based models using a set of 5 to 10 financial statements by the following week to determine the optimal solution for Servus.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+
+
+## November 16, 2026 — forecast call reconciled against Salesforce
+
+Salesforce read verifies Servus Credit Union Land (`006an00000xGpyAAAS`): $80,000 Amount, Best Case, 3. Technical & Business Validation, close January 15, 2027 (next-quarter date, not Q4). Vinnie reported in the November 16 internal forecast call that the evaluation had started and schema optimization was ongoing. He described expansion introductions through Muhammad Shalwani as conditional on success in the initial use case. His claim that internal tests slightly beat the named Azure/Sonnet comparison and that cost could decide the outcome is seller-reported, not a customer-validated result, accepted scorecard or purchase commitment. The transcript's exact model naming is unverified; confirm the actual comparison stack before repeating it externally.
+
+[Original transcript excerpt and Salesforce snapshot](sources/2026-11-16-forecast-reconciliation.md).
+
+## November 17, 2026 — validation inputs and decision gates reconciled
+
+Boyan's November 13 email identifies eight completed financial-statement KEYs as current test truth and says he sent Mapping v4 with a Standard Item Definitions tab. Ryan's November 16 reply acknowledges the eight keys but says the mapping file received was v3 without that tab, requesting v4 before validation. No newer Servus email or secure-transfer notice was found in exhausted targeted Gmail searches through this review; receipt via other channels remains unverified, so do not call v4 definitively outstanding.
+
+Ryan reports configuration dated November 13, viewer Version 8, 166 standard items plus PROPOSE_NEW/NOT_APPLICABLE, updated period/operator conventions and approved wording examples. These are seller implementation claims, not independently validated outputs. The emailed Studio link is reported open until November 20, superseding the older November 17 link; live link access was not tested.
+
+Ryan proposes a shared dataset/scorer/processing stage, explicit PROPOSE_NEW scoring and repeated runs or recorded variation. No customer agreement to these precise practices or completed comparative result was found. Boyan hopes to source ten more borrowers; their arrival is unverified. After validation, Boyan sees possible further document testing, internal Azure, or Reducto, subject to wider stakeholder views. This is not a selected vendor or committed purchase.
+
+Next: internally confirm v4 receipt and Definitions tab incorporation, then align scoring and validation timing with Boyan/Quamran. Preserve the initial financial-statement scope and avoid representing proposed comparison practices as agreed criteria. [Evidence and original message excerpts](sources/email/2026-11-17-validation-inputs-review.md).
+
+
+## Nov 17 timing and cost clarification
+Boyan's Nov 9 target was final testing in week of Nov 16, not fixed start/end dates or a purchase decision. Nov 13 still sourcing ten new borrowers. Copilot Studio/Sonnet 5.5 is meeting-recorded comparator; exact model ID unverified. Quamran's stated 51 credits × $0.01 conflicts with stated $0.05/file; economics need validation. [Detailed evidence](sources/email/2026-11-17-timing-comparator-cost-clarification.md).
+
+## November 17, 2026 — timing and cost follow-up sent
+
+Gmail SENT verifies Vinnie's follow-up at 10:55:14 AM Eastern. It addresses Boyan, with Ryan in To and Boyan, Cuong, Yichuan, Gary and Quamran in Cc. The email asks whether additional statements arrived and when testing starts/ends, expresses excitement and proposes accuracy plus full-workflow cost comparison. The removed question about Ryan receiving v4/Definitions is absent. No subsequent Servus reply found in the exhausted November 17 account-domain Gmail search. Timing, comparative economics and evaluation acceptance remain open. No duplicate follow-up is needed; await the response. The sent model/pricing wording is preserved as correspondence, not independently verified product economics. The earlier internal v4-receipt uncertainty remains historical, but do not reintroduce the removed v4 question in customer follow-up. Prior January 15, 2027 / $80,000 Best Case Salesforce snapshot remains unchanged and is not a customer commitment.
+
+[Original sent email and verification coverage](sources/email/2026-11-17-sent-testing-timing-cost-followup.md).
+
+
+## November 17, 2026 — Boyan replied at 11:47 AM ET: costs now explicit evaluation criterion
+
+This supersedes the earlier same-day “no subsequent reply” status. Boyan is still waiting on ten new statements, with no start/end dates committed. He asks for exact dollar cost per evaluation statement, any costs beyond per-page pricing, the meaning of billing credits, and a check of 2–3 existing statements. He says v4 went to Vinnie shortly after the eight-key package; Ryan receipt/application remains unverified. Two Nov13 protected-transfer notices were found, but file contents were not accessible in this connector review.
+
+Read-only Studio confirms the Nov13 pipeline uses Parse plus deep Extract with citations. Its exposed APIs do not provide billable-page/job-credit ledgers or account rates; exact sample costs remain unverified. Next: internally retrieve/confirm v4, obtain the account rate card and completed-job debits, then provide a like-for-like cost breakdown without conflating trial credits and production terms. No new processing or customer communication performed. [Original new email, verification and gaps](sources/email/2026-11-17-boyan-cost-request.md).
+
+
+## November 17, 2026 — 4:30 PM ET cost-analysis commitment sent
+
+Vinnie's SENT email commits to calculating dollar costs from completed-job usage under proposed pricing: first 2–3 of the existing eight statements, then the ten new evaluation files. He states the currently allocated credits are for testing; treat this as his communicated position, not independent billing verification. He asks whether the approximately 50,000 backfill means documents or pages, the page counts and PDF/spreadsheet mix, and expected monthly Treasury volume. Preliminary pricing would separate backfill from ongoing usage and explain inclusions/additional fees. No price or delivery date is committed.
+
+No newer Servus response was found in exhausted targeted Gmail searches. Action: obtain actual job usage and applicable proposed rates before giving dollar figures; available Studio tools do not expose a billing ledger. Customer volume answers and ten new statements remain pending. No duplicate acknowledgment or cost claim should be sent. [Original sent message and verification coverage](sources/email/2026-11-17-sent-cost-analysis-commitment.md).
+
+
+## November 18, 2026 — historical access risk checked
+
+Devin's Nov11 report said Gary Leung had signed up twice without joining the Servus workspace. No later membership confirmation was found; current access is unverified, not a confirmed ongoing blocker. Verify internally before the next round if Gary needs to run tests. Historical 20-page aggregate usage is not a job-level billing ledger and cannot price the promised sample analysis. Latest customer evidence still has ten new statements pending; no duplicate chase is warranted. [Dated evidence and coverage](sources/slack/2026-11-18-access-and-billing-check.md).
+
+
+## November 18, 2026 — 10:23 AM ET: eight phase-2 statements reported sent
+
+Boyan reports sending eight new phase-2 financial statements and requests per-document cost/time to JSON, same outputs as before, and extraction red flags; Servus will produce the same. A 10:06 ET secure-transfer notice exists, but requires sign-in; actual contents and processing are unverified. This supersedes “ten files still pending” as current customer status: eight reported sent, not ten verified received.
+
+His rough Treasury pricing assumptions now mean **20,000 upfront documents / 300,000 pages**, then **6,000 annual documents / 90,000 pages**: upfront 10k FS at 10pp and 10k credit applications at 20pp; ongoing 3k of each annually. PDFs/Word, no spreadsheets. These replace the old 50k assumption for planning, not committed consumption; other-area expansion is aspirational. Read-only Studio still shows the Nov13 Parse r-1 + deep Extract/citations configuration; no phase-2 runs or exact costs are verified. Next: authorized secure retrieval, freeze configuration/definitions, capture actual job billing and timestamps, and produce per-file evidence. No login, upload, run, outreach or price promise performed. [Original request, volume arithmetic and practical checklist](sources/email/2026-11-18-phase2-eight-statements.md).
+
+
+## November 18, 2026 — phase 2 validation evidence
+
+Boyan supplied eight phase-two financial statements via protected transfer and asked Reducto to record per-statement cost alongside the evaluation. The source email is preserved at [2026-11-18 Boyan phase 2 financial statements](sources/email/2026-11-18-boyan-phase-2-financial-statements.md). The protected transfer’s file contents were not accessible in this cloud run, so no document-level results, metrics, or completion are inferred. This is material progress in the validation process, not a purchase commitment.
+
+
+## November 20, 2026 — Phase 2 technical handoff reported; pricing open
+
+[Ryan's 10:46 a.m. ET technical handoff](https://reductoai.slack.com/archives/D0C826PRVT8/p1795189581882689) reports eight Phase 2 statements (192 input pages), one run per file using the shared configuration, and 2.3–3.4 minutes to JSON per file (2.9 minutes average; files ran concurrently). He reported a combined CSV, per-file JSON with citations, draft answer-key workbooks and a November 20 mapping fix in Downloads → “Phase 2 statements · Nov 18” in the existing Servus viewer. The viewer was previously shared with Boyan; live access and artifact contents were not independently verified. The seller's printed-total tie-out is not a customer-validated accuracy score.
+
+The targeted Gmail check found no delivery reply or matching draft after [Boyan's request](https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a18520d16844a39). No outreach was sent. Approved Servus rates, billable units and completed-job debits, currency, and any combined Parse/Extract charges remain unverified. Do not turn input pages or public rates into a customer quote. This summary omits individual statements and their artifacts.
+
+## November 20, 2026 — Salesforce MEDPICC refresh verified
+
+Updated 1 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.
+
+
+## November 20, 2026 — user-directed pricing draft (conversation evidence)
+
+The [completed draft conversation](transcripts/codex/6b00b7a4-848c-83ea-8013-fbfbdaf3f0c6.md) records Vinnie correcting the requested Extract rate from $2 to **$20 per 1,000 pages ($0.02/page)**. Boyan’s quoted rough Treasury assumptions are 10,000 ten-page financial statements plus 10,000 twenty-page credit applications upfront (300,000 pages, $6,000), then 3,000 of each annually (90,000 pages, $1,800); combined first-year arithmetic is $7,800. This is a user-directed draft estimate, not customer acceptance or verified billing/debits; currency, additional charges and contractual terms are not established here.
+
+The source chat reports updating the existing Gmail reply draft with the breakdown and per-file costs, without sending. This is later than the earlier no-draft check above. Draft contents/send status were not independently queried by this persistence task. Full supplied technical details and the formatting-only chat’s two views are preserved in the conversation archive; extraction performance remains seller-reported, not independently tested here.
+
+
+## November 20, 2026 — Phase 2 handoff email sent
+
+[Gmail SENT receipt](https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a1fae86ecb4a6d5): Vinnie emailed Boyan November 20 at 4:41 p.m. ET, sharing the Phase 2 results and viewer location, providing a preliminary first-year Treasury usage estimate exclusive of the deployment-dependent platform fee, and asking whether the target with Quamran still held or had shifted. Sent status and message body verified November 20 at 5:42 p.m. ET; customer receipt, independent validation, and timing confirmation are not established.
+
+The sent version gives a per-file cost formula, not the individual dollar costs requested. Applicable Phase 2 billable units, job debits, rate and currency remain unverified. The estimate is not billed usage or accepted commercial terms. This supersedes the earlier no-reply/unsent status, not Ryan's technical handoff.
+
+
+## November 20, 2026 — Boyan acknowledged Phase 2 handoff; evaluation next steps
+
+[Boyan's Gmail reply](https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a1fb3328222c4a5) at 6:03 p.m. ET, verified at 6:44 p.m. ET, acknowledges the results and estimates. Quamran produced Servus's internal-model outputs. Boyan plans to produce eight answer keys to score both outputs and present the findings internally Friday, November 27. He expects guidance on next steps, not necessarily a decision. The answer keys, completed scoring, and any outcome remain unverified.
+
+Boyan requests an early-week discussion and asks whether Hybrid VPC supports Azure or is AWS-only, and for the annual platform fee to include in the internal presentation. Deployment support and the applicable fee are unconfirmed. Next: verify both internally before making a customer commitment. This records the reply without changing the earlier sent handoff or conducting outreach.
+
+
+## November 20, 2026 — comparative validation milestone
+
+Boyan confirmed Servus has internal model results and will produce eight KEY files to score both outputs. The team plans an internal findings presentation next Friday, which may provide guidance rather than a final decision. He asked whether Hybrid VPC can be implemented in Azure and requested an early-next-week touchpoint on that question and annual platform cost. [Original email](sources/email/2026-11-20-boyan-internal-results-and-key-files.md). This is a buyer-confirmed evaluation and planning milestone, not a purchase approval or confirmed meeting.
+
+
+## November 21, 2026 — testing-results sync confirmed
+
+Boyan accepted the “Servus<>Reducto Sync on Testing Results” invitation. The acceptance confirms the meeting only; no internal-review outcome, purchase decision, or new file delivery was stated. [Source](sources/email/2026-11-21-boyan-testing-results-sync-accepted.md).
+
+
+Quamran Hasan accepted the testing-results sync on November 22. This confirms participant attendance only; no decision, result or added commitment was stated. [Source](sources/email/2026-11-22-quamran-testing-results-sync-accepted.md).
+
+<!-- gong-archive-revision:ee1bf79ac1fd43f135ef447f98a984f90db409f770a5da31d9ace1bccbbf52f5 -->
+## November 23, 2026 — Gong archive evidence added
+
+Preserved 6 verified matching call transcripts, dated 2026-09-24 through 2026-11-23. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [Servus<>Reducto Sync on Testing Results](transcripts/meetings/gong/4619916970314337916.md), provider date 2026-11-23T13:30:02-08:00.
+
+Gong-generated historical summary: Vinnie from Reducto, along with H, Muhammad and Boyan from Servus, discussed the performance and cost-effectiveness of Reducto versus Sonnet 5.5 for document extraction. The parties agreed to review a presentation deck tomorrow at 4:00 PM ET to address Databricks integration and pricing structures before Boyan and Kuang present the findings to an IT committee this Friday.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+
+
+## November 23, 2026 — results parity, architecture and commercial gates
+
+[Full available 30-minute call](transcripts/meetings/gong/4619916970314337916.md) preserved and verified against all 16 source chunks. At 02:37–04:40 Boyan describes strong outputs on both sides, with a minor internal-model advantage; accuracy is not the decisive differentiator. Databricks integration, security and the extraction → human validation → database workflow require architecture review by Kwong and Yixuan. At 18:54 he calls integration mandatory and says final validation remains open; seller statements that integration is possible are not completed acceptance.
+
+At 05:27–07:46 Quamran corrects internal cost to roughly $0.40–$0.60 per document, not the earlier five-cent figure. At 15:34 Boyan compares eight documents averaging 24 pages: usage costs are roughly similar overall, with Reducto favorable on short files and unfavorable on the 89-page file. This is a small sample, not total cost of ownership. Quamran says orchestration makes internal costs nonlinear (20:30). The spoken model version is preserved as source wording, not independently verified product identity.
+
+Vinnie reiterates $20/1,000 pages and says the rate persists beyond year one (08:04–09:44); the discussed pricing is explicitly USD (11:25–11:30). These are seller statements, not an executed contract. The $50K flat/platform fee is challenged at 22:01–23:25; deployment-specific terms need a clear written proposal. Boyan notes splitting at the same two-cent page rate does not save money (13:16), so savings must not be assumed.
+
+Friday November 27 is a technical/business committee presentation for infrastructure direction, not a confirmed purchase. Boyan and Kwong expect to present; Muhammad says he will not attend. At 27:57–29:30 the team agrees to a November 24, 4 p.m. ET deck/integration review, with Kwong, Gary and Yixuan to be included; invitation delivery and attendance remain unverified. Next steps: add the Databricks integration slide, clarify three deployment options and fixed fees, review roadmap and sample economics, and equip the presenters. No vendor selection, budget approval or signature is established.
+
+
+## November 24, 2026 — presentation-review responses verified
+
+The November 23 testing-results call is independently evidenced by the preserved Gong/Circleback meeting record and Gmail recording notifications. The earlier detailed findings remain current: in the tested set, Servus described broadly comparable output quality and aggregate costs; architecture, Databricks integration, deployment/security and fixed-fee treatment remain decision gates. No selection, budget approval or purchase commitment is established.
+
+For the scheduled November 24, 4:00–4:45 p.m. ET presentation/integration review, **Boyan Marinov and Yichuan Cao accepted** the invitation, while **Quamran Hasan is tentative**. These are calendar responses, not proof of attendance or an outcome. The review is intended to prepare Boyan and Kwong for the November 27 technical/business committee discussion; it does not itself establish a committee decision. [Preserved mailbox evidence](sources/email/2026-11-23-testing-results-and-presentation-review.md).
+
+## November 24, 2026 — fixed-fee interpretation clarified
+
+The follow-up critique explicitly corrects its earlier confidence: the platform fee drew scrutiny and Muhammad welcomed revised pricing, but the evidence does not establish that the fee blocks purchase. The amount, value explanation and negotiation flexibility remain separate possibilities; Databricks integration is still a must-have. An internal request to Dan and Mel for fee flexibility is drafted, not approved or sent. Boyan and Muhammad are described as advocates rather than validated champions. [Full critique and revision conversation](transcripts/codex/6b059e76-7218-83ea-af97-e889dccf50e0.md).
+
+## November 24, 2026 — sample economics and integration positioning
+
+The [preserved presentation conversation](transcripts/codex/6b059e76-7218-83ea-af97-e889dccf50e0.md) calculates $3.78 across 192 pages from eight rounded screenshot rows: 1.97 cents per page weighted, versus 5.13 cents median document-level rate. The median is not a universal usage rate. The $25,000 annual platform fee plus $0.02/page chart is illustrative, not approved pricing; internal annual total cost and break-even remain unknown.
+
+The same source conversation records a full Devin Slack-thread review and documentation checks: Copilot/Power Automate can trigger Databricks jobs as well as SQL; Reducto hosted extraction is an external API call from a notebook. Three-versus-eight-step comparisons cover different scopes. Private networking, permissions, review workflow and production reliability require validation on both sides; implementation savings remain unmeasured. These are attributed source-chat findings, not a new integration test. The [internal-stack clarification](transcripts/codex/01a20e9c-6add-7d11-ba4c-4735e7048ba6.md) retains uncertainty about exact Sonnet version and Azure DI role.
+
+## November 24, 2026 — median scenario interpretation corrected
+
+The [presentation conversation](transcripts/codex/6b059e76-7218-83ea-af97-e889dccf50e0.md) explicitly clarifies that the roughly 798K-page break-even assumes the document-level median is a flat rate; it is only a hypothetical sensitivity scenario, not a validated forecast or customer cost threshold. Applying that median to the actual 192-page sample would imply $9.86 versus the observed $3.78. Five of eight documents were under both 10 and 20 pages, totaling 36 pages (18.75% of pages); Reducto processing was approximately 70% cheaper on those five, offset by higher cost on longer files. Future economics require production document mix and measurable implementation/operating benefits; the proposed $25K fee remains unapproved.
+
+
+## November 24, 2026 — presentation review held; written security review opened
+
+The 4:00–4:45 p.m. ET presentation review occurred: Zoom records a 45:38 session with Vinnie, Ryan, Boyan, Cuong, Yichuan and Gary (plus the notetaker). Gmail recording notifications independently identify it as a 44-minute call. The available Circleback transcript contains only the opening exchange, and Zoom exposed neither a recording nor a transcript with read permission in this refresh; no substantive meeting outcome is inferred from attendance, notifications, or seller drafts.
+
+Immediately after the meeting, **Gary Leung, Information Security Risk Lead | Cybersecurity**, sent ten written questions attributed to **Richard, Servus security architect**, covering secure enterprise ingestion; Entra ID/Conditional Access/SCIM/RBAC; OAuth client credentials; Azure Private Link/private endpoints/IP allowlisting; encryption; Canadian data residency; zero data retention and subprocessors; third-party models/training; malware and prompt-injection safeguards; and Splunk ES audit logs. This makes security/integration diligence an active explicit gate alongside Databricks integration and commercial structure. The message asks for written answers; it establishes no security approval, deployment choice, Canada-residency commitment, or product capability. [Original customer email](sources/email/2026-11-24-gary-security-architecture-questions.md).
+
+The planned November 27 technical/business committee presentation remains a decision-process milestone, not a confirmed selection or purchase. No customer reply or source-system change was made by this refresh.
+

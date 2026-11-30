@@ -1,5 +1,7 @@
 # Salesforce Updates
 
+- [November 30 Q1 2027 cumulative forecast](updates/2026-11-30-q1-forecast/forecast.md) — Closed Won $0; Commit $0; Most Likely $250,000; Best Case $955,000. All 13 owned Q1 opportunity rows refreshed.
+
 - [November 2 verified Q4 amounts and scenario breakdown](updates/2026-11-02-forecast-breakdown/breakdown.md) — current Salesforce amounts, components and qualification gates; Gong not submitted.
 
 This opportunity is part of the private Reducto sales workspace.
@@ -39,3 +41,7 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 
 - [November 23 Stage 1 update conversation](transcripts/codex/6b047ba2-9178-83ea-ab41-193f2b94e0e7.md) — source chat reports five DHL/EXL opportunities moved to Discovery.
 - [Forecast and Mercor category conversation](transcripts/codex/6b00b354-2e58-83e8-be0f-35a8bc3f60cc.md) — preserved November 23 follow-ups alongside the original MEDPICC history.
+
+## November 25, 2026 — open-opportunity MEDDPICC verified
+
+[Verified review and change log](updates/2026-11-25-meddpicc/report.md): 30 open opportunities reviewed, 52 supported changes across 13 records, all 330 MEDDPICC values checked. Closed opportunities excluded; unresolved buyer/champion and approval gaps retained.

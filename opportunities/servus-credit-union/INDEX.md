@@ -1,5 +1,7 @@
 # Servus Credit Union
 
+- [November 30 Boyan status clarification email](outputs/2026-11-30-boyan-status-clarification-email.md) — unsent; three questions on preference, assessment ownership/timing and remaining approvals.
+
 - [Complete Boyan follow-up with Ryan’s answers](outputs/2026-11-25-boyan-complete-followup-draft.md) — latest approved-direction draft, unsent.
 
 - [Concise Boyan recap and next steps](outputs/2026-11-25-boyan-friday-followup-recap-draft.md) — latest unsent revision.
@@ -7,6 +9,10 @@
 - [November 25 Boyan Friday follow-up draft](outputs/2026-11-25-boyan-friday-followup-draft.md) — recommendation/debrief asks and Ryan's formatted technical answers; unsent.
 
 - [November 25 manager review of Boyan call](outputs/2026-11-25-boyan-call-manager-review.md) — recap, ranked risks, Q4 forecast and proposed decision gates.
+
+- [November 30 key risks and why Boyan could not yet recommend](outputs/2026-11-30-key-risks-and-boyan-recommendation.md) — exact call context, conditional support and remaining proof.
+
+- [November 30 account update from latest call and buyer emails](outputs/2026-11-30-servus-account-update.md) · [newly recovered full November 24 transcript](transcripts/meetings/gong/9037099527904132160.md) · [latest buyer email evidence](sources/email/2026-11-30-update-source-messages.md).
 
 - [November 25 cost-basis reconciliation and council gates](updates/2026-11-25-cost-basis-and-council-gates.md) — check first-year scopes, crossover sensitivity, and the next decision after the Nov 27 council before sharing the presentation.
 
@@ -106,3 +112,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 24 internal stack clarification](transcripts/codex/01a20e9c-6add-7d11-ba4c-4735e7048ba6.md) — Azure/Copilot Studio and Sonnet; exact version and current Azure Document Intelligence component remain unconfirmed.
 
 - [November 24 Boyan discovery preparation conversation](transcripts/codex/01a20f40-cda1-7810-9939-65d6dfaa4a3d.md) — recommendation, committee authority, technical acceptance and paper-process questions; no buyer answers inferred.
+
+- [November 25 verified open-opportunity MEDDPICC refresh](updates/2026-11-25-open-medpicc-sfdc-refresh.md) — exact field changes, source evidence and read-back.

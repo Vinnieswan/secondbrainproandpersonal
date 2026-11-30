@@ -1,5 +1,9 @@
 # Mercor current context
 
+## November 30, 2026 — expansion transferred to Joe Orlich
+
+At Vinnie's explicit request, changed only OwnerId on Mercor | Expansion | Q1 2027 (006an000011MTP5AAO) from Vinnie Vaswani (005fn000007yK7DAAU) to active Salesforce user Joe Orlich (005fn000008U6L7AAK; joe@reducto.ai). Fresh SOQL readback verified Joe as owner, $250,000 Amount, March 31, 2027 close, 1. Discovery and Most Likely. No renewal record was changed. Vinnie's complete 12-row Q1 query now yields cumulative Closed Won $0, Commit $0, Most Likely $0 and Best Case $705,000. [Request, write and verification receipt](updates/2026-11-30-owner-transfer.json).
+
 ## November 24, 2026 — round 2 preview awaits confirmation
 
 [Deal Desk preview](https://reductoai.slack.com/archives/C0B8QJ7796D/p1795549473884029) for Q-261123-A3UC has not been submitted as of the checked thread. Exact attached DOCX reviewed: §2 has quarterly advance installments and end-of-quarter true-ups at table rates; §9 describes monthly in-arrears annual-commit overage at $4.00 per 1,000 Parse R-1 pages versus $4.25 per 1,000 in the table. Chris asked for table rates. Confirm the intended rate and reconcile timing and offsets so the same usage is not invoiced twice. The preview carries unused quarterly amounts forward within the term, applies unused prior prepaid credits from the first invoice, and includes a separate 30-day post-expiry notice. New entity/address and case-study removal were present. Confirm signer and clarify whether the table’s non-Parse products are in scope before routing. Vinnie owns confirmation; submission would reset Ibrahim’s level 2 approval. Grace leads buyer follow-up. No quote approval, amendment, or external send was performed in this check.
@@ -110,3 +114,7 @@ Preserved the full available November 18 Vinnie/Mel 1:1 transcript and a [ten-qu
 ## November 23, 2026 — Most Likely forecast categories verified
 
 At Vinnie’s explicit request, changed Mercor - Renewal (006an00000xHFYGAA4) from Best Case to Most Likely and Mercor Expansion Q1 2027 (006an000011MTP5AAO) from Pipeline to Most Likely. Fresh Salesforce readback verified both and unchanged owners, stages, amounts and dates. Renewal remains owned by 005fn000007yMw5AAE with December 4 close; Vinnie’s expansion remains March 31, 2027. This classification does not establish accepted commercial terms. [Before/after audit and personal forecast impact](updates/2026-11-23-most-likely/update.md).
+
+## November 25, 2026 — open-opportunity MEDDPICC verified
+
+Updated 8 MEDDPICC narrative fields in Salesforce and verified them by read-back. [Field-level receipt and sources](updates/2026-11-25-open-medpicc-sfdc-refresh.md). Qualification gaps remain explicit; no new contract, buyer approval or technical acceptance is inferred.

@@ -1,0 +1,241 @@
+{
+  "provider": "Salesforce",
+  "changed_at": "2026-11-30T16:55:45Z",
+  "request": "lets put kroll in pipeline for now, i want to take it out of best case",
+  "coverage": "Before, single-field write response, exact record readback, and all 12 Vinnie-owned Q1 rows",
+  "before": {
+    "totalSize": 1,
+    "done": true,
+    "records": [
+      {
+        "attributes": {
+          "type": "Opportunity",
+          "url": "/services/data/v64.0/sobjects/Opportunity/006an00000xHFhmAAG"
+        },
+        "Id": "006an00000xHFhmAAG",
+        "Name": "Kroll + Land",
+        "OwnerId": "005fn000007yK7DAAU",
+        "Amount": 50000,
+        "CloseDate": "2027-01-16",
+        "StageName": "2. Scope",
+        "ForecastCategoryName": "Best Case"
+      }
+    ]
+  },
+  "write": {
+    "apiName": "Opportunity",
+    "recordId": "006an00000xHFhmAAG",
+    "fields": {
+      "ForecastCategoryName": "Pipeline"
+    },
+    "verifiedValue": "Pipeline"
+  },
+  "after": {
+    "totalSize": 1,
+    "done": true,
+    "records": [
+      {
+        "attributes": {
+          "type": "Opportunity",
+          "url": "/services/data/v64.0/sobjects/Opportunity/006an00000xHFhmAAG"
+        },
+        "Id": "006an00000xHFhmAAG",
+        "Name": "Kroll + Land",
+        "OwnerId": "005fn000007yK7DAAU",
+        "Amount": 50000,
+        "CloseDate": "2027-01-16",
+        "StageName": "2. Scope",
+        "ForecastCategoryName": "Pipeline"
+      }
+    ]
+  },
+  "q1_after": {
+    "totalSize": 12,
+    "done": true,
+    "records": [
+      {
+        "attributes": {
+          "type": "Opportunity",
+          "url": "/services/data/v64.0/sobjects/Opportunity/006an0000104UlNAAU"
+        },
+        "Id": "006an0000104UlNAAU",
+        "Name": "Dhl | Global Forwarding | NZ & Fiji",
+        "OwnerId": "005fn000007yK7DAAU",
+        "Amount": 100000,
+        "CloseDate": "2027-01-03",
+        "ForecastCategoryName": "Omitted",
+        "IsWon": false,
+        "IsClosed": false
+      },
+      {
+        "attributes": {
+          "type": "Opportunity",
+          "url": "/services/data/v64.0/sobjects/Opportunity/006an000010MAY5AAO"
+        },
+        "Id": "006an000010MAY5AAO",
+        "Name": "Dhl | GSC Americas | Q1 2027",
+        "OwnerId": "005fn000007yK7DAAU",
+        "Amount": 100000,
+        "CloseDate": "2027-01-05",
+        "ForecastCategoryName": "Omitted",
+        "IsWon": false,
+        "IsClosed": false
+      },
+      {
+        "attributes": {
+          "type": "Opportunity",
+          "url": "/services/data/v64.0/sobjects/Opportunity/006an00000xGpyvAAC"
+        },
+        "Id": "006an00000xGpyvAAC",
+        "Name": "Wiley Online Library",
+        "OwnerId": "005fn000007yK7DAAU",
+        "Amount": 500000,
+        "CloseDate": "2027-01-15",
+        "ForecastCategoryName": "Pipeline",
+        "IsWon": false,
+        "IsClosed": false
+      },
+      {
+        "attributes": {
+          "type": "Opportunity",
+          "url": "/services/data/v64.0/sobjects/Opportunity/006an00000xHFYiAAO"
+        },
+        "Id": "006an00000xHFYiAAO",
+        "Name": "WPP Land",
+        "OwnerId": "005fn000007yK7DAAU",
+        "Amount": 150000,
+        "CloseDate": "2027-01-15",
+        "ForecastCategoryName": "Best Case",
+        "IsWon": false,
+        "IsClosed": false
+      },
+      {
+        "attributes": {
+          "type": "Opportunity",
+          "url": "/services/data/v64.0/sobjects/Opportunity/006an00000xHFa4AAG"
+        },
+        "Id": "006an00000xHFa4AAG",
+        "Name": "hmhn.org",
+        "OwnerId": "005fn000007yK7DAAU",
+        "Amount": 50000,
+        "CloseDate": "2027-01-15",
+        "ForecastCategoryName": "Best Case",
+        "IsWon": false,
+        "IsClosed": false
+      },
+      {
+        "attributes": {
+          "type": "Opportunity",
+          "url": "/services/data/v64.0/sobjects/Opportunity/006an00000zI5PVAA0"
+        },
+        "Id": "006an00000zI5PVAA0",
+        "Name": "Regional Management | New Business | Q1 2027",
+        "OwnerId": "005fn000007yK7DAAU",
+        "Amount": 100000,
+        "CloseDate": "2027-01-15",
+        "ForecastCategoryName": "Best Case",
+        "IsWon": false,
+        "IsClosed": false
+      },
+      {
+        "attributes": {
+          "type": "Opportunity",
+          "url": "/services/data/v64.0/sobjects/Opportunity/006an00000xHFhmAAG"
+        },
+        "Id": "006an00000xHFhmAAG",
+        "Name": "Kroll + Land",
+        "OwnerId": "005fn000007yK7DAAU",
+        "Amount": 50000,
+        "CloseDate": "2027-01-16",
+        "ForecastCategoryName": "Pipeline",
+        "IsWon": false,
+        "IsClosed": false
+      },
+      {
+        "attributes": {
+          "type": "Opportunity",
+          "url": "/services/data/v64.0/sobjects/Opportunity/006an00000xHFgpAAG"
+        },
+        "Id": "006an00000xHFgpAAG",
+        "Name": "Group 1001 + Land",
+        "OwnerId": "005fn000007yK7DAAU",
+        "Amount": 100000,
+        "CloseDate": "2027-02-12",
+        "ForecastCategoryName": "Best Case",
+        "IsWon": false,
+        "IsClosed": false
+      },
+      {
+        "attributes": {
+          "type": "Opportunity",
+          "url": "/services/data/v64.0/sobjects/Opportunity/006an00000xHFZ8AAO"
+        },
+        "Id": "006an00000xHFZ8AAO",
+        "Name": "EQ Collab- Partnership Land",
+        "OwnerId": "005fn000007yK7DAAU",
+        "Amount": 250000,
+        "CloseDate": "2027-02-13",
+        "ForecastCategoryName": "Omitted",
+        "IsWon": false,
+        "IsClosed": false
+      },
+      {
+        "attributes": {
+          "type": "Opportunity",
+          "url": "/services/data/v64.0/sobjects/Opportunity/006an000012aO2AAAU"
+        },
+        "Id": "006an000012aO2AAAU",
+        "Name": "Nexteraenergy | New Business | Q1 2027",
+        "OwnerId": "005fn000007yK7DAAU",
+        "Amount": 50000,
+        "CloseDate": "2027-03-10",
+        "ForecastCategoryName": "Best Case",
+        "IsWon": false,
+        "IsClosed": false
+      },
+      {
+        "attributes": {
+          "type": "Opportunity",
+          "url": "/services/data/v64.0/sobjects/Opportunity/006an00000xGpyxAAC"
+        },
+        "Id": "006an00000xGpyxAAC",
+        "Name": "Dodge Construction",
+        "OwnerId": "005fn000007yK7DAAU",
+        "Amount": 120000,
+        "CloseDate": "2027-03-23",
+        "ForecastCategoryName": "Best Case",
+        "IsWon": false,
+        "IsClosed": false
+      },
+      {
+        "attributes": {
+          "type": "Opportunity",
+          "url": "/services/data/v64.0/sobjects/Opportunity/006an00000xHFgjAAG"
+        },
+        "Id": "006an00000xHFgjAAG",
+        "Name": "Revantage",
+        "OwnerId": "005fn000007yK7DAAU",
+        "Amount": 85000,
+        "CloseDate": "2027-03-23",
+        "ForecastCategoryName": "Best Case",
+        "IsWon": false,
+        "IsClosed": false
+      }
+    ]
+  },
+  "raw": {
+    "closedWon": 0,
+    "openCommit": 0,
+    "openMostLikely": 0,
+    "openBestCase": 655000,
+    "pipeline": 550000,
+    "omitted": 450000
+  },
+  "cumulative": {
+    "closedWon": 0,
+    "commit": 0,
+    "mostLikely": 0,
+    "bestCase": 655000
+  },
+  "notes": "Only Kroll ForecastCategoryName was written. EQ Collab was observed Omitted in the fresh query; this task did not change it."
+}

@@ -68,3 +68,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 23 Sofie follow-up](deliverables/2026-11-23-sofie-followup.md) — unsent reply to November 20 email; [new Salesforce opportunity evidence](sources/salesforce/2026-11-23-opportunity-created.json), closing March 10, 2027.
 
 - [November 23 opportunity creation and Sofie follow-up conversation](transcripts/codex/01a209c7-b982-7f20-95df-2429c67f5d27.md).
+
+- [November 25 verified open-opportunity MEDDPICC refresh](updates/2026-11-25-open-medpicc-sfdc-refresh.md) — exact field changes, source evidence and read-back.

@@ -1,5 +1,9 @@
 # Kroll (2026-07-07) — workspace context
 
+## November 30, 2026 — moved from Best Case to Pipeline
+
+At Vinnie's explicit request, changed only ForecastCategoryName on Kroll + Land (006an00000xHFhmAAG) from Best Case to Pipeline. Fresh Salesforce query verified Pipeline, $50,000, January 16, 2027 close, 2. Scope and Vinnie ownership. The move removes $50,000 from his cumulative Q1 Best Case, now $655,000 across seven Best Case deals; Closed Won, Commit and Most Likely are $0. [Request, before/after, and full Q1 readback](updates/2026-11-30-pipeline.json).
+
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
 
 ## Recent conversations

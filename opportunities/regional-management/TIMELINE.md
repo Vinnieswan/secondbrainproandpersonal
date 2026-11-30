@@ -55,3 +55,7 @@ Next: complete NDA routing, obtain representative allowed/disallowed documents p
 ## November 20, 2026 — Salesforce MEDPICC refresh verified
 
 Reconciled all eight narrative sections to the November 3 technical evidence; verified Salesforce readback. [Receipt](updates/2026-11-20-medpicc-sfdc-refresh.md).
+
+## November 25, 2026 — pilot evidence gates added
+
+Verified the Nov 3 buyer’s description of human acceptability judgments, the original Deal Desk routing, and live CRM stage/date. Added a proposed buyer-owned adjudication step and pilot-channel sizing check in [NEXT-STEPS.md](NEXT-STEPS.md). No buyer commitment, signed NDA or CRM write.

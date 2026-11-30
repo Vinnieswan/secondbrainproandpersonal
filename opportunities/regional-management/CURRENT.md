@@ -1,5 +1,9 @@
 # Regional Management current opportunity
 
+## November 25, 2026 — NDA, pilot labels, and sizing
+
+[Current handoff](NEXT-STEPS.md#november-25-2026--nda-and-pilot-evidence-gates): verify internal NDA receipt first; then propose two independent Regional reviewers and a policy-owner tie-break on cleared samples, with unresolved cases kept in review. Scope one channel and reconcile pages, uploads, unique documents and retries. CRM is $100K Best Case/Scope, Dec 15 seller date; buyer's stated year-end target was architecture/vendor list, not signature. No outreach, approval or CRM change.
+
 ## November 3, 2026 — technical evaluation with Prabhash, Ryan and Omar
 
 [Full available Gong transcript](transcripts/meetings/gong/5983182100209660226.md). All 23 exposed chunks verified; 35,928 characters. This call supersedes earlier speculation that a Document Agent is the selected first implementation.

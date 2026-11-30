@@ -1,5 +1,17 @@
 # Salesforce Updates — workspace context
 
+## November 30, 2026, 11:55 a.m. ET — Kroll removed from Best Case
+
+User explicitly requested Kroll + Land move from Best Case to Pipeline. The single-field Salesforce write and fresh record query verified the change. Full 12-row Vinnie-owned Q1 query now yields cumulative Closed Won $0; Commit $0; Most Likely $0; Best Case $655,000 across seven open Best Case deals. This supersedes the $705,000 post-Mercor-transfer total below. Kroll remains open at $50,000 / Scope / January 16, 2027. Additional raw Pipeline is $550,000 and Omitted is $450,000; EQ Collab was observed Omitted in this read and was not changed by this task. [Verified receipt and full queried rows](../../opportunities/kroll/updates/2026-11-30-pipeline.json).
+
+## November 30, 2026, 11:25 a.m. ET — Q1 ownership change supersedes earlier forecast
+
+Vinnie explicitly transferred the $250,000 Mercor Q1 expansion to Joe Orlich. Fresh Salesforce readback verified Joe's owner ID; complete Vinnie-owned Q1 query returned 12 rows. Vinnie's cumulative Q1 totals are now Closed Won $0, Commit $0, Most Likely $0 and Best Case $705,000. The earlier $250,000 Most Likely / $955,000 Best Case snapshot below is historical and predates this transfer. [Verified before/after and Q1 rows](../../opportunities/mercor/updates/2026-11-30-owner-transfer.json).
+
+## November 30, 2026 — Q1 cumulative forecast
+
+Fresh Salesforce read at approximately 11:22 a.m. ET returned all 13 Vinnie-owned opportunities closing January–March 2027. Cumulative totals: Closed Won $0; Commit $0; Most Likely $250,000 (Mercor expansion); Best Case $955,000, including eight open Best Case deals totaling $705,000. Other Pipeline $750,000 and Omitted $200,000 are excluded. Closed Won is included in every tier; the $26,000 Ascent win remains in Q4. [Forecast and full queried rows](updates/2026-11-30-q1-forecast/forecast.md). Read-only CRM; no board submission or outreach.
+
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
 
 ## Recent conversations
@@ -50,3 +62,7 @@ Fresh Q4 Salesforce read confirms $26,000 closed won (Ascent), $26,000 cumulativ
 ## November 23, 2026 — Mercor moved to Most Likely
 
 Per explicit user request, both Mercor opportunities now have verified Most Likely categories. Renewal ($213,127 net new ARR; $2M Amount; December 4) is owned by another rep, so Vinnie’s Q4 cumulative Most Likely stays $176,000. His $250,000 expansion closes March 31, 2027 and raises owned Q1 cumulative Most Likely to $250,000. No ownership, amount, stage or close-date change. [Verified writeback and source snapshots](../../opportunities/mercor/updates/2026-11-23-most-likely/update.md).
+
+## November 25, 2026 — open-opportunity MEDDPICC verified
+
+[Verified review and change log](updates/2026-11-25-meddpicc/report.md): 30 open opportunities reviewed, 52 supported changes across 13 records, all 330 MEDDPICC values checked. Closed opportunities excluded; unresolved buyer/champion and approval gaps retained.

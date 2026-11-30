@@ -1,5 +1,13 @@
 # Blue Cross Blue Shield North Carolina current context
 
+## November 25 advance prep for the December 3 follow-up
+
+[Vinnie sent the recap on November 23](https://mail.google.com/mail/u/0/#all/1a208feba16bdf39). [Live invite](https://www.google.com/calendar/event?eid=MXJqbWZoNTA5a2Q2aXM4bW5rMjhrdXQxNW4gdmlubmllQHJlZHVjdG8uYWk) is December 3, 3–3:45 p.m. ET. Vinnie and Ryan accepted; Steve is pending. This supersedes the earlier draft and unverified-invite notes, not the open evaluation decision. No sample transfer, formal test or production commitment.
+
+[Routing prep and printable synthetic packets](outputs/2026-11-25-dec3-routing-prep.md): confirm which work is same-shift versus overnight, compare the same target pages, and never attach a continuation date to a different encounter. HTML source and answer key saved; printed PDF and Studio/API performance unverified. The $500 versus $400 batch example is an internal list-rate model, not a quote or measured savings.
+
+## Earlier account evidence
+
 Updated November 17, 2026 with verified calendar and correspondence. Discovery findings remain sourced to November 3. [Current dossier](outputs/dossier/dossier.md).
 
 ## Deal state
@@ -60,3 +68,7 @@ At 30:23–30:53 Steve lacked exact volume counts and accepted 100,000 pages/mon
 ## November 20, 2026 — Salesforce MEDPICC refresh verified
 
 Updated 2 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.
+
+## November 25, 2026 — open-opportunity MEDDPICC verified
+
+Updated 2 MEDDPICC narrative fields in Salesforce and verified them by read-back. [Field-level receipt and sources](updates/2026-11-25-open-medpicc-sfdc-refresh.md). Qualification gaps remain explicit; no new contract, buyer approval or technical acceptance is inferred.

@@ -1,0 +1,113 @@
+# Mercor current context
+
+## November 24, 2026 — round 2 preview awaits confirmation
+
+[Deal Desk preview](https://reductoai.slack.com/archives/C0B8QJ7796D/p1795549473884029) for Q-261123-A3UC has not been submitted as of the checked thread. Exact attached DOCX reviewed: §2 has quarterly advance installments and end-of-quarter true-ups at table rates; §9 describes monthly in-arrears annual-commit overage at $4.00 per 1,000 Parse R-1 pages versus $4.25 per 1,000 in the table. Chris asked for table rates. Confirm the intended rate and reconcile timing and offsets so the same usage is not invoiced twice. The preview carries unused quarterly amounts forward within the term, applies unused prior prepaid credits from the first invoice, and includes a separate 30-day post-expiry notice. New entity/address and case-study removal were present. Confirm signer and clarify whether the table’s non-Parse products are in scope before routing. Vinnie owns confirmation; submission would reset Ibrahim’s level 2 approval. Grace leads buyer follow-up. No quote approval, amendment, or external send was performed in this check.
+
+## November 24, 2026 — procurement feedback on the hosted $1.5M recommit
+
+[Vinnie shared the hosted PDF](https://reductoai.slack.com/archives/C0CHFH2399S/p1795464638276099) November 23 at 3:10 p.m. ET. [Chris replied](https://reductoai.slack.com/archives/C0CHFH2399S/p1795512696777569) November 24 at 4:31 a.m. ET after Mercor’s internal review: bill the existing $1.5M annual minimum quarterly, apply order-form overage rates after consuming the annual commit during the term, correct the Mercor.io Corporation entity/address as supplied, and remove the case-study clause. These are buyer requests, not accepted terms. No later buyer response, named signer or procurement turnaround surfaced in the November 24 morning check. This is the active hosted paper, not the historical $2M broader proposal below.
+
+[Vinnie's Deal Desk request](https://dealdesk.reducto.ai/q/Q-261123-A3UC) is the previously approved hosted Parse-only recommit. Deal Desk described an annual-in-advance Net 30 term with no auto-renewal, replacement of the prior form on signature, and credit for unused prepaid balance. Exact buyer PDF content was not independently extracted in this check. Review all four asks together against the buyer PDF; confirm schedule and credit application without assuming quarterly usage resets, per-row overage rates, entity against governing paper, and approval of the revision. [Grace’s separate proposal](https://reductoai.slack.com/archives/C0B8QJ7796D/p1795464367422159) is about list-rate/service continuity after expiration, not in-term overage, and has not been inserted; the notice period floated was a placeholder. Keep [Kauai's separate VPC order](https://reductoai.slack.com/archives/C0CHFH2399S/p1795453038832539) outside the hosted revision. Vinnie owns the review request and signature routing; coordinate with Grace and confirm signer and turnaround before routing. No amendment or buyer response was sent by this check.
+
+## November 22, 2026 — project archive established
+
+[Preserved account research](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/README.md) and its primary-source archive were produced by the ongoing Mercor opportunity chat. The source project reports December 4 renewal, a proposed $2M annual usage commitment and a separate $250K VPC fee, with neither execution established. These are attributed research findings; this persistence task did not independently refresh CRM or email. Its November 22 evidence takes precedence over earlier Gong proposals. The source task remains in progress and may add files.
+
+The earlier Mercor conversation remains preserved in shared prospecting with a link from INDEX.md. Full current chat export is unavailable because its single turn exceeds read_thread limits; the available visible progress snapshot is retained with explicit coverage.
+
+<!-- gong-archive-revision:b7f88dae235e531b8d7cb60fcb3757ccf44713458c8db329aa49c3efe4fda0f4 -->
+## November 22, 2026 — Gong archive evidence added
+
+Preserved 4 verified matching call transcripts, dated 2026-10-05 through 2026-11-20. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [Vinnie / Keya](transcripts/meetings/gong/8294118726344366294.md), provider date 2026-11-20T12:04:41.973-08:00.
+
+Gong-generated historical summary: Vinnie from Reducto discussed with Keyavaria the need for a deep-dive discovery session with Ronak regarding Reducto’s data requirements and model training. Vinnie agreed to inform Ronak that the upcoming renewal is not contingent on the Mercor sales opportunity. Keyavaria committed to resending a Slack invitation to the correct domain to facilitate further partnership discussions.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+
+
+## November 22, 2026 — completed opportunity research
+
+Completed the requested cross-source project record: 233 preserved connector responses, 53 Notion pages, 35 Drive files, full available meeting text, customer/internal Slack history, email, current Salesforce records and proposal/legal files. The source project independently refreshed these systems. The current sent proposal is $2M annual consumption plus a separate $250K VPC platform fee, targeting December 4 renewal; neither signature was established. Salesforce records $213,127 net new ARR on the renewal and $250,000 on the separate expansion. Keya's November 22 email says the renewal should be unblocked and independent from Mercor selling data to Reducto; Chris/Melissa still need to confirm execution steps.
+
+Priorities: obtain an execution plan from Chris/Melissa, finalize the usage form and revised platform paper, resolve deployment/security/benchmark acceptance, and keep data purchase discovery with Raunak separate. Grace said November 22 she would follow up; completion remains unverified.
+
+Latest local research versions: [README.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/README.md) · [PROGRESS.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/PROGRESS.version-aba9ae57860506ec.md) · [OPPORTUNITY_CONTEXT.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/OPPORTUNITY_CONTEXT.md) · [sources/INDEX.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/sources/INDEX.md).
+
+Coverage: the old signed-contract Drive link returned Not Found; the handwriting ZIP was unsupported; full current chat export remains unavailable, and a visible session record is preserved. No source-system writes, outbound messages or automations were performed. The private-repository copies are sanitized; source project originals remain intact.
+
+
+## November 22, 2026 — customer counterproposal and November pace
+
+Chris's 6:13 p.m. ET customer DM reports agreement with Kuai on a requested $1.5M commitment based on their combined estimated usage, and asks Reducto to draft an order form to finish contracting quickly. This is the latest customer counter to the $2M offer, not an executed deal or approval of its rate. [Customer message](https://reductoai.slack.com/archives/C0CHFH2399S/p1795389221102709).
+
+The user-supplied October proposal image confirms Core $1.4M at $4.25/1K with $4 overage and Growth $2M at $3.50/1K with $3.25 overage and conditional rollover. Do not carry Growth pricing/rollover automatically into $1.5M. Confirm platform-fee treatment, rate, overage, rollover, effective term and signing path with commercial leadership and Chris/Melissa. No source-system write or customer reply was made.
+
+Hex added 16,537,748 November 1–22 pages: approximately 751,716/day, 22.55M at a 30-day pace and 274.38M annualized; November 22 may be incomplete. This is 14.49% below trailing-90-day daily pace. Cause is unverified; future anonymization ramp must be separately qualified. [Usage thread](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1795393358308439).
+
+Against the previously read $1,786,873 baseline, $1.5M implies –$286,873 renewal net new ARR. If $250K platform remains additional, $1.75M combined implies –$36,873. Both fee treatment and final rates remain open; CRM has not been updated.
+
+Latest project versions: [README.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/README.version-05731875048c79dc.md) · [LATEST_COMMERCIAL_UPDATE.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/LATEST_COMMERCIAL_UPDATE.md) · [PROGRESS.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/PROGRESS.version-1b9678e5e608a2e9.md) · [COMMERCIALS.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/COMMERCIALS.version-63c6a7c7d9dd94b2.md) · [sources/INDEX.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/sources/INDEX.version-94f4d959bcde94bb.md). The source archive now contains 236 connector responses plus the preserved user image and provenance.
+
+
+## November 22, 2026 — internal sales dashboard supplied by user
+
+User supplied an internal sales dashboard screenshot at 9:03 p.m. ET. It reports 75.6M pages over 90 days, $1,786,654 headline revenue ARR, $413,215 invoiced last 90 days, 53.2M 90-day credits, and 48% hosted margin over 28 days. Underlying queries were not accessed. The source image and extracted-value provenance are preserved.
+
+75.6M / 90 × 365 = 306.6M annual pages; at $4.25/1K the usage value is $1,303,050, so Core still costs its $1.4M minimum, or $1.65M if the separate $250K VPC fee applies. Hex's 79.12M-page 90-day total also remains under Core minimum. The dashboard/Hex discrepancy affects utilization but not this fee result.
+
+Keep headline revenue ARR distinct from pages, accrued revenue and invoiced revenue. Displayed 0.96 credits/page and $7.84/1K appear consistent with TTM values, not 90-day ratios. November 30 is explicitly an estimated billing-anniversary renewal; December 4 remains the working contract date. Owner/record-count and historical-chart differences also remain unreconciled.
+
+Chris's $1.5M counter, unknown rate/overage/rollover/platform treatment and unsigned status remain unchanged. No source-system writes or outbound messages were made.
+
+Latest project versions: [README.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/README.version-ca5f2e498ff4d5f3.md) · [DASHBOARD_RECONCILIATION.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/DASHBOARD_RECONCILIATION.md) · [COMMERCIALS.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/COMMERCIALS.version-6baa705c1832ece7.md) · [LATEST_COMMERCIAL_UPDATE.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/LATEST_COMMERCIAL_UPDATE.version-d898c59bc0bd4a59.md) · [PROGRESS.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/PROGRESS.version-9fb96626e22a9be2.md) · [sources/INDEX.md](sources/project-folders/28ce6fb7-667c-4e82-8979-3edfd57c23b7/sources/INDEX.version-e94f8ef67b44b9dd.md).
+
+
+## November 22, 2026 — headline ARR explanation
+
+The completed source chat explains headline ARR as the higher of annual commitment or trailing 90-day revenue annualized by 365/90, citing Finance methodology and its ARR data model. The displayed $1,786,654 implies $440,544.82 in 90-day revenue; this input was inferred, not independently verified. The displayed $413,215 invoiced total annualizes to about $1,675,816, so the underlying revenue measure and cutoff still require reconciliation. Core reprices page volume under proposed rates and is a different measure. This clarification does not change Chris’s $1.5M counterproposal, unsigned status or unresolved platform fee treatment. [Preserved conversation and cited sources](transcripts/codex/01a20608-dc87-7150-9bd0-e5acc977c1e0.md).
+
+The four subsequent completed chat turns are now archived. The original research turn remains too large for full export; its source documents and prior snapshot remain preserved.
+
+
+## November 22, 2026 — Chris reply draft revised
+
+The user requested a Chris reply grounded in Grace/Joe feedback, then explicitly removed language implying an order form would be supplied or the requested commitment accepted. The final draft asks for projected annual page volumes by existing use cases and Kuai’s team, ramp timing, and which unit rate produced the $1.5M request. It distinguishes Core $4.25/1K from $3.50/1K tied to $2M. This is a draft only; no sent reply, accepted $1.5M terms or order-form commitment is established. [Preserved conversation](transcripts/codex/01a20608-dc87-7150-9bd0-e5acc977c1e0.md).
+
+
+## November 22, 2026 — usage versus commitment analysis
+
+The completed source chat’s illustrative analysis finds historical 306.6–320.9M annualized pages fit within original Core’s $1.4M minimum. A $1.5M usage commitment at $4.25/1K covers about 352.9M pages (10–15% headroom); at $3.50/1K it covers 428.6M (34–40%). Neither rate is agreed for the counterproposal. Original Core/Growth fee comparison crosses at about 479M pages, subject to the original assumptions. The analysis concludes historical usage alone does not establish a $2M requirement; future Kuai volume, unit rate and whether $250K platform is additional remain unresolved. These are source-chat calculations, not accepted terms, forecast changes or newly verified customer commitments. [Preserved analysis](transcripts/codex/01a20608-dc87-7150-9bd0-e5acc977c1e0.md).
+
+
+## November 22, 2026 — usage-only clarification and ARR reconstruction corrected
+
+The user explicitly clarified that $1.5M is for usage. This clarifies intended scope, not agreement to a rate or execution of either contract. The source chat reports the sales dashboard imports $1,786,654 from Finance FCT_ARR_DAILY_SNAPSHOT; Finance itself remained inaccessible behind separate sign-in. The user requested an explanation using the parsed screenshot.
+
+The final correction states the parsed output cannot reproduce the exact headline: 53.2M credits at the latest invoice rate of $0.00850 annualizes to $1,833,922; $413,215 invoiced annualizes to $1,675,816. $440,544.82 qualifying 90-day revenue is only the implied input for the headline. The earlier approximately $16.5K late-August reconstruction was a back-calculated balance and did not verify underlying daily revenue. Preserve this correction over the earlier reconstruction; qualifying revenue rows, adjustments and cutoff remain unverified. [Full visible exchange](transcripts/codex/01a20608-dc87-7150-9bd0-e5acc977c1e0.md).
+
+
+## November 22, 2026 — page-based reconciliation and annual term clarified
+
+The user supplied Devin’s invoice-period page breakdown: rounded 30.7M, 27.0M and 16.3M pages, totaling 74M against $413,215.12 billed, approximately $5.584/1K realized pricing. Applying this historical average to Hex’s 320.9M annualized pages gives about $1.792M, near Finance’s $1.787M headline. This reconciles magnitude only: rounded pages, different periods and UTC invoice-cutoff limitations mean it does not verify Finance’s exact inputs. The separate all-credits-at-$0.00850 illustration using Hex’s 54,202,159 credits yields about $1.868M and remains assumption-dependent.
+
+The latest explanation distinguishes 90-day observations from an annual commitment: $1.5M at $4.25/1K covers 352.9M annual pages, equivalent to roughly 87M over 90 days for comparison, not a contractual quarterly limit. This is about 10% above current Hex annualized pace. Chris’s rate and Kuai’s incremental forecast remain unconfirmed. No accepted terms or outbound action established. [User-supplied evidence and full visible exchange](transcripts/codex/01a20608-dc87-7150-9bd0-e5acc977c1e0.md).
+
+
+## November 23, 2026 — incremental-volume hypothesis and clarifying drafts
+
+The user clarified the concern is whether existing usage plus Kuai’s workload exceeds annual coverage and confirmed no actual Kuai volume estimate is available. The source chat reverse-engineered $1.5M: at $4.25/1K it leaves about 32M annual pages above the 320.9M existing pace; at $3.50 it leaves about 108M. Treat the idea that Chris added $100K for Kuai to original Core as a hypothesis only, not customer evidence. Original Core with $4 overage is distinct from a new $1.5M minimum at $4.25.
+
+Internal and Chris-facing drafts ask for team-level annual page forecasts, assumed rate and ramp timing. The final Chris draft uses 353M annual pages and 32M headroom only as sizing references and reiterates that $3.50 was tied to $2M. Drafts are not verified sent messages, pricing acceptance or order-form commitments. [Preserved conversation](transcripts/codex/01a20608-dc87-7150-9bd0-e5acc977c1e0.md).
+
+
+## November 23, 2026 — Mel coaching translated into Chris questions
+
+Preserved the full available November 18 Vinnie/Mel 1:1 transcript and a [ten-question Chris draft](deliverables/2026-11-23-chris-deal-risk-questions.md). Mel’s Mercor-specific coaching focused on signer engagement, procurement, security confirmation and a feasible December 4 signature plan. The draft also incorporates the newer $1.5M usage request, unconfirmed rate/volume assumptions, separate VPC budget/review, technical acceptance and independence from data purchasing. These are questions to validate current state, not evidence that every possible issue is a blocker. No outbound message, accepted terms or executed agreement established.
+
+## November 23, 2026 — Most Likely forecast categories verified
+
+At Vinnie’s explicit request, changed Mercor - Renewal (006an00000xHFYGAA4) from Best Case to Most Likely and Mercor Expansion Q1 2027 (006an000011MTP5AAO) from Pipeline to Most Likely. Fresh Salesforce readback verified both and unchanged owners, stages, amounts and dates. Renewal remains owned by 005fn000007yMw5AAE with December 4 close; Vinnie’s expansion remains March 31, 2027. This classification does not establish accepted commercial terms. [Before/after audit and personal forecast impact](updates/2026-11-23-most-likely/update.md).
+

@@ -13,3 +13,5 @@ No verified match is not proof no calls exist. Unlinked records with insufficien
 | 2026-07-31 | [Chat with Reducto (thomas.michael@levylawfirms.com)](8784412688900559524.md) | Complete available archive text |
 
 [Dated source summaries and next-step references](../../../sources/GONG-CONTEXT.md).
+
+- 2026-11-30: [Reducto<>LevyLaw Firms Reconnect](6647967942469300988.md) — full available transcript; Nabyl attended, Thomas did not.
