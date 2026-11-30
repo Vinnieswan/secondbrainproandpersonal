@@ -1,5 +1,9 @@
 # Servus Credit Union — workspace context
 
+## November 30, 2026 — deployment-document access pending
+
+[Cuong reported that he could not open Enterprise Deployment Options](https://mail.google.com/mail/u/0/#all/1a22d70903562126) and asked for himself, Gary Leung, and Richard Parnell to have access during the Security Assessment. [Platform notes](https://reductoai.slack.com/archives/C08P05JKAR0/p1795458729679979) describe an organization-level option covering the gated on-prem documentation. Before any change, have the authorized owner confirm the exact Servus organization, all three reviewers’ membership, and whether organization-wide scope is appropriate. If narrower sharing is needed, ask Ryan for an approved external copy of the specific document. The existing written security answers are separate. No access grant, recipient confirmation, or assessment date verified.
+
 ## November 27, 2026 — internal Security Assessment is the next gate
 
 Boyan’s [November 27, 9:27 p.m. ET update](https://mail.google.com/mail/u/0/#all/1a21ffafc45f6d4b) confirms the materials helped Servus prepare its presentation. The next step is Servus’s internal Security Assessment, and any decision depends on its outcome. Servus may send security or architecture questions. No assessment date, vendor selection, or purchasing approval was stated. Keep the existing architecture answers ready for Ryan to validate if questions arrive; do not treat the seller’s December target as a buyer milestone.
