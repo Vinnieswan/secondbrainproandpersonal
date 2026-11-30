@@ -1,5 +1,9 @@
 # Salesforce Updates — workspace context
 
+## November 30, 2026 — Q1 cumulative forecast
+
+Fresh Salesforce read at approximately 11:22 a.m. ET returned all 13 Vinnie-owned opportunities closing January–March 2027. Cumulative totals: Closed Won $0; Commit $0; Most Likely $250,000 (Mercor expansion); Best Case $955,000, including eight open Best Case deals totaling $705,000. Other Pipeline $750,000 and Omitted $200,000 are excluded. Closed Won is included in every tier; the $26,000 Ascent win remains in Q4. [Forecast and full queried rows](updates/2026-11-30-q1-forecast/forecast.md). Read-only CRM; no board submission or outreach.
+
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
 
 ## Recent conversations

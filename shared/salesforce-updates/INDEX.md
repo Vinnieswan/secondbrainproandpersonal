@@ -1,5 +1,7 @@
 # Salesforce Updates
 
+- [November 30 Q1 2027 cumulative forecast](updates/2026-11-30-q1-forecast/forecast.md) — Closed Won $0; Commit $0; Most Likely $250,000; Best Case $955,000. All 13 owned Q1 opportunity rows refreshed.
+
 - [November 2 verified Q4 amounts and scenario breakdown](updates/2026-11-02-forecast-breakdown/breakdown.md) — current Salesforce amounts, components and qualification gates; Gong not submitted.
 
 This opportunity is part of the private Reducto sales workspace.
