@@ -1,5 +1,7 @@
 # Servus Credit Union
 
+- [November 30 account update from latest call and buyer emails](outputs/2026-11-30-servus-account-update.md) · [newly recovered full November 24 transcript](transcripts/meetings/gong/9037099527904132160.md) · [latest buyer email evidence](sources/email/2026-11-30-update-source-messages.md).
+
 - [November 25 cost-basis reconciliation and council gates](updates/2026-11-25-cost-basis-and-council-gates.md) — check first-year scopes, crossover sensitivity, and the next decision after the Nov 27 council before sharing the presentation.
 
 - [Boyan discovery priorities before Friday](outputs/2026-11-24-boyan-discovery-priorities.md) — vendor recommendation, committee authority, acceptance gates, business case, paper process and dated follow-through; visible session record included.
