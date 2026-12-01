@@ -1,5 +1,11 @@
 # Conduent — preserved account context
 
+## December 1, 2026 — Atlas messaging hypothesis
+
+The [December 1 internal planning discussion](https://notes.granola.ai/d/not_oh1o64qq93qp20) includes this slot in the five-account campaign. The transcript renders the name as “Conduit”; the earlier explicit account list and existing Conduent Atlas workspace support **Conduent** as the working interpretation. Confirm against James’s list before sequences are built.
+
+Lead with the existing H6 contract-to-billing hypothesis, not a generic mailroom pitch: “Which SOW or amendment terms and milestone evidence still have to be checked before an invoice can go out?” Measure billing delay, hands-on review and missed billable items if a workflow exists. The previously cited recruiting page now shows the role filled. No confirmed buyer pain, targeting change or outreach.
+
 [Recovered cloud work and original deliverables](RECOVERED-WORK.md)
 
 Restored to this entry point on November 10, 2026. Account facts below are the **October 28 recovery handoff**, based on work through October 27–28; no new customer, mailbox, CRM or meeting verification was performed today.
