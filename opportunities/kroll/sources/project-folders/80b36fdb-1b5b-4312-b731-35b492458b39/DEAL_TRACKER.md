@@ -36,3 +36,28 @@ Baseline: November 10, 2026. Proposed owners below are recommendations unless th
 | 2026-11-10 | Project baseline created across ten connected source types; current CRM reconciled | Source register and archive | Re-engagement and evaluation scoping |
 
 Append dated updates here and update the brief and timeline together. Preserve historical commitments; only mark an action complete when delivery or acceptance is evidenced.
+
+## December 1, 2026 — evaluation discussion preparation
+
+**Customer-confirmed re-engagement:** Veeral emailed today asking to discuss what Kroll is trying to do and how it might evaluate Reducto. Vinnie agreed to 4 p.m. Eastern. Invitation acceptances were found; these establish scheduling, not evaluation execution. [Veeral’s message](https://mail.google.com/mail/u/0/#all/1a232f2b33304d27) · [Vinnie’s reply](https://mail.google.com/mail/u/0/#all/1a232fcf502e13a4).
+
+The earlier no-reply/no-meeting statements are historical. The canonical account records a November 30 verified move from Best Case to Pipeline; CRM was not queried today. The November 10 commercial table below is a historical snapshot.
+
+**Proposed call objective:** select one measurable first workflow while retaining the connection between private-credit extraction and the broader Databricks semantic work-product layer. Clarify what changed, current internal approach, target output, evaluation corpus and ground truth, facility/tranche correctness where relevant, provenance, review effort, technical ownership, buying path and a dated readout. These are seller recommendations, not customer commitments. Budget, decision process, procurement/NDA execution, evaluation results and production timing remain unconfirmed.
+
+Refresh coverage: scoped Gmail search since November 9 (eight results, no next page), complete available relevant thread text, and Gong account list since August 21 (only the existing August 21 call returned). No CRM or product-capability refresh. [Preserved email evidence](sources/2026-12-01-eval-reengagement.json).
+
+### Proposed questions for the evaluation discussion
+
+1. What has changed since September, and what makes an evaluation useful now?
+2. Is the first proof private credit, the firmwide Databricks work-product layer, or a defined workflow connecting them?
+3. Can you walk us through one real engagement: source files, current processing, desired output and the person who uses it?
+4. What has the internal Azure/OpenAI approach solved, and where does analyst effort or maintenance remain?
+5. What must Reducto deliver versus what Kroll will own in Databricks: source facts, relationships, calculations or professional judgments?
+6. Who owns the evaluation, schema and labeled answers? Are Lea and Jiawei still the right private-credit evaluators?
+7. Which representative and difficult approved files can we test, with an agreed schema and a held-out set?
+8. Which thresholds decide success: correctness, facility association, source citations, ambiguity handling, analyst review time, latency and cost? For work product, how will assumptions, judgments, formulas and version lineage be scored?
+9. What access, retention, NDA and client-permission requirements apply to evaluation files and cross-engagement reuse?
+10. If it passes, who approves production, which budget funds it, what alternatives are being compared and when is the decision? Confirm initial volume and its period separately from firmwide potential.
+
+Proposed close: agree one workflow, named owners, approved corpus and delivery date, acceptance criteria, and a readout date with the production decision maker. No evaluation actions have been marked complete.

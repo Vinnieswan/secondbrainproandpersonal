@@ -38,3 +38,14 @@ Collected November 10, 2026 for the existing Kroll Codex project. Sources are ev
 6. Update the brief, timeline and tracker together. Preserve dated history and call out conflicts. Refresh source snapshots without deleting earlier material when history matters.
 
 No CRM values, emails, meetings, sharing permissions or external task assignments were changed during setup. This project has no background monitor; refresh when requested or when new deal context is supplied.
+
+## December 1, 2026 — evaluation discussion preparation
+
+**Customer-confirmed re-engagement:** Veeral emailed today asking to discuss what Kroll is trying to do and how it might evaluate Reducto. Vinnie agreed to 4 p.m. Eastern. Invitation acceptances were found; these establish scheduling, not evaluation execution. [Veeral’s message](https://mail.google.com/mail/u/0/#all/1a232f2b33304d27) · [Vinnie’s reply](https://mail.google.com/mail/u/0/#all/1a232fcf502e13a4).
+
+The earlier no-reply/no-meeting statements are historical. The canonical account records a November 30 verified move from Best Case to Pipeline; CRM was not queried today. The November 10 commercial table below is a historical snapshot.
+
+**Proposed call objective:** select one measurable first workflow while retaining the connection between private-credit extraction and the broader Databricks semantic work-product layer. Clarify what changed, current internal approach, target output, evaluation corpus and ground truth, facility/tranche correctness where relevant, provenance, review effort, technical ownership, buying path and a dated readout. These are seller recommendations, not customer commitments. Budget, decision process, procurement/NDA execution, evaluation results and production timing remain unconfirmed.
+
+Refresh coverage: scoped Gmail search since November 9 (eight results, no next page), complete available relevant thread text, and Gong account list since August 21 (only the existing August 21 call returned). No CRM or product-capability refresh. [Preserved email evidence](sources/2026-12-01-eval-reengagement.json).
+

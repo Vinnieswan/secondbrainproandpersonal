@@ -28,3 +28,5 @@ Dates use America/New_York where the underlying event time is available. Recorde
 | October 2 onward | Forecast emails place Kroll in Q1 2027 at $50,000, Best Case / Scope, January 16 | Corroborates current CRM rather than earlier Q4 expectation. [October 2 forecast](emails/1a0fe60348a9760c.md) |
 | October 19 | Incomplete follow-up draft about missed happy hour and product releases | Unsent; do not count as outreach or evidence of a customer response. [Thread](emails/1a0938c45435e794.md) |
 | November 10 | Salesforce call logged: Called no answer | Latest activity; next-step fields remain blank. [CRM snapshot](sources/context-snapshot.json) |
+
+| December 1, 2026 | Veeral requested a conversation about how Kroll might evaluate Reducto; Vinnie agreed to 4 p.m. Eastern | Re-engagement confirmed by [customer email](https://mail.google.com/mail/u/0/#all/1a232f2b33304d27). Scheduling acceptance is not evaluation completion; scope, criteria, budget and procurement remain unconfirmed. |

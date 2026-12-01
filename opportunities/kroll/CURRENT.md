@@ -1,5 +1,17 @@
 # Kroll (2026-07-07) — workspace context
 
+## December 1, 2026 — Veeral requested an evaluation discussion
+
+Live Gmail verified Veeral’s request to discuss what Kroll is trying to do and how it might evaluate Reducto; Vinnie confirmed 4 p.m. Eastern. [Customer email](https://mail.google.com/mail/u/0/#all/1a232f2b33304d27) · [Reply](https://mail.google.com/mail/u/0/#all/1a232fcf502e13a4) · [Original available plaintext bodies and provenance](sources/email/2026-12-01-eval-reengagement.json).
+
+Re-engagement supersedes earlier no-reply observations. Scheduling acceptance does not establish an active or completed evaluation. Scope, acceptance criteria, owners, budget, buying process and procurement/NDA execution remain unconfirmed. CRM was not queried today; the November 30 record below remains dated evidence.
+
+Prepared [prioritized call questions](sources/project-folders/80b36fdb-1b5b-4312-b731-35b492458b39/DEAL_TRACKER.md) to select a measurable workflow, define representative and difficult samples with ground truth, agree correctness/provenance/review metrics, name owners, map the production decision and schedule a readout. Preserve both private-credit facility/tranche context with human review and the firmwide Databricks semantic work-product vision. Recommendations are proposed, not customer commitments.
+
+Scoped refresh: Gmail since November 9 returned eight results without pagination; read complete available relevant thread text. Gong account list since August 21 returned only the existing August 21 call. No new recording or evaluation outcome found in those sources.
+
+Persistence: saved to the local project and this canonical local account folder. Automatic approval review rejected workspace_sync.py because it could commit and push all workspace changes. No commit or push was attempted after rejection; remote synchronization remains unverified.
+
 ## November 30, 2026 — moved from Best Case to Pipeline
 
 At Vinnie's explicit request, changed only ForecastCategoryName on Kroll + Land (006an00000xHFhmAAG) from Best Case to Pipeline. Fresh Salesforce query verified Pipeline, $50,000, January 16, 2027 close, 2. Scope and Vinnie ownership. The move removes $50,000 from his cumulative Q1 Best Case, now $655,000 across seven Best Case deals; Closed Won, Commit and Most Likely are $0. [Request, before/after, and full Q1 readback](updates/2026-11-30-pipeline.json).
