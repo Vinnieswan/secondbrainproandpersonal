@@ -1,5 +1,9 @@
 # LevyLaw Firms — workspace context
 
+## December 1, 2026 — Finance confirms order-form extraction rates
+
+[Mark’s Metronome check and Devin’s invoice-line review](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796163335591929) agree: Extract $20 and Deep Extract $40 per 1,000 pages, matching the linked [signed order form](https://drive.google.com/file/d/1NqDu5-LK3xc1ckQjlp9BX1fpvlvv1_zE/view?usp=drivesdk). Disregard the earlier Deal Desk blended-rate estimate; the reason for its calculation is a hypothesis, not a change to billing. Studio’s unpaid status, actual remittance, expansion and batch terms remain open. The buyer-call recap says 4–5M **pages/year**; Vinnie used **docs** internally. Confirm the unit with Thomas before modeling or quoting. No pricing or payment action taken.
+
 ## November 30, 2026 — Thomas rejoined later; billing and field normalization
 
 Thomas [asked to reconnect at 3:34 p.m. ET](https://mail.google.com/mail/u/0/#all/1a22e2a47b2d1e20), after the 3 p.m. no-show documented below. A [separate Granola capture](https://notes.granola.ai/d/7d569794-f360-42bd-aa47-389d67aafa9e) verifies Vinnie, Thomas and Nabyl speaking in the later call, with captured dialogue 3:38:57–4:09:48 p.m. ET after the closing segment became available. Joseph attended the earlier call; participation in the later call is not confirmed. The original Gong recording covers the earlier occurrence, not this reconnect.
