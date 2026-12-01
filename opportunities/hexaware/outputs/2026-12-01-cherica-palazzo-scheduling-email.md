@@ -2,13 +2,13 @@
 
 Status: unsent chat draft. No email sent or calendar event created.
 
-Subject: Adit + Jith — catching up at the Palazzo
+Subject: Adit + Jith — Palazzo tomorrow
 
 Hi Cherica,
 
-Hope you're doing well! We'd love to find a time for Adit and Jith to connect at the Palazzo tomorrow, December 2. Jith is free at noon or anytime between 3:30 and 4:30 p.m.
+Hope you're doing well! Jith would love to catch up with Adit at the Palazzo tomorrow, December 2, if his schedule allows. Jith is free at noon or between 3:30 and 4:30 p.m.—would either of those work for Adit?
 
-Would either of those work for Adit? Thanks so much for helping coordinate!
+Really appreciate your help!
 
 Best,
 Vinnie
@@ -40,5 +40,23 @@ Could you help coordinate a time for Adit and Jith to meet at the Palazzo tomorr
 Please let us know what works best for Adit.
 
 Thanks,
+Vinnie
+
+
+## December 1 tone correction
+
+User: “your original email sounds like she works for me”
+
+Preference: courteous scheduling request that respects Cherica's role; avoid assigning her coordination work. Latest draft asks about Adit's availability. Unsent. Previous revision:
+
+Subject: Adit + Jith — catching up at the Palazzo
+
+Hi Cherica,
+
+Hope you're doing well! We'd love to find a time for Adit and Jith to connect at the Palazzo tomorrow, December 2. Jith is free at noon or anytime between 3:30 and 4:30 p.m.
+
+Would either of those work for Adit? Thanks so much for helping coordinate!
+
+Best,
 Vinnie
 
