@@ -10,7 +10,7 @@ Canonical private opportunity folder for Plante Moran in `vinnie-reducto/reducto
 - [November 24 meeting brief: opener, questions, demo, economics and next step](outputs/2026-11-24-meeting-brief.md)
 - [Meeting-prep source registry and coverage](sources/meeting-prep-2026-11-23.json)
 - [November 24 discovery prep and synthetic comparator](CURRENT.md)
-- [November 24, 3:00–3:30 p.m. ET calendar invite](https://www.google.com/calendar/event?eid=Nmtlczc2bmE2b3JoM20wOWNoc3BycjBvaHAgdmlubmllQHJlZHVjdG8uYWk)
+- [December 1, 3:30–4:00 p.m. ET calendar invite](https://www.google.com/calendar/event?eid=Nmtlczc2bmE2b3JoM20wOWNoc3BycjBvaHAgdmlubmllQHJlZHVjdG8uYWk)
 - [Brief already delivered to Vinnie](https://reductoai.slack.com/archives/C0CJKBA4RPT/p1795263844284149)
 
 Plante Moran is at initial discovery. The scheduled conversation is for qualifying one fair cost comparison, not assuming an incumbent replacement. Keep dated evidence, decisions and outputs in this account folder. The workspace setup does not establish customer acceptance of a test, pricing or scope.
