@@ -1,5 +1,11 @@
 # Kroll (2026-07-07) — workspace context
 
+## December 1, 2026 — Kroll reopened the extraction evaluation discussion
+
+- Veeral Shah joined Vinnie Vaswani and Ryan Clymer, 4:00–4:30 p.m. ET. [Primary call record](https://notes.granola.ai/d/not_owyda6x4inycp5) · [Buyer outreach and scheduling thread](https://mail.google.com/mail/u/0/#all/1a1c7099d06abd38). Veeral wants to reduce manual data capture feeding Kroll’s private capital markets valuation platform, with traceable source evidence and human review/approval. Credit agreements are a practical first candidate; equity formation documents and asset/collateral reports are potential extensions. Existing Azure OpenAI/preprocessing credit-agreement flow is a comparison point. Veeral estimated data capture at roughly 30% of time across financial advisory, not measured savings. He described approved transformation funding and limited engineering bandwidth, not Reducto-specific budget or a purchase decision.
+- Reducto proposed a 2–3 week evaluation once scoped; test field recall and reviewer effort alongside accuracy, latency and cost against practitioner-validated answers. Kroll has a schema/data model, practitioner metadata, and representative samples; delivery, sharing clearance, sample scope, criteria and kickoff date are not confirmed. Veeral will organize his team and was asked to introduce the technical owner. Vinnie to send evaluation best practices and deployment options and check whether an NDA is already on file; Veeral asked about using Kroll’s form if needed and about implementation staffing. No NDA, deployment support, resourcing commitment, or forecast change was verified.
+- [Gmail reply draft](https://mail.google.com/mail/u/0/#all/1a2338c0009afe02) to Veeral, cc Ryan, verified unsent; no attachments or external outreach.
+
 ## November 30, 2026 — moved from Best Case to Pipeline
 
 At Vinnie's explicit request, changed only ForecastCategoryName on Kroll + Land (006an00000xHFhmAAG) from Best Case to Pipeline. Fresh Salesforce query verified Pipeline, $50,000, January 16, 2027 close, 2. Scope and Vinnie ownership. The move removes $50,000 from his cumulative Q1 Best Case, now $655,000 across seven Best Case deals; Closed Won, Commit and Most Likely are $0. [Request, before/after, and full Q1 readback](updates/2026-11-30-pipeline.json).
