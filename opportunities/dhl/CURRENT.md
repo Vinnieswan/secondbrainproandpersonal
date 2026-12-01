@@ -1,5 +1,9 @@
 # DHL — workspace context
 
+## December 1, 2026 — DHL Global Forwarding LATAM: confirm how to join
+
+[December 2, 2–2:30 p.m. ET / 4–4:30 p.m. Buenos Aires](https://www.google.com/calendar/event?eid=MGZvMGFoMXA3amhzOGYyN2IwNzU4NTUzZGwgdmlubmllQHJlZHVjdG8uYWk), separate from Supply Chain. Vinnie accepted; Javier Tavella and James are pending. Calendar says to use a video link, but the current event has no location, conference link, or URL in its description. No separate current link surfaced in scoped Gmail/Slack checks. Ask James whether a link was sent or add one through the organizer only with authorization; do not reuse an unverified prior link. No outreach or calendar edit made.
+
 ## December 1, 2026 — Supply Chain: December 9 review and European POD baseline
 
 [Booked for December 9, 10–10:30 a.m. ET / 4–4:30 p.m. CET](https://www.google.com/calendar/event?eid=NzE2cnEycmpobm5zbGhkamNjdXNvbGJuaHQgdmlubmllQHJlZHVjdG8uYWk). Filipe, Ryan and Vinnie accepted; Alexandre pending. This supersedes the December 2 proposed Supply Chain times; Javier’s LATAM call and Bernardo’s Global Service Center discussion are separate.
