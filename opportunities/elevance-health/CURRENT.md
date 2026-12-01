@@ -1,5 +1,9 @@
 # Elevance Health — workspace context
 
+## December 1, 2026 — Atlas messaging hypothesis
+
+The [December 1 internal planning discussion](https://notes.granola.ai/d/not_oh1o64qq93qp20) includes Elevance in the five-account campaign. [Elevance’s description of electronic prior authorization](https://www.elevancehealth.com/our-approach-to-health/whole-health/electronic-prior-authorization-through-provider-partnerships) provides a concrete starting point. Ask the operational owner where an electronic request still needs manual evidence assembly or another request for provider records. Measure first-pass completeness and time to review readiness. Do not assume an incumbent gap or propose automation of clinical decisions. Start with existing account contacts and qualify ownership before sending. No outreach.
+
 [Recovered cloud work and original deliverables](RECOVERED-WORK.md)
 
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
