@@ -1,5 +1,7 @@
 # Kroll relationship and deal timeline
 
+| December 1, 2026, 3:59 p.m. Eastern | Completed evaluation-scoping call with Veeral, Vinnie and Ryan. Capture first; Veeral reported approved AI initiative funding and constrained staffing; requested deployment guidance and implementation help. | [Gong](https://us02-20917.app.gong.io/call?id=6993639069471713893). Two-to-three-week evaluation was Vinnie's proposal; corpus, thresholds, owners and dates unagreed. Ryan's guidance, introductions and MNDA check pending. See [analysis](deliverables/2026-12-01-call-evaluation.md). |
+
 Dates use America/New_York where the underlying event time is available. Recorded CRM dates are preserved as dates. Updated/imported document timestamps are not treated as new customer events.
 
 | Date | Event | Meaning / source |

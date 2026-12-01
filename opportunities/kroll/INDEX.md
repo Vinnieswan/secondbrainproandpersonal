@@ -1,3 +1,5 @@
+- [December 1 call evaluation and follow-up draft](deliverables/2026-12-01-call-evaluation.md) — full transcript preserved; initiative funding reported, evaluation owners/criteria/dates pending.
+
 # Kroll (2026-07-07)
 
 - [December 1 evaluation-discussion preparation](CURRENT.md) — live customer re-engagement, proposed questions, unconfirmed evaluation and buying criteria; saved locally.

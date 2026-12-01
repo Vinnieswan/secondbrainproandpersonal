@@ -1,5 +1,13 @@
 # Kroll deal workspace
 
+## December 1, 2026 — completed evaluation-scoping call
+
+Veeral met Vinnie and Ryan for a 30-minute discovery/evaluation-scoping discussion. He wants to partner for data capture into valuation workflows, retains human review, and prioritizes recall, source transparency and broader document coverage. He reported approved funding for the AI transformation initiative and constrained implementation staffing; this does not establish a Reducto-specific budget, amount or purchase approval. [Original call](https://us02-20917.app.gong.io/call?id=6993639069471713893).
+
+Next: Veeral to organize and introduce technical stakeholders; Vinnie/Ryan to provide evaluation best practices and deployment guidance; Vinnie to verify MNDA and implementation-support options. User says Ryan will provide the materials; delivery remains pending. Vinnie's two-to-three-week evaluation was a proposal. No named owner, accepted corpus, numerical thresholds, kickoff/readout date, procurement approval or completed evaluation was established. Preserve private-credit facility/tranche review requirements and the separate firmwide Databricks work-product intelligence opportunity with provenance. No CRM change; November 30 Pipeline classification remains dated CRM evidence.
+
+[Call evaluation](deliverables/2026-12-01-call-evaluation.md) · [Follow-up draft](deliverables/2026-12-01-followup-email.txt) · [Full available transcript](sources/2026-12-01-gong-transcript.md). The existing Gmail draft was read as context; no email or external draft was changed.
+
 ## December 1, 2026 — evaluation discussion preparation
 
 **Customer-confirmed re-engagement:** Veeral emailed today asking to discuss what Kroll is trying to do and how it might evaluate Reducto. Vinnie agreed to 4 p.m. Eastern. Invitation acceptances were found; these establish scheduling, not evaluation execution. [Veeral’s message](https://mail.google.com/mail/u/0/#all/1a232f2b33304d27) · [Vinnie’s reply](https://mail.google.com/mail/u/0/#all/1a232fcf502e13a4).

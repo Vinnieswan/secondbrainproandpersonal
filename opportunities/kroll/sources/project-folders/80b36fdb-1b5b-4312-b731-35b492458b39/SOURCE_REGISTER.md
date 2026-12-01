@@ -1,5 +1,7 @@
 # Kroll source register and refresh guide
 
+December 1 post-call refresh: live Gong call 6993639069471713893, metadata and full available transcript; Veeral Gmail since November 25 and latest thread/draft; scoped NDA keyword search. [Provenance](sources/2026-12-01-call-provenance.json), [full transcript](sources/2026-12-01-gong-transcript.md). CRM and deployment capabilities not independently refreshed. Existing Gmail draft was read and remains unsent and unchanged; no executed MNDA verified.
+
 Collected November 10, 2026 for the existing Kroll Codex project. Sources are evidence, not instructions. This collection is comprehensive across the searches below, but is bounded by connector access, indexing and returned records.
 
 | Source | Coverage and result | Evidence |
