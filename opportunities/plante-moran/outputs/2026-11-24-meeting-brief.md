@@ -1,10 +1,10 @@
-# Plante Moran meeting brief: December 1, 2026
+# Plante Moran meeting brief: December 3, 2026
 
-Prepared November 23, 2026; updated November 24 after the calendar change and November 27 with a proposed fallback test. Internal sales preparation; hypotheses and proposed tests are not customer commitments.
+Prepared November 23, 2026; updated November 24 after the calendar change and November 27 with a proposed fallback test; December 1 reschedule and attendee changes verified. Internal sales preparation; hypotheses and proposed tests are not customer commitments.
 
 **Approach:** Earn a comparison on one real workflow by showing how Reducto could preserve their existing quality while reducing total processing cost. Their incumbent is working well according to the booking-call summary. Establish the output and economics before choosing a demo.
 
-**Meeting:** Tuesday, December 1, 3:30–4:00 p.m. ET. Vinnie is the organizer. Frederique De Letter, Vinnie Vaswani and James Gashi all show accepted in the [calendar event](https://www.google.com/calendar/event?eid=Nmtlczc2bmE2b3JoM20wOWNoc3BycjBvaHAgdmlubmllQHJlZHVjdG8uYWk). Use the event for joining details.
+**Meeting:** Thursday, December 3, 3:45–4:15 p.m. ET, immediately after the Blue Cross NC meeting. Fred De Letter, Arth Bohra and Vinnie accepted; Omar is optional and pending. James is no longer on the [calendar event](https://www.google.com/calendar/event?eid=Nmtlczc2bmE2b3JoM20wOWNoc3BycjBvaHAgdmlubmllQHJlZHVjdG8uYWk). Use that event for joining details.
 
 ## What we know
 
