@@ -154,3 +154,8 @@ The source chat reports saving the combined introduction and three answers as a 
 ## November 25, 2026 — open-opportunity MEDDPICC verified
 
 Updated 8 MEDDPICC narrative fields in Salesforce and verified them by read-back. [Field-level receipt and sources](updates/2026-11-25-open-medpicc-sfdc-refresh.md). Qualification gaps remain explicit; no new contract, buyer approval or technical acceptance is inferred.
+
+
+## December 1, 2026 — Palazzo scheduling draft
+
+Prepared an [unsent email addressed to Cherica, Adit's EA, for Vinnie to send to Jith](outputs/2026-12-01-cherica-palazzo-scheduling-email.md), asking to coordinate Adit and Jith at the Palazzo on December 2. User-supplied availability interpreted as noon or 3:30–4:30 p.m.; time zone not specified. No meeting or attendance confirmed. Next step: user forwards/sends the draft and Cherica confirms a time.
