@@ -1,5 +1,9 @@
 # Hexaware — workspace context
 
+## December 1, 2026 — Adit and Jith executive conversation booked
+
+[December 2, 3:30–4:15 p.m. Las Vegas / 6:30–7:15 p.m. ET at the Palazzo](https://www.google.com/calendar/event?eid=MnZjZ2Y3ZGNraWN2MG9rZzVna2ptMWRjMm8gdmlubmllQHJlZHVjdG8uYWk). Adit accepted; Jith offered the window via Vinnie and his RSVP remains pending. Cherrica is coordinating the exact meeting point. [Forwardable briefing](outputs/2026-12-02-adit-jith-brief.md): ask which first path Jith would sponsor (named internal workflow vs. client-facing DocAI) and identify scorecard owner and decision date. Technical testing is still open. The November 30 unsent draft below reflects the then-current request for Jith’s time and is stale on that point. No email was sent by this update.
+
 ## November 30, 2026 — DocAI walkthrough and follow-up draft
 
 Hexaware walked through its mortgage-package review in Atlas and raised checkbox/radio-button handling and questions about adding more rules. Next steps: ask Santhosh for expected monthly pages and peak volume, identify a 30-minute slot with Jith next week, and review a current-vs-roadmap deck with Santhosh first. Reducto to follow up on workflow limits and error handling, workflow-level cost visibility, and customer model keys for agent steps. The failed-transaction email-to-ticket example is a possible demo, not a production commitment. No pricing, meeting date, release date, or signature date confirmed.
