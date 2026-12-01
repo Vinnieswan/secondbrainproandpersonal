@@ -1,5 +1,15 @@
 # DHL — workspace context
 
+## December 1, 2026 — Supply Chain: December 9 review and European POD baseline
+
+[Booked for December 9, 10–10:30 a.m. ET / 4–4:30 p.m. CET](https://www.google.com/calendar/event?eid=NzE2cnEycmpobm5zbGhkamNjdXNvbGJuaHQgdmlubmllQHJlZHVjdG8uYWk). Filipe, Ryan and Vinnie accepted; Alexandre pending. This supersedes the December 2 proposed Supply Chain times; Javier’s LATAM call and Bernardo’s Global Service Center discussion are separate.
+
+[Filipe’s December 1 estimate](https://mail.google.com/mail/u/0/#all/1a2326917943575e): 317,000 European POD documents/year (230,000 C&R, 12,000 Transport, 75,000 KBL), averaging four pages, or 1.268M initial OCR pages/year and about 105,667/month. Some Transport PODs approach 90 pages. Packing List/Invoice volume, retry frequency, pass rate and approved rates are unknown. These are buyer estimates, not usage or pricing.
+
+Test worksheet: stratify by family and length, oversample long Transport packets and weight production estimates back to agreed mix; keep a blind holdout. Per attempt record pages, elapsed time by stage and end to end, accepted/rejected output, retry stage and billed units. Cost per accepted document = all agreed Parse/Split/Extract charges including failed runs and retries divided by accepted documents; model human review separately. Clarify if the warehouse P95 timer includes queueing and writeback and which corpus it applies to; confirm EU production residency and a scorer. No test or quote delivered.
+
+**Separate Atlas campaign:** In the [December 1 internal planning discussion](https://notes.granola.ai/d/not_oh1o64qq93qp20), DHL was included in the five-account focus. For Bernardo, ask for the technical owner and a walkthrough of one residual manual exception after existing split/loading. Check whether the forwardable presentation was already sent; do not assume adoption, buyer commitment or delivery.
+
 ## December 1, 2026 — Supply Chain: buyer-authored POC gates reviewed
 
 Read all four pages of Filipe’s [November 30 attachment, “Reducto Success Criteria - POC.docx”](https://mail.google.com/mail/u/0/#all/1a22cd1674295399). These are DHL’s proposed test requirements, not Reducto results or a signed acceptance plan. The attachment lists nine mandatory gates: zero fabricated critical values; at least 98% critical-field accuracy and split-boundary accuracy; at least 95% classification and 90% blind-layout performance; stage-level traceability and recovery; P95 at or below 30 seconds end to end for the agreed WMS/warehouse scenario; clear production-vs-roadmap boundaries; and EU data residency for production processing of DHL EU data. The cost metric is per successfully processed document including Parse, Split, Extract and retries. In the [November 13 technical call](transcripts/meetings/gong/8094787638443108287.md), Filipe tied speed specifically to warehouse staff waiting on WMS output and asked to understand and operate the process themselves.
