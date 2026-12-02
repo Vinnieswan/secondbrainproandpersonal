@@ -1,5 +1,31 @@
 # DHL — workspace context
 
+## December 1, 2026 — DHL Global Forwarding LATAM: confirm how to join
+
+[December 2, 2–2:30 p.m. ET / 4–4:30 p.m. Buenos Aires](https://www.google.com/calendar/event?eid=MGZvMGFoMXA3amhzOGYyN2IwNzU4NTUzZGwgdmlubmllQHJlZHVjdG8uYWk), separate from Supply Chain. Vinnie accepted; Javier Tavella and James are pending. Calendar says to use a video link, but the current event has no location, conference link, or URL in its description. No separate current link surfaced in scoped Gmail/Slack checks. Ask James whether a link was sent or add one through the organizer only with authorization; do not reuse an unverified prior link. No outreach or calendar edit made.
+
+## December 1, 2026 — Supply Chain: December 9 review and European POD baseline
+
+[Booked for December 9, 10–10:30 a.m. ET / 4–4:30 p.m. CET](https://www.google.com/calendar/event?eid=NzE2cnEycmpobm5zbGhkamNjdXNvbGJuaHQgdmlubmllQHJlZHVjdG8uYWk). Filipe, Ryan and Vinnie accepted; Alexandre pending. This supersedes the December 2 proposed Supply Chain times; Javier’s LATAM call and Bernardo’s Global Service Center discussion are separate.
+
+[Filipe’s December 1 estimate](https://mail.google.com/mail/u/0/#all/1a2326917943575e): 317,000 European POD documents/year (230,000 C&R, 12,000 Transport, 75,000 KBL), averaging four pages, or 1.268M initial OCR pages/year and about 105,667/month. Some Transport PODs approach 90 pages. Packing List/Invoice volume, retry frequency, pass rate and approved rates are unknown. These are buyer estimates, not usage or pricing.
+
+Test worksheet: stratify by family and length, oversample long Transport packets and weight production estimates back to agreed mix; keep a blind holdout. Per attempt record pages, elapsed time by stage and end to end, accepted/rejected output, retry stage and billed units. Cost per accepted document = all agreed Parse/Split/Extract charges including failed runs and retries divided by accepted documents; model human review separately. Clarify if the warehouse P95 timer includes queueing and writeback and which corpus it applies to; confirm EU production residency and a scorer. No test or quote delivered.
+
+**Separate Atlas campaign:** In the [December 1 internal planning discussion](https://notes.granola.ai/d/not_oh1o64qq93qp20), DHL was included in the five-account focus. For Bernardo, ask for the technical owner and a walkthrough of one residual manual exception after existing split/loading. Check whether the forwardable presentation was already sent; do not assume adoption, buyer commitment or delivery.
+
+## December 1, 2026 — Supply Chain: buyer-authored POC gates reviewed
+
+Read all four pages of Filipe’s [November 30 attachment, “Reducto Success Criteria - POC.docx”](https://mail.google.com/mail/u/0/#all/1a22cd1674295399). These are DHL’s proposed test requirements, not Reducto results or a signed acceptance plan. The attachment lists nine mandatory gates: zero fabricated critical values; at least 98% critical-field accuracy and split-boundary accuracy; at least 95% classification and 90% blind-layout performance; stage-level traceability and recovery; P95 at or below 30 seconds end to end for the agreed WMS/warehouse scenario; clear production-vs-roadmap boundaries; and EU data residency for production processing of DHL EU data. The cost metric is per successfully processed document including Parse, Split, Extract and retries. In the [November 13 technical call](transcripts/meetings/gong/8094787638443108287.md), Filipe tied speed specifically to warehouse staff waiting on WMS output and asked to understand and operate the process themselves.
+
+Suggested alignment with Filipe, Alexandre and Ryan: agree on the warehouse timer boundaries, packet classes and denominators, a development set and separate blind holdout, the ground-truth scorer, what counts as a successful output and how retries are counted. Get the POD and Packing List/Invoice page mix and verify residency for the actual deployment, including human review if relevant. No figures quoted, runs executed, gates passed or new meetings booked. The [November 30 reply](https://mail.google.com/mail/u/0/#all/1a22e81ba3660446) proposed December 2 at 11 a.m. or noon ET, but neither time appeared as a booked Filipe event in this check.
+
+## November 30, 2026 — DHL Supply Chain: POC criteria and commercial discussion
+
+[Filipe shared a success-criteria attachment](https://mail.google.com/mail/u/0/#all/1a22cd1674295399), asked to revisit cost per transaction and commercial dependencies, and said Antonella can provide a larger test batch. Attachment contents were not reviewed in this update. In the [same-thread reply](https://mail.google.com/mail/u/0/#all/1a22e81ba3660446), Vinnie asked for separate monthly page estimates for POD and Packing List/Invoice and proposed Wednesday, December 2 at 11 a.m. or noon ET for 30 minutes with Filipe and Alexandre, with Ryan. No later buyer confirmation in that thread; times are proposed, not booked by this evidence.
+
+Before presenting a cost per transaction, align on the transaction definition, page mix, evaluation batch and how success will be scored; do not infer agreed rates or a passed POC. This is Supply Chain, not the separate Dec 2 Global Forwarding LATAM call.
+
 ## November 20, 2026 — latest earnings initiatives summarized
 
 Prepared [eight initiative bullets](deliverables/2026-11-20-latest-earnings-key-initiatives.md) from the November 5 Q3 call’s accessible transcript and official CFO presentation, with division labels and direct citations. [Source coverage](sources/2026-11-20-latest-earnings-initiatives-evidence.json). Earnings context includes AI/productivity, continued cost discipline, DGF profit conversion and specialized/digital capabilities, integrated data-center logistics, industrial Express and selective growth investment. Corporate priorities are not Ivan’s verified KPIs or operating gaps. Public transcript is partial; no full audio review claimed. No outreach or source-system change.

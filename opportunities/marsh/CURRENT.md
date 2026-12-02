@@ -1,5 +1,9 @@
 # Marsh — workspace context
 
+## December 1, 2026 — Atlas messaging hypothesis
+
+The [December 1 internal planning discussion](https://notes.granola.ai/d/not_oh1o64qq93qp20) includes Marsh in the five-account campaign. For Marsh Risk specialty placement, [Marsh’s Broker WorkBench launch](https://www.marsh.com/en/about/media/marsh-launches-broker-workbench.html) is evidence of investment in placement workflow, not a Reducto buying signal. Ask: “Which evidence does a broker still assemble or verify manually before a specialty submission is ready for market?” Measure time to market-ready submission and missing-evidence rework. Complement existing tooling rather than assume replacement. No outreach.
+
 **[Consolidated Marsh dossier](MARSH-DOSSIER.md)** — maintained entry point for account research, contact research and outreach planning.
 
 [Complete project context and continuity status](PROJECT-CONTEXT.md)

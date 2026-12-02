@@ -1,5 +1,11 @@
 # H&R Block — workspace context
 
+## December 1, 2026 — Atlas outreach prep: Bob Crawford
+
+The [December 1 internal planning discussion](https://notes.granola.ai/d/not_oh1o64qq93qp20) includes H&R Block in the five-account year-end/early January campaign. [Bob paused on September 2](https://mail.google.com/mail/u/0/#all/1a06246210da6cd8) for bandwidth and expressed interest in returning. No restart is booked. The [prior recap](https://mail.google.com/mail/u/0/#all/19fb53e8e2d5be83) describes a consolidated structured payload via API/webhook, visibility into missing documents, and H&R Block ownership of tax rules and validation.
+
+Suggested handoff to James: start here while the prior conversation is still useful, offer a low-pressure reconnect after tax season, and ask which forms still need hand-keying or an extra client request. If interested, test one synthetic mixed packet with a consolidated brokerage statement, expected output and missing-document signals. Measure prep/review time and extra client requests; no claim to generate or approve returns. No outreach sent.
+
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
 
 | File | Purpose |

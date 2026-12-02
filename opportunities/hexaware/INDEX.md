@@ -61,3 +61,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 23 Harshit response critique and revised question/answer draft](transcripts/codex/6b0484fe-c874-83e9-ad17-ad02e91de0ca.md) — user-supplied product claims; release, support and regional details still require verification. No send confirmed.
 
 - [November 25 verified open-opportunity MEDDPICC refresh](updates/2026-11-25-open-medpicc-sfdc-refresh.md) — exact field changes, source evidence and read-back.
+
+- [December 1 email to Cherica for Adit/Jith at the Palazzo](outputs/2026-12-01-cherica-palazzo-scheduling-email.md) — unsent; December 2 noon or 3:30–4:30 p.m. proposed, no meeting confirmed.

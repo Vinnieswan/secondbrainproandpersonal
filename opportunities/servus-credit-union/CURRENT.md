@@ -1,5 +1,11 @@
 # Servus Credit Union — workspace context
 
+## November 30, 2026 — Servus docs access reported; reviewer readback pending
+
+In the [same-thread reply](https://mail.google.com/mail/u/0/#all/1a22e8e6abd6d924), Vinnie told Cuong he enabled on-prem and hybrid VPC documentation for the Servus organization and provided sign-in instructions for Cuong, Gary and Richard. This is a verified sent statement, not independent verification that the permission took effect or that the three reviewers opened the page. It supersedes the earlier unanswered access request below. Do not describe the access issue as resolved until the reviewers confirm or access is independently verified.
+
+Vinnie also asked Boyan whether a preferred option emerged versus internal Azure, the expected Security Assessment timeline, and which decisions or approvals remain afterward. No buyer answer appeared in the checked thread. Do not infer vendor selection, security approval or a signature date.
+
 ## November 25, 2026 — missing Gmail draft recreated
 
 User reported prior draft absent. Fresh Gmail thread and draft list confirmed it was missing; cause unknown. Created a NEW reply-all draft r-2755792207680758729, message 1a213780dffe626a, in existing Servus thread 1a18520d16844a39. Confirmed complete approved HTML followed by quoted reply history, DRAFT status, all intended recipients, and presence at top of Drafts on two separate reads. Not sent. Attachments still pending. This supersedes the prior draft identifier. [Receipt](sources/email/2026-11-25-boyan-gmail-draft-recreated.json). Browser inspection was unavailable due to executor symlink configuration; verification used Gmail tools.
@@ -468,6 +474,9 @@ The files were retained in Gmail; no Drive route was invented and no attachment 
 
 Boyan confirmed the information supplied by Reducto was helpful in Servus’s internal presentation. He states that the **next step is an internal Security Assessment** and that **any decision will depend on how that goes**. Servus may return with additional security or architecture questions. This supersedes any implication that the SGAC presentation itself could decide the opportunity: the security assessment is now the explicit gating process. No assessment result, chosen architecture, approved pricing, timeline, budget, vendor selection, or purchase commitment is stated. [Original buyer update](sources/email/2026-11-27-boyan-security-assessment-next-step.md).
 
+## November 30, 2026 — Enterprise Architecture requests deployment documentation
+
+Cuong Lieu, Solution Architect in Servus Enterprise Architecture, requested access to Reducto’s on-prem deployment-options documentation for himself, Richard Parnell, and Gary Leung for “additional research on the deployment models.” This is direct evidence that architectural/security diligence is active within the stated Security Assessment. It does not establish that the documentation was received or reviewed, a Hybrid VPC or Full VPC choice, technical acceptance, security approval, or a purchase decision. A later sent seller reply says access was granted, but that claim was not independently verified and no permissions were changed in this refresh. [Preserved customer request and boundary](sources/email/2026-11-30-cuong-deployment-documentation-access.md).
 
 ## November 30, 2026 — Boyan status clarification draft
 

@@ -9,6 +9,16 @@ Next: Veeral to organize and introduce technical stakeholders; Vinnie/Ryan to pr
 
 # Kroll (2026-07-07) — workspace context
 
+## December 1, 2026 — NDA status remains unconfirmed
+
+[Vinnie asked Deal Desk](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796162916194019). It found no matching file or register entry within its access; NDAs other colleagues handled or that were signed outside Deal Desk may be missing. Verify with Finance/legal records before concluding there is no agreement. Veeral prefers Kroll’s form if one is needed. No NDA was sent, signed, or requested from the buyer in this update.
+
+## December 1, 2026 — Kroll reopened the extraction evaluation discussion
+
+- Veeral Shah joined Vinnie Vaswani and Ryan Clymer, 4:00–4:30 p.m. ET. [Primary call record](https://notes.granola.ai/d/not_owyda6x4inycp5) · [Buyer outreach and scheduling thread](https://mail.google.com/mail/u/0/#all/1a1c7099d06abd38). Veeral wants to reduce manual data capture feeding Kroll’s private capital markets valuation platform, with traceable source evidence and human review/approval. Credit agreements are a practical first candidate; equity formation documents and asset/collateral reports are potential extensions. Existing Azure OpenAI/preprocessing credit-agreement flow is a comparison point. Veeral estimated data capture at roughly 30% of time across financial advisory, not measured savings. He described approved transformation funding and limited engineering bandwidth, not Reducto-specific budget or a purchase decision.
+- Reducto proposed a 2–3 week evaluation once scoped; test field recall and reviewer effort alongside accuracy, latency and cost against practitioner-validated answers. Kroll has a schema/data model, practitioner metadata, and representative samples; delivery, sharing clearance, sample scope, criteria and kickoff date are not confirmed. Veeral will organize his team and was asked to introduce the technical owner. Vinnie to send evaluation best practices and deployment options and check whether an NDA is already on file; Veeral asked about using Kroll’s form if needed and about implementation staffing. No NDA, deployment support, resourcing commitment, or forecast change was verified.
+- [Gmail reply draft](https://mail.google.com/mail/u/0/#all/1a2338c0009afe02) to Veeral, cc Ryan, verified unsent; no attachments or external outreach.
+
 ## December 1, 2026 — Veeral requested an evaluation discussion
 
 Live Gmail verified Veeral’s request to discuss what Kroll is trying to do and how it might evaluate Reducto; Vinnie confirmed 4 p.m. Eastern. [Customer email](https://mail.google.com/mail/u/0/#all/1a232f2b33304d27) · [Reply](https://mail.google.com/mail/u/0/#all/1a232fcf502e13a4) · [Original available plaintext bodies and provenance](sources/email/2026-12-01-eval-reengagement.json).

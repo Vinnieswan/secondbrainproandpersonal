@@ -2,6 +2,8 @@
 
 # Kroll (2026-07-07)
 
+- [December 1 evaluation discussion and follow-up receipt](CURRENT.md#december-1-2026--kroll-reopened-the-extraction-evaluation-discussion) · [Granola transcript](transcripts/meetings/granola/2026-12-01-kroll-eval.md)
+
 - [December 1 evaluation-discussion preparation](CURRENT.md) — live customer re-engagement, proposed questions, unconfirmed evaluation and buying criteria; saved locally.
 
 - [November 30 verified move from Best Case to Pipeline](updates/2026-11-30-pipeline.json) — $50,000 removed from forecast; Q1 Best Case now $655,000.
