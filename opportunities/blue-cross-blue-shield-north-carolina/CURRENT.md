@@ -72,3 +72,7 @@ Updated 2 Salesforce opportunity record(s) from available dated evidence, with u
 ## November 25, 2026 — open-opportunity MEDDPICC verified
 
 Updated 2 MEDDPICC narrative fields in Salesforce and verified them by read-back. [Field-level receipt and sources](updates/2026-11-25-open-medpicc-sfdc-refresh.md). Qualification gaps remain explicit; no new contract, buyer approval or technical acceptance is inferred.
+
+## December 2, 2026 — Public samples and endpoints for the proposed demo
+
+The November 19 call confirms the proposal to Split mixed provider records and Extract a few fields from the selected pages. Steve also described using a lower-cost exact text or pattern match for simple routing. The proposed public packet uses Blue Cross NC submission layouts and fictional hospital records and billing values. The [sample packet plan and API endpoints](outputs/2026-12-02-public-packet-and-endpoints.md) document the sources, proposed fields and measures. The packet and API configuration remain to be tested.
