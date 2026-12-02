@@ -61,3 +61,7 @@ The product update email remained a draft. Vinnie posted the outcome-first updat
 ## December 2, 2026 — CEO note drafted for Mike Seckler
 
 Prepared [Adit Abraham’s note to Mike Seckler](deliverables/2026-12-02-adit-note-to-mike-seckler.md) thanking Justworks for its existing payroll-history work with Reducto and tying Malvika Varma’s onboarding goals to faster setup, fewer manual reviews, and shared verified customer information across tax, benefits and workers’ comp. Business verification is a proposed starting point for the 15-minute conversation. User review and sending are pending. No customer reply or new business-verification milestone was verified. [Session record](transcripts/codex/01a23837-0afe-75e0-98a6-b7ce985a2715.md).
+
+### December 2 revision — introduce Reducto and lead with faster onboarding
+
+Revised [Adit’s note](deliverables/2026-12-02-adit-note-to-mike-seckler.md) for a recipient who may be unfamiliar with Reducto. The draft introduces Adit, describes Justworks’ existing payroll-history use, and states faster onboarding as a company priority. The user requested direct language without naming the person who shared the priority. The proposed next step is a 15-minute conversation. The note remains a draft.
