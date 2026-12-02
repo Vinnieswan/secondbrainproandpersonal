@@ -491,3 +491,5 @@ Prepared an [unsent direct email to Boyan](outputs/2026-12-02-boyan-softened-dir
 ### December 2 correction — retain advocacy and leadership reporting
 
 Vinnie clarified that he did advocate for the annual-platform-fee reduction and needs a status update for leadership. The [revised unsent email](outputs/2026-12-02-boyan-softened-direct-email.md) explicitly retains both facts and asks for Servus’s current thinking and expected timing. This supersedes the earlier advice to omit advocacy. No customer commitment or pricing approval inferred; no email sent.
+
+December 2 wording refinement: user requested softer leadership-update language. The unsent draft now says more context would help Vinnie keep leadership in the loop, retaining discount advocacy. No change to buyer facts or outbound status.

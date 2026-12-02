@@ -55,3 +55,11 @@ Happy to continue over email if that’s easier.
 
 Thanks,
 Vinnie
+
+## Further wording revision
+
+User: “the part about needing to update my leadership sounds a bit harsh soften it”
+
+Assistant returned only the revised paragraph:
+
+I also advocated internally for the reduced annual platform fee, and a little more context on your team’s thinking and timing would help me keep my leadership in the loop.
