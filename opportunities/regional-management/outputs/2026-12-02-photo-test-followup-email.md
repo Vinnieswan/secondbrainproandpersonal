@@ -1,6 +1,6 @@
 # Regional Management — photo-description test follow-up email (December 2, 2026)
 
-Gmail draft created Dec 2, 2026 at Vinnie's request (to pverma@regionalmanagement.com, signature included, not sent): [open draft](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all?compose=thread-f:1883500006252584779%2Bmsg-a:r344958872717698469). The [day/time] placeholder is still in it. This replaces the email section of [2026-12-02-followup-email-and-call-script.md](2026-12-02-followup-email-and-call-script.md). The call script there is still useful.
+Gmail draft created Dec 2, 2026 at Vinnie's request (to pverma@regionalmanagement.com, signature included, not sent): [open draft](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all?compose=thread-f:1883500006252584779%2Bmsg-a:r344958872717698469). Later replaced with the short note below. This replaces the email section of [2026-12-02-followup-email-and-call-script.md](2026-12-02-followup-email-and-call-script.md). The call script there is still useful.
 
 **Context (user-reported, Dec 2):** Vinnie called Prabhash on Dec 2 and got no answer. Prabhash did pick up a call shortly before Thanksgiving (exact date not recorded; no Gong recording found). On that call he said he wants to test photos and see whether Reducto can describe them. They agreed this test can start while the NDA gets signed.
 
@@ -10,6 +10,26 @@ Gmail draft created Dec 2, 2026 at Vinnie's request (to pverma@regionalmanagemen
 - Classify can use visual criteria ([Classify best practices](https://docs.reducto.ai/classify/best-practices#text-vs-image-based-classification)).
 - JPG and PNG are supported input types.
 - **Not verified:** how a full-frame phone photo, uploaded as its own file, is split into figure blocks. Ask Ryan to confirm the setup before the test.
+
+## Current version (sent to Gmail draft, Dec 2)
+
+Vinnie rejected the structured recap below: they had already spoken, so a formal "what we heard / how we can help" email read oddly. The Gmail draft was replaced with this short note. The plain-text update dropped the Gmail signature, so his phone number was added by hand.
+
+**Subject:** Photo test
+
+Hi Prabhash,
+
+Tried you earlier today. Following up on our call before Thanksgiving: happy to start with the photo test while the NDA gets signed.
+
+If you send over a handful of photos that are OK to share before the NDA, along with what you'd want described in each, Ryan and I will run them and walk you through the results. Would a quick call next week work for that?
+
+And whenever the MNDA is ready, Mark (mark@reducto.ai) can sign it on our end.
+
+Thanks,
+Vinnie
+201.290.9680
+
+## Superseded version (not used)
 
 ---
 

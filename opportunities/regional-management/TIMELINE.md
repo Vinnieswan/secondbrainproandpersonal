@@ -68,3 +68,4 @@ Gmail shows no reply from Prabhash since Nov 2; Vinnie's Nov 9 recap and Nov 11 
 
 Vinnie reports that Prabhash picked up a phone call shortly before Thanksgiving (exact date unrecorded; no Gong recording found). On that call Prabhash said he wants to test photos and whether Reducto can describe them, as an interim step while the NDA is signed. Vinnie's Dec 2 call went unanswered. Drafted a follow-up email proposing a pre-NDA photo-description test using non-sensitive photos: [outputs/2026-12-02-photo-test-followup-email.md](outputs/2026-12-02-photo-test-followup-email.md). Nothing sent; NDA receipt still unverified.
 Later Dec 2: Gmail draft of the photo-test email created at Vinnie's request; not sent.
+Later Dec 2: Vinnie asked for a short check-in instead of the structured recap; the Gmail draft was replaced with a brief note.
