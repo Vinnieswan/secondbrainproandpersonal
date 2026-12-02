@@ -1,5 +1,9 @@
 # Hexaware — workspace context
 
+## December 2, 2026 — Adit’s brief in Reducto Office
+
+Created the editable document “Hexaware Executive Brief for Adit.docx” in Reducto Office from the current meeting brief. Verified that it contains the full brief and checked the two-page layout in the editor. The [Word export](outputs/2026-12-02-adit-jith-brief.docx) preserves the wording and four source links. Reducto Office file ID `bdf46611a3849681f274b499d0be213d`, export version 4, retrieved 2026-12-02T05:09:45.632Z.
+
 ## December 1, 2026 — Clarified Hexaware’s consulting work in Adit’s brief
 
 The [executive brief](outputs/2026-12-02-adit-jith-brief.md) now describes Hexaware as an IT consulting firm and systems integrator and gives a concrete example of a cloud migration for a mortgage services client. [Hexaware case study](https://hexaware.com/case-study/enabling-cloud-and-digital-transformation-for-a-secondary-mortgage-services-provider/)
