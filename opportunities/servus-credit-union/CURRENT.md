@@ -486,3 +486,8 @@ Prepared an [unsent reply](outputs/2026-11-30-boyan-status-clarification-email.m
 ## December 2, 2026 — softened direct email drafted
 
 Prepared an [unsent direct email to Boyan](outputs/2026-12-02-boyan-softened-direct-email.md) proposing a brief call on next steps, assessment support and timing, with email as an alternative. Reframed the user's discount-advocacy rationale as internal alignment on proposed pricing and support. This is a seller draft; no new buyer timing, decision, pricing approval or implementation commitment is established. [Visible task-local session record](transcripts/codex/2026-12-02-boyan-softened-email-session.md). No email sent or external draft created.
+
+
+### December 2 correction — retain advocacy and leadership reporting
+
+Vinnie clarified that he did advocate for the annual-platform-fee reduction and needs a status update for leadership. The [revised unsent email](outputs/2026-12-02-boyan-softened-direct-email.md) explicitly retains both facts and asks for Servus’s current thinking and expected timing. This supersedes the earlier advice to omit advocacy. No customer commitment or pricing approval inferred; no email sent.
