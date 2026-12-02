@@ -19,3 +19,5 @@ Used Clay discovery because Deepline was unavailable in the session and Apollo's
 ## November 11, 2026 — Deepline rerun requested; local connection needed
 
 The user reports Deepline installed on their computer and requests the full Marsh hunt rerun. The selected executor remains cloud /workspace, with no Deepline CLI, connector or local terminal exposed. No Deepline search was started and the prior shortlist remains unchanged. [Resume checkpoint](research/2026-11-11-deepline-rerun/README.md) preserves access checks, proposed role groups and fresh Nooks evidence. Nooks remains at 39 prospects, 21 enrollments, 13 active people. Resume in a local authenticated Deepline runtime or with an exposed connector; no CRM changes or outreach.
+
+- 2026-12-02: Added Clive Foley meeting prep (deliverables/2026-12-02-clive-foley-meeting-prep.md); CURRENT.md updated.
