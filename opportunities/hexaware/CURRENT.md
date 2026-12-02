@@ -1,5 +1,9 @@
 # Hexaware — workspace context
 
+## December 1, 2026 — Simplified Adit’s company overview
+
+Rewrote the opening paragraph of the [executive brief](outputs/2026-12-02-adit-jith-brief.md) in plain language, describing Hexaware’s work for clients and Carlyle’s majority ownership.
+
 ## December 1, 2026 — Added company and ownership context for Adit
 
 The [executive brief](outputs/2026-12-02-adit-jith-brief.md) now opens with what Hexaware does and explains that it is publicly listed in India and majority-owned by Carlyle through CA Magnum Holdings. See the [public company and ownership sources](sources/2026-12-01-executive-brief-evidence.md#december-1-2026--public-company-overview-and-carlyle-ownership).
