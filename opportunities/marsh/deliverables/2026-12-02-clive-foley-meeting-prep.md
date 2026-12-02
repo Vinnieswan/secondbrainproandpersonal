@@ -141,7 +141,7 @@ Second-meeting success = a date on the calendar, the benchmark set agreed, the b
 
 ## 10. Housekeeping before the meeting
 
-- **Outreach collision:** Clive is enrolled in two Nooks sequences. One is Insurance SDR '26, owned by James Gashi. The other is the Marsh Mid Level sequence, enrolled November 17, which has an **unsent manual email draft** for him. Pause or skip that task so an automated-looking email doesn't land around the meeting, and tell James.
+- **Outreach status (checked Dec 2):** Insurance SDR '26 auto-finished on Nov 12 *because Clive replied on LinkedIn*. That reply is probably where this meeting came from, so check the thread before the call. The unsent Marsh Mid Level email was skipped on Dec 2. That enrollment is still active and moved to a call task due Dec 3 (decision pending). [Record](../sources/nooks/2026-12-02-clive-skip-email.json).
 - **Account coordination:** the October records show two Marsh account records (yours on marshmclennan.com, Justin's on marsh.com). Confirm who owns MMA.
 - **Routing after the meeting:** Luis Ticas (Marsh Data & AI product, first-degree connection) and Dipanjan Paul (agentic AI builder) are possible allies. Don't loop them in until Clive does.
 
