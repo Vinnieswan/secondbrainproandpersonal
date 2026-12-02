@@ -1,6 +1,6 @@
 # Regional Management — photo-description test follow-up email (December 2, 2026)
 
-Draft only: not sent, and no Gmail draft was created. This replaces the email section of [2026-12-02-followup-email-and-call-script.md](2026-12-02-followup-email-and-call-script.md). The call script there is still useful.
+Gmail draft created Dec 2, 2026 at Vinnie's request (to pverma@regionalmanagement.com, signature included, not sent): [open draft](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all?compose=thread-f:1883500006252584779%2Bmsg-a:r344958872717698469). The [day/time] placeholder is still in it. This replaces the email section of [2026-12-02-followup-email-and-call-script.md](2026-12-02-followup-email-and-call-script.md). The call script there is still useful.
 
 **Context (user-reported, Dec 2):** Vinnie called Prabhash on Dec 2 and got no answer. Prabhash did pick up a call shortly before Thanksgiving (exact date not recorded; no Gong recording found). On that call he said he wants to test photos and see whether Reducto can describe them. They agreed this test can start while the NDA gets signed.
 
