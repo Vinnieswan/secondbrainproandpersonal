@@ -59,3 +59,7 @@ Reconciled all eight narrative sections to the November 3 technical evidence; ve
 ## November 25, 2026 — pilot evidence gates added
 
 Verified the Nov 3 buyer’s description of human acceptability judgments, the original Deal Desk routing, and live CRM stage/date. Added a proposed buyer-owned adjudication step and pilot-channel sizing check in [NEXT-STEPS.md](NEXT-STEPS.md). No buyer commitment, signed NDA or CRM write.
+
+## December 2, 2026 — re-engagement call prep
+
+Gmail shows no reply from Prabhash since Nov 2; Vinnie's Nov 9 recap and Nov 11 NDA nudge are unanswered. A Slack search found no NDA receipt after Mark's Nov 3 "not received." Drafted a call script and follow-up email offering a pre-NDA Classify test on public/synthetic examples: [outputs/2026-12-02-followup-email-and-call-script.md](outputs/2026-12-02-followup-email-and-call-script.md). Nothing sent; no CRM change.
