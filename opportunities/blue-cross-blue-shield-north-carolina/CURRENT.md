@@ -1,8 +1,12 @@
 # Blue Cross Blue Shield North Carolina current context
 
-## November 25 advance prep for the December 3 follow-up
+## December 2, 2026 — Pipeline review moved to December 22
 
-[Vinnie sent the recap on November 23](https://mail.google.com/mail/u/0/#all/1a208feba16bdf39). [Live invite](https://www.google.com/calendar/event?eid=MXJqbWZoNTA5a2Q2aXM4bW5rMjhrdXQxNW4gdmlubmllQHJlZHVjdG8uYWk) is December 3, 3–3:45 p.m. ET. Vinnie and Ryan accepted; Steve is pending. This supersedes the earlier draft and unverified-invite notes, not the open evaluation decision. No sample transfer, formal test or production commitment.
+At [Steve’s request](https://mail.google.com/mail/u/0/#all/1a2385bcf4e43847), the [calendar event](https://www.google.com/calendar/event?eid=MXJqbWZoNTA5a2Q2aXM4bW5rMjhrdXQxNW4gdmlubmllQHJlZHVjdG8uYWk) moved from December 3 to December 22, 3–3:45 p.m. ET. Vinnie accepted; Steve and Ryan are pending. Use the same synthetic routing prep; no buyer sample or test commitment verified.
+
+## November 25 advance prep for the original December 3 slot
+
+[Vinnie sent the recap on November 23](https://mail.google.com/mail/u/0/#all/1a208feba16bdf39). [Live invite](https://www.google.com/calendar/event?eid=MXJqbWZoNTA5a2Q2aXM4bW5rMjhrdXQxNW4gdmlubmllQHJlZHVjdG8uYWk) originally showed December 3, 3–3:45 p.m. ET. At that point Vinnie and Ryan had accepted and Steve was pending; see the December 2 reschedule above. This supersedes the earlier draft and unverified-invite notes, not the open evaluation decision. No sample transfer, formal test or production commitment.
 
 [Routing prep and printable synthetic packets](outputs/2026-11-25-dec3-routing-prep.md): confirm which work is same-shift versus overnight, compare the same target pages, and never attach a continuation date to a different encounter. HTML source and answer key saved; printed PDF and Studio/API performance unverified. The $500 versus $400 batch example is an internal list-rate model, not a quote or measured savings.
 
