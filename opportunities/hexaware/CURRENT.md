@@ -1,5 +1,9 @@
 # Hexaware — workspace context
 
+## December 1, 2026 — Brief rewritten directly for Adit
+
+At Vinnie’s request, rewrote the [December 2 executive brief](outputs/2026-12-02-adit-jith-brief.md) as the actual internal pre-read for Adit, with direct address, concise account context, partnership and roadmap discussion points, and a commercial closing ask. Facts and evidence boundaries from the preceding verified preparation remain unchanged. No new customer commitment, source-system change or outbound send.
+
 ## December 1, 2026 — Verified executive preparation for Adit / Jith
 
 Prepared a revised [executive brief](outputs/2026-12-02-adit-jith-brief.md) for December 2, 3:30–4:15 p.m. Las Vegas at the Palazzo. Focus: strengthen executive partnership, explain product direction through Hexaware’s DocAI priorities, and seek Jith’s sponsorship plus named commercial/procurement owners and a dated decision plan. User explicitly says Jith already has team accomplishments and pipelines are unnecessary for this meeting.
