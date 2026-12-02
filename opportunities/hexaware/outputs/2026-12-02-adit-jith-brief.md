@@ -16,7 +16,7 @@
 
 DocAI is Hexaware’s internal document-processing platform. They are evaluating Reducto as the underlying extraction and workflow technology.
 
-The current prototype is locally hosted and focused on mortgage packages. It lets users configure rules, inspect extracted values and source evidence, review results and compare outcomes with ground truth. Integration into the broader internal platform is planned.
+The current mortgage prototype runs locally. It lets users create workflows, map business rules to document types, process loan packages, review extracted values and rule decisions alongside source pages, and compare results with ground truth. Hexaware wants business users to use DocAI to evaluate and refine workflows themselves. The team plans to integrate the prototype into the broader internal platform.
 
 On November 30, Hexaware reported approximately **90% extraction accuracy**, **85% business-rule accuracy on the original 91-rule POC**, and **80% across the expanded ~300-rule setup**. These are customer-reported evaluation results. Santhosh said the solution meets their current internal requirements and that the next commercial decision sits with Jith.
 

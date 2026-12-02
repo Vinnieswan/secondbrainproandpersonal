@@ -1,5 +1,9 @@
 # Hexaware — workspace context
 
+## December 1, 2026 — Expanded DocAI description in Adit’s brief
+
+Updated the [executive brief](outputs/2026-12-02-adit-jith-brief.md) with Vinnie’s description of the mortgage prototype and Hexaware’s goal for business users to evaluate and refine their own workflows. The [November 30 walkthrough](transcripts/meetings/granola/2026-11-30-testing-review-full.md) covers workflow creation, rule mapping, loan package processing, source review and comparison with ground truth.
+
 ## December 1, 2026 — CEO brief audience, roles and internal-platform scope corrected
 
 Vinnie corrected the prior executive brief: Adit needs stakeholder context; peripheral participants should be omitted; DocAI is Hexaware’s internal platform. Rewrote the [brief](outputs/2026-12-02-adit-jith-brief.md) with Jith’s verified CTO title and commercial role, Santhosh’s deal role as technical evaluation lead, and Harshit’s role as hands-on evaluator/integration developer. These deal-role descriptions do not claim independently verified corporate job titles for Santhosh or Harshit. Removed Deepika from the executive brief as requested.
