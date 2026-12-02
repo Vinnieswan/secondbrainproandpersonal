@@ -57,3 +57,7 @@ User requested the full email with the same format for all three sections: produ
 ## November 21, 2026 — November 18 Slack delivery verified
 
 The product update email remained a draft. Vinnie posted the outcome-first update in the [existing Justworks Slack thread](https://reductoai.slack.com/archives/C0CK22WE2EM/p1795036605057189) on November 18 at 4:16 p.m. ET and offered a walkthrough. No reply in the checked thread or later booking was found as of November 21. Do not resend the product update. For the late-November planning check, verify whether EIN/business verification is live, where manual review remains, and who from Engineering owns the first step. If a test is warranted, confirm the existing API route with Ryan first; Studio is unsupported in the current setup, and Atlas/Doc Agents compatibility remains unverified. Clark’s tax-notice follow-up and Lena’s outreach are separate.
+
+## December 2, 2026 — CEO note drafted for Mike Seckler
+
+Prepared [Adit Abraham’s note to Mike Seckler](deliverables/2026-12-02-adit-note-to-mike-seckler.md) thanking Justworks for its existing payroll-history work with Reducto and tying Malvika Varma’s onboarding goals to faster setup, fewer manual reviews, and shared verified customer information across tax, benefits and workers’ comp. Business verification is a proposed starting point for the 15-minute conversation. User review and sending are pending. No customer reply or new business-verification milestone was verified. [Session record](transcripts/codex/01a23837-0afe-75e0-98a6-b7ce985a2715.md).

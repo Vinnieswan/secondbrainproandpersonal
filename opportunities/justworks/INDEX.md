@@ -32,3 +32,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 18 revised product update: outcome first, Document Agents and Atlas combined](deliverables/2026-11-18-product-update-since-june-v2.md). Supersedes the earlier email draft for review.
 
 - [November 18 final assembled product update: consistent product → outcome → description format](deliverables/2026-11-18-product-update-since-june-v3.md). Current email for user review; supersedes prior drafts.
+
+- [December 2 note from Adit Abraham to Mike Seckler](deliverables/2026-12-02-adit-note-to-mike-seckler.md) · [Session record](transcripts/codex/01a23837-0afe-75e0-98a6-b7ce985a2715.md)
