@@ -1,10 +1,16 @@
 # Servus Credit Union — workspace context
 
+## December 2, 2026 — Buyer targets December 9 security assessment
+
+[Boyan's Dec 2 reply](https://mail.google.com/mail/u/0/#all/1a238bb07b4c6645) says Servus is clearing the path for Reducto and aims to finish Security Assessment on December 9. This is an assessment target, not purchase approval or a signature date. Security will recommend the deployment model and expects to send questions on what would make SaaS or Hybrid VPC acceptable. Boyan described SaaS/Hybrid as a fairly direct path; full on-prem adds internal infrastructure, timeline, staffing, skills and cost gates. He thanked Vinnie for the documentation access; individual reviewer access remains unverified.
+
+Boyan asked for contract-to-production estimates for SaaS and full on-prem and for hands-on AKS implementation and knowledge transfer. Vinnie [already asked Sid and Ryan](https://reductoai.slack.com/archives/C0CP0DRSEBT/p1796249317193539); no engineering reply was visible at the December 2 check. The prior one-week estimate applies only to Hybrid setup, not overall production readiness. Separate environment provisioning, a validated Databricks workflow, and customer production sign-off; confirm who can support AKS, what they own and whether they can provide a runbook and hands-on handoff before promising dates or staffing.
+
 ## November 30, 2026 — Servus docs access reported; reviewer readback pending
 
 In the [same-thread reply](https://mail.google.com/mail/u/0/#all/1a22e8e6abd6d924), Vinnie told Cuong he enabled on-prem and hybrid VPC documentation for the Servus organization and provided sign-in instructions for Cuong, Gary and Richard. This is a verified sent statement, not independent verification that the permission took effect or that the three reviewers opened the page. It supersedes the earlier unanswered access request below. Do not describe the access issue as resolved until the reviewers confirm or access is independently verified.
 
-Vinnie also asked Boyan whether a preferred option emerged versus internal Azure, the expected Security Assessment timeline, and which decisions or approvals remain afterward. No buyer answer appeared in the checked thread. Do not infer vendor selection, security approval or a signature date.
+Vinnie also asked Boyan whether a preferred option emerged versus internal Azure, the expected Security Assessment timeline, and which decisions or approvals remain afterward. No buyer answer was visible at the November 30 check; see Boyan’s December 2 reply above. Do not infer vendor selection, security approval or a signature date.
 
 ## November 25, 2026 — missing Gmail draft recreated
 
