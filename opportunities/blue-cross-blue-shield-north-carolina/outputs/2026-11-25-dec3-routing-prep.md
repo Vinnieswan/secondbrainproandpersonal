@@ -1,12 +1,12 @@
-# Blue Cross NC | December 3 routing prep
+# Blue Cross NC | December 22 routing prep
 
-[Calendar](https://www.google.com/calendar/event?eid=MXJqbWZoNTA5a2Q2aXM4bW5rMjhrdXQxNW4gdmlubmllQHJlZHVjdG8uYWk): Thursday December 3, 3–3:45 p.m. ET; Vinnie and Ryan accepted, Steve pending as of November 25. [November 23 follow-up was sent](https://mail.google.com/mail/u/0/#all/1a208feba16bdf39). No approved real records, agreed test threshold or formal evaluation established.
+[Calendar](https://www.google.com/calendar/event?eid=MXJqbWZoNTA5a2Q2aXM4bW5rMjhrdXQxNW4gdmlubmllQHJlZHVjdG8uYWk): Tuesday December 22, 3–3:45 p.m. ET, moved from December 3 at [Steve’s request](https://mail.google.com/mail/u/0/#all/1a2385bcf4e43847). Vinnie accepted; Steve and Ryan pending as of December 2. [November 23 follow-up was sent](https://mail.google.com/mail/u/0/#all/1a208feba16bdf39). No approved real records, agreed test threshold or formal evaluation established.
 
 **Decision for Steve:** Which queues need reviewed results in the same shift, and which can wait overnight? Identify the current reviewer, turnaround target and allowed missed-route tolerance. Start with existing OCR/rules and compare mini plus rules against semantic Split on the same blind full packets. Give each extractor the same known pages first; score end-to-end routing separately. Retain original page citations and allow review for incomplete or conflicting records. Ask Ryan to verify actual metered pages and reviewer effort rather than infer savings from model price.
 
 **One illustrative cost comparison, not a quote.** At 100,000 input pages/month and an actual 20% standard Extract page share, mini Parse plus targeted Extract models $500 synchronous vs. $400 with both stages fully eligible for batch. One dependent batch step can follow another, so each may take up to 12 hours before review. Test single-stage batching against the actual deadline; Split and Deep Extract are excluded. Review, infrastructure, optional fields and contract rates are not included. [Batch queue](https://docs.reducto.ai/workflows/batch-queue) · [Usage and pricing](https://docs.reducto.ai/reference/credit-usage#batch-processing)
 
-## December 3 discussion: measure where reviewers find evidence
+## December 22 discussion: measure where reviewers find evidence
 
 Ask Steve: “For a small set of completed lookups, can your team count how many original pages someone reviewed, which pages actually supported the answer, and how often that evidence was on separate pages?” Start from source citations already available in the current workflow. If citations are incomplete, ask a reviewer to label a small approved set inside Blue Cross's own environment. For this discovery step, request aggregate counts only, not medical records or source excerpts. Keep reviewed pages, evidence pages, and packets with nonadjacent or missing evidence as separate counts. No buyer baselines have been measured.
 
