@@ -481,3 +481,8 @@ Cuong Lieu, Solution Architect in Servus Enterprise Architecture, requested acce
 ## November 30, 2026 — Boyan status clarification draft
 
 Prepared an [unsent reply](outputs/2026-11-30-boyan-status-clarification-email.md) thanking Boyan for his November 27 update, with exactly three bulleted questions: group preference between Reducto and internal Azure; security assessment timing; remaining decisions or approvals after a successful assessment. Re-read the original Gmail thread and full available November 24 Gong transcript. No new buyer preference, approval, assessment date or commitment is inferred. No Gmail draft created and no email sent. Existing Servus merge conflicts were reconciled by preserving both account-history branches, retaining the latest archive check and keeping the shared transcript body intact.
+
+
+## December 2, 2026 — softened direct email drafted
+
+Prepared an [unsent direct email to Boyan](outputs/2026-12-02-boyan-softened-direct-email.md) proposing a brief call on next steps, assessment support and timing, with email as an alternative. Reframed the user's discount-advocacy rationale as internal alignment on proposed pricing and support. This is a seller draft; no new buyer timing, decision, pricing approval or implementation commitment is established. [Visible task-local session record](transcripts/codex/2026-12-02-boyan-softened-email-session.md). No email sent or external draft created.

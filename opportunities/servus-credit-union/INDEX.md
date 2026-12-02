@@ -1,5 +1,7 @@
 # Servus Credit Union
 
+- [December 2 softened direct email to Boyan](outputs/2026-12-02-boyan-softened-direct-email.md) — unsent; security-assessment support, timing and internal coordination.
+
 - [November 30 Boyan status clarification email](outputs/2026-11-30-boyan-status-clarification-email.md) — unsent; three questions on preference, assessment timing and remaining approvals.
 
 - [Complete Boyan follow-up with Ryan’s answers](outputs/2026-11-25-boyan-complete-followup-draft.md) — latest approved-direction draft, unsent.
