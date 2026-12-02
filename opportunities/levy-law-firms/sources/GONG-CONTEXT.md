@@ -121,3 +121,24 @@ Gong-indexed next steps (historical; completion unverified):
 - Thomas will email Vinnie to introduce his engineer and have the engineer review Reducto's documentation. — source seconds [2363.510009765625]
 - Vinnie and Thomas will reconvene next week to review parse and extraction examples, and collaborate with their respective engineers to scope out a POC and testing plan using the firm's most challenging documents. — source seconds [1772.9000244140625, 2407.9599609375]
 
+<!-- gong-archive-revision:4d694093ef1ea09d931c2d3e1e944f1589e9be26e185ba6d69b053c35e9361fc -->
+# LevyLaw Firms — historical Gong source context
+
+Imported 2026-12-02T03:39:36.182Z. These are Gong-generated summaries, not newly verified deal status. Later customer evidence takes precedence. Seller product/pricing claims are historical statements, not validated commitments. Follow the full transcripts for speaker attribution and timestamps. An action mentioned on a call is not evidence it was completed.
+
+## 2026-11-30T12:02:53-08:00 — Reducto<>LevyLaw Firms Reconnect
+
+[Full available transcript](../transcripts/meetings/gong/6647967942469300988.md) · [Original Gong call](https://us02-20917.app.gong.io/call?id=6647967942469300988)
+
+Gong-generated summary: Joseph and Vinnie from Reducto, along with Nabyl from Levy Associates, discussed the implementation of document classification and downstream routing workflows. Vinnie confirmed that Reducto can support these requirements, and Nabyl committed to coordinating with Thomas to schedule a follow-up meeting to finalize the details.
+
+- Meeting Attendance: The meeting was intended to include Thomas, but he did not join, and Nabyl was unable to reach him, leading Vinnie to suggest rescheduling the call.
+- Classification Requirements: Nabyl described a need to implement classification after document extraction, where documents are categorized into buckets based on specific words or context rather than strings present in every document.
+- Downstream Workflows: Once documents are classified and labeled, the process requires triggering specific downstream actions, such as routing files to bucket storage or sending emails based on the assigned label.
+- Platform Capabilities: Vinnie confirmed that all features are enabled in the platform and that Reducto can support the requested classification and downstream workflow use case.
+- Next Steps: Nabyl plans to speak with Thomas to determine his availability and will coordinate with Vinnie and Joseph to reschedule the meeting.
+
+Gong-indexed next steps (historical; completion unverified):
+
+- Nabyl will contact Thomas to determine his availability and communicate a suitable date and time for a follow-up meeting to Vinnie and Joseph. — source seconds [481.1260070800781]
+- Vinnie and Joseph will coordinate a follow-up meeting with Nabyl and Thomas once the availability is provided. — source seconds [487.72601318359375]

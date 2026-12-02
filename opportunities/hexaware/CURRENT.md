@@ -178,3 +178,14 @@ Updated 8 MEDDPICC narrative fields in Salesforce and verified them by read-back
 ## December 1, 2026 — Palazzo scheduling draft
 
 Prepared an [unsent email addressed to Cherica, Adit's EA, for Vinnie to send to Jith](outputs/2026-12-01-cherica-palazzo-scheduling-email.md), asking to coordinate Adit and Jith at the Palazzo on December 2. User-supplied availability interpreted as noon or 3:30–4:30 p.m.; time zone not specified. No meeting or attendance confirmed. Next step: user forwards/sends the draft and Cherica confirms a time.
+
+<!-- gong-archive-revision:c7421613e2a6fcf2c17062a46980046b49423db328bdc7661e0e5320c57ce986 -->
+## December 1, 2026 — Gong archive evidence added
+
+Preserved 9 verified matching call transcripts, dated 2026-07-16 through 2026-11-30. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [Reducto<> Hexware Testing Review and Next Steps](transcripts/meetings/gong/8064822529022499785.md), provider date 2026-11-30T07:28:24-08:00.
+
+Gong-generated historical summary: Ryan, Abhi and Vinnie from Reducto, along with Harshit and Santhosh from Hexaware, discussed the successful evaluation of the Atlas tool and the Doc AI platform. The parties reviewed technical capabilities, including workflow management and cost metrics, and agreed to prepare a roadmap presentation for Jith to facilitate commercial discussions and a potential partnership agreement.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.

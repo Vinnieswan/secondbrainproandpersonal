@@ -25,3 +25,31 @@ Gong-indexed next steps (historical; completion unverified):
 - Veeral will send his follow-up questions to the Reducto team asynchronously. — source seconds [1911.1280517578125]
 - Vinnie will create pipelines for problematic documents or edge cases provided by the Kroll team and review the results with them. — source seconds [1887.16796875]
 
+<!-- gong-archive-revision:53d6c7098492fbc82cad0cb5ece640082f443a6e83c278e5e95abb9cfe3180e1 -->
+# Kroll (2026-07-07) — historical Gong source context
+
+Imported 2026-12-02T03:39:36.182Z. These are Gong-generated summaries, not newly verified deal status. Later customer evidence takes precedence. Seller product/pricing claims are historical statements, not validated commitments. Follow the full transcripts for speaker attribution and timestamps. An action mentioned on a call is not evidence it was completed.
+
+## 2026-12-01T12:59:49-08:00 — Kroll<>Reducto Eval Discussion
+
+[Full available transcript](../transcripts/meetings/gong/6993639069471713893.md) · [Original Gong call](https://us02-20917.app.gong.io/call?id=6993639069471713893)
+
+Gong-generated summary: Vinnie from Reducto, along with Veeral from Kroll, discussed a potential partnership to automate Kroll’s manual data capture processes for private asset valuations. Vinnie proposed a two-to-three-week evaluation to test Reducto’s extraction capabilities against Kroll’s specific document corpus. Both parties agreed to coordinate on an MNDA, deployment documentation, and the identification of technical stakeholders to initiate the project.
+
+- Evaluation Interest: Veeral Shah, who leads AI transformation at Kroll, is interested in evaluating Reducto to improve data capture processes within their financial advisory business, which currently relies heavily on manual tasks.
+- Current Challenges: Kroll's financial advisory business, representing nearly half of their $2 billion revenue, currently relies on manual data entry processes for capturing information from documents like credit agreements and collateral reports.
+- Primary Objective: Kroll aims to automate data capture to support their valuation platforms and service lines, with the goal of evolving their business into an AI-native state.
+- Evaluation Plan: Vinnie Vaswani proposed a two-to-three-week evaluation period using a specific test corpus and ground truths to assess Reducto's performance regarding accuracy and latency.
+- Security and Privacy: Veeral Shah inquired about security and data privacy, and Vinnie Vaswani confirmed that Reducto can support zero data retention to address these concerns.
+- Technical Resources: Veeral Shah has data engineers available in Hyderabad and New York to support the evaluation and requested guidance on managing schemas and selecting representative documents.
+- Future AI Initiatives: Beyond initial data capture, Kroll is exploring additional AI use cases, including an AI software development lifecycle (SDLC) and a knowledge graph to embed expert intelligence into their platforms.
+- Deployment and Support: Veeral Shah inquired about deployment options and potential forward-deployed support, and Vinnie Vaswani agreed to provide documentation on best practices and deployment environments.
+- Legal and Next Steps: The parties discussed the need for an MNDA, and Vinnie Vaswani committed to verifying if an existing agreement is in place or if they should proceed with Kroll's standard document.
+- Funding and Timeline: Kroll has secured approved funding for their AI transformation initiative and is eager to initiate the evaluation process as soon as possible.
+
+Gong-indexed next steps (historical; completion unverified):
+
+- Vinnie will send an email to Veeral containing best practices for evaluations and a summary of deployment options. — source seconds [1617.5899658203125, 1820.6099853515625]
+- Vinnie will verify if an MNDA is already in place between Reducto and Kroll. — source seconds [1803.5999755859375]
+- Veeral will organize his internal team, identify the technical lead, and introduce them to Vinnie to initiate the evaluation process. — source seconds [1543.1800537109375, 1782.8800048828125]
+- Veeral will provide their standard MNDA if one is not already in place. — source seconds [1801.4200439453125]

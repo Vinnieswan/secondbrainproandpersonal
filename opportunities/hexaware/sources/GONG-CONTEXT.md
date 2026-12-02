@@ -197,3 +197,33 @@ Gong-indexed next steps (historical; completion unverified):
 - Harshit will republish the workflow with his agent and conduct testing once the credits are added and the workflow is updated. — source seconds [733.77197265625, 834.1320190429688]
 - Abhi will provide an update on the improved workflow and UI by midday or end of day tomorrow. — source seconds [1877.4420166015625]
 - Vinnie will schedule a follow-up meeting for later this week. — source seconds [1936.85205078125]
+
+<!-- gong-archive-revision:c7421613e2a6fcf2c17062a46980046b49423db328bdc7661e0e5320c57ce986 -->
+# Hexaware — historical Gong source context
+
+Imported 2026-12-02T03:39:36.182Z. These are Gong-generated summaries, not newly verified deal status. Later customer evidence takes precedence. Seller product/pricing claims are historical statements, not validated commitments. Follow the full transcripts for speaker attribution and timestamps. An action mentioned on a call is not evidence it was completed.
+
+## 2026-11-30T07:28:24-08:00 — Reducto<> Hexware Testing Review and Next Steps
+
+[Full available transcript](../transcripts/meetings/gong/8064822529022499785.md) · [Original Gong call](https://us02-20917.app.gong.io/call?id=8064822529022499785)
+
+Gong-generated summary: Ryan, Abhi and Vinnie from Reducto, along with Harshit and Santhosh from Hexaware, discussed the successful evaluation of the Atlas tool and the Doc AI platform. The parties reviewed technical capabilities, including workflow management and cost metrics, and agreed to prepare a roadmap presentation for Jith to facilitate commercial discussions and a potential partnership agreement.
+
+- Testing Results: Harshit reported that Reducto Atlas achieved approximately 90% accuracy in data extraction and 80% accuracy in business rule validation across 300 rules.
+- Doc AI Solution: Santhosh and Harshit demonstrated a locally hosted Doc AI application built on Reducto APIs, which allows users to create workflows, validate fields, and perform ground truth comparisons.
+- New Use Case: Santhosh introduced a new requirement for processing email attachments, where the system would extract content, summarize issues, and automatically create tickets.
+- Technical Clarifications: Abhi clarified that Reducto APIs serve as underlying primitives, while Atlas handles workflow endpoints, and confirmed that workflows can be stopped via API.
+- BYOK Inquiry: Santhosh inquired about using Hexaware's own Anthropic keys to reduce costs, and Abhi committed to checking the roadmap and feasibility with the team.
+- System Limits and Volume: Abhi stated there are no major hourly limits for page processing and requested volume estimates from Hexaware to ensure scalability.
+- Authentication and Observability: Abhi confirmed that SAML SSO integration is possible and noted that while cost metrics are currently accessible via API, the team is building improved observability tools.
+- Connectors: Santhosh requested information on connectors for platforms like S3 or Google Drive to automate file pulling, and Abhi confirmed support for Google Drive and the ability to build custom connectors.
+- Decision-Making and Timeline: Santhosh identified Jeet as the final decision-maker for commercials, noting that a meeting is delayed until Jeet returns from reInvent, making a December 23rd agreement deadline challenging.
+- Action Items: Vinnie will prepare a product roadmap presentation for Jeet, while Santhosh will gather volume estimates to help determine pricing and finalize the partnership.
+
+Gong-indexed next steps (historical; completion unverified):
+
+- Abhi will check with the team regarding the "bring your own key" (BYOK) policy for LLMs and the associated pricing implications. — source seconds [1724.3079833984375, 1817.2779541015625]
+- Santhosh will gather expected document volume data (pages per hour) from his team and share it with the Reducto team. — source seconds [1853.7679443359375, 2698.76806640625]
+- Santhosh will coordinate with Jeet to schedule a follow-up meeting for next week. — source seconds [2698.76806640625]
+- Vinnie will create a presentation covering the product roadmap and capabilities for Jeet and share it with Santhosh for feedback and iterations. — source seconds [2726.26806640625]
+- Vinnie and Harshit will connect to discuss optimizing the Doc AI solution. — source seconds [2757.077880859375]

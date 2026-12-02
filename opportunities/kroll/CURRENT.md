@@ -69,3 +69,14 @@ Updated 1 Salesforce opportunity record(s) from available dated evidence, with u
 
 - The archived November 10 brief’s September 23 outbound cutoff is superseded by [Vinnie’s November 10 send](https://mail.google.com/mail/u/0/#all/1a1c70b3823f1cbe), verified in Gmail. It proposed a conversation about source-traceable work product in Databricks and a meeting the week of November 16. That window has passed. The later reminder is not a customer reply. No later buyer reply or meeting surfaced in the scoped check; no new outreach or buyer commitment.
 - If Kroll reengages, confirm the first use case before pitching a broader rollout. For a public rehearsal, [Stantec’s Amendment No. 3](https://www.sec.gov/Archives/edgar/data/1131383/000117184326004682/exh_991.htm) has three distinct facility changes in §§2.1–2.3. Ask for Tranche B only and require the original and replacement dates with the correct clause. Ask separately for the §2.5 threshold and expect an explicit redaction, not a guessed amount. Score facility identity, prior/replacement status and evidence separately. Section 4.1 conditions effectiveness. This is a public fixture, not Kroll portfolio evidence, a rate benchmark, or a current legal determination. No test was run.
+
+<!-- gong-archive-revision:53d6c7098492fbc82cad0cb5ece640082f443a6e83c278e5e95abb9cfe3180e1 -->
+## December 1, 2026 — Gong archive evidence added
+
+Preserved 2 verified matching call transcripts, dated 2026-08-21 through 2026-12-01. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [Kroll<>Reducto Eval Discussion](transcripts/meetings/gong/6993639069471713893.md), provider date 2026-12-01T12:59:49-08:00.
+
+Gong-generated historical summary: Vinnie from Reducto, along with Veeral from Kroll, discussed a potential partnership to automate Kroll’s manual data capture processes for private asset valuations. Vinnie proposed a two-to-three-week evaluation to test Reducto’s extraction capabilities against Kroll’s specific document corpus. Both parties agreed to coordinate on an MNDA, deployment documentation, and the identification of technical stakeholders to initiate the project.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.

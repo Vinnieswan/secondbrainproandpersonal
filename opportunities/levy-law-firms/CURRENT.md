@@ -88,3 +88,14 @@ The full transcript is the primary evidence. This historical import does not sup
 ## November 20, 2026 — Salesforce MEDPICC refresh verified
 
 Updated 1 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.
+
+<!-- gong-archive-revision:4d694093ef1ea09d931c2d3e1e944f1589e9be26e185ba6d69b053c35e9361fc -->
+## December 1, 2026 — Gong archive evidence added
+
+Preserved 6 verified matching call transcripts, dated 2026-07-31 through 2026-11-30. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [Reducto<>LevyLaw Firms Reconnect](transcripts/meetings/gong/6647967942469300988.md), provider date 2026-11-30T12:02:53-08:00.
+
+Gong-generated historical summary: Joseph and Vinnie from Reducto, along with Nabyl from Levy Associates, discussed the implementation of document classification and downstream routing workflows. Vinnie confirmed that Reducto can support these requirements, and Nabyl committed to coordinating with Thomas to schedule a follow-up meeting to finalize the details.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.

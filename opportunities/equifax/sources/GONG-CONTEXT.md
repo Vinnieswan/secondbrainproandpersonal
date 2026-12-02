@@ -129,3 +129,27 @@ Gong-indexed next steps (historical; completion unverified):
 - Sundeep will forward the slides provided by Ryan to the EWS and USIS business units to gauge their interest in a demo. — source seconds [1722.3719482421875, 1806.8919677734375]
 - Ryan will send a 15-minute calendar invite for a follow-up meeting with Sundeep on Tuesday, December 1st at 11:30 AM ET. — source seconds [1887.0419921875, 1906.4019775390625]
 - Sundeep and Ryan will meet on Tuesday, December 1st at 11:30 AM ET to touch base on the feedback collected from the business units. — source seconds [1837.491943359375, 1872.322021484375]
+
+<!-- gong-archive-revision:517d57e7e6d9995e5771db778f839cc8f7a41c2222372cbcee450e408ea66b60 -->
+# Equifax (2026-07-01) — historical Gong source context
+
+Imported 2026-12-02T03:39:36.182Z. These are Gong-generated summaries, not newly verified deal status. Later customer evidence takes precedence. Seller product/pricing claims are historical statements, not validated commitments. Follow the full transcripts for speaker attribution and timestamps. An action mentioned on a call is not evidence it was completed.
+
+## 2026-12-01T08:32:56-08:00 — Quick sync on next steps
+
+[Full available transcript](../transcripts/meetings/gong/6390954644631770707.md) · [Original Gong call](https://us02-20917.app.gong.io/call?id=6390954644631770707)
+
+Gong-generated summary: Ryan from Reducto, along with Sundeep from Equifax, discussed a partnership opportunity and identified Lon Yoder as the key decision-maker. Sundeep agreed to send an introductory email to facilitate a connection, while Ryan committed to demonstrating how his solution differentiates from the company's existing Google-based technology stack. Ryan requested that Sundeep join their initial meeting to discuss potential collaboration.
+
+- Contact Strategy: Ryan proposed several contacts at Equifax, but Sundeep clarified that most are no longer employed there or are in operations roles without technology ownership.
+- Key Stakeholder: Sundeep identified Lon Yoder as the primary contact for technology discussions, as his role in Operations and Business Enablement bridges the gap between tech and operations for both Employer Services and Verification Services.
+- Introduction Plan: Sundeep committed to introducing Ryan to Lon Yoder via email, and Ryan requested that Sundeep join the initial meeting to help facilitate the conversation about Reducto.
+- Technology Landscape: Equifax operates as a Google shop utilizing Dark AI, Vertex AI, and UiPath, meaning Reducto must clearly demonstrate its unique value proposition compared to the existing Google suite to secure a pilot.
+- Competitive Differentiation: While Sundeep does not have access to specific performance metrics for current tools, he advised that Ryan must be prepared to explain how Reducto differentiates itself from Google and other top market solutions.
+
+Gong-indexed next steps (historical; completion unverified):
+
+- Sundeep will reach out to Lon Yoder and send an introduction email to Ryan to facilitate a connection. — source seconds [333.0920104980469, 516.072021484375]
+- Ryan will reach out to Lon Yoder to schedule an initial meeting and CC Sundeep on the correspondence. — source seconds [319.1520080566406, 348.8819885253906, 553.4920043945312]
+- Sundeep will join the initial meeting between Ryan and Lon to discuss Reducto. — source seconds [348.8819885253906, 360.72198486328125, 553.4920043945312]
+- Ryan will prepare a pitch that highlights how Reducto differentiates from Google Suite and other top market tools. — source seconds [395.61199951171875, 455.9119873046875, 497.11199951171875]

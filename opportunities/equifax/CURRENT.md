@@ -43,3 +43,14 @@ Newly preserved or updated source: [Reducto Demo, Equifax](transcripts/meetings/
 Gong-generated historical summary: Omar, Ryan and Nikhil from Reducto, along with Sundeep from Equifax, discussed Reducto’s document processing capabilities and the Atlas workflow platform. Sundeep agreed to gauge interest among Equifax’s business units regarding a potential pilot, and the parties agreed to hold a follow-up meeting on Tuesday, December 1st, at 11:30 AM Eastern Time to discuss internal feedback.
 
 The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+
+<!-- gong-archive-revision:517d57e7e6d9995e5771db778f839cc8f7a41c2222372cbcee450e408ea66b60 -->
+## December 1, 2026 — Gong archive evidence added
+
+Preserved 6 verified matching call transcripts, dated 2026-08-04 through 2026-12-01. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [Quick sync on next steps](transcripts/meetings/gong/6390954644631770707.md), provider date 2026-12-01T08:32:56-08:00.
+
+Gong-generated historical summary: Ryan from Reducto, along with Sundeep from Equifax, discussed a partnership opportunity and identified Lon Yoder as the key decision-maker. Sundeep agreed to send an introductory email to facilitate a connection, while Ryan committed to demonstrating how his solution differentiates from the company's existing Google-based technology stack. Ryan requested that Sundeep join their initial meeting to discuss potential collaboration.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.

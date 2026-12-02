@@ -1,11 +1,12 @@
 # Hexaware — Gong call archive
 
-Checked 2026-11-10T17:45:23.320252+00:00. 8 verified matching calls. Full text is stored in this private repository.
+Checked 2026-12-02T03:39:36.182Z. 9 verified matching calls. Full text is stored in this private repository.
 
 No verified match is not proof no calls exist. Unlinked records with insufficient identity and calls absent from the source archive cannot be assigned.
 
 | Provider date | Call | Coverage |
 | --- | --- | --- |
+| 2026-11-30 | [Reducto<> Hexware Testing Review and Next Steps](8064822529022499785.md) | Complete available archive text |
 | 2026-11-02 | [Hexaware<>Reducto Atlas Session and Testing](1967285884309585802.md) | Complete available archive text |
 | 2026-10-21 | [Hexaware<>Reducto Atlas Workflow Feedback](754443148833359841.md) | Complete available archive text |
 | 2026-10-13 | [Hexaware<>Reducto Atlas Workflow Testing and Next Steps](3830337385808490028.md) | Complete available archive text |
