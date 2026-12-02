@@ -1,5 +1,9 @@
 # Hexaware — workspace context
 
+## December 1, 2026 — Clarified Hexaware’s consulting work in Adit’s brief
+
+The [executive brief](outputs/2026-12-02-adit-jith-brief.md) now describes Hexaware as an IT consulting firm and systems integrator and gives a concrete example of a cloud migration for a mortgage services client. [Hexaware case study](https://hexaware.com/case-study/enabling-cloud-and-digital-transformation-for-a-secondary-mortgage-services-provider/)
+
 ## December 1, 2026 — Simplified Adit’s company overview
 
 Rewrote the opening paragraph of the [executive brief](outputs/2026-12-02-adit-jith-brief.md) in plain language, describing Hexaware’s work for clients and Carlyle’s majority ownership.
