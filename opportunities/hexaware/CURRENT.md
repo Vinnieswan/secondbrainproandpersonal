@@ -1,5 +1,9 @@
 # Hexaware — workspace context
 
+## December 2, 2026 — Focused section 2 on DocAI and the next client project
+
+Revised section 2 in Adit’s Reducto Office brief around the initial internal DocAI rollout and one client project the teams could explore. Used the banking support-ticket request described in the [November 30 call](transcripts/meetings/granola/2026-11-30-testing-review-full.md) as the example. Added an optional roadmap note on Document Agents and Evals above the previously communicated launch and regional expectations. Verified the [Word export](outputs/2026-12-02-adit-jith-brief.docx) from Reducto Office version 22, retrieved 2026-12-02T05:31:01.114Z.
+
 ## December 2, 2026 — Reviewed Adit’s live executive brief
 
 Reviewed the live Reducto Office brief at 2026-12-02T05:26:11.308Z. The core decision is clear when pulled together: Hexaware’s team says Atlas fits the initial internal DocAI use case, and Jith can sponsor moving to a scoped commercial discussion with an owner and a date. The brief repeats the deal status, and its second section combines the first rollout, future client work, a capability list and open product questions.
