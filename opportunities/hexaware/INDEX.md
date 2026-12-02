@@ -63,3 +63,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 25 verified open-opportunity MEDDPICC refresh](updates/2026-11-25-open-medpicc-sfdc-refresh.md) — exact field changes, source evidence and read-back.
 
 - [December 1 email to Cherica for Adit/Jith at the Palazzo](outputs/2026-12-01-cherica-palazzo-scheduling-email.md) — unsent; December 2 noon or 3:30–4:30 p.m. proposed, no meeting confirmed.
+
+- [December 2 Adit / Jith executive brief](outputs/2026-12-02-adit-jith-brief.md) — verified November 30 customer scores and commercial transition, partnership/roadmap discussion, and path to close. [Evidence reconciliation](sources/2026-12-01-executive-brief-evidence.md) · [Full available November 30 transcript](transcripts/meetings/granola/2026-11-30-testing-review-full.md).

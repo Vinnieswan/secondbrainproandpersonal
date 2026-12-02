@@ -1,5 +1,16 @@
 # Hexaware — workspace context
 
+## December 1, 2026 — Verified executive preparation for Adit / Jith
+
+Prepared a revised [executive brief](outputs/2026-12-02-adit-jith-brief.md) for December 2, 3:30–4:15 p.m. Las Vegas at the Palazzo. Focus: strengthen executive partnership, explain product direction through Hexaware’s DocAI priorities, and seek Jith’s sponsorship plus named commercial/procurement owners and a dated decision plan. User explicitly says Jith already has team accomplishments and pipelines are unnecessary for this meeting.
+
+**New primary-source reconciliation:** Full November 30 transcript verifies customer-reported ~90% extraction, ~85% on 91 rules and ~80% on expanded ~300 rules; 81.3% was a displayed test example. Santhosh says current Hexaware requirements are met and Jith owns the commercial decision before finance/procurement engage. This supersedes the earlier brief’s “no scored pass” / another initial scorecard framing, without establishing Jith approval, independent benchmark acceptance or production readiness. Monthly/peak page volumes, commercial terms and signature remain open. December 23 is seller-proposed and difficult per Santhosh; potential mid-January slip is explicit.
+
+**Sent status corrected:** Live Gmail verifies Vinnie’s November 23 reply (1a209b855dce5a11) was SENT, including mid-January 2027 GA, maintained Python SDK and broader-region/Europe targets plus support/SLA statements. This supersedes earlier draft-only/no-send-verified status for that reply. These are seller representations, not independently approved release/deployment/contract entitlements. December 1 engineering report says v2 is available for beta testing, with v2 Python SDK support still next; do not conflate existing Python access with v2 parity.
+
+Preserved [complete available November 30 meeting transcript](transcripts/meetings/granola/2026-11-30-testing-review-full.md), [source reconciliation and preparation notes](sources/2026-12-01-executive-brief-evidence.md), [relevant email bodies](sources/email/2026-12-01-executive-brief-primary-messages.json), [internal product reports](sources/slack/2026-12-01-executive-brief-product-context.json) and the supplied working-style guide. No external messages, document edits, CRM, calendar or billing changes. Brief and questions are proposed executive guidance, not customer commitments.
+
+
 ## December 1, 2026 — Adit and Jith executive conversation booked
 
 [December 2, 3:30–4:15 p.m. Las Vegas / 6:30–7:15 p.m. ET at the Palazzo](https://www.google.com/calendar/event?eid=MnZjZ2Y3ZGNraWN2MG9rZzVna2ptMWRjMm8gdmlubmllQHJlZHVjdG8uYWk). Adit accepted; Jith offered the window via Vinnie and his RSVP remains pending. Cherrica is coordinating the exact meeting point. [Forwardable briefing](outputs/2026-12-02-adit-jith-brief.md): ask which first path Jith would sponsor (named internal workflow vs. client-facing DocAI) and identify scorecard owner and decision date. Technical testing is still open. The November 30 unsent draft below reflects the then-current request for Jith’s time and is stale on that point. No email was sent by this update.

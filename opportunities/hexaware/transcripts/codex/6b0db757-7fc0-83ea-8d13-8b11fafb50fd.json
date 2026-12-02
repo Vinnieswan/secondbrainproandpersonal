@@ -1,0 +1,72 @@
+{
+  "thread_id": "6b0db757-7fc0-83ea-8d13-8b11fafb50fd",
+  "account": "hexaware",
+  "title": "Draft Hexaware deal update",
+  "source": "Codex app read_thread",
+  "messages": [],
+  "incremental_updates": [
+    {
+      "retrieved_at": "2026-12-02T03:16:42.070Z",
+      "coverage": {
+        "description": "All returned pages of visible user/assistant messages; reasoning, system/developer instructions, tools and attachments excluded.",
+        "has_more_older_pages": false,
+        "older_history_already_preserved": false,
+        "error": null
+      },
+      "messages": [
+        {
+          "id": "01a22d98-434f-7054-8c3d-7a08acc254e2",
+          "role": "user",
+          "text": "can you recap the technical questions and requirements they spoke about? \n",
+          "turn_id": "01a22d98-4030-7435-be56-d2a7435ef87d",
+          "turn_started_at": 1796061282,
+          "turn_completed_at": 1796061297
+        },
+        {
+          "id": "msg_0e823fc572105c51016b0db868461c87d1866b741503eee3ab",
+          "role": "assistant",
+          "phase": "final_answer",
+          "text": "On the [November 30 call](https://notes.granola.ai/d/70f18bd2-46e2-4532-a8f2-c7482d99a178), they covered these technical questions and requirements:\n\n- **Workflow reliability and controls:** They asked how availability differs between the underlying Extract/Classify APIs and Atlas workflows, whether failed workflows recover, and whether large runs can be stopped. Abhi confirmed a stop endpoint, automatic retries for retryable failures, and surfaced errors requiring reinvocation for terminal failures. **A specific Atlas availability commitment was not established.**\n\n- **Bring your own model key:** They want to use their discounted Anthropic key and understand whether that would lower total costs. **Support scope, timing, and pricing implications remain open**, with Abhi to confirm internally.\n\n- **Throughput and scale:** They asked about maximum requests and pages processed per hour, anticipating Jit’s capacity questions. Abhi described no current hourly cap and an approximate 10,000–15,000-page limit per document. **Capacity still needs to be matched to their expected volumes; this was not a demonstrated throughput guarantee.**\n\n- **Authentication:** They asked about integration with Hexaware’s or customers’ authentication systems, including SSO/MFA. Abhi confirmed SAML SSO can be configured with Hexaware’s authentication system.\n\n- **Cost visibility and FinOps integration:** They want usage/cost metrics through an API, particularly **cost per workflow execution**, to consolidate spending and compare document workloads. Core Reducto usage is accessible; Atlas observability is still being built. The current workaround is to collect workflow job IDs and inspect individual job costs.\n\n- **Pricing behavior:** They asked whether complex documents cost more than simple documents of the same length. Reducto explained fixed per-page pricing, with agent usage estimated separately. Their overall cost forecast still requires usage estimates.\n\n- **Storage connectors and automatic triggers:** They want workflows to pull files from sources such as S3 or Google Drive, trigger when files arrive or change, and push results to a database. Google Drive was described as fully supported; S3/custom integrations were discussed as buildable through APIs.\n\n- **Additional workflow capabilities:** A separate banking use case would ingest emails and attachments, extract content, apply layered rules, identify the responsible team, and create a service ticket. Abhi suggested Atlas agent and decision primitives, which Hexaware had not yet tested.\n\nFor the existing loan workflow, they reported that their internal requirements were met. Remaining extraction misses were concentrated in checkboxes/radio buttons. They also requested a **3–6-month product roadmap** to help Jit understand Reducto’s capabilities beyond parsing.",
+          "turn_id": "01a22d98-4030-7435-be56-d2a7435ef87d",
+          "turn_started_at": 1796061282,
+          "turn_completed_at": 1796061297
+        },
+        {
+          "id": "01a22d94-5071-728e-b6d0-36edf2b90928",
+          "role": "user",
+          "text": "write me an update for hexaware and the key risks so far in the deal \n",
+          "turn_id": "01a22d94-4f99-7569-9d6e-7b090de275a2",
+          "turn_started_at": 1796061024,
+          "turn_completed_at": 1796061073
+        },
+        {
+          "id": "msg_0e823fc572105c51016b0db7615d8c87d184bf4ad04d950374",
+          "role": "assistant",
+          "phase": "commentary",
+          "text": "I’ll look up the Hexaware deal and recent conversations, then pull together an update with the key risks.\n",
+          "turn_id": "01a22d94-4f99-7569-9d6e-7b090de275a2",
+          "turn_started_at": 1796061024,
+          "turn_completed_at": 1796061073
+        },
+        {
+          "id": "01a22d94-65f5-72c8-aa2f-44842a17c442",
+          "role": "user",
+          "text": "based on the last call \n",
+          "turn_id": "01a22d94-4f99-7569-9d6e-7b090de275a2",
+          "turn_started_at": 1796061024,
+          "turn_completed_at": 1796061073
+        },
+        {
+          "id": "msg_0e823fc572105c51016b0db788357087d1b58a4dea4b8f9788",
+          "role": "assistant",
+          "phase": "final_answer",
+          "text": "Based on the [November 30 call](https://notes.granola.ai/d/70f18bd2-46e2-4532-a8f2-c7482d99a178):\n\n**Hexaware update:** The technical evaluation has progressed well, and the deal is moving toward commercial discussions. Hexaware reported ~90% extraction accuracy and ~80% business-rule accuracy across 300 rules, versus ~85% on the original 91-rule POC. Santhosh indicated the current solution meets their internal DocAI requirements.\n\nEngagement is strong: Hexaware has built a locally hosted DocAI application on Reducto’s APIs, including workflow creation, validation, and evaluation tooling. They also identified a separate banking email-to-ticket opportunity. Results have been shared with Jit, but his feedback and commercial approval are still pending.\n\n**Key risks:**\n\n- **Economic buyer approval remains outstanding.** Santhosh considers his technical evaluation complete, but Jit controls the commercial decision. Finance and procurement engage afterward.\n- **Deal size and economics are unqualified.** Expected monthly page volume is still missing, so pricing and commitment levels remain open. Santhosh expects Jit to probe volume discounts and maximum throughput.\n- **December timing is tight.** The earliest proposed Jit meeting is next week because of his event travel. Santhosh called a December 23 signature difficult and flagged a potential slip to mid-January. December 23 is our fiscal-year target; the call did not establish a customer deadline.\n- **Product questions could affect commercials.** BYOK support, timing, and potential savings remain unconfirmed. Atlas workflow cost visibility is still being built, with a job-level workaround available.\n- **Production readiness needs clearer acceptance criteria.** The team viewed the accuracy results positively, but Jit has not accepted them yet. The application remains locally hosted and specific to loan processing; broader deployment is future scope.\n\n**Next steps:** Get usage estimates from Santhosh, secure the Jit meeting, prepare pricing and capacity answers plus a product differentiation/roadmap deck, and have Abhi confirm BYOK scope and timing.",
+          "turn_id": "01a22d94-4f99-7569-9d6e-7b090de275a2",
+          "turn_started_at": 1796061024,
+          "turn_completed_at": 1796061073
+        }
+      ]
+    }
+  ],
+  "latest_observed_updated_at": 1796061297
+}

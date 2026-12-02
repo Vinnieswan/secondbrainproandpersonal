@@ -1,10 +1,21 @@
 # Hexaware opportunity memory
 
-Last refreshed: **2026-10-30 (America/New_York)**  
-Last substantive review: **2026-10-30** — customer walkthrough request, November 2 calendar hold and unsent reply draft verified; production readiness remains unverified.
-Last source check: **2026-10-29, 08:59 Eastern** — Gmail/Attio/Gong overlap from October 27 exhausted. Two already preserved emails; no new customer response, call or meeting. October 28 sent follow-up reconciled from CURRENT.md and preserved email evidence; no new source access failure.  
+Last refreshed: **2026-12-01 (America/New_York)**
+Last substantive review: **2026-12-01** — full November 30 transcript and November 23 SENT roadmap/support reply verified for executive preparation.
+Last source check: **2026-12-01 Eastern / December 2 UTC** — targeted Gmail/Slack refresh and complete November 30 Granola transcript; see dated evidence for coverage and limits.
 Opportunity owner: **Vinnie Vaswani**  
 Purpose: durable operating context for the Reducto × Hexaware opportunity.
+
+## December 1, 2026 — Latest executive and commercial context
+
+Prepared a revised [executive brief](outputs/2026-12-02-adit-jith-brief.md) for December 2, 3:30–4:15 p.m. Las Vegas at the Palazzo. Focus: strengthen executive partnership, explain product direction through Hexaware’s DocAI priorities, and seek Jith’s sponsorship plus named commercial/procurement owners and a dated decision plan. User explicitly says Jith already has team accomplishments and pipelines are unnecessary for this meeting.
+
+**New primary-source reconciliation:** Full November 30 transcript verifies customer-reported ~90% extraction, ~85% on 91 rules and ~80% on expanded ~300 rules; 81.3% was a displayed test example. Santhosh says current Hexaware requirements are met and Jith owns the commercial decision before finance/procurement engage. This supersedes the earlier brief’s “no scored pass” / another initial scorecard framing, without establishing Jith approval, independent benchmark acceptance or production readiness. Monthly/peak page volumes, commercial terms and signature remain open. December 23 is seller-proposed and difficult per Santhosh; potential mid-January slip is explicit.
+
+**Sent status corrected:** Live Gmail verifies Vinnie’s November 23 reply (1a209b855dce5a11) was SENT, including mid-January 2027 GA, maintained Python SDK and broader-region/Europe targets plus support/SLA statements. This supersedes earlier draft-only/no-send-verified status for that reply. These are seller representations, not independently approved release/deployment/contract entitlements. December 1 engineering report says v2 is available for beta testing, with v2 Python SDK support still next; do not conflate existing Python access with v2 parity.
+
+Preserved [complete available November 30 meeting transcript](transcripts/meetings/granola/2026-11-30-testing-review-full.md), [source reconciliation and preparation notes](sources/2026-12-01-executive-brief-evidence.md), [relevant email bodies](sources/email/2026-12-01-executive-brief-primary-messages.json), [internal product reports](sources/slack/2026-12-01-executive-brief-product-context.json) and the supplied working-style guide. No external messages, document edits, CRM, calendar or billing changes. Brief and questions are proposed executive guidance, not customer commitments.
+
 
 ## Executive snapshot
 
