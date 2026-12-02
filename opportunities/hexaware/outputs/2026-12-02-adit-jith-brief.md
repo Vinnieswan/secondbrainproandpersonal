@@ -1,59 +1,56 @@
 **Adit — Hexaware / Jith meeting brief**
 
 **December 2, 2026 | 3:30–4:15 p.m. Las Vegas | The Palazzo**
-Cherrica is coordinating the exact meeting point.
 
-**Objective:** Strengthen the executive relationship, establish confidence in Reducto’s long-term role in DocAI, and secure Jith’s support to move into a paid agreement.
+**Objective:** Strengthen the partnership and secure Jith’s support to move forward with Reducto for Hexaware’s internal DocAI platform.
 
-**Relationship and account context**
+**Desired outcome:** Jith confirms whether he supports selecting Reducto, identifies any remaining conditions, and agrees on a commercial owner and a dated next step toward an agreement.
 
-Jith—Satyajith Mundakkal—is Hexaware’s CTO and originated the relationship. You emailed him in October about the evaluation. Santhosh leads the technical evaluation with Harshit; Deepika helps coordinate legal and procurement matters. Santhosh identifies Jith as the commercial decision maker, with finance and procurement engaging after his decision.
+**People and their roles in this deal**
 
-Hexaware is evaluating Reducto as the document-processing and workflow foundation for its DocAI platform, serving internal applications and business services. The initial use case is mortgage-package extraction and business-rule validation.
+- **Jith / Satyajith Mundakkal — Hexaware CTO; executive sponsor and commercial decision maker.** He originated the relationship, and you emailed him in October about the evaluation. His team has presented its findings to him; his feedback and approval remain outstanding.
+- **Santhosh V. — Hexaware’s technical evaluation lead and our primary technical stakeholder for DocAI.** He coordinates the evaluation, communicates requirements and prepares the recommendation for Jith.
+- **Harshit Maurya — Hexaware’s hands-on technical evaluator and integration developer.** He built the loan-processing prototype on Atlas APIs and ran the accuracy testing.
 
-**Where we stand**
+**What they are building and where we stand**
 
-The technical team has made substantial progress and already presented its findings to Jith. On November 30, Hexaware reported approximately 90% extraction accuracy, 85% business-rule accuracy on the original 91-rule POC, and 80% across an expanded set of roughly 300 rules. These are their reported evaluation results.
+DocAI is Hexaware’s internal document-processing platform. They are evaluating Reducto as the underlying extraction and workflow technology.
 
-They have also built a locally hosted DocAI application on Atlas APIs, including workflow configuration, source citations, review and ground-truth comparison. Santhosh said the solution meets their current internal requirements. Jith’s feedback and commercial approval remain outstanding. [Latest customer discussion](https://notes.granola.ai/d/not_q30mxfxmb1vmnp).
+The current prototype is locally hosted and focused on mortgage packages. It lets users configure rules, inspect extracted values and source evidence, review results and compare outcomes with ground truth. Integration into the broader internal platform is planned.
 
-**1. Establish the partnership Jith wants to build**
+On November 30, Hexaware reported approximately **90% extraction accuracy**, **85% business-rule accuracy on the original 91-rule POC**, and **80% across the expanded ~300-rule setup**. These are customer-reported evaluation results. Santhosh said the solution meets their current internal requirements and that the next commercial decision sits with Jith.
 
-Recognize the work Santhosh and Harshit have done, then get Jith’s perspective:
+Monthly and peak page volumes, pricing, spend commitment and the procurement timeline remain open.
 
-> “What stood out to you in the team’s findings, and where do you want DocAI to go over the next year?”
+**1. Understand Jith’s priorities and strengthen the relationship**
 
-Position Reducto as infrastructure Hexaware can build on across workflows and customers. Hexaware brings domain expertise, customer relationships and its application experience; we bring document understanding and workflow capabilities that reduce the engineering they need to repeat.
+Start with his reaction to the evaluation:
 
-Understand which outcomes matter most to him: faster client delivery, better quality, lower delivery costs or expanding DocAI into additional use cases. Confirm which capabilities Hexaware wants to own and where it wants us to invest. Reinforce your direct involvement as the partnership develops.
+> “What is your assessment of the team’s findings, and what do you want DocAI to accomplish for Hexaware over the next year?”
 
-**2. Show how our product direction supports that plan**
+Establish where he sees the greatest value: better document quality, less manual work, faster development of new workflows or lower operating costs. Position Reducto as a long-term technology partner for the internal platform and reinforce your direct involvement.
 
-Share the vision for the next three to six months, distinguishing what is available today from upcoming targets. Connect the roadmap to their needs:
+**2. Connect the roadmap to DocAI’s needs**
 
-- **Document agents and decisions:** Extend into work that takes action. They have a separate banking requirement to interpret emails and attachments, identify failed-transaction issues and create or route service tickets.
-- **Connectors and reusable integrations:** Make DocAI easier to deploy across customer environments.
-- **Evaluation, evidence and review:** Complement the evaluation experience they have already built and help teams trust the results.
-- **Cost visibility and enterprise readiness:** Give them clearer workflow economics, reliable operation at their expected volumes, and appropriate support and regional deployment options.
+Explain what is available today, what we are building next and the direction over the next three to six months. Focus on:
 
-Ask:
+- **Document agents and decisions:** Support more complex document-driven work beyond extraction and rule checks.
+- **Evaluation, evidence and review:** Complement the evaluation experience Hexaware has already built.
+- **Connectors and automation:** Bring documents from relevant sources into their workflows with less integration work.
+- **Workflow economics and operational readiness:** Improve cost visibility, model-key flexibility, reliability, capacity and support.
 
-> “Which capabilities are essential to your initial decision, and which should we develop together as the partnership grows?”
+Ask which capabilities are required for the initial agreement and which belong in the longer-term roadmap.
 
-**Existing expectations:** Our November 23 email communicated a mid-January 2027 GA target, ongoing Python SDK support and broader regional availability, including Europe. Be ready to confirm or refine that plan and clarify Atlas-specific deployment and support commitments. Workflow cost visibility and agent BYOK scope/timing remain open.
+**Expectations to address:** Our November 23 email communicated a mid-January 2027 GA target, continued Python SDK support and broader regional availability, including Europe. Confirm or refine those expectations. Workflow cost visibility and agent BYOK scope and timing remain open.
 
-**3. Establish the path to a paid agreement**
+**3. Get a clear commercial decision and next step**
 
-Ask directly:
+> “Does the evaluation give you enough confidence to move forward with Reducto for internal DocAI? What else needs to be resolved before you can approve that?”
 
-> “Based on the evaluation and our product direction, are you comfortable moving forward with Reducto for DocAI, subject to agreeing the commercial terms?”
+Santhosh expects questions about throughput, volume discounts and annual commitments. Align on the initial workload and usage assumptions, then identify who will work with Vinnie on commercials and involve finance and procurement.
 
-Clarify the first paid scope, any remaining concerns, and who will own the commercial discussion. Santhosh expects Jith to ask about maximum throughput, volume discounts and annual commitments. We still need monthly and peak page estimates to establish the right economics.
-
-Our proposed signature target is December 23. Santhosh called that difficult and flagged a possible slip to mid-January. Establish a realistic timeline and what Jith can authorize now.
+December 23 is our proposed signature target. Santhosh called it difficult and flagged a possible slip to mid-January. Establish what timing is realistic and what Jith can authorize now.
 
 **Closing ask:**
 
-> “If we can align on scope and economics, can Vinnie work with your team and procurement this week to finalize the agreement? What would you need from us to support that?”
-
-**Desired outcome:** Jith’s sponsorship or a specific unresolved concern, an agreed first scope, named commercial and procurement owners, and a dated next decision.
+> “Can we have Vinnie and your commercial team agree the scope, economics and contracting steps this week? Who should own that on your side, and when should we review the decision?”

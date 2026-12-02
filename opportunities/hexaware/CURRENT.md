@@ -1,5 +1,15 @@
 # Hexaware — workspace context
 
+## December 1, 2026 — CEO brief audience, roles and internal-platform scope corrected
+
+Vinnie corrected the prior executive brief: Adit needs stakeholder context; peripheral participants should be omitted; DocAI is Hexaware’s internal platform. Rewrote the [brief](outputs/2026-12-02-adit-jith-brief.md) with Jith’s verified CTO title and commercial role, Santhosh’s deal role as technical evaluation lead, and Harshit’s role as hands-on evaluator/integration developer. These deal-role descriptions do not claim independently verified corporate job titles for Santhosh or Harshit. Removed Deepika from the executive brief as requested.
+
+Moved **Desired outcome** directly below **Objective**, at Vinnie’s explicit request. The initial agreement discussion now focuses on internal DocAI and no longer treats client deployments as an established scope or asks the CEO to select a customer-deployment model.
+
+Primary evidence rechecked in the full November 30 transcript: 10:36:14 describes DocAI as the platform for business services/internal applications; 10:39:10–10:39:31 describes the locally hosted loan-specific prototype and future integration with the actual platform. Separately, 10:45:09 identifies the banking email-to-ticket ask as coming from a customer; 10:58:59 discusses SaaS capacity when proposing solutions to customers; 11:07:16 discusses connectors for future customer work. These establish customer-use discussions, **not a confirmed plan to deploy DocAI in external customer environments**. Previous “deploy across customer environments” phrasing was an unsupported inference and is withdrawn. No external messages or source-system changes.
+
+
+
 ## December 1, 2026 — Brief rewritten directly for Adit
 
 At Vinnie’s request, rewrote the [December 2 executive brief](outputs/2026-12-02-adit-jith-brief.md) as the actual internal pre-read for Adit, with direct address, concise account context, partnership and roadmap discussion points, and a commercial closing ask. Facts and evidence boundaries from the preceding verified preparation remain unchanged. No new customer commitment, source-system change or outbound send.
