@@ -11,7 +11,33 @@ Gmail draft created Dec 2, 2026 at Vinnie's request (to pverma@regionalmanagemen
 - JPG and PNG are supported input types.
 - **Not verified:** how a full-frame phone photo, uploaded as its own file, is split into figure blocks. Ask Ryan to confirm the setup before the test.
 
-## Current version (sent to Gmail draft, Dec 2)
+## Current version (Gmail draft, updated Dec 2)
+
+Vinnie asked for a version that references the year-end deadline, says how we can help, asks for a call this week or early next, and pushes things along. The signature HTML was carried over so the draft keeps it. [Open draft](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all?compose=thread-f:1883500156154606491%2Bmsg-a:r-4561672563223340053). Not sent.
+
+The proposed times were open on Vinnie's calendar when checked Dec 2: Thu 12/3 10:00–15:45, Fri 12/4 10:00–16:30, Mon 12/7 14:30–17:00 ET. Ryan's availability was not checked. "Real documents by mid-December" is a seller proposal, not a customer commitment.
+
+**Subject:** Photo test ahead of your year-end decision
+
+Hi Prabhash,
+
+Tried you earlier today. Following up on our call before Thanksgiving: you want the architecture and vendor list finalized by the end of the year, which gives us about four weeks. I want to make sure you've fully evaluated Reducto well before then.
+
+How we can help:
+- **Photo descriptions:** Reducto can describe each photo borrowers upload, tailored to what matters to you, like whether an odometer reading is legible and what it says.
+- **Classification and extraction:** we sort uploads into your document types, flag the ones that don't belong, and return the key fields as structured data for your decision engine.
+- **Hands-on setup:** Ryan and I run the tests with you, so you see where results hold up and where a person should still review.
+
+To stay on track for year-end, here's what I'd suggest:
+- **Kickoff call this week or early next (30 min).** Do any of these work: Thursday 12/3 at 2pm ET, Friday 12/4 at 11am ET, or Monday 12/7 at 3pm ET?
+- **Before the call:** send a handful of photos that are OK to share before the NDA, plus what you'd want described in each, and we'll have results ready to walk through.
+- **In parallel:** send the MNDA to Mark (mark@reducto.ai) so we can move to your real documents by mid-December and leave time to test before your decision.
+
+Thanks,
+Vinnie
+[Gmail signature]
+
+## Earlier short version (superseded)
 
 Vinnie rejected the structured recap below: they had already spoken, so a formal "what we heard / how we can help" email read oddly. The Gmail draft was replaced with this short note. The in-place update dropped the Gmail signature, so a new draft with the signature was created and the unsigned one deleted at Vinnie's request: [current draft](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all?compose=thread-f:1883500156154606491%2Bmsg-a:r-4561672563223340053). The current draft ends "Thanks, Vinnie" followed by his Gmail signature.
 
