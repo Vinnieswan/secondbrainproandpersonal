@@ -1,5 +1,9 @@
 # Hexaware — workspace context
 
+## December 1, 2026 — Added company and ownership context for Adit
+
+The [executive brief](outputs/2026-12-02-adit-jith-brief.md) now opens with what Hexaware does and explains that it is publicly listed in India and majority-owned by Carlyle through CA Magnum Holdings. See the [public company and ownership sources](sources/2026-12-01-executive-brief-evidence.md#december-1-2026--public-company-overview-and-carlyle-ownership).
+
 ## December 1, 2026 — Expanded DocAI description in Adit’s brief
 
 Updated the [executive brief](outputs/2026-12-02-adit-jith-brief.md) with Vinnie’s description of the mortgage prototype and Hexaware’s goal for business users to evaluate and refine their own workflows. The [November 30 walkthrough](transcripts/meetings/granola/2026-11-30-testing-review-full.md) covers workflow creation, rule mapping, loan package processing, source review and comparison with ground truth.

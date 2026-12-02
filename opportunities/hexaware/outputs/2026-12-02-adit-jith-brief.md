@@ -2,6 +2,10 @@
 
 **December 2, 2026 | 3:30–4:15 p.m. Las Vegas | The Palazzo**
 
+**About Hexaware**
+
+Hexaware is a global IT and business process services company. It builds and modernizes enterprise software, manages cloud and IT systems, and runs operations such as customer support and finance for clients in banking, insurance, healthcare and other industries. It also helps clients automate work with data and AI. Hexaware is publicly listed in India and majority-owned by Carlyle through CA Magnum Holdings. [Hexaware annual report](https://nsearchives.nseindia.com/corporate/HEXAWARETECH_10042026211959_HTL_Annual_Report_2025.pdf#page=137) · [Carlyle’s listing announcement](https://www.carlyle.com/media-room/news-release-archive/carlyle-announces-listing-hexaware-technologies-largest-technology) · [October NSE filing](https://nsearchives.nseindia.com/corporate/HEXAWARETECH_09102026204816_Intimation_of_result.pdf#page=2)
+
 **Objective:** Strengthen the partnership and secure Jith’s support to move forward with Reducto for Hexaware’s internal DocAI platform.
 
 **Desired outcome:** Jith confirms whether he supports selecting Reducto, identifies any remaining conditions, and agrees on a commercial owner and a dated next step toward an agreement.
