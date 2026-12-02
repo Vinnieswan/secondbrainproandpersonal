@@ -21,7 +21,7 @@
 
 - [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.
 
-- [December 3 routing prep, three synthetic packets and answer key](outputs/2026-11-25-dec3-routing-prep.md) — verified invite and recap, pending buyer RSVP; fixture not run. December 2 adds page-reuse and reprocessing measures.
+- [December 22 routing prep, three synthetic packets and answer key](outputs/2026-11-25-dec3-routing-prep.md) — rescheduled from December 3; Steve and Ryan pending; fixture not run. December 2 adds page-reuse and reprocessing measures.
 
 - [November 25 verified open-opportunity MEDDPICC refresh](updates/2026-11-25-open-medpicc-sfdc-refresh.md) — exact field changes, source evidence and read-back.
 
