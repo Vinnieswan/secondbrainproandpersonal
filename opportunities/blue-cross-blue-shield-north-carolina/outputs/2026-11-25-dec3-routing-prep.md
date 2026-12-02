@@ -12,6 +12,10 @@ Ask Steve: “For a small set of completed lookups, can your team count how many
 
 Use the existing synthetic packets for the live walkthrough. Grade two checkpoints separately: (1) did the route select the correct original pages and associate them with the correct encounter, and (2) did the receiving system interpret the cited date and encounter correctly or send an incomplete record to review? Record expected original pages, candidate pages, interpretation and review disposition. A parse success alone cannot count as a correct end-to-end result, and a confident wrong association is not a valid route. This is a proposed test, not a result.
 
+## December 2 preflight: measure reuse separately from routing
+
+Steve explained on the [November 19 call](https://notes.granola.ai/d/not_4c141ycup6f4wi) that intake may need only one page while downstream workflows may need different sections or much of the packet. Start with one packet type and ask which second workflow would reuse the first processing pass. On the same blind synthetic packet, log original pages processed versus pages sent to extraction, any pages reprocessed by the next workflow, and reviewer minutes. Treat a wrong encounter link as a routing failure even when the date itself is correct. Use aggregate baseline counts only until Blue Cross approves a data path. Steve's Calendar response remained pending as of December 2; no owner, measured baseline, or new test commitment was verified.
+
 ## Synthetic routing packets
 
 Save the HTML block below as `simulated-records.html`. Open it in a browser and print each of A, B and C to PDF, Letter size, default scale, with browser headers and footers off. Use neutral PDF filenames and keep the key below outside the test input. Confirm ten pages per PDF in print preview. The page selection and text were checked for all three variants. Browser print pagination and processing were not tested in this run. These invented packets have searchable text and do not simulate fax image quality.
