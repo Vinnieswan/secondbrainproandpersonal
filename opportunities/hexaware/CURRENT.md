@@ -1,5 +1,11 @@
 # Hexaware — workspace context
 
+## December 2, 2026 — Reviewed Adit’s live executive brief
+
+Reviewed the live Reducto Office brief at 2026-12-02T05:26:11.308Z. The core decision is clear when pulled together: Hexaware’s team says Atlas fits the initial internal DocAI use case, and Jith can sponsor moving to a scoped commercial discussion with an owner and a date. The brief repeats the deal status, and its second section combines the first rollout, future client work, a capability list and open product questions.
+
+Suggested tightening: put the outcome beside the deal status, shorten the company description and move detailed scores and release/support questions to backup. For section 2, use one prompt about the requirements for the first internal rollout and a separate prompt about one client project the teams might pursue together. The failed-transaction email-to-ticket request is a concrete example from the [November 30 call](transcripts/meetings/granola/2026-11-30-testing-review-full.md). The closing ask should seek Jith’s approval to proceed, a named counterpart for Vinnie and a date to review scope and pricing. Recommendations are a review of the brief.
+
 ## December 2, 2026 — Made the roadmap discussion about winning client work
 
 Kept Vinnie’s revised section 2 title and rewrote its first bullet to ask how Reducto can help Hexaware sell more to existing clients, win new clients and identify an upcoming project the teams could pursue together. Verified the update in the [Word export](outputs/2026-12-02-adit-jith-brief.docx) from Reducto Office version 20 at 2026-12-02T05:23:50.756Z.
