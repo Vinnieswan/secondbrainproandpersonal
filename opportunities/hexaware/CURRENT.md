@@ -1,5 +1,9 @@
 # Hexaware — workspace context
 
+## December 2, 2026 — Made the roadmap discussion about winning client work
+
+Kept Vinnie’s revised section 2 title and rewrote its first bullet to ask how Reducto can help Hexaware sell more to existing clients, win new clients and identify an upcoming project the teams could pursue together. Verified the update in the [Word export](outputs/2026-12-02-adit-jith-brief.docx) from Reducto Office version 20 at 2026-12-02T05:23:50.756Z.
+
 ## December 2, 2026 — Put the current deal status at the top of Adit’s brief
 
 Added the deal status below the meeting details in Reducto Office. The [November 30 transcript](transcripts/meetings/granola/2026-11-30-testing-review-full.md) supports the technical lead’s assessment for internal DocAI, Jith’s pending commercial decision and the possible delay from the December 23 target to mid-January. A targeted Gmail search from December 1 returned only the three scheduling messages already captured for this meeting. Verified and refreshed the [Word export](outputs/2026-12-02-adit-jith-brief.docx) from Reducto Office version 16 at 2026-12-02T05:20:42.420Z.
