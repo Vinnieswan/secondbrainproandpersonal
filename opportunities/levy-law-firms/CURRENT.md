@@ -1,5 +1,11 @@
 # LevyLaw Firms — workspace context
 
+## December 2, 2026 | November invoice explanation pending
+
+[Thomas asked about invoice B0NVJ9VC-0003](https://mail.google.com/mail/u/0/#all/1a236ed8ca178533) and Vinnie replied at 9:26 a.m. ET promising an explanation. Forwarded invoice: $7,795.28 = $2,083.33 platform + $5,711.95 usage (571,195 credits at $0.01; no added conversion fee). [Corrected internal metering breakdown](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1796229504990929): Deep Extract 80,631 pages/$3,225.24, Agentic Parse 80,985 physical pages/$2,429.55, and Standard Extract 2,858 pages/$57.16. Disregard the earlier doubled Parse page count; the dollar total is unchanged. Finance confirmed Extract rates earlier; acknowledgment of the full endpoint breakdown did not appear in the checked thread.
+
+Proposed next technical check: Joseph compares the existing workflow to direct Deep Extract on identical approved input and schema, verifying both output and billed steps. If the separate Parse step is unnecessary and metering holds, the same November base would model $5,365.73 before any other adjustments; not a refund or a measured saving. Corrected reply provided to Vinnie privately, not saved to Gmail or sent to Thomas. The court-event follow-up and historical payment status are separate.
+
 ## December 1, 2026 — Finance confirms order-form extraction rates
 
 [Mark’s Metronome check and Devin’s invoice-line review](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796163335591929) agree: Extract $20 and Deep Extract $40 per 1,000 pages, matching the linked [signed order form](https://drive.google.com/file/d/1NqDu5-LK3xc1ckQjlp9BX1fpvlvv1_zE/view?usp=drivesdk). Disregard the earlier Deal Desk blended-rate estimate; the reason for its calculation is a hypothesis, not a change to billing. Studio’s unpaid status, actual remittance, expansion and batch terms remain open. The buyer-call recap says 4–5M **pages/year**; Vinnie used **docs** internally. Confirm the unit with Thomas before modeling or quoting. No pricing or payment action taken.
