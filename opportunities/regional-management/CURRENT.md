@@ -1,5 +1,9 @@
 # Regional Management current opportunity
 
+## December 2, 2026 — photo-description test as the pre-NDA step
+
+User-reported: shortly before Thanksgiving, Prabhash said by phone that he wants to test photos and whether Reducto can describe them, starting while the NDA is signed. This is the latest customer-stated next step and narrows the interim test to photo description. Vinnie's Dec 2 call went unanswered. A follow-up email is drafted, not sent: [photo test email](outputs/2026-12-02-photo-test-followup-email.md). Still open: the NDA has not been confirmed received by Mark, no photos have been received, no session is booked, and Ryan needs to confirm how full-frame phone photos are processed.
+
 ## November 25, 2026 — NDA, pilot labels, and sizing
 
 [Current handoff](NEXT-STEPS.md#november-25-2026--nda-and-pilot-evidence-gates): verify internal NDA receipt first; then propose two independent Regional reviewers and a policy-owner tie-break on cleared samples, with unresolved cases kept in review. Scope one channel and reconcile pages, uploads, unique documents and retries. CRM is $100K Best Case/Scope, Dec 15 seller date; buyer's stated year-end target was architecture/vendor list, not signature. No outreach, approval or CRM change.

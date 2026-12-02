@@ -63,3 +63,7 @@ Verified the Nov 3 buyer’s description of human acceptability judgments, the o
 ## December 2, 2026 — re-engagement call prep
 
 Gmail shows no reply from Prabhash since Nov 2; Vinnie's Nov 9 recap and Nov 11 NDA nudge are unanswered. A Slack search found no NDA receipt after Mark's Nov 3 "not received." Drafted a call script and follow-up email offering a pre-NDA Classify test on public/synthetic examples: [outputs/2026-12-02-followup-email-and-call-script.md](outputs/2026-12-02-followup-email-and-call-script.md). Nothing sent; no CRM change.
+
+## December 2, 2026 — pre-Thanksgiving call reported; photo test drafted
+
+Vinnie reports that Prabhash picked up a phone call shortly before Thanksgiving (exact date unrecorded; no Gong recording found). On that call Prabhash said he wants to test photos and whether Reducto can describe them, as an interim step while the NDA is signed. Vinnie's Dec 2 call went unanswered. Drafted a follow-up email proposing a pre-NDA photo-description test using non-sensitive photos: [outputs/2026-12-02-photo-test-followup-email.md](outputs/2026-12-02-photo-test-followup-email.md). Nothing sent; NDA receipt still unverified.
