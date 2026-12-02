@@ -1,6 +1,12 @@
 # LevyLaw Firms — workspace context
 
-## December 2, 2026 | November invoice explanation pending
+## December 2, 2026 | Invoice explanation and court-notice follow-up sent
+
+Vinnie [sent the invoice breakdown](https://mail.google.com/mail/u/0/#all/1a238acd2774746d) at 4:32 p.m. ET. The amount is unchanged but the sent Parse line needs a correction: [Agentic Parse was 80,985 physical pages at $0.03 per page](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1796229504990929), totaling $2,429.55, not 161,970 pages at $0.015. The invoice is still $7,795.28. Copy-ready wording provided privately to Vinnie; no corrected email sent or found at check time. Mark agreed with the billing reasoning and advised SE validation before a workflow change.
+
+The [separate technical email](https://mail.google.com/mail/u/0/#all/1a238b3ff9c95a12) went out at 4:40 p.m. ET. Vinnie offered Friday December 4 at 1:30 or 3 p.m. ET with Joseph and referenced 4M- and 5M-page packages; no accepted slot, pricing figures or test result verified. Before relying on the claimed empty fallback, have Joseph test exact and variant wording, unmapped events, conflicting notices and blank fields using approved examples. Verify raw text, citation, canonical label and manual-review routing; do not create a scheduling record from an unresolved case.
+
+## December 2, 2026 | Earlier invoice reconciliation
 
 [Thomas asked about invoice B0NVJ9VC-0003](https://mail.google.com/mail/u/0/#all/1a236ed8ca178533) and Vinnie replied at 9:26 a.m. ET promising an explanation. Forwarded invoice: $7,795.28 = $2,083.33 platform + $5,711.95 usage (571,195 credits at $0.01; no added conversion fee). [Corrected internal metering breakdown](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1796229504990929): Deep Extract 80,631 pages/$3,225.24, Agentic Parse 80,985 physical pages/$2,429.55, and Standard Extract 2,858 pages/$57.16. Disregard the earlier doubled Parse page count; the dollar total is unchanged. Finance confirmed Extract rates earlier; acknowledgment of the full endpoint breakdown did not appear in the checked thread.
 
