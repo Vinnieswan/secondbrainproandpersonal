@@ -1,5 +1,9 @@
 # Hexaware — workspace context
 
+## December 2, 2026 — Drafted the Slack summary for Adit
+
+Prepared a four-bullet [Slack draft](outputs/2026-12-02-adit-slack-tldr.md) for Vinnie to send. It links to the [final executive brief](https://docs.google.com/document/d/1MVrxSgHGy7Bx82AO7rObYnUEJEQU0s9XqshGEbg5s8g/edit?usp=drivesdk) and covers the current evaluation, the commercial ask, a possible client project and optional roadmap points. Draft only.
+
 ## December 2, 2026 — Final brief converted to Google Docs
 
 Created [Hexaware Executive Brief for Adit](https://docs.google.com/document/d/1MVrxSgHGy7Bx82AO7rObYnUEJEQU0s9XqshGEbg5s8g/edit?usp=drivesdk) as a native Google Doc from Vinnie’s latest Reducto Office draft, version 38, on December 2. Connector readback matched the source wording, headings, links and five list items. Visually checked both pages of the Google PDF export. The [Word snapshot](outputs/2026-12-02-adit-jith-brief.docx) preserves the exact imported source. Google Docs file ID `1MVrxSgHGy7Bx82AO7rObYnUEJEQU0s9XqshGEbg5s8g`, verified at 2026-12-02T05:41:59.753Z.
