@@ -1,6 +1,6 @@
 # Regional Management — photo-description test follow-up email (December 2, 2026)
 
-Gmail draft created Dec 2, 2026 at Vinnie's request (to pverma@regionalmanagement.com, signature included, not sent): [open draft](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all?compose=thread-f:1883500006252584779%2Bmsg-a:r344958872717698469). Later replaced with the short note below. This replaces the email section of [2026-12-02-followup-email-and-call-script.md](2026-12-02-followup-email-and-call-script.md). The call script there is still useful.
+Gmail draft created Dec 2, 2026 at Vinnie's request (to pverma@regionalmanagement.com, signature included, not sent): first draft (since deleted). Later replaced with the short note below. This replaces the email section of [2026-12-02-followup-email-and-call-script.md](2026-12-02-followup-email-and-call-script.md). The call script there is still useful.
 
 **Context (user-reported, Dec 2):** Vinnie called Prabhash on Dec 2 and got no answer. Prabhash did pick up a call shortly before Thanksgiving (exact date not recorded; no Gong recording found). On that call he said he wants to test photos and see whether Reducto can describe them. They agreed this test can start while the NDA gets signed.
 
@@ -13,7 +13,7 @@ Gmail draft created Dec 2, 2026 at Vinnie's request (to pverma@regionalmanagemen
 
 ## Current version (sent to Gmail draft, Dec 2)
 
-Vinnie rejected the structured recap below: they had already spoken, so a formal "what we heard / how we can help" email read oddly. The Gmail draft was replaced with this short note. The plain-text update dropped the Gmail signature, so his phone number was added by hand.
+Vinnie rejected the structured recap below: they had already spoken, so a formal "what we heard / how we can help" email read oddly. The Gmail draft was replaced with this short note. The in-place update dropped the Gmail signature, so a new draft with the signature was created and the unsigned one deleted at Vinnie's request: [current draft](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all?compose=thread-f:1883500156154606491%2Bmsg-a:r-4561672563223340053). The current draft ends "Thanks, Vinnie" followed by his Gmail signature.
 
 **Subject:** Photo test
 
@@ -27,7 +27,7 @@ And whenever the MNDA is ready, Mark (mark@reducto.ai) can sign it on our end.
 
 Thanks,
 Vinnie
-201.290.9680
+[Gmail signature]
 
 ## Superseded version (not used)
 
