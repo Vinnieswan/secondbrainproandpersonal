@@ -1,5 +1,9 @@
 # Hexaware — workspace context
 
+## December 2, 2026 — Final brief converted to Google Docs
+
+Created [Hexaware Executive Brief for Adit](https://docs.google.com/document/d/1MVrxSgHGy7Bx82AO7rObYnUEJEQU0s9XqshGEbg5s8g/edit?usp=drivesdk) as a native Google Doc from Vinnie’s latest Reducto Office draft, version 38, on December 2. Connector readback matched the source wording, headings, links and five list items. Visually checked both pages of the Google PDF export. The [Word snapshot](outputs/2026-12-02-adit-jith-brief.docx) preserves the exact imported source. Google Docs file ID `1MVrxSgHGy7Bx82AO7rObYnUEJEQU0s9XqshGEbg5s8g`, verified at 2026-12-02T05:41:59.753Z.
+
 ## December 2, 2026 — Focused section 2 on DocAI and the next client project
 
 Revised section 2 in Adit’s Reducto Office brief around the initial internal DocAI rollout and one client project the teams could explore. Used the banking support-ticket request described in the [November 30 call](transcripts/meetings/granola/2026-11-30-testing-review-full.md) as the example. Added an optional roadmap note on Document Agents and Evals above the previously communicated launch and regional expectations. Verified the [Word export](outputs/2026-12-02-adit-jith-brief.docx) from Reducto Office version 22, retrieved 2026-12-02T05:31:01.114Z.
