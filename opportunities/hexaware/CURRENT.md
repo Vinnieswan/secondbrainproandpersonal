@@ -1,5 +1,9 @@
 # Hexaware — workspace context
 
+## December 2, 2026 — Revised the roadmap section in Reducto Office
+
+Updated section 2 in Adit’s brief to connect the roadmap to DocAI, customer needs and upcoming customer projects. The first bullet asks Adit to explain how the roadmap and current product suite can unlock additional customer opportunities. Verified the heading and list item and refreshed the [Word export](outputs/2026-12-02-adit-jith-brief.docx) from Reducto Office version 11 (2026-12-02T05:15:32.115Z).
+
 ## December 2, 2026 — Adit’s brief in Reducto Office
 
 Created the editable document “Hexaware Executive Brief for Adit.docx” in Reducto Office from the current meeting brief. Verified that it contains the full brief and checked the two-page layout in the editor. The [Word export](outputs/2026-12-02-adit-jith-brief.docx) preserves the wording and four source links. Reducto Office file ID `bdf46611a3849681f274b499d0be213d`, export version 4, retrieved 2026-12-02T05:09:45.632Z.
