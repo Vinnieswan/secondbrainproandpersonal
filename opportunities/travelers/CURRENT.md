@@ -1,5 +1,9 @@
 # Travelers — current context
 
+## December 3, 2026 | Sri Kundur re-engagement drafted
+
+A Gmail reply draft to Sri on the r-1 thread offers Dec 8–10 slots and a test on sample submission attachments. It is **not sent**. [Draft](outputs/drafts/2026-12-03-sri-kundur-reengagement.md)
+
 ## December 3, 2026 | Baseline dossier and deal-state sweep
 
 [Dossier](outputs/dossier/dossier.md) · [HTML](outputs/dossier/dossier.html)
