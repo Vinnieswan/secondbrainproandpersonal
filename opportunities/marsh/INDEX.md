@@ -1,5 +1,7 @@
 # Marsh
 
+- [December 15 Clive Foley demo rehearsal: policy intake and public specimen answer key](outputs/2026-12-15-clive-foley-demo-prep.md)
+
 **[Consolidated Marsh dossier](MARSH-DOSSIER.md)** — account research, all 56 ranked contact profiles, hooks, pains, solutions, outreach priorities and source evidence.
 
 [Complete project context and continuity status](PROJECT-CONTEXT.md)
