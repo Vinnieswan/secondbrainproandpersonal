@@ -1,5 +1,14 @@
 # Ascent Funding — workspace context
 
+## December 3, 2026 | Customer check-in outcome: configs and JSON first
+
+[Granola, Dec 3 at 4:30 p.m. ET](https://notes.granola.ai/d/not_432h3julf337ou) · [Circleback notes notice](https://mail.google.com/mail/u/0/#all/1a23df0f06c6ab1a). Vinnie and Josh met with Garrett Galley, Chris Boynton and Ysidro “Sid” Huerta. Chris introduced Sid as Ascent’s loan-processing operations lead and hands-on user. Ascent plans to review next week; no review meeting or sign-off date booked.
+
+- **Ascent’s transcript requirement:** Use the most recent major when a student changed programs. Capture its associated term/date when shown; don’t assume list order. Confirm the expected output for simultaneous majors or missing/ambiguous dates. School, GPA and credit hours remain in scope. Keep W-2/pay-stub fields provisional until Ascent provides requirements, and confirm the bank-statement fields.
+- **Reducto handoff:** Josh said he would send the current Extract configs and sample JSON outputs this week; Vinnie offered evaluation guidance. Ascent will review and return exact field/shape requirements and feedback. Include buyer-approved examples that failed their prior process; distinguish a demonstrated output from a scored result. No verified accuracy percentage, sample-coverage claim or production-readiness decision.
+- **Separate checks:** Verify the exact account-specific retention terms with InfoSec before restating them in writing. Garrett said the invoice was forwarded internally; wait for Holly to confirm a billing address rather than relying on the guessed address in the call. No payment confirmation.
+- **Draft receipt:** [Unsent Gmail recap](https://mail.google.com/mail/u/0/#drafts/1a23e0dc47cc2770) to Garrett and Chris, cc Josh. Sid’s email was not verified and was not guessed. No files were attached or sent; Josh’s configs and JSON are still a separate handoff.
+
 ## December 3, 2026 | 4:30 p.m. ET customer check-in
 
 **Decision to leave with:** agree who at Ascent grades the first set, what qualifies as safe for self-serve, and when they will review it. Garrett Galley (CTO) and Vinnie accepted; Chris Boynton (VP Operations) is pending. Josh is helping internally and is not listed on the invite. This is an implementation check-in, not a new buying decision. Garrett previously described a backload around 50,000 documents and wanting proof before the next summer peak; reconfirm the timeline and throughput rather than present a contractual threshold. [October 14 Gong transcript](transcripts/meetings/gong/5160569518111985614.md).
