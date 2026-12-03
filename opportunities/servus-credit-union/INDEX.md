@@ -1,5 +1,7 @@
 # Servus Credit Union
 
+- [December 3 draft reply to Boyan's deployment questions](outputs/2026-12-03-boyan-deployment-questions-reply-draft.md) — unsent; on-prem, SaaS and Kubernetes answers based on [Sid's Slack replies](sources/slack/2026-12-03-sid-deployment-timeline-thread.md).
+
 - [December 2 softened direct email to Boyan](outputs/2026-12-02-boyan-softened-direct-email.md) — unsent; security-assessment support, timing and internal coordination.
 
 - [November 30 Boyan status clarification email](outputs/2026-11-30-boyan-status-clarification-email.md) — unsent; three questions on preference, assessment timing and remaining approvals.

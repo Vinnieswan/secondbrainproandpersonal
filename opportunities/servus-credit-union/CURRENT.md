@@ -1,5 +1,9 @@
 # Servus Credit Union — workspace context
 
+## December 3, 2026 — reply to Boyan's deployment questions drafted
+
+[Unsent draft](outputs/2026-12-03-boyan-deployment-questions-reply-draft.md) answers Boyan's three Dec 2 questions from [Sid's complete Slack answers](sources/slack/2026-12-03-sid-deployment-timeline-thread.md). On-prem: 1–3 weeks to stand up once Servus has approvals and access, with approvals, Databricks integration and validation adding to the overall path. SaaS is fastest and limited mainly by integration; Hybrid VPC adds a short provisioning step. Kubernetes: hands-on setup support, with Servus owning maintenance unless it contracts Reducto separately. Not confirmed: a formal knowledge-transfer plan or runbook, a named engineer, or a price for managed cluster support. No send.
+
 ## December 3, 2026 — Sid provided a conditional setup estimate
 
 [Sid’s final estimate](https://reductoai.slack.com/archives/C0CP0DRSEBT/p1796326138309119) is 1–3 weeks for full self-hosted setup after approvals and access with an Azure environment ready, not contract to production. [Sid's setup/support reply](https://reductoai.slack.com/archives/C0CP0DRSEBT/p1796324381843999) says SaaS is quickest and buyer integration is the main variable; Hybrid adds provisioning, and the 15-minute example referred only to Hybrid provisioning. Reducto can help with Kubernetes setup; Servus would own ongoing cluster maintenance unless separately contracted. Confirm AKS staffing and handover, Databricks validation and production approval separately, and clarify the requirement that might rule out SaaS or Hybrid. Dec 9 still assessment target. Copy-ready explanation provided to Vinnie; no customer send verified.
