@@ -1,0 +1,3 @@
+# Travelers Insurance
+
+This project is Travelers Insurance — The Travelers Companies, Inc. (NYSE: TRV, travelers.com). Its canonical private repository is `vinnie-reducto/reducto-sales-project`, folder `opportunities/travelers` (on this Mac: `/Users/vinniesfolder/Documents/Codex/reducto-sales-project/opportunities/travelers`). Resolve this project identity before asking which customer. Read that folder's AGENTS.md, INDEX.md and CURRENT.md, then relevant recent sources. Save task results and full available sources in that account folder and sync with `python3 scripts/workspace_sync.py` from the repository root. Do not infer customer commitments from older notes.
