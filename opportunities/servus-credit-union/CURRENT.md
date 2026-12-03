@@ -1,5 +1,9 @@
 # Servus Credit Union — workspace context
 
+## December 3, 2026 — Sid provided a conditional setup estimate
+
+[Sid’s final estimate](https://reductoai.slack.com/archives/C0CP0DRSEBT/p1796326138309119) is 1–3 weeks for full self-hosted setup after approvals and access with an Azure environment ready, not contract to production. [Sid's setup/support reply](https://reductoai.slack.com/archives/C0CP0DRSEBT/p1796324381843999) says SaaS is quickest and buyer integration is the main variable; Hybrid adds provisioning, and the 15-minute example referred only to Hybrid provisioning. Reducto can help with Kubernetes setup; Servus would own ongoing cluster maintenance unless separately contracted. Confirm AKS staffing and handover, Databricks validation and production approval separately, and clarify the requirement that might rule out SaaS or Hybrid. Dec 9 still assessment target. Copy-ready explanation provided to Vinnie; no customer send verified.
+
 ## December 2, 2026 — Buyer targets December 9 security assessment
 
 [Boyan's Dec 2 reply](https://mail.google.com/mail/u/0/#all/1a238bb07b4c6645) says Servus is clearing the path for Reducto and aims to finish Security Assessment on December 9. This is an assessment target, not purchase approval or a signature date. Security will recommend the deployment model and expects to send questions on what would make SaaS or Hybrid VPC acceptable. Boyan described SaaS/Hybrid as a fairly direct path; full on-prem adds internal infrastructure, timeline, staffing, skills and cost gates. He thanked Vinnie for the documentation access; individual reviewer access remains unverified.
