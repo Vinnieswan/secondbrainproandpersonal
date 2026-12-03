@@ -1,0 +1,17 @@
+# Marsh | December 15 long-policy demo rehearsal
+
+**11:00–11:30 a.m. ET.** James Gashi organized; James and Vinnie accepted, Clive Foley is pending. Arth is the internal rehearsal partner, not an invitee. No join link in the [current event](https://www.google.com/calendar/event?eid=NHE5bXJ2aDAzaDduOHRjYjlxanNrZmhxbDQgdmlubmllQHJlZHVjdG8uYWk); James should verify the link and bring the scope Clive shared directly. [Salesforce](https://reducto.lightning.force.com/lightning/r/Opportunity/006an000013ypjlAAA/view): Meeting Set, Omitted. No buying decision or approved Marsh sample.
+
+## Show upstream policy intake, not coverage reasoning
+
+[Clive Foley, Engineering Director in Marsh’s Innovation Centre](https://www.gatheredandfound.co.uk/signal-the-tech-leadership-brief/clive-foley), [described identifying the carrier and finding declarations, forms and endorsements](https://www.linkedin.com/posts/clivefoley_one-of-the-most-expensive-parts-of-our-coverage-activity-7512794655621685248-Dugk) as his most expensive and time-consuming stage. Confirm that this remains the constraint: “Is finding the right sections still the slow step, and what does your downstream rules engine need from it?” Do not pitch replacement of Marsh’s policy logic. [Vinnie wants to show the work as it happens](https://reductoai.slack.com/archives/D0BLVRJJTE0/p1796250474151169); rehearse verified visible steps, time them, and keep a completed run on hand. The profile’s reported 800-page production case was not independently accessible in this pass; ask for actual upper-tail length before claiming support or performance.
+
+## Public specimen, manual answer key
+
+[Open the 98-page watermarked specimen](https://www.tgiinsurance.com/portals/0/VacantPolicySpecimen.pdf). Page numbers here are **PDF viewer pages**, not printed form footers. Page 2 common declarations; 3 forms schedule; 21 property supplemental declarations; 62 GL supplemental declarations; 69 base GL form CG 00 01 12 07; 89 Medical Payments exclusion endorsement CG 21 35 10 01. Independently checked the schedule and the endorsement text locator; the remaining landmarks are rehearsal checks. Lead with page **3 → 89**: normalize compact code CG2135, match the edition 10-01 to the full form ID and open the citation. This is a section/form identification result, not a blanket coverage conclusion. Preserve the schedule/declarations dependency and return unknown where the carrier or applicability is not evidenced. The agency watermark is not carrier evidence; repeated extraction within page 89 is one occurrence.
+
+Show an output with section ranges, form number and edition, source page, and status (found / listed but missing / ambiguous). Rehearse [Split](https://docs.reducto.ai/split) plus [Extract citations](https://docs.reducto.ai/configs/extract/citations), or a Doc Agent presentation of the same steps if Arth confirms the live view. No Reducto run, performance, runtime trace, buyer benchmark or 800-page support verified by this prep.
+
+## Close with a bounded comparison
+
+If Clive confirms the bottleneck, ask for an ordinary and a long approved policy, the existing output contract (including page index and citations), and an engineer to grade both methods on the same inputs. Track missed endorsements, incorrect section boundaries and source-page accuracy, plus cost per policy and elapsed time to handoff (show the slow example, not only the mean). Agree a review date before building more.
