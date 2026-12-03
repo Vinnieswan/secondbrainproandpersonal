@@ -1,5 +1,11 @@
 # Hexaware — workspace context
 
+## December 3, 2026 — Jith wants a scoped commercial start, per Adit
+
+[Adit reported](https://reductoai.slack.com/archives/C0CNLGGAV0E/p1796315128166269) that Jith wants a small initial paid purchase so other internal teams can get access and bring forward use cases. Commercial terms have been the reported barrier to broader access. [Vinnie said](https://reductoai.slack.com/archives/C0CNLGGAV0E/p1796315692160509) he would have his contact schedule a discussion for next week. No follow-up or booking found. Vinnie and Ryan showed free Mon Dec 7 8:30 a.m. ET or Tue Dec 8 9 a.m. ET (7:00/7:30 p.m. India); buyer availability unconfirmed. Get first teams, access owner, estimated usage, purchase process, approval owner and decision date before quoting. Salesforce remains Best Case Dec 16; no buyer-approved amount or close date. The banking ticket workflow remains separate.
+
+[Abhi flagged evaluation credit status](https://reductoai.slack.com/archives/C0CB56AC0D7/p1796304860653919) and [Vinnie asked to hold replenishment](https://reductoai.slack.com/archives/C0CB56AC0D7/p1796308789239629) before the debrief. No live balance, failed customer run or approval verified. If a specific test is necessary for the purchase decision, verify live status and scope with Abhi/Ryan before Vinnie decides. Existing Nov 30 recap draft untouched. No booking, customer communication or credit changes performed.
+
 ## December 2, 2026 — Drafted the Slack summary for Adit
 
 Prepared a four-bullet [Slack draft](outputs/2026-12-02-adit-slack-tldr.md) for Vinnie to send. It links to the [final executive brief](https://docs.google.com/document/d/1MVrxSgHGy7Bx82AO7rObYnUEJEQU0s9XqshGEbg5s8g/edit?usp=drivesdk) and covers the current evaluation, the commercial ask, a possible client project and optional roadmap points. Draft only.
