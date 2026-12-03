@@ -81,6 +81,7 @@ Local synchronization runs with `python3 scripts/workspace_sync.py`. It preserve
 | Sycomp | [Open](opportunities/sycomp/INDEX.md) | 0 |
 | TN Kidney | [Open](opportunities/tn-kidney/INDEX.md) | 0 |
 | TPG | [Open](opportunities/tpg/INDEX.md) | 2 |
+| Travelers | [Open](opportunities/travelers/INDEX.md) | 0 |
 | truemedlis | [Open](opportunities/truemedlis/INDEX.md) | 0 |
 | Wiley | [Open](opportunities/wiley/INDEX.md) | 4 |
 | WPP | [Open](opportunities/wpp/INDEX.md) | 9 |
