@@ -1,5 +1,13 @@
 # Ascent Funding — workspace context
 
+## December 3, 2026 | 4:30 p.m. ET customer check-in
+
+**Decision to leave with:** agree who at Ascent grades the first set, what qualifies as safe for self-serve, and when they will review it. Garrett Galley (CTO) and Vinnie accepted; Chris Boynton (VP Operations) is pending. Josh is helping internally and is not listed on the invite. This is an implementation check-in, not a new buying decision. Garrett previously described a backload around 50,000 documents and wanting proof before the next summer peak; reconfirm the timeline and throughput rather than present a contractual threshold. [October 14 Gong transcript](transcripts/meetings/gong/5160569518111985614.md).
+
+- **What changed:** Vinnie reported processing most submitted files on the earlier pipelines, then shared four links with Josh. Josh said he plans to simplify the schemas. No completed simplified run, verified sample manifest or grading result was established. Do not assume all Nov 13 examples ran or carry over results between versions. [Run handoff](https://reductoai.slack.com/archives/D0BQA1D7CA0/p1796261768419579) · [Josh’s update](https://reductoai.slack.com/archives/D0BQA1D7CA0/p1796268700196249) · [Nov 13 cases](sources/email/2026-11-16-sharepoint-transcript-scenarios.md).
+- **Suggested proof:** grade the same approved clean, rejected and added edge examples on both versions. Record version, run ID, source-backed expected result and actual result. Score credit hours, major, school and GPA (term vs cumulative), wrongful pass and avoidable hold separately from failed jobs, then time the reviewer. Bank transaction requirements need specifics; proposed pay statement and W-2 fields are inferred. [Chris’s requested transcript fields](https://mail.google.com/mail/u/0/#all/1a0ac163be872319).
+- **Ask Garrett:** “Who can grade the first set, and what would make you comfortable handing it to your team to run on their own?” If Chris is absent, name the reviewer and review date rather than handing off ungraded configurations. If the revised runs are not in, walk through one already-run example as a demonstration, not as an accuracy result.
+
 [Recovered cloud work and original deliverables](RECOVERED-WORK.md)
 
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
