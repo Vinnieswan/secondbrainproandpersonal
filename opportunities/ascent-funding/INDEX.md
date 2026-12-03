@@ -39,3 +39,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.
 
 - [December 3: October 30 kickoff recap and extraction destination](updates/2026-12-03-kickoff-recap.md) — API handoff, full Granola and Circleback transcripts, and downstream questions.
+
+- [December 3 customer check-in](transcripts/meetings/2026-12-03-granola-check-in.md) — business transcript; Extract configs and sample JSON handoff, latest-major requirement, and Ascent review.
