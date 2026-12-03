@@ -1,5 +1,11 @@
 # Plante Moran — current context
 
+## December 3, 2026 | Concise opening and discovery talk track
+
+Converted the dossier and latest prep into a [meeting talk track](outputs/2026-12-03-frederique-talk-track.md): two-sentence hypothesis, four public AI priorities, opening bullets, spoken opener, seven ranked discovery questions and a close. Fresh calendar check confirms 3:45–4:15 p.m. ET. Gmail search since November 23 returned 11 results and no further page; no approved sample or substantive new customer workflow detail appeared. An unsent draft is not treated as a sent confirmation. Gong account listing remains empty.
+
+Lead by confirming Fred's satisfaction with existing extraction, then qualify his mandate, one workflow, quality requirements, total economics and a reason to act. Tax-agent demo remains conditional. No evaluation, customer requirement, savings or next step was newly agreed. [Evidence registry](sources/talk-track-2026-12-03.json).
+
 ## December 3, 2026 | Call prep tailored to Fred (3:05 p.m. ET)
 
 [One-page run sheet](outputs/2026-12-03-call-prep-fred.md) covers: a 30-minute run of show with roles (Vinnie runs discovery, Arth drives the demo, Omar speaks only if the agent branch opens), 10 prioritized questions, an API-primitives demo (Parse, Extract, Split, cost visibility), and the tax doc agent as a conditional branch. Omar has now accepted (calendar, 3:00 p.m. ET). Still no customer sample or reply. Fred's prior roles (Keller Williams, Domino's) come from an unverified search snippet. Ask: a one-workflow side-by-side, scored by Fred's team, with a dated review.
