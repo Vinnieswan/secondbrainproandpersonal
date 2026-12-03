@@ -1,5 +1,9 @@
 # Justworks — workspace context
 
+## December 3, 2026 — usage ramp worth qualifying
+
+[Devin’s 30-day account-level analysis](https://reductoai.slack.com/archives/C0BDD08CXJS/p1796321076369339) reported roughly 60K product pages Nov 3–Dec 2 versus 3K in the prior 30 days, with 10–12K pages in each of the last two weeks. This is an attributed trend, not independently reconciled billable production or proof of the workflow responsible. Verify production org, endpoint mix, recurring jobs, duplicate processing/retries and test traffic with Ryan/Billing; then use the existing contact thread to identify workload owner and near-term volume/review needs. Do not attribute to tax notices or onboarding without evidence. [Q2 renewal](https://reducto.lightning.force.com/lightning/r/Opportunity/006an000012zpstAAA/view) remains Discovery, June 30 seller date. No outreach, pricing or CRM change made.
+
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
 
 ## Recent conversations
