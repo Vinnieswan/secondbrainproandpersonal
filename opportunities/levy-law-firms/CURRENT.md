@@ -2,7 +2,7 @@
 
 ## December 3, 2026 | Ryan covering Friday call; brief prepared
 
-Thomas [accepted](https://mail.google.com/mail/u/0/#all/1a23d102adfa3031) the Dec 4 2:00–2:30 p.m. ET invite; Joseph [declined](https://mail.google.com/mail/u/0/#all/1a23d28dc700b2fa) and suggested adding Ryan. Nabyl RSVP not seen. [One-page call brief for Ryan](outputs/2026-12-03-ryan-call-brief.md) ([Claude doc](https://claude.ai/artifact/8VY2BkGLwcB1DoExXJGbaP)). Contract register: active, $25K platform + $23K usage commit ($48K), 2026-09-02 to 2027-09-01; about $12.1K of usage commit consumed through November (estimate from invoices). About $18.4K open across Sep–Nov invoices per Slack billing thread. 4M/5M package figures not found in checked sources. No outreach sent.
+Thomas [accepted](https://mail.google.com/mail/u/0/#all/1a23d102adfa3031) the Dec 4 2:00–2:30 p.m. ET invite; Joseph [declined](https://mail.google.com/mail/u/0/#all/1a23d28dc700b2fa) and suggested adding Ryan. Nabyl RSVP not seen. [One-page call brief for Ryan](outputs/2026-12-03-ryan-call-brief.md) ([Google Doc](https://docs.google.com/document/d/1IYBG5bsn7KCOaIqok39frQ-ElA-y4X55iEw_KCfKlrw/edit) · [Claude doc](https://claude.ai/artifact/8VY2BkGLwcB1DoExXJGbaP)). Contract register: active, $25K platform + $23K usage commit ($48K), 2026-09-02 to 2027-09-01; about $12.1K of usage commit consumed through November (estimate from invoices). About $18.4K open across Sep–Nov invoices per Slack billing thread. 4M/5M package figures not found in checked sources. No outreach sent.
 
 ## December 3, 2026 | Friday 2 p.m. Zoom now booked
 

@@ -1,6 +1,6 @@
 # LevyLaw Firms: Call Brief for Ryan (Dec 4, 2026)
 
-Published copy: [Claude doc](https://claude.ai/artifact/8VY2BkGLwcB1DoExXJGbaP) (private to Vinnie until shared). Prepared 2026-12-03 from CURRENT.md, Gong/Granola transcripts, the Dec 2–3 Gmail threads, Slack billing threads and the Deal Desk contract register.
+Published copies: [Google Doc for Ryan](https://docs.google.com/document/d/1IYBG5bsn7KCOaIqok39frQ-ElA-y4X55iEw_KCfKlrw/edit) and [Claude doc](https://claude.ai/artifact/8VY2BkGLwcB1DoExXJGbaP), both private to Vinnie until shared. Vinnie removed the Jul–Aug timeline bullet on Dec 3. Prepared 2026-12-03 from CURRENT.md, Gong/Granola transcripts, the Dec 2–3 Gmail threads, Slack billing threads and the Deal Desk contract register.
 
 **Call:** Fri Dec 4, 2:00–2:30 PM ET, Zoom (Vinnie's invite). Thomas Michael accepted. Nabyl Bennouri invited, RSVP not seen. Joseph declined, so Ryan covers the technical side.
 
@@ -21,7 +21,6 @@ Published copy: [Claude doc](https://claude.ai/artifact/8VY2BkGLwcB1DoExXJGbaP) 
 
 ## How we got here
 
-- Jul 31–Aug 31: inbound, scoping, NDA (Aug 7), Joseph set up the redaction pipeline, POC passed (~50–75 docs), pricing near Thomas's ~$4K/month budget. Signed Sep 2.
 - Nov 24: Thomas flagged unpaid invoices, fast page growth, classifier questions.
 - Nov 30: Thomas missed the 3 PM call, rejoined 3:38; normalization use case and 4–5M outlook.
 - Dec 2: invoice breakdown sent (/pipeline bills Parse separately; /extract includes parsing); normalization email with 4M/5M package teaser; Thomas chose Fri 2 PM.
