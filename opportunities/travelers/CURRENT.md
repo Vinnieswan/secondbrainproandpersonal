@@ -1,5 +1,38 @@
 # Travelers — current context
 
+## December 3, 2026 | Baseline dossier and deal-state sweep
+
+[Dossier](outputs/dossier/dossier.md) · [HTML](outputs/dossier/dossier.html)
+
+**Deal state**
+- No Salesforce opportunity verified (no direct Salesforce access this run), no meeting, no Gong call and no proof built.
+- Account `001fn00000ee2UGAAY` is owned by Vinnie (Devin bot, Nov 8 and Nov 30). On Dec 1, Adel Wu confirmed with Mel that Vinnie keeps it.
+
+**Open items**
+- **Sri Kundur (Sr. Director, Enterprise Innovation) asked about r-1 on Nov 9.** Mel introduced Vinnie on Nov 12, and Vinnie offered slots for Nov 13–17. No reply has been found and nothing is on the calendar, so the request is still owed a re-engagement. [Thread](sources/email/1a1d09c02e7ad477.md)
+- **Internal, past due:** on Dec 1, Adel asked for a Travelers tab in Vinnie's Atlas ABM workbook plus 3–5 gifting contacts, and Vinnie said it would be ready by Dec 2 morning. On Dec 3 the workbook had no Travelers tab. The dossier proposes Sri Kundur, Matt Gorman, Sara Kaiser Reynolds, Joe DiMaria and Kyle Kennedy, all unconfirmed.
+- The Nov 11 promise to email Alfonso Graceffa about the event has no sent email on record. The event has passed.
+
+**Engagement so far**
+- The Oct 28–29 Squadron sequence (`9e4b36b1`) got 0 replies, 0 clicks and about 11 single opens.
+- Joseph Asaro declined on Nov 10.
+- Influ2 activity: Pavan Rachapudi visited the insurance page (Nov 8) and Erin Skiba clicked an ad (Nov 30).
+- Travelers attendance at the Nov 17 event is unverified.
+- James Gashi enrolled Mark Depalma in sequence `30bab617`. Coordinate with James before contacting him.
+
+**Research conclusions**
+- **Wedge:** r-1 as the parsing and extraction layer beneath Travelers' own agents and models (TravelersLLM, the OpenAI claim assistant, in-house submission automation).
+- **Top workflows:** commercial submission and renewal attachments first, then claim-file intake, then premium audit (Atlas).
+- **Analogues:** SixFold first, then Pace and EvolutionIQ.
+
+**Unverified items**
+- Matt Gorman's new title (Clay) versus "VP Enterprise AI" in Salesforce.
+- David Berglund's title.
+- Kyle Kennedy's CRM email pattern.
+- Tyler Lauretti has three duplicate Salesforce contacts.
+
+**Sources unavailable this run:** direct Salesforce, Codex and ChatGPT histories, and the Travelers newsroom listing.
+
 ## December 3, 2026 | Account workspace created
 
 Vinnie asked for a Travelers Insurance opportunity project on December 3, 2026. Identity: The Travelers Companies, Inc. (NYSE: TRV, travelers.com). No qualified opportunity, buyer meeting, sample or commitment is established by creating this folder.

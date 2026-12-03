@@ -1,0 +1,270 @@
+{
+ "note": "Reducto Gong archive (b7521d0a) read-only SQL/transcript queries. Result: no Travelers account, calls or travelers.com participants. Item for call 6309051361141432009 is an unrelated WNS demo that used a 'Travelers example' label.",
+ "items": [
+  {
+   "provider_tool": "mcp__b7521d0a-d4d3-4cc3-b64e-174cc53c119c__sql",
+   "input": {
+    "query": "SELECT c.id, c.title, c.started, c.scope, c.account_name, c.duration_s FROM calls c WHERE c.account_name LIKE '%Travelers%' OR c.title LIKE '%Travelers%' OR c.id IN (SELECT call_id FROM parties WHERE email LIKE '%travelers.com%') ORDER BY c.started DESC LIMIT 50"
+   },
+   "retrieved_at": "2026-12-03T15:59:06.569Z",
+   "result": {
+    "rows": [],
+    "truncated": false
+   }
+  },
+  {
+   "provider_tool": "mcp__b7521d0a-d4d3-4cc3-b64e-174cc53c119c__sql",
+   "input": {
+    "query": "SELECT id, name, website, industry, segment, employees, json_extract(fields,'$.OwnerId') owner, json_extract(fields,'$.Owner.Name') ownername FROM accounts WHERE name LIKE '%Travelers%' OR website LIKE '%travelers%'"
+   },
+   "retrieved_at": "2026-12-03T15:59:07.286Z",
+   "result": {
+    "rows": [],
+    "truncated": false
+   }
+  },
+  {
+   "provider_tool": "mcp__b7521d0a-d4d3-4cc3-b64e-174cc53c119c__sql",
+   "input": {
+    "query": "SELECT p.call_id, p.name, p.email, p.title, c.title, c.started, c.account_name FROM parties p JOIN calls c ON c.id=p.call_id WHERE p.name LIKE '%Kundur%' OR p.name LIKE '%Lauretti%' OR p.name LIKE '%Graceffa%' OR p.email LIKE '%travelers%' OR p.name LIKE '%Menezes%' OR p.name LIKE '%Budris%' LIMIT 50"
+   },
+   "retrieved_at": "2026-12-03T15:59:25.036Z",
+   "result": {
+    "rows": [],
+    "truncated": false
+   }
+  },
+  {
+   "provider_tool": "mcp__b7521d0a-d4d3-4cc3-b64e-174cc53c119c__sql",
+   "input": {
+    "query": "SELECT c.id, c.title, c.started, c.account_name, substr(ch.text,1,300) t FROM chunks_fts f JOIN chunks ch ON ch.rowid=f.rowid JOIN calls c ON c.id=ch.call_id WHERE chunks_fts MATCH 'Travelers' ORDER BY c.started DESC LIMIT 30"
+   },
+   "retrieved_at": "2026-12-03T15:59:25.911Z",
+   "result": {
+    "rows": [
+     {
+      "id": "2826391659738792682",
+      "title": "Reducto <> T. Rowe Price",
+      "started": "2026-12-03T06:31:22-08:00",
+      "account_name": "T. Rowe Price",
+      "t": "[29:34] Cole Malinauskas: Yeah. And in the environment that we set up, it'll be no training. It'll be ZDR, All of the things that obviously you're looking for in a POC so you can adjust those sensitive docs. But Howard, I know you have a hard stop here. Are you able to stay on the call just so we ca"
+     },
+     {
+      "id": "2826391659738792682",
+      "title": "Reducto <> T. Rowe Price",
+      "started": "2026-12-03T06:31:22-08:00",
+      "account_name": "T. Rowe Price",
+      "t": "[33:05] Aurelien Greffard: I will work on that. I'm thinking maybe if we are not able to move that fast, maybe we could send like mock documents.\n[33:13] Cole Malinauskas: Yeah. Synthetic documents would work great. You could use our SDK tool for that, But that would still involve a lot of other thi"
+     },
+     {
+      "id": "7464944190593310086",
+      "title": "Cleary <> Reducto POC sync",
+      "started": "2026-12-02T07:00:52-08:00",
+      "account_name": "Cleary Gottlieb Steen & Hamilton LLP",
+      "t": "[25:51] Anna Koroleva: Yeah, I would say that probably on the kind of less production part. So this scheme as well. We do the user facing representation That's the kind of product side. There's more data science projects. I think most fields are usually nullable anyway Because the data is just very "
+     },
+     {
+      "id": "6630892788878082925",
+      "title": "Reducto Office SDK + r1 Mini Testing Check-in!",
+      "started": "2026-12-01T14:01:35-08:00",
+      "account_name": "Phylobio",
+      "t": "[00:00] Annabeth Lin: Hey, Leang. Hey.\n[00:08] Annabeth Lin: Let's see… Noah accepted. If around two, three minutes in, we don't see anyone. I'll ping them on Slack. Bye.\n[00:22] Li Yang Hew: Bye.\n[00:28] Li Yang Hew: How are you?\n[00:29] Annabeth Lin: Not bad. How was your break for a couple days?\n"
+     },
+     {
+      "id": "569265971215162735",
+      "title": "Reducto <> Datasite Weekly",
+      "started": "2026-12-01T13:00:19-08:00",
+      "account_name": "Datasite",
+      "t": "[00:00] Troy Wheeler: Hey, Erin, how are you?\n[00:04] Erin Champion: I was like I muted myself. I'm good. How are you doing? How was the holiday?\n[00:09] Troy Wheeler: It was good. Yeah, laid back, So, it's just in Michigan. So easy travel. What about yourself?\n[00:16] Erin Champion: Yeah. O'hare, w"
+     },
+     {
+      "id": "5518973804925121415",
+      "title": "Baker Tilly | Reducto - Standup",
+      "started": "2026-12-01T12:31:01-08:00",
+      "account_name": "Baker Tilly",
+      "t": "[22:03] Tyler: Yeah. From, you know, from our perspective, it's definitely like it's you know, the uncomfortableness of using like a, you know, a third party outside of the normal stack for like the type of documents that's like From our standpoint as like an accounting consulting firm, like our cli"
+     },
+     {
+      "id": "6390954644631770707",
+      "title": "Quick sync on next steps",
+      "started": "2026-12-01T08:32:56-08:00",
+      "account_name": "Equifax",
+      "t": "[00:00] Ryan Radford: Hey, Sandeep.\n[00:01] Sundeep Mehrotra: How are you?\n[00:03] Ryan Radford: I'm good. How are you?\n[00:05] Sundeep Mehrotra: I'm good, Good. Thank you. Did.\n[00:07] Ryan Radford: You have a nice Thanksgiving?\n[00:10] Sundeep Mehrotra: Yeah, it was good. How about yours?\n[00:13] "
+     },
+     {
+      "id": "6592633644881476403",
+      "title": "Chat with Reducto (mattia@lindohse.com)",
+      "started": "2026-12-01T06:03:52-08:00",
+      "account_name": "Lindohse",
+      "t": "[00:00] Liam Moore: Hello?\n[00:01] Mattia Effendi: Liam, can you hear me?\n[00:03] Liam Moore: Yes, I can. How are you doing?\n[00:05] Mattia Effendi: I'm sorry for being late but I just finished another meeting in person. So I had to switch the room and probably I have to switch it as well right now."
+     },
+     {
+      "id": "5256783335951240514",
+      "title": "Exa | Reducto - Eval and Commercial Discussion",
+      "started": "2026-11-30T12:30:24-08:00",
+      "account_name": "Exa",
+      "t": "[00:00] Anca: Thank you. I think you're small.\n[00:16] Anca: Great. All right. Should be good to go.\n[00:29] Anca: You.\n[01:09] Anca: Where were you in this picture? Raunak, This is Zanzibar.\n[01:13] Jan: Oh,\n[01:15] Anca: Just.\n[01:16] Melanie Goelz: a short trip to Tanzania.\n[01:19] Anca: Indeed, "
+     },
+     {
+      "id": "6647967942469300988",
+      "title": "Reducto<>LevyLaw Firms Reconnect",
+      "started": "2026-11-30T12:02:53-08:00",
+      "account_name": "Levy Associates",
+      "t": "[02:52] Nabyl Bennouri: mean, I'm an American now, but there's still some paperwork I have to do to keep up with the Moroccan, you… know, being Moroccan there. Yeah. And they don't have any consulate on the West Coast. So I have to travel to New York.\n[03:08] Vinnie Vaswani: That's not a bad thing. "
+     },
+     {
+      "id": "6357384770877377678",
+      "title": "Checkr <> Reducto (Pilot Scoping)",
+      "started": "2026-11-30T09:00:26-08:00",
+      "account_name": "Checkr",
+      "t": "[00:00] Jerrod Romano: Hey, Cole.\n[00:01] Cole Malinauskas: Hey, how are you?\n[00:03] Jerrod Romano: Doing good?\n[00:20] Jerrod Romano: Eyes are slightly bloodshot from my cold.\n[00:24] Cole Malinauskas: Yeah. How long have you, did you get on like the flight back or there? Or what?\n[00:28] Jerrod R"
+     },
+     {
+      "id": "6224016914300265170",
+      "title": "Rho <> Reducto - Ground Truth & Schema",
+      "started": "2026-11-30T08:30:58-08:00",
+      "account_name": "Rho",
+      "t": "[06:54] Josh Rosenblum: Yeah. Okay. Yeah, that, that's more in line with what we expected.\n[06:58] Mateusz Bednarski: Yeah, yeah. But as I said, it's like to compare the different vendors. It was enough for us. But yeah, I feel obliged to give you the exact numbers.\n[07:10] Josh Rosenblum: Or.\n[07:1"
+     },
+     {
+      "id": "3082608938409740543",
+      "title": "Commonfund <> Reducto | Automating Financial Document Intake",
+      "started": "2026-11-30T07:00:35-08:00",
+      "account_name": "Commonfund",
+      "t": "[00:00] 154 W 14th St - 6A: call?\n[00:09] 154 W 14th St - 6A: Where's this captain coming from? Good day. Hi, Amy. Hello. How's it going this morning?\n[00:24] Amy Harlacker: It's going. How are you?\n[00:26] 154 W 14th St - 6A: Good. Thanks so much for joining today. I hope you had a good Thanksgivin"
+     },
+     {
+      "id": "3548711921456822890",
+      "title": "DH Pace <> Reducto POC week sync",
+      "started": "2026-11-25T08:44:43-08:00",
+      "account_name": "DH Pace",
+      "t": "[17:55] Abhi Arya: One more update I guess from kind of the Atlas platform side is that we're going to like continually as the platform evolves. We're going to be making API updates and we'll have SDK updates and things like that. As those happen. I know we're planning one for either later next week"
+     },
+     {
+      "id": "6309051361141432009",
+      "title": "Chat with Reducto (vivekkumar.prasad@wns.com)",
+      "started": "2026-11-25T08:30:42-08:00",
+      "account_name": "wns global services",
+      "t": "[02:43] Cole Malinauskas: Okay. Sounds good. I guess a couple of questions from my end. So one, it seems like there are a couple of specific products that are, I'm sure reliant on document processing, parsing, extraction, etc On your end, it seems like you have a Pretty wide variety of clientele, An"
+     },
+     {
+      "id": "6309051361141432009",
+      "title": "Chat with Reducto (vivekkumar.prasad@wns.com)",
+      "started": "2026-11-25T08:30:42-08:00",
+      "account_name": "wns global services",
+      "t": "[08:03] Radha Sinha: Let me add here more points. So what we're trying to achieve is that we don't want a solution which is specific to domain or solving a problem specific to domain. We want to keep it domain agnostic at this point of time. So that any document which comes our way, right? Be it fro"
+     },
+     {
+      "id": "6309051361141432009",
+      "title": "Chat with Reducto (vivekkumar.prasad@wns.com)",
+      "started": "2026-11-25T08:30:42-08:00",
+      "account_name": "wns global services",
+      "t": "[16:33] Jerrod Romano: All right. Exciting stuff here. So can you see my screen Travelers example here? Travelers task force. Yes. All righty. So I'll do the quick version since you probably already tested here. This is Studio. This is sort of our admin interface which is technically optional. You c"
+     },
+     {
+      "id": "6309051361141432009",
+      "title": "Chat with Reducto (vivekkumar.prasad@wns.com)",
+      "started": "2026-11-25T08:30:42-08:00",
+      "account_name": "wns global services",
+      "t": "[21:52] Jerrod Romano: Okay. Sounds good. So, yeah, I mean a lot of those things that Cole mentioned here were tables. So even here in a regular table, so this is a scan document… Just we still even when there's a merge cell, there's blank values like things that would trip up almost every other OCR"
+     },
+     {
+      "id": "6309051361141432009",
+      "title": "Chat with Reducto (vivekkumar.prasad@wns.com)",
+      "started": "2026-11-25T08:30:42-08:00",
+      "account_name": "wns global services",
+      "t": "[24:19] Cole Malinauskas: Yeah. Jerrod, can I share my screen real quick? And I think Vivek, you asked specifically about glare shadows, image sharpness et cetera, from different types of scans. Yeah, that's exactly where we went Like that's exactly why folks would ultimately use Reducto because of "
+     },
+     {
+      "id": "8065365197724127990",
+      "title": "Reducto <> CivicIQ - Commercials Sync",
+      "started": "2026-11-25T07:01:34-08:00",
+      "account_name": "CivicIQ",
+      "t": "[00:00] Sajid Mehmood: Hey, Nick. How are you doing?\n[00:02] Nick Baker: I'm doing well. How are you doing? Sajid?\n[00:06] Sajid Mehmood: Good. Pretty good. In fact, I think I'm waiting for the weekend That's what I'm doing. I don't know.\n[00:15] Nick Baker: Yeah, we have Thanksgiving tomorrow. So b"
+     },
+     {
+      "id": "8278346574801462049",
+      "title": "Reducto Demo",
+      "started": "2026-11-25T05:59:58-08:00",
+      "account_name": "Pramata",
+      "t": "[00:00] Anuj Garlapati: What up? Hey, William… you?\n[00:08] Liam Moore: Are you at your apartment right now?\n[00:10] Anuj Garlapati: I, am, I'm going to be heading to the office right after Nice Right now?\n[00:16] Liam Moore: How's the office?\n[00:18] Anuj Garlapati: The office is, have you ever bee"
+     },
+     {
+      "id": "4199297291765123696",
+      "title": "Reducto <> JPMorgan Chase",
+      "started": "2026-11-24T13:01:10-08:00",
+      "account_name": "jpmorgan",
+      "t": "[00:00] Ryan Radford: What's up, Josh? What's up? How are you? Good, man? How are you Not?\n[00:05] Josh Nkoy: Too bad. Not too bad. Doing good. How about yourself?\n[00:11] Ryan Radford: I am good. Just getting this stuff ready. Nice. Okay. Here, I am Here. I am… Desanka, how we feeling? I heard you'"
+     },
+     {
+      "id": "4199297291765123696",
+      "title": "Reducto <> JPMorgan Chase",
+      "started": "2026-11-24T13:01:10-08:00",
+      "account_name": "jpmorgan",
+      "t": "[24:10] Bitun Banerjee: We're experts in this field. So we know, right? Yes, Absolutely. What we can do is if you can set me up with like a trial account with some trial usage, let me play with it. Yeah. And if I feel like it has Like I'll throw some test cases at it with public information, And the"
+     },
+     {
+      "id": "621934331861363004",
+      "title": "Reducto <> Datasite Weekly",
+      "started": "2026-11-24T13:00:11-08:00",
+      "account_name": "Datasite",
+      "t": "[00:00] Troy Wheeler: Hey, Aaron. Hey, Troy, How are you doing?\n[00:04] Erin Champion: I'm good. How are you?\n[00:06] Troy Wheeler: Doing good. How's the short week been?\n[00:10] Erin Champion: It's been good. It honestly feels it's like a little quieter than a normal week, but, you know, it still f"
+     },
+     {
+      "id": "621934331861363004",
+      "title": "Reducto <> Datasite Weekly",
+      "started": "2026-11-24T13:00:11-08:00",
+      "account_name": "Datasite",
+      "t": "[24:44] Jasper Wu: Hong Kong, Taiwan, and then Japan.\n[24:49] Troy Wheeler: Very nice. Well, enjoy it. And then Tom, Nick, we can keep the time on as well to talk through it. And then Jasper for the workflow trial would then just be working with Eric on that primarily. Yes. Okay. Perfect. Well, I wi"
+     },
+     {
+      "id": "4555468855361848650",
+      "title": "Bloomberg | Reducto - POC Sync",
+      "started": "2026-11-24T12:30:24-08:00",
+      "account_name": "Bloomberg",
+      "t": "[25:03] Jeff Liu: I think, yeah, okay.\n[25:06] Morris Milton: That's helpful because then I can just build into the proposal. Like what does the 80 20, you know, routing look like? And we could just use that as a default until we understand a little bit more about how you guys would route based on y"
+     },
+     {
+      "id": "4555468855361848650",
+      "title": "Bloomberg | Reducto - POC Sync",
+      "started": "2026-11-24T12:30:24-08:00",
+      "account_name": "Bloomberg",
+      "t": "[29:01] Morris Milton: But for R1 Mini, there might not even be overdue. So I just need to do those checks, But you'll see all that when I give you the proposal. Okay?\n[29:10] Jeff Liu: Yeah, I'll try to get a better page, count… Process all the docs but I don't actually know what those docs are.\n[2"
+     },
+     {
+      "id": "4793893588170317995",
+      "title": "Reducto | Moderna - Demo",
+      "started": "2026-11-24T08:00:27-08:00",
+      "account_name": "Moderna",
+      "t": "[00:00] Jason Steel: Hey, Patrick, How are you doing?\n[00:02] Patrick Nicholson: Good, good.\n[00:03] Jason Steel: I almost said happy Friday to you, but it's Tuesday, just maybe Thanksgiving around the corner is making me feel that way.\n[00:12] Patrick Nicholson: You're traveling soon, right?\n[00:14"
+     },
+     {
+      "id": "2722425022902058751",
+      "title": "CoverForce <> Reducto - Editing check in",
+      "started": "2026-11-23T06:57:35-08:00",
+      "account_name": "Coverforce",
+      "t": "[02:14] Govind: Hey, Govind. Hey, hi, Nicholas. How are you doing?\n[02:22] Nick Baker: Good. How are you two doing? Good. Nice. We have a holiday coming up on Thursday, so it's a big travel week for people in the US.\n[02:34] Govind: Yeah, it's Thanksgiving over there, right? Yeah.\n[02:40] Nick Baker"
+     },
+     {
+      "id": "7914389526868140575",
+      "title": "Reducto | Hebbia",
+      "started": "2026-11-20T12:30:53-08:00",
+      "account_name": "Hebbia",
+      "t": "[00:00] Artie: Hey, Artie. Hey, Sam. How's it going?\n[00:02] Sam Kenney: Good man. How are you doing?\n[00:04] Artie: Doing alright. It's getaway day. I'm off next week. So we'll get.\n[00:10] Sam Kenney: To that Nice man. Where are you going?\n[00:13] Artie: To see some family down in Florida.\n[00:16]"
+     }
+    ],
+    "truncated": false
+   }
+  },
+  {
+   "provider_tool": "mcp__b7521d0a-d4d3-4cc3-b64e-174cc53c119c__get_transcript",
+   "input": {
+    "call_id": "6309051361141432009",
+    "from_s": 960,
+    "to_s": 1100
+   },
+   "retrieved_at": "2026-12-03T15:59:33.062Z",
+   "result": "# Chat with Reducto (vivekkumar.prasad@wns.com)\nStarted: 2026-11-25T08:30:42-08:00\nGong: https://us02-20917.app.gong.io/call?id=6309051361141432009\n\n[13:50] Cole Malinauskas: Yep. Okay, cool. Just wanted to make sure. All right, let me share my screen. I'll give you a 30,000 foot overview quickly and then we can hop into the demo. And so I think Radia to your point in terms of looking for a solution That isn't just bespoke in a specific domain but can scale across a multitude of domains. So that's exactly what you'll see with our customer list today. We have large hedge funds like Citadel. We have digital native startups like Scale, Even the Harveys and the Lagoras of the world, which I'm sure you all have heard us Use us for their document ingestion as well Even like POS providers. And so I think, the ultimately like the big theme here is we process. I actually need to update this over 2,000,000,000 pages per month. The variety of those pages are all in different industries. And so we really look at our model as the model that is highly versatile no matter what industry that you are looking at today. I think like as you know, despite… years, of progress with OCR, document work is still broken. And so you'll see a lot of traditional models, break on tables layouts, everything like we discussed, The reason why we're chatting today is we are ultimately the model that we have, which is our one has been trained on billions of documents throughout the past Three years, ultimately from a variety of different industries, landscapes, domains, etc Again, making it the premium model for parsing extraction, ultimately, accuracy and latency as well. So you definitely came to the right place. We have a couple of examples for you all to see. It sounds like Vivek, you've already tested it out. So please tell us if we're beating a drum or climbing up a tree that you already climbed. But we'll show you a quick couple of examples of demos. And then what we'll also do is we have something called Parse Judge. I don't know if you looked at Parse Judge, but it's a benchmark with Should be a variety of providers that you're already using.\n[16:22] Cole Malinauskas: So you're going to get a really good understanding of those providers versus our model today. Perfect. Cool. Jerrod, I'll pass it over to you.\n[16:33] Jerrod Romano: All right. Exciting stuff here. So can you see my screen Travelers example here? Travelers task force. Yes. All righty. So I'll do the quick version since you probably already tested here. This is Studio. This is sort of our admin interface which is technically optional. You can do all of this through CLI, but it's where you'd set up your API keys and maybe do some testing some side by side before you get into the API calls… Before I get into it since you've already tested with us. Just wanted to talk a little bit about R1 Mini versus R1. R1's our flagship model. I think like from a price perspective, the closest analog would be Azure Document Intelligence plus layout. It's basically gives you OCR plus layout at one time per page. And in R1 Mini, it does give you the same thing. It's the same structure of the output. It's a smaller model. So there's a little bit of a trade off when it comes to accuracy and latency, Not as much as you'd expect… Some like Edge cases that doesn't do spreadsheets, But basically that's an OCR level cost like tax track level cost. But that still gives you layout. So like both of them sit at the top of the Pareto curve when it comes to cost latency, price trade off, which is why you're interested in talking to us. I think you have a little bit of the why behind there. If you're interested like Earlier versions of this did cascading similar to Azure Document Intelligence, where it does the OCR pass, then it does the table pass, then it does the layout and then corrections for left to right. These are all single pass models. So it takes the entire page, does the pass and then gives you the structured blocks back Structured blocks on the left here like figures title. And then because it has the full context of the page, it does that single pass versus the cascade, The tables, it handles all the tricky stuff like merge cells really well. It's interesting. You mentioned you want a horizontal solution."
+  }
+ ]
+}
