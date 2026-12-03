@@ -37,3 +37,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [November 18 progress check and Studio evidence limits](sources/email/2026-11-18-progress-check.md) — no new-batch processing/result confirmation; customer reply not found.
 
 - [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.
+
+- [December 3: October 30 kickoff recap and extraction destination](updates/2026-12-03-kickoff-recap.md) — API handoff, full Granola and Circleback transcripts, and downstream questions.

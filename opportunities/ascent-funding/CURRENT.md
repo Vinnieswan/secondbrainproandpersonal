@@ -72,3 +72,7 @@ Chris asked whether files had been accessed and progress made, cc Garrett. No re
 ## November 20, 2026 — Salesforce MEDPICC refresh verified
 
 Updated 1 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.
+
+## December 3, 2026 — October 30 kickoff evidence and downstream handoff
+
+Chris described Reducto’s extracted fields flowing into Ascent’s database and then into its underwriting calculations. Garrett described starting with the API and comparing transcript output against Ascent’s human-labeled data. Reducto’s API responses are JSON. The destination database/table, write path and where the underwriting logic would run remained open at the kickoff. Chris intended to review the transcript flow with Garrett after a walkthrough, and Garrett asked Pam to review the field list. SharePoint was used to hand off sample inputs. The December 3 check-in was listed in progress at verification, so its outcomes remain unverified. [Dated recap and source transcripts](updates/2026-12-03-kickoff-recap.md) · [November 19–24 Gmail follow-up](sources/email/2026-11-24-check-in-scheduling.md).
