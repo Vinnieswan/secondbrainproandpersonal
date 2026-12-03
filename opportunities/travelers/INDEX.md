@@ -9,7 +9,7 @@ Canonical private opportunity folder for The Travelers Companies, Inc. (traveler
 - [Draft: Sri Kundur r-1 re-engagement, Dec 3 (Gmail draft, not sent)](outputs/drafts/2026-12-03-sri-kundur-reengagement.md)
 - [Dossier refresh state](sources/dossier-refresh-state.json)
 - Evidence: [Sri Kundur r-1 email thread](sources/email/1a1d09c02e7ad477.md) · [Nooks dialer transcripts](sources/nooks/2026-12-03-dialer-transcripts.md) · [Nooks engagement (raw)](sources/nooks/2026-12-03-account-engagement-raw.json) · [Slack evidence (raw)](sources/slack/2026-12-03-travelers-slack-search-raw.json) · [Gong sweep](sources/gong/2026-12-03-gong-sweep.json) · [Web research](sources/web/2026-12-03-web-research.json) · [Clay search](sources/enrichment/2026-12-03-clay-search.json)
-- [Exec gifting list: 20 SVP/EVP/C-suite, Deepline-enriched, Dec 3](outputs/gifting/README.md) · [CSV](outputs/gifting/2026-12-03-travelers-exec-gifting-contacts.csv)
+- [Exec gifting list: 20 SVP/EVP/C-suite, Deepline-enriched, Dec 3](outputs/gifting/README.md) · [CSV](outputs/gifting/2026-12-03-travelers-exec-gifting-contacts.csv) · [Top 5 premium-gift ranking](outputs/gifting/2026-12-03-top5-premium-gift-ranking.md)
 - [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)
 - Prior prospecting: [Travelers Squadron saved-list result, Oct 28, 2026](../../shared/sales-prospecting/sources/nooks/2026-10-28-travelers-lead-list-result.json) and [shared prospecting context](../../shared/sales-prospecting/CURRENT.md)
 

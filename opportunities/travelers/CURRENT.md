@@ -6,6 +6,7 @@
 
 - **20 SVP / EVP / C-suite execs ranked for Atlas and Document Agents fit.** The top 5 are Mojgan Lefebvre (EVP, CTO and COO), Matt Gorman (SVP & Chief AI Officer), Nicholas Seminara (EVP, Chief Claim Officer), Erik Roen (SVP & CIO: Claim) and Kevin De Sa (SVP & CIO: Business Insurance).
 - **Deepline enrichment:** 18 verified emails, 1 unverified (Gorman, mjgorman@), 1 not found (Beth Maerz). All 20 have a valid mobile; 7 carry a DNC flag. Spend was about 25 Deepline credits. Nothing was written to Salesforce.
+- **Top 5 for $1K+ gifts:** Gorman, Sardinha, De Sa, Roen, Denice Paul ([ranking](outputs/gifting/2026-12-03-top5-premium-gift-ranking.md)). The Travelers Code limits gifts to "reasonable value" and bans gift cards, so check gift choice with Adel.
 - **Still open:** this answers Adel's Dec 1 ask (3–5 gifting contacts plus a Travelers tab), but the ABM workbook tab has **not** been written yet. Bruno Sardinha has malformed duplicate Salesforce records.
 
 ## December 3, 2026 | Sri Kundur re-engagement drafted
