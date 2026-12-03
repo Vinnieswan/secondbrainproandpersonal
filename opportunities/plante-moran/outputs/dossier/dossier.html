@@ -1,0 +1,1474 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Plante Moran — Reducto Project Kickoff Dossier</title>
+<style>
+:root {
+  --ink: #1a1a2e; --muted: #5b5b73; --line: #e6e6ef; --bg: #ffffff;
+  --accent: #4338ca; --accent-soft: #eef0ff; --th: #f6f7fb;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: #f1f2f7; color: var(--ink);
+  font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+.wrap {
+  max-width: 880px; margin: 32px auto; background: var(--bg);
+  padding: 56px 64px 40px; border-radius: 14px;
+  box-shadow: 0 1px 3px rgba(20,20,50,.08), 0 12px 32px rgba(20,20,50,.06);
+}
+h1 {
+  font-size: 30px; line-height: 1.2; margin: 0 0 4px;
+  letter-spacing: -.01em; font-weight: 700;
+}
+h1 + p em, h1 + p { color: var(--muted); font-size: 14px; margin-top: 0; }
+h2 {
+  font-size: 21px; margin: 38px 0 12px; padding-top: 18px;
+  border-top: 1px solid var(--line); font-weight: 700; letter-spacing: -.01em;
+}
+h3 { font-size: 17px; margin: 24px 0 8px; font-weight: 650; }
+h4 { font-size: 15px; margin: 18px 0 6px; font-weight: 650; color: var(--muted); }
+p { margin: 10px 0; }
+a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--accent-soft); }
+a:hover { border-bottom-color: var(--accent); }
+ul, ol { margin: 10px 0; padding-left: 24px; }
+li { margin: 4px 0; }
+code {
+  background: var(--accent-soft); color: var(--accent); padding: 1px 5px;
+  border-radius: 5px; font-size: 13px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+blockquote {
+  margin: 14px 0; padding: 8px 16px; border-left: 3px solid var(--accent);
+  background: var(--accent-soft); color: var(--ink); border-radius: 0 8px 8px 0;
+}
+hr { border: 0; border-top: 1px solid var(--line); margin: 28px 0; }
+.table-wrap { overflow-x: auto; margin: 14px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { background: var(--th); font-weight: 650; white-space: nowrap; }
+tbody tr:hover { background: #fafbff; }
+footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
+@media (max-width: 700px) { .wrap { margin: 0; border-radius: 0; padding: 28px 20px; } }
+@media print {
+  body { background: #fff; } .wrap { box-shadow: none; margin: 0; max-width: none; padding: 0; }
+  a { color: var(--ink); border: 0; }
+}
+</style></head>
+<body><div class="wrap">
+<h1>Plante Moran — Reducto Project Kickoff Dossier</h1>
+<p><em>Generated 2026-12-03 (ET) · plantemoran.com · Research method: <code>project-kickoff-research</code> initial mode (full rebuild of the <a href="../2026-11-23-deep-account-dossier.md" target="_blank" rel="noopener">Nov 23 deep dossier</a>, which is preserved). Deal-state sweep, then three parallel research passes: public web (about 120 tool calls, 151 open postings scanned, own PDFs parsed), stakeholder discovery (Deepline + Apollo + ZeroBounce + Nooks), and Reducto grounding (Customer Analysis Sheet, docs, internal Gong). Source coverage: Section 10.</em></p>
+<p><strong>Labels used throughout:</strong> <strong>Confirmed</strong> (a first-party or reputable source says it, cited) · <strong>Seller report</strong> (Reducto-internal characterization) · <strong>Inference</strong> (analyst conclusion) · <strong>Speculation</strong> (a plausible initiative with no direct evidence, offered because you asked for it) · <strong>INTERNAL</strong> (never share with the prospect).</p>
+<hr/>
+<h2>0. Deal State</h2>
+<ul>
+<li><strong>Opportunity:</strong> no Salesforce opportunity verified. The Salesforce connector (<code>reducto-atforce</code>) wasn't authorized in this session, so stage, amount, close date and MEDDPICC fields weren't checked. CRM link: Fred's Salesforce contact <code>003an00000yTEjOAAW</code>, visible through Nooks. Treat this as <strong>early discovery, unforecast</strong>.</li>
+<li><strong>Source:</strong> cold outbound. James Gashi booked the meeting on a 102-second call on Nov 12, pitching r-1 mini at "1/10th the cost."</li>
+</ul>
+<div class="table-wrap"><table><thead><tr>
+<th>Date (ET)</th>
+<th>What happened</th>
+<th>Source</th>
+</tr></thead><tbody>
+<tr>
+<td>Nov 12</td>
+<td>Booking call: Fred is satisfied with the current extraction tool and willing to talk about r-1 mini's lower cost</td>
+<td><a href="../../sources/nooks/2026-11-12-booking-call.md" target="_blank" rel="noopener">Nooks AI summary</a> (summary, not a transcript)</td>
+</tr>
+<tr>
+<td>Nov 12</td>
+<td>Invite titled "r-1 mini - Documents at 1/10th the cost," asking for 1–2 messy sample docs</td>
+<td><a href="https://www.google.com/calendar/event?eid=Nmtlczc2bmE2b3JoM20wOWNoc3BycjBvaHAgdmlubmllQHJlZHVjdG8uYWk" target="_blank" rel="noopener">Calendar</a>; <a href="../../sources/email/1a1d1951b0cff502.md" target="_blank" rel="noopener">intro email</a></td>
+</tr>
+<tr>
+<td>Nov 13</td>
+<td>SDR readout: the current solution is "flawless for complex documents" (James's words)</td>
+<td><a href="../../sources/email/1a1d6f6003185f1f.md" target="_blank" rel="noopener">Email</a></td>
+</tr>
+<tr>
+<td>Nov 23</td>
+<td>Seller email asking for samples. No reply</td>
+<td><a href="../../sources/email/1a20a2aa77be657e.md" target="_blank" rel="noopener">Email</a></td>
+</tr>
+<tr>
+<td>Nov 24 → Dec 1</td>
+<td>First reschedule</td>
+<td><a href="../../CURRENT.md" target="_blank" rel="noopener">CURRENT.md</a></td>
+</tr>
+<tr>
+<td>Dec 1</td>
+<td>Fred: "Sorry have an escalation going on." Moved to Dec 3</td>
+<td><a href="../../sources/email/1a23347d6889dded.md" target="_blank" rel="noopener">Email</a></td>
+</tr>
+<tr>
+<td>Dec 1</td>
+<td>Internal: Arth and Omar added with the touchless tax-prep doc agent as an optional demo</td>
+<td><a href="../../sources/slack/2026-12-01-internal-doc-agent-prep.md" target="_blank" rel="noopener">Slack excerpts</a></td>
+</tr>
+<tr>
+<td><strong>Dec 3, 3:45–4:15 p.m.</strong></td>
+<td>First discovery call: Fred, Vinnie, Arth, Omar</td>
+<td>Calendar. <strong>Outcome is not in this dossier</strong> (written as the call started); record post-call facts in CURRENT.md</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li><strong>Asked for by the prospect:</strong> nothing yet. <strong>Owed by us:</strong> a relevant demo and a credible cost view on one real workflow. No sample, NDA, security review or pricing has been requested.</li>
+<li><strong>Proof built:</strong> none on Plante Moran documents. Call prep: <a href="../2026-12-03-call-prep-fred.md" target="_blank" rel="noopener">Dec 3 run sheet</a> and <a href="../2026-11-24-meeting-brief.md" target="_blank" rel="noopener">meeting brief</a>.</li>
+<li><strong>Teammate collisions:</strong> none found in Gong, Granola or Slack. Nooks shows James Gashi's "Finance SDR '26" sequence touched Paul Blowers (paused) and Devon Babjac (finished Nov 6). Coordinate with James before contacting either again.</li>
+<li><strong>The deal in one line:</strong> a satisfied-incumbent, cost-led first call with the firm's data and AI leader. The prize is becoming the shared document layer under Fred's agent program, not winning one page-rate comparison.</li>
+</ul>
+<hr/>
+<h2>1. Executive Summary</h2>
+<ul>
+<li><strong>Who they are.</strong> Plante Moran is the <strong>#13 US accounting firm</strong> ($1.296B revenue, IPA 2026 list). It is a self-funded partnership with no private-equity evidence, about 4,500 professionals and more than 400 partners. FY24 fee mix: <strong>36% audit and assurance, 34% tax, 30% advisory</strong>. Its wealth affiliate, PMFA, manages <strong>$26.9B AUM</strong>. (<a href="https://www.goingconcern.com/ipas-top-500-is-out-and-everybodys-measuring/" target="_blank" rel="noopener">Going Concern, Aug 5, 2026</a>; <a href="https://go.plantemoran.com/rs/946-CTY-601/images/PM_AA_Transparency_Report.pdf" target="_blank" rel="noopener">transparency report p.11</a>)</li>
+<li><strong>The AI posture is aggressive and governed.</strong></li>
+<li>The CIO cites a <strong>$500M+ multi-year technology investment</strong> and top-10% Copilot usage.</li>
+<li>About <strong>1,000 staff proposed 2,000 AI agents</strong> in an "agent builder" campaign. Practice <strong>AI Ambassadors</strong> feed an <strong>AI Center of Excellence</strong>.</li>
+<li>Spend is governed through <strong>monthly limits and business cases</strong>.</li>
+<li>Fred's own profile describes running <strong>AI Readiness, an AI Control Tower, AI Ambassadors and a firm-wide AI Agent Store</strong>.</li>
+<li><strong>Wedge.</strong> Position Reducto as the <strong>governed document layer under the AI Agent Store and the Fabric lakehouse</strong>: one API, with citations, that every scaled agent and data product calls for documents. Open with Fred's existing workflow at a lower <strong>cost per accepted output</strong> (incumbent quality held). Expand into practice workflows where no incumbent exists.</li>
+<li><strong>Highest-value document workflows (inference, ranked):</strong></li>
+</ul>
+<ol>
+<li><strong>Employee benefit plan audits:</strong> 1,400+ plans a year, recordkeeper and trustee statements, SOC 1 reports, census data.</li>
+<li><strong>Complex tax packets the CCH Axcess 1040 agent won't cover:</strong> K-1 packages, trusts, composite 1099s.</li>
+<li><strong>Single audits:</strong> 600+ a year, $12B+ in federal expenditures audited.</li>
+<li><strong>Audit evidence and PBC intake</strong> generally.</li>
+</ol>
+<ul>
+<li><strong>Strongest analogues.</strong></li>
+<li>Sheet (shareable): <strong>Basis</strong>, which sells AI agents to accounting firms and CPAs on tax, bank and financial statements.</li>
+<li>Sheet (shareable): <strong>Thomson Reuters</strong>, whose end customers include the Big 4 and which uses Reducto for tax-prep normalization and audit workflows.</li>
+<li><strong>INTERNAL:</strong> <strong>Baker Tilly</strong>, a top-10 US firm, runs Classify → Split → Deep Extract with citations for audit intake in a hybrid VPC on its own Azure tenant feeding Databricks. It is the closest architectural twin to Plante Moran's Fabric/Azure stack. Don't name it externally without approval.</li>
+<li><strong>Value-prop anchor:</strong> <em>"Your Agent Store will only be as reliable and affordable as the documents going into it. Reducto gives every Plante Moran agent and data product one governed, cited document layer, priced per page so the CoE can forecast it."</em></li>
+</ul>
+<hr/>
+<h2>2. Business &amp; Revenue Lines</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>Line</th>
+<th>Size / evidence</th>
+<th>What they sell</th>
+<th>Document intensity</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>Audit, assurance &amp; accounting</strong></td>
+<td>~36% of FY24 fees (~$375M of $1.046B)</td>
+<td>Financial statement audits; <strong>employee benefit plan audits (1,400+ plans/yr; 450+ EBP professionals)</strong>; <strong>single audits (600+/yr, $12B+ federal spending)</strong>; SOC/IT assurance; outsourced accounting</td>
+<td>Very high: PBC packets, statements, confirmations, contracts, SOC 1s</td>
+</tr>
+<tr>
+<td><strong>Tax</strong></td>
+<td>~34% (~$356M)</td>
+<td>Individual/HNW/trust, business and partnership, credits (R&amp;D, energy, credit transferability), state and local, international, M&amp;A tax. Platform: <strong>CCH Axcess</strong>. A Mumbai team supports US compliance</td>
+<td>Very high: K-1s, 1099s, prior returns, organizers, credit studies</td>
+</tr>
+<tr>
+<td><strong>Advisory / consulting</strong></td>
+<td>~30% (~$315M)</td>
+<td>Management consulting, technology and <strong>AI consulting</strong> (agents, Copilot Studio, Fabric, Databricks, Snowflake, Informatica, UiPath), cyber, transaction advisory (serves PE firms), healthcare, public sector</td>
+<td>Medium to high: diligence data rooms, client records, reimbursement documents</td>
+</tr>
+<tr>
+<td><strong>Wealth (PMFA affiliate)</strong></td>
+<td><strong>$26.9B AUM</strong> (Jun 30, 2026); 250+ professionals; #2 on Accounting Today's AUM list</td>
+<td>Investment advisory, trust, family office, tax and estate</td>
+<td>Medium: custodian statements, trust instruments, transfer forms</td>
+</tr>
+<tr>
+<td><strong>Other affiliates</strong></td>
+<td>8 affiliated entities under P&amp;M Holding Group, LLP (Realpoint, P&amp;M Corporate Finance, Trust, benefits and insurance)</td>
+<td>Real estate project management, investment banking, benefits</td>
+<td>Varies</td>
+</tr>
+</tbody></table></div>
+<p>Sources: transparency report (<a href="https://go.plantemoran.com/rs/946-CTY-601/images/PM_AA_Transparency_Report.pdf" target="_blank" rel="noopener">p.5, 7, 11</a>, Aug 2024); <a href="https://plantemoran.com/services/audit/employee-benefit-plan-audit" target="_blank" rel="noopener">EBP audit</a>; <a href="https://plantemoran.com/services/audit/single-audit" target="_blank" rel="noopener">single audit</a>; <a href="https://www.plantemoran.com/explore-our-thinking/areas-of-focus/wealth-management-about-us" target="_blank" rel="noopener">PMFA</a>; <a href="https://www.plantemoran.com/services/consulting/technology-consulting/strategic-alliances" target="_blank" rel="noopener">alliances</a>; <a href="https://www.cpapracticeadvisor.com/2026/05/07/plante-moran-expands-south-of-the-border/182971/" target="_blank" rel="noopener">JA Del Río</a>.</p>
+<p><strong>Scale and model.</strong> Revenue grew from $1.046B (FY24) to about $1.30B (2026 list), roughly +24% over two cycles, partly through acquisitions: Tonneson + Co in July 2025 and JA Del Río in July 2026 (500+ people in Latin America). The firm is a PLLC funded by its equity owners (<a href="https://go.plantemoran.com/rs/946-CTY-601/images/PM_AA_Transparency_Report.pdf" target="_blank" rel="noopener">transparency report p.7</a>). <em>Inference:</em> it buys on partner economics and multi-year value, not quarterly earnings. Margins come from leverage (more output per professional) and realization. Saved hours matter only if they become capacity or fixed-fee margin.</p>
+<p><strong>Contracting caution:</strong> the services are delivered by legally separate entities. Confirm which entity contracts and which practices may use the service.</p>
+<hr/>
+<h2>3. What's New — Last ~3 Months (since 2026-09-04)</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>Date</th>
+<th>Item</th>
+<th>Why it matters</th>
+<th>Status</th>
+</tr></thead><tbody>
+<tr>
+<td>Sep 1</td>
+<td>Firm page "Inside our approach to scaling AI responsibly," linking to the CIO's InformationWeek interview (monthly AI limits, business cases through SDLC, opt-in vendor terms)</td>
+<td>Cost governance is a buying criterion; Reducto's per-page pricing is easy to forecast</td>
+<td>Confirmed (<a href="https://www.plantemoran.com/get-to-know/news/2026/09/inside-our-approach-to-scaling-ai-responsibly" target="_blank" rel="noopener">firm</a>, <a href="https://www.informationweek.com/machine-learning-ai/clawing-out-of-the-ai-budgeting-bog" target="_blank" rel="noopener">interview</a>)</td>
+</tr>
+<tr>
+<td>Oct 1</td>
+<td>Insight on PE and alternative ownership structures in professional services</td>
+<td>Ownership pressure across the industry; Plante Moran states no position</td>
+<td>Confirmed (<a href="https://www.plantemoran.com/explore-our-thinking/insight/2026/10/rethinking-ownership-structures-in-professional-services" target="_blank" rel="noopener">link</a>)</td>
+</tr>
+<tr>
+<td>Oct 2</td>
+<td>2026 year-end tax guide (40 pp.)</td>
+<td>Their own hard-to-parse PDF (Section 9 proof pages)</td>
+<td>Confirmed (<a href="https://plantemoran.com/explore-our-thinking/insight/2026/10/year-end-tax-guide" target="_blank" rel="noopener">link</a>)</td>
+</tr>
+<tr>
+<td>Oct 13</td>
+<td><strong>AICPA practice aid on AI for financial statement auditors</strong> (peer/regulator context)</td>
+<td>Audit AI needs evaluated accuracy and completeness, which points to citations</td>
+<td>Confirmed (<a href="https://www.journalofaccountancy.com/news/2026/oct/ai-and-the-audit-aicpa-publishes-practice-aid-to-assist-auditors.html" target="_blank" rel="noopener">JofA</a>)</td>
+</tr>
+<tr>
+<td><strong>Oct 23</strong></td>
+<td><strong>Wolters Kluwer adds agentic 1040 preparation to CCH Axcess</strong>: classifies, extracts and links source documents (peer/vendor context)</td>
+<td>Plante Moran runs CCH Axcess, so simple 1040 intake may go to the incumbent. Aim Reducto at K-1s, trusts, composites and non-CCH work</td>
+<td>Confirmed (<a href="https://www.cpapracticeadvisor.com/2026/10/23/cch-axcess-adds-agentic-ai-for-tax-preparation/192395/" target="_blank" rel="noopener">CPA Practice Advisor</a>); CCH use confirmed in tax postings</td>
+</tr>
+<tr>
+<td><strong>Oct 26</strong></td>
+<td><strong>Fred listed at CDAO Fall Boston</strong>: "The CDAO as Change Agent," on balancing control and enablement</td>
+<td>Fred's public framing: centralize vs. decentralize, adoption, shadow data. Attendance not confirmed</td>
+<td>Confirmed listing (<a href="https://cdao-fall.coriniumintelligence.com/hubfs/1124-26%20CDAO%20Fall%20Latest%20Agenda%20(51" target="_blank" rel="noopener">agenda PDF</a>.pdf?hsLang=en))</td>
+</tr>
+<tr>
+<td>Nov 30</td>
+<td>Insight "5 questions … to build AI momentum" (Moshier, Zellars, Cassidy): governance scaled to "reach, reliance and consequence"; small, fast pilots</td>
+<td>The consulting team's language. Mirror it: a small pilot, governance proportional to risk</td>
+<td>Confirmed (<a href="https://www.plantemoran.com/explore-our-thinking/insight/2026/11/5-questions-business-leaders-should-ask-to-build-ai-momentum" target="_blank" rel="noopener">link</a>)</td>
+</tr>
+<tr>
+<td><strong>Dec 2</strong></td>
+<td>Insight "What public sector leaders are asking about AI" (Macyda, <strong>Weinman</strong>, Cassidy): names "documents pile up" as a strain signal</td>
+<td>Two committee-adjacent authors writing about document backlogs, which is a client-delivery angle</td>
+<td>Confirmed (<a href="https://www.plantemoran.com/explore-our-thinking/insight/2026/12/what-public-sector-leaders-are-asking-about-ai" target="_blank" rel="noopener">link</a>)</td>
+</tr>
+<tr>
+<td>Ongoing (closes Dec 2026–Feb 2027)</td>
+<td>Hiring: <strong>AI Data Engineer</strong> (Fabric Medallion, "AI agentic workloads"), <strong>Full Stack Developer</strong> (agentic AI with human oversight, evaluation), <strong>Data Architect</strong>, <strong>Audit and Tax Technology PMs</strong> ("broader operating model transformation")</td>
+<td>The platform and product owners are being built now</td>
+<td>Confirmed (careers JR-03394, 03454, 03226, 03230, 03229)</td>
+</tr>
+</tbody></table></div>
+<p>Not found since Sep 4: acquisitions, AI product launches or AI leadership announcements. Newsroom paging was incomplete.</p>
+<hr/>
+<h2>4. Where to Anchor Reducto's Value Prop</h2>
+<p>Plante Moran has decided to run on agents. A thousand people proposed 2,000 of them, an AI CoE scales the winners, and Fred runs a firm-wide <strong>Agent Store</strong> plus an <strong>AI Control Tower</strong> for governance. Nearly every audit, tax and advisory agent starts by reading a client document. If each agent builder solves document ingestion separately, through Copilot connectors, the CCH platform or the current extraction vendor, the firm gets inconsistent accuracy, no audit trail back to the page, and unpredictable token spend. That is the "chaos" side of Fred's own control-vs-enablement framing.</p>
+<p>Reducto's wedge is to be <strong>the shared, governed document service under the Agent Store and the Fabric lakehouse</strong>: Parse into Bronze/Silver, Extract with citations for agents, Classify/Split for client packets, and per-page pricing the Control Tower can forecast. Enter through cost (Fred's stated reason for taking the meeting) on one existing workflow. Expand through a practice workflow that has no incumbent, probably EBP audit or K-1-heavy tax.</p>
+<blockquote><strong>Lead sentence:</strong> "You're scaling thousands of agents. Every one that touches a client document needs the same thing: accurate, cited, cost-predictable extraction. Let us be that one layer, and prove it first on the workflow you're already paying for."</blockquote>
+<hr/>
+<h2>5. Document Sources — Volume × Revenue-Impact (+ what's inside each)</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>Document source</th>
+<th>Where in workflow</th>
+<th>Est. volume</th>
+<th>Impact if misparsed</th>
+<th>Priority</th>
+<th>Evidence</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>EBP audit packets</strong></td>
+<td>Audit fieldwork: test contributions, distributions, investments</td>
+<td><strong>1,400+ plans/yr</strong> (confirmed). Pages per plan unknown; assume several hundred to 1,000+ (assumption)</td>
+<td>Wrong participant, fund or column → failed reconciliations, late 5500 filings, rework under deadline</td>
+<td><strong>High: volume and deadline</strong></td>
+<td><a href="https://plantemoran.com/services/audit/employee-benefit-plan-audit" target="_blank" rel="noopener">EBP page</a></td>
+</tr>
+<tr>
+<td><strong>Complex tax packets (K-1 packages, composite 1099s, trusts)</strong></td>
+<td>Tax prep input → CCH Axcess</td>
+<td>Tax is ~34% of fees; HNW/trust/partnership roles open; return counts not published</td>
+<td>Wrong box codes or entity → wrong return, amendments, client exposure</td>
+<td><strong>High: stakes and seasonality</strong></td>
+<td>Tax postings (CCH Axcess); <a href="https://www.cpapracticeadvisor.com/2026/10/23/cch-axcess-adds-agentic-ai-for-tax-preparation/192395/" target="_blank" rel="noopener">CCH agentic 1040</a></td>
+</tr>
+<tr>
+<td><strong>Single-audit packages (SEFA, grants)</strong></td>
+<td>Uniform Guidance compliance testing</td>
+<td><strong>600+ audits/yr; $12B+ federal spending</strong> (confirmed)</td>
+<td>Program attribution errors → findings on the wrong program, rework</td>
+<td><strong>High: regulated volume</strong></td>
+<td><a href="https://plantemoran.com/services/audit/single-audit" target="_blank" rel="noopener">Single audit page</a></td>
+</tr>
+<tr>
+<td><strong>Financial statement audit PBC</strong></td>
+<td>Audit planning and substantive testing</td>
+<td>~36% of fees; documents per engagement unknown</td>
+<td>Period/sign/footnote errors flow into workpapers</td>
+<td><strong>High: core business</strong></td>
+<td><a href="https://www.plantemoran.com/services/audit" target="_blank" rel="noopener">Audit page</a> ("AI-powered software identifies risks in data and documentation")</td>
+</tr>
+<tr>
+<td><strong>Transaction diligence data rooms</strong></td>
+<td>QoE, working capital, diligence reports</td>
+<td>Serves PE firms; volume unknown</td>
+<td>Mis-periodized EBITDA and pegs → advisory liability</td>
+<td>Med: high stakes, lower volume</td>
+<td>TAS pages; new TAS leader Jul 2026</td>
+</tr>
+<tr>
+<td><strong>Wealth onboarding (PMFA)</strong></td>
+<td>Account opening, transfers, planning</td>
+<td>$26.9B AUM; account counts unknown</td>
+<td>Holdings and basis errors → fiduciary risk</td>
+<td>Med</td>
+<td>PMFA page</td>
+</tr>
+<tr>
+<td><strong>Consulting client records (public sector, healthcare)</strong></td>
+<td>Client AI and RAG delivery</td>
+<td>Engagement-specific</td>
+<td>Wrong grounding → bad client-facing answers</td>
+<td>Med: delivery, not internal</td>
+<td>Dec 2 public-sector insight; AI consulting page</td>
+</tr>
+<tr>
+<td><strong>Firm knowledge content (Northstar, insights)</strong></td>
+<td>Public answer agent</td>
+<td>Mostly web content</td>
+<td>Low; the disclaimer already hedges answers</td>
+<td>Low</td>
+<td><a href="https://plantemoran.com/disclaimer" target="_blank" rel="noopener">Disclaimer</a></td>
+</tr>
+</tbody></table></div>
+<h3>Inside each input — document anatomy</h3>
+<p><strong>EBP audit packet</strong> (packet contents <code>[industry-standard]</code>). Target output: tested balances and samples tied to source pages.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Component</th>
+<th>Structure</th>
+<th>Parsing challenge</th>
+<th>Reducto capability</th>
+</tr></thead><tbody>
+<tr>
+<td>Recordkeeper/trustee statements</td>
+<td>Table-heavy, multi-page</td>
+<td>Per-fund columns, page-spanning tables, subtotals</td>
+<td>Parse (r-1) tables; Extract with citations</td>
+</tr>
+<tr>
+<td>SOC 1 report</td>
+<td>Free-text plus tables</td>
+<td>Long; controls tables; carve-outs</td>
+<td>Parse + chunking; Extract of control exceptions</td>
+</tr>
+<tr>
+<td>Plan document and amendments</td>
+<td>Free-text narrative</td>
+<td>Effective dates, eligibility and match formulas buried in prose</td>
+<td>Extract with schema; citations</td>
+</tr>
+<tr>
+<td>Payroll registers, census</td>
+<td>Table-heavy, often spreadsheet</td>
+<td>Large grids; native XLSX</td>
+<td>Parse spreadsheet clustering (<strong>not r-1 mini</strong>)</td>
+</tr>
+<tr>
+<td>Distribution/loan reports</td>
+<td>Semi-structured</td>
+<td>Mixed layouts per recordkeeper</td>
+<td>Classify → Extract</td>
+</tr>
+<tr>
+<td>Prior Form 5500 / Schedule H</td>
+<td>Fixed form</td>
+<td>Line mapping; prior vs. current year</td>
+<td>Extract; cross-year comparison (agent)</td>
+</tr>
+</tbody></table></div>
+<p><strong>Complex tax packet</strong> <code>[industry-standard]</code>. Target output: CCH Axcess input lines plus a prior-year variance list.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Component</th>
+<th>Structure</th>
+<th>Parsing challenge</th>
+<th>Reducto capability</th>
+</tr></thead><tbody>
+<tr>
+<td>K-1 (1065/1120S/1041) plus supplemental statements</td>
+<td>Fixed form plus free-text/table footnotes</td>
+<td>Box codes continuing onto statements; multi-entity packages</td>
+<td>Split by entity → Extract with citations</td>
+</tr>
+<tr>
+<td>Composite brokerage 1099 (30–100+ pp.)</td>
+<td>Table-heavy</td>
+<td>Sub-sections (DIV/INT/B), wash-sale columns</td>
+<td>Split + Parse tables + Extract</td>
+</tr>
+<tr>
+<td>Prior-year return</td>
+<td>Fixed form, often a scanned PDF</td>
+<td>Comparison baseline</td>
+<td>Parse/Extract; tax-prep agent comparison</td>
+</tr>
+<tr>
+<td>Client organizer, 1098s, property tax</td>
+<td>Semi-structured, scanned, handwritten notes</td>
+<td>Mixed quality</td>
+<td>Classify; r-1 handwriting</td>
+</tr>
+<tr>
+<td>Trust accountings</td>
+<td>Table-heavy</td>
+<td>Principal vs. income columns</td>
+<td>Parse tables; Extract</td>
+</tr>
+</tbody></table></div>
+<p><strong>Single-audit package</strong> <code>[industry-standard]</code>. Target output: a SEFA-to-ledger tie-out and a program test list.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Component</th>
+<th>Structure</th>
+<th>Parsing challenge</th>
+<th>Reducto capability</th>
+</tr></thead><tbody>
+<tr>
+<td>SEFA</td>
+<td>Table-heavy, page-spanning</td>
+<td>Assistance Listing numbers, pass-through IDs, subtotals</td>
+<td>Parse tables; Extract with citations</td>
+</tr>
+<tr>
+<td>Grant agreements</td>
+<td>Free-text</td>
+<td>Terms, allowable costs, periods</td>
+<td>Extract</td>
+</tr>
+<tr>
+<td>Drawdown/expenditure reports</td>
+<td>Semi-structured</td>
+<td>Agency-specific layouts</td>
+<td>Classify → Extract</td>
+</tr>
+<tr>
+<td>ACFR excerpts</td>
+<td>Table-heavy, long</td>
+<td>Fund columns, footnotes</td>
+<td>Parse (r-1)</td>
+</tr>
+</tbody></table></div>
+<hr/>
+<h2>6. Document-Interacting Agents They're Likely Building</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>Agent</th>
+<th>Document dependency</th>
+<th>Evidence it's real or likely</th>
+<th>Reducto capability that de-risks it</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>AI Agent Store (custom Plante Moran agents)</strong></td>
+<td>Any agent that reads client or firm documents</td>
+<td><strong>Confirmed:</strong> Fred's profile ("firm-wide AI Agent Store including both off-the-shelf … and custom developed Plante Moran AI Agents"); 2,000 agent proposals (<a href="https://www.accountingtoday.com/opinion/from-ai-excitement-to-ai-value-why-the-biggest-unlock-is-human-change-not-large-budgets" target="_blank" rel="noopener">op-ed</a>)</td>
+<td>A shared Parse/Extract service; the <a href="https://docs.reducto.ai/mcp-server" target="_blank" rel="noopener">MCP server</a> so Copilot or custom agents call one tool</td>
+</tr>
+<tr>
+<td><strong>Discovery Agent</strong> (requirements and documents for the consulting product team)</td>
+<td>Meeting notes, requirements documents</td>
+<td><strong>Confirmed name</strong> (JR-03506)</td>
+<td>Parse + chunking for RAG</td>
+</tr>
+<tr>
+<td><strong>Northstar</strong> (public answer agent)</td>
+<td>Web/insight content</td>
+<td><strong>Confirmed</strong></td>
+<td>Low fit; mostly web content</td>
+</tr>
+<tr>
+<td><strong>Audit evidence / PBC agent</strong> (classify, split, completeness check, extract, tie-out)</td>
+<td>PBC packets, statements, contracts</td>
+<td>Inference: audit page claims AI on "documentation"; Audit Tech PM role; peers EY, Deloitte and KPMG launching evidence agents</td>
+<td>Classify, Split, Extract with citations, Deep Extract</td>
+</tr>
+<tr>
+<td><strong>Tax intake + prior-year comparison agent</strong></td>
+<td>K-1s, 1099s, prior returns</td>
+<td>Inference: tax ops roadmap ("automate, streamline, standardize"); new Director of Tax Ops &amp; Innovation (Jul 2026). <strong>Competing pressure: CCH's agentic 1040</strong></td>
+<td>Split/Extract; the touchless tax-prep agent (Atlas/Workflows) for reconciliation</td>
+</tr>
+<tr>
+<td><strong>EBP reconciliation agent</strong></td>
+<td>Recordkeeper statements vs. census/payroll</td>
+<td>Speculation: high volume, repetitive, deadline-bound</td>
+<td>Extract with citations, spreadsheet parse, cross-document checks</td>
+</tr>
+<tr>
+<td><strong>Diligence first-look agent</strong></td>
+<td>Data-room documents</td>
+<td>Speculation: TAS growth with PE clients; Reducto's internal "first-look memo agent" demos exist</td>
+<td>Parse, Split, Extract; chart agent</td>
+</tr>
+<tr>
+<td><strong>Client public-sector records agents</strong> (consulting delivery)</td>
+<td>Case files, permits, policies</td>
+<td>Inference from the Dec 2 insight and agent-blueprint role (JR-02182)</td>
+<td>Reducto as an embedded component in client builds</td>
+</tr>
+</tbody></table></div>
+<hr/>
+<h2>7. Document-Processing Workflows (Business-Case Spine)</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>Workflow</th>
+<th>Document inputs</th>
+<th>Current approach (best inference)</th>
+<th>What breaks if misprocessed</th>
+<th>Reducto fit + analogue</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>Fred's existing extraction workflow</strong></td>
+<td><strong>Unknown</strong></td>
+<td>An unnamed incumbent, "flawless for complex documents" (seller report)</td>
+<td>—</td>
+<td>Hold quality, lower the cost per accepted output (r-1 mini → r-1 fallback; batch −20%)</td>
+</tr>
+<tr>
+<td>EBP audit testing</td>
+<td>See Section 5</td>
+<td>Manual tie-out plus audit software; possibly DataSnipper-type tools (not confirmed)</td>
+<td>Reconciliation failures, late filings</td>
+<td>Extract with citations, spreadsheet parse · analogue <strong>Basis</strong> (statements to accountants); <strong>INTERNAL:</strong> Baker Tilly audit intake</td>
+</tr>
+<tr>
+<td>Tax intake (complex)</td>
+<td>K-1/1099/trust packets</td>
+<td>CCH Axcess Scan plus manual keying; Mumbai offshore compliance (confirmed team)</td>
+<td>Wrong returns, amendments</td>
+<td>Split + Extract; tax-prep agent · analogue <strong>Thomson Reuters</strong> (tax-prep normalization); <strong>INTERNAL:</strong> Goldburd and K1x demand</td>
+</tr>
+<tr>
+<td>Single audit</td>
+<td>SEFA, grants</td>
+<td>"Proprietary compliance audit programs and tools" (confirmed)</td>
+<td>Findings on the wrong program</td>
+<td>Parse tables + Extract</td>
+</tr>
+<tr>
+<td>Financial statement audit PBC</td>
+<td>Statements, contracts, confirmations</td>
+<td>AI-enabled audit software (vendor unknown); CoCounsel for research</td>
+<td>Workpaper errors</td>
+<td>Classify/Split/Extract · <strong>INTERNAL:</strong> Baker Tilly, Frazier &amp; Deeter interest</td>
+</tr>
+<tr>
+<td>Diligence (TAS)</td>
+<td>Data rooms</td>
+<td>Analyst-heavy, Excel</td>
+<td>Valuation errors</td>
+<td>Parse + Extract; analogues Metal, Cabernet (sheet, weaker)</td>
+</tr>
+<tr>
+<td>Wealth onboarding</td>
+<td>Custodian statements, trusts</td>
+<td>Unknown</td>
+<td>Fiduciary errors</td>
+<td>Extract; analogue Brightwave (weak)</td>
+</tr>
+<tr>
+<td>Consulting client AI builds</td>
+<td>Client records</td>
+<td>Copilot Studio / Power Platform blueprints</td>
+<td>Bad answers to clients</td>
+<td>Embedded API; analogue Stack AI (sheet, weak)</td>
+</tr>
+</tbody></table></div>
+<hr/>
+<h2>8. Buying Committee &amp; Workflow Owners</h2>
+<p>Titles were verified on Dec 3 through Deepline and Apollo unless noted. Committee roles and workflow ownership are <strong>inferences</strong>; reporting lines are <strong>unverified</strong> unless stated. Work emails were validated with ZeroBounce. No mobile numbers were revealed.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Person</th>
+<th>Title</th>
+<th>Committee role</th>
+<th>Owns (workflow / use case)</th>
+<th>Why now / hook</th>
+<th>Contact</th>
+<th>In Salesforce? (owner)</th>
+<th>Source</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>Frederique (Fred) De Letter</strong></td>
+<td>Head of Data, Analytics &amp; AI (since Jun 2025); self-described as "Reporting into CxO"</td>
+<td>Technical champion / sponsor</td>
+<td>AI Agent Store, AI Control Tower, AI Readiness, AI Ambassadors, data strategy; the incumbent extraction workflow</td>
+<td>Live first call Dec 3; CDAO Fall speaker on "control vs. enablement"</td>
+<td>fred.deletter@plantemoran.com (Salesforce; ZB valid)</td>
+<td>Yes, <code>003an00000yTEjOAAW</code> (James Gashi activity)</td>
+<td><a href="https://www.linkedin.com/in/freddeletter/" target="_blank" rel="noopener">LinkedIn</a> via Deepline; <a href="https://cdao-fall.coriniumintelligence.com/hubfs/1124-26%20CDAO%20Fall%20Latest%20Agenda%20(51" target="_blank" rel="noopener">CDAO agenda</a>.pdf?hsLang=en)</td>
+</tr>
+<tr>
+<td><strong>Paul Blowers</strong></td>
+<td>Partner, CIO (since 2014)</td>
+<td>Economic buyer</td>
+<td>Technology spend, AI cost governance, vendor approval</td>
+<td>$500M+ tech plan; monthly AI limits</td>
+<td>paul.blowers@plantemoran.com (Apollo verified; ZB valid)</td>
+<td>Yes, <code>003an00000yU51JAAS</code> (Finance SDR '26 sequence paused, James)</td>
+<td><a href="https://plantemoran.com/explore-our-thinking/insight/2026/06/from-ai-excitement-to-ai-value" target="_blank" rel="noopener">Article</a></td>
+</tr>
+<tr>
+<td><strong>Ben Abler</strong> (new)</td>
+<td>Exec. Director, AI Digital Solutions Engineering &amp; Enablement (since Nov 2025); profile says the role reports to the CIO with a team of about 90</td>
+<td>Technical champion / platform budget influencer</td>
+<td>App development, AI solutions, platform engineering, Copilot/Power Platform</td>
+<td>New leader (ex-AWS regional CTO); the builders likely sit here</td>
+<td>ben.abler@plantemoran.com (Apollo verified; ZB valid)</td>
+<td>Yes, <code>003fn00000G0OB9AAN</code> (no sequence)</td>
+<td><a href="https://www.linkedin.com/in/benabler" target="_blank" rel="noopener">LinkedIn</a> via Deepline</td>
+</tr>
+<tr>
+<td><strong>Jeff Degroot</strong> (new)</td>
+<td>Director of Audit and Tax Technology (since Jul 2021)</td>
+<td>Operational owner (tech)</td>
+<td>Audit and tax technology portfolio; likely home of the open audit and tax PM roles (inference)</td>
+<td>Audit and tax PM postings live (close Jan–Feb 2027)</td>
+<td>jeff.degroot@plantemoran.com (Apollo verified; ZB valid)</td>
+<td>No</td>
+<td><a href="https://www.linkedin.com/in/jeff-degroot-a82a715" target="_blank" rel="noopener">LinkedIn</a> via Deepline/Apollo</td>
+</tr>
+<tr>
+<td><strong>Gerry Stein</strong></td>
+<td>Partner, Tax Technology &amp; Innovation Practice Leader (Apollo: "Tax Partner")</td>
+<td>Economic buyer (tax tech)</td>
+<td>Tax intake → workpapers</td>
+<td>CCH agentic 1040 launch reshapes the roadmap</td>
+<td>gerry.stein@plantemoran.com (Apollo verified; ZB valid)</td>
+<td>No</td>
+<td><a href="https://www.plantemoran.com/get-to-know/people/gerry-stein" target="_blank" rel="noopener">Firm bio</a></td>
+</tr>
+<tr>
+<td><strong>Michael Mosley</strong> (new)</td>
+<td>Director, Tax Operations &amp; Innovation (since Jul 2026)</td>
+<td>Operational owner</td>
+<td>Tax prep operations, prior-year comparison, reconciliation</td>
+<td>New in role; natural owner of the tax-prep agent</td>
+<td>michael.mosley@plantemoran.com (Apollo verified; ZB valid)</td>
+<td>No</td>
+<td><a href="https://www.linkedin.com/in/michael-mosley" target="_blank" rel="noopener">LinkedIn</a> via Deepline/Apollo</td>
+</tr>
+<tr>
+<td><strong>Lindy Beldyga</strong> (new)</td>
+<td>Partner; leads the employee benefit plan audit practice</td>
+<td>Operational owner (Atlas track)</td>
+<td>EBP audits (1,400+ plans/yr)</td>
+<td>Highest-volume audit workflow</td>
+<td>Not enriched</td>
+<td>No</td>
+<td><a href="https://www.plantemoran.com/get-to-know/people/lindy-beldyga" target="_blank" rel="noopener">Firm bio</a></td>
+</tr>
+<tr>
+<td><strong>Kurt Vanderwal</strong> (new)</td>
+<td>CISO (since 2019)</td>
+<td>Security approver (gate)</td>
+<td>Vendor security review, data handling</td>
+<td>Required before any client data is processed</td>
+<td>Not found (Apollo, Deepline)</td>
+<td>No</td>
+<td><a href="https://www.linkedin.com/in/kurtisvanderwalplantemoran" target="_blank" rel="noopener">LinkedIn</a> via Deepline</td>
+</tr>
+</tbody></table></div>
+<p><strong>Wider bench</strong> (verified titles; not committee members yet; in <a href="../../sources/contacts/2026-12-03/contacts_normalized.csv" target="_blank" rel="noopener">contacts CSV</a>):</p>
+<ul>
+<li>Audrey Kanczuzewski (AI Engineering Team Lead; RAG; in Salesforce)</li>
+<li>Devon Babjac (AI Solution Architect; James's sequence finished Nov 6)</li>
+<li>Cole Weinman (Analytics CoE lead)</li>
+<li>Chris Moshier (Principal, Data &amp; AI)</li>
+<li>Chris Woodard (Sr. Mgr, Tax Technology)</li>
+<li>Leanne Hile (Director, Tax Quality &amp; Ops)</li>
+<li>Bryan Welsh (Director of Assurance)</li>
+<li>Curtis Ruppal (Group Managing Partner, Tax)</li>
+<li>Dennis Graham, Mark Richards, Kyle Macyda, Jason Drake</li>
+<li>Jessica Wood (Technology PMO, IT Finance &amp; Procurement)</li>
+<li>Chris Nelson (Chief Legal &amp; Risk Officer)</li>
+<li>Carole McNees (professional standards)</li>
+</ul>
+<p>Unresolved: Mike Reterstorf also carries a CISO title; Alan Burman's title conflicts between providers.</p>
+<p><strong>Coverage note:</strong></p>
+<ul>
+<li>Every committee workflow has a named owner except the <strong>audit/tax PM roles</strong> (open) and the <strong>privacy officer</strong> (none found; Chris Nelson is the closest).</li>
+<li>No directors under Fred were verified. The AI engineers may sit in Ben Abler's CIO organization (inference).</li>
+<li><strong>Enrichment:</strong> Deepline was used for titles, work history and search (~1.1 credits). Apollo was used for search and email enrichment of 9 people. ZeroBounce validated 8 emails. Nooks was read-only. Clay was available but not needed. Salesforce was not connected.</li>
+</ul>
+<h3>Individual contact KPIs</h3>
+<p>All rows are <strong>inferred likely KPIs</strong> unless marked. None is a confirmed personal metric. Baselines and targets are unknown. Company linkage cites dated statements; personal ownership is inferred.</p>
+<p><strong>Fred De Letter — Head of Data, Analytics &amp; AI.</strong> Assumed remit: firm data/AI strategy, Agent Store, Control Tower, CoE delivery. API fit: high. Atlas fit: medium (as a sponsor for practice agents).</p>
+<div class="table-wrap"><table><thead><tr>
+<th>KPI and desired direction</th>
+<th>Confirmed or inferred; rationale</th>
+<th>How to improve it</th>
+<th>Company linkage</th>
+<th>Reducto contribution, assumptions and limits</th>
+<th>Validation question</th>
+</tr></thead><tbody>
+<tr>
+<td>Agents promoted from the Agent Store into production, count ↑</td>
+<td>Inferred, high: the profile names the Agent Store and "scaling business impact"</td>
+<td>A reusable document tool every agent can call</td>
+<td>2,000 agent proposals → CoE (<a href="https://www.accountingtoday.com/opinion/from-ai-excitement-to-ai-value-why-the-biggest-unlock-is-human-change-not-large-budgets" target="_blank" rel="noopener">op-ed</a>)</td>
+<td>Direct for document-reading agents: one MCP/API tool instead of per-agent parsing. No effect on agents that don't read documents</td>
+<td>"How many Agent Store agents need to read client documents, and how do they do it today?"</td>
+</tr>
+<tr>
+<td>AI cost per accepted output (or per agent run) ↓</td>
+<td>Inferred, high: the CIO's monthly limits and business cases</td>
+<td>Tier models (r-1 mini → r-1 fallback), batch queue, fewer LLM tokens spent on raw PDFs</td>
+<td><a href="https://www.informationweek.com/machine-learning-ai/clawing-out-of-the-ai-budgeting-bog" target="_blank" rel="noopener">InformationWeek</a>, Aug 2026</td>
+<td>Direct on the extraction line item; indirect on downstream tokens (cleaner, smaller inputs). Must be measured</td>
+<td>"What does the Control Tower track per agent: tokens, dollars, outcomes?"</td>
+</tr>
+<tr>
+<td>Measured business impact per use case (hours or $ realized) ↑</td>
+<td>Inferred, high: the profile says "efficiency, productivity and/or firm growth gains"</td>
+<td>A small pilot with a baseline, then scale</td>
+<td>CIO article on "AI value" (Jun 30, 2026)</td>
+<td>Indirect: enables document use cases to clear the business case</td>
+<td>"What evidence does a use case need to graduate from pilot?"</td>
+</tr>
+<tr>
+<td>AI adoption / active users of firm AI tools ↑</td>
+<td>Inferred, medium: AI Readiness and Ambassadors programs</td>
+<td>Better-grounded answers raise trust</td>
+<td>Top-10% Copilot usage claim</td>
+<td>Indirect: citations raise trust in agent outputs. Adoption is mostly a people issue</td>
+<td>"Where does adoption stall: trust in outputs, or skills?"</td>
+</tr>
+<tr>
+<td>Governed data products available for AI (Fabric gold tables) ↑</td>
+<td>Inferred, medium: "data strategy … as IP"</td>
+<td>Turn document-locked data into governed tables</td>
+<td>AI Data Engineer JR-03394 (Medallion, "trusted data products for AI")</td>
+<td>Direct: Parse/Extract output lands in Bronze/Silver with provenance</td>
+<td>"Which document-derived datasets would you want in the lakehouse first?"</td>
+</tr>
+<tr>
+<td>Shadow AI and duplicate tools ↓</td>
+<td>Inferred, medium: the CDAO session on "shadow data capabilities"</td>
+<td>Consolidate onto sanctioned shared services</td>
+<td>JR-02734: "retire redundant or legacy solutions"</td>
+<td>Direct if Reducto replaces several ad hoc parsers; a consolidation pitch</td>
+<td>"How many different OCR/extraction paths exist across the practices today?"</td>
+</tr>
+</tbody></table></div>
+<p><strong>Paul Blowers — CIO.</strong> Assumed remit: technology investment, IT operations, vendor governance. API fit: high (as approver). Atlas fit: low.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>KPI and desired direction</th>
+<th>Confirmed or inferred; rationale</th>
+<th>How to improve it</th>
+<th>Company linkage</th>
+<th>Reducto contribution, assumptions and limits</th>
+<th>Validation question</th>
+</tr></thead><tbody>
+<tr>
+<td>AI spend vs. monthly budget, variance ↓</td>
+<td>Inferred, high: Blowers publicly described monthly limits</td>
+<td>Predictable unit pricing; usage caps</td>
+<td>InformationWeek (Aug 2026)</td>
+<td>Direct: per-page pricing and batch discounts are forecastable</td>
+<td>"How are AI vendor costs allocated to practices?"</td>
+</tr>
+<tr>
+<td>Realized value from the $500M+ technology program ↑</td>
+<td>Inferred, high</td>
+<td>Fund use cases with measured ROI</td>
+<td>Jun 30, 2026 article</td>
+<td>Indirect</td>
+<td>"Which programs must show value in FY27?"</td>
+</tr>
+<tr>
+<td>Vendor/tool count (consolidation) ↓</td>
+<td>Inferred, medium</td>
+<td>Shared platforms</td>
+<td>JR-02734</td>
+<td>Direct if Reducto consolidates extraction tools</td>
+<td>"Is extraction one vendor today or many?"</td>
+</tr>
+<tr>
+<td>Security incidents and data-handling exceptions ↓</td>
+<td>Inferred, medium</td>
+<td>Approved, ZDR, in-tenant processing</td>
+<td>Northstar disclaimer; client confidentiality</td>
+<td>Direct: SOC 2 Type II, HIPAA/BAA, ZDR, VPC/on-prem (<a href="https://trust.reducto.ai" target="_blank" rel="noopener">trust</a>). <strong>ISO 27001 not shown</strong></td>
+<td>"What's required: ISO 27001, VPC, §7216 consent?"</td>
+</tr>
+<tr>
+<td>Time from approved use case to production ↓</td>
+<td>Inferred, medium</td>
+<td>Reusable components</td>
+<td>SDLC business-casing process</td>
+<td>Indirect: fewer custom parsers to build</td>
+<td>"Where do approved use cases stall?"</td>
+</tr>
+</tbody></table></div>
+<p><strong>Ben Abler — Exec. Director, AI Digital Solutions Engineering &amp; Enablement.</strong> Assumed remit: the engineering teams that build firm AI solutions. API fit: high. Atlas fit: medium.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>KPI and desired direction</th>
+<th>Confirmed or inferred; rationale</th>
+<th>How to improve it</th>
+<th>Company linkage</th>
+<th>Reducto contribution, assumptions and limits</th>
+<th>Validation question</th>
+</tr></thead><tbody>
+<tr>
+<td>Engineering time per AI solution ↓</td>
+<td>Inferred, high</td>
+<td>Reuse platform components</td>
+<td>Agentic Full Stack Dev role (JR-03454)</td>
+<td>Direct: SDKs, MCP, pipelines remove the custom parsing build</td>
+<td>"How much of each build is document handling?"</td>
+</tr>
+<tr>
+<td>Agent output accuracy on evaluation sets ↑</td>
+<td>Inferred, high: the postings stress "evaluation frameworks"</td>
+<td>Better inputs; grounded citations</td>
+<td>JR-03454 (human oversight, auditability)</td>
+<td>Direct for document-grounded tasks; must be shown on their evaluation set</td>
+<td>"Do you have evaluation sets for document-reading agents?"</td>
+</tr>
+<tr>
+<td>Production incidents / fallback rate ↓</td>
+<td>Inferred, medium: "fallback mechanisms" in the postings</td>
+<td>Confidence scores, routing</td>
+<td>JR-03454</td>
+<td>Direct: citation confidence → route to review</td>
+<td>"What triggers human fallback today?"</td>
+</tr>
+<tr>
+<td>Platform reuse (solutions on shared services) ↑</td>
+<td>Inferred, medium</td>
+<td>Publish document tools to the Agent Store</td>
+<td>Agent Store</td>
+<td>Direct</td>
+<td>"Is there an internal tool catalog agents can call?"</td>
+</tr>
+<tr>
+<td>Run cost per solution ↓</td>
+<td>Inferred, medium</td>
+<td>Cheaper models for easy pages</td>
+<td>Cost governance</td>
+<td>Direct on extraction cost</td>
+<td>"Who owns the run-cost budget, you or the practice?"</td>
+</tr>
+</tbody></table></div>
+<p><strong>Jeff Degroot — Director of Audit and Tax Technology.</strong> Assumed remit: the audit/tax tool portfolio and product roadmap. API fit: high. Atlas fit: high.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>KPI and desired direction</th>
+<th>Confirmed or inferred; rationale</th>
+<th>How to improve it</th>
+<th>Company linkage</th>
+<th>Reducto contribution, assumptions and limits</th>
+<th>Validation question</th>
+</tr></thead><tbody>
+<tr>
+<td>Engagement hours on data gathering and keying ↓</td>
+<td>Inferred, high</td>
+<td>Automate intake</td>
+<td>Audit page AI claim; tax ops roadmap</td>
+<td>Direct on extraction and keying steps; reviewer time must be measured</td>
+<td>"Which audit/tax steps are still keyed by hand?"</td>
+</tr>
+<tr>
+<td>Products on the roadmap delivered on time ↑</td>
+<td>Inferred, medium: PM hiring for "operating model transformation"</td>
+<td>Buy components, not builds</td>
+<td>JR-03230 / JR-03229</td>
+<td>Indirect</td>
+<td>"What's on the FY27 audit and tax tech roadmap?"</td>
+</tr>
+<tr>
+<td>Tool adoption by engagement teams ↑</td>
+<td>Inferred, medium</td>
+<td>Trustworthy outputs</td>
+<td>Product operating model</td>
+<td>Indirect: citations build reviewer trust</td>
+<td>"Why do teams bypass current tools?"</td>
+</tr>
+<tr>
+<td>Rework from intake errors ↓</td>
+<td>Inferred, medium</td>
+<td>Classify/split/completeness checks</td>
+<td>Peer practice (Baker Tilly pattern, internal)</td>
+<td>Direct</td>
+<td>"How often is a packet re-requested or re-keyed?"</td>
+</tr>
+<tr>
+<td>Fit with the CCH Axcess / audit-platform strategy</td>
+<td>Inferred, medium</td>
+<td>Fill the gaps the platforms leave</td>
+<td>CCH agentic 1040 (Oct 23)</td>
+<td>Complementary for K-1s, trusts, EBP; <strong>may lose simple 1040 intake to CCH</strong></td>
+<td>"What will you rely on CCH's new agent for, and what not?"</td>
+</tr>
+</tbody></table></div>
+<p><strong>Gerry Stein — Tax Technology &amp; Innovation Practice Leader.</strong> Assumed remit: tax technology strategy (the practice may also serve clients). API fit: medium. Atlas fit: high.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>KPI and desired direction</th>
+<th>Confirmed or inferred; rationale</th>
+<th>How to improve it</th>
+<th>Company linkage</th>
+<th>Reducto contribution, assumptions and limits</th>
+<th>Validation question</th>
+</tr></thead><tbody>
+<tr>
+<td>Returns processed per preparer in busy season ↑</td>
+<td>Inferred, high</td>
+<td>Automate source-document intake</td>
+<td>Tax ~34% of fees</td>
+<td>Direct on intake; review remains</td>
+<td>"Where is busy-season capacity tightest?"</td>
+</tr>
+<tr>
+<td>Return first-pass accuracy (review notes per return) ↑</td>
+<td>Inferred, medium</td>
+<td>Cited extraction; prior-year comparison</td>
+<td>Tax quality roles</td>
+<td>Direct: tax-prep agent variance flags</td>
+<td>"What drives review notes today?"</td>
+</tr>
+<tr>
+<td>Turnaround from client documents to draft return ↓</td>
+<td>Inferred, medium</td>
+<td>Straight-through intake</td>
+<td>Tax ops roadmap</td>
+<td>Direct for supported documents</td>
+<td>"What's the median wait from documents to draft?"</td>
+</tr>
+<tr>
+<td>Offshore/manual keying hours ↓</td>
+<td>Inferred, medium</td>
+<td>Automation</td>
+<td>Mumbai US tax compliance team</td>
+<td>Direct; offshore capacity is redeployed, not necessarily cut</td>
+<td>"What does the Mumbai team key today?"</td>
+</tr>
+<tr>
+<td>Coverage of complex documents beyond CCH automation ↑</td>
+<td>Inferred, medium</td>
+<td>A specialist layer</td>
+<td>CCH Oct 23 launch</td>
+<td>Direct for K-1 statements, trusts, composites (to be proven)</td>
+<td>"Which document types does CCH Scan handle poorly?"</td>
+</tr>
+</tbody></table></div>
+<p><strong>Michael Mosley — Director, Tax Operations &amp; Innovation.</strong> Assumed remit: tax production process and automation. API fit: medium. Atlas fit: high.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>KPI and desired direction</th>
+<th>Confirmed or inferred; rationale</th>
+<th>How to improve it</th>
+<th>Company linkage</th>
+<th>Reducto contribution, assumptions and limits</th>
+<th>Validation question</th>
+</tr></thead><tbody>
+<tr>
+<td>Returns completed by deadline without extension ↑</td>
+<td>Inferred, medium</td>
+<td>Faster intake</td>
+<td>Tax ops intern posting: "automate, streamline, standardize"</td>
+<td>Indirect</td>
+<td>"What share goes on extension for missing or slow documents?"</td>
+</tr>
+<tr>
+<td>Missing-document chase cycles per client ↓</td>
+<td>Inferred, medium</td>
+<td>Automated completeness checks vs. prior year</td>
+<td>Same</td>
+<td>Direct: Classify + prior-year comparison</td>
+<td>"How do you detect missing documents today?"</td>
+</tr>
+<tr>
+<td>Prep hours per complex return ↓</td>
+<td>Inferred, medium</td>
+<td>Extraction plus variance flagging</td>
+<td>Same</td>
+<td>Direct on keying; review stays</td>
+<td>"Which return types are most hours-intensive?"</td>
+</tr>
+<tr>
+<td>Standardization across offices ↑</td>
+<td>Inferred, medium</td>
+<td>One intake process</td>
+<td>monday.com tax workflow (Jul 2026)</td>
+<td>Indirect</td>
+<td>"How standardized is intake across offices?"</td>
+</tr>
+<tr>
+<td>Reconciliation errors caught before review ↑</td>
+<td>Inferred, medium</td>
+<td>Automated tie-outs</td>
+<td>—</td>
+<td>Direct: the touchless tax-prep agent reconciles to prior years</td>
+<td>"Which reconciliations are manual today?"</td>
+</tr>
+</tbody></table></div>
+<p><strong>Lindy Beldyga — EBP audit practice leader.</strong> Assumed remit: delivery and quality of 1,400+ plan audits. API fit: low. Atlas fit: high.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>KPI and desired direction</th>
+<th>Confirmed or inferred; rationale</th>
+<th>How to improve it</th>
+<th>Company linkage</th>
+<th>Reducto contribution, assumptions and limits</th>
+<th>Validation question</th>
+</tr></thead><tbody>
+<tr>
+<td>Plan audits completed by the 5500 deadline ↑</td>
+<td>Inferred, high</td>
+<td>Faster fieldwork</td>
+<td>1,400+ plans/yr</td>
+<td>Indirect via fieldwork hours</td>
+<td>"What share of plans hit crunch at the October deadline?"</td>
+</tr>
+<tr>
+<td>Fieldwork hours per plan ↓</td>
+<td>Inferred, high</td>
+<td>Automate statement tie-outs</td>
+<td>Same</td>
+<td>Direct on extraction and tie-out; sampling judgment stays</td>
+<td>"Where do staff hours go per plan?"</td>
+</tr>
+<tr>
+<td>Review notes / rework per engagement ↓</td>
+<td>Inferred, medium</td>
+<td>Cited outputs</td>
+<td>AICPA aid (Oct 13)</td>
+<td>Direct: click-to-source citations</td>
+<td>"What are the common review notes?"</td>
+</tr>
+<tr>
+<td>Staff capacity (plans per FTE) ↑</td>
+<td>Inferred, medium</td>
+<td>Leverage</td>
+<td>Talent constraints in the profession</td>
+<td>Indirect</td>
+<td>"Is hiring or capacity the limit on growth?"</td>
+</tr>
+<tr>
+<td>Recordkeeper-format coverage ↑</td>
+<td>Inferred, medium</td>
+<td>Handle many layouts</td>
+<td>—</td>
+<td>Direct: layout-agnostic Parse/Extract</td>
+<td>"How many recordkeeper formats do you see?"</td>
+</tr>
+</tbody></table></div>
+<p><strong>Kurt Vanderwal — CISO.</strong> Assumed remit: firm information security, including vendor risk. API and Atlas fit: gatekeeper.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>KPI and desired direction</th>
+<th>Confirmed or inferred; rationale</th>
+<th>How to improve it</th>
+<th>Company linkage</th>
+<th>Reducto contribution, assumptions and limits</th>
+<th>Validation question</th>
+</tr></thead><tbody>
+<tr>
+<td>Third-party risk findings open ↓</td>
+<td>Inferred, high</td>
+<td>Vendors with strong attestations</td>
+<td>Client confidentiality</td>
+<td>SOC 2 Type II, HIPAA, ZDR; <strong>no ISO 27001 shown</strong></td>
+<td>"Which frameworks do you require of AI vendors?"</td>
+</tr>
+<tr>
+<td>Client data leaving the firm tenant ↓</td>
+<td>Inferred, high</td>
+<td>In-tenant processing</td>
+<td>The Northstar disclaimer warns against confidential input</td>
+<td>Hybrid VPC / full VPC / on-prem options. <strong>INTERNAL:</strong> Baker Tilly runs hybrid VPC on its own Azure</td>
+<td>"Is in-tenant processing required for client documents?"</td>
+</tr>
+<tr>
+<td>Data retention exposure ↓</td>
+<td>Inferred, high</td>
+<td>ZDR</td>
+<td>—</td>
+<td>ZDR on Growth/Enterprise; DELETE /job</td>
+<td>"What retention is acceptable?"</td>
+</tr>
+<tr>
+<td>AI vendor review cycle time ↓</td>
+<td>Inferred, medium</td>
+<td>Standard packages</td>
+<td>AI governance process</td>
+<td>Trust center documentation</td>
+<td>"What's your AI vendor review checklist?"</td>
+</tr>
+<tr>
+<td>Tax-data confidentiality compliance (IRC §7216)</td>
+<td>Inferred, medium</td>
+<td>Consent and contract controls</td>
+<td>Tax practice</td>
+<td><strong>Not addressed in Reducto's docs</strong>; route to legal</td>
+<td>"How do you handle §7216 for tax vendors?"</td>
+</tr>
+</tbody></table></div>
+<hr/>
+<h2>9. Reducto Business Case</h2>
+<h3>Capability mapping</h3>
+<div class="table-wrap"><table><thead><tr>
+<th>Their hard problem</th>
+<th>Reducto capability</th>
+<th>Doc</th>
+</tr></thead><tbody>
+<tr>
+<td>Mixed client packets (PBC, tax)</td>
+<td><strong>Classify</strong> (the docs example routes W-2/1099/1040) → <strong>Split</strong></td>
+<td><a href="https://docs.reducto.ai/classify/overview" target="_blank" rel="noopener">Classify</a>, <a href="https://docs.reducto.ai/split" target="_blank" rel="noopener">Split</a></td>
+</tr>
+<tr>
+<td>Page-spanning financial tables, footnotes</td>
+<td><strong>Parse r-1</strong> (layout, reading order, tables)</td>
+<td><a href="https://docs.reducto.ai/parse/r-1" target="_blank" rel="noopener">r-1</a></td>
+</tr>
+<tr>
+<td>Auditable values for agents and reviewers</td>
+<td><strong>Extract with citations</strong> (bbox, source text, confidence)</td>
+<td><a href="https://docs.reducto.ai/configs/extract/citations" target="_blank" rel="noopener">Citations</a></td>
+</tr>
+<tr>
+<td>Long, complex documents (partnership agreements, SOC 1)</td>
+<td><strong>Deep Extract</strong></td>
+<td><a href="https://docs.reducto.ai/configs/extract/deep-extract" target="_blank" rel="noopener">Deep Extract</a></td>
+</tr>
+<tr>
+<td>Census and payroll spreadsheets</td>
+<td>Parse spreadsheet clustering (<strong>r-1 mini can't</strong>)</td>
+<td><a href="https://docs.reducto.ai/configs/parse/spreadsheet" target="_blank" rel="noopener">Spreadsheet</a></td>
+</tr>
+<tr>
+<td>Cost governance</td>
+<td>r-1 mini ($1/1k) → r-1 ($10/1k) routing; <strong>batch queue −20%</strong></td>
+<td><a href="https://docs.reducto.ai/reference/credit-usage" target="_blank" rel="noopener">Pricing</a>, <a href="https://docs.reducto.ai/workflows/batch-queue" target="_blank" rel="noopener">batch</a></td>
+</tr>
+<tr>
+<td>Agent Store integration</td>
+<td><strong>MCP server</strong>, SDKs, CLI, Studio pipelines</td>
+<td><a href="https://docs.reducto.ai/mcp-server" target="_blank" rel="noopener">MCP</a></td>
+</tr>
+<tr>
+<td>Form outputs (e.g., W-9, organizers)</td>
+<td><strong>Edit</strong> (form fill)</td>
+<td><a href="https://docs.reducto.ai/editing/edit-overview" target="_blank" rel="noopener">Edit</a></td>
+</tr>
+<tr>
+<td>Cross-document reconciliation (prior year, tie-outs)</td>
+<td>Atlas/Workflows (API reference only; no public product page) and the internal touchless tax-prep agent</td>
+<td><a href="https://docs.reducto.ai/api-reference/atlas/sections/vault/operations/create-credential" target="_blank" rel="noopener">Atlas API</a></td>
+</tr>
+<tr>
+<td>Client data security</td>
+<td>SOC 2 Type II, HIPAA/BAA, ZDR, SaaS → hybrid VPC → full VPC → air-gapped</td>
+<td><a href="https://docs.reducto.ai/enterprise/enterprise-readiness" target="_blank" rel="noopener">Enterprise readiness</a></td>
+</tr>
+</tbody></table></div>
+<h3>Customer analogues</h3>
+<ol>
+<li><strong>Basis</strong> (sheet, shareable). It sells AI agents to accounting firms and CPAs, and Reducto extracts the bank statements, tax forms and financial statements those agents run on. Same end customer, same documents.</li>
+<li><strong>Thomson Reuters</strong> (sheet, shareable). Its end customers include the <strong>Big 4 accounting firms</strong>, and Reducto structures tax and legal documents for CoCounsel. Plante Moran already uses CoCounsel in audit.</li>
+<li><strong>Laurel</strong> (sheet, logo proof only). Its end customers include <strong>EY and Grant Thornton</strong>, but the use case is time capture, not tax or audit documents.</li>
+</ol>
+<ul>
+<li><strong>INTERNAL ONLY:</strong> Baker Tilly is a top-10 firm and existing customer (Gong, Jul 13, 2026). It runs a Classify → Split → completeness → Deep Extract + citations audit intake. It was negotiating an enterprise contract on Dec 2 (Granola), on a hybrid VPC in its Azure tenant feeding Databricks. Aprio (top-20) is evaluating alongside Azure; Frazier &amp; Deeter is discussing audit testing. <strong>Ask CS/marketing whether Baker Tilly can be referenced</strong> before using it. It is the best possible peer proof.</li>
+</ul>
+<h3>Competitive displacement</h3>
+<ul>
+<li><strong>Fred's incumbent:</strong> unknown. Candidates: Azure Document Intelligence or Content Understanding (fits the Microsoft/Fabric stack; Aprio, a peer, tests it), a specialist audit/tax tool, or LLM-based extraction. <strong>Don't attack it.</strong> By James's report it's "flawless." Win on <em>cost per accepted output at equal quality</em>, on <em>citations as audit evidence</em>, and on <em>one layer for all agents</em>.</li>
+<li><strong>CCH Axcess agentic 1040 (Wolters Kluwer):</strong> the real competitive threat in tax. Concede simple 1040 intake. Compete on K-1 packages, trusts, composites, prior-year reconciliation, and anything not going into CCH.</li>
+<li><strong>Copilot/Azure OpenAI reading PDFs directly:</strong> the "do nothing" path for Agent Store builders. Reducto's case: page-grounded citations, table accuracy, and lower tokens per answer.</li>
+</ul>
+<h3>Quantified value model (directional)</h3>
+<p>Anchor: <strong>EBP audit fieldwork</strong>, the only high-volume workflow with a confirmed count. A second lens covers Fred's existing workflow.</p>
+<p><em>Inputs</em></p>
+<div class="table-wrap"><table><thead><tr>
+<th>Input</th>
+<th>Value</th>
+<th>Source/confidence</th>
+</tr></thead><tbody>
+<tr>
+<td>Plans audited per year</td>
+<td>1,400</td>
+<td><strong>Confirmed</strong> (firm page)</td>
+</tr>
+<tr>
+<td>Hours per plan on document gathering, keying and tie-out</td>
+<td>6 / 8 / 10</td>
+<td><strong>Assumption</strong></td>
+</tr>
+<tr>
+<td>Share of those hours Reducto-enabled automation removes</td>
+<td>20% / 35% / 50%</td>
+<td><strong>Assumption</strong> (review and judgment remain)</td>
+</tr>
+<tr>
+<td>Loaded cost per staff hour</td>
+<td>$90 / $90 / $100</td>
+<td><strong>Assumption</strong></td>
+</tr>
+<tr>
+<td>Pages per plan processed</td>
+<td>800</td>
+<td><strong>Assumption</strong></td>
+</tr>
+<tr>
+<td>Extract list price</td>
+<td>$20 per 1,000 pages (batch −20% where eligible)</td>
+<td><strong>Confirmed</strong> (<a href="https://docs.reducto.ai/reference/credit-usage" target="_blank" rel="noopener">pricing</a>)</td>
+</tr>
+</tbody></table></div>
+<p><em>Scenarios</em></p>
+<div class="table-wrap"><table><thead><tr>
+<th>Scenario</th>
+<th>Math</th>
+<th>$/yr capacity value</th>
+<th>Reducto list cost (Extract, all pages)</th>
+</tr></thead><tbody>
+<tr>
+<td>Conservative</td>
+<td>1,400 × 6h × 20% × $90</td>
+<td><strong>≈ $151K</strong></td>
+<td>1,400 × 800 × $0.02 = <strong>≈ $22K</strong></td>
+</tr>
+<tr>
+<td>Base</td>
+<td>1,400 × 8h × 35% × $90</td>
+<td><strong>≈ $353K</strong></td>
+<td>≈ $22K</td>
+</tr>
+<tr>
+<td>Aggressive</td>
+<td>1,400 × 10h × 50% × $100</td>
+<td><strong>≈ $700K</strong></td>
+<td>≈ $22K</td>
+</tr>
+</tbody></table></div>
+<p>These figures are <strong>capacity</strong>, not cash. They become cash only if they absorb growth without hiring, cut overtime, or improve fixed-fee margin. They exclude integration and review-tooling costs.</p>
+<p><em>Second lens: Fred's existing workflow (incumbent swap).</em> The math is <code>monthly pages × (incumbent $/page − Reducto $/page) + Δ reviewer minutes × loaded rate − migration cost</code>. At r-1 mini list ($1–2 per 1,000 pages, depending on whether citations are added), the API line is negligible. The value hinges on the incumbent's price and on review effort, both <strong>unknown</strong>. Don't quote "1/10th the cost" until the incumbent's rate is known.</p>
+<p><em>Risk avoidance and speed (not monetized)</em></p>
+<ul>
+<li>Fewer misstatements carried into workpapers and filings; a citation trail for the AICPA practice aid's evaluation expectations.</li>
+<li>Deadline protection in the EBP (October 5500) and tax busy seasons.</li>
+</ul>
+<p><em>Expansion (land and expand)</em></p>
+<ol>
+<li>Fred's workflow (cost)</li>
+<li>Agent Store shared document tool (platform)</li>
+<li>EBP and single audit (Atlas track)</li>
+<li>Complex tax packets and the tax-prep agent</li>
+<li>TAS and wealth</li>
+<li>Consulting client builds (embedded/partner)</li>
+</ol>
+<p><em>Tighten in discovery</em></p>
+<ol>
+<li>The incumbent's name, price per page or document, and monthly volume.</li>
+<li>Hours per EBP plan (and per complex return) spent on document handling.</li>
+<li>Current error/rework rate, and who scores quality.</li>
+<li>The number of Agent Store agents that read documents, and how they parse today.</li>
+</ol>
+<h3>Inferred late-2026 / 2027 initiatives and how Reducto helps</h3>
+<p>You asked for inferences where evidence is thin. Each row is labelled.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Likely initiative</th>
+<th>Basis</th>
+<th>Confidence</th>
+<th>How Reducto helps (speculative where noted)</th>
+</tr></thead><tbody>
+<tr>
+<td>1</td>
+<td><strong>Scale the AI Agent Store from proposals to production</strong> through the AI CoE, under the AI Control Tower</td>
+<td>Fred's profile; 2,000-agent campaign</td>
+<td><strong>High (confirmed program)</strong></td>
+<td>A shared, approved "document tool" in the Agent Store (MCP/API) so every document-reading agent gets cited, consistent extraction</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>AI unit-cost governance</strong> (monthly limits, chargeback, ROI gates)</td>
+<td>CIO interview</td>
+<td><strong>High</strong></td>
+<td>Per-page pricing, model tiering, batch discounts; smaller, cleaner LLM inputs</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Fabric/Azure lakehouse "trusted data products for AI"</strong></td>
+<td>JR-03394, JR-03226, JR-02734</td>
+<td><strong>High</strong></td>
+<td>Document-derived data into Bronze/Silver with provenance; a hybrid VPC in their Azure tenant (the Baker Tilly pattern, INTERNAL)</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Audit product modernization toward agentic evidence workflows</strong>, keeping pace with EY/Deloitte/KPMG/PwC and the AICPA aid</td>
+<td>Audit tech PM role; peer launches</td>
+<td>Medium-high</td>
+<td>Classify/Split/Extract with citations for PBC and EBP; citations as audit evidence</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Tax operations automation</strong> around CCH Axcess (new Tax Ops &amp; Innovation director, Jul 2026)</td>
+<td>Tax postings; CCH launch</td>
+<td>Medium-high</td>
+<td>Complement CCH on K-1s, trusts, composites; the tax-prep agent for prior-year reconciliation</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Tool consolidation</strong>: retire legacy point solutions</td>
+<td>JR-02734</td>
+<td>Medium</td>
+<td>One extraction layer replacing ad hoc OCR/IDP paths</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>Integration of acquired firms</strong> (Tonneson, JA Del Río; Spanish-language documents in LatAm)</td>
+<td>M&amp;A 2025–26</td>
+<td>Medium (speculation on the document angle)</td>
+<td>Multilingual parsing of acquired-firm archives and client files (verify language support before claiming)</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>Client AI services growth</strong> (public-sector document backlogs, agent blueprints)</td>
+<td>Dec 2 and Nov 30 insights; JR-02182</td>
+<td>Medium</td>
+<td>Reducto embedded in client builds; a possible partner motion (requires a separate agreement)</td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>Offshore delivery leverage</strong> (Mumbai compliance and audit support)</td>
+<td>Open Mumbai roles</td>
+<td>Medium (speculation)</td>
+<td>Automate keying so offshore capacity moves to review</td>
+</tr>
+<tr>
+<td>10</td>
+<td><strong>Busy-season capacity and talent constraints</strong> (profession-wide)</td>
+<td>Industry context</td>
+<td>Medium (inference)</td>
+<td>Hours back in EBP and tax seasons</td>
+</tr>
+</tbody></table></div>
+<hr/>
+<h2>10. Sources &amp; Coverage</h2>
+<p><strong>Account evidence:</strong> <a href="../../CURRENT.md" target="_blank" rel="noopener">CURRENT.md</a>, <a href="../2026-11-23-deep-account-dossier.md" target="_blank" rel="noopener">Nov 23 deep dossier</a>, <a href="../2026-11-24-meeting-brief.md" target="_blank" rel="noopener">meeting brief</a>, <a href="../2026-12-03-call-prep-fred.md" target="_blank" rel="noopener">Dec 3 run sheet</a>, emails and Nooks notes under <code>sources/</code>.</p>
+<p><strong>Research files saved with this run:</strong></p>
+<ul>
+<li><a href="../../sources/research/2026-12-03-public-research.md" target="_blank" rel="noopener">Public research, Dec 3</a> (full source list with publication dates)</li>
+<li><a href="../../sources/research/2026-12-03-reducto-grounding-INTERNAL.md" target="_blank" rel="noopener">Reducto grounding (INTERNAL)</a></li>
+<li><a href="../../sources/contacts/2026-12-03/contacts_normalized.csv" target="_blank" rel="noopener">Contacts CSV</a> plus <a href="../../sources/contacts/2026-12-03/raw/" target="_blank" rel="noopener">raw provider responses</a></li>
+</ul>
+<div class="table-wrap"><table><thead><tr>
+<th>Source</th>
+<th>Scope / window</th>
+<th>Retrieved (ET)</th>
+<th>Result</th>
+<th>Limits</th>
+</tr></thead><tbody>
+<tr>
+<td>Gmail</td>
+<td>Plante Moran / Fred threads, Nov 21 → Dec 3</td>
+<td>Dec 3, 3:00 p.m.</td>
+<td>Only the known threads plus Omar's acceptance</td>
+<td>Earlier window covered by Nov 23 runs</td>
+</tr>
+<tr>
+<td>Google Calendar</td>
+<td>Plante Moran event</td>
+<td>Dec 3, 3:00 p.m.</td>
+<td>Dec 3 call confirmed; Omar accepted</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Slack</td>
+<td>"plante," Dec 1 → Dec 3</td>
+<td>Dec 3, 3:20 p.m.</td>
+<td>Internal prep and daily briefs only</td>
+<td>Excerpts</td>
+</tr>
+<tr>
+<td>Gong (custom archive)</td>
+<td>Account "Plante" and participant "plantemoran," all dates</td>
+<td>Dec 3, 3:20 p.m.</td>
+<td><strong>0 calls</strong></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Gong (other accounting firms)</td>
+<td>Accounting/tax/audit keyword search</td>
+<td>Dec 3</td>
+<td>5 relevant calls summarized (INTERNAL)</td>
+<td>Summaries, not transcripts</td>
+</tr>
+<tr>
+<td>Granola</td>
+<td>Plante Moran since Nov 1; accounting topics since Aug 1</td>
+<td>Dec 3, 3:40 p.m.</td>
+<td>No Plante Moran notes; the Dec 3 call hadn't happened yet. Baker Tilly Dec 2 note read (INTERNAL)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Salesforce</td>
+<td>Opportunity and contact ownership</td>
+<td>—</td>
+<td><strong>Unavailable</strong> (connector unauthorized); ownership seen only through Nooks</td>
+<td>Owner field not exposed in Nooks</td>
+</tr>
+<tr>
+<td>Nooks</td>
+<td>Prospects and activity</td>
+<td>Dec 3</td>
+<td>9 prospects synced; James Gashi sequences</td>
+<td>Read-only</td>
+</tr>
+<tr>
+<td>Claude Code sessions</td>
+<td>Search "Plante Moran"</td>
+<td>Dec 3</td>
+<td>4 sessions (setup, refresh, briefs); no new customer facts</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Codex history</td>
+<td>Repository exports in <code>transcripts/codex/</code></td>
+<td>Prior runs</td>
+<td>Nov 23 conversations preserved</td>
+<td>No new export this run</td>
+</tr>
+<tr>
+<td>ChatGPT history</td>
+<td>—</td>
+<td>—</td>
+<td><strong>Not accessible</strong> from this session</td>
+<td>Gap</td>
+</tr>
+<tr>
+<td>Web / company news</td>
+<td>Newsroom, insights, careers (151 postings), filings, trade press, peers; Sep 4 → Dec 3</td>
+<td>Dec 3</td>
+<td>See Section 3</td>
+<td>Newsroom paging incomplete; Accounting Today Top 100 PDF not read; paywalled op-ed read via excerpts</td>
+</tr>
+<tr>
+<td>Earnings</td>
+<td>Private firm: no earnings. Transparency report (FY24) and IPA ranking used</td>
+<td>Dec 3</td>
+<td>—</td>
+<td>No FY25/26 service-line split</td>
+</tr>
+<tr>
+<td>Customer Analysis Sheet</td>
+<td>All 49 rows</td>
+<td>Dec 3</td>
+<td>No accounting firm; Basis, TR, Laurel chosen</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Reducto docs</td>
+<td>Overview, endpoints, pricing, security, Atlas API</td>
+<td>Dec 3</td>
+<td>See Section 9</td>
+<td>Touchless tax-prep page requires login (not viewed)</td>
+</tr>
+<tr>
+<td>Deepline / Apollo / ZeroBounce</td>
+<td>Two-track search; title verification; email enrichment</td>
+<td>Dec 3</td>
+<td>61 + 32 Deepline, 85 + 16 Apollo results; 8 emails valid</td>
+<td>Deepline ~1.1 credits; Apollo 9 matches; no mobiles</td>
+</tr>
+<tr>
+<td>Clay</td>
+<td>—</td>
+<td>—</td>
+<td>Available, not used</td>
+<td>—</td>
+</tr>
+</tbody></table></div>
+<footer>Generated by <code>/project-kickoff-research</code> · 2026-12-03 15:43</footer>
+</div></body></html>

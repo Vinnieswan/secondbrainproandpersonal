@@ -4,6 +4,7 @@ Canonical private opportunity folder for Plante Moran in `vinnie-reducto/reducto
 
 ## Start here
 
+- **[Dec 3 full kickoff dossier: business, buying committee with KPIs, AI initiatives, Reducto business case](outputs/dossier/dossier.md)** ([HTML](outputs/dossier/dossier.html), [landing inputs](outputs/dossier/landing-inputs.json), [contacts](sources/contacts/2026-12-03/contacts_normalized.csv))
 - [December 3 opening talk track, two-sentence hypothesis, four AI priorities and ranked discovery questions](outputs/2026-12-03-frederique-talk-track.md)
 - [Dec 3 call prep tailored to Fred: run of show, questions, primitives and doc-agent demo plan](outputs/2026-12-03-call-prep-fred.md)
 - [Deep account dossier: business, ten stakeholders, AI initiatives and Reducto hypotheses](outputs/2026-11-23-deep-account-dossier.md)

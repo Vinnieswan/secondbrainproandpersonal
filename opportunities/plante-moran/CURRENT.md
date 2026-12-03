@@ -1,5 +1,17 @@
 # Plante Moran — current context
 
+## December 3, 2026 | Full kickoff dossier rebuilt (pre-call research)
+
+[New dossier](outputs/dossier/dossier.md) supersedes the Nov 23 analysis as the baseline. Key additions:
+- **Firm:** #13 US firm, $1.296B revenue (IPA 2026). FY24 mix 36% audit / 34% tax / 30% advisory. Self-funded, no PE evidence.
+- **Fred's own profile** describes running an AI Agent Store, AI Control Tower, AI Readiness and AI Ambassadors.
+- **AI program:** about 1,000 staff proposed 2,000 agents, scaled through an AI CoE.
+- **Tax threat:** CCH Axcess added agentic 1040 prep on Oct 23. Aim tax at K-1s, trusts and composites instead.
+- **New committee names:** Ben Abler (AI engineering, reports to the CIO), Jeff Degroot (audit/tax tech), Michael Mosley (tax ops), Lindy Beldyga (EBP audit), Kurt Vanderwal (CISO).
+- **INTERNAL peer evidence:** Baker Tilly runs audit intake on Reducto in a hybrid VPC on Azure. Confirm whether it can be named.
+
+Written as the Dec 3 call began. The call outcome is **not** reflected.
+
 ## December 3, 2026 | Concise opening and discovery talk track
 
 Converted the dossier and latest prep into a [meeting talk track](outputs/2026-12-03-frederique-talk-track.md): two-sentence hypothesis, four public AI priorities, opening bullets, spoken opener, seven ranked discovery questions and a close. Fresh calendar check confirms 3:45–4:15 p.m. ET. Gmail search since November 23 returned 11 results and no further page; no approved sample or substantive new customer workflow detail appeared. An unsent draft is not treated as a sent confirmation. Gong account listing remains empty.
