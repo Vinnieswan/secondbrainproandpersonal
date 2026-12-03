@@ -1,5 +1,9 @@
 # Plante Moran — current context
 
+## December 3, 2026 | Call prep tailored to Fred (3:05 p.m. ET)
+
+[One-page run sheet](outputs/2026-12-03-call-prep-fred.md) covers: a 30-minute run of show with roles (Vinnie runs discovery, Arth drives the demo, Omar speaks only if the agent branch opens), 10 prioritized questions, an API-primitives demo (Parse, Extract, Split, cost visibility), and the tax doc agent as a conditional branch. Omar has now accepted (calendar, 3:00 p.m. ET). Still no customer sample or reply. Fred's prior roles (Keller Williams, Domino's) come from an unverified search snippet. Ask: a one-workflow side-by-side, scored by Fred's team, with a dated review.
+
 ## December 3, 2026 | Daily refresh: tax doc-agent option added internally
 
 Internal Slack on Dec 1 shows Arth (accepted) and Omar (optional) were added to bring a [tax-prep doc agent demo](https://share.reducto.ai/touchless-tax-prep/) that compares a filing with prior years and reconciles; Vinnie noted Doc Agents may not fit and this may be an API sale ([excerpts](sources/slack/2026-12-01-internal-doc-agent-prep.md)). Treat it as an optional branch only if Fred names a tax or reconciliation workflow; lead with the one-workflow cost qualification. Fred's Dec 1 escalation note is now [preserved](sources/email/1a23347d6889dded.md); this is the second buyer-initiated move, so leave today with a dated owner-backed next step. No new sample, incumbent detail, Gong call or company news. [Refresh report](updates/dossier/2026-12-03T152600Z.md).
