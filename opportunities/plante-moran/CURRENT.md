@@ -1,5 +1,15 @@
 # Plante Moran — current context
 
+## December 3, 2026 | Post-call: peer brief before an API comparison
+
+**Next move:** Omar offered to assemble real accounting-firm examples; Vinnie agreed. Build a short brief Fred can share with tax. Then, if the tax team recognizes a gap, ask Fred to introduce the workflow owner and the person who will score the results. Vinnie wants to lead with the document API, with Doc Agents only if the workflow calls for it. [Omar’s handoff](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796332871536459) · [Vinnie’s API-first debrief](https://reductoai.slack.com/archives/D0BR0J27A4S/p1796333245405519).
+
+**Outline for Omar and Arth to substantiate; hypotheses, not customer or peer claims:** (1) difficult pages such as dense tables or scans; (2) conflicting periods, units or values across files; (3) incomplete packets that trigger another request; (4) time spent finding the source on exceptions; (5) total cost per accepted output, including retries and reviewer time. Use only examples approved for external sharing; omit unsupported metrics or client names.
+
+**Proposed comparison:** One approved hard sample set, same schema and expected results, one change to the document-processing step. Compare critical-field correctness, supporting evidence, reviewer effort, and total cost per accepted output. No approved samples, scorer, test commitment, validated savings, or confirmed follow-up date.
+
+**Draft only:** [Customer recap in Gmail Drafts](https://mail.google.com/mail/u/0/#drafts/1a23ddcd64ec3b87), addressed to Fred; not sent. The prior scheduling draft was left intact. No recording or transcript copied into the repository.
+
 ## December 3, 2026 | Full kickoff dossier rebuilt (pre-call research)
 
 [New dossier](outputs/dossier/dossier.md) supersedes the Nov 23 analysis as the baseline. Key additions:
