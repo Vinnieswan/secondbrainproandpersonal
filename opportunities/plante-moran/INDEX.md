@@ -20,3 +20,5 @@ Plante Moran is at initial discovery. The scheduled conversation is for qualifyi
 - [Completed November 23 stakeholder and AI-initiative dossier conversation](transcripts/codex/01a20a36-6ea3-7702-8e3f-b48bcd0b16ab.md) — source-chat evidence and explicit assumptions; no new buyer commitment.
 
 - [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)
+
+- [December 3 dossier refresh: internal tax doc-agent demo option, Dec 1 reschedule email preserved](updates/dossier/2026-12-03T152600Z.md) — refresh state in [sources/dossier-refresh-state.json](sources/dossier-refresh-state.json)

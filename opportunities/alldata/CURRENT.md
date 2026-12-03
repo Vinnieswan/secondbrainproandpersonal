@@ -1,5 +1,9 @@
 # ALLDATA current opportunity
 
+## December 3, 2026 — dossier refresh: opportunity Closed Lost
+
+Salesforce records [ALLDATA New Business Q4 2026](https://reducto.lightning.force.com/lightning/r/Opportunity/006an00000z4FJtAAM/view) as **Closed Lost**, close date **November 11, 2026**. This supersedes the October 29 values below (Stage 0, close date December 27). The evidence is the Nov 20 Salesforce snapshot ([copy](sources/crm/2026-11-20-salesforce-closed-lost.json)) and the internal Nov 20 forecast note ([excerpt](sources/email/1a1fa55a0fc9c569-alldata-excerpt.md)). No customer email, call, meeting or Slack activity was found after October 30. Treat the account as closed or nurture; reopening needs a sponsor authorized by the company and a real document workflow. [Refresh report](updates/dossier/2026-12-03T152600Z.md)
+
 Updated October 30, 2026 for meeting preparation; CRM/calendar facts below remain the October 29 source observations. Full research: [dossier](outputs/dossier/dossier.md).
 
 **Completed meeting (original invitation):** Friday, October 30, 10:00–10:30 AM EDT with Ramakrishna Pothannagaari, James Gashi and Vinnie Vaswani; all accepted. [Calendar](https://www.google.com/calendar/event?eid=M2lhcmFlM2FtYmQ4dGg1aW5sajJlNXRpaGMgdmlubmllQHJlZHVjdG8uYWk)

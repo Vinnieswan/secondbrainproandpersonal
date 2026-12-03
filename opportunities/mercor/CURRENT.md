@@ -1,5 +1,9 @@
 # Mercor current context
 
+## December 3, 2026 — daily refresh: VPC paper confirmed in register; hosted quote still round 1
+
+The Deal Desk contract register (read-only, as of 14:36 UTC) shows a signed Mercor.io Corporation MSA dated 2026-12-02 plus an order form. The order form has a $250K platform fee, $0 usage commit, a 2026-12-02 to 2027-12-02 term and no auto-renew. This independently corroborates Ibrahim's execution report. Q-261123-A3UC is still round 1, "Approved · AE's next step", on the Nov 23 paper (annual advance, list overage, case study). It has no signer email, no envelope and no linked opportunity. The 4th reminder went out Dec 2. The revised Round 2 form was therefore never submitted or approved. The existing hosted form (to 2026-12-04, $29,750 paper commit) is registered as auto-renewing, and its Nov 4 cancel deadline has passed. The effect of a late recommit is unverified. [Report](updates/dossier/2026-12-03T152600Z.md) · [evidence](sources/deal-desk/2026-12-03-dealdesk-readonly-check.json).
+
 ## December 3, 2026 — VPC execution reported; hosted paper separate
 
 [Ibrahim reported](https://reductoai.slack.com/archives/C0C6FRF1G4B/p1796262521804899) at 01:48 UTC that the MSA and VPC order form are fully executed; no independent envelope inspection. That does not resolve approval or signature of the separate hosted $1.5M paper Q-261123-A3UC below. [Joe told Mercor](https://reductoai.slack.com/archives/C0936UZS21M/p1796239250880509) it is exempt from the December 7 default-model migration: legacy Parse stays at current pricing for Parse, Extract and Split until the team confirms transition timing. No runtime change or new outreach verified.

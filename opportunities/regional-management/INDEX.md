@@ -34,3 +34,4 @@ The existing app project is Regional Management, project ID 4a1a4580-7ace-4308-9
 [Project mappings and source folders](../../migration/PROJECTS.md)
 
 - [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.
+- [December 3 dossier refresh](updates/dossier/2026-12-03T152600Z.md) — Dec 2 photo-test email confirmed sent; no reply; DNC flag on mobile.

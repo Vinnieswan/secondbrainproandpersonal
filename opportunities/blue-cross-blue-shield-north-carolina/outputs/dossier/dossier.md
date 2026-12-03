@@ -1,8 +1,14 @@
 # Blue Cross and Blue Shield of North Carolina — Reducto Project Kickoff Dossier
 
-*Updated November 3, 2026 after the discovery call · bluecrossnc.com / bcbsnc.com · Research method: custom project-kickoff-research initial rebuild with lead hunting and account POV · Internal sales research; source coverage in Section 10*
+*Generated November 3, 2026 · Updated December 3, 2026 (daily refresh: November 19 scoping call and December 22 reschedule; see [change report](../../updates/dossier/2026-12-03T152600Z.md)) · bluecrossnc.com / bcbsnc.com · Research method: custom project-kickoff-research initial rebuild with lead hunting and account POV · Internal sales research; source coverage in Section 10*
 
 ## 0. Deal State
+
+**December 3 update — scoping call held, review moved to December 22.** On November 19 Steve, Vinnie and Ryan scoped a split-then-targeted-extraction approach. Steve said cost is the main driver against per-page pricing, agreed that about **100,000 pages/month (roughly 10,000 packets of about 10 pages)** is a fair planning benchmark (Vinnie proposed the figure; Steve said he lacks exact counts), and said real records cannot be shared because of HIPAA/PHI, so public-domain health-insurance samples would stand in. He also said new tools go through architecture and business vetting and he is unsure how far a decision goes beyond him. Vinnie and Ryan committed to a sample split/extract pipeline on public documents and a sliding-scale cost model at that benchmark. Gong's summary says Steve would supply a schema; the transcript shows only that he accepted Reducto making field assumptions, so a buyer-supplied schema is unverified. [Full Gong transcript](../../transcripts/meetings/gong/3673016840248745460.md).
+
+On December 2 Vinnie asked to confirm the December 3 slot and said a demo pipeline for the use case had been built (seller statement, contents unverified). Steve replied he must be **out of office on short notice for a couple of weeks starting December 3** and asked to tentatively move to **December 22 at 3 p.m. ET**. The invite now shows December 22, 3–3:45 p.m. ET; Vinnie accepted, Ryan and Steve pending. [Email evidence](../../sources/email/2026-12-02-pipeline-review-reschedule.md) · [Calendar](https://www.google.com/calendar/event?eid=MXJqbWZoNTA5a2Q2aXM4bW5rMjhrdXQxNW4gdmlubmllQHJlZHVjdG8uYWk). The opportunity is now titled Q1 2027 in Salesforce per the [November 25 CRM refresh](../../updates/2026-11-25-open-medpicc-sfdc-refresh.md); CRM was not reread in this run. No sample delivery, test acceptance, budget or purchase commitment.
+
+*The remainder of this section is the November 3 baseline, retained for history.*
 
 **Exploratory discovery completed; differentiation and economics remain the gates.** Steve confirmed medical-record ingestion, mixed packets up to 1,000 pages, UiPath as the primary automated IDP stack and AWS Textract as another major tool. He wants to research Reducto before evaluating further and has limited capacity alongside existing initiatives. Reconnect agreed for **November 19, 2026 at 3:00 p.m. EST**; a sent invitation is not verified. [November 3 call transcript](https://notes.granola.ai/d/173bc7d3-8685-4038-8f9f-bd5670593f18).
 
@@ -19,6 +25,8 @@ The active record has blank immediate next step/date, Metrics, Economic Buyer an
 | October 26 | Earlier BCBS North Carolina opportunity closed lost at amount 0, reason No show, owner Vinnie Vaswani. This is distinct from the active opportunity. | [Earlier opportunity](https://reducto.my.salesforce.com/006an00000xHFhzAAG) |
 | October 26 | A 271-second Nooks call with Steve at 21:16 UTC yielded a seller note describing unstructured medical records, handwriting, messy tables, scans/PDFs and documents 500 pages long. New opportunity was created that day. | [CRM call note](https://reducto.my.salesforce.com/00Tan00001X8HJlEAN); preserved Nooks call UUID 36af71e1-fc06-490f-a383-af631926406d |
 | October 27 | Steve sent an invitation-acceptance email. Its body contains only a confidentiality footer, so it supplies no additional discovery detail. | [CRM acceptance](https://reducto.my.salesforce.com/00Tan00001XMZq7EAH); Nooks email abd9704d-330a-40f7-8d00-6610948794e2 |
+| November 19 | Scoping call (Steve, Vinnie, Ryan). Cost-driven evaluation; ~100,000 pages/month planning benchmark; public-domain samples only; architecture/business vetting required. Reducto to build sample pipeline and cost model. | [Gong transcript](../../transcripts/meetings/gong/3673016840248745460.md) |
+| December 2 | Steve out of office for about two weeks from December 3; pipeline review tentatively moved to December 22, 3 p.m. ET. | [Email](../../sources/email/2026-12-02-pipeline-review-reschedule.md) |
 | November 3 | Discovery/demo held with Steve Fernandes. Incumbents, packet classification/splitting, review economics and capacity constraints discussed; reconnection agreed for November 19 at 3 p.m. EST. Calendar invitation status not checked. | [November 3 call transcript](https://notes.granola.ai/d/173bc7d3-8685-4038-8f9f-bd5670593f18) |
 
 **Prospect need and commitments.** Steve described multi-component medical-record faxes up to 1,000 pages, supporting claims review and other health-insurance processes. Splitting/classifying and locating a small amount of relevant information economically are the clearest gaps. Vinnie committed comparison collateral against **UiPath and AWS Textract**, plus a **workflows overview**. Steve agreed to reconnect November 19 at 3 p.m. EST after research. A solutions engineer and document test were offered; no sample delivery, pilot acceptance, volume, budget, output schema or buyer deadline was committed. Demo examples were seller-selected, not a BCBS NC benchmark. [November 3 call transcript](https://notes.granola.ai/d/173bc7d3-8685-4038-8f9f-bd5670593f18).
@@ -31,6 +39,7 @@ The active record has blank immediate next step/date, Metrics, Economic Buyer an
 
 ## 1. Executive Summary
 
+- **December 3 status:** scoping done November 19; next touchpoint is a tentative December 22 pipeline and cost-model review while Steve is out about two weeks. The gate is now a credible cost-per-page story at ~100,000 pages/month on public sample packets, plus a path through BCBS NC architecture and business vetting. [Gong transcript](../../transcripts/meetings/gong/3673016840248745460.md).
 - **Exploratory account with confirmed incumbent competition.** November 3 discovery established UiPath, AWS Textract, manual review and complex mixed packets up to 1,000 pages. Steve needs a compelling capability or cost advantage and has limited evaluation capacity. No pilot or purchase commitment. [November 3 call transcript](https://notes.granola.ai/d/173bc7d3-8685-4038-8f9f-bd5670593f18).
 - **Lead with economical packet understanding.** Demonstrate classification/split quality and finding relevant pages before selective extraction, while retaining human decision-making and existing user interfaces. Compare full pipeline costs and reviewer effort against UiPath IXP and Textract. [November 3 call transcript](https://notes.granola.ai/d/173bc7d3-8685-4038-8f9f-bd5670593f18).
 - **A high-stakes adjacent workflow is facility-claim evidence.** Blue Cross NC's itemized-bill review requirements make bill-line fidelity and supporting-record completeness concrete discovery topics. The annual document volume and connection to Steve's team remain open. [Provider bulletin](https://www.bcbsnc.com/providers/provider-news/2026/enhanced-claims-review-for-claims-over-50000-beginning-09-26).
@@ -368,6 +377,8 @@ The following are internal sales references from the live [Customer Analysis She
 
 ### Quantified value model
 
+**November 19 planning benchmark:** Steve agreed about 100,000 pages/month (roughly 10,000 packets × 10 pages) is a fair assumption for this use case; Vinnie proposed the number and Steve said exact counts span several business areas. Use it for the promised sliding-scale cost model, not as a measured baseline. The annual-volume table below is still a normalized illustration. [Gong transcript](../../transcripts/meetings/gong/3673016840248745460.md).
+
 **Illustrative workload, not Blue Cross NC’s measured volume.** Annual throughput, handling cost and current error rates remain unavailable. Steve described packets up to 1,000 pages, not an average, and used a two-minute human lookup versus automation cost as a decision example, not a measured baseline. The existing model below remains hypothetical. [November 3 call transcript](https://notes.granola.ai/d/173bc7d3-8685-4038-8f9f-bd5670593f18).
 
 **Pricing discussed on November 3, not a quote:** Vinnie described Parse at $0.01/page, Split at $0.02/page and Parse + Split + Extract at approximately $0.04/page, with potential volume discounts at millions of pages. An illustrative 1,000-page all-page pipeline at $0.04/page is $40 before discounts. Selective extraction can reduce extraction scope, but does not eliminate the cost of locating/parsing/splitting relevant pages. Validate endpoint charging and actual routed page counts with an SE; no agreed effective rate or savings is established.
@@ -422,6 +433,9 @@ Research method: targeted first-party web research, current Salesforce reads, co
 
 ### Evidence registers and saved originals
 
+- December 3 refresh: Gmail, Calendar, Slack (public and private), Granola, Circleback, Gong archive, Attio, Nooks and web news checked for November 16–December 3; see [change report](../../updates/dossier/2026-12-03T152600Z.md). Earlier rows above describe the November 3 baseline.
+- [November 19 full Gong transcript](../../transcripts/meetings/gong/3673016840248745460.md)
+- [December 2 reschedule email](../../sources/email/2026-12-02-pipeline-review-reschedule.md)
 - [November 3 full Granola transcript](../../transcripts/meetings/granola/2026-11-03-steve-fernandes.md)
 - [November 3 source payload](../../transcripts/meetings/granola/2026-11-03-steve-fernandes.json)
 

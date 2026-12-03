@@ -4,7 +4,7 @@
   "company_domain": "bluecrossnc.com",
   "dossier_path": "outputs/dossier/dossier.md",
   "baseline_created_at": "2026-11-03T17:01:30.256019+00:00",
-  "last_attempt_at": "2026-11-18T13:58:54.583Z",
+  "last_attempt_at": "2026-12-03T15:26:00Z",
   "last_complete_check_at": "2026-11-18T13:58:54.583Z",
   "scope": "both",
   "sources": {
@@ -16,52 +16,52 @@
       "window_start": "2026-07-06",
       "window_end": "2026-11-03",
       "resume_cursor": null,
-      "coverage": "9 tasks,2 events,active/lost opportunity fields retrieved; done=true for collections Some tasks were imported October20 with older ActivityDate/CompletedDateTime; actual communication dates retained. No account mutation.",
+      "coverage": "9 tasks,2 events,active/lost opportunity fields retrieved; done=true for collections Some tasks were imported October20 with older ActivityDate/CompletedDateTime; actual communication dates retained. No account mutation. Dec 3 run: not reread (no Salesforce connector used); Nov 20 and Nov 25 field refreshes are recorded in updates/.",
       "failure_fingerprint": null
     },
     "gmail": {
       "status": "checked",
-      "query_scope": "BCBSNC/Steve overlap after November 16",
-      "coverage": "One sent timing-reconfirmation email; a draft and reminder were excluded. No customer reply or acceptance change found.",
-      "last_attempt_at": "2026-11-18T13:58:54.583Z",
-      "last_successful_through": "2026-11-18T13:58:54.583Z",
-      "window_start": "2026-11-16T00:00:00Z",
-      "window_end": "2026-11-18T13:58:54.583Z",
+      "query_scope": "(bcbsnc OR bluecrossnc OR \"Blue Cross NC\" OR \"Steve Fernandes\") after 2026/11/16; Steve and Ryan addresses after 2026/11/20",
+      "coverage": "11 threads; Dec 2 reschedule thread read in full and preserved under sources/email/. No schema/sample email from Steve found.",
+      "last_attempt_at": "2026-12-03T15:26:00Z",
+      "last_successful_through": "2026-12-03T15:26:00Z",
+      "window_start": "2026-11-16T13:58:54Z",
+      "window_end": "2026-12-03T15:26:00Z",
       "resume_cursor": null,
       "failure_fingerprint": null
     },
     "slack-public": {
       "query_scope": "after:2026-07-05 before:2026-11-05; variants bcbsnc; \"Blue Cross\"; \"Blue Cross\" AND Carolina; \"Steve Fernandes\"",
-      "last_attempt_at": "2026-11-03T16:53:41Z",
-      "last_successful_through": "2026-11-03T16:53:41Z",
-      "status": "partial",
-      "window_start": "2026-07-06",
-      "window_end": "2026-11-03",
+      "last_attempt_at": "2026-12-03T15:26:00Z",
+      "last_successful_through": "2026-12-03T15:26:00Z",
+      "status": "checked",
+      "window_start": "2026-11-01T00:00:00Z",
+      "window_end": "2026-12-03T15:26:00Z",
       "resume_cursor": null,
-      "coverage": "bcbsnc and Steve exact phrase no results; broader variants19 and15 results with no verified direct account engagement. One relevant public sample-EOB resource post retained. Public channels only; no private channels/DMs searched; broad results included unrelated insurers and topics and were excluded.",
-      "failure_fingerprint": "slack-public-partial-or-unavailable"
+      "coverage": "Superseded by the public+private search recorded under slack.",
+      "failure_fingerprint": null
     },
     "granola": {
-      "query_scope": "Call-only: BCBS / Blue Cross / Blue Shield notes discovery, then exact November 3 meeting ID and full transcript",
-      "last_attempt_at": "2026-11-04T02:30:50.970009+00:00",
-      "last_successful_through": "2026-11-04T02:30:50.970009+00:00",
+      "query_scope": "search_meetings Blue Cross NC BCBS Steve Fernandes from 2026-11-16",
+      "last_attempt_at": "2026-12-03T15:26:00Z",
+      "last_successful_through": "2026-12-03T15:26:00Z",
       "status": "checked",
-      "window_start": "2026-07-06",
-      "window_end": "2026-11-03",
+      "window_start": "2026-11-02T02:30:50Z",
+      "window_end": "2026-12-03T15:26:00Z",
       "resume_cursor": null,
-      "coverage": "Four discovery candidates, exhausted. One verified NC meeting; full 52563-character transcript, truncated=false. Notes and targeted transcript search also read.",
+      "coverage": "One match (Nov 19 note not_4c141ycup6f4wi), consistent with Gong transcript; exhausted.",
       "failure_fingerprint": null
     },
     "circleback": {
-      "query_scope": "All3 connected link IDs;Jul6-Nov3;domainbcbsnc.com and titleBlue Cross",
-      "last_attempt_at": "2026-11-03T16:53:41Z",
-      "last_successful_through": "2026-11-03T16:53:41Z",
-      "status": "partial",
-      "window_start": "2026-07-06",
-      "window_end": "2026-11-03",
+      "query_scope": "SearchMeetings domain bcbsnc.com from 2026-11-16",
+      "last_attempt_at": "2026-12-03T15:26:00Z",
+      "last_successful_through": "2026-12-03T15:26:00Z",
+      "status": "checked",
+      "window_start": "2026-11-01T16:53:41Z",
+      "window_end": "2026-12-03T15:26:00Z",
       "resume_cursor": null,
-      "coverage": "Domain searches returned0for all3; title searches returned20each but0verified BCBSNCmatches after exactdomain/name inspection Title searches capped first20; not an exhaustive global meeting listing; no unrelated meeting content retained.",
-      "failure_fingerprint": "circleback-partial-or-unavailable"
+      "coverage": "Domain bcbsnc.com filter: 1 meeting (Nov 19, yQASATrrVUHfZ8RqoHwje), notes consistent with Gong. Default connection only.",
+      "failure_fingerprint": null
     },
     "gong-standard": {
       "query_scope": "Both known CRM Account IDs;2026-07-06T00:00Z to2026-11-04T00:00Z;includeSources=true",
@@ -75,25 +75,25 @@
       "failure_fingerprint": null
     },
     "gong-custom-full-transcript-archive": {
-      "query_scope": "Tool discovery for gong_reducto_mcp",
-      "last_attempt_at": "2026-11-03T16:53:41Z",
-      "last_successful_through": null,
-      "status": "unavailable",
-      "window_start": "2026-07-06",
-      "window_end": "2026-11-03",
+      "query_scope": "search_calls \"Blue Cross North Carolina\" from 2026-11-16",
+      "last_attempt_at": "2026-12-03T15:26:00Z",
+      "last_successful_through": "2026-12-03T15:26:00Z",
+      "status": "checked",
+      "window_start": "2026-11-16T00:00:00Z",
+      "window_end": "2026-12-03T15:26:00Z",
       "resume_cursor": null,
-      "coverage": "No custom archive tools exposed; full transcript backfill not attempted here ",
-      "failure_fingerprint": "gong-custom-full-transcript-archive-partial-or-unavailable"
+      "coverage": "Archive search_calls from 2026-11-16: only BCBS NC call is 3673016840248745460 (Nov 19), already preserved in transcripts/meetings/gong/.",
+      "failure_fingerprint": null
     },
     "nooks-metadata-and-email": {
-      "query_scope": "Steve exactCRMContactID→prospect;accountcallsJul6-Nov4;Steveemails;allcollectionsnext=null",
-      "last_attempt_at": "2026-11-03T16:53:41Z",
-      "last_successful_through": "2026-11-03T16:53:41Z",
+      "query_scope": "listCalls by Steve prospect ID",
+      "last_attempt_at": "2026-12-03T15:26:00Z",
+      "last_successful_through": "2026-12-03T15:26:00Z",
       "status": "checked",
-      "window_start": "2026-07-06",
-      "window_end": "2026-11-03",
+      "window_start": "2026-11-01T00:00:00Z",
+      "window_end": "2026-12-03T15:26:00Z",
       "resume_cursor": null,
-      "coverage": "1canonicalCRMprospect,1accountcallOct26(271sec),1inboundacceptanceOct27;getcallnote retrieved Notes are seller-authored, not a verbatim prospect transcript; acceptance body is confidentiality footer only.",
+      "coverage": "listCalls for prospect bff3b830-4a53-43e8-b8c6-b7db47ae4ea3 from Nov 1: none (last call Oct 26).",
       "failure_fingerprint": null
     },
     "nooks-transcript": {
@@ -108,14 +108,14 @@
       "failure_fingerprint": "nooks-transcript-partial-or-unavailable"
     },
     "company-news": {
-      "query_scope": "Targeted current official web and regulatory/financial evidence; not exhaustive. See research registry.",
-      "last_attempt_at": "2026-11-03T17:01:30.256019+00:00",
-      "last_successful_through": "2026-11-03T17:01:30.256019+00:00",
+      "query_scope": "WebSearch for Blue Cross NC news and announcements, Nov-Dec 2026",
+      "last_attempt_at": "2026-12-03T15:26:00Z",
+      "last_successful_through": "2026-12-03T15:26:00Z",
       "status": "checked",
-      "window_start": "2026-08-05",
-      "window_end": "2026-11-03",
+      "window_start": "2026-11-01T17:01:30Z",
+      "window_end": "2026-12-03T15:26:00Z",
       "resume_cursor": null,
-      "coverage": "Targeted current official web and regulatory/financial evidence; not exhaustive. See research registry.",
+      "coverage": "Two web searches (Nov and Dec 2026); no new announcements found; latest items mid-2026 already known or non-material. Not exhaustive.",
       "failure_fingerprint": null
     },
     "customer-sheet": {
@@ -209,13 +209,46 @@
     "gong": {
       "status": "checked",
       "query_scope": "CRM deal 006an00000ygx4NAAQ overlap",
-      "coverage": "Live deal query found zero calls and zero emails.",
-      "last_attempt_at": "2026-11-18T13:58:54.583Z",
-      "last_successful_through": "2026-11-18T13:58:54.583Z",
-      "window_start": "2026-11-16T00:00:00Z",
-      "window_end": "2026-11-18T13:58:54.583Z",
+      "coverage": "Covered by the full-transcript archive check; no new calls after Nov 19.",
+      "last_attempt_at": "2026-12-03T15:26:00Z",
+      "last_successful_through": "2026-12-03T15:26:00Z",
+      "window_start": "2026-11-16T13:58:54Z",
+      "window_end": "2026-12-03T15:26:00Z",
       "resume_cursor": null,
       "failure_fingerprint": null
+    },
+    "google-calendar": {
+      "resume_cursor": null,
+      "last_attempt_at": "2026-12-03T15:26:00Z",
+      "status": "checked",
+      "window_start": "2026-11-16T13:58:54Z",
+      "window_end": "2026-12-03T15:26:00Z",
+      "coverage": "Two BCBS NC events read: Nov 19 scoping call; pipeline review now Dec 22 3-3:45 PM ET (Ryan, Steve needsAction).",
+      "failure_fingerprint": null,
+      "query_scope": "search_events: Blue Cross NC Reducto; BCBS North Carolina Pipeline Review",
+      "last_successful_through": "2026-12-03T15:26:00Z"
+    },
+    "slack": {
+      "resume_cursor": null,
+      "last_attempt_at": "2026-12-03T15:26:00Z",
+      "status": "checked",
+      "window_start": "2026-11-01T00:00:00Z",
+      "window_end": "2026-12-03T15:26:00Z",
+      "coverage": "11 results; internal briefs and Devin stage reminders only; nothing new beyond CURRENT.",
+      "failure_fingerprint": null,
+      "query_scope": "\"Blue Cross\" after:2026-11-01, public and private channels, DMs",
+      "last_successful_through": "2026-12-03T15:26:00Z"
+    },
+    "attio": {
+      "resume_cursor": null,
+      "last_attempt_at": "2026-12-03T15:26:00Z",
+      "status": "checked",
+      "window_start": "2026-11-16T00:00:00Z",
+      "window_end": "2026-12-03T15:26:00Z",
+      "coverage": "Company record 208ef43b-8d87-4c55-b5d9-a2d00ba15c99: last interaction Dec 2, next Dec 22. Consistent; no CRM notes read.",
+      "failure_fingerprint": null,
+      "query_scope": "search-records companies bcbsnc.com",
+      "last_successful_through": "2026-12-03T15:26:00Z"
     }
   },
   "seen_evidence": [
@@ -233,14 +266,30 @@
       "event_date": "2026-11-03",
       "first_seen_at": "2026-11-04T02:30:50.970009+00:00",
       "evidence_path": "transcripts/meetings/granola/2026-11-03-steve-fernandes.json"
+    },
+    {
+      "provider": "gong",
+      "id_or_url": "3673016840248745460",
+      "content_hash": null,
+      "event_date": "2026-11-19",
+      "first_seen_at": "2026-12-03T15:26:00Z",
+      "evidence_path": "transcripts/meetings/gong/3673016840248745460.md"
+    },
+    {
+      "provider": "gmail",
+      "id_or_url": "1a23851dee54d976",
+      "content_hash": null,
+      "event_date": "2026-12-02",
+      "first_seen_at": "2026-12-03T15:26:00Z",
+      "evidence_path": "sources/email/2026-12-02-pipeline-review-reschedule.md"
     }
   ],
   "last_run": {
-    "run_id": "daily-dossiers-20261118T135854583Z",
+    "run_id": "daily-dossiers-20261203T152600Z",
     "mode": "refresh",
-    "status": "no_material_change",
-    "material_change_count": 0,
-    "report_path": null,
+    "status": "updated",
+    "material_change_count": 5,
+    "report_path": "updates/dossier/2026-12-03T152600Z.md",
     "notification_fingerprint": null
   }
 }

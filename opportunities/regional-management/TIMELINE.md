@@ -70,3 +70,7 @@ Vinnie reports that Prabhash picked up a phone call shortly before Thanksgiving 
 Later Dec 2: Gmail draft of the photo-test email created at Vinnie's request; not sent.
 Later Dec 2: Vinnie asked for a short check-in instead of the structured recap; the Gmail draft was replaced with a brief note.
 Later Dec 2: draft revised again to cite his year-end deadline, propose Thu 12/3, Fri 12/4 or Mon 12/7, and push the NDA toward real-document testing by mid-December. Not sent.
+
+## December 3, 2026 — daily dossier refresh
+
+Gmail confirms the photo-test follow-up was sent Dec 2, 4:14 p.m. ET (short version), not left as a draft. No reply, NDA, photos or booked session found. Nov 16 enrichment flagged Prabhash's mobile as DNC in ZoomInfo. [Report](updates/dossier/2026-12-03T152600Z.md).

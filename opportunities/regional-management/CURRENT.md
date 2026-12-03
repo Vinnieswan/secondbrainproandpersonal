@@ -1,5 +1,9 @@
 # Regional Management current opportunity
 
+## December 3, 2026 — photo-test email was sent; awaiting reply
+
+Correction to the Dec 2 entry below: Gmail shows the follow-up was **sent** Dec 2 at 4:14 p.m. ET ([sent text](sources/email/2026-12-02-sent-photo-test.md)), in its short form: send a handful of pre-NDA-safe photos with what to describe, quick call next week with Ryan, Mark signs the MNDA. No reply as of Dec 3, 10:26 a.m. ET. No Regional NDA activity in #deal-desk, no new meeting, Gong call or calendar event. Prabhash's mobile in Salesforce carries a ZoomInfo DNC flag ([note](sources/slack/2026-11-16-enrichment-dnc-flag.md)); confirm with RevOps before relying on cold calls. [Refresh report](updates/dossier/2026-12-03T152600Z.md).
+
 ## December 2, 2026 — photo-description test as the pre-NDA step
 
 User-reported: shortly before Thanksgiving, Prabhash said by phone that he wants to test photos and whether Reducto can describe them, starting while the NDA is signed. This is the latest customer-stated next step and narrows the interim test to photo description. Vinnie's Dec 2 call went unanswered. A follow-up email is drafted, not sent: [photo test email](outputs/2026-12-02-photo-test-followup-email.md). Still open: the NDA has not been confirmed received by Mark, no photos have been received, no session is booked, and Ryan needs to confirm how full-frame phone photos are processed.

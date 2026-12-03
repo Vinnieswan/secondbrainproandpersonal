@@ -2,7 +2,11 @@
 
 *Generated October 29, 2026 · alldata.com · Initial research using first-party sources, Salesforce, calendar, email, saved sessions and Clay · Private seller research*
 
+*Updated December 3, 2026 — Salesforce shows the opportunity Closed Lost (close date November 11, 2026). Prior deal-state values are kept below for history. [Refresh report](../../updates/dossier/2026-12-03T152600Z.md)*
+
 ## 0. Deal State
+
+> **December 3, 2026 update — opportunity closed.** Salesforce now records the opportunity as **Closed Lost**, close date **November 11, 2026** (last modified November 11; read November 20 during the MEDPICC refresh). The October 30 Gong transcript shows Ramakrishna attended for personal learning, was not speaking for ALLDATA, reported no current issues and mentioned similar capabilities already in development. No economic buyer, authorized evaluation, customer sample or dated next step was found in Gmail, Slack, Calendar, Gong, Granola, Circleback or Attio through December 3. The table below is the **October 29 snapshot**, kept for history; treat stage, amount and close date there as superseded. [CRM evidence](../../sources/crm/2026-11-20-salesforce-closed-lost.json) · [Forecast note](../../sources/email/1a1fa55a0fc9c569-alldata-excerpt.md)
 
 **Friday, October 30, 10:00–10:30 AM EDT:** confirmed discovery with **Ramakrishna Pothannagaari**, James Gashi and Vinnie Vaswani; all three accepted. The invite uses Ramakrishna’s personal booking address. Salesforce identifies him as **Lead Developer, ALLDATA**, with a corporate email. Clay returns two similar profiles; the Lead Developer profile agrees with CRM, but exact current remit needs confirmation. [Calendar](https://www.google.com/calendar/event?eid=M2lhcmFlM2FtYmQ4dGg1aW5sajJlNXRpaGMgdmlubmllQHJlZHVjdG8uYWk) · [Contact](https://reducto.lightning.force.com/lightning/r/Contact/003an00000xVZSaAAO/view)
 
@@ -25,7 +29,7 @@
 
 **Existing proof:** Studio draft **ALLDATA — OEM Service Bulletin Context — DRAFT**, ID `k976qwwgw02wgtq927ybzd9mt98h7ge2`. Prior preparation describes Parse → Extract for bulletin identity, revisions, applicability, DTCs, parts, procedure branches and evidence. This run did not inspect Studio or run extraction. There are no validated accuracy results, benchmark wins or losses. Open [Studio](https://studio.reducto.ai) and search the exact name/ID. No customer request or promised deliverable was found beyond the meeting itself.
 
-**Deal in one line:** a real, early discovery opportunity with a technical contact; customer pain, volume, authority, budget and evaluation criteria remain open. Coordinate through James; do not treat CRM’s “New Business” label as proof of account-wide net-new status.
+**Deal in one line (superseded December 3, 2026 — now Closed Lost; see the note above):** a real, early discovery opportunity with a technical contact; customer pain, volume, authority, budget and evaluation criteria remain open. Coordinate through James; do not treat CRM’s “New Business” label as proof of account-wide net-new status.
 
 ## 1. Executive Summary
 
@@ -62,6 +66,7 @@ Sources: [product history](https://www.alldata.com/us/en/aboutus), [Diagnostic I
 | October 21 | Repair Planner enhancements add downloadable repair documentation, estimate-line article attachments and research audit trails. | Ask which uploaded estimate formats need normalization and how evidence links are validated. [Release](https://www.alldata.com/mx/en/PR/ALLDATA-strengthens-oem-collision-repair-planning) |
 | October 27 | SEMA announcement highlights Diagnostic Intelligence and Shop Manager Pro enhancements, including QuickBooks Online synchronization, booking and Repair Trends. SEMA is November 3–6. | Timely product conversation; invoice synchronization itself is not evidence of OCR demand. [SEMA update](https://www.alldata.com/us/en/PR/sema-2026-alldata) |
 | October 27 | AutoZone’s annual-report letter reiterates investment in ALLDATA’s growth. | Useful strategic alignment; no ALLDATA budget allocation or vendor decision is disclosed. [Annual report, PDF page 5](https://investors.autozone.com/static-files/1022074d-823f-40f8-a53f-b101ac4150eb) |
+| November 1 | Trade press reports that ALLDATA Repair is integrated with Autel MaxiSYS diagnostic tablets for existing subscribers (fault code → OEM procedure). Outlets differ on which tablet models are covered. | Low relevance: a content-distribution partnership consistent with the diagnostics theme; no ingestion pain or buyer is shown. [BodyShop Business](https://www.bodyshopbusiness.com/autel-partners-with-alldata-to-connect-maxisys-diagnostics-with-oem-repair-information/) · [Evidence note](../../sources/company-news/2026-11-01-autel-alldata-integration.md) |
 
 ## 4. Where to Anchor Reducto's Value Prop
 

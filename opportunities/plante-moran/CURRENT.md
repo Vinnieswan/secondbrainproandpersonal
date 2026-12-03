@@ -1,5 +1,9 @@
 # Plante Moran — current context
 
+## December 3, 2026 | Daily refresh: tax doc-agent option added internally
+
+Internal Slack on Dec 1 shows Arth (accepted) and Omar (optional) were added to bring a [tax-prep doc agent demo](https://share.reducto.ai/touchless-tax-prep/) that compares a filing with prior years and reconciles; Vinnie noted Doc Agents may not fit and this may be an API sale ([excerpts](sources/slack/2026-12-01-internal-doc-agent-prep.md)). Treat it as an optional branch only if Fred names a tax or reconciliation workflow; lead with the one-workflow cost qualification. Fred's Dec 1 escalation note is now [preserved](sources/email/1a23347d6889dded.md); this is the second buyer-initiated move, so leave today with a dated owner-backed next step. No new sample, incumbent detail, Gong call or company news. [Refresh report](updates/dossier/2026-12-03T152600Z.md).
+
 ## December 3, 2026 | Call objective and schedule check
 
 The 3:45 p.m. ET call is unchanged; Blue Cross NC moved to Dec 22, so there is no back-to-back constraint. Fred, Arth and Vinnie accepted; Omar remains optional/pending. No approved buyer sample found. Qualify one workflow that maintains incumbent quality and compare cost per usable output including reruns and review. Leave with a named scorer, approved representative batch and decision date, or explicitly agree to park the comparison. [Existing meeting brief](outputs/2026-11-24-meeting-brief.md).

@@ -13,7 +13,7 @@
 
 No customer samples, approved pilot, named economic buyer, numerical success thresholds or measured ROI were established. Preserve the earlier simple Source → Extract seller-preparation instruction as historical; this call does not authorize execution or a new workflow.
 
-Generated October 29, 2026, Eastern time. Updated October 30, 2026 after discovery; refresh started 1:53 p.m. EDT (17:53 UTC). Public baseline: July 31–October 29; October 30 public-web refresh failed, so no newer-news claim is made. Identity: Regional Management Corp. (NYSE: RM), regionalmanagement.com; consumer brand Regional Finance, regionalfinance.com. Internal seller research.
+Generated October 29, 2026, Eastern time. Updated December 3, 2026 (daily refresh; see the December 3 section at the end). Earlier update October 30, 2026 after discovery; refresh started 1:53 p.m. EDT (17:53 UTC). Public baseline: July 31–October 29; October 30 public-web refresh failed, so no newer-news claim is made. Identity: Regional Management Corp. (NYSE: RM), regionalmanagement.com; consumer brand Regional Finance, regionalfinance.com. Internal seller research.
 
 ## 0. Deal state
 
@@ -356,4 +356,14 @@ Sources: [Gong transcript](../../transcripts/meetings/gong/2371253645130633764.m
 - **Timing (32:59; 34:40):** Prabhash reiterates architecture and vendor-list finalization by year-end 2026, with use beginning early next year. This broader latest wording does not prove acceleration from the earlier late-Q1/early-Q2 2027 launch dependency. Budget, signed order and delivery date remain unqualified.
 
 Next: complete NDA routing, obtain representative allowed/disallowed documents plus ground truth and policy, define classification/error-review criteria, and confirm whether Regional or Reducto owns agent reasoning. No outreach, legal execution or CRM mutation was performed by this import. Prior dated evidence remains historical below.
+
+## December 3, 2026 refresh — photo-test step and sent follow-up
+
+[Change report](../../updates/dossier/2026-12-03T152600Z.md). Supersedes the November 3 section's open next step where noted; earlier evidence stays as history.
+
+- **Latest customer-stated next step (seller-reported):** shortly before Thanksgiving, Prabhash told Vinnie by phone that he wants to test whether Reducto can describe photos, starting while the mutual NDA is signed. No recording exists; date unrecorded. This narrows the interim evaluation to photo description (vehicle/odometer/VIN/ID photos are already in the document scope). Reducto's handling of full-frame phone photos for this purpose is not yet verified; Ryan to confirm before a test.
+- **Follow-up sent December 2, 4:14 p.m. ET:** [short email](../../sources/email/2026-12-02-sent-photo-test.md) asks for a handful of pre-NDA-safe photos with what he wants described, offers a call next week with Ryan, and names Mark as Reducto MNDA signer. A Dec 2 phone attempt went unanswered. No reply as of December 3, 10:26 a.m. ET.
+- **Still open:** no NDA receipt/signature found in #deal-desk; no photos or samples received; no session booked; no Gong or calendar activity since November 3. CRM (seller-directed): $100K, Best Case, Scope, December 15 close; the buyer's stated year-end target is architecture/vendor-list finalization, not signature.
+- **Contact note:** Prabhash's ZoomInfo-sourced mobile (added to Salesforce Nov 16) carries a DNC flag. Confirm with RevOps whether that limits calling an engaged evaluator; his six KPI hypotheses are unchanged.
+- **Company news since November 14:** routine only (Nov 17 Stephens conference fireside chat; $0.30 dividend payable Dec 16). No new 8-K, securitization or leadership change found.
 

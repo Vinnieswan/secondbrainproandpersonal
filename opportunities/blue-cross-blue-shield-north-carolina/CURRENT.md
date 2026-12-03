@@ -1,5 +1,9 @@
 # Blue Cross Blue Shield North Carolina current context
 
+## December 3, 2026 — Dossier refresh
+
+Steve is out of office about two weeks starting December 3 ([email](sources/email/2026-12-02-pipeline-review-reschedule.md)); the pipeline review is tentatively December 22, 3 p.m. ET, with Ryan and Steve still pending. The dossier now reflects the November 19 call: cost is the main driver, ~100,000 pages/month is a seller-proposed planning benchmark Steve called fair, only public-domain samples can be used (HIPAA/PHI), and architecture and business vetting are required. A Steve-supplied schema is a Gong summary claim not supported by the transcript. Suggested step: hold outreach until about December 17–18, then reconfirm December 22. [Change report](updates/dossier/2026-12-03T152600Z.md) · [Dossier](outputs/dossier/dossier.md).
+
 ## December 2, 2026 — Pipeline review moved to December 22
 
 At [Steve’s request](https://mail.google.com/mail/u/0/#all/1a2385bcf4e43847), the [calendar event](https://www.google.com/calendar/event?eid=MXJqbWZoNTA5a2Q2aXM4bW5rMjhrdXQxNW4gdmlubmllQHJlZHVjdG8uYWk) moved from December 3 to December 22, 3–3:45 p.m. ET. Vinnie accepted; Steve and Ryan are pending. Use the same synthetic routing prep; no buyer sample or test commitment verified.
