@@ -1,5 +1,9 @@
 # LevyLaw Firms — workspace context
 
+## December 3, 2026 | Friday 2 p.m. counterproposal not booked
+
+[Thomas proposed Friday Dec 4 at 2 p.m. ET](https://mail.google.com/mail/u/0/#all/1a23999af4031fb0) in reply to the technical follow-up. Vinnie was free; Joseph was busy 2:00–2:15 p.m. and free afterward in the checked window. No reply or invite verified. Consider offering 2:15–2:45 p.m. ET if Joseph is needed for the full call; customer availability at that time is not confirmed. Keep November’s invoice clarification separate from future volume pricing and the approved-example test for court-notice event types. No outreach or booking performed.
+
 ## December 2, 2026 | Invoice explanation and court-notice follow-up sent
 
 Vinnie [sent the invoice breakdown](https://mail.google.com/mail/u/0/#all/1a238acd2774746d) at 4:32 p.m. ET. The amount is unchanged but the sent Parse line needs a correction: [Agentic Parse was 80,985 physical pages at $0.03 per page](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1796229504990929), totaling $2,429.55, not 161,970 pages at $0.015. The invoice is still $7,795.28. Copy-ready wording provided privately to Vinnie; no corrected email sent or found at check time. Mark agreed with the billing reasoning and advised SE validation before a workflow change.
