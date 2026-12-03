@@ -1,5 +1,13 @@
 # Travelers — current context
 
+## December 3, 2026 | Executive gifting list built (20 contacts)
+
+[List and method](outputs/gifting/README.md) · [CSV](outputs/gifting/2026-12-03-travelers-exec-gifting-contacts.csv)
+
+- **20 SVP / EVP / C-suite execs ranked for Atlas and Document Agents fit.** The top 5 are Mojgan Lefebvre (EVP, CTO and COO), Matt Gorman (SVP & Chief AI Officer), Nicholas Seminara (EVP, Chief Claim Officer), Erik Roen (SVP & CIO: Claim) and Kevin De Sa (SVP & CIO: Business Insurance).
+- **Deepline enrichment:** 18 verified emails, 1 unverified (Gorman, mjgorman@), 1 not found (Beth Maerz). All 20 have a valid mobile; 7 carry a DNC flag. Spend was about 25 Deepline credits. Nothing was written to Salesforce.
+- **Still open:** this answers Adel's Dec 1 ask (3–5 gifting contacts plus a Travelers tab), but the ABM workbook tab has **not** been written yet. Bruno Sardinha has malformed duplicate Salesforce records.
+
 ## December 3, 2026 | Sri Kundur re-engagement drafted
 
 A Gmail reply draft to Sri on the r-1 thread offers Dec 8–10 slots and a test on sample submission attachments. It is **not sent**. [Draft](outputs/drafts/2026-12-03-sri-kundur-reengagement.md)
