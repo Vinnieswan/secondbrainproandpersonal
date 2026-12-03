@@ -81,3 +81,11 @@ Public [Northstar](https://www.plantemoran.com/northstar) and the firm's June 30
 **Example if there is no authorized sample:** Use a synthetic two-page invoice and credit memo. Page 1: invoice `DEMO-0G5P`, supplier reference `0000G5P`, USD line items 90.00 and 60.00, subtotal 150.00, no PO. Page 2: linked credit memo `DEMO-CM-0G5P`, signed credit −10.00, amount due 140.00. Check leading zeros, 0/O and 5/S, row labels, sign, source page, null PO, and time to verify or correct. This fixture has not been run and is not customer evidence.
 
 For a real comparison, use the same approved input and define equivalent outputs and evidence, then measure accuracy and total API plus review cost. The invitation's savings claim is unverified against the incumbent. Use the [configured pricing and evidence options](https://docs.reducto.ai/reference/credit-usage#parse-endpoint), not a headline rate, before discussing savings. Plante Moran's [public audit overview](https://www.plantemoran.com/services/audit) can support discovery questions but does not identify this buyer's workflow.
+ 
+## December 3, 2026 — Full available Gong evidence preserved
+
+[Full timestamped transcript](transcripts/meetings/gong/5538403571705691608.md) from today's meeting is now preserved, superseding the earlier archive-availability statement only. All 22 source chunks (35,829 characters) were verified. Account identity is supported by Salesforce and Fred's plantemoran.com address.
+
+At 33:53–34:42 Fred requested four or five substantiated peer value examples to discuss with tax; a joint follow-up depends on identifying a real friction point. At 35:13–35:41 he said he needs to consider the sample proposal and gather internal feedback. The provider summary overstates an agreed sample handoff and Wednesday/Thursday follow-up: neither an approved sample nor a confirmed date is established. Keep the post-call peer-brief-first plan above.
+
+Coverage is the full text currently exposed by the archive, not proof of a complete meeting recording. The source includes a request to disable the note-taker around 16:42; the returned archive text continues. No recording media was downloaded or source system changed.

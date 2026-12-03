@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
   "requested_at": "2026-10-28",
-  "updated_at": "2026-12-03T22:05:16.414660+00:00",
+  "updated_at": "2026-12-03T22:56:36.555337+00:00",
   "status": "complete-accessible-verified-archive-with-gaps",
   "server_name": "gong_reducto_mcp",
   "server_url": "https://calls.reducto.ai/mcp",
   "source_mode": "read-only",
   "destination": "private-github",
   "backfill_complete": true,
-  "new_transcripts_imported": 100,
+  "new_transcripts_imported": 101,
   "connection_evidence": {
     "active_chat_tools_available": true,
     "successful_source_reads": true,
@@ -731,11 +731,15 @@
     },
     "plante-moran": {
       "path": "opportunities/plante-moran",
-      "status": "no-verified-matches-in-accessible-archive",
+      "status": "imported-available-archive",
       "discovery_complete": true,
-      "matched_calls": 0,
-      "imported_call_ids": [],
-      "source_account_ids": []
+      "matched_calls": 1,
+      "imported_call_ids": [
+        "5538403571705691608"
+      ],
+      "source_account_ids": [
+        "001fn00000ee1Y2AAI"
+      ]
     },
     "travelers": {
       "path": "opportunities/travelers",
@@ -768,7 +772,7 @@
     }
   },
   "backfill_scope": "Verified matches in the custom archive snapshot only; inaccessible/unidentified records remain explicit gaps.",
-  "total_transcripts_preserved": 100,
+  "total_transcripts_preserved": 101,
   "initial_backfill_new_calls": 71,
   "discovery": {
     "snapshot_at": "2026-12-02T03:39:36.182Z",
@@ -788,7 +792,7 @@
     ],
     "pagination_exhausted": true,
     "project_count": 64,
-    "projects_with_verified_calls": 35,
+    "projects_with_verified_calls": 36,
     "projects_without_verified_calls": [
       "benchmark-international",
       "careabout",
@@ -817,7 +821,6 @@
       "autozone",
       "twitch",
       "siemens",
-      "plante-moran",
       "travelers"
     ],
     "unlinked_metadata_rows_reviewed": 42
@@ -841,17 +844,17 @@
   ],
   "limitations": [
     "This custom archive is not proof of complete Gong-company history.",
-    "28 project folders have no verified matching calls in this snapshot; preserve their existing non-Gong evidence.",
     "Unnamed unlinked uploads with insufficient identity remain unassigned.",
     "Dodge call 7639354024900308988 is a partial recording; event title and upload date differ.",
-    "Provider summaries may misidentify speakers or companies; full source text is authoritative."
+    "Provider summaries may misidentify speakers or companies; full source text is authoritative.",
+    "Account coverage reflects ongoing imports; historical discovery snapshot counts remain historical."
   ],
   "ongoing_collection": {
     "status": "current-with-pending-transcript-and-identity-gaps",
-    "checked_at": "2026-12-03T22:05:16.414660+00:00",
+    "checked_at": "2026-12-03T22:56:36.555337+00:00",
     "connection_recovered": true,
-    "last_successful_incremental_synced_at": 1796335326900,
-    "detail": "Reviewed 64 incremental call records; preserved four full verified account transcripts. Three newly unlinked identities held for review. Twitch pending call still has zero source chunks; retry independently of watermark. 2026-12-03 check: no calls synced since the prior watermark beyond the already-reviewed T. Rowe Price call (no mapped opportunity); Twitch and DHL still have zero source chunks; new Travelers project has no matching calls. 2026-12-03 12:05 ET check: one new call (Coragrid, 564630033226285372) has no mapped opportunity; Twitch and DHL pending calls still have zero source chunks; 0 transcripts imported. 2026-12-03 13:10 ET check: one new call (DH Pace, 2229166291154051631) has no mapped opportunity; Twitch and DHL pending calls still have zero source chunks; 0 transcripts imported. 2026-12-03 14:05 ET check: one new call (Crunched, 8136402333439119950; usecrunched.com, distinct from crunchafi.com) has no mapped opportunity; Twitch and DHL pending calls still have zero source chunks; 0 transcripts imported. 2026-12-03 16:05 ET check: two calls since the prior watermark (Gail 969747807838615521, meetgail.com; Didero 1623188576056499631, didero.ai) have no mapped opportunity; Twitch and DHL pending calls still have zero source chunks; 0 transcripts imported. 2026-12-03 17:05 ET check: one new call (Coalition, 6611079471516381761, coalitioninc.com) has no mapped opportunity; Twitch and DHL pending calls still have zero source chunks; 0 transcripts imported."
+    "last_successful_incremental_synced_at": 1796337576645,
+    "detail": "Preserved the December 3 Plante Moran full available transcript (22 contiguous source chunks). Leader Bank has no mapped opportunity. DHL and Twitch still have no source transcript chunks. Existing unresolved identity gaps remain."
   },
   "ongoing_collection_status": "current-with-pending-transcript"
 }
