@@ -1,5 +1,9 @@
 # Marsh — workspace context
 
+## December 3, 2026 — December 15 discovery and demo rehearsal
+
+[December 15, 11 a.m. ET](https://www.google.com/calendar/event?eid=NHE5bXJ2aDAzaDduOHRjYjlxanNrZmhxbDQgdmlubmllQHJlZHVjdG8uYWk): Vinnie and James accepted; Clive Foley is pending; join link not visible. [Clive’s public post](https://www.linkedin.com/posts/clivefoley_one-of-the-most-expensive-parts-of-our-coverage-activity-7512794655621685248-Dugk) identifies document orientation as a cost/time bottleneck. Rehearse the [public-specimen page 3-to-89 demo](outputs/2026-12-15-clive-foley-demo-prep.md) with Arth: identify and cite the listed endorsement, then feed the result to Marsh’s existing policy logic. No pipeline test or buyer validation. James to confirm invite details and share direct context before the call.
+
 ## December 1, 2026 — Atlas messaging hypothesis
 
 The [December 1 internal planning discussion](https://notes.granola.ai/d/not_oh1o64qq93qp20) includes Marsh in the five-account campaign. For Marsh Risk specialty placement, [Marsh’s Broker WorkBench launch](https://www.marsh.com/en/about/media/marsh-launches-broker-workbench.html) is evidence of investment in placement workflow, not a Reducto buying signal. Ask: “Which evidence does a broker still assemble or verify manually before a specialty submission is ready for market?” Measure time to market-ready submission and missing-evidence rework. Complement existing tooling rather than assume replacement. No outreach.
