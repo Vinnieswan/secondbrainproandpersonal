@@ -1,5 +1,11 @@
 # Mercor current context
 
+## December 3, 2026 — hosted renewal signer named; revised approval and routing still unverified
+
+At 6:33 p.m. ET [Melissa Chin named Kevin Shiau](https://reductoai.slack.com/archives/C0CHFH2399S/p1796340811617659) as signer for the $1.5M hosted order form and asked that Procurement be copied. Kevin is CFO, `kevinshiau@mercor.com`; copy `procurement@mercor.com`. Melissa had given him a heads-up. [Joe confirmed](https://reductoai.slack.com/archives/C0CHFH2399S/p1796340636962499) this is the remaining form after the MSA and the separate $250K order form. Do not count the expansion/VPC execution as this renewal’s signature.
+
+**Next:** Grace/Deal Desk should confirm fresh Level 2 approval applies to the exact revised buyer copy of Q-261123-A3UC. The [Round 2 preview](https://reductoai.slack.com/archives/C0B8QJ7796D/p1795549473884029) notes the amendment clears prior approval. Confirm quarterly advance and agreed overage ($4 per 1,000 pages for Parse-R; other products at table rates); if cleared, route through normal workflow and record the receipt. Scoped Slack/Gmail did not verify a newer approval or envelope. Do not resend earlier paper or nudge Melissa for a signer again. No routing, signature, CRM update, or change to service continuity performed.
+
 ## December 3, 2026 — daily refresh: VPC paper confirmed in register; hosted quote still round 1
 
 The Deal Desk contract register (read-only, as of 14:36 UTC) shows a signed Mercor.io Corporation MSA dated 2026-12-02 plus an order form. The order form has a $250K platform fee, $0 usage commit, a 2026-12-02 to 2027-12-02 term and no auto-renew. This independently corroborates Ibrahim's execution report. Q-261123-A3UC is still round 1, "Approved · AE's next step", on the Nov 23 paper (annual advance, list overage, case study). It has no signer email, no envelope and no linked opportunity. The 4th reminder went out Dec 2. The revised Round 2 form was therefore never submitted or approved. The existing hosted form (to 2026-12-04, $29,750 paper commit) is registered as auto-renewing, and its Nov 4 cancel deadline has passed. The effect of a late recommit is unverified. [Report](updates/dossier/2026-12-03T152600Z.md) · [evidence](sources/deal-desk/2026-12-03-dealdesk-readonly-check.json).
