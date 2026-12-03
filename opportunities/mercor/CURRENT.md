@@ -1,5 +1,9 @@
 # Mercor current context
 
+## December 3, 2026 — buyer copy matches Round 2 preview, not original approval
+
+Read the [Nov 24 customer DOCX](https://reductoai.slack.com/archives/C0CHFH2399S/p1795563476887769), [Round 2 preview](https://reductoai.slack.com/archives/C0B8QJ7796D/p1795549473884029) and [original approval record](https://reductoai.slack.com/archives/C0B8QJ7796D/p1795463736114549). The customer DOCX and Round 2 DOCX are byte-identical. The Nov 23 submitted DOCX differs: annual advance, list-rate overage and case-study clause, versus quarterly advance, $4.00/1,000 Parse-R overage and no case-study clause in the buyer copy. The later reminder references the original approval, and approval of the revised form was not verified. Melissa confirmed submission, not approval or signer; [Vinnie followed up Dec 2 at 8:56 p.m. ET](https://reductoai.slack.com/archives/C0CHFH2399S/p1796262999695269). Next: verify the exact revised approval and overage terms internally before routing; do not duplicate the nudge. Keep hosted recommit separate from VPC, data purchasing and expansion.
+
 ## November 30, 2026 — expansion transferred to Joe Orlich
 
 At Vinnie's explicit request, changed only OwnerId on Mercor | Expansion | Q1 2027 (006an000011MTP5AAO) from Vinnie Vaswani (005fn000007yK7DAAU) to active Salesforce user Joe Orlich (005fn000008U6L7AAK; joe@reducto.ai). Fresh SOQL readback verified Joe as owner, $250,000 Amount, March 31, 2027 close, 1. Discovery and Most Likely. No renewal record was changed. Vinnie's complete 12-row Q1 query now yields cumulative Closed Won $0, Commit $0, Most Likely $0 and Best Case $705,000. [Request, write and verification receipt](updates/2026-11-30-owner-transfer.json).
