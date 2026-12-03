@@ -1,5 +1,9 @@
 # DHL — workspace context
 
+## December 3, 2026 — North America comms paused; Europe meeting unchanged
+
+[Vinnie agreed with James](https://reductoai.slack.com/archives/D0BR0J27A4S/p1796310061243369) to pause DHL North America communications. This does not pause the December 9 Europe Supply Chain POC discussion: 10–10:30 a.m. ET / 4–4:30 p.m. CET, Filipe/Ryan/Vinnie accepted and Alexandre/Arth pending per live Calendar. The December 2 LATAM event acquired a Zoom link after the earlier entry below, but no named buyer participation or usable buyer transcript was verified. Keep LATAM, North America and Europe work separate.
+
 ## December 1, 2026 — DHL Global Forwarding LATAM: confirm how to join
 
 [December 2, 2–2:30 p.m. ET / 4–4:30 p.m. Buenos Aires](https://www.google.com/calendar/event?eid=MGZvMGFoMXA3amhzOGYyN2IwNzU4NTUzZGwgdmlubmllQHJlZHVjdG8uYWk), separate from Supply Chain. Vinnie accepted; Javier Tavella and James are pending. Calendar says to use a video link, but the current event has no location, conference link, or URL in its description. No separate current link surfaced in scoped Gmail/Slack checks. Ask James whether a link was sent or add one through the organizer only with authorization; do not reuse an unverified prior link. No outreach or calendar edit made.
