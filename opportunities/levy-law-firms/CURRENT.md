@@ -1,5 +1,9 @@
 # LevyLaw Firms — workspace context
 
+## December 3, 2026 | Ryan covering Friday call; brief prepared
+
+Thomas [accepted](https://mail.google.com/mail/u/0/#all/1a23d102adfa3031) the Dec 4 2:00–2:30 p.m. ET invite; Joseph [declined](https://mail.google.com/mail/u/0/#all/1a23d28dc700b2fa) and suggested adding Ryan. Nabyl RSVP not seen. [One-page call brief for Ryan](outputs/2026-12-03-ryan-call-brief.md) ([Claude doc](https://claude.ai/artifact/8VY2BkGLwcB1DoExXJGbaP)). Contract register: active, $25K platform + $23K usage commit ($48K), 2026-09-02 to 2027-09-01; about $12.1K of usage commit consumed through November (estimate from invoices). About $18.4K open across Sep–Nov invoices per Slack billing thread. 4M/5M package figures not found in checked sources. No outreach sent.
+
 ## December 3, 2026 | Friday 2 p.m. Zoom now booked
 
 [Vinnie created the Dec 4 2:00–2:30 p.m. ET invite](https://www.google.com/calendar/event?eid=NWU5NGplYWU1NjNvMXNiaDZpMzcwa280dmwgdmlubmllQHJlZHVjdG8uYWk) with Thomas, Joseph and Nabyl. Invite responses are pending; Thomas had proposed 2 p.m. in email. This supersedes the earlier unbooked status. Joseph has a separate overlap until 2:15. Suggested agenda: open with the corrected November count and unchanged total; when Joseph is available, trace the deployed pipeline and validate the allowed court-notice event values on approved examples. Confirm who will review any credit before committing. No customer billing correction appeared in scoped Sent; copy-ready wording was provided. No invite or outreach was sent by this check.
