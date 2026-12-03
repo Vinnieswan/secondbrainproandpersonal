@@ -1,5 +1,9 @@
 # LevyLaw Firms — workspace context
 
+## December 3, 2026 | Friday 2 p.m. Zoom now booked
+
+[Vinnie created the Dec 4 2:00–2:30 p.m. ET invite](https://www.google.com/calendar/event?eid=NWU5NGplYWU1NjNvMXNiaDZpMzcwa280dmwgdmlubmllQHJlZHVjdG8uYWk) with Thomas, Joseph and Nabyl. Invite responses are pending; Thomas had proposed 2 p.m. in email. This supersedes the earlier unbooked status. Joseph has a separate overlap until 2:15. Suggested agenda: open with the corrected November count and unchanged total; when Joseph is available, trace the deployed pipeline and validate the allowed court-notice event values on approved examples. Confirm who will review any credit before committing. No customer billing correction appeared in scoped Sent; copy-ready wording was provided. No invite or outreach was sent by this check.
+
 ## December 3, 2026 | Buyer reconciles portal count; configuration and credit open
 
 [Thomas’s 8:47 a.m. ET invoice reply](https://mail.google.com/mail/u/0/#all/1a23c294ec318a11) reports 164,474 November product-page counts, exactly 80,985 Agentic Parse + 80,631 Deep Extract + 2,858 Standard Extract. [Corrected Parse metering](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1796229504990929) is 80,985 × $0.03 = $2,429.55; 161,970 was weighted legacy units, not pages. Usage remains $5,711.95 and total $7,795.28 before any credit. Thomas believes he calls a Reducto-built Studio pipeline and requested a configuration change and a credit. Before any change, have Joseph verify actual deployed pipeline/version and billed steps on an approved request and check output equivalence; have Billing evaluate eligibility, separate from gross Parse spend. Copy-ready correction provided to Vinnie, not sent. No configuration or billing action taken.
