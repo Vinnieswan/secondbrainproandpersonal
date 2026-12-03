@@ -1,5 +1,9 @@
 # Plante Moran — current context
 
+## December 3, 2026 | Call objective and schedule check
+
+The 3:45 p.m. ET call is unchanged; Blue Cross NC moved to Dec 22, so there is no back-to-back constraint. Fred, Arth and Vinnie accepted; Omar remains optional/pending. No approved buyer sample found. Qualify one workflow that maintains incumbent quality and compare cost per usable output including reruns and review. Leave with a named scorer, approved representative batch and decision date, or explicitly agree to park the comparison. [Existing meeting brief](outputs/2026-11-24-meeting-brief.md).
+
 ## December 1, 2026 | Discovery moved to December 3
 
 [Calendar](https://www.google.com/calendar/event?eid=Nmtlczc2bmE2b3JoM20wOWNoc3BycjBvaHAgdmlubmllQHJlZHVjdG8uYWk) now shows **Thursday, December 3, 3:45–4:15 p.m. ET**. Fred De Letter, Arth Bohra and Vinnie accepted; Omar is optional and pending, and James is no longer listed. [Fred’s December 1 note](https://mail.google.com/mail/u/0/#all/1a23347d6889dded) cited an escalation; the December 1 slot did not proceed. Use the calendar slot rather than the 4 p.m. email proposal. The new slot starts as the Blue Cross NC meeting ends. Reuse the [meeting brief](outputs/2026-11-24-meeting-brief.md); no approved customer sample or validated savings yet.
