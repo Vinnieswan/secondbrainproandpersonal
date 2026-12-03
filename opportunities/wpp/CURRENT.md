@@ -1,5 +1,9 @@
 # WPP — workspace context
 
+## December 3, 2026 — buyer offered Teams group chat
+
+[Hemant replied at 9:16 a.m. ET](https://mail.google.com/mail/u/0/#all/1a23c43a1a77416a) that WPP’s organization blocks external participants from the shared Teams channel; he plans to create a Teams group chat and invite everyone. This follows [Vinnie’s Dec 2 request](https://mail.google.com/mail/u/0/#all/1a237dbd0cd45d87) using his provisioned Microsoft account. Group chat creation, member access and file access remain unverified. Once invited, Ryan should verify access to the proposed France/UK invoices and UK schema, then obtain customer-corrected values, corresponding Azure outputs on the same inputs and a named reviewer. Keep commercial approval separate. No reply or access change was made.
+
 ## November 30, 2026 — comparison plan sent; scoring inputs still pending
 
 [Ryan’s November 30 email](https://mail.google.com/mail/u/0/#all/1a22e0e7f159d59e) proposes 10 France and 10 UK invoices from the existing set, with NMS and US requested separately and Nordic/India inclusion to be decided by WPP. France/UK can start first if other markets lag; Nordics is not NMS. Ryan reported that the first test reproduced the NL schema’s structure and returned source locations; it was not an accuracy result. He proposed Amount and CurrencyCode for the SubTotalAmount placeholder and asked WPP to confirm UK and US/NMS schemas.

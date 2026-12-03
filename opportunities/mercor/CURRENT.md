@@ -1,5 +1,9 @@
 # Mercor current context
 
+## December 3, 2026 — VPC execution reported; hosted paper separate
+
+[Ibrahim reported](https://reductoai.slack.com/archives/C0C6FRF1G4B/p1796262521804899) at 01:48 UTC that the MSA and VPC order form are fully executed; no independent envelope inspection. That does not resolve approval or signature of the separate hosted $1.5M paper Q-261123-A3UC below. [Joe told Mercor](https://reductoai.slack.com/archives/C0936UZS21M/p1796239250880509) it is exempt from the December 7 default-model migration: legacy Parse stays at current pricing for Parse, Extract and Split until the team confirms transition timing. No runtime change or new outreach verified.
+
 ## December 3, 2026 — buyer copy matches Round 2 preview, not original approval
 
 Read the [Nov 24 customer DOCX](https://reductoai.slack.com/archives/C0CHFH2399S/p1795563476887769), [Round 2 preview](https://reductoai.slack.com/archives/C0B8QJ7796D/p1795549473884029) and [original approval record](https://reductoai.slack.com/archives/C0B8QJ7796D/p1795463736114549). The customer DOCX and Round 2 DOCX are byte-identical. The Nov 23 submitted DOCX differs: annual advance, list-rate overage and case-study clause, versus quarterly advance, $4.00/1,000 Parse-R overage and no case-study clause in the buyer copy. The later reminder references the original approval, and approval of the revised form was not verified. Melissa confirmed submission, not approval or signer; [Vinnie followed up Dec 2 at 8:56 p.m. ET](https://reductoai.slack.com/archives/C0CHFH2399S/p1796262999695269). Next: verify the exact revised approval and overage terms internally before routing; do not duplicate the nudge. Keep hosted recommit separate from VPC, data purchasing and expansion.
