@@ -1,5 +1,12 @@
 # LevyLaw Firms — workspace context
 
+## December 3, 2026 evening ET | Friday meeting and batch question
+
+[Friday at 2 p.m. ET](https://www.google.com/calendar/event?eid=NWU5NGplYWU1NjNvMXNiaDZpMzcwa280dmwgdmlubmllQHJlZHVjdG8uYWk) stays on: Thomas, Ryan and Vinnie accepted; Joseph and Nabyl declined. Use [Vinnie's existing brief](https://docs.google.com/document/d/1IYBG5bsn7KCOaIqok39frQ-ElA-y4X55iEw_KCfKlrw/edit). Ask Thomas who owns integration and whether any downstream consumer needs standalone Parse output before changing production. If Nabyl owns it, agree a handoff and one approved test.
+
+[Product docs](https://docs.reducto.ai/reference/credit-usage) list eligible async Standard Extract batch jobs with a 12-hour completion window; Deep Extract is excluded. For court notices, have Ryan verify the actual mode, tolerance for turnaround and output equivalence. Billing should verify contract eligibility before quoting savings. Separate from November billing or a possible credit. No config, meeting or billing change.
+
+
 ## December 3, 2026 | Ryan invited to Friday call; brief prepared
 
 Thomas [accepted](https://mail.google.com/mail/u/0/#all/1a23d102adfa3031) the Dec 4 2:00–2:30 p.m. ET invite; Joseph [declined](https://mail.google.com/mail/u/0/#all/1a23d28dc700b2fa) and suggested adding Ryan. The live invite lists Ryan and Nabyl pending; Thomas accepted and Joseph declined. The earlier Joseph-overlap agenda is superseded. [One-page call brief for Ryan](outputs/2026-12-03-ryan-call-brief.md) ([Google Doc](https://docs.google.com/document/d/1IYBG5bsn7KCOaIqok39frQ-ElA-y4X55iEw_KCfKlrw/edit) · [Claude doc](https://claude.ai/artifact/8VY2BkGLwcB1DoExXJGbaP)). Contract register: active, $25K platform + $23K usage commit ($48K), 2026-09-02 to 2027-09-01; about $12.1K of usage commit consumed through November (estimate from invoices). About $18.4K open across Sep–Nov invoices per Slack billing thread. 4M/5M package figures not found in checked sources. No outreach sent.
