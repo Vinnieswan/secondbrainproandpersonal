@@ -60,6 +60,7 @@
   - **What Fred asked for:** 4–5 tax-peer lift and friction items to test with his tax team. No samples and no date were committed.
   - **What landed:** the citation trail, and the financial-statement reclassification example. **What didn't:** pain put in Fred's mouth, unsupported accuracy claims, and a harness that competes with his.
   - **Landing page:** a visual, rate-card-proving page is being briefed to Devin (see Section 9, *Landing page*).
+- **Verified peer quotes (INTERNAL, Dec 3 search):** five tax and accounting peers with call-checked quotes are in Section 9, *Peer evidence*. The closest to Fred is **Instead**, an AI tax-prep platform that replaced frontier-model parsing with Reducto and cut its OpenAI spend.
 - **Value-prop anchor:** *"Your Agent Store will only be as reliable and affordable as the documents going into it. Reducto gives every Plante Moran agent and data product one governed, cited document layer, priced per page so the CoE can forecast it."*
 
 ---
@@ -335,6 +336,26 @@ All rows are **inferred likely KPIs** unless marked. None is a confirmed persona
 2. **Thomson Reuters** (sheet, shareable). Its end customers include the **Big 4 accounting firms**, and Reducto structures tax and legal documents for CoCounsel. Plante Moran already uses CoCounsel in audit.
 3. **Laurel** (sheet, logo proof only). Its end customers include **EY and Grant Thornton**, but the use case is time capture, not tax or audit documents.
 - **INTERNAL ONLY:** Baker Tilly is a top-10 firm and existing customer (Gong, Jul 13, 2026). It runs a Classify → Split → completeness → Deep Extract + citations audit intake. It was negotiating an enterprise contract on Dec 2 (Granola), on a hybrid VPC in its Azure tenant feeding Databricks. Aprio (top-20) is evaluating alongside Azure; Frazier & Deeter is discussing audit testing. **Ask CS/marketing whether Baker Tilly can be referenced** before using it. It is the best possible peer proof.
+
+### Peer evidence: verified quotes from the tax and accounting peer search (Dec 3)
+
+**INTERNAL.** These come from the Gong search behind the [tax-peer brief for Fred](../2026-12-03-tax-peer-brief-for-fred.md). Each quote was checked against its transcript on Dec 3, 2026. Only LEA is public and nameable. The others may appear externally only anonymized, as in the brief, and **EY needs sign-off from its account owner even when anonymized**.
+
+| # | Peer (internal name → anonymized label) | Stage | What it proves for Plante Moran | Verified quotes | Source |
+| --- | --- | --- | --- | --- | --- |
+| 1 | **EY** → "Global accounting firm, tax practice" | Evaluating; no results yet | K-1 packets at extreme length, annual form changes, citations for exception review. Tried Azure Document Intelligence first | "...the private, you know, taxes predominantly have the K ones and they can run into like 2,500 pages to be the complicated ones."<br>"If there are tax forms changing next year, that's automatically taken care of. We don't have to like, you know, work our way backwards on that."<br>"...for exception cases, if you want to really quickly look at the citations... maybe the score is low, in which case a human in the loop wants to take a look at that." | [Gong 21:54, 23:47, 20:18](https://us02-20917.app.gong.io/call?id=6864329402471215100) |
+| 2 | **Baker Tilly** → "Top-10 US CPA firm" | In production, expanding (per Devin research and Salesforce; not verified in Gong) | A head-to-head win over Azure Document Intelligence and Content Understanding on 90–100-page combined returns and unstructured Excel workpapers (tested Jan 2026) | "...we'll also be having like really complicated combined tax forms, just in a single PDF itself like that might span across like, you know, 90 or 100 pages, just one single document."<br>"...we were trying to make a comparison of the two, you know, with respect to schema extraction... from all these complicated documents. And I found Reducto to be doing much better." | [Gong 10:19](https://us02-20917.app.gong.io/call?id=8032451043864611214); [Gong 03:30](https://us02-20917.app.gong.io/call?id=6274726355561273696) |
+| 3 | **Instead** → "AI tax-preparation platform" | Production since October | **The closest match to Fred's setup.** They replaced frontier-model parsing (Claude Opus to Markdown) with Reducto: lower token spend, value-level tracing, higher accuracy | "...really the thing that is expensive and time consuming is parsing."<br>"We want to be able to, to really trace each value. That data doesn't exist."<br>"We got the OpenAI spend down quite massively because of this added capability."<br>"It seems the accuracy is higher, It's a more straightforward solution and the cost is lower."<br>"...we went to production today... the parsing is an improvement from what we had before." | [Gong 09:28, 11:58](https://us02-20917.app.gong.io/call?id=4215862547850288674); [Gong 00:20, 02:53](https://us02-20917.app.gong.io/call?id=8795136913928731260); [Gong 01:53](https://us02-20917.app.gong.io/call?id=1222352567107009603) |
+| 4 | **Basis** → "AI accounting platform" | Primary production parser | Difficult handwriting and bounding boxes for source tracing | "...problem one is actually the OCR. Piece two is that we have to go back and draw bounding boxes around a bunch of the values to be like, this is where this number came from."<br>"You guys were better at handwritten more difficult handwritten aspects..." | [Gong 08:51](https://us02-20917.app.gong.io/call?id=9200585897813121527); [Gong 02:55](https://us02-20917.app.gong.io/call?id=5219674988104537855) |
+| 5 | **LEA** (public; may be named) | Production in under a week | Mixed client packets (tax returns, trusts, brokerage statements) split and extracted without rewriting schemas. 5 hours saved per client per month, 50% less manual entry, 3x documents processed from Q1 to Q3 | "The split processing, agent-in-the-loop feature, and ongoing model improvements from Reducto expand our capabilities without forcing us to refactor our extraction schema." | [Public case study](https://reducto.ai/blog/lea-reducto-case-study) (not re-checked against the live page) |
+
+**How to use these:**
+- **Lead with Instead (#3) for Fred.** It's the same move he would make: keep his harness and replace frontier-model parsing with Reducto.
+- **Use EY (#1) and Baker Tilly (#2) for his tax team.** K-1 length, form changes, combined returns.
+- **Caveats deliberately left out of the brief; don't claim otherwise:**
+  - In the Basis evaluation, another vendor beat Reducto on long multi-page tables. Make no multi-page-table claim.
+  - Instead still has checkbox-mapping issues.
+  - The "also tried OpenAI" part of Instead's story is inferred from the spend comment.
 
 ### Competitive displacement
 

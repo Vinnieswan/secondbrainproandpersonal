@@ -88,6 +88,8 @@ Don't imply any of it came from Plante Moran.
 | r-1: 20% lower error rate than Reducto's legacy agentic pipelines; 1 cent per page all-in | [reducto.ai/blog/parse-r-1-model](https://reducto.ai/blog/parse-r-1-model) | Comparison against Reducto's own legacy pipelines |
 | BenchBench: parser rankings across 12 public benchmarks under slight page tilt | [reducto.ai/blog/benchbench-document-parsing-benchmarks](https://reducto.ai/blog/benchbench-document-parsing-benchmarks) | Authors disclose they sell Reducto and wrote the judge |
 
+**Public customer proof the page may name:** LEA, a wealth-management platform for RIAs, went to production in under a week. It splits and extracts mixed client packets (tax returns, trusts, brokerage statements) without rewriting schemas: 5 hours saved per client per month, 50% less manual data entry, 3x more documents processed from Q1 to Q3 ([case study](https://reducto.ai/blog/lea-reducto-case-study); re-check the live page before quoting). Every other peer quote in the full dossier is from internal calls and stays off the page.
+
 **One honest line about where we lose is required.** If our runs show a page where Reducto misses, say so. Don't show a 100% scoreboard.
 
 **Security panel** ([trust.reducto.ai](https://trust.reducto.ai), [pricing](https://reducto.ai/pricing)):

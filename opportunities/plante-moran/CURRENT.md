@@ -1,5 +1,9 @@
 # Plante Moran — current context
 
+## December 4, 2026 | Peer quotes added to the dossier
+
+The verified quotes from the Dec 3 tax-peer Gong search (EY, Baker Tilly, Instead, Basis, LEA) are now in the [dossier](outputs/dossier/dossier.md), Section 9, *Peer evidence*, with call links and timestamps, and are flagged in Section 1. They're internal only; LEA is the only nameable one and is now allowed on the Devin landing page. EY needs owner sign-off even when anonymized.
+
 ## December 4, 2026 | Landing-page hand-off for Devin
 
 [Hand-off dossier](outputs/dossier/devin-landing-handoff.md) and [Devin prompt](outputs/2026-12-04-devin-landing-page-prompt.md) drafted for a visual landing page aimed at Fred. It shows Reducto on Plante Moran's own public PDFs and a synthetic tax packet, and proves the list rate card with per-run receipts and a calculator. The rate card and benchmarks were [verified against public pages on Dec 4](sources/research/2026-12-04-reducto-public-rate-card-and-benchmarks.md). Deep Classify is excluded ($30 on docs vs $15 on the pricing page). Call content is framing only, not printed. The dossier now has a Dec 3 call brief in Section 1 and a Landing page subsection in Section 9. **Not sent to Devin; nothing built.** Open: hosting access for Fred, whether call content may appear, and timing relative to the tax-peer brief.
