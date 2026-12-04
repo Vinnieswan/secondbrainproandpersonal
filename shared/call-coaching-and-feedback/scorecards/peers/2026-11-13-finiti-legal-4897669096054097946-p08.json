@@ -1,0 +1,81 @@
+{
+ "call_id": "4897669096054097946",
+ "rep": "P08",
+ "date": "2026-11-13",
+ "account": "Finiti Legal",
+ "title": "Reducto | Finiti",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=4897669096054097946",
+ "sample": "active",
+ "call_type": "commercial",
+ "rep_role": "lead",
+ "other_reducto": ["CSM"],
+ "scores": {
+  "command": {
+   "score": 4,
+   "evidence": "[02:27] \"We're going to do the right thing here and credit you guys back the 72,000 dollars... But the 31 K... we still expect payment\"",
+   "rewrite": null
+  },
+  "current_state": {
+   "score": 2,
+   "evidence": "[07:26] \"Did not look into that?\" Rep never asked how usage looks after the refactor; the CSM had to raise it at 12:04.",
+   "rewrite": "Now that the retries are fixed, what does your normal monthly page volume look like, and what changes with the refactor?"
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[04:45] \"our engineering teams like most of our customers just build their own caching layer. I'm just the middleman here.\"",
+   "rewrite": "The spike came from retries with no cache and no hard cap. Let's agree what guardrail you have now so this can't happen again on either side."
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[08:14] Buyer: \"Does it mean we'll have to sign another contract to commit usage?\" Rep: wiping it. Forward volume and commit size never discussed.",
+   "rewrite": "No new contract needed. But your original commit assumed lower volume. What volume should we plan for next year so you're on the right rate?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[10:05] \"you guys should really even give R1 Mini a shot With how cheap it is\" No timeline or reason to act; testing deferred past Thanksgiving.",
+   "rewrite": "Your ingestion review starts after Thanksgiving. Can we have the benchmark results on R1 Mini by then so pricing for next year is settled before your renewal?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[08:57] \"our unified parse model R1... a straight one cent per page... R1 mini... one tenth of a cent\" Clear, but standard pricing talk.",
+   "rewrite": "Teams with bursty legal traffic usually save most by routing easy pages to R1 Mini and keeping R1 for handwriting. That's where your next invoice drops."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[07:51] \"The original contract was the 31,700. Okay, 12,500 of that was the platform fee. 19,200 of that was the usage commit\"",
+   "rewrite": "To confirm: 72K credited, 100K credits applied to the 31.7K, a clean invoice, and full payment by December 13. Did I miss anything?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[11:04] Buyer: \"31 K by December 13. No problem.\" Rep did not confirm who approves payment or who owns the vendor relationship.",
+   "rewrite": "Who on your side signs off the payment, and is there anyone in finance I should copy on the new invoice?"
+  },
+  "tension_discipline": {
+   "score": 4,
+   "evidence": "[06:50] \"we would just expect all that 31 K as like a give get scenario to be paid by that date\"",
+   "rewrite": null
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[02:27] \"the full payments made by... December thirteenth\" Buyer confirmed at 11:04; a new invoice owned by the rep.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "06:50",
+  "quote": "we would just expect all that 31 K as like a give get scenario to be paid by that date",
+  "why": "Tied a large credit to a dated payment commitment instead of giving it away, and the buyer thanked him for it."
+ },
+ "coaching_moment": {
+  "ts": "11:25",
+  "said": "After the buyer thanked him for writing off about 70K, the rep said 'we try to be easy to work with' and handed to the CSM.",
+  "master": "Glad we got there. Since we've cleared this, can we agree to run the benchmark on your new pipeline before December 13 so we set next year's pricing on real volume?",
+  "why": "Goodwill is highest right after a concession; that was the moment to secure a dated test and a forward volume commitment."
+ },
+ "habit": "After you give something, ask for the next commitment in the same breath.",
+ "verdict": "A clean, firm resolution of a messy billing dispute with a traded concession and a dated payment, but the rep didn't use the goodwill to secure future usage.",
+ "tags": ["strong-upfront-contract", "traded-concession", "dated-next-step", "customer-owned-action", "no-why-now", "single-threaded"],
+ "role_note": "The rep ran the billing-dispute call and the pricing answers; the CSM raised future usage at the end.",
+ "with_ceo": false,
+ "note": "First External call for this account in Gong, but the buyer is an existing customer with a signed contract, so sample is set to active."
+}

@@ -1,0 +1,90 @@
+{
+ "call_id": "6677706096556991543",
+ "rep": "P05",
+ "date": "2026-06-17",
+ "account": "MagMutual Insurance",
+ "title": "MagMutual Insurance | Reducto - Demo",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=6677706096556991543",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[02:14] \"from an agenda perspective, what I'd love to do is learn more about, you know, you all MagMutual and figure out... current state\" An agenda, but no time check or decision for the call.",
+   "rewrite": "We've got 45 minutes. I'd like to understand the claims-document backlog, show you a med-mal packet I built for you, and leave with a view on whether a scoped test with Binu's team makes sense."
+  },
+  "current_state": {
+   "score": 4,
+   "evidence": "[05:27] \"what's the path from PDF to structured data to snowflake, to appian, like where does this? Where do things start to break?\" Researched, layered questions surfaced ImageRight, Box, GCP, Snowflake and 1.2M documents taking months.",
+   "rewrite": null
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[17:22] \"why is it taking so long? Talk me through? Why that's so painful?\" The right question; when the buyer couldn't answer, the rep didn't return to it with the architect who later confirmed Snowflake's parser.",
+   "rewrite": "Binu, Jonathan said the 1.2 million documents are taking months. Is that the Snowflake parse function's throughput, the cost of credits, or the quality of what comes out?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[17:58] Buyer: \"if there's other options that are more efficient both in time and money, then we're obviously very interested\" Months of runtime, Snowflake credits and costly outside physician reviews were never sized.",
+   "rewrite": "What are you spending in Snowflake credits on that backlog, and what does one outsourced physician review cost? Those two numbers are the case for doing this differently."
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[40:50] \"when are you guys thinking about kicking off like a true evaluation?\" Deferred to the chief architect; the medical chronology and review products were never tied to a date.",
+   "rewrite": "When does the medical chronology product need to be in claims handlers' hands, and does the backlog have to be done before that?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[23:18] \"really like getting to 80 percent accuracy is easy... it's not really a model problem. It's an ingestion problem.\" A custom med-mal packet and a clear reframe, but the split demo missed what the architect wanted.",
+   "rewrite": "Your chronology and standard-of-care reviews are only as good as the timeline you can rebuild from scanned records and EKG images. That's where Snowflake's parser loses facts, and where we're strongest."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[18:35] \"I'm curious if like you all are using Snowflake's OCR?\" A researched hypothesis tested and later confirmed; no summary was played back before the demo or at the close.",
+   "rewrite": "So I've got it right: 1.2 million closed-claim documents in Snowflake's parser taking months, more in Box after that, and a medical chronology product depending on it. Is that the priority?"
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[45:46] \"Cool. And what does Jim do?\" Chief enterprise architect, head of data and AI, CISO and a later signer were named; their criteria, budget and process were not.",
+   "rewrite": "When Kelly and Jim look at this, what will they weigh most: cost per document against Snowflake, security, or accuracy on the chronology? I'll build the next session around that."
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[40:50] \"You're basically just looking for parse Parse. Yes. Yeah. Okay. Cool.\" The architect dismissed split; the rep agreed and moved on without exploring what 'one place' needs.",
+   "rewrite": "Fair. Help me understand: if the goal is just getting content into Snowflake, what's not working with Snowflake's parser today that made you take this call?"
+  },
+  "advance": {
+   "score": 2,
+   "evidence": "[47:01] Buyer: \"We'll talk about it internally And I guess from there, we'll see where we can put this on our schedule.\" Asked for a date but accepted 'next week or following week'.",
+   "rewrite": "Short week, understood. Let me hold Tuesday the 30th at 10 Eastern for Kelly and Jim, and you can move it. What would they want to see in that session?"
+  }
+ },
+ "best_moment": {
+  "ts": "05:27",
+  "quote": "what's the path from PDF to structured data to snowflake, to appian, like where does this? Where do things start to break?",
+  "why": "A researched, specific question that showed homework on their stack and opened a long, useful answer about where the documents live and what they power."
+ },
+ "coaching_moment": {
+  "ts": "40:50",
+  "said": "After the architect said they mainly want extracted content in one place, the rep said \"You're basically just looking for parse... Okay. Cool.\" and asked about timeline.",
+  "master": "Got it, parse into Snowflake. Then the question is throughput and cost: 1.2 million documents took months on Snowflake's parser. What would it mean to finish that in days, and what are you spending in credits now?",
+  "why": "The architect had just told him what matters. Linking parse to the backlog's runtime and cost was the case that would bring Kelly and Jim to the next meeting."
+ },
+ "habit": "When a stakeholder narrows the use case, restate the value in their terms (time and cost) before asking for next steps.",
+ "verdict": "Strong, researched discovery with a tailored demo, but the backlog's cost was never sized and the next meeting with the real decision makers was left undated.",
+ "tags": [
+  "layered-follow-ups",
+  "hypothesis-led",
+  "tailored-to-persona",
+  "insight-reframe",
+  "long-monologue",
+  "volume-not-value",
+  "no-why-now",
+  "multi-threaded",
+  "vague-next-step"
+ ],
+ "role_note": "P05 ran the call alone with a MagMutual data scientist, joined later by their data architect.",
+ "with_ceo": false
+}

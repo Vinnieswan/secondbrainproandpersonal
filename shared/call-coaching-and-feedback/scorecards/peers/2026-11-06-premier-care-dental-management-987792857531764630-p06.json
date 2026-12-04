@@ -1,0 +1,89 @@
+{
+ "call_id": "987792857531764630",
+ "rep": "P06",
+ "date": "2026-11-06",
+ "account": "Premier Care Dental Management",
+ "title": "Chat with Reducto (dosier@pcdentalmgmt.com)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=987792857531764630",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[00:54] \"today is just really a discovery call to learn a little bit more about what piqued your interest... if it makes sense, happy to schedule like a more tailored demo\"",
+   "rewrite": "In 30 minutes I'd like to understand where the lab-statement pipeline breaks and agree whether a demo on your own statements is worth it. What do you need to leave with?"
+  },
+  "current_state": {
+   "score": 4,
+   "evidence": "[05:03] \"Could you kind of peel back your workflow today just from a high level around the people that are reviewing it\" Got Azure DI, Snowflake, regex, RCM review, 6,000 pages.",
+   "rewrite": null
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[06:59] Buyer: \"we're just matching bad data against the dental records.\" Rep: \"there's some reconciliation there\" Cause stated by buyer, not played back.",
+   "rewrite": "So the real issue isn't reading the page, it's that patient names come out with junk attached and kill the match to dental records. Is that the number we need to move?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[28:38] \"Okay. Yeah. That makes total sense.\" Payroll deductions, angry doctors and an overloaded RCM team surfaced; none quantified.",
+   "rewrite": "How many line items a month land with the RCM team, how many hours does that take, and what does a wrong payroll deduction cost you with a doctor?"
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[26:58] Buyer: \"We're talking 90 percent match rate out of the gate.\" Success bar set by buyer; timeline left as \"we move fast\".",
+   "rewrite": "So success is a 90 percent match to dental records. If we hit that in a trial, what month-end close would you want it running for?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[15:23] \"Extraction is two dollars per page. Deep extract is four.\" Wrong pricing, plus [26:09] \"we were at a dollar per page with R1 standard\".",
+   "rewrite": "The match problem is a field-boundary problem, not an OCR one: your names pick up line-item text. That's exactly what layout-aware parsing fixes before extraction runs."
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[03:56] \"So this sounds like it's more along the lines of extracting fields... a lot of maintenance and training involved\" Only recap; no synthesis at close.",
+   "rewrite": "Let me play it back: retraining per vendor is unsustainable, junk in patient names caps the match rate, and the platform fee needs a case for Brian. Did I miss anything?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[26:58] Buyer volunteered \"my boss is Brian\" and the proof he'd need. Rep never asked who decides, who Brian is, or the approval path.",
+   "rewrite": "You mentioned Brian. What does he need to see to approve, and can we get him on the trial readout?"
+  },
+  "tension_discipline": {
+   "score": 1,
+   "evidence": "[22:20] \"No, I get it. Like, you shouldn't have to pay such a large platform fee.\" Agreed with the objection, then promised a free trial.",
+   "rewrite": "Help me understand what's behind that. Is it the number, or that it's not tied to savings yet? If the trial shows a 90 percent match, what is that worth against today's RCM hours?"
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[25:23] \"Let's do that. Let's do Wednesday at four.\" Buyer to send sanitized statements by Monday.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "05:03",
+  "quote": "Could you kind of peel back your workflow today just from a high level around the people that are reviewing it",
+  "why": "One open prompt got the buyer to walk the whole pipeline, from Azure DI to Snowflake to regex to RCM review, and expose the real constraint."
+ },
+ "coaching_moment": {
+  "ts": "22:04",
+  "said": "Buyer: \"That might be a tough sell.\" Rep: \"Yeah, I understand. And, and listen, we can work with you there.\" then \"you shouldn't have to pay such a large platform fee.\"",
+  "master": "Fair reaction. Let's test it: if we lift your match rate from where it is to 90 percent, how many RCM hours and payroll disputes go away a month? That's the number Brian will weigh it against.",
+  "why": "The rep validated the objection and pre-discounted before any value was built, and quoted pricing wrongly by a factor of 100. The economic buyer will now see the fee as negotiable and the rep as unreliable."
+ },
+ "habit": "When a buyer objects to price, ask what's behind it and anchor to their own cost before agreeing or offering anything.",
+ "verdict": "The buyers handed over a clear workflow, a 90 percent success bar and their boss's name, but the rep misquoted pricing, agreed the fee was too high and gave a free trial without asking for anything back.",
+ "tags": [
+  "layered-follow-ups",
+  "symptom-only",
+  "volume-not-value",
+  "success-criteria-agreed",
+  "free-concession",
+  "no-decision-process",
+  "dated-next-step",
+  "customer-owned-action"
+ ],
+ "role_note": "P06 ran the call alone with the VP of business intelligence and a data engineer from the dental management group.",
+ "with_ceo": false
+}

@@ -1,0 +1,80 @@
+{
+ "call_id": "612730318885682714",
+ "rep": "P08",
+ "date": "2026-05-05",
+ "account": "State Street",
+ "title": "Reducto Introduction (Linghang Ying)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=612730318885682714",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": ["SE", "SDR", "Director of Sales (L02)"],
+ "scores": {
+  "command": {
+   "score": 2,
+   "evidence": "[00:35] \"I'd love to hear from you kind of what would make this call most productive.\" Buyer said he only wanted to learn; rep moved straight to a demo with no outcome set.",
+   "rewrite": "Happy to show you how we approach it. Let's take ten minutes on where your models get stuck first, then demo against that, and close on whether a test on public prospectuses makes sense."
+  },
+  "current_state": {
+   "score": 2,
+   "evidence": "[03:54] \"if you notice specific file regions or formats that have been a real challenge to get right?\" Two surface questions, then the demo; volumes, owners and tools tried came out unprompted.",
+   "rewrite": "You mentioned a team reads these by hand today. How many prospectuses a quarter, who does the reading, and what happens when a fund attribute is wrong in a stress test?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[10:41] Buyer: \"the key question I still cannot resolve is how do I verify the accuracy?\" Handed to the SE; never restated as the real blocker.",
+   "rewrite": "So the real issue isn't extraction, it's that you can't prove accuracy to model validation without redoing the work. Is that what has stalled the tools you've tried?"
+  },
+  "impact": {
+   "score": 1,
+   "evidence": "[30:15] Buyer: \"The counterparty you are talking about is like 10,000.\" Only volume figure surfaced, volunteered at the end; cost or risk never raised.",
+   "rewrite": "When a risk rating rests on a misread prospectus, what does that cost you: analyst hours to re-check, or a finding from model validation?"
+  },
+  "future_urgency": {
+   "score": 1,
+   "evidence": "[27:14] Buyer: \"we don't have appetite to do it immediately right now\" Accepted without asking what would change it.",
+   "rewrite": "What would have to be true for this to move this year: a validation deadline, a regulatory review, or the in-house build missing a date?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[25:29] \"a lot of people are just like, I don't want to be managing this document pipeline.\" Generic; the buyer's verification concern was answered with features.",
+   "rewrite": "Banks that pass model validation fastest treat block-level confidence as the control itself: humans review only low-confidence fields, and that sampling plan is what validation signs off."
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[00:35] \"interested to learn about our extraction capabilities for like risk analysis, pulling from financials\" A loose hypothesis, never tested or summarized back.",
+   "rewrite": "Let me play back what I heard: long prospectuses, attribution across sub-funds, and no way to prove accuracy to validation. Did I miss anything?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[29:42] \"is that something you'd be open to like helping bridge an introduction at some point\" Learned of the IT partner and fragmented units; no names, owners or process mapped.",
+   "rewrite": "Who on the IT partner team owns the in-house build, and what would they need to see to consider a vendor alongside it?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[27:49] \"Does that kind of onboarding loop even go through months even when you're doing public data testing?\" A fair probe, then the 'no vendor' stance went unchallenged.",
+   "rewrite": "Help me understand: if the in-house build gets to 80% and stalls on verification, what happens then? Who decides whether to keep building or bring in help?"
+  },
+  "advance": {
+   "score": 2,
+   "evidence": "[32:35] \"I'll just add you on LinkedIn and please reach out if anything comes up.\" No dated step or customer action.",
+   "rewrite": "Let me send you the prospectus output we just ran. Could you run it past your IT partner and we'll take 20 minutes on the 19th to hear their reaction?"
+  }
+ },
+ "best_moment": {
+  "ts": "02:49",
+  "quote": "Is there a portion of the pipeline that's automated that you feel comfortable with like processing without human intervention?",
+  "why": "Went straight at the human-in-the-loop reality, which surfaced the buyer's real concern about verifying accuracy."
+ },
+ "coaching_moment": {
+  "ts": "10:41",
+  "said": "Buyer named verifying accuracy as the question he cannot resolve; rep passed it to the SE and moved on with the demo.",
+  "master": "That's the crux, so let's stay there. When model validation reviews an extraction, what evidence would they accept that it's right without redoing the work?",
+  "why": "The buyer's blocker was provable accuracy for regulators; anchoring the call there would have turned an educational demo into a reason to test."
+ },
+ "habit": "When a buyer names the question they can't solve, stop the demo and dig two layers into it before answering.",
+ "verdict": "A friendly educational demo that let the buyer's one real problem, provable accuracy for model validation, pass without discovery, and ended with no next step.",
+ "tags": ["no-upfront-contract", "pitched-before-discovery", "accepted-vague-answer", "generic-pitch", "no-why-now", "no-synthesis", "vague-next-step", "single-threaded"],
+ "role_note": "P08 ran the call and the slide walk-through; the SE handled the technical questions on OCR, confidence scores and deep extract, and the sales director did not speak.",
+ "with_ceo": false
+}

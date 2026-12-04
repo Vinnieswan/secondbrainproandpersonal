@@ -1,0 +1,80 @@
+{
+ "call_id": "5328689863213332407",
+ "rep": "P11",
+ "date": "2026-11-04",
+ "account": "Bech-Bruun",
+ "title": "Reducto Pricing",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=5328689863213332407",
+ "sample": "active",
+ "call_type": "commercial",
+ "rep_role": "lead",
+ "other_reducto": ["SE"],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[01:58] \"the agenda I have for this meeting... some questions about the different files... Does that agenda sound good?\" Agenda set, no decision named.",
+   "rewrite": "In 45 minutes I'd like to agree which volume we price, whether the platform fee works, and the date we start testing. Anything to add?"
+  },
+  "current_state": {
+   "score": 2,
+   "evidence": "[05:34] \"we were talking about pricing for our R1 which was 10 dollars per 1,000 pages\" The rep went to price; the SE drew out the lease-review workflow.",
+   "rewrite": "Before price: walk me through the last tenant-lease review where the scans were bad. What broke, and who had to fix it?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[38:04] Buyer: \"old scanned document... that's where a lot of the problems have happened\" Surfaced by the SE; rep never played it back.",
+   "rewrite": "So the real issue is that the cheap OCR fails on old scans, and that's where your lawyers' time goes. Is that right?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[37:43] Buyer: \"around 20 minutes per tenant contract... now... one to two minutes\" Time figure came via the SE; rep stayed on page price.",
+   "rewrite": "Old-scan deals still cost you the 20 minutes. Across a thousand-tenant deal, that's over 300 lawyer-hours. Shall we put that next to the platform fee?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[26:52] Buyer: \"my goal is that when we go out of December, we... have something in place\" Rep accepted with no cost of waiting.",
+   "rewrite": "You want this live by year end. What happens on the next real-estate deal if it isn't, and what does compliance need from us to hit that?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[21:32] \"on most of the documents, you'll see a better performance on R1 Mini versus the setup that you have today\" The SE gave the only real reframe.",
+   "rewrite": "Azure's base model is cheap until a table gets flattened in a diligence review. You aren't buying OCR, you're buying fewer missed red flags."
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[11:52] \"I was just confused a little bit on the table?\" Volume math done live; no summary of what was agreed.",
+   "rewrite": "So: 33K pages today, 250K if price works, R1 mini likely fits most of it, and the fee is the blocker. Did I get that right?"
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[18:32] \"Is there a certain budget that you wouldn't have to go through the same levels of approval?\" Found the CIO and compliance gates.",
+   "rewrite": "Can we get 20 minutes with your CIO this week? I'd rather set the platform terms with him directly than through you."
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[14:57] \"I'm happy to work with you guys to sort of even out the platform fee\" Fee softened before the buyer objected; repeated at 43:00.",
+   "rewrite": "The fee covers zero retention and EU endpoints. If you commit the 250K pages, I can phase it in. What volume would you sign up to?"
+  },
+  "advance": {
+   "score": 2,
+   "evidence": "[41:20] SE: \"we'll reach out on Friday to send over the benchmarks\" No date for compliance, trial or CIO; buyer: \"we'll reach out to you\".",
+   "rewrite": "Let's book 30 minutes next Thursday with you, Adrian and compliance to agree the NDA path, and I'll send the invite now."
+  }
+ },
+ "best_moment": {
+  "ts": "17:25",
+  "quote": "what else would you need to see from us in order to move forward? And like what would your timeline be",
+  "why": "Asked the buyer for criteria and timing directly, which surfaced the platform-fee objection and the CIO budget conversation."
+ },
+ "coaching_moment": {
+  "ts": "14:57",
+  "said": "\"there's also a platform fee... 25,000 USD... I'm happy to work with you guys to sort of even out the platform fee\"",
+  "master": "There's a 25K platform fee for zero retention, EU endpoints and priority support. It's priced for the 250K-page scenario, so let's agree that volume first.",
+  "why": "Discounting the fee in the same breath as naming it set the buyer up to ask for removal; anchoring to the larger volume would have traded fee for commitment."
+ },
+ "habit": "State list price, then stop; let the buyer react before offering any flexibility.",
+ "verdict": "A pleasant call that mapped the CIO and compliance gates, but the rep pre-discounted the platform fee and let the SE uncover the real pain and value.",
+ "tags": ["free-concession", "volume-not-value", "ceded-control", "no-synthesis", "vague-next-step", "no-why-now"],
+ "role_note": "P11 set the agenda and ran pricing and next steps; the SE led the workflow discovery and the value case for lease review.",
+ "with_ceo": false
+}

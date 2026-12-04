@@ -1,0 +1,88 @@
+{
+ "call_id": "155335204179966073",
+ "rep": "P04",
+ "date": "2026-09-18",
+ "account": "Trafigura",
+ "title": "Trafigura <> Reducto",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=155335204179966073",
+ "sample": "active",
+ "call_type": "commercial",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[00:40] \"I wanted to connect with you today is just to Make sure that we're prepared for Monday's call.\" Purpose clear; no agenda or time.",
+   "rewrite": "Fifteen minutes to prep Monday: I want volumes, what John needs to hear, and what a yes on Monday unlocks. Anything to add?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[09:59] Buyer: current spend is \"fully loaded like infra parsing, LLM extractions, all of that\" Volume and spend captured, pipeline not explored.",
+   "rewrite": "Break that six-figure number down for me: how much is parsing versus LLM extraction, and where does the 5% error get fixed by hand?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[11:59] Buyer: \"we do want to go for the 99 point nine percent accuracy\" Rep didn't ask what fails at 95%.",
+   "rewrite": "What's in the missing five percent: tables, scans, specific counterparties? And what goes wrong downstream when a field is off?"
+  },
+  "impact": {
+   "score": 3,
+   "evidence": "[10:33] \"300 K on the order of… the actual consumption and then adding in the platform fee, you're like just sub 500 K\"",
+   "rewrite": "Before we compare spend: what does one mis-parsed contract or invoice cost a trading desk? That's the number John should weigh against the fee."
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[17:51] Buyer: \"there aren't any concrete date lines, but like the only constraint here is just like manpower\" Accepted.",
+   "rewrite": "If there's no deadline, what would make John want this live by a date? Is there a budget cycle or a platform migration we should line up with?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[13:19] \"how fast our team responds to and iterates on the data... It's just how fast we do that.\" Generic support claim.",
+   "rewrite": "Most trading houses we see spend the bulk on LLM extraction to fix bad parses. Better parsing can shrink that line, so total cost may fall, not rise."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[10:19] \"if I just put in for round numbers like 3,000,000 at a cent… you're looking at like three?\" Buyer confirmed the math.",
+   "rewrite": "So for Monday: parse-only, low single-digit millions of pages a month, hybrid VPC in your AWS, and John's test is 'not out of band'. Right?"
+  },
+  "decision_power": {
+   "score": 4,
+   "evidence": "[11:50] \"I guess what's important to him? ... Like why does he care about this?\" Surfaced the boss's vision and criteria.",
+   "rewrite": null
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[10:54] Buyer flagged cost above current spend; rep: \"that's just at a Penny... we'd probably be able to do better than that\"",
+   "rewrite": "Fair. Before we talk about the rate, what would you need to retire on your side, the LLM extraction spend for instance, to make the total a wash?"
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[19:50] Buyer: \"if we have to call on Monday next week, I think we can probably send it over next week as well.\" Monday exec call set.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "11:50",
+  "quote": "I guess what's important to him? You know, when you think about priorities and what this addresses?",
+  "why": "Getting the champion to state the boss's vision (best in the world at commodity documents, 99.9% accuracy, no training on data) gave the exec call a real frame."
+ },
+ "coaching_moment": {
+  "ts": "10:54",
+  "said": "Buyer said the ballpark was above current spend; rep replied that it was at a penny and Reducto could probably do better.",
+  "master": "Understood. Your current number includes LLM extraction to clean up parses. If we take that load off, what's left of it? Let's compare total cost, not our line alone.",
+  "why": "Signalling a lower price before the exec meeting sets the anchor for John and gives away margin for nothing."
+ },
+ "habit": "When a buyer reacts to price, ask what the number is being compared with before saying anything about discounts.",
+ "verdict": "A useful exec-prep call that surfaced volume, spend and the boss's agenda, but the rep pre-discounted and accepted 'no deadline'.",
+ "tags": [
+  "free-concession",
+  "volume-not-value",
+  "no-why-now",
+  "generic-pitch",
+  "economic-buyer-engaged",
+  "dated-next-step",
+  "customer-owned-action"
+ ],
+ "role_note": "P04 ran a one-on-one prep call with the champion ahead of an exec meeting with the CEO; Gong labels P04 as 'Phone Caller #1', identified from context.",
+ "with_ceo": false
+}

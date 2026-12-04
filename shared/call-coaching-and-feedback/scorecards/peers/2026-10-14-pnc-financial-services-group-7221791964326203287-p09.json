@@ -1,0 +1,31 @@
+{
+ "call_id": "7221791964326203287",
+ "rep": "P09",
+ "date": "2026-10-14",
+ "account": "PNC Financial Services Group",
+ "title": "PNC <> Reducto",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=7221791964326203287",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": ["SE"],
+ "scores": {
+  "command": {"score": 4, "evidence": "[01:18] \"give you an overview of Reducto with the goal of giving you some insights, see if it makes sense to get some intros to the other team. Does that work?\"", "rewrite": null},
+  "current_state": {"score": 2, "evidence": "[06:29] \"like what does that look like? As far as like your team's priorities?\" Buyer repeated his earlier answer; rep moved to the pitch. Document intake in credit decisioning never explored.", "rewrite": "Your decisioning rules run on what comes in with an application. Which of those inputs start life as documents, like pay stubs or business financials, and who handles them before they reach you?"},
+  "root_cause": {"score": 1, "evidence": "[10:01] \"bad inputs lead to bad output... it's not necessarily the model problem\" Problem asserted from the deck, not found with the buyer.", "rewrite": "When a decision goes wrong or gets kicked to manual review, how often is it because a document field was missing or misread?"},
+  "impact": {"score": 1, "evidence": "[14:26] \"the difference of zero is crucial when you're automating this process\" Generic claim; no question on volume, manual review or losses.", "rewrite": "Roughly how many applications a month need a document checked by hand before your rules can run, and what does that delay cost in drop-off?"},
+  "future_urgency": {"score": 1, "evidence": "[06:00] Buyer: \"they have some plan to deliver something this year, something next year\" The document hub's roadmap and timing were not explored.", "rewrite": "You saw the document hub plans to deliver this year and next. Do you know what's in scope first and when the architecture gets locked?"},
+  "insight": {"score": 2, "evidence": "[07:13] \"a lot of the vendors like splitting their document pipeline with us and some of those traditional players\" A relevant angle on Azure, then a standard deck tour.", "rewrite": "Banks standardizing on Azure Document Intelligence usually keep it for clean forms and route the hard 20% (scans, statements, multi-document packets) elsewhere. That 20% is where manual review hides."},
+  "hypothesis_synthesis": {"score": 2, "evidence": "[05:11] \"So it sounds like there's a few different providers that you might use that are similar to Reducto.\" Playback missed that the contact doesn't own documents at all.", "rewrite": "Let me check my read: your team consumes decisions, not documents; the document hub owns intake and is standardizing on Azure. So the useful thing today is understanding who in the hub to talk to. Right?"},
+  "decision_power": {"score": 2, "evidence": "[29:29] \"if there's anyone on the Document Management Hub that you work adjacently with to pass it along\" Contact said he isn't a decision maker or influencer; rep asked for forwarding, not a name or warm intro.", "rewrite": "That's helpful. Who's the product owner you found on the document hub, and would you be comfortable introducing us by email with a line on why you thought of us?"},
+  "tension_discipline": {"score": 2, "evidence": "[07:13] \"Anything else you want to cover specifically... or does that sound like a good plan?\" Never tested early whether this contact could help, so most of the call went to a demo for a non-buyer.", "rewrite": "Before I show anything, be honest with me: is your team close enough to document intake that this is worth your time, or is the best outcome an introduction?"},
+  "advance": {"score": 2, "evidence": "[29:40] Buyer: \"Maybe you can send some information. I can actually forward to them\" No name, date or meeting.", "rewrite": "I'll send a one-page comparison against Azure today. Could you forward it to the hub's product owner by Friday and copy me so I can follow up directly?"}
+ },
+ "best_moment": {"ts": "01:18", "quote": "[SDR] mentioned that it might not fall directly to you... see if it makes sense to get some intros to the other team. Does that work?", "why": "A clear, honest upfront contract that named the likely outcome (an introduction) and got agreement."},
+ "coaching_moment": {"ts": "05:11", "said": "So it sounds like there's a few different providers that you might use that are similar to Reducto.", "master": "So your team doesn't touch documents; the document hub owns that and is going to Azure. Who did you find as the product owner there, and what's their timeline?", "why": "The buyer had just named a target architecture, an internal owner and a roadmap. Pinning a name there was worth more than the next 20 minutes of demo to someone who said he isn't an influencer."},
+ "habit": "When a contact says it's not their area, get the owner's name and an intro before giving the demo.",
+ "verdict": "A courteous call with a good opening frame that turned into a deck tour for a non-buyer and ended without a name or an introduction.",
+ "tags": ["strong-upfront-contract", "pitched-before-discovery", "feature-dump", "no-synthesis", "single-threaded", "no-decision-process", "vague-next-step"],
+ "role_note": "P09 led and presented; the SE answered model and hallucination questions. The PNC contact runs credit-decisioning engineering and does not own document processing.",
+ "with_ceo": false
+}

@@ -1,0 +1,80 @@
+{
+ "call_id": "1854224010706157672",
+ "rep": "P08",
+ "date": "2026-04-09",
+ "account": "Chamelio",
+ "title": "Chat with Reducto (Chamelio)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=1854224010706157672",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[02:25] \"outside of extraction, like, what can we help you with? Like what brings us here?\" A researched open question, but no agenda, time plan or intended outcome.",
+   "rewrite": "I'd like to spend ten minutes on where parsing breaks for you, ten on a focused demo, and leave knowing whether we're in your eval next week. Does that work?"
+  },
+  "current_state": {
+   "score": 4,
+   "evidence": "[05:56] \"You said something about doing like reevaluating every time something new happens... tell me a little bit more\" Layered into model churn, Gemini rate limits, $16-25k a month and engineers pulled off to re-test.",
+   "rewrite": null
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[08:30] \"Let someone else do the heavy lifting for you have a solution that's scalable and just zero shot.\" The playback was in Reducto's language, not his (maintenance, rate limits, parse failures).",
+   "rewrite": "So the real problem isn't accuracy, it's that parsing has become a maintenance job: every new model, rate-limit error or chart-heavy customer pulls an engineer off the product. Is that it?"
+  },
+  "impact": {
+   "score": 3,
+   "evidence": "[06:32] Buyer: \"I pay them around 16 to 25,000 a month\" Spend, onboarding volume (2M pages) and engineer time all surfaced; the rep never assembled them into a cost of the status quo.",
+   "rewrite": "Add it up with me: $16-25k a month to Gemini, plus a legal engineer and an engineer every model release. What's that fully loaded per year? That's the bar our price has to beat."
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[23:58] Buyer: \"starting Monday, ending Thursday and running it end to end\" A dated eval window, volunteered by the buyer; success criteria stayed at 'better, at what price premium'.",
+   "rewrite": "What result on your 400-500 document benchmark would make you switch, and what premium per page would that justify?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[12:16] \"Probably knock this out in like 10 minutes.\" A standard deck and tour for a CTO who built document extraction before; the dynamic per-question extraction model was not understood.",
+   "rewrite": "For a CLM, the cost isn't the OCR call, it's re-chunking 15 years of history every time you change parsers. A stable parse layer means you migrate once."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[02:25] \"turning documents into structured data so people can easily see like what are those clauses\" A researched starting picture, but no tested hypothesis and no crisp synthesis before the demo.",
+   "rewrite": "Three things I heard: parsing is the real pain, maintenance and rate limits are the cost, and price per page decides it. Did I miss anything?"
+  },
+  "decision_power": {
+   "score": 4,
+   "evidence": "[23:18] \"I'd love to hear a little bit more about your eval loop\" Surfaced the competitor, benchmark, legal-engineer QA, co-founder sign-off on paper, security review and price as the deciding factor.",
+   "rewrite": null
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[23:18] \"I'm not going to try to fluff up a response. Let me ask\" Candid on the extraction gap; but the competitor and the 'pay 50-300% more?' question were never explored.",
+   "rewrite": "You're testing us against Extend. What would make you choose them even if we parse better? I'd rather know now than after Thursday."
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[29:41] \"why don't we have a call tomorrow and review\" Settled live on Monday's kickoff; buyer sends volume ranges and NDA; sandbox access before the weekend.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "05:56",
+  "quote": "You said something about doing like reevaluating every time something new happens... tell me a little bit more about that?",
+  "why": "Picked up a throwaway phrase and turned it into the real pain: model churn, rate limits and engineers pulled off the product, which is the business case for buying."
+ },
+ "coaching_moment": {
+  "ts": "25:56",
+  "said": "Buyer: 'are we willing to pay the 50 percent 100 percent, 300 percent more per page... This is what will be the final call.' Rep: 'It's to be determined.'",
+  "master": "Then let's build the comparison together: your Gemini bill plus the engineering time you spend re-evaluating. If we remove the re-evaluation work, what premium per page is worth it?",
+  "why": "The buyer said price versus his current per-page cost decides the deal. Without anchoring on total cost (including the maintenance he described), the eval will be judged on raw per-page price against Gemini."
+ },
+ "habit": "When a buyer says price decides, anchor on total cost of the status quo before agreeing to price per page.",
+ "verdict": "A good, efficient discovery with a technical founder that mapped a fast, dated eval and found the maintenance pain, but it pitched generically and let per-page price become the yardstick.",
+ "tags": ["layered-follow-ups", "decision-process-mapped", "compelling-event-found", "candid-about-limits", "volume-not-value", "generic-pitch", "dated-next-step", "customer-owned-action"],
+ "role_note": "P08 ran the call alone: discovery with the founder and CTO, a short deck and demo, and a dated kickoff for the evaluation.",
+ "with_ceo": false
+}

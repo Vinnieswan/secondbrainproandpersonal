@@ -1,0 +1,80 @@
+{
+ "call_id": "8141390994073920673",
+ "rep": "P11",
+ "date": "2026-11-19",
+ "account": "CXC",
+ "title": "Reducto Benchmark Results",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=8141390994073920673",
+ "sample": "active",
+ "call_type": "commercial",
+ "rep_role": "lead",
+ "other_reducto": ["SE"],
+ "scores": {
+  "command": {
+   "score": 2,
+   "evidence": "[00:31] \"Did you have a chance to look through the benchmark that we sent over?\" No agenda or target outcome; the call drifted into parse/extract confusion.",
+   "rewrite": "Today I'd like to confirm the benchmark answers your questions, agree which endpoint and volume we're pricing, and set the call with Ignacio. Work for you?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[10:28] \"You have 2,740,000 plus or minus pages per year... you want to start with 20 percent\" Volume clarified; which system needed what found only at 26:08.",
+   "rewrite": "Before we price: for the auditing system, do you need the whole document as markdown, or only specific fields?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[13:21] Buyer: \"The difficult cases is 20 percent... rotated tables, Tables, and handwriting\" Not explored as the reason to buy.",
+   "rewrite": "So Gemini handles the easy 80 percent; the rotated tables and handwriting are where audits go wrong. Is that the part you need fixed?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[11:59] \"be like 548 dollars. So, which is just insane from a cost perspective\" Value framed only as low spend.",
+   "rewrite": "What does a missed field in an audit cost you today, in rework or in a client finding? That's the number Ignacio will care about."
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[18:10] Buyer: \"We can finish with the deal tomorrow, maybe.\" No go-live or reason behind timing captured.",
+   "rewrite": "When does the auditing system need this in production, and what happens if it slips past that?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[02:31] \"our objective was what the benchmark was to get you excited enough\" The SE presented; rep offered no point of view on their audit risk.",
+   "rewrite": "Your benchmark shows Gemini is close on clean pages. The real gap is the hard 20 percent, and that's where an audit misses findings. Let's test there."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[10:28] \"Am I understanding that correctly?\" and [25:43] \"I just want to be very clear... you just want the relevant key values back\"",
+   "rewrite": "Let me reset: auditing needs extract on 550K pages; contracts may need R1 mini parse later. We price extract now. Correct?"
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[17:04] \"I'm also happy to set up a conversation with Ignacio as well and just kind of go over everything\" Pulled in the next decision-maker.",
+   "rewrite": "What does Ignacio need to see to approve, and is there a procurement step after him?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[15:24] \"I can't go back to my finance team and say, I'm waiving 25,000 dollars for a 548 dollar deal\" Traded fee for commit; but $6 extract quoted then withdrawn.",
+   "rewrite": "Confirm the endpoint before quoting a floor: at your volume extract is ten dollars, and the fee converts to commit if you commit 20K."
+  },
+  "advance": {
+   "score": 2,
+   "evidence": "[33:37] SE: \"P11 will follow up on email to schedule another meeting\" The 'tomorrow with Ignacio' slot was never confirmed.",
+   "rewrite": "Let's hold tomorrow at this time with Ignacio. I'll send the invite now, and our SE will have the extract latency numbers before then."
+  }
+ },
+ "best_moment": {
+  "ts": "15:24",
+  "quote": "I can't go back to my finance team and say, I'm waiving 25,000 dollars for a 548 dollar deal",
+  "why": "Held the line on the platform fee and offered a clear trade: waive the fee in exchange for a usage commit."
+ },
+ "coaching_moment": {
+  "ts": "07:19",
+  "said": "Buyer asked about six-dollar extraction; rep explained extract pricing tiers without confirming which endpoint the auditing system actually needed.",
+  "master": "Before we talk price, which output does the auditing system need: the full document or only the fields in your schemas?",
+  "why": "Pricing the wrong endpoint for 20 minutes produced a quote reversal and a benchmark that didn't answer the buyer's question, pushing a near-close into another round."
+ },
+ "habit": "Confirm the endpoint, volume and use case in one sentence before quoting any price.",
+ "verdict": "A near-close that drifted: the rep traded the platform fee well, but priced the wrong product, reversed a quote and left with no meeting booked.",
+ "tags": ["no-upfront-contract", "traded-concession", "volume-not-value", "symptom-only", "vague-next-step", "ceded-control"],
+ "role_note": "P11 ran pricing and the commit trade; the SE presented the benchmark and untangled the parse/extract confusion.",
+ "with_ceo": false
+}

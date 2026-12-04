@@ -1,0 +1,91 @@
+{
+ "call_id": "5526035067742988615",
+ "rep": "P10",
+ "date": "2026-10-06",
+ "account": "Munich RE",
+ "title": "Munich Re <> Reducto",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=5526035067742988615",
+ "sample": "discovery",
+ "call_type": "evaluation",
+ "rep_role": "lead",
+ "other_reducto": [
+  "CEO"
+ ],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[01:31] \"the goal and the structure of this conversation was to align on certain key topics for a POC\" Ran short: \"only about seven minutes left.\"",
+   "rewrite": "In 30 minutes: Tina's priorities, a ten-minute demo on a loss run, then agree the POC scope and approval path before we hang up."
+  },
+  "current_state": {
+   "score": 2,
+   "evidence": "[09:07] \"How do you currently approach classification?\" Buyer: \"several approaches\"; accepted. The Instabase setup surfaced only via the CEO.",
+   "rewrite": "Walk me through a submission today: which model classifies it, where Instabase comes in, and where loss runs fail."
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[18:24] Buyer: \"We don't want to pay 100,000 dollars to create a nice data product.\" Rep: \"Got it. Okay.\" then demo.",
+   "rewrite": "So the issue is that Instabase pricing is built for operational SLAs, which makes historic backfills uneconomic. Is that the core problem?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[18:24] Buyer gave a $100,000 figure for historic processing; rep never built on it or sized the 2M-document corpus.",
+   "rewrite": "If 2 million historic submissions cost $100K or more today, what would it be worth to run them at a fraction of that?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[26:16] \"when did you want to kick off the POC?\" The buyer, not the rep, raised \"this year.\"",
+   "rewrite": "Is there a date for the build-versus-buy decision on Tina's platform, or for the classifier on her roadmap?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[18:34] \"things where a table is broken up across multiple pages, commonly will fail in most systems\" Buyer: \"That's the main thing\"",
+   "rewrite": "Carriers make loss runs hard on purpose. Precision on the worst ones, at backfill cost, is what decides build versus buy."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[12:50] \"So it's just partitioned by loss run carriers is the big one?\" Checks, but no summary of the call.",
+   "rewrite": "Three things I heard: classify submissions, extract loss runs with measured precision and recall, and do it at backfill cost. Right?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[28:31] \"Or whatever you have to check.\" Security sign-off owner (Nick) and the build-versus-buy decision left unmapped.",
+   "rewrite": "Who is Nick, and who owns the build-versus-buy decision for Tina's platform? Could we get on Nick's calendar this month?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[14:59] The CEO, not the rep, asked: \"I mentally always assume that there's some sort of activation barrier.\"",
+   "rewrite": "You have Instabase and an internal build. What would stop you from switching even if we win on precision?"
+  },
+  "advance": {
+   "score": 3,
+   "evidence": "[29:00] \"Does it make sense to at least pencil something in for next week\" No date, no buyer action.",
+   "rewrite": "Let's hold Tuesday at the same time, and could Thomas share Nick's answer on data class before then?"
+  }
+ },
+ "best_moment": {
+  "ts": "17:24",
+  "quote": "Because of what you're using today, it's too expensive or you imagine that it's going to be too expensive in the future?",
+  "why": "A clean clarifying question that drew out the real cost problem with the incumbent for historic workloads."
+ },
+ "coaching_moment": {
+  "ts": "18:34",
+  "said": "Buyer said they won't pay $100,000 for a historic data product on Instabase; rep said 'Got it. Okay. Yeah.' and started the demo.",
+  "master": "That's the case to test: Instabase is priced for uptime, your backfill doesn't need it. Should the POC measure loss-run precision and cost per page against Instabase?",
+  "why": "The incumbent's cost on backfills plus its product pivot are the wedge for buy over build; the POC should be designed to prove exactly that."
+ },
+ "habit": "When a buyer names a number or an incumbent, stay on it for two more questions before demoing.",
+ "verdict": "Organized and courteous, but the rep pitched through the key discovery; the CEO asked the questions that found the incumbent, the cost pain and the decision.",
+ "tags": [
+  "accepted-vague-answer",
+  "pitched-before-discovery",
+  "generic-pitch",
+  "no-why-now",
+  "no-decision-process",
+  "ran-out-of-time",
+  "vague-next-step"
+ ],
+ "role_note": "P10 drove the call (agenda, deck, demo, logistics); the CEO joined to support and asked a few pointed questions.",
+ "with_ceo": true,
+ "joint_note": "The CEO said P10 would drive and kept to that, but his three interventions ([14:59], [16:05], [24:10]) did the deepest discovery: the activation barrier, the Instabase build-versus-buy context and the POC structure. P10 owned the deal and logistics; he didn't defer, but he didn't build on the CEO's openings either."
+}

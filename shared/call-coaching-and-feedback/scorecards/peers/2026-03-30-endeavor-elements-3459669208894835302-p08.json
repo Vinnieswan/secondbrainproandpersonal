@@ -1,0 +1,80 @@
+{
+ "call_id": "3459669208894835302",
+ "rep": "P08",
+ "date": "2026-03-30",
+ "account": "Endeavor Elements",
+ "title": "Chat with Reducto (Endeavor Elements)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=3459669208894835302",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[00:21] \"I'm just pumped to kind of hear what you guys are working on and where we could potentially partner\" A warm, researched open, but no agenda, time box or intended outcome.",
+   "rewrite": "In 30 minutes I'd like to understand the maintenance-records pipeline, show only what fits, and leave with a yes or no on testing your pilot set. Anything you'd add?"
+  },
+  "current_state": {
+   "score": 4,
+   "evidence": "[03:30] \"How are you guys doing this today? What's your document pipeline look like?\" Layered through pilot scope, VLM passes, 95-98% accuracy, four days of processing and 100 transactions a year.",
+   "rewrite": null
+  },
+  "root_cause": {
+   "score": 4,
+   "evidence": "[06:01] \"do you guys really want to own the document pipeline piece long term as you branch out\" Buyer: \"your assessment is pretty accurate... right now it's quite custom.\"",
+   "rewrite": null
+  },
+  "impact": {
+   "score": 3,
+   "evidence": "[08:00] \"over the next 12 months, what sort of volume are you guys projecting\" Captured 100 transactions at 47k-200k pages each; engineer time and VLM cost were never sized.",
+   "rewrite": "Four days of engineer-run processing per aircraft, times 100 transactions: how many engineer-weeks a year is that, and what's the VLM bill per transaction today?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[07:26] Buyer: \"this specific project is already scoped, as a pilot to evaluate solutions like yours\" No date for the pilot decision or the airline customer's next transaction.",
+   "rewrite": "When does the airline need the next transaction audited, and when do you need to decide whether your pipeline or ours runs it?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[06:46] \"you'd rather be focusing on your key product and serving customers than the stuff behind the scenes\" A fitting build-versus-buy point the buyer agreed with; the demo was the standard tour.",
+   "rewrite": "Every new document type you add for certification work means another custom pipeline. The teams that scale stop owning extraction and spend those engineers on the gap logic customers pay for."
+  },
+  "hypothesis_synthesis": {
+   "score": 4,
+   "evidence": "[08:00] \"OK, that clears up a lot. I was thinking about this a different way. So I'm glad I asked\" Tested his own assumption aloud and corrected it; the 06:01 synthesis was confirmed.",
+   "rewrite": null
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[07:03] \"take me through your eval loop?\" Learned the pilot is scoped, but never asked who decides, what it competes with, or whether budget exists.",
+   "rewrite": "Who else at Endeavor weighs in on moving off your own pipeline, and what would the decision come down to: accuracy on the long tail, or engineer time saved?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[23:00] \"Gosh, you're going to hate this answer but it truly is a depends\" Candid on latency; but never asked why they tried Reducto last year and chose to build instead.",
+   "rewrite": "You tried us last fall and built your own. Honestly, what fell short then? I'd rather test exactly that than show you the demo again."
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[29:37] \"What about Thursday at 10 a. M? Yeah, that works.\" A 45-minute in-person meeting set live with the CEO; the customer's prep (sample set, schemas) was not assigned.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "06:01",
+  "quote": "do you guys really want to own the document pipeline piece long term as you branch out into these other sectors?",
+  "why": "Moved the conversation from speed and cost to the strategic question of owning custom pipelines, and the buyer confirmed it."
+ },
+ "coaching_moment": {
+  "ts": "03:52",
+  "said": "Buyer: 'We have tried reducto before... it was more efficient to build our own pipeline.' The rep moved on to latency targets.",
+  "master": "That's important. What specifically made building your own more efficient last fall? If it was the configuration effort, I want our test to prove that's solved.",
+  "why": "A prior loss is the single biggest risk in this deal. Not exploring it means the trial could repeat the same failure; the buyer raised the configuration pain himself later at 09:00."
+ },
+ "habit": "When a buyer says they tried you before and left, stop and ask exactly why before anything else.",
+ "verdict": "A curious, well-layered discovery call with a confirmed root cause and an in-person next step, but it skipped the earlier loss, the decision process and the cost of the status quo.",
+ "tags": ["layered-follow-ups", "root-cause-found", "strong-synthesis", "volume-not-value", "no-why-now", "no-decision-process", "candid-about-limits", "dated-next-step"],
+ "role_note": "P08 ran the call alone: discovery for the first nine minutes, then a product demo and scheduling of an in-person follow-up.",
+ "with_ceo": false
+}

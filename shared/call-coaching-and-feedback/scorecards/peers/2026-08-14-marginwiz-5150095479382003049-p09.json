@@ -1,0 +1,31 @@
+{
+ "call_id": "5150095479382003049",
+ "rep": "P09",
+ "date": "2026-08-14",
+ "account": "MarginWiz",
+ "title": "Chat with Reducto (MarginWiz)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=5150095479382003049",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": ["SE"],
+ "scores": {
+  "command": {"score": 4, "evidence": "[01:42] \"what's falling short, and then we can give an overview of Reducto If it makes sense. We can give like a POC test environment at the end\"", "rewrite": null},
+  "current_state": {"score": 3, "evidence": "[15:19] \"how are you like catching that? Do you have to go back and do the manual checks\" Good layers on doc types and checking; volume and spend surfaced only at the end.", "rewrite": "Walk me through the last promotion report where the sums didn't tie out: how many pages, what broke, and how long the brand's finance team spent fixing it."},
+  "root_cause": {"score": 3, "evidence": "[04:58] Buyer: \"bigger customers have like audit companies come in... the accuracy requirement is just increasing\" Cause surfaced but never played back.", "rewrite": "So the problem isn't parsing in general; it's that the accounting split now has to survive an audit and your current stack can't guarantee that. Fair?"},
+  "impact": {"score": 2, "evidence": "[15:48] Buyer: \"we've sort of slow rolled that part of our product\" A product held back for accuracy went unsized.", "rewrite": "What's that held-back accounting feature worth? How many of your bigger customers are waiting on it, and what would it add to a contract?"},
+  "future_urgency": {"score": 2, "evidence": "[20:27] \"Like where does this stack rank as far as like timeline priority?\" Answer was implementation effort; no date or event.", "rewrite": "You're selling to larger clients with auditors now. Is there a customer or renewal where the accounting feature has to be ready, and by when?"},
+  "insight": {"score": 3, "evidence": "[19:09] \"how can we do this all with Reducto and just have one be the core ingestion layer?\" Relevant to the Azure-plus-Gemini split, but the demo used generic docs.", "rewrite": "Teams that fall back between Azure and Gemini usually pay twice and still can't prove accuracy to an auditor. Citations on every field are what make an audit trail."},
+  "hypothesis_synthesis": {"score": 2, "evidence": "[14:13] \"Are there specific points where you're noticing like more I guess errors than not?\" Questions jumped around; no synthesis offered.", "rewrite": "Let me play it back: extremes break, the long promo reports don't tie out, and auditors now raise the bar. Is the accounting extraction the one we should prove first?"},
+  "decision_power": {"score": 2, "evidence": "[20:44] Buyer: \"it's a combination of like how hard it might, how much time it might take to do the implementation\" Who decides and how never asked.", "rewrite": "If the test works, is the switch your call alone, and what spend would need someone else's sign-off?"},
+  "tension_discipline": {"score": 2, "evidence": "[19:50] Buyer: \"it's probably going to be A few orders of magnitude more expensive than Azure\" The SE disputed it; the rep moved on to priority.", "rewrite": "Help me understand the comparison: is that Azure's read model or the layout model? And what does a wrong accrual cost you with an audited client?"},
+  "advance": {"score": 2, "evidence": "[22:31] \"Just shoot me a note when you're all set up and we can help you test that out.\" No date, no criteria.", "rewrite": "Let's pick three of those promotion reports, run them this week, and review the totals together Thursday at 11. Does that work?"}
+ },
+ "best_moment": {"ts": "01:42", "quote": "would love to learn what you're looking for, what's falling short... Anything you wanted to add or adjust.", "why": "A clean upfront contract with an explicit outcome (a test environment) and an invitation for the buyer to add."},
+ "coaching_moment": {"ts": "15:48", "said": "Buyer admitted they had slow-rolled the accounting feature because extraction wasn't ready; rep said 'that makes sense' and returned to the demo.", "master": "That's a big deal. If extraction were reliable, what would launching that feature mean for the larger customers you're selling to now, and when do they need it?", "why": "This was the only line on the call that tied parsing to revenue and urgency; without it the deal is a cheaper-than-Azure price test."},
+ "habit": "When a buyer mentions something they've delayed because of the problem, stop and size it.",
+ "verdict": "A tidy opening and decent discovery of the failure points, but the rep let the deal become a per-page price comparison and ended with no date.",
+ "tags": ["strong-upfront-contract", "volume-not-value", "no-why-now", "answered-objection-too-fast", "no-decision-process", "no-synthesis", "vague-next-step"],
+ "role_note": "P09 ran the call; the SE added product and pricing detail.",
+ "with_ceo": false
+}

@@ -1,0 +1,31 @@
+{
+ "call_id": "743441735088005611",
+ "rep": "P08",
+ "date": "2026-10-20",
+ "account": "Starwood Capital Group",
+ "title": "Reducto | Starwood",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=743441735088005611",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "shared",
+ "other_reducto": ["SE", "Solutions"],
+ "scores": {
+  "command": {"score": 2, "evidence": "[14:33] \"sorry for being 10 minutes late\" Rep joined mid-call and never set an agenda, time or outcome; a Reducto engineer opened discovery.", "rewrite": "Apologies for the delay. In the 15 minutes left: your questions on how we process, pricing, and then let's agree whether a test on one deal room is worth doing. Sound right?"},
+  "current_state": {"score": 3, "evidence": "[25:57] \"are you guys building something in house? Are we plugging into something that you bought off the shelf?\" Surfaced build-vs-buy and a sub-10 engineering team.", "rewrite": "How many deal rooms does acquisitions underwrite a year, and how long does an analyst spend filling one Excel model by hand?"},
+  "root_cause": {"score": 2, "evidence": "[21:22] Buyer: \"if we try to do this with LLM, we'll just end up spending a lot of money\" Never tied back to the acquisitions team's manual model-building.", "rewrite": "So the problem isn't extraction, it's that a 10-person team can't build and run a document pod and an underwriting flow. Is that the real constraint?"},
+  "impact": {"score": 2, "evidence": "[25:39] Buyer: \"It varies from 700 a deal to 3,000 a deal.\" Pages per deal captured; deals per year, analyst hours and cost never asked.", "rewrite": "At 700 to 3,000 pages a deal, how many deals a year, and how many analyst hours does each model take today?"},
+  "future_urgency": {"score": 2, "evidence": "[28:59] Buyer: \"A couple of weeks because... our CTO is out\" No target date, deal pipeline or event asked about.", "rewrite": "Is there a fund deployment target or a deal volume this year that makes faster underwriting matter by a certain date?"},
+  "insight": {"score": 3, "evidence": "[16:00] \"we spend years training table models, checkbox models, handwriting models... way more cost efficient. We're way faster.\" Buyer agreed; a capability point more than a reframe.", "rewrite": "The cost that bites teams your size isn't per page, it's the document pod you'd staff. Our customers put those engineers on underwriting logic instead."},
+  "hypothesis_synthesis": {"score": 2, "evidence": "[29:21] \"we can support with some of the engineering lift on like getting this in a good state\" No summary of the use case, volume or decision path.", "rewrite": "Let me play it back: acquisitions fills Excel models by hand from 700 to 3,000-page deal rooms, you won't build a doc team, and the CTO decides. Right?"},
+  "decision_power": {"score": 2, "evidence": "[26:11] Buyer: \"we'll all present it to, you know, of course, our CTO Oleg and Dan Rosenblum\" Volunteered; rep didn't ask what they'll weigh or offer to help the presentation.", "rewrite": "When you present to Oleg and Dan, what will they want to see, cost, accuracy, security? Can we build that into a short test?"},
+  "tension_discipline": {"score": 2, "evidence": "[25:15] \"if you want concessions like we do size out realistically what you think you're going to consume\" Pricing answered smoothly; no hard question asked.", "rewrite": "What would make you decide to build this yourselves after all? I'd rather know now."},
+  "advance": {"score": 2, "evidence": "[28:52] \"So, I don't pester you. When would be a good time to follow up? Do you want me to wait a few weeks a month?\"", "rewrite": "Before your CTO is back, let's run one real deal room so you have numbers for that deck. Can we hold 30 minutes on the 3rd to review it?"}
+ },
+ "best_moment": {"ts": "16:00", "quote": "we spend years training table models, checkbox models, handwriting models... A lot of these regions don't need a huge foundational model.", "why": "A clear technical answer to an architect's question that the buyer immediately endorsed from his own experience, building credibility for build-vs-buy."},
+ "coaching_moment": {"ts": "28:52", "said": "So, I don't pester you. When would be a good time to follow up? Do you want me to wait a few weeks a month?", "master": "You're presenting to Oleg and Dan. Let's give you real numbers for that: send one deal room and the Excel template, and we'll review results on the 3rd.", "why": "The buyer described an internal build-vs-buy decision going to the CTO. Offering to wait cedes the narrative; a scoped test gives the champion evidence to present."},
+ "habit": "Replace 'when should I follow up?' with a dated, scoped next step the champion can take into their internal meeting.",
+ "verdict": "A credible late arrival who answered the architect's questions well, but with no impact, timeline or test agreed, the deal went into a build-vs-buy review without Reducto in the room.",
+ "tags": ["ceded-control", "no-upfront-contract", "volume-not-value", "no-why-now", "no-synthesis", "vague-next-step"],
+ "role_note": "P08 joined 14 minutes late; a Reducto engineer and the SE ran the first half, and P08 led the second half on architecture, pricing and next steps. Gong appears to merge several Starwood speakers under one label.",
+ "with_ceo": false
+}

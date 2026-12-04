@@ -1,0 +1,88 @@
+{
+ "call_id": "7687142467291322031",
+ "rep": "P04",
+ "date": "2026-10-29",
+ "account": "Cleary Gottlieb Steen & Hamilton",
+ "title": "Cleary <> Reducto POC kickoff",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=7687142467291322031",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "lead",
+ "other_reducto": ["SE", "SE"],
+ "scores": {
+  "command": {
+   "score": 4,
+   "evidence": "[01:47] \"a logistics component... next steps actually get testing underway... calibrating around Ground truth, success criteria... Anything else\"",
+   "rewrite": null
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[15:11] \"And do you know what percentage of on the ingestion side like Docx makes up?\" The SE did the layered docx probing.",
+   "rewrite": "You said internal documents will become the main source. How many matters a month would that be, and who fixes the section numbering when it breaks today?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[23:41] \"It sounds like there's just some labor that has to be done just to even run the test.\" Docx template pain never restated as a problem.",
+   "rewrite": "So the root issue is that docx parsing loses the section numbers your references depend on, and every template change means rebuilding 50 fields by hand. Fair?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[15:41] Buyer: docx is a rough share today \"but I think that will grow\" Volume only; the 50-field manual template step never costed.",
+   "rewrite": "How long does it take to rebuild one of those 50-field templates when the lawyers change it, and how often does that happen?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[05:46] \"the only other thing that I think was still sort of TBD was just how we would set up and evaluate the success\" Still TBD at the end.",
+   "rewrite": "Before we start: what result on the tables and EU decisions would make you recommend us, and by when do you need that answer for the budget proposal?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[05:46] \"Normally we use an LLM for a judge because there is some sort of subjectivity\" Generic; the SE brought the framework and the editor.",
+   "rewrite": "Firms that judge tables by exact markdown match reject correct outputs. Let's judge by whether a lawyer gets the right number and reference, and agree that rule now."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[24:01] \"It sounds like we're going to start with the table side of this first.\" Buyer confirmed.",
+   "rewrite": "Recap: agreement signed this week, tables and EU decisions first, Arabic when the Abu Dhabi set arrives, docx editor as a side test, weekly Thursday sync. Right?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[00:28] \"I don't know if Ben's joining. I saw he declined.\" A key evaluator absent; the path to the CIO wasn't revisited.",
+   "rewrite": "Ben shaped the use cases last time. Can we get 15 minutes with him before results come in, so his criteria are in the rubric?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[25:20] Buyer: a sync will \"keep us honest to keep testing as well With other priorities that come in.\" Priority risk not explored.",
+   "rewrite": "You've said other priorities may crowd this out. What would cause testing to stop, and how do we protect the two weeks you need?"
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[27:24] \"We could do Thursday the twelfth\" Invite sent live; buyer to sign the agreement and onboard a second tester.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "27:24",
+  "quote": "if you're out all next week, why don't we just plan, We could do Thursday the twelfth",
+  "why": "Adapted the cadence to the tester's absence and booked the sync in the room, with the buyer committing to onboard a second tester."
+ },
+ "coaching_moment": {
+  "ts": "05:46",
+  "said": "Rep raised success criteria as 'sort of TBD' and handed it to the SE; the call ended with no agreed pass bar.",
+  "master": "Let's not leave without the bar. For the tables, what accuracy would make you recommend us? For EU decisions, what counts as a fail? I'll write it into the POC doc today.",
+  "why": "This POC already lacked a triggering matter; without agreed criteria a good result still won't move a low-priority project through InfoSec and the CIO."
+ },
+ "habit": "Never kick off a POC without written pass criteria the buyer has agreed to.",
+ "verdict": "Tight logistics and a booked cadence, but the POC started without agreed success criteria, with a key evaluator missing, and the SE did the discovery.",
+ "tags": [
+  "strong-upfront-contract",
+  "volume-not-value",
+  "no-why-now",
+  "generic-pitch",
+  "invite-sent-live",
+  "dated-next-step",
+  "customer-owned-action"
+ ],
+ "role_note": "P04 ran the agenda, logistics and scheduling; the lead SE ran the evaluation-method and docx discovery and pitched the editor, with a second SE in support.",
+ "with_ceo": false
+}

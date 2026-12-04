@@ -1,0 +1,89 @@
+{
+ "call_id": "3042954657147951020",
+ "rep": "P04",
+ "date": "2026-07-27",
+ "account": "Cotiviti",
+ "title": "Cotiviti <> Reducto Trial",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=3042954657147951020",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": ["SE"],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[09:01] \"we'll go over specifically like how we came to be... a quick demo... I wanted to ask some questions just to get some context\" Clear agenda, discovery first; no outcome set and the call ran 25 minutes over.",
+   "rewrite": "In 30 minutes I'd like to understand where OCR breaks today and agree whether a two-week test makes sense and how to run it inside your security rules. Anything to add?"
+  },
+  "current_state": {
+   "score": 4,
+   "evidence": "[15:07] \"How long does that normally take you to do... what's sort of the speed SLA that you have internally to process that?\" Got 100M pages a year, million-chart onboardings, horizontal scaling, coders in the loop, on-prem.",
+   "rewrite": null
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[16:57] Buyer: \"after... that NLP system, get a text... we cannot fix those issues\" The buyer named the cause (tables and two-column layouts break context before NLP); rep never played it back.",
+   "rewrite": "So the real issue is that table and column errors happen before your NLP ever sees the text, and nothing downstream can recover them. Is that the core of it?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[35:54] \"if you're talking about... 100,000,000 plus documents a year... somewhere less than half of that\" Volume went straight to a price; the cost of extra machines, missed evidence or coder time was never asked.",
+   "rewrite": "When a table comes out scrambled, what happens downstream: does the coder miss a code, or re-read the chart? What does a missed code cost a client in a year?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[05:13] \"You mentioned this... license renewing, I guess, who's it with and what timeline are you working against?\" Exactly the right question, deferred by the executive and never picked up again with the team.",
+   "rewrite": "Nilesh, the executive mentioned your OCR licence is up for renewal. When does it lapse, and does this test need to finish before that date?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[45:46] \"take a subsection of those like the really complex ones where OCRs made mistakes and then just run it through Reducto\" Good tailoring of the test design; the pitch itself was the generic logo and 'last 20 percent' deck.",
+   "rewrite": "In payer chart review, the scrambled tables are usually med lists and labs, exactly where HCC evidence lives. Fixing them changes coder yield, not just OCR accuracy."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[19:03] \"the two big things we'll focus on is like how we deal with like horizontally scaling... as well as... scan documents that have tabular formats\" A useful mid-call frame; no closing synthesis of the buyer's four criteria.",
+   "rewrite": "Four things you'll judge us on: integration effort, table accuracy, throughput at onboarding scale and price per page. Tables are the deciding one. Is that the right order?"
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[46:49] \"if we can't do that... what would you need from us? Or I guess what's the process to stand up a test?\" Mapped executive, architect, PM, vendor management and security; no budget, decision date or incumbent comparison owner.",
+   "rewrite": "Who besides the executive signs off on switching OCR vendors, and does vendor management need to see us before or after the test results?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[49:15] \"make sure that we're not just gonna waste our time running this trial only to figure out... this isn't even viable commercially\" Good discipline, but a free POC was offered to the executive at 05:45 before any criteria existed.",
+   "rewrite": "We'll fund the test. In return, can we agree the success threshold and a commercial ballpark first, so a good result turns into a decision?"
+  },
+  "advance": {
+   "score": 3,
+   "evidence": "[53:24] Buyer: \"We should talk at least and also bring Neeraj up to speed\" Email, MNDA and a commercial call 'later this week' agreed, but no date or invite set while the team was on.",
+   "rewrite": "Let's put 30 minutes on Thursday with Neeraj now for commercials and the test environment answer; Nilesh, can you bring 50 charts where tables failed?"
+  }
+ },
+ "best_moment": {
+  "ts": "45:46",
+  "quote": "take a subsection of those like the really complex ones where OCRs made mistakes and then just run it through Reducto",
+  "why": "Turned a vague accuracy discussion into a test design aimed at the buyer's known failure, which Nilesh adopted immediately as the 'gold set'."
+ },
+ "coaching_moment": {
+  "ts": "05:13",
+  "said": "who's it with and what timeline are you working against?",
+  "master": "(later, to Nilesh) Your executive mentioned the OCR renewal. When does that licence end, and what would we need to show before then to be in the decision?",
+  "why": "The renewal is the only compelling event on the table. The rep asked the right question, accepted 'later', and never came back to it, so the POC has no deadline tied to the incumbent's contract."
+ },
+ "habit": "Write down every deferred question and ask it again before the close.",
+ "verdict": "A strong, curious first call with a real use case and a smart test design, undercut by an unasked-for free POC and a renewal deadline the rep found and then dropped.",
+ "tags": [
+  "layered-follow-ups",
+  "volume-not-value",
+  "no-why-now",
+  "free-concession",
+  "generic-pitch",
+  "multi-threaded",
+  "vague-next-step"
+ ],
+ "role_note": "P04 ran the call and the discovery; an SE covered latency, bounding boxes and APIs, and the buyer's executive left after five minutes.",
+ "with_ceo": false,
+ "note": "Gong labels the buyer executive as 'Phone Caller #1' and an SDR is listed but silent; rep turns were clearly identifiable."
+}

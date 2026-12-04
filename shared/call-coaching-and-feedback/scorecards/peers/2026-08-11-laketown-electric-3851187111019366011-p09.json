@@ -1,0 +1,31 @@
+{
+ "call_id": "3851187111019366011",
+ "rep": "P09",
+ "date": "2026-08-11",
+ "account": "Laketown Electric",
+ "title": "Laketown Electric <> Reducto",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=3851187111019366011",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {"score": 3, "evidence": "[01:39] \"would love to learn a little bit more about like the AI initiatives and what you're building over at Laketown Electric\"", "rewrite": "In 30 minutes I'd like to learn where Reducto might fit among your initiatives, show you how we read complex drawings, and decide whether a test on one of your blueprints makes sense."},
+  "current_state": {"score": 3, "evidence": "[08:22] \"what's like the ideal outcome from that?\" Takeoff pain and the failed ChatGPT POC surfaced; estimator count, bids and hours per takeoff never asked.", "rewrite": "How many estimators do takeoffs, how many bids a month, and how long does a big job like a Walmart take one of them to count by hand?"},
+  "root_cause": {"score": 2, "evidence": "[07:15] Buyer: \"if the symbol is a black bar, the edges of the blueprint are a black bar\" The failure modes were never played back or tied to a cause.", "rewrite": "So the general models fail because they can't tell a legend symbol from linework, and they lose scale when you chunk the sheet. Is that what's stopping your POC?"},
+  "impact": {"score": 2, "evidence": "[08:22] \"Or is it just like, hey, this is tedious and it's wasting our team's time?\" A leading question; no hours, bid volume or win-rate cost captured.", "rewrite": "If takeoffs were done in an hour instead of a day, what would that mean: more bids per estimator, faster turnaround to GCs, fewer counting errors on jobs you win?"},
+  "future_urgency": {"score": 3, "evidence": "[09:14] Buyer: \"here's the legend for the blueprint... find all of the, whatever light fixtures with this symbol\" Clear future state, but no date or reason to act now.", "rewrite": "You're weighing build versus buy across 12 initiatives. When does takeoff need to be solved, and what happens to bid volume if it slips to next year?"},
+  "insight": {"score": 2, "evidence": "[21:20] \"we have the zero shot accuracy? So just because we're looking at the page for the document for the first time, we still have that confidence\"", "rewrite": "Counting symbols and routing home runs is what dedicated takeoff tools do. Where we help is reading the legend, schedules and notes reliably so whatever tool you choose gets clean inputs."},
+  "hypothesis_synthesis": {"score": 2, "evidence": "[12:51] \"So the on Prem files are fine for today. But the more challenging ones like the manuals, the blueprints\" Only one playback; no hypothesis.", "rewrite": "My read: the blueprint takeoff is the only use case where off-the-shelf models fail you, and you're leaning toward buying. If so, the test should prove counts on one real sheet. Right?"},
+  "decision_power": {"score": 1, "evidence": "[05:04] \"are you viewing it as like team by team or like a full centralized function\" The leader who sponsors AI was named but never explored; no budget or process.", "rewrite": "Your leader brought you in to drive AI. For a buy decision like takeoff software, does he sign off, and what would he want to see first?"},
+  "tension_discipline": {"score": 2, "evidence": "[20:27] \"we should be able to pull those out as well.\" Claimed symbol counting without stating limits on a use case outside the core product.", "rewrite": "Honestly, counting and home runs are not what we're built for. Let's test the legend and fixture schedule extraction first, and if counting matters most, a takeoff tool may be the better buy."},
+  "advance": {"score": 4, "evidence": "[28:57] \"Three works great on our side? I can send that over for three PM on Friday.\" Buyer sends blueprints the next day.", "rewrite": null}
+ },
+ "best_moment": {"ts": "08:22", "quote": "what's like the ideal outcome from that? ... Like I guess what downstream then happens", "why": "Drew out a concrete future state (legend lookup, counts, home runs) in the buyer's own words."},
+ "coaching_moment": {"ts": "21:20", "said": "Asked whether new, non-standard symbols would need a new schema, the rep claimed zero-shot accuracy because of how Reducto reads the page.", "master": "Symbols we've never seen are exactly where I'd be careful. Let's test your oddest GC sheet on Friday and see whether counting holds up before you rely on it.", "why": "Over-promising on a use case at the edge of the product risks a failed test and lost credibility with a buyer who is already leaning to a purpose-built tool."},
+ "habit": "When a use case sits at the edge of the product, say so first and set the test up to prove the narrow claim.",
+ "verdict": "A pleasant intro with a dated follow-up, but the rep pitched a generic deck, over-claimed on symbol counting and never found who funds the decision.",
+ "tags": ["generic-pitch", "no-why-now", "volume-not-value", "no-decision-process", "no-synthesis", "dated-next-step", "customer-owned-action"],
+ "role_note": "P09 ran the call alone; two Reducto colleagues were invited but did not speak.",
+ "with_ceo": false
+}

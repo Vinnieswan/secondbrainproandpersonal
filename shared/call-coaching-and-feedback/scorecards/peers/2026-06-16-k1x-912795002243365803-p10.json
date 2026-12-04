@@ -1,0 +1,92 @@
+{
+ "call_id": "912795002243365803",
+ "rep": "P10",
+ "date": "2026-06-16",
+ "account": "K1x",
+ "title": "K1x review testing",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=912795002243365803",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "lead",
+ "other_reducto": [
+  "SE"
+ ],
+ "scores": {
+  "command": {
+   "score": 2,
+   "evidence": "[01:06] \"Yeah, I'll let [the SE] run through the results.\" No purpose, time or decision set for the results review.",
+   "rewrite": "Today: 10 minutes on results and misses, 10 on the full-field question, and then I'd like to agree what you need to make a decision. Fair?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[14:14] \"Can you help me understand why it is that you pull every single data point?\" Drew out the partner roll-up workflow.",
+   "rewrite": "Who builds those partner roll-ups today, how many K-1s per season, and how long does the manual correction in your UI take per packet?"
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[16:49] \"the reason that this isn't part of the schema today is just that you didn't have a way to pull every field\" Buyer: dev effort not done.",
+   "rewrite": "So the real gap is that full-field extraction never got built, and your team hand-calculates the state roll-ups. Is that the bottleneck?"
+  },
+  "impact": {
+   "score": 3,
+   "evidence": "[18:12] \"What does it cost you today to do a doc like this?\" Buyer: about a nickel. Accuracy value and dev cost saved never sized.",
+   "rewrite": "At under 95% today, how many fields per packet does someone fix by hand, and what does one wrong state roll-up cost a client?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[34:16] \"We'll get back to you hopefully by the end of today.\" No tax-season deadline or pass criteria discussed.",
+   "rewrite": "When do you need this live for next filing season, and what accuracy and cost per packet gets a yes?"
+  },
+  "insight": {
+   "score": 4,
+   "evidence": "[12:34] \"your ground truth accuracy, I think was below 95 percent and ours was at 98.\" Also challenged why they need every field; buyer: \"a really good question\".",
+   "rewrite": null
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[30:53] \"What else do you need from us?\" The call ends without a recap of accuracy, full-field scope, cost and white-label questions.",
+   "rewrite": "Three open items: full-field extraction, per-field deep-extract cost, and the white-label viewer. If we close those, is there anything else between us and a decision?"
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[30:53] \"I guess is a decisioning factor?\" Surfaced an ML reviewer and a business-case owner, but not mapped.",
+   "rewrite": "Who signs off on the business case, what budget does this come from, and can we get your ML lead and that person on one call next week?"
+  },
+  "tension_discipline": {
+   "score": 4,
+   "evidence": "[32:50] \"if we were three times more expensive but could get you five percent or four percent higher accuracy. Is that worth it to your business?\"",
+   "rewrite": null
+  },
+  "advance": {
+   "score": 2,
+   "evidence": "[32:50] \"we can get on with your ML person if you want.\" Nothing dated; ML session and pricing left open.",
+   "rewrite": "Let's book your ML lead for Thursday. I'll send pricing and the methodology bullets by Wednesday so you can review before."
+  }
+ },
+ "best_moment": {
+  "ts": "32:50",
+  "quote": "if we were three times more expensive but could get you five percent or four percent higher accuracy. Is that worth it to your business?",
+  "why": "Named the price gap head-on and put the value trade-off to the buyer, setting up the business case instead of defending price."
+ },
+ "coaching_moment": {
+  "ts": "18:24",
+  "said": "Buyer: \"It cost me almost a nickel or less to run that document.\" The rep moved straight to calculating Reducto's credit cost.",
+  "master": "A nickel gets you under 95%. What does it cost you to have someone fix the other 5% in the UI, and to build full-field extraction yourselves?",
+  "why": "The buyer anchored on per-document price; without sizing the cost of errors and the build effort, Reducto will look 3x more expensive with nothing on the other side."
+ },
+ "habit": "When a buyer quotes their current price, answer with the cost of what that price doesn't buy before quoting yours.",
+ "verdict": "A useful results review with a sharp hard question on price versus accuracy, but the rep let the SE run the room, never sized the value and left the decision path and next meeting undated.",
+ "tags": [
+  "ceded-control",
+  "asked-the-hard-question",
+  "insight-reframe",
+  "volume-not-value",
+  "no-why-now",
+  "no-synthesis",
+  "vague-next-step",
+  "candid-about-limits"
+ ],
+ "role_note": "P10 owned the deal and handled questions and pricing; the SE presented the test results.",
+ "with_ceo": false,
+ "note": "Diarization is rotated: the turns labelled with the SE's name are P10's (by content), the turns labelled as P10 are a K1x participant, and the turns labelled with a K1x name are the SE. Scored on content-based attribution. Gong has no earlier K1x call, but the rep refers to a demo a few weeks earlier, so sample is active."
+}

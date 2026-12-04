@@ -1,0 +1,87 @@
+{
+ "call_id": "105665044067495870",
+ "rep": "P06",
+ "date": "2026-11-03",
+ "account": "Belisar",
+ "title": "Reducto <> Belisar",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=105665044067495870",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "shared",
+ "other_reducto": ["Solutions"],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[03:08] \"let me make sure I understood kind of our initial call and, you know, just wanted to provide a recap to make sure we're on the same page\"",
+   "rewrite": "Today: confirm the goals, let our engineer show the DocX engine against your page-length problem, and agree whether a one-week trial makes sense. Does that work?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[03:08] Recap of goals: Word compatibility, fidelity, retention. Buyer added the agent-drafting and page-length problem; the engineer, not the rep, dug in.",
+   "rewrite": "How many engineering weeks have you and Parker spent on the LibreOffice workaround so far, and what roadmap items has it pushed back?"
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[29:11] Buyer: \"it's also the one that has like kind of diminishing returns the more time you spend on it\" Rep didn't play it back.",
+   "rewrite": "So the root issue is that you don't own a layout engine, and every fix on Lexical plus LibreOffice is a patch. Fair?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[29:11] Buyer: \"we already have spent a number of engineering hours trying to build something\" Not quantified; retention goal never tied to a number.",
+   "rewrite": "Roughly how many engineer-months is that so far, and what would a proposal feature that renders exactly to page limits do for renewals?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[29:59] Buyer: \"there's no like hard deadline\" Rep: \"if the trial goes well, you're in a position to make a decision by like end of month?\"",
+   "rewrite": "Without a deadline, what roadmap item is waiting on this engine? When does that ship, and what happens to it if the trial slips to January?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[27:15] \"There isn't going to be a ton of heavy lifting on our side... I would assume costs aren't going to be as high\" Insight came from the engineer's demo.",
+   "rewrite": "Teams that build on Lexical plus LibreOffice usually hit this wall twice: once on page counts, again on tracked changes. Buying the engine is buying back the second wall."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[03:08] \"from a high level that's where I'm thinking your goals are, Is that accurate? And am I missing anything there?\" Buyer extended it; no closing synthesis.",
+   "rewrite": "Three things I heard: the engine fixes page length, packages run in GovCloud, and the CTO signs. So the trial needs to prove page-accurate drafting in a week. Agreed?"
+  },
+  "decision_power": {
+   "score": 4,
+   "evidence": "[30:28] \"who else for the trial and just the overall kind of decision making process?\" Got CTO as signer, security walkthrough, two champions; asked to meet CTO.",
+   "rewrite": null
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[28:53] \"I know you were kind of leaning on this build versus buy kind of mindset. Are you leaning now more towards buying?\"",
+   "rewrite": "Good. What would make you and Parker decide to keep building after all, and what would David need to see to say no?"
+  },
+  "advance": {
+   "score": 2,
+   "evidence": "[33:15] \"I'll Let me look into pricing... and then let's try to lock down some trial dates\" No date; buyer to get back on trial window.",
+   "rewrite": "Let's pencil the trial kickoff for the week of the 17th with David on it, and I'll have pricing to you Thursday so it's settled before then. Can I send the hold now?"
+  }
+ },
+ "best_moment": {
+  "ts": "31:59",
+  "quote": "I'd love to maybe meet him prior to kicking off the trial.",
+  "why": "Having learned the CTO signs, the rep asked to meet him before the trial and to show pricing first, so a successful trial isn't followed by price shock."
+ },
+ "coaching_moment": {
+  "ts": "29:59",
+  "said": "Buyer: no hard deadline. Rep: \"if the trial goes well, you're in a position to make a decision by like end of month?\"",
+  "master": "Understood there's no hard deadline. What feature is blocked until this engine exists, and what's it worth to you to ship it this quarter versus next?",
+  "why": "With no compelling event and the buyer mid-surge, the trial has no date. Tying it to a blocked roadmap feature is the only lever that keeps it from drifting."
+ },
+ "habit": "When a buyer says there is no deadline, find the thing that is waiting on your product before proposing a date.",
+ "verdict": "Solid mapping of the CTO and the security path around a strong engineer-led demo, but the rep left without a trial date, a quantified cost of building, or a reason to act this month.",
+ "tags": [
+  "ceded-control",
+  "volume-not-value",
+  "no-why-now",
+  "decision-process-mapped",
+  "multi-threaded",
+  "vague-next-step"
+ ],
+ "role_note": "P06 opened with a recap and ran the trial, pricing and decision-process close; a Reducto engineer led the 20-minute DocX editor demo in the middle.",
+ "with_ceo": false
+}

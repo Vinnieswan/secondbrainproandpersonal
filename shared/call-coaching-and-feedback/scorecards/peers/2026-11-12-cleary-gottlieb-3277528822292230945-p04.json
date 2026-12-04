@@ -1,0 +1,80 @@
+{
+ "call_id": "3277528822292230945",
+ "rep": "P04",
+ "date": "2026-11-12",
+ "account": "Cleary Gottlieb Steen & Hamilton",
+ "title": "Cleary <> Reducto POC sync",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=3277528822292230945",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "lead",
+ "other_reducto": ["SE"],
+ "scores": {
+  "command": {
+   "score": 2,
+   "evidence": "[01:47] \"I'm your account lead who basically does all the stuff on the like commercial and quarterbacking resource side.\" Roles set, but no agenda or outcome; the buyer started the meeting.",
+   "rewrite": "Today I'd like to hear what you've tested, agree the test plan for the next two weeks, and decide what result would make this a yes. Sound right?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[12:48] \"have you done side by sides with what you're Your models that you're using?\" Drew out known OCR failures and a VLM fallback, then stopped.",
+   "rewrite": "When your OCR breaks on one of those documents today, who catches it, how long does it take to fix, and how often does it happen?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[13:31] \"Great. Awesome.\" after the buyer said the only fallback is a VLM that \"has its own drawbacks\". Root cause of the failures left unexplored.",
+   "rewrite": "So the real issue is that tables and odd layouts break the OCR, and the VLM fallback creates new errors. What do those errors cost the lawyers downstream?"
+  },
+  "impact": {
+   "score": 1,
+   "evidence": "[12:03] Buyer: \"it's kind of an overall performance increase on everything as opposed to unlocking a specific project\" Accepted without any attempt to size it.",
+   "rewrite": "Even a small improvement across everything adds up. Roughly how many documents go through OCR a month, and how many need someone to fix them by hand?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[11:46] \"Anything come up... that you think would be time sensitive to get Reducto involved with.\" Right question; \"no specific project\" accepted with no follow-up.",
+   "rewrite": "If nothing is blocked, what would make this a priority in Q1? Is there a matter or a platform change where better parsing has a date on it?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[04:12] \"It offers a lot of the power that comes with R1, but it's a tenth of the cost.\" Timely product news, lightly tailored to their text and tables.",
+   "rewrite": "Most firms we see find the hidden cost isn't OCR errors themselves but the VLM fallbacks and manual checks they trigger. That's where R1 mini changes the economics."
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[08:09] \"I guess what's in terms of like plan for like next couple of days and next week?\" No hypothesis and no summary of the test plan.",
+   "rewrite": "Here's what I heard: Anna builds a Reducto branch and reruns the docx tests, Nathan tries it next week, and we send the parse judge today. Right?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[09:24] \"you mentioned at the top of the call, Max also is going to be running some tests\" Tracked testers, but never asked who decides or how.",
+   "rewrite": "When the tests are done, who decides whether this moves forward, and what would they need to see from Anna's comparison?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[12:38] \"I'm trying to think on the.\" after the buyer said OCR is only \"slightly worse\". The no-urgency signal went unchallenged.",
+   "rewrite": "Help me understand: if your OCR is only slightly worse, what would make it worth switching at all?"
+  },
+  "advance": {
+   "score": 3,
+   "evidence": "[15:07] \"Jason, I'm just going to move our invite to next week\" Dated and moved live; customer action is a loose test plan with no agreed output.",
+   "rewrite": "For next Thursday, can you bring the docx test results and a first comparison on ten legal PDFs, so we can see where we stand?"
+  }
+ },
+ "best_moment": {
+  "ts": "11:46",
+  "quote": "Anything come up... that you think would be time sensitive to get Reducto involved with.",
+  "why": "It was the right question, and it drew out the most important fact of the call: there is no blocked project, only a marginal OCR improvement."
+ },
+ "coaching_moment": {
+  "ts": "12:03",
+  "said": "Buyer said Reducto would be an overall performance increase rather than unlocking a blocked project; the rep moved on without probing.",
+  "master": "That's helpful. If it's a general improvement, let's size it: how many documents go through OCR, how many need manual fixes, and what does that cost the teams relying on them?",
+  "why": "The champion just signalled there is no compelling event. Without a sized cost of the current OCR, the POC will end as a technical win with no reason to buy."
+ },
+ "habit": "When a buyer says the gain is marginal, ask them to size it before agreeing.",
+ "verdict": "A pleasant, well-organised POC check-in that set the next date but let a clear no-urgency signal pass unexamined.",
+ "tags": ["no-upfront-contract", "accepted-vague-answer", "symptom-only", "no-why-now", "no-synthesis", "no-decision-process", "dated-next-step", "invite-sent-live"],
+ "role_note": "P04 ran the call and covered the R1 mini launch and next steps; the SE handled benchmark and test-method questions.",
+ "with_ceo": false
+}

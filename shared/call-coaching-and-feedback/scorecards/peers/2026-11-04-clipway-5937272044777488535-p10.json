@@ -1,0 +1,80 @@
+{
+ "call_id": "5937272044777488535",
+ "rep": "P10",
+ "date": "2026-11-04",
+ "account": "Clipway",
+ "title": "Reducto <> Clipway - R-1 model reconnect",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=5937272044777488535",
+ "sample": "discovery",
+ "call_type": "evaluation",
+ "rep_role": "lead",
+ "other_reducto": ["SDR"],
+ "scores": {
+  "command": {
+   "score": 2,
+   "evidence": "[01:11] \"So I guess we basically have been working on three main things.\" Buyer opened by asking about the new model; no agenda or intended outcome set.",
+   "rewrite": "Happy to cover the new model. Before I do: what's changed on your side since summer, and if this goes well today, should we leave with a test on your documents scoped?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[10:15] \"And then what do you do with that data downstream?\" Also probed ground truth and confidence scoring; page volume never asked.",
+   "rewrite": "How many quarterly reports a quarter go through this pipeline, and how many pages each? That tells us what 10x is costing you."
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[09:24] \"It's because you're using high effort reasoning models, right?\" Buyer: \"the economics don't make sense to scale\".",
+   "rewrite": "So V3 is accurate but every page goes through agents reasoning over raw OCR. The cost problem is really the reasoning load on bad input, not the agents themselves. Fair?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[09:21] Buyer: \"Over 10 X\" Rep moved on without volume, dollar cost or what the expense blocks.",
+   "rewrite": "Ten times our list price on how many pages a year? And what deal flow are you not processing today because of that cost?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[14:41] Buyer: \"We're trying to go as soon as possible, We want to do a beta rollout of our internal tool soon\" No date pinned.",
+   "rewrite": "When is the beta rollout, and when do you need to pick between V3, the other provider and us to make it?"
+  },
+  "insight": {
+   "score": 4,
+   "evidence": "[14:57] \"the downstream product that's interacting with that data will work better and more efficiently\" Buyer asked for the research to read.",
+   "rewrite": null
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[14:57] \"My, my thoughts are, and you can prove this wrong\" A late hypothesis, but no summary of the eval, criteria or ground truth was ever played back.",
+   "rewrite": "Let me play it back: you're comparing V3, another provider and us against your human-validated ground truth, on 20 reports and one schema, judged on accuracy and cost. Right?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[08:17] Buyer: \"we're evaluating a couple different approaches… And you guys are the third\" Absent boss and decision criteria never explored.",
+   "rewrite": "Your boss was meant to join. When the results are in, who makes the call between building on V3 and buying, and what would he need to see?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[09:16] \"When you say that, like what are the orders of magnitude more than what we would charge you per page?\" Gave list price freely; no hard question on the competitor.",
+   "rewrite": "Who's the other provider, and what would make you stay on your own build even if we win on cost?"
+  },
+  "advance": {
+   "score": 3,
+   "evidence": "[15:53] \"I will get that NDA hopefully signed soon and back to you. And then I will follow up with you pretty fast.\"",
+   "rewrite": "Let's book 45 minutes for the Tuesday after the NDA clears to walk through results on all 20 against your ground truth, and bring your boss. Does that work?"
+  }
+ },
+ "best_moment": {
+  "ts": "14:57",
+  "quote": "the downstream product that's interacting with that data will work better and more efficiently more lean",
+  "why": "Reframed the comparison from parser versus parser to total pipeline cost, which played to the buyer's stated cost problem; he asked for the research."
+ },
+ "coaching_moment": {
+  "ts": "09:21",
+  "said": "Buyer said their own build costs over 10x Reducto per page; rep asked why and moved on to the test.",
+  "master": "Ten times on how many pages a quarter? If you can tell me what V3 costs you a year, we can grade the test on accuracy and the saving, and your boss gets a number.",
+  "why": "In a three-way bake-off judged on quality and cost, owning the buyer's cost baseline is the lever that decides it; without volume Reducto can't quantify its win."
+ },
+ "habit": "When a buyer names a competitor or a cost multiple, ask for the baseline number and who will judge before moving on.",
+ "verdict": "Warm re-engagement that landed a competitive test and a good downstream-cost insight, but the rep pitched first, never sized the cost problem and left the decision-maker and dates undefined.",
+ "tags": ["no-upfront-contract", "pitched-before-discovery", "long-monologue", "insight-reframe", "volume-not-value", "no-synthesis", "single-threaded", "vague-next-step", "customer-owned-action"],
+ "role_note": "P10 ran the call alone (an SDR was listed but silent), reconnecting with a technical buyer and scoping a test against two alternatives.",
+ "with_ceo": false
+}

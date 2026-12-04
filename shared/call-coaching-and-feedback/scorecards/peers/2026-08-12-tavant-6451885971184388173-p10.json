@@ -1,0 +1,90 @@
+{
+ "call_id": "6451885971184388173",
+ "rep": "P10",
+ "date": "2026-08-12",
+ "account": "Tavant",
+ "title": "Tavant <> Reducto | POC Findings & Open Questions",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=6451885971184388173",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "lead",
+ "other_reducto": [
+  "SE"
+ ],
+ "scores": {
+  "command": {
+   "score": 2,
+   "evidence": "[01:03] Buyer: \"in this call, what we want to do is, first of all, I'll ask Shubham, he will present\" The buyer set the agenda; rep framed nothing until minute 37.",
+   "rewrite": "Thanks, Akash. Let's spend 20 minutes on Shubham's results, ten on the real-time borrower check, and leave five to agree what has to be true to go live. Does that work?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[31:33] \"Do you have something built already Or do you need something to help with the reconciliation piece too?\" Got the in-house LLM that's too slow; volumes deflected.",
+   "rewrite": "How long does your current check take from upload to feedback, and how many borrower uploads a day go through it?"
+  },
+  "root_cause": {
+   "score": 4,
+   "evidence": "[37:13] \"what it sounds like you really want is two things. The first is our methodology... the second... latency sensitive customers\" Buyer: \"That's absolutely correct.\"",
+   "rewrite": null
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[35:50] \"volume wise, how many documents are you all processing?\" Buyer deferred to his boss; the manufactured-home splitting failure was never costed.",
+   "rewrite": "Leave volume for Friday. Today, when your OCR splits a manufactured-home package wrong in production, what happens: rework, delayed closings, an unhappy lender?"
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[32:21] \"I'm curious like timeline wise to get this up and running and live into production. What are you thinking\" Buyer: no timeline; '100 percent need' as the bar.",
+   "rewrite": "You said a production customer is hitting the splitting problem now. When does that customer need it fixed, and what happens if it isn't?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[13:26] \"part of what we offer in this relationship is access to, we call them Josh in a box\" Reframed the operability worry as part of the offer.",
+   "rewrite": "Teams that self-serve fastest write split descriptions as business rules, not labels. Let's teach Shubham that method so new document types don't need us."
+  },
+  "hypothesis_synthesis": {
+   "score": 4,
+   "evidence": "[37:13] \"I'm going to play this back to you... Those are the two main things that we still have to figure out together. Is that right?\"",
+   "rewrite": null
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[34:20] Buyer: \"I'm not the right person to take that call. How soon I need to work with our Mohammed\" Rep had already booked that leader with the CEO for Friday.",
+   "rewrite": "Before Friday, what will your leader ask you about this test, and what would you want him to hear from us?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[12:12] \"Is there a reason you didn't have a section here of our run and our test?\" Fair challenge to the buyer's test method, made without friction.",
+   "rewrite": "If your own runs without our help are the bar, let's agree that up front and give Shubham the same prompts Josh used, so we compare like with like."
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[40:39] \"Would you mind if I put a placeholder for next week for us to talk again?\" Buyer: \"next week, Wednesday should work\"; documents due from the buyer.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "37:13",
+  "quote": "what it sounds like you really want is two things. The first is our methodology",
+  "why": "After a scattered, buyer-led review, a crisp two-point synthesis named the real objections and the buyer confirmed it."
+ },
+ "coaching_moment": {
+  "ts": "33:43",
+  "said": "Buyer said the most important use case is a production problem where current OCR splits manufactured-home packages wrong; rep replied 'Okay. So this.' and moved on.",
+  "master": "That's live in production today? Walk me through what happens when a package is split wrong: who catches it, how long does it take, and which customer feels it?",
+  "why": "It was the only pain already costing Tavant money; quantifying it would give the Friday call with their leader a business case, not just a test result."
+ },
+ "habit": "When a buyer says 'this is the most important problem, and it's in production', stop and size it before going back to the test.",
+ "verdict": "A buyer-led eval review the rep pulled together at the end with a strong synthesis and a dated follow-up, but he never sized the production splitting failure that makes the case.",
+ "tags": [
+  "ceded-control",
+  "recovered-control",
+  "strong-synthesis",
+  "root-cause-found",
+  "volume-not-value",
+  "dated-next-step",
+  "customer-owned-action"
+ ],
+ "role_note": "The customer drove the agenda through its own test results; the SE handled configuration fixes and P10 handled business questions, the real-time use case, the synthesis and next steps.",
+ "with_ceo": false
+}

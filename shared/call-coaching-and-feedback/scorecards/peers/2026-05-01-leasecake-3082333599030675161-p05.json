@@ -1,0 +1,90 @@
+{
+ "call_id": "3082333599030675161",
+ "rep": "P05",
+ "date": "2026-05-01",
+ "account": "Leasecake",
+ "title": "Reducto Intro Chat  (Chris Thompson)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=3082333599030675161",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": ["SE", "SDR"],
+ "scores": {
+  "command": {
+   "score": 4,
+   "evidence": "[03:46] \"I'm curious before we get into an agenda or anything like that, like, what are you hoping to get out of the call today?\" Then a full agenda ending in pricing and next steps.",
+   "rewrite": null
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[22:58] Buyer: \"about 45 to 50,000 leases in our database right now each with probably anywhere from 50 to 200 pages.\" Volumes and stack surfaced, but 'I won't say how we're processing' was accepted.",
+   "rewrite": "You said the current pipeline is in production but pre-AI. Walk me through the last lease that came out wrong: what was missed, who caught it, and how long the fix took."
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[14:00] Buyer: \"this is your directive faster and cheaper that's essentially what it is\" Accepted; the implicit-date failure the buyer raised at 11:24 was never dug into.",
+   "rewrite": "You said the tools handle explicit fields but miss implicit ones, like dates computed from other dates. Is that the real reason humans are still in the loop?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[48:27] \"even if you were doing like list price with us for like a 50 page document... It would be looking at like two dollars\" Buyer's $4 per document and 50K leases became a price comparison, not a cost of misses.",
+   "rewrite": "At four dollars a lease plus a human review on every one, what does a full re-ingest of 50,000 leases cost you, and what does one missed renewal date cost a customer like Jersey Mike's?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[54:00] Buyer: \"I'm under a lot of pressure to have zero misses.\" Strong criteria from the buyer (zero misses, about a minute per PDF), but no date or reason for the rebuild timeline was asked.",
+   "rewrite": "You're rebuilding the whole app now. When does ingestion have to be live, and what happens to the launch if the zero-miss bar isn't met by then?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[32:01] \"We're not an IDP solution... We do not care, like where these entities or key values are found in your document\" Answered the layout worry well; the rest was the standard deck and demo.",
+   "rewrite": "Most teams that stack OCR plus an LLM find the misses come from the OCR layer, not the model, so prompting harder never gets to zero. That's why we parse by region before extracting."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[06:02] \"So my guess is you're like processing lease agreements and different types of documents that pertain to that.\" A hypothesis was offered, but no playback of what was heard before the deck.",
+   "rewrite": "Three things I heard: leases only for now, five fields including implicit dates, and a bar of zero misses at about a minute per PDF. Did I miss anything before I show you the platform?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[53:13] Buyer: \"Joseph is our both of our boss CTO here. I wish he had sat in\" The CTO, budget and who decides build versus buy were never probed.",
+   "rewrite": "Joseph is the one deciding build versus buy, right? What would he need to see from the test to fund it, and can we get him on Monday's scoping call?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[1:00:25] \"free, I get approval to run a subset of credits, right? So I can get approval for 30,000 credits?\" Credits offered with nothing asked in return; the '4X more expensive' concern was rebutted, not explored.",
+   "rewrite": "Happy to fund the test. In return, can we agree the success criteria up front and get Joseph in the readout, so a pass turns into a decision?"
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[1:02:47] \"I'll send the calendar invite for eight a M, Pacific Time on Monday... come to the conversation with your evaluation and success criteria.\" Dated, owned, customer homework, MNDA.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "03:46",
+  "quote": "I'm curious before we get into an agenda or anything like that, like, what are you hoping to get out of the call today?",
+  "why": "The buyer called it out as rare and immediately named his two real concerns (price and end-to-end fit), which the rep then built the agenda around."
+ },
+ "coaching_moment": {
+  "ts": "53:13",
+  "said": "After the buyer named the CTO, the build-versus-buy decision and a zero-miss bar, the rep moved on to how Google Doc AI prices its OCR.",
+  "master": "That's the whole decision, so let's pin it down. What does zero misses mean on your 250-document set, how will you measure it, and can Joseph join Monday so he sets the bar with us?",
+  "why": "The buyer handed over the economic buyer, the decision and the success bar in one breath. Without capturing them, the test will be judged on cost per page by people who weren't on the call."
+ },
+ "habit": "When the buyer names a boss who isn't on the call, ask what that person needs to see and invite them to the next meeting before moving on.",
+ "verdict": "A warm, well-framed first call that won a test, but it stayed at volumes and price and never reached the CTO, the cost of misses, or a date.",
+ "tags": [
+  "strong-upfront-contract",
+  "accepted-vague-answer",
+  "long-monologue",
+  "volume-not-value",
+  "no-why-now",
+  "single-threaded",
+  "free-concession",
+  "dated-next-step",
+  "customer-owned-action"
+ ],
+ "role_note": "P05 ran the call end to end (framing, discovery, demo, pricing, close); the SE answered the deployment and support questions.",
+ "with_ceo": false
+}

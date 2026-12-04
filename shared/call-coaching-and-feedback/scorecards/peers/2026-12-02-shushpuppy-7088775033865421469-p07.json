@@ -1,0 +1,87 @@
+{
+ "call_id": "7088775033865421469",
+ "date": "2026-12-02",
+ "account": "Shushpuppy",
+ "title": "Chat with Reducto (sam@shushpuppy.com)",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[00:36] \"I really just want to understand more about... what your goals are... And then we can decide on what next step makes sense after the call.\"",
+   "rewrite": "You've tested already, so let's spend today on your documents and cost at scale, and leave with a test plan for your hardest papers. Sound right?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[05:05] \"how are you planning to track if results are correct? Like whether it's with an LLM or with ours or something homegrown\"",
+   "rewrite": "Of the papers you've run so far, where did the output break, equations, charts or tables, and what did you do to fix it?"
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[04:25] Buyer: \"the trickiest thing that... trips up a lot of LLMs is like a lot of the mathematical stuff\" Not restated or confirmed.",
+   "rewrite": "So the real risk is equations and dense notation parsing wrong at scale, where you can't spot-check. Is that the main worry, more than price?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[13:09] Buyer: \"we'll probably be in the hundreds of thousands or so… So cost is very much top of mind.\" Never turned into a cost model.",
+   "rewrite": "At a few hundred thousand pages, let's work out the cost on R1 versus Mini versus your OpenAI setup, so you can compare like for like."
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[05:58] \"Is there a deadline or a launch driving this?\" Buyer: \"No, very flexible.\" Accepted as is.",
+   "rewrite": "You said you have a queue ready to process. What happens to your roadmap if that backlog sits another month?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[11:44] \"Off the top of my head, I couldn't name one, but I can do some research\" No point of view on scientific papers.",
+   "rewrite": "Equation-heavy papers are where general LLMs drift silently; layout-first parsing keeps formulas tied to their place on the page, so AI-checking-AI has something to check against."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[03:49] \"I did see that you are, it looks like you only used our R1 model and not the R1 mini Any reason for that\"",
+   "rewrite": "So three things: math-heavy papers, hundreds of thousands of pages, and cost per page decides it. Did I get that right?"
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[06:38] \"Do you have someone else?... or would everything be funneled through you?\" Buyer: everything through him. Criteria not pinned down.",
+   "rewrite": "Besides price, what result would make you pick us over building your own or staying on AWS?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[15:06] \"once you're in like the two point 5,000,000 page range per year, that's when the volume discounts start.\" Clear threshold, no trade asked.",
+   "rewrite": "Discounts start at 2.5 million pages a year. If the test goes well, would you commit to an annual volume so we can price to it?"
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[17:35] \"Yeah, I can do that. Let me just block out his calendar.\" Friday 10am with SE; buyer sends hard papers first.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "03:49",
+  "quote": "it looks like you only used our R1 model and not the R1 mini Any reason for that",
+  "why": "Came in having checked the buyer's actual usage, which made the cost conversation concrete and showed preparation."
+ },
+ "coaching_moment": {
+  "ts": "13:09",
+  "said": "Buyer: 'we'll probably be in the hundreds of thousands... So cost is very much top of mind.' Rep quoted list prices per model.",
+  "master": "Let's do the math together for Friday: your page count, the share that needs R1 for equations, and what OpenAI costs you now. Then we'll test the hard pages so the number is real.",
+  "why": "The buyer is comparing cost per performance; building the comparison with him makes Reducto the one framing the decision."
+ },
+ "habit": "When the buyer names cost as the criterion, build the cost comparison with their numbers before quoting prices.",
+ "verdict": "A tidy, well-qualified inbound call with a fast dated test, but the cost case the buyer asked for stayed at list prices.",
+ "tags": [
+  "volume-not-value",
+  "no-why-now",
+  "generic-pitch",
+  "dated-next-step",
+  "customer-owned-action",
+  "single-threaded"
+ ],
+ "role_note": "P07 ran the call alone with a startup founder-engineer who had already tested the API.",
+ "with_ceo": false,
+ "gong_url": "https://us02-20917.app.gong.io/call?id=7088775033865421469",
+ "rep": "P07"
+}

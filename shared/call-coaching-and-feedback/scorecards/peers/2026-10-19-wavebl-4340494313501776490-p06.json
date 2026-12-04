@@ -1,0 +1,81 @@
+{
+ "call_id": "4340494313501776490",
+ "rep": "P06",
+ "date": "2026-10-19",
+ "account": "WaveBL",
+ "title": "Reducto <> WaveBL",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=4340494313501776490",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": ["SE"],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[15:44] \"I think there's some potential here. Can I, would you mind if I ask you a couple more questions?\" Recording starts mid-call so the opening is unseen; the rep steered and time-boxed the back half.",
+   "rewrite": "We've got ten minutes. I'd like two more questions on timing and volume, then one slide, then agree the demo date and who should be on it. OK?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[00:55] \"Can you maybe walk me through just like an example of one that might occur?\" Good example request and tools question; no failure rate or named people.",
+   "rewrite": "When a document set doesn't align today, who catches it, how long does the fix take, and how often does it happen per hundred shipments?"
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[06:04] Buyer: \"there has to be like a model that understand the maritime concept\" The buyer named the cause; the rep answered with a VLM pitch instead of confirming it.",
+   "rewrite": "So the real gap isn't reading the documents, it's checking them against outside rules like HS codes that no general model knows. Is that where the internal build stalls?"
+  },
+  "impact": {
+   "score": 3,
+   "evidence": "[27:20] \"That's about 43,000 or so pages of documents per year. Does that sound accurate?\" Volume built with the buyer, but never turned into port delays or cost.",
+   "rewrite": "When an importer's goods sit at port because a document set doesn't align, what does a day of delay cost them, and how often does it happen?"
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[17:37] \"What are you hoping to find a solution by? Do you have a specific timeline in place?\" Right questions, but 'No specific timeline' was accepted.",
+   "rewrite": "No date is fine. What happens if the internal build is still where it is in six months: do customers notice, or does a product launch slip?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[07:32] \"We have 700 plus customers. A lot of them come from using Frontier models like a ChatGP\" Generic pitch; the maritime-customers question went to the SE.",
+   "rewrite": "Logistics teams we work with find the cost isn't extraction, it's cross-checking against outside codes. Extracting only the fields you check keeps token cost flat, which is your worry."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[17:55] \"So it sounds like accuracy is going to be important. You mentioned cost... Citations... Am I missing anything else?\" A checked list that drew out error detection; no hypothesis stated.",
+   "rewrite": "My read: you can extract fine, but alignment checks against codes are what you can't make cheap or reliable. Is that the priority over everything else on the list?"
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[28:02] \"is there anyone else you want to invite to the call?\" Brought in legal and software dev; build-versus-buy decision and budget not explored.",
+   "rewrite": "You're building internally too. Who decides whether to buy instead, and what would they need to see on Monday to make that call?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[16:40] \"has something happened now where you really need to find a solution here in the short term?\" Asked why the earlier evaluation stalled; didn't test the internal-build alternative.",
+   "rewrite": "Candidly, you went quiet last time and you're building in-house. What would make you choose an outside tool over finishing your own?"
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[25:59] \"So, I'll send an invite for seven 30 a M Pacific Time?\" Monday demo set, buyer to send two or three documents and check NDA with legal.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "17:55",
+  "quote": "So it sounds like accuracy is going to be important. You mentioned cost... Citations... Am I missing anything else?",
+  "why": "A checked summary of the buyer's needs that drew out error detection and recommendations as the real goal."
+ },
+ "coaching_moment": {
+  "ts": "17:48",
+  "said": "Buyer: 'No specific timeline.' Rep: 'Gotcha. Okay.'",
+  "master": "Understood. When an importer can't release goods because the set doesn't align, what does that cost them per day, and is that something your customers are pushing you to fix?",
+  "why": "The buyer had already described importers stuck at port; tying that cost to the 'no timeline' answer is the only way this deal gets urgency."
+ },
+ "habit": "When a buyer says there's no timeline, ask what waiting costs before moving on.",
+ "verdict": "Solid questioning and a confirmed summary set up a dated, document-based demo, but the pain never became a cost and 'no timeline' went unchallenged.",
+ "tags": ["strong-synthesis", "accepted-vague-answer", "no-why-now", "volume-not-value", "generic-pitch", "dated-next-step", "customer-owned-action"],
+ "role_note": "P06 led discovery, the summary and the close; the SE answered maritime, workflow and RAG questions.",
+ "with_ceo": false,
+ "note": "The Gong recording starts mid-conversation, so the opening and any upfront contract are not on the transcript."
+}

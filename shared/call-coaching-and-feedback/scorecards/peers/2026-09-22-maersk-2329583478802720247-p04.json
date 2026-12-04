@@ -1,0 +1,88 @@
+{
+ "call_id": "2329583478802720247",
+ "rep": "P04",
+ "date": "2026-09-22",
+ "account": "Maersk",
+ "title": "Maersk <> Reducto Intro",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=2329583478802720247",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": ["SE", "SDR"],
+ "scores": {
+  "command": {
+   "score": 4,
+   "evidence": "[02:04] \"learning more about like what you're working on, why you thought this was interesting... then figure out... if there's a next step\"",
+   "rewrite": null
+  },
+  "current_state": {
+   "score": 4,
+   "evidence": "[10:21] \"So tell us more about that process. What do you mean they get, they, what are the people actually doing?\" Tooling, review loop and TMS mapped.",
+   "rewrite": null
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[09:44] \"it sounds like the concept of like there's a building trust component and tied to that is like how do we perhaps even cite things\"",
+   "rewrite": "So the real problem isn't the 3% errors, it's that you can't tell which 3%, so reviewers recheck everything. Is that what keeps the agents from going autonomous?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[10:29] Buyer: \"every right in the system goes after a human approves the transaction\" Reviewer headcount, shipment volume and customs risk never asked.",
+   "rewrite": "How many shipments a day go through that human approval, how many people do it, and what happens when a dangerous-goods code is missed at customs?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[10:29] Buyer: \"drive the accuracy enough So all these agents can act autonomously\" No target, date or owner asked.",
+   "rewrite": "What accuracy would let you switch off human approval, and is there a date your forwarding leadership has set for autonomous operation?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[13:58] \"everybody's realized the data feeding them has to be virtually 100 percent accurate. Otherwise you get AI, slop and hallucinations\"",
+   "rewrite": "Teams that send page images to a frontier model can't get field-level confidence, so reviewers can't triage. Citations per field are what turn 'recheck everything' into 'check the flagged three'."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[11:39] \"Somebody scans them into a system. You have a document processing layer... the agents checking them. Then a human looks at them\"",
+   "rewrite": "Let me play it back: email intake, image to frontier model, human approves every write, corrections feed prompts, then TMS. The gap is trust at field level. Did I miss anything?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[31:11] Buyer: data sharing needs \"a lot of people involved specifically in terms of NDA compliance check, security\" Rep didn't map who decides.",
+   "rewrite": "If your test looks good, who on the technical team and in compliance needs to see it, and who would own the budget for a production rollout?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[32:35] \"Typically we require either an NDA or a testing agreement, but I can ask if we could do it without one.\" No hard question asked.",
+   "rewrite": "Happy to make testing easy. What would your internal comparison have to show for you to bring in the technical team, and what would make you stop?"
+  },
+  "advance": {
+   "score": 3,
+   "evidence": "[34:42] \"I'll suggest some times for like a first thing Monday.\" Buyer tests Thursday and Friday; meeting not booked live.",
+   "rewrite": "Let's lock Monday 9 a.m. my time now, and you bring five anonymized documents with your current model's output so we compare side by side."
+  }
+ },
+ "best_moment": {
+  "ts": "10:21",
+  "quote": "So tell us more about that process. What do you mean they get, they, what are the people actually doing?",
+  "why": "A real second-layer follow-up that uncovered the human approval loop, the feedback training and the goal of autonomous agents."
+ },
+ "coaching_moment": {
+  "ts": "10:29",
+  "said": "Buyer said every write needs human approval and the goal is autonomous agents; rep said 'super helpful context' and asked where documents go next.",
+  "master": "That approval step is the cost. How many people approve, how many shipments a day, and what's the plan for that team once agents run on their own?",
+  "why": "The buyer gave the value lever (human approval on every transaction) and the rep never turned it into hours, headcount or customs risk."
+ },
+ "habit": "When a buyer names a manual step, ask how many people and how many hours before moving on.",
+ "verdict": "The rep's best discovery in this sample: layered questions and a good restatement, but no numbers, no date and no decision map.",
+ "tags": [
+  "layered-follow-ups",
+  "volume-not-value",
+  "no-why-now",
+  "no-decision-process",
+  "single-threaded",
+  "customer-owned-action",
+  "vague-next-step"
+ ],
+ "role_note": "P04 ran the agenda, discovery and the Studio demo; the SE ran the workflows demo and technical answers, and the SDR who booked it was silent.",
+ "with_ceo": false
+}

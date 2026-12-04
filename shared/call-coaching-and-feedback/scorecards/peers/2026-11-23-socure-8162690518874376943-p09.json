@@ -1,0 +1,80 @@
+{
+ "call_id": "8162690518874376943",
+ "rep": "P09",
+ "date": "2026-11-23",
+ "account": "Socure",
+ "title": "Socure <> Reducto | Messy verification documents for your AI agents",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=8162690518874376943",
+ "sample": "active",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": ["SE", "SE"],
+ "scores": {
+  "command": {
+   "score": 4,
+   "evidence": "[01:22] \"if all looks good, we can set up like what next steps would look like, whether it's setting up a proof of concept, If not, you can part ways Anything you want to add\"",
+   "rewrite": null
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[06:17] \"what are you using today?... what's missing that you would potentially want to see\" Learned Gemini plus forensic vendors; no volumes, document counts or owners.",
+   "rewrite": "Take KYB onboarding today: how many business applications a month, how many documents each, and where does an investigator still have to open the PDF themselves?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[08:06] \"what don't you have today that you'll need in the future?\" Answer listed wished-for features; no current failure was found or tested.",
+   "rewrite": "When the Gemini pipeline gets a bank statement wrong today, what happens: a missed fraud signal, a manual review, a customer complaint? Walk me through the last one."
+  },
+  "impact": {
+   "score": 1,
+   "evidence": "[07:46] Buyer called the forensic vendors \"pricey\"; the rep never asked about volume, cost or the value of faster KYB reviews.",
+   "rewrite": "You said the forensic vendors were pricey. Roughly what does that line cost, and how many documents a month run through it? That tells us whether consolidating is worth a look."
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[25:07] \"next year is coming up soon, We're already at Thanksgiving. So like what's a timeline\" Buyer: KYB ramp next year, 'not a 911 priority'. Accepted without a date.",
+   "rewrite": "While you're revisiting the stack during the integration, when do those decisions get made? If documents are part of that review, when is it decided?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[09:55] \"what we're doing at Reducto is we're powering the ingestion layer for world class AI teams... the Citadels, the Bridgewaters\" A logo-slide pitch, not tailored to fraud or KYB.",
+   "rewrite": "In KYB, the fraud signal is often in the layout, not the text: a misaligned table, a wrong font in a statement. Clean layout data per block is what makes your forensic agent's checks possible."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[23:44] \"So you're so almost thinking of like in addition to those two, something else needs to happen.\" One playback; no stated hypothesis about Socure's KYB build.",
+   "rewrite": "My read: parsing alone looks like a commodity to you, and the value is forensics and structure checks for KYB. If we can't help there, we're not worth switching from Gemini. Fair?"
+  },
+  "decision_power": {
+   "score": 1,
+   "evidence": "[20:29] Buyer raised sub-processor approval as a 'yellow flag'; the rep never asked who decides, who else is involved, or how a new vendor gets approved.",
+   "rewrite": "You mentioned new sub-processors are a big deal. Who signs off on that, and who besides you would decide whether documents get rebuilt during the integration?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[24:30] \"There's a lot more like end to end workflows... we're starting to build some like document agents\" Pivoted to roadmap when the buyer said parse and extract look like a commodity.",
+   "rewrite": "That's fair to push on. Help me understand: when you say LLMs are good enough, is that on clean statements or on the messy scanned ones? Where did Gemini need the tuning?"
+  },
+  "advance": {
+   "score": 3,
+   "evidence": "[26:31] \"I'll throw some time on for the same time we had today, the week of December seven.\" Placeholder with no customer action beyond reading the follow-up.",
+   "rewrite": "Let's lock Tuesday the eighth. Before then, could you send three bank statements Gemini struggled with? We'll run them so the next call is about your documents, not ours."
+  }
+ },
+ "best_moment": {
+  "ts": "03:21",
+  "quote": "Like just thinking like bigger picture too this next quarter or two. Like what are some of your top priorities that you're working on",
+  "why": "Opening with the buyer's priorities rather than Reducto got him to lay out his whole platform and where documents sit in it, and that he has no urgency, early on."
+ },
+ "coaching_moment": {
+  "ts": "22:33",
+  "said": "Buyer: parse and extract feel like something LLMs already do well. Rep moved to end-to-end workflows and document agents.",
+  "master": "That's the right challenge. On your scanned statements, where did Gemini need tuning, and what did a missed transaction cost you? Let's test that on ten of your worst documents.",
+  "why": "The buyer gave the real objection, that the core product is a commodity to him. Answering with roadmap left it standing; exploring it and proposing a test on his own documents would have created a reason to keep talking."
+ },
+ "habit": "When a buyer says 'we can already do that', ask where it broke last before saying anything about the product.",
+ "verdict": "A polite, well-framed intro call that confirmed no urgency, but the rep pitched logos, left the 'it's a commodity' objection unexplored and never found a volume, a cost or a decision-maker.",
+ "tags": ["strong-upfront-contract", "generic-pitch", "accepted-vague-answer", "no-why-now", "answered-objection-too-fast", "no-decision-process", "single-threaded", "vague-next-step"],
+ "role_note": "The rep framed the call, ran discovery and a short overview, and set the follow-up; one SE demoed and a second SE listened.",
+ "with_ceo": false
+}

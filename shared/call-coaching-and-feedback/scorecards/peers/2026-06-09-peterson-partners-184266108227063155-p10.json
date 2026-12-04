@@ -1,0 +1,89 @@
+{
+ "call_id": "184266108227063155",
+ "rep": "P10",
+ "date": "2026-06-09",
+ "account": "Peterson Partners",
+ "title": "Reducto <> Peterson Partners",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=184266108227063155",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [
+  "AE"
+ ],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[04:50] \"where do you think would be the most valuable for us to spend our time today?\" The POC goal stated pre-call was never put to the buyer.",
+   "rewrite": "Today I'd like to understand the deck and LLCA workflows, show where we fit in your Snowflake build, and agree whether a test makes sense. Does that work?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[06:14] Buyer: \"we'll get, I don't know 20 to 30 of these decks every week.\" Backlog and 5% CRM capture surfaced; LLCA volume and owners not explored.",
+   "rewrite": "Who hand-keys the comps today, how long does one deck take, and how many LLCAs across portfolio companies would you load?"
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[13:27] \"It sounds like you're sitting on a sort of like fortune of data and information and you just want the ability to access it\"",
+   "rewrite": "So the real problem is your comps only capture 5% of deals because manual entry doesn't scale, and that weakens pricing. Is that right?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[10:54] Buyer: \"We're ingesting like maybe five percent of what we could be\" Never turned into pricing accuracy, hours or deal risk.",
+   "rewrite": "If your comps covered all twenty years instead of 5%, what does that change on pricing a deal, and what has a mispriced deal cost you?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[20:42] Buyer: \"I think we're at least a month out on those both being established.\" No target date or success criteria set.",
+   "rewrite": "What would a passing test look like for the decks and the LLCAs, and when does the Snowflake schema need a parser locked in?"
+  },
+  "insight": {
+   "score": 4,
+   "evidence": "[24:40] \"most people assume it's an LLM issue, but it's actually the ingestion issue.\" Also the LLCA hierarchy point the buyer hadn't considered.",
+   "rewrite": null
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[10:02] \"there's two things you're trying to do is number one parse the document, chunk it... The second is you're asking for specific value pools.\"",
+   "rewrite": "Three workstreams: deal-deck metrics into Postgres, the SharePoint backlog, and LLCA terms for queries. Which one proves value first?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[22:42] Buyer names a technical decision maker and the CFO, but only after the second Reducto person asked; the rep didn't follow up.",
+   "rewrite": "Before we provision credits, can we get Hayden on a 20-minute call this week? I want his pass criteria in the test plan."
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[19:27] \"That would be something you built... We are just give us input. We give you output\" Candid on scope; price parked to testing.",
+   "rewrite": "Honest question: if Cortex search turns out passable, what would make you still pay for a separate parser?"
+  },
+  "advance": {
+   "score": 2,
+   "evidence": "[26:45] \"We'll follow up with the NDA and the next steps.\" No date, and the decision-maker call left to the buyer.",
+   "rewrite": "I'll send the NDA today. Can we book 30 minutes next Tuesday with Hayden to pick 25 decks and 10 LLCAs and set pass criteria?"
+  }
+ },
+ "best_moment": {
+  "ts": "14:41",
+  "quote": "they'll either smash together the text or they won't connect the context.",
+  "why": "Gave the buyer a reason their LLCA plan would fail that they hadn't considered; the buyer admitted they hadn't thought it through."
+ },
+ "coaching_moment": {
+  "ts": "22:42",
+  "said": "The second Reducto person asked who decides; the buyer named a technical decision maker and the CFO, and the rep let it pass.",
+  "master": "That's helpful. Hayden should shape the test, not just judge it. Can we get 20 minutes with him this week before credits go out?",
+  "why": "The two people on the call can't buy; without the technical decision maker in the test design, the month-long POC risks being judged on criteria nobody agreed."
+ },
+ "habit": "When the buyer names the real decision maker, book the meeting with them before ending the call.",
+ "verdict": "Good listening and a strong point on why ingestion, not the LLM, breaks accuracy, but the rep left without the decision maker, a date or pass criteria.",
+ "tags": [
+  "insight-reframe",
+  "volume-not-value",
+  "no-why-now",
+  "single-threaded",
+  "vague-next-step",
+  "candid-about-limits"
+ ],
+ "role_note": "P10 led the call; a new Reducto colleague who will take the account asked one question about who decides.",
+ "with_ceo": false
+}

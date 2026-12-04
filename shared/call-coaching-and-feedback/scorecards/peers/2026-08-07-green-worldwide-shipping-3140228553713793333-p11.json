@@ -1,0 +1,31 @@
+{
+ "call_id": "3140228553713793333",
+ "rep": "P11",
+ "date": "2026-08-07",
+ "account": "Green Worldwide Shipping",
+ "title": "Green WorldWide Shipping <> Reducto",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=3140228553713793333",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {"score": 3, "evidence": "[02:12] \"Agenda for this call really would love to kind of better understand your use case... happy to go over Reducto\"", "rewrite": "We have 30 minutes: I want to understand the customs validation workflow, show parse and extract on a bill of lading, and agree whether a scoped POC makes sense. Anything you'd add?"},
+  "current_state": {"score": 3, "evidence": "[14:18] Buyer: \"a high number, P11 would be like 15,000 documents\" Volumes, ERP re-keying and customs comparison captured; no named owner or time per file.", "rewrite": "Walk me through one customs entry today: who opens the invoice and certificate of origin, how long does the comparison take, and what happens when they don't match?"},
+  "root_cause": {"score": 2, "evidence": "[17:04] Buyer: \"I don't think we have a huge accuracy problem... that's really what we're looking for is efficiency.\" Rep then pitched accuracy.", "rewrite": "So the problem isn't wrong data, it's operators switching screens and re-typing every field. Is that the core of it?"},
+  "impact": {"score": 2, "evidence": "[14:46] \"That helps me just kind of better understand like the sense of scale here.\" Volume never turned into hours or cost.", "rewrite": "At 1,000 to 3,000 shipments a month with five documents each, how many minutes does an operator spend keying one file? That gives us the hours we'd give back."},
+  "future_urgency": {"score": 3, "evidence": "[18:13] \"So testing this year and then implementing like signing off on a contract essentially next year\" Why-now answer was 'pulse on the market'.", "rewrite": "What does leadership expect from your team by year end: a number of processes automated, hours saved? What happens if the pilot slips into next year?"},
+  "insight": {"score": 2, "evidence": "[19:30] \"this number is actually wrong but that's a good thing\" Standard deck on tables and accuracy after the buyer ranked latency first.", "rewrite": "You've said accuracy is fine and speed is the problem. The forwarders we see win use zero-shot extraction so new supplier invoice layouts don't need templates. That's the time sink."},
+  "hypothesis_synthesis": {"score": 3, "evidence": "[13:33] \"So the goal would be to eliminate the manual data entry.\" Questions ran in a logical sequence but no closing recap.", "rewrite": "Three things I heard: customs validation first, latency over accuracy, and data landing in Snowflake for your own app. Is that the right brief for the POC?"},
+  "decision_power": {"score": 2, "evidence": "[14:46] \"Who else are you taking a look at? If you don't mind me asking.\" Competitors asked; sign-off, budget and leadership sponsor never covered.", "rewrite": "When your team recommends a vendor, who signs off and what do they need to see? Is there budget set aside for this year's pilot?"},
+  "tension_discipline": {"score": 2, "evidence": "[30:54] \"there would be a platform fee of 25,000 dollars\" Pricing given unprompted on a first call; the 'accuracy isn't a problem' signal never challenged.", "rewrite": "You said accuracy is fine today. Can I push on that? How do you know, and how often does customs reject an entry because a field didn't match?"},
+  "advance": {"score": 2, "evidence": "[32:07] Buyer: \"if you want maybe follow up with us. We can, we can coordinate through email.\"", "rewrite": "Let's lock it now: Tuesday at 8 Mountain for POC scoping, with an engineer. Paul, could you bring 20 customs packets and your Snowflake target schema?"}
+ },
+ "best_moment": {"ts": "16:09", "quote": "How do you think about the balance between accuracy latency and cost? Like if you had to stack rank those", "why": "A clean prioritization question that surfaced the buyer's real criterion (speed, not accuracy) in one answer."},
+ "coaching_moment": {"ts": "17:04", "said": "Buyer: 'I don't think we have a huge accuracy problem... we're looking for efficiency.' Rep moved on to timeline, then pitched accuracy for ten minutes.", "master": "That's helpful, and it changes what I'll show you. If speed is the win, how many minutes does an operator spend on one shipment file today?", "why": "The buyer told the rep what would win the deal; the pitch that followed argued a problem the buyer said they don't have, while the time-saved case went unsized."},
+ "habit": "When a buyer ranks their priorities, rebuild the next five minutes around the top one before presenting anything.",
+ "verdict": "Organized first-call questions and a useful priority read, but the rep pitched accuracy to a buyer who wants speed and left with an undated email follow-up.",
+ "tags": ["volume-not-value", "generic-pitch", "no-decision-process", "free-concession", "vague-next-step", "long-monologue", "multi-threaded"],
+ "role_note": "P11 ran the call alone with a five-person data and engineering team after an event lead.",
+ "with_ceo": false
+}

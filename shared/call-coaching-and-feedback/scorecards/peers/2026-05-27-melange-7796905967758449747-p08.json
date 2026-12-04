@@ -1,0 +1,80 @@
+{
+ "call_id": "7796905967758449747",
+ "rep": "P08",
+ "date": "2026-05-27",
+ "account": "Melange",
+ "title": "Chat with Reducto (arvind@usemelange.com)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=7796905967758449747",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 2,
+   "evidence": "[01:55] \"Tell me what brings us here a little bit about your organization? What you're looking to do with reducto and I can give you demos part of this, whatever helps.\"",
+   "rewrite": "Here's how I'd use our 25 minutes: your menu problem first, then a short demo on your hardest formats, and we'll end on whether a week of testing makes sense. Work for you?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[07:19] \"what's happening with that data after the fact?\" Good questions on the business model and downstream use; current tools and failure rates not probed.",
+   "rewrite": "You said OCR-only tools struggled. Which did you try, what share of menus came back wrong, and how do you catch a bad price today?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[03:56] Buyer: \"the diversity of obviously like the formats that like the menus are going to come in\" Accepted as stated; options and sizes named as hardest, never confirmed as the core issue.",
+   "rewrite": "So the real failure isn't reading text, it's tying options and sizes to the right price across wildly different layouts. Is that where the OCR tools broke?"
+  },
+  "impact": {
+   "score": 3,
+   "evidence": "[19:52] Buyer: \"maybe like 1,000,000 Ish like in that range like single millions, maybe okay per year\" Volume captured; cost of a wrong menu price never asked.",
+   "rewrite": "When a menu price is wrong, who eats the difference, you or the customer? Roughly how often does that happen today?"
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[20:17] \"is this like in the next 12 months? You're expecting this?\" Got a New York launch in a couple of months; not tied to a readiness date or success criteria.",
+   "rewrite": "If New York launches in two months, menus need to be right before then. What accuracy on prices and options would you need to go live with it?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[14:53] \"Someone takes a photo of a menu. It's the exact same orchestration\" Tailored the VLM-on-OCR answer to his photo problem; rest was the standard tour.",
+   "rewrite": "For menus, the trap is re-scraping everything monthly. Most of the cost is pages that haven't changed, so a cheap change check before parsing could cut your spend sharply."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[21:24] \"based on what I'm hearing, I think parse will do the job for you\" A clear recommendation, but no recap of needs checked with the buyer.",
+   "rewrite": "Three things I heard: messy photos, options and sizes tied to prices, and monthly refresh at scale. Parse covers the first two; let's test the hardest menus. Right?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[24:15] \"if you want to loop in the team, who's going to be messing around with this, feel free\" Never asked who decides or who else evaluates.",
+   "rewrite": "Who besides you decides on a vendor like this, and are you comparing us to anyone else for the menu pipeline?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[23:13] \"But let's make sure it's the right solution first as much. I just love you to sign a contract.\" Honest restraint; rollover protection offered unprompted at 20:45.",
+   "rewrite": "We can add rollover flexibility if you commit to a volume. What would you need to see in a week of testing to make that call?"
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[23:23] \"let's do like a week of testing and then view the results and then come back together\" Wednesday 9:30 check-in agreed; buyer to run his hardest menus.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "23:13",
+  "quote": "But let's make sure it's the right solution first as much. I just love you to sign a contract.",
+  "why": "Turned down an early contract in favour of a test with a dated check-in, which builds trust with a startup founder and sets a clean decision point."
+ },
+ "coaching_moment": {
+  "ts": "03:56",
+  "said": "Buyer described OCR-only tools failing on menu formats; rep asked how they interact with restaurants instead.",
+  "master": "Stay on that failure for a second. Which tools did you try, what came back wrong, and what did a wrong price cost you?",
+  "why": "The buyer handed over the pain and the competitor in one sentence; digging there would have shaped the test and the value case before pricing came up."
+ },
+ "habit": "When the buyer names what failed before, ask what they tried and what it cost before moving on.",
+ "verdict": "A relaxed, well-closed first call with a dated test and an honest no to an early contract, but thin on failure cost and decision-makers.",
+ "tags": ["no-upfront-contract", "accepted-vague-answer", "volume-not-value", "tailored-to-persona", "candid-about-limits", "dated-next-step", "customer-owned-action", "single-threaded"],
+ "role_note": "P08 ran the call alone: business questions, a demo of parse and extract, and pricing.",
+ "with_ceo": false
+}

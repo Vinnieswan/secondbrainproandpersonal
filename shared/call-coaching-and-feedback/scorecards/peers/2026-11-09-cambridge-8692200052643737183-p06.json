@@ -1,0 +1,89 @@
+{
+ "call_id": "8692200052643737183",
+ "rep": "P06",
+ "date": "2026-11-09",
+ "account": "Cambridge",
+ "title": "Cambridge <> Reducto",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=8692200052643737183",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": ["SE", "SE"],
+ "note": "Gong lists an earlier External call on 2026-11-06 with the same title; the rep says on this call that it was a reschedule, so this is treated as the first real conversation.",
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[03:47] \"put together just a brief slide... if we want to continue this conversation and do a more thorough demo... was there anything else\"",
+   "rewrite": "In 25 minutes I'd like to learn where ingestion slows Indy down and decide whether it's worth bringing your data team to a deeper session. What would make this useful for you?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[13:00] \"what sort of bottlenecks are you guys running into now that this third party company is no longer working alongside you guys?\" Got contractor-built RAG, latency, overnight jobs.",
+   "rewrite": "Walk me through the last time a format change broke the pipeline. What broke, who fixed it, and how many days did Indy serve stale answers?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[17:33] \"So it sounds like it's these newer edge cases that are popping up that are taking a lot of time away from your teams\" Latency cause (orchestration layers) never separated from parsing.",
+   "rewrite": "It sounds like Indy's latency comes from the agent layers, not ingestion, while the real ingestion pain is debugging when a format changes. Which of those would you fix first?"
+  },
+  "impact": {
+   "score": 1,
+   "evidence": "[31:27] Buyer: \"I don't know it's 50 or something that comes every day.\" No time, cost or user-impact figure sought.",
+   "rewrite": "When the pipeline breaks for days, how many advisors are hitting Indy, and what do they do instead?"
+  },
+  "future_urgency": {
+   "score": 1,
+   "evidence": "[16:09] Buyer: \"it's not a big concern for us right now, The processing duration\" No future state or date pursued.",
+   "rewrite": "You're adding web pages and third-party agents to Indy. When do those go live, and what has to be true about ingestion before they do?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[17:33] \"get your time back to focus on, you know, more revenue generating activities.\" Generic pitch; the SE ran a generic parse demo.",
+   "rewrite": "Most RAG teams we see blame the LLM for latency, but half of it is re-chunking pages that lost their structure at ingestion. Fix the parse and you cut tokens and debug time."
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[16:53] \"there isn't enough of a bottleneck pain... for them to be open to evaluating vendors\" A candid read, but no tested hypothesis or synthesis followed.",
+   "rewrite": "Here's my read: accuracy is fine, overnight speed is fine, and the real cost is days of debugging when formats change and no one who built it is left. Is that fair?"
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[30:41] \"Would it make sense to include them on that demo?\" Learned a separate data team and business owners decide; no names or process.",
+   "rewrite": "Who on the business side would sponsor a change like this, and who leads the data team? Can you introduce me, or should we brief them together?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[16:53] \"So it sounds to me like there, there isn't enough of a bottleneck pain, whatever you want to call it internally\"",
+   "rewrite": "Honestly, if nothing's broken today, what would have to happen for your team to spend time on this?"
+  },
+  "advance": {
+   "score": 2,
+   "evidence": "[32:49] \"talk to your team internally. Let me know either way this week.\" No date, no invite; NDA and data-team attendance left with the buyer.",
+   "rewrite": "Let's hold Thursday at the same time for a session with your data team lead; if your manager says no to sharing documents, we'll run public ones. Can I send the hold now?"
+  }
+ },
+ "best_moment": {
+  "ts": "16:53",
+  "quote": "So it sounds to me like there, there isn't enough of a bottleneck pain... for them to be open to evaluating vendors",
+  "why": "A candid test of qualification that drew out the real pain: days of debugging whenever formats change."
+ },
+ "coaching_moment": {
+  "ts": "17:33",
+  "said": "\"So it sounds like it's these newer edge cases... I think there's a real opportunity for us to help with that\" then handed to the SE demo.",
+  "master": "Tell me about the last one. What changed in the file, how long did it take to fix, and what did Indy users see in the meantime?",
+  "why": "The only real pain surfaced at minute 17 and the rep jumped to a demo instead of digging in. An individual engineer with no budget now has nothing concrete to take to the business."
+ },
+ "habit": "When the buyer finally names a pain, ask for the last specific instance before showing anything.",
+ "verdict": "A low-intent single-threaded engineer with no stated pain; the rep tested qualification honestly but pitched before discovery and left with no date and no path to the data team or the business.",
+ "tags": [
+  "pitched-before-discovery",
+  "symptom-only",
+  "no-why-now",
+  "generic-pitch",
+  "asked-the-hard-question",
+  "single-threaded",
+  "vague-next-step"
+ ],
+ "role_note": "P06 ran discovery with an AI engineer on Cambridge's internal chatbot team; an SE ran the last 15 minutes as a generic parse and extract demo and a new SE observed.",
+ "with_ceo": false
+}

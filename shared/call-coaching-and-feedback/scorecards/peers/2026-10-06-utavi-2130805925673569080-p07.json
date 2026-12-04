@@ -1,0 +1,89 @@
+{
+ "call_id": "2130805925673569080",
+ "rep": "P07",
+ "date": "2026-10-06",
+ "account": "Utavi",
+ "title": "Utavi <> Reducto",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=2130805925673569080",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 4,
+   "evidence": "[02:04] \"My goal at the end is that we decide hey what makes sense for next steps... is there anything else you'd like to get out of today's call?\"",
+   "rewrite": null
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[08:16] \"how long does it take now CFO to look through the documents and give you the green light?\" Got 60-70 pages, 7-8 hours vs a 3-hour goal, quarterly refresh; never walked the valuation-input workflow.",
+   "rewrite": "Walk me through what happens after the auditor signs off: who pulls the metrics into the valuation engine, how, and where does that step break?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[28:47] \"Atlas is definitely something that would make sense.\" The buyer named the real pain (data manipulation, 28:28); the rep routed it to a product instead of confirming it.",
+   "rewrite": "So the real cost isn't reading the statements, it's turning line items into the a-plus-b-minus-c inputs your engine needs, by hand. Is that the bottleneck?"
+  },
+  "impact": {
+   "score": 3,
+   "evidence": "[08:27] Buyer: \"Our goal is for them to do it within three hours. It has been taking them about seven to eight... They charge by the hour\" Never converted to dollars.",
+   "rewrite": "At seven to eight billable hours per business, every quarter, what's that auditor bill per business today, and what does it look like at your target of 25 businesses?"
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[14:30] \"Timeline on that, Raj, how soon would you want to have that?\" Answer: first market within a quarter after financing closes; no date or success criteria pinned.",
+   "rewrite": "If the round closes this quarter and the first market goes live three months later, what has to be automated before launch so onboarding doesn't stall on the auditor?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[20:22] \"A lot of our founding engineers came from the autonomous vehicle space.\" Standard deck and a bank-statement demo; no view on his business.",
+   "rewrite": "Marketplaces like yours usually find the auditor isn't the bottleneck, the quarterly re-review is. If the delta is extracted and cited, the auditor reviews exceptions, not 70 pages."
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[12:38] \"is there anything I haven't asked you that you think I should have?\" Questions were sound but never synthesized back.",
+   "rewrite": "Three things I heard: onboarding takes a week because the auditor is manual, the quarterly refresh repeats it, and the engine needs derived metrics. Did I get that right?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[10:40] \"are you also like technical founder as well?\" Learned the team; never asked how a tool decision or budget gets made while fundraising.",
+   "rewrite": "With the round still open, would a tool like this be funded now or after close, and who besides you would weigh in?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[27:57] \"I'm two months in Raj, but let me know.\" Deferred the SEC data question and the math question with no exploration of what was behind them.",
+   "rewrite": "Before I take that back: is data leaving your platform a hard blocker, or a review your broker-dealer runs? Knowing which tells me what to bring."
+  },
+  "advance": {
+   "score": 3,
+   "evidence": "[30:53] \"I'll email you by tomorrow to schedule a call for next week.\" No date, no customer-owned action.",
+   "rewrite": "Let's hold Tuesday at 1 for the Atlas session now; could you bring one real financial packet and your valuation inputs so we demo on your data?"
+  }
+ },
+ "best_moment": {
+  "ts": "09:38",
+  "quote": "when there are errors like that, whose responsibility is it to, I guess follow up",
+  "why": "Probed the exception path, which surfaced the back-and-forth between auditor and business and how often it happens."
+ },
+ "coaching_moment": {
+  "ts": "28:28",
+  "said": "Atlas is definitely something that would make sense. I would schedule something now, but I'd need to check who I can grab on a call",
+  "master": "That's the heart of it. Before we bring in Atlas, help me size it: how many hours does your team spend turning statements into engine inputs each quarter, and who does it?",
+  "why": "The buyer volunteered the true pain. Without sizing it, the next meeting is a product demo with no value case, for a founder whose cash is tied to a fundraise."
+ },
+ "habit": "When the buyer names the labor-intensive step, quantify it before naming a product.",
+ "verdict": "A warm, well-framed first meeting that found a real manual workflow but left it unsized, unconfirmed and without a dated next step.",
+ "tags": [
+  "strong-upfront-contract",
+  "volume-not-value",
+  "symptom-only",
+  "generic-pitch",
+  "no-synthesis",
+  "no-decision-process",
+  "single-threaded",
+  "vague-next-step"
+ ],
+ "role_note": "P07 ran the call alone: discovery, a two-slide overview and a Studio parse/extract demo.",
+ "with_ceo": false
+}

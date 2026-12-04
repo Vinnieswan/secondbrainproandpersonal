@@ -1,0 +1,31 @@
+{
+ "call_id": "660506591236517789",
+ "rep": "P11",
+ "date": "2026-09-10",
+ "account": "9fin",
+ "title": "Reducto Pricing",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=660506591236517789",
+ "sample": "active",
+ "call_type": "commercial",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {"score": 3, "evidence": "[01:13] \"I just want to set up this meeting To just go over like what pricing is going to look like for you.\"", "rewrite": "Today I'd like to confirm volumes, walk you through a draft price, and agree how you'll compare it against current spend so we know what the trial has to prove. Sound right?"},
+  "current_state": {"score": 3, "evidence": "[02:12] \"is there any historical backlog aside from the run rate that you'd be looking to plug into Reducto?\" Got 500K/month run rate, ~33M backlog, growth.", "rewrite": "What are you running those 500K pages a month through today, and what does it cost you all-in, including the engineering time to keep it working?"},
+  "root_cause": {"score": 2, "evidence": "[05:17] \"Is parse, still the main thing that you guys are interested in\" Why 9fin is replacing its current stack was never discussed.", "rewrite": "Before numbers: what's driving the switch, accuracy on credit documents, cost, or the private-data workload? That decides which price we optimise for."},
+  "impact": {"score": 2, "evidence": "[21:54] Buyer: \"this solution would not be let's... say extremely far off our current spend.\" Current spend and value never quantified.", "rewrite": "Same ballpark as today is a good start. What's today's figure, and what would better parsing be worth to analysts on the backfill?"},
+  "future_urgency": {"score": 2, "evidence": "[03:54] Buyer: \"more than one third of the data was onboarded in the past 10 months\" Growth noted; no decision date or deadline asked.", "rewrite": "With data growing that fast, every month on the current stack adds backlog. When do you need a decision so the backfill runs before the private-data rollout?"},
+  "insight": {"score": 3, "evidence": "[14:35] \"we came out with a new model and we basically cut costs in half for customers\" Reasonable answer to the model-versioning concern, but generic.", "rewrite": "For a 33M-page backfill, batch processing makes it a one-off project rather than a running cost. Let me split year one from steady state so your board sees the real run rate."},
+  "hypothesis_synthesis": {"score": 2, "evidence": "[19:43] \"There's a lot of numbers and I can put like when we go through like I'll put a very concise proposal\" Pricing built live and muddled.", "rewrite": "Bottom line: about $195K one-off for the backfill, then about $77K a year ongoing including the platform fee. Does that split match how you'd budget it?"},
+  "decision_power": {"score": 3, "evidence": "[21:17] \"is there like a certain budget for this year? Or would this need to get like approved by the team?\" Buyer: compare across providers. Not pursued.", "rewrite": "Which providers are you comparing, who signs off on the spend, and when is that comparison done?"},
+  "tension_discipline": {"score": 2, "evidence": "[21:17] \"if there's a certain budget that you guys need to meet, we're happy to work with you guys, right To, to make Reducto work.\"", "rewrite": "This is list less volume and batch discounts. If the trial hits your bar and you commit to the backfill on an annual term, there's room to sharpen it then."},
+  "advance": {"score": 2, "evidence": "[22:32] \"Were you able to figure out which one I should send over... Just let me know once you get that figured out.\"", "rewrite": "Let's get the MNDA signed by Friday and book the trial kickoff for Tuesday at this time. Jori, can you send the schema and ten sample documents before then?"}
+ },
+ "best_moment": {"ts": "02:59", "quote": "we have a, A batch API for the historical backlog... we can actually give like a 20 percent discount", "why": "Probed for the backlog and used batch processing to split one-off cost from run rate, which made the pricing more defensible."},
+ "coaching_moment": {"ts": "21:17", "said": "Rep volunteered that Reducto is happy to work to any budget, then asked how approval works.", "master": "Before we talk flexibility: what are you paying today for those 500K pages, and which other providers are in the comparison? That tells us both whether this is a price or a value conversation.", "why": "Offering flexibility before learning current spend or competitors anchored the deal lower and gave away leverage for nothing."},
+ "habit": "Never signal price flexibility until you know the buyer's current spend and what you'd get in return.",
+ "verdict": "Useful volume discovery and a smart batch-discount split, but pricing was calculated live, flexibility was given away unprompted, and the call ended with no dated next step.",
+ "tags": ["free-concession", "volume-not-value", "no-synthesis", "no-why-now", "vague-next-step", "answered-objection-too-fast"],
+ "role_note": "P11 ran a pricing call alone with two 9fin engineers and a colleague listening in.",
+ "with_ceo": false
+}

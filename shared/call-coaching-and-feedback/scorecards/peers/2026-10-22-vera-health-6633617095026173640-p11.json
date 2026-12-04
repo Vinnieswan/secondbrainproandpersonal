@@ -1,0 +1,31 @@
+{
+ "call_id": "6633617095026173640",
+ "rep": "P11",
+ "date": "2026-10-22",
+ "account": "Vera Health",
+ "title": "Reducto <>Vera Health",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=6633617095026173640",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {"score": 4, "evidence": "[00:20] \"at the end of the meeting usually goes one or two ways. One, we agree that there's a fit... Or two. There's not a fit\"", "rewrite": null},
+  "current_state": {"score": 4, "evidence": "[08:17] \"are you on a sort of annual contract with them or month to month?\" Mapped three use cases, Pulse and Google, 1.5M pages/month, no prior evals.", "rewrite": null},
+  "root_cause": {"score": 3, "evidence": "[05:41] \"What spurred this? I guess why change with what you're doing today?\" Buyer: cost at scale, latency, rotated/broken scans. Not played back.", "rewrite": "So the trigger is that one pay-as-you-go provider was fine at low volume, but at 2M pages cost and timeouts both bite. Is cost or the session errors the bigger pressure on Tayeb?"},
+  "impact": {"score": 3, "evidence": "[06:34] \"what is the impact with maybe high latency and also the accuracy drifts\" Buyer: timeouts error the session. Current spend never asked.", "rewrite": "What are you spending with Pulse and Google per month today, and how many sessions a week time out? That's the baseline your co-founder will compare us to."},
+  "future_urgency": {"score": 4, "evidence": "[09:15] \"the two week timeline is that, I guess what is that tied to?\" Buyer: spend rising and top user complaint.", "rewrite": null},
+  "insight": {"score": 3, "evidence": "[15:11] \"I have some examples of exactly what you sent over email. So some labs discharges\" Tailored samples, but the narrative was the standard deck.", "rewrite": "At point of care, a misread lab value is worse than a slow one. Most teams benchmark average accuracy; benchmark numeric fields on rotated scans separately, because that's where providers diverge."},
+  "hypothesis_synthesis": {"score": 4, "evidence": "[04:50] \"just to summarize basically, you're comparing providers... Accuracy is the first thing... Did I understand that, right?\" Buyer corrected the weighting.", "rewrite": null},
+  "decision_power": {"score": 4, "evidence": "[11:28] Buyer: \"Ty, who's my boss, one of the co founders... will be the one who's approving\" Also >5 vendors, concurrent POCs, signer, budget check.", "rewrite": null},
+  "tension_discipline": {"score": 3, "evidence": "[29:56] \"if you choose us for accuracy latency... like I'm happy to work with you on cost\" after buyer said \"we have cheaper providers.\"", "rewrite": "Help me understand the trade-off: if a cheaper provider misreads one lab value in a thousand, what does that cost you? Let's put that in the eval before we talk price."},
+  "advance": {"score": 5, "evidence": "[26:45] Buyer: \"11 a. M. Sounds good. Perfect Tomorrow.\" BAA signed by co-founder today, eval set, day-7 check-in, day-14 wrap-up agreed.", "rewrite": null}
+ },
+ "best_moment": {"ts": "04:50", "quote": "just to summarize basically, you're comparing providers and you want one document processing pipeline for all of the three different use cases within the next two weeks", "why": "An answer-first summary that invited correction; the buyer refined the accuracy-versus-latency weighting, which shapes the POC."},
+ "coaching_moment": {"ts": "29:26", "said": "Buyer said they have cheaper providers and might weigh cost; rep replied he was happy to work on cost.", "master": "Fair. In a point-of-care product, what does one wrong number cost compared with a few cents a page? Let's make numeric accuracy on scans a scored criterion in your eval.", "why": "In a six-vendor bake-off, conceding on price before defining how accuracy is weighted lets the cheapest acceptable provider win."},
+ "habit": "When a buyer mentions a cheaper alternative, explore the trade-off with a question before offering flexibility.",
+ "verdict": "A well-run discovery with a crisp synthesis, a mapped two-person decision and a next-day BAA trial, but the rep defended price with flexibility rather than by defining how accuracy should be scored.",
+ "tags": ["strong-upfront-contract", "strong-synthesis", "decision-process-mapped", "compelling-event-found", "generic-pitch", "answered-objection-too-fast", "dated-next-step", "customer-owned-action", "mutual-plan"],
+ "role_note": "P11 ran the call alone with Vera Health's engineer who owns the provider evaluation; a Reducto colleague sourced the meeting but did not attend.",
+ "with_ceo": false
+}

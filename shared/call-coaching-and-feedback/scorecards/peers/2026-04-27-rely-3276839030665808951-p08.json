@@ -1,0 +1,80 @@
+{
+ "call_id": "3276839030665808951",
+ "rep": "P08",
+ "date": "2026-04-27",
+ "account": "Rely",
+ "title": "30 min with Reducto (Rely)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=3276839030665808951",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": ["SE", "Director of Sales (L02)"],
+ "scores": {
+  "command": {
+   "score": 2,
+   "evidence": "[02:37] \"By way of introduction. My name is Sam... David, I'd love to hear from you.\" Intros, then straight to the buyer; no purpose, agenda or intended outcome.",
+   "rewrite": "Thanks for making time in moving week. I'd like to understand what's driving the move off your GPUs, cover throughput with our SE, and leave with a plan to test at your volume. Sound right?"
+  },
+  "current_state": {
+   "score": 4,
+   "evidence": "[05:16] \"What does that document pipeline look like today? Like, what are some of the different tools\" Layered into the OCR step, spot-instance failures, pages per file and a million pages a month.",
+   "rewrite": null
+  },
+  "root_cause": {
+   "score": 4,
+   "evidence": "[09:07] \"So it's really a case of like focusing on your core product rather than... the full pipeline piece\" Buyer: \"exactly\". Earlier ruled out format problems (07:03).",
+   "rewrite": null
+  },
+  "impact": {
+   "score": 4,
+   "evidence": "[08:27] \"How much time is your team spending managing this thing on like a weekly basis?\" Buyer: a few days a month out of four engineers, hurting the roadmap; never converted to dollars.",
+   "rewrite": null
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[17:29] \"is there… like a deadline we're working against or some upcoming project\" Learned 'not urgent... May would be great' and a 50% pilot jump; no success criteria agreed.",
+   "rewrite": "With 50% more pilots landing, when does the next big data room hit your GPUs? What would we need to show by then for you to move all traffic over?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[16:30] \"what are you expecting in volume of pages over the next 12 months?\" No point of view offered; the buyer's earlier reason for leaving (price) was answered only with a volume question.",
+   "rewrite": "Most teams that self-host to save a cent a page find the real cost is engineer days and lost spot instances. At a million pages a month, that's the comparison worth running."
+  },
+  "hypothesis_synthesis": {
+   "score": 4,
+   "evidence": "[07:03] \"is it literally just, a matter of handling the scale... cost efficiency and not wanting to manage this thing?\" A usage-based hypothesis tested aloud and confirmed.",
+   "rewrite": null
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[25:10] Buyer: \"I could envision a path where we get all of our workload onto your all's infrastructure\" Never asked who else signs off, the budget ceiling, or how the SOC 2 effort affects vendor approval.",
+   "rewrite": "You're mid-SOC 2 and mid-seed. Who else needs to approve a new vendor, and is there a per-page number above which this doesn't get approved?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[15:57] Buyer: \"the price... very quickly became unfeasible for us\" The past price objection was met with a volume question; its real ceiling was not explored.",
+   "rewrite": "Price is why you left before, so let's not repeat that. You're at about a cent a page on GPUs. What all-in number, including engineer time, makes switching obvious?"
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[28:57] \"David, Thursday, what time works for you?... you were going to send us some of that historical information\" Dated follow-up, customer action and MNDA agreed.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "08:27",
+  "quote": "How much time is your team spending managing this thing on like a weekly basis?",
+  "why": "Turned a vague 'pain in the butt' into a buyer-sourced cost: days a month out of a four-person engineering team, slowing the roadmap."
+ },
+ "coaching_moment": {
+  "ts": "15:57",
+  "said": "Buyer: price used to be two to four cents a page and 'very quickly became unfeasible.' Rep: asked about 12-month page volume.",
+  "master": "That's the real risk, so let's name it. You're at a cent a page plus a few engineer-days a month. What all-in number would make this a clear win, so I can tell you now whether we can get there?",
+  "why": "Price is the documented reason this customer left before. Not establishing the target number lets the deal drift to Thursday's call with the same unresolved objection."
+ },
+ "habit": "When a buyer names the reason they left before, ask for the number that would make it work before discussing volume.",
+ "verdict": "A tight, buyer-centred discovery that found the true pain (infrastructure toil) and quantified it in engineer time, but left the price objection that lost this account before unexplored.",
+ "tags": ["layered-follow-ups", "root-cause-found", "hypothesis-led", "strong-synthesis", "no-upfront-contract", "answered-objection-too-fast", "dated-next-step", "customer-owned-action"],
+ "role_note": "P08 led the discovery and next steps; the SE handled throughput and scaling questions, and the sales leader (L02, week two) asked one why-now question.",
+ "with_ceo": false
+}

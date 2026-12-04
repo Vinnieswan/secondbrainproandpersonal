@@ -1,0 +1,81 @@
+{
+ "call_id": "8213326667179763267",
+ "rep": "P08",
+ "date": "2026-03-23",
+ "account": "Ramp",
+ "title": "Ramp <> Reducto Intro Chat",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=8213326667179763267",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": ["CEO", "SDR"],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[01:21] \"Hear what you're working on, show you our product and I'll pass it over to [CEO].\" An agenda but no outcome; the buyer supplied the goal of finding one use case to test.",
+   "rewrite": "In 30 minutes I'd like to learn where your VLM pipeline falls short, show only what's relevant, and decide together whether a test on your ground truth set makes sense."
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[05:46] \"why did you guys make the switch to going with using like off the shelf vlm versus kind of the previous method?\" A good layer-two question; volumes, operator headcount and review time were never asked.",
+   "rewrite": "How many financial statements come through underwriting a month, how many operators review them, and how long does one review take?"
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[04:18] Buyer: \"the blocker to automation at the moment is not the latency. It's... to accurately pass all of the fields\" The buyer named the cause; the rep never played it back or tested it.",
+   "rewrite": "So the real issue isn't speed: you can't trust any extraction enough to automate a decision, so every statement goes to an operator. Is that right?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[16:08] Buyer: \"being able to automate 20 percent of them even would be an improvement\" A ready-made value lever the rep never sized.",
+   "rewrite": "If 20% of statements skipped the operator, how many reviews a month is that, and what does it do to time-to-decision for applicants?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[04:18] Buyer: \"it might become more important in the future if we try and automate more of these\" No date, success threshold or reason for acting this quarter was asked.",
+   "rewrite": "What accuracy would you need on your ground truth set to let a statement skip review, and is there a target date for automating underwriting decisions?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[13:45] \"do we keep the parentheses? Do we convert that to a negative value?\" A tailored, credible question on scale and sign handling; the main pitch was the standard logo slide and tour.",
+   "rewrite": "Teams moving from OCR-plus-LLM to raw VLMs usually gain ease but lose a trust signal per field. That signal, not raw accuracy, is what lets you automate the first 20%."
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[06:37] \"You guys are also rolling out some kind of controller level agentic features\" Researched context, but no stated hypothesis and no synthesis of what the buyers said at any point.",
+   "rewrite": "Let me play it back: VLMs work for bank statements, but multi-entity audited financials still need an operator because you can't tell which extractions to trust. Did I get that?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[26:09] \"is there anyone else that's going to be testing? Or will you two be the main folks\" Asked about testers only; who approves a vendor and production rollout was never explored.",
+   "rewrite": "If the test hits your bar, who signs off on moving underwriting to us, and is there an engineering owner we should include in the kickoff?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[15:05] \"Fair enough. Thank you guys.\" Accepted 'we'd have to check' and moved on; no hard question about how Reducto would beat their current VLMs.",
+   "rewrite": "You've just moved to Google and OpenAI models. Honestly, what would we have to prove for you to add a vendor rather than keep tuning prompts?"
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[25:07] \"what are we thinking for timing is trying to get the NDA in place\" Thursday 11:30 ET kickoff agreed live; buyer sends NDA and brings their ground truth set.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "05:46",
+  "quote": "why did you guys make the switch to going with using like off the shelf vlm versus kind of the previous method?",
+  "why": "A genuine second-layer question that exposed what they value (structure-aware reasoning, ease of use) and what still blocks production."
+ },
+ "coaching_moment": {
+  "ts": "16:08",
+  "said": "Buyer: 'being able to automate 20 percent of them even would be an improvement.' The rep let the CEO answer and then resumed the extract demo.",
+  "master": "That's the success metric. If we can tell you with confidence which 20% of statements are safe to automate, how many operator reviews does that remove each month?",
+  "why": "The buyer stated the business outcome and the test criterion in one sentence. Locking it in would have given the kickoff a measurable goal and a value case beyond field accuracy."
+ },
+ "habit": "When a buyer states a success threshold, repeat it back as the test's goal and ask what it is worth.",
+ "verdict": "A well-timed intro that got a fast, dated test with a sharp underwriting team, but the CEO did the deepest discovery and the rep left the 20% automation lever unsized.",
+ "tags": ["layered-follow-ups", "tailored-to-persona", "volume-not-value", "no-why-now", "no-synthesis", "no-decision-process", "dated-next-step", "customer-owned-action"],
+ "role_note": "P08 ran the agenda, pitch, demo and close; the CEO said he would stay quiet but asked several key discovery questions and handled the technical depth.",
+ "with_ceo": true,
+ "joint_note": "The CEO explicitly handed the call to P08, who ran intros, the product tour and next steps and owned the deal. The CEO added the sharpest discovery (accuracy versus latency, citations) and pitched deep extract and evals; P08 deferred on technical questions but kept control of the close."
+}

@@ -1,0 +1,31 @@
+{
+ "call_id": "4277901116705347965",
+ "rep": "P08",
+ "date": "2026-09-21",
+ "account": "Docusign",
+ "title": "Reducto | Docusign",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=4277901116705347965",
+ "sample": "active",
+ "call_type": "technical",
+ "rep_role": "shared",
+ "other_reducto": ["SE"],
+ "scores": {
+  "command": {"score": 3, "evidence": "[00:48] \"we just want to make sure when we're working through all these kind of forward looking testing things that we're going about it\" Purpose framed; no time, no target outcome, then floor to SE.", "rewrite": "In 35 minutes: walk your phase-one findings, align configs for the forms test, and agree how results reach the forms team. Is that the right outcome for today?"},
+  "current_state": {"score": 3, "evidence": "[28:08] \"What do you guys pay per page on your current pipeline?\" Good probe that surfaced a RAG pipeline about 5x cheaper; production quality issues not pursued.", "rewrite": "You said you're suffering quality issues in production. Where does it break, which product feels it, and how often?"},
+  "root_cause": {"score": 2, "evidence": "[29:00] Buyer: \"we are suffering with quality issues as well in production. So eventually we'll move to agentic.\" Root cause of the move left unexplored.", "rewrite": "So the chunked RAG pipeline is cheap but misses on complex fields, which is why you're going agentic. Is that the real driver?"},
+  "impact": {"score": 2, "evidence": "[29:00] Buyer: \"I guess that is like a really expensive part of the business.\" Rep never asked what the quality issues or the agentic build cost.", "rewrite": "What does a wrong auto-filled field cost DocuSign, in support tickets or customer trust, and what's the budget for the agentic rebuild?"},
+  "future_urgency": {"score": 2, "evidence": "[24:51] Buyer: \"they will basically just decide because that is work in progress.\" No date asked for the forms decision or the agentic move.", "rewrite": "When does the forms team need a provider decision, and what's the launch date for the revamped form model?"},
+  "insight": {"score": 2, "evidence": "[27:20] \"we can price it pretty much in line with standard extract.\" Product and price points; the methodology insight came from the SE.", "rewrite": "If you're heading agentic anyway, benchmark deep extract now against your planned build: it tells leadership whether to build or partner before the spend."},
+  "hypothesis_synthesis": {"score": 3, "evidence": "[08:34] \"A ground truth issue or do you guys prefer it that way?\" A sharp test of whether the loss was methodology or requirement; no synthesis at the end.", "rewrite": "Three things I heard: DLU was strong, table scores were a ground-truth format gap, and forms is the next decision. Is that how you'll report it?"},
+  "decision_power": {"score": 2, "evidence": "[29:00] Buyer: \"I'm not really sure who will drive that conversation... make recommendation to leadership\" Rep didn't map the forms team, leadership or the phase-one winner.", "rewrite": "Who on the forms team makes the call, which leader signs off on a strategic partner, and who won phase one and why?"},
+  "tension_discipline": {"score": 4, "evidence": "[25:48] \"I'm happy to provide more credits for this. My only ask would be, can we come back together before you send it to the team?\"", "rewrite": null},
+  "advance": {"score": 3, "evidence": "[33:36] \"[The SE]'s going to send you the configs over slack... send us the results, and then we'll add more of a tranche\" Owned actions, no dates.", "rewrite": "Configs today, your sample outputs by Thursday, and let's hold Friday at 1 to review them before the full 1,000-page run. Sending the invite now."}
+ },
+ "best_moment": {"ts": "25:48", "quote": "My only ask would be, can we come back together before you send it to the team?", "why": "Traded the credits the buyer wanted for a checkpoint before results reach the deciding team, avoiding a repeat of a phase-one loss caused by configuration."},
+ "coaching_moment": {"ts": "29:00", "said": "Buyer revealed production quality issues, a coming agentic rebuild and an unclear leadership path; the rep let the SE move on to bounding-box questions.", "master": "That's a bigger conversation than forms. If you're rebuilding extraction agentically because of production quality, who owns that decision, and can we put deep extract against your build plan?", "why": "The buyer described the core-business opportunity and admitted no clear owner. Mapping it would turn a component eval into a strategic deal."},
+ "habit": "When a technical buyer mentions leadership or a bigger initiative, stop the technical thread and map who owns it.",
+ "verdict": "A solid SE-led methodology session where the rep traded credits well, but the strategic opening (production quality issues and an agentic rebuild with no owner) went unexplored.",
+ "tags": ["traded-concession", "ceded-control", "accepted-vague-answer", "no-decision-process", "no-why-now", "vague-next-step", "customer-owned-action"],
+ "role_note": "The SE ran the technical walkthrough; P08 framed the call, asked the ground-truth and cost questions and owned credits and next steps.",
+ "with_ceo": false
+}

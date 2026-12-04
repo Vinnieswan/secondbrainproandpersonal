@@ -1,0 +1,31 @@
+{
+ "call_id": "6531579053479328829",
+ "rep": "P11",
+ "date": "2026-09-01",
+ "account": "Dexcarehealth",
+ "title": "Chat with Reducto (chris.carruthers@dexcarehealth.com)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=6531579053479328829",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {"score": 3, "evidence": "[02:27] \"this call would love to just kind of better understand the use case... quick overview of our product... how we can start testing\"", "rewrite": "Goal for the next 40 minutes: understand where PDFs break today, show you parse and chunking, and decide whether a BAA-covered trial makes sense. Anything you'd add, Chris?"},
+  "current_state": {"score": 3, "evidence": "[07:00] \"What are some examples of the messy documents? Are they handwritten? Are they poorly scanned? Are they checkboxes?\" Volume captured later: ~500 pages per onboarding.", "rewrite": "Walk me through the last practice you onboarded: how many PDFs, how long did ingestion take, and who on the team fixed what Unstructured got wrong?"},
+  "root_cause": {"score": 3, "evidence": "[05:27] Buyer: \"when you're doing OCR with a PDF... You just now have a clump of text.\" Rep pivoted to the chunking toggle without playing it back.", "rewrite": "So the real issue isn't OCR accuracy alone: once layout is lost there's no structure to chunk on, so retrieval breaks downstream. Is that right?"},
+  "impact": {"score": 2, "evidence": "[26:13] Buyer: \"If it can save us in engineering like... spruce up unstructured... I can see some BS to spend more\" Rep did not pick it up.", "rewrite": "You just said engineering time. How many engineer-hours a month go into patching PDF output today, and what does a bad routing rule cost a health-system customer?"},
+  "future_urgency": {"score": 2, "evidence": "[36:43] \"When would you guys realistically be looking to start the trial?\" No date for the product launch or success metrics agreed.", "rewrite": "When does this knowledge-management product go live with the first health system, and what has to be true about PDF chunking by then for you to call the trial a win?"},
+  "insight": {"score": 2, "evidence": "[29:48] \"we are an agentic document platform... working with the likes of Apple, Thomson Reuters Citadel\" Generic deck after a rich technical brief.", "rewrite": "Teams building a 'Harvey for healthcare' usually find the problem isn't parsing but chunk boundaries: lose layout and retrieval quality caps out. Let me show that on a dense clinical PDF."},
+  "hypothesis_synthesis": {"score": 2, "evidence": "[21:29] \"I think we're a good fit for everything that you said. Ultimately, it will come down to the testing\" No recap of what was heard.", "rewrite": "Three things I heard: embedded spreadsheet screenshots lose table structure, decision-tree images lose their edges, and long PDFs need layout-aware chunks. Did I miss anything?"},
+  "decision_power": {"score": 3, "evidence": "[14:12] \"your contract with unstructured right now. Like when is your renewal up?\" Also asked about other vendors and who signs; budget asked at 25:59.", "rewrite": "Beyond Chris, who has to approve a $25K platform fee: finance, Maher, a CEO? And what would they need to see from the trial to sign?"},
+  "tension_discipline": {"score": 3, "evidence": "[25:59] \"I'm happy to work with you on the platform fee that's negotiable. Is there a certain budget\" Later held: \"won't be able to give the platform fee away\".", "rewrite": "The fee covers the BAA and zero retention, which is what your health systems will ask about. If the trial hits Redwan's metrics, can we agree the fee follows the value?"},
+  "advance": {"score": 4, "evidence": "[37:56] \"I'll send over the trial order form within the hour... set up the trial kickoff for tomorrow or Thursday\" Buyer owns BAA signature and documents.", "rewrite": null}
+ },
+ "best_moment": {"ts": "28:24", "quote": "if we are able to prove it out like I won't, be able to give the platform fee away for free", "why": "Set the commercial expectation before the trial started and got the manager to agree that value earns payment."},
+ "coaching_moment": {"ts": "26:13", "said": "Buyer offered that saving engineering time could justify more spend; rep answered that a no-platform-fee model would be hard and moved to free credits.", "master": "Let's size that. How many engineering hours a month go into PDF clean-up, and what does an onboarding delay cost you with a health system? If that's above $25K, the fee pays for itself.", "why": "The buyer named the value lever himself; without a number the platform fee stays a cost objection that will return at the wrap-up."},
+ "habit": "When a buyer names a source of value (time, risk, revenue), stop and size it with their numbers before answering the price question.",
+ "verdict": "A friendly, well-closed discovery that secured a dated BAA trial, but it never turned the PDF pain into money, so the price objection is parked rather than solved.",
+ "tags": ["accepted-vague-answer", "volume-not-value", "generic-pitch", "no-synthesis", "free-concession", "no-why-now", "dated-next-step", "customer-owned-action"],
+ "role_note": "P11 ran the call alone with the customer's engineering lead, manager and a contracting/ops colleague.",
+ "with_ceo": false
+}

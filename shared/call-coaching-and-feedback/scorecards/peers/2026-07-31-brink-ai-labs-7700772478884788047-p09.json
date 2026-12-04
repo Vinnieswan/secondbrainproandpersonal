@@ -1,0 +1,91 @@
+{
+ "call_id": "7700772478884788047",
+ "rep": "P09",
+ "date": "2026-07-31",
+ "account": "Brink AI Labs",
+ "title": "Brink // Reducto - Trial Check In",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=7700772478884788047",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "lead",
+ "other_reducto": [
+  "SE"
+ ],
+ "scores": {
+  "command": {
+   "score": 2,
+   "evidence": "[05:55] \"What are some of the highlights from the meetings you've heard so far?\" No agenda or goal for the check-in.",
+   "rewrite": "Halfway through the trial, I'd like to see what you've tested, fix what's breaking, and agree on what a yes looks like by mid-August."
+  },
+  "current_state": {
+   "score": 2,
+   "evidence": "[05:55] One open question; founder talked for six minutes and no follow-up layers were added.",
+   "rewrite": "You said the integration is done but not switched on. What's stopping you, and which documents are you most worried about?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[12:51] \"they don't care about that problem. They want to see what you're outputting\" Restated, didn't diagnose.",
+   "rewrite": "So the real risk isn't accuracy, it's that parsing cost could exceed what you can charge per project. Is that the issue?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[09:31] Founder estimated $4-5K parsing against $2-3K monthly revenue per customer; rep never quantified it.",
+   "rewrite": "Let's model it: pages per project, how many run through complex parsing, and your price per customer. Then we'll see if a hybrid approach closes the gap."
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[27:19] \"Mid August. That's a fast turnaround for your team too.\" Customer close date captured; Reducto decision not tied to it.",
+   "rewrite": "If your first customer closes mid-August, when do you need the parsing contract in place, and what happens if pricing isn't settled?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[12:51] \"that's what, and that makes sense because, it's the foundation to it\" No commercial point of view.",
+   "rewrite": "Most AI startups price parsing into an onboarding fee and batch the backfill at a discount. That's how they keep margins as document sets grow."
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[30:01] Closing recap covered logistics only; the cost concern was never played back.",
+   "rewrite": "Two things I heard: AEC drawings are the hard documents, and cost per project decides it. Did I get that right?"
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[26:13] \"can you talk me through what the decision process of like, should we move forward with Reducto\" Founder: cost is the final criterion.",
+   "rewrite": "What cost per page makes this work for you, and who besides you signs off?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[27:41] \"Once we actually start getting like more accurate like estimates... That's where we can put together a proposal\" Deferred the cost objection.",
+   "rewrite": "Help me understand the number you need. If we hit it with batch pricing, would you commit to Reducto as your parser before your first customer goes live?"
+  },
+  "advance": {
+   "score": 3,
+   "evidence": "[30:01] \"we'll plan to follow up like the week after with the timeline\" No date set; founder to share Studio links over Slack.",
+   "rewrite": "Let's book the 11th now for 30 minutes to review your test results and a pricing model together."
+  }
+ },
+ "best_moment": {
+  "ts": "26:13",
+  "quote": "can you talk me through what the decision process of like, should we move forward with Reducto",
+  "why": "Asked the decision question directly at the midpoint and got a clear answer: cost is the final criterion."
+ },
+ "coaching_moment": {
+  "ts": "12:51",
+  "said": "After the founder laid out a $4-5K parsing cost against $2-3K monthly revenue, the rep said customers 'don't care about that problem.'",
+  "master": "That margin math is the real decision here. Walk me through pages per project and your price, and let's see what batch and hybrid pricing do to it.",
+  "why": "The founder had just told the rep exactly how the deal would be lost; working the unit economics on the call was the highest-value move."
+ },
+ "habit": "When the buyer does their own cost math out loud, stop and work the numbers with them.",
+ "verdict": "The rep asked the decision question and learned cost is the deciding criterion, but missed the founder's unit-economics worry when he raised it and left without a dated follow-up.",
+ "tags": [
+  "no-upfront-contract",
+  "symptom-only",
+  "volume-not-value",
+  "answered-objection-too-fast",
+  "vague-next-step",
+  "customer-owned-action",
+  "single-threaded"
+ ],
+ "role_note": "The rep opened and handled timeline and decision process; the SE led the technical discussion on queues, agentic parsing and annotations.",
+ "with_ceo": false,
+ "note": "Pre-call internal chat between the rep and the SE (first five minutes) was not scored or quoted."
+}

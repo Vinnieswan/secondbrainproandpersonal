@@ -1,0 +1,31 @@
+{
+ "call_id": "5162995606528415042",
+ "rep": "P09",
+ "date": "2026-10-26",
+ "account": "Securian Financial Group",
+ "title": "Reducto <> Securian Financial",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=5162995606528415042",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {"score": 4, "evidence": "[01:44] \"if this sounds like it's something that would be a fit... custom demo and like potentially a POC after that, If not all is good... Anything else you'd want to add\"", "rewrite": null},
+  "current_state": {"score": 3, "evidence": "[05:12] \"How are you? Like, how's the team reviewing that today?... what's the impact of something's wrong with tech track\" Several layers, but no volumes, spend or named owners; the contact is at arm's length.", "rewrite": "Roughly how many pages a month go through the central document service, and which product line feels Textract's misses most?"},
+  "root_cause": {"score": 3, "evidence": "[04:51] \"it's almost like part of like the annual budget of is now time to move off of it\" Buyer only half-agreed (\"I think that's part\"); cost versus accuracy left blurred.", "rewrite": "So what triggered this is the bill: OCR stood out when GenAI spend ran twice the projection. Is the mandate mainly to cut that cost, or also to fix forms and tables?"},
+  "impact": {"score": 2, "evidence": "[04:07] Buyer: \"this was twice as much as we were projecting\" Rep never asked what Textract costs today or what a target saving is.", "rewrite": "What's the OCR line in that spreadsheet today, roughly, and what reduction would make this a clear win for leadership?"},
+  "future_urgency": {"score": 3, "evidence": "[03:34] \"why did it become a decision today to be like, all right, enough's, enough.\" Good why-now; the budget cycle surfaced but no date or deadline was pinned.", "rewrite": "When is next year's budget locked, and does the evaluation need to finish before then to change the number?"},
+  "insight": {"score": 2, "evidence": "[12:17] \"we're purpose driven for these documents specifically\" The buyer's colleague found frontier LLMs better and cheaper; the reply was the standard deck.", "rewrite": "Frontier LLMs look cheap on a sample, but at insurance volume you pay for retries, hallucinated fields and no citations for audit. Since you own evaluation and auditability, let's design the test to measure exactly that."},
+  "hypothesis_synthesis": {"score": 3, "evidence": "[09:09] \"So it's kind of like on the tail end... you're actually in the production part of it\" Buyer: \"that's exactly right\". Good checks, but no overall synthesis.", "rewrite": "Three things I heard: the trigger is cost, Textract is the baseline to beat, and anything we do has to live inside AWS. Did I miss anything your colleague would add?"},
+  "decision_power": {"score": 2, "evidence": "[15:24] \"what's that like process typically look like? And I guess what's most important?\" Got the criteria, not who decides; the absent colleague running the evaluation was never named.", "rewrite": "Your colleague is running the first-round evaluation. What's his name and role, and who signs off on replacing Textract in the central service?"},
+  "tension_discipline": {"score": 2, "evidence": "[19:36] \"Once we're in production AKA like if you all sign up, it'd be the former\" The data-residency answer was muddled, and the rep never asked what the LLM results would mean for Reducto.", "rewrite": "Straight answer: trials run on our hosted API under zero retention; in production we can deploy inside your AWS. And if your colleague's LLM results hold up, what would we need to show to stay in the running?"},
+  "advance": {"score": 4, "evidence": "[25:59] \"I will send over that invite for Wednesday, the fourth at 10 a. M.\" Dated demo with an SE; buyer owns recruiting the engineers.", "rewrite": null}
+ },
+ "best_moment": {"ts": "03:34", "quote": "why did it become a decision today to be like, all right, enough's, enough. Let's. Move on.", "why": "Surfaced the real trigger: GenAI bills running twice the projection, with OCR the obvious line to cut. That's the business case."},
+ "coaching_moment": {"ts": "11:49", "said": "Buyer: his colleague found frontier LLMs gave better performance, even a bit cheaper. The rep answered with the standard 'read documents like humans' pitch.", "master": "That's useful. What did he test, on how many documents, and did he measure field-level errors and cost at volume? Let's make our demo answer his exact test.", "why": "The real competitor here is a frontier LLM, not Textract. Not exploring the colleague's findings means the next demo may answer the wrong question."},
+ "habit": "When a buyer reports a competitor result, ask how it was measured before responding.",
+ "verdict": "A well-opened discovery that found the cost trigger, but it left the spend unsized and answered the frontier-LLM threat with a generic pitch.",
+ "tags": ["strong-upfront-contract", "layered-follow-ups", "volume-not-value", "answered-objection-too-fast", "generic-pitch", "single-threaded", "no-decision-process", "dated-next-step", "customer-owned-action"],
+ "role_note": "P09 ran the discovery call alone with an AI center-of-excellence platform strategist who is one step removed from document processing.",
+ "with_ceo": false
+}

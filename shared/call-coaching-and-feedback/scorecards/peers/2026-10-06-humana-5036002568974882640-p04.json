@@ -1,0 +1,87 @@
+{
+ "call_id": "5036002568974882640",
+ "rep": "P04",
+ "date": "2026-10-06",
+ "account": "Humana",
+ "title": "Humana <> Reducto demo",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=5036002568974882640",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "shared",
+ "other_reducto": ["SE"],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[05:35] \"we'll also have you fill in some gaps for us around like the things that matter most\" Agenda given; no decision for the call.",
+   "rewrite": "In 30 minutes we'll show a claims-packet workflow built on what you told us. By the end I'd like to know if it's worth a test on de-identified packets. Fair?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[20:43] \"where is the, all the unstructured data live that your agents have to go reference?\" Good question, asked at minute 20.",
+   "rewrite": "Take one call last week: member calls about a denied claim. Which systems did the CSR open, how long did it take, and where did it go wrong?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[23:37] Buyer: \"there isn't a knowledge graph... there isn't a rag baked in\" Rep moved on without restating or testing it.",
+   "rewrite": "So the blocker isn't extraction, it's that no one has stitched the domain data into something an agent can query. Is that the real reason this takes years?"
+  },
+  "impact": {
+   "score": 1,
+   "evidence": "[21:03] Buyer: \"I'm talking like 20 30,000,000 members over here.\" Scale offered; cost, handle time or reimbursement errors never explored.",
+   "rewrite": "With 20 to 30 million members, what's the cost of a CSR not finding the right document: handle time, repeat calls, reimbursement errors?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[32:16] \"Assuming that we come back and regroup in the next month or so\" No driver or date behind the member-reimbursement use case.",
+   "rewrite": "You mentioned member reimbursement as the next use case. When does that program need a decision, and what's driving it this year?"
+  },
+  "insight": {
+   "score": 4,
+   "evidence": "[28:46] \"I don't know if you're familiar with Maximus... va claims... I can basically take what we've done with them and share\"",
+   "rewrite": null
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[05:35] \"there's like this sort of member experience component... the other component... member care representatives\" Hypothesis stated, no synthesis.",
+   "rewrite": "Three things I heard: extraction isn't the blocker, data stitching is; you need a proof from a peer; reimbursement may be the starting point. Is that right?"
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[32:16] \"Is there anybody else from your team that you want to be part of that?\" Buyer: \"Not yet.\" Accepted.",
+   "rewrite": "Understood. When you take the VA story to your executive team, who's in that room, and could we prep that story with you?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[23:37] Buyer: \"there's a lot of pre premature work we need to do at our end\" Rep didn't ask whether that stalls any buying decision.",
+   "rewrite": "If the stitching takes years, is there a use case that doesn't wait on it? If not, I'd rather know now than chase a project for 2028."
+  },
+  "advance": {
+   "score": 2,
+   "evidence": "[32:16] \"regroup in the next month or so\" No date, no invite; buyer's ask for a peer input/output example is the only action.",
+   "rewrite": "I'll send the de-identified VA example by Friday. Can we book 30 minutes on the 20th to walk it through against your reimbursement flow?"
+  }
+ },
+ "best_moment": {
+  "ts": "28:46",
+  "quote": "I know we've done with… another customer... Basically, they do all the like va claims",
+  "why": "A peer reference matched the buyer's own pipeline; he tied it to a VA contract on his side and asked for the input/output example."
+ },
+ "coaching_moment": {
+  "ts": "23:37",
+  "said": "Buyer said years of pre-agentic data work stand between him and any deployment; rep followed with knowledge-graph product points.",
+  "master": "That's the most important thing you've said. If extraction isn't the bottleneck, which use case could go live without the stitching, member reimbursement for example?",
+  "why": "The buyer flagged that the deal may not be actionable for years; the rep needed to find a near-term wedge or qualify it down."
+ },
+ "habit": "When a buyer names a blocker bigger than your product, stop and ask what could still move this quarter.",
+ "verdict": "A good peer reference rescued a demo the buyer judged premature, but the rep never qualified the timeline and left with 'a month or so'.",
+ "tags": [
+  "symptom-only",
+  "accepted-vague-answer",
+  "no-why-now",
+  "single-threaded",
+  "hypothesis-led",
+  "vague-next-step"
+ ],
+ "role_note": "P04 framed the call, asked the current-state questions and offered the peer reference; the SE ran the workflow demo and fielded the technical questions.",
+ "with_ceo": false
+}

@@ -1,0 +1,31 @@
+{
+ "call_id": "5729927190207977917",
+ "rep": "P08",
+ "date": "2026-09-01",
+ "account": "Waterfall Asset Management",
+ "title": "Reducto | WAM",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=5729927190207977917",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "lead",
+ "other_reducto": ["SE"],
+ "scores": {
+  "command": {"score": 3, "evidence": "[01:26] \"as part of today, [the SE] is going to go through the two pipelines he set up\" Agenda only, no decision for the call; rep left at 26:12 and handed the floor to the SE.", "rewrite": "Today the SE walks the two pipelines on your docs; by the end I'd like us to agree what a pass looks like and the test you'll run this week. Anything to add?"},
+  "current_state": {"score": 3, "evidence": "[07:52] \"do I remember that you guys are using like some third party to manually scrape through these? Or what is your approach today?\" Good opener; the rich answer got no follow-up layers.", "rewrite": "How many deals does that vendor cover, how often do they get a row wrong, and who on your side catches it?"},
+  "root_cause": {"score": 2, "evidence": "[18:37] Buyer: \"It's good. But it's not enough for us to really go through with the purchasing decision\" Root cause (per-deal scripting that doesn't scale) came from the buyer; rep never stated it back.", "rewrite": "So the real problem isn't extracting one value, it's that every new deal needs two weeks of custom scripting before you see data. Is that right?"},
+  "impact": {"score": 2, "evidence": "[20:34] Buyer: \"you need to like spend two weeks or whatever the case is, right? To like set up the process\" Two weeks per deal and an outsourced team surfaced; never sized.", "rewrite": "Two weeks per new deal: how many deals a year, and what do you pay the outsourced team and the vendor today? That's the number this replaces."},
+  "future_urgency": {"score": 3, "evidence": "[11:07] \"what do you need to see from reducto, to feel like it's the right solution on a precision or recall standpoint?\" Drew out 90% for new deals, 100% for portfolio; no date or why-now.", "rewrite": "Ninety percent on new deals, a hundred on the portfolio with light review. When do you need that decided, and what happens if the vendor contract renews first?"},
+  "insight": {"score": 2, "evidence": "[02:48] \"we're not big enough yet to have a professional services arm... we just rolled out a new tool via our MCP\" Product points, no point of view on their per-deal scripting cost.", "rewrite": "What we see at credit funds is the hidden cost isn't extraction, it's onboarding each new deal's format. Schema-per-doc-type with no code is where you'd get those two weeks back."},
+  "hypothesis_synthesis": {"score": 3, "evidence": "[07:52] \"I remember some of the document types... building performance... tenant information... monthly performance reports\" Recalled prior context, but never synthesized the buyer's buying logic.", "rewrite": "Three things I heard: MSRs alone won't justify a purchase, the win is replacing per-deal scripting across CRE, and Unstructured is a consolidation target. Did I get that right?"},
+  "decision_power": {"score": 2, "evidence": "[18:37] Buyer volunteered the purchasing logic unprompted; rep never asked who signs, the budget or the process.", "rewrite": "When you say a purchasing decision, who makes that call and what do they need to see from these two use cases to approve it?"},
+  "tension_discipline": {"score": 2, "evidence": "[22:08] \"Now, you've got a back in both of those.\" Rep let the buyer's 'not enough' objection pass without exploring it.", "rewrite": "Help me understand: what would 'enough' look like? Is it a number of workflows, or retiring Unstructured, or something else?"},
+  "advance": {"score": 2, "evidence": "[26:12] \"we want you guys to test your feedback and let's come back together next week\" Rep left mid-call; no date, no owner, no customer action beyond 'test'.", "rewrite": "Before I drop: Brian tests the financials against his known values by Friday, and we meet Tuesday at 10 to review. I'll send the invite now."}
+ },
+ "best_moment": {"ts": "11:07", "quote": "How are you going to think about validating our performance?", "why": "It drew out the success bar (about 90% on new deals, 100% on the portfolio) and the buyer's own purchase logic: MSRs alone are not enough."},
+ "coaching_moment": {"ts": "18:37", "said": "The buyer said MSRs were good but 'not enough' to justify buying; the rep let the SE carry on and then left the call at 26:12.", "master": "That's the most important thing you've said today. If the case is replacing per-deal scripting and Unstructured, let's list those workflows and what each costs now so we test the ones that win the decision.", "why": "The buyer handed over the business case and the decision criteria. Leaving them unsized and leaving the call early means the evaluation proves accuracy but not the purchase."},
+ "habit": "When a buyer says what would justify a purchase, stop and size it before handing the floor to the SE.",
+ "verdict": "A friendly evaluation kickoff where the buyer laid out exactly what would justify buying, and the rep handed off to the SE and left without capturing or sizing it.",
+ "tags": ["ceded-control", "symptom-only", "no-decision-process", "no-why-now", "no-synthesis", "vague-next-step"],
+ "role_note": "P08 opened, framed the agenda and asked the key validation question, then handed the demo to the SE and left at 26:12.",
+ "with_ceo": false
+}

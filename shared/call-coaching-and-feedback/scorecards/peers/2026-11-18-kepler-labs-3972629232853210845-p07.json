@@ -1,0 +1,89 @@
+{
+ "call_id": "3972629232853210845",
+ "date": "2026-11-18",
+ "account": "Kepler Labs",
+ "title": "Chat with Reducto (andrew@keplerdatalabs.com)",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [
+  "SE"
+ ],
+ "scores": {
+  "command": {
+   "score": 2,
+   "evidence": "[09:05] \"All right. Let's kick it off with intros.\" No purpose, agenda or intended outcome set.",
+   "rewrite": "Thanks for making time. I'd like to learn how you source filings today, show Reducto on one, and agree whether a test makes sense. What would you add?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[13:02] \"Can you walk us through how those documents get handled today from where you source it from... And then when the data gets used?\"",
+   "rewrite": "How many filings a quarter, how many need a second reasoning pass, and how often does a web fetch overturn the first answer?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[30:00] Buyer: \"we just have multiple reasoning passes that we'll do to like validate the results\" Not picked up as the root cause.",
+   "rewrite": "So the real cost isn't parsing, it's re-running Claude several times because you can't trust the first parse. Is that right?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[38:47] Buyer: \"measure what the production savings would be relative to our token, spend\" Token spend never sized.",
+   "rewrite": "Roughly what do those extra reasoning passes cost in tokens per quarter today? That's the number a pilot should beat."
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[38:47] Buyer: \"in January, we can make a wider case... Those two steps... are what would need to take place for us to commit\"",
+   "rewrite": "What does global expansion depend on in Q1, and which coverage target slips if parsing isn't fixed by then?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[21:21] \"a lot of them come from the autonomous vehicle space\" Same deck story; the eval and cost insight came from the SE.",
+   "rewrite": "Data providers like you usually find extra LLM validation passes cost more than parsing itself; a cited, structured parse removes most of them."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[27:16] \"I pulled a XK from an aluminum company... the structure of this portion of the document is different from year to year\" Prepared, but no recap.",
+   "rewrite": "So: quarterly Edgar ingestion, global expansion means languages and formats, and validation passes eat tokens. Did I miss anything?"
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[38:39] \"what are you thinking in regards to next steps?\" Buyer laid out a two-step path to commit; who signs was not asked.",
+   "rewrite": "When you make the wider case in January, who signs off, and what number do they need to see?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[42:13] \"There's no like deadline or anything for you. No, no, no expire on the credits.\" Accepted the January slip without testing it.",
+   "rewrite": "Fair. If December is busy, could we still hold 30 minutes the first week of January to run your hardest filings with Josh?"
+  },
+  "advance": {
+   "score": 2,
+   "evidence": "[42:13] \"I'll connect with you on LinkedIn. I'll also send you an email before the end of the day.\"",
+   "rewrite": "Let's put January 7 on the calendar now for a pilot kickoff, and you send three filings that break today before then."
+  }
+ },
+ "best_moment": {
+  "ts": "13:02",
+  "quote": "Can you walk us through how those documents get handled today from where you source it from",
+  "why": "An open, sequential question that got the buyer to lay out sourcing, cadence and storage in his own words."
+ },
+ "coaching_moment": {
+  "ts": "38:47",
+  "said": "Buyer: 'Those two steps I think are what would need to take place for us to commit.' Rep moved to free credits.",
+  "master": "That's a clear plan. Let's write it down: Studio test over the holidays, pilot in January measured against token spend, decision by end of Q1. Can I put the January kickoff on the calendar now?",
+  "why": "The buyer handed over a mutual plan; capturing it with dates would have turned a 'January thing' into a committed pilot."
+ },
+ "habit": "When a buyer describes their own evaluation steps, play them back with dates and book the first one.",
+ "verdict": "A warm, well-prepared demo on a relevant filing, but the rep opened without a frame and let the buyer's own path to commit end in 'I'll connect on LinkedIn'.",
+ "tags": [
+  "no-upfront-contract",
+  "long-monologue",
+  "generic-pitch",
+  "volume-not-value",
+  "vague-next-step",
+  "single-threaded"
+ ],
+ "role_note": "P07 led intros, discovery questions, the deck and the Studio demo; the SE answered technical and evaluation questions.",
+ "with_ceo": false,
+ "gong_url": "https://us02-20917.app.gong.io/call?id=3972629232853210845",
+ "rep": "P07"
+}

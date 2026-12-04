@@ -1,0 +1,92 @@
+{
+ "call_id": "3634783457112725983",
+ "rep": "P09",
+ "date": "2026-07-21",
+ "account": "Brink AI Labs",
+ "title": "Chat with Reducto (customer email redacted)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=3634783457112725983",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [
+  "SE",
+  "Director of Sales (L02)"
+ ],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[01:01] \"we could kick us off with some introductions... learn a little bit more about what you're building... give you an overview\"",
+   "rewrite": "For the next 40 minutes I'd like to understand your document pipeline and where it breaks, show you Reducto on your kind of docs, and decide together whether a trial makes sense."
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[08:09] \"You mentioned obviously some downstream impact of the inaccuracies Like where is it falling short today?\" Founder volunteered 3,000 PDFs, 80,000 pages.",
+   "rewrite": "Walk me through the last time a superintendent got a wrong answer from your product: what document was it, what broke, and who caught it?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[11:09] \"what's the process to correct that?\" Founder named lost annotation context; rep never restated the cause.",
+   "rewrite": "So the real issue isn't OCR quality, it's that parsing strips annotations from the drawing they belong to. Is that what's breaking your answers?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[08:09] \"You mentioned obviously some downstream impact of the inaccuracies\" Moved on without sizing cost or time.",
+   "rewrite": "You said a wrong answer has a cost and time impact on a $100M job. What did the last one cost the contractor, in days or dollars?"
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[33:23] \"what's the timeline looking for you?\" Founder: close initial partners in the next two weeks.",
+   "rewrite": "So the parser has to be right before those design partners go live in two weeks. What happens to those deals if answers are still wrong then?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[18:17] \"So this is where our customers come in, test it out... using our computer vision model to get an understanding\" Generic Studio tour.",
+   "rewrite": "Most teams on Docling plus Gemini find the failure isn't text, it's that annotations get separated from the drawing. Let me show that on a drawing like yours."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[06:44] \"what I'm hearing from you is like what's most important is the accuracy on the info than being able to actually cite it back\" Buyer confirmed.",
+   "rewrite": "My hypothesis is that citations matter more to you than raw accuracy, because your users won't trust an uncited answer. Is that right?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[37:12] \"what can we do to support with your evaluation?\" Competitors surfaced only because the founder volunteered them; no criteria or budget asked.",
+   "rewrite": "You mentioned Extend and LlamaParse. Beyond you, who weighs in on the choice, and what has to be true on cost for Reducto to win?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[38:24] \"We also did a recent benchmark... how we compare to like Xtend and LLM Parse\" Buyer dismissed benchmarks; rep conceded.",
+   "rewrite": "Fair, benchmarks don't decide it. What would make you pick a vendor that scores well on your docs but costs more than running Gemini yourself?"
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[40:13] \"Can I put something on for the first week of August, same time on August fourth\" Settled on the 11th; founder to integrate the API this week.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "06:44",
+  "quote": "what I'm hearing from you is like what's most important is the accuracy on the info than being able to actually cite it back",
+  "why": "A short playback early in the call that the founder confirmed and expanded, anchoring the rest of the evaluation on his two criteria."
+ },
+ "coaching_moment": {
+  "ts": "18:17",
+  "said": "Moved straight into a generic Studio tour on sample documents after the founder had shown his own annotated drawing.",
+  "master": "Let's start with the drawing you just showed. Most parsers lose the red annotations; here's how we keep them attached to the region they mark.",
+  "why": "The founder had already named his failure mode; tailoring the demo to it would have turned a feature tour into proof against Extend and LlamaParse."
+ },
+ "habit": "When the buyer shows you their own failing document, demo against that document before anything generic.",
+ "verdict": "A friendly, well-paced first call with a confirmed synthesis and a dated next step, but the demo was generic and cost, competition and decision criteria were left to the founder to raise.",
+ "tags": [
+  "layered-follow-ups",
+  "strong-synthesis",
+  "generic-pitch",
+  "volume-not-value",
+  "no-decision-process",
+  "answered-objection-too-fast",
+  "dated-next-step",
+  "customer-owned-action"
+ ],
+ "role_note": "The rep ran the call and framed the evaluation; the SE handled the technical demo and questions, and L02 joined briefly.",
+ "with_ceo": false
+}

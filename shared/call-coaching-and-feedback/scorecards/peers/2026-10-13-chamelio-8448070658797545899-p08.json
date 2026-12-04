@@ -1,0 +1,31 @@
+{
+ "call_id": "8448070658797545899",
+ "rep": "P08",
+ "date": "2026-10-13",
+ "account": "Chamelio",
+ "title": "Reducto Testing Kickoff",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=8448070658797545899",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "lead",
+ "other_reducto": ["SE"],
+ "scores": {
+  "command": {"score": 3, "evidence": "[05:48] \"I'd love to kind of scope out how we're going to go about it, But let me know if you have anything else\" Agenda and a scoping goal; no success criteria or decision targeted.", "rewrite": "By the end I'd like to agree the dataset, what 'better than Gemini' means in numbers, and when you'll decide. Does that work?"},
+  "current_state": {"score": 2, "evidence": "[08:44] Buyer: \"I don't have the numbers in front of me right now. I'm only starting on this project.\" Rep accepted each non-answer and moved to the next question.", "rewrite": "No problem. Who has those answers, Gal? Can we get 15 minutes with him this week so the test targets the right documents?"},
+  "root_cause": {"score": 2, "evidence": "[09:20] Buyer: \"I think the platform is going to be deprecated.\" Why they are evaluating now was never explored.", "rewrite": "You mentioned the Gemini model is being deprecated. Is that what's driving this eval, or is it accuracy on onboarding contracts?"},
+  "impact": {"score": 2, "evidence": "[11:28] Buyer: \"during client onboarding, This large extraction process... that's probably where we incur the most cost\" Not followed up.", "rewrite": "What does a bad parse during onboarding cost you: delayed go-live, manual fixes, an unhappy new client? How many onboardings a quarter?"},
+  "future_urgency": {"score": 2, "evidence": "[18:11] Buyer: \"I'll probably only get to this next week\" No deprecation date, decision date or pass bar asked.", "rewrite": "When does the Gemini model go away, and when do you need a replacement decided by to be safe?"},
+  "insight": {"score": 2, "evidence": "[20:06] \"R, One's going to do all the heavy lifting and get the reading order, the formatting, the tables, all that stuff out of the box\" Product tour, no point of view.", "rewrite": "Teams that move from Gemini page-by-page usually find the misses are tables and reading order across pages, so put your ugliest onboarding contracts in the first batch."},
+  "hypothesis_synthesis": {"score": 2, "evidence": "[05:48] \"my kind of understanding is majority tests will be parsed\" One hypothesis; no summary of what was learned before closing.", "rewrite": "So: parse-only test, text correctness against your ground truth, onboarding contracts in bulk, latency secondary. Did I get that right?"},
+  "decision_power": {"score": 2, "evidence": "[07:58] Buyer: \"Gal knows better about those and he's not in the meeting right now.\" The person who knows the loss cases was never pursued.", "rewrite": "Who makes the call between us and Gemini, Gal or someone else, and what would they need to see from your run?"},
+  "tension_discipline": {"score": 2, "evidence": "[21:46] \"It disappears after 12 hours because people want us to have, you know, not hold on\" Accurate answers, but no hard question about how Reducto could lose.", "rewrite": "What would make you stay on Gemini even if our accuracy is better: cost, a contract, internal preference?"},
+  "advance": {"score": 3, "evidence": "[18:59] \"I can put a placeholder for next Wednesday if we need it... the week after we can come back together\" Dated placeholder; customer actions loose.", "rewrite": "Placeholder Wednesday stays; by then could you send the page count and the five documents Gal worries about most so we're ready for your run?"}
+ },
+ "best_moment": {"ts": "18:59", "quote": "I can put a placeholder for next Wednesday if we need it. I'll cancel it if you're good to go.", "why": "With an evaluator who warned he was busy, holding a dated slot (and a follow-up the week after) kept the eval from drifting."},
+ "coaching_moment": {"ts": "07:58", "said": "Buyer said Gal knows the loss cases better and isn't on the call; the rep moved on to latency questions.", "master": "Then let's get Gal for 15 minutes this week. If we test the cases he cares about, you'll get a real answer faster.", "why": "The evaluator couldn't answer most discovery questions. The person with the problem and probably the decision was named and left off the thread."},
+ "habit": "When a contact says 'someone else knows', ask for a short meeting with that person before moving on.",
+ "verdict": "An orderly kickoff with a dated placeholder, but the rep accepted 'I don't know' all call and never reached the person who owns the problem or the reason for testing now.",
+ "tags": ["accepted-vague-answer", "single-threaded", "no-why-now", "no-decision-process", "no-synthesis", "dated-next-step"],
+ "role_note": "P08 ran the call and the questions; the SE covered citations and setup details.",
+ "with_ceo": false
+}

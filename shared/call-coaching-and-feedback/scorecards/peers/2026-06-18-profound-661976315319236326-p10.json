@@ -1,0 +1,90 @@
+{
+ "call_id": "661976315319236326",
+ "rep": "P10",
+ "date": "2026-06-18",
+ "account": "Profound",
+ "title": "Try Profound <> Reducto Pipeline Sync",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=661976315319236326",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [
+  "SE"
+ ],
+ "scores": {
+  "command": {
+   "score": 2,
+   "evidence": "[03:30] \"Tell us what is the expected, you know, volume that you'll have in the coming months to the end of the year?\" No agenda or outcome set.",
+   "rewrite": "Thanks Sid. In 20 minutes I'd like to understand your RAG pipeline and evaluation, answer the cost question, and agree whether a committed plan makes sense. Anything to add?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[05:34] Buyer: \"right now we have about 800 orgs, 800 customers, Each of them I think have an average of about three to 300 to a 1,000 documents.\"",
+   "rewrite": "Of those orgs, how many are PDF-heavy, and what did retrieval quality look like before you switched on variable chunking?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[11:22] Buyer: \"Kind of ad hoc data sets that we made like evals\" Why quality matters to their agents never probed.",
+   "rewrite": "When retrieval misses on a PDF today, what does the customer-facing agent get wrong, and how did you notice?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[11:01] Buyer: \"we're not mainly concerned about cost... quality is like the main thing right now.\" Quality never tied to churn, revenue or customer outcomes.",
+   "rewrite": "If a PDF-heavy enterprise customer gets bad answers from the knowledge base, what's at risk: renewals, expansion into Europe, something else?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[17:37] Buyer: \"we haven't fully decided\" No timeline for leaving the hosted vendor or for the vendor decision.",
+   "rewrite": "When do you need your in-house pipeline fully off the hosted vendor, and what has to be true about parsing quality by then?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[17:20] \"if cost is the main one and you compare us to a product that doesn't do what we do, then obviously, we're going to be a little more expensive.\"",
+   "rewrite": "The real comparison isn't per page, it's cost per correct retrieval. Teams that chunk parsed text themselves usually lose table and section context. Want to test that on your evals?"
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[06:57] \"when I was looking online, your customers sometimes will send you PDFS that include diagrams and figures and charts\" Tested; no synthesis at the end.",
+   "rewrite": "So: quality over latency or cost, async ingestion, enterprise security, and an internal cost skeptic. Is that the full picture?"
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[18:44] \"who else is involved in making the ultimate decision?\" Buyer named his boss; internal cost skeptics never identified or engaged.",
+   "rewrite": "You mentioned colleagues who think we're expensive. Who are they, and can we walk them through the quality data together?"
+  },
+  "tension_discipline": {
+   "score": 4,
+   "evidence": "[15:05] \"Like why wouldn't you pick us?\" then [15:56] \"expensive as compared to what?\" Explored the cost objection before answering.",
+   "rewrite": null
+  },
+  "advance": {
+   "score": 3,
+   "evidence": "[19:28] \"you'll get us some numbers that will help us understand like what your yearly output is.\" Customer action, but undated; office visit floated.",
+   "rewrite": "Can you send the page estimate by Monday? I'll put Tuesday lunch at your office on the calendar now and bring a pricing proposal."
+  }
+ },
+ "best_moment": {
+  "ts": "15:05",
+  "quote": "Like why wouldn't you pick us? I guess that's a stupid question.",
+  "why": "Despite the self-deprecation, the hard question surfaced the real blocker, internal cost skeptics comparing to a cheaper AWS tool, and the rep then asked compared to what."
+ },
+ "coaching_moment": {
+  "ts": "15:19",
+  "said": "Buyer: \"There are a couple of people internally who are that it's really expensive.\" The rep debated the Textract comparison but never found out who those people were.",
+  "master": "Who are the people raising cost, and what would they need to see? Let's put quality per dollar on your own evals in front of them.",
+  "why": "The champion is 'perfectly fine' with Reducto; the deal will be lost or won with the unnamed skeptics, who are now outside the conversation."
+ },
+ "habit": "When a buyer mentions an internal skeptic, get the name and a plan to reach them before moving on.",
+ "verdict": "A friendly, efficient first call with a good hard question that surfaced the cost objection, but the rep never sized quality's value or reached the skeptics who will decide price.",
+ "tags": [
+  "asked-the-hard-question",
+  "explored-objection",
+  "volume-not-value",
+  "no-why-now",
+  "single-threaded",
+  "customer-owned-action",
+  "vague-next-step"
+ ],
+ "role_note": "P10 led discovery and pricing; the SE explained chunking and the batch queue.",
+ "with_ceo": false
+}

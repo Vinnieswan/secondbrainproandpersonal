@@ -1,0 +1,81 @@
+{
+ "call_id": "5244438956553027830",
+ "rep": "P08",
+ "date": "2026-04-03",
+ "account": "8:00 AM (8am)",
+ "title": "8am + Reducto Solution",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=5244438956553027830",
+ "sample": "active",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": ["SE", "Solutions"],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[02:35] \"I'm gonna give you guys a little bit of a demo today, but I also want to start off with kind of my understanding\" A clear running order, but no stated outcome for a room of new product stakeholders.",
+   "rewrite": "Our goal today: agree which one of these use cases is worth a two-week test and who owns it on your side. I'll start with what I heard in New York; correct me."
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[06:26] \"why did you guys decide to kind of take ownership over the pipeline in this piece?\" Drew out the LlamaParse decision and 3M documents a month; the ID-intake workflow was not layered.",
+   "rewrite": "On the immigration ID intake: what share of photos fail Textract today, and who fixes the client record when they do?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[07:45] \"tell me a little bit more about the extraction piece, what's the use case?\" Five use cases surfaced (IDs, receipts, court dates, PI records); none was taken to a cause.",
+   "rewrite": "Of these, which one breaks today, and why: is Textract's ID model missing fields, or is it the long tail of documents it was never built for?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[04:51] Buyer: \"3,000,000 documents every single month... several 100,000,000 pages in total\" Volume came only as an OCR-cost objection; the data-entry time saved was never sized.",
+   "rewrite": "You said ID extraction saves significant data entry. How many new client records a month, and how long does manual entry take per client?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[28:35] Buyer: \"we are working on something... in the personal injury space for which I would like to explore this further\" No timeline, launch date or success measure was asked.",
+   "rewrite": "When is the personal-injury feature planned to ship, and what accuracy would it need for you to put it in front of firms?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[02:35] \"about 30 percent of the data at least... was really not completely usable\" A researched, tailored opening; the buyer's structured-versus-RAG debate (10:23) got a generic answer.",
+   "rewrite": "Our view on your debate: RAG works for questions, but anything that triggers an action, like a court date on a calendar, needs structured fields with citations. That's where extraction pays."
+  },
+  "hypothesis_synthesis": {
+   "score": 4,
+   "evidence": "[04:15] \"But for the team on the call, like where did I miss the mark? What do you guys care about the most?\" Stated hypotheses from research and tested them; buyers corrected scope (OCR, payments).",
+   "rewrite": null
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[33:55] Buyer: \"I'll work with the team on next steps.\" VP Product and PMs were in the room, but no owner, decision process or budget path was established.",
+   "rewrite": "Tressa, if the PI test works, is this your call or does it go through Leslie, and who on your team would own the integration?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[06:26] \"What does that mean? Are you using a foundational model and then also why did you guys decide to... own\" Explored the build-on-LlamaParse objection, then tabled it with no challenge.",
+   "rewrite": "Fair, and LlamaParse is strong on price. Help me understand: on the hardest 5% (police reports, handwritten medical forms), how did it score in your eval?"
+  },
+  "advance": {
+   "score": 2,
+   "evidence": "[34:08] \"Kevin, maybe I'll follow up with you on kind of how we go forward.\" No date, no named test owner and no customer action.",
+   "rewrite": "Sachin, let's pick the PI records use case. Can we hold 30 minutes next Wednesday to set criteria, and could you bring five sample files?"
+  }
+ },
+ "best_moment": {
+  "ts": "04:15",
+  "quote": "But for the team on the call, like where did I miss the mark? What do you guys care about the most?",
+  "why": "Opened with researched hypotheses and invited correction, which quickly removed irrelevant topics (OCR, payments) and pointed to extraction."
+ },
+ "coaching_moment": {
+  "ts": "28:35",
+  "said": "Buyer offered a personal-injury project for a more relevant deep dive; the rep answered a question about Studio and asked for general feedback.",
+  "master": "Let's make that the test. Sachin, who on your team owns the PI feature, and can we book an hour next week with your sample records?",
+  "why": "The only concrete use case with an owner surfaced at minute 28 and was left for the champion to sort out, so the call ended with no dated step and the deal in the buyer's hands."
+ },
+ "habit": "When a buyer names a specific project, convert it into a named owner and a dated working session before the call ends.",
+ "verdict": "A research-led opener earned a multi-stakeholder room, but the call drifted into a demo and Q&A and ended with no chosen use case, owner or date.",
+ "tags": ["hypothesis-led", "tailored-to-persona", "explored-objection", "symptom-only", "volume-not-value", "no-why-now", "no-decision-process", "vague-next-step"],
+ "role_note": "P08 led the agenda, discovery and demo; a Reducto SE and a go-to-market lead answered technical and reference questions.",
+ "with_ceo": false,
+ "note": "Gong has no earlier external call for this account, but the transcript shows a prior in-person meeting at Legal Week, so sample is set to active. Reducto SE and go-to-market lead turns are partly labelled 'Phone Caller'; only turns clearly in the rep's voice were scored."
+}

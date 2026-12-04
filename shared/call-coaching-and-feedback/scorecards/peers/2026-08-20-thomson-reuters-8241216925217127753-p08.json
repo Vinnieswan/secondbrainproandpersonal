@@ -1,0 +1,88 @@
+{
+ "call_id": "8241216925217127753",
+ "rep": "P08",
+ "date": "2026-08-20",
+ "account": "Thomson Reuters",
+ "title": "TR <> Reducto",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=8241216925217127753",
+ "sample": "active",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[03:43] \"I'm excited to kind of hear a little bit about what you're working on... And I'd love to give you a demo as part of this call\"",
+   "rewrite": "Plan for today: your conversion pipeline and where it breaks, a short demo on those cases, then decide whether a test is worth your time. Sound right?"
+  },
+  "current_state": {
+   "score": 4,
+   "evidence": "[07:16] \"is the biggest challenge you're coming across just the variety of formats or is it more like specific regions within the document\"",
+   "rewrite": null
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[10:14] \"are you guys thinking of potentially making a change if… just to save the pure manual effort or the cost of llms\" Causes listed, never played back.",
+   "rewrite": "So the root issue is that every source needs its own prompt, and whatever fails falls back to vendor keying. Is vendor cost the number leadership is targeting?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[13:05] \"what do you think you guys are roughly paying... on like a per page basis?\" Buyer: \"That is not disclosed.\" Accepted.",
+   "rewrite": "Understood on rates. Roughly how many pages a month go to the vendor, and how long does keying take? That I can work with without the price."
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[39:48] \"I know the renewal is up in January\" Mentioned only at the end; no date for the conversion target.",
+   "rewrite": "When does leadership want the vendor spend down, and what happens to the retro-load if this isn't solved by then?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[14:41] \"bringing down the cost by like 66 percent per page... about 15 percent fewer errors than our most advanced agentic mode\" Tailored to cost, then a long generic demo.",
+   "rewrite": "You don't have to pick between AI and deterministic: a model that returns the same structure every time without per-source prompts is what replaces both the vendor and the prompt library."
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[14:41] \"Yeah, makes total sense.\" Moved to the demo without summarizing the pipeline, failure modes or goals.",
+   "rewrite": "Three things I heard: hundreds of source formats each needing their own prompt, failures going to costly vendor keying, and a 99.99 percent bar. Right?"
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[39:48] \"how do you even get something like this funded? Does it go through your SVP or how does this even happen\"",
+   "rewrite": "Who sees the cost comparison, and who signs off? Can we bring them into the results review next week?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[34:24] \"Have you seen enough to be intrigued to potentially test something like reducto versus try to build it yourself?\"",
+   "rewrite": "You said leadership is moving away from AI toward deterministic. What would they need to see to trust a model-based tool? Let's design the test around that."
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[39:23] \"Why don't we do the same time next Thursday\" Agreed; buyer will gather documents from internal requesters.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "07:16",
+  "quote": "is the biggest challenge you're coming across just the variety of formats or is it more like specific regions within the document",
+  "why": "A clean either-or question that got the buyer to list concrete failure modes: page limits, merged PDFs, scans, headers and formatting."
+ },
+ "coaching_moment": {
+  "ts": "10:27",
+  "said": "Buyer: leadership is 'asking us to go with the deterministic way... instead of AI.' Rep asked about cost per page and moved on.",
+  "master": "That matters. If leadership is moving away from AI, how will they judge a tool like ours? Let's build the test around consistency and cost per page versus vendor keying.",
+  "why": "The buyer revealed the decision lens his leadership will use; leaving it unaddressed means the POC can win on accuracy and still lose on 'it's AI'."
+ },
+ "habit": "When a buyer reveals how leadership will judge the decision, stop and design the next step around that lens.",
+ "verdict": "Solid layered discovery and a dated next step with a technical buyer, but impact stayed unsized, no synthesis, and the leadership-wants-deterministic objection went unexplored.",
+ "tags": [
+  "layered-follow-ups",
+  "accepted-vague-answer",
+  "no-synthesis",
+  "long-monologue",
+  "dated-next-step",
+  "customer-owned-action",
+  "single-threaded"
+ ],
+ "role_note": "P08 ran the call alone with a Westlaw content engineer, doing discovery and the full product demo.",
+ "with_ceo": false
+}

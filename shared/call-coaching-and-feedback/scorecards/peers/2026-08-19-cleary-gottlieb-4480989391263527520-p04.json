@@ -1,0 +1,89 @@
+{
+ "call_id": "4480989391263527520",
+ "rep": "P04",
+ "date": "2026-08-19",
+ "account": "Cleary Gottlieb Steen & Hamilton",
+ "title": "Cleary <> Reducto commercials",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=4480989391263527520",
+ "sample": "active",
+ "call_type": "commercial",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 4,
+   "evidence": "[00:09] \"I'll walk you through how it works, and then may have some questions along the way in terms of Who gets involved in these types of buying processes\" Framed the estimate honestly and flagged the buying-process discussion up front.",
+   "rewrite": null
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[22:38] \"maybe give me an example of like or… a use case example for like a workflow\" Good curiosity about batch sizes and the point-solution platform, but the current in-house cost of chunking was not revisited.",
+   "rewrite": "On the StarPilot style-guide tool, what do you use for OCR today and how often does a bad parse make the output wrong?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[24:58] Buyer: \"I'm expecting Reducto to be used is just to do a little pre confusing [processing]\" The buyer framed Reducto as plumbing; the rep never tied it back to the chunking failures from the first call.",
+   "rewrite": "Last week you said chunking on headings and tables is what breaks your agent. Is that still the core problem this needs to fix for the CIO case?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[21:15] Buyer: \"I think it is going to be purely Roi and business case.\" The buyer said his team runs on hours-saved and revenue KPIs; the rep showed volume tiers but built no value case.",
+   "rewrite": "Your team reports hours saved and revenue generated. If we take chunking off your roadmap, how many engineer-months is that, and which project ships sooner? That's the CIO slide."
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[27:10] Buyer: \"We'd probably want to defer the date a little bit.\" The CIO proposal and a reporting change in two months surfaced; no target date for the test or the proposal was set.",
+   "rewrite": "If you're presenting to the CIO in about two months, let's work back: test done by when, proposal drafted by when? I'll hold my side to those dates."
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[12:19] \"Basically, what we do is pricing wise. We have a platform fee that supports everything that's like not API specific\" Standard tier and credit walkthrough; no point of view on how firms like Cleary justify infrastructure spend.",
+   "rewrite": "Firms that get this approved frame it as build-avoided: the cost of maintaining in-house parsing versus a line item. Want me to draft that comparison with you?"
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[18:04] \"Next steps. I think we're aligned on like NDA... The InfoSec intake... then I think the next step is just to run a Scope proof of value\" A clear summary of process steps, not of the value or decision logic.",
+   "rewrite": "So: NDA this week, test on non-confidential data once your coordinator is available, then InfoSec, risk and procurement, and a CIO proposal on build-versus-buy. Did I miss anything?"
+  },
+  "decision_power": {
+   "score": 4,
+   "evidence": "[18:04] \"my question to you would be from a process perspective to actually go Like get budget and fund this. How do you usually do that?\" Mapped InfoSec, risk, procurement, the CIO proposal and what the CIO will ask.",
+   "rewrite": null
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[26:44] \"Our normal test period is 14 days If you prefer, though I can extend it to 30.\" A longer test volunteered for nothing; the deferred start date was accepted without asking what it costs.",
+   "rewrite": "Fourteen days usually works. If you need 30, can we agree the success criteria and the CIO proposal date before we start so the extra time leads to a decision?"
+  },
+  "advance": {
+   "score": 3,
+   "evidence": "[26:09] Buyer: \"Let's get the NDA done. That should take literally a couple of days\" NDA, test agreement and procurement path agreed; test dates left open until the buyer's coordinator is back.",
+   "rewrite": "Let's pencil the test kickoff for the week of the 31st now, and I'll send the test agreement today so procurement has it before then."
+  }
+ },
+ "best_moment": {
+  "ts": "20:58",
+  "quote": "what questions do you think they'll ask you outside of the classic Roi business case? What are some of the things you think they'll care about?",
+  "why": "Pushed past 'the CIO decides' to the CIO's actual test (ROI on a back-office tool), which tells the rep exactly what the proposal must contain."
+ },
+ "coaching_moment": {
+  "ts": "21:15",
+  "said": "Okay… (after the buyer says it is going to be purely ROI and business case)",
+  "master": "Then let's build it now. Your team tracks hours saved and revenue generated. How long has chunking taken your engineers this year, and what's waiting behind it?",
+  "why": "The buyer gave the decision criterion and his own KPIs, yet the call moved on to workflows. Without a buyer-built ROI the CIO proposal will compare a credit price to nothing."
+ },
+ "habit": "When a buyer names the decision criterion, start building it with them before changing topic.",
+ "verdict": "A clean process call that mapped InfoSec, risk, procurement and the CIO, but it sold a price sheet instead of a value case and gave away test time without a date.",
+ "tags": [
+  "strong-upfront-contract",
+  "decision-process-mapped",
+  "volume-not-value",
+  "no-why-now",
+  "free-concession",
+  "generic-pitch",
+  "vague-next-step"
+ ],
+ "role_note": "P04 ran the commercial walkthrough alone with the buyer's technical lead.",
+ "with_ceo": false,
+ "note": "Gong labels the rep 'Phone Caller #1' and the buyer 'Phone Caller #2'; roles are clear from context."
+}

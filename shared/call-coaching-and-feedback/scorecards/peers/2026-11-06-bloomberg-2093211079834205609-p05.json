@@ -1,0 +1,31 @@
+{
+ "call_id": "2093211079834205609",
+ "rep": "P05",
+ "date": "2026-11-06",
+ "account": "Bloomberg",
+ "title": "Bloomberg | Reducto - POC Sync",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=2093211079834205609",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "lead",
+ "other_reducto": ["SE"],
+ "scores": {
+  "command": {"score": 3, "evidence": "[02:15] \"We have about 28 minutes left... make sure that you guys were supported as you kick this thing off\" Agenda given, additions invited; no target outcome.", "rewrite": "By the end I'd like us to agree your success criteria, how the decision gets made, and a date to review results. Anything you'd add?"},
+  "current_state": {"score": 3, "evidence": "[04:35] \"what are you guys using to test against Reducto?\" Textract and a licensed model surfaced; current pipeline cost not explored.", "rewrite": "Walk me through the current pipeline: who maintains the model, how often a new file type breaks it, and what happens when it does."},
+  "root_cause": {"score": 3, "evidence": "[09:37] Buyer: \"where we start to see a lot more degradations... is where we have something like rotations or artifacts\" Not played back or tied to the maintenance burden.", "rewrite": "So the root issue is that every new format or messy scan means more work on a model you maintain yourselves. Is that what management feels?"},
+  "impact": {"score": 2, "evidence": "[15:06] Buyer: \"if you could get like 10,000 pages through... that would be like amazing\" Throughput captured; cost of in-house maintenance never quantified.", "rewrite": "How many engineer-hours a month go into keeping that model current? That's the number that makes your case to management."},
+  "future_urgency": {"score": 3, "evidence": "[08:39] \"as you guys are thinking about success criteria... What else should we be thinking about\" F1 near 0.9 and a two-week eval surfaced; no compelling event.", "rewrite": "What happens if the client fast-lane isn't ready when you roll out to all clients? When is that rollout?"},
+  "insight": {"score": 2, "evidence": "[05:43] \"one is R1... it's faster, more accurate. And it's also cheaper.\" Product news, not a view on their business; the parse-judge idea came from the SE.", "rewrite": "Teams maintaining their own OCR model usually find upkeep, not accuracy, is the hidden cost. Your eval should measure engineering time saved as well as F1."},
+  "hypothesis_synthesis": {"score": 3, "evidence": "[04:13] \"So it sounds like one of the biggest... areas of opportunity... forms, tables, handwritten documents... Right?\" Buyer corrected; no closing synthesis.", "rewrite": "Three things I heard: accuracy on messy forms and tables, a fast lane for client uploads, and getting out of model maintenance. Did I miss anything?"},
+  "decision_power": {"score": 3, "evidence": "[15:19] \"how are you guys thinking about making a decision?\" Learned others make money decisions and the AI gateway owner; didn't ask who.", "rewrite": "Who are the people who make the money decision, and what will they need from your eval readout? Can we meet them before the 24th?"},
+  "tension_discipline": {"score": 3, "evidence": "[17:15] \"when do you want to have a decision on... Reducto or... continuing with what you have\" Accepted 'I'm swamped' without exploring priority.", "rewrite": "If this keeps losing to other work, what does that tell us about how management ranks it? What would move it up?"},
+  "advance": {"score": 4, "evidence": "[27:56] \"Do you want to do like the 20 fourth?... Tuesday at this time?\" Date set, invite promised; buyer runs eval within two weeks.", "rewrite": null}
+ },
+ "best_moment": {"ts": "27:30", "quote": "would it be fair to like try to put some time on the calendar three weeks out from now?", "why": "Turned a buyer who wouldn't commit to a timeline into a dated review tied to his own two-week eval."},
+ "coaching_moment": {"ts": "15:43", "said": "Buyer said maintaining their own model for every new file type is 'constant work' and the big value add; rep moved on to decision timing.", "master": "How many people spend how much time keeping that model alive? If we can put that number next to your F1 results, management has a business case, not just a bake-off.", "why": "The champion said he must pitch management but has no value case; quantifying maintenance cost would arm him and lift the deal above his 'swamped' queue."},
+ "habit": "When a buyer names a hidden cost, ask for the hours and headcount behind it before moving on.",
+ "verdict": "A well-structured POC sync with success criteria and a dated review, but the rep left the champion with an accuracy test and no business case for the people who hold the money.",
+ "tags": ["dated-next-step", "customer-owned-action", "volume-not-value", "accepted-vague-answer", "no-why-now", "generic-pitch", "single-threaded"],
+ "role_note": "P05 ran the agenda, success-criteria, decision and timing questions and set the next meeting; the SE presented the parse-judge eval tool and handled technical questions.",
+ "with_ceo": false
+}

@@ -1,0 +1,90 @@
+{
+ "call_id": "3232625802965816826",
+ "date": "2026-07-14",
+ "account": "MagMutual Insurance",
+ "title": "Mag Mutual | Reducto - Connect",
+ "sample": "active",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [
+  "SE"
+ ],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[03:24] \"The goal is for us to kind of always get to an evaluation... love to kind of hear from the horse's mouth\" Purpose stated; no agenda, time or decision for this call.",
+   "rewrite": "We have an hour: twenty minutes on your use cases, twenty on the platform, then decide together whether a scoped POC makes sense. What would you add?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[08:57] \"is this a RAG application or is this like talk to me about that?\" Got 20K documents a month and a 1.5M backlog, mostly volunteered; no follow-up on who does the work.",
+   "rewrite": "You said MFQ is reviewed by physicians today. How many claims a month, how many physician hours each, and where does the 60 days actually go?"
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[08:08] Buyer: \"it's taking a long time and it's expensive for us\" Snowflake AI_COMPLETE named; rep never tested why it is slow or costly.",
+   "rewrite": "So is the 60 days driven by extraction speed, or by physicians waiting on clean summaries? Which one would you fix first?"
+  },
+  "impact": {
+   "score": 3,
+   "evidence": "[13:11] \"what's the business impact that you guys are looking to glean\" Buyer: MFQ takes 60 days, target 10. Never turned into cost or reserves.",
+   "rewrite": "Fifty days faster on every new claim: what is that worth in physician cost, and does it change how early you can set reserves?"
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[15:22] Buyer: \"it takes 60 days... we are thinking of completing within 10 days\" Target given; no date or phase-one deadline asked.",
+   "rewrite": "When does phase one of MFQ go live, and what happens to that date if extraction stays on Snowflake?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[28:44] \"it's not a model problem. It's an ingestion problem.\" Standard deck, the same for architects and business owners.",
+   "rewrite": "Your physicians read 90-year-old patients' histories by hand. The failure point isn't the LLM answering 30 questions; it's the scanned records it reads first."
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[42:14] \"first pass, how does this look? Just want to get some feedback from you all?\" No summary of the use cases, numbers or criteria heard.",
+   "rewrite": "Three things I heard: one shared extraction layer into Snowflake, MFQ from 60 to 10 days, and cost per page against Snowflake. Is that the bar?"
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[54:33] \"What is the thing that would move you all from what you're doing today to a new solution\" Buyer volunteered Kelly as final decision maker at 1:01:12.",
+   "rewrite": "Kelly, you're the final call: what do you need to see on security, throughput and cost, and who else signs off?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[53:07] \"I do like to kind of show value before I give pricing.\" Then agreed to send pricing and offered to cover test costs at 55:37 with nothing asked back.",
+   "rewrite": "Happy to fund a throughput test. In return, can you get me your current cost per page and a decision date if we beat it?"
+  },
+  "advance": {
+   "score": 2,
+   "evidence": "[1:00:17] \"Can we get some time on account?\" Buyer: \"At least another two weeks\" No date set; rep owes a long list.",
+   "rewrite": "Let's hold the 29th now. Before then you'll send page counts and current cost per page, and I'll send tiered pricing by Friday."
+  }
+ },
+ "best_moment": {
+  "ts": "13:11",
+  "quote": "usually, there's some type of initiative driving this... what's the business impact",
+  "why": "Reading the size of the group as a signal of an initiative got the buyer to describe MFQ and the 60-to-10-day target."
+ },
+ "coaching_moment": {
+  "ts": "53:07",
+  "said": "I do like to kind of show value before I give pricing. But if that's the next step that you all want to take, please let me know.",
+  "master": "I'll give you ballpark tiers. To make them real I need your pages per month and today's cost per page. Can you get those to me by next Tuesday?",
+  "why": "The buyer said value must be weighed against cost but has no unit cost today; without it, pricing goes out as a list number with no comparison."
+ },
+ "habit": "When a buyer gives a before-and-after number, immediately ask what the difference is worth and who owns it.",
+ "verdict": "Good instincts on the business driver surfaced MFQ's 60-to-10-day goal, but the rep pitched a generic deck, never synthesized, and agreed to send pricing with no buyer data or date in return.",
+ "tags": [
+  "volume-not-value",
+  "generic-pitch",
+  "no-synthesis",
+  "free-concession",
+  "vague-next-step",
+  "multi-threaded",
+  "ran-out-of-time"
+ ],
+ "role_note": "The rep ran the call and the demo; the SE answered integration, confidence-score and benchmark questions.",
+ "with_ceo": false,
+ "rep": "P05",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=3232625802965816826"
+}

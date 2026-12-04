@@ -1,0 +1,80 @@
+{
+ "call_id": "8228517914767987538",
+ "rep": "P04",
+ "date": "2026-11-17",
+ "account": "Mutual of Omaha",
+ "title": "Mutual of Omaha <> Reducto POC sync",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=8228517914767987538",
+ "sample": "active",
+ "call_type": "technical",
+ "rep_role": "shared",
+ "other_reducto": ["SE"],
+ "scores": {
+  "command": {
+   "score": 2,
+   "evidence": "[01:35] \"We've got a fun new model for you to test.\" Opened on a product update with no agenda; the buyer's questions set the course from 02:39.",
+   "rewrite": "Keenan, you flagged two questions this week. Let's take those first, then agree what we need ready for the midpoint review. Anything else?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[14:18] \"how would it compare against? I forget what he's like using nova or something like that as the prototype?\" Good probe on the incumbent; answer was partial and not followed up.",
+   "rewrite": "On those 40 cases, did the Nova or Haiku pipeline get them right? If you only know some, which ones would we need to compare to settle it?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[10:37] \"Josh, I feel like this stuff can be overcome with prompting though, Right?\" Jumped to a fix before the buyer's real need (knowing when confidence is low) surfaced at 23:41.",
+   "rewrite": "Before we fix it: is the problem the wrong word, or not knowing when a word might be wrong? Which one hurts the underwriter more?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[09:19] Buyer: \"of those five, I think of about 370 had like these types of OCR pieces that were considered non negligible.\" Error rate given; never tied to underwriting risk or cost.",
+   "rewrite": "Three hundred seventy flagged items across five cases: what happens downstream when one of those is a misread medication? Is that a review cost or a decision risk?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[33:43] \"So we still got our sync for next Tuesday.\" The midpoint go/no-go proposed two weeks earlier was not mentioned.",
+   "rewrite": "Next week is the POC midpoint. Can we use Tuesday to score where we stand against your criteria, with Mindy on for the last 15 minutes?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[30:45] \"our R1 mini model which is basically scary good in terms of its outputs but a tenth of the cost\" Pitched the cheaper model right after the buyer described accuracy failures.",
+   "rewrite": "What I'm hearing is that for you, cost matters less than knowing when a reading is uncertain. That's where we should focus the next round, not price."
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[24:50] \"I'm just trying to think if there's ways to get screenshots or any type of. I don't know if it's like job ID.\" Thinking aloud; no summary of the two questions or actions.",
+   "rewrite": "Two open items: how to flag low-confidence readings, and how to share redacted examples with our ML team. Josh answers the first this week. Does that cover it?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[30:45] \"I know Mindy's concerned around like, well, how do we, how do we build a really strong business case\" Knows the sponsor's concern but did not test it or ask about the decision.",
+   "rewrite": "What does Mindy need in the business case to take this forward, and who does she take it to?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[32:21] \"now that I'm thinking about it out loud, it probably won't work.\" Talked himself out of an offer mid-sentence; no hard question on the POC's direction.",
+   "rewrite": "If we can't solve the low-confidence flag, would that stop this moving forward? I'd rather know now than at the end of the POC."
+  },
+  "advance": {
+   "score": 3,
+   "evidence": "[32:38] \"I know we've got our sync for next Tuesday Same time.\" Dated, with SE actions; the customer owns no action and the ML-engineer join is tentative.",
+   "rewrite": "For Tuesday, can you bring three redacted examples we can show the ML engineer? I'll confirm his attendance by Thursday."
+  }
+ },
+ "best_moment": {
+  "ts": "14:18",
+  "quote": "how would it compare against?... using nova or something like that as the prototype?",
+  "why": "It asked the comparison that matters to the decision: how Reducto's errors compare with the incumbent prototype, rather than in isolation."
+ },
+ "coaching_moment": {
+  "ts": "30:45",
+  "said": "our R1 mini model which is basically scary good in terms of its outputs but a tenth of the cost",
+  "master": "From what Keenan's shown, accuracy and knowing when you're uncertain matter more than price here. Let's solve the confidence flag first, then look at R1 mini for the easy pages.",
+  "why": "The buyer had just spent twenty minutes on medical misreadings. Leading with a cheaper, less capable model undercut the accuracy story the POC needs to win."
+ },
+ "habit": "Before raising a product update, connect it to the problem the buyer just described, or hold it.",
+ "verdict": "The SE carried a substantive technical session; the rep added one good comparison question but pitched price into an accuracy conversation and let the midpoint review slip.",
+ "tags": ["no-upfront-contract", "ceded-control", "leading-questions", "generic-pitch", "no-synthesis", "no-why-now", "dated-next-step"],
+ "role_note": "The SE ran the technical discussion on OCR mismatches and agentic prompts; P04 opened, raised the R1 mini launch, asked two probing questions and confirmed the next sync.",
+ "with_ceo": false
+}

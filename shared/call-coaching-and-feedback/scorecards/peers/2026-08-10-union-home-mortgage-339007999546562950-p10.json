@@ -1,0 +1,89 @@
+{
+ "call_id": "339007999546562950",
+ "rep": "P10",
+ "date": "2026-08-10",
+ "account": "Union Home Mortgage (UHM)",
+ "title": "UHM <> Reducto",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=339007999546562950",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "lead",
+ "other_reducto": [
+  "SE"
+ ],
+ "scores": {
+  "command": {
+   "score": 4,
+   "evidence": "[02:21] \"you all were going to find some use cases that you wanted to test against... But that's my plan for today. Is there anything else you all wanted to cover?\"",
+   "rewrite": null
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[05:09] \"What do you do when you can't give somebody the like accuracy that they need? What happens today?\" Got channels and the 'thanks, we'll let you know' gap; no volumes.",
+   "rewrite": "How many documents a day come through the consumer-direct portal, and what share today get only the generic 'we'll let you know' response?"
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[07:42] \"You want speed latency. And then, you know, obviously accuracy. But speed is really important now\" Later the analyst said accuracy, not speed, is the real constraint.",
+   "rewrite": "So the real gap is that you can't confirm the right document, year and borrower while the customer is still in the portal. Is accuracy or speed what stops you today?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[04:20] Buyer: \"we only get eight minute slices of their time... don't come back for a day or two\" Never turned into time-to-close or pull-through.",
+   "rewrite": "When a borrower leaves without confirmation and returns two days later, what does that do to time to close or fallout? Do you track that?"
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[15:02] Buyer: \"98.\" Baseline captured and accuracy named as the decider, but no target or decision date.",
+   "rewrite": "You're at 98 percent today. What number would make you switch, and if we hit it, when would this go into the consumer portal?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[17:36] \"we give you the document understanding but you have the business intelligence\" Useful framing, but no point of view on mortgage document intake.",
+   "rewrite": "Lenders who win the eight-minute window validate document type, year and borrower at upload, not just classification. That's what we should prove on the bank statements."
+  },
+  "hypothesis_synthesis": {
+   "score": 4,
+   "evidence": "[03:32] \"really the issue has been there's a lot of stare compare... our goal is to just do a head to head on current process versus our process\" Exec accepted it.",
+   "rewrite": null
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[06:10] Buyer: \"we'll see what, you know, how you guys do compared to what the other tools we already have in place\" Competing tools and the decision path left unexplored.",
+   "rewrite": "Which tools are you comparing us against, and if we win on accuracy, who signs off on putting us in the portal: you, the InfoSec committee, or both?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[12:02] \"Well, the goal is, well, we don't need them. So what we will give you API access and you can run our parse and extraction endpoints yourself\"",
+   "rewrite": "You don't have to send us anything; you can run it yourself. What would stop this from going to production even if the test is strong?"
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[17:27] Buyer: \"what do we think We want to check back next Friday or something?\" Rep: \"That works for me\"; schema and ground truth requested; user list owned by buyer.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "03:32",
+  "quote": "our goal is to just do a head to head on current process versus our process and show you where there's an accuracy and reconciliation lift",
+  "why": "An exec who hadn't tracked the deal asked for a one-minute rundown and got a crisp, answer-first recap that kept him engaged."
+ },
+ "coaching_moment": {
+  "ts": "04:20",
+  "said": "Exec described eight-minute portal sessions and customers vanishing for days; rep translated it into latency and moved to test design.",
+  "master": "That eight-minute window is the business case. When a borrower leaves without confirmation, what does it cost you in days to close or loans lost? Let's measure that alongside accuracy.",
+  "why": "The test will be judged on 98 percent versus a few points better; without a business metric, a small accuracy win won't justify switching."
+ },
+ "habit": "When a buyer describes a customer-experience pain, ask what it costs before translating it into a product feature.",
+ "verdict": "A clean, well-run eval kickoff with ground truth and a dated check-in, but the rep never turned the eight-minute borrower window into the business case or mapped who decides.",
+ "tags": [
+  "strong-upfront-contract",
+  "strong-synthesis",
+  "volume-not-value",
+  "no-decision-process",
+  "dated-next-step",
+  "customer-owned-action"
+ ],
+ "role_note": "P10 ran the eval kickoff; the SE was introduced but Gong's 'Nikhil Kumar' label appears to cover a customer speaker (Azure, Microsoft Teams references), so SE contribution is unclear.",
+ "with_ceo": false
+}

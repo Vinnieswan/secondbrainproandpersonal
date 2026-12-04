@@ -1,0 +1,88 @@
+{
+ "call_id": "4751739283164865099",
+ "rep": "P10",
+ "date": "2026-08-27",
+ "account": "Southern Nevada Health District",
+ "title": "Southern Nevada Health District <>  Reducto",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=4751739283164865099",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[02:53] \"could you tell me very simply like what is the use case?... And then I can walk you through a full demo of the product and spin up what it would look like to test\"",
+   "rewrite": "In the next 30 minutes I'd like to understand what comes in by fax and where it hurts, show you only what's relevant, and decide whether a two-week test makes sense. Anything to add?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[02:36] \"When you say you tried it already and failed, what did you try?\" Got manual fax review and the mix of medical records; no volumes or staff time.",
+   "rewrite": "Kimberly, how many faxed reports reach your team a day, how many people key them in, and how long does a typical one take?"
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[05:44] \"Just to be clear that wasn't with us because that's not the way that our technology works, right?\" Past failure traced to template dependence, but not confirmed with the team.",
+   "rewrite": "So the last attempt failed because it only handled your morbidity form, and most of what you get is free-form medical records. Is that the core reason?"
+  },
+  "impact": {
+   "score": 1,
+   "evidence": "[11:18] \"Okay. Seems like a lot of work.\" Manual review and narrative fields (pregnancy status) never sized in hours, delay or public-health risk.",
+   "rewrite": "When a reportable case sits in the fax queue, how long before it reaches the surveillance system, and what does that delay mean for follow-up?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[26:12] Buyer: \"Two weeks.\" A test window, but no why-now, target state or deadline.",
+   "rewrite": "If this works, what would good look like a year from now: share of faxes auto-loaded, hours freed? Is there a grant or reporting deadline behind it?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[06:12] \"if you were to train on just this form... it's regressive to any other form type\" A good reframe of their past failure, but the demo then used a form.",
+   "rewrite": "Health departments that succeed here stop starting with their own form and test on the messiest hospital records first. Let's make those the test set."
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[13:59] \"I'd imagine this is kind of what you're hoping to accomplish. Okay?\" No answer-first summary of the two use cases.",
+   "rewrite": "Two things I heard: eCR and HL7 output for the informatics team, and finding buried facts like pregnancy status for surveillance. Is that the test?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[27:38] Buyer: \"Only him can represent our agency\" The signing authority surfaced only when the NDA came up; approval path never asked.",
+   "rewrite": "If the test works, how does a purchase like this get approved at the district, and how long does legal usually take?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[20:22] \"I would never want one of our customers to sign a contract without using us first because we might not be a good fit.\" Kimberly's doubt answered with \"I promise\".",
+   "rewrite": "Kimberly, you've been burned before. What would we have to show on real hospital records for you to believe this is different?"
+  },
+  "advance": {
+   "score": 3,
+   "evidence": "[27:16] \"I will pencil something in for like two weeks out. You guys can tell me if you need that meeting or not\" NDA signing blocker left open.",
+   "rewrite": "Let's lock a date two weeks out, and Kimberly picks 20 de-identified reports. I'll find an NDA path your chief health officer can sign, and confirm by Friday."
+  }
+ },
+ "best_moment": {
+  "ts": "06:12",
+  "quote": "if you were to train on just this form... it's regressive to any other form type because it's very fixated",
+  "why": "He linked the team's past failure to template-based tools and explained why Reducto works differently."
+ },
+ "coaching_moment": {
+  "ts": "22:51",
+  "said": "The disease surveillance manager said the focus on the standard form misses most of her volume; rep replied 'You can test whatever you want. I promise.'",
+  "master": "That's the most important thing you've said. What makes up most of your volume, and could you pick the twenty worst real-world records for us to prove ourselves on?",
+  "why": "She is the user who decides whether this helps; exploring her objection would have shaped the test around her real documents and won her trust."
+ },
+ "habit": "When the user in the room voices doubt, ask what's behind it before reassuring.",
+ "verdict": "A friendly first call with a good reframe of the team's past failure, but no impact, a shallow test plan, and the key user's skepticism handled with promises.",
+ "tags": [
+  "insight-reframe",
+  "answered-objection-too-fast",
+  "candid-about-limits",
+  "volume-not-value",
+  "no-why-now",
+  "no-synthesis",
+  "vague-next-step"
+ ],
+ "role_note": "P10 ran the call alone with three district staff; Gong labels him 'Phone Caller #1', identified from context.",
+ "with_ceo": false
+}

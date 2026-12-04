@@ -1,0 +1,80 @@
+{
+ "call_id": "283700147341597406",
+ "rep": "P08",
+ "date": "2026-05-11",
+ "account": "Adyen",
+ "title": "Adyen | Reducto",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=283700147341597406",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "shared",
+ "other_reducto": ["SE", "Solutions"],
+ "scores": {
+  "command": {
+   "score": 2,
+   "evidence": "[03:11] \"let's start off as a working session. I want you to fire questions right away to Sid and josh then we can talk about all the other logistical stuff after.\"",
+   "rewrite": "Great, so today is about de-risking the integration before a deeper test. Let's take Rose's questions first, then spend the last ten minutes agreeing what phase two needs to prove and by when."
+  },
+  "current_state": {
+   "score": 2,
+   "evidence": "[15:54] \"I think in testing, we were getting like English examples, French examples.\" The only current-state reference; volumes and today's spreading process never asked.",
+   "rewrite": "Before we scope phase two: how many statements does the credit team spread a month today, who does it, and where does the manual work pile up?"
+  },
+  "root_cause": {
+   "score": 1,
+   "evidence": "[22:29] Buyer described the spreading and full-credit-file goals unprompted; the rep never asked what breaks today or why they decided to buy.",
+   "rewrite": "You've decided to buy rather than build. What did the build path run into that made that call?"
+  },
+  "impact": {
+   "score": 1,
+   "evidence": "[41:04] Buyer: \"let us digest a bit internally\" Call closed with no volume, cost or credit-limit impact discussed.",
+   "rewrite": "If spreading is automated, what does that free up: analyst hours per file, or the ability to underwrite bigger credit limits faster?"
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[41:37] \"are we working towards any timeline of when this phase one needs to be in production? Whether it's us or another provider?\" Good question; 'end of month' for kickoff accepted.",
+   "rewrite": "So kickoff by end of month. What date does the credit team need this live, and what's driving that date?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[23:54] \"we pride ourselves in being a very horizontal platform\" Generic answer to a specific question about moving from spreading to full credit files.",
+   "rewrite": "Teams that expand from spreading to full credit files usually trip on cross-document fields, like covenants in one file and financials in another. Designing the schema for that now saves a rebuild."
+  },
+  "hypothesis_synthesis": {
+   "score": 1,
+   "evidence": "[43:53] \"thanks for the time, everyone. And hopefully this was helpful\" No summary of the six technical answers or the phase-two scope at any point.",
+   "rewrite": "Let me play it back: security and ZDR are covered, you want a small sample first, and Ron owns the timeline. Is that the plan for phase two?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[01:08] Buyer: \"We have shortlisted from two to three partners.\" Volunteered; rep never asked about criteria, who decides, or the other vendors.",
+   "rewrite": "You've got two or three on the shortlist. What will decide between them, and who signs off once the test is done?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[27:59] \"I don't know if we're necessarily going to be like that agentic layer on top to like reason\" Candid about the limit; no hard question asked.",
+   "rewrite": "Honest answer: we give you the accurate inputs, not the credit opinion. Does that rule us out, or is the interpretation layer something you'd keep in-house anyway?"
+  },
+  "advance": {
+   "score": 2,
+   "evidence": "[41:04] Buyer: \"let us digest a bit internally... I get back to you probably somewhere around this week.\" Rep did not book the sample hand-off or kickoff.",
+   "rewrite": "Let's not lose the week. Can we hold 30 minutes on Thursday for Annick to share the first ten statements and the field list, and we'll bring the first outputs?"
+  }
+ },
+ "best_moment": {
+  "ts": "41:37",
+  "quote": "are we working towards any timeline of when this phase one needs to be in production? Whether it's us or another provider?",
+  "why": "The only commercial question on the call, framed vendor-neutrally so the buyer would answer; it exposed that nobody owned the date yet."
+ },
+ "coaching_moment": {
+  "ts": "03:11",
+  "said": "let's start off as a working session. I want you to fire questions right away to Sid and josh then we can talk about all the other logistical stuff after.",
+  "master": "Happy to start with Rose's questions. Before we do, what does phase two need to show for us to make the final cut, and who decides between the shortlisted partners?",
+  "why": "In a two-to-three vendor bake-off, the criteria and decider were the most valuable things to learn, and handing the call to the SE meant they never came up."
+ },
+ "habit": "Before handing a technical call to the SE, spend two minutes on what the next phase must prove and who decides.",
+ "verdict": "The SE carried a competent technical Q&A, but the AE handed over control at minute three and left a competitive shortlist with no criteria, decider, impact or booked next step.",
+ "tags": ["ceded-control", "no-decision-process", "volume-not-value", "no-synthesis", "candid-about-limits", "generic-pitch", "vague-next-step"],
+ "role_note": "The buyer set the agenda and P08 passed the technical questions to the SE and an engineer; P08 handled the schema and NDA logistics and asked the timeline question at the end.",
+ "with_ceo": false
+}

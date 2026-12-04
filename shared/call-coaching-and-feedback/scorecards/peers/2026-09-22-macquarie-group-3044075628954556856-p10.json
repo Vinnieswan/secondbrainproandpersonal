@@ -1,0 +1,91 @@
+{
+ "call_id": "3044075628954556856",
+ "rep": "P10",
+ "date": "2026-09-22",
+ "account": "Macquarie Group",
+ "title": "PoC Kick-off | Reducto",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=3044075628954556856",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "lead",
+ "other_reducto": [
+  "SE",
+  "Solutions"
+ ],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[09:51] \"I think we covered privacy deployment. It would be helpful to hear like what are the use cases... the volumes?\" Recovered after the buyer's agenda.",
+   "rewrite": "Today I'd like us to leave with the use cases, success metrics and a POC start date. Let's take security first, then lock scope."
+  },
+  "current_state": {
+   "score": 4,
+   "evidence": "[37:39] \"In that case though when you give them the thing to check the documents to check, how do they know where to look?\"",
+   "rewrite": null
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[35:44] \"Your reasoning, the agency build... it wouldn't matter if you didn't get the ingestion layer, right?\" Buyer's own diagnosis, echoed not checked.",
+   "rewrite": "So most of your past errors trace to extraction, like a vendor name pulled from the wrong page, not the reasoning. Is that the main thing to prove?"
+  },
+  "impact": {
+   "score": 3,
+   "evidence": "[17:58] \"What is the most that you guys process in a day?\" 300 to 500 applications captured; cost of DocAI backlogs never priced.",
+   "rewrite": "When DocAI quotas back up a day's applications, what does that cost: broker turnaround, assessor overtime, lost deals?"
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[41:53] Buyer: \"timebox it for like, you know, four to six weeks... make a call\" Pega decommissioning at [39:53] not explored.",
+   "rewrite": "You mentioned Pega is being decommissioned. When, and does the new intake have to be live before it goes?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[15:53] \"We have the opportunity to skip the parse step altogether for extraction... for a five page document could take less than a second\"",
+   "rewrite": "For broker prefill, the trade-off isn't accuracy versus cost, it's accuracy versus seconds. Let's test both settings side by side on your trust documents."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[19:27] \"we should organize this like here, all the different use cases... testing here for accuracy versus... speed\"",
+   "rewrite": "Three tracks: batch extraction against your SOT, real-time prefill on latency, and burst load. Does that cover what decides this?"
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[05:33] \"What were the main things? Was it indemnification? Was it insurance liability caps?\" Vendor management and legal mapped; budget owner never asked.",
+   "rewrite": "Who signs off at the end of the six weeks, and whose budget does this come from: home lending, business banking or the platform team?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[06:16] \"hardly ever does a statement of work not include some financial commitment.\" Set the expectation, then left it open.",
+   "rewrite": "If you need an SOW, let's attach a production commitment contingent on hitting the accuracy bar. Who would sign that?"
+  },
+  "advance": {
+   "score": 3,
+   "evidence": "[43:10] \"I'll draft together something that we could work off of like a mutual action plan\" Reverse demo agreed, no date.",
+   "rewrite": "Let's book the reverse demo for the week of October 20th now, and I'll send the action plan with owners by Friday."
+  }
+ },
+ "best_moment": {
+  "ts": "37:39",
+  "quote": "how do they know where to look?",
+  "why": "A simple follow-up that exposed the review-time problem and set up citations and headless Atlas as a fit."
+ },
+ "coaching_moment": {
+  "ts": "39:53",
+  "said": "Buyer mentioned their Pega workflow is being decommissioned soon; rep replied 'Oh, you?' and moved on.",
+  "master": "You said Pega is being decommissioned. When does that happen, and does document intake need to be replaced before it goes?",
+  "why": "A platform retirement is the compelling event this six-week POC lacks; without it the bank's onboarding can drift for months."
+ },
+ "habit": "When a buyer mentions a system going away, stop and ask when and what has to be in place first.",
+ "verdict": "A capable, technically fluent kickoff that scoped use cases and security well, but it left with volumes, not value, and no date, budget owner or compelling event.",
+ "tags": [
+  "recovered-control",
+  "layered-follow-ups",
+  "tailored-to-persona",
+  "volume-not-value",
+  "no-why-now",
+  "mutual-plan",
+  "vague-next-step"
+ ],
+ "role_note": "P10 led scoping and commercials; an Atlas engineer and an SE answered SLA, queuing and parse-layer questions when P10 handed them over.",
+ "with_ceo": false
+}

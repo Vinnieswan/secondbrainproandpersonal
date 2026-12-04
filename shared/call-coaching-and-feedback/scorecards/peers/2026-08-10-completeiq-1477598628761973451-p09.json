@@ -1,0 +1,31 @@
+{
+ "call_id": "1477598628761973451",
+ "rep": "P09",
+ "date": "2026-08-10",
+ "account": "Completeiq",
+ "title": "Chat with Reducto (Completeiq)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=1477598628761973451",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {"score": 3, "evidence": "[01:06] \"That can give you a little bit more of an overview of Reducto, If all looks good, that's where we can start testing on your docs\"", "rewrite": "We have 25 minutes. I'd like to understand where your estimates break today, show you how we handle multi-page tables, and decide together whether a two-week test is worth your time. Anything to add?"},
+  "current_state": {"score": 3, "evidence": "[07:26] \"when that's breaking down today, Is that then a human has to go back and review it\" Two layers on table failures; volume 'don't have a number' accepted.", "rewrite": "Walk me through the last estimate where line items went missing: how many pages, what the validator flagged, and who had to fix it."},
+  "root_cause": {"score": 3, "evidence": "[08:44] Buyer: \"when we have a mid layer, then it overfits on the documents that we have\" The real cause surfaced but was never played back.", "rewrite": "So the real problem isn't just missed line items, it's that your current output forces a brittle translation layer that overfits. Is that what you most want to remove?"},
+  "impact": {"score": 2, "evidence": "[20:22] Buyer: \"we're still onboarding clients. So I don't have a number.\" Cost was the stated driver but never sized.", "rewrite": "Even without volume, what does a claim cost you today when line items are missed, and roughly what do you pay per page now? That's what we'll have to beat."},
+  "future_urgency": {"score": 2, "evidence": "[21:57] Buyer: \"Actually, I've found a pretty good provider. So we are ready to switch\" Rep replied he didn't want to slow the decision; success criteria only loosely set.", "rewrite": "That's important. Who is it, what made them good enough, and when are you planning to switch? I want to know whether a test with us can realistically change that decision."},
+  "insight": {"score": 3, "evidence": "[13:10] \"where they typically struggle is they're amazing at reasoning. But once they get those breakdowns of these tables that's kind of where it starts breaking\"", "rewrite": "Insurers with long estimates usually find the cost isn't parsing, it's the glue code between parser output and their schema. If extract returns your schema directly, that layer disappears."},
+  "hypothesis_synthesis": {"score": 2, "evidence": "[04:50] \"So it's cost and then also just like more of a schema that you're building\" One partial playback; no stated hypothesis.", "rewrite": "Three things I heard: multi-page estimate tables lose line items, the mid-layer overfits, and cost matters. If we fix the first two without the mid-layer, is cost the only remaining question?"},
+  "decision_power": {"score": 2, "evidence": "[23:20] Buyer: \"I actually don't know. I'll just have to, I'll have to run it by him.\" Supervisor never named or invited.", "rewrite": "Your supervisor owns the pipeline decision. Can we invite him to Wednesday's kickoff so he sees the criteria we're testing against?"},
+  "tension_discipline": {"score": 2, "evidence": "[22:06] \"If you already have someone else, we don't want to slow down your decision.\" Incumbent and new provider both left unnamed.", "rewrite": "Fair. Before we put a solutions engineer on this, help me understand what would make you choose us over the provider you just picked."},
+  "advance": {"score": 4, "evidence": "[22:52] \"How's two o'clock Eastern on a Wednesday, the twelfth work for you?\" Dated kickoff; buyer takes NDA to supervisor.", "rewrite": null}
+ },
+ "best_moment": {"ts": "07:26", "quote": "how are you identifying the ground truth versus like what's actually going there to see the gap in those accuracies?", "why": "Moved past the symptom to how errors are detected, which surfaced the LLM validator and the overfitting mid-layer."},
+ "coaching_moment": {"ts": "21:57", "said": "Buyer said he had already found a provider and was ready to switch; rep said he didn't want to slow the decision and moved on.", "master": "Then let's be honest about whether this is worth your time. Who did you pick, what convinced you, and what would we need to show by Friday to change that?", "why": "This was the single most important fact on the call. Without the competitor and the decision date, the trial is a courtesy test the buyer has already decided against."},
+ "habit": "When a buyer reveals a competing decision, stop and dig in before scheduling anything.",
+ "verdict": "A friendly, organized discovery with a dated kickoff, but the rep let an intern with an already-chosen provider set the terms and never reached the supervisor who decides.",
+ "tags": ["accepted-vague-answer", "volume-not-value", "no-why-now", "single-threaded", "answered-objection-too-fast", "generic-pitch", "dated-next-step", "customer-owned-action"],
+ "role_note": "P09 ran the call alone, from discovery through a Studio demo to scheduling the trial kickoff.",
+ "with_ceo": false
+}

@@ -1,0 +1,80 @@
+{
+ "call_id": "894498305126220786",
+ "rep": "P11",
+ "date": "2026-12-02",
+ "account": "Argon AI",
+ "title": "Chat with Reducto (mash@argon-ai.com)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=894498305126220786",
+ "sample": "discovery",
+ "call_type": "expansion",
+ "rep_role": "lead",
+ "other_reducto": ["Solutions"],
+ "scores": {
+  "command": {
+   "score": 4,
+   "evidence": "[00:37] \"aligned to your account... pricing related questions as we think about heading into 20 27... how you're using Reducto... your use case with the Office SDK\"",
+   "rewrite": null
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[24:48] \"So, the in house parser, what are you using for in house?\" Found routing to in-house parsing; Office pain was mostly drawn out by the product lead.",
+   "rewrite": "How do you decide which documents go to us versus the in-house parser, and who owns that routing logic?"
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[22:48] \"Because you found that Reducto doesn't perform well on those charts generally?\" Probed, but the layout-engine driver came from the buyer.",
+   "rewrite": "So what's pushing you to switch is corrupted files and layout drift, not features. Is that the cost your team feels most?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[12:42] Buyer: \"probably, I guess like 5,200 docs generated a day\" Rep never turned this into sessions, spend or engineering time saved.",
+   "rewrite": "At 5,200 docs a day, that's roughly 1.9M sessions a year if each gets one edit window. Let's check that together; it puts you well past the commit break-even."
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[11:44] \"I'm just curious about like your scale\" No timing for the Office SDK rollout or the 2027 contract.",
+   "rewrite": "When do you want users editing live in PowerPoint, and what happens to clients if corrupted files keep shipping until then?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[19:39] \"we are soon to launch like a sort of router between the two... you don't have to sort of spend the time maintaining\" Relevant, but no reframe of the in-house cost story.",
+   "rewrite": "Your in-house parser looks 20x cheaper per page. Teams usually find the real cost is the engineers patching edge cases, the same reason you're leaving your Office SDK."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[18:10] \"So I think for you, it really comes down to the unit economics... if you guys are going to reach like over a 1,000,000 sessions\"",
+   "rewrite": "Here's my read: layout fidelity is why you'd move, and volume decides PAYGO versus commit. If you're past 500K sessions, commit wins. Fair?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[27:29] \"do you think you will have those by end of week\" Never asked who approves a 50K commit or a parser switch.",
+   "rewrite": "If the numbers point to a commit, who signs off on a 50K annual contract, and do they need anything from us?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[25:37] \"Would one dollar per 1,000 pages be cheaper than your in house?\" Good hard question; buyer said 10 to 20x cheaper and the rep let it go.",
+   "rewrite": "Twenty times cheaper on compute, sure. What does it cost in engineer time to keep that open-source stack working on charts and tables?"
+  },
+  "advance": {
+   "score": 2,
+   "evidence": "[27:33] Buyer: \"potentially. Yeah... we'll let you know.\" No meeting booked; buyer owns session math with no date.",
+   "rewrite": "Let's book 20 minutes next Wednesday to go through your session numbers and the commit math together. I'll send it now."
+  }
+ },
+ "best_moment": {
+  "ts": "25:37",
+  "quote": "Would one dollar per 1,000 pages be cheaper than your in house?",
+  "why": "A direct question that surfaced the real competitor (an in-house open-source parser) and its cost position."
+ },
+ "coaching_moment": {
+  "ts": "12:42",
+  "said": "Buyer gave 5,200 docs generated a day and said 'you got to do some math'; rep moved to describing the commit tiers.",
+  "master": "Let's do it now: 5,200 a day is about 1.9 million a year. Even at half that, you're over the break-even, so the commit saves you money and gets the doc server.",
+  "why": "The buyer handed over the number that justifies a 50K commit; doing the math live would have turned 'we'll crunch numbers' into a pricing decision."
+ },
+ "habit": "When a buyer gives a volume figure, do the arithmetic out loud before moving on.",
+ "verdict": "A well-framed account call that surfaced the in-house rival and the layout-engine driver, but it left the commit math, the approver and the next meeting with the customer.",
+ "tags": ["strong-upfront-contract", "asked-the-hard-question", "volume-not-value", "no-decision-process", "vague-next-step", "no-why-now"],
+ "role_note": "P11 ran the call as account manager for an existing parse customer evaluating the Office SDK; a product lead handled billing and SDK capability questions.",
+ "with_ceo": false
+}

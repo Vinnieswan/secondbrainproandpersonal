@@ -1,0 +1,88 @@
+{
+ "call_id": "1293355215726879333",
+ "rep": "P04",
+ "date": "2026-09-10",
+ "account": "Cleary Gottlieb Steen & Hamilton",
+ "title": "Cleary / Reducto Next Steps",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=1293355215726879333",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "lead",
+ "other_reducto": ["SE"],
+ "scores": {
+  "command": {
+   "score": 4,
+   "evidence": "[01:31] \"the goal of today is just, I think figure out logistics and next steps for a POC... Anything else you guys want to make sure we cover\"",
+   "rewrite": null
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[28:07] \"do you have volumes for like this public data use case to get started or any type of estimate?\" Split OCR pipeline surfaced only at the end.",
+   "rewrite": "Walk me through the deal-point pipeline today: which documents go to the cheap OCR, which go to the LLM, and where do the lawyers find errors?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[11:27] Buyer: onboarding \"will probably need to be triggered by a specific workflow that demands it\" Rep didn't ask what's failing today.",
+   "rewrite": "What made you reach out now? Is the issue that the cheap OCR lane is losing deal points, or that the LLM lane costs too much to run on everything?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[29:01] Volumes captured (tens of thousands backfill, hundreds per dataset) but never turned into cost, hours or risk.",
+   "rewrite": "If you could route everything to the intelligent lane, what would that cost today, and what does a missed deal point cost a matter team?"
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[09:03] Buyer: \"low to medium priority kind of investigative project without a concrete use case\" Start window set; no compelling event sought.",
+   "rewrite": "You said a live matter could clear InfoSec in two weeks. Which matter coming up in Q4 could this POC be tied to?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[20:56] \"you can also do data aggregation in a workflow... I'm trying to think of other use cases that might be relevant\"",
+   "rewrite": "Firms like yours usually run two OCR lanes to save money and pay for it in missed clauses. Let's prove the single-lane cost on your data."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[16:24] \"Sounds like we're going to run a couple of things in parallel... public data on the POC... then a deeper security review\"",
+   "rewrite": "Let me make sure: POC on public deal points by early October, light InfoSec now, full review only after a win, budget proposal to the CIO. Right?"
+  },
+  "decision_power": {
+   "score": 4,
+   "evidence": "[27:19] \"assuming everything goes well, what are the steps to go from POC to actually like rolling this into production?\" Budget proposal and CIO approval surfaced.",
+   "rewrite": null
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[08:47] \"how long does the InfoSec process take?... sometimes I've seen these things take months.\" The low-priority signal went unchallenged.",
+   "rewrite": "You called this low-to-medium priority. What would stop it at the CIO stage even if the POC wins?"
+  },
+  "advance": {
+   "score": 3,
+   "evidence": "[32:52] \"will just Ask for times for meeting into the like the last week in September\" Testing agreement today; kickoff undated.",
+   "rewrite": "Let's book the kickoff now for September 29, and Jack, can you send the success criteria and the curated set by the 24th?"
+  }
+ },
+ "best_moment": {
+  "ts": "27:19",
+  "quote": "assuming everything goes well, what are the steps to go from POC to actually like rolling this into production?",
+  "why": "Surfaced the commercial owner, the budget proposal for next year and CIO approval before the POC started."
+ },
+ "coaching_moment": {
+  "ts": "11:27",
+  "said": "Buyer said production would need a specific workflow to trigger it; rep said 'Okay' and moved on to deployment.",
+  "master": "Then let's find that workflow now. Which matter in the next 60 days would be painful without this? I'd rather scope the POC around it.",
+  "why": "Without a triggering matter the POC can succeed and still stall for months in InfoSec and the budget cycle."
+ },
+ "habit": "When a buyer says something is low priority, stop and find the event that would make it high priority.",
+ "verdict": "A clean POC-logistics call with a stated goal and a mapped path to the CIO, but no business reason or compelling event behind the test.",
+ "tags": [
+  "strong-upfront-contract",
+  "decision-process-mapped",
+  "volume-not-value",
+  "no-why-now",
+  "generic-pitch",
+  "multi-threaded",
+  "vague-next-step"
+ ],
+ "role_note": "P04 ran the agenda, logistics and commercial questions; the SE handled deployment, Atlas and RAG-evaluation questions. Late in the call Gong merges several buyer turns into P04's label, so scoring relies on context there.",
+ "with_ceo": false
+}

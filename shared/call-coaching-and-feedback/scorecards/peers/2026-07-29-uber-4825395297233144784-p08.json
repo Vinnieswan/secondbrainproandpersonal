@@ -1,0 +1,89 @@
+{
+ "call_id": "4825395297233144784",
+ "rep": "P08",
+ "date": "2026-07-29",
+ "account": "Uber",
+ "title": "Uber | Reducto",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=4825395297233144784",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "lead",
+ "other_reducto": [
+  "SE"
+ ],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[06:09] \"I think the biggest thing that we need to bump the accuracy up from like this 96 percent range to higher closer to 100 percent.\" Buyer had to invite him to open.",
+   "rewrite": "Two goals today: agree what counts as a contract so we can close the accuracy gap, and agree what final sign-off on classification needs. Anything to add?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[15:14] \"Is there any other nuance we're not thinking of?\" Volume and downstream use never asked.",
+   "rewrite": "How many agreements a month flow into this, and what happens downstream when a non-contract slips through?"
+  },
+  "root_cause": {
+   "score": 4,
+   "evidence": "[11:49] \"that theme can almost carry over to these assignment agreements where it's more of just changing ownership and not establishing new revenue\"",
+   "rewrite": null
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[21:33] Buyer: \"the five percentage point difference like that is very meaningful at the volume that we're talking about\" Never sized.",
+   "rewrite": "Five points at your volume is how many agreements a month a reviewer touches by hand? Let's put a number on that for your internal comparison."
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[20:08] \"What do we need to hit now on the classification to like get the final thumbs up on that piece?\"",
+   "rewrite": "If the refinement lands early next week and your internal check backs it, when do you want classification live, and what's driving that date?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[24:55] \"A ton of people are using our parse endpoint to ensure there's accurate results from those kind of questions across documents\"",
+   "rewrite": "Your extraction score was a first-pass schema against months of internal tuning. Teams usually find the gap is schema, not model; give us your ground truth before you lock it."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[11:07] \"So, we care more about the first time they're really onboarding in that contract rather than just like the formalities\" Buyer confirmed.",
+   "rewrite": "So the rule is: in scope if it creates a financial relationship or changes who you can charge. Everything else is out. Right?"
+  },
+  "decision_power": {
+   "score": 4,
+   "evidence": "[22:10] \"how do we get funding for something like this?... who do we get that funding from?\" Buyer: \"I own the budget\"; competition confirmed at 26:51.",
+   "rewrite": null
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[24:55] \"I will not push on that piece\" after extraction lost 87 to 98; paper deferred at 26:21: \"this goes above my pay grade.\"",
+   "rewrite": "Fair, but 87 was our first-pass schema against your tuned tool. Give us your ground truth and a week; if we don't match 98, we drop it."
+  },
+  "advance": {
+   "score": 3,
+   "evidence": "[25:15] Buyer: \"I can probably get something back to you guys by like beginning early next week?\" Rep owns quote and paper; no signature date.",
+   "rewrite": "Let's work back from a go-live date: refinement Tuesday, your internal check by Friday, quote and redlines the following week. Can we hold 30 minutes on the 7th?"
+  }
+ },
+ "best_moment": {
+  "ts": "22:10",
+  "quote": "how do we get funding for something like this? If you're going with an outside vendor, who do we get that funding from?",
+  "why": "A direct economic-buyer question at the right moment; it confirmed the buyer owns budget and set up the competition check."
+ },
+ "coaching_moment": {
+  "ts": "23:56",
+  "said": "After learning extraction scored 87 versus the internal 98: 'is there any shot... I just have to ask' then 'I will not push on that piece.'",
+  "master": "That 87 was our first-pass schema against months of your tuning. Send us your ground truth and give us a week. If we don't match 98, I'll drop it.",
+  "why": "He gave up half the deal without exploring why; a scoped re-test traded for ground truth was a low-cost way to keep extraction alive."
+ },
+ "habit": "When you lose a scope item, ask what's behind the gap and offer one bounded re-test before accepting the loss.",
+ "verdict": "Sharp root-cause work on the labelling dispute and a clean budget question, but the rep folded on extraction and on paper without a fight and left with no signature date.",
+ "tags": [
+  "root-cause-found",
+  "economic-buyer-engaged",
+  "strong-synthesis",
+  "volume-not-value",
+  "free-concession",
+  "vague-next-step"
+ ],
+ "role_note": "P08 led the results review with the SE presenting the mismatch analysis; the buyer set most of the next steps.",
+ "with_ceo": false
+}

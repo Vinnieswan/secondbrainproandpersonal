@@ -1,0 +1,90 @@
+{
+ "call_id": "4394934361286189111",
+ "rep": "P07",
+ "date": "2026-10-26",
+ "account": "Talora",
+ "title": "Chat with Reducto (tgagne@careonehomehealth.net)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=4394934361286189111",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 4,
+   "evidence": "[00:56] \"at the end, we can decide together if testing or some other next step makes sense... what else I guess would make this time most useful\" Time checked first.",
+   "rewrite": null
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[22:18] \"Are you aware of how long it takes this intake team to do this?\" Got referrals per week and a couple of hours a day, but accepted \"I haven't noticed\" on errors.",
+   "rewrite": "Walk me through the insurance ID that came through wrong: how did you catch it, what would have happened downstream, and how many others might you have missed?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[08:03] \"maybe the documents that you're getting don't match up to each other\" The rep's own hypothesis; the buyer said he hadn't seen it, and the real concern (no mistakes into the EMR) went unprobed.",
+   "rewrite": "You said you can't have any mistakes. Is the worry that a wrong field silently creates a bad patient record in the EMR, since your agent writes it directly?"
+  },
+  "impact": {
+   "score": 3,
+   "evidence": "[22:30] Buyer: \"Because they get... anywhere from five to 10 referrals per day\" Intake time and volume captured; never turned into cost or the risk of a bad record.",
+   "rewrite": "If one referral takes a couple of hours by hand, what does a mis-entered insurance ID cost: a denied claim, a delayed start of care? Has that happened at CareOne?"
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[26:38] Buyer: \"we would be in growth mode, Right? Kind of like by January February... I don't think like super rushed\" No success criteria tied to the intake-team rollout.",
+   "rewrite": "So the intake team starts next week and you want proof at CareOne before the raise in January. What accuracy do you need to show investors, and by when?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[16:58] \"a dosage for example, is going to stay tied to the right medication\" Standard deck with home-health examples; the founder already uses the product.",
+   "rewrite": "Founders writing straight into an EMR usually find the risk isn't parse accuracy, it's an unreviewed low-confidence field. Let's look at how your confidence threshold is set."
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[08:03] Tested a discrepancy hypothesis aloud, but it led into the Atlas pitch; no summary of what she heard before proposing next steps.",
+   "rewrite": "So: you're live on extract and split, the intake team starts next week, and the one thing you can't afford is a wrong field in the EMR. Right?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[05:28] Buyer: \"maybe we shouldn't be doing pay as you go\" The rep didn't ask who decides on a contract or how the partner who owns CareOne weighs in.",
+   "rewrite": "If moving off pay-as-you-go makes sense, is that your call or your partner's? Should he see the Atlas session too?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[27:46] \"Getting you guys up and running on a like a standard growth account is a pretty fast process. So not to worry there.\" Smoothed over \"not super rushed\" instead of testing it.",
+   "rewrite": "You're topping up credits weekly already. What would stop you from moving to a plan once the intake team is live?"
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[28:32] \"Would the same time tomorrow work Four 30?\" Next-day session with the SE blocked on the call; the customer's only action is to bring questions.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "28:32",
+  "quote": "Let's see, Would the same time tomorrow work Four 30?",
+  "why": "Converted a relaxed buyer into a next-day SE session and blocked the calendar while still on the call."
+ },
+ "coaching_moment": {
+  "ts": "21:01",
+  "said": "After the buyer said they \"obviously can't have any mistakes\", the rep asked how long the intake team takes.",
+  "master": "Say more about 'can't have any mistakes'. Your agent writes straight into the EMR. What happens to a patient, and to CareOne, if an insurance ID goes in wrong?",
+  "why": "That sentence was the buyer's real pain and the reason to buy a plan and Atlas; sizing it would have set the agenda for the next call."
+ },
+ "habit": "When a buyer says 'we can't have mistakes', ask what a mistake costs before asking about volume.",
+ "verdict": "A tidy first call with a strong frame and a next-day follow-up, but discovery skimmed an existing user's real risk and leaned on the standard deck.",
+ "tags": [
+  "strong-upfront-contract",
+  "accepted-vague-answer",
+  "leading-questions",
+  "volume-not-value",
+  "generic-pitch",
+  "no-synthesis",
+  "single-threaded",
+  "dated-next-step",
+  "invite-sent-live"
+ ],
+ "role_note": "P07 ran the call alone with a founder who already uses Reducto pay-as-you-go: discovery, three slides, and an Atlas pitch.",
+ "with_ceo": false
+}

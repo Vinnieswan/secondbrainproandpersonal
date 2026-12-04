@@ -1,0 +1,80 @@
+{
+ "call_id": "5092313972247000436",
+ "rep": "P11",
+ "date": "2026-11-30",
+ "account": "Q4 Inc.",
+ "title": "Reducto Connect",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=5092313972247000436",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "lead",
+ "other_reducto": ["SE"],
+ "scores": {
+  "command": {
+   "score": 2,
+   "evidence": "[00:54] \"it looks like we're near 100 percent accuracy now\" No agenda or target outcome; rep led with a claim the buyer immediately qualified.",
+   "rewrite": "Max, today I'd like to walk through our SE's fixes, hear your analysts' issues, and agree what it takes to call this POC done. Does that work?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[36:04] Buyer: \"we've got like under... 15 cents per document\" Budget benchmark surfaced late; analyst workflow and in-house build not explored.",
+   "rewrite": "Tell me about the in-house option product will compare us with. Who builds it, how far along is it, and what does it cost to maintain?"
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[25:20] \"we appreciate the transparency where it's like, hey, that's our bread and butter. So we can just focus on the extraction part\"",
+   "rewrite": "So the misses aren't extraction; they're recasts and computed values your team wants to own. If we deliver raw values at 99.8 percent, does that close the gap?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[32:17] \"So that's 250,000? Per quarter?\" Volume roughed out; never tied to analyst hours or the cost of manual ingestion.",
+   "rewrite": "Your analysts do post-earnings ingestion by hand. How many analyst-days a quarter is that, and what would freeing them be worth to product?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[03:27] \"Okay. This is more of Q1.\" Accepted the push to January without probing the cost of waiting.",
+   "rewrite": "What does it cost to keep ingesting filings manually through Q1, and is there anything that would move this ahead of the analyst-model work?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[07:42] \"we can just optimize the schema to better fit the targets... close to 100 percent\" Product explanation; no build-vs-buy insight.",
+   "rewrite": "Teams that build filings extraction in-house usually underestimate the edge cases, such as units, recasts and scale. Your analysts just found three of them."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[09:10] \"Max needs to sort of present this to his product team... looking favorable compared to their in house pipeline\" Useful handoff recap to the SE.",
+   "rewrite": "So, three things: extraction is at 99.8 percent, you own post-processing, and product decides against in-house in January. Right?"
+  },
+  "decision_power": {
+   "score": 4,
+   "evidence": "[04:20] \"Why would you guys have to evaluate again if you're evaluating it now?\" Then found the product team decides, the VP isn't the call.",
+   "rewrite": null
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[06:29] \"we've been in a POC for a couple weeks. It would be hard for me to get another POC approved.\" Good tension; then \"we can be flexible\" on price unprompted.",
+   "rewrite": "Before I talk flexibility, what does product need to see on cost per page to prefer us over building it?"
+  },
+  "advance": {
+   "score": 3,
+   "evidence": "[37:50] \"I'll send over a calendar invite for maybe the week of January eleventh... on Tuesday at the same time.\" Dated, but six weeks out.",
+   "rewrite": "Before January, can we get 20 minutes with the product lead to hear their criteria, so your presentation answers them?"
+  }
+ },
+ "best_moment": {
+  "ts": "04:20",
+  "quote": "Why would you guys have to evaluate again if you're evaluating it now?",
+  "why": "A direct challenge that exposed the real decision: product, not the champion, decides against an in-house build in January."
+ },
+ "coaching_moment": {
+  "ts": "05:31",
+  "said": "Buyer said he would have to advocate to product against an in-house option; rep accepted and moved to POC logistics.",
+  "master": "Then let's build your case together. Who leads product, what will they compare us on, and can I help you get in front of them before January?",
+  "why": "The champion named both the decision-maker and the competitor (in-house); without access or criteria, the deal sits idle for six weeks with no control."
+ },
+ "habit": "When a champion says 'I'll have to advocate for this', ask to help write the case and meet the person they'll present it to.",
+ "verdict": "A results review that found the true decision-maker and the in-house rival, but accepted a January slip with no plan to reach product or quantify the value.",
+ "tags": ["no-upfront-contract", "asked-the-hard-question", "no-why-now", "volume-not-value", "single-threaded", "dated-next-step", "free-concession"],
+ "role_note": "P11 ran the opening, decision-process questions and next steps; the SE presented the error analysis and the post-processing options.",
+ "with_ceo": false
+}

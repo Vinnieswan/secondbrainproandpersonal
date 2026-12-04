@@ -1,0 +1,80 @@
+{
+ "call_id": "8975883442625014395",
+ "rep": "P08",
+ "date": "2026-04-15",
+ "account": "Sixth Street",
+ "title": "Chat with Reducto (Sixth Street)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=8975883442625014395",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[05:16] \"This is my last question, I promise you. And then this will be the quickest discovery.\" A running order, but no outcome for the call; the buyer set his own goals (case studies, trial).",
+   "rewrite": "Here's my plan: ten minutes on the underwriting workflow, a focused demo on audited financials, and then decide whether a trial is worth scoping. What would make this useful for you?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[02:55] \"is there like specific file formats or regions within these PDFS that have posed a real challenge\" Learned about OpenAI OCR, chunking pain and 90-100 page credit agreements; no volumes or users.",
+   "rewrite": "How many deals does the direct lending team underwrite a month, and how many pages of financials and credit agreements come with each?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[03:11] Buyer: \"we have had trouble, I think mostly with the chunking on the legal document side\" Context limits and label mapping were named but never taken to a cause; the buyer diagnosed it himself at 20:09.",
+   "rewrite": "When a credit agreement loses data, is it the chunking splitting tables across pages, or the OCR to HTML step losing structure before you chunk?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[05:16] \"what's kind of the value to them as the internal user\" A good value question; 'we discard most of what is valuable data' was never sized in deals, time or missed insight.",
+   "rewrite": "How much of what bankers send on deals you pass on is lost today, and what would it be worth to underwriters to search it on the next similar deal?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[25:45] Buyer: \"to get use cases approved, we have to go through kind of like internal processes\" No timeline for the platform, target accuracy or reason to act this quarter was asked.",
+   "rewrite": "When does the underwriting platform need to be in front of the deal team, and what accuracy on audited financials would make you comfortable shipping it?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[09:20] \"these foundational models are going to hallucinate if you upload the same document to different providers\" A generic claim inside the standard tour; nothing on private-credit documents specifically.",
+   "rewrite": "Credit shops building on GPT OCR usually hit the same wall: financial statements label line items differently by borrower, so the schema, not the OCR, becomes the bottleneck. That's where we'd focus."
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[14:33] \"You nailed the explanation. That was a great recap.\" The buyer did the synthesizing; the rep never stated a hypothesis or played back what he heard.",
+   "rewrite": "Let me play it back: you need near-100% accuracy on audited financials, a stable chunking layer for credit agreements, and one platform across both. Which matters first?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[26:24] Buyer: \"we've spoken to kind of enough engineers across our teams\" The buyer described the gen-AI approval gate; who sponsors the platform and owns budget was never asked.",
+   "rewrite": "Who sponsors the underwriting platform on the business side, and after the gen-AI review, who signs off on a vendor?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[21:07] \"we'll do some discounting... a quarter of a cent per page\" Offered discounting and a floor price unprompted; candid that he lacked hard metrics (22:56).",
+   "rewrite": "Pricing comes from volume and complexity, so let's run the trial and I'll bring real numbers. Roughly how many pages a year are we talking, so I can size it?"
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[27:39] \"I'm going to send you that invite right now.\" Monday 4pm ET planning call, invite sent live; buyer sends approval documents and brings sample schemas.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "05:16",
+  "quote": "what's kind of the value to them as the internal user or is this any external component to this?",
+  "why": "Asking about end-user value surfaced the real ambition: building institutional knowledge from deal documents Sixth Street currently discards."
+ },
+ "coaching_moment": {
+  "ts": "05:41",
+  "said": "Buyer: 'we kind of discard most of what is valuable data unless we actually do a deal.' Rep: 'That's super helpful. I think that's all I had for now.'",
+  "master": "That's a big statement. How many deals do you look at versus close, and what would an underwriter do differently with that history on the next deal?",
+  "why": "The buyer gave the strategic reason for the project and the rep closed discovery on it. Without sizing it, the trial will be judged on extraction accuracy alone, not on what the knowledge base is worth."
+ },
+ "habit": "When a buyer names the big 'why', ask two more questions before ending discovery.",
+ "verdict": "A friendly, fast-moving call that got approval paperwork and a dated scoping session, but discovery stopped at minute six and the price was discounted before value was known.",
+ "tags": ["pitched-before-discovery", "accepted-vague-answer", "generic-pitch", "no-synthesis", "free-concession", "no-why-now", "dated-next-step", "invite-sent-live"],
+ "role_note": "P08 ran the call alone with one engineer from Sixth Street: brief discovery, deck and demo, pricing questions and trial scoping.",
+ "with_ceo": false
+}

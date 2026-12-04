@@ -1,0 +1,89 @@
+{
+ "call_id": "319264405338041461",
+ "rep": "P06",
+ "date": "2026-11-03",
+ "account": "ZIGRAM",
+ "title": "Reducto <> Zigram",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=319264405338041461",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": ["SDR"],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[01:39] \"I put together just a quick slide kind of outlining our conversation from last year and you can kind of let me know where we're at\"",
+   "rewrite": "Today I'd like to confirm what's changed since last year and decide whether a head-to-head against LlamaParse is worth your team's time. Anything you'd add?"
+  },
+  "current_state": {
+   "score": 4,
+   "evidence": "[07:03] \"Can you tell me more about where Lama Par struggles?\" Peeled into non-Latin scripts, merged-cell tables, scans, and the PyMuPDF pre-filter.",
+   "rewrite": null
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[10:55] \"even with a vendor in place, there's still a lot of manual work... Why is that?\" Buyer: prioritization. Structure-loss cause named by buyer, not confirmed back.",
+   "rewrite": "So the automated pipeline breaks when a table spans pages or a script is non-Latin, and that's what keeps the manual team off it. Is that the core issue?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[11:19] Buyer: \"the automated pipeline is helping 100 plus people.\" Headcount surfaced; cost of misordered extractions to bank clients never asked.",
+   "rewrite": "When a merged row shifts and a sanctions entry is misread, what does that cost you with a bank client? And what do 20 to 30 people retyping gazettes cost a month?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[12:48] Buyer: \"my main concern right now happens on the costing kind of aspect of it.\" No success bar or date set.",
+   "rewrite": "What accuracy on Arabic and Chinese gazettes would make you move production over, and by when do you want that decision made?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[18:42] \"No caveats That's the beauty of it. It's one size fits all.\" Overclaimed a model releasing the next day to a technical evaluator.",
+   "rewrite": "R1 Mini launches tomorrow; I'll send the benchmarks. Your hard cases are structural, so let's test multi-page merged tables in Arabic specifically before you trust any price."
+  },
+  "hypothesis_synthesis": {
+   "score": 4,
+   "evidence": "[28:31] \"I want to make sure I'm understanding you correctly. So the first step is to provide you with information around our R1 mini... then... a pilot\" Buyer: \"Yes, Correct.\"",
+   "rewrite": null
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[29:48] \"Is this going to be just yourself? Do you have a team that you would work with on this?\" Resources mapped; who signs and budget owner not.",
+   "rewrite": "If the A/B test goes our way, who approves moving production spend off LlamaParse: you, or someone above you?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[38:08] Buyer tempered volume to $50-100 a month; rep: \"if you want to continue having that PDF layer internally... by all means, you know, we can start slow.\"",
+   "rewrite": "Fair. If we beat LlamaParse on your hardest pages, would you route all the pages your PyMuPDF layer struggles with, plus the manual team's scans, to us?"
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[34:30] \"I'll send an invite for Thursday at the same time. So six a M, my time.\" Pricing to buyer; buyer compares and runs staging A/B.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "28:31",
+  "quote": "I want to make sure I'm understanding you correctly. So the first step is to provide you with information around our R1 mini release",
+  "why": "Played the buyer's own staged plan back step by step and got explicit agreement before booking the next call."
+ },
+ "coaching_moment": {
+  "ts": "18:42",
+  "said": "\"No caveats That's the beauty of it. It's one size fits all.\"",
+  "master": "I'll be straight: it ships tomorrow and I'd rather show you its numbers than promise. Your failures are structural, so test it on multi-page merged tables first.",
+  "why": "A technical buyer who has tested LlamaParse and Mistral will check that claim in staging. Overclaiming a day-old model puts the credibility of the whole A/B test at risk."
+ },
+ "habit": "With technical buyers, tie every product claim to the buyer's own failure case and offer proof instead of absolutes.",
+ "verdict": "Good listening and a clean, agreed pilot plan with a technical buyer, but the rep sold price and overclaimed a brand-new model rather than sizing what LlamaParse's structural errors cost.",
+ "tags": [
+  "layered-follow-ups",
+  "strong-synthesis",
+  "volume-not-value",
+  "no-why-now",
+  "generic-pitch",
+  "single-threaded",
+  "dated-next-step",
+  "customer-owned-action"
+ ],
+ "role_note": "P06 ran the call alone with ZIGRAM's automation lead; the SDR who booked it was listed but did not speak.",
+ "with_ceo": false
+}

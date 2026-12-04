@@ -1,0 +1,90 @@
+{
+ "call_id": "9037338566480505525",
+ "rep": "P05",
+ "date": "2026-05-15",
+ "account": "Gilead",
+ "title": "Reducto <> Gilead",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=9037338566480505525",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": ["SDR"],
+ "scores": {
+  "command": {
+   "score": 2,
+   "evidence": "[12:02] Buyer: \"A lot of the business stuff. Give me the technicals.\" No agenda, time or outcome was set; the buyer redirected the call and the rep thanked him for it.",
+   "rewrite": "We've got 35 minutes. I'd like ten on your lab-report flow, fifteen showing extraction and confidence scores on tables like yours, and the last ten on cost and whether a test makes sense. Anything to add?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[06:53] \"What are the challenges right now with working with those documents that come in?\" Drew out 30 contract labs, SFTP intake, and 20 people keying numbers into LIMS; monthly volume and error rates never asked.",
+   "rewrite": "Twenty people keying assay numbers: how many reports a month is that, how often does a keyed number turn out wrong, and who catches it?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[11:11] Buyer: \"Remember you're in competition with everybody else who does this.\" The buyer already had Claude plus Textract working; where that approach falls short was never asked.",
+   "rewrite": "You said Claude and Textract already get you a long way. Where exactly does that combination break today: wide invoice-style tables, skewed scans, the confidence score?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[07:30] \"Wow. And that's got to be offshore.\" Twenty people on manual entry in a GxP process, and the rep never turned it into cost, cycle time or compliance risk.",
+   "rewrite": "Twenty people full time is a real budget line. Roughly what does that team cost, and what happens in an audit when a transcribed number is wrong?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[02:42] \"Is there some type of initiative that's driving the evaluation now?\" Good question; the 95% confidence target was heard, but no timeline or owner, and 'glacial' was accepted at the end.",
+   "rewrite": "You described the new GxP process with a 95% confidence cutoff. When does that need to be validated, and what's driving that date?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[27:15] \"So like exactly that flow that you talked about, we can actually build out in workflows\" Pivoted to the technical demo when asked and mapped Workflows to his flow, but no reframe of his build path.",
+   "rewrite": "The teams we see build on Claude plus Textract end up owning the confidence layer themselves, and that's the part an auditor will ask about. We give you a trained extract-confidence model out of the box."
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[10:55] \"Thank you for all this context. I know I asked a lot of questions.\" No playback of the workflow, the gap or the criteria before the demo.",
+   "rewrite": "Let me play it back: 30 labs drop Word or PDF reports on SFTP, 20 people key them into LIMS, and you want AI with a 95% confidence cutoff routing the rest to humans. Right?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[36:21] Buyer: \"I'll probably type this up and send it off to my boss, see what he thinks. The process here is an incredibly slow.\" Boss, process and budget were never explored.",
+   "rewrite": "Who's your boss on this, and what will they weigh: build cost, validation effort, price? I can help you write that email so it answers their questions."
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[34:39] \"I think I can be somewhat flexible on the minimum credit commitment.\" Firm on the VPC fee, but volunteered flexibility on commitment with nothing asked in return.",
+   "rewrite": "The VPC fee is fixed. There may be room on the minimum commitment, but that depends on a scoped test and a real volume number. Can we get both?"
+  },
+  "advance": {
+   "score": 2,
+   "evidence": "[36:38] \"OK. All right. Well, I'll send a follow up when I get when I come today.\" No meeting booked, no customer action beyond an internal email.",
+   "rewrite": "Before you send that to your boss, let's book thirty minutes next week where I run five of your lab reports through extract with confidence scores, so the email has your results in it."
+  }
+ },
+ "best_moment": {
+  "ts": "06:53",
+  "quote": "What are the challenges right now with working with those documents that come in?",
+  "why": "An open question at the right moment that drew out the most valuable fact of the call: 20 people manually keying assay results into LIMS under GxP."
+ },
+ "coaching_moment": {
+  "ts": "07:30",
+  "said": "Wow. And that's got to be offshore.",
+  "master": "Twenty people on that is significant. How many reports a month do they handle, how often is a number keyed wrong, and what does a wrong number cost you in a GxP audit?",
+  "why": "This was the one moment the buyer gave a cost lever. Without sizing it, Reducto ended up being compared on cents per page against a Claude build he already likes."
+ },
+ "habit": "When a buyer names a headcount doing manual work, ask for volume, error rate and cost before moving on.",
+ "verdict": "Solid technical rapport and a good current-state picture, but no frame, no sized pain and no next meeting with a buyer who is already building his own.",
+ "tags": [
+  "no-upfront-contract",
+  "ceded-control",
+  "volume-not-value",
+  "no-synthesis",
+  "no-why-now",
+  "single-threaded",
+  "no-decision-process",
+  "free-concession",
+  "vague-next-step"
+ ],
+ "role_note": "P05 ran the call alone with one technical buyer; an SDR was on the invite but did not speak.",
+ "with_ceo": false
+}

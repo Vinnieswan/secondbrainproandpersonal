@@ -1,0 +1,90 @@
+{
+ "call_id": "9079474958151120638",
+ "rep": "P05",
+ "date": "2026-10-09",
+ "account": "FICO",
+ "title": "FICO <> Reducto",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=9079474958151120638",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [
+  "SDR"
+ ],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[03:53] \"dig in, get some quick introductions from your side, dive into... what projects have you been tasked with so far? And then we can talk about Reducto\"",
+   "rewrite": "Since you're not running a document project yourself, I'd like to use 30 minutes to answer your architecture questions and leave knowing which FICO team owns document ingestion. Fair?"
+  },
+  "current_state": {
+   "score": 2,
+   "evidence": "[07:37] Buyer: \"I do not really have a lot of details.\" Rep moved to the deck one minute later without another question.",
+   "rewrite": "You mentioned an internal agentic RAG with references. Which team built it, what feeds it, and where do people complain about the answers?"
+  },
+  "root_cause": {
+   "score": 1,
+   "evidence": "[08:38] \"Let me go ahead and jump into the presentation.\" No problem was identified before a 30-minute demo.",
+   "rewrite": "Before I show anything: when that internal RAG gets an answer wrong, is it usually the retrieval or the document ingestion? What have you heard?"
+  },
+  "impact": {
+   "score": 1,
+   "evidence": "[39:52] \"I know you don't have any current projects\" Impact was never raised.",
+   "rewrite": "If ingestion is the weak link in that RAG, what does a wrong answer cost the team that relies on it, in rework or risk?"
+  },
+  "future_urgency": {
+   "score": 1,
+   "evidence": "[40:10] Buyer: \"I personally don't work at least right now, maybe in the future.\" No future state or timing explored.",
+   "rewrite": "What would have to happen at FICO for document processing to become a project next year, and who would kick it off?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[41:10] \"it's not a set it and forget it... you need to have engineering resources that are continuously working on this\" Buyer: \"I 100 percent agree\".",
+   "rewrite": "You can build this, and Harvey thought so too. The question is whether FICO wants engineers maintaining chart and table edge cases forever instead of your agent work."
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[07:12] \"Did you guys build something in house with hyperscalers? Do you know how they're doing that side of the business?\" One stacked question; no summary later.",
+   "rewrite": "My guess is FICO built ingestion in house for that RAG and it's owned by a platform team. Is that close? Who would I talk to?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[39:52] \"I would love your help if there's any, anybody you'd like to introduce me to\" A generic ask; no team or name requested.",
+   "rewrite": "Which team built the agentic RAG, and who leads it? Would you be open to a three-way intro if I send you a two-line note to forward?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[30:37] \"I would need to get back to you on that. Like I'm not an expert on advanced chart agent. I'll be completely honest\" Candid; build-vs-buy handled well.",
+   "rewrite": "You said you'd build it yourself. What would make you not want to own it, and who at FICO would make that call?"
+  },
+  "advance": {
+   "score": 2,
+   "evidence": "[43:21] \"I'm going to follow up with the chart agent blog... I might even make a landing page\" No date, no customer action.",
+   "rewrite": "I'll send the chart-agent blog and a forwardable summary today. Could you share it with the RAG team lead this week and tell me if they want 20 minutes?"
+  }
+ },
+ "best_moment": {
+  "ts": "41:10",
+  "quote": "it's not a set it and forget it. So you need to have engineering resources that are continuously working on this",
+  "why": "Met the builder's 'I can build it myself' with a total-cost reframe the buyer agreed with outright."
+ },
+ "coaching_moment": {
+  "ts": "07:37",
+  "said": "That's completely fine. Let's hop in because I want to make sure I'm using the time as best I can",
+  "master": "Totally fine. You mentioned an internal agentic RAG with references. Who owns that, and when its answers are wrong, does anyone trace it back to ingestion?",
+  "why": "The only lead on this call was another team's RAG pipeline; one more question would have produced a name to pursue instead of a demo to a non-buyer."
+ },
+ "habit": "When a contact says they aren't the owner, ask who is before showing anything.",
+ "verdict": "A capable technical demo with an honest build-vs-buy answer, but given to a non-buyer without ever finding out who at FICO owns document ingestion.",
+ "tags": [
+  "pitched-before-discovery",
+  "feature-dump",
+  "long-monologue",
+  "accepted-vague-answer",
+  "candid-about-limits",
+  "single-threaded",
+  "vague-next-step"
+ ],
+ "role_note": "P05 ran the whole call after the SDR handed off; the contact was an ML researcher with no active document project.",
+ "with_ceo": false
+}

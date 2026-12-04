@@ -1,0 +1,89 @@
+{
+ "call_id": "9128383788916259163",
+ "rep": "P06",
+ "date": "2026-11-02",
+ "account": "Remend",
+ "title": "Chat with Reducto (jax@remend.ca)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=9128383788916259163",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[00:41] \"get to know, you know, your business, what piqued your interest in Reducto... then if it makes sense, schedule a more tailored demo\"",
+   "rewrite": "In 30 minutes I want to understand the extraction problem the new provinces create and decide together whether a demo on your own deals is worth it. What would you add?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[03:35] \"How are you going about parsing and extracting this data today?\" Got Claude-based stack, 1,500 deals, 15-30 pages; failure cases never walked through.",
+   "rewrite": "Walk me through the last deal where the model missed a strikethrough or handwriting. What did the admin catch, and how long did the fix take?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[04:56] \"It's more of the work you guys have to do on the back end to maintain.\" Build effort vs. accuracy on messy forms never separated.",
+   "rewrite": "So is the real problem that every new province means rebuilding a model you hand-tuned all summer, or that handwriting and strikethroughs still slip through? Which one hurts more?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[10:36] Buyer: \"Ideally, we're under like a dollar 20 per deal.\" Spend and volume captured; engineering months and lost white-label revenue never sized.",
+   "rewrite": "You spent June to August building Ontario. If each province takes a quarter of engineering time, what does that do to the white-label deals landing in two weeks?"
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[07:22] Buyer: \"we're around like mid 90 right now.\" Benchmark set; white-label deals \"within like the next week or two\" noted but not tied to a date.",
+   "rewrite": "Which province does the first white-label partner need live, and by what date? Let's work backwards from that."
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[19:08] \"This is by far the most innovative company. I've ever been a part of\" Enthusiasm and logos, no point of view on handwriting or multi-province scaling.",
+   "rewrite": "Teams like Loanlight stopped tuning prompts per form family because the parse layer handles strikethroughs before the LLM sees them. That's what keeps a new province from being a new model."
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[06:54] \"So, it's more of the accuracy thing And I think everyone wants to be 100 percent\" Only recap; questions jumped from accuracy to output limits to budget.",
+   "rewrite": "Three things I heard: you need a reusable extraction layer for new provinces, it must beat mid-90s on handwriting, and it must stay near a dollar a deal. Right?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[19:43] \"Who else? Is it just going to be us two? Do you want to include anyone else?\" Budget asked; who decides and how never explored.",
+   "rewrite": "Besides you, who signs off on switching the extraction layer, and what would they need to see from the demo to say yes?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[15:15] \"you might qualify for the startup program. If you do, We could probably just throw in ZDR for free.\" Offered before anything was asked for.",
+   "rewrite": "ZDR is normally part of the platform fee. If the demo clears your accuracy bar, let's talk about what a startup arrangement looks like alongside a monthly commitment."
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[20:37] \"what would 12 work my time? So three o'clock your time?\" Demo set for next day, NDA sent, buyer to send three or four hard deals.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "17:27",
+  "quote": "if you have like, I don't know three or four of your toughest documents where you see Claude struggle, send those to us",
+  "why": "Turned a generic demo into a test on the buyer's worst documents, with a customer-owned action and a next-day slot."
+ },
+ "coaching_moment": {
+  "ts": "05:17",
+  "said": "\"How much time are we talking about here? Can you quantify that?\" then accepted \"beginning of June to end of August\" and moved on to accuracy.",
+  "master": "So three months of engineering per province. With partners in other provinces signing in two weeks, how many provinces do you need live in the next six months?",
+  "why": "The buyer's real pain is rebuild time per province, not per-page price. Sizing it would make Reducto a growth enabler rather than a cheaper API and anchor the deal above the dollar-a-deal budget."
+ },
+ "habit": "When a buyer gives a duration, convert it to a cost on the next question: how many times, by when, and what it blocks.",
+ "verdict": "A friendly, efficient first call that booked a next-day demo on the buyer's own deals, but it priced the deal before it sized the pain and gave away ZDR for nothing.",
+ "tags": [
+  "volume-not-value",
+  "symptom-only",
+  "generic-pitch",
+  "no-synthesis",
+  "free-concession",
+  "single-threaded",
+  "dated-next-step",
+  "customer-owned-action"
+ ],
+ "role_note": "P06 ran the call alone with the founder-level buyer and booked an SE-led demo for the following day.",
+ "with_ceo": false
+}

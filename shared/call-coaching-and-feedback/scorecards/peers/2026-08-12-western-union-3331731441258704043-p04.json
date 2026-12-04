@@ -1,0 +1,89 @@
+{
+ "call_id": "3331731441258704043",
+ "rep": "P04",
+ "date": "2026-08-12",
+ "account": "Western Union",
+ "title": "WU <> reducto",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=3331731441258704043",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": ["Solutions"],
+ "scores": {
+  "command": {
+   "score": 2,
+   "evidence": "[15:13] Buyer: \"My view is what is the problem statement that we're going to solve with this? I hope that will get covered.\" Agenda was overview plus demo; the executive had to ask what the call was for.",
+   "rewrite": "In 25 minutes I'd like to find one process at Western Union where documents still slow you down, and decide if it's worth an hour with your team. Where should we start?"
+  },
+  "current_state": {
+   "score": 2,
+   "evidence": "[21:00] \"this was the one probably use case that we thought about in terms of what could be most relevant is like just because a KYC\" The buyer opened up KYC by country; the rep affirmed and moved on without one follow-up.",
+   "rewrite": "Which countries' KYC is the heaviest today, how many applications a month go through manual review, and who in operations handles them?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[19:52] Buyer: \"there were some POCs done in the past... it failed the moment we started getting into a bit of complex workflow\" A failed prior attempt went entirely unexplored.",
+   "rewrite": "What broke in those earlier POCs: the documents themselves, the languages, or the workflow logic after extraction? That tells us whether we'd fail the same way."
+  },
+  "impact": {
+   "score": 1,
+   "evidence": "[19:52] Buyer: \"how we minimize the operations heavy workload that they have to do because it's all manually processed right now\" Manual KYC across 175 countries was never sized in people, time or compliance risk.",
+   "rewrite": "Roughly how many people does manual KYC review take today, and what does a delayed onboarding cost you per customer?"
+  },
+  "future_urgency": {
+   "score": 1,
+   "evidence": "[19:52] Buyer: \"right now, there are discussions ongoing, no concrete steps taken so far\" No timeline, target state or trigger was asked about.",
+   "rewrite": "Is there a date driving those discussions, a regulatory review, a cost target or a platform change, that this would need to land before?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[15:24] \"I think the problem statement is that everybody's found that getting to 80 percent accuracy... is pretty easy\" Asked for Western Union's problem, the rep gave the generic deck answer and an insurance example.",
+   "rewrite": "For cross-border KYC, the problem is that every country's form and ID is a new template, so automation stalls at the long tail. That's usually why earlier POCs fail."
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[21:00] \"you need a lot of specialization in terms of how you could process those\" A thin, after-the-fact hypothesis on KYC; no summary of the KYC, retail-form and treasury use cases the buyer listed.",
+   "rewrite": "Three places I heard: multi-country KYC, retail-channel forms and manual treasury and corporate actions work. Which one would your CIO care about first?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[32:29] Buyer: \"Let me touch base with the engineering and my CIO folks, And I will probably get one more meeting\" The buyer volunteered the next people; rep never asked who owns KYC operations or the budget.",
+   "rewrite": "Who owns KYC operations, and is that the same person who ran the earlier POCs? I'd like them in the hour so we're solving their problem, not just showing features."
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[21:00] \"That makes sense.\" The buyer's admission that earlier POCs failed was accepted with no hard question about why this would be different.",
+   "rewrite": "You've tried this before and it didn't hold up. What would we need to show your team in the first hour for them to believe this time is different?"
+  },
+  "advance": {
+   "score": 3,
+   "evidence": "[32:41] \"then we'll get something on the books for next week for an hour.\" Buyer to bring engineering, CIO and treasury SMEs; no date, no invite, and the rep owes only collateral.",
+   "rewrite": "Let's hold an hour next Wednesday now and I'll move it if needed; can you bring the KYC operations lead and one test document from your UAT set?"
+  }
+ },
+ "best_moment": {
+  "ts": "31:37",
+  "quote": "if there's any sets of documents based on the use cases you want to explore, we can actually take those documents and demo on them",
+  "why": "Pushed for the next meeting to run on the buyer's own (test) documents, which the executive accepted."
+ },
+ "coaching_moment": {
+  "ts": "15:24",
+  "said": "I think the problem statement is that everybody's found that getting to 80 percent accuracy... is pretty easy",
+  "master": "Fair question. Let me ask before I answer: where at Western Union are people still reading documents by hand today? I'd rather solve your problem than describe everyone else's.",
+  "why": "A senior IT leader asked directly for the problem statement and got a generic pitch; the KYC use case and failed earlier POCs only surfaced because he raised them himself."
+ },
+ "habit": "When a buyer asks 'what problem does this solve', turn it into a question about their business before pitching.",
+ "verdict": "A pleasant executive intro that earned a second meeting on the buyer's goodwill, but the rep pitched through it and never explored the KYC pain or the earlier failed POCs.",
+ "tags": [
+  "pitched-before-discovery",
+  "generic-pitch",
+  "accepted-vague-answer",
+  "no-why-now",
+  "no-decision-process",
+  "long-monologue",
+  "vague-next-step"
+ ],
+ "role_note": "P04 ran the call and the demo; a founding engineer joined to answer the multilingual OCR question.",
+ "with_ceo": false,
+ "note": "An SDR helped set up the meeting link at the start and then left; Gong labels her 'Phone Caller #1'."
+}

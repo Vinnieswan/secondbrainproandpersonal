@@ -1,0 +1,32 @@
+{
+ "call_id": "3973211187656080022",
+ "rep": "P09",
+ "date": "2026-08-21",
+ "account": "Citi",
+ "title": "Citi Equity Research // Reducto - Doc Review",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=3973211187656080022",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "lead",
+ "other_reducto": ["SE"],
+ "scores": {
+  "command": {"score": 3, "evidence": "[01:11] \"one want to just do a quick recap of what we heard on the first call... Anything else we wanted to add to the agenda today?\"", "rewrite": "By the end of this half hour I'd like us to agree whether the schema we built is the right shape for your dashboard, and what the test path through Citi looks like."},
+  "current_state": {"score": 3, "evidence": "[02:00] \"the process with Data extraction from these is super manual with you and your team\" Recap confirmed; the dashboard and new-filer tracking came from the buyer unprompted.", "rewrite": "How many filings come in a week, who on the team reads them today, and how long before a missed deployment milestone shows up in your model?"},
+  "root_cause": {"score": 3, "evidence": "[09:49] Buyer: \"Is there any way you can train it to have it, give a consistent named value pair?\" The SE answered; the rep never restated the real problem.", "rewrite": "So the real issue isn't reading filings, it's normalizing inconsistent language into one schema you can track over time. That's what we should prove."},
+  "impact": {"score": 2, "evidence": "[11:58] Buyer: \"it's a big financial either upside for them or downside for them if they're not meeting these requirements\" Never turned into value for the desk.", "rewrite": "What's it worth to your desk to catch a missed milestone a week before the street? Is there a call you got late last quarter?"},
+  "future_urgency": {"score": 2, "evidence": "[18:31] Buyer: \"every bank right now, it's like it's a race to start... analyzing all the space data\" Urgency stated by the buyer, left without a date.", "rewrite": "If it's a race, when do you need this live to be ahead? Let's work back from that date with the fast-track test."},
+  "insight": {"score": 3, "evidence": "[21:53] \"kind of related customer stories into like the different business units within city\" Tailored by business unit, but no reframe on the core problem.", "rewrite": "Funds that track regulatory filings find the edge is in amendments, not originals. Let's prove we can catch changes between filings, not just extract one."},
+  "hypothesis_synthesis": {"score": 3, "evidence": "[02:00] \"ideal state is, can we push this through Reducto, take out all the data and then also narrow in on the data points\" Buyer confirmed.", "rewrite": "My hypothesis is that normalization across filers matters more than per-document accuracy. If so, the 10-document test should include two different companies. Agree?"},
+  "decision_power": {"score": 3, "evidence": "[30:07] \"when do you anticipate the internal conversations with Gene and the team? When should I reach back out?\" The Citi Ventures contacts mapped the path; the rep followed.", "rewrite": "Who owns budget for the desk if the test works, and can we get the model-risk question answered in writing before the six-month onboarding starts?"},
+  "tension_discipline": {"score": 3, "evidence": "[24:50] \"So like the actual web scraping wouldn't necessarily fall into what we're doing\" Candid after first saying yes to HTML.", "rewrite": "Before I answer: what breaks in your HTML collection today? We parse HTML files well, but we're not a scraper, and I don't want to oversell it."},
+  "advance": {"score": 3, "evidence": "[30:18] Buyer: \"I would say This time next week, we should at least get to Gautam\" Customer-owned step, but no meeting with Reducto booked.", "rewrite": "Let's hold Friday the 28th now for a 20-minute sync with you, Gene and Gautam, so the test setup doesn't stall in onboarding."}
+ },
+ "best_moment": {"ts": "02:00", "quote": "ideal state is, can we push this through Reducto, take out all the data and then also narrow in on the data points", "why": "Opened with a confirmed playback of the first call and showed a pipeline built on the buyer's own filing."},
+ "coaching_moment": {"ts": "18:31", "said": "Buyer said every bank is racing on space data and bureaucracy kills time to market; rep moved to deployment options.", "master": "That's the point: if it's a race, the fast-track test is the deadline. What date would you need results by, and who signs off on the money afterward?", "why": "The buyer gave the urgency and the obstacle in one breath; without a date the deal drifts into a six-month vendor onboarding."},
+ "habit": "When a buyer names a race or a deadline, ask for the date before answering the next question.",
+ "verdict": "A tailored, well-prepared review that let the investors map the path while the rep never pinned the urgency or the value to a date or a number.",
+ "tags": ["tailored-to-persona", "candid-about-limits", "no-why-now", "volume-not-value", "multi-threaded", "vague-next-step", "customer-owned-action"],
+ "role_note": "P09 led the agenda and demo; the SE answered schema questions; Citi Ventures contacts set the internal path.",
+ "with_ceo": false,
+ "note": "An unnamed Gong speaker ('Phone Caller #1') is a Citi team member, not Reducto."
+}

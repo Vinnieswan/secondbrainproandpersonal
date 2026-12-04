@@ -1,0 +1,89 @@
+{
+ "call_id": "6488712201514188384",
+ "date": "2026-08-19",
+ "account": "Bloomberg Industry Group (Bloomberg Tax)",
+ "title": "Bloomberg <> Reducto - Tax Forms",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[02:50] \"what I love to do is kind of dive in just briefly on kind of like what you all are working on... And then I'll take you guys through\"",
+   "rewrite": "Here's my plan for 30 minutes: your workflow and what's breaking, then the platform on a 1040 and W-2, and we agree whether a test makes sense. What would you add?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[08:13] \"What's challenging in your current state? And how are you processing documents today?\" Layered on egress and the in-house stack; no volumes or owners.",
+   "rewrite": "How many returns and spreadsheets go through that mapping each season, who does it, and where did it break last time?"
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[09:17] \"And is that because the future state is like agents, or rag?\" Buyer named missing semantic understanding of cells; not restated or confirmed.",
+   "rewrite": "So the real gap is that your tools read cells but not what they mean, so mapping into 1040 lines stays manual. Is that the core of it?"
+  },
+  "impact": {
+   "score": 1,
+   "evidence": "[26:53] Buyer: \"A lot of it's manually identified.\" SME manual mapping surfaced; rep moved on with no volume, hours or error cost.",
+   "rewrite": "How many SME hours does each new tax form take to map, and what happens to a customer if a value lands on the wrong line?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[32:42] Buyer: \"it is not immediate... it's not in a hurry\" Accepted without testing what would create urgency.",
+   "rewrite": "Understood. Is there a tax-season date the agent workflow needs to be ready for? If so, when would you need a parser decision?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[14:39] \"it's not a model problem. It's an ingestion problem.\" Standard deck; no point of view on spreadsheet-to-form mapping, the buyer's stated problem.",
+   "rewrite": "For tax teams, the hard part isn't reading a W-2; it's keeping cell meaning and formula lineage so values land on the right line. That's what we should test."
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[10:48] \"this gives us a good kind of foundation as we think about... where we differentiate\" No summary of what was heard.",
+   "rewrite": "Three things I heard: spreadsheet-to-form mapping is the priority, cell semantics are missing, and you're comparing LlamaIndex. Did I miss anything?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[32:31] \"Do you guys have an idea for what that would look like that timeline?\" Competitor named; no question on who decides or funds a trial.",
+   "rewrite": "Who besides this team would sign off on a trial, and how did the earlier pause with the other tax team get decided?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[20:16] \"I don't want to kind of go too deep on the spreadsheets because I didn't build this out\" Candid, but later \"you can assume that we're covered\" on security.",
+   "rewrite": "I don't know our spreadsheet handling well enough to answer that. Let's book an engineer for Friday so you get a real answer."
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[33:27] \"does this same time, Friday work for you guys?... I'll send out a calendar invite\" Buyer to receive security and data-flow documents for their review.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "09:28",
+  "quote": "what does that mean when you guys say, are in house built?",
+  "why": "Pushed past a vague answer to learn the stack: a pre-LLM proprietary OCR library plus Docling, which locates where Reducto would fit."
+ },
+ "coaching_moment": {
+  "ts": "26:53",
+  "said": "Buyer: values are manually identified; an SME maps every new tax form by hand. Rep: That's great. So just that helps me kind of understand where you're at.",
+  "master": "Say more. How long does an SME take per form, how many forms a year, and what does a mis-mapped value cost a customer at filing time?",
+  "why": "That was the one moment the buyer described real manual work; without a number the deal stays a 'not in a hurry' tech evaluation."
+ },
+ "habit": "When a buyer says something is manual, ask how many, how long and what breaks before saying anything else.",
+ "verdict": "A well-sequenced discovery opening with good follow-ups on the stack, then a 74 percent talk-share demo that skipped impact and accepted 'not in a hurry,' rescued by a dated follow-up.",
+ "tags": [
+  "layered-follow-ups",
+  "volume-not-value",
+  "no-why-now",
+  "generic-pitch",
+  "long-monologue",
+  "no-synthesis",
+  "candid-about-limits",
+  "dated-next-step"
+ ],
+ "role_note": "The rep was the only Reducto person and ran discovery and the demo; talk share was 74 percent with a seven-minute monologue.",
+ "with_ceo": false,
+ "rep": "P05",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=6488712201514188384"
+}
