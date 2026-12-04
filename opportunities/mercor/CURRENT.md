@@ -1,5 +1,10 @@
 # Mercor current context
 
+
+## December 4, 2026 — internal account planning (Vinnie, Joe, Grace)
+
+[Meeting note](../../internal/meetings/2026-12-04-mercor-account-planning.md) · [Granola](https://notes.granola.ai/d/not_j1wasyx6mekz03). Post-renewal expansion plan: build use-case and team hypotheses (with Adit and Arth), validate with Chris, and multithread to Kwai (head of data acquisition engineering). Chirag Mahapatra (head of applied AI) is an influence contact via Adit. Joe will request a partnership meeting with Chris next week (Chris OOO); Vinnie plans an in-person sync with Arth in SF next week. R1 Mini plus router is the proposed cost-reduction angle. No hard usage caps exist; spike alerts are alert-only. These are internal hypotheses, not customer-confirmed facts.
+
 ## December 3, 2026 evening ET — $1.5M hosted renewal fully executed
 
 **Executed:** [DocuSign completion and signed form](https://mail.google.com/mail/u/0/#all/1a23ebc7800e8c58) at 8:47 p.m. ET, signed by Kevin Shiau and Ibrahim Cisse. [Round 2 Level 2 approval](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796347752639969) preceded [signature routing](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796348484397779). No further routing or buyer nudge is due. Separate $250K VPC expansion is already Closed Won and is not this renewal.

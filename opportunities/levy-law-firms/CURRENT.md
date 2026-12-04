@@ -1,5 +1,10 @@
 # LevyLaw Firms — workspace context
 
+
+## December 4, 2026 afternoon ET — /extract migration package ready; Granola note filed
+
+The SE (via Devin, 2:32 PM ET) confirmed Levy's production /pipeline is a plain Parse → Deep Extract flow that can move to a single POST /extract call, with a validated request JSON and a draft customer email in [Vinnie's Devin DM](https://reductoai.slack.com/archives/D0BMPDETSN9/p1796412773268169). Caveats: /extract returns no `result.parse`, and the alpha `v3-lite` override was left out. The SE also sent Vinnie the enum example for the follow-up ([DM](https://reductoai.slack.com/archives/D0C826PRVT8/p1796412972607939)). Nothing has been seen sent to Thomas yet. Granola notes for the call: [2026-12-04-levy-law-firms.md](transcripts/meetings/granola/2026-12-04-levy-law-firms.md). Call scorecard: [coaching](../../shared/call-coaching-and-feedback/scorecards/vinnie/2026-12-04-levy-law-firms-3190208704851706963.md).
+
 ## December 4, 2026 — completed reconnect call (full transcript verified)
 
 [Full available transcript](transcripts/meetings/gong/3190208704851706963.md): 18 contiguous source chunks, 30,732 characters, 00:04–36:39. Thomas confirms standalone Parse output is unnecessary for the discussed redaction workflow (06:11–07:23); Ryan still needs to inspect the deployed pipeline before confirming migration details. Vinnie promised an emailed physical-page/credit breakdown and an internal credit review; no credit approval or production migration is established.

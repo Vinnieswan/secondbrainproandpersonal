@@ -1,6 +1,6 @@
 # Open commitments
 
-As of **Thu Dec 3, 2026, 11:45 PM ET** (daily-todo reconcile) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 65 open · 31 closed in [done.md](done.md)
+As of **Fri Dec 4, 2026, 4:45 PM ET** (PM capture sweep) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 73 open · 31 closed in [done.md](done.md)
 Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ---
@@ -37,6 +37,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [Thomas: API usage call, Nov 30](https://notes.granola.ai/d/not_ijbakwxuc57we6) · [#sales-eng-asks, Nov 30](https://reductoai.slack.com/archives/C09UM59D9DY/p1796075447235119?thread_ts=1796075447.235119&cid=C09UM59D9DY) · [draft in #vibe-coding](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796246845121849)
 - **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — drafted, not seen sent; Dec 4 call is the chance to close it
 - **Dec 4 evidence:** Dec 4 renewed follow-up: send page/credit math and include Ryan’s enum code example; delivery not established. [Levy reconnect, Dec 4](../opportunities/levy-law-firms/transcripts/meetings/gong/3190208704851706963.md)
+- **Dec 4 PM:** Ryan sent Vinnie the enum example for this email ([DM, 2:36 PM](https://reductoai.slack.com/archives/D0C826PRVT8/p1796412972607939)). Still not seen sent to Thomas.
 
 ### C-0006 · Travelers: add the Atlas ABM tab and gifting contacts to Adel's sheet
 - **Owner:** Vinnie · **For:** Adel Wu · **Due:** 2026-12-02 (Wed)
@@ -54,7 +55,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 ### C-0009 · Holiday party RSVP and Navan travel booking
 - **Owner:** Vinnie · **For:** Cherrica (all staff) · **Due:** 2026-11-30 (Mon)
 - **What:** RSVP and book travel in Navan before month-end.
-- **Source:** #general, Nov 20 14:08 ET
+- **Source:** #general, Nov 20 14:08 ET · [#general, Dec 4](https://reductoai.slack.com/archives/C061322NXUJ) (Ava: holiday seating assigned from Navan bookings; book flights ASAP if missing)
 - **Account:** internal · **Added:** 2026-12-03 · **Status:** open — unknown if done
 
 ---
@@ -71,14 +72,32 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Owner:** Vinnie (with Billing) · **For:** Thomas Michael (Levy); Ryan Clymer (covering the call) · **Due:** 2026-12-04 (Fri, before 2 PM)
 - **What:** Thomas's Dec 3 reply (unread in Gmail) reconciles the portal count and asks for the Studio pipeline fix and a credit back for the separate Parse calls (~$2.4K in November). The call brief tells Ryan to get credit and pricing figures from Vinnie first.
 - **Source:** [Gmail thread, Dec 3](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1883470946553529651) · [Ryan call brief](../opportunities/levy-law-firms/outputs/2026-12-03-ryan-call-brief.md)
-- **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
+- **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** partial — package figures presented on the call; Parse credit decision still open (promised to Thomas)
 - **Dec 4 evidence:** Dec 4: 5M/$100K usage proposal presented; credit review still promised, not approved. January start and volume remain conditional. [Levy reconnect, Dec 4](../opportunities/levy-law-firms/transcripts/meetings/gong/3190208704851706963.md)
 
 ### C-0066 · MTM: hold the Friday check-in with Amanda McAtee and have her pipelines ready
 - **Owner:** Vinnie · **For:** Amanda McAtee (MTM) · **Due:** 2026-12-04 (Fri)
 - **What:** Vinnie wrote Dec 2 asking to chat Friday with updates and pipelines ready; Amanda said yes. No calendar invite found for Dec 4 — send one or set a time.
 - **Source:** [Gmail thread, Dec 2](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1873908860309286446)
-- **Account:** MTM (no folder yet) · **Added:** 2026-12-03 · **Status:** open — no invite on calendar
+- **Account:** MTM (no folder yet) · **Added:** 2026-12-03 · **Status:** open — no invite on calendar; no MTM meeting in Granola as of 4:40 PM Dec 4
+
+### C-0075 · Rotate the GitHub token pasted in #vinnie-daily
+- **Owner:** Vinnie · **For:** self (security) · **Due:** 2026-12-04 (Fri)
+- **What:** A fine-grained GitHub personal access token was posted in plain text in the Devin dashboard thread at 3:19 PM. Revoke it, issue a new one, and give it to the deployment via a secret, not Slack. The token is not stored in this repository.
+- **Source:** [#vinnie-daily thread, Dec 4](https://reductoai.slack.com/archives/C0BDD08CXJS/p1796414526379429)
+- **Account:** internal · **Added:** 2026-12-04 · **Status:** open
+
+### C-0071 · Rockwell: reconvene with Martin Ramirez next week
+- **Owner:** Vinnie · **For:** Martin Ramirez (Rockwell Automation), James Gashi · **Due:** 2026-12-11 (Fri, "next week")
+- **What:** Follow-up after he reviews the compliance/technical materials; go deep on the no-training accuracy claim and FedRAMP/VPC. The Dec 4 call was cut short.
+- **Source:** [Rockwell <> Reducto, Dec 4](https://notes.granola.ai/d/not_7mejvmdi81t5ub) · [note](../internal/meetings/unmapped/2026-12-04-rockwell-automation-follow-up.md)
+- **Account:** Rockwell Automation (no folder; unmapped) · **Added:** 2026-12-04 · **Status:** open
+
+### C-0072 · Mercor: in-person sync with Arth in SF next week
+- **Owner:** Vinnie · **For:** Joe Orlich, Arth Bohra · **Due:** 2026-12-11 (Fri, during the SF holiday-party trip)
+- **What:** Meet Arth (back Dec 5) on Mercor use cases and expansion; possibly tease R1 Mini and router.
+- **Source:** [Mercor Account Planning, Dec 4](https://notes.granola.ai/d/not_j1wasyx6mekz03) · [note](../internal/meetings/2026-12-04-mercor-account-planning.md)
+- **Account:** [mercor](../opportunities/mercor/CURRENT.md) · **Added:** 2026-12-04 · **Status:** open
 
 ### C-0011 · Close stale opportunities before the Gong Most Likely update
 - **Owner:** Vinnie · **For:** Dan Teller · **Due:** 2026-12-04 (Fri)
@@ -178,6 +197,18 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ## ⚪ No date stated
 
+### C-0070 · Rockwell: send Martin the compliance and technical overview
+- **Owner:** Vinnie · **For:** Martin Ramirez (Rockwell Automation) · **Due:** none stated (before the C-0071 follow-up next week)
+- **What:** FedRAMP status, level and timeline if not certified; the VPC deployment option in specifics; evidence for the no-training accuracy claim. Trust Center (trust.reducto.ai) may help; new SOC 2 report expected January.
+- **Source:** [Rockwell <> Reducto, Dec 4](https://notes.granola.ai/d/not_7mejvmdi81t5ub)
+- **Account:** Rockwell Automation (no folder; unmapped) · **Added:** 2026-12-04 · **Status:** open
+
+### C-0073 · Mercor: build use-case and team hypotheses to validate with Chris
+- **Owner:** unassigned in the notes (Vinnie and Joe) · **For:** Joe Orlich, Grace Riley · **Due:** none stated
+- **What:** LLM-inferred research on Mercor teams and use cases, with input from Adit and Arth; produce likely teams and titles (e.g. Kwai, head of data acquisition engineering) to suggest to Chris.
+- **Source:** [Mercor Account Planning, Dec 4](https://notes.granola.ai/d/not_j1wasyx6mekz03)
+- **Account:** [mercor](../opportunities/mercor/CURRENT.md) · **Added:** 2026-12-04 · **Status:** open — owner unclear
+
 ### C-0067 · HMHN: send Lane Glenn the workshop follow-up
 - **Owner:** Vinnie (with Ryan Clymer) · **For:** Lane Glenn (Hackensack Meridian Health)
 - **What:** Gmail draft "HMHN<>Reducto Workshop and Next Steps" saved Dec 3, unsent.
@@ -213,6 +244,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [#vibe-analytics, Dec 1](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1796136255054979)
 - **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — discussed with Joseph Dec 2; for the Dec 4 call
 - **Dec 4 evidence:** Dec 4: inspect deployed pipeline and assist migration to /extract; Thomas says standalone Parse output is unnecessary. Migration not verified. [Levy reconnect, Dec 4](../opportunities/levy-law-firms/transcripts/meetings/gong/3190208704851706963.md)
+- **Dec 4 PM:** the SE (via Devin) delivered a validated /extract request JSON and a draft customer email ([Devin DM, 2:32 PM](https://reductoai.slack.com/archives/D0BMPDETSN9/p1796412773268169)). Next: Vinnie sends it to Thomas (can go with the C-0005 email). Caveat: /extract returns no `result.parse`.
 
 ### C-0032 · MTM: set up the shared Teams channel
 - **Owner:** Vinnie · **For:** Amanda Roth (MTM), Grace Riley
@@ -325,6 +357,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 | ID | Who owes it | What | Due | Account | Source |
 |---|---|---|---|---|---|
+| C-0074 | Joe Orlich | Send Chris (Mercor) a partnership meeting request next week (Chris OOO) | Dec 11 | [mercor](../opportunities/mercor/CURRENT.md) | [Dec 4 planning](https://notes.granola.ai/d/not_j1wasyx6mekz03) |
 | C-0049 | Fred De Letter (Plante Moran) | Sample docs; connect Reducto with others in his org; confirm Dec 9 or 10 follow-up. Pipelines on his docs (Arth builds) are blocked on this | Dec 9–10 | [plante-moran](../opportunities/plante-moran/CURRENT.md) | [Dec 3 call](https://notes.granola.ai/d/not_jkxpuja6q6qa6z) |
 | C-0050 | Omar Alhait | Workflow limitations at other accounting firms, for Plante Moran | none | [plante-moran](../opportunities/plante-moran/CURRENT.md) | [Group DM, Dec 3](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796332895008119) |
 | C-0051 | Santhosh (Hexaware) | Book the Jith call week of Dec 7; send monthly page volume | Dec 11 | [hexaware](../opportunities/hexaware/CURRENT.md) | [Nov 30 review](https://notes.granola.ai/d/not_q30mxfxmb1vmnp) |
@@ -347,5 +380,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 ## 🔁 Standing asks (recurring rules, no single due date)
 - **Weekly forecast in Gong (Fridays):** update Most Likely / Commit / Best Case in the new format; record every call in Gong. Nov 27 was missed. — [Dan, #team-sales-enterprise, Nov 23](https://reductoai.slack.com/archives/C0CGF9M8S95/p1795453307904769)
 - **ABM cadence:** know your 5–6 accounts, customer-language (non-AI) outreach; report Mondays plus a Thu/Fri touchpoint. — [Mel, Nov 30 forecast](https://notes.granola.ai/d/not_6opnhlcsm7evgw)
+  - **Minimums from Dec 4:** 5 new contacts per ABM account per week (25+ net new touches/week, stacking in sequences); any 7-day pull should show 25+ touches per ABM account; inspected in the first 15 minutes of Monday forecast; results posted Fridays. — [Mel, #atlas-abm-enterprise, Dec 4](https://reductoai.slack.com/archives/C0C7E0AKA6B)
+- **Office SDK interest:** add Ishita Arora to any demo where a deal shows Office SDK interest (PPTX/Excel now live). — [#team-sales-internal, Dec 4](https://reductoai.slack.com/archives/C0B2A12EJUR)
 - **DHL calls:** add Arth to all DHL calls going forward. — [Group DM Arth/Ryan, Dec 2](https://reductoai.slack.com/archives/C0CB86YMGBF/p1796249571270349)
 - **Office SDK trials:** ask BizOps to add Office-session credits on new trials. — #team-sales, Nov 19
