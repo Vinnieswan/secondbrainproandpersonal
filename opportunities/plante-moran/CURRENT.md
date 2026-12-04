@@ -1,5 +1,9 @@
 # Plante Moran — current context
 
+## December 4, 2026 | Landing-page hand-off for Devin
+
+[Hand-off dossier](outputs/dossier/devin-landing-handoff.md) and [Devin prompt](outputs/2026-12-04-devin-landing-page-prompt.md) drafted for a visual landing page aimed at Fred. It shows Reducto on Plante Moran's own public PDFs and a synthetic tax packet, and proves the list rate card with per-run receipts and a calculator. The rate card and benchmarks were [verified against public pages on Dec 4](sources/research/2026-12-04-reducto-public-rate-card-and-benchmarks.md). Deep Classify is excluded ($30 on docs vs $15 on the pricing page). Call content is framing only, not printed. The dossier now has a Dec 3 call brief in Section 1 and a Landing page subsection in Section 9. **Not sent to Devin; nothing built.** Open: hosting access for Fred, whether call content may appear, and timing relative to the tax-peer brief.
+
 ## December 4, 2026 | Dossier updated with the Dec 3 call
 
 The [dossier](outputs/dossier/dossier.md) now reflects the call in Sections 0, 1, 4, 7, 9 and 10, plus landing-inputs. The incumbent is frontier models (Anthropic, OpenAI) on Azure inside Fred's own harness, scored against SME ground truth, so the entry is Reducto's API as one harness step, tax first, then financial due diligence. Checked at 12:10 a.m. ET: nothing has gone to Fred since the call, he hasn't replied, and no follow-up is scheduled. The peer brief (C-0027) and the Gmail recap are still drafts.

@@ -163,10 +163,11 @@
   ],
   "use_cases": [
     {
-      "name": "Incumbent extraction workflow cost comparison",
+      "name": "Document API step inside Fred's harness (tax first, then financial statements/diligence)",
       "status": "strong_fit",
       "owner": "Frederique De Letter",
-      "private": true
+      "private": true,
+      "source": "Dec 3 call"
     },
     {
       "name": "EBP audit statement extraction with citations",
@@ -203,5 +204,61 @@
     "quality_target": "Expects a wall around 88% accuracy against a 99% requirement (internal use only; said after the 16:42 note-taker request)",
     "named_workflow": "Financial due diligence: about 15 defined outputs, formerly 10-20 days and several people",
     "next_gate": "Tax team validates 4-5 peer tax-firm lift/friction items"
+  },
+  "rate_card": {
+    "source": "https://docs.reducto.ai/reference/credit-usage",
+    "pricing_page": "https://reducto.ai/pricing",
+    "effective": "2026-09-01",
+    "verified": "2026-12-04",
+    "private": false,
+    "per_1k_pages": {
+      "parse_r1": 10,
+      "parse_r1_mini": 1,
+      "r1_mini_citations_addon": 1,
+      "extract": 20,
+      "deep_extract": 40,
+      "split": 20,
+      "deep_split": 40,
+      "classify": 7.5,
+      "edit": 60
+    },
+    "batch_discount": "20% on Parse (r-1, r-1 mini) and Extract; 12h guarantee; Deep Extract excluded",
+    "free_usage": "$150 on Standard",
+    "migration_credits": "up to $5,000",
+    "caveats": [
+      "Contracted rates may differ; Growth/Enterprise custom",
+      "r-1 mini does not process spreadsheets",
+      "Deep Classify conflict: $30 (docs) vs $15 (pricing page); do not quote"
+    ],
+    "proof_rule": "Each run shows pages, API-reported usage, settings and list-price cost; frontier token comparison only if measured on the same pages and dated"
+  },
+  "public_benchmarks": [
+    {
+      "name": "RD-TableBench",
+      "claim": "90.2% average table similarity, 1,000 hand-labelled tables",
+      "url": "https://reducto.ai/blog/sota-table-parsing",
+      "date": "2024-11-04",
+      "caveat": "dated; competitor scores only in images"
+    },
+    {
+      "name": "r-1 launch",
+      "claim": "20% lower error rate vs legacy agentic pipelines; 1 cent/page all-in",
+      "url": "https://reducto.ai/blog/parse-r-1-model",
+      "date": "2026-09",
+      "caveat": "self-comparison"
+    },
+    {
+      "name": "BenchBench",
+      "claim": "rank stability across 12 public benchmarks under tilt",
+      "url": "https://reducto.ai/blog/benchbench-document-parsing-benchmarks",
+      "date": "2026-11-17",
+      "caveat": "authors sell Reducto and wrote the judge"
+    }
+  ],
+  "handoff": {
+    "devin_dossier": "outputs/dossier/devin-landing-handoff.md",
+    "devin_prompt": "outputs/2026-12-04-devin-landing-page-prompt.md",
+    "status": "drafted, not sent",
+    "prospect_can_open": "unknown"
   }
 }

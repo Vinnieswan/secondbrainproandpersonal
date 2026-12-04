@@ -52,6 +52,14 @@
   - Sheet (shareable): **Basis**, which sells AI agents to accounting firms and CPAs on tax, bank and financial statements.
   - Sheet (shareable): **Thomson Reuters**, whose end customers include the Big 4 and which uses Reducto for tax-prep normalization and audit workflows.
   - **INTERNAL:** **Baker Tilly**, a top-10 US firm, runs Classify → Split → Deep Extract with citations for audit intake in a hybrid VPC on its own Azure tenant feeding Databricks. It is the closest architectural twin to Plante Moran's Fabric/Azure stack. Don't name it externally without approval.
+- **The Dec 3 call in brief** (from the [Gong transcript](../../transcripts/meetings/gong/5538403571705691608.md); the [call review](../2026-12-03-call-review.md) has the detail):
+  - **Stack:** Fred's team extracts with Anthropic and OpenAI models on Azure, inside its own harness. The harness has a versioned skill library and traces every output back to its source document. It all feeds a firm-wide context layer.
+  - **How they test:** against ground truth labelled by subject-matter experts, roughly every six months. Current frontier models beat their earlier custom OCR-plus-vision ensemble.
+  - **Where it works and where it doesn't:** single documents extract well. A template run of about 4,000 documents does not hit their bar in one pass.
+  - **Workflows named:** financial due diligence (about 15 outputs, formerly 10–20 days and several people) and tax. Tax runs on a domain SaaS tool, name unverified.
+  - **What Fred asked for:** 4–5 tax-peer lift and friction items to test with his tax team. No samples and no date were committed.
+  - **What landed:** the citation trail, and the financial-statement reclassification example. **What didn't:** pain put in Fred's mouth, unsupported accuracy claims, and a harness that competes with his.
+  - **Landing page:** a visual, rate-card-proving page is being briefed to Devin (see Section 9, *Landing page*).
 - **Value-prop anchor:** *"Your Agent Store will only be as reliable and affordable as the documents going into it. Reducto gives every Plante Moran agent and data product one governed, cited document layer, priced per page so the CoE can forecast it."*
 
 ---
@@ -399,6 +407,24 @@ You asked for inferences where evidence is thin. Each row is labelled.
 
 ---
 
+### Landing page (Dec 4, 2026)
+
+- **What it is:** a visual, interactive page for Fred that *shows* Reducto is the strongest document processor on Plante Moran's own public documents and *proves* the list rate card with real, measured runs. Nothing is being asserted that can't be checked.
+- **Devin hand-off:** [landing hand-off dossier](devin-landing-handoff.md) (external-safe facts, proof pages, rate card, claim rules, do-not-use list) and the [prompt to send Devin](../2026-12-04-devin-landing-page-prompt.md). The structured inputs are in [landing-inputs.json](landing-inputs.json).
+- **Positioning on the page (from the Dec 3 call):**
+  - Reducto is the document step inside Fred's own harness. It is not a competing agent platform.
+  - Citations at page and box level feed his lineage.
+  - Per-page list pricing is something the CIO's monthly limits can forecast.
+  - Tax packets come first, then financial-statement and diligence pages.
+- **Rate-card proof:** every number on the page comes from the [public rate card, verified Dec 4](../../sources/research/2026-12-04-reducto-public-rate-card-and-benchmarks.md). Every demo run shows its page count and the API's reported usage next to the list-price cost.
+  - Deep Classify is excluded: docs.reducto.ai says $30 per 1,000 pages and the pricing page says $15.
+  - Any frontier-model comparison has to be measured on the same pages and dated, or left out.
+- **Not decided:**
+  - Whether the page may refer to anything Fred said on the call. Default: no, use it as framing only.
+  - Whether Fred can open the hosting site.
+  - Whether to send it before or alongside the tax-peer brief (C-0027).
+  - Nothing has been built or sent.
+
 ## 10. Sources & Coverage
 
 **Account evidence:** [CURRENT.md](../../CURRENT.md), [Nov 23 deep dossier](../2026-11-23-deep-account-dossier.md), [meeting brief](../2026-11-24-meeting-brief.md), [Dec 3 run sheet](../2026-12-03-call-prep-fred.md), emails and Nooks notes under `sources/`.
@@ -425,5 +451,6 @@ You asked for inferences where evidence is thin. Each row is labelled.
 | Earnings | Private firm: no earnings. Transparency report (FY24) and IPA ranking used | Dec 3 | — | No FY25/26 service-line split |
 | Customer Analysis Sheet | All 49 rows | Dec 3 | No accounting firm; Basis, TR, Laurel chosen | — |
 | Reducto docs | Overview, endpoints, pricing, security, Atlas API | Dec 3 | See Section 9 | Touchless tax-prep page requires login (not viewed) |
+| Reducto rate card, pricing page, blog benchmarks, trust center | Public pages | Dec 4, 5:05 p.m. | [Verified summary](../../sources/research/2026-12-04-reducto-public-rate-card-and-benchmarks.md) | Deep Classify price conflict; benchmark competitor scores only in images; reducto.ai/benchmarks 404 |
 | Deepline / Apollo / ZeroBounce | Two-track search; title verification; email enrichment | Dec 3 | 61 + 32 Deepline, 85 + 16 Apollo results; 8 emails valid | Deepline ~1.1 credits; Apollo 9 matches; no mobiles |
 | Clay | — | — | Available, not used | — |

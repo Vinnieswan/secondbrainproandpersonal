@@ -157,6 +157,14 @@ footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
 <li>Sheet (shareable): <strong>Basis</strong>, which sells AI agents to accounting firms and CPAs on tax, bank and financial statements.</li>
 <li>Sheet (shareable): <strong>Thomson Reuters</strong>, whose end customers include the Big 4 and which uses Reducto for tax-prep normalization and audit workflows.</li>
 <li><strong>INTERNAL:</strong> <strong>Baker Tilly</strong>, a top-10 US firm, runs Classify → Split → Deep Extract with citations for audit intake in a hybrid VPC on its own Azure tenant feeding Databricks. It is the closest architectural twin to Plante Moran's Fabric/Azure stack. Don't name it externally without approval.</li>
+<li><strong>The Dec 3 call in brief</strong> (from the <a href="../../transcripts/meetings/gong/5538403571705691608.md" target="_blank" rel="noopener">Gong transcript</a>; the <a href="../2026-12-03-call-review.md" target="_blank" rel="noopener">call review</a> has the detail):</li>
+<li><strong>Stack:</strong> Fred's team extracts with Anthropic and OpenAI models on Azure, inside its own harness. The harness has a versioned skill library and traces every output back to its source document. It all feeds a firm-wide context layer.</li>
+<li><strong>How they test:</strong> against ground truth labelled by subject-matter experts, roughly every six months. Current frontier models beat their earlier custom OCR-plus-vision ensemble.</li>
+<li><strong>Where it works and where it doesn't:</strong> single documents extract well. A template run of about 4,000 documents does not hit their bar in one pass.</li>
+<li><strong>Workflows named:</strong> financial due diligence (about 15 outputs, formerly 10–20 days and several people) and tax. Tax runs on a domain SaaS tool, name unverified.</li>
+<li><strong>What Fred asked for:</strong> 4–5 tax-peer lift and friction items to test with his tax team. No samples and no date were committed.</li>
+<li><strong>What landed:</strong> the citation trail, and the financial-statement reclassification example. <strong>What didn't:</strong> pain put in Fred's mouth, unsupported accuracy claims, and a harness that competes with his.</li>
+<li><strong>Landing page:</strong> a visual, rate-card-proving page is being briefed to Devin (see Section 9, <em>Landing page</em>).</li>
 <li><strong>Value-prop anchor:</strong> <em>"Your Agent Store will only be as reliable and affordable as the documents going into it. Reducto gives every Plante Moran agent and data product one governed, cited document layer, priced per page so the CoE can forecast it."</em></li>
 </ul>
 <hr/>
@@ -1354,6 +1362,24 @@ footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
 </tr>
 </tbody></table></div>
 <hr/>
+<h3>Landing page (Dec 4, 2026)</h3>
+<ul>
+<li><strong>What it is:</strong> a visual, interactive page for Fred that <em>shows</em> Reducto is the strongest document processor on Plante Moran's own public documents and <em>proves</em> the list rate card with real, measured runs. Nothing is being asserted that can't be checked.</li>
+<li><strong>Devin hand-off:</strong> <a href="devin-landing-handoff.md" target="_blank" rel="noopener">landing hand-off dossier</a> (external-safe facts, proof pages, rate card, claim rules, do-not-use list) and the <a href="../2026-12-04-devin-landing-page-prompt.md" target="_blank" rel="noopener">prompt to send Devin</a>. The structured inputs are in <a href="landing-inputs.json" target="_blank" rel="noopener">landing-inputs.json</a>.</li>
+<li><strong>Positioning on the page (from the Dec 3 call):</strong></li>
+<li>Reducto is the document step inside Fred's own harness. It is not a competing agent platform.</li>
+<li>Citations at page and box level feed his lineage.</li>
+<li>Per-page list pricing is something the CIO's monthly limits can forecast.</li>
+<li>Tax packets come first, then financial-statement and diligence pages.</li>
+<li><strong>Rate-card proof:</strong> every number on the page comes from the <a href="../../sources/research/2026-12-04-reducto-public-rate-card-and-benchmarks.md" target="_blank" rel="noopener">public rate card, verified Dec 4</a>. Every demo run shows its page count and the API's reported usage next to the list-price cost.</li>
+<li>Deep Classify is excluded: docs.reducto.ai says $30 per 1,000 pages and the pricing page says $15.</li>
+<li>Any frontier-model comparison has to be measured on the same pages and dated, or left out.</li>
+<li><strong>Not decided:</strong></li>
+<li>Whether the page may refer to anything Fred said on the call. Default: no, use it as framing only.</li>
+<li>Whether Fred can open the hosting site.</li>
+<li>Whether to send it before or alongside the tax-peer brief (C-0027).</li>
+<li>Nothing has been built or sent.</li>
+</ul>
 <h2>10. Sources &amp; Coverage</h2>
 <p><strong>Account evidence:</strong> <a href="../../CURRENT.md" target="_blank" rel="noopener">CURRENT.md</a>, <a href="../2026-11-23-deep-account-dossier.md" target="_blank" rel="noopener">Nov 23 deep dossier</a>, <a href="../2026-11-24-meeting-brief.md" target="_blank" rel="noopener">meeting brief</a>, <a href="../2026-12-03-call-prep-fred.md" target="_blank" rel="noopener">Dec 3 run sheet</a>, emails and Nooks notes under <code>sources/</code>.</p>
 <p><strong>Research files saved with this run:</strong></p>
@@ -1475,6 +1501,13 @@ footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
 <td>Touchless tax-prep page requires login (not viewed)</td>
 </tr>
 <tr>
+<td>Reducto rate card, pricing page, blog benchmarks, trust center</td>
+<td>Public pages</td>
+<td>Dec 4, 5:05 p.m.</td>
+<td><a href="../../sources/research/2026-12-04-reducto-public-rate-card-and-benchmarks.md" target="_blank" rel="noopener">Verified summary</a></td>
+<td>Deep Classify price conflict; benchmark competitor scores only in images; reducto.ai/benchmarks 404</td>
+</tr>
+<tr>
 <td>Deepline / Apollo / ZeroBounce</td>
 <td>Two-track search; title verification; email enrichment</td>
 <td>Dec 3</td>
@@ -1489,5 +1522,5 @@ footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
 <td>—</td>
 </tr>
 </tbody></table></div>
-<footer>Generated by <code>/project-kickoff-research</code> · 2026-12-04 00:07</footer>
+<footer>Generated by <code>/project-kickoff-research</code> · 2026-12-04 17:03</footer>
 </div></body></html>
