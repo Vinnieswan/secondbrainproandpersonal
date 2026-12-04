@@ -33,6 +33,7 @@ Source: [coaching review](../../shared/call-coaching-and-feedback/CURRENT.md). S
 - Qualifying decision-makers late → see [qualify power early](../lessons/qualify-power-early.md).
 - Quantifying volume rather than value; shaky pricing math → see [price per accepted document](../plays/price-per-accepted-document.md).
 - Loose closes ("reconnect in a week or two") → always leave with a date.
+- **Call-scoring update, 2026-12-04:** 27 calls scored against the Coach's rubric and a 9-AE peer benchmark. All four growth areas above are confirmed. The biggest gap against peers is the close: a vague next step on 70% of my calls, against 41% for peers. Second is going quiet once the SE presents, and third is long discovery monologues. See [conversation patterns](conversation-patterns.md) for the current focus habit, and the [peer benchmark](peer-benchmark.md).
 
 ## Frameworks I use
 - **Six-question deal audit:** problem, priority, power, proof, process, reciprocity. Fewer than four confident answers = under-qualified, not stalled.

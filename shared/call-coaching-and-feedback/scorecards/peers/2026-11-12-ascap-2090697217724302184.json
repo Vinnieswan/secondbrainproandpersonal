@@ -1,0 +1,85 @@
+{
+  "call_id": "2090697217724302184",
+  "rep": "P03",
+  "date": "2026-11-12",
+  "account": "ASCAP",
+  "title": "ASCAP <> Reducto: Processing cue sheets and usage reports",
+  "gong_url": "https://us02-20917.app.gong.io/call?id=2090697217724302184",
+  "sample": "discovery",
+  "call_type": "discovery",
+  "rep_role": "lead",
+  "other_reducto": [],
+  "scores": {
+    "command": {
+      "score": 3,
+      "evidence": "[00:11] my goal here today is really just to give you a general understanding of where we fit... maybe we come away with the next step",
+      "rewrite": "In 25 minutes I'd like to understand which document workflows hurt most and what your InfoSec path looks like, then decide together whether a sample-data test makes sense. What would you add?"
+    },
+    "current_state": {
+      "score": 2,
+      "evidence": "[05:28] give me a general feel for what sort of documents you are processing and then feeding into Snowflake.",
+      "rewrite": "Take the membership forms: how many arrive a month, how many people key them in, and what happens when an entry is wrong?"
+    },
+    "root_cause": {
+      "score": 2,
+      "evidence": "[03:55] she may appreciate to know that some of our biggest customers are actually legal customers or legal tech customers",
+      "rewrite": "Help me understand the legal concern: is it data leaving ASCAP, model training on member data, or the audit trail? Each one has a different answer."
+    },
+    "impact": {
+      "score": 1,
+      "evidence": "[12:48] Sometimes it could be about 1,702 1,000 pages.",
+      "rewrite": "A several-thousand-page publisher statement is where an error costs money. How often do royalty questions come back from publishers, and who spends time answering them?"
+    },
+    "future_urgency": {
+      "score": 1,
+      "evidence": "[13:36] maybe we'll check in with you in a few months, see how things are going.",
+      "rewrite": "You said Cortex approval is in progress. When do you expect it, and what would you need in place on document processing by then?"
+    },
+    "insight": {
+      "score": 3,
+      "evidence": "[08:19] LLM skip certain parts of it... And if you get one wrong answer, you start to question all of the answers.",
+      "rewrite": "Your publisher earnings statements run to thousands of pages: that's exactly where general models drop pages and get the royalty total wrong. Have you tested Gemini on one yet?"
+    },
+    "hypothesis_synthesis": {
+      "score": 2,
+      "evidence": "[00:45] Sahila did mention that you currently are not able to use AI. At all. Is that correct?",
+      "rewrite": "So three use cases: paper membership forms keyed by hand, contract Q&A, and multi-thousand-page earnings statements, all gated by legal. Which one would your CTO fund first?"
+    },
+    "decision_power": {
+      "score": 2,
+      "evidence": "[03:22] my boss is the CTO of the company... our CEO is a recovering lawyer.",
+      "rewrite": "Who on InfoSec and legal would review a vendor like us, what did they ask for when approving Gemini Enterprise, and would your CTO join a short call?"
+    },
+    "tension_discipline": {
+      "score": 2,
+      "evidence": "[10:45] I don't think that it is worth your time right now. It sounds like to try to fully evaluate something like Reducto",
+      "rewrite": "Before I suggest we wait: what would InfoSec need to see to approve a test on sample data? If it's a VPC deployment with no egress, we've passed that review before."
+    },
+    "advance": {
+      "score": 2,
+      "evidence": "[14:50] You should expect to hear from me in the next day or two, and we will go from there.",
+      "rewrite": "I'll send a demo built on a sample earnings statement by Friday. Could you share our security packet with InfoSec and set 20 minutes with your CTO the week after?"
+    }
+  },
+  "best_moment": {
+    "ts": "08:19",
+    "quote": "LLM skip certain parts of it... if you get one wrong answer, you start to question all of the answers.",
+    "why": "A real point of view on why general LLMs fail on long documents, pitched at the right technical level for a data science lead."
+  },
+  "coaching_moment": {
+    "ts": "10:45",
+    "said": "I don't think that it is worth your time right now. It sounds like to try to fully evaluate something like Reducto",
+    "master": "Before we park it: your publisher statements run to thousands of pages, exactly where LLMs drop pages and misstate royalties. What does InfoSec need from a vendor, and when does Cortex approval land? I'd rather be in that review than six months behind it.",
+    "why": "The rep disqualified the deal on the buyer's behalf at the moment the buyer had named a long-document use case where Reducto wins, and never learned what the legal gate actually requires."
+  },
+  "habit": "When a buyer names a blocker such as legal or InfoSec, ask what it would take to clear it before deciding whether to step back.",
+  "verdict": "Honest and likeable, but stepped back from a long-document use case without mapping the legal gate, the numbers or a date.",
+  "tags": [
+    "accepted-vague-answer",
+    "answered-objection-too-fast",
+    "no-why-now",
+    "single-threaded",
+    "no-synthesis",
+    "vague-next-step"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "call_id": "3673016840248745460",
+  "rep": "vinnie",
+  "date": "2026-11-19",
+  "account": "BCBS NC",
+  "title": "Blue Cross NC + Reducto: Use Case Scoping & Test Success Criteria",
+  "gong_url": "https://us02-20917.app.gong.io/call?id=3673016840248745460",
+  "sample": "discovery",
+  "call_type": "discovery",
+  "rep_role": "lead",
+  "other_reducto": [
+    "SE"
+  ],
+  "scores": {
+    "command": {
+      "score": 3,
+      "evidence": "[00:35] \"Is that a fair recap of our last conversation, Steve? Or did I miss anything?\" (good recap check; objective stated at 02:19, but no decision for the call)",
+      "rewrite": "By the end of today I'd like to agree what a test proves: which fields, what accuracy, and what cost per packet makes this worth your time. What would you add?"
+    },
+    "current_state": {
+      "score": 3,
+      "evidence": "[12:05] \"I guess what's preventing you from actually being able to find the needle in the haystack?\" (got UiPath, Textract, Python and page counts; no example of a packet that went wrong)",
+      "rewrite": "Walk me through the last packet that hurt: how many pages, where was the field, and who found it?"
+    },
+    "root_cause": {
+      "score": 3,
+      "evidence": "[00:35] \"you end up paying for the entire packet When in reality, right there's maybe a couple of fields in this stack of 100 papers\" (Steve partly corrected it; never confirmed in his words)",
+      "rewrite": "So the real issue is that cost scales with pages, not with the fields you need, because nothing cheap tells you where page seven is. Is that right?"
+    },
+    "impact": {
+      "score": 2,
+      "evidence": "[30:47] \"Would it be fair to assume like 100,000 documents per month, 100,000 pages, excuse me?\" (the rep supplied the volume; Steve's 'sometimes cheaper by hand' at 17:56 never got a number)",
+      "rewrite": "You said a human flipping pages is sometimes cheaper. What does that review cost per packet today, and how many packets a month go to a person?"
+    },
+    "future_urgency": {
+      "score": 3,
+      "evidence": "[21:48] \"what would be a worthwhile outcome for you to say? This is, you know, absolute no brainer.\" (right question; accepted 'it keeps circling back to cost', no target or date)",
+      "rewrite": "You mentioned a 2027 cost initiative. What does it commit to, a per-packet cost or headcount, and by when does the framework need to be chosen?"
+    },
+    "insight": {
+      "score": 3,
+      "evidence": "[15:29] \"there's a pipeline with split and you identify that maybe five of like the 100 pages have Relevance to the fields\" (a smart set-up question, but the teach was left to the SE)",
+      "rewrite": "Most payers pay to read every page because they classify after OCR. Split on a cheap parse first and you pay inference only on the pages that matter; that's where cost per packet drops."
+    },
+    "hypothesis_synthesis": {
+      "score": 3,
+      "evidence": "[13:41] \"is it fair to assume that this a successful outcome would be, you know, greatest accuracy at the lowest price possible?\" (generic synthesis; Steve re-explained)",
+      "rewrite": "Three things I heard: cheap problems must stay cheap, inference only where it's needed, and the bar is cost per packet against human review. Is that the test?"
+    },
+    "decision_power": {
+      "score": 3,
+      "evidence": "[26:50] \"have you ever… advocate it for a solution at Blue Cross, Blue Shield, North Carolina in the past?\" (a real champion test; architecture, procurement and approvers left unmapped)",
+      "rewrite": "When a tool clears your business case, who else has to approve it, architecture, procurement, the business owner, and how long did that take last time?"
+    },
+    "tension_discipline": {
+      "score": 3,
+      "evidence": "[26:50] \"I hear you. I hear you. And that's a fair thing to point out\" (Steve's caution acknowledged and redirected, not explored; HIPAA limit accepted without discussing a BAA path)",
+      "rewrite": "When you say you don't want to lead us somewhere that won't work, what has killed a new tool here before: architecture review, procurement, or the business case?"
+    },
+    "advance": {
+      "score": 4,
+      "evidence": "[31:37] \"Cool. I'll send out that invite now.\" (December 3, 3 PM ET agreed; Reducto builds a sample pipeline and cost model; Steve's schema commitment is soft)",
+      "rewrite": null
+    }
+  },
+  "best_moment": {
+    "ts": "26:50",
+    "quote": "have you ever… advocate it for a solution at Blue Cross, Blue Shield, North Carolina in the past?",
+    "why": "A clean mobilizer test: Steve revealed he advocates incrementally, case by case, and avoids tool sprawl, which tells you exactly how the business case must be built."
+  },
+  "coaching_moment": {
+    "ts": "22:28",
+    "said": "Steve kept circling back to cost; Vinnie: \"nothing like cost. They're like the primary concern here.\" and handed to Ryan.",
+    "master": "Then let's make cost the scoreboard. What does it cost today to get a 100-page packet to the right queue, human time included, and what per-packet number makes this an easy yes for you and whoever signs?",
+    "why": "At 17:56 Steve said human review is sometimes cheaper. Without his baseline, the December 3 cost model is a price sheet, not a business case, and Steve has said he only advocates with a business case."
+  },
+  "habit": "Get the buyer's baseline cost in their own numbers before promising a cost model.",
+  "verdict": "A competent, well-structured second call with a good champion probe and a dated follow-up; it stalls because 'cost' never became Steve's own baseline number.",
+  "tags": [
+    "champion-tested",
+    "leading-questions",
+    "accepted-vague-answer",
+    "volume-not-value",
+    "single-threaded",
+    "dated-next-step",
+    "invite-sent-live"
+  ]
+}

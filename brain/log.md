@@ -6,3 +6,4 @@ Recent entries: `grep "^## \[" brain/log.md | tail -10`
 
 ## [2026-12-03] setup | brain layer created | README.md, index.md, log.md, brain-maintenance skill, AGENTS.md section
 ## [2026-12-03] ingest | seed pass over all 65 account briefs + shared coaching | 9 plays, 7 objections, 6 segments, 3 competitors, 6 lessons, me/how-i-work.md, index.md
+## [2026-12-04] ingest | call-coaching backfill: 27 of Vinnie's calls + 32 peer calls scored (Gap Selling / Challenger / consultative rubric) | me/conversation-patterns.md (new), me/peer-benchmark.md (new), me/how-i-work.md, index.md

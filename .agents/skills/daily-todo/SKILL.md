@@ -58,7 +58,7 @@ Within a tier, order by deal stage and money at stake. Each line starts with a v
 ## 4. Write and save
 Save the full list to `internal/daily/YYYY-MM-DD.md`. It has these sections:
 - **Top 5**
-- **Today's meetings**
+- **Today's meetings:** under each customer meeting, add the line "Focus habit: <habit>. Watch for: <miss>", taken from the "Current focus" section of `brain/me/conversation-patterns.md`.
 - **Overdue**
 - **Due today / tomorrow**
 - **Replies owed** (email and Slack)
@@ -72,6 +72,7 @@ Save the full list to `internal/daily/YYYY-MM-DD.md`. It has these sections:
 Channel: **#vinnie-daily, ID `C0BDD08CXJS`** (Vinnie's private channel). Vinnie authorized this one recurring post on 2026-12-03.
 - **Main message:** `*<Weekday>, <Mon D> to-do (ET)*`, then the Top 5 (numbered, bold lead phrase, link) and a one-line count summary, e.g. "3 overdue · 4 due today · 6 replies owed · 5 meetings · 27 more in thread". Keep it under 3,000 characters.
 - **Thread reply** (`thread_ts` = main message ts): the full checklist from step 4, split across several replies if one would pass 4,500 characters. Use Slack markdown, with `•` lines grouped under bold section headers.
+- **Fridays:** add one more thread reply, "Coaching this week". Follow section B of `.agents/skills/call-coaching/SKILL.md` for its content.
 - If the main message fails to post, don't retry more than once. Report the error in the summary; the saved file still holds the list.
 
 ## 6. Finish

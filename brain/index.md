@@ -5,6 +5,8 @@ Seeded 2026-12-03 from all 65 account briefs and the shared coaching material.
 
 ## Me
 - [How I work](me/how-i-work.md) — role, selling style, coaching scores and growth areas, frameworks, email/forecast/CRM formats, how I want help.
+- [How I run sales conversations](me/conversation-patterns.md) — 27 calls scored by the Coach's rubric; distinct gaps (no dated next step, ceding control to the SE, long discovery monologues); current focus habit. [established]
+- [Peer benchmark](me/peer-benchmark.md) — me vs 9 enterprise AEs on the same rubric and talk metrics; calls worth listening to, grouped by habit. [repeated]
 
 ## Plays
 - [Let the buyer own the evaluation](plays/buyer-owned-evaluation.md) — buyer ground truth, blind holdout, frozen thresholds, business metrics. [established]

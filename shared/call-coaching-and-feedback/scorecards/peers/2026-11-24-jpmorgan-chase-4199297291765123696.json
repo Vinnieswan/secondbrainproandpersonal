@@ -1,0 +1,91 @@
+{
+  "call_id": "4199297291765123696",
+  "rep": "P06",
+  "date": "2026-11-24",
+  "account": "JPMorgan Chase",
+  "title": "Reducto <> JPMorgan Chase",
+  "gong_url": "https://us02-20917.app.gong.io/call?id=4199297291765123696",
+  "sample": "discovery",
+  "call_type": "discovery",
+  "rep_role": "lead",
+  "other_reducto": [
+    "SE",
+    "Head of Deployed Engineering"
+  ],
+  "scores": {
+    "command": {
+      "score": 3,
+      "evidence": "[03:48] \"a brief slide on what we think we know about you ... quick demo ... Anything else that you want to add\"",
+      "rewrite": "In 27 minutes I'd like to check our read of your platform, show one thing on cost at scale, and agree whether a scoped test is worth your time. What would make it worth it for you?"
+    },
+    "current_state": {
+      "score": 3,
+      "evidence": "[08:28] \"Talk to me about where these parsing tools are falling short today.\" (good open question; the SE did the layering, no volumes or costs captured)",
+      "rewrite": "When the router sends a page to the expensive path, roughly what share of pages is that, and who decides the threshold today?"
+    },
+    "root_cause": {
+      "score": 3,
+      "evidence": "[12:24] SE: \"So mainly a Pareto frontier type thing.\" buyer: \"Yes, yes, correct.\"; [12:41] rep: \"have you considered consolidating these tools\"",
+      "rewrite": "So the real issue isn't any one edge case; it's knowing at a million documents which pages need the expensive tool, without paying frontier prices for all of them. Right?"
+    },
+    "impact": {
+      "score": 2,
+      "evidence": "[11:46] buyer: \"But what is the cost of that? ... Can you connect it to millions of 300 page documents?\"; never quantified",
+      "rewrite": "Ballpark, what does the expensive path cost you per million pages today? If we cut that by an order of magnitude at the same precision, who sees that number?"
+    },
+    "future_urgency": {
+      "score": 2,
+      "evidence": "[27:38] buyer: \"the rest of the year, the best I can offer you is test it out\"; no success bar or date agreed",
+      "rewrite": "What precision would the mini model need on your public test set for you to take it to the next step, and is there a 2027 platform milestone it should land before?"
+    },
+    "insight": {
+      "score": 3,
+      "evidence": "[06:14] buyer: \"Almost entirely correct. I wonder how you got that information.\"; [17:36] rep: \"you mentioned you're using Textract as well as Google Doc AI\" / \"I never said that\"",
+      "rewrite": "I won't ask what you route to. Platform teams your size find the router's error-detection, not the parser, sets the cost curve. That's what I'd test us on."
+    },
+    "hypothesis_synthesis": {
+      "score": 3,
+      "evidence": "[04:25] \"You let me know if I'm way off\" (hypothesis about his role, tested); the only problem synthesis came from the SE at [12:24]",
+      "rewrite": "Three things I heard: no single edge case blocks you, cost at scale does, and anything new needs Joe Cain and a long procurement. Did I get that right?"
+    },
+    "decision_power": {
+      "score": 4,
+      "evidence": "[26:48] \"Could you introduce me to Joe? ... It would resonate a lot more coming from you\" ; buyer: \"I also have to believe in your product to do that\"",
+      "rewrite": null
+    },
+    "tension_discipline": {
+      "score": 3,
+      "evidence": "[25:37] \"Can we schedule like just a quick 30 minute scoping call\"; declined, and the trial was then given with no scoping or success criteria",
+      "rewrite": "Happy to open a trial today. To make your time count, can you send three public documents you'd consider hard, so we agree what 'passing the bar' means before you test?"
+    },
+    "advance": {
+      "score": 3,
+      "evidence": "[28:39] \"we'd love to still schedule a call once your trial is complete ... Is that a fair ask?\" (agreed, no date)",
+      "rewrite": "Let's put 20 minutes on the calendar for the week of December 8th to review your results; if you're not done, we move it. Does Tuesday work?"
+    }
+  },
+  "best_moment": {
+    "ts": "26:48",
+    "quote": "Could you introduce me to Joe? ... It would resonate a lot more coming from you than just some random Guy",
+    "why": "A direct champion test: it surfaced the buyer's real condition (he must believe in the product first) and named the procurement owner."
+  },
+  "coaching_moment": {
+    "ts": "12:41",
+    "said": "have you considered consolidating these tools to help alleviate some of those costs and overall throughput?",
+    "master": "You said the problem is cost at scale, not edge cases. What share of pages goes to the expensive path today, and what does a million of those cost? That's what we'd beat.",
+    "why": "The buyer had handed over the real problem (precision versus cost at scale); a leading consolidation pitch drew 'if it exists, sure' instead of the number that would make the trial a business case."
+  },
+  "habit": "When the buyer names cost as the problem, ask for the unit and the volume before pitching anything.",
+  "verdict": "Well-prepared opener and a good champion test, but the rep asserted facts the buyer hadn't confirmed, never put a number on cost at scale, and the trial starts with no success bar or date.",
+  "tags": [
+    "hypothesis-led",
+    "tailored-to-persona",
+    "leading-questions",
+    "ceded-control",
+    "no-why-now",
+    "champion-tested",
+    "single-threaded",
+    "vague-next-step",
+    "customer-owned-action"
+  ]
+}

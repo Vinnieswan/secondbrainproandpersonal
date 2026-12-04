@@ -1,0 +1,89 @@
+{
+  "call_id": "5983182100209660226",
+  "rep": "vinnie",
+  "date": "2026-11-03",
+  "account": "Regional Management",
+  "title": "Regional Management + Reducto: Document Validation and Technical Evaluation",
+  "gong_url": "https://us02-20917.app.gong.io/call?id=5983182100209660226",
+  "sample": "active",
+  "call_type": "evaluation",
+  "rep_role": "shared",
+  "other_reducto": [
+    "SE",
+    "FDE/product engineer"
+  ],
+  "scores": {
+    "command": {
+      "score": 3,
+      "evidence": "[00:43] \"it sounds like you're trying to digitize the loan process... Is there anything that I may have missed\"",
+      "rewrite": "Today I'd like three things: confirm the checks you need flagged, let Omar test whether an agent fits, and leave with a test plan and dates. If the agent isn't relevant, we'll cut it short. Fair?"
+    },
+    "current_state": {
+      "score": 2,
+      "evidence": "[05:11] \"And today, that is a primarily manual intervention that doesn't get flagged at all?\" (the follow-up layers came from Ryan; no volumes asked)",
+      "rewrite": "How many applications and renewals a month come through, how many documents each, and how long does an underwriter spend checking them before a decision?"
+    },
+    "root_cause": {
+      "score": 3,
+      "evidence": "[31:00] \"it sounds like classification is a very, is like a top priority for you to solve for in the short term. Am I hearing that correctly?\"",
+      "rewrite": "So the root issue isn't extraction; your policy says 'acceptable ID' and leaves the judgment to each underwriter, so nothing can be automated until that's codified. Is that right?"
+    },
+    "impact": {
+      "score": 1,
+      "evidence": "[32:27] \"if you can get really good classification or at the very least just understand what type of document it is... would that be a?\" (no volume, time or cost ever raised)",
+      "rewrite": "When a wrong document slips through today, what does it cost you: a re-request, a delayed renewal, a fraud loss? How many of those a month?"
+    },
+    "future_urgency": {
+      "score": 4,
+      "evidence": "[32:54] \"you wanted to solve this problem by end of year? Did I hear that correctly in our last call?\"",
+      "rewrite": null
+    },
+    "insight": {
+      "score": 2,
+      "evidence": "[31:50] \"from the document agent material and content that Omar presented, was it a valuable discussion at the very least?\"",
+      "rewrite": "Lenders automating stips usually find classification is the easy part; the hard part is codifying 'acceptable' so underwriters stop making 50 different calls. Start with a deterministic ID list and route only the yellows."
+    },
+    "hypothesis_synthesis": {
+      "score": 4,
+      "evidence": "[31:00] \"So it sounds like classification is... top priority... Am I hearing that correctly?\" (buyer confirmed and laid out three tiers)",
+      "rewrite": null
+    },
+    "decision_power": {
+      "score": 2,
+      "evidence": "[22:27] Prabhash: \"We are also discussing having a new pricing engine, a decision engine\" (never probed by the rep; no question on who picks vendors)",
+      "rewrite": "You want the vendor list final by year end. Who else signs off, the underwriting lead or the CTO, and is the decision-engine vendor in the same evaluation?"
+    },
+    "tension_discipline": {
+      "score": 2,
+      "evidence": "[34:51] \"Okay. Sounds good. Cool. So, yeah, let me know when you send that NDA\"",
+      "rewrite": "Before we go: you said the decision engine might do all of this. What would make you choose that over us, and what would stop us being on your year-end list?"
+    },
+    "advance": {
+      "score": 2,
+      "evidence": "[34:40] Prabhash: \"Let me kind of work through this and then I'll just reach out to you guys for more support\"",
+      "rewrite": "I'll send our mutual NDA today. Who on your legal side signs? Let's book 30 minutes the week after to review first classification results on your samples. Does Tuesday work?"
+    }
+  },
+  "best_moment": {
+    "ts": "32:54",
+    "quote": "you wanted to solve this problem by end of year? Did I hear that correctly in our last call?",
+    "why": "Tested a fact from the last call and got a dated decision: architecture and vendor list final by year end, live early next year."
+  },
+  "coaching_moment": {
+    "ts": "34:51",
+    "said": "Prabhash said he'd work through it and reach out for support; Vinnie replied \"Okay. Sounds good... let me know when you send that NDA\".",
+    "master": "Let's not lose two weeks to paperwork: I'll send our NDA today, so who signs on your side? Then 30 minutes on the 12th to review your first classification results. I'll send the invite now.",
+    "why": "The buyer has a year-end vendor deadline and a competing decision-engine option, and he just signalled he might self-serve through the API. Without a dated test, Reducto drops off the shortlist by default."
+  },
+  "habit": "Never accept \"I'll reach out\": turn it into a dated meeting and a named customer action before the call ends.",
+  "verdict": "A crisp opening recap and closing synthesis bracketed 25 minutes Vinnie gave away to an off-target agent demo, and the call ended with the buyer holding the next step.",
+  "tags": [
+    "ceded-control",
+    "strong-synthesis",
+    "generic-pitch",
+    "no-decision-process",
+    "answered-objection-too-fast",
+    "vague-next-step",
+    "customer-owned-action"
+  ]
+}

@@ -66,6 +66,8 @@ Re-sort `open.md` into: **Overdue · Due in the next 7 days · Later · No date 
 ## 5. Brain
 If a meeting or thread teaches something that generalizes across deals, follow `.agents/skills/brain-maintenance/SKILL.md` (ingest). Most sweeps add nothing here.
 
+**Call coaching:** score each new customer call in the window that Vinnie led or shared, using section A of `.agents/skills/call-coaching/SKILL.md`. Score calls with a Gong recording from the Gong transcript, and Granola-only calls from the Granola transcript. Skip internal calls and calls under 10 minutes. Put the number of calls scored in the run summary.
+
 ## 6. Finish
 1. Update `capture-state.json`: both checkpoints to the sweep end time, `next_commitment_id`, and append `{"at","meetings","slack_days","commitments_added","commitments_closed"}` to `runs` (keep the last 30).
 2. Run `python3 scripts/workspace_sync.py --message "Capture sweep <date> <AM|PM>: <n> meetings, <n> new commitments"` and confirm it reports `synced`.

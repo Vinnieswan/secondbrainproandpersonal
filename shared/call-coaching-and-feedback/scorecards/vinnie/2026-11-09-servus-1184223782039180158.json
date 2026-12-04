@@ -1,0 +1,87 @@
+{
+  "call_id": "1184223782039180158",
+  "rep": "vinnie",
+  "date": "2026-11-09",
+  "account": "Servus Credit Union",
+  "title": "Servus <> Reducto: mapping and validation working session",
+  "gong_url": "https://us02-20917.app.gong.io/call?id=1184223782039180158",
+  "sample": "active",
+  "call_type": "evaluation",
+  "rep_role": "shared",
+  "other_reducto": [
+    "SE"
+  ],
+  "scores": {
+    "command": {
+      "score": 3,
+      "evidence": "[02:18] \"Gary, you had some questions... security posture... Kamran... how you wanted to run the evaluation\"",
+      "rewrite": "We have 50 minutes: 10 for Gary's security questions, 30 on Boyan's output questions, and the last 10 to agree how the bake-off is scored and when you'll decide. Anything to add?"
+    },
+    "current_state": {
+      "score": 2,
+      "evidence": "[13:13] \"So five cents per file, it costs for you to extract the values of each statement\" (alternative's cost captured; the credit team's process never explored)",
+      "rewrite": "How many financial statements does the credit team spread a year, and how long does an analyst spend mapping and checking each one before it lands in Databricks?"
+    },
+    "root_cause": {
+      "score": 2,
+      "evidence": "[41:17] \"It sounds like the determining factor here really is hinged on cost\" (the call stayed on vendor comparison; the business problem was never restated)",
+      "rewrite": "Step back for a second: is the pain analysts re-keying statements, or inconsistent mappings across analysts making the risk data in Databricks unreliable?"
+    },
+    "impact": {
+      "score": 2,
+      "evidence": "[13:21] Quamran: \"Doing the whole thing basically like you feed that input PDF... and you get the output Excel sheet\" (unit cost known, no volume or value)",
+      "rewrite": "At five cents a file, price won't separate anyone. What will is analyst time: how many statements a year, and how many minutes per mapping review today?"
+    },
+    "future_urgency": {
+      "score": 3,
+      "evidence": "[48:03] \"would it be fair or unreasonable to think you'd have I guess a decision by end of next week?\" (threshold left open at 25:47)",
+      "rewrite": "You said you'll find the threshold as you go. Let's set it now: what mapping accuracy on the 10 held-out statements makes this a yes, and what date does Rajat's capital project need the answer?"
+    },
+    "insight": {
+      "score": 2,
+      "evidence": "[41:17] \"accuracy... comparable... determining factor... cost and what it costs to process and extract each page versus... Sonnet\" (the differentiating points came from Ryan)",
+      "rewrite": "If extraction is a tie, the real comparison is cost to own: who rewrites the prompt when Sonnet 5.5 is retired, who re-validates every mapping, and does it hold on credit applications?"
+    },
+    "hypothesis_synthesis": {
+      "score": 3,
+      "evidence": "[25:53] \"extracted values are more or less identical to what Reducto's also being able to extract. Is that correct?\"",
+      "rewrite": "(At 44:31) Three criteria, then: mapping accuracy on held-out statements, cost per page, and how easily Quamran can maintain it. Anything missing before we lock those?"
+    },
+    "decision_power": {
+      "score": 3,
+      "evidence": "[39:09] \"what would you need to see in the evaluation to feel comfortable maintaining it over time?\" (criteria mapped; decider, budget and paper process not asked)",
+      "rewrite": "When the evaluation finishes next week, who makes the call, you or Rajat? And after Gary's review, what does procurement need, and how long did it take for the last vendor?"
+    },
+    "tension_discipline": {
+      "score": 4,
+      "evidence": "[26:22] \"assuming the outputs are identical and the accuracy is identical, what would be the determining factor that Reducto or SonnetPy V would be the best solution\"",
+      "rewrite": null
+    },
+    "advance": {
+      "score": 3,
+      "evidence": "[48:57] Boyan: \"run a final test on those. And that will be the evaluation And let's try to do that next week.\" (no readout meeting booked)",
+      "rewrite": "Great: golden set to 10 by Friday, final run next week. Let's book the results readout now, Thursday the 19th, with you, Quamran and Rajat. I'll send the invite."
+    }
+  },
+  "best_moment": {
+    "ts": "26:22",
+    "quote": "assuming the outputs are identical and the accuracy is identical, what would be the determining factor",
+    "why": "The hard question at the right time. It forced the buyer to name the real criteria (inference quality and cost) instead of letting the bake-off drift."
+  },
+  "coaching_moment": {
+    "ts": "41:17",
+    "said": "\"It sounds like the determining factor here really is hinged on cost and what it costs to process and extract each page versus your existing solution, which is Sonnet.\"",
+    "master": "If accuracy is a tie, then the question is what it costs to own this for three years: prompt upkeep when models change, mapping re-validation, and harder documents like credit applications. Can we add those to the criteria?",
+    "why": "Vinnie framed the bake-off as a per-page price fight against a five-cent in-house build, the one fight Reducto is least sure to win. Ryan's points on parse quality and credit applications were the differentiation, and they never made the scorecard."
+  },
+  "habit": "When the buyer calls it a tie, reframe before you summarize: name the criterion where you win and ask to add it to their scorecard.",
+  "verdict": "Asked the hard question at the right moment, then answered it in the competitor's favour by reducing a tie to price; the bake-off has dates but no threshold and no decider.",
+  "tags": [
+    "asked-the-hard-question",
+    "multi-threaded",
+    "accepted-vague-answer",
+    "no-decision-process",
+    "dated-next-step",
+    "customer-owned-action"
+  ]
+}

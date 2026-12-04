@@ -1,0 +1,88 @@
+{
+  "call_id": "4686037129984022300",
+  "rep": "P09",
+  "date": "2026-12-02",
+  "account": "Datasite (Blueflame)",
+  "title": "Datasite // Reducto - Classify",
+  "gong_url": "https://us02-20917.app.gong.io/call?id=4686037129984022300",
+  "sample": "active",
+  "call_type": "technical",
+  "rep_role": "shared",
+  "other_reducto": [
+    "SE"
+  ],
+  "scores": {
+    "command": {
+      "score": 3,
+      "evidence": "[14:13] \"with the 15 minutes we have left ... the next 10 minutes or so as like a brainstorming session and can wrap up with the last five.\" Strong mid-call time box; the opening (01:14) had purpose but no outcome.",
+      "rewrite": "At 01:14: \"Goal today: see where classification falls short, give you a concrete path to your accuracy target, and agree how we'll measure it before January 15. Anything to add?\""
+    },
+    "current_state": {
+      "score": 3,
+      "evidence": "[08:31] \"Where specifically was it falling short ... What does perfect look like or good look like on your side?\" Stacked; the ~60% baseline only surfaced via the SE at 16:16.",
+      "rewrite": "\"Where does it fall short today, what's the accuracy on your ground-truth set, and which categories drag it down?\""
+    },
+    "root_cause": {
+      "score": 3,
+      "evidence": "[08:54] Buyer: \"having a very uneven distribution with certain document types\"; 12:00 named the none-of-the-above bucket. The rep never played the cause back.",
+      "rewrite": "\"So the real issue is the none-of-the-above bucket: irrelevant files get pulled in, and that's what makes the audit expensive. Is that right?\""
+    },
+    "impact": {
+      "score": 2,
+      "evidence": "[06:23] Buyer: the audit pass is \"going to be very agentic which is also going to probably be very costly\". Never quantified.",
+      "rewrite": "\"How many files sit in a typical data room, and what does the audit agent cost per file? That tells us what each point of filtering accuracy is worth.\""
+    },
+    "future_urgency": {
+      "score": 3,
+      "evidence": "[12:38] \"it sounds like there's not like a perfect. Hey, this is exactly where we need to get to.\" Found the January 15 code freeze, then softened the buyer's own 80-85% target.",
+      "rewrite": "\"So success is 85% of relevant files captured on your ground-truth set, in time for the January 15 code freeze. Can we hold ourselves to that?\""
+    },
+    "insight": {
+      "score": 2,
+      "evidence": "[14:13] \"We just had two trial agreements go through. It's. Going to be the same verbiage regardless.\" The rep added logistics; all technical insight came from the SE.",
+      "rewrite": "At 10:51: \"In agentic builds the filter is where the money is; every irrelevant file the agent reads costs you. Classification isn't the nice-to-have, it's the cost control.\""
+    },
+    "hypothesis_synthesis": {
+      "score": 3,
+      "evidence": "[12:38] \"So overall, it sounds like ... the Jan 15 deadline similar to the other MVPS\" A synthesis, but it misstated the success criterion and wasn't confirmed.",
+      "rewrite": "\"Two things I heard: you need 80-85% of relevant files captured, and you need it before January 15. Did I get that right?\""
+    },
+    "decision_power": {
+      "score": 2,
+      "evidence": "[14:13] \"not worried about that from our side as long as your side can move fast\" No question on who decides whether Classify enters the build or how it flows into the contract.",
+      "rewrite": "\"Who decides whether Classify goes into the January 15 build: you two, your lead, or the platform owner? If it does, how does that volume run through the current agreement?\""
+    },
+    "tension_discipline": {
+      "score": 2,
+      "evidence": "[30:31] \"Hopefully we can make it easy on everyone and just be like let's add some credits\" Credits offered with no commitment, and 'nice to have' left unchallenged.",
+      "rewrite": "\"Happy to add credits. In return, can we agree that if the optimizer gets you to 85% by mid-December, Classify goes into the SSI build?\""
+    },
+    "advance": {
+      "score": 4,
+      "evidence": "[30:31] \"We could find 30 minutes next Tuesday at 12 point three zero Eastern\" Booked with a Reducto specialist added; buyer runs the optimizer on their ground-truth set (agreed with the SE at 24:02).",
+      "rewrite": null
+    }
+  },
+  "best_moment": {
+    "ts": "10:45",
+    "quote": "You mentioned timeframe as well. You have to fit within this timeframe. Can you talk to us a little bit more about that?",
+    "why": "Caught a passing word and turned it into a dated compelling event (January 15 code freeze) and a numeric target."
+  },
+  "coaching_moment": {
+    "ts": "10:51",
+    "said": "Buyer: \"as far as classification it is not... It's a nice to have.\" Rep (12:38): \"it sounds like there's not like a perfect. Hey, this is exactly where we need to get to.\"",
+    "master": "\"Help me understand 'nice to have'. If the audit agent reads every file, what does that cost per data room? If we hit 85% by mid-December, does Classify go in the January 15 build, and who decides?\"",
+    "why": "At a large existing customer, expansion usage depends on Classify being in the production build, not a side experiment; the rep let the use case stay optional and the target fuzzy."
+  },
+  "habit": "Play back the buyer's own number as the success criterion and get a yes.",
+  "verdict": "Good listening and a disciplined handoff to the SE, but a 'nice to have' and a softened target went unchallenged, so the expansion has a date but no owner or value.",
+  "tags": [
+    "compelling-event-found",
+    "accepted-vague-answer",
+    "stacked-questions",
+    "no-decision-process",
+    "free-concession",
+    "dated-next-step",
+    "customer-owned-action"
+  ]
+}

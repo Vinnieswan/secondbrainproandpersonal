@@ -1,0 +1,89 @@
+{
+  "call_id": "3330663501364180708",
+  "rep": "P03",
+  "date": "2026-11-17",
+  "account": "MDPI",
+  "title": "MDPI <> Reducto | Fewer false positives for editors to check by hand",
+  "gong_url": "https://us02-20917.app.gong.io/call?id=3330663501364180708",
+  "sample": "active",
+  "call_type": "discovery",
+  "rep_role": "lead",
+  "other_reducto": [
+    "SDR (silent)"
+  ],
+  "scores": {
+    "command": {
+      "score": 2,
+      "evidence": "[01:18] my goal today would be to just give you a decent idea of what we're capable of... But maybe it doesn't right now",
+      "rewrite": "We have 25 minutes. I'd like ten on how manuscripts move through ingestion and production, ten to show your own retracted paper, and five to decide whether a test on your hardest manuscripts is worth it. What would you add?"
+    },
+    "current_state": {
+      "score": 3,
+      "evidence": "[05:43] There is no workflow application for the production. It's more like a ticket in a ticketing app.",
+      "rewrite": "How many accepted papers go through production a month, how many production editors touch each one, and walk me through the last XML fix that took longest."
+    },
+    "root_cause": {
+      "score": 2,
+      "evidence": "[11:18] I would love to hear more about the false positives but like let's say that a huge paper comes in",
+      "rewrite": "So the real problem isn't parsing, it's that nobody owns production tooling, so editors patch XML by hand in Notepad. Is that the root of it, or is it the quality of the submitted manuscripts?"
+    },
+    "impact": {
+      "score": 1,
+      "evidence": "[24:14] the biggest thing that matters is how many pages you're actually processing a year",
+      "rewrite": "Before I answer price: roughly how many submissions and accepted papers a year, and how many editor hours does one paper's XML refinement take? That's the cost we'd be attacking."
+    },
+    "future_urgency": {
+      "score": 2,
+      "evidence": "[21:30] If you're willing to send us a couple of things, we would, I can run that through very quickly.",
+      "rewrite": "When I run your raw manuscripts and edge cases, what would you need to see to call it a pass, and is there a reason to fix production tooling this year rather than next?"
+    },
+    "insight": {
+      "score": 2,
+      "evidence": "[09:35] you'll find that we are typically going to be the most accurate. So that's the number one thing.",
+      "rewrite": "Most large publishers we see don't lose time on parsing; they lose it re-keying XML because no one trusts the conversion. Your Notepad plugins are a symptom of that trust gap. Does that match what you see?"
+    },
+    "hypothesis_synthesis": {
+      "score": 3,
+      "evidence": "[07:10] maybe if I can summarize, and then you tell me where I'm right or wrong? I'm most likely wrong about a lot of it.",
+      "rewrite": "Three things I heard: two pipelines, ingestion and production; production is manual XML refinement with no workflow tool; and the reason is developer capacity, not editor resistance. Is that right?"
+    },
+    "decision_power": {
+      "score": 1,
+      "evidence": "[20:08] I could build you like an end to end demo... So I could send that over Luke, take a look at that.",
+      "rewrite": "If the test on your edge cases goes well, who besides you and your colleague would weigh in, and how does MDPI usually decide to buy versus build something like this?"
+    },
+    "tension_discipline": {
+      "score": 2,
+      "evidence": "[24:54] it's pretty rare that like pricing is going to be the thing that doesn't let us actually work with someone.",
+      "rewrite": "Pricing follows volume and complexity, so I'd rather quote against your real page counts. You told me MDPI prefers to build; what would make buying this the better call than building it?"
+    },
+    "advance": {
+      "score": 3,
+      "evidence": "[23:09] Tomorrow's fine. And then we'll work on it tomorrow and get you something by the end of tomorrow.",
+      "rewrite": "You send the manuscripts and edge cases tomorrow; I'll turn them around by Thursday. Let's put 30 minutes on the calendar for next Tuesday with you and your colleague to review results against your pass criteria."
+    }
+  },
+  "best_moment": {
+    "ts": "07:10",
+    "quote": "maybe if I can summarize, and then you tell me where I'm right or wrong?",
+    "why": "Invited correction before pitching; the CTO then revealed the ingestion-side screening flow the rep had missed."
+  },
+  "coaching_moment": {
+    "ts": "24:54",
+    "said": "it's pretty rare that like pricing is going to be the thing that doesn't let us actually work with someone.",
+    "master": "It's priced per page, so the honest answer depends on your volume. How many submissions and accepted papers a year, and what does an editor's hand-fix cost you per paper today?",
+    "why": "The CTO of a build-first publisher opened the door to volume and value; the rep signalled price flexibility instead and left with no numbers to build a case on."
+  },
+  "habit": "When the buyer asks about price, answer in one sentence, then ask for annual volume and the cost of today's manual work.",
+  "verdict": "Well-prepared demo and a good customer-owned test, but a 72% talk-share pitch with no numbers, no criteria and no decision map.",
+  "tags": [
+    "long-monologue",
+    "generic-pitch",
+    "no-why-now",
+    "no-decision-process",
+    "single-threaded",
+    "answered-objection-too-fast",
+    "customer-owned-action",
+    "hypothesis-led"
+  ]
+}

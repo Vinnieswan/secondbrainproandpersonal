@@ -1,0 +1,29 @@
+{
+  "call_id": "9042027945699793962",
+  "rep": "P05",
+  "date": "2026-11-19",
+  "account": "Coalition",
+  "title": "Coalition | Reducto - Scoping",
+  "gong_url": "https://us02-20917.app.gong.io/call?id=9042027945699793962",
+  "sample": "discovery",
+  "call_type": "evaluation",
+  "rep_role": "lead",
+  "other_reducto": ["SE"],
+  "scores": {
+    "command": {"score": 3, "evidence": "[04:11] \"we first want to make sure we're very aligned on like end to end What's your process today\" ... \"save the last 10 to 15 minutes to go through scoping\"", "rewrite": "By the end of today I'd like three decisions: trial start date, what number makes this a win, and who signs off if it is. What would you add?"},
+    "current_state": {"score": 3, "evidence": "[09:37] \"do you have any cases where you're getting like blobs or packets of documents\"; the SE ran the workflow walk-through; [14:35] \"the experience today is bad\" got no follow-up", "rewrite": "You said the experience today is bad. Walk me through the last submission: how long from broker email to draft quote, and who re-keys the data?"},
+    "root_cause": {"score": 2, "evidence": "[06:09] buyer: \"the intent model today doesn't rely on document extract. It only has the feature of document name\"; [08:18] rep: \"it probably makes sense then to evaluate our classify endpoint\"", "rewrite": "So the real issue is that routing is blind to what's inside the attachments; it only sees file names, so misroutes land on underwriters. Is that right?"},
+    "impact": {"score": 2, "evidence": "[28:38] buyer: \"if we could get really close to that for half the price, I'm extremely excited\"; [29:09] rep: \"Right. Okay. I know we're up against it\"", "rewrite": "What does Opus cost you a month on remittances today, and how many submissions a week hit the first pass? That tells us what half the price is worth."},
+    "future_urgency": {"score": 3, "evidence": "[26:58] success criteria: document types, citations and traceability, field accuracy; [27:45] rep: \"Can you give us accuracy goals\" (no number agreed, no dated event)", "rewrite": "What field-accuracy number on your golden set would make you pick a vendor, and what happens in Q1 if the first pass still isn't trustable?"},
+    "insight": {"score": 2, "evidence": "[16:30] \"This type of document is not relevant to your business, but this is a great example of how Split works\"; [01:45] Apple name-drop", "rewrite": "Carriers we work with find routing plateaus while it only reads file names; classifying on content first is what moves it. Want to prove that on your 68 hard documents?"},
+    "hypothesis_synthesis": {"score": 2, "evidence": "[29:18] \"stand up a Slack channel ... pass the questions async\"; the only synthesis came from the SE at [05:30]", "rewrite": "Three things I heard: parse files land tomorrow, Jeff brings labels for classify and split, and success is citations plus field accuracy on your golden set. Right?"},
+    "decision_power": {"score": 2, "evidence": "[26:45] SE asks decision criteria; rep: \"You're jumping ahead there, Joseph\"; vendor field, budget owner and paper process never covered", "rewrite": "If the trial clears your bar, who signs off on the spend, the finance owner of the 99.5% bar or your team, and what does procurement need from us?"},
+    "tension_discipline": {"score": 2, "evidence": "[25:20] \"We also take on the cost, Right?\"; [13:37] buyer's \"couple percent\" packet estimate went unchallenged", "rewrite": "We'll cover a month of trial cost. In return, if we hit your bar, can we put the decision meeting with the budget owner on the calendar now?"},
+    "advance": {"score": 3, "evidence": "[29:31] buyer: \"I'm committed to getting you times next week\"; [23:36] parse files \"today, tomorrow, the latest\"", "rewrite": "Let's put 30 minutes on Tuesday on the calendar now. Jeff, parse files by Friday and labels by Tuesday so we review them live."}
+  },
+  "best_moment": {"ts": "09:37", "quote": "do you have any cases where you're getting like blobs or packets of documents that aren't consistent with one doc type", "why": "One well-aimed question surfaced mixed packets; the evaluator later named packet handling his first success criterion."},
+  "coaching_moment": {"ts": "28:38", "said": "Right. Okay. I know we're up against it from a time perspective.", "master": "That's the business case. What does Opus cost you monthly on remittances, and who in finance set the 99.5 bar? Let's get them on the readout.", "why": "The buyer volunteered an accuracy bar, a cost pain and an internal approver; that was the economic case and the path to the money, and it went unasked."},
+  "habit": "When the buyer says a number, ask two follow-ups (what it costs, who owns it) before moving on.",
+  "verdict": "Tidy scoping call with good multi-threading, but the rep ran logistics while the SE did the discovery, and the money signal at the end was left on the table.",
+  "tags": ["ceded-control", "accepted-vague-answer", "symptom-only", "volume-not-value", "no-synthesis", "no-decision-process", "multi-threaded", "free-concession", "vague-next-step", "customer-owned-action", "ran-out-of-time"]
+}

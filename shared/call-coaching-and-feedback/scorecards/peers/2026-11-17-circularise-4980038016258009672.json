@@ -1,0 +1,88 @@
+{
+  "call_id": "4980038016258009672",
+  "rep": "P06",
+  "date": "2026-11-17",
+  "account": "Circularise",
+  "title": "Reducto <> Circularise",
+  "gong_url": "https://us02-20917.app.gong.io/call?id=4980038016258009672",
+  "sample": "discovery",
+  "call_type": "discovery",
+  "rep_role": "lead",
+  "other_reducto": [],
+  "scores": {
+    "command": {
+      "score": 3,
+      "evidence": "[00:24] \"do we still have 30 minutes? ... peel some of those layers back and then give you an overview\"",
+      "rewrite": "In 30 minutes I'd like to understand your extraction workflow, show you only what's relevant, and decide together whether a head-to-head test against Document AI is worth it. Sound right?"
+    },
+    "current_state": {
+      "score": 3,
+      "evidence": "[11:14] \"why even extract this data? Like, what are you doing with the data\"; but [07:52] buyer: \"I am not happy so much with the speed\" was not followed up",
+      "rewrite": "You said you're not happy with the speed. How long does a declaration take from upload to filled form today, and who notices when it's slow?"
+    },
+    "root_cause": {
+      "score": 2,
+      "evidence": "[06:55] \"does it really just come down to price at this point?\"",
+      "rewrite": "It sounds like quality is fine, speed is shaky, and cost breaks once volume grows. Which one would actually stop you from launching the collect module at scale?"
+    },
+    "impact": {
+      "score": 2,
+      "evidence": "[26:49] \"that's two bucks. It's two dollars a month on parsing. It's nothing\" (volume captured, never tied to cost of speed or growth)",
+      "rewrite": "If collect takes you to tens of thousands of pages, what does your current stack cost at that volume, and what does a slow upload do to customer adoption?"
+    },
+    "future_urgency": {
+      "score": 2,
+      "evidence": "[07:52] buyer: price \"will become a problem soon. I'm assuming… next year mid\"; no date or event pursued",
+      "rewrite": "What happens mid-next year that drives the volume, a customer launch or the collect rollout? If we know that date we can work back from it."
+    },
+    "insight": {
+      "score": 2,
+      "evidence": "[22:34] \"we have customers like Harvey that are processing ... one point 7,000,000 documents\" to a sub-2,000-page startup; deck read for about five minutes",
+      "rewrite": "For supplier documents, the hard part is pulling one emissions number out of a 50-page report. Generic OCR plus an LLM gets the text and misses the table it sits in. Let me show you that on yours."
+    },
+    "hypothesis_synthesis": {
+      "score": 3,
+      "evidence": "[06:55] \"So, Google AI to parse and extract, and there's some additional work that your LLM ... is doing\"",
+      "rewrite": "Two use cases I heard: standard sustainability declarations, and any-document extraction in collect. Speed bothers you today and cost will bother you next year. Did I miss anything?"
+    },
+    "decision_power": {
+      "score": 2,
+      "evidence": "[30:07] buyer: \"I'll talk to one of our founders ... then our engineering will probably then test you\"; [30:43] rep: \"Okay, wonderful.\"",
+      "rewrite": "Which founder makes the call, and what would engineering need to see on time and quality to say yes? Let's write that test down together."
+    },
+    "tension_discipline": {
+      "score": 2,
+      "evidence": "[05:52] \"a platform fee ... that's one cost that is waived with this kind of startup program\" (before any value); [27:36] misquoted extract at two dollars a page",
+      "rewrite": "You may qualify for startup terms; let's first confirm we beat Document AI on your documents, then I'll get you the right price."
+    },
+    "advance": {
+      "score": 2,
+      "evidence": "[31:00] \"I'll put you in touch with Annabeth, and yeah, she can take it from here\"",
+      "rewrite": "I'll introduce you to Annabeth today. Can we book 30 minutes next week with your engineer to agree the speed and quality test before you take it to your founder?"
+    }
+  },
+  "best_moment": {
+    "ts": "11:14",
+    "quote": "why even extract this data? Like, what are you doing with the data once it's all been extracted",
+    "why": "Pushing past the form-filling answer surfaced the core traceability business and the new collect module, the real growth use case."
+  },
+  "coaching_moment": {
+    "ts": "07:52",
+    "said": "(buyer) I am not happy so much with the speed ... (rep, next turn) what are you doing with the data?",
+    "master": "Stay on that. You said you're not happy with the speed: how long does it take today, and what does it cost you when a customer waits on it?",
+    "why": "Speed was the only pain the buyer named; leaving it unexplored turned the call into a price comparison that a startup rate wins and a seller loses."
+  },
+  "habit": "When a buyer says they're 'not happy' with something, ask 'tell me more' before changing subject.",
+  "verdict": "Friendly, curious opening, then a five-minute deck read and a muddled price quote handed a cost-led startup to another team with no test plan.",
+  "tags": [
+    "leading-questions",
+    "accepted-vague-answer",
+    "long-monologue",
+    "feature-dump",
+    "volume-not-value",
+    "no-why-now",
+    "free-concession",
+    "single-threaded",
+    "vague-next-step"
+  ]
+}
