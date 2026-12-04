@@ -1,5 +1,11 @@
 # Ascent Funding — workspace context
 
+## December 3, 2026 evening ET | Ascent review package sent; buyer review pending
+
+[Josh’s email at 8:33 p.m. ET](https://mail.google.com/mail/u/0/#all/1a23eaf81df7fe1c) went to Chris and Garrett, copying Vinnie, with `ascent-reducto-extract-review.zip`. Josh described the Extract configurations and schemas plus 80 sample JSON outputs (20 per group: academic transcripts, bank statements, identity/immigration, income/tax). Verified attachment metadata; did not open or archive customer output files. Josh asked Chris/Garrett to add Sid and send edited schemas or definitive field lists with definitions.
+
+Josh reported both micro and macro F1 above 98% from an LLM audit of this subset. This is seller-reported scoring, not buyer validation or production accuracy. No reply or review date in the package thread. Remaining: confirm the most-recent-major rule for concurrent/undated cases and get a date for Chris/Sid to return field changes and representative corrections. No additional recap needed now. The [earlier unsent draft](https://mail.google.com/mail/u/0/#drafts/1a23e0dc47cc2770) still promises the package and is superseded by Josh’s sent email; leave it untouched.
+
 ## December 3, 2026 | Customer check-in outcome: configs and JSON first
 
 [Granola, Dec 3 at 4:30 p.m. ET](https://notes.granola.ai/d/not_432h3julf337ou) · [Circleback notes notice](https://mail.google.com/mail/u/0/#all/1a23df0f06c6ab1a). Vinnie and Josh met with Garrett Galley, Chris Boynton and Ysidro “Sid” Huerta. Chris introduced Sid as Ascent’s loan-processing operations lead and hands-on user. Ascent plans to review next week; no review meeting or sign-off date booked.
