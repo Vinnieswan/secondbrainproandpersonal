@@ -30,3 +30,9 @@ The local project folder had no current brief. Review the imported conversation 
 Keep meeting transcripts and email evidence dated and attributed. A conversation export is distinct from the original meeting transcript.
 
 [Project mappings and source folders](../../migration/PROJECTS.md)
+
+## Team roster and dashboard feed (2026-12-04)
+- [roster.json](roster.json): the only code-to-name map. It covers the #team-sales-enterprise AEs (P01–P11) and leaders (L01–L03).
+- [DASHBOARD-DATA.md](DASHBOARD-DATA.md): the data contract for the internal dashboard and how repo pushes reach it.
+- [data/dashboard-calls.json](data/dashboard-calls.json): the feed itself, built by `scripts/build_coaching_dashboard.py`. Codes only.
+- Rank reps with `python3 scripts/coaching_leaderboard.py` (add `--names` to resolve the codes locally).
