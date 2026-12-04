@@ -45,5 +45,5 @@ Read the latest dated account materials and evidence, reconcile changes, then ma
 **Data caveats**
 - **Speaker labels:** Gong attributed SE speech to Vinnie on 7 calls and to one peer on 1. Those calls are excluded from the talk-share medians.
 - **Missing speaker labels:** two calls, AmeriHealth and a peer's Commonfund call, have no speaker labels and were not scored.
-- **Plante Moran, Dec 3:** excluded. The prospect asked for the note-taker to be turned off at 16:42, and the Gong transcript continues past that point. The full Gong transcript is still saved in `opportunities/plante-moran/transcripts/meetings/gong/`; whether to trim it is Vinnie's decision.
+- **Plante Moran, Dec 3:** excluded. The prospect asked for the note-taker to be turned off at 16:42, and the Gong transcript continues past that point. The full Gong transcript is still saved in `opportunities/plante-moran/transcripts/meetings/gong/`; on Dec 4 Vinnie chose to leave it as is. It stays excluded from coaching.
 - **Rendering:** concurrent scorers overwrote some peer Markdown files. All peer `.md` files were re-rendered from their JSON with `scripts/render_scorecards.py`; the JSON is authoritative.
