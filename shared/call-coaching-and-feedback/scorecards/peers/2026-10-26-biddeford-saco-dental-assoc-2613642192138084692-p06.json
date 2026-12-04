@@ -1,0 +1,80 @@
+{
+ "call_id": "2613642192138084692",
+ "rep": "P06",
+ "date": "2026-10-26",
+ "account": "Biddeford Saco Dental Assoc",
+ "title": "Chat with Reducto (erica@bsda.com)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=2613642192138084692",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[01:44] \"I'm more than happy then to tell you a little bit more about what we do... We can schedule a second call\" A loose agenda and possible outcome; no time or fit check up front.",
+   "rewrite": "In 20 minutes I'd like to understand the scorecard you build each week and tell you honestly whether we're the right tool. If we are, we'll book a demo. Fair?"
+  },
+  "current_state": {
+   "score": 4,
+   "evidence": "[08:21] \"Do you have any documentation on? Just like the general workflow on what you do want to automate?\" Got the SOP and walked it live: sources, filters, chair-utilization math, ChatGPT steps.",
+   "rewrite": null
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[17:31] \"What, what's stopping you from just running this inside a frontier model like a chat GPT?\" Found the real blockers (no connection to Dental Intel, HIPAA), but didn't name that it's a data-access problem, not documents.",
+   "rewrite": "So the hard part isn't reading documents, it's getting data out of Dental Intel and Eaglesoft automatically every Monday. Is that right?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[06:01] \"Do you have any insight into just the volume? Like the number of documents?\" Got two spreadsheets; never asked how many hours the weekly scorecard takes.",
+   "rewrite": "How many hours does the Monday scorecard take you, and what would you do with that time back?"
+  },
+  "future_urgency": {
+   "score": 1,
+   "evidence": "[05:35] \"it's giving you and your team time back\" No question about timing, deadline or what success looks like.",
+   "rewrite": "When are you hoping to have this automated, and is anything driving that, like the leadership meeting wanting more analysis?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[19:21] \"we at Reducto essentially provide this kind of ingestion layer\" Generic positioning for what is a dashboard-scraping and Excel task.",
+   "rewrite": "What you need is a connector that pulls from Dental Intel and writes to Excel. Document parsing only helps if those reports arrive as PDFs or exports you'd otherwise retype."
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[04:07] \"We can basically, this is what you do You set up key schemas\" Jumped to a solution before the workflow was clear; no summary at the end.",
+   "rewrite": "Let me play it back: you pull metrics from two systems, filter by provider, compute chair utilization and paste into Excel weekly. The automation is the pulling, not the reading. Right?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[01:05] Buyer: \"I just have a couple demos booked with a couple different other companies\" Competition volunteered; no question on who approves spend or budget.",
+   "rewrite": "Who would sign off on a tool like this at the practice, and is there a budget set for it?"
+  },
+  "tension_discipline": {
+   "score": 4,
+   "evidence": "[18:56] \"I, to be honest, I'm not sure yet if we're the best choice for this.\" Candid about fit after a hard 'why not ChatGPT' question.",
+   "rewrite": null
+  },
+  "advance": {
+   "score": 3,
+   "evidence": "[23:03] \"I'll let you know in the next 24 hours, if we can help\" Rep-owned check with a deadline; no customer action or meeting booked.",
+   "rewrite": "I'll confirm by tomorrow noon. If it's a fit, can we hold Thursday at 10 for a demo now, and I'll cancel it if we can't help?"
+  }
+ },
+ "best_moment": {
+  "ts": "17:31",
+  "quote": "What, what's stopping you from just running this inside a frontier model like a chat GPT?",
+  "why": "A direct question that surfaced the real blockers, system access and HIPAA, rather than assuming a document problem."
+ },
+ "coaching_moment": {
+  "ts": "19:21",
+  "said": "So here's the thing with Reducto. So I'm going to break it down for you in two parts. So at its core, we are a document processing tool, right?",
+  "master": "Honestly, most of what you showed is pulling from Dental Intel, not reading documents. We may help on one piece; I'll confirm tomorrow, and I'll point you to tools built for the rest if not.",
+  "why": "Having just said he wasn't sure of fit, the rep gave a generic pitch instead of a clear qualification, which costs both sides time and blurs the 24-hour promise."
+ },
+ "habit": "Once you suspect a poor fit, say so plainly with the reason, then decide the next step together.",
+ "verdict": "Good, patient discovery on the buyer's real workflow and honest about fit, but no impact, timing or decision questions, and a generic pitch where a clean qualification was needed.",
+ "tags": ["layered-follow-ups", "asked-the-hard-question", "candid-about-limits", "generic-pitch", "no-why-now", "no-synthesis", "no-decision-process", "vague-next-step"],
+ "role_note": "P06 ran an inbound call alone with a dental practice's data analyst.",
+ "with_ceo": false
+}
