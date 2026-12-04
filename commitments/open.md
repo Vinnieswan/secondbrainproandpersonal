@@ -1,6 +1,6 @@
 # Open commitments
 
-As of **Thu Dec 3, 2026, 10 PM ET** · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 63 open · 30 closed in [done.md](done.md)
+As of **Thu Dec 3, 2026, 11:45 PM ET** (daily-todo reconcile) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 65 open · 31 closed in [done.md](done.md)
 Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ---
@@ -43,11 +43,6 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [DM Adel, Dec 1](https://reductoai.slack.com/archives/D0BB7Q6V153/p1796152990203209) · [6 contacts DM'd Dec 3](https://reductoai.slack.com/archives/D0BB7Q6V153/p1796325525874249)
 - **Account:** [travelers](../opportunities/travelers/CURRENT.md) · **Added:** 2026-12-03 · **Status:** partial — contacts sent; sheet tab not confirmed
 
-### C-0007 · MTM: send the invite for the Dec 9 enterprise-contract follow-up
-- **Owner:** Vinnie · **For:** Amanda Roth, Max Kostovetski, Jeff Took (MTM) · **Due:** 2026-12-02 (Wed)
-- **What:** Calendar invite for Dec 9, 12:30 PM CT.
-- **Source:** [MTM Subscription Review, Dec 2](https://notes.granola.ai/d/not_5nys8hfth5bfkb)
-- **Account:** MTM (no folder yet — [note](../internal/meetings/unmapped/2026-12-02-mtm-subscription-review.md)) · **Added:** 2026-12-03 · **Status:** open — verify whether sent
 
 ### C-0008 · DHL: send Arth real customs-clearance docs for the agent demo
 - **Owner:** Vinnie · **For:** Arth Bohra · **Due:** 2026-11-20 (Fri)
@@ -71,9 +66,22 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [Mercor group DM, Nov 24](https://reductoai.slack.com/archives/C0CHFH2399S/p1795563476887769) · [#deal-desk, Nov 23](https://reductoai.slack.com/archives/C0B8QJ7796D/p1795463503827749) · [signed Dec 3](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796347764584239)
 - **Account:** [mercor](../opportunities/mercor/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
 
+### C-0065 · Levy: decide the November Parse credit and 4M/5M package figures before the 2 PM call
+- **Owner:** Vinnie (with Billing) · **For:** Thomas Michael (Levy); Ryan Clymer (covering the call) · **Due:** 2026-12-04 (Fri, before 2 PM)
+- **What:** Thomas's Dec 3 reply (unread in Gmail) reconciles the portal count and asks for the Studio pipeline fix and a credit back for the separate Parse calls (~$2.4K in November). The call brief tells Ryan to get credit and pricing figures from Vinnie first.
+- **Source:** [Gmail thread, Dec 3](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1883470946553529651) · [Ryan call brief](../opportunities/levy-law-firms/outputs/2026-12-03-ryan-call-brief.md)
+- **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
+
+### C-0066 · MTM: hold the Friday check-in with Amanda McAtee and have her pipelines ready
+- **Owner:** Vinnie · **For:** Amanda McAtee (MTM) · **Due:** 2026-12-04 (Fri)
+- **What:** Vinnie wrote Dec 2 asking to chat Friday with updates and pipelines ready; Amanda said yes. No calendar invite found for Dec 4 — send one or set a time.
+- **Source:** [Gmail thread, Dec 2](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1873908860309286446)
+- **Account:** MTM (no folder yet) · **Added:** 2026-12-03 · **Status:** open — no invite on calendar
+
 ### C-0011 · Close stale opportunities before the Gong Most Likely update
 - **Owner:** Vinnie · **For:** Dan Teller · **Due:** 2026-12-04 (Fri)
 - **What:** Close out Wiley, EQ Collaborative, Dodge, Group 1001, AmTrust, GW Inc (Vinnie agreed some should close).
+- **Note (Dec 3, 11:45 PM):** GW Inc is active again: Guy Burstein replied Dec 3 and a GW1<>Reducto sync is booked Tue Dec 8, 2:30 PM ET ([Gmail thread](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1877875317519177840)). Leave GW open unless Vinnie decides otherwise.
 - **Source:** [DM Dan, Dec 3](https://reductoai.slack.com/archives/D0CH1JT8ZEU/p1796310182878849) · #team-sales-enterprise, Dec 3
 - **Account:** internal · **Added:** 2026-12-03 · **Status:** open
 
@@ -117,7 +125,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ### C-0019 · Be in the NYC office for the December sales event
 - **Owner:** Vinnie · **For:** Elliot Goldwater (all) · **Due:** 2026-12-10 (Thu)
-- **What:** In office by 8:00–8:30 AM on both days, Dec 10–11. (The AI meeting notes said Dec 4–5; the transcript says next Thursday and Friday.)
+- **What:** In office by 8:00–8:30 AM on both days, Dec 10–11. (The AI meeting notes said Dec 4–5; the transcript says next Thursday and Friday.) **Unverified:** Google Calendar shows a flight to San Francisco on Dec 9, an SF hotel, and the Dec 10 workshop/PG event holds; confirm the event location.
 - **Source:** [Revenue Weekly, Dec 1](https://notes.granola.ai/d/not_9hnk8rdctog84v)
 - **Account:** internal · **Added:** 2026-12-03 · **Status:** open
 
@@ -166,6 +174,12 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 ---
 
 ## ⚪ No date stated
+
+### C-0067 · HMHN: send Lane Glenn the workshop follow-up
+- **Owner:** Vinnie (with Ryan Clymer) · **For:** Lane Glenn (Hackensack Meridian Health)
+- **What:** Gmail draft "HMHN<>Reducto Workshop and Next Steps" saved Dec 3, unsent.
+- **Source:** [Gmail thread](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-a:r947541930480096126)
+- **Account:** [hackensack-meridian-health](../opportunities/hackensack-meridian-health/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — draft exists
 
 ### C-0027 · Plante Moran: send Fred 4–5 peer tax-firm feedback items
 - **Owner:** Vinnie · **For:** Fred De Letter (Plante Moran)
