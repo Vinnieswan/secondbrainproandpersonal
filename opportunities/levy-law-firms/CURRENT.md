@@ -1,5 +1,17 @@
 # LevyLaw Firms — workspace context
 
+## December 4, 2026 midday ET | Slack bullets for Ryan from the Parse thread
+
+Drafted [Slack bullets](outputs/2026-12-04-ryan-slack-bullets.md) for Vinnie to send Ryan before the 2 p.m. call, using the [internal Parse vs Extract thread](sources/slack/2026-12-02-parse-vs-extract-thread.md).
+
+- /pipeline bills Parse separately, and /extract includes it at $0. We can't change this on the pipeline; Thomas's code has to switch.
+- Thomas's 164,474 portal count reconciles: 80,985 Parse pages, billed as 161,970 agentic units.
+- The credit request ($2,429.55 for Nov, plus Sep/Oct) is undecided.
+- Run rate is ~1.9–2.2M pages/yr via pipeline, or ~1.0–1.1M Extract-only.
+- Whether Thomas needs the parsed output is still open; Joseph recalls he wanted to keep it.
+- Not verified: Devin's run-rate estimates and the r-1 Parse default on Dec 7.
+- Nothing was sent by Claude.
+
 ## December 4, 2026 | 4M/5M package options modeled (internal)
 
 Vinnie proposed 4M pages at $0.025 and 5M pages at $0.02 per page, against the current $0.04 Deep Extract rate. [Comparison](outputs/2026-12-04-volume-pricing-options.md): both are a $100K usage commit, so 5M beats 4M at every volume; re-ladder or drop 4M before showing. Break-even vs $0.04 is 2.5M pages/yr; the current pace is ~1.0M/yr without Parse (~2.0M with it). Define which products the rate covers (Standard Extract is already $0.02). Deal Desk approval, platform fee, overage, pages vs documents and the v4c pricing experiment are unverified. Nothing quoted or sent.
