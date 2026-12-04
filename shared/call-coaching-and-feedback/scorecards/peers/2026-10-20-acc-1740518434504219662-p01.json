@@ -1,0 +1,91 @@
+{
+ "call_id": "1740518434504219662",
+ "rep": "P01",
+ "date": "2026-10-20",
+ "account": "Acc (cardiology professional society)",
+ "title": "Cole / Angela",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=1740518434504219662",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[19:22] \"Clinical practice guideline is more, so the one up your alley. All right. We'll focus on this.\" Recording starts mid-discovery, so no opening contract is visible; rep did steer the demo back to the buyer's use case.",
+   "rewrite": "Let me reset: you're comparing three options over six weeks for guideline consumption. Let's use the rest of today to agree the test guideline and what 'absolutely correct' means, so you can decide whether we're one of the three."
+  },
+  "current_state": {
+   "score": 4,
+   "evidence": "[00:52] Buyer: \"creating in like these sort of like review steps to try to get the quality back\" Layered through workarounds, goal, volume, stack (LlamaIndex, MCP), ground truth and POC process.",
+   "rewrite": null
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[06:19] \"if this agent doesn't read through all the documentation and hallucinates and doesn't read page 68... very negative downstream effects\" Consequence played back; the parsing cause behind the workarounds not pinned down.",
+   "rewrite": "So the workarounds exist because the parser loses the exceptions buried in tables and late pages, and the agent then answers from the first mention. Is the parse the root problem, or the retrieval?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[08:51] \"So, not too many documents really being ingested, It's more so just making sure that they're correct?\" Volume captured; the cost of a wrong clinical answer to 40,000 cardiologists never sized.",
+   "rewrite": "Low volume, high stakes. If an agent quoted the wrong dose from one of your guidelines, what would that mean for the College: reputational, legal, adoption? Who would own that risk?"
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[23:46] Buyer: \"I would hope to have something turned around like six weeks... build all three of them, present all three\" Success bar (correct, citable) and a rough timeline, but no dated event.",
+   "rewrite": "When is the task force meeting where you present the three, and what would make one of them the clear winner that day?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[18:59] Buyer: \"This is hospitals submitting patient data into our registries That's just a different use case.\" Prepared a registry demo that missed; recovered with a guideline walk-through.",
+   "rewrite": "Most groups publishing for agents find the hard part isn't the text, it's the recommendation tables and exceptions. Those are exactly where an LLM grabs the first value. That's what we'd prove in your bake-off."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[04:34] \"Is this very similar to... the Cath PCI study where you were looking at LLM extraction where it was like 80 percent correct\" Researched hypothesis tested and corrected; playbacks but no answer-first summary.",
+   "rewrite": "Three things I heard: guidelines need to be agent-readable, exceptions deep in the text are what break today, and you're choosing among three tools in six weeks. Did I miss anything?"
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[23:46] Buyer: \"build them out side by side and then share them with our task force\" Process captured; task force members, the decider, budget and the other two vendors not asked.",
+   "rewrite": "Who sits on the task force, and who makes the final call? And which two others are you testing, so we know what we're being measured against?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[28:17] \"it's basically pay per page... take a look at our pricing calculator\" Pricing deflected to the website; no hard question about the competing tools or what would rule Reducto out.",
+   "rewrite": "Before you price it: what would make you pick one of the other two over us, even if our output looked better?"
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[30:04] \"is there a just two PM on Thursday work best for you… The 20 ninth?... I'll send this over\" Dated, invite sent, buyer owns confirming the test guideline.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "06:19",
+  "quote": "if this agent doesn't read through all the documentation and hallucinates and doesn't read page 68... that could lead to some very negative downstream effects",
+  "why": "Played the buyer's own dosage example back as a clinical-risk consequence, which is the real value lever for a low-volume, high-stakes publisher."
+ },
+ "coaching_moment": {
+  "ts": "08:51",
+  "said": "So, not too many documents really being ingested, It's more so just making sure that they're correct?",
+  "master": "So this isn't a volume problem, it's a trust problem. If 40,000 cardiologists rely on an agent reading your guidelines, what does one wrong answer cost the College, and who would have to answer for it?",
+  "why": "With under 100 guidelines, per-page economics make this a tiny deal. The only way it grows is if the value is framed as clinical and reputational risk owned by someone senior, and the rep let the volume answer define the deal."
+ },
+ "habit": "When volume is low, pivot immediately to the cost of one error and who owns it.",
+ "verdict": "Curious, well-layered discovery with a researched hypothesis, but the deal was sized by page count instead of clinical risk, and the bake-off competitors and decider stayed unknown.",
+ "tags": [
+  "layered-follow-ups",
+  "hypothesis-led",
+  "volume-not-value",
+  "recovered-control",
+  "no-why-now",
+  "single-threaded",
+  "dated-next-step",
+  "invite-sent-live",
+  "customer-owned-action"
+ ],
+ "role_note": "P01 ran the call alone with a single developer-lead contact; the Gong recording begins mid-discovery, so the opening minutes are missing.",
+ "with_ceo": false,
+ "note": "Recording starts mid-conversation; the opening and any upfront contract were not captured. Account name in Gong is 'Acc'."
+}

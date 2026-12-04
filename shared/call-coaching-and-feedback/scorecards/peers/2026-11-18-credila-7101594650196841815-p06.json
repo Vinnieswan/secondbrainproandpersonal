@@ -1,0 +1,88 @@
+{
+ "call_id": "7101594650196841815",
+ "rep": "P06",
+ "date": "2026-11-18",
+ "account": "Credila Financial Services",
+ "title": "Reducto Demo, Credila",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=7101594650196841815",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "shared",
+ "other_reducto": ["SE"],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[04:33] \"let's talk through them again really quick... share what we think we can do. And if that works for you... we're more than happy to provide a demo.\"",
+   "rewrite": "Today: straight answers on your three use cases, including what we don't do, then decide whether the loan-document case is worth a scoped trial. Fair?"
+  },
+  "current_state": {
+   "score": 2,
+   "evidence": "[28:11] \"I forgot to mention what are you guys using from a parsing standpoint today? Did I ask you on our first call?\" Asked in the last two minutes.",
+   "rewrite": "Before we show anything: what does your OCR template process cost you today on admission letters, and how many fail and go to an agent?"
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[29:07] \"I think you mentioned the templates. It sounds like there's quite a bit of maintenance on your team's part, right?\" Buyer had named template failure at 16:55.",
+   "rewrite": "So the real issue on admission letters is that template OCR breaks on every new university's format, and agents absorb it. Is that the biggest manual load?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[24:39] \"you said like 500 loan applications a day at times, right? Yeah, I imagine there's a lot of heavy lifting\" Volume recalled; no hours or cost.",
+   "rewrite": "How many agents work those 500 applications, and how much of their day goes to admission letters and bank statements versus fraud review?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[28:11] \"if it still makes sense, we'd love to talk a bit more about setting up a trial\" The January to March 2027 build window from the first call wasn't used.",
+   "rewrite": "You start development in early January for a March go-live. To make that, we'd need a trial done by mid-December. Shall we plan backwards from that?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[17:39] \"we provide what's called zero shot extraction. So, we don't require templates to be built\" Relevant to admission letters, but a stock line.",
+   "rewrite": "Lenders like you usually find forgery is a small share of cases while format variety hits every file. Automating the 1,000 admission-letter formats frees agents to spend their time on fraud."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[27:50] \"Let me make sure I understand correctly next steps. So you want me to send over some API information... Was there anything else\"",
+   "rewrite": "So: we're strong on data extraction and database checks, not on visual forgery. Your decision hinges on how much fraud is visual-only. Is that right?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[24:13] Buyer: \"documentation that I can take it to my developers, discuss with them\" Rep never asked who decides or funds this.",
+   "rewrite": "When you take this to your developers and leadership, who makes the call on a vendor for the LOS, and can they join the scoping call?"
+  },
+  "tension_discipline": {
+   "score": 4,
+   "evidence": "[24:39] \"I know the passport stuff isn't really our forte. Is that going to be a deal breaker for you?\" Repeated at 26:23 and set clear limits at 26:53.",
+   "rewrite": null
+  },
+  "advance": {
+   "score": 2,
+   "evidence": "[29:38] \"I'll talk to my team today and I'll let you know what we find out.\" API docs and color research owed; no meeting booked.",
+   "rewrite": "Let's book the scoping call for next Tuesday at the same time with one of your developers. You'll check the fraud mix and I'll bring the answer on colors."
+  }
+ },
+ "best_moment": {
+  "ts": "24:39",
+  "quote": "I know the passport stuff isn't really our forte. Is that going to be a deal breaker for you?",
+  "why": "Named the limit plainly and asked the hard question, which surfaced the real decision criterion: the share of fraud that is visual-only."
+ },
+ "coaching_moment": {
+  "ts": "26:33",
+  "said": "Buyer: \"if my number of fraudulent documents... are more, then it can be a deal breaker, But if it's not, yeah, we can actually move ahead.\" Rep moved on to customer logos.",
+  "master": "That's the decision then. Can you pull how many of last month's fraud flags were visual-only versus data mismatches? If it's small, let's scope the admission-letter trial for December.",
+  "why": "The buyer handed over the exact go/no-go test, and the rep didn't make it a customer-owned action with a date, so the deal now rests on an open research question about hex codes."
+ },
+ "habit": "When a buyer names what would make it a deal breaker, turn it into a customer action with a date.",
+ "verdict": "Commendably candid about forgery limits and good at asking if it's a deal breaker, but the rep left without the buyer's current tooling until the final minutes, no decision-maker and no meeting.",
+ "tags": [
+  "candid-about-limits",
+  "asked-the-hard-question",
+  "volume-not-value",
+  "no-why-now",
+  "no-decision-process",
+  "single-threaded",
+  "vague-next-step"
+ ],
+ "role_note": "P06 framed the use cases, handled pricing and the deal-breaker question; the SE ran the capability answers and the parse, extract and Atlas demo.",
+ "with_ceo": false
+}

@@ -1,0 +1,91 @@
+{
+ "call_id": "6519279842510268563",
+ "rep": "P01",
+ "date": "2026-10-16",
+ "account": "Brady (Gong account: Honeywell)",
+ "title": "Brady <> Reducto",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=6519279842510268563",
+ "sample": "active",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 4,
+   "evidence": "[01:55] \"if it looks good by the end of this call, we can set up a more custom demo. And if not, we can part as friends\" Buyer then added his own goals for the call.",
+   "rewrite": null
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[13:13] Buyer: \"I don't have that number. Unfortunately... my engineering does that.\" Good picture of the voice agent and in-house OCR; volume, owners and failure cases left blank.",
+   "rewrite": "No problem on the number. Which agent is hurting most in the beta, and what did the last wrong answer look like: a missed SOP step, a misread checklist?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[17:29] Buyer: \"right now we don't read that many OCR documents... those are usually... in a particular format\" Rep's hallucination framing was not confirmed; problem assumed from the pitch.",
+   "rewrite": "It sounds like you've avoided the problem by forcing customers to format their SOPs. What does that requirement cost you in onboarding time or deals you can't take?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[26:01] \"instead of one person looking at like 12 documents a day... they could look at 40\" Impact came from a hypothetical UPS example, not from Brady's numbers.",
+   "rewrite": "You mentioned FedEx and UPS asking for this. If you could offer it, what's that worth to Brady: a bigger deal, a renewal, a new product line?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[08:00] Buyer: \"this agentic layer is in, It's in beta phase... that's why we are looking for how to improve it\" Beta-to-GA timing never explored.",
+   "rewrite": "When does the agentic layer go from beta to general release, and what has to be true about answer quality before it does?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[18:56] \"I would say like 92 percent 95 percent is a pretty good job. But... 99 point six percent is much better\" Generic deck (an insurance-claim slide) and a stock answer to a sharp differentiation question.",
+   "rewrite": "For a voice agent, a 95% read means one in twenty instructions to a picker could be wrong, and nobody is looking at a screen to catch it. That's why the read layer matters more for you than for a chat app."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[08:41] \"the agent has The potential to hallucinate... that could lead to injuries downtime orders getting messed up. Is that the right way to think about it?\" Hypothesis tested but no synthesis confirmed.",
+   "rewrite": "Three things I heard: the voice agents are in beta, customers have to pre-format SOPs, and FedEx and UPS want messy-document handling you don't offer yet. Which matters most?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[27:27] Buyer: \"I need to circle back with the respective teams\" Several teams named; no decision path, budget or engineering name secured, only an open offer of an intro.",
+   "rewrite": "Who owns the agentic layer's roadmap and budget? Can we get the engineering lead on the 27th so the use case comes from them, not just from us?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[12:43] Buyer: \"how that would be different from like Common RAG or anything... Azure or Databricks\" Objection answered with a deck and claims rather than explored; list price given on request.",
+   "rewrite": "Good question. Before I answer, what have your engineers seen go wrong with Databricks or Gemini on these documents? That tells me which difference actually matters to you."
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[29:58] \"Would Tuesday the 20 seventh at three PM work for you?\" Dated follow-up, and the buyer owns sending inspection checklists early next week.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "08:41",
+  "quote": "the agent has The potential to hallucinate If the agent hallucinates or gives the wrong information that could lead to injuries downtime",
+  "why": "A specific, consequence-led hypothesis about a hands-free voice agent: the right instinct to tie parsing quality to frontline risk."
+ },
+ "coaching_moment": {
+  "ts": "17:29",
+  "said": "Before I get into the other pieces, I'm just curious to get a quick pulse check. Is this helping out a little bit in terms of what we do?",
+  "master": "It sounds like the deck isn't landing on your world. Let me stop. You said FedEx and UPS are asking for messy bills and POs. Tell me about those requests: who asked, for what, and what did you tell them?",
+  "why": "The buyer said plainly that he doesn't see the fit and asked twice how this differs from LLMs. Continuing the demo spent the call on features when the real opportunity, customer requests Brady can't serve, was left unexplored."
+ },
+ "habit": "When a buyer says they can't see the fit, stop presenting and go back to the one pain they named.",
+ "verdict": "Friendly, well-framed opening and a good risk hypothesis, but the rep pitched through clear fit doubts and left with only a sample-documents task.",
+ "tags": [
+  "strong-upfront-contract",
+  "accepted-vague-answer",
+  "pitched-before-discovery",
+  "long-monologue",
+  "generic-pitch",
+  "answered-objection-too-fast",
+  "no-why-now",
+  "single-threaded",
+  "dated-next-step",
+  "customer-owned-action"
+ ],
+ "role_note": "P01 ran the whole call alone with one Brady AI lead; first conversation with this buyer, though Gong files it under an account that already had earlier calls, hence sample 'active'.",
+ "with_ceo": false
+}

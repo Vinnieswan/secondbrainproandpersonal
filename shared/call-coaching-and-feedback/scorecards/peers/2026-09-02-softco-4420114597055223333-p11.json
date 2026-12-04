@@ -1,0 +1,89 @@
+{
+ "call_id": "4420114597055223333",
+ "rep": "P11",
+ "date": "2026-09-02",
+ "account": "Softco",
+ "title": "Chat with Reducto (ewan.stevenson@softco.com)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=4420114597055223333",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[00:15] \"would love just to kind of hear I guess what prompted your interest... And then we can go over again in the demo and see if we're fit\"",
+   "rewrite": "We have 30 minutes: ten on how capture works with Tungsten today, fifteen on a demo against your invoices, five to decide whether a benchmark makes sense. Anything you'd add?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[02:24] \"someone uploads an invoice today. Could you kind of walk me through the process right now and how that works?\" Got Tungsten, master data, 1M+/month; accepted \"it depends\" on edge cases.",
+   "rewrite": "Take one customer onboarding that went badly last quarter. What broke, how many invoices hit manual validation, and who on their AP team spent the time?"
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[09:16] \"it sounds like right now you have to templatize everything... and you're looking for something with more flexibility.\" Good playback, but the online-learning failure was never confirmed as the cause.",
+   "rewrite": "So the real issue isn't first-pass accuracy, it's that Tungsten's learning loop doesn't visibly improve, so every new customer onboarding is slow. Is that the core of it?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[11:21] Buyer: \"It's going to be over a 1,000,000 a month.\" Volume captured; the buyer's own metric, wasted AP expert time, was never sized.",
+   "rewrite": "You said the KPI is how your customers' AP experts spend their time. What share of a million invoices a month ends up in manual validation, and what does that cost a customer?"
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[14:37] Buyer: \"I want to be moving on this in Q1 of next year\" Date surfaced via a contract question; no success criteria or cost of waiting defined.",
+   "rewrite": "Q1 implementation means a vendor pick by when? What has to be true in the benchmark for Reducto to win a share of that volume?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[17:17] \"Reducto who we are is we are an agentic document platform. We are the premium solution in the space.\" Standard deck, logos and AV-founder story to an AP-automation product lead.",
+   "rewrite": "AP platforms we see don't lose customers on first-pass accuracy; they lose them in onboarding, where template drift means months before results improve. Zero-shot is an onboarding-speed argument for you."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[06:16] \"those customers choose Reducto to handle the edge cases... what are the biggest pain points today with Tonkson?\" Researched opener, one playback at 09:16, no closing synthesis.",
+   "rewrite": "Three things I heard: flexibility for changing surcharges, UBL 2.1 output, and an improvement loop your customers can see. If we prove those in the benchmark, are we in the running?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[16:09] Buyer: \"there's others on our site involved, in such planning\" Not followed up; competitors withheld and accepted; RFI process noted only.",
+   "rewrite": "Who else is in that planning group, and who signs off on moving volume off Tungsten? Can we get them on the benchmark readout?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[12:27] \"it's actually going to be much less than what you're seeing here just with The volume discounts.\" Discount signalled before any scope; competitor refusal accepted without probing.",
+   "rewrite": "Pricing at your scale depends on how much volume moves and which endpoints you need. Let's agree on that in the benchmark, and I'll bring real numbers against it."
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[32:43] \"Yeah, let's do that. Then I'll send over an invite\" Thursday call set; buyer owns RFI, NDA and sample docs; rep owns NDA and trial order form.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "09:16",
+  "quote": "if a user uploads a document and maybe it doesn't match a template, I guess what impact does that have?",
+  "why": "Playback of the template problem followed by a direct impact question drew out the real issue: Tungsten's learning loop under-delivers and onboarding is slow."
+ },
+ "coaching_moment": {
+  "ts": "08:50",
+  "said": "Buyer named the KPI (expert AP time spent on manual validation); rep replied \"Okay. That makes a lot of sense to me\" and moved to templates.",
+  "master": "That's the number I want to build together. Out of a million invoices a month, roughly what share needs a human touch today, and how long does each take?",
+  "why": "The buyer handed over the metric his customers judge him on. Sizing it would have turned an RFI bake-off into a value case before the vendor comparison begins."
+ },
+ "habit": "When a buyer names the metric they're judged on, size it in their units before you move to the next question.",
+ "verdict": "Solid first call with a sharp playback and a concrete POC path, but the pitch was generic and the buyer's own KPI was left unquantified in a multi-vendor RFI.",
+ "tags": [
+  "volume-not-value",
+  "generic-pitch",
+  "accepted-vague-answer",
+  "long-monologue",
+  "no-decision-process",
+  "free-concession",
+  "dated-next-step",
+  "customer-owned-action"
+ ],
+ "role_note": "P11 ran the call alone: discovery, a Studio demo of parse and extract, and the POC next step.",
+ "with_ceo": false
+}
