@@ -1,0 +1,38 @@
+# Done
+
+Closed commitments, newest first. Each keeps its ID and records how it was closed.
+Seeded 2026-12-03 from the Nov 19 – Dec 3 backfill (items closed before tracking began are listed without an ID).
+
+## Closed during the backfill window
+
+- **Mercor $1.5M renewal order form signed** before the Dec 4 renewal — closed 2026-12-03 · [#deal-desk](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796348890982819) *(follow-up gaps tracked as C-0010)*
+- **Mercor signer named** (waiting on Mercor) — closed 2026-12-03 · [group DM](https://reductoai.slack.com/archives/C0CHFH2399S/p1795464535700169)
+- **Mercor billing terms confirmed** (quarterly) for Ibrahim — closed 2026-12-03 · [#deal-desk](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796347666128339)
+- **Mercor order form created in Deal Desk**, L2 approved — closed 2026-11-23 · [#internal-mercor](https://reductoai.slack.com/archives/C0C6FRF1G4B/p1795442542840039)
+- **Mercor reply to Chris on the $1.5M basis** — closed 2026-11-22 · [group DM](https://reductoai.slack.com/archives/C0CHFH2399S/p1795402075990449)
+- **Mercor partnership proposal sent to Keya** — closed 2026-11-19 · [#internal-mercor](https://reductoai.slack.com/archives/C0C6FRF1G4B/p1795112273779729)
+- **Talked to Keya about the data-purchase ask and reported back** — closed 2026-11-20 · [#internal-mercor](https://reductoai.slack.com/archives/C0C6FRF1G4B/p1795206096024549)
+- **Ascent pipelines and required fields sent before the Dec 3 call** — closed 2026-12-02 · [DM Josh](https://reductoai.slack.com/archives/D0BQA1D7CA0/p1796261768419579)
+- **Arth and Omar added to the Plante Moran first call** — closed 2026-12-03 (both joined)
+- **Hexaware: Jith and Adit met at re:Invent**; write-up and brief sent — closed 2026-12-02 · [DM Cherrica](https://reductoai.slack.com/archives/D0BPPB4B1QU/p1796162834330469)
+- **Grace introduced to MTM as CSM** — closed 2026-12-02 (joint call)
+- **BCBS NC Dec 3 regroup invite sent** — closed 2026-12-02 (Vinnie emailed through it)
+- **Servus users told they can open the restricted on-prem docs** — closed 2026-11-30 (per Dec 1 brief)
+- **Hexaware call rescheduled and held** (promised for Nov 25, held late) — closed 2026-11-30 · [note](https://notes.granola.ai/d/not_q30mxfxmb1vmnp)
+- **WPP close pushed to Q1** — closed 2026-11-30 (Nov 30 forecast)
+- **Q1 forecast submitted** — closed 2026-11-30 (Nov 30 readout)
+- **Most Likely updated for the Mercor contraction** — closed by 2026-11-30 (readout showed the new figure)
+- **Suggested 2027 conferences to sponsor** for Livia — closed 2026-11-30
+- **Servus deck and call recordings sent for architect Richard** — closed 2026-11-25; Boyan confirmed Nov 27
+- **Servus partnership/roadmap deck with Databricks slide sent** — closed 2026-11-25
+- **Servus Phase 2 written answers (Hybrid VPC on Azure, Private Link, security) sent** — closed 2026-11-25
+- **Servus Nov 24 deck-review invite sent** — closed 2026-11-24 (meeting held)
+- **Plante Moran meeting transferred and rescheduled by James** — closed 2026-11-24
+- **NextEra recap with next steps and ParseJudge link sent** — closed 2026-11-20
+- **DHL CIO pre-read sent to Adit and Cherrica** — closed 2026-11-20
+- **DHL Global Forwarding CIO attendance confirmed** for the Nov 20 call — closed 2026-11-20
+- **New Fortress event follow-up sent** for Livia — closed 2026-11-19 · [#team-sales-internal](https://reductoai.slack.com/archives/C0B2A12EJUR/p1795114745281819)
+- **Covered James's Rockwell call** (prospect didn't show) — closed 2026-11-25
+- Small items: Annabeth added to the captain.dev channel; Grace's MTM usage slide; dashboard access from Ibrahim.
+
+<!-- Format for new closes: ### C-0000 · title — closed YYYY-MM-DD · evidence: [link] -->

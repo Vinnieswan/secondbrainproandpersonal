@@ -44,6 +44,14 @@ Put deliverables in the account folder, not only in a chat's temporary directory
 - **After** substantive account work: if it taught something that would change how the next deal is run, update the matching brain page with a dated evidence link, update `brain/index.md` if needed, and append to `brain/log.md`. Skip routine updates.
 - Never put transcripts, email bodies, contact details or pricing in `brain/`; link to the account evidence. Every claim needs an evidence link.
 
+## Commitments and daily capture
+
+`commitments/open.md` is the single list of what Vinnie owes, what he promised, and what others owe him. A sweep three times each weekday (7:30 AM, 4:30 PM, 9:30 PM ET) (`.agents/skills/daily-capture/SKILL.md`, read it even if absent from the skill catalog) captures Granola meetings and relevant Slack activity, writes internal notes to `internal/`, routes customer meetings to the account folder, and maintains the commitments list.
+
+- When any task surfaces an ask, promise or deadline (a meeting, a thread, an email, a call prep), add or update it in `commitments/open.md` using the format in `commitments/README.md`.
+- Before daily planning, forecast prep or a "what's next" question, read `commitments/open.md` and lead with overdue and due-soon items.
+- Never capture compensation, HR, personnel or personal content (see `internal/capture-config.json`). Never send or post anything from a sweep.
+
 ## Gong transcript collection
 
 The user requested a full historical Gong transcript backfill for every opportunity on October 28, 2026, and ongoing collection of new calls. Use the CTO's `gong_reducto_mcp` connection at `https://calls.reducto.ai/mcp` when its tools are available. Read `migration/GONG-TRANSCRIPTS.md` and `migration/gong-sync-status.json` for the workflow, coverage and pending work. This is authorized read-only source access and private repository persistence; it does not authorize changes to Gong or sending messages.

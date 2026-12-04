@@ -1,0 +1,21 @@
+# Revenue Weekly Huddle — Dec 1, 2026
+- **Source:** [Granola](https://notes.granola.ai/d/not_9hnk8rdctog84v) · ID `not_9hnk8rdctog84v` · retrieved 2026-12-03 · coverage: notes + transcript excerpts
+- **Attendees:** Elliot Goldwater (CRO, host), Livia Han (Marketing, ABM/events), Daniel Makela, Jenny (RevOps, Account Signals app), Jegen Kalimuthu, Adit Abraham, Danny Cheng, Ambar Chavez (Legal), Ken Olofsen, Ishita Arora, Doyle Irvin, Srivibha Yellamraju, Justin Nguyen (new Growth AE), AE/SDR/SE/CS teams incl. Vinnie Vaswani
+
+## Summary
+- **Account Signals app (Jenny):** the new central prospecting tool covering signals, account plans, Deepline contact enrichment, sequence enrollment, sprints (an AE's sprint surfaces to the paired SDR) and a coverage leaderboard. Elliot wants other pipegen workflows dropped in its favour; it will be used in 1:1s and forecasts. A new #pqa-alerts channel tags account owners within an hour of a PQA. PQA accounts are 4.8x more likely to open an opportunity than sign-up-only accounts.
+- **Custom ParseJudge links (Jegen):** AEs can now build prospect-specific comparison links (add or hide providers, set page budget and expiry) at the internal ParseJudge-links tool, with no engineering request.
+- **Atlas ABM:** 70 target accounts; ads are drawing target personas (State Farm, Ryan Specialty, US Bank). Open opportunities at DHL, Humana, UHC, Chubb and USAA. Dashboard: about 3,248 contacts mapped, 60% not yet touched, 12 open opportunities. Keep adding 5–10 contacts a week per account, not 30+ at once, to avoid enterprise spam filters.
+- **Enterprise Summit, Jan 27, SoHo House NYC (per transcript):** 50 hand-picked C-suite/SVP execs, quarter-day with dinner and a keynote from Adit and others. Soft yeses from KKR, Maximus and Fannie Mae. NYC billboards, commercial Atlas videos and a January rebrand will land alongside it. The registration page goes live once speakers are confirmed, with sequences built for reps. Elliot: getting 2–3 execs from each rep's 5–7 accounts into the room should create the pipeline for next year.
+- **Livia's ask:** every rep builds a list of execs from their own enterprise accounts to invite, including people not yet in Salesforce. Start with New York contacts; travel and lodging are covered for the right out-of-town C-suite/SVP. Send the first draft to Livia for review. Vinnie asked when it was due: this week, since registrations start going out next week; the list can keep growing after that. Adit: use his network and investor connections (a16z, Benchmark) for warm intros on all 70 accounts.
+- Atlas vs. DocAgents messaging is being consolidated by marketing (Danny); clarity coming.
+- **Company:** Head of EMEA signed, London office opens Jan 11. A larger NYC office is in progress. SOC 2 report expected mid-January and HIPAA late January, with bridge letters on the Trust Center. New growth terms are live and Wordsmith is live in DealDesk. Year-end ARR is projected at $55–60M; next year's goal is 3x. The fiscal year moves to a Feb 1 start (FY28). Planning direction comes at the Dec 8 and Dec 15 revenue weeklies. (comp/quota discussion omitted)
+- **December sales event:** about 21 extra people in the NYC office Thursday and Friday next week (Dec 10–11 per transcript; the AI notes say Dec 4–5). Training Thursday morning, gamified pipegen in the afternoon. Be in by 8:00–8:30.
+
+## Asks and commitments
+- Livia → all reps (Vinnie asked the due date): list exec invitees (C-suite/SVP) from your enterprise accounts for the Jan 27 summit; send the first draft to Livia · due 2026-12-04 · → C-####
+- Elliot → all reps: add accounts to sprints in the Account Signals app and drop other pipegen workflows before year-end · due 2026-12-31 · → C-####
+- Elliot → all: be in the NYC office by 8:00–8:30 both days of the December sales event · due 2026-12-10 · → C-####
+- Elliot → all: engage with the Trust & Compliance Engineer job post on LinkedIn · due none stated · → C-####
+- Livia → reps: launch the summit registration page and build invite sequences · due none stated (registrations planned for the week of Dec 7) · → C-####
+- Jenny → rep who flagged it: triage booked meetings missing from the coverage view · due none stated (not Vinnie's)
