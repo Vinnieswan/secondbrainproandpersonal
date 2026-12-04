@@ -1,6 +1,6 @@
 # Draft reply to Boyan: deployment timelines and Kubernetes support
 
-Status: unsent draft for Vinnie. Reply-all in thread 1a18520d16844a39 to Boyan's December 2 message (1a238bb07b4c6645).
+Status: Gmail reply-all draft r6392354117400436282 created Dec 4 and verified by read-back; not sent. Reply-all in thread 1a18520d16844a39 to Boyan's December 2 message (1a238bb07b4c6645).
 Sources: [Boyan's Dec 2 email](../sources/email/2026-12-02-boyan-security-assessment-deployment-path.md) · [Sid's Slack answers](../sources/slack/2026-12-03-sid-deployment-timeline-thread.md)
 
 ---
