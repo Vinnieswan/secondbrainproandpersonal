@@ -116,6 +116,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **What:** Reply drafted Dec 3, unsent.
 - **Source:** [Servus Presentation Review, Nov 24](https://notes.granola.ai/d/not_i6as1nii5xmk2h) · [account brief](../opportunities/servus-credit-union/CURRENT.md)
 - **Account:** [servus-credit-union](../opportunities/servus-credit-union/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — draft exists
+- **Note (2026-12-04 AM sweep):** the #vinnie-daily bot reports the reply was sent ([link](https://reductoai.slack.com/archives/C0BDD08CXJS/p1796388994155239)); not verified in Gmail this run. Close once the sent message is confirmed.
 
 ### C-0018 · DHL: align with Ryan on the success criteria and answer cost per transaction
 - **Owner:** Vinnie · **For:** Dan Teller, Mel; DHL technical owner · **Due:** 2026-12-09 (inferred: Europe review)
@@ -232,6 +233,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **What:** How to run accuracy evals against Ascent's thresholds.
 - **Source:** [Ascent check-in, Dec 3](https://notes.granola.ai/d/not_432h3julf337ou)
 - **Account:** [ascent-funding](../opportunities/ascent-funding/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
+- **Note (2026-12-04 AM sweep):** bot reports Josh sent Ascent's review package ([link](https://reductoai.slack.com/archives/C0BDD08CXJS/p1796388994155239)); unclear whether it covers eval best practices. Left open.
 
 ### C-0036 · WPP: follow up above Ryan's reply or in their Teams channel
 - **Owner:** Vinnie · **For:** Ryan Clymer
