@@ -3,6 +3,10 @@
 Closed commitments, newest first. Each keeps its ID and records how it was closed.
 Seeded 2026-12-03 from the Nov 19 – Dec 3 backfill (items closed before tracking began are listed without an ID).
 
+## Closed after tracking began
+
+- **C-0013 · Levy: add Ryan Clymer to the Dec 4 call** — closed 2026-12-03 · evidence: Ryan accepted the Fri Dec 4, 2 PM invite (Gmail calendar reply, Dec 3). Joseph declined the same invite.
+
 ## Closed during the backfill window
 
 - **Mercor $1.5M renewal order form signed** before the Dec 4 renewal — closed 2026-12-03 · [#deal-desk](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796348890982819) *(follow-up gaps tracked as C-0010)*

@@ -1,6 +1,6 @@
 # Open commitments
 
-As of **Thu Dec 3, 2026, 10 PM ET** · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 64 open · 29 closed in [done.md](done.md)
+As of **Thu Dec 3, 2026, 10 PM ET** · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 63 open · 30 closed in [done.md](done.md)
 Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ---
@@ -83,11 +83,6 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [DM Jenny, Nov 30](https://reductoai.slack.com/archives/D0C9FQZ2SB1/p1796058000287639)
 - **Account:** internal · **Added:** 2026-12-03 · **Status:** open
 
-### C-0013 · Levy: add Ryan Clymer to the Dec 4 call
-- **Owner:** Vinnie · **For:** Joseph · **Due:** 2026-12-04 (Fri)
-- **What:** Add Ryan to the billing and pipeline-configuration call.
-- **Source:** Group DM Joseph/Ryan, Dec 3
-- **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — invite not confirmed
 
 ### C-0014 · Forecast: report which Best Case deals can move to Most Likely
 - **Owner:** Vinnie · **For:** Dan Teller, Mel · **Due:** 2026-12-07 (Mon)
