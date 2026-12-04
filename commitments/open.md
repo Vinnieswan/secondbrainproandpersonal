@@ -36,6 +36,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **What:** Field-level normalization approach (checked with Joseph), pricing options for 4–5M pages/yr (batch extract, cheaper model, early renewal, redaction API), invoice breakdown, and /pipeline vs /extract explanation.
 - **Source:** [Thomas: API usage call, Nov 30](https://notes.granola.ai/d/not_ijbakwxuc57we6) · [#sales-eng-asks, Nov 30](https://reductoai.slack.com/archives/C09UM59D9DY/p1796075447235119?thread_ts=1796075447.235119&cid=C09UM59D9DY) · [draft in #vibe-coding](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796246845121849)
 - **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — drafted, not seen sent; Dec 4 call is the chance to close it
+- **Dec 4 evidence:** Dec 4 renewed follow-up: send page/credit math and include Ryan’s enum code example; delivery not established. [Levy reconnect, Dec 4](../opportunities/levy-law-firms/transcripts/meetings/gong/3190208704851706963.md)
 
 ### C-0006 · Travelers: add the Atlas ABM tab and gifting contacts to Adel's sheet
 - **Owner:** Vinnie · **For:** Adel Wu · **Due:** 2026-12-02 (Wed)
@@ -71,6 +72,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **What:** Thomas's Dec 3 reply (unread in Gmail) reconciles the portal count and asks for the Studio pipeline fix and a credit back for the separate Parse calls (~$2.4K in November). The call brief tells Ryan to get credit and pricing figures from Vinnie first.
 - **Source:** [Gmail thread, Dec 3](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1883470946553529651) · [Ryan call brief](../opportunities/levy-law-firms/outputs/2026-12-03-ryan-call-brief.md)
 - **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
+- **Dec 4 evidence:** Dec 4: 5M/$100K usage proposal presented; credit review still promised, not approved. January start and volume remain conditional. [Levy reconnect, Dec 4](../opportunities/levy-law-firms/transcripts/meetings/gong/3190208704851706963.md)
 
 ### C-0066 · MTM: hold the Friday check-in with Amanda McAtee and have her pipelines ready
 - **Owner:** Vinnie · **For:** Amanda McAtee (MTM) · **Due:** 2026-12-04 (Fri)
@@ -210,6 +212,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Owner:** Vinnie + SE · **For:** Mark Terwilliger
 - **Source:** [#vibe-analytics, Dec 1](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1796136255054979)
 - **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — discussed with Joseph Dec 2; for the Dec 4 call
+- **Dec 4 evidence:** Dec 4: inspect deployed pipeline and assist migration to /extract; Thomas says standalone Parse output is unnecessary. Migration not verified. [Levy reconnect, Dec 4](../opportunities/levy-law-firms/transcripts/meetings/gong/3190208704851706963.md)
 
 ### C-0032 · MTM: set up the shared Teams channel
 - **Owner:** Vinnie · **For:** Amanda Roth (MTM), Grace Riley
@@ -307,6 +310,12 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 ---
 
 ## 🔵 Waiting on others
+
+### C-0069 · Levy: forecast rollout and annual document consumption
+- **Owner:** Thomas Michael + Nabyl · **For:** Vinnie · **Due:** none stated
+- **What:** Estimate pipeline rollout and the next 12 months of consumption before deciding on the proposed 5M-page commitment and January start (33:36–34:23; 36:09).
+- **Source:** [Levy reconnect, Dec 4](../opportunities/levy-law-firms/transcripts/meetings/gong/3190208704851706963.md)
+- **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-04 · **Status:** waiting
 
 ### C-0068 · Travelers: Sri Kundur to pick an r-1 slot (Dec 8–10)
 - **Owner:** Sri Kundur (Travelers) · **For:** Vinnie · **Due:** 2026-12-07 (Mon, before the first offered slot)

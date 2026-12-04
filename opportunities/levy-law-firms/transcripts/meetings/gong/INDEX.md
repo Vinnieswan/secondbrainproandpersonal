@@ -1,11 +1,12 @@
 # LevyLaw Firms — Gong call archive
 
-Checked 2026-12-02T03:39:36.182Z. 6 verified matching calls. Full text is stored in this private repository.
+Checked 2026-12-04T20:05:13.066Z. 7 verified matching calls. Full text is stored in this private repository.
 
 No verified match is not proof no calls exist. Unlinked records with insufficient identity and calls absent from the source archive cannot be assigned.
 
 | Provider date | Call | Coverage |
 | --- | --- | --- |
+| 2026-12-04 | [Reducto<>LevyLaw Firms Reconnect](3190208704851706963.md) | Complete available archive text |
 | 2026-11-30 | [Reducto<>LevyLaw Firms Reconnect](6647967942469300988.md) | Complete available archive text |
 | 2026-08-31 | [LevyLawFirm<>Reducto Pricing](9034724588872959070.md) | Complete available archive text |
 | 2026-08-27 | [LevyLaw Firm<>Reducto Reconnect on Testing Results and Next Steps](1269042019261343995.md) | Complete available archive text |

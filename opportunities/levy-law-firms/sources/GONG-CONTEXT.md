@@ -142,3 +142,33 @@ Gong-indexed next steps (historical; completion unverified):
 
 - Nabyl will contact Thomas to determine his availability and communicate a suitable date and time for a follow-up meeting to Vinnie and Joseph. — source seconds [481.1260070800781]
 - Vinnie and Joseph will coordinate a follow-up meeting with Nabyl and Thomas once the availability is provided. — source seconds [487.72601318359375]
+
+<!-- gong-archive-revision:dfde8bb0e78da2e9e196f865b1eec622fd4d6458e9761d7a6cc43b9d904f393a -->
+# LevyLaw Firms — historical Gong source context
+
+Imported 2026-12-04T20:05:13.066Z. These are Gong-generated summaries, not newly verified deal status. Later customer evidence takes precedence. Seller product/pricing claims are historical statements, not validated commitments. Follow the full transcripts for speaker attribution and timestamps. An action mentioned on a call is not evidence it was completed.
+
+## 2026-12-04T10:59:25-08:00 — Reducto<>LevyLaw Firms Reconnect
+
+[Full available transcript](../transcripts/meetings/gong/3190208704851706963.md) · [Original Gong call](https://us02-20917.app.gong.io/call?id=3190208704851706963)
+
+Gong-generated summary: Ryan and Vinnie from Reducto, along with Thomas from Levy Associates, discussed migrating Thomas to a more efficient extraction endpoint to resolve billing discrepancies. Vinnie proposed a new annual contract for 5,000,000 pages starting in January to reduce costs, while Ryan demonstrated how to normalize model outputs. Vinnie committed to investigating credits for previous overcharges and providing a detailed billing breakdown.
+
+- Billing Issue: Thomas raised concerns about being double-billed because his current pipeline configuration forces him to use "parse pages," which he does not require.
+- Technical Solution: Ryan confirmed that Thomas should migrate from the "pipeline" endpoint to the "extract" endpoint to eliminate unnecessary costs, noting that the transition should be straightforward.
+- Billing Explanation: Vinnie clarified the billing discrepancy Thomas observed, explaining that the portal displays physical page counts while billing is calculated based on credit usage, with "parse" costing two credits and "extract" costing four credits per page.
+- Pricing Proposal: Vinnie proposed a new pricing structure of two cents per page for 5,000,000 pages, totaling $100,000 annually, which would replace the current four-cent rate.
+- Contract Alignment: Thomas requested that any new contract or pricing plan be aligned with his company's budget year, which begins in January.
+- Zendesk Workflow: Thomas demonstrated his use of Zendesk to triage documents and expressed his intent to use Reducto's API to automate data extraction from these documents, such as court appearance notices, without human intervention.
+- Data Normalization: To address Thomas's need to normalize output values, Ryan explained how to use an "enum" property in the code to restrict model responses to a specific subset of concepts.
+- Action Item - Vinnie: Vinnie committed to investigating the billing misstep internally to determine if credits can be issued to make Thomas whole.
+- Action Item - Thomas: Thomas will consult with Nabil to forecast document processing volume for the upcoming year to determine if the proposed 5,000,000-page commitment is appropriate.
+- Action Item - Ryan: Ryan agreed to provide a code example for the normalization process in the chat for Thomas to share with his team.
+
+Gong-indexed next steps (historical; completion unverified):
+
+- Vinnie will investigate and process credits for billing discrepancies and send an email explaining the page count and billing math. — source seconds [450.47198486328125, 671.8820190429688, 761.06201171875, 2169.761962890625]
+- Ryan will provide the code example for value normalization in the chat. — source seconds [2140.531982421875]
+- Thomas will consult with Nabil to forecast document consumption patterns and assess the timeline for building out new pipelines. — source seconds [2016.06201171875, 2169.761962890625]
+- Thomas will verify if he can optimize the extract calls to only process pages where PII is found. — source seconds [493.5719909667969]
+- Vinnie and Ryan will assist Thomas in migrating from the pipeline endpoint to the extract endpoint. — source seconds [430.4519958496094, 443.3320007324219, 2169.761962890625]

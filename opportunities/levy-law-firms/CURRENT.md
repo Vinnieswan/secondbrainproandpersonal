@@ -1,5 +1,12 @@
 # LevyLaw Firms — workspace context
 
+## December 4, 2026 — completed reconnect call (full transcript verified)
+
+[Full available transcript](transcripts/meetings/gong/3190208704851706963.md): 18 contiguous source chunks, 30,732 characters, 00:04–36:39. Thomas confirms standalone Parse output is unnecessary for the discussed redaction workflow (06:11–07:23); Ryan still needs to inspect the deployed pipeline before confirming migration details. Vinnie promised an emailed physical-page/credit breakdown and an internal credit review; no credit approval or production migration is established.
+
+At 28:48–34:23, Vinnie presented 5M pages at $0.02/page ($100K annual usage, platform fee separate). Thomas preferred a January budget-year start but explicitly conditioned volume on pipeline rollout and a forecast with Nabyl; this is not an accepted $100K commitment. Ryan demonstrated enum normalization at 34:34–35:40 and promised the code example. Zendesk-to-CLS extraction/classification remains partly built, with 10–15 intended document workflows. Seller statements about model migration, prices and billing are call evidence, not independently verified product or invoice facts. In particular, the generated summary’s November bill figure should not be treated as a verified dollar amount.
+
+
 ## December 4, 2026 midday ET | Slack bullets for Ryan from the Parse thread
 
 Drafted [Slack bullets](outputs/2026-12-04-ryan-slack-bullets.md) for Vinnie to send Ryan before the 2 p.m. call, using the [internal Parse vs Extract thread](sources/slack/2026-12-02-parse-vs-extract-thread.md).
@@ -148,5 +155,16 @@ Preserved 6 verified matching call transcripts, dated 2026-07-31 through 2026-11
 Newly preserved or updated source: [Reducto<>LevyLaw Firms Reconnect](transcripts/meetings/gong/6647967942469300988.md), provider date 2026-11-30T12:02:53-08:00.
 
 Gong-generated historical summary: Joseph and Vinnie from Reducto, along with Nabyl from Levy Associates, discussed the implementation of document classification and downstream routing workflows. Vinnie confirmed that Reducto can support these requirements, and Nabyl committed to coordinating with Thomas to schedule a follow-up meeting to finalize the details.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+
+<!-- gong-archive-revision:dfde8bb0e78da2e9e196f865b1eec622fd4d6458e9761d7a6cc43b9d904f393a -->
+## December 4, 2026 — Gong archive evidence added
+
+Preserved 7 verified matching call transcripts, dated 2026-07-31 through 2026-12-04. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [Reducto<>LevyLaw Firms Reconnect](transcripts/meetings/gong/3190208704851706963.md), provider date 2026-12-04T10:59:25-08:00.
+
+Gong-generated historical summary: Ryan and Vinnie from Reducto, along with Thomas from Levy Associates, discussed migrating Thomas to a more efficient extraction endpoint to resolve billing discrepancies. Vinnie proposed a new annual contract for 5,000,000 pages starting in January to reduce costs, while Ryan demonstrated how to normalize model outputs. Vinnie committed to investigating credits for previous overcharges and providing a detailed billing breakdown.
 
 The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
