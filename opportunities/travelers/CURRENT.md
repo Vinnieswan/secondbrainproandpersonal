@@ -1,5 +1,11 @@
 # Travelers — current context
 
+## December 4, 2026 | Sri re-engagement was sent (correction)
+
+- **Correction:** the Dec 3 re-engagement to Sri Kundur was **sent** at 11:21 a.m. ET on Dec 3 (Gmail message `1a23cb5e91ee83a2`, SENT label), not left as a draft. It offers Dec 8 (11 AM / 2 PM), Dec 9 (10:30 AM / 4 PM) and Dec 10 (10 AM) ET, and invites redacted loss runs, SOVs and supplemental apps for an r-1 run with page citations. [Thread](sources/email/1a1d09c02e7ad477.md) · [Report](updates/dossier/2026-12-04T143300Z.md)
+- **Status as of Dec 4, 9:33 a.m. ET:** no reply from Sri and nothing on the calendar. Waiting on Sri ([C-0068](../../commitments/open.md)).
+- **Next:** if Sri is silent by end of day Mon Dec 7, the offered Dec 8 slots lapse; consider a short bump with fresh slots or an intro ask via Tyler Lauretti. Nothing has been sent beyond the Dec 3 email.
+
 ## December 3, 2026 | Executive gifting list built (20 contacts)
 
 [List and method](outputs/gifting/README.md) · [CSV](outputs/gifting/2026-12-03-travelers-exec-gifting-contacts.csv)
@@ -11,7 +17,7 @@
 
 ## December 3, 2026 | Sri Kundur re-engagement drafted
 
-A Gmail reply draft to Sri on the r-1 thread offers Dec 8–10 slots and a test on sample submission attachments. It is **not sent**. [Draft](outputs/drafts/2026-12-03-sri-kundur-reengagement.md)
+A Gmail reply draft to Sri on the r-1 thread offers Dec 8–10 slots and a test on sample submission attachments. *Superseded Dec 4: the email was sent Dec 3 at 11:21 a.m. ET.* [Draft](outputs/drafts/2026-12-03-sri-kundur-reengagement.md)
 
 ## December 3, 2026 | Baseline dossier and deal-state sweep
 

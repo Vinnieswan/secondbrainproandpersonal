@@ -308,6 +308,12 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ## 🔵 Waiting on others
 
+### C-0068 · Travelers: Sri Kundur to pick an r-1 slot (Dec 8–10)
+- **Owner:** Sri Kundur (Travelers) · **For:** Vinnie · **Due:** 2026-12-07 (Mon, before the first offered slot)
+- **What:** Vinnie re-engaged Sri on Dec 3 with Dec 8 (11 AM / 2 PM), Dec 9 (10:30 AM / 4 PM) and Dec 10 (10 AM) ET and invited redacted submission attachments for an r-1 run. No reply as of Dec 4, 9:33 a.m. ET. If silent, Vinnie decides on a bump or a path via Tyler Lauretti.
+- **Source:** [Gmail thread, Dec 3](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1881670940328907895) · [refresh report](../opportunities/travelers/updates/dossier/2026-12-04T143300Z.md)
+- **Account:** [travelers](../opportunities/travelers/CURRENT.md) · **Added:** 2026-12-04 · **Status:** waiting
+
 | ID | Who owes it | What | Due | Account | Source |
 |---|---|---|---|---|---|
 | C-0049 | Fred De Letter (Plante Moran) | Sample docs; connect Reducto with others in his org; confirm Dec 9 or 10 follow-up. Pipelines on his docs (Arth builds) are blocked on this | Dec 9–10 | [plante-moran](../opportunities/plante-moran/CURRENT.md) | [Dec 3 call](https://notes.granola.ai/d/not_jkxpuja6q6qa6z) |

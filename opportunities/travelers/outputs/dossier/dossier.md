@@ -1,12 +1,12 @@
 # The Travelers Companies — Reducto Project Kickoff Dossier
 
-*Generated December 3, 2026 · travelers.com · Research method: initial mode. Deal-state sweep of Gmail, Slack, Google Calendar, the Reducto Gong archive, Granola, Circleback, Nooks and Claude session history; web research on company announcements and Q3 2026 results; the Reducto Customer Analysis Sheet and docs; Clay public people search (no paid email or phone reveals). · Source coverage: partial. There was no direct Salesforce tool, so Salesforce was read through Nooks sync and Devin/Slack. ChatGPT and Codex histories were unavailable, and the Travelers newsroom page did not render. See §10.*
+*Generated December 3, 2026 · travelers.com · Research method: initial mode. Deal-state sweep of Gmail, Slack, Google Calendar, the Reducto Gong archive, Granola, Circleback, Nooks and Claude session history; web research on company announcements and Q3 2026 results; the Reducto Customer Analysis Sheet and docs; Clay public people search (no paid email or phone reveals). · Updated December 4, 2026 (refresh: Sri re-engagement sent Dec 3; see [report](../../updates/dossier/2026-12-04T143300Z.md)). · Source coverage: partial. There was no direct Salesforce tool, so Salesforce was read through Nooks sync and Devin/Slack. ChatGPT and Codex histories were unavailable, and the Travelers newsroom page did not render. See §10.*
 
 ## 0. Deal State
 
 **No Salesforce opportunity was found, and no meeting or Gong call exists. The real live thread is an inbound request that has not been answered.**
 
-**Sri Kundur, CPCU** (Sr. Director, Enterprise Innovation, NYC) wrote on **November 9** asking to hear more about **r-1**. On November 12, Mel Goelz introduced Vinnie because Jordan Fier had left. Vinnie offered six slots between November 13 and 17. No reply from Sri appears in Gmail through December 3, and no meeting is on the calendar. [Email thread](../../sources/email/1a1d09c02e7ad477.md)
+**Sri Kundur, CPCU** (Sr. Director, Enterprise Innovation, NYC) wrote on **November 9** asking to hear more about **r-1**. On November 12, Mel Goelz introduced Vinnie because Jordan Fier had left. Vinnie offered six slots between November 13 and 17. No reply from Sri appears in Gmail through December 3, and no meeting is on the calendar. **Update Dec 4:** Vinnie re-engaged Sri on Dec 3 at 11:21 a.m. ET with Dec 8–10 slots and a sample-document offer; no reply as of Dec 4, 9:33 a.m. ET. [Email thread](../../sources/email/1a1d09c02e7ad477.md)
 
 | CRM field | Current value |
 | --- | --- |
@@ -64,7 +64,7 @@
 - **Wedge:** use **r-1 as the document layer under Travelers' underwriting and claims agents**. Run a side-by-side test on their hardest submission attachments (loss runs, statements of values, supplemental applications), with page-level citations, at r-1 pricing.
 - **Highest-value workflow:** commercial submission and renewal intake for Business Insurance (Middle Market and Select) and Bond & Specialty. This is where Travelers itself reports AI gains, and where unstructured attachments vary most.
 - **Strongest analogue:** **SixFold**. Reducto powers its underwriting platform's extraction of ACORD forms, loss runs and SOVs for Zurich, AXIS and Skyward Specialty. **Pace** (submission intake, FNOL and policy servicing for large P&C carriers) is a second analogue. [Customer Analysis Sheet](https://docs.google.com/spreadsheets/d/1bjMuf_xCi4sFBL_T1aTYECqlYCsX93arnh8-dHOVbWM/edit)
-- **Deal state:** Sri Kundur's Nov 9 r-1 request is still unanswered. The ABM contact list owed to Adel is past due. There is no opportunity, meeting or proof yet.
+- **Deal state:** Sri Kundur's Nov 9 r-1 request was re-engaged on Dec 3 (Dec 8–10 slots offered); awaiting her reply. The ABM contact list owed to Adel is past due. There is no opportunity, meeting or proof yet.
 
 **Lead sentence for Sri:** "You asked about r-1. Instead of a pitch, send us 20–50 of the submission attachments your agents struggle with most — loss runs, SOVs, supplemental apps — and we'll return field-level results with page citations so your team can compare them against what sits under your models today."
 
@@ -184,7 +184,7 @@ The wedge is therefore a **narrow, measurable parsing test inside an existing Tr
 
 | Person | Title | Committee role | Owns (workflow / use case) | Why now / hook | Contact | In Salesforce? (owner) | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Sri (Srinidhi) Kundur, CPCU** | Sr. Director, Enterprise Innovation (NYC) | Technical/innovation champion candidate | Evaluating new AI/document tech across workflows (inferred from function) | **Inbound Nov 9 r-1 request, unanswered** | skundur@travelers.com · [LinkedIn](http://www.linkedin.com/in/srinidhikundur) | Yes, `003fn00000G0KYdAAN` (contact owner not readable; account owner Vinnie) | Gmail; Nooks/Salesforce |
+| **Sri (Srinidhi) Kundur, CPCU** | Sr. Director, Enterprise Innovation (NYC) | Technical/innovation champion candidate | Evaluating new AI/document tech across workflows (inferred from function) | **Inbound Nov 9 r-1 request; Vinnie re-engaged Dec 3, awaiting reply** | skundur@travelers.com · [LinkedIn](http://www.linkedin.com/in/srinidhikundur) | Yes, `003fn00000G0KYdAAN` (contact owner not readable; account owner Vinnie) | Gmail; Nooks/Salesforce |
 | **Matt Gorman** | SVP & Chief AI Officer, Enterprise AI & Emerging Technology (Clay). Salesforce shows VP, Enterprise AI | Economic sponsor for enterprise AI tooling (inferred) | Enterprise AI platform and vendors | Probably the "Matt" Jordan wanted to meet (inferred); new title in 2026 | mjgorman@travelers.com (Salesforce) · [LinkedIn](https://www.linkedin.com/in/matt-gorman/) | Yes, `003fn00000G0HAFAA3` | Clay; Nooks; Jordan email |
 | **Tyler Lauretti** | Senior Director, Enterprise Innovation | Co-champion and influencer | Same team as Sri | Received Jordan's Aug and Sep emails | tlauretti@travelers.com (CRM also has talauret@ and tylertlauretti@; dedupe) | Yes, 3 records | Nooks/Salesforce; Gmail |
 | **Sara Kaiser Reynolds, Ph.D.** | Senior Director, Generative AI – Business Insurance Operations | Operational owner candidate (BI operations) | Workflows W01 and W02, hypothesis | Started Sep 2026 | [LinkedIn](https://www.linkedin.com/in/sara-kaiser-reynolds-ph-d-64988a11b/); email not revealed | Not among the ~79 Nooks-synced prospects; verify | Clay |
