@@ -36,6 +36,14 @@ When full chat history is available through the app's read-thread tool, export i
 
 Put deliverables in the account folder, not only in a chat's temporary directory. Store email evidence under `sources/email/`, meeting transcripts under `transcripts/meetings/`, and source registries in `sources/`. A summary never replaces the original evidence. Keep unsupported assertions and stale facts explicitly identified.
 
+## Second brain (cross-account knowledge)
+
+`brain/` is the distilled layer across all accounts: plays that win, recurring objections, segments, competitors, lessons, and `brain/me/how-i-work.md`. Account folders say what is true about one customer; `brain/` says what those facts teach. Follow `.agents/skills/brain-maintenance/SKILL.md`, even if it is absent from the installed-skill catalog.
+
+- **Before** outreach, call prep, discovery plans, eval design or follow-ups: read `brain/index.md` and the relevant pages, and `brain/me/how-i-work.md` for format and conventions. Account facts win over brain generalizations when they conflict.
+- **After** substantive account work: if it taught something that would change how the next deal is run, update the matching brain page with a dated evidence link, update `brain/index.md` if needed, and append to `brain/log.md`. Skip routine updates.
+- Never put transcripts, email bodies, contact details or pricing in `brain/`; link to the account evidence. Every claim needs an evidence link.
+
 ## Gong transcript collection
 
 The user requested a full historical Gong transcript backfill for every opportunity on October 28, 2026, and ongoing collection of new calls. Use the CTO's `gong_reducto_mcp` connection at `https://calls.reducto.ai/mcp` when its tools are available. Read `migration/GONG-TRANSCRIPTS.md` and `migration/gong-sync-status.json` for the workflow, coverage and pending work. This is authorized read-only source access and private repository persistence; it does not authorize changes to Gong or sending messages.
