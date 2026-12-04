@@ -1,5 +1,9 @@
 # Plante Moran — current context
 
+## December 4, 2026 | Dossier updated with the Dec 3 call
+
+The [dossier](outputs/dossier/dossier.md) now reflects the call in Sections 0, 1, 4, 7, 9 and 10, plus landing-inputs. The incumbent is frontier models (Anthropic, OpenAI) on Azure inside Fred's own harness, scored against SME ground truth, so the entry is Reducto's API as one harness step, tax first, then financial due diligence. Checked at 12:10 a.m. ET: nothing has gone to Fred since the call, he hasn't replied, and no follow-up is scheduled. The peer brief (C-0027) and the Gmail recap are still drafts.
+
 ## December 3, 2026 | Post-call: peer brief before an API comparison
 
 **Next move:** Omar offered to assemble real accounting-firm examples; Vinnie agreed. Build a short brief Fred can share with tax. Then, if the tax team recognizes a gap, ask Fred to introduce the workflow owner and the person who will score the results. Vinnie wants to lead with the document API, with Doc Agents only if the workflow calls for it. [Omar’s handoff](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796332871536459) · [Vinnie’s API-first debrief](https://reductoai.slack.com/archives/D0BR0J27A4S/p1796333245405519).

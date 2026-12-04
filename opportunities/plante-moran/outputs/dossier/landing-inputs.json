@@ -121,16 +121,23 @@
       "CCH Axcess (tax)",
       "Thomson Reuters CoCounsel (audit)",
       "monday.com (tax workflow)",
-      "Unnamed document extraction incumbent (seller report)"
+      "Frontier LLMs (Anthropic, OpenAI) on Azure for extraction (Dec 3 call)",
+      "Custom harness: versioned skill library, full lineage across steps (Dec 3 call)",
+      "Firm-wide context layer: ontology over lakehouse, M365, semantic layers (Dec 3 call)",
+      "Tax domain SaaS (name unverified; transcript renders 'abacus')"
     ],
-    "models": [],
+    "models": [
+      "Anthropic (via Azure)",
+      "OpenAI (via Azure)",
+      "Retired: custom VLM + OCR ensemble"
+    ],
     "consumers": [
       "AI Agent Store",
       "AI Center of Excellence",
       "Northstar",
       "Discovery Agent"
     ],
-    "where_reducto_sits": "Shared document layer between client documents and the Agent Store / Fabric lakehouse (hypothesis)"
+    "where_reducto_sits": "One document step inside Fred's harness, feeding the context layer; scored against SME ground truth (Dec 3 call). Longer term: shared document layer under the Agent Store."
   },
   "readers": [
     {
@@ -185,6 +192,16 @@
     "Fred's LinkedIn-derived initiative names unless Fred uses them first",
     "contact emails",
     "value-model figures (assumption-based)",
-    "James's 'flawless' characterization"
-  ]
+    "James's 'flawless' characterization",
+    "anything Fred said after 16:42 on the Dec 3 recording",
+    "claims that Reducto is more accurate than frontier models without a measured test"
+  ],
+  "updated": "2026-12-04",
+  "call_facts_2026_12_03": {
+    "source": "transcripts/meetings/gong/5538403571705691608.md",
+    "evaluation": "SME-labelled ground truth; re-benchmark about every 6 months",
+    "quality_target": "Expects a wall around 88% accuracy against a 99% requirement (internal use only; said after the 16:42 note-taker request)",
+    "named_workflow": "Financial due diligence: about 15 defined outputs, formerly 10-20 days and several people",
+    "next_gate": "Tax team validates 4-5 peer tax-firm lift/friction items"
+  }
 }

@@ -7,6 +7,8 @@
 
 ## 0. Deal State
 
+> **Post-call update, Dec 4, 2026.** This section and the passages marked *Dec 3 call* below now reflect the first discovery call, using the [full Gong transcript](../../transcripts/meetings/gong/5538403571705691608.md), the [Granola notes](../../transcripts/meetings/granola/2026-12-03-plante-moran.md) and the [internal call review](../2026-12-03-call-review.md). The rest of the dossier is still the pre-call research. **Recording caution:** Fred asked for the note-taker to be turned off at 16:42, but the archive continues. Use anything Fred said after that point for internal planning only. Don't quote or share it.
+
 - **Opportunity:** no Salesforce opportunity verified. The Salesforce connector (`reducto-atforce`) wasn't authorized in this session, so stage, amount, close date and MEDDPICC fields weren't checked. CRM link: Fred's Salesforce contact `003an00000yTEjOAAW`, visible through Nooks. Treat this as **early discovery, unforecast**.
 - **Source:** cold outbound. James Gashi booked the meeting on a 102-second call on Nov 12, pitching r-1 mini at "1/10th the cost."
 
@@ -19,12 +21,16 @@
 | Nov 24 → Dec 1 | First reschedule | [CURRENT.md](../../CURRENT.md) |
 | Dec 1 | Fred: "Sorry have an escalation going on." Moved to Dec 3 | [Email](../../sources/email/1a23347d6889dded.md) |
 | Dec 1 | Internal: Arth and Omar added with the touchless tax-prep doc agent as an optional demo | [Slack excerpts](../../sources/slack/2026-12-01-internal-doc-agent-prep.md) |
-| **Dec 3, 3:45–4:15 p.m.** | First discovery call: Fred, Vinnie, Arth, Omar | Calendar. **Outcome is not in this dossier** (written as the call started); record post-call facts in CURRENT.md |
+| **Dec 3, 3:45–4:15 p.m.** | First discovery call. Fred joined about 8 minutes late and stayed about 28 minutes. Discovery on his stack, a financial-statement demo, then the touchless tax-prep agent | [Gong transcript](../../transcripts/meetings/gong/5538403571705691608.md); [Granola](https://notes.granola.ai/d/not_jkxpuja6q6qa6z) |
+| Dec 3 (33:53–35:41) | **Fred's ask:** 4–5 concrete items from **peer tax firms** on where they saw lift, to test with his tax team. A joint follow-up happens only if tax recognizes a friction point. He did **not** commit to sending samples or to a Dec 9/10 call | [Call review](../2026-12-03-call-review.md) (Granola's summary overstates both as agreed) |
+| Dec 3, after the call | Internal: Omar offers to assemble accounting-firm examples. Vinnie decides to lead with the API, and Doc Agents only if the workflow needs them. [Peer brief](../2026-12-03-tax-peer-brief-for-fred.md) and Gmail recap drafted | [CURRENT.md](../../CURRENT.md) |
+| Dec 4 (checked 12:10 a.m.) | Nothing sent to Fred since the call; no reply; no follow-up on the calendar | Gmail, Calendar |
 
-- **Asked for by the prospect:** nothing yet. **Owed by us:** a relevant demo and a credible cost view on one real workflow. No sample, NDA, security review or pricing has been requested.
-- **Proof built:** none on Plante Moran documents. Call prep: [Dec 3 run sheet](../2026-12-03-call-prep-fred.md) and [meeting brief](../2026-11-24-meeting-brief.md).
+- **What we owe:** the 4–5 point tax-peer brief. It's drafted, but the EY material needs sign-off from its owner, and Baker Tilly can't be named without approval. Ledger: C-0027. The Gmail recap is still a draft. **What Fred owes, none of it committed:** feedback from his tax team; possibly sample documents; a follow-up date. Ledger: C-0049.
+- **Proof built:** none on Plante Moran documents. No NDA, security review or pricing has been requested. Prep: [Dec 3 run sheet](../2026-12-03-call-prep-fred.md), [meeting brief](../2026-11-24-meeting-brief.md).
+- **Not qualified yet:** who owns the tax workflow, the decision process, budget, timeline, and who would score a comparison.
 - **Teammate collisions:** none found in Gong, Granola or Slack. Nooks shows James Gashi's "Finance SDR '26" sequence touched Paul Blowers (paused) and Devon Babjac (finished Nov 6). Coordinate with James before contacting either again.
-- **The deal in one line:** a satisfied-incumbent, cost-led first call with the firm's data and AI leader. The prize is becoming the shared document layer under Fred's agent program, not winning one page-rate comparison.
+- **The deal in one line (after the Dec 3 call):** early discovery, low urgency, and no pain Fred will admit to yet. Fred runs extraction on frontier models inside his own harness and expects a quality wall later, around 88% accuracy against a 99% bar. The next gate is his tax team recognizing a friction point in the peer brief. After that, the realistic entry is **Reducto's API as a step inside his harness**, scored against his own SME ground truth.
 
 ---
 
@@ -36,7 +42,7 @@
   - About **1,000 staff proposed 2,000 AI agents** in an "agent builder" campaign. Practice **AI Ambassadors** feed an **AI Center of Excellence**.
   - Spend is governed through **monthly limits and business cases**.
   - Fred's own profile describes running **AI Readiness, an AI Control Tower, AI Ambassadors and a firm-wide AI Agent Store**.
-- **Wedge.** Position Reducto as the **governed document layer under the AI Agent Store and the Fabric lakehouse**: one API, with citations, that every scaled agent and data product calls for documents. Open with Fred's existing workflow at a lower **cost per accepted output** (incumbent quality held). Expand into practice workflows where no incumbent exists.
+- **Wedge.** Position Reducto as the **governed document layer under the AI Agent Store and the Fabric lakehouse**: one API, with citations, that every scaled agent and data product calls for documents. *Dec 3 call:* the "incumbent" turned out to be frontier models (Anthropic and OpenAI on Azure) inside Fred's own harness, which already has a versioned skill library and full lineage. So the entry is a **one-step swap inside that harness**. Change only the document step, use the same schema and Fred's SME ground truth, and compare critical-field accuracy, reviewer effort and total cost per accepted output. Don't pitch a competing agent harness. Fred raised this framing himself. Tax goes first (Fred's ask), then financial due diligence (his named 10–20-day workflow).
 - **Highest-value document workflows (inference, ranked):**
   1. **Employee benefit plan audits:** 1,400+ plans a year, recordkeeper and trustee statements, SOC 1 reports, census data.
   2. **Complex tax packets the CCH Axcess 1040 agent won't cover:** K-1 packages, trusts, composite 1099s.
@@ -91,6 +97,8 @@ Not found since Sep 4: acquisitions, AI product launches or AI leadership announ
 Plante Moran has decided to run on agents. A thousand people proposed 2,000 of them, an AI CoE scales the winners, and Fred runs a firm-wide **Agent Store** plus an **AI Control Tower** for governance. Nearly every audit, tax and advisory agent starts by reading a client document. If each agent builder solves document ingestion separately, through Copilot connectors, the CCH platform or the current extraction vendor, the firm gets inconsistent accuracy, no audit trail back to the page, and unpredictable token spend. That is the "chaos" side of Fred's own control-vs-enablement framing.
 
 Reducto's wedge is to be **the shared, governed document service under the Agent Store and the Fabric lakehouse**: Parse into Bronze/Silver, Extract with citations for agents, Classify/Split for client packets, and per-page pricing the Control Tower can forecast. Enter through cost (Fred's stated reason for taking the meeting) on one existing workflow. Expand through a practice workflow that has no incumbent, probably EBP audit or K-1-heavy tax.
+
+**Dec 3 call, what changed:** Fred described a firm-wide context layer (an ontology over the lakehouse, Microsoft 365 and semantic layers) that AI services sit on top of. Extraction runs on frontier models. Their earlier custom ensemble of stacked vision models plus OCR was outperformed by current frontier models in their own tests, and they re-benchmark about every six months against SME-labelled ground truth. Single-document extraction works well; running about 4,000 documents through a template in one pass does not yet hit their bar. Fred hasn't hit quality outliers yet but expects a wall at about 88% accuracy against a 99% requirement. So the value prop moves from "cheaper pages" to **"the step that gets you from 88% to 99% on hard pages, measured on your ground truth, at a predictable per-page cost."** Per-page versus token pricing still matters, but Fred measures workflow outcomes, not page rates.
 
 > **Lead sentence:** "You're scaling thousands of agents. Every one that touches a client document needs the same thing: accurate, cited, cost-predictable extraction. Let us be that one layer, and prove it first on the workflow you're already paying for."
 
@@ -162,7 +170,7 @@ Reducto's wedge is to be **the shared, governed document service under the Agent
 
 | Workflow | Document inputs | Current approach (best inference) | What breaks if misprocessed | Reducto fit + analogue |
 | --- | --- | --- | --- | --- |
-| **Fred's existing extraction workflow** | **Unknown** | An unnamed incumbent, "flawless for complex documents" (seller report) | — | Hold quality, lower the cost per accepted output (r-1 mini → r-1 fallback; batch −20%) |
+| **Fred's existing extraction workflow** *(Dec 3 call)* | Client documents into the context layer, about 4,000 per template run; **financial due diligence** (about 15 defined outputs, formerly 10–20 days and several people) | Frontier models (Anthropic, OpenAI) on Azure, inside their own harness with a versioned skill library and full lineage. SME ground truth, re-benchmarked about every 6 months. Tax uses a domain SaaS (transcript says "abacus"; **verify**) | Accuracy stuck around 88% when 99% is needed. Hard-page outliers at volume | Swap in Reducto Parse/Extract as one harness step with citations, scored on their ground truth. Cost: per page versus token billing |
 | EBP audit testing | See Section 5 | Manual tie-out plus audit software; possibly DataSnipper-type tools (not confirmed) | Reconciliation failures, late filings | Extract with citations, spreadsheet parse · analogue **Basis** (statements to accountants); **INTERNAL:** Baker Tilly audit intake |
 | Tax intake (complex) | K-1/1099/trust packets | CCH Axcess Scan plus manual keying; Mumbai offshore compliance (confirmed team) | Wrong returns, amendments | Split + Extract; tax-prep agent · analogue **Thomson Reuters** (tax-prep normalization); **INTERNAL:** Goldburd and K1x demand |
 | Single audit | SEFA, grants | "Proprietary compliance audit programs and tools" (confirmed) | Findings on the wrong program | Parse tables + Extract |
@@ -322,7 +330,7 @@ All rows are **inferred likely KPIs** unless marked. None is a confirmed persona
 
 ### Competitive displacement
 
-- **Fred's incumbent:** unknown. Candidates: Azure Document Intelligence or Content Understanding (fits the Microsoft/Fabric stack; Aprio, a peer, tests it), a specialist audit/tax tool, or LLM-based extraction. **Don't attack it.** By James's report it's "flawless." Win on *cost per accepted output at equal quality*, on *citations as audit evidence*, and on *one layer for all agents*.
+- **Fred's incumbent (Dec 3 call):** **frontier LLMs (Anthropic, OpenAI) on Azure inside a custom harness**. The earlier custom vision-model-plus-OCR ensemble has been retired. Tax uses a domain SaaS tool (name unverified). **Don't attack it.** Fred built it and is proud of it. Win on *accuracy on hard pages measured against his ground truth*, *page-level citations that feed his lineage*, and *per-page cost versus token spend at volume*. Avoid unsupported "more accurate than frontier models" claims (see the [call review](../2026-12-03-call-review.md)).
 - **CCH Axcess agentic 1040 (Wolters Kluwer):** the real competitive threat in tax. Concede simple 1040 intake. Compete on K-1 packages, trusts, composites, prior-year reconciliation, and anything not going into CCH.
 - **Copilot/Azure OpenAI reading PDFs directly:** the "do nothing" path for Agent Store builders. Reducto's case: page-grounded citations, table accuracy, and lower tokens per answer.
 
@@ -351,7 +359,7 @@ Anchor: **EBP audit fieldwork**, the only high-volume workflow with a confirmed 
 
 These figures are **capacity**, not cash. They become cash only if they absorb growth without hiring, cut overtime, or improve fixed-fee margin. They exclude integration and review-tooling costs.
 
-*Second lens: Fred's existing workflow (incumbent swap).* The math is `monthly pages × (incumbent $/page − Reducto $/page) + Δ reviewer minutes × loaded rate − migration cost`. At r-1 mini list ($1–2 per 1,000 pages, depending on whether citations are added), the API line is negligible. The value hinges on the incumbent's price and on review effort, both **unknown**. Don't quote "1/10th the cost" until the incumbent's rate is known.
+*Second lens: Fred's existing workflow (incumbent swap).* The math is `monthly pages × (incumbent $/page − Reducto $/page) + Δ reviewer minutes × loaded rate − migration cost`. At r-1 mini list ($1–2 per 1,000 pages, depending on whether citations are added), the API line is negligible. The value hinges on the incumbent's price and on review effort, both **unknown**. *Dec 3 call:* the incumbent is token-billed frontier models, so the comparison is per-page price versus input and output tokens per document (plus retries), and accepted outputs at the 88% → 99% gap. Token volumes are still unknown. Don't quote "1/10th the cost" until they are.
 
 *Risk avoidance and speed (not monetized)*
 - Fewer misstatements carried into workpapers and filings; a citation trail for the AICPA practice aid's evaluation expectations.
@@ -366,7 +374,8 @@ These figures are **capacity**, not cash. They become cash only if they absorb g
 6. Consulting client builds (embedded/partner)
 
 *Tighten in discovery*
-1. The incumbent's name, price per page or document, and monthly volume.
+1. ~~The incumbent's name~~ (frontier models on Azure, confirmed Dec 3). Still open: tokens or cost per document, monthly volume, and the tax SaaS tool's name.
+5. Who owns tax workflow exceptions, and who on Fred's team would score a side-by-side test.
 2. Hours per EBP plan (and per complex return) spent on document handling.
 3. Current error/rework rate, and who scores quality.
 4. The number of Agent Store agents that read documents, and how they parse today.
@@ -404,9 +413,9 @@ You asked for inferences where evidence is thin. Each row is labelled.
 | Gmail | Plante Moran / Fred threads, Nov 21 → Dec 3 | Dec 3, 3:00 p.m. | Only the known threads plus Omar's acceptance | Earlier window covered by Nov 23 runs |
 | Google Calendar | Plante Moran event | Dec 3, 3:00 p.m. | Dec 3 call confirmed; Omar accepted | — |
 | Slack | "plante," Dec 1 → Dec 3 | Dec 3, 3:20 p.m. | Internal prep and daily briefs only | Excerpts |
-| Gong (custom archive) | Account "Plante" and participant "plantemoran," all dates | Dec 3, 3:20 p.m. | **0 calls** | — |
+| Gong (custom archive) | Account "Plante" and participant "plantemoran," all dates | Dec 3, 3:20 p.m.; rechecked Dec 4, 12:05 a.m. | 0 calls before the meeting; **1 call** after it: the Dec 3 discovery call, [full transcript saved](../../transcripts/meetings/gong/5538403571705691608.md) | Archive text; note-taker continued after Fred asked at 16:42 for it to be turned off |
 | Gong (other accounting firms) | Accounting/tax/audit keyword search | Dec 3 | 5 relevant calls summarized (INTERNAL) | Summaries, not transcripts |
-| Granola | Plante Moran since Nov 1; accounting topics since Aug 1 | Dec 3, 3:40 p.m. | No Plante Moran notes; the Dec 3 call hadn't happened yet. Baker Tilly Dec 2 note read (INTERNAL) | — |
+| Granola | Plante Moran since Nov 1; accounting topics since Aug 1 | Dec 3, 3:40 p.m.; rechecked Dec 4 | Dec 3 call notes ([not_jkxpuja6q6qa6z](https://notes.granola.ai/d/not_jkxpuja6q6qa6z)) [saved](../../transcripts/meetings/granola/2026-12-03-plante-moran.md). Baker Tilly Dec 2 note read (INTERNAL) | Summary overstates the agreed next steps; Gong transcript governs |
 | Salesforce | Opportunity and contact ownership | — | **Unavailable** (connector unauthorized); ownership seen only through Nooks | Owner field not exposed in Nooks |
 | Nooks | Prospects and activity | Dec 3 | 9 prospects synced; James Gashi sequences | Read-only |
 | Claude Code sessions | Search "Plante Moran" | Dec 3 | 4 sessions (setup, refresh, briefs); no new customer facts | — |
