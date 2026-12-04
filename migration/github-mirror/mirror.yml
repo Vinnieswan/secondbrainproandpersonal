@@ -1,0 +1,54 @@
+# Mirrors this repository to a second GitHub repository on every push,
+# whichever tool made it (Claude Code or Codex on the Mac via workspace_sync.py,
+# Codex Cloud, or a direct push).
+#
+# One-way: the mirror is overwritten to match this repository. Do not commit
+# directly to the mirror; those commits will be replaced on the next run.
+#
+# Setup (in THIS repository's Settings -> Secrets and variables -> Actions):
+#   Variable  MIRROR_REPO   e.g.  other-account/reducto-sales-project
+#   Secret    MIRROR_TOKEN  fine-grained token from the OTHER account,
+#                           scoped to that one repo, Contents: Read and write
+# Until MIRROR_REPO is set, the job is skipped and nothing is sent anywhere.
+
+name: Mirror to second account
+
+on:
+  push:
+  delete:
+  workflow_dispatch:
+
+# Pushes arrive in bursts. Let a running mirror finish, and collapse any
+# queued runs into one that pushes the latest state.
+concurrency:
+  group: mirror
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  mirror:
+    if: vars.MIRROR_REPO != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Mirror all branches and tags
+        env:
+          SRC_TOKEN: ${{ github.token }}
+          SRC_REPO: ${{ github.repository }}
+          DST_TOKEN: ${{ secrets.MIRROR_TOKEN }}
+          DST_REPO: ${{ vars.MIRROR_REPO }}
+        run: |
+          set -euo pipefail
+          if [ -z "$DST_TOKEN" ]; then
+            echo "::error::MIRROR_TOKEN secret is not set"; exit 1
+          fi
+          git clone --bare --quiet "https://x-access-token:${SRC_TOKEN}@github.com/${SRC_REPO}.git" src.git
+          cd src.git
+          # Branches and tags only (skips GitHub's hidden pull-request refs).
+          # --prune deletes mirror branches that were deleted here.
+          git push --force --prune \
+            "https://x-access-token:${DST_TOKEN}@github.com/${DST_REPO}.git" \
+            '+refs/heads/*:refs/heads/*' '+refs/tags/*:refs/tags/*'
+          echo "Mirrored $(git rev-parse --short HEAD) to ${DST_REPO}"
