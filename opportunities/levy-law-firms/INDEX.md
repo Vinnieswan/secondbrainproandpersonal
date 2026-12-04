@@ -27,4 +27,5 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 
 - [November 30 classification call recap](outputs/2026-11-30-classification-slack-recap.md) — Nabyl’s use case and follow-up; Thomas did not attend.
 
+- [December 4 volume pricing options](outputs/2026-12-04-volume-pricing-options.md) — internal: 4M @ $0.025 and 5M @ $0.02 vs current $0.04; not approved or sent.
 - [November 30 later Thomas call: field normalization](outputs/2026-11-30-thomas-field-normalization-slack-recap.md) — correct source for requested use-case recap; full Granola transcript preserved.

@@ -1,5 +1,9 @@
 # LevyLaw Firms — workspace context
 
+## December 4, 2026 | 4M/5M package options modeled (internal)
+
+Vinnie proposed 4M pages at $0.025 and 5M pages at $0.02 per page, against the current $0.04 Deep Extract rate. [Comparison](outputs/2026-12-04-volume-pricing-options.md): both are a $100K usage commit, so 5M beats 4M at every volume; re-ladder or drop 4M before showing. Break-even vs $0.04 is 2.5M pages/yr; the current pace is ~1.0M/yr without Parse (~2.0M with it). Define which products the rate covers (Standard Extract is already $0.02). Deal Desk approval, platform fee, overage, pages vs documents and the v4c pricing experiment are unverified. Nothing quoted or sent.
+
 ## December 3, 2026 evening ET | Friday meeting and batch question
 
 [Friday at 2 p.m. ET](https://www.google.com/calendar/event?eid=NWU5NGplYWU1NjNvMXNiaDZpMzcwa280dmwgdmlubmllQHJlZHVjdG8uYWk) stays on: Thomas, Ryan and Vinnie accepted; Joseph and Nabyl declined. Use [Vinnie's existing brief](https://docs.google.com/document/d/1IYBG5bsn7KCOaIqok39frQ-ElA-y4X55iEw_KCfKlrw/edit). Ask Thomas who owns integration and whether any downstream consumer needs standalone Parse output before changing production. If Nabyl owns it, agree a handoff and one approved test.
