@@ -89,3 +89,7 @@ For a real comparison, use the same approved input and define equivalent outputs
 At 33:53–34:42 Fred requested four or five substantiated peer value examples to discuss with tax; a joint follow-up depends on identifying a real friction point. At 35:13–35:41 he said he needs to consider the sample proposal and gather internal feedback. The provider summary overstates an agreed sample handoff and Wednesday/Thursday follow-up: neither an approved sample nor a confirmed date is established. Keep the post-call peer-brief-first plan above.
 
 Coverage is the full text currently exposed by the archive, not proof of a complete meeting recording. The source includes a request to disable the note-taker around 16:42; the returned archive text continues. No recording media was downloaded or source system changed.
+
+## December 3, 2026 — Call review and Fred's exact ask
+
+[Internal call review](outputs/2026-12-03-call-review.md). Fred's ask is narrower than "accounting-firm results": 4–5 feedback items from **peer tax firms** on where they saw lift, used as a checklist for his tax team to test for friction in their production setup. A follow-up call depends on that. Coaching notes: the tax-agent demo came before discovery on the FDD workflow; accuracy claims were unsupported; two paraphrases overstated pain and Fred corrected them. Fred asked at 16:42 for the note-taker to be turned off, but the archive continues. Do not quote or share his remarks after that point externally; confirm the recorder settings.
