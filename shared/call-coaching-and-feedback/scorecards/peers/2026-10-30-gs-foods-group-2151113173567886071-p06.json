@@ -1,0 +1,80 @@
+{
+ "call_id": "2151113173567886071",
+ "rep": "P06",
+ "date": "2026-10-30",
+ "account": "GS Foods Group",
+ "title": "Chat with Reducto (rkrishnan@gsfoodsgroup.com)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=2151113173567886071",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[05:54] \"As far as time goes, do we have what? 30 minutes?... I'd love to hear more from you guys. You know, why Reducto?\" Time and expectations set; no decision for the call.",
+   "rewrite": "In 30 minutes I'd like to understand the vendor-compliance workflow, show how we'd fit, and agree whether a demo on your documents makes sense. Raj, anything to add?"
+  },
+  "current_state": {
+   "score": 4,
+   "evidence": "[14:02] \"what are you doing with that expiration date?... what happens with that data downstream\" Layered from Bedrock/Textract to dates-only use to vendor notifications.",
+   "rewrite": null
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[14:51] \"Why change? Is it mostly just the accuracy issues or is there more to that?\" Good question, then assumed a template-maintenance cause the buyer corrected at 17:25.",
+   "rewrite": "So Textract is only trusted for dates, and the reason you can't extend to nutrition data is that every vendor layout is different. Is that what's holding the expansion back?"
+  },
+  "impact": {
+   "score": 3,
+   "evidence": "[11:39] Buyer: \"I would say maybe around less than 50,000.\" Volume captured; the cost of a missed compliance document to a school contract never asked.",
+   "rewrite": "If a school asks for a USDA document and the data's wrong or missing, what happens: a lost bid, a penalty, a pulled product?"
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[18:17] \"when you think down the road like ideal state, I mean, what does success look like in your eyes?\" Got accuracy and auditability; no date or event.",
+   "rewrite": "Is there a bid season or a school-year deadline when nutrition data needs to be in the platform?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[16:20] \"The issue with OCR tools like Textract is they were made in a pre LLM era. You have to set up and maintain all these different documents\" Relevant point on a wrong premise; then a standard deck.",
+   "rewrite": "Distributors we see find dates are the easy part; nutrition panels and allergen tables are where layout-based OCR breaks. That's the expansion you mentioned, and it's where accuracy matters most."
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[17:46] \"Well, don't go firing them, Just have them focus on more revenue generating activities\" Hypothesis about a third party was wrong and not repaired; no closing summary.",
+   "rewrite": "Let me check I've got it: vendor uploads, Textract for dates only, and you want accurate, auditable extraction of nutrition and compliance fields next. Is that the priority?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[31:54] Buyer: \"definitely that's going to be up to Raj.\" The sponsor left mid-call; no question on who decides, budget or process.",
+   "rewrite": "Raj had to drop. If he agrees to a demo, who else signs off on adding a vendor, and is this budgeted for this year?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[20:31] \"100 percent of accuracy, is typically not going to happen. Any vendor that tells you, it will, is probably lying.\" Candid; then avoided asking for a commitment.",
+   "rewrite": "Would 99% with citations to check the rest meet your audit bar? If not, what would?"
+  },
+  "advance": {
+   "score": 2,
+   "evidence": "[33:49] \"I'm not the type that's going to press you from a sales perspective. So let me know what you think is appropriate.\" Recap email only, no date.",
+   "rewrite": "Let's pencil Thursday at 10 for the demo; I'll send it to Raj with the recap so he can confirm or move it, and you send three vendor documents beforehand."
+  }
+ },
+ "best_moment": {
+  "ts": "14:51",
+  "quote": "Why change? Is it mostly just the accuracy issues or is there more to that?",
+  "why": "A direct why-change question that drew out the real goal: expanding from dates to nutrition and compliance fields."
+ },
+ "coaching_moment": {
+  "ts": "33:49",
+  "said": "I'm not the type that's going to press you from a sales perspective. So let me know what you think is appropriate.",
+  "master": "Both of you want to see it. Let's hold Thursday at 10 for a demo on your vendor documents, and I'll send it to Raj today so he can confirm.",
+  "why": "Two engaged evaluators wanted a demo; with the sponsor gone, leaving the next step to them makes it likely to stall."
+ },
+ "habit": "End every first call by proposing a specific date and time for the next step, even when the sponsor has left.",
+ "verdict": "Solid layered discovery and candour on accuracy, undone by a wrong assumption, a long deck and a no-pressure close that left the next step to the buyer.",
+ "tags": ["layered-follow-ups", "candid-about-limits", "long-monologue", "no-why-now", "no-decision-process", "no-synthesis", "vague-next-step"],
+ "role_note": "P06 ran the call alone with the buyer's sponsor (who left mid-call), a product owner and an AI engineer.",
+ "with_ceo": false
+}

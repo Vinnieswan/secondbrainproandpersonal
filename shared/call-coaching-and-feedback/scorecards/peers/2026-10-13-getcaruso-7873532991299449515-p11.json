@@ -1,0 +1,90 @@
+{
+ "call_id": "7873532991299449515",
+ "rep": "P11",
+ "date": "2026-10-13",
+ "account": "Getcaruso",
+ "title": "Reducto Trial Check In",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=7873532991299449515",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "shared",
+ "other_reducto": [
+  "SE"
+ ],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[01:01] \"we'd love to kind of review that feedback against like the success criteria that we outlined in the trial.\" Good frame; then the SE ran 13 minutes on output formats until the rep pulled it back.",
+   "rewrite": "Two things today: your read on accuracy against the success criteria, and whether parse-only in AU works for go-live, because that decides our engineering ask. Let's start with the second."
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[23:29] Buyer: \"this was one of our smallest clients... 7,700 pages\" Volume extracted on the rep's prompt; the review workflow and who uses the dashboard were left to the SE.",
+   "rewrite": "Who reviews the dashboard output for each fund client today, and how long does a document pack take them by hand?"
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[13:54] \"one of the most important parts here was that we don't support extract and all of the other endpoints... on AU\" Blocker named precisely; buyer's own failure mode stayed unexplored.",
+   "rewrite": "Setting residency aside, what breaks in your current pipeline today that made you start this trial?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[24:34] \"Got it. OK. That's that's helpful.\" 500K–1M pages a year captured for an engineering case; never tied to cost, time or client value.",
+   "rewrite": "At that volume, what does manual review cost you per client today, and what's a new fund client worth if onboarding is faster?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[25:44] \"if it's something that's going to be a ways away, then you know, it might make sense to reconnect\" No go-live date asked; rep offered to pause the deal.",
+   "rewrite": "When do you need this live for your clients? If AU extract can't land by then, let's design a parse-in-AU bridge so you're not waiting."
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[12:05] \"we're just giving it to you in the most machine readable format for llms\" Product explanation only; the SE delivered the full-pipeline argument.",
+   "rewrite": "Teams doing KYC packs usually find the hard part isn't OCR, it's splitting mixed packs reliably. Let's test split on your real packs before you build post-processing around classify."
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[25:44] \"So, it seems like that's the main blocker.\" One-line conclusion; the SE gave the success-criteria summary at 39:52.",
+   "rewrite": "Here's where we are: quality passes your eye test, extract is the right path, and AU residency for extract is the one blocker. Is there anything else between you and a decision?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[22:43] \"once we get to a place where we've confirmed that If Reducto meets your use case and you would actually like to move forward\" Buyer mentioned a co-worker; no decision-maker or process asked.",
+   "rewrite": "Besides you, who decides on a new vendor at Caruso, and would they want to see the results before we push engineering on AU?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[21:36] \"is there no possibility that EU data residency would be fine here?\" A fair test of the requirement; then offered to walk away rather than trade the roadmap push for a commitment.",
+   "rewrite": "If our engineers prioritize AU extract, would Caruso commit to moving forward once it ships and your tests pass? That's what gets it on the roadmap."
+  },
+  "advance": {
+   "score": 3,
+   "evidence": "[26:51] \"why don't we reconnect Tuesday and by then you'll have tested more.\" Dated follow-up, but the customer action is open-ended testing with no criteria.",
+   "rewrite": "Let's meet Tuesday at this time. Before then, could you run the smallest client's 7,700 pages through extract so we review match rate together?"
+  }
+ },
+ "best_moment": {
+  "ts": "13:54",
+  "quote": "I think that's an important thing for us to kind of like figure out right now is like, Is parse sufficient for Caruso right now Only on AU",
+  "why": "The rep cut through a long formatting tangent to the real deal blocker, data residency for extract, which then produced the volume estimate."
+ },
+ "coaching_moment": {
+  "ts": "25:44",
+  "said": "\"if it's something that's going to be a ways away, then you know, it might make sense to reconnect\"",
+  "master": "This isn't the only deal asking for AU extract, so I'll push hard. To do that, I need two things from you: your go-live date, and confirmation that you move forward if extract in AU passes your tests.",
+  "why": "Offering to reconnect later lets a qualified, residency-blocked deal stall. Tying the engineering push to a dated, conditional commitment is what gets the roadmap moved."
+ },
+ "habit": "When a product gap blocks the deal, ask for a dated, conditional commitment in exchange for pushing engineering.",
+ "verdict": "The rep found the real blocker but let the SE run the call and offered to pause instead of trading the roadmap push for a commitment.",
+ "tags": [
+  "ceded-control",
+  "recovered-control",
+  "volume-not-value",
+  "no-why-now",
+  "no-decision-process",
+  "single-threaded",
+  "dated-next-step"
+ ],
+ "role_note": "The SE ran most of the technical discussion; P11 opened, steered to the AU residency blocker, drew out volume, and set the follow-up.",
+ "with_ceo": false
+}

@@ -1,0 +1,89 @@
+{
+ "call_id": "3903105292789481490",
+ "rep": "P01",
+ "date": "2026-10-29",
+ "account": "GE Vernova",
+ "title": "GE Vernova <> Reducto",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=3903105292789481490",
+ "sample": "active",
+ "call_type": "technical",
+ "rep_role": "shared",
+ "other_reducto": ["SE"],
+ "scores": {
+  "command": {
+   "score": 4,
+   "evidence": "[03:27] \"one, a brief round of intros. Two... dive into what you've been working on... three... demos... four... a nice benchmark\" Clear agenda and outcome (POC or part ways); buyer added his goal.",
+   "rewrite": null
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[17:25] \"From a latency perspective. Are you prioritizing accuracy over latency? Today?\" The architect volunteered rich detail (reusable services, chunking needs, 80 projects); the rep probed once.",
+   "rewrite": "You mentioned 80 projects using the ingestion service. Which two or three are complaining loudest today, and what breaks for them?"
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[10:38] Buyer: \"it's a garbage in garbage out problem... if our chunking strategy is good enough... we can do that\" Root cause stated by the buyer; never played back or deepened by the rep.",
+   "rewrite": "So the retrieval layer is fine; what breaks is that section boundaries and cross-references get lost at parse time, so agents can't hop to the annex. Is that the core gap?"
+  },
+  "impact": {
+   "score": 1,
+   "evidence": "[08:33] Buyer: \"someone does reach through a 5,000 page contract and tries to figure out the nuances\" The value example was offered and never explored or sized.",
+   "rewrite": "That 5,000-page contract review: how long does it take today, and what happens when an annex reference gets missed?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[45:25] Buyer: \"I am off for next couple of weeks by the way\" No future-state metric or date; the champion's absence revealed at the end with no plan for the gap.",
+   "rewrite": "Before you're out, what would the Foundry team need to see by mid-November to decide on a POC, and who carries it while you're away?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[20:20] \"our machine learning team and researchers all came from autonomous vehicle research... more accurate than LMS\" The differentiation question got a stock answer; the SE's GEV-specific benchmark carried the insight.",
+   "rewrite": "Your own services already compensate with page look-back because chunk boundaries are wrong. That's the hidden cost: you're patching parse errors downstream on every project. We fix it at the source."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[07:31] \"I have a brief slide of what we've heard so far... things could be wrong\" Prepared hypothesis offered, but no synthesis of the architect's requirements was confirmed.",
+   "rewrite": "Three requirements I heard: section-aware chunking that keeps cross-references, tables that span pages, and fair multi-tenant throughput. If we prove those, is that a yes to a POC?"
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[08:33] Buyer: \"Sundar is like a client to me... AI Foundry is basically the strategy and delivery team\" Multi-threaded into the central Foundry team; who approves a new service and a third architect not mapped.",
+   "rewrite": "Abhijit, if the Foundry adds a parsing service, who signs off, and does that sit with your platform team's budget or with the business?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[19:51] Buyer: \"Is there, What is the differentiator on your side?\" Answered immediately with claims; never asked what the existing services fall short on or what would rule Reducto out.",
+   "rewrite": "Fair question. Before I answer, where do your current services fall short today, so I speak to the gap rather than give you a pitch?"
+  },
+  "advance": {
+   "score": 2,
+   "evidence": "[46:11] \"I'll send something over for us to connect tomorrow before you're out\" Next step hinged on a champion leaving for two weeks who said he may not make it; no Foundry commitment.",
+   "rewrite": "Abhijit, since Sundar is out, can we book 30 minutes with you and the forward-deployed engineer for the week of the 10th on multi-tenancy, and agree POC criteria then?"
+  }
+ },
+ "best_moment": {
+  "ts": "19:35",
+  "quote": "We'll bring in a forward deployed engineer. And then if things look good today... we're happy to set that up as a fast follow.",
+  "why": "Took the architect's deep multi-tenancy question seriously and tied a specialist follow-up to a conditional next step instead of improvising an answer."
+ },
+ "coaching_moment": {
+  "ts": "45:51",
+  "said": "And Sundar when is your last day?",
+  "master": "Abhijit, Sundar's out for two weeks, so let's not lose the thread. Can we put 30 minutes on with you and our deployment engineer the week of the 10th, and agree what a POC would need to prove?",
+  "why": "The central platform team had just engaged and asked for a trial. Anchoring the next step to the departing contact let the most technically powerful person on the call leave with no commitment."
+ },
+ "habit": "Before a call ends, secure a dated next step with the most senior engaged person, not just the familiar contact.",
+ "verdict": "A strong technical session that reached the right central team, but the rep let the SE carry the value and closed on a contact about to disappear.",
+ "tags": [
+  "strong-upfront-contract",
+  "multi-threaded",
+  "generic-pitch",
+  "answered-objection-too-fast",
+  "symptom-only",
+  "no-synthesis",
+  "no-why-now",
+  "vague-next-step"
+ ],
+ "role_note": "P01 opened, framed the agenda, asked a few discovery questions and ran the close; the SE led the technical Q&A, demo and benchmark for most of the call.",
+ "with_ceo": false
+}

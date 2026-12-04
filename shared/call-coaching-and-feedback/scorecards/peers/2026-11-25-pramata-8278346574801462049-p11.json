@@ -1,0 +1,88 @@
+{
+ "call_id": "8278346574801462049",
+ "rep": "P11",
+ "date": "2026-11-25",
+ "account": "Pramata",
+ "title": "Reducto Demo",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=8278346574801462049",
+ "sample": "active",
+ "call_type": "technical",
+ "rep_role": "shared",
+ "other_reducto": ["SE"],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[02:12] \"Anything specifically that you wanted to get out of this call today?\" Buyer: \"I'm just waiting to see what you have to show.\" No outcome set.",
+   "rewrite": "Today the SE shows signatures, splits and languages on your kind of documents; then we cover AWS hosting and decide whether a POC on your real files makes sense. Does that work?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[16:30] \"why do you need parse citations? Just so I can understand the use case there.\" Surfaced the lasso feature; Textract workflow otherwise left to the SE.",
+   "rewrite": "Walk me through what happens today when Textract can't tell unsigned from no signature block. Who fixes it, and how often?"
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[17:29] Buyer: \"it gets very difficult to differentiate between an unsigned and a no signature block\" Surfaced by the rep's question but never played back.",
+   "rewrite": "So the real gap is that Textract finds signatures but can't interpret status, so your team infers it. Is that the problem you most want gone?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[27:45] \"you'd, be looking at around a 258,000, 600 dollars commit... over 300 K essentially\" Price built from volume; Textract cost and rework never asked.",
+   "rewrite": "Before I quote, what are you spending on Textract plus the team that reviews signature status and splits each month?"
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[29:52] Buyer: \"we are expecting like hypergrowth... that's one of the reason we're doing this activity now\" Not tied to a date.",
+   "rewrite": "When does the next big customer onboarding land? If we're not in production by then, what breaks on Textract?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[24:23] \"hybrid VPC is our most popular deployment method... we own all like the GPUs and CPUs\" Tailored to the AWS ask; otherwise reactive.",
+   "rewrite": "Most CLM platforms that grow fast hit the same wall: the OCR is cheap but the status logic layered on top doesn't scale. That's what this replaces, not just Textract."
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[34:02] \"I think there's a couple of things I think we should set up\" No summary of requirements (parse with word citations, split, signature status, 40 languages, AWS).",
+   "rewrite": "Five must-haves I heard: word-level citations, split detection, signature status, 40 languages, data staying in AWS. Did I miss one?"
+  },
+  "decision_power": {
+   "score": 4,
+   "evidence": "[37:21] \"What would the contracting process look like there?... who would sort of sign?\" Chief architect, engineering director and CTO named; priority checked.",
+   "rewrite": null
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[27:45] \"But honestly, I'm happy to work with you on price on it, right?\" Offered unprompted before the buyer pushed.",
+   "rewrite": "That's the list figure at your volume. Volume pricing is there, and it comes with the commit size we agree after the POC proves out."
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[36:33] \"we'll do eight a M ET to make sure we have enough time here.\" Monday kickoff, NDA on their paper, their eval set with ground truth.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "16:30",
+  "quote": "why do you need parse citations? Just so I can understand the use case there.",
+  "why": "Asked why before answering a pricing detail, which surfaced the lasso feature and the signature-status gap that is the real reason to switch."
+ },
+ "coaching_moment": {
+  "ts": "27:45",
+  "said": "Rep quoted over $300K a year and in the same breath said he was happy to work on price.",
+  "master": "That's list at your volume. Before we talk numbers, what do Textract and the review work cost you today? Let's build the comparison together in the POC.",
+  "why": "Discounting before the value case exists anchors the deal on price; the buyer said he'd compare it with his current setup, so the rep should own that comparison."
+ },
+ "habit": "Quote, then go quiet; never offer flexibility on price before the buyer asks and before the value case exists.",
+ "verdict": "A well-supported demo that ended with a dated POC kickoff and named approvers, but the rep priced before knowing the cost of the status quo and gave away room he didn't need to.",
+ "tags": [
+  "decision-process-mapped",
+  "free-concession",
+  "volume-not-value",
+  "no-synthesis",
+  "dated-next-step",
+  "customer-owned-action",
+  "ceded-control"
+ ],
+ "role_note": "The SE ran the first 20 minutes of product demo; P11 framed the call, handled pricing and AWS deployment, and closed on the POC plan.",
+ "with_ceo": false
+}

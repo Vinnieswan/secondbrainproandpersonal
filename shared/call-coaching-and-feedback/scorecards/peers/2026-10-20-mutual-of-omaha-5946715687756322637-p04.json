@@ -1,0 +1,31 @@
+{
+ "call_id": "5946715687756322637",
+ "rep": "P04",
+ "date": "2026-10-20",
+ "account": "Mutual of Omaha",
+ "title": "Mutual of Omaha <> Reducto POC sync",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=5946715687756322637",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "lead",
+ "other_reducto": ["SE"],
+ "scores": {
+  "command": {"score": 2, "evidence": "[04:15] \"Have you run any analysis on the results yet?\" No agenda or intended outcome; call drifted into AI-tool chatter at [25:25]-[29:00].", "rewrite": "Three things today: your first latency numbers against your baseline, when accuracy results land, and what you need from us to finish on time. Anything to add?"},
+  "current_state": {"score": 3, "evidence": "[15:07] \"are these all coming from like an online submission? Are they coming direct from like an agent who's submitting them\"", "rewrite": "What does the current OCR pipeline deliver today on the same policies: turnaround, error rate, and how often does an underwriter re-key something?"},
+  "root_cause": {"score": 2, "evidence": "[16:01] Buyer: \"we have to determine our own tolerance for like the severity\" Rep replied \"Okay. Yep.\"", "rewrite": "When your current OCR drops a value, what does that cause downstream in underwriting? That's what we should weight most in the comparison."},
+  "impact": {"score": 2, "evidence": "[11:19] Buyer: \"cost per page and cost per policy stuff… That's all TBD\" Not pursued.", "rewrite": "When you build cost per policy, can we do it together? If I know your current per-policy cost and underwriter time, I can show the comparison your leadership will ask for."},
+  "future_urgency": {"score": 2, "evidence": "[11:19] Buyer: \"We have some other deadlines admittedly on other internal work\" No POC end date or decision date confirmed.", "rewrite": "Given the other deadlines, when do you need a recommendation on this, and what happens to the underwriting engine timeline if parsing isn't settled by then?"},
+  "insight": {"score": 2, "evidence": "[18:58] \"Is it helpful for you to get like a weekly sort of like update on our side in terms of like runs, we see credits, consumed\"", "rewrite": "Teams building agentic underwriting usually find full-parse context costs tokens and accuracy; feeding the agent targeted extract fields often wins. Want to test both on ten policies?"},
+  "hypothesis_synthesis": {"score": 2, "evidence": "[08:45] \"how does that compare with expectations? And then also any type of like baseline KPI\" Results never summarized back.", "rewrite": "So far: P95 round trip about 130 seconds, no queuing under burst, and roughly 1 in 500 docs with a meaningful variance. Accuracy and cost per policy are next. Fair summary?"},
+  "decision_power": {"score": 2, "evidence": "[19:32] Buyer: \"so far, I'm the only one that's needed to be on the system\" Rep didn't probe who else evaluates or decides.", "rewrite": "Who besides you will review the results, and who makes the call on moving to the VPC deployment if this goes well?"},
+  "tension_discipline": {"score": 3, "evidence": "[10:36] \"Is your sense Keenan that it's either too slow right on, faster than expected.\" Buyer: \"No major flags raised\"", "rewrite": "Help me understand what would make latency a problem: is there a per-policy SLA the underwriting engine has to hit?"},
+  "advance": {"score": 3, "evidence": "[31:50] \"We'll regroup next week on the 20 seventh.\" Buyer: \"it may have been something of it's all on us and we can Async it\"", "rewrite": "Let's keep the 27th and agree what we'll review: your baseline latency, the first accuracy comparison, and the cost-per-policy model. Can you have those by then?"}
+ },
+ "best_moment": {"ts": "10:36", "quote": "Is your sense Keenan that it's either too slow right on, faster than expected.", "why": "A direct check for a hidden objection on latency, which confirmed no red flags early in the evaluation."},
+ "coaching_moment": {"ts": "11:19", "said": "Buyer said cost per page and per policy are TBD because of other deadlines; rep moved on to ask about the SE's question.", "master": "That cost-per-policy number is the one your leadership will decide on. Can we build it with you this week so it isn't stuck behind the other deadlines?", "why": "The POC is drifting behind other internal work; owning the business-case output keeps the deal moving and puts the rep in the decision conversation."},
+ "habit": "On every POC sync, end with a two-line summary of results so far and the one number still missing, with an owner and a date.",
+ "verdict": "A friendly, low-control sync where the buyer reported promising early numbers but the rep let cost, accuracy and the decision path stay TBD.",
+ "tags": ["no-upfront-contract", "accepted-vague-answer", "no-synthesis", "volume-not-value", "no-why-now", "single-threaded", "dated-next-step"],
+ "role_note": "P04 led the sync with the SE; the customer's engineer reported early latency and variance results, and the SE probed the underwriting-engine architecture.",
+ "with_ceo": false
+}

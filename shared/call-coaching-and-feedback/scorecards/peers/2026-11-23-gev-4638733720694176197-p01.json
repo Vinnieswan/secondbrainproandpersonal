@@ -1,0 +1,90 @@
+{
+ "call_id": "4638733720694176197",
+ "rep": "P01",
+ "date": "2026-11-23",
+ "account": "GE Vernova",
+ "title": "Sundararam <> P01 (Update)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=4638733720694176197",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "lead",
+ "other_reducto": [
+  "SE"
+ ],
+ "scores": {
+  "command": {
+   "score": 4,
+   "evidence": "[03:12] \"what I'm really looking to get out of this call is just clear next steps on like what we need to do in order to get Reducto in your hands\"",
+   "rewrite": null
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[21:01] \"Are you using just tech stack, OCR, or are you using like the layout and tables as well? Do you know how much you're paying...?\" Buyer didn't know.",
+   "rewrite": "Which teams run Textract versus Docling today, on what volume, and which use cases have you parked because the output isn't good enough?"
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[12:31] \"We noticed that like charts, complex tables, diagrams especially like are lacking with the current OCR setup today.\"",
+   "rewrite": "So the root issue is that tables and diagrams come out unstructured, so your RAG pipeline can't retrieve from them. Is that why those new use cases are stalled?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[21:29] Buyer: \"No, I'm not sure. I'll check with that with the team.\" Cost and value of stalled use cases left open.",
+   "rewrite": "What are the stalled use cases worth to the power segment if they worked? That's what will justify a POC in January."
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[12:31] \"Is it, hey, we're going from 70 percent accuracy now to 95 percent accuracy specifically on those diagrams charts... what success looks like\"",
+   "rewrite": "If the POC proves the new use cases in January, what's the date you'd need production in AWS, and what's driving it?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[17:03] \"for the simplistic document types... incredibly cost effective... more of the complex charts, tables, diagrams... could route through R1\"",
+   "rewrite": "Running Textract and Docling side by side means two failure modes and GPU cost. One parse layer with routing lets you consolidate and measure both on the same scorecard."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[16:16] \"what I'm hearing is we're not just going to evaluate accuracy... You're looking at the accuracy and cost angle\"",
+   "rewrite": "So success is three things: match today's passing documents, beat them on tables and diagrams, and win on cost. Is that the scorecard?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[04:04] Buyer: \"they didn't specifically say, you know, like whether it was good or bad\" Rep accepted; founding team reviewers and approver never named.",
+   "rewrite": "Who on that call has to say yes for this to move, and what did each of them think? Can I reach out to them directly before January?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[07:40] \"What success looks like in my eyes is if we can complete the mutual NDA security review by December fifteenth.\" Accepted the slip but anchored a milestone.",
+   "rewrite": "Happy to start in January. What would stop this from happening then, given you're still finding the legal and security owners?"
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[22:57] \"Does this same time work for you next week on Monday?\" Buyer finds legal contact and NDA process; rep gathers security docs.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "07:40",
+  "quote": "if we can complete the mutual NDA security review by December fifteenth... in the new year, you'll actually have time",
+  "why": "Turned a year-end stall into a mutual plan with a dated milestone, and suggested using the buyer's NDA paper to speed it up."
+ },
+ "coaching_moment": {
+  "ts": "04:04",
+  "said": "Buyer said the demo attendees gave no real feedback either way; rep said 'Okay, cool' and moved to paperwork.",
+  "master": "No feedback is feedback. Who on that call has to sign off, and what would they need to see? Can we get fifteen minutes with them before the holiday?",
+  "why": "The champion is new, doesn't know his legal or security owners, and the real validators are silent; this deal can drift into next year with nobody pulling."
+ },
+ "habit": "Treat 'no feedback' as a signal and ask for direct access to the silent stakeholders.",
+ "verdict": "A clear-purpose update that set a December milestone and drew out success criteria, but the deal rests on a new single contact whose stakeholders were silent and unexplored.",
+ "tags": [
+  "strong-upfront-contract",
+  "accepted-vague-answer",
+  "single-threaded",
+  "volume-not-value",
+  "mutual-plan",
+  "dated-next-step",
+  "customer-owned-action"
+ ],
+ "role_note": "P01 ran the update and next steps; the SE was introduced and asked about baselines, evaluation method and deployment.",
+ "with_ceo": false
+}

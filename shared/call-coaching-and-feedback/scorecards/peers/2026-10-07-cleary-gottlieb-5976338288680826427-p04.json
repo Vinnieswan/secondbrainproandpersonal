@@ -1,0 +1,31 @@
+{
+ "call_id": "5976338288680826427",
+ "rep": "P04",
+ "date": "2026-10-07",
+ "account": "Cleary Gottlieb Steen & Hamilton",
+ "title": "Cleary <> Reducto POC kickoff",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=5976338288680826427",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "lead",
+ "other_reducto": ["SE"],
+ "scores": {
+  "command": {"score": 4, "evidence": "[05:18] \"I just plan to cover this so we can actually figure out how to get from point A to point B... Anything else you want to make sure we cover today?\"", "rewrite": null},
+  "current_state": {"score": 3, "evidence": "[19:19] \"do you want to start with just parse only... I'm just curious how you sort of thought through or bucketed this\" SE drew out the Azure plus VLM stack.", "rewrite": "When Azure splits a table into paragraphs today, what does that break for the lawyers, and how much engineering time goes into routing funky tables to a VLM?"},
+  "root_cause": {"score": 3, "evidence": "[16:15] Buyer: \"it's a considerable pain having to go through identify if there is a funky table, send it to a different extraction\"", "rewrite": "So the root problem is no single parser covers tables, Arabic and hierarchy, so you're maintaining four stitched paths. Is consolidating that the real goal?"},
+  "impact": {"score": 2, "evidence": "[23:18] \"do you know how roughly the size of the data set?\" Only credit sizing; no cost of today's stack.", "rewrite": "Beyond the test, what does maintaining Azure plus VLM routing plus custom docx parsing cost your team in time each quarter, and which practice feels it when tables come out wrong?"},
+  "future_urgency": {"score": 3, "evidence": "[34:06] Buyer: \"Probably the bulk of the testing there\" week of the 26th, after the offsite.", "rewrite": "If testing runs through late November, when would you need a recommendation, and is there a budget or project deadline that makes that date matter?"},
+  "insight": {"score": 3, "evidence": "[09:28] \"we've seen cases where... we just find that there's some discrepancies in the ground truth\"", "rewrite": "Most firms we test with find their ground truth is wrong in a few percent of fields. Let's agree now how disagreements get adjudicated, so the result isn't decided by a flawed answer key."},
+  "hypothesis_synthesis": {"score": 3, "evidence": "[19:19] \"I almost think of this as there's a bucket of a test set. There's a bucket one\" SE delivered the four-part recap at [17:39].", "rewrite": "So two tracks: parse on tables, docx and Arabic judged by eye and LLM-as-judge, then end-to-end extract on EU decisions. Pass means beating Azure on both. Right?"},
+  "decision_power": {"score": 3, "evidence": "[28:16] Buyer: \"we can just put this testing agreement in front of procurement\" Procurement contacts named; decision owner after POC not asked.", "rewrite": "When the POC succeeds, who makes the call to adopt, and what does the path from recommendation to contract look like here?"},
+  "tension_discipline": {"score": 3, "evidence": "[21:13] \"how do you decide in this POC? Like, hey, this is way better than what we have\"", "rewrite": "What result would make you say no to Reducto? I'd rather know the bar now than find out at the readout."},
+  "advance": {"score": 4, "evidence": "[36:08] \"Four 30 that works... I'll send that out And I will get you an updated testing agreement today\"", "rewrite": null}
+ },
+ "best_moment": {"ts": "21:13", "quote": "how do you decide in this POC? Like, hey, this is way better than what we have", "why": "Asked for success criteria at kickoff and got a two-part evaluation method from the buyer's data scientist."},
+ "coaching_moment": {"ts": "22:29", "said": "After the buyer described eyeballing plus automated tests, rep confirmed the method and moved on to credit sizing.", "master": "What improvement over Azure would count as a win, and who sees the readout and decides what happens next?", "why": "The criteria stayed qualitative and the decision owner unnamed, so a technically good POC could still stall after the readout."},
+ "habit": "At every POC kickoff, write down a measurable pass bar and the name of the person who decides, before talking logistics.",
+ "verdict": "A tidy, well-organized kickoff with a clear agenda and dated follow-up, but success criteria stayed qualitative and the post-POC decision path went unmapped.",
+ "tags": ["strong-upfront-contract", "dated-next-step", "invite-sent-live", "customer-owned-action", "volume-not-value", "no-decision-process", "multi-threaded"],
+ "role_note": "P04 ran the kickoff agenda, logistics, credits, cadence and next steps; the SE led the technical questioning on the current parsing stack and evaluation tooling.",
+ "with_ceo": false
+}

@@ -1,0 +1,88 @@
+{
+ "call_id": "4441854857172977319",
+ "rep": "P11",
+ "date": "2026-11-04",
+ "account": "Getprosper",
+ "title": "Chat with Reducto (Getprosper)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=4441854857172977319",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 4,
+   "evidence": "[00:43] \"at the end of the call that you think there's a fit That's great. We can talk about going into a potential POC... If it's not a fit, totally fine\"",
+   "rewrite": null
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[04:34] \"where do you see those specific Accuracy drifts right now with Gemini? Is it on handwriting tables?\" Good first layer; staff review process never explored.",
+   "rewrite": "When Gemini mislabels the referring provider today, who catches it, how long does it take, and what happened the last time nobody caught it?"
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[09:09] \"if the extraction gets the referral wrong, then like the whole downstream process of like it all gets sort of very messy.\"",
+   "rewrite": "So the root problem is that long, badly scanned faxes overflow Gemini's context and it guesses on classification and provider. Is that what you saw in your 10-file test?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[11:43] Buyer: \"we might be looking at processing maybe 50,000 a week\" Volume only; cost of a wrong prior-auth never quantified.",
+   "rewrite": "At 50,000 faxes a week, if 2% are misrouted, that's 1,000 referrals a week a clinic has to fix. What does one missed prior auth cost your client?"
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[13:08] \"Like is there a timetable where you need to figure something out for the new customer\" Buyer: go-live next week, decision in 2-3 weeks.",
+   "rewrite": "You go live with the pilot next week. If the pipeline is locked to Gemini by then, what does it take to swap it out once 100 clinics are on it?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[10:52] \"we have a classify endpoint... reads the first five pages of the document and then tells you what the document type is\" Tailored, but the rest was a standard deck.",
+   "rewrite": "The cheap-model trap in healthcare AI is that classification errors compound downstream. Teams that win put a deterministic parse in front so the LLM reasons over clean text."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[04:34] \"sounds like you're looking to sort of complete the full patient journey... You're currently using Gemini right now and you're worried about sort of accuracy at scale.\"",
+   "rewrite": "Two things decide this for you: accuracy on long faxes in production, and unit cost against Gemini Flash-Lite. Is there a third?"
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[14:17] \"who's I guess it sounds like you're the one building out or responsible for maintaining this?\" Learned product team must be sold; never asked who signs or how.",
+   "rewrite": "Who on the product team has the final say, and can we get 20 minutes with them before your pilot goes live so they hear the production numbers first-hand?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[24:40] \"because you're a YC company, we actually have a YC deal that we eliminate the platform fee for you\" Offered unprompted, nothing asked in return.",
+   "rewrite": "We have a YC program that can waive the platform fee. To make that work I'd need a decision by the end of your pilot and a reference once you're live. Fair?"
+  },
+  "advance": {
+   "score": 3,
+   "evidence": "[28:21] Buyer: \"the two week after better? Yeah, yeah, sounds good.\" Reconnect agreed; no customer-side action or test plan set.",
+   "rewrite": "Before we meet, could you run the 50 most recent pilot faxes through both pipelines and bring the error count? I'll send the invite for the 20th now."
+  }
+ },
+ "best_moment": {
+  "ts": "10:52",
+  "quote": "we have a classify endpoint which I'm not sure if you've seen. So it's a really cheap lightweight model that actually sits before parse.",
+  "why": "Listened to the classification failure the buyer described and matched it to a product he didn't know existed; the buyer visibly took it up."
+ },
+ "coaching_moment": {
+  "ts": "14:26",
+  "said": "Buyer said he is convinced but has to sell the product team, who worry about price and production proof; rep asked which Gemini model they use.",
+  "master": "Then let's build that case together. What would the product team need to see, cost per referral and error rate? I'll bring healthcare numbers and join that conversation with you.",
+  "why": "The champion named the two objections and the people who hold them; arming him and getting to the product team is the path to the decision."
+ },
+ "habit": "When a champion says 'I have to sell this internally', ask what the other side needs to see and offer to be in the room.",
+ "verdict": "A crisp, well-framed first call with a convinced champion, but the rep gave away the platform fee for nothing and never got to the product team who decides.",
+ "tags": [
+  "strong-upfront-contract",
+  "tailored-to-persona",
+  "volume-not-value",
+  "free-concession",
+  "single-threaded",
+  "dated-next-step",
+  "pitched-before-discovery"
+ ],
+ "role_note": "P11 ran the whole call solo: agenda, discovery, a Studio demo and pricing.",
+ "with_ceo": false
+}

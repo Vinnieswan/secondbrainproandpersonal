@@ -1,0 +1,90 @@
+{
+ "call_id": "3771358794004143425",
+ "rep": "P04",
+ "date": "2026-11-30",
+ "account": "DH Pace",
+ "title": "DH Pace <> Reducto POC week sync",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=3771358794004143425",
+ "sample": "active",
+ "call_type": "technical",
+ "rep_role": "lead",
+ "other_reducto": [
+  "Solutions",
+  "SE",
+  "CSM"
+ ],
+ "scores": {
+  "command": {
+   "score": 2,
+   "evidence": "[03:05] \"shifting gears from Spaghetti Meatball and Sausage Dinner into the big week... How are we looking?\" Three minutes in; customer ran the rest.",
+   "rewrite": "Go-live week. Fifteen minutes to confirm the cutover date, the risks, and who's on point Thursday morning. Brian, start with risks?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[09:56] \"is the plan go live Wednesday? And then use... Thursday, Friday to work out any kinks... and then just turn episode off\" Good confirmation of the cutover plan.",
+   "rewrite": "Walk me through Thursday morning: which team leads are in, which routes go first, and who calls us if a batch fails?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[07:33] Engineer: \"it's also, I think a very much a P0 to fix\" The Oracle outage risk was raised; rep asked nothing about it.",
+   "rewrite": "How often have those Oracle outages hit, and if vendor PO lookup fails on day one, what do Lisa's people see and do?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[10:26] Buyer: \"our director burned the boats for us\" No fallback; risk acknowledged with \"that's great\" and never sized.",
+   "rewrite": "With no fallback, what does a two-hour outage cost you in backlog? Let's agree a manual workaround before Wednesday."
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[08:35] Buyer: \"we're targeting Wednesday, the second of a go live\" Dated event; no first-week success criteria set.",
+   "rewrite": "What does a good first week look like in numbers: share of batches automated, and how many need review?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[09:07] \"we could be up early Thursday and you'll be up when things start getting processed\" Coverage logistics, no point of view on cutover risk.",
+   "rewrite": "Cutovers with no fallback usually fail on edge routes, not the main path. Let's watch the NAF and mixed batches first on Thursday."
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[15:02] \"Sounds good.\" Call ended without a recap of go-live owners or the Oracle risk.",
+   "rewrite": "So: go-live Wednesday night, team leads in Thursday morning, Oracle outages are the known risk, training is scheduled after. Right?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[12:48] \"Yeah. I'll get you a date.\" Onsite visit discussed only as logistics; no plan to meet the director or phase-two sponsor.",
+   "rewrite": "When we come out, can we get 30 minutes with your director to review week one and talk phase two?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[10:39] \"that's great. Okay.\" Celebrated 'burned the boats' instead of asking what happens if go-live goes wrong.",
+   "rewrite": "No fallback means we need a plan B. What would make you pause the cutover, and who decides that?"
+  },
+  "advance": {
+   "score": 2,
+   "evidence": "[12:49] \"Hopefully sometime on the earlier side of this week\" Onsite dates undated; no go-live check-in booked by the rep.",
+   "rewrite": "Let's book a 15-minute check-in Thursday at 10 Eastern now, and I'll send onsite dates by Tuesday."
+  }
+ },
+ "best_moment": {
+  "ts": "09:56",
+  "quote": "is the plan go live Wednesday? And then use... Thursday, Friday to work out any kinks",
+  "why": "Got the cutover plan stated out loud, which surfaced that the legacy email import shuts off the same day."
+ },
+ "coaching_moment": {
+  "ts": "10:26",
+  "said": "Buyer said the director 'burned the boats' so there's no fallback to the legacy system; the rep said 'that's great' and moved on.",
+  "master": "That raises the stakes. With no fallback, what's our plan if Oracle drops for two hours on Thursday? Let's agree it before Wednesday.",
+  "why": "A visible go-live failure with no fallback would damage the January expansion; the rep is the one who should name and own that risk."
+ },
+ "habit": "When a customer removes a fallback, ask about the plan B before celebrating.",
+ "verdict": "A light-touch go-live check where the rep confirmed the date but let the customer run the call and passed over the main risk.",
+ "tags": [
+  "ceded-control",
+  "accepted-vague-answer",
+  "no-synthesis",
+  "vague-next-step",
+  "symptom-only"
+ ],
+ "role_note": "P04 opened and asked about the cutover plan; the customer's IT lead and project manager ran the update, with the CSM and engineer covering training and API rollout.",
+ "with_ceo": false
+}

@@ -1,0 +1,92 @@
+{
+ "call_id": "5940196121747927423",
+ "rep": "P10",
+ "date": "2026-10-26",
+ "account": "Munich RE",
+ "title": "Munichre - Reducto",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=5940196121747927423",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "lead",
+ "other_reducto": [
+  "SE",
+  "Solutions"
+ ],
+ "scores": {
+  "command": {
+   "score": 4,
+   "evidence": "[03:46] \"by the end of the call, what I'm hoping is we determine if a POC makes sense, and if it does, how we move forward\"",
+   "rewrite": null
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[20:24] \"what were the metrics you were trying to hit? ... It obviously didn't work as great as you expected.\" Got the prior vendor story; no volumes or owners.",
+   "rewrite": "How many documents a month come through that digital channel, and how many people review them today?"
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[20:48] Buyer: \"the LLM could not really provide the confidence scores\" Rep handed to the ML engineer; never restated the root cause.",
+   "rewrite": "So the blocker to straight-through processing isn't extraction, it's confidence you can trust to route. Is that the real issue?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[40:32] \"Do you expect to process more than like, you know, 500,000 pages?\" Only volume touched, late; no cost of manual review.",
+   "rewrite": "What share of claims documents goes to manual review today, and what would hitting straight-through on half of them be worth?"
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[40:57] \"Give us what would be really impressive. Give us what would be great and give us what would be like. This doesn't make sense\"",
+   "rewrite": "And by when do you need an answer? Is there a planning cycle this POC has to report into?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[09:06] \"outside of this being a humble brag slide\" Long generic company overview; Lucas later: \"Not really\" to the technical explanation.",
+   "rewrite": "Your last POC failed on unstable confidence scores. Insurers that get to straight-through calibrate confidence per field; let me show you that first."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[13:48] \"I pulled maybe together a few use cases of where I think we can play a pretty major role.\" Hypothesis menu; no confirmed synthesis.",
+   "rewrite": "So two tests: loss runs from the US team and life classification from Munich, both scored on per-field confidence. Is that the plan?"
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[38:35] \"who should I be coordinating with on the two use cases specifically?\" Owners and IT gatekeepers found; decision maker and process not asked.",
+   "rewrite": "If both tests hit the bar, who decides on production and what does procurement need from us?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[41:45] Buyer: \"Even if you hit it, we might not do business with you?\" Rep: \"No need for binding anything\" after offering a free POC.",
+   "rewrite": "Fair, nothing binding. But if we hit your great bar on both sets, what would stop you moving to production?"
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[43:30] \"Maybe we can do this Mondays and I'll just have it as like a placeholder\" Weekly touchpoint with both use-case owners; NDA, security and benchmarks on the customer.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "40:57",
+  "quote": "Give us what would be really impressive. Give us what would be great and give us what would be like. This doesn't make sense",
+  "why": "Asked the buyer to define pass, good and great before the test, turning a vague POC into one with agreed bars and a one-week comparison to past vendors."
+ },
+ "coaching_moment": {
+  "ts": "41:50",
+  "said": "Buyer: 'Even if you hit it, we might not do business with you.' Rep: 'No need for binding anything.'",
+  "master": "Fair, nothing binding. But if we hit the great bar on both data sets inside a week, what would stop Munich Re from moving to production, and who makes that call?",
+  "why": "A free POC with a dozen stakeholders and no decision path risks a technical win that goes nowhere; the buyer opened the door to the hard question."
+ },
+ "habit": "When a buyer says a win might not lead to business, ask what would.",
+ "verdict": "A well-framed POC kickoff that won broad attendance and clear owners, but pitched generically and gave away a free POC with no decision path.",
+ "tags": [
+  "strong-upfront-contract",
+  "generic-pitch",
+  "long-monologue",
+  "free-concession",
+  "multi-threaded",
+  "no-why-now",
+  "dated-next-step",
+  "customer-owned-action"
+ ],
+ "role_note": "P10 ran the call (agenda, overview, use-case menu, pricing, next steps); the SE and an ML engineer answered technical questions on confidence scores and models.",
+ "with_ceo": false
+}

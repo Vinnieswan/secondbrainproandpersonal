@@ -1,0 +1,89 @@
+{
+ "call_id": "2952767212392996207",
+ "rep": "P04",
+ "date": "2026-11-19",
+ "account": "Cleary Gottlieb Steen & Hamilton",
+ "title": "Cleary <> Reducto POC sync",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=2952767212392996207",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "lead",
+ "other_reducto": [
+  "SE"
+ ],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[01:29] \"go over test results... seeing if you still wanted to test our office SDK... Is there anything else group that you wanted to make sure we cover\" Buyer added Atlas.",
+   "rewrite": "Goal today: hear your test results and agree what's left before you can recommend this. Anything to add?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[27:32] \"What's the application doing? And I guess what happens downstream of the extraction?\" Uncovered front-end type-safety dependency; SE did most other probing.",
+   "rewrite": "How many deal-point schemas are in production today, and how many documents a month run through them?"
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[26:08] \"schema optimization in terms of like how outputs are produced... could also help\" SE isolated nulls on non-nullable fields; rep didn't restate it.",
+   "rewrite": "So the blocker is that nulls break Pydantic validation and the front end goes blank. Fix that and the extract use case works. Fair?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[23:23] Buyer: \"35 percent of schemas failed the validation because of nulls?\" Never tied to the business case or what it costs the lawyers.",
+   "rewrite": "If a third of outputs fail today, what does that mean for the ADLC rollout, and does it put the business case at risk?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[30:21] Buyer: \"I'm quite happy with the week beginning with the thirtieth\" No success criteria or decision date set.",
+   "rewrite": "Before the 30th, can we agree what 'pass' looks like: docx page numbers fixed and schema-valid outputs? Then that sync is a go/no-go."
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[26:08] \"I imagine there's a combination of things we can do, but also schema optimization\" Vague; the SE carried the evals demo.",
+   "rewrite": "Teams with strict Pydantic schemas usually hit this. The fix is schema-side defaults plus evals to lock in a gold set, which is what your annotation problem needs."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[30:33] \"the issue with the actual docx parsing and the page errors... So those are our two big follow ups.\" Clear action recap, no hypothesis.",
+   "rewrite": "My read: PDF is a pass, docx pages and null handling are the two gates. If we close both, are you ready to recommend? "
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[04:24] \"I'll double check on it. I don't know if it's in there.\" Atlas scope in the trial agreement unknown; no decision path discussed with the buyer lead mostly absent.",
+   "rewrite": "When testing wraps, who signs off on the results, and does it go to the CIO with the business case?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[18:08] \"No, that totally makes sense.\" Rep agreed with every issue and never asked what would stop a recommendation.",
+   "rewrite": "You're happy with PDF and tables beat Azure. What, if anything, would still stop you recommending us?"
+  },
+  "advance": {
+   "score": 3,
+   "evidence": "[30:33] \"I'll send some times over via email and we'll just align on a time for like the thirtieth of the first.\" Customer to send examples; no invite.",
+   "rewrite": "Let's lock Monday the 30th at 11 now, and you'll send the docx example and a trimmed schema by Friday?"
+  }
+ },
+ "best_moment": {
+  "ts": "27:32",
+  "quote": "What's the application doing? And I guess what happens downstream of the extraction?",
+  "why": "Exposed that schema failures break user-facing calculations, which turns a model quirk into a deal-critical issue."
+ },
+ "coaching_moment": {
+  "ts": "13:25",
+  "said": "Buyer said PDF parsing was good, nothing regressed and tables beat Azure; the rep let her move on to docx issues without anchoring the win.",
+  "master": "That's a strong result. Can we write that down as a pass? Then docx pages and schema validity are the last two gates before you recommend.",
+  "why": "The champion needs use cases adding up to the business-case threshold; banking explicit passes builds the case and narrows what's left."
+ },
+ "habit": "When a buyer reports a positive result, restate it as a passed criterion and ask what's left.",
+ "verdict": "A productive evaluation readout the SE carried technically; the rep asked one sharp downstream question but didn't convert the wins into criteria or book the next date.",
+ "tags": [
+  "accepted-vague-answer",
+  "volume-not-value",
+  "no-why-now",
+  "no-decision-process",
+  "vague-next-step",
+  "customer-owned-action"
+ ],
+ "role_note": "P04 set the agenda and closed with follow-ups; the SE led the evals demo and the extraction troubleshooting.",
+ "with_ceo": false
+}

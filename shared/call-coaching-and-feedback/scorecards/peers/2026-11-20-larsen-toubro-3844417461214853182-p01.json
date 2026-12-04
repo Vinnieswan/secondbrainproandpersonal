@@ -1,0 +1,88 @@
+{
+ "call_id": "3844417461214853182",
+ "rep": "P01",
+ "date": "2026-11-20",
+ "account": "Larsen & Toubro",
+ "title": "Reducto Intro",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=3844417461214853182",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[01:40] \"Is there anything you wanted to add or change?\" Buyer added partnership and public-sector questions; neither was ever answered.",
+   "rewrite": "You raised partnership and public sector. Let's cover your contract platform first, and I'll save five minutes at the end for those two."
+  },
+  "current_state": {
+   "score": 4,
+   "evidence": "[16:08] \"just tell me a little bit about the routing process and the human in the loop today?\" Volumes, integrations, OCR history and paralegal review all surfaced.",
+   "rewrite": null
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[13:13] \"all of that is reliant on the OCR layer and actually structuring this original data in a proper format... Am I here?\" Buyer agreed.",
+   "rewrite": "So the real issue is that scanned and handwritten third-party paper fails OCR, which forces paralegals into the loop before your clause model can run. Is that right?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[07:55] \"So you're probably around like 500,000 Ish pages of ingestion a month Roughly?\" From 70-80 contracts a week, this is about 100 times too high.",
+   "rewrite": "Eighty contracts a week at 15 pages is about 5,000 pages a month. How many paralegal hours go into fixing the ones OCR misses, and what does that cost per customer?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[15:19] Buyer: \"a good OCR engine can possibly help us land and expand into our existing accounts.\" No timing or trigger was asked.",
+   "rewrite": "Which existing account would you expand first if scanned contracts just worked, and when is that conversation happening?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[14:20] \"this will be the last OCR you ever have to look at because we have the best model in the market\" Demo on a public L&T contract was a nice tailored touch.",
+   "rewrite": "You've swapped OCR engines every few months. Each swap re-breaks your labeled training data. A stable parse layer protects the clause library you've built."
+  },
+  "hypothesis_synthesis": {
+   "score": 4,
+   "evidence": "[17:51] \"before I hop into the demo just to kind of round up what I heard... Is that right?\" Buyer: \"Absolutely.\"",
+   "rewrite": null
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[06:20] Buyer: \"This is our own, It's a funded company And this still comes under Panini Group.\" Which entity buys, and who decides, never clarified.",
+   "rewrite": "You wear several hats. For this evaluation, which company would sign, who else decides, and is the partnership angle part of the same decision?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[29:44] \"The piece that we're currently actively working on is more on like the schematic side.\" Candid on limits, then walked it back at 31:15.",
+   "rewrite": "Drawings without legends are still hard for us. If BIM drawings are core for L&T, let's test them honestly rather than assume."
+  },
+  "advance": {
+   "score": 5,
+   "evidence": "[38:00] \"we have the meeting on for Wednesday... send me some document types that are really tough... Feel free to add team members\"",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "17:51",
+  "quote": "before I hop into the demo just to kind of round up what I heard",
+  "why": "Held the demo until he had played back the buyer's own logic chain from OCR to human review to account expansion, and got a clear yes."
+ },
+ "coaching_moment": {
+  "ts": "07:55",
+  "said": "Rep turned 70-80 contracts a week into 'around 500,000-ish pages a month'.",
+  "master": "So roughly 80 contracts a week at 15 pages is about 5,000 pages a month. Is that right, and what share needs a paralegal today?",
+  "why": "A sizing error of this scale undermines credibility with a former head of R&D and points the commercial conversation at the wrong deal size."
+ },
+ "habit": "Do the volume math out loud, step by step, and have the buyer confirm each number.",
+ "verdict": "Strong layered discovery, a confirmed synthesis and a booked, owned next step, undercut by a badly wrong volume estimate and two buyer questions left unanswered.",
+ "tags": [
+  "layered-follow-ups",
+  "strong-synthesis",
+  "volume-not-value",
+  "no-decision-process",
+  "dated-next-step",
+  "customer-owned-action",
+  "invite-sent-live"
+ ],
+ "role_note": "P01 ran the whole intro call and demo alone; the SDR who booked it was not on the call.",
+ "with_ceo": false
+}

@@ -1,0 +1,88 @@
+{
+ "call_id": "8642924441446881670",
+ "rep": "P11",
+ "date": "2026-12-01",
+ "account": "Sprinto",
+ "title": "Reducto Demo",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=8642924441446881670",
+ "sample": "active",
+ "call_type": "technical",
+ "rep_role": "shared",
+ "other_reducto": ["SE", "SE"],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[03:20] \"I have a recap slide... Does that sound good from an agenda? Anything else you wanted to add there?\" Buyer added pricing; it was deferred and never covered.",
+   "rewrite": "You asked about the pricing framework, so I'll hold ten minutes at the end for it, and we'll aim to leave with a scoping date for the POC. Fair?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[06:20] \"you're primarily using OpenAI's image model for OCR, There are some accuracy drifts... on tables and images.\" Recap from prior call; SE did the deeper layers.",
+   "rewrite": "When one of those 10% of questionnaires fails today, what happens: does the customer reformat it, or does your team fix it by hand, and how long does that take?"
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[23:03] \"why would we need to return the question? Can you kind of walk through why that's important for you guys\" Good probe; root cause not restated.",
+   "rewrite": "So the real problem is reading an inconsistent structure reliably; once the questions are right, filling is easy. Is that the piece that decides this?"
+  },
+  "impact": {
+   "score": 3,
+   "evidence": "[10:14] \"Like what impact does that have for Sprinto as a whole?\" Buyer: \"I don't know what unit we are talking impact in\"; not pushed further.",
+   "rewrite": "Let's pick a unit: if 10% of questionnaires fail, how many customer tickets or deals a month does that touch, and what does a failed questionnaire do to renewal?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[31:42] Paper status covered; no question on when the revamped Sprinto AI needs to ship or why now.",
+   "rewrite": "When does the next version of the security questionnaire feature need to be live, and what's driving that date?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[08:21] \"we took that use case, what other players are doing in the space with us and it's on steroids now\" Peer reference tailored, no reframe.",
+   "rewrite": "The compliance platforms that win this don't parse better, they read structure the way a human does. That's why your in-house fixes keep chasing new formats."
+  },
+  "hypothesis_synthesis": {
+   "score": 4,
+   "evidence": "[06:20] Recap slide on OpenAI accuracy drift, maintenance and cost, then \"I'll take a pause point here and see like if this is right\" Buyer: \"I think that is right.\"",
+   "rewrite": null
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[31:42] \"our legal teams looking at your red lines for the trial order form\" Paper tracked; no question on who decides the production deal or on what criteria.",
+   "rewrite": "Chhavi, if the POC hits your accuracy bar, who else signs off on production spend, and what will they want to see from it?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[04:06] \"For the demo that [SE] is going to show you. There's. A few different components. I'll have to get back to you on that\" Pricing concern at 28:59 left unexplored.",
+   "rewrite": "You raised cost for customers with hundreds of documents. Help me understand: is the worry per-questionnaire cost or a budget ceiling? That shapes how we scope the POC."
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[32:43] \"We can do the same time tomorrow if that works for you. Sure.\" Scoping call booked for next day; trial paper targeted this week.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "06:20",
+  "quote": "you're primarily using OpenAI's image model for OCR, There are some accuracy drifts... on tables and images.",
+  "why": "Opened with a recap of the prior call to a new senior stakeholder and checked it, which got the head of AI to confirm and then sharpen the requirement."
+ },
+ "coaching_moment": {
+  "ts": "28:59",
+  "said": "Head of AI flagged that pricing could go 'in different direction' for customers with hundreds of documents; the SE moved to next steps and the rep asked only about page volume.",
+  "master": "Let's take that head-on. What would make the per-customer cost work for you: a cost per questionnaire, a cap? I'll bring a pricing model built on that to tomorrow's scoping.",
+  "why": "The buyer named pricing twice as a concern and it went unanswered; leaving it until after the POC invites a late price objection."
+ },
+ "habit": "When a buyer adds an item to the agenda, cover it in the call or book the time for it before hanging up.",
+ "verdict": "A well-framed joint demo with a confirmed recap and a next-day scoping call, but the rep left the buyer's pricing concern and the decision path untouched.",
+ "tags": [
+  "strong-synthesis",
+  "hypothesis-led",
+  "tailored-to-persona",
+  "no-why-now",
+  "no-decision-process",
+  "answered-objection-too-fast",
+  "dated-next-step"
+ ],
+ "role_note": "P11 framed the call with a recap and impact question and handled next steps; the SE ran the demo and most technical discovery, with a second SE on the line.",
+ "with_ceo": false
+}

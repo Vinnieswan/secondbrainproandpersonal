@@ -1,0 +1,90 @@
+{
+ "call_id": "2584510369095972919",
+ "rep": "P11",
+ "date": "2026-11-13",
+ "account": "Curvestone AI",
+ "title": "Reducto Connect (Curvestone)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=2584510369095972919",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 4,
+   "evidence": "[00:13] \"I've prepared a sample pipeline to demo on R1 mini... if we agree, on... the fit here. Happy to discuss what a POC would look like.\"",
+   "rewrite": null
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[03:26] \"outside of cost. Is there any other challenges you're seeing with Azure from an accuracy standpoint?\" Got Azure layout, residency, internal Excel parsers; stayed at one layer.",
+   "rewrite": "You said your internal Excel parsers are all compromises. What breaks in them, and how much engineering time goes into keeping them alive?"
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[05:15] Buyer: \"I think it's primarily cost really.\" Accepted; never linked cost to margin per compliance check.",
+   "rewrite": "So the real issue is that OCR at $10 per thousand eats margin on every check as you scale. Is margin per check the number your board watches?"
+  },
+  "impact": {
+   "score": 4,
+   "evidence": "[38:43] \"That's 200,000 dollars you guys are spending on Azure right now?\" Built from buyer's volume and rate; buyer: \"that is a large number.\"",
+   "rewrite": null
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[05:26] \"how big of a priority is that to actually like make a switch?\" Buyer: \"just been kicking the can down the road\"; no date sought.",
+   "rewrite": "Your volume ramped recently. If you stay on Azure through Q1 at this rate, what does that cost, and when do you set next year's margin targets?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[03:26] \"there's a lot of benchmarks out there that are very biased... checking for things that don't really matter Like for instance, bold\" Useful, but deck delivered as standard.",
+   "rewrite": "You told me quality is 'good enough' on layout. The hidden cost is the 1% of bank statements where a column shifts and a check passes that shouldn't. Want to test that specifically?"
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[25:41] \"We'd love to hear your thoughts.\" No summary of criteria (no regression versus layout, cost, EU residency) at any point.",
+   "rewrite": "So three things decide this: no regression against layout on your 50 docs, R1 Mini at a dollar per thousand, and EU residency. Anything else?"
+  },
+  "decision_power": {
+   "score": 4,
+   "evidence": "[31:01] \"what is their approval process internally at Curvestone in terms of like procuring?\" Signer, subprocessor notice, and tester (David) all mapped.",
+   "rewrite": null
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[36:44] \"I guess there really isn't like just being truthful like there's not really a benefit.\" Candid, but the 20M-page commit collapsed to the $5K floor without a trade.",
+   "rewrite": "The commit is what gets you the rate lock and our engineers on your Slack. If a client objects to us as a subprocessor, I can add an exit for that. Does 12 months work then?"
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[29:42] \"All right. I'll send the invite.\" Tuesday kickoff, MNDA, Slack; buyer to send document screenshots for the eval set.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "38:43",
+  "quote": "That's 200,000 dollars you guys are spending on Azure right now?",
+  "why": "Turned the buyer's own volume and rate into a spend figure he hadn't added up, which reframed a $5K commit as trivial."
+ },
+ "coaching_moment": {
+  "ts": "36:44",
+  "said": "Buyer asked why he should commit at all; rep: 'there's not really a benefit', then dropped to the $5K floor.",
+  "master": "Fair question. The commit buys the rate lock and named engineers during rollout. If client objections are the worry, I'll write in an exit for that. What size feels safe?",
+  "why": "Candor is good, but conceding there is no value in committing set the anchor at the minimum on a 20M-page account."
+ },
+ "habit": "Before conceding on a commercial term, name what it buys the customer and ask what would make it safe.",
+ "verdict": "A solid first call with a mapped buying process and a quantified spend number, but the rep let the commercial frame collapse to the minimum and never found a reason to act now.",
+ "tags": [
+  "strong-upfront-contract",
+  "impact-quantified",
+  "decision-process-mapped",
+  "candid-about-limits",
+  "traded-concession",
+  "no-why-now",
+  "no-synthesis",
+  "dated-next-step",
+  "customer-owned-action"
+ ],
+ "role_note": "P11 ran the call solo: discovery, Parse Judge results, a Studio demo and commercial terms.",
+ "with_ceo": false
+}

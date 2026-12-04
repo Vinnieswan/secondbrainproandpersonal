@@ -1,0 +1,88 @@
+{
+ "call_id": "6498164936200063103",
+ "rep": "P02",
+ "date": "2026-10-29",
+ "account": "GBH",
+ "title": "Chat with Reducto (GBH)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=6498164936200063103",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 4,
+   "evidence": "[01:37] \"what would be a helpful outcome from today's conversation... use the last five minutes to see where next steps make most sense\"",
+   "rewrite": null
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[20:41] \"What type of work is being configured in Airflow?\" Good follow-up, but client volumes and document types never pinned down.",
+   "rewrite": "For the insurance client you'd show this to first: how many policy documents a month, and what does the Airflow pipeline do after extraction?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[07:22] Contact: \"I haven't heard of a complaint of accuracy.\" Rep later asserted hidden recall loss rather than finding a client problem.",
+   "rewrite": "So the pain today is cost and latency of frontier models, not accuracy. Which client feels that most, and where does it hurt them?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[05:37] Contact: \"First is cost... speed is a big thing.\" Never turned into spend, volume or latency numbers.",
+   "rewrite": "Roughly what is that client spending on Sonnet calls per month, and how long does one policy take end to end today?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[06:18] Contact: \"They are not concerned about that. But in the future, they might.\" Accepted with no why-now.",
+   "rewrite": "If nobody is complaining yet, what would make a client switch this quarter: a volume jump, a cost review, a self-hosting requirement?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[15:30] \"high precision, low recall, and that silent data loss.\" Useful reframe, buried in a long product tour.",
+   "rewrite": "Your clients say accuracy is fine, but frontier models drop data silently. Run ten of their policies through both and you'll see what they're missing."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[06:49] \"just to play back to you, it's just cost and scalability.\" A check, then no closing synthesis.",
+   "rewrite": "Three things I heard: cost and speed matter most, self-hosting is required, and Airflow does the heavy lifting. Did I miss anything?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[09:10] \"are these clients, are they like small startups mid size?\" No named client, decision maker or path from referral to purchase.",
+   "rewrite": "Which two clients would you bring this to, and who on their side decides on a new vendor?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[15:30] \"I imagine they'll also want accuracy too, right?\" Leading question instead of testing the no-accuracy-problem claim.",
+   "rewrite": "You said accuracy hasn't come up. What would make you confident it's really fine rather than unmeasured?"
+  },
+  "advance": {
+   "score": 2,
+   "evidence": "[29:26] \"Is this something you'd want to introduce us to your clients with?\" Contact will forward the email; no names or date.",
+   "rewrite": "Which client would you start with? Could we do a 20-minute intro with you on the call before mid-November?"
+  }
+ },
+ "best_moment": {
+  "ts": "15:30",
+  "quote": "high precision, low recall, and that silent data loss.",
+  "why": "Named a hidden failure mode the contact hadn't considered, giving him a reason to care about accuracy beyond cost and speed."
+ },
+ "coaching_moment": {
+  "ts": "29:26",
+  "said": "Asked whether the contact would introduce Reducto to his clients; accepted that he would pass along the email.",
+  "master": "Which client is the best first fit? Let's put a 20-minute intro on the calendar with you on it, and I'll bring a cost-and-speed comparison on their sample docs.",
+  "why": "A referral partner with no named client and no date is a lead that quietly dies; a scheduled intro turns it into an opportunity."
+ },
+ "habit": "With referral partners, leave every call with a named end client and a dated intro.",
+ "verdict": "Friendly, well-framed opening, but a long product tour replaced discovery and the call ended with no named client, numbers or date.",
+ "tags": [
+  "strong-upfront-contract",
+  "long-monologue",
+  "feature-dump",
+  "leading-questions",
+  "no-decision-process",
+  "no-why-now",
+  "vague-next-step"
+ ],
+ "role_note": "P02 ran the whole call alone with a software-agency DevOps manager evaluating Reducto to refer to his clients.",
+ "with_ceo": false
+}

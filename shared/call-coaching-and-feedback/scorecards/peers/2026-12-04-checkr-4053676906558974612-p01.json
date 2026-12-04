@@ -1,0 +1,89 @@
+{
+ "call_id": "4053676906558974612",
+ "rep": "P01",
+ "date": "2026-12-04",
+ "account": "Checkr",
+ "title": "Checkr <> Reducto (Pilot Check in)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=4053676906558974612",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "lead",
+ "other_reducto": [
+  "SE"
+ ],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[00:51] \"a couple questions that we had prior to kind of like entering a POC here\" No stated outcome for the call or time check.",
+   "rewrite": "In 25 minutes I want three things: your volumes, a quick look at your docs, and agreement on what has to happen to make your end-of-month date. Anything to add?"
+  },
+  "current_state": {
+   "score": 4,
+   "evidence": "[01:51] \"How often are you like checking these PACER records?\" Buyer: 95,000 tickets a month; follow-ups on pages, status quo and the pay-per-document flow.",
+   "rewrite": null
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[05:56] \"once a ticket is submitted, you have that internal team of humans that literally will go on the PACER website and read through these docs manually, correct?\"",
+   "rewrite": "So the bottleneck is a person reading each paid document to confirm PII matches, ticket by ticket. Is that the step you need to remove?"
+  },
+  "impact": {
+   "score": 3,
+   "evidence": "[05:24] Buyer: \"my goal is to automate like 25 percent of back office by end of year... this workflow creates like 95,000 tickets a month\"",
+   "rewrite": "How many people or hours do those 95,000 tickets take today? That turns your 25 percent goal into a number Eric can sign off on fast."
+  },
+  "future_urgency": {
+   "score": 4,
+   "evidence": "[17:03] \"do you feel like that's actually realistic to go through within the next two weeks or three weeks before December, 20 second\"",
+   "rewrite": null
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[12:20] \"if there are multiple fields within a doc, but you ultimately need to connect all of those fields into some context to come up with a decision\"",
+   "rewrite": "Every document you buy that comes back with missed PII forces a second purchase. Extraction accuracy is directly your PACER spend, not just a quality metric."
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[09:45] \"Okay. That checks out.\" Questions moved from volume to origin to classification with no summary checked.",
+   "rewrite": "Let me play it back: 3,100 tickets a day, up to eight paid documents each, and you stop once PII matches. The win is fewer documents bought and no missed PII. Right?"
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[20:19] \"we do have those other folks like Charles, Eric, etc involved. So I'm sure they can always speed things up\" Buyer: Eric can push fast.",
+   "rewrite": "Who owns procurement and security for a new vendor, and can Eric start that in parallel this week so paperwork isn't the blocker?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[19:35] \"Okay. Sounds good Easy enough for us.\" Buyer said he'd launch on his own Bedrock build first and maybe phase Reducto in later.",
+   "rewrite": "If you go live on your own build first, it usually stays. What would it take to launch on Reducto from day one, and can we start security now in parallel?"
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[24:02] \"Could you do 12? So 10 a M, your time on Tuesday?\" Booked for the 15th; Reducto owns schema and parse judge, buyer owns more docs and ground truth.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "17:03",
+  "quote": "do you feel like that's actually realistic to go through within the next two weeks or three weeks before December, 20 second",
+  "why": "Tested the buyer's end-of-month date against procurement reality instead of assuming the pilot result would carry the deal."
+ },
+ "coaching_moment": {
+  "ts": "18:42",
+  "said": "Buyer said worst case he launches on his own Sonnet/Haiku build and phases Reducto in later; rep replied 'Easy enough for us.'",
+  "master": "That's the outcome I'd want to avoid for you. Once your own build is live, nobody revisits it. Can Eric kick off security and legal this week so you can launch on the better result?",
+  "why": "The buyer just described how Reducto loses this deal to an in-house incumbent, and the rep agreed to it."
+ },
+ "habit": "When a buyer names a fallback that excludes you, name the risk and ask for a parallel step to prevent it.",
+ "verdict": "Strong current-state digging and a real test of the deadline, but the rep accepted a fallback plan that hands the launch to an in-house build.",
+ "tags": [
+  "layered-follow-ups",
+  "compelling-event-found",
+  "asked-the-hard-question",
+  "no-synthesis",
+  "dated-next-step",
+  "invite-sent-live"
+ ],
+ "role_note": "P01 led the check-in and discovery questions; the SE covered schema, ground truth and the Bedrock comparison.",
+ "with_ceo": false
+}

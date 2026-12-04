@@ -36,3 +36,6 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [DASHBOARD-DATA.md](DASHBOARD-DATA.md): the data contract for the internal dashboard and how repo pushes reach it.
 - [data/dashboard-calls.json](data/dashboard-calls.json): the feed itself, built by `scripts/build_coaching_dashboard.py`. Codes only.
 - Rank reps with `python3 scripts/coaching_leaderboard.py` (add `--names` to resolve the codes locally).
+
+## Team backfill (2026-12-04)
+At Vinnie's request, peer scoring was expanded back to March 2026 (or to each rep's earliest call in Gong). There are now 397 scored AE-peer calls; the leaderboard lists the count per rep. Reps with fewer calls (P02, P03, P01, P07, P06) have only that many qualifying external calls in Gong. Six duplicate cards were removed (the `-pXX` suffixed copy was kept), and Reducto staff names were replaced with codes or roles. Leader sample sizes were not expanded.
