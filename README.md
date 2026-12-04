@@ -23,6 +23,7 @@ Local synchronization runs with `python3 scripts/workspace_sync.py`. It preserve
 | Opportunity | Workspace | Conversations |
 | --- | --- | --- |
 | Daily planning | [Open](shared/daily-planning/INDEX.md) | 2 |
+| **Atlas ABM** (Conduent, Elevance Health, H&R Block, Travelers, FM Global, Marsh, DHL) | [Open](opportunities/atlas-abm/README.md) | Program index |
 | AECOM | [Open](opportunities/aecom/INDEX.md) | 1 |
 | ALLDATA | [Open](opportunities/alldata/INDEX.md) | 1 session record |
 | AutoZone parent research | [Open](opportunities/autozone/INDEX.md) | Linked to ALLDATA |
