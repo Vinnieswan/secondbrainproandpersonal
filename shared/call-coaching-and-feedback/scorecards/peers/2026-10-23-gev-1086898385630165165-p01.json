@@ -1,0 +1,91 @@
+{
+ "call_id": "1086898385630165165",
+ "rep": "P01",
+ "date": "2026-10-23",
+ "account": "GE Vernova",
+ "title": "GE Vernova <> Reducto",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=1086898385630165165",
+ "sample": "active",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 4,
+   "evidence": "[02:04] \"So I wanted to just align on what we've heard. Two... a potential use case... And then three... scheduling some time for a custom demo\" Recap, agenda, outcome and time check; buyer agreed.",
+   "rewrite": null
+  },
+  "current_state": {
+   "score": 4,
+   "evidence": "[13:15] \"Can you just walk me through a... workflow... where it runs through DocLink, Textract. This is the output\" Peeled from org structure to the research team's service pipeline and downstream uses. No volumes.",
+   "rewrite": null
+  },
+  "root_cause": {
+   "score": 4,
+   "evidence": "[20:58] Buyer: \"You got it exactly. I think you've hit the nail on the head... we're seeing that impact accuracy\" Root cause (missing diagram and table data starves agents) confirmed by the buyer.",
+   "rewrite": null
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[20:58] Buyer: \"we're seeing that limit some of the agents capabilities of what the users also want\" Accuracy loss acknowledged but never sized in agents, users, hours or risk.",
+   "rewrite": "You said it's hurting accuracy. Pick one agent, say the supplier-standards deviation check: how often does it miss something because a drawing didn't parse, and what does a missed deviation cost?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[24:48] Buyer: \"the next thing would be that, can we have some access to the platform for demo and testing purposes?\" Next steps clear; no future-state metric or date that makes this matter now.",
+   "rewrite": "If the research team's parsing service handled drawings by, say, end of quarter, which agent ships or improves first, and is anyone waiting on it?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[10:53] \"hey, we have this massive backlog of orders. How can we automate anything... get these orders out the door?\" Hypothesis rejected; little teaching beyond restating the gap.",
+   "rewrite": "Where we see central AI teams win is when the shared parsing service handles drawings natively; otherwise every agent team quietly rebuilds a vision step and your centralisation goal fails."
+  },
+  "hypothesis_synthesis": {
+   "score": 4,
+   "evidence": "[19:48] \"the ingestion of those documents is paramount... you're only just getting the text, you're not getting complex tables, charts\" Hypotheses tested aloud; a tight synthesis confirmed.",
+   "rewrite": null
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[27:05] \"is the team we're going to talk to? Are they all located in India as well?\" Brought the research team into the next call and got their emails; who approves and funds a new service not asked.",
+   "rewrite": "Your team decides which technologies get invested in. For a new parsing service, who signs off, the CIO strategy team or research, and what would they need to see from a trial?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[06:31] Buyer: \"these are all very highly confidential design documents\" Confidentiality and self-hosted trial accepted without exploring security requirements or what a trial must prove.",
+   "rewrite": "Understood on confidentiality. What would security need from us for a trial in your AWS, and who owns that review? Let's start it now so it doesn't stall the test."
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[30:58] \"if you can send anything over in terms of here's, an example of what a drawing looks like. And here's an example output\" Thursday invite sent live with the research team added; customer prep task set.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "19:48",
+  "quote": "you're only just getting the text, you're not getting complex tables, charts, graphs, diagrams... there's a big gap",
+  "why": "A synthesis the buyer called 'hit the nail on the head', which turned a vague tooling interest into a clear problem statement the research team can be sold on."
+ },
+ "coaching_moment": {
+  "ts": "20:58",
+  "said": "Okay. Well, that was incredibly helpful. And thank you for bearing through me through it with me. I think I have a pretty clear picture now.",
+  "master": "Good. Then let's size it before Thursday: which agent loses the most from missing drawing data, how many users rely on it, and what goes wrong when it misses? That's what the research team will need to justify a trial.",
+  "why": "The buyer had just confirmed the root cause and said it hurts accuracy. That was the moment to quantify and name an owner; instead the call moved to logistics, and the deal still has no value case heading into a multi-person demo."
+ },
+ "habit": "When the buyer confirms your synthesis, immediately ask for one number and one owner before moving on.",
+ "verdict": "A disciplined second call with a confirmed root cause and a live invite to the right technical team, but still no impact, urgency or approval path.",
+ "tags": [
+  "strong-upfront-contract",
+  "layered-follow-ups",
+  "root-cause-found",
+  "strong-synthesis",
+  "hypothesis-led",
+  "multi-threaded",
+  "no-why-now",
+  "dated-next-step",
+  "invite-sent-live",
+  "customer-owned-action"
+ ],
+ "role_note": "P01 ran the call alone with the GE Vernova strategy contact and set up the research team demo.",
+ "with_ceo": false
+}

@@ -1,0 +1,31 @@
+{
+ "call_id": "357635344297596965",
+ "rep": "P04",
+ "date": "2026-09-03",
+ "account": "Ancestry",
+ "title": "Ancestry <> Reducto intro",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=357635344297596965",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": ["SDR"],
+ "scores": {
+  "command": {"score": 3, "evidence": "[02:24] \"the whole goal is just to figure out, hey are any of the things that we're doing with customers... relevant for you guys\"", "rewrite": "We have 30 minutes: ten on how you digitize records today, ten on a short demo, and we decide together whether a test on your hardest images is worth it. What would you add?"},
+  "current_state": {"score": 3, "evidence": "[11:18] Buyer: \"sometimes an image can have 80 to 100 lines of text... Usually models hallucinate on those cases\"", "rewrite": "When a dense image hallucinates, what happens next: who catches it, how long does review take, and what share of the 40 to 50 million records ends up in that queue?"},
+  "root_cause": {"score": 2, "evidence": "[09:12] Buyer: \"there's no one solution for our use case. So we need to customize\" Rep moved on without testing why.", "rewrite": "So the real issue is that dense, old layouts break any single model, which forces you into segmenting and human review to hold 98 percent. Is that the cost driver?"},
+  "impact": {"score": 3, "evidence": "[31:41] Buyer: \"zero, zero, three cents per record\"; [33:00] \"around 40 to 50,000,000\" a year.", "rewrite": "At that per-record cost and volume, what does the science team's time on segmentation and fine-tuning cost you, and is leadership measuring that or only compute?"},
+  "future_urgency": {"score": 2, "evidence": "[09:12] Buyer: \"Obviously leadership will be looking for something like that\" No date or event explored.", "rewrite": "You said leadership is looking for this. What's driving that now, and is there a date by which the AI-native orchestration has to be in production?"},
+  "insight": {"score": 2, "evidence": "[13:00] \"traditional document processing solutions, or even some of the new open source models... Just struggle document to document\"", "rewrite": "Teams that fine-tune their own OCR usually find the hidden cost is the layout segmentation layer, not the model. That's exactly what you described for dense images; that's the piece we'd replace."},
+  "hypothesis_synthesis": {"score": 3, "evidence": "[30:57] \"you still think it's worth like looking into testing but it's like business cases TBD depending on like how it stacks up\"", "rewrite": "Three things I heard: dense historical images are where accuracy breaks, you hold 98 percent through human review, and cost per record is the bar. Did I miss anything?"},
+  "decision_power": {"score": 2, "evidence": "[30:28] Buyer: \"Honestly, No, Because we are building a similar thing.\" Manager unnamed; legal review only noted.", "rewrite": "Who is your manager, what would make them back a test against the in-house build, and who in legal needs to clear sharing sample images?"},
+  "tension_discipline": {"score": 3, "evidence": "[35:55] \"if you go back and you're like Mike, I talked to my boss. This is like the last thing we care about doing... feel free to tell me\"", "rewrite": "You said your team is building the same thing. What would we have to beat, on accuracy or cost per record, for your manager to stop building and test us?"},
+  "advance": {"score": 4, "evidence": "[39:31] \"15 minutes on Friday, the eleventh at 10 AM Pacific\" Invite sent; buyer to brief manager first.", "rewrite": null}
+ },
+ "best_moment": {"ts": "30:11", "quote": "Do you even think it's a project that people would care about solving for?", "why": "A direct, low-pressure question that surfaced the real obstacle: the team is building its own competing solution."},
+ "coaching_moment": {"ts": "30:28", "said": "Buyer said no one would care because the science team is building a similar thing; rep summarized and moved to economics.", "master": "That's the most important thing you've said. What would your manager need to see, on accuracy or cost per record, to buy rather than keep building?", "why": "The build-versus-buy decision is the whole deal; without a defined bar to beat, any test becomes a science experiment with no business case."},
+ "habit": "When a buyer names the in-house alternative, stop and define the bar Reducto must beat before offering a test.",
+ "verdict": "Warm, good listening and a dated follow-up, but a long generic pitch and failed demo crowded out the build-versus-buy conversation that decides this deal.",
+ "tags": ["accepted-vague-answer", "generic-pitch", "long-monologue", "volume-not-value", "no-why-now", "single-threaded", "dated-next-step", "invite-sent-live"],
+ "role_note": "P04 ran the whole call (the SDR who booked it was listed but did not speak): rapport, light discovery, pitch and a partly failed live demo.",
+ "with_ceo": false
+}

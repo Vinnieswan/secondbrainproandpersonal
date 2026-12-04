@@ -1,0 +1,89 @@
+{
+ "call_id": "79947827481346452",
+ "rep": "P11",
+ "date": "2026-11-02",
+ "account": "stream9.net (labor-law litigation firm)",
+ "title": "Reducto Reconnect",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=79947827481346452",
+ "sample": "active",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": ["SE"],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[04:39] \"happy to kind of give a refresher of Reducto some important updates... But I'd love to hear, I guess if you've made any progress\"",
+   "rewrite": "It's been a few months, so in 45 minutes I'd like to hear where the litigation-data project stands, show what's changed, and leave knowing whether a test makes sense this quarter. Anything to add?"
+  },
+  "current_state": {
+   "score": 2,
+   "evidence": "[08:47] \"And what sort of tooling are you using internally?\" Accepted \"mostly LLMs\"; the R-parser pain (09:03) was never peeled back.",
+   "rewrite": "Robert, you said half the time you build your own parser in R. Walk me through the last one: what document, how long it took, and what broke?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[14:19] \"in an ideal world you would have one... system to maintain and Robert wouldn't have to build his own internal parts\" Rep's assumption, not tested.",
+   "rewrite": "So is the real issue that LLM extraction can't be trusted for model inputs without a human checking it? Is that what's stopping you from productionizing?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[38:35] \"So it'd be about 5,000,000 pages total\" Volume captured; Robert's parser hours and the cost of manual verification never quantified.",
+   "rewrite": "How many hours a week does Robert spend wrangling and parsing, and what does an intern doing thumbs-up/thumbs-down verification cost you per model?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[39:23] \"How big of a priority is this for you to evaluate something like Reducto\" Buyer: \"we're not in a hurry\"; accepted.",
+   "rewrite": "You said the damages projects are live right now. What's the next mediation date where clean wage-and-hour data matters, and what happens if Robert is still hand-building parsers then?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[14:19] \"we've pretty much slashed our prices by half as far as parsing and extracting, which is really exciting\" Generic; the SE supplied the schema-versus-model reframe.",
+   "rewrite": "Most firms we see use LLMs to explore and then get burned when the same extraction feeds a model; the fix is a fixed schema you can validate. That's the step you're about to hit."
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[10:20] \"sounds like there's sort of maybe a two pronged approach. There's LLMs. And then... Robert's sort of building out his own\" Partial; no checked synthesis.",
+   "rewrite": "Three use cases I heard: research extraction at 5M pages, Robert's damages data now, and discovery chat. My read is Robert's is the place to start. Agree?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[42:00] \"I'd be curious like if that aligns to your budget\" No question on who decides, how, or by when.",
+   "rewrite": "If Robert's test works, who signs off on a $25K platform fee, Hans alone or with Ryan, and what would they need to see?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[14:58] \"what is holding the team back in terms of evaluating Reducto to replace your sort of process today?\" Good hard question; open-weight cost objection not explored.",
+   "rewrite": "You mentioned self-hosting to avoid token costs. Help me understand what an extraction error in a settlement model costs you compared with the server bill."
+  },
+  "advance": {
+   "score": 2,
+   "evidence": "[47:46] \"I'll follow up maybe every few weeks and kind of see where you're at with that.\"",
+   "rewrite": "Let's not wait on the big model. Robert, send me two of the current damages files this week and we'll run them Thursday together. Does 2pm work?"
+  }
+ },
+ "best_moment": {
+  "ts": "14:58",
+  "quote": "what is holding the team back in terms of evaluating Reducto to replace your sort of process today?",
+  "why": "A direct question that surfaced the real position: supplement not replace, and token cost as the driver of self-hosting."
+ },
+ "coaching_moment": {
+  "ts": "40:59",
+  "said": "After the buyer called Robert's live projects 'a perfect sandbox', the rep moved to zero data retention and then pricing.",
+  "master": "That's the test. Robert, which of the current projects has the ugliest files? Send me a few today and we'll walk through results with you on Thursday.",
+  "why": "The buyer volunteered a near-term, low-risk pilot; skipping it turned an active opportunity into an 'every few weeks' follow-up with no date."
+ },
+ "habit": "When a buyer names a small use case they could start now, stop and book it before moving to the next topic.",
+ "verdict": "The rep reopened a stalled account and got volume, but let the SE carry the substance and walked past an offered sandbox to end on a vague follow-up.",
+ "tags": [
+  "accepted-vague-answer",
+  "volume-not-value",
+  "no-why-now",
+  "generic-pitch",
+  "no-decision-process",
+  "asked-the-hard-question",
+  "vague-next-step",
+  "ceded-control"
+ ],
+ "role_note": "P11 opened, framed and closed the call and raised price; the SE ran most of the technical discovery on schemas and validation.",
+ "with_ceo": false
+}
