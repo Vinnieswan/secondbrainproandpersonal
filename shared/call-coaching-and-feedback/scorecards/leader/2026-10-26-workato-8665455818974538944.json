@@ -1,0 +1,90 @@
+{
+ "call_id": "8665455818974538944",
+ "rep": "L02",
+ "date": "2026-10-26",
+ "account": "Workato",
+ "title": "Workato // Reducto // Intro",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=8665455818974538944",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [
+  "AE (P07)"
+ ],
+ "role_note": "L02 ran the intro through a personal connection to Workato's SVP; Gong merges L02 and AE (P07) under one 'Rupee' label, so turns the customer credits to the AE's research (genies, the July conversation, the blame question) are excluded and only clearly-L02 turns are scored.",
+ "with_ceo": false,
+ "note": "Merged diarization: L02 and AE (P07) share the label 'Rupee'; attribution is by context.",
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[01:58] \"maybe we do a quick round of introductions and then we'd love to just kind of chat a little bit and hear more about like what you all are up to\"",
+   "rewrite": "Let's do intros, then I'd love to understand where documents show up in Workato's agent workflows. By the end, let's decide whether a connector or MCP pilot is worth a second meeting with your connectors team."
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[11:16] \"what percentage of the workflows that you all are powering, would you say are document heavy\" Got the GPT Vision IDP connector and confidence scoring, but no volumes or failure examples.",
+   "rewrite": "You built confidence scoring on top of Vision. Walk me through the last time a customer's invoice or contract agent got a low-confidence result: what happened next, and who fixed it?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[15:10] \"are you happy with the chat GPT vision performance?\" Buyer: \"it's not been that great\". Never asked why or where it breaks.",
+   "rewrite": "When you say it hasn't been great, is it multi-page splitting, tables, or handwriting? Which one is driving the human-review step you had to add?"
+  },
+  "impact": {
+   "score": 1,
+   "evidence": "[11:16] the document-share question went unanswered and was dropped; no cost, error rate or customer-risk number was asked for.",
+   "rewrite": "Even roughly, how many of your enterprise customers route documents through the IDP connector, and how much of their human-in-the-loop time is spent correcting extraction?"
+  },
+  "future_urgency": {
+   "score": 1,
+   "evidence": "[27:40] \"what's the best way to, in your opinion to kind of flesh that out?\" No timeline, roadmap date or launch tied to the connector.",
+   "rewrite": "Is there a connector release or Workato One launch this quarter where a better document layer would matter? What date would we need to hit to be in it?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[25:11] \"could this be a better alternative across accuracy? Probably not latency but cost I'd flag as well.\" Standard company overview; no point of view on Workato's model.",
+   "rewrite": "Platforms like yours usually find the document step is where agents fail silently, and the customer blames the platform. Owning that layer through a partner protects your agent story."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[16:37] \"sounds like no Improving that's. Not a core priority probably for you all. Is that a fair statement?\" A checked summary, but it conceded the pain the buyer had just admitted.",
+   "rewrite": "So three things: Vision is your default, it hasn't been good enough, and you'd rather connect best-of-breed than build. My hypothesis is a Reducto connector fills that gap. Fair?"
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[15:52] \"And who's who, like who's responsible for that?\" Got a connectors PM and an AI PM; never asked how a partnership gets approved or for an intro.",
+   "rewrite": "Who would sign off on adding a document connector to the library, and would the AI PM join a 30-minute demo next week so we hear his criteria first-hand?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[16:37] Conceded \"not a core priority\" rather than probing the admitted weakness; no hard question asked.",
+   "rewrite": "Help me understand that. If Vision isn't good enough and customers build extra logic to compensate, what would it take for document quality to become a priority?"
+  },
+  "advance": {
+   "score": 2,
+   "evidence": "[28:58] \"we can send over just kind of some quick follow ups here to kind of guide and give you all a little bit more background\" No date, no meeting set.",
+   "rewrite": "We'll send the demo and docs today. Can we put 30 minutes on the calendar next week with your connectors PM so you're not relaying it secondhand?"
+  }
+ },
+ "best_moment": {
+  "ts": "15:10",
+  "quote": "are you happy with the chat GPT vision performance?",
+  "why": "A direct question that got Workato to admit its default document layer is weak, the only real pain surfaced on the call."
+ },
+ "coaching_moment": {
+  "ts": "16:37",
+  "said": "sounds like no Improving that's. Not a core priority probably for you all. Is that a fair statement?",
+  "master": "You said Vision hasn't been great, enough that you built confidence scoring around it. When a customer's agent pulls a wrong value, who hears about it, and what does it cost you?",
+  "why": "Ninety seconds after the buyer admitted the weakness, the summary handed them a reason not to care. Probing it would have given the partnership a business case and an owner."
+ },
+ "habit": "When a buyer admits a weakness, ask for the last time it hurt before you summarize.",
+ "verdict": "A warm, well-connected intro that found a real weakness in Workato's document layer, then summarized it away and ended with an undated send-materials step.",
+ "tags": [
+  "accepted-vague-answer",
+  "symptom-only",
+  "generic-pitch",
+  "no-why-now",
+  "no-decision-process",
+  "vague-next-step"
+ ]
+}
