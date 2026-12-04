@@ -112,3 +112,10 @@ Read the latest dated account materials and evidence, reconcile changes, then ma
 - **Privacy:**
   - Before this expansion, the committed Markdown for DHL Nov 3 (commit 7fb568e3) contained L01's first name. It's fixed in this version, but git history still holds it. Nothing was force-pushed.
   - The CEO and L01 cards are private learning material.
+
+## December 4, 2026 (evening): weakness review and a wider focus habit
+
+- **Reviewed:** all 84 scored calls against the 397-call peer set, looking closely at the 19 calls from Nov 1 to Dec 2. See the [review](../../internal/coaching/2026-12-04-weakness-review.md).
+- **What it found:** across most low-scoring calls, I let the buyer's offers pass: time, a person, a quantified pain or a challenge.
+- **Decided by Vinnie on Dec 4:** the focus habit, from Dec 7, widens from "own the last five minutes" to "take what's offered, and own the last five minutes". It now also targets Tension & discipline (trade every concession) and Current state (size every volunteered number).
+- **Pre-call line:** "Focus habit: take what's offered. Watch for: an offer answered with 'makes sense' and no question or invite."

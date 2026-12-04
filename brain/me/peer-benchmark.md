@@ -68,7 +68,7 @@ These are team-wide gaps. Fixing any of them would set me apart, not just catch 
 ## Calls worth listening to, by habit
 Each entry links to a scorecard. Open the Gong link inside it and jump to the timestamp.
 
-### Own the last five minutes
+### Own the last five minutes (part of "take what's offered")
 Advance is my current focus.
 - **[P04, Frazier & Deeter, discovery](../../shared/call-coaching-and-feedback/scorecards/peers/2026-11-10-frazier-deeter-3027884434692757676.md):** at 34:52 the rep sends the invite to two more of the buyer's people while still on the call.
 - **[P07, Shushpuppy, discovery](../../shared/call-coaching-and-feedback/scorecards/peers/2026-12-02-shushpuppy-7088775033865421469.md):** at 17:55 a dated session with the SE is booked in the room, with the customer's homework set first.
