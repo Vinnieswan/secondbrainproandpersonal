@@ -24,6 +24,18 @@ accounts: [dhl-global-forwarding, servus-credit-union, hexaware, wpp, wiley, amt
 >
 > Advance and the way I run discovery are still my real gaps. Insight is the new one, and it shows most clearly against the CEO.
 
+> **Revised Dec 4 (evening).** The peer set grew to 397 calls, and the November calls were reviewed ([review](../../internal/coaching/2026-12-04-weakness-review.md)).
+> - **Now level with peers overall:** Advance (3.10 against 3.13) and vague next steps (51% against 53%). The tables below still show the 74-call peer figures.
+> - **Still behind:**
+>   - Invites sent while still on the call: 1% of my calls against 11% for peers.
+>   - Long monologues: 39% against 19%.
+>   - Leading questions: 11% against 2%.
+>   - Decision process and power on discovery: 2.09 against 2.35.
+>   - Command of the call on discovery: 2.77 against 3.03.
+> - **New pattern from Nov 1 to Dec 2: I let offers pass.** The buyer offers time, a person, a quantified pain or a challenge, and I acknowledge it and move on. It explains most recent low scores:
+>   - Tension and discipline fell from 2.57 to 2.21, and I've never traded a concession (0% of calls against 5% for peers).
+>   - Current-state depth fell from 2.98 to 2.58.
+
 ## Read this first: the scale is harsh
 On this rubric the whole team averages about 2.5–2.7 out of 5.
 
