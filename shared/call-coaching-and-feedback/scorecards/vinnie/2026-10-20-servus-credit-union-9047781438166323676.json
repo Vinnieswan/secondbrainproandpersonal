@@ -1,0 +1,126 @@
+{
+  "call_id": "9047781438166323676",
+  "rep": "vinnie",
+  "date": "2026-10-20",
+  "account": "Servus Credit Union",
+  "title": "Servus Credit Union<>Reducto Pipeline Review and Testing Plan",
+  "gong_url": "https://us02-20917.app.gong.io/call?id=9047781438166323676",
+  "sample": "active",
+  "call_type": "evaluation",
+  "rep_role": "lead",
+  "other_reducto": [
+    "SE"
+  ],
+  "note": "Diarization: the Reducto SE has no Gong label and his speech is merged into 'Vinnie Vaswani'. Turns were attributed from context (Vinnie introduces the SE mid-turn at 07:25; customers address answers at 16:37 and 17:24 to the SE by name; the 24:50 turn refers to 'Vinny' in the third person). SE turns, scored as SE: the rest of 07:25, 09:23, 09:59, 13:38-15:14, 16:37, 18:01, 19:20, 24:50, 25:47, most of 28:59 and 31:05. The 27:19 turn ('We can keep it at five percent') is ambiguous. Talk metrics for this call are unreliable.",
+  "role_note": "Vinnie ran the call: he re-set the agenda when a senior banking executive joined, showed the parsed outputs, recapped requirements, proposed the 14-day plan and owned stakeholders and next steps; the SE handled schema design, determinism and validation questions.",
+  "with_ceo": false,
+  "joint_note": null,
+  "scores": {
+    "command": {
+      "score": 3,
+      "evidence": "[01:54] \"would you say it's a better use of time to spend some time like what Reducto is... given that Rajesh is just joining\" Good adaptation, but he arrived without the extraction demo the buyers expected (15:51).",
+      "rewrite": "In 26 minutes: your documents parsed live, one extraction on a field you pick, and the 14-day test plan. By the end I'd like us to agree the plan and who owns it. Rajesh, anything to add?"
+    },
+    "current_state": {
+      "score": 3,
+      "evidence": "[22:23] \"you had about 50 to 75,000 historical credit files as well as like a corpus of documents that come in monthly\" Volume recapped from before; no new layers on today's manual process.",
+      "rewrite": "Walk me through an annual review today: who keys the financials, how long one file takes, and how many analysts do it across commercial, ag and small business?"
+    },
+    "root_cause": {
+      "score": 2,
+      "evidence": "[11:30] \"So, it's actually like an amendment if you will, right?\" Misread the executive's covenant-breach question; a buyer had to correct it.",
+      "rewrite": "So the real issue is timing: a breach sits in a PDF until someone keys the financials, so you find out late. Is that the problem you want this to solve?"
+    },
+    "impact": {
+      "score": 3,
+      "evidence": "[27:43] \"Can we reduce at least 50 percent of the time it would take for a human to actually go and look at these docs\" A sensible target, but his number, not theirs; never sized in hours or risk.",
+      "rewrite": "Help me size it: how many hours does your team spend keying credit files a month, and what did the last late-caught covenant breach cost you?"
+    },
+    "future_urgency": {
+      "score": 4,
+      "evidence": "[27:43] \"there's like requirements that needs to be met by what in middle of next year, late next year in 20 27\" A regulatory date tied to a 14-day plan, 90-95% accuracy and traceability; the buyer never confirmed the date.",
+      "rewrite": null
+    },
+    "insight": {
+      "score": 3,
+      "evidence": "[27:43] \"putting myself in your shoes. Can we reduce at least 50 percent of the time\" A useful reframe when the buyer had no accuracy baseline; the demo was generic.",
+      "rewrite": "Your regulator will ask what changed, not what the page rate is. Moving from keyed data to traceable data, with every value linked to its source page, is the story for 2027."
+    },
+    "hypothesis_synthesis": {
+      "score": 4,
+      "evidence": "[23:46] \"Does this conform to the schemas we created? Are we able to get 90 percent accuracy?... are we able to trace back to those sources\" Answer-first, three tests, checked with the room.",
+      "rewrite": null
+    },
+    "decision_power": {
+      "score": 3,
+      "evidence": "[31:05] \"is there anyone in particular you had in mind that would own this evaluation?\" Owners and the credit-risk validators named; budget, signer and the 'wider leadership' step left unmapped.",
+      "rewrite": "Mohammed, you said a wider leadership demo comes next if this works. Who's in that room, who signs, and can we pencil it in for the week after the 14 days?"
+    },
+    "tension_discipline": {
+      "score": 3,
+      "evidence": "[21:06] \"Most of our customers typically shoot for like 90 plus percent accuracy.\" Then the bar moved to 95% with \"That's not an issue\" (27:19, speaker merged); no trade asked.",
+      "rewrite": "We can test against 95%. To make that fair, can you share 50 files your team has already keyed as the golden set, so we're scored against your real baseline?"
+    },
+    "advance": {
+      "score": 4,
+      "evidence": "[34:26] \"How does a nine a M Friday work for you on your time?\" Dated working session, buyer-owned schema shared with the group, a 14-day plan; invite sent after the call.",
+      "rewrite": null
+    }
+  },
+  "founder_lens": {
+    "narrative": {
+      "score": 2,
+      "evidence": "[06:25] \"So, yeah, whoever's reading this document, I feel really bad for them\" Empathy, but no story about why Servus should change now.",
+      "rewrite": "Here's the shift: today a covenant breach hides in a PDF until someone keys it. With this, it's flagged the day the financials land, and every number traces to its page for the regulator."
+    },
+    "credibility": {
+      "score": 3,
+      "evidence": "[20:22] \"for every parsed output and extracted output, we give a confidence score from zero to one\" Solid on proof and speed; the hard questions on determinism and validation went to the SE.",
+      "rewrite": "Confidence scores won't validate your business rules; they tell you where to look. Your covenant rules in Databricks do the validating, and low-confidence fields go to a human."
+    },
+    "altitude": {
+      "score": 2,
+      "evidence": "[04:23] \"we can actually say that this is, you know, protecting dash, our, not much does not go higher than nine nine nine nine\" Field-level demo detail while the Head of Banking waited for business outcomes.",
+      "rewrite": "Rajesh, the one-line version: your analysts stop keying financials, covenants calculate on upload, and breaches surface the same day. The next 14 days prove whether we hit that."
+    },
+    "candor": {
+      "score": 2,
+      "evidence": "[29:48] \"less than a second, I think is a fair assumption for pretty much anything\" Broad claims and a quick yes to a higher bar; the SE supplied the candor on non-determinism.",
+      "rewrite": "Most 15-page files parse in seconds, but complex scans take longer. Let's time your actual files during the test rather than promise a number."
+    },
+    "vision_to_deal": {
+      "score": 3,
+      "evidence": "[33:26] \"let's just Get it to a point where it's production ready. And then we could start discussing this with other teams.\" A concrete 14-day plan; the senior path was deferred.",
+      "rewrite": "Rajesh, if day 14 shows 95% with full traceability, would you sponsor the leadership review? Let's book it now for the day after the readout."
+    },
+    "presence": {
+      "score": 3,
+      "evidence": "[13:14] \"Ask Boyan please? Yeah, sorry.\" Managed many hands and voices politely; the SE carried much of the substance and the executive drifted to the edges.",
+      "rewrite": "Rajesh, you raised the covenant alert earlier. Is that the outcome you'd judge this on? I'd like to build the test around it."
+    }
+  },
+  "best_moment": {
+    "ts": "27:43",
+    "quote": "given that this is a manual intervention... Can we reduce at least 50 percent of the time it would take for a human",
+    "why": "When the buyer said he couldn't judge 95% without a baseline, Vinnie moved the success criterion from raw accuracy to time saved on a manual process, which fits a team with no automated baseline."
+  },
+  "coaching_moment": {
+    "ts": "11:30",
+    "said": "So, it's actually like an amendment if you will, right? When you have a credit agreement, and then things need to be amended relevant to the original credit agreement.",
+    "master": "That's the outcome that matters: the financials land, covenants calculate, and anything offside is flagged the same day. Rajesh, today how long after financials arrive does your team spot a breach, and what has a late catch cost you?",
+    "why": "The most senior business owner in the room volunteered the end state and the value. Playing it back in his words would have given the deal its impact number and an executive sponsor; the misread left a buyer to translate and the executive went quiet."
+  },
+  "habit": "When an executive describes the end state, play it back in their words and ask what it's worth before answering.",
+  "verdict": "A well-organized evaluation kickoff with a clear three-test plan and a dated working session, but it missed the executive's covenant-breach outcome and let the accuracy bar rise without trading for a baseline.",
+  "tags": [
+    "strong-synthesis",
+    "success-criteria-agreed",
+    "mutual-plan",
+    "multi-threaded",
+    "volume-not-value",
+    "symptom-only",
+    "free-concession",
+    "dated-next-step",
+    "customer-owned-action"
+  ]
+}

@@ -8,83 +8,105 @@ accounts: []
 
 # Peer benchmark: my calls against the enterprise AE team
 
-**Who's compared:** my calls against the 9 other enterprise AEs on the Monday forecast call. Peers are anonymized as P01–P09 in every file; the Gong link identifies each call for anyone with Gong access.
+**Who's compared:** my calls against 11 other enterprise AEs, P01–P11, plus the sales leader, L01.
+- **Anonymized:** codes only, in every file. The Gong link inside each scorecard identifies the call for anyone with Gong access.
+- **CEO:** compared separately in the [CEO comparison](ceo-comparison.md).
 
-**Source:** 32 scored peer calls (13 discovery, 19 later-stage), mostly from Nov 10 to Dec 3, 2026. That's 2 discovery calls and 2 active-opportunity calls per peer, scored with the same [rubric](../../shared/call-coaching-and-feedback/rubric.md) as [my 27](conversation-patterns.md).
-- **Evidence:** [peer scorecards](../../shared/call-coaching-and-feedback/scorecards/peers/), [rollup](../../shared/call-coaching-and-feedback/data/rollup.json), [talk metrics](../../shared/call-coaching-and-feedback/data/metrics-2026-12-04.csv).
-- **Refresh:** monthly. The sample is small, so treat gaps under about 0.2 as noise.
+**Source:**
+- **Peers:** 74 scored calls, 32 discovery and 42 later-stage, from Aug to Dec 2026. That's 3–8 calls per AE.
+- **Sales leader:** 3 scored calls.
+- **Me:** [84 calls](conversation-patterns.md), scored with the same [rubric](../../shared/call-coaching-and-feedback/rubric.md).
+- **Evidence:** [peer scorecards](../../shared/call-coaching-and-feedback/scorecards/peers/), [leader scorecards](../../shared/call-coaching-and-feedback/scorecards/leader/), [rollup](../../shared/call-coaching-and-feedback/data/rollup.json), talk metrics ([first batch](../../shared/call-coaching-and-feedback/data/metrics-2026-12-04.csv), [expansion](../../shared/call-coaching-and-feedback/data/metrics-2026-12-04-expansion.csv)).
+- **Refresh:** monthly. Treat gaps under about 0.15 as noise.
 
 ## Scores (1–5)
 
-| Dimension | Me | Peer avg | Peer top quartile | Me minus peers |
-|---|---|---|---|---|
-| Command of the call | 2.89 | 2.88 | 3 | +0.01 |
-| Current-state depth | 2.67 | 2.68 | 3 | −0.01 |
-| Problem & root cause | 2.33 | 2.40 | 3 | −0.07 |
-| Impact quantified | 2.04 | 2.23 | 3 | −0.19 |
-| Future state & urgency | 2.56 | 2.56 | 3 | 0.00 |
-| Insight & tailoring | 2.37 | 2.58 | 3 | −0.21 |
-| Hypothesis & synthesis | 2.93 | 2.78 | 3 | +0.15 |
-| Decision process & power | 2.52 | 2.56 | 3 | −0.04 |
-| Tension & discipline | 2.33 | 2.34 | 3 | −0.01 |
-| **Advance & commitment** | **2.81** | **3.28** | **4** | **−0.47** |
-| **Overall (weighted)** | 2.54 | 2.66 | 2.93 | −0.12 |
+| Dimension | Me | Peer avg | Peer top quartile | Me minus peers | Discovery gap | Later-stage gap |
+|---|---|---|---|---|---|---|
+| Command of the call | 2.93 | 2.96 | 3 | −0.03 | **−0.26** | +0.14 |
+| Current-state depth | 2.89 | 2.74 | 3 | +0.15 | 0.00 | +0.27 |
+| Problem & root cause | 2.60 | 2.43 | 3 | +0.17 | +0.08 | +0.24 |
+| Impact quantified | 2.18 | 2.14 | 3 | +0.04 | +0.26 | −0.13 |
+| Future state & urgency | 2.57 | 2.58 | 3 | −0.01 | **−0.27** | +0.16 |
+| Insight & tailoring | 2.45 | 2.68 | 3 | **−0.23** | −0.08 | **−0.34** |
+| Hypothesis & synthesis | 3.15 | 2.74 | 3 | **+0.41** | +0.19 | **+0.57** |
+| Decision process & power | 2.54 | 2.54 | 3 | 0.00 | −0.19 | +0.12 |
+| Tension & discipline | 2.49 | 2.32 | 3 | +0.17 | +0.21 | +0.13 |
+| Advance & commitment | 3.10 | 3.31 | 4 | **−0.21** | **−0.27** | −0.18 |
+| **Overall (weighted)** | 2.69 | 2.65 | 2.93 | +0.04 | −0.02 | +0.08 |
 
-- **Discovery calls:** I'm level with peers (2.47 against 2.48).
-- **Later-stage calls:** I trail (2.60 against 2.78). The gaps are impact (−0.64), Advance (−0.60) and insight (−0.43).
+- **Spread:** peers' overall averages range from 2.27 to 3.24 by AE. L01 averages 3.21 on three commercial calls.
+- **Discovery:** I'm level overall but weaker on control, urgency and the close.
+- **Later-stage:** I'm slightly ahead, on synthesis and depth, but behind on insight.
 
-## Talk mechanics (medians)
+## Talk mechanics (medians, calls with clean speaker labels)
 
 | | My discovery calls | Peers' discovery calls | My later-stage calls | Peers' later-stage calls |
 |---|---|---|---|---|
-| Rep talk share | 61% | 46% | 19% | 25% |
-| Rep share in the first 15 minutes | 54% | 37% | 25% | 27% |
-| Longest rep monologue | 222 s | 130 s | 70 s | 75 s |
-| Customer's longest stretch | 90 s | 116 s | 88 s | 98 s |
-| Rep question turns per 10 minutes | 11.0 | 6.9 | 5.1 | 5.4 |
+| Calls | 30 | 35 | 34 | 36 |
+| Rep talk share | 55% | 50% | 32% | 36% |
+| Rep share in the first 15 minutes | 50% | 41% | 29% | 37% |
+| Longest rep monologue | 204 s | 137 s | 79 s | 86 s |
+| Customer's longest stretch | 116 s | 122 s | 104 s | 118 s |
+| Rep question turns per 10 minutes | 9.9 | 7.1 | 7.5 | 5.9 |
 
-Calls where Gong merged the SE's speech into the rep's are excluded.
+Excluded from these medians:
+- calls where Gong merged the SE's speech into the rep's label;
+- calls where the rep only supported;
+- content recorded after a recording opt-out.
 
 ## What the whole team misses
 These are team-wide gaps. Fixing any of them would set me apart, not just catch me up.
-- **Value instead of volume:** about half of all calls tag `volume-not-value`. Page counts get collected but never turned into money, risk or a KPI.
-- **Why now:** `no-why-now` shows up on 59% of peer calls and 68% of mine.
-- **The decision process:** it goes unmapped on 41% of peer calls and 48% of mine.
+
+| Gap | Peers | Me |
+|---|---|---|
+| **Value instead of volume:** page counts collected but never turned into money, risk or a KPI (`volume-not-value`) | 47% of calls | 54% |
+| **Why now** (`no-why-now`) | 54% | 65% |
+| **Decision process unmapped** | 45% | 51% |
+| **Economic buyer engaged** | 8% | 2% |
 
 ## Calls worth listening to, by habit
-Each entry links to a peer scorecard. Open the Gong link inside it and jump to the timestamp.
+Each entry links to a scorecard. Open the Gong link inside it and jump to the timestamp.
 
 ### Own the last five minutes
 Advance is my current focus.
-- **[P04, Frazier & Deeter, discovery](../../shared/call-coaching-and-feedback/scorecards/peers/2026-11-10-frazier-deeter-3027884434692757676.md):** at 34:52 the rep sends the invite to two more of the buyer's people while still on the call. It's the only 5 for Advance in the cohort.
+- **[P04, Frazier & Deeter, discovery](../../shared/call-coaching-and-feedback/scorecards/peers/2026-11-10-frazier-deeter-3027884434692757676.md):** at 34:52 the rep sends the invite to two more of the buyer's people while still on the call.
 - **[P07, Shushpuppy, discovery](../../shared/call-coaching-and-feedback/scorecards/peers/2026-12-02-shushpuppy-7088775033865421469.md):** at 17:55 a dated session with the SE is booked in the room, with the customer's homework set first.
 - **[P01, Kuro, evaluation](../../shared/call-coaching-and-feedback/scorecards/peers/2026-12-02-kuro-technology-8483936582022695851.md):** at 22:09 the rep lays out the decision timeline in one pass and gets a clean yes.
 - **[P02, Bonafi, evaluation](../../shared/call-coaching-and-feedback/scorecards/peers/2026-12-02-bonafi-5190886909518098976.md):** at 05:49 the rep ties the buyer's January start to Reducto's holiday shutdown, and the buyer takes on the dated close as their own goal.
+- **[L01, Optimamed, commercial](../../shared/call-coaching-and-feedback/scorecards/leader/2026-11-10-optimamed-7327715096502040422.md):** at 06:23 a start date is set that doesn't depend on the customer's open integration.
 
-### Stay in the driver's seat when the SE presents
-- **[P01, Checkr, evaluation](../../shared/call-coaching-and-feedback/scorecards/peers/2026-11-30-checkr-6357384770877377678.md):** at 04:18 a three-part agenda built on stated guesses; the sponsor adds to it, and the call keeps that shape throughout.
-- **[P07, Medallion Bank, Dec 3](../../shared/call-coaching-and-feedback/scorecards/peers/2026-12-03-medallion-bank-5926494028378419121.md):** at 30:23 the rep comes back in after the SE section to separate contract, POC and go-live timing.
-- **[P09, Datasite, technical](../../shared/call-coaching-and-feedback/scorecards/peers/2026-12-02-datasite-4686037129984022300.md):** at 10:45 the rep catches one passing word during the technical section and turns it into a dated compelling event.
-
-### Lead discovery with a hypothesis, then stop talking
+### Hypothesis first, then stop talking
 - **[P08, Bank of America, discovery](../../shared/call-coaching-and-feedback/scorecards/peers/2026-11-17-bank-of-america-1673723285503043426.md):** at 06:40 a researched point of view gets the buyer walking through their whole process for six minutes.
 - **[P03, MDPI, discovery](../../shared/call-coaching-and-feedback/scorecards/peers/2026-11-17-mdpi-3330663501364180708.md):** at 07:10 the rep says "tell me where I'm right or wrong" before pitching, and the CTO corrects the picture.
-- **[P06, Surgery Professionals, evaluation](../../shared/call-coaching-and-feedback/scorecards/peers/2026-12-01-surgery-professionals-2668649407893808404.md):** at 08:31 a one-slide recap of the buyer's own process gets an immediate yes.
 - **[P01, WNS, discovery](../../shared/call-coaching-and-feedback/scorecards/peers/2026-11-25-wns-6309051361141432009.md):** at 01:15 an upfront contract that explicitly gives the buyer room to say no.
+- **[P10, Ernst & Young, discovery](../../shared/call-coaching-and-feedback/scorecards/peers/2026-10-28-ernst-young-6864329402471215100.md):** at 05:24 an early "what's making this feel more real now?" sets the urgency for the rest of the call.
+- **[P04, Frazier & Deeter, discovery](../../shared/call-coaching-and-feedback/scorecards/peers/2026-11-10-frazier-deeter-3027884434692757676.md):** at 19:22 a one-sentence summary of the process before any pitch.
+
+### Bring one insight
+- **[P07, Talora, evaluation](../../shared/call-coaching-and-feedback/scorecards/peers/2026-10-28-talora-7603677744320482835.md):** at 13:04 the rep says a confidence score shows the page was read correctly, but can't show whether the page itself is wrong.
+- **[P10, Maximus, commercial](../../shared/call-coaching-and-feedback/scorecards/peers/2026-09-30-maximus-5195956698068878520.md):** at 26:55 the rep takes the sponsor's own words and turns misrepresented data into a "silent failure".
+- **[P11, Onit, commercial](../../shared/call-coaching-and-feedback/scorecards/peers/2026-09-29-onit-847403653239674913.md):** at 16:26 a question about accuracy drift with the current vendors exposes why the buyer is looking.
+- **[P09, Crum & Forster, commercial](../../shared/call-coaching-and-feedback/scorecards/peers/2026-12-01-crum-forster-4369010593765802759.md):** at 27:21 a reframe the buyer says might change everyone's thinking internally.
 
 ### Map power and trade, don't give
+- **[P02, Moderna, Dec 3](../../shared/call-coaching-and-feedback/scorecards/peers/2026-12-03-moderna-2017468928107905046.md):** at 41:27 the rep names exactly what any concession would be traded for.
 - **[P02, Moderna, Nov 24](../../shared/call-coaching-and-feedback/scorecards/peers/2026-11-24-moderna-4793893588170317995.md):** at 47:03 one question maps the approvals, the security review and the paper path.
-- **[P02, Moderna, Dec 3](../../shared/call-coaching-and-feedback/scorecards/peers/2026-12-03-moderna-2017468928107905046.md):** at 41:27 the rep names exactly what any concession would be traded for. This is the cohort's highest-graded call.
 - **[P06, Indegene, commercial](../../shared/call-coaching-and-feedback/scorecards/peers/2026-11-25-indegene-7261315572114635295.md):** at 19:54 the rep holds firm on a legal redline and hands the champion the argument to take back to legal.
 - **[P06, JPMorgan Chase, discovery](../../shared/call-coaching-and-feedback/scorecards/peers/2026-11-24-jpmorgan-chase-4199297291765123696.md):** at 26:48 a direct champion test that names who owns procurement.
-- **[P04, Bending Spoons, renewal](../../shared/call-coaching-and-feedback/scorecards/peers/2026-12-02-bending-spoons-4943185299948651244.md):** at 23:34 the rep steps back from a price fight to map the paper process.
+- **[L01, buildwithghost, commercial](../../shared/call-coaching-and-feedback/scorecards/leader/2026-10-29-buildwithghost-2989736951962792622.md):** at 08:20 the leader asks the buyer to describe the contract they would sign, instead of pitching one.
 
 ### Price the problem
+- **[P02, HealthEdge, discovery](../../shared/call-coaching-and-feedback/scorecards/peers/2026-11-24-healthedge-7503061800554007204.md):** at 34:51 the rep sums up the win as less human review, the buyer's accuracy goal and the buyer's cost goal. It is the highest-scored peer call.
 - **[P05, Coalition, Dec 3](../../shared/call-coaching-and-feedback/scorecards/peers/2026-12-03-coalition-6611079471516381761.md):** at 33:56 the rep pushes past the obvious answer to the risk of the problem going unsolved.
-- **[P09, Crum & Forster, commercial](../../shared/call-coaching-and-feedback/scorecards/peers/2026-12-01-crum-forster-4369010593765802759.md):** at 27:21 a reframe the buyer says might change everyone's thinking internally.
+- **[P05, Model ML, commercial](../../shared/call-coaching-and-feedback/scorecards/peers/2026-11-26-model-ml-6029877192772086939.md):** at 23:34 a commercial call opens on business impact, not price.
 - **[P09, Rippling, discovery](../../shared/call-coaching-and-feedback/scorecards/peers/2026-11-12-rippling-9002178848729762800.md):** at 17:35 "my team has no time" becomes measurable proof criteria in the buyer's own words.
 
 ## Caveats
-- **Sample size:** 2–4 calls per peer is a snapshot, not a verdict on any person. This page compares behaviours, not people.
-- **Recording quality:** Gong sometimes attributes SE speech to the AE. Those calls are excluded from the talk-mechanics medians but still scored; the scorers used only turns clearly spoken by the rep.
-- **Plante Moran, Dec 3:** excluded. The prospect asked for note-taking to stop at 16:42, and Gong kept transcribing.
+- **Sample size:** 3–8 calls per peer is a snapshot, not a verdict on any person. This page compares behaviours, not people.
+- **L01:** only 3 scored calls, all commercial. On 3 more L01 joined in a support seat and was not scored; 1 more was excluded.
+- **Recording quality:** Gong sometimes puts SE speech or customer speech under the AE's label, or uses "Phone Caller" labels. Scorers attributed turns from context, and those calls are left out of the talk-mechanics medians.
+- **Exclusions:**
+  - Plante Moran, Dec 3: the prospect asked for note-taking to stop at 16:42.
+  - One duplicate recording (Hexaware).
+  - Recruiting calls: removed and not stored.

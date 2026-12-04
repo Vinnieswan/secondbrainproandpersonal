@@ -1,0 +1,112 @@
+{
+  "call_id": "7544601841404699853",
+  "rep": "vinnie",
+  "date": "2026-07-09",
+  "account": "NextEra Energy",
+  "title": "Reducto & Nextera",
+  "gong_url": "https://us02-20917.app.gong.io/call?id=7544601841404699853",
+  "sample": "active",
+  "call_type": "evaluation",
+  "rep_role": "lead",
+  "other_reducto": ["SE", "SE"],
+  "role_note": "Vinnie opened, framed and closed the call and ran the commercial and decision questions; two SEs presented the boring-log pipeline results.",
+  "with_ceo": false,
+  "scores": {
+    "command": {
+      "score": 3,
+      "evidence": "[01:12] \"showcase what we were able to do... you can let us know if this is, you know, something you were looking for.\" Recap and agenda, buyer asked for additions; no decision named for the call.",
+      "rewrite": "By the end of today I'd like us to decide whether these results justify a formal test on your own documents, and what accuracy bar that test must hit. Anything to add?"
+    },
+    "current_state": {
+      "score": 3,
+      "evidence": "[10:04] \"how many hours would you say that individual spends just manually reviewing the results?\" Good layer on the human reviewer; the hallucination pattern and the Roe AI failure were never unpacked.",
+      "rewrite": "You said it starts hallucinating after 50 pages. Walk me through the last file where that happened: what broke, who caught it, and what it cost to fix."
+    },
+    "root_cause": {
+      "score": 2,
+      "evidence": "[10:13] Buyer: \"it doesn't hallucinate after 20 borings, or... after 50 pages. It starts hallucinating\" Vinnie moved straight to hours; never named or checked the cause.",
+      "rewrite": "So the real issue isn't extraction, it's trust: the current tool drifts on long files, so every output must be re-checked by hand. Is that right?"
+    },
+    "impact": {
+      "score": 3,
+      "evidence": "[10:59] \"You said full time. So 40 hours a week, he's spending.\" One FTE captured and the 'tens of millions per foot' risk recalled, but neither turned into a cost case or tied to an owner.",
+      "rewrite": "One full-time reviewer plus a depth error that can cost tens of millions: if Tristan saw those two numbers side by side, which one would he care about more?"
+    },
+    "future_urgency": {
+      "score": 2,
+      "evidence": "[23:05] Buyer: \"Sometimes it takes months, sometimes three months... this is our main blocker\" No date, no compelling event; a three-month NDA risk accepted without asking what slips.",
+      "rewrite": "If the NDA takes three months, what slips on your side? Is there a project or a cost-reduction target that has a date on it we should work back from?"
+    },
+    "insight": {
+      "score": 2,
+      "evidence": "[20:31] \"the ability to just remove the manual overhead for one engineer. Would, you know, give you the Roi you're looking for?\" Generic ROI claim; no point of view on why Roe failed at length.",
+      "rewrite": "What we see with long geotech files is that general LLM extractors lose layout context after a few dozen pages; that is why your reviewer can't trust anything. We parse layout first so the 200th page is read like the first."
+    },
+    "hypothesis_synthesis": {
+      "score": 3,
+      "evidence": "[16:52] \"You have 20 PDFS that are coming in every month... 10 to 15 percent are actually pages you'd want to extract.\" Crisp playback, corrected by buyer; no stated hypothesis.",
+      "rewrite": "My hypothesis: the boring logs are the hard 15 percent, and graphs and text are easy. If that's true, we route only the logs to deep extract and your cost drops. Does that match?"
+    },
+    "decision_power": {
+      "score": 3,
+      "evidence": "[22:18] \"Like who would you need to bring this to? Is that like Matt?\" Budget, manager, skip-level and NDA timing asked; accepted 'up to me' and stayed single-threaded.",
+      "rewrite": "Even if it's your call, Tristan signs. What would he need to see to approve it, and could he join the scoping session for fifteen minutes?"
+    },
+    "tension_discipline": {
+      "score": 3,
+      "evidence": "[21:42] \"somebody in the organization is like, I don't even know what the hell Reducto is... that's my fear.\" Hard question asked honestly; ballpark pricing promised without anything asked in return.",
+      "rewrite": "I'll send a ballpark this week. In return, can you get the NDA in front of legal the same day and tell me who there owns it, so we know the real timeline?"
+    },
+    "advance": {
+      "score": 4,
+      "evidence": "[24:02] \"Let's shoot for like Wednesday at two PM, ET. Does that work for you?\" Dated meeting, NDA owner on each side, ballpark by email. Invite not sent live; NDA risk left open.",
+      "rewrite": null
+    }
+  },
+  "founder_lens": {
+    "narrative": {
+      "score": 2,
+      "evidence": "[13:09] \"the intention of this Ozzy is that you have a pipeline, the pipeline is created for any document and then output\" A product description, not a thesis about why his world is changing.",
+      "rewrite": "Your team spent a year getting a general tool close, and it still drifts after 50 pages. The industry is learning that extraction you have to re-check isn't automation; layout-first parsing is how you stop paying a human to verify."
+    },
+    "credibility": {
+      "score": 2,
+      "evidence": "[17:24] \"Nikhil and Josh, this might be a better question for you.\" Also \"I believe it's six credits\" and didn't know Roe AI; deep questions routed to SEs.",
+      "rewrite": "Yes: we split the file first, send chart pages to standard extract and boring logs to deep extract, so you only pay the premium where it earns it. Nikhil can show the routing."
+    },
+    "altitude": {
+      "score": 3,
+      "evidence": "[07:04] \"Does this kind of align with your expectations on how you wanted the outputs to look like?\" Right level for an engineer-buyer, but wordy and never lifted to the company-wide opportunity.",
+      "rewrite": "Short version: if the logs hold up on your files, this replaces a full-time reviewer on one team. What would it mean if the same held for the other thousands of PDFs?"
+    },
+    "candor": {
+      "score": 3,
+      "evidence": "[21:42] \"I just don't want to have you waste your time.\" Honest about the alignment risk, but let 'perfect in a week' and 'whatever I bring will be accepted' pass unchallenged.",
+      "rewrite": "I'd push back gently on 'perfect in a week': we'll get close fast, but let's agree now what accuracy counts as done, so nobody moves the bar later."
+    },
+    "vision_to_deal": {
+      "score": 2,
+      "evidence": "[19:40] Buyer: \"we have thousands PDFS in our company wise... I'm trying to find someone... we can company wise like work with\" Company-wide ambition surfaced; Vinnie went straight to the NDA.",
+      "rewrite": "That's the bigger story: this project is the proof for a company-wide standard. Let's scope the test so its result is the business case Tristan can take wider."
+    },
+    "presence": {
+      "score": 3,
+      "evidence": "[24:18] \"I'll send out the invite, Josh, Nikhil, anything you wanted to add on today's? Discussion?\" Orchestrated SEs and closed cleanly; steady but the SEs carried the substance.",
+      "rewrite": "Before Nikhil shares, here's what I want you to judge: whether the depth intervals come out right on the hard logs. Hold us to that."
+    }
+  },
+  "best_moment": {
+    "ts": "10:04",
+    "quote": "And out of curiosity, how many hours would you say that individual spends just manually reviewing the results?",
+    "why": "One follow-up turned a passing mention of a 'team member' into the call's only hard number: a full-time reviewer whose job exists because the current tool can't be trusted."
+  },
+  "coaching_moment": {
+    "ts": "19:40",
+    "said": "Buyer explained the Roe AI bet was a potential acquisition and that he wants a company-wide extraction partner; Vinnie replied 'I think we need to get NDA so we could speak more freely here.'",
+    "master": "So this project is the proof point for a company-wide decision. Let's design the test so its result is the business case you take to Tristan, and agree today what accuracy and cost per file wins it.",
+    "why": "The buyer handed over the size of the prize and the failed predecessor's lesson. Anchoring the test to the company-wide decision would have created urgency, a success bar and a reason to bring Tristan in."
+  },
+  "habit": "When a buyer reveals the bigger picture, restate it as the reason for the next step before talking logistics.",
+  "verdict": "A well-orchestrated results review that captured a full-time reviewer and a dated follow-up, but left the root cause, the company-wide prize and a three-month NDA risk untouched.",
+  "tags": ["layered-follow-ups", "symptom-only", "volume-not-value", "no-why-now", "generic-pitch", "asked-the-hard-question", "single-threaded", "dated-next-step", "customer-owned-action"]
+}

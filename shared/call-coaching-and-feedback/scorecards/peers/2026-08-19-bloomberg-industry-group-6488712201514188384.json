@@ -1,0 +1,90 @@
+{
+ "call_id": "6488712201514188384",
+ "rep": "P05",
+ "date": "2026-08-19",
+ "account": "Bloomberg Industry Group",
+ "title": "Bloomberg <> Reducto - Tax Forms",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=6488712201514188384",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "note": "Diarization: Gong put a customer's self-introduction at [02:28]-[02:36] (\"I'm John, I'm new on the Pax AI team\") under P05's label; P05 was the only Reducto person on the call, so no other Reducto speech is merged. Those lines were not scored.",
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[02:50] \"dive in just briefly on kind of like what you all are working on... And then I'll take you guys through kind of high level who is Reducto\" Clear agenda, no outcome; buyer's spreadsheet ask caught him unprepared.",
+   "rewrite": "Agenda: your workflow, a short overview, then the docs you care about. By the end I'd like us to agree whether a scoped test against LlamaIndex makes sense. What should I add?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[09:28] \"what does that mean when you guys say, are in house built?\" Good unpacking of the stack and the manual SME process; no volumes, error rates or named owners.",
+   "rewrite": "How many new tax forms does the SME map in a season, how long does each take, and how often does a value land in the wrong box?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[08:37] Buyer: \"a key thing that's lacking is semantic understanding… being able to identify like what cells mean\" Rep moved straight to 'agents or RAG?' and never played it back.",
+   "rewrite": "So the real issue is that your pipeline sees cell values but not what they mean or depend on, which is why mapping into the 1040 or 1120 stays manual. Is that right?"
+  },
+  "impact": {
+   "score": 1,
+   "evidence": "[07:37] Buyer: \"Automation? Just taking a lot of the manual process of populating PDFS and forms out\" Manual effort was named; volume, hours and cost were never asked.",
+   "rewrite": "How many professionals spend time on that mapping today, and what does a mis-mapped value on a filed form cost your customer, or you?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[32:42] Buyer: \"It is not, it is not immediate... So it's not in a hurry.\" Accepted without a probe; no success criteria or date.",
+   "rewrite": "Understood. Your in-house build is improving, so what has to be true for it to be good enough by tax season, and when would you know if it isn't?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[10:48] \"we're an agentic document platform... over 5,000,000,000 documents annually\" Standard overview and W-2 demo; the buyer's core spreadsheet need went undemonstrated and LlamaIndex differentiation was never given.",
+   "rewrite": "Most tax teams find that parsers flatten a workbook into tables and lose the formula graph, which is exactly the meaning you said you're missing. That's the test that separates us from LlamaIndex."
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[10:48] \"this gives us a good kind of foundation as we think about, you know, where we differentiate\" No recap of what he heard and no stated hypothesis despite months of prior history.",
+   "rewrite": "Let me play it back: spreadsheets are the core, the gap is cell meaning and dependencies, and forms mapping is manual today. Did I get that right before I show anything?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[32:31] \"when you guys are trying to make a decision from a timeline perspective... Do you guys have an idea\" Only question on process; criteria versus LlamaIndex, decision owner and the earlier stalled sponsors never explored.",
+   "rewrite": "The last two pilots here stalled when priorities moved. Who decides whether to accelerate the in-house build with a vendor, and what would they need to see?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[22:11] \"That, that is all going to be, you know, mapped back, and contained\" Claimed cross-cell dependency support right after saying he was unfamiliar with spreadsheets.",
+   "rewrite": "Honestly, I don't want to guess on cross-workbook formulas. That's the heart of your problem, so let me bring an engineer Friday with one of your workbooks."
+  },
+  "advance": {
+   "score": 3,
+   "evidence": "[33:27] \"does this same time, Friday work for you guys? Sure. Okay, perfect. I'll send out a calendar invite\" Dated with a topic, but he goes on leave tomorrow and \"somebody\" will cover.",
+   "rewrite": "Friday same time; I'm out on leave, so I'll introduce my colleague and an engineer by email tonight. Could you send one real workbook with cross-sheet formulas before then?"
+  }
+ },
+ "best_moment": {
+  "ts": "09:28",
+  "quote": "when people say in house built specifically with like large enterprises like yourselves, usually that's like a compilation of things",
+  "why": "A specific, hypothesis-shaped question that got the buyer to describe the real stack: a pre-LLM proprietary OCR library plus Docling."
+ },
+ "coaching_moment": {
+  "ts": "21:18",
+  "said": "Buyer asked about formula dependencies across workbooks; rep, having said he didn't know spreadsheets, answered that it is 'all going to be mapped back and contained'.",
+  "master": "That's the crux of your evaluation, so I won't guess. Send me one workbook with cross-sheet formulas and Friday our engineer will show you exactly what we return.",
+  "why": "Spreadsheet semantics is the buyer's stated gap and the basis for the LlamaIndex comparison; a confident guess risks credibility, while a tested answer would turn Friday into a mini-POC."
+ },
+ "habit": "When the buyer asks the question that decides the deal and you don't know the answer, say so and convert it into a test with their own document.",
+ "verdict": "Solid early questions, then a generic pitch and demo that missed the buyer's spreadsheet problem, with no impact, no urgency and a competitor left unaddressed.",
+ "tags": [
+  "long-monologue",
+  "generic-pitch",
+  "no-synthesis",
+  "accepted-vague-answer",
+  "no-why-now",
+  "no-decision-process",
+  "symptom-only",
+  "dated-next-step"
+ ],
+ "role_note": "P05 ran the call alone with three to four people from the customer's tax AI team; the only other parties were customer participants.",
+ "with_ceo": false
+}

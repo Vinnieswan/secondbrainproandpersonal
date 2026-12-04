@@ -1,0 +1,88 @@
+{
+ "call_id": "6029877192772086939",
+ "rep": "P05",
+ "date": "2026-11-26",
+ "account": "Model ML",
+ "title": "Model ML | Reducto - Proposal Sync",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=6029877192772086939",
+ "sample": "active",
+ "call_type": "commercial",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[02:09] \"lastly, we'll get into cost and what does that look like in the two different options\" Clear agenda; no decision named for the call.",
+   "rewrite": "By the end I'd like to know whether hybrid VPC is the option you'll take to Adam and Chas, and what they'd need to see to approve it. Fair?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[03:48] Buyer: \"right now, the current concurrency we have is 35 pages per second... ideally, we're looking at 50\" Volumes and rates confirmed from the prior call; little new depth.",
+   "rewrite": "When a burst hits today and Azure throttles you, what happens to the user, and how often did that happen last month?"
+  },
+  "root_cause": {
+   "score": 4,
+   "evidence": "[26:29] \"because of cost, you're kind of cost bound in your ability to maybe like open up other use cases\" Buyer: \"Yeah.\"",
+   "rewrite": null
+  },
+  "impact": {
+   "score": 4,
+   "evidence": "[19:11] \"you're saving 86 percent on what your cost would be on Azure. Is that compelling?\" Buyer: \"It's compelling.\" Built on the buyer's volumes and current rate.",
+   "rewrite": null
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[17:28] Buyer: \"There's no deadline but that's something I'm focusing on in the next two or three weeks.\" Accepted without a date or cost of waiting.",
+   "rewrite": "Every month on Azure at 15 million pages is real money and features you don't ship. What does waiting until Q2 cost you?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[21:11] \"Okay. I'm familiar with all those. Okay, That's super helpful\" Buyer named five self-host alternatives; no point of view offered on self-host cost or quality.",
+   "rewrite": "Open-source models are free to license, not free to run. With your bursts, GPUs sit idle or you queue. Let's price that properly with Sid next week."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[02:09] \"Volume wise? Does that sound about right?\" Opening recap and closing synthesis both checked; no hypothesis about how the decision would go.",
+   "rewrite": "My read is this comes down to compliance friction versus infra effort, not price. If so, the self-host cost estimate decides it. Does that match?"
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[09:50] Buyer: \"It will probably be either Adam or Chas eventually\" Volunteered by the buyer; rep didn't probe criteria, how the call gets made, or access.",
+   "rewrite": "When you take this to Adam, Chas and the CTO, what will each of them push on? Can we get 20 minutes with Adam on the subprocessor question?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[14:26] \"walk me through... you have to send out an alert to all the companies... they have to sign new paperwork. Is that correct?\" Explored the objection, then left it.",
+   "rewrite": "If the subprocessor notice is the main friction, what would make it easy? Our DPA pack and a customer FAQ? What would stop you choosing self-hosting?"
+  },
+  "advance": {
+   "score": 3,
+   "evidence": "[21:51] \"we have the infrastructure review happening next week... When would we have a decision on price?\" Next week and three weeks, neither dated.",
+   "rewrite": "Let's lock the infra review for Tuesday with Roman and Sid, and a decision call on the 17th once your model tests are done. I'll send both invites now."
+  }
+ },
+ "best_moment": {
+  "ts": "23:34",
+  "quote": "am I thinking about the business impact of this change correctly? What are you guys kind of hoping to get from this change?",
+  "why": "Opened the buyer's real goal: OCR so cheap it goes into every feature. That turns a price comparison into a product decision, and he checked it back."
+ },
+ "coaching_moment": {
+  "ts": "20:28",
+  "said": "Buyer listed the open-source models he'll self-host; rep replied \"I'm familiar with all those\" and moved to slides.",
+  "master": "Those are free to license, not free to run. Can we build the self-host cost together with Sid, including idle GPUs for your bursts and an engineer to maintain it?",
+  "why": "The decision depends on a self-host cost estimate the buyer builds alone in the next week. If Reducto doesn't shape that comparison, the cheapest-looking number wins."
+ },
+ "habit": "When a buyer names the alternative, offer a specific point of view on what it really costs before moving on.",
+ "verdict": "A clean, buyer-numbered commercial call with a good closing synthesis, but the rep let the self-host alternative go unchallenged and left both next steps undated.",
+ "tags": [
+  "impact-quantified",
+  "root-cause-found",
+  "strong-synthesis",
+  "explored-objection",
+  "no-why-now",
+  "single-threaded",
+  "vague-next-step"
+ ],
+ "role_note": "P05 ran the call alone, presenting a hybrid-VPC versus VPC proposal to the buyer's technical lead.",
+ "with_ceo": false
+}

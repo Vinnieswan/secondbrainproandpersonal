@@ -8,6 +8,10 @@ data/metrics-*.csv, and the optional data/outcomes.json ({"<account>": "advanced
   - writes data/rollup.json,
   - prints markdown tables for the brain pages.
 
+Groups: vinnie; peers (P01–P11, the AE benchmark); leader (L01); ceo (CEO). Peer
+comparisons use the AE peers only. The CEO section compares Vinnie with the CEO on the
+main rubric and the founder lens (founder-lens.md), and puts joint calls side by side.
+
 Usage: python3 scripts/coaching_rollup.py
 """
 import csv
@@ -32,6 +36,20 @@ W = {  # rubric.md "Weights by call type"
     "commercial": [1.5, 0.5, 0.5, 2, 1.5, 1, 1, 2, 2, 2],
     "expansion":  [1, 1.5, 1, 1.5, 1, 1, 1, 1.5, 1.5, 1.5],
 }
+FL = ["narrative", "credibility", "altitude", "candor", "vision_to_deal", "presence"]
+FL_LABEL = {"narrative": "Point of view & narrative", "credibility": "Credibility & depth",
+            "altitude": "Executive altitude", "candor": "Candor & conviction",
+            "vision_to_deal": "Vision to deal", "presence": "Presence & room control"}
+
+
+def group_of(rep):
+    if rep == "vinnie":
+        return "vinnie"
+    if rep == "CEO":
+        return "ceo"
+    if str(rep).startswith("L"):
+        return "leader"
+    return "peers"
 
 
 def load():
@@ -48,14 +66,14 @@ def load():
     metrics = {}
     for mf in mfiles:
         for r in csv.DictReader(open(mf)):
-            metrics[r["call_id"]] = r
+            metrics[(r["call_id"], r["rep"])] = r
     op = os.path.join(ROOT, "data", "outcomes.json")
     outcomes = {k: v for k, v in json.load(open(op)).items() if not k.startswith("_")} if os.path.exists(op) else {}
     return cards, metrics, outcomes
 
 
-def score_of(c, d):
-    v = (c.get("scores") or {}).get(d) or {}
+def score_of(c, d, block="scores"):
+    v = (c.get(block) or {}).get(d) or {}
     s = v.get("score") if isinstance(v, dict) else v
     return s if isinstance(s, (int, float)) else None
 
@@ -83,13 +101,13 @@ def main():
     for c in scored:
         c["weighted"] = weighted(c)
         c["grade10"] = round(c["weighted"] * 2, 1) if c["weighted"] else None
-        c["group"] = "vinnie" if c.get("rep") == "vinnie" else "peers"
+        c["group"] = group_of(c.get("rep"))
         c["phase"] = "discovery" if c.get("call_type") == "discovery" else "later-stage"
 
     out = {"calls": [], "by_group": {}, "tags": {}, "mechanics": {}, "outcomes": {}}
     for c in scored:
         out["calls"].append({k: c.get(k) for k in ["call_id", "rep", "date", "account", "call_type", "sample",
-                                                    "rep_role", "weighted", "grade10", "tags", "_path"]})
+                                                    "rep_role", "with_ceo", "weighted", "grade10", "tags", "_path"]})
 
     print("## Dimension averages (1–5)\n")
     for phase in ["discovery", "later-stage", "all"]:
@@ -128,8 +146,8 @@ def main():
     print("|---|---|---|---|---|---|---|---|")
     rows = [r for r in metrics.values() if r.get("metrics_valid") == "True"]
     for samp in ["discovery", "active"]:
-        for grp in ["vinnie", "peers"]:
-            rs = [r for r in rows if r["sample"] == samp and ((r["rep"] == "vinnie") == (grp == "vinnie"))]
+        for grp in ["vinnie", "peers", "leader", "ceo"]:
+            rs = [r for r in rows if r["sample"] == samp and group_of(r["rep"]) == grp]
 
             def md(k):
                 xs = [float(r[k]) for r in rs if r[k] not in ("", "None")]
@@ -137,6 +155,8 @@ def main():
             m = {k: md(k) for k in ["rep_share", "rep_share_first15", "rep_longest_monologue_s",
                                     "customer_longest_stretch_s", "rep_question_turns_per_10min"]}
             out["mechanics"][f"{samp}:{grp}"] = dict(n=len(rs), **m)
+            if not rs:
+                continue
             print(f"| {samp} | {grp} | {len(rs)} | {m['rep_share']:.0%} | {m['rep_share_first15']:.0%} | "
                   f"{m['rep_longest_monologue_s']:.0f} | {m['customer_longest_stretch_s']:.0f} | {m['rep_question_turns_per_10min']} |")
     print()
@@ -155,9 +175,92 @@ def main():
             print(f"| {o} | {len(cs)} | {mean(c['weighted'] for c in cs)} | " + " | ".join(str(x) for x in row) + " |")
         print()
 
+    ceo_section(scored, out, cards)
     json.dump(out, open(os.path.join(ROOT, "data", "rollup.json"), "w"), indent=1)
-    print(f"_{len(scored)} scored calls ({len(v)} Vinnie, {len(p)} peers); "
+    print(f"_{len(scored)} scored calls ({len(v)} Vinnie, {len(p)} AE peers, plus leader and CEO); "
           f"{len(cards) - len(scored)} support-role or excluded calls left out._")
+
+
+def ceo_section(scored, out, cards):
+    by = defaultdict(list)
+    for c in scored:
+        by[c["group"]].append(c)
+    v, ceo = by["vinnie"], by["ceo"]
+    out["groups"] = {}
+    print("## Main rubric by group (all phases)\n")
+    print("| Dimension | Vinnie | AE peers | Leader | CEO |")
+    print("|---|---|---|---|---|")
+    for d in DIMS + ["weighted"]:
+        get = (lambda c: c["weighted"]) if d == "weighted" else (lambda c, d=d: score_of(c, d))
+        row = {g: mean(map(get, by[g])) for g in ["vinnie", "peers", "leader", "ceo"]}
+        out["groups"][d] = row
+        print(f"| {'**Overall (weighted)**' if d == 'weighted' else LABEL[d]} | " + " | ".join(str(row[g]) for g in ["vinnie", "peers", "leader", "ceo"]) + " |")
+    print(f"\n_n: Vinnie {len(v)}, AE peers {len(by['peers'])}, leader {len(by['leader'])}, CEO {len(ceo)}._\n")
+
+    print("## Founder lens: Vinnie vs CEO\n")
+    print("| Dimension | Vinnie (all) | Vinnie, CEO absent | Vinnie, CEO present | CEO |")
+    print("|---|---|---|---|---|")
+    vf = [c for c in v if c.get("founder_lens")]
+    va, vp = [c for c in vf if not c.get("with_ceo")], [c for c in vf if c.get("with_ceo")]
+    out["founder_lens"] = {}
+    for d in FL + ["mean"]:
+        get = (lambda c: mean(score_of(c, k, "founder_lens") for k in FL)) if d == "mean" else (lambda c, d=d: score_of(c, d, "founder_lens"))
+        row = {"vinnie": mean(map(get, vf)), "vinnie_ceo_absent": mean(map(get, va)),
+               "vinnie_ceo_present": mean(map(get, vp)), "ceo": mean(map(get, ceo))}
+        out["founder_lens"][d] = row
+        print(f"| {'**Mean**' if d == 'mean' else FL_LABEL[d]} | " + " | ".join(str(x) for x in row.values()) + " |")
+    print(f"\n_n with founder lens: Vinnie {len(vf)} ({len(va)} without the CEO, {len(vp)} with), CEO {len(ceo)}._\n")
+
+    print("## Vinnie's main-rubric scores with and without the CEO on the call\n")
+    print("| | n | Overall | Command | Decision & power | Advance |")
+    print("|---|---|---|---|---|---|")
+    out["vinnie_by_ceo"] = {}
+    for lab, cs in [("CEO absent", [c for c in v if not c.get("with_ceo")]), ("CEO present", [c for c in v if c.get("with_ceo")])]:
+        row = {"n": len(cs), "weighted": mean(c["weighted"] for c in cs), "command": mean(score_of(c, "command") for c in cs),
+               "decision_power": mean(score_of(c, "decision_power") for c in cs), "advance": mean(score_of(c, "advance") for c in cs)}
+        out["vinnie_by_ceo"][lab] = row
+        print(f"| {lab} | " + " | ".join(str(x) for x in row.values()) + " |")
+    print()
+
+    print("## Joint calls side by side\n")
+    print("Support-seat cards are left out of every average above; here they show their own scores where the scorer gave them.\n")
+    print("| Date | Account | Vinnie role | Vinnie overall | CEO role | CEO overall |")
+    print("|---|---|---|---|---|---|")
+    allc = {(c["call_id"], group_of(c.get("rep"))): c for c in cards}
+    out["joint"] = []
+    for c in sorted((c for c in cards if group_of(c.get("rep")) == "ceo"), key=lambda c: c.get("date") or ""):
+        vc = allc.get((c["call_id"], "vinnie"))
+        if not vc or "excluded" in (vc.get("rep_role"), c.get("rep_role")):
+            continue
+        vw, cw = weighted(vc), weighted(c)
+        out["joint"].append({"call_id": c["call_id"], "date": c.get("date"), "account": c.get("account"),
+                             "vinnie_role": vc.get("rep_role"), "vinnie": vw, "ceo_role": c.get("rep_role"), "ceo": cw})
+        print(f"| {c.get('date')} | {c.get('account')} | {vc.get('rep_role')} | {vw if vw else '—'} | {c.get('rep_role')} | {cw if cw else '—'} |")
+    print()
+
+    print("## Vinnie by month\n")
+    print("| Month | n | Overall | Advance |")
+    print("|---|---|---|---|")
+    bym = defaultdict(list)
+    for c in v:
+        bym[(c.get("date") or "")[:7]].append(c)
+    out["vinnie_by_month"] = {}
+    for mth, cs in sorted(bym.items()):
+        out["vinnie_by_month"][mth] = {"n": len(cs), "weighted": mean(c["weighted"] for c in cs),
+                                       "advance": mean(score_of(c, "advance") for c in cs)}
+        print(f"| {mth} | {len(cs)} | {mean(c['weighted'] for c in cs)} | {mean(score_of(c, 'advance') for c in cs)} |")
+    print()
+
+    print("## Peer spread (anonymized)\n")
+    print("| Code | n | Overall |")
+    print("|---|---|---|")
+    byp = defaultdict(list)
+    for c in by["peers"] + by["leader"]:
+        byp[c["rep"]].append(c)
+    out["by_code"] = {k: {"n": len(cs), "weighted": mean(c["weighted"] for c in cs)} for k, cs in sorted(byp.items())}
+    for k, r in out["by_code"].items():
+        print(f"| {k} | {r['n']} | {r['weighted']} |")
+    print()
 
 
 if __name__ == "__main__":

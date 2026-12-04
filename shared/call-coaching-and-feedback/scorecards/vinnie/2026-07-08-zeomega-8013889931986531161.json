@@ -1,0 +1,113 @@
+{
+  "call_id": "8013889931986531161",
+  "rep": "vinnie",
+  "date": "2026-07-08",
+  "account": "ZeOmega",
+  "title": "Chat with Reducto (ZeOmega inbound)",
+  "gong_url": "https://us02-20917.app.gong.io/call?id=8013889931986531161",
+  "sample": "discovery",
+  "call_type": "discovery",
+  "rep_role": "lead",
+  "other_reducto": [],
+  "role_note": "Vinnie ran the whole inbound first call alone with three ZeOmega technical/product people who joined in waves.",
+  "with_ceo": false,
+  "joint_note": null,
+  "scores": {
+    "command": {
+      "score": 2,
+      "evidence": "[01:22] \"Tell me a little bit more about the specific use cases and how it pertains to document parsing and extracting.\" No purpose, time box or decision for the call; time first mentioned at 11:22.",
+      "rewrite": "We have 35 minutes. I'd like to understand your two use cases, show you parsing on documents like yours, and decide together whether a pipeline on your own samples is worth doing. Anything to add?"
+    },
+    "current_state": {
+      "score": 3,
+      "evidence": "[08:10] \"we can think of like around 10 to 20 K documents, But this number is not limited.\" Volume, formats, page counts and two use cases captured; the manual process itself never unpacked.",
+      "rewrite": "You said the template work takes a lot of manual effort. Walk me through the last letter someone configured: who did it, how long it took, and how many of those you do a month."
+    },
+    "root_cause": {
+      "score": 2,
+      "evidence": "[06:30] Buyer: \"it requires a lot of human intervention, a lot of manual efforts.\" Restated at 07:23 as 'primarily manual'; why it's manual, or what breaks, never explored.",
+      "rewrite": "So is the real issue that every client letter arrives in a different format, so someone has to rebuild it by hand before it can be a template? Or is it something else?"
+    },
+    "impact": {
+      "score": 2,
+      "evidence": "[07:51] \"approximately how many documents are your internal users Currently reviewing on a monthly basis?\" Volume asked; hours, cost, or client impact of the manual work never raised.",
+      "rewrite": "At 10 to 20 thousand documents a month, how many people touch them today, and what does a slow letter configuration cost you with a health-plan customer?"
+    },
+    "future_urgency": {
+      "score": 2,
+      "evidence": "[25:38] \"is there a timeline in which you wanted to, you know, solve some of these problems?\" Accepted 'evaluation phase... we may need more sessions' with no date or success criteria.",
+      "rewrite": "What would have to be true at the end of this evaluation for you to move forward, and is there a customer commitment or release date driving the correspondence-engine extension?"
+    },
+    "insight": {
+      "score": 2,
+      "evidence": "[12:10] \"we work with the largest hedge funds and enterprises in the world for the fastest growing AI natives like Harvey and Legora\" Standard deck, then a 72-page shipping document shown to a healthcare team.",
+      "rewrite": "Health plans that tried LLMs on member letters found the failure isn't the model, it's the checkbox and handwritten fields that silently drop. That's where your FHIR mapping will break first."
+    },
+    "hypothesis_synthesis": {
+      "score": 3,
+      "evidence": "[31:59] \"it sounds like the bottleneck is being able to take all the data from the documents and then put it in a format\" Opening hypothesis tested and several playbacks; questions jumped between use cases.",
+      "rewrite": "Three things I heard: member documents to FHIR is net new, template digitization is manual today, and the correspondence engine is a product extension for your clients. Which one matters most?"
+    },
+    "decision_power": {
+      "score": 1,
+      "evidence": "[26:22] Buyer: \"if we go with SAS model, right? Then whether we have the high interest certification or not\" Deployment and security gates raised by the buyer; decision process, owner and budget never asked.",
+      "rewrite": "Besides the three of you, who signs off on a new vendor in the product, and what does security review look like? Who would own this decision if the pipeline works?"
+    },
+    "tension_discipline": {
+      "score": 2,
+      "evidence": "[27:20] \"Today, what format does that come out of?\" Direct FHIR-output question deflected into a pipeline offer; certification concern left unanswered.",
+      "rewrite": "Honest answer: we produce JSON against any schema, so FHIR mapping is a schema, not a native FHIR feature. Let me show that on your samples. What would make this a no for you?"
+    },
+    "advance": {
+      "score": 4,
+      "evidence": "[34:41] \"On Monday, three 30 your time?\" 45-minute follow-up dated, invite promised, customer to send documents, technical resource added. Invite not sent live.",
+      "rewrite": null
+    }
+  },
+  "founder_lens": {
+    "narrative": {
+      "score": 3,
+      "evidence": "[12:10] \"it's not that they're unintelligent... They fall short when they actually have to interact with real world data.\" Clear 'bad inputs, bad outputs' story, but generic and not tied to FHIR or letters.",
+      "rewrite": "Your FHIR repository is only as good as the fields you pull from a faxed clinical note. Most teams find the model is fine and the ingestion is the weak link. That's the bet here."
+    },
+    "credibility": {
+      "score": 3,
+      "evidence": "[21:00] \"it takes each of these specific regions and then... orchestrates that to a dedicated vision language model for that region\" Confident answer on field location; FHIR and deployment deferred.",
+      "rewrite": "FHIR is a fixed schema, so we'd define it once as the extraction schema and validate output against it. I'll show you a Patient and Observation resource from your own samples Monday."
+    },
+    "altitude": {
+      "score": 2,
+      "evidence": "[12:10] \"I won't bore you with the slides.\" Followed by roughly six minutes of uninterrupted deck and demo to engineers, with off-domain examples.",
+      "rewrite": "Let me skip the slides. Here are two documents like yours, a handwritten note and a checkbox form. Tell me which fields you'd need in FHIR and I'll show you exactly those."
+    },
+    "candor": {
+      "score": 2,
+      "evidence": "[23:04] \"And the answer is yes because there are dedicated vision language models for those regions.\" Every question answered yes; no limits or trade-offs named.",
+      "rewrite": "Where this gets hard is mixed packets over 100 pages with no clear boundaries. Split handles most of it, but I'd want to test your worst file before promising anything."
+    },
+    "vision_to_deal": {
+      "score": 3,
+      "evidence": "[33:40] \"Does that sound like a fair next step?\" Meeting and sample documents agreed, but no evaluation plan or senior-owned commitment from Deepak, who framed the product extension.",
+      "rewrite": "Deepak, if the correspondence engine is a product extension, who on your side owns that roadmap? Can we agree Monday on what the samples must prove for it to go forward?"
+    },
+    "presence": {
+      "score": 3,
+      "evidence": "[28:53] \"There was two use case. One was primarily member focused...\" Recapped cleanly for a late joiner; steady, but Vrubesh's 'replacement for Nimbu docs' thread was never picked up.",
+      "rewrite": "Vrubesh, you asked whether this replaces Nimbu docs. What would that replacement have to do for you to consider it? I want your criteria on the table before Monday."
+    }
+  },
+  "best_moment": {
+    "ts": "31:59",
+    "quote": "it sounds like the bottleneck is being able to take all the data from the documents and then put it in a format",
+    "why": "Instead of nodding at a fuzzy 'configure letters' request, Vinnie admitted confusion and played back a sharper version of the problem, which the buyer confirmed and turned into an offer to demo their current process."
+  },
+  "coaching_moment": {
+    "ts": "07:23",
+    "said": "the ability to take documents for your internal users to work on the application that if I'm hearing you correctly, is primarily manual today",
+    "master": "Primarily manual tells me there's a cost. Who does that work today, how long does one template take, and what happens to your clients when it backs up?",
+    "why": "This was the only existing pain on the call. Moving straight to volume left the deal with no cost, no owner and no reason to finish the evaluation, which is exactly where the buyer parked it."
+  },
+  "habit": "When a buyer says 'a lot of manual effort', ask who, how long and how often before moving to the next question.",
+  "verdict": "A friendly, well-closed first call that let a vague 'manual effort' problem stand and spent the middle on a generic pitch; it leaves with a meeting but no pain, number or decision path.",
+  "tags": ["no-upfront-contract", "accepted-vague-answer", "symptom-only", "volume-not-value", "no-why-now", "generic-pitch", "long-monologue", "no-decision-process", "dated-next-step", "customer-owned-action"]
+}

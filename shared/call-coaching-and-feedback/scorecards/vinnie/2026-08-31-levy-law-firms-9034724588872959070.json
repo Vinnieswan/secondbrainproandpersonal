@@ -1,0 +1,124 @@
+{
+ "call_id": "9034724588872959070",
+ "rep": "vinnie",
+ "date": "2026-08-31",
+ "account": "Levy Associates",
+ "title": "LevyLawFirm<>Reducto Pricing",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=9034724588872959070",
+ "sample": "active",
+ "call_type": "commercial",
+ "rep_role": "lead",
+ "other_reducto": [
+  "SE"
+ ],
+ "role_note": "Vinnie ran a pricing call with the firm's owner and technical lead, walked the proposal and closed to a signed agreement by week's end; the SE stepped in to correct how credits work across endpoints.",
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[01:20] \"I have some pricing that I think makes sense for enabling deep extract. I'd love to get your thoughts\" Purpose stated; no decision named for the call.",
+   "rewrite": "Today I'd like to walk you through pricing and, if it fits, agree to paper this week. Anything you want to add?"
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[07:09] \"Tell me a little bit more about the use cases... do all of the 75,000 documents... need to be classified?\" Useful clarification of separate workflows, late and after the price.",
+   "rewrite": "Before I show numbers: what are you spending on Nanonets and Textract today, and which workflows run through each?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[15:07] \"I'm curious, and I never even asked this like, I guess what is actually the impact of you having improper redaction?\" Asked after pricing; the redaction pain proved minor.",
+   "rewrite": "Is redaction the reason to switch, or is the bigger driver replacing the whole extraction engine you have today?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[15:38] buyer: \"It doesn't really hurt anything\" The value case was built by the buyer; current Nanonets and AWS spend never quantified by Vinnie.",
+   "rewrite": "Let's add it up: what are you paying Nanonets and AWS a month today, and what do you retire by March if this works?"
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[22:12] \"would it be unreasonable to get a signed agreement by end of this week?\" Close date set; buyer volunteered the March cost cut, no success criteria.",
+   "rewrite": "You said you'd retire the other tools by March. What has to work by then for that to happen?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[01:58] \"you would get all of this inclusive of course, like priority support, solutions, engineering, early access to models\" A list of inclusions, no point of view.",
+   "rewrite": "Firms like yours get the most from one engine across classify, extract and redaction; the credits follow the work, so you stop paying three vendors."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[07:28] \"They have no overlap. So it doesn't need to be classified then redacted.\" Confirmed playback; the credits explanation was muddled until the SE stepped in.",
+   "rewrite": "Three things I heard: redaction is separate, classification is inbound, and extraction is a subset. So one credit pool covers all three. Right?"
+  },
+  "decision_power": {
+   "score": 4,
+   "evidence": "[21:46] \"I know you own the firm, but is there anybody else that we would need to involve? I guess what is the formal procurement process\" Owner engaged; vendor onboarding and infosec mapped.",
+   "rewrite": null
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[15:51] \"is that worth 59,000 dollars a year to you?\" A hard question, but it invited the scale-back; $4,933 to $4,000 a month was not traded for anything.",
+   "rewrite": "Happy to bring it to $4,000 a month at a slightly higher page rate. In return, can we sign by Friday on an annual term?"
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[22:12] \"would it be unreasonable to get a signed agreement by end of this week?\" Trust-center link offered; dated signature, customer action on onboarding.",
+   "rewrite": null
+  }
+ },
+ "founder_lens": {
+  "narrative": {
+   "score": 2,
+   "evidence": "[01:40] \"all of the work that you would probably spend three months doing is going to be baked in.\" A pricing walk; the buyer built the story himself.",
+   "rewrite": "You're about to run agents on legal documents. What they read decides what they get right, so the parse layer is the product, not a utility."
+  },
+  "credibility": {
+   "score": 2,
+   "evidence": "[13:22] \"There's some funky math here... Is my math, wrong? Point zero three eight. Is that correct? [SE]?\" Earlier said other endpoints were priced separately; the SE corrected it.",
+   "rewrite": "It's one credit pool: Deep Extract uses 3.8 credits a page, parse 1, classify half. So 3.42 million credits a year, used on any endpoint."
+  },
+  "altitude": {
+   "score": 3,
+   "evidence": "[01:58] \"very... simplistically, 900,000 pages is what you would expect to process\" Right level for an owner-engineer; a long price monologue up front.",
+   "rewrite": "Bottom line first: about $4,900 a month, all endpoints. Then the detail if you want it."
+  },
+  "candor": {
+   "score": 3,
+   "evidence": "[21:12] \"just to be very transparent, right? If we were to reduce the total spend, the cost per page will go up to four cents.\" Honest on the rate trade-off.",
+   "rewrite": "I'll be honest: at $4,000 the page rate goes to 4 cents. If you expect to grow into the agents, the original commit is cheaper per page."
+  },
+  "vision_to_deal": {
+   "score": 4,
+   "evidence": "[20:27] \"It sounds like at 4,000 a month. That would be a no brainer for you to move forward. Is that a fair assumption?\" The buyer's agent roadmap became a signed-by-Friday commit.",
+   "rewrite": null
+  },
+  "presence": {
+   "score": 3,
+   "evidence": "[11:31] \"Sorry, That's a good point. I should have clarified that.\" Steady; the buyer drove most of the logic.",
+   "rewrite": "Let me pause and lay out how credits work, then you tell me which workflows you'd start with."
+  }
+ },
+ "best_moment": {
+  "ts": "21:46",
+  "quote": "I know you own the firm, but is there anybody else that we would need to involve? I guess what is the formal procurement process",
+  "why": "Even with the owner on the call, Vinnie checked the paper path and surfaced vendor onboarding and infosec before sending the agreement."
+ },
+ "coaching_moment": {
+  "ts": "15:51",
+  "said": "is that worth 59,000 dollars a year to you?",
+  "master": "Redaction alone isn't the case. What you described is one engine for classify, extract and redaction, plus your agents. If that replaces Nanonets and Textract, what does that save you a year?",
+  "why": "Asking whether the smallest use case was worth the full price invited the scale-back. Anchoring on the whole engine first would have defended the original commit."
+ },
+ "habit": "Know the credits model cold, and anchor price on the full workflow before asking whether it's worth it.",
+ "verdict": "Closed a self-sold buyer to paper by Friday, but the muddled credits pitch and a self-defeating value question gave up about a fifth of the commit for nothing.",
+ "tags": [
+  "asked-the-hard-question",
+  "free-concession",
+  "decision-process-mapped",
+  "economic-buyer-engaged",
+  "dated-next-step",
+  "customer-owned-action",
+  "candid-about-limits",
+  "volume-not-value",
+  "long-monologue"
+ ],
+ "with_ceo": false
+}

@@ -1,86 +1,87 @@
 {
-  "call_id": "4921059801858230079",
-  "rep": "P08",
-  "date": "2026-12-02",
-  "account": "Waterfall Asset Management",
-  "title": "Reducto | WAM",
-  "gong_url": "https://us02-20917.app.gong.io/call?id=4921059801858230079",
-  "sample": "active",
-  "call_type": "technical",
-  "rep_role": "shared",
-  "other_reducto": [
-    "SE"
-  ],
-  "scores": {
-    "command": {
-      "score": 3,
-      "evidence": "[01:44] \"What we'd love to understand is if there's a real driver to use it just because now those are kind of apples to apples costs.\" Clear focus and handover, but no stated outcome; the SE ran the session and the wrap-up.",
-      "rewrite": "Two things today: settle whether you need Split at all for the financials pipeline, and answer the audit-log question. If we land both, you leave with a cheaper schema to test this week."
-    },
-    "current_state": {
-      "score": 2,
-      "evidence": "[23:17] \"I will do some digging and see what's on the roadmap.\" Letting the buyer walk through for nearly four minutes was right, but volumes, pipelines and the cost-tracking need were never probed.",
-      "rewrite": "You said a bunch of pipelines by mid-year. Which business units, and roughly how many pages a month? That tells us what the cost view needs to show."
-    },
-    "root_cause": {
-      "score": 3,
-      "evidence": "[14:08] \"there's not a one size fits all schema for 100 different document types in a packet. So what they do is they use split\" Correctly separated when Split adds value; the SE confirmed the double-paying cause.",
-      "rewrite": "So the real issue is you're paying twice, Split then Extract, on one document type where a single array schema does both. Is that right?"
-    },
-    "impact": {
-      "score": 2,
-      "evidence": "[22:26] Buyer: \"Something costs 5,000 dollars and you're doing X amount of files, We want to do five X.\" Answered with manual usage reports; current and planned spend never sized.",
-      "rewrite": "What monthly spend are you forecasting at five times the volume, and who signs off on it? Let's size it now so the budget conversation isn't a surprise."
-    },
-    "future_urgency": {
-      "score": 2,
-      "evidence": "[22:26] Buyer: \"six months from now, if we have like a bunch of pipelines spun up\" A future state offered and not developed; no milestones or dates.",
-      "rewrite": "Which pipelines come after financials, and when? If year-end is the checkpoint, let's map what needs to be live by then."
-    },
-    "insight": {
-      "score": 4,
-      "evidence": "[16:34] \"if you just change that V3 config to V4... there's no change in consumption.\" Practical, tailored teaching; the buyer at [25:30]: \"Sounds like an immediate thing to do right now. Turn it on.\"",
-      "rewrite": null
-    },
-    "hypothesis_synthesis": {
-      "score": 3,
-      "evidence": "[01:44] \"now those are kind of apples to apples costs\" The hypothesis (Split may no longer pay) was stated and tested; the closing summary came from the SE at [24:53], not the rep.",
-      "rewrite": "To close: one, test an array schema in place of Split this week; two, switch to V4 and V2 citations; three, we come back on job history. Anything missing?"
-    },
-    "decision_power": {
-      "score": 2,
-      "evidence": "[23:17] \"In the meantime, if there's any specific metrics you want me to pull\" The buyer's cost-allocation question became a support task; expansion budget owner and approval path never asked.",
-      "rewrite": "When the next pipelines get approved, who holds that budget, and what do they need to see from usage to say yes?"
-    },
-    "tension_discipline": {
-      "score": 3,
-      "evidence": "[22:02] \"I know my admin console still needs a lot of work. I will be transparent about that.\" Candid, and steering to the cheaper path built trust, but no hard question was asked.",
-      "rewrite": "Straight question: if cost visibility isn't solved by year-end, does that slow down the next pipelines?"
-    },
-    "advance": {
-      "score": 2,
-      "evidence": "[25:44] \"All right, guys. Pleasure speaking with you all and we'll follow up.\" The SE listed actions; no date, no next meeting, no customer-owned deliverable.",
-      "rewrite": "Let's book thirty minutes next Wednesday to review the array schema against your Split results; can you run both on last month's files before then?"
-    }
+ "call_id": "4921059801858230079",
+ "rep": "P08",
+ "date": "2026-12-02",
+ "account": "Waterfall Asset Management",
+ "title": "Reducto | WAM",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=4921059801858230079",
+ "sample": "active",
+ "call_type": "technical",
+ "rep_role": "shared",
+ "other_reducto": [
+  "SE"
+ ],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[01:44] \"What we'd love to understand is if there's a real driver to use it just because now those are kind of apples to apples costs.\" Clear focus and handover, but no stated outcome; the SE ran the session and the wrap-up.",
+   "rewrite": "Two things today: settle whether you need Split at all for the financials pipeline, and answer the audit-log question. If we land both, you leave with a cheaper schema to test this week."
   },
-  "best_moment": {
-    "ts": "16:34",
-    "quote": "So if you just change that V3 config to V4, you should be calling it",
-    "why": "A specific, cost-neutral improvement aimed at the engineers; the buyer committed to turning it on."
+  "current_state": {
+   "score": 2,
+   "evidence": "[23:17] \"I will do some digging and see what's on the roadmap.\" Letting the buyer walk through for nearly four minutes was right, but volumes, pipelines and the cost-tracking need were never probed.",
+   "rewrite": "You said a bunch of pipelines by mid-year. Which business units, and roughly how many pages a month? That tells us what the cost view needs to show."
   },
-  "coaching_moment": {
-    "ts": "23:17",
-    "said": "In the meantime, if there's any specific metrics you want me to pull it's? Really easy for me to set up an automation",
-    "master": "Happy to. Before I do: how many pipelines do you expect by year-end, and who decides whether they get funded? I'll build the report around that.",
-    "why": "The buyer described the expansion path and the question that gates it (cost per business line); the rep turned it into a support task instead of mapping the growth and its owner."
+  "root_cause": {
+   "score": 3,
+   "evidence": "[14:08] \"there's not a one size fits all schema for 100 different document types in a packet. So what they do is they use split\" Correctly separated when Split adds value; the SE confirmed the double-paying cause.",
+   "rewrite": "So the real issue is you're paying twice, Split then Extract, on one document type where a single array schema does both. Is that right?"
   },
-  "habit": "When a customer mentions future scale, ask for the number, the date and who approves it.",
-  "verdict": "A useful, honest technical partner who added real value; the expansion signal and a dated next step were left on the table.",
-  "tags": [
-    "hypothesis-led",
-    "tailored-to-persona",
-    "candid-about-limits",
-    "no-why-now",
-    "vague-next-step"
-  ]
+  "impact": {
+   "score": 2,
+   "evidence": "[22:26] Buyer: \"Something costs 5,000 dollars and you're doing X amount of files, We want to do five X.\" Answered with manual usage reports; current and planned spend never sized.",
+   "rewrite": "What monthly spend are you forecasting at five times the volume, and who signs off on it? Let's size it now so the budget conversation isn't a surprise."
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[22:26] Buyer: \"six months from now, if we have like a bunch of pipelines spun up\" A future state offered and not developed; no milestones or dates.",
+   "rewrite": "Which pipelines come after financials, and when? If year-end is the checkpoint, let's map what needs to be live by then."
+  },
+  "insight": {
+   "score": 4,
+   "evidence": "[16:34] \"if you just change that V3 config to V4... there's no change in consumption.\" Practical, tailored teaching; the buyer at [25:30]: \"Sounds like an immediate thing to do right now. Turn it on.\"",
+   "rewrite": null
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[01:44] \"now those are kind of apples to apples costs\" The hypothesis (Split may no longer pay) was stated and tested; the closing summary came from the SE at [24:53], not the rep.",
+   "rewrite": "To close: one, test an array schema in place of Split this week; two, switch to V4 and V2 citations; three, we come back on job history. Anything missing?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[23:17] \"In the meantime, if there's any specific metrics you want me to pull\" The buyer's cost-allocation question became a support task; expansion budget owner and approval path never asked.",
+   "rewrite": "When the next pipelines get approved, who holds that budget, and what do they need to see from usage to say yes?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[22:02] \"I know my admin console still needs a lot of work. I will be transparent about that.\" Candid, and steering to the cheaper path built trust, but no hard question was asked.",
+   "rewrite": "Straight question: if cost visibility isn't solved by year-end, does that slow down the next pipelines?"
+  },
+  "advance": {
+   "score": 2,
+   "evidence": "[25:44] \"All right, guys. Pleasure speaking with you all and we'll follow up.\" The SE listed actions; no date, no next meeting, no customer-owned deliverable.",
+   "rewrite": "Let's book thirty minutes next Wednesday to review the array schema against your Split results; can you run both on last month's files before then?"
+  }
+ },
+ "best_moment": {
+  "ts": "16:34",
+  "quote": "So if you just change that V3 config to V4, you should be calling it",
+  "why": "A specific, cost-neutral improvement aimed at the engineers; the buyer committed to turning it on."
+ },
+ "coaching_moment": {
+  "ts": "23:17",
+  "said": "In the meantime, if there's any specific metrics you want me to pull it's? Really easy for me to set up an automation",
+  "master": "Happy to. Before I do: how many pipelines do you expect by year-end, and who decides whether they get funded? I'll build the report around that.",
+  "why": "The buyer described the expansion path and the question that gates it (cost per business line); the rep turned it into a support task instead of mapping the growth and its owner."
+ },
+ "habit": "When a customer mentions future scale, ask for the number, the date and who approves it.",
+ "verdict": "A useful, honest technical partner who added real value; the expansion signal and a dated next step were left on the table.",
+ "tags": [
+  "hypothesis-led",
+  "tailored-to-persona",
+  "candid-about-limits",
+  "no-why-now",
+  "vague-next-step"
+ ],
+ "with_ceo": false
 }

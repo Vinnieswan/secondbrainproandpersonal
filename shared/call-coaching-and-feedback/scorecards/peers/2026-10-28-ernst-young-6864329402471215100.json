@@ -1,0 +1,89 @@
+{
+ "call_id": "6864329402471215100",
+ "rep": "P10",
+ "date": "2026-10-28",
+ "account": "Ernst & Young",
+ "title": "Chat with Reducto (EY tax technology)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=6864329402471215100",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[01:45] \"maybe you can give me a sense of what you were hoping to learn today. I can give you a bit about me, the company\"",
+   "rewrite": "We have 30 minutes. I'd like to understand the 1040 program and what's failing today, show you enough to judge fit, and leave with a POC plan. What would you add?"
+  },
+  "current_state": {
+   "score": 4,
+   "evidence": "[09:16] \"How do you think about confidence scoring and structured extraction?... do you have like certain flags or limits\" Layers: Azure DI, K-1s, harness, confidence, golden set, volumes.",
+   "rewrite": null
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[05:13] \"they look like structured documents... but they're not\" Buyer: \"The footnote, everything is unstructured.\" Closed-vendor API problem raised but not tied together.",
+   "rewrite": "So the root issue is two things: Azure can't read K-1 footnotes, and the vendors that can won't give you an API to loop back to clients. Which one blocks touchless more?"
+  },
+  "impact": {
+   "score": 3,
+   "evidence": "[21:54] Buyer: \"we are looking at about like 450,000 to... 600,000 documents to be extracted\" Margin pressure named; never turned into cost or headcount.",
+   "rewrite": "At 450,000 documents, how many preparer hours go into K-1s and footnotes today? That's the margin number your touchless charter is chasing."
+  },
+  "future_urgency": {
+   "score": 4,
+   "evidence": "[28:36] \"can you give me a specific date where you want the POC to start?\" Buyer: tactical fixes this season; touchless for the season after.",
+   "rewrite": null
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[12:15] \"now in the world of straight through processing, every customer comes to us and says we need to get to 99 percent\" Echoes buyer; little new.",
+   "rewrite": "Touchless programs usually stall on the 5% of returns with K-1 packets. Splitting the bundle before extraction is what moves 95% to 99%; that's where to aim the POC."
+  },
+  "hypothesis_synthesis": {
+   "score": 4,
+   "evidence": "[04:29] \"the primitives underneath... you want to hand it over to someone like us... I imagine using Azure Doc Intelligence today\" Buyer confirmed and named K-1 gaps.",
+   "rewrite": null
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[16:08] \"Do you have other people on the team that you want to see the product to?\" Learned procurement fast-track; decider and budget not asked.",
+   "rewrite": "Who on Monday makes the call to start a POC, and who owns the budget for the 1040 transformation?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[26:47] \"Not at all. Yeah, no, it's totally fine.\" Parallel pilot with four vendors built on Reducto answered, not explored. Held firm on demo at 13:50.",
+   "rewrite": "No non-competes. Help me understand that other pilot: who runs it, and how will EY choose between going direct and buying through one of them?"
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[27:47] \"How about we do nine a M PST, which would be 11 and 12?\" Set live with invite, agenda and prep docs; POC start date asked.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "05:24",
+  "quote": "Could I just ask like what is making it feel more real? That like you need to build this like agentic workflow",
+  "why": "A why-now question early in the call that surfaced margin pressure, untapped markets and the touchless charter the rest of the call built on."
+ },
+ "coaching_moment": {
+  "ts": "26:19",
+  "said": "Buyer asked whether a parallel EY pilot with four vendors that run on Reducto creates a non-compete problem; rep answered 'Not at all... there's no non-competes.'",
+  "master": "No non-competes. But tell me more: which group runs that pilot, who decides between going direct and through a vendor, and when?",
+  "why": "The buyer revealed a competing evaluation where Reducto's own customers could take the deal; mapping it is the difference between owning EY and being a sub-processor."
+ },
+ "habit": "When a buyer mentions another evaluation in passing, ask who runs it and how the choice gets made before reassuring them.",
+ "verdict": "A strong, hypothesis-led discovery with a dated demo and a real why-now, held back by unpriced volume and an unexplored competing pilot.",
+ "tags": [
+  "hypothesis-led",
+  "layered-follow-ups",
+  "compelling-event-found",
+  "volume-not-value",
+  "tailored-to-persona",
+  "answered-objection-too-fast",
+  "dated-next-step",
+  "multi-threaded"
+ ],
+ "role_note": "P10 ran the call alone with an EY tax product manager, a solutions architect and a third EY team member.",
+ "with_ceo": false
+}

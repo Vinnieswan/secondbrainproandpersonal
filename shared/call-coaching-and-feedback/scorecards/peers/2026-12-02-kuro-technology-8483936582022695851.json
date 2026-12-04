@@ -1,29 +1,92 @@
 {
-  "call_id": "8483936582022695851",
-  "rep": "P01",
-  "date": "2026-12-02",
-  "account": "Kuro Technology GmbH",
-  "title": "Kuro <> Reducto (POC)",
-  "gong_url": "https://us02-20917.app.gong.io/call?id=8483936582022695851",
-  "sample": "active",
-  "call_type": "evaluation",
-  "rep_role": "lead",
-  "other_reducto": ["SE", "Forward-deployed engineer"],
-  "scores": {
-    "command": {"score": 2, "evidence": "[01:05] \"We wanted to show you a brief presentation there, just of the new results.\" Results never shown; SE ran 09:04-18:44.", "rewrite": "Three things today: your eval plan, the new room results, and what we need to agree so you have API access Tuesday. What would you add?"},
-    "current_state": {"score": 2, "evidence": "[02:39] \"Could you share any updates on at least like maybe how you're thinking about the evaluation?\" Pipeline picture came from the SE.", "rewrite": "Walk me through the last time the current provider broke: which documents, what did the output look like, and who had to clean it up?"},
-    "root_cause": {"score": 2, "evidence": "[17:00] Buyer: \"with our current provider, honestly, we're having a lot of issues.\" Never unpacked.", "rewrite": "When you say a lot of issues, is that accuracy on drawings, latency, or cost? Which one would make you switch even if the others were fine?"},
-    "impact": {"score": 2, "evidence": "[23:27] \"how many pages? Do you feel like you're going to parse for this eval?\" Volume asked only to size free credits.", "rewrite": "Those two incidents and Alex bypassing the vector store: what is that costing in engineer weeks, and what does a bad room count cost your customer?"},
-    "future_urgency": {"score": 3, "evidence": "[22:09] \"if we're actually able to complete the eval by end of next week, then it should give us a solid week and a half\"", "rewrite": "So the bar is: parse beats the current provider on your own judge and Thomas's hand marks, decided before your holiday close. What score makes that a yes?"},
-    "insight": {"score": 2, "evidence": "[05:40] \"don't just take Reducto or any provider's benchmark as truth.\" Sound but not a reframe; classification idea came from the SE.", "rewrite": "Teams like yours find text chunks are the ceiling, not the parser. If parse returns layout and bounding boxes, Alex's VLM workaround may not be needed."},
-    "hypothesis_synthesis": {"score": 3, "evidence": "[22:09] \"by end of next week, we want a clear view, We'll give that to Jonas\" Buyer: \"Yep.\"", "rewrite": "My hypothesis is your provider fails on drawings, not text. If that's right, the eval should weight drawing pages. Fair?"},
-    "decision_power": {"score": 3, "evidence": "[23:27] \"I'll put Jonas and Thomas on it as optional\" Reviewers named; signer, budget and switch criteria never asked.", "rewrite": "When Jonas reviews the results, who signs off on switching providers, and does the budget come from the current provider's line?"},
-    "tension_discipline": {"score": 2, "evidence": "[24:23] \"we don't mind giving it for free as long as it's not 2,000,000 pages\"", "rewrite": "Happy to cover the eval pages. In return, can we book the results readout with Jonas now and agree a pass means a decision before your close?"},
-    "advance": {"score": 4, "evidence": "[23:01] \"Does this same time work for you next Tuesday?\" Confirmed; buyer owes page count by end of day. Results readout not booked.", "rewrite": null}
+ "call_id": "8483936582022695851",
+ "rep": "P01",
+ "date": "2026-12-02",
+ "account": "Kuro Technology GmbH",
+ "title": "Kuro <> Reducto (POC)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=8483936582022695851",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "lead",
+ "other_reducto": [
+  "SE",
+  "Forward-deployed engineer"
+ ],
+ "scores": {
+  "command": {
+   "score": 2,
+   "evidence": "[01:05] \"We wanted to show you a brief presentation there, just of the new results.\" Results never shown; SE ran 09:04-18:44.",
+   "rewrite": "Three things today: your eval plan, the new room results, and what we need to agree so you have API access Tuesday. What would you add?"
   },
-  "best_moment": {"ts": "22:09", "quote": "we want a clear view, We'll give that to Jonas. He'll inspect it early the following week, And then you all will pick a provider", "why": "Laid out the decision timeline in one pass and got a clean yes, turning a stalled eval into a dated decision."},
-  "coaching_moment": {"ts": "19:08", "said": "Obviously your current provider is somewhat of a bottleneck, but you've had other initiatives", "master": "Before timing, help me understand the bottleneck. What is the current provider getting wrong, and what has it cost you in the last month?", "why": "The buyer called this a priority and cost-insensitive, yet the rep leaves with no root cause or dollar figure, so the deal becomes a benchmark bake-off with nothing to anchor price."},
-  "habit": "When a buyer says the current tool has 'a lot of issues', ask for the last specific failure and its cost before moving to logistics.",
-  "verdict": "Clean logistics and a real decision date, but the rep ran a scheduling call when the buyer had handed him a burning platform.",
-  "tags": ["ceded-control", "accepted-vague-answer", "symptom-only", "volume-not-value", "free-concession", "strong-synthesis", "multi-threaded", "dated-next-step", "customer-owned-action"]
+  "current_state": {
+   "score": 2,
+   "evidence": "[02:39] \"Could you share any updates on at least like maybe how you're thinking about the evaluation?\" Pipeline picture came from the SE.",
+   "rewrite": "Walk me through the last time the current provider broke: which documents, what did the output look like, and who had to clean it up?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[17:00] Buyer: \"with our current provider, honestly, we're having a lot of issues.\" Never unpacked.",
+   "rewrite": "When you say a lot of issues, is that accuracy on drawings, latency, or cost? Which one would make you switch even if the others were fine?"
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[23:27] \"how many pages? Do you feel like you're going to parse for this eval?\" Volume asked only to size free credits.",
+   "rewrite": "Those two incidents and Alex bypassing the vector store: what is that costing in engineer weeks, and what does a bad room count cost your customer?"
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[22:09] \"if we're actually able to complete the eval by end of next week, then it should give us a solid week and a half\"",
+   "rewrite": "So the bar is: parse beats the current provider on your own judge and Thomas's hand marks, decided before your holiday close. What score makes that a yes?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[05:40] \"don't just take Reducto or any provider's benchmark as truth.\" Sound but not a reframe; classification idea came from the SE.",
+   "rewrite": "Teams like yours find text chunks are the ceiling, not the parser. If parse returns layout and bounding boxes, Alex's VLM workaround may not be needed."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[22:09] \"by end of next week, we want a clear view, We'll give that to Jonas\" Buyer: \"Yep.\"",
+   "rewrite": "My hypothesis is your provider fails on drawings, not text. If that's right, the eval should weight drawing pages. Fair?"
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[23:27] \"I'll put Jonas and Thomas on it as optional\" Reviewers named; signer, budget and switch criteria never asked.",
+   "rewrite": "When Jonas reviews the results, who signs off on switching providers, and does the budget come from the current provider's line?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[24:23] \"we don't mind giving it for free as long as it's not 2,000,000 pages\"",
+   "rewrite": "Happy to cover the eval pages. In return, can we book the results readout with Jonas now and agree a pass means a decision before your close?"
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[23:01] \"Does this same time work for you next Tuesday?\" Confirmed; buyer owes page count by end of day. Results readout not booked.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "22:09",
+  "quote": "we want a clear view, We'll give that to Jonas. He'll inspect it early the following week, And then you all will pick a provider",
+  "why": "Laid out the decision timeline in one pass and got a clean yes, turning a stalled eval into a dated decision."
+ },
+ "coaching_moment": {
+  "ts": "19:08",
+  "said": "Obviously your current provider is somewhat of a bottleneck, but you've had other initiatives",
+  "master": "Before timing, help me understand the bottleneck. What is the current provider getting wrong, and what has it cost you in the last month?",
+  "why": "The buyer called this a priority and cost-insensitive, yet the rep leaves with no root cause or dollar figure, so the deal becomes a benchmark bake-off with nothing to anchor price."
+ },
+ "habit": "When a buyer says the current tool has 'a lot of issues', ask for the last specific failure and its cost before moving to logistics.",
+ "verdict": "Clean logistics and a real decision date, but the rep ran a scheduling call when the buyer had handed him a burning platform.",
+ "tags": [
+  "ceded-control",
+  "accepted-vague-answer",
+  "symptom-only",
+  "volume-not-value",
+  "free-concession",
+  "strong-synthesis",
+  "multi-threaded",
+  "dated-next-step",
+  "customer-owned-action"
+ ],
+ "with_ceo": false
 }

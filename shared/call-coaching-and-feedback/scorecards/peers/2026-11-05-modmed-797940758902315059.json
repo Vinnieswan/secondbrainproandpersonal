@@ -1,29 +1,89 @@
 {
-  "call_id": "797940758902315059",
-  "rep": "P03",
-  "date": "2026-11-05",
-  "account": "ModMed",
-  "title": "Reducto/ModMed - BAA + Deployment review",
-  "gong_url": "https://us02-20917.app.gong.io/call?id=797940758902315059",
-  "sample": "active",
-  "call_type": "evaluation",
-  "rep_role": "shared",
-  "other_reducto": ["SE", "deployment engineer"],
-  "scores": {
-    "command": {"score": 3, "evidence": "[01:28] Maybe we could kind of jump into talking about some of the deployment... And then... once she joins... the higher level BAA type stuff", "rewrite": "We have 30 minutes. Two outcomes: confirm the deployment model so DevOps can start review, and get the BAA ticket filed today with the POC terms. Anything you'd add?"},
-    "current_state": {"score": 3, "evidence": "[14:31] what types of volumes that you expect to actually process? I think in a previous call, you had mentioned... half a 1,000,000 a day", "rewrite": "The volume helps. Walk me through what happens to a fax today when extraction gets it wrong: who catches it, and how long until it's fixed?"},
-    "root_cause": {"score": null, "evidence": "Deployment and BAA call; the problem was not on the agenda and the buyer did not raise it.", "rewrite": null},
-    "impact": {"score": 3, "evidence": "[14:49] one point 5,000,000 to 2,000,000 PDF per month... around like half 1,000,000 page", "rewrite": "At two million faxes a month, what does a misread fax cost you today, in staff time or in a provider complaint? That's the number your leadership will weigh this against."},
-    "future_urgency": {"score": 2, "evidence": "[23:19] Have you, have you thought about what you would actually test once we're up and running?", "rewrite": "You have a 50K eval set. What accuracy and throughput would make this a yes, and when do you need the fax pipeline live? Let's work back from that date."},
-    "insight": {"score": 2, "evidence": "[11:39] I think it's easier on both your side and our side. If we can do hybrid long term", "rewrite": "You're right, PHI never leaves; full VPC it is. The real risk in VPC POCs is GPU sizing, so let's size against your fax traffic pattern now so the test reflects production."},
-    "hypothesis_synthesis": {"score": 3, "evidence": "[17:58] if I could summarize the very next step for us would be to give you what the deployment looks like so... DevOps... safety check", "rewrite": "Three things agreed: full VPC with no egress; we send Terraform, Helm and the architecture diagram this week; your team starts security review while the BAA ticket moves. Right?"},
-    "decision_power": {"score": 3, "evidence": "[23:19] The thing that I will need... is continued progress on your end, whether it's the, you know, the BAA", "rewrite": "Once the eval passes, who signs off on the platform decision, what budget does it come from, and does the MSA need to be in place before production or only before signature?"},
-    "tension_discipline": {"score": 2, "evidence": "[26:19] If we're doing full VPC, there may be, I need to research that part of it.", "rewrite": "Yes, a full-VPC POC carries a fee because we stand up dedicated infrastructure; put it in the ticket. In exchange, let's agree pass criteria and a decision date so the fee buys a decision."},
-    "advance": {"score": 3, "evidence": "[30:20] I will send specific questions over via email And then if we can get those answers, I can better answer it.", "rewrite": "We'll have the Terraform package and POC terms to you by Monday; you file the BAA ticket today. Can we hold 30 minutes next Thursday to start the security review together?"}
+ "call_id": "797940758902315059",
+ "rep": "P03",
+ "date": "2026-11-05",
+ "account": "ModMed",
+ "title": "Reducto/ModMed - BAA + Deployment review",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=797940758902315059",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "shared",
+ "other_reducto": [
+  "SE",
+  "deployment engineer"
+ ],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[01:28] Maybe we could kind of jump into talking about some of the deployment... And then... once she joins... the higher level BAA type stuff",
+   "rewrite": "We have 30 minutes. Two outcomes: confirm the deployment model so DevOps can start review, and get the BAA ticket filed today with the POC terms. Anything you'd add?"
   },
-  "best_moment": {"ts": "23:19", "quote": "The thing that I will need to make sure that we have those resources is continued progress on your end", "why": "Made Reducto's resourcing conditional on the buyer moving the BAA and volumes: a reciprocal ask that tests whether these contacts can mobilize."},
-  "coaching_moment": {"ts": "26:19", "said": "If we're doing full VPC, there may be, I need to research that part of it.", "master": "Yes, a full-VPC POC has a fee because we stand up dedicated infrastructure. Put it on the ticket, and let's tie it to agreed pass criteria from your 50K eval set and a decision date.", "why": "Procurement was filling in a required field live; an uncertain answer on POC cost stalls the BAA ticket and wastes the chance to trade the fee for success criteria and a timeline."},
-  "habit": "Walk into every POC-scoping call knowing the POC terms (fee, deployment, success criteria, decision date) and present them as one package.",
-  "verdict": "Kept a technical-heavy call pointed at paper and next steps, but left without POC terms, pass criteria or dates.",
-  "tags": ["recovered-control", "volume-not-value", "no-why-now", "multi-threaded", "customer-owned-action", "vague-next-step"]
+  "current_state": {
+   "score": 3,
+   "evidence": "[14:31] what types of volumes that you expect to actually process? I think in a previous call, you had mentioned... half a 1,000,000 a day",
+   "rewrite": "The volume helps. Walk me through what happens to a fax today when extraction gets it wrong: who catches it, and how long until it's fixed?"
+  },
+  "root_cause": {
+   "score": null,
+   "evidence": "Deployment and BAA call; the problem was not on the agenda and the buyer did not raise it.",
+   "rewrite": null
+  },
+  "impact": {
+   "score": 3,
+   "evidence": "[14:49] one point 5,000,000 to 2,000,000 PDF per month... around like half 1,000,000 page",
+   "rewrite": "At two million faxes a month, what does a misread fax cost you today, in staff time or in a provider complaint? That's the number your leadership will weigh this against."
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[23:19] Have you, have you thought about what you would actually test once we're up and running?",
+   "rewrite": "You have a 50K eval set. What accuracy and throughput would make this a yes, and when do you need the fax pipeline live? Let's work back from that date."
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[11:39] I think it's easier on both your side and our side. If we can do hybrid long term",
+   "rewrite": "You're right, PHI never leaves; full VPC it is. The real risk in VPC POCs is GPU sizing, so let's size against your fax traffic pattern now so the test reflects production."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[17:58] if I could summarize the very next step for us would be to give you what the deployment looks like so... DevOps... safety check",
+   "rewrite": "Three things agreed: full VPC with no egress; we send Terraform, Helm and the architecture diagram this week; your team starts security review while the BAA ticket moves. Right?"
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[23:19] The thing that I will need... is continued progress on your end, whether it's the, you know, the BAA",
+   "rewrite": "Once the eval passes, who signs off on the platform decision, what budget does it come from, and does the MSA need to be in place before production or only before signature?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[26:19] If we're doing full VPC, there may be, I need to research that part of it.",
+   "rewrite": "Yes, a full-VPC POC carries a fee because we stand up dedicated infrastructure; put it in the ticket. In exchange, let's agree pass criteria and a decision date so the fee buys a decision."
+  },
+  "advance": {
+   "score": 3,
+   "evidence": "[30:20] I will send specific questions over via email And then if we can get those answers, I can better answer it.",
+   "rewrite": "We'll have the Terraform package and POC terms to you by Monday; you file the BAA ticket today. Can we hold 30 minutes next Thursday to start the security review together?"
+  }
+ },
+ "best_moment": {
+  "ts": "23:19",
+  "quote": "The thing that I will need to make sure that we have those resources is continued progress on your end",
+  "why": "Made Reducto's resourcing conditional on the buyer moving the BAA and volumes: a reciprocal ask that tests whether these contacts can mobilize."
+ },
+ "coaching_moment": {
+  "ts": "26:19",
+  "said": "If we're doing full VPC, there may be, I need to research that part of it.",
+  "master": "Yes, a full-VPC POC has a fee because we stand up dedicated infrastructure. Put it on the ticket, and let's tie it to agreed pass criteria from your 50K eval set and a decision date.",
+  "why": "Procurement was filling in a required field live; an uncertain answer on POC cost stalls the BAA ticket and wastes the chance to trade the fee for success criteria and a timeline."
+ },
+ "habit": "Walk into every POC-scoping call knowing the POC terms (fee, deployment, success criteria, decision date) and present them as one package.",
+ "verdict": "Kept a technical-heavy call pointed at paper and next steps, but left without POC terms, pass criteria or dates.",
+ "tags": [
+  "recovered-control",
+  "volume-not-value",
+  "no-why-now",
+  "multi-threaded",
+  "customer-owned-action",
+  "vague-next-step"
+ ],
+ "with_ceo": false
 }

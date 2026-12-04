@@ -4,8 +4,16 @@ This is the procedure for one call. The backfill, the capture sweep and any one-
 
 ## Inputs
 - **Gong call ID.** Use `get_call` for the title, participants and their affiliation, and `get_transcript` for the full speaker-labelled text. For a call that has no Gong recording, use the Granola transcript: Microphone is Vinnie, System audio is everyone else.
-- **Talk mechanics.** Take the call's row from `data/metrics-*.csv` if there is one. Otherwise run `python3 scripts/call_metrics.py <transcript.md> --rep "<Rep Name>"` from the repository root.
-- **Who is scored.** For Vinnie's calls, `rep` is `vinnie`. Peer calls use the code P01–P09 instead. Never write a peer's name in a peer scorecard.
+- **Talk mechanics.** Take the call's row from `data/metrics-*.csv` if there is one; rows are keyed by call and rep, because a joint call has one row per scored person. Otherwise run `python3 scripts/call_metrics.py <transcript.md> --rep "<Rep Name>"` from the repository root.
+- **Who is scored.** `rep` is one of:
+  - `vinnie` for Vinnie's calls;
+  - `P01`–`P11` for AE peers (P11 is a Growth AE);
+  - `L01` for the sales leader;
+  - `CEO` for Adit Abraham, CEO and co-founder.
+
+  Never write a peer's or the leader's name in any committed file, including inside quotes. Replace it with the code. The name-to-code map is kept outside the repository.
+- **Folders:** `scorecards/vinnie/`, `scorecards/peers/`, `scorecards/leader/` and `scorecards/ceo/`.
+- **Founder lens.** Score the six [founder-lens](founder-lens.md) dimensions on every CEO call and on every Vinnie call scored from 2026-12-04 onward.
 
 ## Procedure
 1. **Read the whole transcript before scoring anything.**
@@ -20,8 +28,8 @@ This is the procedure for one call. The backfill, the capture sweep and any one-
 5. **Pick out the best moment, the one coaching moment, one habit, and a one-line verdict.**
 6. **Tag patterns,** using only the tag list below.
 7. **Write both files:**
-   - `scorecards/<vinnie|peers>/<YYYY-MM-DD>-<account-slug>-<call_id>.md`
-   - the matching `.json` file, using the schema below.
+   - the `.json` file, using the schema below, at `scorecards/<folder>/<YYYY-MM-DD>-<account-slug>-<call_id>.json`;
+   - the matching `.md`, rendered from the JSON with `python3 scripts/render_scorecards.py <file.json>`. Don't hand-write the Markdown.
 
    Don't compute the weighted overall score; the aggregation script does that.
 
@@ -43,10 +51,10 @@ Use only these tags:
 ## JSON schema
 ```json
 {
-  "call_id": "…", "rep": "vinnie | P01…P09", "date": "YYYY-MM-DD", "account": "…",
+  "call_id": "…", "rep": "vinnie | P01…P11 | L01 | CEO", "date": "YYYY-MM-DD", "account": "…",
   "title": "…", "gong_url": "…", "sample": "discovery | active",
   "call_type": "discovery | evaluation | technical | commercial | expansion",
-  "rep_role": "lead | shared | support",
+  "rep_role": "lead | shared | support | excluded",
   "other_reducto": ["SE", "CEO", …],
   "scores": {
     "command":        {"score": 1-5 | null, "evidence": "[mm:ss] quote", "rewrite": "… | null"},
@@ -56,7 +64,12 @@ Use only these tags:
   },
   "best_moment": {"ts": "mm:ss", "quote": "…", "why": "…"},
   "coaching_moment": {"ts": "mm:ss", "said": "…", "master": "…", "why": "…"},
-  "habit": "…", "verdict": "…", "tags": ["…"]
+  "habit": "…", "verdict": "…", "tags": ["…"],
+  "role_note": "who ran the call and what the rep's part was",
+  "with_ceo": true | false,
+  "joint_note": "joint AE + CEO calls only: how they split the call and who owned the deal",
+  "founder_lens": {"narrative": {"score": 1-5 | null, "evidence": "…", "rewrite": "… | null"},
+                   "credibility": {…}, "altitude": {…}, "candor": {…}, "vision_to_deal": {…}, "presence": {…}}
 }
 ```
 

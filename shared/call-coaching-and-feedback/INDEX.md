@@ -6,9 +6,11 @@ This opportunity is part of the private Reducto sales workspace.
 
 - [Rubric: the Coach's scorecard](rubric.md): ten dimensions drawn from Gap Selling, Challenger and McKinsey-style consultative selling, with weights by call type
 - [How to score a call](SCORING.md): procedure, tags and JSON schema · [Talk mechanics](metrics.md): definitions and Gong SQL
-- [Vinnie's scorecards](scorecards/vinnie/) (28 calls) · [Peer scorecards](scorecards/peers/) (34 calls, anonymized P01–P09)
-- [Talk metrics](data/metrics-2026-12-04.csv) · [Rollup](data/rollup.json) · [Deal outcomes used in the rollup](data/outcomes.json)
-- The distilled results are [conversation patterns](../../brain/me/conversation-patterns.md) and the [peer benchmark](../../brain/me/peer-benchmark.md)
+- [Founder lens](founder-lens.md): a supplemental six-dimension rubric comparing Vinnie with the CEO and co-founder
+- [Vinnie's scorecards](scorecards/vinnie/) (99 cards, 84 scored) · [Peer scorecards](scorecards/peers/) (77 cards, anonymized P01–P11) · [Sales leader](scorecards/leader/) (L01, 7 cards) · [CEO](scorecards/ceo/) (38 cards)
+- Talk metrics: [first batch](data/metrics-2026-12-04.csv) and [expansion](data/metrics-2026-12-04-expansion.csv) · [Rollup](data/rollup.json) · [Deal outcomes used in the rollup](data/outcomes.json)
+- The distilled results are [conversation patterns](../../brain/me/conversation-patterns.md), the [peer benchmark](../../brain/me/peer-benchmark.md) and [me and the CEO](../../brain/me/ceo-comparison.md)
+- Session records: [backfill and expansion, Dec 4](transcripts/claude/2026-12-04-call-coaching-expansion.md)
 - Skill: [.agents/skills/call-coaching](../../.agents/skills/call-coaching/SKILL.md) · scripts: `scripts/call_metrics.py`, `scripts/coaching_rollup.py`, `scripts/render_scorecards.py`
 
 ## Current context

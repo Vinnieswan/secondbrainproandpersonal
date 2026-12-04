@@ -1,0 +1,114 @@
+{
+  "call_id": "4051324873012341920",
+  "rep": "vinnie",
+  "date": "2026-08-10",
+  "account": "Truemedlis",
+  "title": "Chat with Reducto (Truemedlis)",
+  "gong_url": "https://us02-20917.app.gong.io/call?id=4051324873012341920",
+  "sample": "discovery",
+  "call_type": "discovery",
+  "rep_role": "lead",
+  "other_reducto": [],
+  "role_note": "Vinnie (diarized as 'Phone Caller #1'; identified by being addressed as 'Vinny' and saying he is in New York) ran the whole 14-minute call alone with the business owner and the engineer.",
+  "note": "Gong diarization is unlabeled: Phone Caller #1 = Vinnie, #2 = Bahir (business owner), #3 = Asim (engineer). Attribution is reliable from context.",
+  "with_ceo": false,
+  "joint_note": null,
+  "scores": {
+    "command": {
+      "score": 2,
+      "evidence": "[01:21] \"my intention for today's conversation... Like how best can I support you, right?\" No time, agenda or decision set; the customer opened with their own agenda.",
+      "rewrite": "Thanks, Asim. In our 15 minutes I'd like to learn the lab workflow and how you'd resell this, then agree whether a priced pilot on real patient data makes sense. Bahir, what would you add?"
+    },
+    "current_state": {
+      "score": 3,
+      "evidence": "[04:30] \"How many pages do you anticipate? Processing leveraging? Reducto?\" Got volume, self-built splitting and extract mode; the buyer's five-minutes-per-order manual entry was never explored.",
+      "rewrite": "You said each order takes five minutes to key in. Who does that at the lab today, how many orders a day, and what happens when a checkbox is keyed wrong?"
+    },
+    "root_cause": {
+      "score": 2,
+      "evidence": "[08:18] \"Okay. Got it. Accuracy is more important.\" The buyer named checkboxes as the failure point twice; Vinnie never asked why earlier tools failed or restated the cause.",
+      "rewrite": "So the real issue is that scanned checkboxes and panel selections get misread, and a wrong test order is worse than a slow one. Is that why the earlier approaches didn't stick?"
+    },
+    "impact": {
+      "score": 3,
+      "evidence": "[02:49] \"Yep. Agree.\" in reply to \"it takes like five minutes for somebody to enter this data.\" Volume (3-10k pages a month, up to 1M) captured; never turned into cost.",
+      "rewrite": "Five minutes an order across 100 labs is real headcount. What does a lab pay for that data entry today, and what would you charge them to replace it?"
+    },
+    "future_urgency": {
+      "score": 2,
+      "evidence": "[08:18] \"And you intend to test with patient data this week, correct?\" A near-term activity, not a compelling event; no success criteria even though the buyer asked for an accuracy score.",
+      "rewrite": "You mentioned giving clients a 99% accuracy score. What checkbox accuracy on real data would you need before signing the first lab, and when does that lab expect to go live?"
+    },
+    "insight": {
+      "score": 3,
+      "evidence": "[11:24] \"you may not even need deep extract because... very key basic information about a patient might not even need deep extract\" Tailored cost advice, but no point of view on their resale business.",
+      "rewrite": "Platforms that resell extraction keep their margin in routing: simple extract for demographics, deep only for panels. Priced that way, you can undercut manual entry at every lab."
+    },
+    "hypothesis_synthesis": {
+      "score": 2,
+      "evidence": "[06:23] \"the reason I'm asking these questions is like when we think about pricing, right? We have parse, we have split and we have extraction\" Logical pricing frame; no hypothesis and no playback of the business problem.",
+      "rewrite": "Let me play it back: paper requisitions, five minutes each to key, checkboxes are where it breaks, and you'd resell to around 100 labs under one contract. Did I miss anything?"
+    },
+    "decision_power": {
+      "score": 1,
+      "evidence": "[04:30] \"Okay. Totally makes sense. This is something we've seen\" Straight to page volume after Bahir described one service contract for ~100 clients; no question on who signs, budget or lab approvals.",
+      "rewrite": "Bahir, under one service contract, who signs on your side, and does each lab have to approve a new vendor for PHI? What's the process to get the growth plan in place this week?"
+    },
+    "tension_discipline": {
+      "score": 3,
+      "evidence": "[11:24] \"the last thing I want to do is start selling you something that's overkill\" Candid, but he pre-softened price at 07:31 and called checkboxes easy at 13:17 before seeing a document.",
+      "rewrite": "Checkboxes are the hardest thing we do, so let's prove it on your worst requisitions before I call it easy. If it clears your bar, are you ready to move to the growth plan this month?"
+    },
+    "advance": {
+      "score": 4,
+      "evidence": "[14:03] \"I will sign up for two, two o'clock tomorrow... if you could send those documents\" Dated meeting next day; customer sends de-identified samples and the payload today. Invite not sent live.",
+      "rewrite": null
+    }
+  },
+  "founder_lens": {
+    "narrative": {
+      "score": 2,
+      "evidence": "[06:23] \"We have parse, we have split and we have extraction\" Pricing mechanics, not a story about why paper lab orders are suddenly solvable.",
+      "rewrite": "Labs still run on paper because checkboxes beat every OCR tool. Vision models now read them like a person, so whoever automates requisitions first owns the lab workflow. That's the business you're building."
+    },
+    "credibility": {
+      "score": 3,
+      "evidence": "[13:17] \"checkbox is something we do really, it's very hard but something we can do quite easily\" Solid endpoint guidance, but the one hard question got a vague assurance and schema design was deferred to an SE.",
+      "rewrite": "Checkboxes are the hardest element on the page: we use a dedicated model plus an agentic second pass on low-confidence marks. Send your worst scan and I'll show the confidence on every box."
+    },
+    "altitude": {
+      "score": 3,
+      "evidence": "[06:23] \"we anticipate you'll use X, number of parse credits, X number of extraction credits\" Right content for the engineer; the business owner got credit mechanics instead of unit economics.",
+      "rewrite": "Bahir, the number that matters to you is cost per requisition against five minutes of a person's time. I'll bring that number tomorrow."
+    },
+    "candor": {
+      "score": 4,
+      "evidence": "[11:24] \"the last thing I want to do is start selling you something that's overkill\" Pushed back on the buyer's assumption that deep extract was needed, which built trust.",
+      "rewrite": null
+    },
+    "vision_to_deal": {
+      "score": 2,
+      "evidence": "[11:24] \"we can talk about deep extraction if and when it makes sense for additional use cases\" Bahir sketched 100 clients plus oncology and pathology; the next step stayed a pricing config.",
+      "rewrite": "If this works for one lab, you're talking 100 labs and oncology. Let's shape that as a partner agreement with a ramp, not just a growth plan. Can we sketch it tomorrow?"
+    },
+    "presence": {
+      "score": 3,
+      "evidence": "[05:28] \"And this might be a question for Asim.\" Brisk, drew both buyers in and kept a short call on track; steady rather than commanding.",
+      "rewrite": "Bahir, you're the one selling this to labs and Asim, you're building it. Let me take each of you in turn so tomorrow's pricing fits both."
+    }
+  },
+  "best_moment": {
+    "ts": "11:24",
+    "quote": "the last thing I want to do is start selling you something that's overkill",
+    "why": "Telling a price-sensitive buyer he may not need the premium mode earns trust and positions Vinnie as the person who configures the cheapest setup that works, which matters for a reseller."
+  },
+  "coaching_moment": {
+    "ts": "04:30",
+    "said": "Okay. Totally makes sense. This is something we've seen... How many pages do you anticipate? Processing leveraging? Reducto?",
+    "master": "So you'd resell this inside your platform to about 100 labs under one contract. How do you price that to a lab, and what margin do you need per requisition? That tells me which configuration works.",
+    "why": "Bahir had just described a reseller business with 100 clients and expansion into oncology. Going straight to page volume priced a page instead of a partnership, and left the economics, the signer and the deal shape unexplored."
+  },
+  "habit": "When a buyer describes how they will make money with Reducto, ask about their economics before asking about page volume.",
+  "verdict": "A tight scoping call with a dated next step and honest pricing advice, but it priced pages instead of a reseller business and never asked who signs.",
+  "tags": ["no-upfront-contract", "volume-not-value", "no-synthesis", "no-why-now", "no-decision-process", "candid-about-limits", "dated-next-step", "customer-owned-action"]
+}

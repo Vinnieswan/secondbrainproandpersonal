@@ -5,8 +5,9 @@ Seeded 2026-12-03 from all 65 account briefs and the shared coaching material.
 
 ## Me
 - [How I work](me/how-i-work.md) — role, selling style, coaching scores and growth areas, frameworks, email/forecast/CRM formats, how I want help.
-- [How I run sales conversations](me/conversation-patterns.md) — 27 calls scored by the Coach's rubric; distinct gaps (no dated next step, ceding control to the SE, long discovery monologues); current focus habit. [established]
-- [Peer benchmark](me/peer-benchmark.md) — me vs 9 enterprise AEs on the same rubric and talk metrics; calls worth listening to, grouped by habit. [repeated]
+- [How I run sales conversations](me/conversation-patterns.md) — 84 calls (Jun–Dec) scored by the Coach's rubric; gaps: no dated next step on discovery, long discovery monologues, little insight, deferring when the CEO joins; strength: synthesis; current focus habit. [established]
+- [Peer benchmark](me/peer-benchmark.md) — me vs 11 enterprise AEs (74 calls) and the sales leader on the same rubric and talk metrics; calls worth listening to, grouped by habit. [repeated]
+- [Me and the CEO](me/ceo-comparison.md) — same main-rubric score, opposite shape; founder lens (narrative, credibility, altitude, candor, vision to deal, presence); joint calls; what to copy and what not to. Private. [repeated]
 
 ## Plays
 - [Let the buyer own the evaluation](plays/buyer-owned-evaluation.md) — buyer ground truth, blind holdout, frozen thresholds, business metrics. [established]

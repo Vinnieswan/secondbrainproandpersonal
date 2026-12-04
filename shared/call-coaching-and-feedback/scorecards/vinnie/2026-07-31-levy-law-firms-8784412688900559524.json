@@ -1,0 +1,125 @@
+{
+  "call_id": "8784412688900559524",
+  "rep": "vinnie",
+  "date": "2026-07-31",
+  "account": "Levy Associates (Levy Law Firms)",
+  "title": "Chat with Reducto (Levy Law Firms)",
+  "gong_url": "https://us02-20917.app.gong.io/call?id=8784412688900559524",
+  "sample": "discovery",
+  "call_type": "discovery",
+  "rep_role": "lead",
+  "other_reducto": [],
+  "role_note": "Vinnie ran the whole call alone with the firm's owner, an attorney who built the firm's redaction and classification tooling himself.",
+  "with_ceo": false,
+  "scores": {
+    "command": {
+      "score": 2,
+      "evidence": "[03:16] \"I'm hoping we take this time to just understand your use case a little bit and see if it makes sense to engage further.\" Purpose only: no agenda, time check or decision; the call ran past its 30 minutes.",
+      "rewrite": "We have 30 minutes. I'd like ten on how documents flow today, ten showing you parse on a statement like yours, and the last ten deciding whether a test on your hardest files is worth it. Anything you'd add?"
+    },
+    "current_state": {
+      "score": 3,
+      "evidence": "[05:09] \"Those documents I assume today are manually reviewed after they get redacted. Is that correct?\" Two wrong assumptions corrected by the buyer; volume, tools and the India review team were mostly volunteered.",
+      "rewrite": "Walk me through the last statement where the redaction box landed in the wrong place: what kind of document, how did you find out, and who fixed it?"
+    },
+    "root_cause": {
+      "score": 3,
+      "evidence": "[13:44] \"It's not really a model problem. It's not even like a problem necessarily with your redaction engine. It's simply just an ingestion problem\" Buyer agreed, but the classification and file-lookup failure was never played back.",
+      "rewrite": "So both problems have one cause: tables come back with the text in the wrong place, so redaction misses and the lookup fields you need to match a file never come out clean. Is that right?"
+    },
+    "impact": {
+      "score": 2,
+      "evidence": "[38:15] \"is it fair for me to assume like the time it takes is like reducing the number of cases you can onboard quickly enough?\" Buyer said no: it's an unworked backlog. Reviewer cost, vendor spend and backlog never sized.",
+      "rewrite": "How many reviewers in India check this today, and roughly what share of inbound documents don't get worked each month? What does a missed court notice cost you?"
+    },
+    "future_urgency": {
+      "score": 3,
+      "evidence": "[36:50] Buyer: \"if I can be 98 or 99 percent effective like where it's getting the right category of document\" A real target, but 'not a tomorrow or next week kind of thing' was accepted with no date.",
+      "rewrite": "When does your engineer start the overhaul, and what has to be proven by then for Reducto to be the tool he builds on rather than Nanonets?"
+    },
+    "insight": {
+      "score": 3,
+      "evidence": "[15:04] Buyer: \"it sounds to me like you're solving the problem I ran into two years ago where the LLMs were doing a crap job\" The reframe landed, but the deck, utility bill and wealth workflow were generic.",
+      "rewrite": "Collection firms we talk to find redaction and classification fail on the same tables. Fix ingestion once and you can retire both Textract's form pricing and the Nanonets review layer."
+    },
+    "hypothesis_synthesis": {
+      "score": 2,
+      "evidence": "[10:49] \"So this is really a simple case of data extraction going into your data. Sorry, your Reducto\" Playbacks were frequent but twice wrong; no stated hypothesis and questions jumped around.",
+      "rewrite": "Let me play it back: three things. Redaction works but misplaces boxes in tables; classification can't drop human review; and lookups fail without a file number. Which hurts most?"
+    },
+    "decision_power": {
+      "score": 2,
+      "evidence": "[35:16] Buyer: \"it's my firm\" Vinnie learned he was talking to the owner by accident and never asked how a decision, budget or vendor approval would work.",
+      "rewrite": "Since it's your firm, what would you need to see from a test to sign, and does anyone else, a partner, IT or a client contract on PII, have to approve a new vendor?"
+    },
+    "tension_discipline": {
+      "score": 2,
+      "evidence": "[32:58] \"If that's like a deal breaker, then I'm sure I can make a case to break that out on a monthly basis\" Offered monthly billing unasked and promised accuracy before seeing a single document.",
+      "rewrite": "We bill the platform fee upfront. If monthly matters, tell me why, and if we agree a test with a decision date, I'll take that to my team as part of the deal."
+    },
+    "advance": {
+      "score": 3,
+      "evidence": "[40:38] \"If you follow up email, You can connect me with your engineer... Does that sound like a fair next step Thomas?\" Customer action is clear, but there was no date or invite for the scoping call.",
+      "rewrite": "Let's put thirty minutes on Thursday with your engineer now. Can you forward the invite to him today? I'll bring parsed outputs on three of your hardest statements."
+    }
+  },
+  "founder_lens": {
+    "narrative": {
+      "score": 3,
+      "evidence": "[13:44] \"It's a simply of bad inputs relating to bad outputs... It's simply just an ingestion problem\" A clear thesis the buyer agreed with, but the standard Reducto story rather than one built for collection litigation.",
+      "rewrite": "Your redaction and your classification break for the same reason: neither engine sees a table the way a person does. Fix that one layer and you can retire two vendors and most of the review team."
+    },
+    "credibility": {
+      "score": 3,
+      "evidence": "[16:14] \"It reads left to right. I consider. Is it a row? Is it a column? Are there merged cells?\" Explained the bounding-box failure well, but stumbled on the token-cost question and answered redaction coordinates loosely.",
+      "rewrite": "For redaction you'd use the block-level bounding boxes from parse, not extract. I'll run three of your statements and show you the coordinates next to Textract's so you can judge it yourself."
+    },
+    "altitude": {
+      "score": 3,
+      "evidence": "[16:37] \"most of our engineers today are come from autonomous driving\" The owner engaged with the technical depth, but two three-minute monologues used time that belonged to his business case.",
+      "rewrite": "Short version: we read the table first, then the text, so the box lands where the PII is. Want the architecture, or should we talk about what removing review would be worth?"
+    },
+    "candor": {
+      "score": 2,
+      "evidence": "[29:32] \"give me some of your hardest documents that you have the most trouble with And I can get you the accuracy you're looking for\" A promise made before seeing any of his documents.",
+      "rewrite": "Send me your hardest ones. I'll tell you honestly where we land against 98 percent, and if a document type doesn't get there, I'll say so before you commit to anything."
+    },
+    "vision_to_deal": {
+      "score": 3,
+      "evidence": "[40:07] \"We'll get some ground truths. We'll get some of your hardest documents. We'll test against them\" Turned a self-serve sandbox request into a scoped joint test, but the owner made no dated commitment.",
+      "rewrite": "If the test hits 98 percent on classification, are you prepared to move both workflows over this quarter? If so, let's write down what passing looks like before your engineer starts."
+    },
+    "presence": {
+      "score": 3,
+      "evidence": "[29:32] \"I would actually advise at this point... I'm happy to build some pipelines for you.\" Took control from the docs request; otherwise steady, and the call overran.",
+      "rewrite": "We're at time, so let me make the next step concrete: your engineer, my engineer, thirty minutes Thursday, three of your hardest statements. Can we put it on the calendar now?"
+    }
+  },
+  "best_moment": {
+    "ts": "40:07",
+    "quote": "Why don't you connect me with your engineer? I can work with him alongside one of my engineers.",
+    "why": "The buyer asked for a sandbox to play with for a month or two. Vinnie redirected that into a scoped test with ground truths on the hardest documents, which keeps Reducto in the room and gives the test a pass/fail standard."
+  },
+  "coaching_moment": {
+    "ts": "37:39",
+    "said": "Maybe it's half baked at this point. Is that it?",
+    "master": "How many people in India are checking every document today, and what share never gets worked? If 80 percent flowed straight through, what would that free up, and what's it worth to win more placements?",
+    "why": "The buyer had just named the real bottleneck: humans review 100 percent, so volume stays capped and backlog grows. Pricing had already been shown with no value number beside it, so the deal is now judged only against Textract and Nanonets spend."
+  },
+  "habit": "When the buyer names a bottleneck, ask for headcount, backlog share and cost of a miss before you move on.",
+  "verdict": "Good energy and a reframe that landed with an owner who could buy, but the call wandered, ran over, made promises and concessions early, and never put a number on the human review that is the real pain.",
+  "tags": [
+    "no-upfront-contract",
+    "ran-out-of-time",
+    "long-monologue",
+    "leading-questions",
+    "insight-reframe",
+    "volume-not-value",
+    "no-why-now",
+    "no-decision-process",
+    "free-concession",
+    "single-threaded",
+    "vague-next-step",
+    "customer-owned-action"
+  ]
+}

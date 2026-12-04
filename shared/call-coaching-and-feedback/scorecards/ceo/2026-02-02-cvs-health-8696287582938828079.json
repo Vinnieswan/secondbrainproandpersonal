@@ -1,0 +1,123 @@
+{
+ "call_id": "8696287582938828079",
+ "rep": "CEO",
+ "date": "2026-02-02",
+ "account": "CVS Health",
+ "title": "CVS <> Reducto - Intro call",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=8696287582938828079",
+ "sample": "discovery",
+ "call_type": "technical",
+ "rep_role": "lead",
+ "other_reducto": [
+  "AE (P05)"
+ ],
+ "role_note": "Billed as an intro, it ran as a CEO-led configuration session for a new CVS data-science team already calling the API; the CEO diagnosed and fixed their table issues live while the AE (P05) handled intros, two context questions and the Slack/stand-up logistics. The CEO neither set up nor lifted the AE; he simply carried the substance.",
+ "with_ceo": true,
+ "joint_note": "P05 opened, ran introductions and framed the call around 'the criteria for the evaluation', then asked the timeline and downstream-use questions and closed with the Slack channel and weekly stand-ups. The CEO owned every technical exchange and the pipeline set-up promise. The AE deferred on substance but kept the logistics; the Aetna sponsor steered the demo more than either of them.",
+ "scores": {
+  "command": {
+   "score": 2,
+   "evidence": "[02:43] \"Our main goal here is to learn a bit more about the use case and make sure you're set up to succeed\" A purpose, but no agenda, time box or decision; the Aetna sponsor then steered the demo.",
+   "rewrite": "We have 30 minutes. Let's see your three failing tables, I'll show the fix on your mock contract, and we'll agree what accuracy a test has to hit to be worth running."
+  },
+  "current_state": {
+   "score": 3,
+   "evidence": "[20:12] \"Are you today on the accuracy number on your eval set?\" Got 80%, Azure DI in production and varied manufacturer formats, but no volumes, owners or cost of the misses.",
+   "rewrite": "Eighty percent on how many contracts a month? When a table is missed today, who catches it, and how long does that take?"
+  },
+  "root_cause": {
+   "score": 4,
+   "evidence": "[07:38] \"the main sort of thing that you're seeing there is whether we are classifying information as key value regions or table regions\" One cause named behind four symptoms, then proven live.",
+   "rewrite": null
+  },
+  "impact": {
+   "score": 2,
+   "evidence": "[23:02] Customer: \"It's part of a single source of truth. So, we have seven downstream partners.\" The CEO let the seven partners pass without asking what a wrong table costs them.",
+   "rewrite": "Seven partners consume this. When a contract table is wrong, what breaks for them, and who has to fix it?"
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[20:21] \"So, you really want to be at high nineties, ideally.\" A target (later 95%) was agreed, but no date or reason it matters now.",
+   "rewrite": "If we get you from 80 to 95, what does that unlock, and is there a date the Manifest project has to hit it by?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[10:09] \"for a lot of our customers, they just find that they can get better results by using slash extract versus taking parse\" Generic; Lisa replied they already have that.",
+   "rewrite": "Most teams at 80% on Azure find the misses cluster in tables that break across pages. That's a layout problem, not an extraction one, so fix it before you add another LLM step."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[05:51] \"I actually think I know exactly what is going on here.\" A real hypothesis, tested live at 23:57, but nothing was ever summarized back for agreement.",
+   "rewrite": "Three things I heard: tables split by page breaks, two-row tables read as text, and missing table tags. All three are one layout setting. Is that the whole list?"
+  },
+  "decision_power": {
+   "score": 1,
+   "evidence": "[22:18] \"What is your production pipeline used today?\" The incumbent surfaced, but nobody asked who decides to change the parse layer, or how.",
+   "rewrite": "If the test beats Azure on your mock contracts, who decides to switch the parse layer for Manifest, and what would they need to see?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[08:44] \"So that's actually a really easy fix. Like 10 minutes after this call, I can give you updated results.\" Promised before seeing the file; table merging was never shown.",
+   "rewrite": "I think most of this is one layout setting, but I won't promise until I've run your file. Which of these failures would make you stay on Azure if we miss it?"
+  },
+  "advance": {
+   "score": 3,
+   "evidence": "[27:52] \"Is there a time that works well for you, Lisa, at the end of the week?\" A customer-run test and Slack, but the follow-up was left 'to work out separately'.",
+   "rewrite": "Lisa, you'll run it this afternoon. Can we hold Friday at 1pm to review your numbers against the 95% target? I'll send the invite now."
+  }
+ },
+ "founder_lens": {
+  "narrative": {
+   "score": 2,
+   "evidence": "[10:09] \"we do a lot of reinforcement learning for this like schema mapping task in particular\" Answers to questions, no thesis about why their tables fail.",
+   "rewrite": "Parsers fail on contracts at the page break, not the characters. Fix the layout pass and the downstream LLM stops guessing."
+  },
+  "credibility": {
+   "score": 4,
+   "evidence": "[23:57] \"I just did a very simple agentic layout change here... make sure table regions capture one full table at a time.\" Diagnosed and fixed live; Lisa: 'I didn't know that would be an easy fix.'",
+   "rewrite": null
+  },
+  "altitude": {
+   "score": 3,
+   "evidence": "[14:35] \"So obviously your document is different but just as a mock case\" A long extract demo on mock data after Lisa said parse was the priority.",
+   "rewrite": "You said parse is the priority, so I'll skip extract and show the fix on your contract."
+  },
+  "candor": {
+   "score": 3,
+   "evidence": "[27:14] \"For the confusion there on the config options, I know that there's a lot of different knobs you can turn\" Honest, but no pushback on 'we're already in production'.",
+   "rewrite": "You're already in production on Azure, so the honest test is whether we beat it on your worst tables. If we don't, you shouldn't switch."
+  },
+  "vision_to_deal": {
+   "score": 2,
+   "evidence": "[26:37] \"I will actually put in this pipeline in your org, and that way you can start testing with more documents.\" The test was concrete, but nothing linked it to a business decision.",
+   "rewrite": "Let's agree now: if the pipeline holds 95% on 50 contracts, we meet with whoever owns Manifest to plan replacing the Azure step."
+  },
+  "presence": {
+   "score": 3,
+   "evidence": "[24:37] \"So, on and so forth across all these different things.\" Steady through audio and file-sharing hiccups, but the sponsor drove the demo and the AE was never brought in.",
+   "rewrite": "P05, you've been tracking the evaluation criteria. Can you capture what Lisa and Chris need to see by Friday?"
+  }
+ },
+ "best_moment": {
+  "ts": "23:57",
+  "quote": "I just did a very simple agentic layout change here... make sure table regions capture one full table at a time.",
+  "why": "He fixed the customer's own failing document live, turning four reported symptoms into one proven cause in front of the technical lead."
+ },
+ "coaching_moment": {
+  "ts": "22:10",
+  "said": "Customer: \"We're already in production with a lot of this. So we've solved a lot of these problems.\" CEO: \"What is your production pipeline used today?... Got it. Makes sense.\"",
+  "master": "So Azure gets you to 80. What does the other 20 cost you today, and what would a test have to show for you to swap the parse step?",
+  "why": "The incumbent is live in production. Without the cost of the gap and the switch criteria, a great live fix becomes a science project instead of a replacement."
+ },
+ "habit": "When a buyer names the incumbent, ask what it would have to fail at for them to replace it before moving on.",
+ "verdict": "A sharp live diagnosis that won the data scientists' trust, but the call never learned what 80% costs CVS or what would make them swap out Azure.",
+ "tags": [
+  "hypothesis-led",
+  "root-cause-found",
+  "ceded-control",
+  "volume-not-value",
+  "no-decision-process",
+  "customer-owned-action",
+  "vague-next-step"
+ ]
+}

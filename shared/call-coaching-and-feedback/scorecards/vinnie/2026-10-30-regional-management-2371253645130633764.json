@@ -1,87 +1,88 @@
 {
-  "call_id": "2371253645130633764",
-  "rep": "vinnie",
-  "date": "2026-10-30",
-  "account": "Regional Management",
-  "title": "Chat with Reducto (Regional Management)",
-  "gong_url": "https://us02-20917.app.gong.io/call?id=2371253645130633764",
-  "sample": "discovery",
-  "call_type": "discovery",
-  "rep_role": "lead",
-  "other_reducto": [],
-  "scores": {
-    "command": {
-      "score": 3,
-      "evidence": "[00:30] \"we can decide if we should proceed with further discussions at the end of the call\" (then invited the buyer's topics)",
-      "rewrite": "We have 30 minutes. I'd like to understand the capture-to-underwriting flow and what you're deciding by when, then show one pipeline, and leave with a test plan if it fits. Anything to add?"
-    },
-    "current_state": {
-      "score": 3,
-      "evidence": "[07:27] \"Prior to using Reducto, how have you guys been doing this? Is it manual?\" (got manual review and 700K loans; never asked who reviews, how long, or how often a bad document gets through)",
-      "rewrite": "Who looks at those photos today, how many people, and how long does a loan wait on a document check?"
-    },
-    "root_cause": {
-      "score": 3,
-      "evidence": "[23:13] \"I guess why would you not want to put some sort of embedded logic\" (a good challenge that surfaced the real cause, too many acceptable document types for rules; never said back)",
-      "rewrite": "So the real problem is that your policy allows 15 to 20 proofs per category and judgment calls no rulebook captures, which is why it's manual. Is that right?"
-    },
-    "impact": {
-      "score": 3,
-      "evidence": "[07:58] \"700 K. And each loan I would imagine has about five, six documents.\" (the rep supplied the documents-per-loan figure; about 4M documents never became hours, cost or fraud loss)",
-      "rewrite": "That's about four million documents a year. How many reviewer hours is that, and what does a bad document that reaches underwriting cost you?"
-    },
-    "future_urgency": {
-      "score": 4,
-      "evidence": "[27:12] \"when did you want to solve this problem by? And I asked this so that I can match your level of urgency here.\" (got: vendors in a month, recommendation by December 1, launch late Q1 or early Q2)",
-      "rewrite": null
-    },
-    "insight": {
-      "score": 3,
-      "evidence": "[16:14] \"this is Atlas and Atlas is essentially allowing you to take those outputs and, you know, deliver an end result based on a deterministic output\" (useful parse-first advice, then an Atlas detour past his stated boundary)",
-      "rewrite": "Lenders automating document checks usually find classification is easy and acceptance policy is hard. Give us your 50 allowed types and the SoFi-mailer edge cases, and we'll show which ones a rule handles and which need judgment."
-    },
-    "hypothesis_synthesis": {
-      "score": 3,
-      "evidence": "[26:15] \"just to recap, like you wanted to split the documents, You want to be able to understand like whether the document is legitimate\" (confirmed with a correction on the third piece; no stated hypothesis)",
-      "rewrite": "Three things: reject the wrong document at capture, extract normalized JSON for your engine, and flag discrepancies a human would catch. Authenticity goes to a fraud vendor. Right?"
-    },
-    "decision_power": {
-      "score": 2,
-      "evidence": "[28:14] \"And you've been asked to determine the path forward and requirements, let's say by December first give or take?\" (date found; stakeholders, criteria and competing vendors never asked)",
-      "rewrite": "Who are the business stakeholders you recommend to on December 1, what will they judge vendors on, and who else are you looking at?"
-    },
-    "tension_discipline": {
-      "score": 4,
-      "evidence": "[15:50] \"Can't provide simply because that's more of like a security concern, right? Like what I recommend is then like looking at a provider like SoCure\" (candid about limits; challenged the rules assumption at 23:13; drop the profanity at 20:39)",
-      "rewrite": null
-    },
-    "advance": {
-      "score": 4,
-      "evidence": "[28:56] \"I'm going to put a hold on the calendar and then I'll bring a resource in the call\" (Monday 2 PM ET; no customer action requested)",
-      "rewrite": null
-    }
+ "call_id": "2371253645130633764",
+ "rep": "vinnie",
+ "date": "2026-10-30",
+ "account": "Regional Management",
+ "title": "Chat with Reducto (Regional Management)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=2371253645130633764",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[00:30] \"we can decide if we should proceed with further discussions at the end of the call\" (then invited the buyer's topics)",
+   "rewrite": "We have 30 minutes. I'd like to understand the capture-to-underwriting flow and what you're deciding by when, then show one pipeline, and leave with a test plan if it fits. Anything to add?"
   },
-  "best_moment": {
-    "ts": "27:12",
-    "quote": "when did you want to solve this problem by? And I asked this so that I can match your level of urgency here.",
-    "why": "Asked plainly and explained why, and got a real timeline: requirements and vendors in a month, recommendation by December 1, launch late Q1 or early Q2."
+  "current_state": {
+   "score": 3,
+   "evidence": "[07:27] \"Prior to using Reducto, how have you guys been doing this? Is it manual?\" (got manual review and 700K loans; never asked who reviews, how long, or how often a bad document gets through)",
+   "rewrite": "Who looks at those photos today, how many people, and how long does a loan wait on a document check?"
   },
-  "coaching_moment": {
-    "ts": "08:05",
-    "said": "Prabhash: 700K loans a year; Vinnie supplied 'five, six documents', then: \"Okay. Five to six documents per. Okay. Understood Now. Okay. Now, let me just got to walk you.\"",
-    "master": "700,000 loans at five or six documents is about four million documents a year. How many people review those today, how long does a loan wait on documents, and what does a bad one that slips through cost you?",
-    "why": "Prabhash has to make a recommendation to the business by December 1. Without a cost or risk number he can repeat, Reducto is a capability on a list, not the vendor with a business case attached."
+  "root_cause": {
+   "score": 3,
+   "evidence": "[23:13] \"I guess why would you not want to put some sort of embedded logic\" (a good challenge that surfaced the real cause, too many acceptable document types for rules; never said back)",
+   "rewrite": "So the real problem is that your policy allows 15 to 20 proofs per category and judgment calls no rulebook captures, which is why it's manual. Is that right?"
   },
-  "habit": "Run the impact chain to a dollar figure before you share your screen.",
-  "verdict": "His most consultative discovery of the set: a real timeline, honest about limits, good problem-splitting; the gaps are an unquantified 4-million-document problem and nameless December 1 decision-makers.",
-  "tags": [
-    "volume-not-value",
-    "leading-questions",
-    "compelling-event-found",
-    "candid-about-limits",
-    "asked-the-hard-question",
-    "no-decision-process",
-    "single-threaded",
-    "dated-next-step"
-  ]
+  "impact": {
+   "score": 3,
+   "evidence": "[07:58] \"700 K. And each loan I would imagine has about five, six documents.\" (the rep supplied the documents-per-loan figure; about 4M documents never became hours, cost or fraud loss)",
+   "rewrite": "That's about four million documents a year. How many reviewer hours is that, and what does a bad document that reaches underwriting cost you?"
+  },
+  "future_urgency": {
+   "score": 4,
+   "evidence": "[27:12] \"when did you want to solve this problem by? And I asked this so that I can match your level of urgency here.\" (got: vendors in a month, recommendation by December 1, launch late Q1 or early Q2)",
+   "rewrite": null
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[16:14] \"this is Atlas and Atlas is essentially allowing you to take those outputs and, you know, deliver an end result based on a deterministic output\" (useful parse-first advice, then an Atlas detour past his stated boundary)",
+   "rewrite": "Lenders automating document checks usually find classification is easy and acceptance policy is hard. Give us your 50 allowed types and the SoFi-mailer edge cases, and we'll show which ones a rule handles and which need judgment."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[26:15] \"just to recap, like you wanted to split the documents, You want to be able to understand like whether the document is legitimate\" (confirmed with a correction on the third piece; no stated hypothesis)",
+   "rewrite": "Three things: reject the wrong document at capture, extract normalized JSON for your engine, and flag discrepancies a human would catch. Authenticity goes to a fraud vendor. Right?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[28:14] \"And you've been asked to determine the path forward and requirements, let's say by December first give or take?\" (date found; stakeholders, criteria and competing vendors never asked)",
+   "rewrite": "Who are the business stakeholders you recommend to on December 1, what will they judge vendors on, and who else are you looking at?"
+  },
+  "tension_discipline": {
+   "score": 4,
+   "evidence": "[15:50] \"Can't provide simply because that's more of like a security concern, right? Like what I recommend is then like looking at a provider like SoCure\" (candid about limits; challenged the rules assumption at 23:13; drop the profanity at 20:39)",
+   "rewrite": null
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[28:56] \"I'm going to put a hold on the calendar and then I'll bring a resource in the call\" (Monday 2 PM ET; no customer action requested)",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "27:12",
+  "quote": "when did you want to solve this problem by? And I asked this so that I can match your level of urgency here.",
+  "why": "Asked plainly and explained why, and got a real timeline: requirements and vendors in a month, recommendation by December 1, launch late Q1 or early Q2."
+ },
+ "coaching_moment": {
+  "ts": "08:05",
+  "said": "Prabhash: 700K loans a year; Vinnie supplied 'five, six documents', then: \"Okay. Five to six documents per. Okay. Understood Now. Okay. Now, let me just got to walk you.\"",
+  "master": "700,000 loans at five or six documents is about four million documents a year. How many people review those today, how long does a loan wait on documents, and what does a bad one that slips through cost you?",
+  "why": "Prabhash has to make a recommendation to the business by December 1. Without a cost or risk number he can repeat, Reducto is a capability on a list, not the vendor with a business case attached."
+ },
+ "habit": "Run the impact chain to a dollar figure before you share your screen.",
+ "verdict": "His most consultative discovery of the set: a real timeline, honest about limits, good problem-splitting; the gaps are an unquantified 4-million-document problem and nameless December 1 decision-makers.",
+ "tags": [
+  "volume-not-value",
+  "leading-questions",
+  "compelling-event-found",
+  "candid-about-limits",
+  "asked-the-hard-question",
+  "no-decision-process",
+  "single-threaded",
+  "dated-next-step"
+ ],
+ "with_ceo": false
 }

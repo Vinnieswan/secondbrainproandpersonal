@@ -1,87 +1,88 @@
 {
-  "call_id": "7088775033865421469",
-  "rep": "P07",
-  "date": "2026-12-02",
-  "account": "Shushpuppy",
-  "title": "Chat with Reducto",
-  "gong_url": "https://us02-20917.app.gong.io/call?id=7088775033865421469",
-  "sample": "discovery",
-  "call_type": "discovery",
-  "rep_role": "lead",
-  "other_reducto": [],
-  "scores": {
-    "command": {
-      "score": 3,
-      "evidence": "[00:36] \"I really just want to understand more about... what you're looking for help with what your goals are... And then we can decide on what next step\" Agenda and a next-step decision, but no target outcome.",
-      "rewrite": "In twenty minutes I'd like to leave with two things: whether our cost at your volume beats AWS plus OpenAI, and a test set of your hardest papers. Anything you'd add?"
-    },
-    "current_state": {
-      "score": 3,
-      "evidence": "[05:05] \"How are you doing this now? Or how are you planning to track if results are correct?\" Good first-layer questions; \"AI checking AI\" was accepted at [05:58] without a follow-up.",
-      "rewrite": "When the math comes out wrong today, what breaks downstream? What is your product doing with these papers, and who notices?"
-    },
-    "root_cause": {
-      "score": 2,
-      "evidence": "[11:44] \"Off the top of my head, I couldn't name one, but I can do some research\" The buyer named the problem (math trips up LLMs); the rep never tied it to a cause or played it back.",
-      "rewrite": "So the real issue is that equations and charts come out subtly wrong and you can't hand-check hundreds of thousands of papers. Is that what's pushing you off OpenAI?"
-    },
-    "impact": {
-      "score": 2,
-      "evidence": "[14:06] \"So with R1, the model that you've been using that's 10 dollars per 1,000 pages, But R, one Mini is a tenth of that.\" Volume captured; current cost and the cost of bad parses never asked.",
-      "rewrite": "What are you spending per thousand pages on AWS and OpenAI today, including the AI-checking-AI pass? That's the number we need to beat."
-    },
-    "future_urgency": {
-      "score": 2,
-      "evidence": "[05:58] \"Is there a deadline or a launch driving this?\" Right question; \"very flexible\" was accepted, though the buyer then mentioned a queue ready to churn.",
-      "rewrite": "You said you have a queue ready to go. What does processing it unlock for the business, and what does a month's delay cost you?"
-    },
-    "insight": {
-      "score": 2,
-      "evidence": "[07:10] \"we are an agentic document platform. We sit right between your documents and the AI systems that rely on them.\" Generic two-slide pitch to a cost-focused technical founder.",
-      "rewrite": "Dense math is where LLM parsers fail quietly: they produce plausible LaTeX that's wrong, and AI checking AI misses it because both models make the same mistake. That's why we read layout first."
-    },
-    "hypothesis_synthesis": {
-      "score": 2,
-      "evidence": "[03:49] \"it looks like you only used our R1 model and not the R1 mini Any reason for that\" Good prep from usage data, never turned into a stated hypothesis; no summary before scheduling.",
-      "rewrite": "My guess going in: you're on R1 for everything, and at your volume R1 Mini on text pages with R1 on the math would cut cost sharply. Does that match what you're seeing?"
-    },
-    "decision_power": {
-      "score": 3,
-      "evidence": "[06:38] \"if we were to have another call with my solutions engineers or anyone else that you would want to bring on\" Asked; \"everything would be me\" accepted with no question on budget or how the choice gets made.",
-      "rewrite": "Who signs off on the spend, and how will you choose between us, AWS and building your own: cost per page, accuracy on the math, or both?"
-    },
-    "tension_discipline": {
-      "score": 2,
-      "evidence": "[15:06] \"once you're in like the two point 5,000,000 page range per year, that's when the volume discounts start.\" Cost concern answered with a price list and unprompted discounts, not explored.",
-      "rewrite": "Before I quote numbers, what cost per page makes this work for you, and what are you comparing it against?"
-    },
-    "advance": {
-      "score": 4,
-      "evidence": "[17:55] \"if you'd send today or tomorrow, just some documents for us to show.\" Friday 10 AM Pacific with the SE, invite from the rep, buyer sends test papers first.",
-      "rewrite": null
-    }
+ "call_id": "7088775033865421469",
+ "rep": "P07",
+ "date": "2026-12-02",
+ "account": "Shushpuppy",
+ "title": "Chat with Reducto",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=7088775033865421469",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[00:36] \"I really just want to understand more about... what you're looking for help with what your goals are... And then we can decide on what next step\" Agenda and a next-step decision, but no target outcome.",
+   "rewrite": "In twenty minutes I'd like to leave with two things: whether our cost at your volume beats AWS plus OpenAI, and a test set of your hardest papers. Anything you'd add?"
   },
-  "best_moment": {
-    "ts": "17:55",
-    "quote": "if you'd send today or tomorrow, just some documents for us to show.",
-    "why": "Dated technical session booked in the room with the SE, plus a customer-owned task before it."
+  "current_state": {
+   "score": 3,
+   "evidence": "[05:05] \"How are you doing this now? Or how are you planning to track if results are correct?\" Good first-layer questions; \"AI checking AI\" was accepted at [05:58] without a follow-up.",
+   "rewrite": "When the math comes out wrong today, what breaks downstream? What is your product doing with these papers, and who notices?"
   },
-  "coaching_moment": {
-    "ts": "14:06",
-    "said": "So with R1, the model that you've been using that's 10 dollars per 1,000 pages, But R, one Mini is a tenth of that.",
-    "master": "Cost is the right question. What are you paying per thousand pages today across AWS and OpenAI, and what would it need to be to scale to hundreds of thousands?",
-    "why": "The buyer said cost decides this; quoting list price and discounts before learning the comparison number gave away the frame and left no value case."
+  "root_cause": {
+   "score": 2,
+   "evidence": "[11:44] \"Off the top of my head, I couldn't name one, but I can do some research\" The buyer named the problem (math trips up LLMs); the rep never tied it to a cause or played it back.",
+   "rewrite": "So the real issue is that equations and charts come out subtly wrong and you can't hand-check hundreds of thousands of papers. Is that what's pushing you off OpenAI?"
   },
-  "habit": "Before answering a price question, ask what number they are comparing against.",
-  "verdict": "Friendly and efficient to a strong next step, but the rep pitched generically and priced before learning what cost would win.",
-  "tags": [
-    "generic-pitch",
-    "accepted-vague-answer",
-    "volume-not-value",
-    "no-why-now",
-    "answered-objection-too-fast",
-    "single-threaded",
-    "dated-next-step",
-    "customer-owned-action"
-  ]
+  "impact": {
+   "score": 2,
+   "evidence": "[14:06] \"So with R1, the model that you've been using that's 10 dollars per 1,000 pages, But R, one Mini is a tenth of that.\" Volume captured; current cost and the cost of bad parses never asked.",
+   "rewrite": "What are you spending per thousand pages on AWS and OpenAI today, including the AI-checking-AI pass? That's the number we need to beat."
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[05:58] \"Is there a deadline or a launch driving this?\" Right question; \"very flexible\" was accepted, though the buyer then mentioned a queue ready to churn.",
+   "rewrite": "You said you have a queue ready to go. What does processing it unlock for the business, and what does a month's delay cost you?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[07:10] \"we are an agentic document platform. We sit right between your documents and the AI systems that rely on them.\" Generic two-slide pitch to a cost-focused technical founder.",
+   "rewrite": "Dense math is where LLM parsers fail quietly: they produce plausible LaTeX that's wrong, and AI checking AI misses it because both models make the same mistake. That's why we read layout first."
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[03:49] \"it looks like you only used our R1 model and not the R1 mini Any reason for that\" Good prep from usage data, never turned into a stated hypothesis; no summary before scheduling.",
+   "rewrite": "My guess going in: you're on R1 for everything, and at your volume R1 Mini on text pages with R1 on the math would cut cost sharply. Does that match what you're seeing?"
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[06:38] \"if we were to have another call with my solutions engineers or anyone else that you would want to bring on\" Asked; \"everything would be me\" accepted with no question on budget or how the choice gets made.",
+   "rewrite": "Who signs off on the spend, and how will you choose between us, AWS and building your own: cost per page, accuracy on the math, or both?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[15:06] \"once you're in like the two point 5,000,000 page range per year, that's when the volume discounts start.\" Cost concern answered with a price list and unprompted discounts, not explored.",
+   "rewrite": "Before I quote numbers, what cost per page makes this work for you, and what are you comparing it against?"
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[17:55] \"if you'd send today or tomorrow, just some documents for us to show.\" Friday 10 AM Pacific with the SE, invite from the rep, buyer sends test papers first.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "17:55",
+  "quote": "if you'd send today or tomorrow, just some documents for us to show.",
+  "why": "Dated technical session booked in the room with the SE, plus a customer-owned task before it."
+ },
+ "coaching_moment": {
+  "ts": "14:06",
+  "said": "So with R1, the model that you've been using that's 10 dollars per 1,000 pages, But R, one Mini is a tenth of that.",
+  "master": "Cost is the right question. What are you paying per thousand pages today across AWS and OpenAI, and what would it need to be to scale to hundreds of thousands?",
+  "why": "The buyer said cost decides this; quoting list price and discounts before learning the comparison number gave away the frame and left no value case."
+ },
+ "habit": "Before answering a price question, ask what number they are comparing against.",
+ "verdict": "Friendly and efficient to a strong next step, but the rep pitched generically and priced before learning what cost would win.",
+ "tags": [
+  "generic-pitch",
+  "accepted-vague-answer",
+  "volume-not-value",
+  "no-why-now",
+  "answered-objection-too-fast",
+  "single-threaded",
+  "dated-next-step",
+  "customer-owned-action"
+ ],
+ "with_ceo": false
 }

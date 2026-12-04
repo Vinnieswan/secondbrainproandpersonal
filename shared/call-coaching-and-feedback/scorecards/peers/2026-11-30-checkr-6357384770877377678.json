@@ -1,29 +1,92 @@
 {
-  "call_id": "6357384770877377678",
-  "rep": "P01",
-  "date": "2026-11-30",
-  "account": "Checkr",
-  "title": "Checkr <> Reducto (Pilot Scoping)",
-  "gong_url": "https://us02-20917.app.gong.io/call?id=6357384770877377678",
-  "sample": "active",
-  "call_type": "evaluation",
-  "rep_role": "lead",
-  "other_reducto": ["SE", "Engineer (silent)"],
-  "scores": {
-    "command": {"score": 4, "evidence": "[04:18] \"We built a workflow diagram. We made a ton of guesses and hypotheses... Two. We want to understand the why\" Buyer added mortgage use case; rep sequenced it.", "rewrite": null},
-    "current_state": {"score": 3, "evidence": "[10:35] \"is someone manually going onto Pacer... Or is there a scraper that's automatically doing this?\"", "rewrite": "Today, of those tickets, how many does a human finish, how long does each take, and where do they most often get it wrong?"},
-    "root_cause": {"score": 2, "evidence": "[08:51] \"One, why are we focused on this right now?\" Never answered; rep moved on.", "rewrite": "Before the flow, back to why now: what is breaking in the human review that made automating this the priority this quarter?"},
-    "impact": {"score": 3, "evidence": "[10:13] Buyer: \"this workflow creates about 80,000 tickets a month probably.\" Never turned into hours, cost or risk.", "rewrite": "80,000 a month: how many reviewers is that, and what does one false match cost you with a customer or a regulator?"},
-    "future_urgency": {"score": 2, "evidence": "[39:12] Buyer: \"Just have all the documents kind of run some testing, compare the results.\"", "rewrite": "What result against Bedrock would make you pick us, and by when do you need the automation live?"},
-    "insight": {"score": 3, "evidence": "[07:23] \"On this W2 versus these pay stubs, they're saying two different things... We have an entire workflow build\"", "rewrite": "Most teams find the matching logic is fine and the misses come from reading handwritten dockets. Fix the read, and your human-review queue shrinks."},
-    "hypothesis_synthesis": {"score": 4, "evidence": "[18:22] \"As many PII data points as we can extract. The more confident... the less false negatives or false positives, right?\" Buyer: \"Correct.\"", "rewrite": null},
-    "decision_power": {"score": 2, "evidence": "[42:51] Buyer: \"I've never sent one in like... a non procurement phase.\" Decision maker and criteria never mapped.", "rewrite": "When the test passes, who decides Reducto versus Bedrock, what does the security review involve, and whose budget does this sit in?"},
-    "tension_discipline": {"score": 3, "evidence": "[31:06] \"I don't think we're ever going to be the layer that's going to say like, hey, this is a fraudulent document\"", "rewrite": "If Bedrock comes back close enough, what would make you still take on a second vendor?"},
-    "advance": {"score": 4, "evidence": "[44:56] \"How does 10 AM on Friday work for you?\" Confirmed; buyer owns docs and ground truth, sponsor owns MNDA path.", "rewrite": null}
+ "call_id": "6357384770877377678",
+ "rep": "P01",
+ "date": "2026-11-30",
+ "account": "Checkr",
+ "title": "Checkr <> Reducto (Pilot Scoping)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=6357384770877377678",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "lead",
+ "other_reducto": [
+  "SE",
+  "Engineer (silent)"
+ ],
+ "scores": {
+  "command": {
+   "score": 4,
+   "evidence": "[04:18] \"We built a workflow diagram. We made a ton of guesses and hypotheses... Two. We want to understand the why\" Buyer added mortgage use case; rep sequenced it.",
+   "rewrite": null
   },
-  "best_moment": {"ts": "04:18", "quote": "We built a workflow diagram. We made a ton of guesses and hypotheses. So we want your gut check on that", "why": "A three-part, hypothesis-led agenda the sponsor added to; the call followed that frame throughout."},
-  "coaching_moment": {"ts": "10:13", "said": "Buyer gave 80,000 tickets a month; rep asked whether a human or a scraper pulls the documents.", "master": "80,000 a month is big. How many of those does a person touch today, and what does a wrong match cost you with compliance?", "why": "A human team runs legally vetted matching today; that headcount and risk story is the only thing that beats a cheaper Bedrock build at decision time."},
-  "habit": "When a buyer gives you a volume, ask the next two links straight away: who touches it, and what it costs when it goes wrong.",
-  "verdict": "A well-framed, hypothesis-led scoping call with a firm next step, but the rep left knowing the pipeline and not the money or the decision path.",
-  "tags": ["strong-upfront-contract", "hypothesis-led", "strong-synthesis", "volume-not-value", "no-why-now", "no-decision-process", "candid-about-limits", "dated-next-step", "customer-owned-action"]
+  "current_state": {
+   "score": 3,
+   "evidence": "[10:35] \"is someone manually going onto Pacer... Or is there a scraper that's automatically doing this?\"",
+   "rewrite": "Today, of those tickets, how many does a human finish, how long does each take, and where do they most often get it wrong?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[08:51] \"One, why are we focused on this right now?\" Never answered; rep moved on.",
+   "rewrite": "Before the flow, back to why now: what is breaking in the human review that made automating this the priority this quarter?"
+  },
+  "impact": {
+   "score": 3,
+   "evidence": "[10:13] Buyer: \"this workflow creates about 80,000 tickets a month probably.\" Never turned into hours, cost or risk.",
+   "rewrite": "80,000 a month: how many reviewers is that, and what does one false match cost you with a customer or a regulator?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[39:12] Buyer: \"Just have all the documents kind of run some testing, compare the results.\"",
+   "rewrite": "What result against Bedrock would make you pick us, and by when do you need the automation live?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[07:23] \"On this W2 versus these pay stubs, they're saying two different things... We have an entire workflow build\"",
+   "rewrite": "Most teams find the matching logic is fine and the misses come from reading handwritten dockets. Fix the read, and your human-review queue shrinks."
+  },
+  "hypothesis_synthesis": {
+   "score": 4,
+   "evidence": "[18:22] \"As many PII data points as we can extract. The more confident... the less false negatives or false positives, right?\" Buyer: \"Correct.\"",
+   "rewrite": null
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[42:51] Buyer: \"I've never sent one in like... a non procurement phase.\" Decision maker and criteria never mapped.",
+   "rewrite": "When the test passes, who decides Reducto versus Bedrock, what does the security review involve, and whose budget does this sit in?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[31:06] \"I don't think we're ever going to be the layer that's going to say like, hey, this is a fraudulent document\"",
+   "rewrite": "If Bedrock comes back close enough, what would make you still take on a second vendor?"
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[44:56] \"How does 10 AM on Friday work for you?\" Confirmed; buyer owns docs and ground truth, sponsor owns MNDA path.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "04:18",
+  "quote": "We built a workflow diagram. We made a ton of guesses and hypotheses. So we want your gut check on that",
+  "why": "A three-part, hypothesis-led agenda the sponsor added to; the call followed that frame throughout."
+ },
+ "coaching_moment": {
+  "ts": "10:13",
+  "said": "Buyer gave 80,000 tickets a month; rep asked whether a human or a scraper pulls the documents.",
+  "master": "80,000 a month is big. How many of those does a person touch today, and what does a wrong match cost you with compliance?",
+  "why": "A human team runs legally vetted matching today; that headcount and risk story is the only thing that beats a cheaper Bedrock build at decision time."
+ },
+ "habit": "When a buyer gives you a volume, ask the next two links straight away: who touches it, and what it costs when it goes wrong.",
+ "verdict": "A well-framed, hypothesis-led scoping call with a firm next step, but the rep left knowing the pipeline and not the money or the decision path.",
+ "tags": [
+  "strong-upfront-contract",
+  "hypothesis-led",
+  "strong-synthesis",
+  "volume-not-value",
+  "no-why-now",
+  "no-decision-process",
+  "candid-about-limits",
+  "dated-next-step",
+  "customer-owned-action"
+ ],
+ "with_ceo": false
 }

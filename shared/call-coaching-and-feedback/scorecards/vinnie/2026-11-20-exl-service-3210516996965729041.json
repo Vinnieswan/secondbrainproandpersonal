@@ -1,89 +1,90 @@
 {
-  "call_id": "3210516996965729041",
-  "rep": "vinnie",
-  "date": "2026-11-20",
-  "account": "EXL Service",
-  "title": "EXL<>Reducto Connect",
-  "gong_url": "https://us02-20917.app.gong.io/call?id=3210516996965729041",
-  "sample": "discovery",
-  "call_type": "discovery",
-  "rep_role": "lead",
-  "other_reducto": [],
-  "scores": {
-    "command": {
-      "score": 3,
-      "evidence": "[00:28] \"what's working today at EXL, and then what's not, And we can determine at the end of the call if it makes sense to proceed\"",
-      "rewrite": "We have 30 minutes. I'd like 15 on how Extracto handles spreadsheets and the insurance flow, then I'll show only what's relevant, and we'll decide whether a test on one of your SOVs makes sense. Work for you?"
-    },
-    "current_state": {
-      "score": 2,
-      "evidence": "[02:07] Aditya: \"nothing comes right now in my mind which, you know, I can share\" (accepted, then a run of single-layer questions; no volumes, owners or failure examples)",
-      "rewrite": "Fair. Take the last SOV that came in from a broker: how many rows and tabs, how long did it take your team to get it into the system, and what had to be fixed by hand?"
-    },
-    "root_cause": {
-      "score": 2,
-      "evidence": "[21:48] \"There's merge cells, You need to capture the headers and the footers, and your existing solutions are incapable, not incapable\" (dropped the validation burden Aditya had just called the main challenge)",
-      "rewrite": "So the real cost isn't reading the sheet: you can't trust the mapping, so a human validates rows times columns on every SOV. Is that right?"
-    },
-    "impact": {
-      "score": 2,
-      "evidence": "[31:25] \"do you have an approximate cost per page that it, that EXL is paying for its customers under extractive? AI?\" (Aditya didn't know; volume and validation hours never asked)",
-      "rewrite": "How many SOVs and submissions a month go through Extracto, and how many hours of human validation does each one take?"
-    },
-    "future_urgency": {
-      "score": 1,
-      "evidence": "[05:54] \"is there a current initiative at EXL to, you know, improve or iterate on extractor AI?\" (accepted 'initiatives going on parallelly'; no future state or date)",
-      "rewrite": "If spreadsheets came out of Extracto validated and cited, what would that change for your insurance clients, and is there a client renewal or launch you need it for?"
-    },
-    "insight": {
-      "score": 2,
-      "evidence": "[10:38] \"we've spent three years building models that are specific for document related work and the hardest edge cases across every single industry\" (part of a 269-second monologue; missed that EXL is a builder with its own IDP)",
-      "rewrite": "Most BPOs that run their own IDP tell us the margin leak isn't PDFs, it's people validating spreadsheets like SOVs. If Extracto sat on a parse layer that cited every cell, what would that do to your cost per case?"
-    },
-    "hypothesis_synthesis": {
-      "score": 3,
-      "evidence": "[27:01] \"take a packet of documents, extract the values and reconcile that information to ultimately be able to help an underwriter underwrite a policy\" (confirmed)",
-      "rewrite": "Two things I heard: spreadsheets are where validation time goes, and cost per case is what you'd judge us on. Did I get that right?"
-    },
-    "decision_power": {
-      "score": 1,
-      "evidence": "[32:59] Aditya: \"let me see if, I can share because that would have a lot of client data\" (a data-governance gate surfaced; nobody asked who approves sharing, or who at EXL picks vendors under Extracto)",
-      "rewrite": "If this works on your spreadsheets, who else at EXL decides whether a component goes under Extracto: your delivery head, procurement, the client? And who approves sharing a sample?"
-    },
-    "tension_discipline": {
-      "score": 2,
-      "evidence": "[24:37] \"So, yes, I apologize for that, Aditya. I just don't have one on hand for you.\" (accepted 'simpler than ours' without exploring)",
-      "rewrite": "Fair, yours are harder. What makes them harder: nested headers, cross-tab references, inconsistent broker layouts? That's what I'll test on."
-    },
-    "advance": {
-      "score": 4,
-      "evidence": "[34:35] \"you'll send me that spreadsheet. I'll run it through the pipeline and we'll reconvene on the first. Sound good?\" (December 1, 10 AM ET hold; customer action agreed, softly)",
-      "rewrite": null
-    }
+ "call_id": "3210516996965729041",
+ "rep": "vinnie",
+ "date": "2026-11-20",
+ "account": "EXL Service",
+ "title": "EXL<>Reducto Connect",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=3210516996965729041",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[00:28] \"what's working today at EXL, and then what's not, And we can determine at the end of the call if it makes sense to proceed\"",
+   "rewrite": "We have 30 minutes. I'd like 15 on how Extracto handles spreadsheets and the insurance flow, then I'll show only what's relevant, and we'll decide whether a test on one of your SOVs makes sense. Work for you?"
   },
-  "best_moment": {
-    "ts": "34:31",
-    "quote": "So, I'll send you a recap, give you some use cases.",
-    "why": "A clean close: recap, who does what, a specific date and time, and a customer-owned action (the spreadsheet) confirmed before hanging up."
+  "current_state": {
+   "score": 2,
+   "evidence": "[02:07] Aditya: \"nothing comes right now in my mind which, you know, I can share\" (accepted, then a run of single-layer questions; no volumes, owners or failure examples)",
+   "rewrite": "Fair. Take the last SOV that came in from a broker: how many rows and tabs, how long did it take your team to get it into the system, and what had to be fixed by hand?"
   },
-  "coaching_moment": {
-    "ts": "08:33",
-    "said": "After Aditya said nothing came to mind, Vinnie shared his screen: \"we are a platform for document work, right?\" and talked for about four and a half minutes.",
-    "master": "Let me offer a hypothesis instead of a deck. BPOs with their own IDP usually lose margin on human validation of spreadsheets, not PDFs. If that's true at EXL, how much of an SOV's handling time is validation today?",
-    "why": "EXL is a builder with its own product, so they buy a component that improves their margin or their clients' outcomes. Without a number from Aditya, the December 1 spreadsheet test proves capability but not value."
+  "root_cause": {
+   "score": 2,
+   "evidence": "[21:48] \"There's merge cells, You need to capture the headers and the footers, and your existing solutions are incapable, not incapable\" (dropped the validation burden Aditya had just called the main challenge)",
+   "rewrite": "So the real cost isn't reading the sheet: you can't trust the mapping, so a human validates rows times columns on every SOV. Is that right?"
   },
-  "habit": "No screen share until the buyer has named one problem in their own words with a number attached.",
-  "verdict": "Polite and well closed, but a pitch looking for a problem: 70% rep talk, a 4.5-minute monologue, and no pain, number, urgency or decision path from a buyer who said nothing came to mind.",
-  "tags": [
-    "pitched-before-discovery",
-    "long-monologue",
-    "accepted-vague-answer",
-    "generic-pitch",
-    "symptom-only",
-    "no-why-now",
-    "no-decision-process",
-    "single-threaded",
-    "dated-next-step",
-    "customer-owned-action"
-  ]
+  "impact": {
+   "score": 2,
+   "evidence": "[31:25] \"do you have an approximate cost per page that it, that EXL is paying for its customers under extractive? AI?\" (Aditya didn't know; volume and validation hours never asked)",
+   "rewrite": "How many SOVs and submissions a month go through Extracto, and how many hours of human validation does each one take?"
+  },
+  "future_urgency": {
+   "score": 1,
+   "evidence": "[05:54] \"is there a current initiative at EXL to, you know, improve or iterate on extractor AI?\" (accepted 'initiatives going on parallelly'; no future state or date)",
+   "rewrite": "If spreadsheets came out of Extracto validated and cited, what would that change for your insurance clients, and is there a client renewal or launch you need it for?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[10:38] \"we've spent three years building models that are specific for document related work and the hardest edge cases across every single industry\" (part of a 269-second monologue; missed that EXL is a builder with its own IDP)",
+   "rewrite": "Most BPOs that run their own IDP tell us the margin leak isn't PDFs, it's people validating spreadsheets like SOVs. If Extracto sat on a parse layer that cited every cell, what would that do to your cost per case?"
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[27:01] \"take a packet of documents, extract the values and reconcile that information to ultimately be able to help an underwriter underwrite a policy\" (confirmed)",
+   "rewrite": "Two things I heard: spreadsheets are where validation time goes, and cost per case is what you'd judge us on. Did I get that right?"
+  },
+  "decision_power": {
+   "score": 1,
+   "evidence": "[32:59] Aditya: \"let me see if, I can share because that would have a lot of client data\" (a data-governance gate surfaced; nobody asked who approves sharing, or who at EXL picks vendors under Extracto)",
+   "rewrite": "If this works on your spreadsheets, who else at EXL decides whether a component goes under Extracto: your delivery head, procurement, the client? And who approves sharing a sample?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[24:37] \"So, yes, I apologize for that, Aditya. I just don't have one on hand for you.\" (accepted 'simpler than ours' without exploring)",
+   "rewrite": "Fair, yours are harder. What makes them harder: nested headers, cross-tab references, inconsistent broker layouts? That's what I'll test on."
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[34:35] \"you'll send me that spreadsheet. I'll run it through the pipeline and we'll reconvene on the first. Sound good?\" (December 1, 10 AM ET hold; customer action agreed, softly)",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "34:31",
+  "quote": "So, I'll send you a recap, give you some use cases.",
+  "why": "A clean close: recap, who does what, a specific date and time, and a customer-owned action (the spreadsheet) confirmed before hanging up."
+ },
+ "coaching_moment": {
+  "ts": "08:33",
+  "said": "After Aditya said nothing came to mind, Vinnie shared his screen: \"we are a platform for document work, right?\" and talked for about four and a half minutes.",
+  "master": "Let me offer a hypothesis instead of a deck. BPOs with their own IDP usually lose margin on human validation of spreadsheets, not PDFs. If that's true at EXL, how much of an SOV's handling time is validation today?",
+  "why": "EXL is a builder with its own product, so they buy a component that improves their margin or their clients' outcomes. Without a number from Aditya, the December 1 spreadsheet test proves capability but not value."
+ },
+ "habit": "No screen share until the buyer has named one problem in their own words with a number attached.",
+ "verdict": "Polite and well closed, but a pitch looking for a problem: 70% rep talk, a 4.5-minute monologue, and no pain, number, urgency or decision path from a buyer who said nothing came to mind.",
+ "tags": [
+  "pitched-before-discovery",
+  "long-monologue",
+  "accepted-vague-answer",
+  "generic-pitch",
+  "symptom-only",
+  "no-why-now",
+  "no-decision-process",
+  "single-threaded",
+  "dated-next-step",
+  "customer-owned-action"
+ ],
+ "with_ceo": false
 }

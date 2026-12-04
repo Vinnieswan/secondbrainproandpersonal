@@ -1,0 +1,123 @@
+{
+  "call_id": "2985868106619235494",
+  "rep": "vinnie",
+  "date": "2026-09-23",
+  "account": "Intriq AI",
+  "title": "Intriq<>Reducto Testing Plan and Next Steps",
+  "gong_url": "https://us02-20917.app.gong.io/call?id=2985868106619235494",
+  "sample": "active",
+  "call_type": "evaluation",
+  "rep_role": "lead",
+  "other_reducto": [
+    "SE"
+  ],
+  "role_note": "Vinnie set the agenda and ran the second half (timeline, success criteria, recap); the SE presented the optimized split and deep-extract results in the first half and fielded the page-limit and volume questions.",
+  "with_ceo": false,
+  "note": "Gong labels Vinnie's opening greeting with the SE's name; otherwise speakers are correct.",
+  "scores": {
+    "command": {
+      "score": 4,
+      "evidence": "[01:05] \"I'd love to just kind of understand... the ground truths... and like what this successful outcome looks like... does that sound like a fair agenda?\" Purpose, two-part agenda and buyer check in the first two minutes.",
+      "rewrite": null
+    },
+    "current_state": {
+      "score": 2,
+      "evidence": "[17:19] \"Would you say bare minimum, each PDF has at least six pages. Is that a fair score?\" Vinnie's only current-state question; the SE drew out volume, and the 500 failing files were never explored.",
+      "rewrite": "Those 500 failing files: what happens to them today, who fixes them by hand, and how long does a failed engagement sit before a client sees it?"
+    },
+    "root_cause": {
+      "score": 2,
+      "evidence": "[15:49] Buyer: \"all of those PDFS come in different layouts and that's where we had extraction issues in the past\" Offered by the buyer; never played back or connected to the split and deep-extract fix.",
+      "rewrite": "So the failures come from layout variety breaking page-level splits and long statements dropping rows, which is exactly what semantic split and deep extract address. Does that match what you saw?"
+    },
+    "impact": {
+      "score": 2,
+      "evidence": "[23:36] Buyer: \"we need to start testing so we can start... doing like the onboarding for the other, the clients that we have waiting\" Waiting clients and credit burn surfaced; neither was sized.",
+      "rewrite": "How many clients are waiting on this, and what is each one worth to you? That tells us both how fast to move and what a production plan should look like."
+    },
+    "future_urgency": {
+      "score": 4,
+      "evidence": "[21:59] \"Sweeps recon docs, bank statements, 99 percent accuracy with the deadline of Tuesday that you can conclude.\" Agreed criteria (universality, then accuracy) and a dated decision.",
+      "rewrite": null
+    },
+    "insight": {
+      "score": 2,
+      "evidence": "[20:41] \"When you say like edge cases... could we get the extraction from like a unique or weird looking bank statement?\" Useful scoping; all teaching came from the SE.",
+      "rewrite": "What we see with platforms like yours is that the real cost isn't the failures, it's re-testing every client's data before go-live. Getting split right once is what lets you onboard without that loop."
+    },
+    "hypothesis_synthesis": {
+      "score": 4,
+      "evidence": "[21:39] \"So we're looking at 99 percent accuracy across all the document types... reconciliation documents, bank statements, and I believe it was like checks\" Answer-first recap, corrected (sweeps) and confirmed.",
+      "rewrite": null
+    },
+    "decision_power": {
+      "score": 3,
+      "evidence": "[17:54] \"when did you want to finalize the decision that this is actually the solution for you?\" Decision date set; the absent stakeholder (Jess) and the commercial decision after Tuesday never mapped.",
+      "rewrite": "If Tuesday's test passes, who decides on moving to a production plan, and can we put 20 minutes with Jess on Wednesday to go through the results together?"
+    },
+    "tension_discipline": {
+      "score": 2,
+      "evidence": "[14:25] Buyer: \"the other stuff that just was really concerned about is about the credits\" A commercial concern raised by the buyer; Vinnie stayed silent and the SE asked about volume instead.",
+      "rewrite": "Let's solve credits properly. I'll make sure you have enough to test this week; in return, can we sit down with Jess after Tuesday to size a plan that fits 1,500 PDFs a day?"
+    },
+    "advance": {
+      "score": 4,
+      "evidence": "[23:26] \"I'll just summarize everything in an email... we could include that on the testing plan\" Dated decision (Tuesday) and customer action (send the reconciliation schemas); no results-review meeting booked.",
+      "rewrite": null
+    }
+  },
+  "founder_lens": {
+    "narrative": {
+      "score": 2,
+      "evidence": "[01:05] \"we took a look at the documents, made some changes and some edits and I just have some general consultation\" A process frame, no point of view on their business.",
+      "rewrite": "You're selling clients on trustworthy numbers from any bank statement. Today's results are about making that promise safe to make at scale."
+    },
+    "credibility": {
+      "score": 2,
+      "evidence": "[22:06] \"Josh, anything else that I'm missing that we would want to like consider when they're completing this test?\" Every technical and pricing answer came from the SE.",
+      "rewrite": "On credits: we bill by page, so at five engagements a day you're near 450,000 pages a month. That's the range where a committed plan changes your unit cost, and I'll bring options."
+    },
+    "altitude": {
+      "score": 4,
+      "evidence": "[21:59] \"Sweeps recon docs, bank statements, 99 percent accuracy with the deadline of Tuesday that you can conclude.\" Economical and at the right level for a product team.",
+      "rewrite": null
+    },
+    "candor": {
+      "score": 3,
+      "evidence": "[21:04] \"It's not like can I just, you know, throw in a diagram tomorrow?\" Honest scoping of 'universality', but the credits friction went unaddressed.",
+      "rewrite": "I want to be straight about credits: heavy testing is expensive on pay-as-you-go. Let's agree how much testing this week needs so cost doesn't decide the evaluation for you."
+    },
+    "vision_to_deal": {
+      "score": 3,
+      "evidence": "[23:49] \"So, yeah, we'll get that sent to you later today... excited to see the results of this\" A dated test, but nothing agreed for what follows a pass.",
+      "rewrite": "If Tuesday is a yes, let's agree now: Wednesday we review results with Jess and agree a production plan so your waiting clients can start onboarding."
+    },
+    "presence": {
+      "score": 4,
+      "evidence": "[01:59] \"Josh, you want to showcase what you've built... And then we could talk about the second half of the agenda later.\" Handed the room to the SE and took it back on schedule.",
+      "rewrite": null
+    }
+  },
+  "best_moment": {
+    "ts": "21:59",
+    "quote": "Sweeps recon docs, bank statements, 99 percent accuracy with the deadline of Tuesday that you can conclude.",
+    "why": "A crisp, confirmed definition of done: the document scope, the bar, the buyer's top criterion (universality) and a date for the decision, recapped for the absent stakeholder."
+  },
+  "coaching_moment": {
+    "ts": "14:25",
+    "said": "Buyer raised running out of credits during heavy testing; Vinnie stayed silent and the SE asked about page volumes.",
+    "master": "That matters, so let's fix it properly. I'll make sure testing credits aren't the bottleneck this week. In return, can we review the results with Jess on Wednesday and size a plan for 1,500 PDFs a day?",
+    "why": "The buyer opened the commercial conversation herself, with clients waiting. Trading testing credits for a dated meeting with the decision-maker would have turned a technical pass into a deal path."
+  },
+  "habit": "When a buyer raises cost or credits, answer it yourself and trade the fix for a commercial next step.",
+  "verdict": "A well-structured evaluation call with an agreed, dated definition of done, but the credits concern and the waiting clients, the two commercial levers in the room, went unworked.",
+  "tags": [
+    "strong-upfront-contract",
+    "strong-synthesis",
+    "success-criteria-agreed",
+    "volume-not-value",
+    "no-decision-process",
+    "dated-next-step",
+    "customer-owned-action"
+  ]
+}

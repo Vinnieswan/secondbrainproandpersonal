@@ -1,0 +1,113 @@
+{
+  "call_id": "754443148833359841",
+  "rep": "vinnie",
+  "date": "2026-10-21",
+  "account": "Hexaware",
+  "title": "Hexaware<>Reducto Atlas Workflow Feedback",
+  "gong_url": "https://us02-20917.app.gong.io/call?id=754443148833359841",
+  "sample": "active",
+  "call_type": "evaluation",
+  "rep_role": "lead",
+  "other_reducto": ["SE", "SE"],
+  "role_note": "Vinnie led a POC results review of the Atlas loan workflow with Hexaware's CoE team; one SE handed the account to a newly assigned SE and answered the diagnostic questions.",
+  "with_ceo": false,
+  "joint_note": null,
+  "scores": {
+    "command": {
+      "score": 2,
+      "evidence": "[04:19] Buyer: \"I just want to know like if this call's agenda is to discuss what's being done... So, what was the plan for today's? Call?\" Agenda given only after the buyer asked for it.",
+      "rewrite": "Thirty minutes: your test results, where the workflow breaks, what we fix and by when, and what has to be true to put this in front of JIT. Anything to add?"
+    },
+    "current_state": {
+      "score": 3,
+      "evidence": "[15:41] \"Is that the only kind of blocker here for it to be working? Like, what else? Did you see any additional feedback?\" Good open probes on the test; the end-customer requirement behind the POC was not revisited.",
+      "rewrite": "Is the customer that rejected the Azure build still waiting on this? What are they expecting to see from you, and when?"
+    },
+    "root_cause": {
+      "score": 3,
+      "evidence": "[08:22] \"it might not be a result of not being able to parse and extract data but rather the business rules and the logic embedded\" Sharp split of extraction from rule logic; buyer pushed back on run-to-run inconsistency, and Vinnie handed it to the SE.",
+      "rewrite": "Two separate problems, then: rules that read missing documents wrongly, and agent steps that vary between runs. The second is what stops you demoing. Is that the one to fix first?"
+    },
+    "impact": {
+      "score": 1,
+      "evidence": "[29:13] \"assuming at the end of the evaluation, you're successful, is this something you feel like you'll be in a position to, you know, contract for\" No impact or value discussed anywhere on the call.",
+      "rewrite": "If this passes, what's it worth to Hexaware: the open customer deal, and how many loan-processing RFPs a year would you bring it into?"
+    },
+    "future_urgency": {
+      "score": 3,
+      "evidence": "[29:28] Buyer: \"let's take three weeks to get this done... I cannot assure, but we can get the Talk initiated with JIT and procurement team.\" Timeline asked and partly answered; no compelling event or firm date.",
+      "rewrite": "Three weeks puts us at mid-November. What's the date you'd demo to JIT, and what slips for your customer if procurement rolls into January?"
+    },
+    "insight": {
+      "score": 2,
+      "evidence": "[26:38] \"these are a few tweaks we have to make on our end. But like I'm happy to hear at the very least the extraction accuracy meets your standards.\" No point of view on making rule outcomes reliable.",
+      "rewrite": "What we see on 100-rule workflows is that extraction is never the bottleneck; consistency comes from writing each rule as a checkable condition with its ground truth. Let's do that on your five packages."
+    },
+    "hypothesis_synthesis": {
+      "score": 4,
+      "evidence": "[17:04] \"So the extraction accuracy meets the standards... It really just comes down to, are we able to accurately provide... accurate result\" Live hypothesis at 08:22, then a playback the buyer confirmed and extended.",
+      "rewrite": null
+    },
+    "decision_power": {
+      "score": 3,
+      "evidence": "[30:20] Buyer: \"we should be able to demonstrate JIT in a real time with accuracies... post that he, she should be then showing interest in talking on the finance\" Gate surfaced; JIT's criteria, budget and procurement owner not asked.",
+      "rewrite": "What will JIT look for in that demo, and could we have fifteen minutes with JIT now so we build to the right bar? Who runs procurement on your side?"
+    },
+    "tension_discipline": {
+      "score": 3,
+      "evidence": "[29:52] \"why don't, we get started on the procurement side and then I can assure you in return, we can get this to a point where... production ready\" A real trade offered; accepted the refusal at once.",
+      "rewrite": "Understood JIT comes first. Then let's book the JIT demo now for a date we both commit to, and start procurement paperwork the same week so the holidays don't cost us."
+    },
+    "advance": {
+      "score": 3,
+      "evidence": "[30:48] \"I will be in touch shortly and I'll wait for the ground truth for you to send over.\" Customer owns the ground-truth file; no dated follow-up or fix date.",
+      "rewrite": "Send the ground truth by Friday; we'll rerun the five packages and walk you through results next Wednesday at this time. I'll send the invite now."
+    }
+  },
+  "founder_lens": {
+    "narrative": {
+      "score": 3,
+      "evidence": "[08:22] \"do we measure accuracy just purely on the ability to cite extract data from these docs? And secondly, like are we getting the accurate outcomes\" A useful two-layer frame the buyer used; not developed into a story.",
+      "rewrite": "Your test proves the hard part works: extraction is at or above your old system. What's left is rule wording, which is fixable in days, not a model problem. That's the story for JIT."
+    },
+    "credibility": {
+      "score": 3,
+      "evidence": "[18:09] \"In your experience with working with some of the other customers, I'm curious if... what typically needs to be resolved\" Diagnosed the missing-document rule himself live; deferred the inconsistency and CSV questions to the SE.",
+      "rewrite": "Run-to-run variation comes from the agent steps; tighter prompts and a ground truth per rule fix most of it. Our SE will show you exactly which nodes."
+    },
+    "altitude": {
+      "score": 3,
+      "evidence": "[29:13] \"is this something you feel like you'll be in a position to, you know, contract for, by end of December?\" Right questions for a CoE lead; several long, hedged setups.",
+      "rewrite": "One question before we go: if the five packages pass, can you contract by end of December?"
+    },
+    "candor": {
+      "score": 2,
+      "evidence": "[26:38] \"Honestly, like I think at this point, these are a few tweaks we have to make on our end.\" Minimized a reliability problem the buyer said blocks any demo; was candid about the SDK delay.",
+      "rewrite": "You're right to flag it: the same package giving different outcomes isn't demo-ready. Here's what we're changing and the date you'll see a consistent rerun."
+    },
+    "vision_to_deal": {
+      "score": 3,
+      "evidence": "[29:52] \"I'm more than happy to run these tracks in parallel. So why don't, we get started on the procurement side\" Pushed for a December path; ended with no owner or date for the JIT step.",
+      "rewrite": "Let's write a three-line plan: fixes by the 31st, JIT demo the week of the 10th, procurement kickoff the following week. Can you own the JIT date?"
+    },
+    "presence": {
+      "score": 2,
+      "evidence": "[03:57] \"No, we were just doing introductions. We didn't need him as much.\" Awkward to a joining buyer, who then had to ask for the agenda; SEs carried the diagnosis.",
+      "rewrite": "Welcome, Santhosh, perfect timing. We just introduced your new SE. Here's today's plan."
+    }
+  },
+  "best_moment": {
+    "ts": "08:22",
+    "quote": "it might not be a result of not being able to parse and extract data but rather the business rules and the logic embedded into that",
+    "why": "Reading the explanation field live, Vinnie separated extraction quality from rule logic. The buyer then confirmed extraction beats their old approach, which turned a 'not reliable' verdict into a narrower, fixable problem."
+  },
+  "coaching_moment": {
+    "ts": "30:38",
+    "said": "So we need to basically make this perfect for JIT, and then JIT can decide on how to proceed. Okay? Understood. Okay. Fair.",
+    "master": "Then let's define perfect with JIT rather than guess. What accuracy on the five ground-truth packages would JIT need, and can we book that demo now for mid-November so procurement isn't stuck behind the holidays?",
+    "why": "The deal is gated on one person Reducto has never met. Without JIT's criteria and a date, the POC can pass and still slide into next year."
+  },
+  "habit": "When a buyer says the decision depends on someone else, ask for that person's criteria and book the date before hanging up.",
+  "verdict": "A useful results review where Vinnie split passing extraction from failing rule logic and asked for a December contract, but he accepted 'make it perfect for JIT' without JIT's criteria or a date and left with no dated next meeting.",
+  "tags": ["no-upfront-contract", "hypothesis-led", "strong-synthesis", "asked-the-hard-question", "single-threaded", "vague-next-step", "customer-owned-action"]
+}

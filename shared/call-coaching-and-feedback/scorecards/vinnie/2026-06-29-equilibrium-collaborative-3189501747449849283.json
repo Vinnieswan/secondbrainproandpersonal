@@ -1,0 +1,123 @@
+{
+  "call_id": "3189501747449849283",
+  "rep": "vinnie",
+  "date": "2026-06-29",
+  "account": "Equilibrium Collaborative",
+  "title": "Chat with Reducto (julia@eqcollab.org)",
+  "gong_url": "https://us02-20917.app.gong.io/call?id=3189501747449849283",
+  "sample": "discovery",
+  "call_type": "discovery",
+  "rep_role": "lead",
+  "other_reducto": [
+    "SE"
+  ],
+  "role_note": "Vinnie ran the call (agenda, discovery, deck, demo and close); the SE stepped in to steer the overview and answered the setup, batch-splitting and integration questions.",
+  "with_ceo": false,
+  "scores": {
+    "command": {
+      "score": 3,
+      "evidence": "[05:24] \"Joseph and I will happily give you a demonstration... if it makes sense, we can discuss what next steps look like.\" Agenda set and additions invited; later \"I'll defer to you\" let the SE pick the path.",
+      "rewrite": "In 30 minutes I'd like to understand the caseworker flow, show you extraction on documents like yours, and leave with a yes or no on whether we belong in your recommendation. What would make this worth it for you?"
+    },
+    "current_state": {
+      "score": 3,
+      "evidence": "[07:36] \"when you say copy and pasting, is it quite literally? Like I have it on a screen and I'm manually entering this?\" Good peel on the process; no caseloads, time per case or error rates.",
+      "rewrite": "Walk me through one renewal: how many documents land, how long a caseworker spends on it, and what happens when a number is keyed wrong?"
+    },
+    "root_cause": {
+      "score": 3,
+      "evidence": "[09:03] \"the bottleneck here is clearly just getting all this unstructured data from these documents into the structured database\" Buyer redirected to the CalSAWS UI; batch-sorting pain surfaced later from the buyer.",
+      "rewrite": "So it's really two problems: scans that aren't machine-readable, and a mixed pile per case that someone has to sort and total by hand before CalSAWS. Which one costs your caseworkers more?"
+    },
+    "impact": {
+      "score": 2,
+      "evidence": "[36:02] \"approximate 300 to a 1,000,000 documents a month. Is that a fair estimation\" Volume raised only in the last minute and accepted as a wild guess; benefit loss and staff hours never sized.",
+      "rewrite": "When a case stalls on paperwork, what happens to the person: do they drop off benefits? Roughly how many cases a month does that hit in a county your size?"
+    },
+    "future_urgency": {
+      "score": 3,
+      "evidence": "[29:20] \"I'm curious when did you want to solve this problem for your client?\" Got 'last month' and a proposal within a week; the regulatory deadline driving it was never tied down.",
+      "rewrite": "Your proposal is due next week. What date do the new work-reporting rules bite for counties, and what does the funder need to see from a pilot by then?"
+    },
+    "insight": {
+      "score": 2,
+      "evidence": "[13:59] \"Reducto is an agentic document platform for, you know, world class AI teams\" Hedge funds, Harvey and Legora pitched to a county-benefits research team; the hours-log demo was the only tailored moment.",
+      "rewrite": "What we see with eligibility work is that extraction isn't the bottleneck; the totals across mixed pay stubs are. That's where errors push people off benefits, so let me show you derived hours, not just fields."
+    },
+    "hypothesis_synthesis": {
+      "score": 3,
+      "evidence": "[03:42] \"people who are on Medicaid and SNAP have to on an ongoing basis submit that they've been working... Is that correct?\" A tested hypothesis and a mid-call recap, but no closing synthesis.",
+      "rewrite": "Three things I heard: data must land in CalSAWS by hand, caseworkers get mixed batches per case, and derived totals matter more than raw fields. Is that the right order?"
+    },
+    "decision_power": {
+      "score": 2,
+      "evidence": "[37:02] Buyer: \"the reality is you probably have to do a bake off with at least two IDP providers\" Funder, county and bake-off were volunteered; Vinnie never asked who decides or on what.",
+      "rewrite": "Who makes the final call on the recommendation: you, the foundation, or the county? And what will the bake-off be judged on?"
+    },
+    "tension_discipline": {
+      "score": 2,
+      "evidence": "[13:59] \"Yes, we can definitely do that. Yes, Answer is short, Yes\" Agreed to IDP plus RPA; the SE later had to say Reducto stops at JSON. Competitor in the bake-off never explored.",
+      "rewrite": "Extraction and derived totals, yes. The RPA into CalSAWS isn't us; someone would build that plugin. Who would that be, and is it in the pilot budget?"
+    },
+    "advance": {
+      "score": 4,
+      "evidence": "[34:15] \"I'm going to put a holder for 11. And in the meantime, if you can send me those documents\" Dated meeting with CEO, customer to send documents or a field list and a volume proxy.",
+      "rewrite": null
+    }
+  },
+  "founder_lens": {
+    "narrative": {
+      "score": 3,
+      "evidence": "[13:59] \"they tend to break right in the real world... they are probabilistic versus we're looking for deterministic output\" A coherent but stock thesis, not about benefits churn or caseworker load.",
+      "rewrite": "The new work rules mean every renewal now carries a pile of pay stubs that someone has to total by hand. Counties that automate the totals keep people enrolled; those that don't lose them on paperwork."
+    },
+    "credibility": {
+      "score": 2,
+      "evidence": "[19:11] \"every document that gets uploaded is being processed by the API endpoint automatically going into this CalSolids database\" Buyer had already ruled out integration; the SE fielded setup, batching and API questions.",
+      "rewrite": "You set the schema once per document type; caseworkers never see this screen. They'd see the totals and the source snippet next to each value, ready to copy."
+    },
+    "altitude": {
+      "score": 2,
+      "evidence": "[17:47] \"What we'll do is take a three pass approach, Look at the columns, look at the rows and look at any sort of merged cells\" Long technical monologue to program researchers.",
+      "rewrite": "For a caseworker, it means a mixed batch goes in and the month's verified hours come out with the source page. Want to see that on a pay stub?"
+    },
+    "candor": {
+      "score": 2,
+      "evidence": "[08:52] \"Absolutely, is doable. Right?\" Agreed the browser plugin and RPA were doable without saying who builds them; accepted corrections gracefully but never named a limit himself.",
+      "rewrite": "Honest answer: we hand you clean JSON with citations. Getting it into CalSAWS is a plugin someone has to build, and that's where pilots slip."
+    },
+    "vision_to_deal": {
+      "score": 3,
+      "evidence": "[33:36] \"does 11 a M on Wednesday work for you guys? I can bring in my CEO to discuss the workflow at length.\" Dated tailored demo, but pricing and decision shape left open.",
+      "rewrite": "Wednesday I'll show the workflow and a pilot price for one county. If it fits, can you put us in the recommendation and introduce us to the foundation lead?"
+    },
+    "presence": {
+      "score": 2,
+      "evidence": "[11:43] \"Or would that warrant a different conversation? I'll defer to you on that one?\" Ceded direction to the SE; the buyer drove the demo order.",
+      "rewrite": "Here's what we'll do: ten minutes on how extraction works on an hours log, then the batch question, then next steps. Joseph, jump in on setup."
+    }
+  },
+  "best_moment": {
+    "ts": "31:22",
+    "quote": "The only thing I would ask in return is if you kind of just give me an understanding of like the types of values you want to see",
+    "why": "He traded the custom workflow demo for a customer action, which produced the document and field list and made the Wednesday meeting relevant to them."
+  },
+  "coaching_moment": {
+    "ts": "13:59",
+    "said": "Yes, we can definitely do that. Yes, Answer is short, Yes, that is not, That is very doable in the realm of possibility.",
+    "master": "Two of those three are us: extraction and derived totals. RPA into CalSAWS isn't; someone builds that plugin. Who would build it, and how will the bake-off judge it?",
+    "why": "A blanket yes in front of a bake-off evaluator costs credibility when the SE walks it back, and the honest answer would have surfaced the build owner and the evaluation criteria."
+  },
+  "habit": "When a buyer lists a wish (A plus B plus C), split it out loud into what Reducto does and what it doesn't before saying yes.",
+  "verdict": "A friendly, well-closed first call that found the caseworker workflow, but a stock deck, a blanket yes to RPA and no questions on the decision left Reducto looking like one of two IDP vendors in a bake-off.",
+  "tags": [
+    "ceded-control",
+    "long-monologue",
+    "generic-pitch",
+    "volume-not-value",
+    "no-decision-process",
+    "answered-objection-too-fast",
+    "dated-next-step",
+    "customer-owned-action"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "call_id": "2004871025972231034",
+  "rep": "vinnie",
+  "date": "2026-11-19",
+  "account": "NextEra Energy",
+  "title": "NextEra <> Reducto AI- Testing and Use Cases",
+  "gong_url": "https://us02-20917.app.gong.io/call?id=2004871025972231034",
+  "sample": "active",
+  "call_type": "discovery",
+  "rep_role": "lead",
+  "other_reducto": [
+    "SE"
+  ],
+  "role_note": "Vinnie ran the first AE conversation after the CEO's intro meeting: he framed the call, drew out three use cases, the wind-technician pain and the Q1 timing, and set up a trial; the SE covered evaluation method (Parse Judge) and Excel.",
+  "with_ceo": false,
+  "note": "The CEO met this buyer the week before; he was not on this call.",
+  "scores": {
+    "command": {
+      "score": 3,
+      "evidence": "[04:35] \"we just want to help understand like the use case that you're intending to test Reducto with... successful outcome looks like\" Clear purpose, but no time check or decision the call should produce.",
+      "rewrite": "In 25 minutes I'd like to understand the use case that matters most, how you'll judge a trial, and leave with a plan for who tests it and by when. What would you add?"
+    },
+    "current_state": {
+      "score": 3,
+      "evidence": "[16:02] \"Like how are technicians receiving that information today?\" Good picture of the technician workflow; the current ingestion tool and its failure rate were never pinned down.",
+      "rewrite": "When the chatbot gets a diagram-heavy fault code wrong today, what happens? How often, and what does the technician do instead?"
+    },
+    "root_cause": {
+      "score": 4,
+      "evidence": "[10:25] \"making sense of what is on the diagram... And all that information is locked up in these diagrams.\" The buyer's cause (diagrams don't embed) said back; she agreed, if briefly.",
+      "rewrite": null
+    },
+    "impact": {
+      "score": 3,
+      "evidence": "[16:45] \"Is it fair for me to assume that the wind turbine is not operational because it needs maintenance at that given moment.\" Surfaced lost revenue and PPA uptime penalties; never sized.",
+      "rewrite": "Roughly how many fault-code visits does the fleet see a month, and what does a turbine-day of downtime cost with the PPA penalties? An hour saved per visit is the number Q1 planning will want."
+    },
+    "future_urgency": {
+      "score": 4,
+      "evidence": "[13:43] \"is there kind of like a compelling... timeline\" Buyer: a call within about two weeks because Q1 planning is happening now; test method confirmed at 20:23.",
+      "rewrite": null
+    },
+    "insight": {
+      "score": 3,
+      "evidence": "[25:11] \"If it's, you know due within 12 months, it still says long term debt under current liabilities, right?\" A specific, tailored point on M&A diligence; nothing equivalent on the main use case.",
+      "rewrite": "What we see with field-service RAG is that text-only parsing quietly drops the diagrams, and those carry the fix. Score your test on diagram-dependent fault codes, not the easy ones."
+    },
+    "hypothesis_synthesis": {
+      "score": 4,
+      "evidence": "[08:42] \"just to kind of synthesize what you said... wind technicians... Contract AI... And then the last one was Excel. Did I miss anything?\" Confirmed, then a RAG-not-extraction hypothesis tested.",
+      "rewrite": null
+    },
+    "decision_power": {
+      "score": 3,
+      "evidence": "[17:34] \"besides yourself, is there anybody else that would be evaluating this?\" Mapped tech lead, PM and power-generation stakeholders; learned she's a facilitator, but who decides in Q1 planning and on budget wasn't asked.",
+      "rewrite": "In Q1 planning, who makes the call to swap ingestion, the PM, the engineering manager or the power-generation owner? And who would fund it if the pilot works?"
+    },
+    "tension_discipline": {
+      "score": 3,
+      "evidence": "[21:20] \"We could definitely set you up with a trial account... if you could introduce us to the tech lead\" A soft trade; no hard question about a facilitator-led evaluation with a two-week window.",
+      "rewrite": "Honest question: you're connecting the dots rather than owning this. If the tech lead doesn't engage in the next week, what happens to the Q1 decision?"
+    },
+    "advance": {
+      "score": 3,
+      "evidence": "[22:09] \"We'll set you guys up with an account. You want to introduce it with that tech lead once you identify that person\" Customer actions (intro, manuals), no date inside a two-week window.",
+      "rewrite": "Given the two-week window, could you make the intro by Monday? I'll hold 20 minutes Wednesday for the working session and have the trial account ready before then."
+    }
+  },
+  "founder_lens": {
+    "narrative": {
+      "score": 3,
+      "evidence": "[25:11] \"it is just like either a really good table or a bad table\" A crisp, memorable line on M&A; on the wind use case Vinnie had no story of his own.",
+      "rewrite": "The fix for a fault code usually lives in the diagram, not the text. A chatbot that can't read the diagram is guessing, and a guess on a multi-million-dollar turbine is expensive."
+    },
+    "credibility": {
+      "score": 3,
+      "evidence": "[22:47] \"I guess Ryan you want to speak to the Excel capabilities?\" Solid on M&A from experience; Excel and evaluation method went to the SE.",
+      "rewrite": "On Excel: we handle the messy multi-sheet files and the charts inside them, which is where diligence models usually break. Ryan can show you an example."
+    },
+    "altitude": {
+      "score": 3,
+      "evidence": "[16:45] \"I'm just thinking out loud here, right? I'd imagine in that scenario, you're essentially waiting on whether someone can give you the thumbs up\" Right instinct for a PM, but wordy.",
+      "rewrite": "So while the tech reads the manual, the turbine is down and not earning. Is that right?"
+    },
+    "candor": {
+      "score": 3,
+      "evidence": "[21:20] \"That's kind of why I'm asking this question. It's like how many credits we would need to enable in your account.\" Straightforward, but no pushback on scope or ownership.",
+      "rewrite": "To make two weeks realistic, I'd keep the pilot to one turbine generation and its diagram-heavy fault codes. Testing everything at once usually means no decision by planning."
+    },
+    "vision_to_deal": {
+      "score": 3,
+      "evidence": "[22:09] \"Honestly, I'm really excited to get your wind technicians to service your wind turbines a lot better and faster.\" Good energy; the path to the Q1 decision was left undated.",
+      "rewrite": "Let's work back from Q1 planning: intro Monday, working session Wednesday, results the following week, and a 20-minute readout with the PM before planning closes."
+    },
+    "presence": {
+      "score": 3,
+      "evidence": "[10:55] \"Understood, Ryan. Any questions that you want to ask that I may have missed?\" Steady and well-paced, bringing in the SE at the right points.",
+      "rewrite": "Before we wrap, let me summarize: wind techs first, judged on diagram-heavy questions, decision in two weeks, intro to the tech lead by Monday. Anything I've got wrong?"
+    }
+  },
+  "best_moment": {
+    "ts": "16:45",
+    "quote": "Is it fair for me to assume that the wind turbine is not operational because it needs maintenance at that given moment.",
+    "why": "One hypothesis turned a technician-convenience tool into lost revenue, and the buyer added PPA uptime penalties herself, giving the deal a business stake beyond parsing quality."
+  },
+  "coaching_moment": {
+    "ts": "17:34",
+    "said": "Oh, wow. Okay. Yeah, I just totally makes sense for me. I get it. Cool.",
+    "master": "That's a big lever. Roughly how many fault-code visits a month across the fleet, and what does a turbine-day of downtime cost with the PPA penalties? Even a rough number helps your team prioritize this in Q1.",
+    "why": "The buyer is a facilitator who has to sell this into Q1 planning she doesn't own. A downtime-and-penalty number is what would carry the project into the plan; without it, the trial competes on parsing quality alone."
+  },
+  "habit": "When a buyer names a revenue or penalty consequence, ask for its size before saying 'makes sense'.",
+  "verdict": "A well-structured first AE call that found the real pain (diagrams), the money behind it (downtime and PPA penalties) and a dated decision window, but left the number unsized and the next step undated with a facilitator, not an owner.",
+  "tags": [
+    "strong-synthesis",
+    "hypothesis-led",
+    "root-cause-found",
+    "compelling-event-found",
+    "single-threaded",
+    "customer-owned-action",
+    "vague-next-step"
+  ]
+}

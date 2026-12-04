@@ -1,88 +1,89 @@
 {
-  "call_id": "2336091244393162219",
-  "rep": "vinnie",
-  "date": "2026-09-22",
-  "account": "AECOM",
-  "title": "Reducto <> AECOM",
-  "gong_url": "https://us02-20917.app.gong.io/call?id=2336091244393162219",
-  "sample": "discovery",
-  "call_type": "discovery",
-  "rep_role": "lead",
-  "other_reducto": [
-    "SDR"
-  ],
-  "scores": {
-    "command": {
-      "score": 3,
-      "evidence": "[00:54] \"And then at the end of the call, we can determine if it makes sense to discuss further.\" Clear agenda and the buyer invited to add; no decision named, and it ended on a hard stop.",
-      "rewrite": "In thirty minutes I'd like to understand the multilingual gap, show you Spanish and table parsing, and by the end decide whether a test on your own SharePoint documents is worth doing. Anything to add?"
-    },
-    "current_state": {
-      "score": 4,
-      "evidence": "[06:51] \"I'm getting the user confidence is like 90 percent, 92 percent... their confidence level is around 60 percent\" Peeled 'not meeting the threshold' into a real metric, users, feedback channel and owner. No volumes or user counts.",
-      "rewrite": null
-    },
-    "root_cause": {
-      "score": 2,
-      "evidence": "[10:51] \"Not just parse... Parsing is like, okay, my team, my engineers also did it.\" After she said parsing wasn't the issue, Vinnie still asserted \"It's an ingestion problem\" (14:51) without testing it.",
-      "rewrite": "Help me find where quality drops: is it the Spanish text coming out of the PDF, the translation, or retrieval picking the wrong chunk? If we isolate that, we'll know whether we can help."
-    },
-    "impact": {
-      "score": 2,
-      "evidence": "[26:46] \"report writers were manually creating those business client proposal reports for 10 days. We reduced it down to three hours.\" A value template was handed over and not applied to Spanish and French users.",
-      "rewrite": "That 10-days-to-3-hours story is what your manager wants to repeat. How many Spanish and French users are there, and what do they do today when the assistant gives a bad answer?"
-    },
-    "future_urgency": {
-      "score": 2,
-      "evidence": "[24:05] \"It's not like we have not solved it or it's any of the bigger challenge... But it's too early for AECOP.\" No target, date or event; the 'too early' answer was accepted.",
-      "rewrite": "What would your manager need to see, and by when, to expand the team? If Spanish satisfaction moved from 60 to 85 by next quarter, would that be the proof point?"
-    },
-    "insight": {
-      "score": 3,
-      "evidence": "[14:51] \"there is nuance in Spanish that does not translate perfectly in English, right? Like, do you speak Hindi?\" Tailored multilingual and table demos, but the ingestion framing contradicted what she'd just said.",
-      "rewrite": "Most enterprise RAG teams see non-English quality drop because the PDF loses structure before translation, so tables and headers arrive scrambled. Let's test one Spanish document side by side and see if that's your case."
-    },
-    "hypothesis_synthesis": {
-      "score": 3,
-      "evidence": "[10:17] \"if I can parse the document in a different language successfully then to you that's a win. Is that a fair assumption Payal?\" Tested out loud and corrected; one confirmed synthesis at 09:15; no closing summary.",
-      "rewrite": "Here's what I heard: English answers score 90%, Spanish 60%, tables don't come through at all, and you own fixing it with a small team. Which of those would make the strongest case to your manager?"
-    },
-    "decision_power": {
-      "score": 3,
-      "evidence": "[10:13] \"I own this problem and I'm actually trying to solve this problem.\" Ownership confirmed, and her manager and architecture team were mentioned, but no budget, process or criteria asked.",
-      "rewrite": "When you take this to your architecture team and your manager, who decides whether to bring in an outside tool, and what would they need to see from a test?"
-    },
-    "tension_discipline": {
-      "score": 3,
-      "evidence": "[23:37] \"if this problem isn't solved for tables and multilingual, like why does that matter exactly?\" A real hard question; the low-priority answer was accepted without probing what would change it.",
-      "rewrite": "That's honest, thank you. If it's early and AECOM doesn't invest heavily in IT, what would make this rise to the top for your manager this year?"
-    },
-    "advance": {
-      "score": 2,
-      "evidence": "[27:53] \"I can create studio pipelines that we can reconvene next week if that's something you're open to.\" No date or invite; she offered only \"maybe some test documents\".",
-      "rewrite": "Let's hold Tuesday at 1 your time now. Send three Spanish PDFs and one table-heavy financial doc by Friday, and I'll bring the outputs and the architecture overview for your team."
-    }
+ "call_id": "2336091244393162219",
+ "rep": "vinnie",
+ "date": "2026-09-22",
+ "account": "AECOM",
+ "title": "Reducto <> AECOM",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=2336091244393162219",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [
+  "SDR"
+ ],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[00:54] \"And then at the end of the call, we can determine if it makes sense to discuss further.\" Clear agenda and the buyer invited to add; no decision named, and it ended on a hard stop.",
+   "rewrite": "In thirty minutes I'd like to understand the multilingual gap, show you Spanish and table parsing, and by the end decide whether a test on your own SharePoint documents is worth doing. Anything to add?"
   },
-  "best_moment": {
-    "ts": "23:37",
-    "quote": "if this problem isn't solved for tables and multilingual, like why does that matter exactly?",
-    "why": "A Challenger-style hard question asked respectfully. It surfaced the truth about priority and drew out the 10-days-to-3-hours story, which is the value model AECOM uses to fund AI work."
+  "current_state": {
+   "score": 4,
+   "evidence": "[06:51] \"I'm getting the user confidence is like 90 percent, 92 percent... their confidence level is around 60 percent\" Peeled 'not meeting the threshold' into a real metric, users, feedback channel and owner. No volumes or user counts.",
+   "rewrite": null
   },
-  "coaching_moment": {
-    "ts": "26:46",
-    "said": "Payal: \"We reduced it down to three hours.\" Vinnie: \"Got it. Okay. That makes sense. I do have a hard stop.\"",
-    "master": "That's the story your manager wants more of. What's the Spanish and French version: how many users, how many questions a week, and what does a wrong answer cost them in time? Let's build that number together.",
-    "why": "She had just explained that AECOM funds AI work through measurable workflow automation, not IT investment. Without a comparable number for the multilingual gap, Reducto stays an 'early' experiment for a small team with no budget."
+  "root_cause": {
+   "score": 2,
+   "evidence": "[10:51] \"Not just parse... Parsing is like, okay, my team, my engineers also did it.\" After she said parsing wasn't the issue, Vinnie still asserted \"It's an ingestion problem\" (14:51) without testing it.",
+   "rewrite": "Help me find where quality drops: is it the Spanish text coming out of the PDF, the translation, or retrieval picking the wrong chunk? If we isolate that, we'll know whether we can help."
   },
-  "habit": "When a buyer tells you how their company justifies spend, immediately ask them to apply that same yardstick to the problem in front of you.",
-  "verdict": "Good listening and one sharp hard question, but the root cause went untested and the buyer's own value yardstick was left on the table.",
-  "tags": [
-    "layered-follow-ups",
-    "long-monologue",
-    "symptom-only",
-    "no-why-now",
-    "asked-the-hard-question",
-    "single-threaded",
-    "vague-next-step"
-  ]
+  "impact": {
+   "score": 2,
+   "evidence": "[26:46] \"report writers were manually creating those business client proposal reports for 10 days. We reduced it down to three hours.\" A value template was handed over and not applied to Spanish and French users.",
+   "rewrite": "That 10-days-to-3-hours story is what your manager wants to repeat. How many Spanish and French users are there, and what do they do today when the assistant gives a bad answer?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[24:05] \"It's not like we have not solved it or it's any of the bigger challenge... But it's too early for AECOP.\" No target, date or event; the 'too early' answer was accepted.",
+   "rewrite": "What would your manager need to see, and by when, to expand the team? If Spanish satisfaction moved from 60 to 85 by next quarter, would that be the proof point?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[14:51] \"there is nuance in Spanish that does not translate perfectly in English, right? Like, do you speak Hindi?\" Tailored multilingual and table demos, but the ingestion framing contradicted what she'd just said.",
+   "rewrite": "Most enterprise RAG teams see non-English quality drop because the PDF loses structure before translation, so tables and headers arrive scrambled. Let's test one Spanish document side by side and see if that's your case."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[10:17] \"if I can parse the document in a different language successfully then to you that's a win. Is that a fair assumption Payal?\" Tested out loud and corrected; one confirmed synthesis at 09:15; no closing summary.",
+   "rewrite": "Here's what I heard: English answers score 90%, Spanish 60%, tables don't come through at all, and you own fixing it with a small team. Which of those would make the strongest case to your manager?"
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[10:13] \"I own this problem and I'm actually trying to solve this problem.\" Ownership confirmed, and her manager and architecture team were mentioned, but no budget, process or criteria asked.",
+   "rewrite": "When you take this to your architecture team and your manager, who decides whether to bring in an outside tool, and what would they need to see from a test?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[23:37] \"if this problem isn't solved for tables and multilingual, like why does that matter exactly?\" A real hard question; the low-priority answer was accepted without probing what would change it.",
+   "rewrite": "That's honest, thank you. If it's early and AECOM doesn't invest heavily in IT, what would make this rise to the top for your manager this year?"
+  },
+  "advance": {
+   "score": 2,
+   "evidence": "[27:53] \"I can create studio pipelines that we can reconvene next week if that's something you're open to.\" No date or invite; she offered only \"maybe some test documents\".",
+   "rewrite": "Let's hold Tuesday at 1 your time now. Send three Spanish PDFs and one table-heavy financial doc by Friday, and I'll bring the outputs and the architecture overview for your team."
+  }
+ },
+ "best_moment": {
+  "ts": "23:37",
+  "quote": "if this problem isn't solved for tables and multilingual, like why does that matter exactly?",
+  "why": "A Challenger-style hard question asked respectfully. It surfaced the truth about priority and drew out the 10-days-to-3-hours story, which is the value model AECOM uses to fund AI work."
+ },
+ "coaching_moment": {
+  "ts": "26:46",
+  "said": "Payal: \"We reduced it down to three hours.\" Vinnie: \"Got it. Okay. That makes sense. I do have a hard stop.\"",
+  "master": "That's the story your manager wants more of. What's the Spanish and French version: how many users, how many questions a week, and what does a wrong answer cost them in time? Let's build that number together.",
+  "why": "She had just explained that AECOM funds AI work through measurable workflow automation, not IT investment. Without a comparable number for the multilingual gap, Reducto stays an 'early' experiment for a small team with no budget."
+ },
+ "habit": "When a buyer tells you how their company justifies spend, immediately ask them to apply that same yardstick to the problem in front of you.",
+ "verdict": "Good listening and one sharp hard question, but the root cause went untested and the buyer's own value yardstick was left on the table.",
+ "tags": [
+  "layered-follow-ups",
+  "long-monologue",
+  "symptom-only",
+  "no-why-now",
+  "asked-the-hard-question",
+  "single-threaded",
+  "vague-next-step"
+ ],
+ "with_ceo": false
 }

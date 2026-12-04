@@ -164,4 +164,13 @@ Rules of thumb the Coach uses: on discovery, the rep talks under about 45% and t
 
 Scorecard files sit next to the rubric:
 - [scorecards/vinnie/](scorecards/vinnie/)
-- [scorecards/peers/](scorecards/peers/): peers are anonymized as P01–P09. The Gong link identifies the call for anyone with Gong access.
+- [scorecards/peers/](scorecards/peers/): AE peers are anonymized as P01–P11, with P11 a Growth AE. The Gong link identifies the call for anyone with Gong access.
+- [scorecards/leader/](scorecards/leader/): the sales leader, as L01.
+- [scorecards/ceo/](scorecards/ceo/): the CEO and co-founder's own calls, and his side of joint calls.
+
+## The founder lens (supplement)
+This rubric measures the sales process. The skills a founder brings to a call are authority, a point of view, technical depth, executive altitude and conviction, and the [founder lens](founder-lens.md) scores them in six more dimensions. Two sets of calls are scored on both rubrics:
+- the CEO's calls;
+- Vinnie's calls scored from 2026-12-04 onward.
+
+So Vinnie and the CEO can be compared on the same scale. On joint calls, each gets a scorecard and a note on who owned the deal.

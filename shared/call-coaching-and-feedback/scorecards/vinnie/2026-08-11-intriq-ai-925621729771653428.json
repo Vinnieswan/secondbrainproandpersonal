@@ -1,0 +1,114 @@
+{
+  "call_id": "925621729771653428",
+  "rep": "vinnie",
+  "date": "2026-08-11",
+  "account": "Intriq AI",
+  "title": "Jess and Vinnie Sync",
+  "gong_url": "https://us02-20917.app.gong.io/call?id=925621729771653428",
+  "sample": "active",
+  "call_type": "expansion",
+  "rep_role": "lead",
+  "other_reducto": [],
+  "note": "12-minute call; the recording appears to start mid-sentence, so any opening framing may be missing. A second Intriq invitee did not speak.",
+  "role_note": "Vinnie handled a short pricing and billing question from an existing pay-as-you-go startup customer on his own, explaining parse versus extract and taking a credit-display issue away to resolve.",
+  "with_ceo": false,
+  "joint_note": null,
+  "scores": {
+    "command": {
+      "score": 2,
+      "evidence": "[00:12] \"tell me a little bit more about the use case and I can tell you\" A sensible first move, but no purpose, time or outcome was ever set; the customer's questions steered the call.",
+      "rewrite": "Happy to walk through pricing. In ten minutes I'd like to cover how you use us, what volume is coming, and whether the plan you're on still fits. Anything else to add?"
+    },
+    "current_state": {
+      "score": 2,
+      "evidence": "[06:03] \"how do customers interact with it? Is it via a chatbot? Is it an autonomous agent?\" Product shape asked; volume, customers and pages per statement never pinned down.",
+      "rewrite": "How many statements a month go through today, how many pages each, and what does that look like in three to four months when the new volume lands?"
+    },
+    "root_cause": {
+      "score": 2,
+      "evidence": "[08:04] Buyer: \"I'm just looking at it from standpoint of the cost, right? Like we're charging for our solution.\" The real issue (his margin) was heard but not explored.",
+      "rewrite": "So the real question is your margin: what you charge per customer versus what each statement costs you to process. Is that what's driving this?"
+    },
+    "impact": {
+      "score": 2,
+      "evidence": "[01:32] Buyer: \"if we're parsing 1,000 pages, it will cost us 52 point five dollars, right?\" Cost per page computed; his revenue per customer and volume never tied to it.",
+      "rewrite": "Let's do the math on your side: what do you charge a customer, and how many pages does a typical customer bring? Then we'll know what per-page cost keeps your margin healthy."
+    },
+    "future_urgency": {
+      "score": 2,
+      "evidence": "[08:04] Buyer: \"Like six to 10 key pages, probably processed at the top within like next three, four months.\" A coming ramp, left unquantified and undated.",
+      "rewrite": "What's driving the ramp in three to four months: a launch, a new customer? If I know the date and volume, I can make sure the plan fits before the bill does."
+    },
+    "insight": {
+      "score": 2,
+      "evidence": "[07:53] \"to answer your question, no, it won't be cheaper because you're going to spend more money on tokens elsewhere\" A shaky blanket claim, after a stock layout-model tour.",
+      "rewrite": "It depends on your volume. For transactions, extract's schema-shaped output saves you building and maintaining that step; for pages you only display, parse alone plus your own model can be cheaper. Let's split your pages that way."
+    },
+    "hypothesis_synthesis": {
+      "score": 2,
+      "evidence": "[10:45] \"that's why I ask like if it's a RAG or some sort of like chatbot, then yes, all you really need to do is parse\" Late clarification; no summary of the customer's situation at any point.",
+      "rewrite": "So, three things: you extract transactions today, a chatbot comes later, and volume grows in three to four months. That means extract now and parse-only later. Fair?"
+    },
+    "decision_power": {
+      "score": 1,
+      "evidence": "[08:59] \"Right now, you're on PAYGO, right? There's no commitment.\" Who decides spend, who else uses the platform, and how a commitment would be approved were never asked.",
+      "rewrite": "When you decide on a committed plan, is that your call or do you take it to your co-founder? I'd love to include them when we look at the numbers."
+    },
+    "tension_discipline": {
+      "score": 3,
+      "evidence": "[08:51] \"When you start, you know, hitting a 1,000,000 credits... then we can discuss, you know, volume based discounts.\" Held price, but answered 'cheaper?' with a fast 'No'.",
+      "rewrite": "Before I answer on discounts, help me understand what's behind the question: is it your margin today, or what the bill looks like once the new volume hits?"
+    },
+    "advance": {
+      "score": 3,
+      "evidence": "[11:15] \"So let me get back to you... I can get back to you around four 30. Is that okay?\" Dated and owned, but only for the billing issue; nothing toward growth or a plan.",
+      "rewrite": "I'll answer the credits question by 4:30. And let's book 20 minutes next week to model your three-to-four-month volume so the plan is right before it ramps."
+    }
+  },
+  "founder_lens": {
+    "narrative": {
+      "score": 3,
+      "evidence": "[10:07] \"A human is a human. A bike is a bike, right? We have all different types of tables\" A memorable line on why documents are hard; told as color, not tied to his business.",
+      "rewrite": "Bank statements are the bike problem in reverse: every bank's table looks different, and one wrong row is a wrong revenue figure on your customer's screen. That's what you're paying for."
+    },
+    "credibility": {
+      "score": 2,
+      "evidence": "[10:12] Buyer: \"in some use cases, we don't need to extract... out of the parser, we can extract ourselves\" The buyer left planning the opposite of what Vinnie had argued.",
+      "rewrite": "You're right that for some pages parse alone is enough. Here's where extract earns its two credits: transactions come back in your schema, so you aren't maintaining your own extraction prompts."
+    },
+    "altitude": {
+      "score": 3,
+      "evidence": "[05:14] Buyer: \"If I stop you right there. Sorry, I have a question before I lost my thoughts.\" Right topic for a technical founder, but a two-minute tour before the pricing answer.",
+      "rewrite": "Short version: parse turns the page into structured JSON; extract pulls only the fields you name. For your transactions, here's which one you need and why."
+    },
+    "candor": {
+      "score": 2,
+      "evidence": "[05:29] \"No, because That's another thing, right? Like in extraction, you only want certain key values.\" A reflexive no to a fair cost question.",
+      "rewrite": "Honestly, for some pages it could be cheaper. Let's look at which of your pages need extract and which don't, so you only pay for what earns its keep."
+    },
+    "vision_to_deal": {
+      "score": 2,
+      "evidence": "[09:05] Buyer: \"you guys have been so far the best.\" A happy customer with volume coming, and the call ended on a billing ticket.",
+      "rewrite": "Glad to hear we're the best you've tested. Since volume is coming, let's put a growth plan together now so your per-page cost drops when it lands. Can we look at it next week?"
+    },
+    "presence": {
+      "score": 3,
+      "evidence": "[11:07] Buyer: \"please let me know as soon as you guys will get something, I will start working on it\" Warm and responsive; the customer set the pace throughout.",
+      "rewrite": "Before we hop off, what would make this a great quarter for you with us? I'll make sure the billing fix and the plan both line up with that."
+    }
+  },
+  "best_moment": {
+    "ts": "00:12",
+    "quote": "tell me a little bit more about the use case and I can tell you, I can get a general sense of the types of endpoints",
+    "why": "Asked about the use case before quoting a price, so the number he gave (parse and extract per page) matched what the customer actually does."
+  },
+  "coaching_moment": {
+    "ts": "08:51",
+    "said": "Yeah, we do. We do. Yeah. When you start, you know, hitting a 1,000,000 credits per month or a year, then we can discuss, you know, volume based discounts.",
+    "master": "We do. Tell me how you price to your customers and what volume you expect in three to four months. If you're heading where I think you are, a committed plan changes your per-page cost; let's model it together next week.",
+    "why": "The customer had just said Reducto was the best he'd tested, that cost drives his margin, and that volume ramps in a few months. That is an expansion opening; quoting a threshold closed it."
+  },
+  "habit": "When a customer asks for a discount, ask about their volume and unit economics before quoting any threshold.",
+  "verdict": "A friendly, responsive support call that answered the pricing question but missed a happy customer's expansion signal and argued a cost point the customer then ignored.",
+  "tags": ["no-upfront-contract", "accepted-vague-answer", "answered-objection-too-fast", "generic-pitch", "no-synthesis", "no-why-now", "no-decision-process", "single-threaded", "dated-next-step"]
+}

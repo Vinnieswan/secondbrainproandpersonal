@@ -1,0 +1,124 @@
+{
+ "call_id": "9185858848043187782",
+ "rep": "CEO",
+ "date": "2026-10-29",
+ "account": "Exa",
+ "title": "Reducto <> Exa",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=9185858848043187782",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [
+  "Director of Sales (L01)",
+  "AE (P05)"
+ ],
+ "role_note": "The CEO set the agenda and ran the technical discovery with Exa's PDF-stack engineer, then shared the floor on purpose, inviting the sales director (L01) and the AE (P05) in three times by name.",
+ "with_ceo": true,
+ "joint_note": "The CEO opened and owned the frame and the hard questions. He handed the floor to L01 and P05 at 08:10 and 14:26 and checked they had what they needed at 17:18. L01 drove the evaluation-collaboration question; P05 asked for success criteria and timeline, but his recall question confused the buyer. The CEO made the follow-up commitments, so the deal left with him rather than the AE.",
+ "scores": {
+  "command": {
+   "score": 4,
+   "evidence": "[01:36] \"Would love to learn a bit more about your stack today... evaluations... serving and pricing... that's what I want to focus the conversation on.\" Clear agenda, but no decision named.",
+   "rewrite": null
+  },
+  "current_state": {
+   "score": 4,
+   "evidence": "[05:59] \"there are some cases where it's clean text, but there are pieces that are scanned. Like there's an image of a table.\" Layered: tiers, XGBoost routing, cost per 10K pages, model size, latency.",
+   "rewrite": null
+  },
+  "root_cause": {
+   "score": 4,
+   "evidence": "[07:20] \"outside of cost, is there any reason why you wouldn't run the VLM on everything?\" Tested 'cost-bound, not quality-bound' and confirmed it at 14:26.",
+   "rewrite": null
+  },
+  "impact": {
+   "score": 3,
+   "evidence": "[08:06] \"So the OCR one is Less than a dollar?\" Unit costs and hundreds of millions of pages a day captured, but the cost of wrong agent answers never sized.",
+   "rewrite": "You've seen agents get answers wrong from bad tables. How often, and what does a wrong answer cost Exa with a customer?"
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[14:26] \"So it's definitely something that you want to do. And it's more a question of what the right tool for that slot is.\" VLM tier confirmed, but no date.",
+   "rewrite": "When does the VLM tier need to be live, and what share of traffic has to go through it to matter?"
+  },
+  "insight": {
+   "score": 4,
+   "evidence": "[11:18] \"I think it's hard to really max out Olmo CRBench without retrofitting into the rule set for Olmo CRBench\" A tailored challenge to her eval plan, plus latency as the cost lever.",
+   "rewrite": null
+  },
+  "hypothesis_synthesis": {
+   "score": 4,
+   "evidence": "[04:59] \"So three tiers Metadata first, If it doesn't have metadata, then it goes to like OCR.\" Restated her stack and checked; synthesized the slot question at 14:26.",
+   "rewrite": null
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[13:56] Buyer: \"there's definitely some discussions I need to have with people about the cost and what we want.\" Who 'people' are was never asked; the CTO was absent.",
+   "rewrite": "Who are those people, Jeff? What price per 10K pages would make the case for them, and can we bring him into the review of your results?"
+  },
+  "tension_discipline": {
+   "score": 4,
+   "evidence": "[12:28] \"Would this actually be a priority for you to migrate over to? Or is this more of a curiosity?\" A hard question, answered candidly.",
+   "rewrite": null
+  },
+  "advance": {
+   "score": 3,
+   "evidence": "[17:04] Buyer: \"maybe next week I can have something.\" Reducto sends the eval framework; no review date or owner was set.",
+   "rewrite": "When your traces are done next week, let's review them together. Does Thursday at 1pm work? I'll send the invite and include Jeff."
+  }
+ },
+ "founder_lens": {
+  "narrative": {
+   "score": 3,
+   "evidence": "[12:28] \"Our goal in the next six months is to preserve our accuracy profile while making sure that inference is extremely efficient.\" A clear story, but about Reducto, not Exa.",
+   "rewrite": "At your scale, VLM quality is not the bottleneck, VLM cost per page is. Whoever closes that gap decides how much of the web your agents can actually read."
+  },
+  "credibility": {
+   "score": 4,
+   "evidence": "[08:10] \"for VLM specifically, five dollars for 10 K is surprisingly cheap. Are you using like 1,000,000,000 parameter size models?\" Peer-level fluency; buyer: 'I appreciate the expertise.'",
+   "rewrite": null
+  },
+  "altitude": {
+   "score": 4,
+   "evidence": "[10:51] \"I'm curious to what extent the latency matters for you? Because that's one of the levers we have for driving down costs.\" Right level for an engineer, economical.",
+   "rewrite": null
+  },
+  "candor": {
+   "score": 4,
+   "evidence": "[16:08] \"I want to be candid slash transparent here... you are going to be the best judge of how this fits into the overall retrieval pipeline\"",
+   "rewrite": null
+  },
+  "vision_to_deal": {
+   "score": 3,
+   "evidence": "[17:18] \"So we'll send that follow up for the parse quality side.\" The agenda promised pricing and serving; the call ended with an eval kit and no commercial shape.",
+   "rewrite": "If your results land next week, let's put a price-per-10K target on paper with Jeff and size a dedicated tier around it."
+  },
+  "presence": {
+   "score": 4,
+   "evidence": "[08:10] \"I'm hogging the time a lot, L01 and P05, if you want to jump in?\" Drew in the team three times; the AE's recall question still floundered unrescued.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "12:28",
+  "quote": "Let's just assume for a second that... we hit the cost thresholds... Would this actually be a priority for you to migrate over to? Or is this more of a curiosity?",
+  "why": "It forced a real answer early: Exa will add a VLM tier regardless, so the deal is about winning a slot, not creating demand."
+ },
+ "coaching_moment": {
+  "ts": "13:56",
+  "said": "Buyer: \"there's definitely some discussions I need to have with people about the cost and what we want.\" CEO moved straight to whether they'd build the VLM tier anyway.",
+  "master": "Who are those people, Jeff? What cost per 10K pages would make it an easy yes for him, and can we include him when you share results?",
+  "why": "The engineer evaluates quality, but someone else owns the cost decision that she says is binding. Leaving that unnamed keeps the deal single-threaded on the person who can't say yes."
+ },
+ "habit": "When a buyer says 'I need to discuss with people', get the names and the number those people will judge on before moving on.",
+ "verdict": "Textbook technical discovery with a sharp 'priority or curiosity' test, but the cost decision-maker and the price that wins the VLM slot were left unasked.",
+ "tags": [
+  "strong-upfront-contract",
+  "layered-follow-ups",
+  "root-cause-found",
+  "tailored-to-persona",
+  "asked-the-hard-question",
+  "single-threaded",
+  "no-decision-process"
+ ]
+}

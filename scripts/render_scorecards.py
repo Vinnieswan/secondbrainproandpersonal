@@ -21,11 +21,17 @@ DIMS = [("command", "1. Command of the call"), ("current_state", "2. Current sta
         ("tension_discipline", "9. Constructive tension and discipline"), ("advance", "10. Advance with mutual commitment")]
 
 
+FL = [("narrative", "F1. Point of view and narrative"), ("credibility", "F2. Credibility and depth"),
+      ("altitude", "F3. Executive altitude"), ("candor", "F4. Candor and conviction"),
+      ("vision_to_deal", "F5. Vision to deal"), ("presence", "F6. Presence and room control")]
+
+
 def metrics():
+    """Metrics keyed by (call_id, rep): a joint call has one row per scored rep."""
     m = {}
     for f in sorted(glob.glob(os.path.join(ROOT, "data", "metrics-*.csv"))):
         for r in csv.DictReader(open(f)):
-            m[r["call_id"]] = r
+            m[(r["call_id"], r["rep"])] = r
     return m
 
 
@@ -34,7 +40,7 @@ def cell(s):
 
 
 def render(c, m):
-    r = m.get(c.get("call_id"), {})
+    r = m.get((c.get("call_id"), c.get("rep")), {})
     mech = "n/a"
     if r:
         mech = (f"{r['minutes']} min; rep share {float(r['rep_share']):.0%} (Reducto side {float(r['reducto_share']):.0%}); "
@@ -46,7 +52,12 @@ def render(c, m):
          f"| Call | {cell(c.get('title'))} (`{c.get('call_id')}`) |", f"| Rep | {c.get('rep')} |",
          f"| Call type | {c.get('call_type')} (sampled as {c.get('sample')}) |", f"| Rep role | {c.get('rep_role')} |",
          f"| Other Reducto | {', '.join(c.get('other_reducto') or []) or '—'} |",
+         f"| CEO on the call | {'yes' if c.get('with_ceo') else 'no'} |",
          f"| Gong | [{c.get('call_id')}]({c.get('gong_url')}) |", f"| Talk mechanics | {mech} |", ""]
+    if c.get("role_note"):
+        L += [f"_Who ran the call:_ {c['role_note']}", ""]
+    if c.get("joint_note"):
+        L += [f"_Joint call with the CEO:_ {c['joint_note']}", ""]
     if c.get("note"):
         L += [f"_Note:_ {c['note']}", ""]
     sc = c.get("scores") or {}
@@ -54,6 +65,14 @@ def render(c, m):
         L += ["## Scores", "", "| Dimension | Score | Evidence | Rewrite (what a master would have said) |", "|---|---|---|---|"]
         for k, name in DIMS:
             v = sc.get(k) or {}
+            s = v.get("score")
+            L.append(f"| {name} | {'N/A' if s is None else s} | {cell(v.get('evidence'))} | {cell(v.get('rewrite')) or '—'} |")
+        L.append("")
+    fl = c.get("founder_lens") or {}
+    if fl:
+        L += ["## Founder lens", "", "| Dimension | Score | Evidence | Rewrite |", "|---|---|---|---|"]
+        for k, name in FL:
+            v = fl.get(k) or {}
             s = v.get("score")
             L.append(f"| {name} | {'N/A' if s is None else s} | {cell(v.get('evidence'))} | {cell(v.get('rewrite')) or '—'} |")
         L.append("")

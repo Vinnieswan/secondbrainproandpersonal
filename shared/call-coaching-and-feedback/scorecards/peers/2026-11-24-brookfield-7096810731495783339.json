@@ -1,0 +1,89 @@
+{
+ "call_id": "7096810731495783339",
+ "rep": "P01",
+ "date": "2026-11-24",
+ "account": "Brookfield",
+ "title": "Brookfield <> Reducto (Check In)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=7096810731495783339",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "lead",
+ "other_reducto": [
+  "SE"
+ ],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[02:09] \"this was just a check in... The last place where we left off was essentially just waiting on establishing ground truth\" Purpose stated; no outcome the call should produce.",
+   "rewrite": "Goal today is to leave with your eval plan dates and the scoping call on the calendar, plus anything that could hold up the MNDA. Anything you'd add?"
+  },
+  "current_state": {
+   "score": 2,
+   "evidence": "[11:37] Buyer: \"we need to see if you're going to drop in for critical information from our reports or not.\" Never asked which reports, what fields, or what breaks today.",
+   "rewrite": "When you say critical information from your reports, which reports and which fields? Walk me through what happens today when one of those is wrong."
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[05:47] Buyer describes prompt tuning across vendors and agents doing fact extraction in one pass; the rep never asked why the current agents fall short.",
+   "rewrite": "You already have agents pulling facts in one pass. Where do they fall down today: the parse underneath, long fields, or consistency? That tells us what the eval must prove."
+  },
+  "impact": {
+   "score": 1,
+   "evidence": "[11:37] Buyer: \"that's not, you know, spending, you know, a 1,000,000 dollars a year versus 100,000.\" Value of the project was never raised.",
+   "rewrite": "If cost isn't the lever, what is: what does a missed fact in one of those reports cost you, and who owns that risk?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[16:28] Buyer: \"we probably can't give a hard date... the week after next at the earliest?\" Accepted with no success criteria or decision date.",
+   "rewrite": "Working back from when you want a vendor picked, what date does the eval need to finish by, and what's driving that date?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[09:28] \"If you look at Textract... the initial one dollar and 50 cents per page... versus... upwards of 75 dollars per 1,000 pages\" A real cost-accuracy point of view, which the buyer said didn't apply to this shortlist.",
+   "rewrite": "With no ground truth, LLM-as-judge will reward fluent but wrong extractions. Peers in asset management hand-label 30 critical fields first; that's where vendors separate."
+  },
+  "hypothesis_synthesis": {
+   "score": 4,
+   "evidence": "[06:50] \"Let me just read back to you what I heard\" Clear playback, then a stated hypothesis (a cost-accuracy Pareto curve) tested aloud and corrected by the buyer.",
+   "rewrite": null
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[16:55] \"we had you three, Jack, Crystal, Romaine, and Gerald\" Stakeholders listed; the review gate with Danny raised at 16:05 was never probed for role or criteria.",
+   "rewrite": "Who is Danny in this, and what does he need to see in the plan to approve it? Is he also the person who signs off on the vendor choice?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[16:55] \"Cool. Sounds good. Well, just let us know.\" Accepted the scoping slip and an unexamined approval gate without asking what could stop the evaluation.",
+   "rewrite": "Totally understand. What's the risk Jack's review changes the plan or pauses the eval, and how can we help get ahead of it before you're out next week?"
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[18:17] \"Would nine point three zero, next Wednesday work for you guys\" Dated check-in agreed live with a customer action (talk to Jack); the scoping call itself stays undated.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "06:50",
+  "quote": "Let me just read back to you what I heard.",
+  "why": "A clean playback of the eval plan, followed by a hypothesis about cost versus accuracy tested out loud. It surfaced how the buyer weighs vendors (accuracy first) and let the rep set expectations about LLM-as-judge errors early."
+ },
+ "coaching_moment": {
+  "ts": "16:05",
+  "said": "Buyer: \"I don't know if Jack has talked to... Danny, just to kind of review the plan here.\" Rep moved straight to scheduling and asked them to let him know.",
+  "master": "That sounds like a gate. Who is Danny, and what would make him say no to the plan? Can we get fifteen minutes with Jack this week so the plan already answers his questions?",
+  "why": "A previously unknown approver just appeared and is already delaying the scoping call. Not mapping him leaves the evaluation's start date in someone else's hands."
+ },
+ "habit": "When a new name or approval step appears, ask who they are, what they decide, and what they need to see before moving on.",
+ "verdict": "A tidy, friendly check-in with a good playback and a dated follow-up, but it learned nothing about the business problem and let a new approver delay the evaluation unexamined.",
+ "tags": [
+  "hypothesis-led",
+  "accepted-vague-answer",
+  "no-why-now",
+  "multi-threaded",
+  "dated-next-step",
+  "customer-owned-action"
+ ],
+ "role_note": "P01 ran the call; the SE covered model choice (R1 versus R1 Mini) and the rep took back the routing question for the scoping call.",
+ "with_ceo": false
+}

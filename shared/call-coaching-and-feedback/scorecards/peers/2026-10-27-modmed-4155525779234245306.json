@@ -1,0 +1,89 @@
+{
+ "call_id": "4155525779234245306",
+ "rep": "P03",
+ "date": "2026-10-27",
+ "account": "ModMed",
+ "title": "Reducto + ModMed - Check-in",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=4155525779234245306",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "lead",
+ "other_reducto": [
+  "SE"
+ ],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[00:19] \"I think it scheduled us for 30 minutes or so... We did have some questions that we asked in the email... [the SE] also has a few things\" Time and agenda, no outcome.",
+   "rewrite": "In 30 minutes I'd like to agree whether these examples clear the bar for a POC, and if so what legal and setup steps start this week. Does that work, and what would you add?"
+  },
+  "current_state": {
+   "score": 2,
+   "evidence": "[24:37] Buyer: \"we have our in house model that provides certain amount of data already.\" The in-house model, fax volumes and today's failure modes were never explored.",
+   "rewrite": "Tell me about the in-house model today: how many faxes a day, what share it gets right, and who cleans up the rest?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[26:52] Buyer: \"building this in house is slow.\" Rep moved on to where her boss sits; why the build stalls was never asked.",
+   "rewrite": "When you say building in house is slow, what's the bottleneck: the dirty multi-patient packets, engineering bandwidth, or accuracy you can't get past?"
+  },
+  "impact": {
+   "score": 1,
+   "evidence": "[27:26] Buyer: \"So we can justify, Oh, they're high performance\" She needs a justification for her boss; cost, hours or risk were never raised.",
+   "rewrite": "To help you justify this, what does a mis-routed fax cost you today: staff time per packet, or a provider attached to the wrong patient?"
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[23:44] \"you wanted to have something in production by December, Is that Like mostly accurate?\" Tested the date; accepted the slide to a Q1 vendor pick without asking what drives it.",
+   "rewrite": "If the pick moves to Q1, what slips with it: the broader document management roadmap, a customer commitment? What's the latest date that still works?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[23:44] \"if we deploy within your environment, then we at least for the purposes of testing may be able to avoid having to deal with the BAA\" A useful path-to-POC reframe; the rest was the SE's demo.",
+   "rewrite": "Most health-tech teams we work with find the BAA, not the model, sets the POC clock. Running in your VPC takes legal off the critical path; can we put that to legal this week?"
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[27:53] \"We're going to share with you some updated work which you will review with George... get legal guidance\" Good closing playback; earlier questions jumped around, including office locations.",
+   "rewrite": "Three things I heard: the examples clear your bar pending George, legal needs a deployment proposal, and your boss signs the POC. Did I miss anything?"
+  },
+  "decision_power": {
+   "score": 4,
+   "evidence": "[26:36] \"George would need leadership to kind of sign off on this. Who is that exactly? Is that like C level like CTO?\" POC sign-off, legal, infosec, procurement and competing vendors mapped; the boss stayed unnamed and unengaged.",
+   "rewrite": null
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[04:00] \"Is there something preventing you from actually just handing over a document?\" A fair hard question, softened by apologies (\"this may be a silly question\") and dropped at the first answer.",
+   "rewrite": "Every vendor can make synthetic data look hard. Five redacted real packets would make your comparison fairer; what would it take to get those approved?"
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[29:36] \"let's either try Friday or like maybe this time next week.\" Buyer: \"Friday is great.\" Customer actions: George review, BAA legal kickoff, procurement. Invite not sent live.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "23:44",
+  "quote": "if we deploy within your environment, then we at least for the purposes of testing may be able to avoid having to deal with the BAA",
+  "why": "Turned the buyer's biggest timeline risk (a multi-week BAA) into a choice of deployment, offering a faster start and a reason to involve legal early."
+ },
+ "coaching_moment": {
+  "ts": "26:52",
+  "said": "Buyer: the sign-off \"can be my boss... building this in house is slow.\" Rep replied: \"in, your boss, is he in headquarters?\"",
+  "master": "Slow compared with what you need? What's waiting on this, and what does each month of delay cost? Would your boss join Friday so he sees the results himself?",
+  "why": "The buyer just named the economic buyer and the reason for urgency in one breath. Without a cost of delay or a meeting with the boss, the POC justification rests on the champion alone."
+ },
+ "habit": "When a buyer names the decision-maker, ask for a meeting with that person before the call ends.",
+ "verdict": "A clean hand-over call that confirmed the examples cleared the bar and found a faster path to a POC, but it never asked what the problem costs or got near the person who signs.",
+ "tags": [
+  "asked-the-hard-question",
+  "decision-process-mapped",
+  "accepted-vague-answer",
+  "single-threaded",
+  "dated-next-step",
+  "customer-owned-action"
+ ],
+ "role_note": "P03, newly taking over the account, opened and closed the call and ran the commercial questions; the SE presented the difficult-document examples and frontier-model comparison for most of the middle.",
+ "with_ceo": false
+}

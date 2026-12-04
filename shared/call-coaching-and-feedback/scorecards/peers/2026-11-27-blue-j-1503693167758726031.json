@@ -1,0 +1,93 @@
+{
+ "call_id": "1503693167758726031",
+ "rep": "P11",
+ "date": "2026-11-27",
+ "account": "Blue J",
+ "title": "Reducto Connect (Blue J)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=1503693167758726031",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 4,
+   "evidence": "[01:19] \"then we can kind of see if it makes sense to discuss a POC, If it doesn't then no worries.\" Agenda and decision set and agreed by all; no time box or buyer additions.",
+   "rewrite": null
+  },
+  "current_state": {
+   "score": 4,
+   "evidence": "[07:22] \"When you say inefficient, is it inefficient from a latency perspective?\" Peeled Gemini use into file size, output-token limits, 24-hour retention and end-user failures. Monthly volume left unknown.",
+   "rewrite": null
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[11:41] Buyer: \"we need to reprocess it and incur the cost of the extraction again even if we saw the same file like five days ago\" Cause surfaced but never played back or tested.",
+   "rewrite": "So the real cost driver isn't the per-page price, it's re-parsing the same 3,000-page return every time the 24-hour window expires. Is that right?"
+  },
+  "impact": {
+   "score": 3,
+   "evidence": "[16:06] Buyer: \"20 percent of the most complex 1,000 forties will just not be able to be processed\" Strong question; the $1,000 seat and $600 inference figures were never turned into a cost-per-file target.",
+   "rewrite": "If a seat is $1,000 and $600 goes to inference, what can a 3,000-page file cost you, and how many of those failed 20% are your highest-paying users?"
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[16:27] \"Is this something that you're looking at for Q1?\" Buyer: Q1, top-five priority. No date tied to the workflows launch and no pass/fail bar.",
+   "rewrite": "When does the workflows feature need 1040s and K-1s working, and what would the POC have to show on cost per file and accuracy for you to pick a vendor?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[17:16] \"it's pretty easy to get to maybe 80 percent, 90 percent accuracy. The last 10 percent is extremely costly\" Demo used their documents, but the pitch was standard logos and funding while the buyer's issue was cost.",
+   "rewrite": "Your bill is driven by re-parsing, not the price per page. Parse once and keep the structured output, and the 24-hour rule stops being a per-upload tax. Want to model that?"
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[16:22] \"Okay. Yep. Makes sense.\" Questions were orderly, but there was no playback of what was heard and no stated hypothesis.",
+   "rewrite": "Three things I heard: Gemini can't take your largest files, re-processing under the 24-hour rule drives cost, and margin caps what you can pay per file. Did I miss anything?"
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[17:00] \"Have you guys evaluated anyone else in the space?\" CTO and three directors present, competing list surfaced; decision criteria, thresholds and who picks the vendor were not asked.",
+   "rewrite": "You'll see several vendors. Who makes the final call, and what cost per file and accuracy on your 20% hard set would make it an easy yes?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[10:40] \"Used to be the case of, So it used to be the case of folks had to have like multiple different pipelines\" Price objection met with prices; a year-end extract discount and \"incredibly aggressive\" pricing were offered unasked.",
+   "rewrite": "Appreciate the candor. What would a 3,000-page file need to cost for the margin to work? If we can't get near that, I'd rather know now."
+  },
+  "advance": {
+   "score": 3,
+   "evidence": "[29:56] Buyer: \"I need to check one thing, but in the next week or so probably.\" MNDA to the CTO and a Slack channel; start date left to Slack.",
+   "rewrite": "Let's pencil the kickoff for Wednesday at 1 now and I'll send the invite. Can you bring ten of the 20% that fail today, so the POC tests the hard set?"
+  }
+ },
+ "best_moment": {
+  "ts": "15:06",
+  "quote": "what impact does that have if you were to stay with Gemini? Like the file size and maybe some of the accuracy drifts",
+  "why": "It moved the CTO from 'what we do today works fine' to admitting that about 20% of the most complex, highest-value returns can't be processed at all."
+ },
+ "coaching_moment": {
+  "ts": "10:14",
+  "said": "The CTO said he suspected Reducto's costs would be disqualifying; the rep went straight into R1 and R1 Mini list prices.",
+  "master": "Thanks for being upfront. What does a 3,000-page file need to cost, and how many times is the same file re-parsed because of the 24-hour rule? Let's find the real number first.",
+  "why": "Cost is this buyer's only real criterion. Without his target price and re-processing rate, the POC will be judged on list price against Gemini, and the discounts already offered have no trade attached."
+ },
+ "habit": "When a buyer says your price may disqualify you, get their target number and the math behind it before quoting anything.",
+ "verdict": "A well-framed, multi-threaded call with good impact questions, but the rep answered the cost objection with list prices and discounts instead of finding the number that would win.",
+ "tags": [
+  "strong-upfront-contract",
+  "layered-follow-ups",
+  "accepted-vague-answer",
+  "no-synthesis",
+  "generic-pitch",
+  "long-monologue",
+  "answered-objection-too-fast",
+  "free-concession",
+  "economic-buyer-engaged",
+  "multi-threaded",
+  "vague-next-step",
+  "customer-owned-action"
+ ],
+ "role_note": "P11 ran the call alone with the buyer's CTO and co-founder, two engineering directors and the director of AI; no other Reducto staff attended.",
+ "with_ceo": false
+}

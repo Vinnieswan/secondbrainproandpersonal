@@ -1,29 +1,87 @@
 {
-  "call_id": "5190886909518098976",
-  "rep": "P02",
-  "date": "2026-12-02",
-  "account": "Bonafi",
-  "title": "Chat with Reducto",
-  "gong_url": "https://us02-20917.app.gong.io/call?id=5190886909518098976",
-  "sample": "discovery",
-  "call_type": "evaluation",
-  "rep_role": "lead",
-  "other_reducto": [],
-  "scores": {
-    "command": {"score": 3, "evidence": "[01:43] \"It would be great to start with. Yeah, what's new, what's changed? What do you need from us?\" No stated outcome or time.", "rewrite": "We have 30 minutes. Let's hear what changed, agree a test plan and a decision date, and line up the right people for Monday. Anything to add?"},
-    "current_state": {"score": 3, "evidence": "[19:22] \"I know you said you have an engineer that's full time, doing a lot of that work manually today.\" Manual work never unpacked.", "rewrite": "What exactly does that engineer do all day: fix extractions, re-route documents, rekey fields? Which one eats the most hours?"},
-    "root_cause": {"score": 3, "evidence": "[01:59] Buyer: \"we're just not able to put in the work to fine tune document AI within GCP\" Never said back.", "rewrite": "So the real problem isn't accuracy, it's the tuning and routing work landing on your team. If we take that off you, does the rest follow?"},
-    "impact": {"score": 3, "evidence": "[13:17] \"do you have a necessary... budget for what you need to spend For this amount of page volume per year?\" Engineer and review cost never sized.", "rewrite": "What does that full-time engineer cost you a year, and what does human review cost per thousand docs? That's what we're replacing."},
-    "future_urgency": {"score": 4, "evidence": "[06:27] Buyer: \"Now you made it the goal. So now we're going to close before Christmas And then start somewhere in January.\"", "rewrite": null},
-    "insight": {"score": 3, "evidence": "[17:37] \"R1 Mini, which just came out which is 10 X cheaper than R1\"", "rewrite": "Founders at your stage usually find the parser is the cheap part; the engineer babysitting it is the expensive part. Price us against that."},
-    "hypothesis_synthesis": {"score": 3, "evidence": "[11:03] \"Am I remembering that correctly?\" Facts checked; no answer-first synthesis.", "rewrite": "Three things I heard: you're done with Document AI, it's us or Extend on results then price, and you want to close before the 23rd. Right?"},
-    "decision_power": {"score": 4, "evidence": "[07:28] \"What are the steps that need to happen on your side to make that happen?\" CTO on tech, founder on commercials, no approvals, Extend the alternative.", "rewrite": null},
-    "tension_discipline": {"score": 2, "evidence": "[15:37] \"So we can be under the five euros per 1,000 docs. That would be something you can sign up for\"", "rewrite": "Let me be straight: five euros per thousand documents for the full pipeline is very aggressive. What's that based on, and what does human review cost you today?"},
-    "advance": {"score": 4, "evidence": "[28:31] \"Can we extend that to 45 minutes?\" Monday with the CTO; buyer sends pipeline details by Friday.", "rewrite": null}
+ "call_id": "5190886909518098976",
+ "rep": "P02",
+ "date": "2026-12-02",
+ "account": "Bonafi",
+ "title": "Chat with Reducto",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=5190886909518098976",
+ "sample": "discovery",
+ "call_type": "evaluation",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[01:43] \"It would be great to start with. Yeah, what's new, what's changed? What do you need from us?\" No stated outcome or time.",
+   "rewrite": "We have 30 minutes. Let's hear what changed, agree a test plan and a decision date, and line up the right people for Monday. Anything to add?"
   },
-  "best_moment": {"ts": "05:49", "quote": "Now you made it the goal. So now we're going to close before Christmas", "why": "The rep tied the buyer's January start to Reducto's pre-Christmas shutdown and the buyer adopted a dated close as their own goal."},
-  "coaching_moment": {"ts": "15:37", "said": "So we can be under the five euros per 1,000 docs. That would be something you can sign up for", "master": "Thanks for being direct. That number is very aggressive for parse plus extract at this volume. What's it based on, and what does the engineer and human review cost you per thousand today?", "why": "Results and price decide Reducto versus Extend; an unchallenged, unrealistic anchor sets up a surprise at proposal time just before the close date the rep created."},
-  "habit": "When a buyer names a price target, test where it came from and set expectations before you repeat it back.",
-  "verdict": "Sharp on timeline and decision path with a founder who wants to buy, but the rep let a price anchor stand that could sink the close he just engineered.",
-  "tags": ["compelling-event-found", "decision-process-mapped", "economic-buyer-engaged", "asked-the-hard-question", "volume-not-value", "dated-next-step", "customer-owned-action"]
+  "current_state": {
+   "score": 3,
+   "evidence": "[19:22] \"I know you said you have an engineer that's full time, doing a lot of that work manually today.\" Manual work never unpacked.",
+   "rewrite": "What exactly does that engineer do all day: fix extractions, re-route documents, rekey fields? Which one eats the most hours?"
+  },
+  "root_cause": {
+   "score": 3,
+   "evidence": "[01:59] Buyer: \"we're just not able to put in the work to fine tune document AI within GCP\" Never said back.",
+   "rewrite": "So the real problem isn't accuracy, it's the tuning and routing work landing on your team. If we take that off you, does the rest follow?"
+  },
+  "impact": {
+   "score": 3,
+   "evidence": "[13:17] \"do you have a necessary... budget for what you need to spend For this amount of page volume per year?\" Engineer and review cost never sized.",
+   "rewrite": "What does that full-time engineer cost you a year, and what does human review cost per thousand docs? That's what we're replacing."
+  },
+  "future_urgency": {
+   "score": 4,
+   "evidence": "[06:27] Buyer: \"Now you made it the goal. So now we're going to close before Christmas And then start somewhere in January.\"",
+   "rewrite": null
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[17:37] \"R1 Mini, which just came out which is 10 X cheaper than R1\"",
+   "rewrite": "Founders at your stage usually find the parser is the cheap part; the engineer babysitting it is the expensive part. Price us against that."
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[11:03] \"Am I remembering that correctly?\" Facts checked; no answer-first synthesis.",
+   "rewrite": "Three things I heard: you're done with Document AI, it's us or Extend on results then price, and you want to close before the 23rd. Right?"
+  },
+  "decision_power": {
+   "score": 4,
+   "evidence": "[07:28] \"What are the steps that need to happen on your side to make that happen?\" CTO on tech, founder on commercials, no approvals, Extend the alternative.",
+   "rewrite": null
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[15:37] \"So we can be under the five euros per 1,000 docs. That would be something you can sign up for\"",
+   "rewrite": "Let me be straight: five euros per thousand documents for the full pipeline is very aggressive. What's that based on, and what does human review cost you today?"
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[28:31] \"Can we extend that to 45 minutes?\" Monday with the CTO; buyer sends pipeline details by Friday.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "05:49",
+  "quote": "Now you made it the goal. So now we're going to close before Christmas",
+  "why": "The rep tied the buyer's January start to Reducto's pre-Christmas shutdown and the buyer adopted a dated close as their own goal."
+ },
+ "coaching_moment": {
+  "ts": "15:37",
+  "said": "So we can be under the five euros per 1,000 docs. That would be something you can sign up for",
+  "master": "Thanks for being direct. That number is very aggressive for parse plus extract at this volume. What's it based on, and what does the engineer and human review cost you per thousand today?",
+  "why": "Results and price decide Reducto versus Extend; an unchallenged, unrealistic anchor sets up a surprise at proposal time just before the close date the rep created."
+ },
+ "habit": "When a buyer names a price target, test where it came from and set expectations before you repeat it back.",
+ "verdict": "Sharp on timeline and decision path with a founder who wants to buy, but the rep let a price anchor stand that could sink the close he just engineered.",
+ "tags": [
+  "compelling-event-found",
+  "decision-process-mapped",
+  "economic-buyer-engaged",
+  "asked-the-hard-question",
+  "volume-not-value",
+  "dated-next-step",
+  "customer-owned-action"
+ ],
+ "with_ceo": false
 }

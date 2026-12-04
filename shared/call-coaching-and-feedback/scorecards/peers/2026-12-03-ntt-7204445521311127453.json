@@ -1,0 +1,89 @@
+{
+ "call_id": "7204445521311127453",
+ "rep": "P10",
+ "date": "2026-12-03",
+ "account": "NTT",
+ "title": "Chat with Reducto (NTT)",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=7204445521311127453",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 2,
+   "evidence": "[02:52] \"what I had planned for today was just to show you a quick demo... But obviously, if you guys have a bunch of questions\" Hedged plan; buyer ran intros.",
+   "rewrite": "In the next 25 minutes I'd like to confirm what you need out of these contracts, show the two or three pieces that matter, and agree a test plan and date. What would you add?"
+  },
+  "current_state": {
+   "score": 2,
+   "evidence": "[05:00] \"What is it that you specifically want to be testing on?\" Got the target scope; never asked how many contracts, where they live or who tracks clauses today.",
+   "rewrite": "How many MSAs and sales orders are we talking about, in how many regions, and how does the team find a notice period today when a renewal comes up?"
+  },
+  "root_cause": {
+   "score": 1,
+   "evidence": "[07:39] \"Gotcha. Okay. That is incredibly helpful.\" Moved straight to a product overview without asking what is broken today or why the project exists.",
+   "rewrite": "What's driving this now: is it that clause data lives only in PDFs, so nobody can see obligations until someone reads the contract?"
+  },
+  "impact": {
+   "score": 1,
+   "evidence": "[07:14] Buyer: \"we have to provide clients with notice, like ahead of their renewal, we're going to increase their rate\" Revenue lever never explored.",
+   "rewrite": "When a notice window is missed, does the rate increase slip a year? Roughly how many renewals and how much uplift is at stake annually?"
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[26:40] \"Did you want to do this before Christmas?\" Asked test timing only; the Salesforce transformation's go-live and milestones never asked.",
+   "rewrite": "When does the Salesforce CLM rollout go live, and by when does clause data need to be in it for that to work?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[18:37] \"If you had one big extraction schema pulling from this total document, there's a higher chance of error... when you do the splits first\"",
+   "rewrite": "Most CLM migrations stall because amendments and order forms override the MSA. Splitting and linking them first is what makes the Salesforce record trustworthy for legal ops."
+  },
+  "hypothesis_synthesis": {
+   "score": 2,
+   "evidence": "[17:15] \"So basically, if I'm hearing you correctly, it's the user that would be reviewing this\" Restated one question; never summarized the overall need.",
+   "rewrite": "So three things: clauses and key dates into Salesforce records, linked MSA-to-order hierarchy, and a review queue only for low-confidence items. Is that the test?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[26:54] \"Are you open to using RNDA or do you need to use yours?\" NDA path set; who decides, budget and the partner's role never asked.",
+   "rewrite": "After the test, who decides whether this becomes part of the transformation, and is it funded inside the Salesforce project or separately?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[11:13] \"we don't do translation... I don't think you would want us to do it\" Candid about a limit; no hard question about fit or competition.",
+   "rewrite": "You're trialing Legora and Spellbook and Conga fell through. What would make this project stall the same way, and how do we avoid it?"
+  },
+  "advance": {
+   "score": 3,
+   "evidence": "[28:39] \"we will, yeah, reconvene when you're back on the fourteenth?\" Buyer owns NDA and samples; no time or invite set.",
+   "rewrite": "Let's lock Tuesday the 15th at 11 for the results review now, and I'll send the invite to all four of you before we hang up."
+  }
+ },
+ "best_moment": {
+  "ts": "18:37",
+  "quote": "If you had one big extraction schema pulling from this total document, there's a higher chance of error",
+  "why": "A specific, technically grounded point of view on why bundled contracts should be split before extraction, aimed squarely at the implementation partner's design question."
+ },
+ "coaching_moment": {
+  "ts": "07:14",
+  "said": "Buyer described needing notice periods so they can give clients notice before raising rates at renewal; rep replied 'Gotcha. Okay. That is incredibly helpful' and launched a product overview.",
+  "master": "That's interesting. When a notice window gets missed, does the rate increase slip a year? How many renewals and how much uplift are we talking about?",
+  "why": "It was the one revenue-linked pain on the call; sizing it would have given the legal ops director and the project a business reason to buy, not just a test to run."
+ },
+ "habit": "When a buyer names a field they need, ask what happens to the business when that field is wrong or missing.",
+ "verdict": "A knowledgeable, candid product walkthrough with a clean NDA path, but it never found the business problem, sized it or learned who decides.",
+ "tags": [
+  "pitched-before-discovery",
+  "long-monologue",
+  "candid-about-limits",
+  "no-why-now",
+  "no-decision-process",
+  "no-synthesis",
+  "vague-next-step",
+  "customer-owned-action"
+ ],
+ "role_note": "P10 was the only Reducto person and ran the demo and Q&A; the buyer's sales-ops manager set up the call and introduced a legal-ops director and two implementation-partner consultants.",
+ "with_ceo": false
+}

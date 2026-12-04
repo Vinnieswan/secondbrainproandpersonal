@@ -34,6 +34,16 @@ Source: [coaching review](../../shared/call-coaching-and-feedback/CURRENT.md). S
 - Quantifying volume rather than value; shaky pricing math → see [price per accepted document](../plays/price-per-accepted-document.md).
 - Loose closes ("reconnect in a week or two") → always leave with a date.
 - **Call-scoring update, 2026-12-04:** 27 calls scored against the Coach's rubric and a 9-AE peer benchmark. All four growth areas above are confirmed. The biggest gap against peers is the close: a vague next step on 70% of my calls, against 41% for peers. Second is going quiet once the SE presents, and third is long discovery monologues. See [conversation patterns](conversation-patterns.md) for the current focus habit, and the [peer benchmark](peer-benchmark.md).
+- **Expanded, 2026-12-04 (afternoon):**
+  - **Sample:** 84 of my calls (June to December), 74 calls from 11 peer AEs, and 35 of the CEO's calls.
+  - **Overall I'm level with peers:** 2.69 against 2.65.
+  - **Gaps that remain:**
+    - Advance on discovery: a dated next step on 33% of calls, against 46%.
+    - Discovery control: a 204-second longest monologue, against 137.
+    - Insight: 2.45 against 2.68.
+  - **Strength:** synthesis, at 3.15 against 2.74.
+  - **Against the CEO,** I trail on insight, credibility and narrative. I also defer on joint calls.
+  - **See** the [CEO comparison](ceo-comparison.md).
 
 ## Frameworks I use
 - **Six-question deal audit:** problem, priority, power, proof, process, reciprocity. Fewer than four confident answers = under-qualified, not stalled.

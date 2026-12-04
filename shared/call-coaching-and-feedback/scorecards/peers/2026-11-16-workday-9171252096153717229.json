@@ -1,0 +1,88 @@
+{
+ "call_id": "9171252096153717229",
+ "rep": "P01",
+ "date": "2026-11-16",
+ "account": "Workday",
+ "title": "Francisco / P01",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=9171252096153717229",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[01:32] \"we can talk a little bit about who you would like to bring on a demo call... Is there anything else that you wanted to add?\"",
+   "rewrite": "We have 25 minutes. By the end I'd like to know whether there's a parsing problem worth your ML team's hour, and who that should be. Does that work?"
+  },
+  "current_state": {
+   "score": 2,
+   "evidence": "[08:10] Buyer: \"it's relatively stable. So, I would say that we add custom code when there's a new feature...\" Accepted; no volumes, document types or owners.",
+   "rewrite": "Walk me through the last bug that went undetected for a while: what document, what broke downstream, and who found it?"
+  },
+  "root_cause": {
+   "score": 2,
+   "evidence": "[03:44] Buyer: \"Always a list of problems that remain unsolved or the processes that are maybe more expensive than they should be.\" Never unpacked.",
+   "rewrite": "You said there's a list of unsolved problems. What's at the top of it, and is it Azure's output or the custom layer you maintain on top?"
+  },
+  "impact": {
+   "score": 1,
+   "evidence": "[18:30] \"R1 mini last week that's essentially a dollar per 1,000 pages for parse.\" Rep's price; buyer's volume, spend and maintenance cost never asked.",
+   "rewrite": "Roughly how many pages a month go through Azure, and how many engineers spend time on the custom layer? That tells us if switching is even worth a test."
+  },
+  "future_urgency": {
+   "score": 2,
+   "evidence": "[11:10] Buyer: \"another area of focus for us is the exposure of functionality as agentic behavior\" No dates, success metric or cost of waiting explored.",
+   "rewrite": "Is the agent-facing work on a dated roadmap? If extraction quality caps what those agents can do, when does that start to hurt?"
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[24:03] \"If we think about the healthcare industry, right? And you get a packet, a referral packet\" Generic Atlas pitch to a CLM engineering VP.",
+   "rewrite": "CLM vendors on Azure usually hit the wall on redlines, nested clauses and scanned exhibits. Your clause models inherit those errors. Is that where your bug reports come from?"
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[13:03] \"So what I heard was move fast... making the functionality or data ultimately available to agents... catch up on the neglected parts\" Not confirmed.",
+   "rewrite": "Three things I heard: speed, agent exposure, and roadmap catch-up. My guess is extraction matters most to the agent work. Is that right?"
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[25:20] \"Are there any particular folks on your team that you would like to add onto this next call?\" Attendees only; no decision path or budget.",
+   "rewrite": "If the ML team likes what they see, who decides to swap a provider, whose budget pays, and does Workday procurement get involved?"
+  },
+  "tension_discipline": {
+   "score": 2,
+   "evidence": "[20:55] \"when we brought Harvey on... it was six weeks from decision to actual deployment.\" Switching-cost objection answered, not explored.",
+   "rewrite": "That's fair. What would the replacement have to prove to be worth ripping out the custom layer: a cost number, an accuracy number, or fewer bugs?"
+  },
+  "advance": {
+   "score": 3,
+   "evidence": "[26:25] \"I'll send you a follow up today, And if you want to reply... we'll get the next call scheduled.\"",
+   "rewrite": "Can we hold a 45-minute slot the week of the 30th now, and you'll swap in the PM and ML lead once they confirm?"
+  }
+ },
+ "best_moment": {
+  "ts": "17:02",
+  "quote": "what are those steps that are problematic today? It seems like it's at its infancy right now, but, where does it fall short?",
+  "why": "A genuine follow-up layer that got the buyer to name source-of-truth and data-propagation problems and the org-structure cause behind them."
+ },
+ "coaching_moment": {
+  "ts": "05:56",
+  "said": "Buyer had just said there's always a list of unsolved problems and processes more expensive than they should be; rep asked whether he was the founding engineer.",
+  "master": "You said there's a list of unsolved problems and costs that are too high. What's on that list today, and what does the Azure-plus-custom stack cost you?",
+  "why": "The buyer volunteered the only pain on the call in the first four minutes; without it the ML meeting has no problem to test against and the switching-cost objection wins."
+ },
+ "habit": "When a buyer names a pain in passing, stop and ask for the top item on that list before moving to the next question.",
+ "verdict": "A pleasant relationship call that secured an ML and PM follow-up, but left with no pain, no numbers and no reason for a stable Azure shop to switch.",
+ "tags": [
+  "accepted-vague-answer",
+  "no-why-now",
+  "generic-pitch",
+  "answered-objection-too-fast",
+  "no-decision-process",
+  "vague-next-step",
+  "long-monologue"
+ ],
+ "role_note": "P01 ran the call alone with a Workday (Eversort) engineering VP; no other Reducto staff attended.",
+ "with_ceo": false
+}

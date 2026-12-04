@@ -1,89 +1,90 @@
 {
-  "call_id": "1903905380355248706",
-  "rep": "P08",
-  "date": "2026-12-01",
-  "account": "SAP",
-  "title": "Reducto Testing | Check In",
-  "gong_url": "https://us02-20917.app.gong.io/call?id=1903905380355248706",
-  "sample": "active",
-  "call_type": "evaluation",
-  "rep_role": "lead",
-  "other_reducto": [
-    "SE",
-    "ML engineer (listening)"
-  ],
-  "scores": {
-    "command": {
-      "score": 3,
-      "evidence": "[02:15] \"if you kind of went through some of the high level findings and the scores... And then from there, if there's any notable edge cases\" Sensible agenda, floor handed to the buyer, no decision this review should produce.",
-      "rewrite": "...and by the end I'd like us to agree what a second pass has to show, which F1 gap and which latency, for this to move to a pilot."
-    },
-    "current_state": {
-      "score": 3,
-      "evidence": "[11:00] \"are… these latency sensitive use cases?\" Layered latency follow-ups ([09:31], [11:00], [13:00]) produced a real criterion; volume and customer base were not explored.",
-      "rewrite": "How many documents a month go through Document AI today, and which applications carry most of it? That tells us where latency or accuracy matters most."
-    },
-    "root_cause": {
-      "score": 2,
-      "evidence": "[24:39] \"Where's that represented on the document, Is it just somewhere else that's not in the screenshot?\" Clarifying only; the SE attributed the misses to standard extract, and the rep never framed the failure pattern.",
-      "rewrite": "So the misses cluster in three places: PO header versus line items, non-English labels and dropped final line items. Two look like standard-extract truncation. Is that how you read it?"
-    },
-    "impact": {
-      "score": 2,
-      "evidence": "[31:00] \"It's really just if you see that, I think you said five percent delta.\" A threshold referenced, but never what that gain is worth to SAP or who owns it.",
-      "rewrite": "If we close five points of F1, what does that mean for SAP: fewer manual corrections per customer, a feature you can sell? Which product owner feels that?"
-    },
-    "future_urgency": {
-      "score": 3,
-      "evidence": "[30:00] \"Are we working against any like hard deadline to like make a decision here?\" Good question; \"no specific deadline\" was accepted and the five-point criterion was not confirmed.",
-      "rewrite": "If there's no deadline, what would make this a priority: a release or roadmap review where a better extraction model would ship?"
-    },
-    "insight": {
-      "score": 3,
-      "evidence": "[11:00] \"is this more of the sense of where these kind of migration efforts... Or is this people uploading stuff ad hoc\" Well tailored to a platform team; the deep-extract teaching came from the SE.",
-      "rewrite": "What we see with platform vendors is that accuracy compounds: every point of F1 lost shows up as correction work across thousands of your customers, so the latency trade usually pays on async paths."
-    },
-    "hypothesis_synthesis": {
-      "score": 4,
-      "evidence": "[09:31] \"We did give you guys our standard extract model because we assume this was Latency sensitive\" Hypothesis stated and tested; at [27:12] a clear plan summary checked with \"Does that seem like a reasonable next step?\"",
-      "rewrite": null
-    },
-    "decision_power": {
-      "score": 3,
-      "evidence": "[31:28] \"do you guys have any use cases where parse would be valuable to run a test on as well?\" A good attempt to reach the RAG team; who decides on adopting an external model was never asked.",
-      "rewrite": "Who besides you two decides whether an external model goes into Document AI, and what does that approval look like: architecture review, procurement, both?"
-    },
-    "tension_discipline": {
-      "score": 3,
-      "evidence": "[30:23] Buyer: \"this is just exploratory\" Accepted; the out-of-the-box-only stance at [07:07] was challenged by the SE, not the rep.",
-      "rewrite": "Help me understand what would make you switch from an internal model at all. If we beat it by five points on F1, is that enough, or is something else in the way?"
-    },
-    "advance": {
-      "score": 4,
-      "evidence": "[33:30] Buyer: \"the next step would be you update the schema based on what we discussed today\" Standing meeting next Tuesday; Reducto owns the revised schema, the buyer owns the rerun on both endpoints.",
-      "rewrite": null
-    }
+ "call_id": "1903905380355248706",
+ "rep": "P08",
+ "date": "2026-12-01",
+ "account": "SAP",
+ "title": "Reducto Testing | Check In",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=1903905380355248706",
+ "sample": "active",
+ "call_type": "evaluation",
+ "rep_role": "lead",
+ "other_reducto": [
+  "SE",
+  "ML engineer (listening)"
+ ],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[02:15] \"if you kind of went through some of the high level findings and the scores... And then from there, if there's any notable edge cases\" Sensible agenda, floor handed to the buyer, no decision this review should produce.",
+   "rewrite": "...and by the end I'd like us to agree what a second pass has to show, which F1 gap and which latency, for this to move to a pilot."
   },
-  "best_moment": {
-    "ts": "11:00",
-    "quote": "are… these latency sensitive use cases?",
-    "why": "Turned a raw latency number into a buying criterion by asking which customer flows actually care."
+  "current_state": {
+   "score": 3,
+   "evidence": "[11:00] \"are… these latency sensitive use cases?\" Layered latency follow-ups ([09:31], [11:00], [13:00]) produced a real criterion; volume and customer base were not explored.",
+   "rewrite": "How many documents a month go through Document AI today, and which applications carry most of it? That tells us where latency or accuracy matters most."
   },
-  "coaching_moment": {
-    "ts": "31:00",
-    "said": "It's really just if you see that, I think you said five percent delta.",
-    "master": "So five points of F1 is the bar. If we clear it next Tuesday, what happens next: who has to approve an external model, and on what timeline?",
-    "why": "An exploratory evaluation with no deadline and no owner can run forever; tying the success threshold to a decision path is how this becomes a deal."
+  "root_cause": {
+   "score": 2,
+   "evidence": "[24:39] \"Where's that represented on the document, Is it just somewhere else that's not in the screenshot?\" Clarifying only; the SE attributed the misses to standard extract, and the rep never framed the failure pattern.",
+   "rewrite": "So the misses cluster in three places: PO header versus line items, non-English labels and dropped final line items. Two look like standard-extract truncation. Is that how you read it?"
   },
-  "habit": "When a buyer says there is no deadline, ask what would make it a priority and who would decide.",
-  "verdict": "A well-run results review with a tested hypothesis and a clean next step; the rep still doesn't know why SAP would buy or who would say yes.",
-  "tags": [
-    "hypothesis-led",
-    "layered-follow-ups",
-    "accepted-vague-answer",
-    "no-why-now",
-    "no-decision-process",
-    "dated-next-step",
-    "customer-owned-action"
-  ]
+  "impact": {
+   "score": 2,
+   "evidence": "[31:00] \"It's really just if you see that, I think you said five percent delta.\" A threshold referenced, but never what that gain is worth to SAP or who owns it.",
+   "rewrite": "If we close five points of F1, what does that mean for SAP: fewer manual corrections per customer, a feature you can sell? Which product owner feels that?"
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[30:00] \"Are we working against any like hard deadline to like make a decision here?\" Good question; \"no specific deadline\" was accepted and the five-point criterion was not confirmed.",
+   "rewrite": "If there's no deadline, what would make this a priority: a release or roadmap review where a better extraction model would ship?"
+  },
+  "insight": {
+   "score": 3,
+   "evidence": "[11:00] \"is this more of the sense of where these kind of migration efforts... Or is this people uploading stuff ad hoc\" Well tailored to a platform team; the deep-extract teaching came from the SE.",
+   "rewrite": "What we see with platform vendors is that accuracy compounds: every point of F1 lost shows up as correction work across thousands of your customers, so the latency trade usually pays on async paths."
+  },
+  "hypothesis_synthesis": {
+   "score": 4,
+   "evidence": "[09:31] \"We did give you guys our standard extract model because we assume this was Latency sensitive\" Hypothesis stated and tested; at [27:12] a clear plan summary checked with \"Does that seem like a reasonable next step?\"",
+   "rewrite": null
+  },
+  "decision_power": {
+   "score": 3,
+   "evidence": "[31:28] \"do you guys have any use cases where parse would be valuable to run a test on as well?\" A good attempt to reach the RAG team; who decides on adopting an external model was never asked.",
+   "rewrite": "Who besides you two decides whether an external model goes into Document AI, and what does that approval look like: architecture review, procurement, both?"
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[30:23] Buyer: \"this is just exploratory\" Accepted; the out-of-the-box-only stance at [07:07] was challenged by the SE, not the rep.",
+   "rewrite": "Help me understand what would make you switch from an internal model at all. If we beat it by five points on F1, is that enough, or is something else in the way?"
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[33:30] Buyer: \"the next step would be you update the schema based on what we discussed today\" Standing meeting next Tuesday; Reducto owns the revised schema, the buyer owns the rerun on both endpoints.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "11:00",
+  "quote": "are… these latency sensitive use cases?",
+  "why": "Turned a raw latency number into a buying criterion by asking which customer flows actually care."
+ },
+ "coaching_moment": {
+  "ts": "31:00",
+  "said": "It's really just if you see that, I think you said five percent delta.",
+  "master": "So five points of F1 is the bar. If we clear it next Tuesday, what happens next: who has to approve an external model, and on what timeline?",
+  "why": "An exploratory evaluation with no deadline and no owner can run forever; tying the success threshold to a decision path is how this becomes a deal."
+ },
+ "habit": "When a buyer says there is no deadline, ask what would make it a priority and who would decide.",
+ "verdict": "A well-run results review with a tested hypothesis and a clean next step; the rep still doesn't know why SAP would buy or who would say yes.",
+ "tags": [
+  "hypothesis-led",
+  "layered-follow-ups",
+  "accepted-vague-answer",
+  "no-why-now",
+  "no-decision-process",
+  "dated-next-step",
+  "customer-owned-action"
+ ],
+ "with_ceo": false
 }

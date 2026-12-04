@@ -1,0 +1,123 @@
+{
+  "call_id": "8891897629894838475",
+  "rep": "vinnie",
+  "date": "2026-08-27",
+  "account": "ZeOmega",
+  "title": "ZeOmega<>Reducto Quick Sync",
+  "gong_url": "https://us02-20917.app.gong.io/call?id=8891897629894838475",
+  "sample": "active",
+  "call_type": "evaluation",
+  "rep_role": "lead",
+  "other_reducto": [
+    "SE"
+  ],
+  "role_note": "Vinnie ran a POC status check with ZeOmega's development lead: he probed the POC's state and gating, pushed on timeline and booked the follow-up; the SE proposed the hard-document set and pinned down the demo date.",
+  "with_ceo": false,
+  "note": "From about 16:06 Gong merges Vinnie and the buyer under Vinnie's label (for example the Streamlit description and 'I can again get any tentative date' are the buyer's). Turns were attributed from context; metrics for this call will overstate Vinnie's talk share.",
+  "scores": {
+    "command": {
+      "score": 2,
+      "evidence": "[01:04] \"I wanted to just touch base here... you had mentioned that you are creating a POC with some of our APIs\" A recap, with no agenda or outcome for the call.",
+      "rewrite": "Three things I'd like to cover in 20 minutes: where the POC stands, who judges it on the 4th and on what, and how Joseph and I can help you get there. Anything to add?"
+    },
+    "current_state": {
+      "score": 3,
+      "evidence": "[06:39] \"So you're still using test documents, synthetic documents, Yes?\" Good picture of the POC build and its stages; nothing on the operational process the FHIR bundles serve.",
+      "rewrite": "Who uses those FHIR bundles today, and how is that data assembled now, by hand from faxes and PDFs, or not at all?"
+    },
+    "root_cause": {
+      "score": 2,
+      "evidence": "[04:55] \"This is aligned with some of the earlier discussions we had... Is this the intention of this?\" A yes/no check; the business problem behind the POC was never named.",
+      "rewrite": "What's driving the FHIR repository: a client requirement, interoperability rules, or care-management teams who can't use what's buried in documents today?"
+    },
+    "impact": {
+      "score": 1,
+      "evidence": "[18:15] \"Is it reasonable to think that business wants to commit to a solution like this by end of September?\" Timeline asked; volume, cost or value never raised on the call.",
+      "rewrite": "When this goes live, roughly how many member documents a month would flow through it, and what does handling them cost your clients today?"
+    },
+    "future_urgency": {
+      "score": 3,
+      "evidence": "[05:18] \"it sounded like there wasn't necessarily an immediate need... I guess what changed from now until then?\" Surfaced the BAA gate and a 4 September demo; production date left unknown.",
+      "rewrite": "So the 4th decides whether the BAA goes ahead. If it passes, what has to be true for production by the end of Q4, and who sets that date?"
+    },
+    "insight": {
+      "score": 2,
+      "evidence": "[07:07] \"We're actually working on another client project with this exact same use case in a different industry.\" A credibility claim, not a point of view; the useful idea (a hard synthetic set) came from the SE.",
+      "rewrite": "What usually sinks citation POCs is testing on easy documents. Let's pick the 20 ugliest synthetic files so your team trusts the result when real patient data arrives."
+    },
+    "hypothesis_synthesis": {
+      "score": 3,
+      "evidence": "[06:43] \"So in order for us to use actual patient information and give BAA, we need to essentially prove that this POC works.\" Confirmed; an earlier guess (internal citation API) was wrong.",
+      "rewrite": "Let me play it back: extraction is built and in review, citation is next on our API, FHIR bundling is yours, and the 4th decides the BAA. Is that the full picture?"
+    },
+    "decision_power": {
+      "score": 3,
+      "evidence": "[07:07] \"you say team like who are the stakeholders that need to evaluate the final output?\" Got the developers and their manager; the 'parties' who approve were never named.",
+      "rewrite": "You said everyone who will use the application has to approve. Who are they by role, and can Deepak or one of them join Thursday so we know what they need to see?"
+    },
+    "tension_discipline": {
+      "score": 3,
+      "evidence": "[19:34] \"we have resources that we're allocating to this... in the timeline... that makes sense for the business\" Fair tension, but offered to do the build with nothing asked in return.",
+      "rewrite": "We're glad to put Joseph on this. In return, can you get us the production target and who signs the BAA by Thursday, so we're both building toward a real date?"
+    },
+    "advance": {
+      "score": 4,
+      "evidence": "[18:15] \"Let's do one 30 then, And this is CST... All right. I'll send a hold.\" Dated meeting on 3 September with a customer action (send the 9-10 documents).",
+      "rewrite": null
+    }
+  },
+  "founder_lens": {
+    "narrative": {
+      "score": 2,
+      "evidence": "[13:39] \"as I mentioned, right, we do this all the time and citations can be tricky\" Reassurance rather than a view on why this matters to ZeOmega.",
+      "rewrite": "Health plans can't act on what's trapped in documents, and FHIR is how that data finally becomes usable. Getting citation right is what makes your clients trust it."
+    },
+    "credibility": {
+      "score": 2,
+      "evidence": "[16:06] \"This sounds like a RAG application, Joseph, if I'm not mistaken\" Technical framing deferred to the SE and slightly off: the buyer described keyword search.",
+      "rewrite": "So it's keyword search over the parsed document, with our bounding boxes driving the highlight. That's simpler than RAG and a good fit for the citation output."
+    },
+    "altitude": {
+      "score": 3,
+      "evidence": "[13:39] \"either tomorrow, Monday or Tuesday, even just to collaborate on what it is you're working on specifically\" Right level for a developer, but long and repetitive.",
+      "rewrite": "Let's meet Monday so the demo on the 4th is ready. Can you send the documents today?"
+    },
+    "candor": {
+      "score": 3,
+      "evidence": "[15:16] \"meaning if you're going to present this to the team on the fourth, is that like enough time? It only gives us a day?\" Honest push on the plan, then accepted the date.",
+      "rewrite": "A day before isn't enough if something needs fixing. Can we see where it stands Monday instead, then do a dry run on the 3rd?"
+    },
+    "vision_to_deal": {
+      "score": 3,
+      "evidence": "[18:15] \"Is it reasonable to think that business wants to commit to a solution like this by end of September?\" The right ask, but it went to a developer and ended as 'I'll find out'.",
+      "rewrite": "Could you ask Deepak for 15 minutes with us next week? We'd like to agree the path from POC to BAA to production with whoever owns that timeline."
+    },
+    "presence": {
+      "score": 3,
+      "evidence": "[14:41] \"Would it make sense for us to connect on? Let's say September first?\" Steady and in charge of logistics; the SE did most of the POC scoping.",
+      "rewrite": "Before we wrap: documents from you today, a working session Thursday at 1:30, demo on the 4th, and a production date from Deepak. Did I miss anything?"
+    }
+  },
+  "best_moment": {
+    "ts": "05:18",
+    "quote": "in our last conversation, it sounded like there wasn't necessarily an immediate need... I guess what changed from now until then?",
+    "why": "A direct why-now question that revealed the gating logic: the POC must pass before a BAA and real patient data, which makes the 4 September demo the real decision point."
+  },
+  "coaching_moment": {
+    "ts": "05:27",
+    "said": "Buyer: 'once POC is in place and we get an approval from all the parties, whoever will be using that POC or the application, then we can start the next step.' Vinnie asked only what the next step would be.",
+    "master": "Who are those parties, and what would each one need to see on the 4th to say yes? If we know that, Joseph can build the demo to it.",
+    "why": "The 4 September demo is the gate to the BAA, but Reducto doesn't know who is judging it or on what. Naming the approvers and their criteria is the difference between a developer's demo and a decision."
+  },
+  "habit": "When a buyer names an approval gate, ask who sits on it and what each person needs to see before moving on.",
+  "verdict": "A tidy status call that found the BAA gate and booked a dated follow-up, but the approvers, the business problem and the production date all stayed with a busy developer.",
+  "tags": [
+    "no-upfront-contract",
+    "accepted-vague-answer",
+    "single-threaded",
+    "no-decision-process",
+    "asked-the-hard-question",
+    "dated-next-step",
+    "customer-owned-action"
+  ]
+}

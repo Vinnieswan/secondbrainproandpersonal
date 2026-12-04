@@ -1,0 +1,124 @@
+{
+  "call_id": "6093558126733178923",
+  "rep": "vinnie",
+  "date": "2026-09-23",
+  "account": "Ascent Funding",
+  "title": "Reducto<>Ascent Funding",
+  "gong_url": "https://us02-20917.app.gong.io/call?id=6093558126733178923",
+  "sample": "active",
+  "call_type": "evaluation",
+  "rep_role": "lead",
+  "other_reducto": [
+    "SE"
+  ],
+  "role_note": "Vinnie joined three minutes late with audio trouble, then led a review of transcript, bank statement and W2 pipelines for Ascent's CTO and VP of Operations; the SE opened the call and drove much of the process discovery.",
+  "with_ceo": false,
+  "scores": {
+    "command": {
+      "score": 3,
+      "evidence": "[09:49] \"I can show you these pipelines based off the documents you sent over. And then we can talk about like... where does that information go?\" A clear agenda after a late start; the CTO's hard stop was noted but the call still ran out.",
+      "rewrite": "Garrett, you have until :55, so let's start with the transcripts, since that's the business's objection, and agree the test before you drop. Chris, we'll cover bank statements and InfoSec after."
+    },
+    "current_state": {
+      "score": 3,
+      "evidence": "[06:07] \"even if it was sent via a screenshot from a phone, Like why is that problematic?\" A good probe; the packet flow, Excel template and '100 percent human' came from the SE's questions, and volumes went unexplored.",
+      "rewrite": "Chris, 24 to 30 thousand income documents a year: how many underwriters touch them, how much of that lands in the seasonal peak, and how long does one file take today?"
+    },
+    "root_cause": {
+      "score": 3,
+      "evidence": "[21:47] \"Is it fair to assume that if we get transcripts right? Then... That will confirm and make a valid business case\" The CTO confirmed; the VP then named different pushback on identity documents that wasn't unpacked.",
+      "rewrite": "Chris, you said you got different pushback from Garrett's. What exactly are people worried about with identity documents, and who's raising it?"
+    },
+    "impact": {
+      "score": 2,
+      "evidence": "[22:53] \"this is production ready and you can start underwriting loans like 10 times faster.\" The rep's number, not theirs; 'eliminate a lot of work hours' and seasonal strain were never sized.",
+      "rewrite": "You said this would eliminate a lot of work hours. Roughly how many hours a peak season go into keying income documents, and do you add temporary staff for it?"
+    },
+    "future_urgency": {
+      "score": 3,
+      "evidence": "[26:55] Buyer: \"You can get me 95 percent accuracy away that exceptions route to a real person to double check sampling.\" Real success criteria from the VP, but no date tied to the seasonal peak or budget cycle.",
+      "rewrite": "When does next season's volume start arriving, and when would this need to be live to take strain off it? That gives us the date the test has to finish by."
+    },
+    "insight": {
+      "score": 3,
+      "evidence": "[12:30] \"either you're templatizing it only for your templates to not work for some small edge case... we have three different transcripts from three different universities\" Aimed straight at the internal objection, though the W2 and bank detours weren't.",
+      "rewrite": "The reason transcripts beat OCR before is templates: every school is a new template. A schema describes the data, not the layout, so school 101 costs nothing extra. That's the argument for your skeptics."
+    },
+    "hypothesis_synthesis": {
+      "score": 4,
+      "evidence": "[21:47] \"if we get transcripts right... Reducto could support all the other documents like bank statements, and identity documents\" A crisp synthesis the CTO confirmed, then turned into a focused test plan at 22:53.",
+      "rewrite": null
+    },
+    "decision_power": {
+      "score": 3,
+      "evidence": "[25:02] \"When you say pushback, who in the business is pushing back on the validity of a solution like this?\" The right question; 'trapped in like 2013' was accepted with no names. InfoSec and budget surfaced, signer and paper did not.",
+      "rewrite": "Who specifically needs convincing: a credit committee, the CFO, the underwriting leads? If I know who, I can make sure the test results answer their exact doubt."
+    },
+    "tension_discipline": {
+      "score": 3,
+      "evidence": "[22:53] \"The only thing I would ask in return is just to really identify what are the key values\" Narrowed scope for a customer action; didn't ask what could still stop the deal.",
+      "rewrite": "Say the transcripts come back at 95 percent. What could still stop this, InfoSec, budget, or someone in the business? I'd rather know now."
+    },
+    "advance": {
+      "score": 2,
+      "evidence": "[29:31] \"Let's. Kick off the InfoSec, and then we can talk next time. Sound good?\" No date or owner; the CTO's offer of 1,000 transcripts was never locked in before he left.",
+      "rewrite": "Chris, before you go: you'll have InfoSec tomorrow and Garrett on Monday. Let's hold Tuesday at 2 for 20 minutes. I'll send success criteria tonight for you to edit."
+    }
+  },
+  "founder_lens": {
+    "narrative": {
+      "score": 3,
+      "evidence": "[12:30] \"it works really well for a homogenous set of documents. But as you can see here, we have three different transcripts\" A clear 'templates fail, schemas don't' story built on their own objection, but never stated crisply.",
+      "rewrite": "The reason your business doesn't believe this is that OCR needed a template per school. We don't use templates. Give us your last 1,000 transcripts and let the numbers end the argument."
+    },
+    "credibility": {
+      "score": 3,
+      "evidence": "[07:00] \"is there really a way for anybody for that matter to like determine the authenticity of a document\" Honest, but the authenticity question went straight to the SE; the transcript proof itself was solid.",
+      "rewrite": "Authenticity is a different problem from extraction. We can flag specific signals, hidden text, mismatched fonts, known bad SSNs, if you give us the rules. We won't claim to detect every fake."
+    },
+    "altitude": {
+      "score": 3,
+      "evidence": "[14:10] \"Those aren't the problems. But like what we do find a lot of challenges with... 600 page... bank statements\" Right content, but minutes on W2s and bank statements after the VP said they weren't the concern, with the CTO on a hard stop.",
+      "rewrite": "You've told me W2s aren't the worry, so I'll skip them. The question for Garrett before he drops is the transcripts test. Can we agree it now?"
+    },
+    "candor": {
+      "score": 3,
+      "evidence": "[10:44] \"So this is actually not a very difficult set of schemas that needed to be built.\" Confident, and honest on authenticity, but 'production ready' and '10 times faster' oversold before any test.",
+      "rewrite": "These three worked. I won't call it production-ready until we've run your last 1,000 and shown you the misses as well as the hits."
+    },
+    "vision_to_deal": {
+      "score": 2,
+      "evidence": "[20:57] CTO: \"we could send you in maybe the last 1,000 of these... So we can build the business case\" The senior buyer offered the decisive test and left without a commitment being asked for.",
+      "rewrite": "Let's do exactly that. Can you send the last 1,000 transcripts with what your underwriters keyed by next Friday? We'll score every field and you take that number to the business."
+    },
+    "presence": {
+      "score": 2,
+      "evidence": "[28:59] Buyer: \"I have a hard stop. I didn't realize right now\" Vinnie arrived late with a bad connection, and the Atlas demo started into the VP's last minute.",
+      "rewrite": "Chris, I know we're nearly at time, so I'll save Atlas for next week. Let's just lock the date and who's sending what."
+    }
+  },
+  "best_moment": {
+    "ts": "22:53",
+    "quote": "if we can limit this to let's say identity documents and transcripts document these success criteria you're looking for",
+    "why": "Vinnie turned a sprawling 'test everything' evaluation into a focused proof on the one document type the business doubts, and asked for key values in return. That's the shortest path to a business case."
+  },
+  "coaching_moment": {
+    "ts": "21:47",
+    "said": "Is it fair to assume that if we get transcripts right? Then... That will confirm and make a valid business case",
+    "master": "Then let's lock it before you drop, Garrett. Send the last 1,000 transcripts with what your team keyed, we score every field, and you take the result to the business. Can you get them to us by Friday?",
+    "why": "The CTO had just offered the decisive test and the ground truth to score it. He left two minutes later, and the call ended with 'talk next time'. The offer came back three weeks later as a 50,000-document contract, but nothing on this call secured it."
+  },
+  "habit": "When a senior buyer offers a test or a next step, lock the who, what and date before they leave the call.",
+  "verdict": "A good synthesis turned a sprawling evaluation into a focused transcript test, but a late start, detours and an Atlas demo into a hard stop meant the CTO's offer of 1,000 transcripts left the call unlocked.",
+  "tags": [
+    "strong-synthesis",
+    "tailored-to-persona",
+    "asked-the-hard-question",
+    "success-criteria-agreed",
+    "volume-not-value",
+    "no-why-now",
+    "multi-threaded",
+    "ran-out-of-time",
+    "vague-next-step"
+  ]
+}

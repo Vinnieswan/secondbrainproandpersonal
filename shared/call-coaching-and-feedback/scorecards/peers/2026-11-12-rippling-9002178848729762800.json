@@ -1,89 +1,90 @@
 {
-  "call_id": "9002178848729762800",
-  "rep": "P09",
-  "date": "2026-11-12",
-  "account": "Rippling",
-  "title": "Rippling <> Reducto | Document Agents",
-  "gong_url": "https://us02-20917.app.gong.io/call?id=9002178848729762800",
-  "sample": "discovery",
-  "call_type": "discovery",
-  "rep_role": "lead",
-  "other_reducto": [
-    "Product engineer",
-    "Product engineer"
-  ],
-  "scores": {
-    "command": {
-      "score": 3,
-      "evidence": "[01:40] \"spend the first 10 minutes Getting an understanding of pretty much what you're trying to achieve ... Does that work?\" Agenda and time, no decision; the product engineers then steered into a template demo the buyer rejected (11:23).",
-      "rewrite": "\"By the end of these 30 minutes I'd like us to decide whether a proof on your documents is worth your team's time, and what it has to show. What would you add?\""
-    },
-    "current_state": {
-      "score": 2,
-      "evidence": "[06:16] \"What does that process look like when It's inaccurate?\" Buyer: \"It's driven by the evals.\" Accepted without asking pass rate, failure mix or who reviews.",
-      "rewrite": "\"What's the pass rate on your golden set today, and what do the failures have in common: skewed scans, the payroll tables, or the agency's instructions?\""
-    },
-    "root_cause": {
-      "score": 2,
-      "evidence": "[07:09] Buyer: \"The problem is more like document understanding.\" The rep never unpacked which part of understanding fails or why.",
-      "rewrite": "\"When you say understanding is the problem, is it reading the skewed scan, mapping 24 table rows, or interpreting what the agency wants? Which one fails the evals most?\""
-    },
-    "impact": {
-      "score": 2,
-      "evidence": "[22:26] \"what does volume overall look like?\" Buyer declined; the rep dropped it and missed the 24:23 opening about the cost of the person doing the task.",
-      "rewrite": "\"Understood on volume. You mentioned the cost of a person doing this: roughly how long does one audit form take someone today, and whose budget carries that?\""
-    },
-    "future_urgency": {
-      "score": 3,
-      "evidence": "[17:35] \"What could we showcase today or in a follow up to that would get them excited\" produced 10 forms, 50 runs, over 90%; but \"ASAP\" (20:47) was accepted as the date.",
-      "rewrite": "\"ASAP is everyone's date. What's the next review where this has to show progress, and what happens to the project if the hard documents aren't solved by then?\""
-    },
-    "insight": {
-      "score": 2,
-      "evidence": "[16:40] \"this is also from June ... What I can send over is a side by side test\" Met the benchmark challenge with logistics, not a point of view.",
-      "rewrite": "\"Fair challenge. Frontier models close the gap on clean benchmarks; they break on skewed scans and 24-row tables run 50 times. That's your reliability problem, so test us there.\""
-    },
-    "hypothesis_synthesis": {
-      "score": 3,
-      "evidence": "[26:44] \"we'll go back to internally connect on this, start building some pipelines ... You bring it back internally\" A process recap; no stated hypothesis and the 23:14 summary had to be corrected by the buyer.",
-      "rewrite": "\"Three things I heard: over 90% reliability on messy scans, no templates, values passed by file not tokens. Prove those on ten forms and you take it to the team. Right?\""
-    },
-    "decision_power": {
-      "score": 2,
-      "evidence": "[23:14] \"if we can prove it to you, it'd be worth, Hey, this I think could change how we ship things\" Said right after the buyer admitted there is no mandate and no one to take it to.",
-      "rewrite": "\"Who on the team would have to say yes, and who's the senior person who'd sponsor procurement? If the results hold, can they join Tuesday?\""
-    },
-    "tension_discipline": {
-      "score": 3,
-      "evidence": "[17:35] \"What could we do to show?\" turned \"time is really hard\" into criteria, but the rep never asked what would kill the project even if the proof works.",
-      "rewrite": "\"You said this may get parked. If we hit 90% on ten forms, what would still stop it from going anywhere?\""
-    },
-    "advance": {
-      "score": 4,
-      "evidence": "[28:34] \"Tuesday afternoon looks open on our side around like one 30 Pacific.\" Dated, owned, recap promised; the only customer action is to attend.",
-      "rewrite": null
-    }
+ "call_id": "9002178848729762800",
+ "rep": "P09",
+ "date": "2026-11-12",
+ "account": "Rippling",
+ "title": "Rippling <> Reducto | Document Agents",
+ "gong_url": "https://us02-20917.app.gong.io/call?id=9002178848729762800",
+ "sample": "discovery",
+ "call_type": "discovery",
+ "rep_role": "lead",
+ "other_reducto": [
+  "Product engineer",
+  "Product engineer"
+ ],
+ "scores": {
+  "command": {
+   "score": 3,
+   "evidence": "[01:40] \"spend the first 10 minutes Getting an understanding of pretty much what you're trying to achieve ... Does that work?\" Agenda and time, no decision; the product engineers then steered into a template demo the buyer rejected (11:23).",
+   "rewrite": "\"By the end of these 30 minutes I'd like us to decide whether a proof on your documents is worth your team's time, and what it has to show. What would you add?\""
   },
-  "best_moment": {
-    "ts": "17:35",
-    "quote": "What could we showcase today or in a follow up to that would get them excited to say, Hey, I do think Reducto could be a better fit",
-    "why": "Turned a skeptic's 'my team has no time' into explicit, measurable proof criteria (10 forms, 50 runs, over 90% reliability) stated in the buyer's own words."
+  "current_state": {
+   "score": 2,
+   "evidence": "[06:16] \"What does that process look like when It's inaccurate?\" Buyer: \"It's driven by the evals.\" Accepted without asking pass rate, failure mix or who reviews.",
+   "rewrite": "\"What's the pass rate on your golden set today, and what do the failures have in common: skewed scans, the payroll tables, or the agency's instructions?\""
   },
-  "coaching_moment": {
-    "ts": "22:45",
-    "said": "Buyer: \"I'm doing this like largely out of my own initiative, not, as a mandate.\" Rep (23:14): \"if we can prove it to you, it'd be worth...\"",
-    "master": "\"I appreciate the candor. Before we put two engineers on this: who would have to see it to turn it into a mandate, and can we get them on Tuesday if we hit your bar?\"",
-    "why": "Reducto committed build effort to a single unsponsored engineer with no volume, no budget and no named decision-maker; the proof can succeed and the deal still die."
+  "root_cause": {
+   "score": 2,
+   "evidence": "[07:09] Buyer: \"The problem is more like document understanding.\" The rep never unpacked which part of understanding fails or why.",
+   "rewrite": "\"When you say understanding is the problem, is it reading the skewed scan, mapping 24 table rows, or interpreting what the agency wants? Which one fails the evals most?\""
   },
-  "habit": "When a buyer says there's no mandate, find the sponsor before agreeing to build anything.",
-  "verdict": "Good listening and a sharp success-criteria question, but a proof promised to a lone engineer with no sponsor, no volume and no cost of the status quo.",
-  "tags": [
-    "accepted-vague-answer",
-    "symptom-only",
-    "success-criteria-agreed",
-    "no-why-now",
-    "single-threaded",
-    "explored-objection",
-    "dated-next-step"
-  ]
+  "impact": {
+   "score": 2,
+   "evidence": "[22:26] \"what does volume overall look like?\" Buyer declined; the rep dropped it and missed the 24:23 opening about the cost of the person doing the task.",
+   "rewrite": "\"Understood on volume. You mentioned the cost of a person doing this: roughly how long does one audit form take someone today, and whose budget carries that?\""
+  },
+  "future_urgency": {
+   "score": 3,
+   "evidence": "[17:35] \"What could we showcase today or in a follow up to that would get them excited\" produced 10 forms, 50 runs, over 90%; but \"ASAP\" (20:47) was accepted as the date.",
+   "rewrite": "\"ASAP is everyone's date. What's the next review where this has to show progress, and what happens to the project if the hard documents aren't solved by then?\""
+  },
+  "insight": {
+   "score": 2,
+   "evidence": "[16:40] \"this is also from June ... What I can send over is a side by side test\" Met the benchmark challenge with logistics, not a point of view.",
+   "rewrite": "\"Fair challenge. Frontier models close the gap on clean benchmarks; they break on skewed scans and 24-row tables run 50 times. That's your reliability problem, so test us there.\""
+  },
+  "hypothesis_synthesis": {
+   "score": 3,
+   "evidence": "[26:44] \"we'll go back to internally connect on this, start building some pipelines ... You bring it back internally\" A process recap; no stated hypothesis and the 23:14 summary had to be corrected by the buyer.",
+   "rewrite": "\"Three things I heard: over 90% reliability on messy scans, no templates, values passed by file not tokens. Prove those on ten forms and you take it to the team. Right?\""
+  },
+  "decision_power": {
+   "score": 2,
+   "evidence": "[23:14] \"if we can prove it to you, it'd be worth, Hey, this I think could change how we ship things\" Said right after the buyer admitted there is no mandate and no one to take it to.",
+   "rewrite": "\"Who on the team would have to say yes, and who's the senior person who'd sponsor procurement? If the results hold, can they join Tuesday?\""
+  },
+  "tension_discipline": {
+   "score": 3,
+   "evidence": "[17:35] \"What could we do to show?\" turned \"time is really hard\" into criteria, but the rep never asked what would kill the project even if the proof works.",
+   "rewrite": "\"You said this may get parked. If we hit 90% on ten forms, what would still stop it from going anywhere?\""
+  },
+  "advance": {
+   "score": 4,
+   "evidence": "[28:34] \"Tuesday afternoon looks open on our side around like one 30 Pacific.\" Dated, owned, recap promised; the only customer action is to attend.",
+   "rewrite": null
+  }
+ },
+ "best_moment": {
+  "ts": "17:35",
+  "quote": "What could we showcase today or in a follow up to that would get them excited to say, Hey, I do think Reducto could be a better fit",
+  "why": "Turned a skeptic's 'my team has no time' into explicit, measurable proof criteria (10 forms, 50 runs, over 90% reliability) stated in the buyer's own words."
+ },
+ "coaching_moment": {
+  "ts": "22:45",
+  "said": "Buyer: \"I'm doing this like largely out of my own initiative, not, as a mandate.\" Rep (23:14): \"if we can prove it to you, it'd be worth...\"",
+  "master": "\"I appreciate the candor. Before we put two engineers on this: who would have to see it to turn it into a mandate, and can we get them on Tuesday if we hit your bar?\"",
+  "why": "Reducto committed build effort to a single unsponsored engineer with no volume, no budget and no named decision-maker; the proof can succeed and the deal still die."
+ },
+ "habit": "When a buyer says there's no mandate, find the sponsor before agreeing to build anything.",
+ "verdict": "Good listening and a sharp success-criteria question, but a proof promised to a lone engineer with no sponsor, no volume and no cost of the status quo.",
+ "tags": [
+  "accepted-vague-answer",
+  "symptom-only",
+  "success-criteria-agreed",
+  "no-why-now",
+  "single-threaded",
+  "explored-objection",
+  "dated-next-step"
+ ],
+ "with_ceo": false
 }
