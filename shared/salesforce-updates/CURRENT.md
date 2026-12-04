@@ -1,5 +1,9 @@
 # Salesforce Updates — workspace context
 
+## December 4, 2026 — Q4 weekly forecast refreshed
+
+Salesforce shows $26,000 Closed Won, $26,000 cumulative Commit, $26,000 cumulative Most Likely and $258,800 cumulative Best Case. All four match the corrected November 30 forecast. Open Q4 Best Case is DHL $100,000, Hexaware $100,000 and Servus $32,800. Q1 Best Case remains $655,000. Gong access was blocked from Cloud and the submission is pending. [Weekly readout and evidence](updates/2026-12-04-forecast/forecast.md).
+
 ## November 30, 2026, 11:55 a.m. ET — Kroll removed from Best Case
 
 User explicitly requested Kroll + Land move from Best Case to Pipeline. The single-field Salesforce write and fresh record query verified the change. Full 12-row Vinnie-owned Q1 query now yields cumulative Closed Won $0; Commit $0; Most Likely $0; Best Case $655,000 across seven open Best Case deals. This supersedes the $705,000 post-Mercor-transfer total below. Kroll remains open at $50,000 / Scope / January 16, 2027. Additional raw Pipeline is $550,000 and Omitted is $450,000; EQ Collab was observed Omitted in this read and was not changed by this task. [Verified receipt and full queried rows](../../opportunities/kroll/updates/2026-11-30-pipeline.json).
