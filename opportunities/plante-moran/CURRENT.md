@@ -2,7 +2,7 @@
 
 ## December 4, 2026 | Peer quotes added to the dossier
 
-The verified quotes from the Dec 3 tax-peer Gong search (EY, Baker Tilly, Instead, Basis, LEA) are now in the [dossier](outputs/dossier/dossier.md), Section 9, *Peer evidence*, with call links and timestamps, and are flagged in Section 1. They're internal only; LEA is the only nameable one and is now allowed on the Devin landing page. EY needs owner sign-off even when anonymized.
+The verified quotes from the Dec 3 tax-peer Gong search (EY, Baker Tilly, Instead, Basis, LEA) are now in the [dossier](outputs/dossier/dossier.md), Section 9, *Peer evidence*, with call links and timestamps, and are flagged in Section 1. The brief's full customer-facing text is also in the dossier as Appendix A. They're internal only; LEA is the only nameable one and is now allowed on the Devin landing page. EY needs owner sign-off even when anonymized.
 
 ## December 4, 2026 | Landing-page hand-off for Devin
 

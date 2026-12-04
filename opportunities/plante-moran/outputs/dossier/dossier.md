@@ -60,7 +60,7 @@
   - **What Fred asked for:** 4–5 tax-peer lift and friction items to test with his tax team. No samples and no date were committed.
   - **What landed:** the citation trail, and the financial-statement reclassification example. **What didn't:** pain put in Fred's mouth, unsupported accuracy claims, and a harness that competes with his.
   - **Landing page:** a visual, rate-card-proving page is being briefed to Devin (see Section 9, *Landing page*).
-- **Verified peer quotes (INTERNAL, Dec 3 search):** five tax and accounting peers with call-checked quotes are in Section 9, *Peer evidence*. The closest to Fred is **Instead**, an AI tax-prep platform that replaced frontier-model parsing with Reducto and cut its OpenAI spend.
+- **Verified peer quotes (INTERNAL, Dec 3 search):** five tax and accounting peers with call-checked quotes are in Section 9, *Peer evidence*, and the full brief for Fred is in Appendix A. The closest to Fred is **Instead**, an AI tax-prep platform that replaced frontier-model parsing with Reducto and cut its OpenAI spend.
 - **Value-prop anchor:** *"Your Agent Store will only be as reliable and affordable as the documents going into it. Reducto gives every Plante Moran agent and data product one governed, cited document layer, priced per page so the CoE can forecast it."*
 
 ---
@@ -339,7 +339,7 @@ All rows are **inferred likely KPIs** unless marked. None is a confirmed persona
 
 ### Peer evidence: verified quotes from the tax and accounting peer search (Dec 3)
 
-**INTERNAL.** These come from the Gong search behind the [tax-peer brief for Fred](../2026-12-03-tax-peer-brief-for-fred.md). Each quote was checked against its transcript on Dec 3, 2026. Only LEA is public and nameable. The others may appear externally only anonymized, as in the brief, and **EY needs sign-off from its account owner even when anonymized**.
+**INTERNAL.** These come from the Gong search behind the [tax-peer brief for Fred](../2026-12-03-tax-peer-brief-for-fred.md). Each quote was checked against its transcript on Dec 3, 2026. The brief's full customer-facing text is in **Appendix A**. Only LEA is public and nameable. The others may appear externally only anonymized, as in the brief, and **EY needs sign-off from its account owner even when anonymized**.
 
 | # | Peer (internal name → anonymized label) | Stage | What it proves for Plante Moran | Verified quotes | Source |
 | --- | --- | --- | --- | --- | --- |
@@ -475,3 +475,125 @@ You asked for inferences where evidence is thin. Each row is labelled.
 | Reducto rate card, pricing page, blog benchmarks, trust center | Public pages | Dec 4, 5:05 p.m. | [Verified summary](../../sources/research/2026-12-04-reducto-public-rate-card-and-benchmarks.md) | Deep Classify price conflict; benchmark competitor scores only in images; reducto.ai/benchmarks 404 |
 | Deepline / Apollo / ZeroBounce | Two-track search; title verification; email enrichment | Dec 3 | 61 + 32 Deepline, 85 + 16 Apollo results; 8 emails valid | Deepline ~1.1 credits; Apollo 9 matches; no mobiles |
 | Clay | — | — | Available, not used | — |
+
+---
+
+## Appendix A. Tax-peer brief for Fred (customer-facing text, draft, not sent)
+
+The text below is the external version of the [tax-peer brief](../2026-12-03-tax-peer-brief-for-fred.md), copied word for word. It omits the brief's internal notes. Who each anonymized peer is, plus the Gong links and timestamps, are in Section 9, *Peer evidence*. **Before sending:** get sign-off from the EY account owner (item 1), even anonymized. Re-check the LEA case study page (item 5). Fred's request is tracked as commitment C-0027.
+
+### Where peer tax and accounting teams found friction: 5 checks for your tax team
+
+Draft for Fred De Letter, Plante Moran. Prepared Dec 3, 2026. Not sent.
+
+Fred, as promised, here's what peer tax and accounting teams have told us. All quotes are verbatim customer statements from our calls. Each section ends with a yes/no question your tax team can check against what you already run. If a section gets a "yes," that's where a side-by-side test on your own ground truth would be worthwhile.
+
+---
+
+#### 1. Global accounting firm, tax practice: very large K-1 packets, form changes every year, and exception review
+
+**Friction**
+- Hundreds of thousands of documents a year across private-client and mobility returns.
+- Complex K-1 packets run to thousands of pages, and documents arrive in French, Korean and Japanese.
+- Two big worries: reliability at that volume, and having to rework extraction logic every time a tax form changes.
+- Reviewers need to jump straight to the source when a value has low confidence.
+
+**Tried first:** Azure Document Intelligence, plus an in-house ground-truth and business-rule framework.
+
+**Where they are:** evaluating Reducto on these requirements now. There are no results to share yet.
+
+**In their words**
+- "...the private, you know, taxes predominantly have the K ones and they can run into like 2,500 pages to be the complicated ones."
+- "If there are tax forms changing next year, that's automatically taken care of. We don't have to like, you know, work our way backwards on that."
+- "...for exception cases, if you want to really quickly look at the citations... maybe the score is low, in which case a human in the loop wants to take a look at that."
+
+**Question for your tax team:** On your largest K-1 packets, and after an annual form change, does extraction still hold up without someone reworking prompts, skills or templates? When a value is low-confidence, can a reviewer jump straight to its exact location on the source page?
+
+---
+
+#### 2. Top-10 US CPA firm: 90–100-page combined returns and messy financial workpapers
+
+**Friction**
+- Single PDFs of 90–100 pages that combine several tax forms.
+- Client-supplied trial balances, general ledgers and sales-by-state sheets, many in Excel with no standard structure, merged cells and multiple column sections.
+
+**Tried first:** Azure Document Intelligence and Microsoft Content Understanding, inside an in-house pipeline.
+
+**What changed:** in their head-to-head schema extraction test on complex documents, Reducto came out "much better." They now run Reducto in production on their first workflows and are expanding.
+
+**In their words**
+- "...we'll also be having like really complicated combined tax forms, just in a single PDF itself like that might span across like, you know, 90 or 100 pages, just one single document."
+- "...we were trying to make a comparison of the two, you know, with respect to schema extraction... from all these complicated documents. And I found Reducto to be doing much better."
+
+**Question for your tax team:** When one PDF bundles 90+ pages of combined returns, or a client sends an unstructured Excel trial balance, do you get every field back correctly in one pass? Or does someone have to split, chunk or re-key it?
+
+---
+
+#### 3. AI tax-preparation platform: replaced frontier-model parsing in production
+
+**Friction**
+- They parsed tax documents with a frontier model (Claude Opus) into Markdown for an agent that fills tax workpapers. Parsing was the costly, slow step.
+- The agent couldn't show which page and location each value came from.
+
+**Tried first:** frontier LLMs (Opus and OpenAI models) for parsing.
+
+**What changed:** they moved parsing to Reducto, including citations that tie each value to its spot on the page without a per-form schema, and went live in production in October.
+
+**In their words**
+- "...really the thing that is expensive and time consuming is parsing."
+- "We want to be able to, to really trace each value. That data doesn't exist."
+- "We got the OpenAI spend down quite massively because of this added capability."
+- "It seems the accuracy is higher, It's a more straightforward solution and the cost is lower."
+- "...we went to production today... the parsing is an improvement from what we had before."
+
+**Question for your tax team:** What do you spend on frontier-model tokens just to parse source documents before any reasoning happens? Can a reviewer click from a workpaper value to its exact location on the page, without a schema built for that form?
+
+---
+
+#### 4. AI accounting platform: handwritten documents and tracing values back to the source
+
+**Friction**
+- Two bottlenecks: reading difficult handwritten client documents, and drawing accurate boxes around each value so reviewers can see where it came from.
+
+**Tried first:** they evaluated several parsing vendors and an in-house approach that drew the source boxes itself.
+
+**What changed:** Reducto stayed their primary production parser. In their evaluation it led on difficult handwriting.
+
+**In their words**
+- "...problem one is actually the OCR. Piece two is that we have to go back and draw bounding boxes around a bunch of the values to be like, this is where this number came from."
+- "You guys were better at handwritten more difficult handwritten aspects..."
+
+**Question for your tax team:** On handwritten or phone-photographed client documents, how often do exceptions come back? When they do, does a reviewer have to search the PDF by hand to verify the value?
+
+---
+
+#### 5. Wealth-management platform for RIAs: mixed client packets without rewriting schemas
+
+This one comes from a published case study, so it can be named.
+
+**Friction**
+- Thousands of mixed client packets: tax returns, trust and estate documents, brokerage statements and private-market documents.
+- A three-person engineering team was handling them.
+
+**What changed:** in production in under a week, using splitting, extraction and agent-in-the-loop review. Results:
+- 5 hours saved per client per month
+- 50% less manual data entry
+- 3x more documents processed from Q1 to Q3
+
+**In their words**
+- "The split processing, agent-in-the-loop feature, and ongoing model improvements from Reducto expand our capabilities without forcing us to refactor our extraction schema."
+
+**Question for your tax team:** When client packets arrive as one mixed PDF and their formats drift, how much engineering time goes into splitting rules and maintaining extraction schemas?
+
+---
+
+#### If any of these is a "yes"
+
+Take one hard sample set where you already have SME ground truth. Keep the same schema and expected answers, change only the document-processing step, and compare:
+- critical-field accuracy
+- whether each value is traced to its source
+- reviewer effort
+- total cost per accepted output
+
+Happy to get on a call with whoever owns that workflow.
+
