@@ -1,5 +1,10 @@
 # Wiley — workspace context
 
+## December 3, 2026 evening ET | Sathindu check-in sent
+
+[Vinnie's follow-up](https://mail.google.com/mail/u/0/#all/1a23e68eaef05ea9) asked if the project is active and referenced mini's base page rate. No newer buyer reply or scheduled evaluation surfaced. Avoid a duplicate touch; James can map a second research-content ingestion owner for a limited test on rejected equation-heavy PDFs. The buyer's earlier sub-cent/document baseline and 10–15 pages per document imply 1–1.5¢ at mini base list before extras, not a proven savings case for full replacement. No new buyer commitment or CRM change.
+
+
 ## November 2, 2026 — Salesforce next steps and MEDPICC updated
 
 User explicitly requested the SFDC update for Wiley. Updated Wiley Online Library (`006an00000xGpyvAAC`) and verified all 10 changed fields through SOQL readback: Immediate Next Step, cleared stale Next Step Date, and all eight MEDPICC narrative sections. [Complete values, evidence and verification](deliverables/2026-11-02-sfdc-medpicc-update.md).
