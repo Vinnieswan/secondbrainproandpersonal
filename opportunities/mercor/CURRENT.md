@@ -1,5 +1,13 @@
 # Mercor current context
 
+## December 3, 2026 evening ET — $1.5M hosted renewal fully executed
+
+**Executed:** [DocuSign completion and signed form](https://mail.google.com/mail/u/0/#all/1a23ebc7800e8c58) at 8:47 p.m. ET, signed by Kevin Shiau and Ibrahim Cisse. [Round 2 Level 2 approval](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796347752639969) preceded [signature routing](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796348484397779). No further routing or buyer nudge is due. Separate $250K VPC expansion is already Closed Won and is not this renewal.
+
+**Signed economics supersede draft:** $1.5M annual minimum usage; 25% ($375K) quarterly advance before true-ups/prepaid credits, Net 30; 12 months from last signature, renewal in writing. Signed Pricing Table lists Parse R-1 $4.25 per 1,000 pages; §3 says then-current list rates after annual overage, unlike the preview's fixed $4 per 1,000. Ask Grace and Ibrahim to reconcile the difference internally with Mark before rate configuration or customer communication. The live paper is the source for this distinction, not the old draft.
+
+**Open handoff:** [Deal Desk assigned Mark](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796348890982819) Metronome contract/rates, Stripe invoice and no-train; completion not verified. At readback around 9:42 p.m. ET, [Grace's SFDC hosted renewal](https://reducto.lightning.force.com/lightning/r/Opportunity/006an00000xHFYGAA4/view) still shows Technical & Business Validation / Most Likely, $1.5M amount, –$276,297 Net New ARR, Dec 4 close and a September next step. Surface executed-vs-CRM mismatch, don't count $1.5M as net new, and leave entry/forecast policy to Grace and Finance. No CRM or billing change.
+
 ## December 3, 2026 — hosted renewal signer named; revised approval and routing still unverified
 
 At 6:33 p.m. ET [Melissa Chin named Kevin Shiau](https://reductoai.slack.com/archives/C0CHFH2399S/p1796340811617659) as signer for the $1.5M hosted order form and asked that Procurement be copied. Kevin is CFO, `kevinshiau@mercor.com`; copy `procurement@mercor.com`. Melissa had given him a heads-up. [Joe confirmed](https://reductoai.slack.com/archives/C0CHFH2399S/p1796340636962499) this is the remaining form after the MSA and the separate $250K order form. Do not count the expansion/VPC execution as this renewal’s signature.
