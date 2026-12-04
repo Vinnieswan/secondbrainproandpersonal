@@ -20,7 +20,7 @@ SaaS is the fastest option. There's nothing to deploy on your side, so the timel
 **3. Kubernetes support and knowledge transfer**
 Yes. Our engineers will work through the Kubernetes deployment and setup hands-on with your team, so your people learn it as it's built. After go-live, your team would own maintaining the cluster and keeping the deployment up to date, unless you'd like us to take that on under a separate agreement. That ongoing upkeep is the main added cost of on-prem compared with SaaS or Hybrid VPC, where we run and update the processing service for you.
 
-We're glad to help with your Security team's questions, especially on what it would take to make SaaS or Hybrid VPC acceptable. Would it help to set up 30 minutes with Gary and Richard on Monday or Tuesday, before the assessment wraps? Ryan can walk through the architecture directly. I'd also like to grab 20 minutes with you after the assessment on the 9th to go over the outcome and what the next steps look like on your side.
+We're glad to help with your Security team's questions, especially on what it would take to make SaaS or Hybrid VPC acceptable. Would it be helpful to set up 30 minutes with your Security team on Monday or Tuesday, before the assessment wraps? Ryan can walk through the architecture directly. I'd also like to grab 20 minutes with you after the assessment on the 9th to go over the outcome and what the next steps look like on your side.
 
 Thanks,
 Vinnie

@@ -4,7 +4,7 @@
 
 [Unsent draft](outputs/2026-12-03-boyan-deployment-questions-reply-draft.md) answers Boyan's three Dec 2 questions from [Sid's complete Slack answers](sources/slack/2026-12-03-sid-deployment-timeline-thread.md). On-prem: 1–3 weeks to stand up once Servus has approvals and access, with approvals, Databricks integration and validation adding to the overall path. SaaS is fastest and limited mainly by integration; Hybrid VPC adds a short provisioning step. Kubernetes: hands-on setup support, with Servus owning maintenance unless it contracts Reducto separately. Not confirmed: a formal knowledge-transfer plan or runbook, a named engineer, or a price for managed cluster support. No send.
 
-**December 4 revision:** at Vinnie's request, the draft now asks for 30 minutes with Gary and Richard on Dec 7 or 8, before the assessment ends, and 20 minutes with Boyan after Dec 9 to review the outcome and next steps. Answers go out by email; the calls are for shaping Security's deployment recommendation and finding the decision owner, signer and purchasing steps. No call booked, no send.
+**December 4 revision:** at Vinnie's request, the draft now asks for 30 minutes with the Servus Security team on Dec 7 or 8, before the assessment ends, and 20 minutes with Boyan after Dec 9 to review the outcome and next steps. Answers go out by email; the calls are for shaping Security's deployment recommendation and finding the decision owner, signer and purchasing steps. No call booked, no send.
 
 ## December 3, 2026 — Sid provided a conditional setup estimate
 
