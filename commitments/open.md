@@ -45,7 +45,6 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [DM Adel, Dec 1](https://reductoai.slack.com/archives/D0BB7Q6V153/p1796152990203209) · [6 contacts DM'd Dec 3](https://reductoai.slack.com/archives/D0BB7Q6V153/p1796325525874249)
 - **Account:** [travelers](../opportunities/travelers/CURRENT.md) · **Added:** 2026-12-03 · **Status:** partial — contacts sent; sheet tab not confirmed
 
-
 ### C-0008 · DHL: send Arth real customs-clearance docs for the agent demo
 - **Owner:** Vinnie · **For:** Arth Bohra · **Due:** 2026-11-20 (Fri)
 - **What:** Real DHL customs documents so Arth can rebuild the customs agent demo.
@@ -55,12 +54,10 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 ### C-0009 · Holiday party RSVP and Navan travel booking
 - **Owner:** Vinnie · **For:** Cherrica (all staff) · **Due:** 2026-11-30 (Mon)
 - **What:** RSVP and book travel in Navan before month-end.
-- **Source:** #general, Nov 20 14:08 ET · [#general, Dec 4](https://reductoai.slack.com/archives/C061322NXUJ) (Ava: holiday seating assigned from Navan bookings; book flights ASAP if missing)
-- **Account:** internal · **Added:** 2026-12-03 · **Status:** open — unknown if done
+- **Source:** #general, Nov 20 14:08 ET · [#general, Dec 4](https://reductoai.slack.com/archives/C061322NXUJ) (Ava: holiday seating assigned from Navan bookings; book flights ASAP if missing) · [#general, Dec 4 5:43 PM](https://reductoai.slack.com/archives/C061322NXUJ) (Cherrica: RSVP list, including +1s, closes Thu Dec 10)
+- **Account:** internal · **Added:** 2026-12-03 · **Status:** open — unknown if done; RSVP closes 2026-12-10
 
 ---
-
-## 🟠 Due in the next 7 days (Dec 4 – Dec 10)
 
 ### C-0010 · Mercor: fix gaps in the signed order form
 - **Owner:** Vinnie (with Grace Riley, Deal Desk) · **For:** Chris Setian (Mercor), Grace · **Due:** 2026-12-04 (Fri, renewal date)
@@ -87,18 +84,6 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [#vinnie-daily thread, Dec 4](https://reductoai.slack.com/archives/C0BDD08CXJS/p1796414526379429)
 - **Account:** internal · **Added:** 2026-12-04 · **Status:** open
 
-### C-0071 · Rockwell: reconvene with Martin Ramirez next week
-- **Owner:** Vinnie · **For:** Martin Ramirez (Rockwell Automation), James Gashi · **Due:** 2026-12-11 (Fri, "next week")
-- **What:** Follow-up after he reviews the compliance/technical materials; go deep on the no-training accuracy claim and FedRAMP/VPC. The Dec 4 call was cut short.
-- **Source:** [Rockwell <> Reducto, Dec 4](https://notes.granola.ai/d/not_7mejvmdi81t5ub) · [note](../internal/meetings/unmapped/2026-12-04-rockwell-automation-follow-up.md)
-- **Account:** Rockwell Automation (no folder; unmapped) · **Added:** 2026-12-04 · **Status:** open
-
-### C-0072 · Mercor: in-person sync with Arth in SF next week
-- **Owner:** Vinnie · **For:** Joe Orlich, Arth Bohra · **Due:** 2026-12-11 (Fri, during the SF holiday-party trip)
-- **What:** Meet Arth (back Dec 5) on Mercor use cases and expansion; possibly tease R1 Mini and router.
-- **Source:** [Mercor Account Planning, Dec 4](https://notes.granola.ai/d/not_j1wasyx6mekz03) · [note](../internal/meetings/2026-12-04-mercor-account-planning.md)
-- **Account:** [mercor](../opportunities/mercor/CURRENT.md) · **Added:** 2026-12-04 · **Status:** open
-
 ### C-0011 · Close stale opportunities before the Gong Most Likely update
 - **Owner:** Vinnie · **For:** Dan Teller · **Due:** 2026-12-04 (Fri)
 - **What:** Close out Wiley, EQ Collaborative, Dodge, Group 1001, AmTrust, GW Inc (Vinnie agreed some should close).
@@ -112,6 +97,19 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [DM Jenny, Nov 30](https://reductoai.slack.com/archives/D0C9FQZ2SB1/p1796058000287639)
 - **Account:** internal · **Added:** 2026-12-03 · **Status:** open
 
+## 🟠 Due in the next 7 days (Dec 5 – Dec 11)
+
+### C-0071 · Rockwell: reconvene with Martin Ramirez next week
+- **Owner:** Vinnie · **For:** Martin Ramirez (Rockwell Automation), James Gashi · **Due:** 2026-12-11 (Fri, "next week")
+- **What:** Follow-up after he reviews the compliance/technical materials; go deep on the no-training accuracy claim and FedRAMP/VPC. The Dec 4 call was cut short.
+- **Source:** [Rockwell <> Reducto, Dec 4](https://notes.granola.ai/d/not_7mejvmdi81t5ub) · [note](../internal/meetings/unmapped/2026-12-04-rockwell-automation-follow-up.md)
+- **Account:** Rockwell Automation (no folder; unmapped) · **Added:** 2026-12-04 · **Status:** open
+
+### C-0072 · Mercor: in-person sync with Arth in SF next week
+- **Owner:** Vinnie · **For:** Joe Orlich, Arth Bohra · **Due:** 2026-12-11 (Fri, during the SF holiday-party trip)
+- **What:** Meet Arth (back Dec 5) on Mercor use cases and expansion; possibly tease R1 Mini and router.
+- **Source:** [Mercor Account Planning, Dec 4](https://notes.granola.ai/d/not_j1wasyx6mekz03) · [note](../internal/meetings/2026-12-04-mercor-account-planning.md)
+- **Account:** [mercor](../opportunities/mercor/CURRENT.md) · **Added:** 2026-12-04 · **Status:** open
 
 ### C-0014 · Forecast: report which Best Case deals can move to Most Likely
 - **Owner:** Vinnie · **For:** Dan Teller, Mel · **Due:** 2026-12-07 (Mon)
@@ -158,8 +156,6 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ---
 
-## 🟡 Later
-
 ### C-0021 · Hexaware: schedule the commercials call with Jith (small starter contract)
 - **Owner:** Vinnie · **For:** Adit, Dan, Mel · **Due:** 2026-12-11 (Fri, "next week")
 - **What:** Contact the Hexaware POC to book the CTO commercials call; explore the Carlyle angle; keeps the Dec 23 close alive.
@@ -181,6 +177,8 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Owner:** Vinnie · **For:** Arth Bohra · **Due:** 2026-12-11 (Fri, "next week")
 - **Source:** [DM Arth, Dec 2](https://reductoai.slack.com/archives/D0BLVRJJTE0/p1796250474151169)
 - **Account:** [marsh](../opportunities/marsh/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — not scheduled
+
+## 🟡 Later
 
 ### C-0025 · BCBS NC: sample Split + Extract pipeline and sliding-scale cost model
 - **Owner:** Vinnie · **For:** Steve Fernandes (BCBS NC) · **Due:** 2026-12-22 (Tue, rescheduled review)
@@ -208,6 +206,18 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **What:** LLM-inferred research on Mercor teams and use cases, with input from Adit and Arth; produce likely teams and titles (e.g. Kwai, head of data acquisition engineering) to suggest to Chris.
 - **Source:** [Mercor Account Planning, Dec 4](https://notes.granola.ai/d/not_j1wasyx6mekz03)
 - **Account:** [mercor](../opportunities/mercor/CURRENT.md) · **Added:** 2026-12-04 · **Status:** open — owner unclear
+
+### C-0076 · Plante Moran: review Devin's landing page and send it to Fred
+- **Owner:** Vinnie · **For:** Fred De Letter (Plante Moran) · **Due:** none stated (before the Dec 9–10 follow-up, C-0049)
+- **What:** Vinnie told Omar and Arth he is sending Fred a landing page with accounting-firm examples, their challenges and how Reducto helped. Devin's internal draft is live at apps.reducto.ai/internal/plante-moran. Before sending: review claims, add the calendar link to the CTA, decide on landing-inputs.json, switch to an expiring external share link. Related to C-0027 (peer tax-firm items) and C-0050 (Omar's examples).
+- **Source:** [Group DM Omar/Arth, Dec 4](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796432574848889) · [#vibe-coding Devin thread, Dec 4](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796423534822709?thread_ts=1796422384.536959&cid=C08U6KF4AGM)
+- **Account:** [plante-moran](../opportunities/plante-moran/CURRENT.md) · **Added:** 2026-12-05 · **Status:** open — internal draft built, not sent
+
+### C-0077 · Reducto Office outreach: add tagged territory accounts to sprints
+- **Owner:** Vinnie · **For:** Jenny Ngo (sales subteam) · **Due:** none stated
+- **What:** In the Territory app, find accounts in his name tagged "Reducto Office" and add them to his outreach sprints.
+- **Source:** [#team-sales-internal, Dec 4 5:09 PM](https://reductoai.slack.com/archives/C0B2A12EJUR)
+- **Account:** internal · **Added:** 2026-12-05 · **Status:** open
 
 ### C-0067 · HMHN: send Lane Glenn the workshop follow-up
 - **Owner:** Vinnie (with Ryan Clymer) · **For:** Lane Glenn (Hackensack Meridian Health)
@@ -359,7 +369,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 |---|---|---|---|---|---|
 | C-0074 | Joe Orlich | Send Chris (Mercor) a partnership meeting request next week (Chris OOO) | Dec 11 | [mercor](../opportunities/mercor/CURRENT.md) | [Dec 4 planning](https://notes.granola.ai/d/not_j1wasyx6mekz03) |
 | C-0049 | Fred De Letter (Plante Moran) | Sample docs; connect Reducto with others in his org; confirm Dec 9 or 10 follow-up. Pipelines on his docs (Arth builds) are blocked on this | Dec 9–10 | [plante-moran](../opportunities/plante-moran/CURRENT.md) | [Dec 3 call](https://notes.granola.ai/d/not_jkxpuja6q6qa6z) |
-| C-0050 | Omar Alhait | Workflow limitations at other accounting firms, for Plante Moran | none | [plante-moran](../opportunities/plante-moran/CURRENT.md) | [Group DM, Dec 3](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796332895008119) |
+| C-0050 | Omar Alhait | Workflow limitations at other accounting firms, for Plante Moran | none | [plante-moran](../opportunities/plante-moran/CURRENT.md) | [Group DM, Dec 3](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796332895008119) · [Dec 4: Omar and Arth gathering tax-prep-agent examples](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796432509401979) |
 | C-0051 | Santhosh (Hexaware) | Book the Jith call week of Dec 7; send monthly page volume | Dec 11 | [hexaware](../opportunities/hexaware/CURRENT.md) | [Nov 30 review](https://notes.granola.ai/d/not_q30mxfxmb1vmnp) |
 | C-0052 | Abhi Arya | Move Hexaware onto the v2 Atlas API (held: no credit top-up until deal is clearer) | Dec 3 | [hexaware](../opportunities/hexaware/CURRENT.md) | Group DM Abhi/Ryan, Nov 30 |
 | C-0053 | Ishita Arora | Atlas EU data-residency and compliance answers | none | [hexaware](../opportunities/hexaware/CURRENT.md) | [#atlas-gtm, Nov 19](https://reductoai.slack.com/archives/C0B4UNJ96KG/p1795105423300849) |

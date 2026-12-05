@@ -149,3 +149,7 @@ At Vinnie’s explicit request, changed Mercor - Renewal (006an00000xHFYGAA4) fr
 ## November 25, 2026 — open-opportunity MEDDPICC verified
 
 Updated 8 MEDDPICC narrative fields in Salesforce and verified them by read-back. [Field-level receipt and sources](updates/2026-11-25-open-medpicc-sfdc-refresh.md). Qualification gaps remain explicit; no new contract, buyer approval or technical acceptance is inferred.
+
+## December 4, 2026 — renewal opportunity close-out (capture sweep)
+
+- Jenny Ngo asked that the Mercor renewal opportunity be marked Closed Won with its close date reset (the next renewal gets a new opportunity); Vinnie replied "done" at 4:53 PM ET. Reported in Slack only; not verified by a Salesforce read-back in this sweep. [Group DM](https://reductoai.slack.com/archives/C0CPJ7BKKRB/p1796421189829209)

@@ -108,3 +108,8 @@ Coverage is the full text currently exposed by the archive, not proof of a compl
 
 - Dec 3: [Devin research prompt](outputs/2026-12-03-devin-tax-peer-research-prompt.md) drafted to source the tax-peer evidence Fred asked for. Not yet sent.
 - Dec 3: [Anonymized tax-peer brief for Fred](outputs/2026-12-03-tax-peer-brief-for-fred.md), with EY and Baker Tilly first. All Gong quotes checked against transcripts. Draft only, not sent. Get EY owner sign-off before sending.
+
+## December 4, 2026 (evening) — landing page drafted (capture sweep)
+
+- Devin built an internal-only interactive landing page for Fred at apps.reducto.ai/internal/plante-moran: real runs on three Plante Moran public PDF pages with citation boxes, a labeled synthetic tax packet (Classify → Split → Extract, one K-1 variance routed to review), rate card re-checked Dec 4 with Deep Classify omitted, and a "where we lose" note. Not shared externally. [Devin thread](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796423534822709?thread_ts=1796422384.536959&cid=C08U6KF4AGM)
+- Vinnie told Omar and Arth he is sending Fred the page with accounting-firm examples; Omar and Arth are gathering tax-prep-agent examples. [Group DM](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796432574848889) → C-0076, C-0050
