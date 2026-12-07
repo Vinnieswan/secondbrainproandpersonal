@@ -1,9 +1,9 @@
 # Plante Moran — current context
 
 <!-- snapshot:start -->
-## December 7, 2026 | Landing page: LEA is the only peer proof
+## December 7, 2026 | Landing page: five anonymized peers, Big Four and top-10 CPA firm first
 
-Vinnie decided the Devin landing page names only LEA, the public case study. The anonymized Gong peer quotes stay in the internal dossier and the tax-peer brief only. The [hand-off](outputs/dossier/devin-landing-handoff.md) and landing-inputs are updated. Nothing has been sent to Devin.
+Vinnie reversed the earlier LEA-only decision: the landing page now carries the five peer examples Fred asked for, fully anonymized, with the Big Four firm (EY) and the top-10 CPA firm (Baker Tilly) first and no stage. Approved text: [landing peer proof](outputs/2026-12-07-landing-peer-proof-anonymized.md). Contract values, telemetry, Salesforce fields, Gong timestamps and the runners-up are removed. Neither EY nor Baker Tilly is cleared as a reference, and the Dec 4 note says EY needs owner sign-off even when anonymized; not yet obtained. Nothing sent to Fred or Devin.
 
 ## Snapshot — as of 2026-12-07
 
@@ -16,9 +16,13 @@ Vinnie decided the Devin landing page names only LEA, the public case study. The
 - **They owe us:** sample docs, intros to others in his org, confirmation of a Dec 9 or 10 follow-up (C-0049)
 - **People:** Fred De Letter (Head of Data, Analytics & AI; technical sponsor, champion not confirmed) · decision maker not confirmed · tax workflow owner and scorer not named
 - **MEDDPICC gaps:** identified pain (follow-up depends on the tax team finding friction), metrics, economic buyer, decision process, paper process
-- **Risks:** incumbent is frontier LLMs on Azure in Fred's own harness and he's satisfied with extraction; Fred asked for the note-taker to stop at 16:42, so nothing after that point may be quoted
-- **Newest source:** [Devin landing-page thread, Dec 4](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796423534822709?thread_ts=1796422384.536959&cid=C08U6KF4AGM)
+- **Risks:** EY and Baker Tilly appear anonymized but recognizably on the landing page without reference clearance (EY owner sign-off not obtained); incumbent is frontier LLMs on Azure in Fred's own harness and he's satisfied with extraction; Fred asked for the note-taker to stop at 16:42, so nothing after that point may be quoted
+- **Newest source:** [Devin landing-page thread, Dec 4](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796423534822709?thread_ts=1796422384.536959&cid=C08U6KF4AGM); peer-proof decision Dec 7 ([file](outputs/2026-12-07-landing-peer-proof-anonymized.md))
 <!-- snapshot:end -->
+
+## December 7, 2026 | Anonymized peer proof for the landing page
+
+At Vinnie's request ("this is what Fred wanted"), rewrote the five peer tax-firm items for the landing page: all names anonymized, EY and Baker Tilly first, stage removed. Also removed ARR and commit figures, Snowflake page counts, Salesforce case-study flags, Gong timestamps and speaker names, competitor names in quotes, an unsupported line about long-table work, and the runners-up. The tax-team questions no longer refer to anything Fred said on Dec 3. Hand-off Sections 5 and 8 and landing-inputs.json now point to the file. Open: EY owner sign-off; reference clearance for Baker Tilly.
 
 ## December 4, 2026 | Peer quotes added to the dossier
 

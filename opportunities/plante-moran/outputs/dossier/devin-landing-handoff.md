@@ -88,7 +88,7 @@ Don't imply any of it came from Plante Moran.
 | r-1: 20% lower error rate than Reducto's legacy agentic pipelines; 1 cent per page all-in | [reducto.ai/blog/parse-r-1-model](https://reducto.ai/blog/parse-r-1-model) | Comparison against Reducto's own legacy pipelines |
 | BenchBench: parser rankings across 12 public benchmarks under slight page tilt | [reducto.ai/blog/benchbench-document-parsing-benchmarks](https://reducto.ai/blog/benchbench-document-parsing-benchmarks) | Authors disclose they sell Reducto and wrote the judge |
 
-**Public customer proof the page may name:** LEA, a wealth-management platform for RIAs, went to production in under a week. It splits and extracts mixed client packets (tax returns, trusts, brokerage statements) without rewriting schemas: 5 hours saved per client per month, 50% less manual data entry, 3x more documents processed from Q1 to Q3 ([case study](https://reducto.ai/blog/lea-reducto-case-study); re-check the live page before quoting). Every other peer quote in the full dossier is from internal calls and stays off the page. **Vinnie decided on Dec 7: LEA only, no anonymized peer quotes.**
+**Public customer proof the page may name:** LEA, a wealth-management platform for RIAs, went to production in under a week. It splits and extracts mixed client packets (tax returns, trusts, brokerage statements) without rewriting schemas: 5 hours saved per client per month, 50% less manual data entry, 3x more documents processed from Q1 to Q3 ([case study](https://reducto.ai/blog/lea-reducto-case-study); re-check the live page before quoting). **Anonymized peer section (Vinnie, Dec 7, later the same day; replaces the earlier LEA-only decision):** Fred asked for peer tax-firm examples, so the page carries five anonymized peers, with the Big Four firm and the top-10 CPA firm first. Use only the approved text in [2026-12-07-landing-peer-proof-anonymized.md](../2026-12-07-landing-peer-proof-anonymized.md): no names, stage, contract values, telemetry or Gong timestamps. Don't add any detail from the full dossier beyond that file.
 
 **One honest line about where we lose is required.** If our runs show a page where Reducto misses, say so. Don't show a 100% scoreboard.
 
@@ -115,7 +115,7 @@ These come from a private call and must not appear on the page in any form that 
 ## 8. Do not use
 
 - Anything Fred said on the Dec 3 call, including his stack, models, volumes, accuracy figures, workflow names or timelines.
-- Customer names or details from Gong or internal notes: Baker Tilly, Aprio, Frazier & Deeter, Goldburd, EY, Thomson Reuters call details.
+- Customer names from Gong or internal notes (Baker Tilly, Aprio, Frazier & Deeter, Goldburd, EY, Thomson Reuters), and any peer detail not in the approved anonymized peer file.
 - The internal initiative names "AI Agent Store" and "AI Control Tower" (they come from a private profile source), unless Vinnie approves.
 - Contact emails or phone numbers, the buying-committee names beyond Fred, and KPI hypotheses or value-model figures from the full dossier.
 - "1/10th the cost," "flawless," any unmeasured "more accurate than X" claim, Deep Classify pricing, and anything priced off-list.
