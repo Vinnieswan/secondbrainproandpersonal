@@ -349,7 +349,7 @@ Vinnie
 
 ## 16. Livingston Samuel Johnson (Head of Product Development, Medicaid PBM)
 
-Hi Livingston Samuel,
+Hi Livingston,
 
 Building product for a Medicaid PBM means prior authorization requests, prescriber forms and appeals arriving as faxes and scans.
 
@@ -832,7 +832,7 @@ Vinnie
 
 ## 37. Hem Prakash Sharma (Director - Global Quality & Process Excellence)
 
-Hi Hem Prakash,
+Hi Hem,
 
 Quality and process excellence at Conduent's scale means sampling a lot of work that started as a document someone read and keyed.
 
@@ -855,7 +855,7 @@ Vinnie
 
 ## 38. Santhosh Panchapakesan Subramanian (Director of Transformation)
 
-Hi Santhosh Panchapakesan,
+Hi Santhosh,
 
 Your August piece cited a Medicare Advantage enrollment project that cut manual work by more than 40% with document automation.
 
