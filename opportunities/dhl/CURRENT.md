@@ -12,9 +12,13 @@
 - **They owe us:** Packing List/Invoice page volumes; larger test batch from Antonella; scorer and ground truth; EU residency requirements for production
 - **People:** Filipe Franco (Continuous Improvement and Innovation Lead, DHL Supply Chain; technical owner, champion not confirmed) · Alexandre Toshio (DHL Supply Chain, role not confirmed) · economic buyer not confirmed (Head of AI via Adnan, C-0037)
 - **MEDDPICC gaps:** economic buyer, paper/procurement process, decision process and timeline, agreed success criteria (DHL-proposed gates not yet accepted)
-- **Risks:** Dec 15 close with no confirmed buyer or procurement path, and the promised move to January is undecided (C-0003, overdue); strict gates (zero fabricated critical values, P95 30s, EU residency); North America GF (Ivan) said no need and NA outreach is paused
-- **Newest source:** [Dec 3 log entry: North America comms paused](https://reductoai.slack.com/archives/D0BR0J27A4S/p1796310061243369)
+- **Risks:** Dec 15 close with no confirmed buyer or procurement path, and the January move is now tied to the Dec 9 review: Dan wants Q1 unless it shows a clear path (C-0003, due 2026-12-09); strict gates (zero fabricated critical values, P95 30s, EU residency); North America GF (Ivan) said no need and NA outreach is paused
+- **Newest source:** [Dec 7 forecast readout (internal)](https://notes.granola.ai/d/not_2el069zkuad6io); earlier: [Dec 3 log entry: North America comms paused](https://reductoai.slack.com/archives/D0BR0J27A4S/p1796310061243369)
 <!-- snapshot:end -->
+
+## December 7, 2026 — forecast readout: Q1 unless Dec 9 shows a path
+Per internal review ([Weekly Enterprise Forecast](https://notes.granola.ai/d/not_2el069zkuad6io), [note](../../internal/meetings/2026-12-07-weekly-enterprise-sales-forecast.md)): DHL stays $100K Best Case for now, ~1M pages (Split + Extract), no SLIP steps started. Dan: move it to Q1 unless the Wednesday Dec 9 review confirms a clear path to a December close. Vinnie owes a firm Q4 answer by Wednesday (C-0003, due firmed to 2026-12-09). ABM All Hands the same day cited DHL among deals with momentum because of senior engagement. No Salesforce write (internal meeting only).
+
 
 ## December 7, 2026 — Backfill from internal Granola meetings (Oct 1–Nov 18)
 

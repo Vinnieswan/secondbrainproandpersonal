@@ -1,6 +1,6 @@
 # Open commitments
 
-As of **Mon Dec 7, 2026, 9:15 AM ET** (daily to-do run; 1 item added: C-0078) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 74 open · 31 closed in [done.md](done.md)
+As of **Mon Dec 7, 2026, 4:45 PM ET** (PM capture sweep; added C-0085–C-0088, closed C-0014) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 81 open · 32 closed in [done.md](done.md)
 Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ---
@@ -25,12 +25,6 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **What:** Share the DHL contact map and talk-track approach, and the original cold message that booked the meeting (Vinnie said he'd get it from James).
 - **Source:** [Weekly Enterprise Forecast, Nov 30](https://notes.granola.ai/d/not_6opnhlcsm7evgw) · [#team-sales-enterprise, Nov 30](https://reductoai.slack.com/archives/C0CGF9M8S95/p1796068085450339?thread_ts=1796066333.716519&cid=C0CGF9M8S95)
 - **Account:** [dhl](../opportunities/dhl/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
-
-### C-0003 · DHL: move close date to January if no procurement clarity
-- **Owner:** Vinnie · **For:** Dan Teller, Mel · **Due:** 2026-12-01 (Tue)
-- **What:** Promised to push DHL to January if procurement wasn't clear by Dec 1. Still Q4 Best Case as of Nov 30.
-- **Source:** [Weekly Enterprise Forecast, Nov 23](https://notes.granola.ai/d/not_w3eyjrdgwcer8c)
-- **Account:** [dhl](../opportunities/dhl/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — decide and update Gong/Salesforce
 
 ### C-0004 · DHL: follow up with Bernardo to push the GSC opportunity to Stage 2
 - **Owner:** Vinnie · **For:** James Gashi · **Due:** 2026-12-01 (Tue)
@@ -72,14 +66,16 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **What:** The signed form is missing the agreed overage rate and the new Fremont address (asked Nov 24), and Grace's "expiration without renewal" wording. Decide with Grace whether an amendment or side letter is needed.
 - **Source:** [Mercor group DM, Nov 24](https://reductoai.slack.com/archives/C0CHFH2399S/p1795563476887769) · [#deal-desk, Nov 23](https://reductoai.slack.com/archives/C0B8QJ7796D/p1795463503827749) · [signed Dec 3](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796347764584239)
 - **Account:** [mercor](../opportunities/mercor/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
+- **Dec 7:** Chris Setian asked whether the $1.5M contract is finalized; Joe confirmed the countersigned order form was received. The overage-rate, address and expiration-wording gaps were not raised in the thread. [group DM](https://reductoai.slack.com/archives/C0CHFH2399S/p1796674979305379)
 
 ### C-0065 · Levy: decide the November Parse credit and 4M/5M package figures before the 2 PM call
 - **Owner:** Vinnie (with Billing) · **For:** Thomas Michael (Levy); Ryan Clymer (covering the call) · **Due:** 2026-12-04 (Fri, before 2 PM)
 - **What:** Thomas's Dec 3 reply (unread in Gmail) reconciles the portal count and asks for the Studio pipeline fix and a credit back for the separate Parse calls (~$2.4K in November). The call brief tells Ryan to get credit and pricing figures from Vinnie first.
 - **Source:** [Gmail thread, Dec 3](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1883470946553529651) · [Ryan call brief](../opportunities/levy-law-firms/outputs/2026-12-03-ryan-call-brief.md)
-- **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** partial — package figures presented on the call; Parse credit decision still open (promised to Thomas)
+- **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** partial — sent to Billing, principle approved; amounts pending
 - **Dec 4 evidence:** Dec 4: 5M/$100K usage proposal presented; credit review still promised, not approved. January start and volume remain conditional. [Levy reconnect, Dec 4](../opportunities/levy-law-firms/transcripts/meetings/gong/3190208704851706963.md)
 - **Dec 7:** internal credit request drafted ([note](../opportunities/levy-law-firms/outputs/2026-12-07-internal-parse-credit-request.md)): Sep–Nov Parse credit against open invoices, November as the fallback. Not yet sent internally.
+- **Dec 7 PM:** request sent in [#deal-desk](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796674370697859) (3:12 PM). Mark approved the principle; Samuel Rutka/support to confirm Sep/Oct/Nov amounts before the full credit is committed (C-0087). Nothing confirmed to Thomas yet.
 
 ### C-0066 · MTM: hold the Friday check-in with Amanda McAtee and have her pipelines ready
 - **Owner:** Vinnie · **For:** Amanda McAtee (MTM) · **Due:** 2026-12-04 (Fri)
@@ -109,6 +105,20 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ## 🟠 Due in the next 7 days (Dec 7 – Dec 13)
 
+### C-0003 · DHL: move close date to January if no procurement clarity
+- **Owner:** Vinnie · **For:** Dan Teller, Mel · **Due:** 2026-12-09 (Wed, Dec 9 testing-plan review)
+- **What:** Promised to push DHL to January if procurement wasn't clear by Dec 1. Still Q4 Best Case as of Nov 30.
+- **Source:** [Weekly Enterprise Forecast, Nov 23](https://notes.granola.ai/d/not_w3eyjrdgwcer8c)
+- **Account:** [dhl](../opportunities/dhl/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — due firmed: Dan wants Q1 unless the Dec 9 review shows a clear path
+- **Dec 7 forecast:** Dan: move DHL to Q1 unless Wednesday's review confirms a December path; Vinnie owes a firm Q4 answer by Wed Dec 9. [Weekly Enterprise Forecast, Dec 7](https://notes.granola.ai/d/not_2el069zkuad6io) · [note](../internal/meetings/2026-12-07-weekly-enterprise-sales-forecast.md)
+
+### C-0085 · Hexaware: ask whether the trial-agreement terms can roll into a formal agreement
+- **Owner:** Vinnie · **For:** Mel Goelz · **Due:** 2026-12-11 (Fri, inferred: before the commercials call this week)
+- **What:** Use the texting relationship with the Hexaware trial-agreement contact to ask whether the redlined trial terms can carry into the formal agreement. Don't assume it works on Reducto's side alone (check with Deal Desk).
+- **Source:** [Weekly Enterprise Forecast, Dec 7](https://notes.granola.ai/d/not_2el069zkuad6io) · [note](../internal/meetings/2026-12-07-weekly-enterprise-sales-forecast.md)
+- **Account:** [hexaware](../opportunities/hexaware/CURRENT.md) · **Added:** 2026-12-07 · **Status:** open
+
+
 ### C-0081 · DHL: map the contact's personal win before the Dec 9 review
 - **Owner:** Vinnie · **For:** Mel Goelz (coaching) · **Due:** 2026-12-09 (Wed, Europe testing-plan review)
 - **What:** The deal came bottom-up through the Supply Chain head of AI, who was probing technical risk before championing it. Find what success means to him personally (Mel's RICE lens) and who decides, before asking him to sell internally. No evidence it was asked; the DHL snapshot still lists champion and economic buyer as unconfirmed.
@@ -134,18 +144,13 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [Mercor Account Planning, Dec 4](https://notes.granola.ai/d/not_j1wasyx6mekz03) · [note](../internal/meetings/2026-12-04-mercor-account-planning.md)
 - **Account:** [mercor](../opportunities/mercor/CURRENT.md) · **Added:** 2026-12-04 · **Status:** open
 
-### C-0014 · Forecast: report which Best Case deals can move to Most Likely
-- **Owner:** Vinnie · **For:** Dan Teller, Mel · **Due:** 2026-12-07 (Mon)
-- **What:** DHL, Hexaware, Servus and others: what can move up, with evidence.
-- **Source:** [Weekly Enterprise Forecast, Nov 30](https://notes.granola.ai/d/not_6opnhlcsm7evgw)
-- **Account:** internal · **Added:** 2026-12-03 · **Status:** open
-
 ### C-0015 · Keynote invitee list for the Jan 28 New York event
 - **Owner:** Vinnie · **For:** Livia Han · **Due:** 2026-12-09 (Wed)
 - **What:** Add 20–30 C-suite/SVP prospects from enterprise accounts (ABM and non-ABM, New York first) to the keynote invite sheet, including people not yet in Salesforce.
 - **Source:** [Revenue Weekly, Dec 1](https://notes.granola.ai/d/not_9hnk8rdctog84v) · [#atlas-abm-enterprise, Dec 3](https://reductoai.slack.com/archives/C0C7E0AKA6B/p1796339386456939)
 - **Note:** On the Dec 1 call the event was given as Jan 27 and the list "this week"; Livia's written Dec 3 follow-up says Jan 28 and Dec 9. Using the written version.
 - **Account:** internal · **Added:** 2026-12-03 · **Status:** open
+- **Dec 7 ABM All Hands:** nominations due Wed Dec 9; ~10 SVP+ contacts per ABM account; skip Wildcard gift recipients (they get a physical invite); enterprise accounts also eligible, New York first; Livia approves before invites go out; AEs send SVP invites and own follow-up. [ABM All Hands, Dec 7](https://notes.granola.ai/d/not_h7i59n65zt8ghj)
 
 ### C-0016 · MTM: enterprise pricing proposal
 - **Owner:** Vinnie · **For:** Amanda Roth, Max Kostovetski, Jeff Took (MTM) · **Due:** 2026-12-09 (Wed)
@@ -178,6 +183,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [Group DM Adit/Cherrica, Dec 3](https://reductoai.slack.com/archives/C0CNLGGAV0E/p1796315692160509) · [Weekly Enterprise Forecast, Nov 30](https://notes.granola.ai/d/not_6opnhlcsm7evgw) · [Hexaware review, Nov 30](https://notes.granola.ai/d/not_q30mxfxmb1vmnp)
 - **Oct 7 backfill note:** Mel asked for a Hexaware mutual action plan (timeline, post-POC needs, decision committee, CTO presentation); none was found. Bring it to the Jith call. [Vinnie / Mel 1:1, Oct 7](https://notes.granola.ai/d/not_jyextvtxinvene)
 - **Account:** [hexaware](../opportunities/hexaware/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
+- **Dec 7 forecast:** CTO confirmed by WhatsApp Saturday he wants to discuss commercials this week; Vinnie messaged him for a Wednesday time (per Vinnie's readout; not seen confirmed). [Weekly Enterprise Forecast, Dec 7](https://notes.granola.ai/d/not_2el069zkuad6io)
 
 ### C-0022 · Hexaware: roadmap deck for the Jith meeting
 - **Owner:** Vinnie · **For:** Santhosh, Jith (Hexaware) · **Due:** 2026-12-11 (before the Jith call)
@@ -196,6 +202,13 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Account:** [marsh](../opportunities/marsh/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — not scheduled
 
 ## 🟡 Later
+
+### C-0086 · ABM: 25+ touches and 5+ new contacts per account before next Monday
+- **Owner:** Vinnie (all AEs) · **For:** Mel Goelz, Livia Han · **Due:** 2026-12-14 (Mon, ABM All Hands)
+- **What:** Raise touches on every ABM account; "soft pass period is over". Vinnie's own emails this morning weren't showing on the ABM dashboard (last engagement not updating); Livia is following up on reporting gaps, so check the dashboard reflects the work.
+- **Source:** [ABM All Hands, Dec 7](https://notes.granola.ai/d/not_h7i59n65zt8ghj) · [note](../internal/meetings/2026-12-07-abm-all-hands.md) · [Group DM Cole/Jason, Dec 7](https://reductoai.slack.com/archives/C0CPSRLB0MD/p1796670579616919)
+- **Account:** internal · **Added:** 2026-12-07 · **Status:** open
+
 
 ### C-0025 · BCBS NC: sample Split + Extract pipeline and sliding-scale cost model
 - **Owner:** Vinnie · **For:** Steve Fernandes (BCBS NC) · **Due:** 2026-12-22 (Tue, rescheduled review)
@@ -247,7 +260,8 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Owner:** Vinnie · **For:** Fred De Letter (Plante Moran) · **Due:** none stated (before the Dec 9–10 follow-up, C-0049)
 - **What:** Vinnie told Omar and Arth he is sending Fred a landing page with accounting-firm examples, their challenges and how Reducto helped. Devin's internal draft is live at apps.reducto.ai/internal/plante-moran. Before sending: review claims, add the calendar link to the CTA, decide on landing-inputs.json, switch to an expiring external share link. Related to C-0027 (peer tax-firm items) and C-0050 (Omar's examples).
 - **Source:** [Group DM Omar/Arth, Dec 4](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796432574848889) · [#vibe-coding Devin thread, Dec 4](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796423534822709?thread_ts=1796422384.536959&cid=C08U6KF4AGM)
-- **Account:** [plante-moran](../opportunities/plante-moran/CURRENT.md) · **Added:** 2026-12-05 · **Status:** open — internal draft built, not sent
+- **Account:** [plante-moran](../opportunities/plante-moran/CURRENT.md) · **Added:** 2026-12-05 · **Status:** open — internal draft being revised, not sent
+- **Dec 7 PM:** Vinnie sent Devin five revisions (real messy tax docs, API/Atlas/Doc Agents interactive, Sol 6.1 / Sonnet 5.5 pricing comparison, Micro1 Deep Extract benchmark, approved peer text verbatim). Devin rebuilding the internal page. [thread](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796679333428359?thread_ts=1796422384.536959&cid=C08U6KF4AGM)
 
 ### C-0077 · Reducto Office outreach: add tagged territory accounts to sprints
 - **Owner:** Vinnie · **For:** Jenny Ngo (sales subteam) · **Due:** none stated
@@ -278,6 +292,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **What:** Payment method not charging through Stripe; unpaid invoices before API cutoff. Billing moved to Levy AP, Net 30.
 - **Source:** [Thomas call, Nov 30](https://notes.granola.ai/d/not_ijbakwxuc57we6) · [#vibe-analytics, Dec 1](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1796149248951619?thread_ts=1796136255.054979&cid=C0ACZKZMPUH)
 - **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — payment unconfirmed
+- **Dec 7 PM:** Mark wants Levy pushed to pay right after the credit is applied and raised API deactivation (2+ months overdue). Vinnie replied they will pay and he will make sure of it. [#deal-desk](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796678039145529)
 
 ### C-0031 · Levy: review the /pipeline usage that adds separate Parse charges
 - **Owner:** Vinnie + SE · **For:** Mark Terwilliger
@@ -397,7 +412,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 |---|---|---|---|---|---|
 | C-0074 | Joe Orlich | Send Chris (Mercor) a partnership meeting request next week (Chris OOO) | Dec 11 | [mercor](../opportunities/mercor/CURRENT.md) | [Dec 4 planning](https://notes.granola.ai/d/not_j1wasyx6mekz03) |
 | C-0049 | Fred De Letter (Plante Moran) | Sample docs; connect Reducto with others in his org; confirm Dec 9 or 10 follow-up. Pipelines on his docs (Arth builds) are blocked on this | Dec 9–10 | [plante-moran](../opportunities/plante-moran/CURRENT.md) | [Dec 3 call](https://notes.granola.ai/d/not_jkxpuja6q6qa6z) |
-| C-0050 | Omar Alhait | Workflow limitations at other accounting firms, for Plante Moran | none | [plante-moran](../opportunities/plante-moran/CURRENT.md) | [Group DM, Dec 3](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796332895008119) · [Dec 4: Omar and Arth gathering tax-prep-agent examples](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796432509401979) |
+| C-0050 | Omar Alhait | Workflow limitations at other accounting firms, for Plante Moran | none | [plante-moran](../opportunities/plante-moran/CURRENT.md) | [Group DM, Dec 3](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796332895008119) · [Dec 4: Omar and Arth gathering tax-prep-agent examples](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796432509401979) · [Dec 7: Vinnie asked again](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796678407958169) |
 | C-0051 | Santhosh (Hexaware) | Book the Jith call week of Dec 7; send monthly page volume | Dec 11 | [hexaware](../opportunities/hexaware/CURRENT.md) | [Nov 30 review](https://notes.granola.ai/d/not_q30mxfxmb1vmnp) |
 | C-0052 | Abhi Arya | Move Hexaware onto the v2 Atlas API (held: no credit top-up until deal is clearer) | Dec 3 | [hexaware](../opportunities/hexaware/CURRENT.md) | Group DM Abhi/Ryan, Nov 30 |
 | C-0053 | Ishita Arora | Atlas EU data-residency and compliance answers | none | [hexaware](../opportunities/hexaware/CURRENT.md) | [#atlas-gtm, Nov 19](https://reductoai.slack.com/archives/C0B4UNJ96KG/p1795105423300849) |
@@ -411,7 +426,9 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 | C-0061 | Aditya Raj (EXL) | Sample Excel after client-data check | Nov 27 | EXL | [Nov 20 call](https://notes.granola.ai/d/not_uvajs6pyaxfuwo) |
 | C-0062 | Sid Pagariya | Talk tracks steering the Azure/AKS customer away from on-prem | none | internal | [Group DM, Dec 2](https://reductoai.slack.com/archives/C0CP0DRSEBT/p1796249545229559) |
 | C-0063 | Dan Teller; Cole Malinauskas | Atlas pricing and implementation clarity at the in-person (Dec 11); Cole's account-mapping skill shared (Dec 4) | Dec 4 / Dec 11 | internal | [Nov 30 forecast](https://notes.granola.ai/d/not_6opnhlcsm7evgw) |
-| C-0064 | Livia Han | Summit registration page and rep invite sequences (registrations week of Dec 7) | Dec 7 | internal | [Revenue Weekly, Dec 1](https://notes.granola.ai/d/not_9hnk8rdctog84v) |
+| C-0064 | Livia Han | Summit registration page and Nooks invite sequence (due Dec 8 per ABM All Hands) | Dec 8 | internal | [Revenue Weekly, Dec 1](https://notes.granola.ai/d/not_9hnk8rdctog84v) |
+| C-0087 | Samuel Rutka + support (for Mark Terwilliger) | Confirm Levy's Sep/Oct/Nov Parse amounts so Mark can decide the full credit | none | [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) | [#deal-desk, Dec 7](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796674370697859) |
+| C-0088 | Justworks team (LiRen Zhu et al.) | Reply with a time for a quick updates call this week (Vinnie asked Dec 7; Jason Lillie introduced as CSM) | Dec 11 | [justworks](../opportunities/justworks/CURRENT.md) | [Slack Connect, Dec 7](https://reductoai.slack.com/archives/C0CK22WE2EM/p1796677428220159) |
 
 ---
 

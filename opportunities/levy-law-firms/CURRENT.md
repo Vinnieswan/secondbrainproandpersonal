@@ -8,13 +8,17 @@
 - **Stage / forecast:** existing customer (contract 2026-09-02 to 2027-09-01) · expansion: 5M pages at $0.02 ($100K usage) presented Dec 4, not accepted · not in the Dec 4 Q4/Q1 forecast
 - **Next step:** Vinnie sends Thomas the follow-up: page/credit math, Ryan's enum example, validated /extract request (C-0005, C-0031) — due 2026-12-01
 - **Last customer touch:** 2026-12-04 — reconnect call with Thomas and Ryan ([transcript](transcripts/meetings/gong/3190208704851706963.md))
-- **We owe them:** follow-up email, drafted, not seen sent (C-0005); Parse credit decision, internal request drafted Dec 7, not sent (C-0065); /extract migration help (C-0031)
-- **They owe us:** rollout and 12-month consumption forecast before any 5M commitment (C-0069); payment of ~$18.4K open Sep–Nov invoices (C-0030)
+- **We owe them:** follow-up email, drafted, not seen sent (C-0005); Parse credit request sent to Billing Dec 7, principle approved by Mark, amounts pending Samuel Rutka (C-0065, C-0087); nothing confirmed to Thomas yet; /extract migration help (C-0031)
+- **They owe us:** rollout and 12-month consumption forecast before any 5M commitment (C-0069); payment of ~$18.4K open Sep–Nov invoices (C-0030; Mark wants payment pushed right after the credit, API deactivation raised; Vinnie committed they will pay)
 - **People:** Thomas Michael (President; champion and economic buyer) · Nabyl Bennouri (Rosewood Advisors, implementation partner) · technical owner on Levy side not confirmed beyond Thomas
 - **MEDDPICC gaps:** expansion metrics (annual volume unconfirmed), expansion paper process, Deal Desk approval of 4M/5M pricing
 - **Risks:** open Parse-overbilling credit dispute; unpaid invoices and possible API cutoff; volume tied to unbuilt Zendesk rollout
-- **Newest source:** [Dec 7 internal Parse credit request (draft)](outputs/2026-12-07-internal-parse-credit-request.md)
+- **Newest source:** [Dec 7 #deal-desk credit thread, Mark's approval in principle](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796674370697859)
 <!-- snapshot:end -->
+
+## December 7, 2026 PM — Parse credit request sent to Billing; principle approved
+Vinnie posted the credit request in [#deal-desk](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796674370697859) at 3:12 PM ET (Sep–Nov Parse credit against open invoices; November $2,429.55 as fallback). Mark Terwilliger approved the principle of crediting the excess Parse usage and asked Samuel Rutka and support to confirm the Sep/Oct/Nov amounts before committing to the full credit. Mark also asked that Levy pay its outstanding invoices after the credit and raised API deactivation, since they are over two months overdue. Vinnie replied that Levy will pay and he will make sure of it. No credit amount is final and nothing has gone to Thomas yet. Commitments: C-0065 (partial), C-0030, C-0087 (waiting on Samuel). Source: daily capture PM sweep.
+
 
 
 ## December 7, 2026 | Internal Parse credit request drafted

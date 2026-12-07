@@ -6,15 +6,19 @@
 - **Status:** nurture
 - **Outcome:** open
 - **Stage / forecast:** existing customer (payroll-history ingestion) · renewal opp in Discovery, June 30 seller date (per Dec 3 entry) · not in Q4/Q1 forecast · amount not verified
-- **Next step:** none dated — qualify the Nov 3–Dec 2 usage ramp (~60K pages) with Ryan/Billing, then decide on sending Adit's drafted note to Mike Seckler
-- **Last customer touch:** 2026-11-03 — Clark Minns support thread, API working (Vinnie cc'd) ([source](sources/email/2026-11-16-clark-minns-support-thread.json)); last sales call 2026-10-16 with Malvika Varma ([transcript](transcripts/meetings/gong/7287640347411777841.md))
+- **Next step:** get a reply to the Dec 7 Slack ask for a call this week (C-0088) — due 2026-12-11; still qualify the Nov 3–Dec 2 usage ramp with Ryan/Billing
+- **Last customer touch:** 2026-12-07 — Vinnie's Slack follow-up asking for a call; Jason Lillie introduced as CSM, no reply yet ([message](https://reductoai.slack.com/archives/C0CK22WE2EM/p1796677428220159)). Earlier: 2026-11-03 — Clark Minns support thread, API working (Vinnie cc'd) ([source](sources/email/2026-11-16-clark-minns-support-thread.json)); last sales call 2026-10-16 with Malvika Varma ([transcript](transcripts/meetings/gong/7287640347411777841.md))
 - **We owe them:** nothing promised; Oct 16 "reconnect late November" window passed with no meeting booked
-- **They owe us:** nothing outstanding; no reply to Clark email (Nov 16) or Slack product update (Nov 18)
+- **They owe us:** a reply on a call time this week (C-0088); no reply to Clark email (Nov 16) or Slack product update (Nov 18)
 - **People:** Malvika Varma (onboarding priorities, sponsor not confirmed) · Clark Minns (Manager, Tax Notices, user) · Mike Seckler (target of Adit's drafted note) · decision maker and technical owner not confirmed
 - **MEDDPICC gaps:** economic buyer, decision process, paper process, champion, metrics for onboarding use case
 - **Risks:** no response since Oct 16; Studio unsupported in their Hybrid VPC org; Atlas/Doc Agents deployment fit unverified; usage ramp source unreconciled
-- **Newest source:** [Dec 3 usage-ramp entry citing Devin's Slack analysis](https://reductoai.slack.com/archives/C0BDD08CXJS/p1796321076369339); [Dec 2 Adit note, drafted, not seen sent](deliverables/2026-12-02-adit-note-to-mike-seckler.md)
+- **Newest source:** [Dec 7 Slack follow-up](https://reductoai.slack.com/archives/C0CK22WE2EM/p1796677428220159); earlier: [Dec 3 usage-ramp entry citing Devin's Slack analysis](https://reductoai.slack.com/archives/C0BDD08CXJS/p1796321076369339); [Dec 2 Adit note, drafted, not seen sent](deliverables/2026-12-02-adit-note-to-mike-seckler.md)
 <!-- snapshot:end -->
+
+## December 7, 2026 PM — Slack follow-up; Jason Lillie introduced as CSM
+Vinnie followed up in the Justworks Slack Connect group DM on his Nov 18 product-update note (onboarding and tax-prep initiatives), introduced Jason Lillie as Customer Success Manager, and asked for a quick call later this week ([message](https://reductoai.slack.com/archives/C0CK22WE2EM/p1796677428220159)). No reply as of 4:40 PM ET. Waiting item C-0088. No Salesforce change (no meeting held). Source: daily capture PM sweep.
+
 
 ## December 3, 2026 — usage ramp worth qualifying
 

@@ -12,13 +12,17 @@ Vinnie reversed the earlier LEA-only decision: the landing page now carries the 
 - **Stage / forecast:** not verified — no Salesforce opportunity found (not in the Dec 4 Q4/Q1 snapshot; the dossier says none verified)
 - **Next step:** Vinnie sends Fred the peer tax-firm items (C-0027) and the landing page (C-0076) before the proposed Dec 9–10 follow-up (C-0049, date not confirmed by Fred) — due 2026-12-09
 - **Last customer touch:** 2026-12-03 — discovery call with Fred De Letter ([Gong transcript](transcripts/meetings/gong/5538403571705691608.md))
-- **We owe them:** 4–5 peer tax-firm feedback items (C-0027, drafted, not sent; EY needs owner sign-off); landing page (C-0076, internal draft, not sent); Dec 3 recap email (Gmail draft, not seen sent)
+- **We owe them:** 4–5 peer tax-firm feedback items (C-0027, drafted, not sent; EY needs owner sign-off); landing page (C-0076, internal draft being revised by Devin per Vinnie's Dec 7 changes, not sent); Dec 3 recap email (Gmail draft, not seen sent)
 - **They owe us:** sample docs, intros to others in his org, confirmation of a Dec 9 or 10 follow-up (C-0049)
 - **People:** Fred De Letter (Head of Data, Analytics & AI; technical sponsor, champion not confirmed) · decision maker not confirmed · tax workflow owner and scorer not named
 - **MEDDPICC gaps:** identified pain (follow-up depends on the tax team finding friction), metrics, economic buyer, decision process, paper process
 - **Risks:** EY and Baker Tilly appear anonymized but recognizably on the landing page without reference clearance (EY owner sign-off not obtained); incumbent is frontier LLMs on Azure in Fred's own harness and he's satisfied with extraction; Fred asked for the note-taker to stop at 16:42, so nothing after that point may be quoted
 - **Newest source:** [Devin landing-page thread, Dec 4](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796423534822709?thread_ts=1796422384.536959&cid=C08U6KF4AGM); peer-proof decision Dec 7 ([file](outputs/2026-12-07-landing-peer-proof-anonymized.md))
 <!-- snapshot:end -->
+
+## December 7, 2026 PM — landing page revisions sent to Devin; examples asked of Omar
+At 4:35 PM ET Vinnie asked Devin to revise the internal review page: real messy public tax documents instead of synthetic pages, an API/Atlas/Doc Agents interactive like the EY and BCBS NC pages, a pricing comparison against OpenAI and Claude (Sol 6.1, Sonnet 5.5), the Micro1 Deep Extract benchmark, and the approved five-peer text verbatim ([thread](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796679333428359?thread_ts=1796422384.536959&cid=C08U6KF4AGM)). Devin is rebuilding; the page is still internal and nothing has gone to Fred. Open caution: EY owner sign-off for the anonymized peer item is still not on record. At 4:20 PM Vinnie also asked Omar for examples he can send to Plante Moran ([message](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796678407958169)); no reply yet (C-0050). Source: daily capture PM sweep.
+
 
 ## December 7, 2026 | Anonymized peer proof for the landing page
 

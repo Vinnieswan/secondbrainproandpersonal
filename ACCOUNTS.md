@@ -1,6 +1,6 @@
 # Accounts board
 
-Generated Mon Dec 7, 2026 4:29 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
+Generated Mon Dec 7, 2026 4:42 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
 
 **65 accounts:** active 19 · nurture 6 · paused 1 · closed 21 · stub 17 · program 1
 
@@ -29,7 +29,7 @@ Generated Mon Dec 7, 2026 4:29 PM ET by `scripts/snapshots.py board` from the sn
 | [dhl](opportunities/dhl/CURRENT.md) | DHL + Land (Supply Chain): Stage 3 Technical & Business Val… | Europe Supply Chain testing-plan review with Filipe and Alexandre (Ryan, Arth): agree sco… | 2026-12-09 | 2026-12-01 |
 | [plante-moran](opportunities/plante-moran/CURRENT.md) | not verified — no Salesforce opportunity found (not in the … | Vinnie sends Fred the peer tax-firm items (C-0027) and the landing page (C-0076) before t… | 2026-12-09 | 2026-12-03 |
 | [servus-credit-union](opportunities/servus-credit-union/CURRENT.md) | 3. Technical & Business Validation · Q4 Best Case · $32,800… | Servus finishes its Security Assessment (C-0055); Vinnie then holds the proposed 20-min d… | 2026-12-09 | 2026-12-02 |
-| [hexaware](opportunities/hexaware/CURRENT.md) | Stage 3 Technical & Business Validation · Q4 Best Case · $1… | Vinnie gets the commercial call with Jith booked through Santhosh (C-0021; Santhosh's sid… | 2026-12-11 | 2026-12-02 |
+| [hexaware](opportunities/hexaware/CURRENT.md) | Stage 3 Technical & Business Validation · Q4 Best Case · $1… | Vinnie gets the commercial call with Jith booked — messaged him Dec 7 for a Wednesday tim… | 2026-12-11 | 2026-12-02 |
 | [marsh](opportunities/marsh/CURRENT.md) | prospecting · first discovery/demo with Clive Foley (MMA) b… | Vinnie meets Arth to prepare doc-agent use cases and rehearse the policy demo for the Dec… | 2026-12-11 | 2026-11-12 |
 | [revantage](opportunities/revantage/CURRENT.md) | 2. Scope · Q1 2027 Best Case · $85K net-new ARR · CRM close… | Vinnie close-lost the opportunity and move Revantage to BDR cadence if Edward is still si… | 2026-12-11 | 2026-10-30 |
 | [wpp](opportunities/wpp/CURRENT.md) | 3. Technical & Business Validation · Q1 2027 Best Case · $1… | Get into Hemant's Teams group chat; Ryan verifies the France/UK invoices and UK schema, t… | 2026-12-11 | 2026-12-03 |
@@ -49,7 +49,7 @@ Generated Mon Dec 7, 2026 4:29 PM ET by `scripts/snapshots.py board` from the sn
 | [amerihealth](opportunities/amerihealth/CURRENT.md) | Salesforce 1. Discovery · Pipeline · $50K · close 2027-02-1… | none dated — re-engage Liu Lin with the micro1 benchmark and ask for the director's decis… | 2026-09-22 |
 | [arag](opportunities/arag/CURRENT.md) | not verified — Nov 20 Salesforce showed 1. Discovery · $50K… | none dated — get Ryan's Atlas result and send Kelly the written recap with a proposed pil… | 2026-10-29 |
 | [finstra](opportunities/finstra/CURRENT.md) | partnership exploration (Finastra refers partners into Loan… | none dated — confirm whether the NDA promised Aug 21 was ever sent, then re-engage Robert… | 2026-08-21 |
-| [justworks](opportunities/justworks/CURRENT.md) | existing customer (payroll-history ingestion) · renewal opp… | none dated — qualify the Nov 3–Dec 2 usage ramp (~60K pages) with Ryan/Billing, then deci… | 2026-11-03 |
+| [justworks](opportunities/justworks/CURRENT.md) | existing customer (payroll-history ingestion) · renewal opp… | get a reply to the Dec 7 Slack ask for a call this week (C-0088) — due 2026-12-11; still … | 2026-12-07 |
 | [majesco](opportunities/majesco/CURRENT.md) | not verified — no Majesco opportunity seen in the Nov 20–De… | none dated — send Sheshmani the recap and set the technical meeting with Divya (both prom… | 2026-08-18 |
 | [tpg](opportunities/tpg/CURRENT.md) | TPG Land, 1. Discovery · Best Case $100K · CRM close 2027-0… | none dated — Vinnie picks a portfolio company (Smith + Howard, Lab 39 or G&A Partners) fo… | 2026-08-24 |
 
