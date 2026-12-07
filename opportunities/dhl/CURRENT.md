@@ -16,6 +16,10 @@
 - **Newest source:** [Dec 7 forecast readout (internal)](https://notes.granola.ai/d/not_2el069zkuad6io); earlier: [Dec 3 log entry: North America comms paused](https://reductoai.slack.com/archives/D0BR0J27A4S/p1796310061243369)
 <!-- snapshot:end -->
 
+## December 7, 2026 — Salesforce Next Step
+
+Salesforce updated: NextStep (auto-log)
+
 ## December 7, 2026 — forecast readout: Q1 unless Dec 9 shows a path
 Per internal review ([Weekly Enterprise Forecast](https://notes.granola.ai/d/not_2el069zkuad6io), [note](../../internal/meetings/2026-12-07-weekly-enterprise-sales-forecast.md)): DHL stays $100K Best Case for now, ~1M pages (Split + Extract), no SLIP steps started. Dan: move it to Q1 unless the Wednesday Dec 9 review confirms a clear path to a December close. Vinnie owes a firm Q4 answer by Wednesday (C-0003, due firmed to 2026-12-09). ABM All Hands the same day cited DHL among deals with momentum because of senior engagement. No Salesforce write (internal meeting only).
 
