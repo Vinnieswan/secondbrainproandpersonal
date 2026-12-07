@@ -1,6 +1,10 @@
 # Plante Moran — current context
 
 <!-- snapshot:start -->
+## December 7, 2026 | Landing page: LEA is the only peer proof
+
+Vinnie decided the Devin landing page names only LEA, the public case study. The anonymized Gong peer quotes stay in the internal dossier and the tax-peer brief only. The [hand-off](outputs/dossier/devin-landing-handoff.md) and landing-inputs are updated. Nothing has been sent to Devin.
+
 ## Snapshot — as of 2026-12-07
 
 - **Status:** active
