@@ -1,5 +1,21 @@
 # Amtrust — workspace context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** closed
+- **Outcome:** lost 2026-12-04 — closed in the stale-opportunity cleanup agreed with Dan Teller (C-0011); no customer activity after the Sep 23 discovery call
+- **Stage / forecast:** AmTrust Financial Services, Closed Lost (Dec 4 Salesforce snapshot, $50K, close 2026-12-04) · not in forecast
+- **Next step:** none dated — none open; re-approach only through a named claims or underwriting workflow owner
+- **Last customer touch:** 2026-09-23 — discovery and demo with Neil Powers ([transcript](transcripts/meetings/gong/7483708757484328884.md))
+- **We owe them:** nothing open (Sep 23 document working session was proposed, never booked)
+- **They owe us:** nothing open (representative documents offered Sep 23, receipt not seen in the record)
+- **People:** Neil Powers (developer, AI council member; technical contact, name spelling varies) · champion, decision maker and claims owner not confirmed
+- **MEDDPICC gaps:** all: no metrics, economic buyer, criteria, process, paper process or champion on record
+- **Risks:** n/a (closed)
+- **Newest source:** [Dec 4 Salesforce snapshot](../../shared/salesforce-updates/updates/2026-12-04-forecast/salesforce-snapshot.json)
+<!-- snapshot:end -->
+
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
 
 | File | Purpose |

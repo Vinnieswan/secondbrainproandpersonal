@@ -1,5 +1,21 @@
 # Healthfirst (NYC) — research context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** stub
+- **Outcome:** open
+- **Stage / forecast:** not verified — no CRM opportunity established
+- **Next step:** none dated — verify current utilization-management role holders, then decide whether to start outreach
+- **Last customer touch:** none — research only (Atlas stakeholder-title research, Oct 28)
+- **We owe them:** nothing
+- **They owe us:** nothing
+- **People:** not confirmed — target titles only (Director, Utilization Management; AVP Payment Configuration as possible sponsor)
+- **MEDDPICC gaps:** all
+- **Risks:** role and job-posting claims lack resolved source URLs
+- **Newest source:** [Oct 28 stakeholder-title research](outputs/2026-10-28-atlas-stakeholder-title-research.md)
+<!-- snapshot:end -->
+
 ## October 28, 2026 — Atlas stakeholder fit
 
 The user asked whether a utilization manager is a fit for Reducto Atlas, then explicitly narrowed the company to HealthFirst based in NYC and asked for additional titles. [Preserved conversation](transcripts/codex/6ae24566-992c-83e8-90b9-d82cc8ca9132.md).

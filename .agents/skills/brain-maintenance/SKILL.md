@@ -62,6 +62,11 @@ Confidence: `seen once` = one account; `repeated` = two to four accounts; `estab
 4. Update `brain/index.md` if pages were added or retitled.
 5. Append to `brain/log.md`: `## [YYYY-MM-DD] ingest | <account> | <pages touched>`.
 
+### Outcome (when a deal closes, and in the weekly review)
+1. Read the account's snapshot (Outcome and reason) and its log: which plays ran, which objections came up, what the buyer said at the decision.
+2. On each matching page, add a dated evidence bullet: "won/lost — <what this play or objection did in the deal>", linked to the account.
+3. Adjust the one-line takeaway or confidence if the outcome contradicts or confirms it. Log `## [YYYY-MM-DD] outcome | <account> won/lost | <pages touched>`.
+
 ### Query (before outreach, call prep, discovery, eval design, forecasting commentary)
 1. Read `brain/index.md`, then the relevant segment, objection, competitor and play pages, and `brain/me/how-i-work.md` for format.
 2. Use them alongside the account's own files. Account facts win over brain generalizations when they conflict.
@@ -75,6 +80,7 @@ Check and fix, then log `## [YYYY-MM-DD] lint | <summary>`:
 - Broken evidence links.
 - Patterns now visible in three or more account briefs that have no page yet.
 - Confidence labels that no longer match the evidence count.
+- Outcomes: run `python3 scripts/snapshots.py json` and list accounts whose Outcome is `won …` or `lost …`. Each won or lost deal should appear as evidence on the plays, objections and segment pages it used, with the reason from its snapshot. A play that keeps appearing in lost deals gets an "Open questions" note. Outcomes are the strongest evidence the brain has: one won or lost result can confirm a page as `established`.
 
 ## Rules
 - Distill, never copy. No transcripts, email bodies, contact details or pricing tables in `brain/`; link to the account evidence instead.

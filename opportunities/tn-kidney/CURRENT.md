@@ -1,5 +1,21 @@
 # TN Kidney — workspace context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** closed
+- **Outcome:** lost 2026-09-11 — reason not recorded (two "tnkidney.com" records Closed Lost, Sep 2 $30K and Sep 11 $45K; seller note records a customer no-show on Aug 12)
+- **Stage / forecast:** Closed Lost (Salesforce read Nov 20) · not in any forecast
+- **Next step:** none dated — nothing open; re-engage only on a new trigger (sample documents or a renewed indexing project)
+- **Last customer touch:** 2026-08-05 — discovery call with Scott McCollum ([Gong transcript](transcripts/meetings/gong/790529837341942605.md))
+- **We owe them:** nothing owed
+- **They owe us:** sample documents planned on Aug 5 (receipt not verified)
+- **People:** Scott McCollum (discovery contact, Nephrology Associates; champion and budget role not confirmed) · decision maker not confirmed
+- **MEDDPICC gaps:** all beyond initial pain (economic buyer, decision criteria and process, paper process, champion)
+- **Risks:** none active (closed)
+- **Newest source:** [Nov 20 Salesforce MEDDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md)
+<!-- snapshot:end -->
+
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
 
 ## Recent conversations

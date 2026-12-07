@@ -1,5 +1,21 @@
 # FM Global — workspace context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** stub
+- **Outcome:** open (prospecting only; no Salesforce opportunity verified in this folder)
+- **Stage / forecast:** not verified (not in the Dec 4 Q4/Q1 Salesforce forecast rows)
+- **Next step:** none dated — review and send the 45 ready Nooks manual-email drafts (0 sent as of Nov 17), then confirm the claims-process owner
+- **Last customer touch:** none recorded (Gong archive shows 0 matched calls as of Nov 10)
+- **We owe them:** nothing owed
+- **They owe us:** nothing owed
+- **People:** Jeevan Pendli (reported Staff VP of AI; proposed technical evaluator, title not directly verified) · champion, decision maker and claims-process owner not confirmed
+- **MEDDPICC gaps:** all (no discovery yet)
+- **Risks:** 5 of 50 contacts blocked in Nooks; Suman Acharya enrolled with a non-FM address; outreach copy never sent
+- **Newest source:** [Nov 17 reusable Atlas ABM prompt](deliverables/2026-11-17-reusable-atlas-abm-prompt.md) · [Nov 17 person-specific copy](deliverables/2026-11-17-person-specific-solutions/README.md)
+<!-- snapshot:end -->
+
 [Recovered cloud work and original deliverables](RECOVERED-WORK.md)
 
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.

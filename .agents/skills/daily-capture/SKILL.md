@@ -19,7 +19,7 @@ Sweep from the checkpoint (`granola_last_sweep`, `slack_last_sweep`) to now. For
 Use the Granola tools. `search_meetings` over the window with `attended_only: true`, then `get_meetings` in batches. Use `search_transcripts` / `get_meeting_transcript` when the notes don't show who asked whom, a due date, or an exact commitment.
 
 For each meeting:
-- **Customer meeting, account has a folder** (resolve with `migration/accounts.json` and folder names under `opportunities/`): write `opportunities/<slug>/transcripts/meetings/granola/YYYY-MM-DD-<slug>.md` unless a file for that Granola ID already exists. Then add a short dated section to that account's `CURRENT.md` with new facts, decisions and next steps, linking the note. Never overwrite newer facts with older ones.
+- **Customer meeting, account has a folder** (resolve with `migration/accounts.json` and folder names under `opportunities/`): write `opportunities/<slug>/transcripts/meetings/granola/YYYY-MM-DD-<slug>.md` unless a file for that Granola ID already exists. Then add a short dated section to that account's `CURRENT.md` (below the snapshot block, above older entries) with new facts, decisions and next steps, linking the note. Never overwrite newer facts with older ones. If the meeting changed the stage, next step, last customer touch or what either side owes, rewrite the snapshot with `.agents/skills/account-snapshot/SKILL.md`.
 - **Customer meeting, no folder:** write `internal/meetings/unmapped/YYYY-MM-DD-<company>-<slug>.md` and mention it in the run summary.
 - **Internal meeting** (Revenue Weekly, forecast, 1:1s, team syncs, enablement): write `internal/meetings/YYYY-MM-DD-<slug>.md`.
 
@@ -49,7 +49,7 @@ Then decide what's worth keeping. Keep: asks, promises, deadlines, decisions, de
 
 - Write one digest per day: `internal/slack/YYYY-MM-DD.md`, grouped by channel or DM, each item one or two lines plus a link to the message. Append to an existing day's file rather than replacing it.
 - **Dynamic watch:** if a channel or DM he posted in carries ongoing work (a deal channel, a recurring thread), add or refresh it in `dynamic_watch.entries` as `{"id","name","why","last_active"}`. Drop entries whose `last_active` is older than `expire_after_days`.
-- Account facts go to the account's `CURRENT.md` (dated, linked), the same as meetings.
+- Account facts go to the account's `CURRENT.md` (dated, linked), the same as meetings, including the snapshot rewrite when the facts change it.
 
 ## 4. Commitments (the important part)
 From everything above, find:
@@ -70,7 +70,7 @@ If a meeting or thread teaches something that generalizes across deals, follow `
 
 ## 6. Finish
 1. Update `capture-state.json`: both checkpoints to the sweep end time, `next_commitment_id`, and append `{"at","meetings","slack_days","commitments_added","commitments_closed"}` to `runs` (keep the last 30).
-2. Run `python3 scripts/workspace_sync.py --message "Capture sweep <date> <AM|PM>: <n> meetings, <n> new commitments"` and confirm it reports `synced`.
+2. Run `python3 scripts/snapshots.py board` if any snapshot changed. Then run `python3 scripts/workspace_sync.py --message "Capture sweep <date> <AM|PM>: <n> meetings, <n> new commitments"` and confirm it reports `synced`.
 3. Reply with a short summary: overdue items, items due in the next 48 hours, new items this run, items closed, and any unmapped accounts or problems (a connector unavailable, a sync blocker). If a source was unavailable, say so and don't advance its checkpoint.
 
 ## Boundaries

@@ -1,5 +1,21 @@
 # truemedlis — workspace context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** closed
+- **Outcome:** won 2026-08-25 — reason not recorded (Aug 18 call: Bahir would sign if the $25K platform fee was removed or reduced; closed at $12,300)
+- **Stage / forecast:** Closed Won · $12,300 (Salesforce, Nov 20 [inventory](../../shared/salesforce-updates/updates/2026-11-20-medpicc-refresh/opportunity-inventory.json)); no open opportunity verified
+- **Next step:** none dated — check usage and the account relationship (Salesforce last activity 2026-09-25) before any expansion outreach
+- **Last customer touch:** 2026-08-18 — pricing reconnect call with Bahir ([transcript](transcripts/meetings/gong/2355912259611475257.md))
+- **We owe them:** nothing open verified
+- **They owe us:** nothing open verified
+- **People:** Bahir (buyer, said he would sign on fee concession) · Asim (technical, API payload and UI integration) · signer not confirmed
+- **MEDDPICC gaps:** expansion metrics and volume beyond the initial experiment not verified
+- **Risks:** a cheaper no-platform-fee competitor (~10¢/page) was in play in August; current usage not verified
+- **Newest source:** [Nov 20 Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md)
+<!-- snapshot:end -->
+
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
 
 ## Recent conversations

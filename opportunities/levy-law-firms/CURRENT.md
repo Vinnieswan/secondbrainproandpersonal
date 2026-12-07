@@ -1,5 +1,21 @@
 # LevyLaw Firms — workspace context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** active
+- **Outcome:** won 2026-09-02 — annual order ($25K platform + $23K usage commit) for PII redaction via Deep Extract, after POC on Levy's own documents; expansion now open
+- **Stage / forecast:** existing customer (contract 2026-09-02 to 2027-09-01) · expansion: 5M pages at $0.02 ($100K usage) presented Dec 4, not accepted · not in the Dec 4 Q4/Q1 forecast
+- **Next step:** Vinnie sends Thomas the follow-up: page/credit math, Ryan's enum example, validated /extract request (C-0005, C-0031) — due 2026-12-01
+- **Last customer touch:** 2026-12-04 — reconnect call with Thomas and Ryan ([transcript](transcripts/meetings/gong/3190208704851706963.md))
+- **We owe them:** follow-up email, drafted, not seen sent (C-0005); Parse credit decision, internal request drafted Dec 7, not sent (C-0065); /extract migration help (C-0031)
+- **They owe us:** rollout and 12-month consumption forecast before any 5M commitment (C-0069); payment of ~$18.4K open Sep–Nov invoices (C-0030)
+- **People:** Thomas Michael (President; champion and economic buyer) · Nabyl Bennouri (Rosewood Advisors, implementation partner) · technical owner on Levy side not confirmed beyond Thomas
+- **MEDDPICC gaps:** expansion metrics (annual volume unconfirmed), expansion paper process, Deal Desk approval of 4M/5M pricing
+- **Risks:** open Parse-overbilling credit dispute; unpaid invoices and possible API cutoff; volume tied to unbuilt Zendesk rollout
+- **Newest source:** [Dec 7 internal Parse credit request (draft)](outputs/2026-12-07-internal-parse-credit-request.md)
+<!-- snapshot:end -->
+
 
 ## December 7, 2026 | Internal Parse credit request drafted
 

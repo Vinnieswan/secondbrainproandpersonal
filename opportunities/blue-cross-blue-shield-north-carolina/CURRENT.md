@@ -1,5 +1,21 @@
 # Blue Cross Blue Shield North Carolina current context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** active
+- **Outcome:** open (an older Oct 26 "BCBS North Carolina" record is Closed Lost; the Q1 2027 New Business opportunity is open)
+- **Stage / forecast:** 2. Scope (Salesforce Nov 20) · forecast category and amount not verified (not in Vinnie's Dec 4 Q4/Q1 forecast rows; earlier read showed James Gashi as owner, Omitted, $100K)
+- **Next step:** Reconfirm with Steve around Dec 17–18, then run the pipeline review with the public-sample Split + Extract demo and ~100K pages/month cost model (C-0025) — due 2026-12-22
+- **Last customer touch:** 2026-12-02 — Steve replied asking to move the review to Dec 22, out of office ~2 weeks ([email](sources/email/2026-12-02-pipeline-review-reschedule.md))
+- **We owe them:** demo pipeline on public samples (seller says built; results not verified) and sliding-scale cost model (C-0025, partial)
+- **They owe us:** acceptance of the Dec 22 invite (Steve and Ryan pending); architecture and business-vetting path
+- **People:** Steve Fernandes (IT Solution Delivery manager; primary contact, champion not confirmed) · decision maker not confirmed · Ryan Clymer (Reducto SE)
+- **MEDDPICC gaps:** economic buyer, metrics (no measured volume or review cost; 100K pages/month is a modeling assumption), decision process, paper process, champion
+- **Risks:** UiPath IXP incumbent and AWS Textract; cost is the main driver; no real PHI samples allowed; Steve has limited capacity and says progress depends on architecture, procurement and a differentiated business case
+- **Newest source:** [Dec 3 dossier refresh](updates/dossier/2026-12-03T152600Z.md) · [Dec 2 reschedule email](sources/email/2026-12-02-pipeline-review-reschedule.md)
+<!-- snapshot:end -->
+
 ## December 3, 2026 — Dossier refresh
 
 Steve is out of office about two weeks starting December 3 ([email](sources/email/2026-12-02-pipeline-review-reschedule.md)); the pipeline review is tentatively December 22, 3 p.m. ET, with Ryan and Steve still pending. The dossier now reflects the November 19 call: cost is the main driver, ~100,000 pages/month is a seller-proposed planning benchmark Steve called fair, only public-domain samples can be used (HIPAA/PHI), and architecture and business vetting are required. A Steve-supplied schema is a Gong summary claim not supported by the transcript. Suggested step: hold outreach until about December 17–18, then reconfirm December 22. [Change report](updates/dossier/2026-12-03T152600Z.md) · [Dossier](outputs/dossier/dossier.md).

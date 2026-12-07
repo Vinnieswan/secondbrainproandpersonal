@@ -1,5 +1,21 @@
 # Conduent — preserved account context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** stub
+- **Outcome:** open
+- **Stage / forecast:** not verified — no Salesforce opportunity seen; Atlas ABM prospecting only
+- **Next step:** none dated — check the Nooks-rendered draft, then start step-1 sends in "Conduent - Atlas & Document Agents" (44 enrolled, 0 delivered)
+- **Last customer touch:** none recorded — no customer call, meeting or reply in the folder (Gong archive: 0 matches)
+- **We owe them:** nothing
+- **They owe us:** nothing
+- **People:** not confirmed — Sarra Kell and Susan Dockett were the strongest reported billing candidates (roles unverified); no champion, decision maker or technical owner
+- **MEDDPICC gaps:** all; no confirmed pain, buyer, budget or timeline
+- **Risks:** H6 contract-to-billing hypothesis unvalidated; six targets unenrolled (five lack verified emails, Jitender Bhatia blocked by an existing enrollment)
+- **Newest source:** [Dec 7 persona field rewrite](outputs/2026-12-07-persona-field-rewrite/README.md)
+<!-- snapshot:end -->
+
 ## December 7, 2026 — persona fields rewritten for the 44 enrolled contacts
 
 [All 44 revised emails, review verdict and verification](outputs/2026-12-07-persona-field-rewrite/README.md). Vinnie asked for a contact-by-contact review of the Nooks sequence copy; all 44 needed work (résumé and credential hooks, abstract questions, one repeated Atlas jargon paragraph). Rewrote Dynamic Hook, Persona Pain and Persona Solution for all 44: hooks now cite each person's own recent Conduent article, webinar, post or video where one exists (19 contacts), the Nov 5 Q3 results for executives, or a concrete observation about their role's documents. Salesforce readback 44/44 exact with names, titles, emails and account unchanged; Nooks sync 44 × created:false, 0 errors. Still 0 emails delivered; Nooks-rendered preview not checked. Same day, at Vinnie's request, fixed the compound first names (now Santhosh, Livingston, Hem) and removed research labels from five Salesforce titles; readback verified and synced to Nooks. The six unenrolled targets keep their Nov 17 copy.

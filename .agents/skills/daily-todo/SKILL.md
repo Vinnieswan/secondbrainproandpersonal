@@ -66,12 +66,14 @@ Save the full list to `internal/daily/YYYY-MM-DD.md`. It has these sections:
 - **This week**
 - **Backlog**: no-date items
 - **Recurring**
+- **Deals needing a snapshot fix**: active accounts that `python3 scripts/snapshots.py check` flags for an overdue or undated next step (one line each)
 - **Sources checked**: with any gaps
 
 ## 5. Post to #vinnie-daily
 Channel: **#vinnie-daily, ID `C0BDD08CXJS`** (Vinnie's private channel). Vinnie authorized this one recurring post on 2026-12-03.
 - **Main message:** `*<Weekday>, <Mon D> to-do (ET)*`, then the Top 5 (numbered, bold lead phrase, link) and a one-line count summary, e.g. "3 overdue · 4 due today · 6 replies owed · 5 meetings · 27 more in thread". Keep it under 3,000 characters.
 - **Thread reply** (`thread_ts` = main message ts): the full checklist from step 4, split across several replies if one would pass 4,500 characters. Use Slack markdown, with `•` lines grouped under bold section headers.
+- **Mondays:** if `internal/weekly/` has a review dated last Friday, put a line under the Top 5: "Weekly review: <n> decisions waiting" with a link to the file on GitHub, and list those decisions in the thread.
 - **Fridays:** add one more thread reply, "Coaching this week". Follow section B of `.agents/skills/call-coaching/SKILL.md` for its content.
 - If the main message fails to post, don't retry more than once. Report the error in the summary; the saved file still holds the list.
 

@@ -1,5 +1,21 @@
 # next energy — workspace context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** active
+- **Outcome:** open
+- **Stage / forecast:** 1. Discovery · Q1 2027 Best Case · $50K Net New ARR · close 2027-03-10 ([Dec 4 Salesforce readback](../../shared/salesforce-updates/updates/2026-12-04-forecast/forecast.md))
+- **Next step:** none dated — Vinnie sends (or confirms sent) the Nov 23 reply to Sofie, which is in Gmail drafts and not seen sent, and presses for the PM/tech-lead intro (C-0057); her ~Dec 3 decision window has passed
+- **Last customer touch:** 2026-11-19 — testing and use-case call with Sofie Netteberg ([transcript](transcripts/meetings/gong/2004871025972231034.md))
+- **We owe them:** trial account and credit scope once the tech lead sets pilot volume; Nov 23 follow-up drafted, not seen sent
+- **They owe us:** more representative wind-turbine manuals; intro to the wind-tech project PM and tech lead (C-0057)
+- **People:** Sofie Netteberg (connector, PM in product R&D) · Brian Sykes (investments, made the intro via Adit) · technical owner (wind-tech PM/eng manager) not confirmed · decision maker not confirmed
+- **MEDDPICC gaps:** economic buyer, champion, metrics, decision criteria, decision process, paper process
+- **Risks:** no customer reply since Nov 19 and the decision window passed; evaluator not yet introduced; keep separate from the older FPL/geotechnical work
+- **Newest source:** [Dec 4 forecast](../../shared/salesforce-updates/updates/2026-12-04-forecast/forecast.md)
+<!-- snapshot:end -->
+
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
 
 ## Recent conversations

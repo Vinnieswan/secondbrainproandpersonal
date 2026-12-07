@@ -6,7 +6,7 @@ This opportunity is part of the private Reducto sales workspace.
 
 - [Current context and recent conversations](CURRENT.md)
 
-- [Hexaware Monster Deal Prep](Hexaware%20Monster%20Deal%20Prep.md)
+- **Misfiled, belongs to Hexaware (not Jane Street):** [Hexaware Monster Deal Prep](Hexaware%20Monster%20Deal%20Prep.md), `hexaware-results.json`, `Reducto Account POVs/Hexaware Technologies (2026-08-21)/` and the chat "Prepare Hexaware monster deal prep". Kept here because the folder archiver restores them; the [Hexaware account](../hexaware/INDEX.md) links them. Never take Jane Street facts from them.
 
 ## Evidence and history
 

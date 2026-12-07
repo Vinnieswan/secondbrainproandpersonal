@@ -1,5 +1,21 @@
 # Marsh — workspace context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** active
+- **Outcome:** open
+- **Stage / forecast:** prospecting · first discovery/demo with Clive Foley (MMA) booked Dec 15, 11 AM ET · no Salesforce opportunity verified · not in the Dec 4 forecast
+- **Next step:** Vinnie meets Arth to prepare doc-agent use cases and rehearse the policy demo for the Dec 15 call (C-0024) — due 2026-12-11
+- **Last customer touch:** 2026-11-12 — Clive Foley LinkedIn reply to the Insurance SDR '26 sequence, on or before this date ([Nooks finding in the log](#december-2-follow-up--clives-mid-level-email-skipped)); Dec 15 invite acceptance pending as of Dec 3
+- **We owe them:** Dec 15 discovery and demo (policy classification / endorsement location); James to confirm invite details
+- **They owe us:** Clive's acceptance of the Dec 15 invite (pending as of Dec 3)
+- **People:** Clive Foley (Director of AI Engineering, MMA; first contact) · champion not confirmed · decision maker not confirmed · technical owner not confirmed
+- **MEDDPICC gaps:** all: metrics, economic buyer, decision criteria and process, paper process, confirmed pain, champion; competition seen only in public posts (testing TypeSafe System One)
+- **Risks:** single thread into a large enterprise; MMA builds in-house and is already testing a cheaper classification model; 42 Marsh Mid Level emails ready but unsent
+- **Newest source:** [Dec 7 persona field rewrite](deliverables/2026-12-07-persona-field-rewrite/README.md)
+<!-- snapshot:end -->
+
 ## December 7, 2026 — Persona fields rewritten for all 49 sequence contacts
 
 Vinnie rejected the Nov 17 Dynamic Hook copy and asked for all three fields to be revised. Rewrote Dynamic Hook, Persona Pain and Persona Solution for the 49 Salesforce contacts and wrote them via Deepline. Readback matched 49/49 exactly, with no other fields changed. Nooks sync returned 49 × created:false with no errors. In Marsh Mid Level, 42 email tasks are ready and unsent, and they pick up the new copy at send. Clive's task is skipped because of his Dec 15 meeting. No sends, enrollments or template edits. [All 49 emails and receipts](deliverables/2026-12-07-persona-field-rewrite/README.md). This supersedes the November 17 personalization values.

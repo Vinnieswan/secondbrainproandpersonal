@@ -1,5 +1,21 @@
 # H&R Block — workspace context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** closed
+- **Outcome:** lost 2026-09-02 — Bob Crawford paused for bandwidth on Sept 2 (said he wanted to come back); H&R Block Land is Closed Lost in Salesforce
+- **Stage / forecast:** Closed Lost (H&R Block Land, close 2026-09-02, Nov 20 readback) · no open opportunity · ABM re-engagement in progress
+- **Next step:** none dated — Bob's step-1 Nooks email is set to send now (Vinnie, Dec 7), not seen sent; Vinnie still owes James the Bob Crawford context (C-0043)
+- **Last customer touch:** 2026-09-02 — Bob Crawford's pause email ([Gmail](https://mail.google.com/mail/u/0/#all/1a06246210da6cd8)); last call 2026-07-30 ([transcript](transcripts/meetings/gong/1812761287263813682.md))
+- **We owe them:** nothing open (Jul 30 security review and Mike Brown call not verified)
+- **They owe us:** nothing open
+- **People:** Bob Crawford (Technology Manager, Document Processing; historical champion candidate) · Mike Brown (director, named Jul 30; meeting not verified) · decision maker not confirmed
+- **MEDDPICC gaps:** economic buyer, champion, metrics, decision criteria, decision process, paper process
+- **Risks:** Bob's email goes before tax season ends (Dec 1 plan was to wait); Kyle Donaldson's blank first name and John Rajan's reversed name may break greetings; Rob Horrobin appears to have left
+- **Newest source:** [Dec 7 persona field rewrite](deliverables/2026-12-07-persona-field-rewrite/README.md)
+<!-- snapshot:end -->
+
 ## December 7, 2026 — Persona fields rewritten for the Nooks sequence
 
 Vinnie called the Nov 17 hooks "absolute trash" and asked for all three fields to be revised for the ~47 sequence contacts. Rewrote Dynamic Hook, Persona Pain and Persona Solution for the 46 active enrollees using the Marsh rules (true current hook, one easy question on named tax documents, two plain sentences on what Reducto reads and returns; no Atlas jargon). Salesforce readback 46/46 exact; Nooks sync 46 × created:false, 0 errors; nothing sent. Rob Horrobin was left unchanged: his Salesforce title now reads "Career Break", so he appears to have left H&R Block. Decision (Dec 7, Vinnie): leave Bob Crawford's step-1 email in the sequence to send now, superseding the Dec 1 after-tax-season reconnect plan. Open before sending: Kyle Donaldson's blank first name and John Rajan's reversed name may break the greeting. [Report and all 46 emails](deliverables/2026-12-07-persona-field-rewrite/README.md). Later the same day Vinnie rejected Nicole Chang's copy; it was rewritten around the a16z origin, the July draft-return workflow, r-1 mini and an anonymized a16z intro result, then verified in Salesforce and synced to Nooks.

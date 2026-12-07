@@ -1,5 +1,21 @@
 # Dodge Construction — workspace context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** active
+- **Outcome:** open
+- **Stage / forecast:** 2. Scope · Q1 2027 Best Case · $120K Net New ARR · CRM close 2027-03-23 (Salesforce read Dec 4); Vinnie agreed Dec 3 to close stale opps including Dodge (C-0011), not yet done at the Dec 4 read
+- **Next step:** Vinnie decides whether to close Dodge in Salesforce or get a dated test start from Sujit and Satyavrat (C-0011) — due 2026-12-04
+- **Last customer touch:** 2026-10-23 — eval kickoff call, partial recording ([Gong transcript](transcripts/meetings/gong/7639354024900308988.md)); Nov 9 re-engagement email drafted, not seen sent
+- **We owe them:** help on the 30-drawing side-by-side against Landing AI; NDA and rule-sharing answer
+- **They owe us:** API test start, scored results and ground truth; NDA and business rules (none received in this folder)
+- **People:** Satyavrat Bondre and Sujit Kumar (technical evaluators, possible champions; cannot commit budget) · CTO and SVP (joint decision makers, names not confirmed)
+- **MEDDPICC gaps:** economic buyer (names, budget), metrics (review time and switching cost unquantified), decision process and timeline, paper process, champion
+- **Risks:** no customer contact since Oct 23; evaluation delayed by competing priorities (Nov 30 forecast note); Landing AI incumbent in two production systems; deferring migration is a credible alternative
+- **Newest source:** [Dec 4 forecast](../../shared/salesforce-updates/updates/2026-12-04-forecast/forecast.md) · [C-0011](../../commitments/open.md) · [Nov 21 paired scorecard](deliverables/2026-11-21-paired-evaluation-scorecard.md)
+<!-- snapshot:end -->
+
 [Recovered cloud work and original deliverables](RECOVERED-WORK.md)
 
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.

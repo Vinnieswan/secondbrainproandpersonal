@@ -1,5 +1,21 @@
 # Instead — workspace context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** closed
+- **Outcome:** won 2026-09-11 — reason not recorded (Salesforce amount $265K; Nov 23 usage note cites a $240K annual commitment, renewal in September)
+- **Stage / forecast:** Closed Won ("instead.com", Salesforce read Nov 20, close date 2026-09-11) · no open expansion or renewal opportunity verified
+- **Next step:** none dated — Vinnie sends Michael the tax-season early-renewal note (drafted Nov 23, not seen sent) and asks for January–April 2027 volume expectations
+- **Last customer touch:** 2026-10-12 — Annotated Parse follow-up call with Michael and Ashwin ([Gong transcript](transcripts/meetings/gong/1222352567107009603.md))
+- **We owe them:** better tooling for usage visibility, rate limits and concurrency (committed Oct 12; delivery not verified)
+- **They owe us:** nothing owed
+- **People:** Michael Bergman (primary customer contact; decision role not confirmed) · Ashwin (technical, role not confirmed)
+- **MEDDPICC gaps:** for an early renewal: expected tax-season volume, economic buyer, renewal timing
+- **Risks:** internal estimate has the commitment used up around May 2027 at current pace (~7.15M credits, ~30% used by Nov 22), before the September renewal; seasonality unconfirmed by the customer
+- **Newest source:** [Nov 23 renewal-note context](updates/2026-11-23-tax-season-renewal-note.md) · [Nov 23 draft](deliverables/2026-11-23-michael-tax-season-renewal-note.md)
+<!-- snapshot:end -->
+
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
 
 ## Recent conversations

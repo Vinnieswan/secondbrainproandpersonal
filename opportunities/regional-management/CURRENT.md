@@ -1,5 +1,21 @@
 # Regional Management current opportunity
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** active
+- **Outcome:** open
+- **Stage / forecast:** Stage 2 Scope · Q1 2027 Best Case · $100K · CRM close 2027-01-15 (Salesforce, Dec 4); the buyer's year-end target is an architecture/vendor list, not a signature
+- **Next step:** none dated — get Prabhash's reply to the Dec 2 photo-test email (photos, quick call with Ryan) and confirm Mark has the MNDA
+- **Last customer touch:** shortly before Thanksgiving (2026-11-26), user-reported — Prabhash asked by phone for a photo-description test; last recorded call 2026-11-03 ([Gong transcript](transcripts/meetings/gong/5983182100209660226.md)). Dec 2 call unanswered; Dec 2 email [sent](sources/email/2026-12-02-sent-photo-test.md), no reply as of Dec 3
+- **We owe them:** MNDA signed by Mark (Reducto deal desk), receipt not confirmed; Ryan to confirm how full-frame phone photos are processed; quick call with Ryan (proposed Dec 2, not booked)
+- **They owe us:** a handful of pre-NDA-safe photos with what to describe; reply to the Dec 2 email; one channel's monthly volume
+- **People:** Prabhash Verma (Lending Products; active evaluator, champion not confirmed) · decision maker not confirmed · technical/integration owner not confirmed
+- **MEDDPICC gaps:** economic buyer, budget, decision process, paper process (MNDA unsigned), metrics and acceptance thresholds, champion
+- **Risks:** MNDA stalled since Nov 3; Jan 15 CRM close not tied to a buyer milestone; fraud/authenticity detection is out of scope for Reducto; Prabhash's mobile carries a DNC flag
+- **Newest source:** [Dec 3 refresh report](updates/dossier/2026-12-03T152600Z.md)
+<!-- snapshot:end -->
+
 ## December 3, 2026 — photo-test email was sent; awaiting reply
 
 Correction to the Dec 2 entry below: Gmail shows the follow-up was **sent** Dec 2 at 4:14 p.m. ET ([sent text](sources/email/2026-12-02-sent-photo-test.md)), in its short form: send a handful of pre-NDA-safe photos with what to describe, quick call next week with Ryan, Mark signs the MNDA. No reply as of Dec 3, 10:26 a.m. ET. No Regional NDA activity in #deal-desk, no new meeting, Gong call or calendar event. Prabhash's mobile in Salesforce carries a ZoomInfo DNC flag ([note](sources/slack/2026-11-16-enrichment-dnc-flag.md)); confirm with RevOps before relying on cold calls. [Refresh report](updates/dossier/2026-12-03T152600Z.md).

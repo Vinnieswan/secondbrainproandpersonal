@@ -1,5 +1,21 @@
 # Ascent Funding — workspace context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** active
+- **Outcome:** won 2026-10-21 — Ascent Funding Land ($26K) for loan-document extraction (transcripts first); reason not recorded
+- **Stage / forecast:** Closed Won (Q4 Closed, $26K) · now in implementation: buyer review of Extract configs and sample outputs · no open expansion opportunity verified
+- **Next step:** none dated — get Chris/Sid's review date and their edited schemas/field definitions on Josh's Dec 3 package (Ascent said "next week", nothing booked)
+- **Last customer touch:** 2026-12-03 — check-in with Garrett, Chris and Sid ([Granola notes](transcripts/meetings/2026-12-03-granola-check-in.md))
+- **We owe them:** eval best practices (C-0035, open); retention terms confirmed by InfoSec before restating in writing
+- **They owe us:** review of the 80 sample JSON outputs and revised field lists; billing address/invoice routing to accounting, then payment (C-0058)
+- **People:** Garrett Galley (CTO) · Chris Boynton (VP Operations) · Ysidro "Sid" Huerta (loan-processing ops lead, hands-on user) · champion and economic buyer for any expansion not confirmed
+- **MEDDPICC gaps:** buyer-accepted accuracy scorecard (metrics), decision criteria for self-serve rollout, expansion paper process
+- **Risks:** invoice still unpaid as of Dec 3; accuracy so far is seller-reported (LLM audit), not buyer-validated; most-recent-major rule unresolved for edge cases
+- **Newest source:** [Dec 3 log: review package sent](#december-3-2026-evening-et--ascent-review-package-sent-buyer-review-pending)
+<!-- snapshot:end -->
+
 ## December 3, 2026 evening ET | Ascent review package sent; buyer review pending
 
 [Josh’s email at 8:33 p.m. ET](https://mail.google.com/mail/u/0/#all/1a23eaf81df7fe1c) went to Chris and Garrett, copying Vinnie, with `ascent-reducto-extract-review.zip`. Josh described the Extract configurations and schemas plus 80 sample JSON outputs (20 per group: academic transcripts, bank statements, identity/immigration, income/tax). Verified attachment metadata; did not open or archive customer output files. Josh asked Chris/Garrett to add Sid and send edited schemas or definitive field lists with definitions.

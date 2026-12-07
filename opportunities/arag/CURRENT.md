@@ -1,5 +1,21 @@
 # ARAG — workspace context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** nurture
+- **Outcome:** open
+- **Stage / forecast:** not verified — Nov 20 Salesforce showed 1. Discovery · $50K · close 2027-01-15, but ARAG is missing from the [Dec 4 Q4/Q1 snapshot](../../shared/salesforce-updates/updates/2026-12-04-forecast/salesforce-snapshot.json)
+- **Next step:** none dated — get Ryan's Atlas result and send Kelly the written recap with a proposed pilot step (asked Oct 29; not seen sent)
+- **Last customer touch:** 2026-10-29 — call, planner-reported: attendees reached the bridge, outcome not documented ([report](sources/slack/2026-10-29-evening-planner-report.md)); last verified call 2026-10-19 ([Gong transcript](transcripts/meetings/gong/3110270666868922670.md))
+- **We owe them:** written recap with a proposed pilot step; Ryan's Atlas test result (neither seen)
+- **They owe us:** presentation deck (promised Oct 19; not seen); approved representative files
+- **People:** Peter Dempster (CEO, ARAG Canada; executive contact, buying authority not established) · Kelly Callachan (VP Operations & Business Management; owns the reconciliation workflow) · champion not confirmed
+- **MEDDPICC gaps:** metrics, economic buyer, decision process, paper process and security, champion
+- **Risks:** no customer contact since Oct 29; Salesforce status unclear
+- **Newest source:** [Dec 4 Salesforce snapshot](../../shared/salesforce-updates/updates/2026-12-04-forecast/salesforce-snapshot.json)
+<!-- snapshot:end -->
+
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
 
 | File | Purpose |

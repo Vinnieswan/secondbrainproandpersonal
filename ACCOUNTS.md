@@ -1,0 +1,99 @@
+# Accounts board
+
+Generated Mon Dec 7, 2026 2:57 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
+
+**65 accounts:** active 19 · nurture 6 · paused 1 · closed 21 · stub 17 · program 1
+
+## Needs attention
+
+- [ascent-funding](opportunities/ascent-funding/CURRENT.md): active with no dated next step
+- [dodge-construction](opportunities/dodge-construction/CURRENT.md): next step overdue (due 2026-12-04)
+- [dodge-construction](opportunities/dodge-construction/CURRENT.md): active but last customer touch 2026-10-23 (>30 days): nurture?
+- [equifax](opportunities/equifax/CURRENT.md): active with no dated next step
+- [hackensack-meridian-health](opportunities/hackensack-meridian-health/CURRENT.md): active with no dated next step
+- [intriq-ai](opportunities/intriq-ai/CURRENT.md): active with no dated next step
+- [kroll](opportunities/kroll/CURRENT.md): active with no dated next step
+- [levy-law-firms](opportunities/levy-law-firms/CURRENT.md): next step overdue (due 2026-12-01)
+- [nextera-energy](opportunities/nextera-energy/CURRENT.md): active with no dated next step
+- [regional-management](opportunities/regional-management/CURRENT.md): active with no dated next step
+- [revantage](opportunities/revantage/CURRENT.md): active but last customer touch 2026-10-30 (>30 days): nurture?
+
+## Active
+
+| Account | Stage / forecast | Next step | Due | Last touch |
+|---|---|---|---|---|
+| [levy-law-firms](opportunities/levy-law-firms/CURRENT.md) | existing customer (contract 2026-09-02 to 2027-09-01) · exp… | Vinnie sends Thomas the follow-up: page/credit math, Ryan's enum example, validated /extr… | **2026-12-01 overdue** | 2026-12-04 |
+| [dodge-construction](opportunities/dodge-construction/CURRENT.md) | 2. Scope · Q1 2027 Best Case · $120K Net New ARR · CRM clos… | Vinnie decides whether to close Dodge in Salesforce or get a dated test start from Sujit … | **2026-12-04 overdue** | 2026-10-23 |
+| [travelers](opportunities/travelers/CURRENT.md) | not verified — no Salesforce opportunity verified (account … | Vinnie checks for Sri's slot pick and, if silent, bumps with fresh slots or asks Tyler La… | 2026-12-07 | 2026-11-09 |
+| [mercor](opportunities/mercor/CURRENT.md) | renewal Closed Won $1.5M ARR, not net new (Dec 3 readback s… | Vinnie asks Mercor whether a PO is coming for the hosted API order form and sends the pos… | 2026-12-08 | 2026-12-04 |
+| [dhl](opportunities/dhl/CURRENT.md) | DHL + Land (Supply Chain): Stage 3 Technical & Business Val… | Europe Supply Chain testing-plan review with Filipe and Alexandre (Ryan, Arth): agree sco… | 2026-12-09 | 2026-12-01 |
+| [plante-moran](opportunities/plante-moran/CURRENT.md) | not verified — no Salesforce opportunity found (not in the … | Vinnie sends Fred the peer tax-firm items (C-0027) and the landing page (C-0076) before t… | 2026-12-09 | 2026-12-03 |
+| [servus-credit-union](opportunities/servus-credit-union/CURRENT.md) | 3. Technical & Business Validation · Q4 Best Case · $32,800… | Servus finishes its Security Assessment (C-0055); Vinnie then holds the proposed 20-min d… | 2026-12-09 | 2026-12-02 |
+| [hexaware](opportunities/hexaware/CURRENT.md) | Stage 3 Technical & Business Validation · Q4 Best Case · $1… | Vinnie gets the commercial call with Jith booked through Santhosh (C-0021; Santhosh's sid… | 2026-12-11 | 2026-12-02 |
+| [marsh](opportunities/marsh/CURRENT.md) | prospecting · first discovery/demo with Clive Foley (MMA) b… | Vinnie meets Arth to prepare doc-agent use cases and rehearse the policy demo for the Dec… | 2026-12-11 | 2026-11-12 |
+| [revantage](opportunities/revantage/CURRENT.md) | 2. Scope · Q1 2027 Best Case · $85K net-new ARR · CRM close… | Vinnie close-lost the opportunity and move Revantage to BDR cadence if Edward is still si… | 2026-12-11 | 2026-10-30 |
+| [wpp](opportunities/wpp/CURRENT.md) | 3. Technical & Business Validation · Q1 2027 Best Case · $1… | Get into Hemant's Teams group chat; Ryan verifies the France/UK invoices and UK schema, t… | 2026-12-11 | 2026-12-03 |
+| [blue-cross-blue-shield-north-carolina](opportunities/blue-cross-blue-shield-north-carolina/CURRENT.md) | 2. Scope (Salesforce Nov 20) · forecast category and amount… | Reconfirm with Steve around Dec 17–18, then run the pipeline review with the public-sampl… | 2026-12-22 | 2026-12-02 |
+| [ascent-funding](opportunities/ascent-funding/CURRENT.md) | Closed Won (Q4 Closed, $26K) · now in implementation: buyer… | none dated — get Chris/Sid's review date and their edited schemas/field definitions on Jo… | — | 2026-12-03 |
+| [equifax](opportunities/equifax/CURRENT.md) | not verified — no Equifax opportunity among Vinnie's Dec 4 … | none dated — Sundeep Mehrotra emails an intro to Lon Yoder; Ryan prepares how Reducto dif… | — | 2026-12-01 |
+| [hackensack-meridian-health](opportunities/hackensack-meridian-health/CURRENT.md) | 2. Scope · Q1 2027 Best Case · $50K Net New ARR · CRM close… | none dated — Vinnie (with Ryan) sends Lane the "Workshop and Next Steps" follow-up, draft… | — | 2026-11-13 |
+| [intriq-ai](opportunities/intriq-ai/CURRENT.md) | Closed Won ("Intriq AI Land", Salesforce Nov 20) · no open … | none dated — get an explicit credit decision on the disputed $592.94 invoice from the bil… | — | 2026-11-13 |
+| [kroll](opportunities/kroll/CURRENT.md) | 2. Scope · Q1 2027 Pipeline (moved from Best Case Nov 30) ·… | none dated — Vinnie sends Veeral the Dec 2 follow-up (eval best practices, deployment opt… | — | 2026-12-01 |
+| [nextera-energy](opportunities/nextera-energy/CURRENT.md) | 1. Discovery · Q1 2027 Best Case · $50K Net New ARR · close… | none dated — Vinnie sends (or confirms sent) the Nov 23 reply to Sofie, which is in Gmail… | — | 2026-11-19 |
+| [regional-management](opportunities/regional-management/CURRENT.md) | Stage 2 Scope · Q1 2027 Best Case · $100K · CRM close 2027-… | none dated — get Prabhash's reply to the Dec 2 photo-test email (photos, quick call with … | — | 2026-11-26 |
+
+## Nurture
+
+| Account | Stage / forecast | Next step | Last touch |
+|---|---|---|---|
+| [amerihealth](opportunities/amerihealth/CURRENT.md) | Salesforce 1. Discovery · Pipeline · $50K · close 2027-02-1… | none dated — re-engage Liu Lin with the micro1 benchmark and ask for the director's decis… | 2026-09-22 |
+| [arag](opportunities/arag/CURRENT.md) | not verified — Nov 20 Salesforce showed 1. Discovery · $50K… | none dated — get Ryan's Atlas result and send Kelly the written recap with a proposed pil… | 2026-10-29 |
+| [finstra](opportunities/finstra/CURRENT.md) | partnership exploration (Finastra refers partners into Loan… | none dated — confirm whether the NDA promised Aug 21 was ever sent, then re-engage Robert… | 2026-08-21 |
+| [justworks](opportunities/justworks/CURRENT.md) | existing customer (payroll-history ingestion) · renewal opp… | none dated — qualify the Nov 3–Dec 2 usage ramp (~60K pages) with Ryan/Billing, then deci… | 2026-11-03 |
+| [majesco](opportunities/majesco/CURRENT.md) | not verified — no Majesco opportunity seen in the Nov 20–De… | none dated — send Sheshmani the recap and set the technical meeting with Divya (both prom… | 2026-08-18 |
+| [tpg](opportunities/tpg/CURRENT.md) | TPG Land, 1. Discovery · was Q1 Best Case $100K, close 2027… | none dated — Vinnie picks a portfolio company (Smith + Howard, Lab 39 or G&A Partners) fo… | 2026-08-24 |
+
+## Paused
+
+| Account | Stage / forecast | Next step | Last touch |
+|---|---|---|---|
+| [siemens](opportunities/siemens/CURRENT.md) | not verified (not in the Dec 4 Q4/Q1 Salesforce forecast ro… | none dated — no proactive outreach while paused; if Felix reopens, use his introduction t… | 2026-11-16 |
+
+## Outcomes (won and lost)
+
+| Account | Status | Outcome |
+|---|---|---|
+| [aecom](opportunities/aecom/CURRENT.md) | closed | lost 2026-10-29 — reason not recorded |
+| [alldata](opportunities/alldata/CURRENT.md) | closed | lost 2026-11-11 — reason not recorded in Salesforce; on the Oct 30 call the contact attended for personal learning only… |
+| [amtrust](opportunities/amtrust/CURRENT.md) | closed | lost 2026-12-04 — closed in the stale-opportunity cleanup agreed with Dan Teller (C-0011); no customer activity after t… |
+| [ascent-funding](opportunities/ascent-funding/CURRENT.md) | active | won 2026-10-21 — Ascent Funding Land ($26K) for loan-document extraction (transcripts first); reason not recorded |
+| [benchmark-international](opportunities/benchmark-international/CURRENT.md) | closed | lost 2026-09-02 — reason not recorded |
+| [careabout](opportunities/careabout/CURRENT.md) | closed | lost, close date not recorded — Salesforce CareAbout.com Land is Closed Lost (Nov 20 readback); reason not recorded |
+| [cast-and-crew](opportunities/cast-and-crew/CURRENT.md) | closed | lost 2026-10-12 — Salesforce castandcrew.com Closed Lost; reason not recorded |
+| [commenda](opportunities/commenda/CURRENT.md) | closed | lost 2026-07-22 — to Extend.ai: Commenda wanted schema-less extraction and we kept selling prompted schemas plus split;… |
+| [crunchafi](opportunities/crunchafi/CURRENT.md) | closed | lost 2026-09-09 — went dark: promised sample documents never arrived and 15+ outreach attempts went unanswered (Salesfo… |
+| [eq-collaborative](opportunities/eq-collaborative/CURRENT.md) | closed | lost 2026-12-04 — reason not recorded (closed in Salesforce during the stale-pipeline cleanup, C-0011; last customer wo… |
+| [h-r-block](opportunities/h-r-block/CURRENT.md) | closed | lost 2026-09-02 — Bob Crawford paused for bandwidth on Sept 2 (said he wanted to come back); H&R Block Land is Closed L… |
+| [instead](opportunities/instead/CURRENT.md) | closed | won 2026-09-11 — reason not recorded (Salesforce amount $265K; Nov 23 usage note cites a $240K annual commitment, renew… |
+| [intriq-ai](opportunities/intriq-ai/CURRENT.md) | active | won 2026-08-11 — reason not recorded; Growth agreement signed Aug 10 ET via Juro, platform fee waived (Salesforce close… |
+| [jane-street](opportunities/jane-street/CURRENT.md) | closed | lost 2026-09-10 — reason not recorded in Salesforce; the July calls show build vs buy unresolved, no mandate or POC tim… |
+| [levy-law-firms](opportunities/levy-law-firms/CURRENT.md) | active | won 2026-09-02 — annual order ($25K platform + $23K usage commit) for PII redaction via Deep Extract, after POC on Levy… |
+| [mercor](opportunities/mercor/CURRENT.md) | active | won 2026-12-04 — $1.5M hosted renewal recommit (Chris and Kuai aligned combined usage at $1.5M, Nov 22); signed Dec 3 b… |
+| [questrade](opportunities/questrade/CURRENT.md) | closed | lost 2026-08-28 — reason not recorded |
+| [sensiba](opportunities/sensiba/CURRENT.md) | closed | lost 2026-11-30 — reason not recorded |
+| [spincsci](opportunities/spincsci/CURRENT.md) | closed | lost 2026-11-30 — reason not recorded |
+| [stewart-title](opportunities/stewart-title/CURRENT.md) | closed | lost 2026-08-31 — reason not recorded |
+| [tn-kidney](opportunities/tn-kidney/CURRENT.md) | closed | lost 2026-09-11 — reason not recorded (two "tnkidney.com" records Closed Lost, Sep 2 $30K and Sep 11 $45K; seller note … |
+| [truemedlis](opportunities/truemedlis/CURRENT.md) | closed | won 2026-08-25 — reason not recorded (Aug 18 call: Bahir would sign if the $25K platform fee was removed or reduced; cl… |
+| [twitch](opportunities/twitch/CURRENT.md) | closed | lost 2026-11-19 — Nov 9 discovery was a no-show; Yao Xie unreachable (two email bounces) and not rescheduled |
+| [wiley](opportunities/wiley/CURRENT.md) | closed | lost 2026-12-04 — closed as stale (agreed with Dan Teller Dec 3): evaluation never started after Sathindu's planning-se… |
+| [zeomega](opportunities/zeomega/CURRENT.md) | closed | lost 2026-11-30 — reason not recorded; no reply to the Nov 10 restart-or-pause email and no buyer activity since the Se… |
+
+## Programs
+
+[atlas-abm](opportunities/atlas-abm/CURRENT.md)
+
+## Stubs (no customer evidence yet)
+
+[autozone](opportunities/autozone/CURRENT.md), [baylor-university](opportunities/baylor-university/CURRENT.md), [cerberus-capital-management](opportunities/cerberus-capital-management/CURRENT.md), [conduent](opportunities/conduent/CURRENT.md), [conservice](opportunities/conservice/CURRENT.md), [d-e-shaw](opportunities/d-e-shaw/CURRENT.md), [elevance-health](opportunities/elevance-health/CURRENT.md), [fm-global](opportunities/fm-global/CURRENT.md), [guggenheim-partners](opportunities/guggenheim-partners/CURRENT.md), [healthfirst-nyc](opportunities/healthfirst-nyc/CURRENT.md), [jeppesen-foreflight](opportunities/jeppesen-foreflight/CURRENT.md), [morningstar](opportunities/morningstar/CURRENT.md), [oetker-group](opportunities/oetker-group/CURRENT.md), [otto-group](opportunities/otto-group/CURRENT.md), [rakuten-and-chime](opportunities/rakuten-and-chime/CURRENT.md), [snapsheet](opportunities/snapsheet/CURRENT.md), [sycomp](opportunities/sycomp/CURRENT.md)
+

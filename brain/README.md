@@ -10,7 +10,7 @@ Claude and Codex write and maintain it. You read it, steer it, and correct it.
 
 - **Before** prep, outreach, discovery or eval design, the agent reads the relevant pages here.
 - **After** substantive account work, the agent files anything that generalizes, with a dated link back to the account evidence, and logs it in [log.md](log.md).
-- **Weekly, or when you ask** ("lint the brain"), the agent checks for contradictions, stale claims, missing pages and broken links.
+- **Every Friday** (the weekly review) and when you ask ("lint the brain"), the agent checks for contradictions, stale claims, missing pages and broken links, and files won and lost outcomes against the plays and objections those deals used.
 
 The rules live in the "Second brain" section of the root `AGENTS.md` and in `.agents/skills/brain-maintenance/SKILL.md`.
 

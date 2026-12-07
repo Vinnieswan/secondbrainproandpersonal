@@ -1,5 +1,21 @@
 # ZeOmega — workspace context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** closed
+- **Outcome:** lost 2026-11-30 — reason not recorded; no reply to the Nov 10 restart-or-pause email and no buyer activity since the Sep 8 call
+- **Stage / forecast:** Closed Lost · Omitted · $40K (Salesforce, Dec 4); the log below still shows 2. Scope as of Nov 25
+- **Next step:** none dated — reopen only if Nitin replies; then ask for the demo outcome, an implementation owner, a sponsor and a dated milestone
+- **Last customer touch:** 2026-09-08 — sync call with Nitin ([Gong transcript](transcripts/meetings/gong/7404775354762942614.md))
+- **We owe them:** nothing open (word-highlight retest plan prepared internally, not run)
+- **They owe us:** internal demo outcome and a reply to the Nov 10 email (none seen)
+- **People:** Nitin (led the technical POC; implementation could move to another team) · decision maker not confirmed
+- **MEDDPICC gaps:** economic buyer, champion, metrics, decision process, paper process (BAA)
+- **Risks:** word-level citation precision on handwriting was the open technical issue
+- **Newest source:** [Dec 4 Salesforce snapshot](../../shared/salesforce-updates/updates/2026-12-04-forecast/salesforce-snapshot.json)
+<!-- snapshot:end -->
+
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
 
 ## Recent conversations

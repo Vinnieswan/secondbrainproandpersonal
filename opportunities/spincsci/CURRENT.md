@@ -1,5 +1,21 @@
 # SpincSci — workspace context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** closed
+- **Outcome:** lost 2026-11-30 — reason not recorded
+- **Stage / forecast:** Closed Lost · Omitted · $30K (Salesforce, Dec 4; record name spinsci.com)
+- **Next step:** none dated — none planned; reopen only if SpinSci returns with end-customer feedback
+- **Last customer touch:** 2026-08-10 — testing-plan call with Karthik and team ([Gong transcript](transcripts/meetings/gong/1692284775156623862.md))
+- **We owe them:** nothing verified open
+- **They owe us:** end-customer feedback on the demo results (promised Aug 10; never seen)
+- **People:** Karthik (SpinSci lead contact; role not confirmed) · decision maker not confirmed
+- **MEDDPICC gaps:** economic buyer, champion, decision process, paper process, metrics
+- **Risks:** middleware deal depended on SpinSci's own end customer
+- **Newest source:** [Dec 4 Salesforce snapshot](../../shared/salesforce-updates/updates/2026-12-04-forecast/salesforce-snapshot.json)
+<!-- snapshot:end -->
+
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
 
 ## Recent conversations

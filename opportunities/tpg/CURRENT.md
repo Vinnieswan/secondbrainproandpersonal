@@ -1,5 +1,21 @@
 # TPG current opportunity context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** nurture
+- **Outcome:** open
+- **Stage / forecast:** TPG Land, 1. Discovery · was Q1 Best Case $100K, close 2027-01-15 in the Nov 20 forecast · absent from the Dec 4 Q4/Q1 Salesforce snapshot, current CRM status not verified
+- **Next step:** none dated — Vinnie picks a portfolio company (Smith + Howard, Lab 39 or G&A Partners) for James to prospect (C-0044), then reopen Brian/Allon on one named workflow owner
+- **Last customer touch:** 2026-08-24 — Brian Goffman's email reply that he would share the one-pager with the portfolio ([verified relationship updates](#verified-relationship-updates))
+- **We owe them:** nothing open
+- **They owe us:** portfolio introductions Brian offered Aug 24 (none verified since)
+- **People:** Allon Katz (TPG Capital, primary contact) · Brian Goffman (leads AI initiatives) · champion and decision maker not confirmed
+- **MEDDPICC gaps:** metrics, economic buyer, decision criteria, decision process, paper process, identified pain (no named workflow), champion
+- **Risks:** sponsor/distribution relationship with no buying process; Conservice chose DeployCo first; no customer reply in over three months
+- **Newest source:** [Nov 20 Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md)
+<!-- snapshot:end -->
+
 Updated November 18, 2026, America/New_York.
 
 TPG remains a sponsor/distribution relationship with a potential internal use case. No verified portfolio introduction, real evaluation corpus, agreed success criteria, budget or active customer buying process is established in the reviewed records.

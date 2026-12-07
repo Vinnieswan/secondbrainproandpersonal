@@ -1,5 +1,21 @@
 # AECOM — workspace context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** closed
+- **Outcome:** lost 2026-10-29 — reason not recorded
+- **Stage / forecast:** Closed Lost · $50K · close 2026-10-29 ([Dec 4 Salesforce readback](../../shared/salesforce-updates/updates/2026-12-04-forecast/salesforce-snapshot.json))
+- **Next step:** none dated — nothing open; a restart would begin with Payal Gupta's test documents and expected answers
+- **Last customer touch:** 2026-09-22 — discovery/demo with Payal Gupta ([transcript](transcripts/meetings/gong/2336091244393162219.md))
+- **We owe them:** nothing open (Sept 24 docs-and-next-steps email drafted, not seen sent)
+- **They owe us:** nothing open (test documents never verified received)
+- **People:** Payal Gupta (PM, enterprise AI assistant; potential champion) · architecture team unnamed · decision maker not confirmed
+- **MEDDPICC gaps:** economic buyer, champion, metrics, decision criteria, decision process, paper process
+- **Risks:** none open
+- **Newest source:** [Dec 4 Salesforce readback](../../shared/salesforce-updates/updates/2026-12-04-forecast/salesforce-snapshot.json)
+<!-- snapshot:end -->
+
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
 
 | File | Purpose |

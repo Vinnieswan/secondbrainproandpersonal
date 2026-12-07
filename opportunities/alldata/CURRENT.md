@@ -1,5 +1,21 @@
 # ALLDATA current opportunity
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** closed
+- **Outcome:** lost 2026-11-11 — reason not recorded in Salesforce; on the Oct 30 call the contact attended for personal learning only, reported no current issues and similar work in-house
+- **Stage / forecast:** Closed Lost · Omitted · $50K (Salesforce, Dec 4)
+- **Next step:** none dated — reopen only with a company-authorized sponsor and a real document workflow
+- **Last customer touch:** 2026-10-30 — call with Ramakrishna Pothannagaari ([Gong transcript](transcripts/meetings/gong/2689063642788053580.md))
+- **We owe them:** nothing open (Oct 30 offer to send information; not seen sent)
+- **They owe us:** nothing
+- **People:** Ramakrishna Pothannagaari (Lead Developer; said he was not speaking for ALLDATA) · decision maker not confirmed · James Gashi owns the account in Salesforce
+- **MEDDPICC gaps:** all: no metrics, economic buyer, pain, decision process or champion
+- **Risks:** AutoZone parent context is separate; no authorized evaluation ever existed
+- **Newest source:** [Dec 3 refresh report](updates/dossier/2026-12-03T152600Z.md)
+<!-- snapshot:end -->
+
 ## December 3, 2026 — dossier refresh: opportunity Closed Lost
 
 Salesforce records [ALLDATA New Business Q4 2026](https://reducto.lightning.force.com/lightning/r/Opportunity/006an00000z4FJtAAM/view) as **Closed Lost**, close date **November 11, 2026**. This supersedes the October 29 values below (Stage 0, close date December 27). The evidence is the Nov 20 Salesforce snapshot ([copy](sources/crm/2026-11-20-salesforce-closed-lost.json)) and the internal Nov 20 forecast note ([excerpt](sources/email/1a1fa55a0fc9c569-alldata-excerpt.md)). No customer email, call, meeting or Slack activity was found after October 30. Treat the account as closed or nurture; reopening needs a sponsor authorized by the company and a real document workflow. [Refresh report](updates/dossier/2026-12-03T152600Z.md)

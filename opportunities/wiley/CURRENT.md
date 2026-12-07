@@ -1,5 +1,21 @@
 # Wiley — workspace context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** closed
+- **Outcome:** lost 2026-12-04 — closed as stale (agreed with Dan Teller Dec 3): evaluation never started after Sathindu's planning-season pause, no buyer reply since Oct 27
+- **Stage / forecast:** Closed Lost · $500K · close 2026-12-04 ([Dec 4 Salesforce readback](../../shared/salesforce-updates/updates/2026-12-04-forecast/salesforce-snapshot.json))
+- **Next step:** none dated — reopen only if Sathindu answers Vinnie's Dec 3 check-in; James may map a second research-content owner for a small equation-PDF test
+- **Last customer touch:** 2026-10-27 — Sathindu's email that evaluations had not started (planning season) ([Dec 2 review](sources/refresh/2026-12-02.json))
+- **We owe them:** R1/ParseBench comparison and side-by-side outputs (promised; not verified sent)
+- **They owe us:** evaluation restart and update (not received)
+- **People:** Sathindu (evaluation contact; title not confirmed) · champion, decision maker and economic buyer not confirmed
+- **MEDDPICC gaps:** economic buyer, champion, metrics, decision criteria, decision process, paper process
+- **Risks:** buyer's sub-cent per-document baseline vs ~1–1.5¢ at mini list; no savings case proven
+- **Newest source:** [Dec 4 Salesforce readback](../../shared/salesforce-updates/updates/2026-12-04-forecast/salesforce-snapshot.json)
+<!-- snapshot:end -->
+
 ## December 3, 2026 evening ET | Sathindu check-in sent
 
 [Vinnie's follow-up](https://mail.google.com/mail/u/0/#all/1a23e68eaef05ea9) asked if the project is active and referenced mini's base page rate. No newer buyer reply or scheduled evaluation surfaced. Avoid a duplicate touch; James can map a second research-content ingestion owner for a limited test on rejected equation-heavy PDFs. The buyer's earlier sub-cent/document baseline and 10–15 pages per document imply 1–1.5¢ at mini base list before extras, not a proven savings case for full replacement. No new buyer commitment or CRM change.

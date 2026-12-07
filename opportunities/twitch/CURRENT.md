@@ -1,5 +1,21 @@
 # Twitch — current context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** closed
+- **Outcome:** lost 2026-11-19 — Nov 9 discovery was a no-show; Yao Xie unreachable (two email bounces) and not rescheduled
+- **Stage / forecast:** Closed Lost · $100K · close 2026-11-19 ([Dec 4 Salesforce readback](../../shared/salesforce-updates/updates/2026-12-04-forecast/salesforce-snapshot.json))
+- **Next step:** none dated — nothing open; requalify only if Yao Xie answers the LinkedIn note
+- **Last customer touch:** none — inbound contact-form request only; the Nov 9 call was a no-show (verified Nov 29)
+- **We owe them:** nothing
+- **They owe us:** nothing
+- **People:** Yao Xie (inbound requester; role not confirmed) · decision maker not confirmed
+- **MEDDPICC gaps:** all; never qualified
+- **Risks:** none open
+- **Newest source:** [Dec 4 Salesforce readback](../../shared/salesforce-updates/updates/2026-12-04-forecast/salesforce-snapshot.json)
+<!-- snapshot:end -->
+
 ## November 9, 2026 — inbound use-case interpretation
 
 The user reports an upcoming conversation with [Yao Xie](https://www.linkedin.com/in/yaoxie123/) at Twitch, whose contact-form request was “turning design doc, figma charts into usable data.” Preserve this as user-reported inbound context, not a completed discovery call.

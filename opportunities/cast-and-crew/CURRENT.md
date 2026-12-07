@@ -1,5 +1,21 @@
 # Cast and Crew — workspace context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** closed
+- **Outcome:** lost 2026-10-12 — Salesforce castandcrew.com Closed Lost; reason not recorded
+- **Stage / forecast:** Closed Lost ($0, close 2026-10-12, Dec 4 Salesforce snapshot) · not in forecast · Attio also Closed Lost (Oct 29 planner report)
+- **Next step:** none dated — decide whether to re-approach with the residuals outreach to Katarina (drafted Oct 29, not seen sent)
+- **Last customer touch:** not verified — no two-way customer contact in the repository; Salesforce last activity Sep 1 (type unknown); no Gong calls matched
+- **We owe them:** nothing open
+- **They owe us:** nothing open
+- **People:** Katarina (SVP Payroll Operations, per Vinnie; not verified) · champion, decision maker and technical owner not confirmed
+- **MEDDPICC gaps:** all: no qualified pain, buyer, criteria or process on record
+- **Risks:** Cast & Crew is staffing its own OCR-accuracy team (Textract / Azure Form Recognizer), so it may build in-house
+- **Newest source:** [Nov 20 Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md)
+<!-- snapshot:end -->
+
 [Original Google Doc text, recovered October 28](sources/google-drive/2026-10-28-original-pov.md) — historical August 11 POV; claims not reverified.
 
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.

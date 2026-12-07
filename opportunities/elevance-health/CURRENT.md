@@ -1,5 +1,21 @@
 # Elevance Health — workspace context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** stub
+- **Outcome:** open
+- **Stage / forecast:** no Salesforce opportunity verified · Atlas ABM prospecting (Nooks sequence, five manual email drafts, unsent)
+- **Next step:** none dated — Vinnie reviews the six rewritten Nooks emails, checks the bounced addresses and decides on Kiran Canchi before sending
+- **Last customer touch:** 2026-11-16 — Nooks call with Kiran Canchi: not his area, procurement only, told not to talk to vendors (per the [Dec 7 chat](transcripts/claude/3a61d913-2b25-435e-8673-b9f3858abb60.md))
+- **We owe them:** nothing
+- **They owe us:** nothing
+- **People:** no champion or buyer · prospects include Reddi Gudla, Bryce Ott, Ashok Chennuru and Marla Wilson (VP Provider Data Solutions); none qualified
+- **MEDDPICC gaps:** all: no opportunity yet
+- **Risks:** bounced emails for Naga Vellala and Ashok Chennuru; earlier no-interest replies (Ashok Nandepu, Dang Vo); Rajeev Ranjan still in another owner's sequence
+- **Newest source:** [Dec 7 SFDC hooks review chat](transcripts/claude/3a61d913-2b25-435e-8673-b9f3858abb60.md)
+<!-- snapshot:end -->
+
 ## December 1, 2026 — Atlas messaging hypothesis
 
 The [December 1 internal planning discussion](https://notes.granola.ai/d/not_oh1o64qq93qp20) includes Elevance in the five-account campaign. [Elevance’s description of electronic prior authorization](https://www.elevancehealth.com/our-approach-to-health/whole-health/electronic-prior-authorization-through-provider-partnerships) provides a concrete starting point. Ask the operational owner where an electronic request still needs manual evidence assembly or another request for provider records. Measure first-pass completeness and time to review readiness. Do not assume an incumbent gap or propose automation of clinical decisions. Start with existing account contacts and qualify ownership before sending. No outreach.

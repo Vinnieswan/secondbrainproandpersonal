@@ -1,3 +1,21 @@
+# Kroll (2026-07-07) — workspace context
+
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** active
+- **Outcome:** open
+- **Stage / forecast:** 2. Scope · Q1 2027 Pipeline (moved from Best Case Nov 30) · $50K · CRM close 2027-01-16
+- **Next step:** none dated — Vinnie sends Veeral the Dec 2 follow-up (eval best practices, deployment options, NDA request) (C-0028, C-0029)
+- **Last customer touch:** 2026-12-01 — evaluation-scoping call with Veeral Shah, Vinnie and Ryan ([transcript](transcripts/meetings/gong/6993639069471713893.md))
+- **We owe them:** eval best practices and deployment options, Gmail draft saved Dec 2, not seen sent (C-0028); NDA resolution, Kroll's form preferred (C-0029); implementation-support options
+- **They owe us:** intro to the technical stakeholder(s) to start the eval (C-0054); sample corpus and criteria (not confirmed)
+- **People:** Veeral Shah (leads AI transformation / value creation; sponsor) · technical owner not confirmed · decision maker not confirmed
+- **MEDDPICC gaps:** metrics (thresholds), economic buyer, decision criteria, decision process, paper process (NDA and procurement), champion not confirmed
+- **Risks:** limited Kroll engineering bandwidth; follow-up unsent since Dec 2; incumbent Azure OpenAI flow as comparison; transformation funding is not Reducto-specific budget
+- **Newest source:** [Dec 2 Gmail draft receipt](deliverables/2026-12-02-gmail-draft-receipt.md)
+<!-- snapshot:end -->
+
 ## December 1, 2026 — completed evaluation-scoping call
 
 Veeral met Vinnie and Ryan for a 30-minute discovery/evaluation-scoping discussion. He wants to partner for data capture into valuation workflows, retains human review, and prioritizes recall, source transparency and broader document coverage. He reported approved funding for the AI transformation initiative and constrained implementation staffing; this does not establish a Reducto-specific budget, amount or purchase approval. [Original call](https://us02-20917.app.gong.io/call?id=6993639069471713893).
@@ -5,9 +23,6 @@ Veeral met Vinnie and Ryan for a 30-minute discovery/evaluation-scoping discussi
 Next: Veeral to organize and introduce technical stakeholders; Vinnie/Ryan to provide evaluation best practices and deployment guidance; Vinnie to verify MNDA and implementation-support options. User says Ryan will provide the materials; delivery remains pending. Vinnie's two-to-three-week evaluation was a proposal. No named owner, accepted corpus, numerical thresholds, kickoff/readout date, procurement approval or completed evaluation was established. Preserve private-credit facility/tranche review requirements and the separate firmwide Databricks work-product intelligence opportunity with provenance. No CRM change; November 30 Pipeline classification remains dated CRM evidence.
 
 [Call evaluation](deliverables/2026-12-01-call-evaluation.md) · [Follow-up draft](deliverables/2026-12-01-followup-email.txt) · [Full available transcript](sources/2026-12-01-gong-transcript.md). The existing Gmail draft was read as context; no email or external draft was changed.
-
-
-# Kroll (2026-07-07) — workspace context
 
 ## December 1, 2026 — NDA status remains unconfirmed
 

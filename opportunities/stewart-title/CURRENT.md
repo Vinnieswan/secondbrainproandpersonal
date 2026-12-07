@@ -1,5 +1,21 @@
 # Stewart Title (2026-07-10) — workspace context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** closed
+- **Outcome:** lost 2026-08-31 — reason not recorded
+- **Stage / forecast:** Closed Lost · $80K (Salesforce, Nov 20 refresh)
+- **Next step:** none dated — none planned
+- **Last customer touch:** 2026-07-13 — demo and discovery call ([Gong transcript](transcripts/meetings/gong/6320842884750901249.md))
+- **We owe them:** nothing verified open
+- **They owe us:** NDA through procurement and hard sample documents (Jul 13; never seen)
+- **People:** Jen (debrief and NDA owner on the call; title not confirmed) · Charles Murray (on the call; title not confirmed) · decision maker not confirmed
+- **MEDDPICC gaps:** all: metrics, economic buyer, decision process, paper process, champion
+- **Risks:** none current (closed); a 6–8-week vendor selection was mentioned in July and its outcome is unknown
+- **Newest source:** [Nov 20 Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md)
+<!-- snapshot:end -->
+
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
 
 ## Recent conversations

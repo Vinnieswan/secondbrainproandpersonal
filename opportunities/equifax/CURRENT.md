@@ -1,5 +1,21 @@
 # Equifax (2026-07-01) — workspace context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** active
+- **Outcome:** open
+- **Stage / forecast:** not verified — no Equifax opportunity among Vinnie's Dec 4 Q4/Q1 Salesforce rows; recent calls led by Ryan Radford
+- **Next step:** none dated — Sundeep Mehrotra emails an intro to Lon Yoder; Ryan prepares how Reducto differs from Equifax's Google (Vertex AI) and UiPath stack
+- **Last customer touch:** 2026-12-01 — quick sync with Sundeep Mehrotra ([transcript](transcripts/meetings/gong/6390954644631770707.md))
+- **We owe them:** differentiation versus the Google stack for the Lon Yoder meeting
+- **They owe us:** intro email to Lon Yoder (Sundeep); business-unit interest in a pilot (from the Nov 17 demo)
+- **People:** Sundeep Mehrotra (manages third-party partners; connector) · Lon Yoder (Operations and Business Enablement; named key tech decision maker, not yet met) · champion not confirmed
+- **MEDDPICC gaps:** economic buyer, champion, metrics, decision criteria, decision process, paper process
+- **Risks:** Google-shop incumbent; Aug 4 contact (Attila Imecs) said Equifax prefers to build in-house; most proposed contacts have left or lack tech ownership
+- **Newest source:** [Dec 1 transcript](transcripts/meetings/gong/6390954644631770707.md)
+<!-- snapshot:end -->
+
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
 
 ## Recent conversations

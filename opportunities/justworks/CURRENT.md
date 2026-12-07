@@ -1,5 +1,21 @@
 # Justworks — workspace context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** nurture
+- **Outcome:** open
+- **Stage / forecast:** existing customer (payroll-history ingestion) · renewal opp in Discovery, June 30 seller date (per Dec 3 entry) · not in Q4/Q1 forecast · amount not verified
+- **Next step:** none dated — qualify the Nov 3–Dec 2 usage ramp (~60K pages) with Ryan/Billing, then decide on sending Adit's drafted note to Mike Seckler
+- **Last customer touch:** 2026-11-03 — Clark Minns support thread, API working (Vinnie cc'd) ([source](sources/email/2026-11-16-clark-minns-support-thread.json)); last sales call 2026-10-16 with Malvika Varma ([transcript](transcripts/meetings/gong/7287640347411777841.md))
+- **We owe them:** nothing promised; Oct 16 "reconnect late November" window passed with no meeting booked
+- **They owe us:** nothing outstanding; no reply to Clark email (Nov 16) or Slack product update (Nov 18)
+- **People:** Malvika Varma (onboarding priorities, sponsor not confirmed) · Clark Minns (Manager, Tax Notices, user) · Mike Seckler (target of Adit's drafted note) · decision maker and technical owner not confirmed
+- **MEDDPICC gaps:** economic buyer, decision process, paper process, champion, metrics for onboarding use case
+- **Risks:** no response since Oct 16; Studio unsupported in their Hybrid VPC org; Atlas/Doc Agents deployment fit unverified; usage ramp source unreconciled
+- **Newest source:** [Dec 3 usage-ramp entry citing Devin's Slack analysis](https://reductoai.slack.com/archives/C0BDD08CXJS/p1796321076369339); [Dec 2 Adit note, drafted, not seen sent](deliverables/2026-12-02-adit-note-to-mike-seckler.md)
+<!-- snapshot:end -->
+
 ## December 3, 2026 — usage ramp worth qualifying
 
 [Devin’s 30-day account-level analysis](https://reductoai.slack.com/archives/C0BDD08CXJS/p1796321076369339) reported roughly 60K product pages Nov 3–Dec 2 versus 3K in the prior 30 days, with 10–12K pages in each of the last two weeks. This is an attributed trend, not independently reconciled billable production or proof of the workflow responsible. Verify production org, endpoint mix, recurring jobs, duplicate processing/retries and test traffic with Ryan/Billing; then use the existing contact thread to identify workload owner and near-term volume/review needs. Do not attribute to tax notices or onboarding without evidence. [Q2 renewal](https://reducto.lightning.force.com/lightning/r/Opportunity/006an000012zpstAAA/view) remains Discovery, June 30 seller date. No outreach, pricing or CRM change made.

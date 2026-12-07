@@ -1,5 +1,21 @@
 # Majesco (2026-06-23) — workspace context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** nurture
+- **Outcome:** open
+- **Stage / forecast:** not verified — no Majesco opportunity seen in the Nov 20–Dec 4 Salesforce snapshots
+- **Next step:** none dated — send Sheshmani the recap and set the technical meeting with Divya (both promised Aug 18, not seen done)
+- **Last customer touch:** 2026-08-18 — intro call with Sheshmani ([transcript](transcripts/meetings/gong/7946190173847449620.md))
+- **We owe them:** recap email on platform and insurance use cases (not seen sent); meeting with Divya on implementation and accuracy
+- **They owe us:** access to Divya for product implementation and performance metrics (not confirmed)
+- **People:** Sheshmani (Majesco, role not confirmed) · Divya (Majesco, implementation detail; role not confirmed) · champion and decision maker not confirmed
+- **MEDDPICC gaps:** metrics, economic buyer, decision criteria, decision process, paper process, identified pain, champion
+- **Risks:** Sheshmani saw no strong differentiator; in-house DocScribe on Azure Document Intelligence and OpenAI is in production with no complaints
+- **Newest source:** [Aug 18 Gong context](sources/GONG-CONTEXT.md)
+<!-- snapshot:end -->
+
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
 
 ## Recent conversations

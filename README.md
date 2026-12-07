@@ -4,7 +4,12 @@ This private repository is the shared home for opportunity work, evidence and de
 
 ## Start here
 
-Choose an opportunity below. Its INDEX.md links current work, source material and conversation history. Keep new results in that same folder.
+- **[ACCOUNTS.md](ACCOUNTS.md):** where every deal stands, one line each, with what needs attention at the top.
+- **[commitments/open.md](commitments/open.md):** everything owed, either way.
+- **[brain/index.md](brain/index.md):** what works across deals.
+- **In a chat:** `/prep <account>` before a call, `/debrief <account>` after it, `/followup <account>` for the email, `/weekly` on Fridays, `/forecast` for the numbers.
+
+Each opportunity below has an INDEX.md that links current work, source material and conversation history. The snapshot at the top of its CURRENT.md says where the deal stands. Keep new results in that same folder.
 
 ## Work from desktop or cloud
 

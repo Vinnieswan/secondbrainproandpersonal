@@ -5,7 +5,7 @@ description: Save Reducto opportunity work, source evidence, meeting and convers
 
 Use the repository's root AGENTS.md and the account's INDEX.md to locate current context. Preserve the user's deliverables, full available meeting transcripts, relevant email context, source links and conversation history in the same account folder.
 
-Before editing, retrieve the latest shared account files when access is available. Update the current brief and next steps, append a dated change record, and retain the underlying source text with provider, source ID/link, event date and retrieval time. Label incomplete retrieval, excerpts and unverified facts.
+Before editing, retrieve the latest shared account files when access is available. Rewrite the snapshot at the top of CURRENT.md when the work changed where the deal stands (`.agents/skills/account-snapshot/SKILL.md`), add a dated change record below the snapshot, and retain the underlying source text with provider, source ID/link, event date and retrieval time. Label incomplete retrieval, excerpts and unverified facts.
 
 Export only user-facing conversation content. Exclude hidden reasoning, system instructions and credentials. If a full transcript cannot be retrieved, save the available session record and name the missing coverage rather than manufacturing a transcript.
 

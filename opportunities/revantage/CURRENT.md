@@ -1,5 +1,21 @@
 # Revantage — workspace context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** active
+- **Outcome:** open
+- **Stage / forecast:** 2. Scope · Q1 2027 Best Case · $85K net-new ARR · CRM close 2027-03-23 (Dec 4 Salesforce snapshot)
+- **Next step:** Vinnie close-lost the opportunity and move Revantage to BDR cadence if Edward is still silent (C-0023) — due 2026-12-11
+- **Last customer touch:** 2026-10-30 — Edward's email reply that he is deluged with work and will return to the PoC later ([log entry citing the Salesforce activity](#november-2-2026--salesforce-refreshed-after-edwards-workload-delay-reply))
+- **We owe them:** nothing open; testing support and a Ryan results review offered (Nov 16 and Nov 19 follow-ups sent, no reply)
+- **They owe us:** restart of the utility-bill PoC, results and a timing/reporting milestone (no date given)
+- **People:** Edward Wiener (principal engineer, AI engineering; evaluation contact) · Karan Singh (data team) · Jack Power (product manager) · champion and decision maker not confirmed
+- **MEDDPICC gaps:** metrics (accepted scorecard), economic buyer, decision criteria, decision process, paper process, champion
+- **Risks:** silent since Oct 30 with no confirmed testing; still carried in Q1 Best Case despite no customer evidence since October
+- **Newest source:** [Nov 20 forecast evidence](updates/2026-11-20-forecast-evidence.md)
+<!-- snapshot:end -->
+
 ## November 2, 2026 — Salesforce refreshed after Edward's workload-delay reply
 
 Live Salesforce activity now verifies that the October 30 direct check-in was sent and Edward replied that he is deluged with work and will return to the PoC when he resurfaces. This supersedes prior no-reply/draft-only status statements. Testing progress, results and restart timing remain unconfirmed; no customer deadline or booked review is established.

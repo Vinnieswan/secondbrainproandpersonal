@@ -4,6 +4,12 @@ These skills and supporting files travel with the private sales repository.
 
 | Skill | Purpose |
 | --- | --- |
+| [prep](prep/SKILL.md) | `/prep <account>`: one-page call prep with the next step to ask for |
+| [debrief](debrief/SKILL.md) | `/debrief <account>`: after a call, save transcript, commitments, snapshot, brain, coaching |
+| [followup](followup/SKILL.md) | `/followup <account>`: shortcut to the follow-up email skill |
+| [weekly](weekly/SKILL.md) | `/weekly`: Friday reset of commitments, snapshots, ACCOUNTS.md and the brain |
+| [forecast](forecast/SKILL.md) | `/forecast`: shortcut to the forecast skill, starting from the snapshots |
+| [account-snapshot](account-snapshot/SKILL.md) | Format and rules for the deal snapshot at the top of each CURRENT.md |
 | [reducto-account-pov](reducto-account-pov/SKILL.md) | Account research and supported sales points of view |
 | [cold-call-scripts](cold-call-scripts/SKILL.md) | Account-specific cold-call scripts and objections |
 | [reducto-lead-hunting](reducto-lead-hunting/SKILL.md) | Prospect and contact research |

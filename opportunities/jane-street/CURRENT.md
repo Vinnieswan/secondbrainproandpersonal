@@ -1,10 +1,26 @@
 # Jane Street — workspace context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** closed
+- **Outcome:** lost 2026-09-10 — reason not recorded in Salesforce; the July calls show build vs buy unresolved, no mandate or POC time, and trading performance as the only benchmark
+- **Stage / forecast:** Closed Lost · $250K (Salesforce, Nov 20 refresh)
+- **Next step:** none dated — none planned; a reopen would need a more senior sponsor than Cameron
+- **Last customer touch:** 2026-07-06 — call with Cameron Freeman ([chat with call excerpts](transcripts/codex/019fddde-11e6-76f0-ad1a-a91c5dc17465.md)); later contact not verified
+- **We owe them:** nothing verified open (MSA without pricing was a soft July next step; not seen sent)
+- **They owe us:** sample documents after their legal review (July; never seen)
+- **People:** Cameron Freeman (central tech / alt-data team; not a qualified champion) · decision maker not confirmed
+- **MEDDPICC gaps:** all: metrics, economic buyer, decision process, paper process, champion
+- **Risks:** Hexaware Monster Deal Prep.md, hexaware-results.json and the Hexaware POV folder here are Hexaware material, not Jane Street; don't take Jane Street facts from them
+- **Newest source:** [Nov 20 Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md)
+<!-- snapshot:end -->
+
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
 
 | File | Purpose |
 | --- | --- |
-| [Hexaware Monster Deal Prep.md](Hexaware%20Monster%20Deal%20Prep.md) | Existing account work; check its date and sources |
+| [Hexaware Monster Deal Prep.md](Hexaware%20Monster%20Deal%20Prep.md) | **Hexaware material, misfiled here (checked 2026-12-07).** Not Jane Street evidence |
 
 ## Recent conversations
 

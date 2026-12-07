@@ -1,5 +1,21 @@
 # Intriq AI — workspace context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** active
+- **Outcome:** won 2026-08-11 — reason not recorded; Growth agreement signed Aug 10 ET via Juro, platform fee waived (Salesforce close date Aug 11). Now a high retention risk.
+- **Stage / forecast:** Closed Won ("Intriq AI Land", Salesforce Nov 20) · no open expansion opportunity verified
+- **Next step:** none dated — get an explicit credit decision on the disputed $592.94 invoice from the billing owner, then ask Jeremias for attempt-level job IDs and agree a bounded testing-cost plan (Nov 23 check-in drafted, not seen sent)
+- **Last customer touch:** 2026-11-13 — Jeremias emailed disputing the Oct 11–Nov 11 invoice ([evidence](sources/2026-11-17-billing-dispute-review.md)); Vinnie's Nov 17 and Nov 19 emails have no reply
+- **We owe them:** credit decision on the $592.94 invoice (promised Nov 13); bounded testing-cost and acceptance plan
+- **They owe us:** reply to the Nov 17 invoice explanation and Nov 19 follow-up; working-group sign-off on the evaluation approach
+- **People:** Jess Liew (CEO, signer, commercial decision) · Dana Echazu (technical evaluator) · Jeremias Romero (technical collaborator, raised the invoice dispute) · Josh (Reducto technical owner)
+- **MEDDPICC gaps:** decision criteria (agreed acceptance criteria never met or signed off), metrics (no customer-validated accuracy), expansion path and timing
+- **Risks:** Jess reported accuracy below requirements and broken integration (Oct 28) and has said they would switch if no agreement; unresolved billing dispute; Dec 7 Parse default change may affect their integration
+- **Newest source:** [Nov 25 batch and parser check](#november-25-2026--check-batch-eligibility-and-effective-parser-before-retesting) · [Nov 18 sent billing reply](sources/email/2026-11-18-billing-response-and-acceptance-recheck.md)
+<!-- snapshot:end -->
+
 ## November 25, 2026 — check batch eligibility and effective parser before retesting
 
 - [Vinnie’s Nov 17 sent invoice explanation](https://mail.google.com/mail/u/0/#all/1a1ea0ec8f189855) suggested 20% lower usage for batch. [Official Batch Queue docs](https://docs.reducto.ai/workflows/batch-queue) limit this to eligible standard asynchronous Parse and Extract, with a 12-hour completion window. Synchronous calls ignore the queue setting; Deep Extract rejects batch requests. The reduction is in credits consumed for the same eligible job, not the per-credit price. Confirm Intriq’s actual endpoint, mode, queue and turnaround requirement before repeating a savings estimate. Identify any separate consumer of standalone Parse output before discussing removal.

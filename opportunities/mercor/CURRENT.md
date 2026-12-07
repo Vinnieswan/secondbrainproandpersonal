@@ -1,5 +1,21 @@
 # Mercor current context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** active
+- **Outcome:** won 2026-12-04 — $1.5M hosted renewal recommit (Chris and Kuai aligned combined usage at $1.5M, Nov 22); signed Dec 3 by CFO Kevin Shiau; Closed Won Dec 4 per #sales-wins (owner Grace Riley)
+- **Stage / forecast:** renewal Closed Won $1.5M ARR, not net new (Dec 3 readback showed −$276,297 Net New ARR) · $250K VPC order form executed Dec 2 · Q1 expansion opp owned by Joe Orlich since Nov 30 · nothing in Vinnie's Q4/Q1 forecast
+- **Next step:** Vinnie asks Mercor whether a PO is coming for the hosted API order form and sends the post-setup email (C-0078) — due 2026-12-08
+- **Last customer touch:** 2026-12-04 — Drew Kringel, Kuai Yu and Karteek Paladugu in Slack Connect on the on-prem kickoff ([evidence](sources/slack/2026-12-04-onprem-kickoff-and-closed-won.md))
+- **We owe them:** PO question and post-setup email (C-0078); signed-form gaps, overage rate and Fremont address (C-0010, was due Dec 4); preferred-approach docs for Karteek (Raunak, not verified sent); deeper discovery call with Keya (C-0041)
+- **They owe us:** ~500 data samples and the data-acquisition channel (C-0059); PO status for the hosted form
+- **People:** Chris Setian (EM, Studio platform; renewal sponsor) · Kevin Shiau (CFO, signer) · Melissa Chin (procurement) · Kuai Yu (data acquisition eng lead, VPC buyer) · Drew Kringel (technical evaluator) · Keya Varia (data partnership)
+- **MEDDPICC gaps:** expansion economic buyer, use cases and metrics not mapped (C-0073)
+- **Risks:** Parse R-1 rate mismatch ($4.25 in signed table vs $4 agreed) unresolved; VPC vs hosted consumption pool open; known detractor from the past runaway-usage incident; Dec 7 on-prem kickoff not verified held
+- **Newest source:** [Dec 7 refresh](updates/dossier/2026-12-07T141000Z.md)
+<!-- snapshot:end -->
+
 
 ## December 7, 2026 refresh — renewal Closed Won in SFDC; on-prem kickoff set by Mercor
 

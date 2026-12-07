@@ -1,5 +1,21 @@
 # Servus Credit Union — workspace context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** active
+- **Outcome:** open
+- **Stage / forecast:** 3. Technical & Business Validation · Q4 Best Case · $32,800 Net New ARR · CRM close 2026-12-23 (Salesforce, Dec 4)
+- **Next step:** Servus finishes its Security Assessment (C-0055); Vinnie then holds the proposed 20-min debrief with Boyan on deployment model, approver and Purchasing steps — due 2026-12-09
+- **Last customer touch:** 2026-12-02 — Boyan's email reply targeting the Dec 9 Security Assessment ([source](sources/email/2026-12-02-boyan-security-assessment-deployment-path.md)); Vinnie's Dec 4 answers sent, no reply verified
+- **We owe them:** nothing open to the customer verified; if on-prem is chosen, runbook, named engineer and managed-cluster price are not confirmed
+- **They owe us:** Security Assessment outcome and any Security questions (C-0055); reply to the Dec 4 meeting proposals (Security Dec 7–8, Boyan after Dec 9)
+- **People:** Boyan (Treasury business sponsor, conditional advocate) · Cuong (technical evaluator, Databricks) · Gary Leung (security) · Richard Parnell (architect) · decision maker and signer not confirmed
+- **MEDDPICC gaps:** economic buyer, decision process, paper process, champion (conditional only), deployment requirements pending Security
+- **Risks:** Security may push to on-prem (price, timing, staffing); internal Azure build is a credible alternative; Dec 23 is a seller target, not a buyer commitment
+- **Newest source:** [Dec 7 key risks refresh](outputs/2026-12-07-key-risks-refresh.md)
+<!-- snapshot:end -->
+
 ## December 7, 2026 — key risks refreshed
 
 [Refreshed risk list](outputs/2026-12-07-key-risks-refresh.md) updates the Nov 30 assessment with the Dec 2–4 evidence. Top risks: the Dec 9 Security Assessment may push toward on-prem, which changes price, timing and staffing; there is no verified line to Security before the verdict; the internal Azure build is still credible; the decision owner and signer are unknown; Dec 23 is a seller target; the schemas and Databricks flow are unfinished; and the CRM amount ($80K at the Nov 2 read) does not reconcile with the $25K + usage proposal. Gmail was disconnected, so no buyer reply after Dec 4 was checked. No outbound or CRM action.

@@ -1,5 +1,21 @@
 # DHL — workspace context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** active
+- **Outcome:** open
+- **Stage / forecast:** DHL + Land (Supply Chain): Stage 3 Technical & Business Validation · Q4 Best Case · $100K · close 2026-12-15 per Dec 4 forecast; GF NZ & Fiji and GSC Americas are Stage 1, Omitted, $100K each
+- **Next step:** Europe Supply Chain testing-plan review with Filipe and Alexandre (Ryan, Arth): agree scorer, latency timer and cost per successfully processed document; Vinnie aligns with Ryan first (C-0018) — due 2026-12-09
+- **Last customer touch:** 2026-12-01 — Filipe's email with European POD volume estimates ([email](https://mail.google.com/mail/u/0/#all/1a2326917943575e))
+- **We owe them:** cost-per-transaction answer and test plan against DHL's nine POC gates (C-0018); Todd's customs landing page (C-0039, not seen sent); Ivan GF leave-behind (drafted, not seen sent)
+- **They owe us:** Packing List/Invoice page volumes; larger test batch from Antonella; scorer and ground truth; EU residency requirements for production
+- **People:** Filipe Franco (Continuous Improvement and Innovation Lead, DHL Supply Chain; technical owner, champion not confirmed) · Alexandre Toshio (DHL Supply Chain, role not confirmed) · economic buyer not confirmed (Head of AI via Adnan, C-0037)
+- **MEDDPICC gaps:** economic buyer, paper/procurement process, decision process and timeline, agreed success criteria (DHL-proposed gates not yet accepted)
+- **Risks:** Dec 15 close with no confirmed buyer or procurement path, and the promised move to January is undecided (C-0003, overdue); strict gates (zero fabricated critical values, P95 30s, EU residency); North America GF (Ivan) said no need and NA outreach is paused
+- **Newest source:** [Dec 3 log entry: North America comms paused](https://reductoai.slack.com/archives/D0BR0J27A4S/p1796310061243369)
+<!-- snapshot:end -->
+
 ## December 3, 2026 — North America comms paused; Europe meeting unchanged
 
 [Vinnie agreed with James](https://reductoai.slack.com/archives/D0BR0J27A4S/p1796310061243369) to pause DHL North America communications. This does not pause the December 9 Europe Supply Chain POC discussion: 10–10:30 a.m. ET / 4–4:30 p.m. CET, Filipe/Ryan/Vinnie accepted and Alexandre/Arth pending per live Calendar. The December 2 LATAM event acquired a Zoom link after the earlier entry below, but no named buyer participation or usable buyer transcript was verified. Keep LATAM, North America and Europe work separate.

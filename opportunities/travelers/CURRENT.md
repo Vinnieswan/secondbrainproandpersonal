@@ -1,5 +1,21 @@
 # Travelers — current context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** active
+- **Outcome:** open
+- **Stage / forecast:** not verified — no Salesforce opportunity verified (account owned by Vinnie); not in forecast
+- **Next step:** Vinnie checks for Sri's slot pick and, if silent, bumps with fresh slots or asks Tyler Lauretti for an intro (C-0068) — due 2026-12-07
+- **Last customer touch:** 2026-11-09 — Sri Kundur's inbound email asking about r-1 ([thread](sources/email/1a1d09c02e7ad477.md)); Vinnie's Dec 3 re-engagement sent, no reply seen as of Dec 4
+- **We owe them:** nothing open; r-1 test on redacted submission attachments offered if Sri engages
+- **They owe us:** Sri to pick a Dec 8–10 slot (C-0068)
+- **People:** Sri Kundur (Sr. Director, Enterprise Innovation, inbound interest) · champion, decision maker and technical owner not confirmed
+- **MEDDPICC gaps:** all — no meeting, pain, metrics or buyer confirmed yet
+- **Risks:** Sri silent since Nov 9; offered Dec 8 slots lapse today; internal ABM tab for Adel still not confirmed (C-0006); account ownership query open (C-0047)
+- **Newest source:** [Dec 4 dossier refresh](updates/dossier/2026-12-04T143300Z.md)
+<!-- snapshot:end -->
+
 ## December 4, 2026 | Sri re-engagement was sent (correction)
 
 - **Correction:** the Dec 3 re-engagement to Sri Kundur was **sent** at 11:21 a.m. ET on Dec 3 (Gmail message `1a23cb5e91ee83a2`, SENT label), not left as a draft. It offers Dec 8 (11 AM / 2 PM), Dec 9 (10:30 AM / 4 PM) and Dec 10 (10 AM) ET, and invites redacted loss runs, SOVs and supplemental apps for an r-1 run with page citations. [Thread](sources/email/1a1d09c02e7ad477.md) · [Report](updates/dossier/2026-12-04T143300Z.md)

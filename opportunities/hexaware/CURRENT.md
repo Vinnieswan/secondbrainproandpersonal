@@ -1,5 +1,21 @@
 # Hexaware — workspace context
 
+<!-- snapshot:start -->
+## Snapshot — as of 2026-12-07
+
+- **Status:** active
+- **Outcome:** open
+- **Stage / forecast:** Stage 3 Technical & Business Validation · Q4 Best Case · $100K · CRM close 2026-12-16 (Salesforce, Dec 4); amount and date not confirmed by the buyer
+- **Next step:** Vinnie gets the commercial call with Jith booked through Santhosh (C-0021; Santhosh's side is C-0051) — due 2026-12-11
+- **Last customer touch:** 2026-12-02 — Adit met Jith at re:Invent; Jith wants a small paid start ([Adit's Dec 3 readout](https://reductoai.slack.com/archives/C0CNLGGAV0E/p1796315128166269)). Vinnie's last call: 2026-11-30 testing review ([transcript](transcripts/meetings/granola/2026-11-30-testing-review-full.md))
+- **We owe them:** roadmap deck for the Jith call, draft to Santhosh first (C-0022, partial); volume and usage questions for a price range (C-0034); Atlas EU data-residency answers (C-0053, Ishita); Nov 30 recap email drafted, not seen sent
+- **They owe us:** Jith call booked and monthly/peak page volume from Santhosh (C-0051)
+- **People:** Jith (CTO, owns the commercial decision) · Santhosh Vaidhyanadhan (technical evaluation lead; says current requirements are met) · Harshit (hands-on evaluator) · finance/procurement owner not confirmed
+- **MEDDPICC gaps:** metrics (page volume), paper process, buyer-approved amount and decision date, procurement owner
+- **Risks:** Dec 16 CRM close not confirmed by the buyer; Santhosh called Dec 23 difficult and a mid-January slip is explicit; evaluation credits on hold (C-0052), so any further test needs a live balance check
+- **Newest source:** [Adit's Dec 3 readout in Slack](https://reductoai.slack.com/archives/C0CNLGGAV0E/p1796315128166269)
+<!-- snapshot:end -->
+
 ## December 3, 2026 — Jith wants a scoped commercial start, per Adit
 
 [Adit reported](https://reductoai.slack.com/archives/C0CNLGGAV0E/p1796315128166269) that Jith wants a small initial paid purchase so other internal teams can get access and bring forward use cases. Commercial terms have been the reported barrier to broader access. [Vinnie said](https://reductoai.slack.com/archives/C0CNLGGAV0E/p1796315692160509) he would have his contact schedule a discussion for next week. No follow-up or booking found. Vinnie and Ryan showed free Mon Dec 7 8:30 a.m. ET or Tue Dec 8 9 a.m. ET (7:00/7:30 p.m. India); buyer availability unconfirmed. Get first teams, access owner, estimated usage, purchase process, approval owner and decision date before quoting. Salesforce remains Best Case Dec 16; no buyer-approved amount or close date. The banking ticket workflow remains separate.
