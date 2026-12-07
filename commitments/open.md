@@ -1,6 +1,6 @@
 # Open commitments
 
-As of **Fri Dec 4, 2026, 4:45 PM ET** (PM capture sweep) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 73 open · 31 closed in [done.md](done.md)
+As of **Mon Dec 7, 2026, 7:50 AM ET** (AM capture sweep; quiet weekend, no new items) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 73 open · 31 closed in [done.md](done.md)
 Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ---
@@ -97,7 +97,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [DM Jenny, Nov 30](https://reductoai.slack.com/archives/D0C9FQZ2SB1/p1796058000287639)
 - **Account:** internal · **Added:** 2026-12-03 · **Status:** open
 
-## 🟠 Due in the next 7 days (Dec 5 – Dec 11)
+## 🟠 Due in the next 7 days (Dec 7 – Dec 13)
 
 ### C-0071 · Rockwell: reconvene with Martin Ramirez next week
 - **Owner:** Vinnie · **For:** Martin Ramirez (Rockwell Automation), James Gashi · **Due:** 2026-12-11 (Fri, "next week")
