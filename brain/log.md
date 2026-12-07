@@ -11,3 +11,5 @@ Recent entries: `grep "^## \[" brain/log.md | tail -10`
 ## [2026-12-04] query | weakness review on 84 calls against the 397-call peer set; new pattern: letting offers pass | me/conversation-patterns.md (note), internal/coaching/2026-12-04-weakness-review.md
 ## [2026-12-04] ingest | focus habit widened to "take what's offered" at Vinnie's request | me/conversation-patterns.md, me/peer-benchmark.md
 ## [2026-12-07] ingest | Q4 leadership-asks review (hexaware, servus-credit-union, dhl) + Vinnie correction on stale send status | plays/executive-sponsorship-after-proof.md, me/how-i-work.md
+
+- 2026-12-07: lessons/abm-limits — added the merge-field hook rule after the Marsh persona copy was rejected (marsh deliverables/2026-12-07-persona-field-rewrite).

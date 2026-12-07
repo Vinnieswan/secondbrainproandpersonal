@@ -1,7 +1,7 @@
 ---
 title: What limits large ABM sequences
 type: lesson
-updated: 2026-12-03
+updated: 2026-12-07
 confidence: established
 accounts: [marsh, elevance-health, fm-global, conduent, travelers, h-r-block]
 ---
@@ -21,6 +21,7 @@ accounts: [marsh, elevance-health, fm-global, conduent, travelers, h-r-block]
 - Before writing copy: confirm email coverage and check colleagues' sequence ownership.
 - Lead with a concrete buyer problem, in their words where possible (the cold-call playbook correction).
 - Check merge fields on a test send.
+- Merge-field hooks must be a current, attributable observation, not a résumé recap, a prior employer or a third party's mention. One easy question, then two sentences on what Reducto reads and produces for that person. Vinnie called the Nov 17 Marsh hooks ("Your profile describes more than thirty years in insurance", old-employer work) "absolute trash" — [marsh, Dec 7](../../opportunities/marsh/deliverables/2026-12-07-persona-field-rewrite/README.md).
 - Prefer warm intros and public-pain hooks for large enterprises.
 
 ## Open questions

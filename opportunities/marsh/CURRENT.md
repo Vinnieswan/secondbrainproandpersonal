@@ -1,5 +1,9 @@
 # Marsh — workspace context
 
+## December 7, 2026 — Persona fields rewritten for all 49 sequence contacts
+
+Vinnie rejected the Nov 17 Dynamic Hook copy and asked for all three fields to be revised. Rewrote Dynamic Hook, Persona Pain and Persona Solution for the 49 Salesforce contacts and wrote them via Deepline. Readback matched 49/49 exactly, with no other fields changed. Nooks sync returned 49 × created:false with no errors. In Marsh Mid Level, 42 email tasks are ready and unsent, and they pick up the new copy at send. Clive's task is skipped because of his Dec 15 meeting. No sends, enrollments or template edits. [All 49 emails and receipts](deliverables/2026-12-07-persona-field-rewrite/README.md). This supersedes the November 17 personalization values.
+
 ## December 3, 2026 — December 15 discovery and demo rehearsal
 
 [December 15, 11 a.m. ET](https://www.google.com/calendar/event?eid=NHE5bXJ2aDAzaDduOHRjYjlxanNrZmhxbDQgdmlubmllQHJlZHVjdG8uYWk): Vinnie and James accepted; Clive Foley is pending; join link not visible. [Clive’s public post](https://www.linkedin.com/posts/clivefoley_one-of-the-most-expensive-parts-of-our-coverage-activity-7512794655621685248-Dugk) identifies document orientation as a cost/time bottleneck. Rehearse the [public-specimen page 3-to-89 demo](outputs/2026-12-15-clive-foley-demo-prep.md) with Arth: identify and cite the listed endorsement, then feed the result to Marsh’s existing policy logic. No pipeline test or buyer validation. James to confirm invite details and share direct context before the call.
