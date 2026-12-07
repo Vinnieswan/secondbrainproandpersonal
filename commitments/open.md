@@ -38,6 +38,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — drafted, not seen sent; Dec 4 call is the chance to close it
 - **Dec 4 evidence:** Dec 4 renewed follow-up: send page/credit math and include Ryan’s enum code example; delivery not established. [Levy reconnect, Dec 4](../opportunities/levy-law-firms/transcripts/meetings/gong/3190208704851706963.md)
 - **Dec 4 PM:** Ryan sent Vinnie the enum example for this email ([DM, 2:36 PM](https://reductoai.slack.com/archives/D0C826PRVT8/p1796412972607939)). Still not seen sent to Thomas.
+- **Dec 7:** full draft ready ([draft](../opportunities/levy-law-firms/outputs/2026-12-07-thomas-followup-draft.md)), written assuming the Parse credit is approved; credit amount is a placeholder. Not sent.
 
 ### C-0006 · Travelers: add the Atlas ABM tab and gifting contacts to Adel's sheet
 - **Owner:** Vinnie · **For:** Adel Wu · **Due:** 2026-12-02 (Wed)

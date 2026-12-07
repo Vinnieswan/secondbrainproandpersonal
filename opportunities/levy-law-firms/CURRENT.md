@@ -21,6 +21,8 @@
 
 [Draft internal note](outputs/2026-12-07-internal-parse-credit-request.md) asks Billing/Deal Desk to credit Sep–Nov Parse charges against open invoices. The charges came from the Reducto-built `/pipeline` setup; November is $2,429.55, and Sep/Oct amounts are still to be pulled by Billing. The fallback is a November-only credit. Nothing sent; credit not approved. Gmail connector was disconnected, so whether the Dec 4 customer follow-up went out was not rechecked.
 
+Customer [follow-up draft to Thomas](outputs/2026-12-07-thomas-followup-draft.md) written assuming the credit is approved (Vinnie's instruction; approval not in evidence). It has placeholders for the credit amount and how it is applied. Covers billing math, the `/extract` JSON, the enum example, 5M/$0.02 pricing, a spot-check, and the forecast ask. Not sent; no Gmail draft created.
+
 ## December 4, 2026 afternoon ET — /extract migration package ready; Granola note filed
 
 The SE (via Devin, 2:32 PM ET) confirmed Levy's production /pipeline is a plain Parse → Deep Extract flow that can move to a single POST /extract call, with a validated request JSON and a draft customer email in [Vinnie's Devin DM](https://reductoai.slack.com/archives/D0BMPDETSN9/p1796412773268169). Caveats: /extract returns no `result.parse`, and the alpha `v3-lite` override was left out. The SE also sent Vinnie the enum example for the follow-up ([DM](https://reductoai.slack.com/archives/D0C826PRVT8/p1796412972607939)). Nothing has been seen sent to Thomas yet. Granola notes for the call: [2026-12-04-levy-law-firms.md](transcripts/meetings/granola/2026-12-04-levy-law-firms.md). Call scorecard: [coaching](../../shared/call-coaching-and-feedback/scorecards/vinnie/2026-12-04-levy-law-firms-3190208704851706963.md).
