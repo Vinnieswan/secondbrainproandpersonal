@@ -991,20 +991,28 @@ Vinnie
 
 </details>
 
-## 44. Nicole Chang (Director, AI Biz Ops)
+## 44. Nicole Chang (Director, AI Biz Ops) — revised again Dec 7 at Vinnie's request
 
 Hi Nicole,
 
-You helped set up our evaluation with Nathan and Bob last December, from the NDA to the sample documents.
+a16z first connected H&R Block and Reducto last fall, and you helped get the NDA done and brought Nathan and Bob in with sample documents.
 
-A year on, is turning client documents into usable data still on the AI team's list for this season?
+Since then, we built Bob's team a working draft-return workflow on mixed client packets in July, before their bandwidth ran out in September. With filing season close, is turning brokerage statements and K-1s into clean, reviewable data still on your list for 2027?
 
-Reducto now checks a full client packet as well as single documents, flagging missing or conflicting forms and citing the page behind each figure. A restart could be much lighter than last time, starting from one document type.
+A few things are new on our side. r-1 mini brings high-quality parsing to $1 per 1,000 pages, which matters at DIY volume, and our packet workflows now flag missing or conflicting forms and cite the page behind every figure. Other a16z introductions have moved quickly too: a global logistics company went from an a16z event intro to its own written proof-of-concept criteria in two months. With the NDA already in place, a restart could start small, with one document type and your success criteria.
 
 Open to connecting for 15 minutes next week?
 
 Best,  
 Vinnie
+
+<details><summary>First Dec 7 version (rejected)</summary>
+
+- Hook: You helped set up our evaluation with Nathan and Bob last December, from the NDA to the sample documents.
+- Pain: A year on, is turning client documents into usable data still on the AI team's list for this season?
+- Solution: Reducto now checks a full client packet as well as single documents, flagging missing or conflicting forms and citing the page behind each figure. A restart could be much lighter than last time, starting from one document type.
+
+</details>
 
 <details><summary>Previous copy (Nov 17)</summary>
 

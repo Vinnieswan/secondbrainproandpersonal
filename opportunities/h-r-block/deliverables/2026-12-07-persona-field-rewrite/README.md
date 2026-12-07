@@ -37,3 +37,11 @@ Evidence comes from the existing individual research ([Nov 12 research](../../ou
 - **Greeting names:** Kyle Donaldson's Salesforce FirstName is blank (LastName "Kyledonaldson"), so the template greeting may render wrong (his saved draft previously had a literal "Hi Kyle"). "John Rajan" is stored with first/last reversed; he goes by Rajan. Vin Kamat is stored as Vinayak.
 - **Dated hooks:** Kevin Kelley's "congrats on the new role" relies on an Aug 31, 2026 start. Maggie Griffith's and Aubrey Holden's congratulations rely on undated Finance Forward posts. Alison Flores's pain mentions 1099-DA forms, which brokers began issuing for tax year 2025.
 - Sequence steps 2–5 (calls and two Nooks AI emails, added Dec 7) do not use these fields.
+
+## Nicole Chang revision (later Dec 7)
+
+Vinnie rejected Nicole's first rewrite and asked for copy tailored to her and the business, explaining why she should reconnect, with Reducto updates and a16z intro results. New version (165 words assembled): a16z origin and her NDA/evaluation role; the July draft-return workflow built for Bob's team and the September bandwidth pause; r-1 mini ($1 per 1,000 pages, [launched Nov 5](https://reducto.ai/blog/reducto-r-1-mini-parse-model)), packet workflows with page citations; and an anonymized a16z result.
+
+Evidence for the a16z claim: DHL came from the a16z Munich event ([Sept 30 thread](https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a0f06ab7b45ae03)) and DHL Supply Chain sent its own POC success criteria on Nov 30 ([email](https://mail.google.com/mail/u/0/#all/1a22cd1674295399)). The email does not name DHL. The only other a16z intro on record, Siemens, is paused, so the email cites one example. H&R Block's a16z origin: Adit's July 6 email to Chris Linderwell and the [internal account history](../../research/internal-account.md).
+
+Salesforce read-back matched exactly; Nooks sync created:false, 0 errors. Not sent.
