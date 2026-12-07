@@ -141,7 +141,7 @@ Second-meeting success = a date on the calendar, the benchmark set agreed, the b
 
 ## 10. Housekeeping before the meeting
 
-- **Outreach status (checked Dec 2):** Insurance SDR '26 auto-finished on Nov 12 *because Clive replied on LinkedIn*. That reply is probably where this meeting came from, so check the thread before the call. The unsent Marsh Mid Level email was skipped on Dec 2. That enrollment is still active and moved to a call task due Dec 3 (decision pending). [Record](../sources/nooks/2026-12-02-clive-skip-email.json).
+- **Outreach status (checked Dec 2):** Insurance SDR '26 auto-finished on Nov 12 *because Clive replied on LinkedIn*. That reply is probably where this meeting came from, so check the thread before the call. The unsent Marsh Mid Level email was skipped on Dec 2. On Dec 7 the Marsh Mid Level enrollment was finished, so Clive has no open Nooks tasks. [Record](../sources/nooks/2026-12-02-clive-skip-email.json).
 - **Account coordination:** the October records show two Marsh account records (yours on marshmclennan.com, Justin's on marsh.com). Confirm who owns MMA.
 - **Routing after the meeting:** Luis Ticas (Marsh Data & AI product, first-degree connection) and Dipanjan Paul (agentic AI builder) are possible allies. Don't loop them in until Clive does.
 

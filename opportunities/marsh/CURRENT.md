@@ -181,3 +181,8 @@ Built a [meeting brief and talk track for Clive Foley](deliverables/2026-12-02-c
 ### December 2 follow-up — Clive's Mid Level email skipped
 
 The user approved skipping Clive's unsent Marsh Mid Level manual email. The task is now skipped (verified). The sequence has 12 steps, so his enrollment remains active and advanced to a call task due Dec 3; the decision on pausing or finishing it is pending. Nooks shows Insurance SDR '26 auto-finished Nov 12 after a LinkedIn reply from Clive, which supersedes the earlier 'active exclusive enrollment' note for Clive. [Record](sources/nooks/2026-12-02-clive-skip-email.json).
+
+
+### December 7 — Clive removed from Marsh Mid Level
+
+The user approved finishing Clive's Marsh Mid Level enrollment. A pre-check confirmed it was unchanged since Dec 2: still on the Dec 3 call step, never worked, 0 emails delivered. The enrollment is now finished (15:47 UTC) and readback shows no open Nooks tasks for Clive in any sequence. This supersedes the pending decision in the Dec 2 entry. [Record](sources/nooks/2026-12-02-clive-skip-email.json).
