@@ -991,7 +991,7 @@ Vinnie
 
 </details>
 
-## 44. Nicole Chang (Director, AI Biz Ops) — third version Dec 7, written as a familiar contact
+## 44. Nicole Chang (Director, AI Biz Ops) — final Dec 7 version: familiar tone, bulleted updates, reconnect ask
 
 Hi Nicole,
 
@@ -999,12 +999,26 @@ Hope you've had a good year. It's been about twelve months since you got the NDA
 
 We got a lot further with Bob's team over the summer, including a working draft-return workflow on mixed client packets, before things got busy on their side in September. Heading into filing season, is getting brokerage statements and K-1s into clean data still a priority for you?
 
-A couple of updates since we last spoke. r-1 mini brings our parsing to $1 per 1,000 pages, and our packet workflows now flag missing or conflicting forms with the page behind every figure. One of our other a16z intros, a global logistics company, went from first call to its own proof-of-concept criteria in two months. With the NDA already in place, we could start small with one document type.
+A few updates since we last spoke:
+
+- Document Agents: they read a client's whole packet, compare figures across forms, flag what's missing or doesn't match, and write a summary with the page behind every number for a tax pro to review.
+
+- r-1 mini: our parsing at $1 per 1,000 pages, which matters at DIY volume.
+
+- a16z intros: a global logistics company went from first call to its own proof-of-concept criteria in two months.
+
+With the NDA already in place, it feels like a good time to pick up where we left off.
 
 Open to connecting for 15 minutes next week?
 
 Best,  
 Vinnie
+
+<details><summary>Third Dec 7 version (replaced)</summary>
+
+- Solution: A couple of updates since we last spoke. r-1 mini brings our parsing to $1 per 1,000 pages, and our packet workflows now flag missing or conflicting forms with the page behind every figure. One of our other a16z intros, a global logistics company, went from first call to its own proof-of-concept criteria in two months. With the NDA already in place, we could start small with one document type.
+
+</details>
 
 <details><summary>Second Dec 7 version (replaced: read as if she didn't know us)</summary>
 
