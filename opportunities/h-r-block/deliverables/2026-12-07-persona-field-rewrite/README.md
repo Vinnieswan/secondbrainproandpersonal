@@ -45,3 +45,5 @@ Vinnie rejected Nicole's first rewrite and asked for copy tailored to her and th
 Evidence for the a16z claim: DHL came from the a16z Munich event ([Sept 30 thread](https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a0f06ab7b45ae03)) and DHL Supply Chain sent its own POC success criteria on Nov 30 ([email](https://mail.google.com/mail/u/0/#all/1a22cd1674295399)). The email does not name DHL. The only other a16z intro on record, Siemens, is paused, so the email cites one example. H&R Block's a16z origin: Adit's July 6 email to Chris Linderwell and the [internal account history](../../research/internal-account.md).
 
 Salesforce read-back matched exactly; Nooks sync created:false, 0 errors. Not sent.
+
+Third version (Vinnie: "write it as if she knows who we are"): dropped the introduction of Reducto and a16z, opens as a familiar note picking the thread back up, keeps the July workflow, r-1 mini, packet workflows and the anonymized a16z example (now phrased as one intro, not several). 161 words. Salesforce read-back matched; Nooks sync created:false, 0 errors. Not sent.

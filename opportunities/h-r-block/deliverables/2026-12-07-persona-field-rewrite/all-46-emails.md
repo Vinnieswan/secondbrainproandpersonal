@@ -991,20 +991,28 @@ Vinnie
 
 </details>
 
-## 44. Nicole Chang (Director, AI Biz Ops) — revised again Dec 7 at Vinnie's request
+## 44. Nicole Chang (Director, AI Biz Ops) — third version Dec 7, written as a familiar contact
 
 Hi Nicole,
 
-a16z first connected H&R Block and Reducto last fall, and you helped get the NDA done and brought Nathan and Bob in with sample documents.
+Hope you've had a good year. It's been about twelve months since you got the NDA done and pulled Nathan and Bob together, so I wanted to pick the thread back up.
 
-Since then, we built Bob's team a working draft-return workflow on mixed client packets in July, before their bandwidth ran out in September. With filing season close, is turning brokerage statements and K-1s into clean, reviewable data still on your list for 2027?
+We got a lot further with Bob's team over the summer, including a working draft-return workflow on mixed client packets, before things got busy on their side in September. Heading into filing season, is getting brokerage statements and K-1s into clean data still a priority for you?
 
-A few things are new on our side. r-1 mini brings high-quality parsing to $1 per 1,000 pages, which matters at DIY volume, and our packet workflows now flag missing or conflicting forms and cite the page behind every figure. Other a16z introductions have moved quickly too: a global logistics company went from an a16z event intro to its own written proof-of-concept criteria in two months. With the NDA already in place, a restart could start small, with one document type and your success criteria.
+A couple of updates since we last spoke. r-1 mini brings our parsing to $1 per 1,000 pages, and our packet workflows now flag missing or conflicting forms with the page behind every figure. One of our other a16z intros, a global logistics company, went from first call to its own proof-of-concept criteria in two months. With the NDA already in place, we could start small with one document type.
 
 Open to connecting for 15 minutes next week?
 
 Best,  
 Vinnie
+
+<details><summary>Second Dec 7 version (replaced: read as if she didn't know us)</summary>
+
+- Hook: a16z first connected H&R Block and Reducto last fall, and you helped get the NDA done and brought Nathan and Bob in with sample documents.
+- Pain: Since then, we built Bob's team a working draft-return workflow on mixed client packets in July, before their bandwidth ran out in September. With filing season close, is turning brokerage statements and K-1s into clean, reviewable data still on your list for 2027?
+- Solution: A few things are new on our side. r-1 mini brings high-quality parsing to $1 per 1,000 pages, which matters at DIY volume, and our packet workflows now flag missing or conflicting forms and cite the page behind every figure. Other a16z introductions have moved quickly too: a global logistics company went from an a16z event intro to its own written proof-of-concept criteria in two months. With the NDA already in place, a restart could start small, with one document type and your success criteria.
+
+</details>
 
 <details><summary>First Dec 7 version (rejected)</summary>
 
