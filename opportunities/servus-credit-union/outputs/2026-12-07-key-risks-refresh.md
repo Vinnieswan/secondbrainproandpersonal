@@ -1,0 +1,18 @@
+# Servus key risks — refreshed December 7, 2026
+
+Updates the [November 30 risk assessment](2026-11-30-key-risks-and-boyan-recommendation.md) with the December 2–4 evidence. Gmail was disconnected at this check, so no buyer reply after Vinnie's December 4 email could be verified.
+
+1. **The December 9 Security Assessment could change the deployment, price and timeline.** Security will recommend the deployment model ([Boyan, Dec 2](../sources/email/2026-12-02-boyan-security-assessment-deployment-path.md)). SaaS or Hybrid VPC is the direct path. Full on-prem adds infrastructure, staffing, skills and cost gates. Hybrid does not offer Canada-only processing or Azure Private Link, and Full VPC needs separate scoping. The $25K + $0.02/page proposal covers SaaS/Hybrid only. On-prem would leave Servus maintaining AKS unless it contracts Reducto, and no runbook, named engineer or managed-cluster price is confirmed ([sent answers, Dec 4](../sources/email/2026-12-04-seller-deployment-answers.md)).
+2. **We have no direct line to Security before the verdict.** The Dec 4 email asked for 30 minutes with Security on Dec 7 or 8. No reply or booking is verified, so that window closes tomorrow. Reviewer access to the deployment docs was never confirmed.
+3. **The internal Azure build is still a credible alternative.** Accuracy was broadly similar. Boyan would recommend Reducto if Azure needed about six months or could not meet the Databricks needs, but neither has been shown ([Nov 24 call, 31:19–32:57](../transcripts/meetings/gong/9037099527904132160.md)). No side-by-side plan of remaining work, cost and delivery dates exists, and the internal option's annual cost is unknown.
+4. **No one has been identified who decides or signs.** Boyan does not know who makes the final call and said organizational priorities could override him. Cuong expects Purchasing after SGAC and does not know the steps after that. Salesforce had no economic buyer or champion at the Nov 2 read ([Nov 30 risk record](../updates/2026-11-30-decision-signature-and-timing-risks.md)).
+5. **The timing may slip into Q1.** December 23 is a target Vinnie proposed. Servus did not commit to it, and the holidays fall in the way. A third-product evaluation was mentioned. The Nov 25 manager review called this Q4 upside, not commit, and leaned toward a slip ([review](2026-11-25-boyan-call-manager-review.md)).
+6. **The product is not production-ready yet.** Cuong's Databricks test was inconclusive. Boyan put the financial-statement schema at 50–70% complete, and the credit-application schema needs significant work.
+7. **The deal size does not reconcile.** At the Nov 2 read, Salesforce showed $80,000. The current proposal is $25K plus usage, and usage estimates vary: about $700–$800 (Granola) or $7,800 (Gong / Boyan's 390K pages). That makes the first year roughly $26K–$33K. No commercial terms have been accepted in writing. The Hybrid VPC fee report-back to Mel and Dan (C-0001) has been overdue since Nov 27.
+8. **The relationship rests on one thread.** Expansion beyond Treasury depends on Muhammad's sponsorship, and he tied it to a successful POC. Today the deal runs almost entirely through Boyan and Cuong.
+
+## Highest-leverage moves
+
+- Before Dec 9, get time with Security or at least receive their questions. Ask Gary which requirements are mandatory: Canadian processing, Private Link and on-prem.
+- Right after Dec 9, hold the 20 minutes with Boyan. Use it to name the decision owner, the signer and the Purchasing steps, and to set dated next steps.
+- Before the next forecast call, reconcile the Salesforce amount and close date with the $25K + usage scope.

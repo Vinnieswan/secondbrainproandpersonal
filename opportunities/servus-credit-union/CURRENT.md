@@ -1,5 +1,9 @@
 # Servus Credit Union — workspace context
 
+## December 7, 2026 — key risks refreshed
+
+[Refreshed risk list](outputs/2026-12-07-key-risks-refresh.md) updates the Nov 30 assessment with the Dec 2–4 evidence. Top risks: the Dec 9 Security Assessment may push toward on-prem, which changes price, timing and staffing; there is no verified line to Security before the verdict; the internal Azure build is still credible; the decision owner and signer are unknown; Dec 23 is a seller target; the schemas and Databricks flow are unfinished; and the CRM amount ($80K at the Nov 2 read) does not reconcile with the $25K + usage proposal. Gmail was disconnected, so no buyer reply after Dec 4 was checked. No outbound or CRM action.
+
 ## December 7, 2026 — correction: Boyan reply was sent December 4
 
 Vinnie sent the deployment answers to Boyan (cc Cuong, Ryan, Yichuan, Gary, Quamran, Richard) on December 4 at 12:29 a.m. ET, Gmail message `1a23f87b69d31870`; original text in [the sent-email source](sources/email/2026-12-04-seller-deployment-answers.md). The December 3–4 entries below that call it an unsent draft are superseded. The sent text gives 1–4 weeks for on-prem stand-up after approvals and access (Sid's estimate was 1–3), and proposes 30 minutes with Servus Security on Dec 7 or 8 and 20 minutes with Boyan after the Dec 9 assessment. No reply or booking verified; Gmail was disconnected at the Dec 7 check. Still open: the Hybrid VPC fee report-back to Mel and Dan (C-0001) and unconfirmed support items (runbook, named engineer, managed-cluster price).
