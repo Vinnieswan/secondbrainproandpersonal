@@ -4,17 +4,17 @@
   "company_domain": "servus.ca",
   "dossier_path": "outputs/dossier/dossier.md",
   "baseline_created_at": "2026-11-03T03:30:22Z",
-  "last_attempt_at": "2026-12-04T13:57:00Z",
+  "last_attempt_at": "2026-12-07T14:10:00Z",
   "last_complete_check_at": "2026-12-04T13:57:00Z",
   "scope": "both",
   "sources": {
     "company-news": {
-      "query_scope": "Targeted first-party newsroom/product/financial sources; August 4–November 2",
-      "last_attempt_at": "2026-12-04T13:57:00Z",
-      "last_successful_through": "2026-12-04T13:57:00Z",
+      "query_scope": "Targeted first-party newsroom/product/financial sources; August 4\u2013November 2",
+      "last_attempt_at": "2026-12-07T14:10:00Z",
+      "last_successful_through": "2026-12-07T14:10:00Z",
       "status": "checked",
-      "window_start": "2026-12-03T13:58:00Z",
-      "window_end": "2026-12-04T13:57:00Z",
+      "window_start": "2026-12-02T14:33:00Z",
+      "window_end": "2026-12-07T14:10:00Z",
       "resume_cursor": null,
       "coverage": "Official Servus newsroom overlap checked through December 4; no newer company announcement altered the opportunity.",
       "failure_fingerprint": null
@@ -32,35 +32,35 @@
     },
     "gmail": {
       "query_scope": "Servus/Boyan/Rajat/Muhammad Gmail overlap after November 4",
-      "last_attempt_at": "2026-12-04T13:57:00Z",
+      "last_attempt_at": "2026-12-07T14:10:00Z",
       "last_successful_through": "2026-12-04T13:57:00Z",
-      "status": "checked",
+      "status": "unavailable",
       "window_start": "2026-12-03T13:58:00Z",
       "window_end": "2026-12-04T13:57:00Z",
       "resume_cursor": null,
-      "coverage": "A sent seller response supplies requested deployment timing/support context; no new customer reply or acceptance was present.",
-      "failure_fingerprint": null
+      "coverage": "Connector invalidated on 2026-12-07 run; reconnect required. Window since last_successful_through still pending.",
+      "failure_fingerprint": "gmail-connector-invalidated-20261207"
     },
     "calendar": {
-      "query_scope": "Muhammad, primary calendar, November 2–6",
-      "last_attempt_at": "2026-11-03T03:30:22Z",
-      "last_successful_through": "2026-11-03T03:30:22Z",
+      "query_scope": "Muhammad, primary calendar, November 2\u20136",
+      "last_attempt_at": "2026-12-07T14:10:00Z",
+      "last_successful_through": "2026-12-07T14:10:00Z",
       "status": "checked",
-      "window_start": null,
-      "window_end": "2026-11-03T03:30:22Z",
+      "window_start": "2026-12-02T14:33:00Z",
+      "window_end": "2026-12-07T14:10:00Z",
       "resume_cursor": null,
-      "coverage": "Muhammad, primary calendar, November 2–6",
+      "coverage": "Muhammad, primary calendar, November 2\u20136",
       "failure_fingerprint": null
     },
     "slack": {
-      "query_scope": "Ten newest hits October 28–November 3; not exhausted",
-      "last_attempt_at": "2026-11-03T03:30:22Z",
+      "query_scope": "Ten newest hits October 28\u2013November 3; not exhausted",
+      "last_attempt_at": "2026-12-07T14:10:00Z",
       "last_successful_through": null,
       "status": "partial",
       "window_start": null,
       "window_end": "2026-11-03T03:30:22Z",
       "resume_cursor": "Q1VSUkVOVF9QQUdFOjI=",
-      "coverage": "Ten newest hits October 28–November 3; not exhausted",
+      "coverage": "Keyword \"Servus\" after 2026-12-03 exhausted (2 internal brief hits); earlier window gap from Nov 3 remains.",
       "failure_fingerprint": null
     },
     "gong": {
@@ -348,12 +348,13 @@
     }
   ],
   "last_run": {
-    "run_id": "daily-dossiers-20261204T135700Z",
+    "run_id": "2026-12-07T141000Z",
     "mode": "refresh",
-    "status": "material_change",
-    "material_change_count": 1,
+    "status": "partial",
+    "material_change_count": 0,
     "report_path": null,
-    "notification_fingerprint": "servus-seller-deployment-answers-20261204"
+    "notification_fingerprint": "gmail-connector-invalidated-20261207",
+    "note": "Slack keyword (exhausted), Gong archive, Granola, calendar (Granola upcoming view) and web news checked from 2026-12-02 14:33Z. Gmail unavailable (connector invalidated) - checkpoint not advanced. Attio, Nooks, Circleback, AI history not rechecked. Unverified: Dec 7 #vinnie-daily brief says the Boyan deployment reply already went out; CURRENT still records draft r6392354117400436282 as unsent. Verify in Gmail once reconnected."
   },
   "notes": "The requested dossier is complete. Source status remains partial because live all-platform chat/Slack/Gong completeness was not established. This state does not create or modify a schedule."
 }
