@@ -5,7 +5,7 @@
 
 - **Status:** nurture
 - **Outcome:** open
-- **Stage / forecast:** TPG Land, 1. Discovery · was Q1 Best Case $100K, close 2027-01-15 in the Nov 20 forecast · absent from the Dec 4 Q4/Q1 Salesforce snapshot, current CRM status not verified
+- **Stage / forecast:** TPG Land, 1. Discovery · Best Case $100K · CRM close 2027-06-17 (moved out of Q1, which is why it is absent from the Dec 4 Q4/Q1 snapshot) · owner Vinnie ([Salesforce](https://reducto.my.salesforce.com/lightning/r/Opportunity/006an00000xHFhlAAG/view), read Dec 7)
 - **Next step:** none dated — Vinnie picks a portfolio company (Smith + Howard, Lab 39 or G&A Partners) for James to prospect (C-0044), then reopen Brian/Allon on one named workflow owner
 - **Last customer touch:** 2026-08-24 — Brian Goffman's email reply that he would share the one-pager with the portfolio ([verified relationship updates](#verified-relationship-updates))
 - **We owe them:** nothing open
@@ -13,8 +13,12 @@
 - **People:** Allon Katz (TPG Capital, primary contact) · Brian Goffman (leads AI initiatives) · champion and decision maker not confirmed
 - **MEDDPICC gaps:** metrics, economic buyer, decision criteria, decision process, paper process, identified pain (no named workflow), champion
 - **Risks:** sponsor/distribution relationship with no buying process; Conservice chose DeployCo first; no customer reply in over three months
-- **Newest source:** [Nov 20 Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md)
+- **Newest source:** [Salesforce TPG Land, read Dec 7](https://reducto.my.salesforce.com/lightning/r/Opportunity/006an00000xHFhlAAG/view) · [Nov 20 Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md)
 <!-- snapshot:end -->
+
+## December 7, 2026 — Salesforce: TPG Land still open, close moved to June 2027
+
+Read-only SOQL on Dec 7: TPG Land (`006an00000xHFhlAAG`) is open, 1. Discovery, Best Case, $100,000, close date 2027-06-17, owner Vinnie, last modified 2026-11-30 ([record](https://reducto.my.salesforce.com/lightning/r/Opportunity/006an00000xHFhlAAG/view)). The Nov 20 read had a 2027-01-15 close; the move to Q2 explains why it is missing from the Dec 4 Q4/Q1 forecast snapshot. The CRM next step is still the Oct 19 plan: reactivate Allon and Brian on one portfolio-company use case, leading with Conservice utility bills if relevant. No CRM change made.
 
 Updated November 18, 2026, America/New_York.
 

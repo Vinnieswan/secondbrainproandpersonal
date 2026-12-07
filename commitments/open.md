@@ -7,6 +7,13 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ## 🔴 Overdue
 
+### C-0083 · R1 Mini win-back on deals lost on price (team ask)
+- **Owner:** Vinnie (all AEs) · **For:** Elliot / Revenue team · **Due:** 2026-11-05 (Thu)
+- **What:** Review deals lost on price Aug–Oct and send a short R1 Mini win-back note. Only an unsent snippet exists ([snippet](../shared/sales-prospecting/deliverables/2026-11-09-r1-mini-winback-snippet.md)); no sends found. Candidates: Wiley (price before value), Commenda (see C-0079). Confirm Extract-on-Mini and add-on pricing before quoting.
+- **Source:** [Revenue Weekly, Nov 3](https://notes.granola.ai/d/not_4rdd9wxqhzlh8u) · [note](../internal/meetings/2026-11-03-revenue-weekly-huddle.md)
+- **Account:** internal · **Added:** 2026-12-07 (Oct–Nov backfill) · **Status:** open — not verified sent
+
+
 ### C-0001 · Servus: report back on whether the Hybrid VPC fee wins the recommendation
 - **Owner:** Vinnie · **For:** Mel Goelz, Dan Teller · **Due:** 2026-11-27 (Fri)
 - **What:** Find out whether the reduced Hybrid VPC platform fee gets Servus's recommendation and report back to Mel and Dan.
@@ -102,6 +109,13 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ## 🟠 Due in the next 7 days (Dec 7 – Dec 13)
 
+### C-0081 · DHL: map the contact's personal win before the Dec 9 review
+- **Owner:** Vinnie · **For:** Mel Goelz (coaching) · **Due:** 2026-12-09 (Wed, Europe testing-plan review)
+- **What:** The deal came bottom-up through the Supply Chain head of AI, who was probing technical risk before championing it. Find what success means to him personally (Mel's RICE lens) and who decides, before asking him to sell internally. No evidence it was asked; the DHL snapshot still lists champion and economic buyer as unconfirmed.
+- **Source:** [Vinnie / Mel 1:1, Nov 18](https://notes.granola.ai/d/not_cispz3pdl1lc95) · [note](../internal/meetings/2026-11-18-vinnie-mel-1on1.md)
+- **Account:** [dhl](../opportunities/dhl/CURRENT.md) · **Added:** 2026-12-07 (Oct–Nov backfill) · **Status:** open
+
+
 ### C-0078 · Mercor: ask whether a PO is coming for the hosted API order form, and send the post-setup email
 - **Owner:** Vinnie · **For:** Mark Terwilliger (Billing); Chris Setian (Mercor) · **Due:** 2026-12-08 (Tue, inferred: the $325K first quarterly invoice went out Dec 4)
 - **What:** Mark asked Vinnie to check with Mercor whether a PO is expected for the hosted API order form (a PO came through Ramp for the VPC form only). Deal Desk also marked account setup complete and said the customer follow-up email is Vinnie's. No reply from Vinnie seen in the thread.
@@ -162,6 +176,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Owner:** Vinnie · **For:** Adit, Dan, Mel · **Due:** 2026-12-11 (Fri, "next week")
 - **What:** Contact the Hexaware POC to book the CTO commercials call; explore the Carlyle angle; keeps the Dec 23 close alive.
 - **Source:** [Group DM Adit/Cherrica, Dec 3](https://reductoai.slack.com/archives/C0CNLGGAV0E/p1796315692160509) · [Weekly Enterprise Forecast, Nov 30](https://notes.granola.ai/d/not_6opnhlcsm7evgw) · [Hexaware review, Nov 30](https://notes.granola.ai/d/not_q30mxfxmb1vmnp)
+- **Oct 7 backfill note:** Mel asked for a Hexaware mutual action plan (timeline, post-POC needs, decision committee, CTO presentation); none was found. Bring it to the Jith call. [Vinnie / Mel 1:1, Oct 7](https://notes.granola.ai/d/not_jyextvtxinvene)
 - **Account:** [hexaware](../opportunities/hexaware/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
 
 ### C-0022 · Hexaware: roadmap deck for the Jith meeting
@@ -197,6 +212,25 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ## ⚪ No date stated
 
+### C-0079 · Commenda: re-engage (they said they would give Reducto another try)
+- **Owner:** Vinnie (with James Gashi) · **For:** Elliot (Nov 9 forecast ask) · **Due:** none stated
+- **What:** On Oct 21 Melek told James on LinkedIn that Commenda is re-evaluating its tools and will try Reducto again (gigabyte data-room dumps that need fast, accurate, affordable processing). The Nov 9 forecast asked Vinnie for an R1 Mini outreach. No Commenda email since Oct 15 (Gmail, Dec 7) and nothing in the account folder since the July loss.
+- **Source:** [Vinnie / James pipeline review, Oct 21](https://notes.granola.ai/d/not_wn7iw3uxgjlogt) · [Weekly Sales Forecast, Nov 9](https://notes.granola.ai/d/not_zubqml2c4n8qk2)
+- **Account:** [commenda](../opportunities/commenda/CURRENT.md) · **Added:** 2026-12-07 (Oct–Nov backfill) · **Status:** open
+
+### C-0082 · DHL: decide on the NYC customer dinner Elliot approved
+- **Owner:** Vinnie (with Livia, Mel) · **For:** Elliot Goldwater · **Due:** none stated
+- **What:** Elliot approved a DHL dinner in NYC up to about $5K on Oct 16. No booking or plan found. Use it to reach DHL's economic buyer (see C-0037) or drop it.
+- **Source:** [Elliot / Vinnie 1:1, Oct 16](https://notes.granola.ai/d/not_xraye4xt14sk06) · [note](../internal/meetings/2026-10-16-elliot-vinnie-1on1.md)
+- **Account:** [dhl](../opportunities/dhl/CURRENT.md) · **Added:** 2026-12-07 (Oct–Nov backfill) · **Status:** open — decide or drop
+
+### C-0084 · Set up internal deal channels for WPP and DHL
+- **Owner:** Vinnie · **For:** Mel Goelz · **Due:** none stated
+- **What:** Mel suggested a dedicated internal Slack channel per high-value deal (Mercor, WPP, DHL). #internal-mercor exists; no internal WPP or DHL channel was found, and updates still go through DMs.
+- **Source:** [Vinnie / Mel 1:1, Nov 18](https://notes.granola.ai/d/not_cispz3pdl1lc95)
+- **Account:** internal · **Added:** 2026-12-07 (Oct–Nov backfill) · **Status:** open
+
+
 ### C-0070 · Rockwell: send Martin the compliance and technical overview
 - **Owner:** Vinnie · **For:** Martin Ramirez (Rockwell Automation) · **Due:** none stated (before the C-0071 follow-up next week)
 - **What:** FedRAMP status, level and timeline if not certified; the VPC deployment option in specifics; evidence for the no-training accuracy claim. Trust Center (trust.reducto.ai) may help; new SOC 2 report expected January.
@@ -220,12 +254,6 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **What:** In the Territory app, find accounts in his name tagged "Reducto Office" and add them to his outreach sprints.
 - **Source:** [#team-sales-internal, Dec 4 5:09 PM](https://reductoai.slack.com/archives/C0B2A12EJUR)
 - **Account:** internal · **Added:** 2026-12-05 · **Status:** open
-
-### C-0067 · HMHN: send Lane Glenn the workshop follow-up
-- **Owner:** Vinnie (with Ryan Clymer) · **For:** Lane Glenn (Hackensack Meridian Health)
-- **What:** Gmail draft "HMHN<>Reducto Workshop and Next Steps" saved Dec 3, unsent.
-- **Source:** [Gmail thread](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-a:r947541930480096126)
-- **Account:** [hackensack-meridian-health](../opportunities/hackensack-meridian-health/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — draft exists
 
 ### C-0027 · Plante Moran: send Fred 4–5 peer tax-firm feedback items
 - **Owner:** Vinnie · **For:** Fred De Letter (Plante Moran)
@@ -345,6 +373,13 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ## 🔵 Waiting on others
 
+### C-0080 · HealthSmart: Simon's intro to Miguel Gamboa (new lead)
+- **Owner:** Simon (startup-program customer) · **For:** Vinnie · **Due:** 2026-10-21 (stated)
+- **What:** Simon offered to call Miguel Gamboa (HealthSmart, LA/Orange County IPA; needs HIPAA-compliant redacted extraction) and email an intro copying Vinnie. Gmail on Dec 7 shows only Vinnie's own note with Miguel's name, no intro. Vinnie in turn owes Simon an answer on a referral incentive from the head of go-to-market.
+- **Source:** [Vinnie / James pipeline review, Oct 21](https://notes.granola.ai/d/not_wn7iw3uxgjlogt) · [note](../internal/meetings/2026-10-21-vinnie-james-pipeline-review.md)
+- **Account:** HealthSmart (no folder) · **Added:** 2026-12-07 (Oct–Nov backfill) · **Status:** waiting — nudge Simon or drop
+
+
 ### C-0069 · Levy: forecast rollout and annual document consumption
 - **Owner:** Thomas Michael + Nabyl · **For:** Vinnie · **Due:** none stated
 - **What:** Estimate pipeline rollout and the next 12 months of consumption before deciding on the proposed 5M-page commitment and January start (33:36–34:23; 36:09).
@@ -387,3 +422,6 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Office SDK interest:** add Ishita Arora to any demo where a deal shows Office SDK interest (PPTX/Excel now live). — [#team-sales-internal, Dec 4](https://reductoai.slack.com/archives/C0B2A12EJUR)
 - **DHL calls:** add Arth to all DHL calls going forward. — [Group DM Arth/Ryan, Dec 2](https://reductoai.slack.com/archives/C0CB86YMGBF/p1796249571270349)
 - **Office SDK trials:** ask BizOps to add Office-session credits on new trials. — #team-sales, Nov 19
+- **Gong same day:** enter the next step and MEDDPICC in Gong on the day of each call. — [Gong forecasting training, Oct 15](https://notes.granola.ai/d/not_qc2l3qdn87cbuv)
+- **Forecast readouts:** state the exact Most Likely change and the reason; say "flat" if none. — [Mel, Weekly Sales Forecast, Nov 16](https://notes.granola.ai/d/not_1bjw6y1w7rciuw)
+- **ParseJudge:** post ParseJudge results in #parsejudge-runs; lead with the buyer's own documents, 100+ pages, /zdr link for sensitive data. — [Revenue Weekly, Nov 10](https://notes.granola.ai/d/not_mk7l5as0ptitef)

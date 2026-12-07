@@ -16,6 +16,12 @@
 - **Newest source:** [Nov 20 Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md)
 <!-- snapshot:end -->
 
+## December 7, 2026 — Backfill from internal Granola meetings (Oct 1–Nov 18)
+
+- Oct 21 pipeline review: Melek told James that Commenda is re-evaluating its tools and would give Reducto another try. The Nov 9 forecast asked for R1 Mini outreach to deals lost on price. Tracked as C-0079. [not_wn7iw3uxgjlogt](https://notes.granola.ai/d/not_wn7iw3uxgjlogt) · [not_zubqml2c4n8qk2](https://notes.granola.ai/d/not_zubqml2c4n8qk2)
+
+Source: internal meeting notes in `internal/meetings/`, captured in the Dec 7 backfill. These are internal readouts, not customer statements.
+
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
 
 ## Recent conversations

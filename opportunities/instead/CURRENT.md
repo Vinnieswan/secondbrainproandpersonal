@@ -12,7 +12,7 @@
 - **They owe us:** nothing owed
 - **People:** Michael Bergman (primary customer contact; decision role not confirmed) · Ashwin (technical, role not confirmed)
 - **MEDDPICC gaps:** for an early renewal: expected tax-season volume, economic buyer, renewal timing
-- **Risks:** internal estimate has the commitment used up around May 2027 at current pace (~7.15M credits, ~30% used by Nov 22), before the September renewal; seasonality unconfirmed by the customer
+- **Risks:** internal estimate has the commitment used up around May 2027 at current pace (~7.15M credits, ~30% used by Nov 22), before the September renewal; seasonality unconfirmed by the customer; Instead was testing R1 Mini as of Nov 12, which could lower consumption
 - **Newest source:** [Nov 23 renewal-note context](updates/2026-11-23-tax-season-renewal-note.md) · [Nov 23 draft](deliverables/2026-11-23-michael-tax-season-renewal-note.md)
 <!-- snapshot:end -->
 
@@ -50,3 +50,9 @@ Updated 1 Salesforce opportunity record(s) from available dated evidence, with u
 Reviewed the November 3–23 internal Slack usage thread. Whether the October spike indicates January–April 2027 volumes remains an open customer question. Prepared an unsent, conditional early-renewal note to Michael; no customer forecast or renewal agreement was established. [Dated context](updates/2026-11-23-tax-season-renewal-note.md) · [Draft](deliverables/2026-11-23-michael-tax-season-renewal-note.md) · [Full returned Slack thread](sources/slack/2026-11-23-usage-thread.md).
 
 November 23 draft revision: added the dated usage baseline, spike, commitment consumption and conditional May 2027 exhaustion estimate to explain the early-renewal rationale. These remain internal Hex estimates. Michael’s expected January–April volumes are unconfirmed. Draft remains unsent.
+
+## December 7, 2026 — Backfill from internal Granola meetings (Oct 1–Nov 18)
+
+- Nov 12 sync with Dan: Instead is testing R1 Mini. That could lower consumption against the commitment and change the renewal conversation. [not_63qdplux2blrh2](https://notes.granola.ai/d/not_63qdplux2blrh2)
+
+Source: internal meeting notes in `internal/meetings/`, captured in the Dec 7 backfill. These are internal readouts, not customer statements.

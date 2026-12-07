@@ -16,6 +16,12 @@
 - **Newest source:** [Nov 25 batch and parser check](#november-25-2026--check-batch-eligibility-and-effective-parser-before-retesting) · [Nov 18 sent billing reply](sources/email/2026-11-18-billing-response-and-acceptance-recheck.md)
 <!-- snapshot:end -->
 
+## December 7, 2026 — Backfill from internal Granola meetings (Oct 1–Nov 18)
+
+- Oct 21 billing sync with Josh: concessions to date are the $25,000 annual platform fee waived, $6,225 in complimentary credits, a $1,500 goodwill testing credit, and the $339.51 October invoice waived one final time. No further concessions if the CEO won't re-engage on production readiness. [not_0g6b8unuup7360](https://notes.granola.ai/d/not_0g6b8unuup7360)
+
+Source: internal meeting notes in `internal/meetings/`, captured in the Dec 7 backfill. These are internal readouts, not customer statements.
+
 ## November 25, 2026 — check batch eligibility and effective parser before retesting
 
 - [Vinnie’s Nov 17 sent invoice explanation](https://mail.google.com/mail/u/0/#all/1a1ea0ec8f189855) suggested 20% lower usage for batch. [Official Batch Queue docs](https://docs.reducto.ai/workflows/batch-queue) limit this to eligible standard asynchronous Parse and Extract, with a 12-hour completion window. Synchronous calls ignore the queue setting; Deep Extract rejects batch requests. The reduction is in credits consumed for the same eligible job, not the per-credit price. Confirm Intriq’s actual endpoint, mode, queue and turnaround requirement before repeating a savings estimate. Identify any separate consumer of standalone Parse output before discussing removal.

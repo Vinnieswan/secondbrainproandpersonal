@@ -1,9 +1,9 @@
 ---
 title: "We don't have bandwidth right now"
 type: objection
-updated: 2026-12-03
+updated: 2026-12-07
 confidence: established
-accounts: [revantage, h-r-block, wiley, blue-cross-blue-shield-north-carolina, kroll, hackensack-meridian-health, siemens, eq-collaborative, zeomega]
+accounts: [revantage, h-r-block, wiley, blue-cross-blue-shield-north-carolina, kroll, hackensack-meridian-health, siemens, eq-collaborative, zeomega, amtrust]
 ---
 
 # "We don't have bandwidth right now"
@@ -15,6 +15,7 @@ accounts: [revantage, h-r-block, wiley, blue-cross-blue-shield-north-carolina, k
 - Paused for tax-season bandwidth and closed lost on timing — [h-r-block, Sep 2](../../opportunities/h-r-block/CURRENT.md). Paused for planning season — [wiley, Oct 27](../../opportunities/wiley/CURRENT.md). Review slipped three weeks for leave — [bcbs-nc, Dec 3](../../opportunities/blue-cross-blue-shield-north-carolina/CURRENT.md).
 - Limited engineering bandwidth; asked about implementation staffing — [kroll, Dec 1](../../opportunities/kroll/CURRENT.md). No IT development capacity, so a forward-deployed engineer was assigned — [hackensack, Nov 13–17](../../opportunities/hackensack-meridian-health/CURRENT.md).
 - Paused after two follow-ups — [siemens, Nov 16](../../opportunities/siemens/CURRENT.md). Timing followed the customer's own prime-contract milestones — [eq-collaborative, Oct 30](../../opportunities/eq-collaborative/CURRENT.md). A restart-or-pause email got no reply — [zeomega, Nov 10](../../opportunities/zeomega/CURRENT.md).
+- After an early call the buyer asked for a month for internal review, then went quiet; closed in the stale-pipeline cleanup [amtrust, lost Dec 4](../../opportunities/amtrust/CURRENT.md). A deal that never reached Most Likely and stopped answering follow-ups was deprioritized and later closed [eq-collaborative, lost Dec 4](../../opportunities/eq-collaborative/CURRENT.md).
 
 ## How to respond
 - In discovery, ask who will do the work on their side and when; offer SE or forward-deployed help up front.

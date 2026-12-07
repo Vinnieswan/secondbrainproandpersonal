@@ -16,6 +16,14 @@
 - **Newest source:** [Dec 3 log entry: North America comms paused](https://reductoai.slack.com/archives/D0BR0J27A4S/p1796310061243369)
 <!-- snapshot:end -->
 
+## December 7, 2026 — Backfill from internal Granola meetings (Oct 1–Nov 18)
+
+- Oct 9: the first evaluation was Extract-only; the NDA was signed within 24 hours. [not_53ijc5d1c152f1](https://notes.granola.ai/d/not_53ijc5d1c152f1)
+- Nov 3: the blocker is consensus and politics across business units; let Filipe coach on navigating them. [not_no1imrdlgzoefh](https://notes.granola.ai/d/not_no1imrdlgzoefh)
+- Nov 18 1:1 with Mel: the deal came bottom-up through the Supply Chain head of AI. Map that contact's personal win before the Dec 9 review (C-0081). [not_cispz3pdl1lc95](https://notes.granola.ai/d/not_cispz3pdl1lc95)
+
+Source: internal meeting notes in `internal/meetings/`, captured in the Dec 7 backfill. These are internal readouts, not customer statements.
+
 ## December 3, 2026 — North America comms paused; Europe meeting unchanged
 
 [Vinnie agreed with James](https://reductoai.slack.com/archives/D0BR0J27A4S/p1796310061243369) to pause DHL North America communications. This does not pause the December 9 Europe Supply Chain POC discussion: 10–10:30 a.m. ET / 4–4:30 p.m. CET, Filipe/Ryan/Vinnie accepted and Alexandre/Arth pending per live Calendar. The December 2 LATAM event acquired a Zoom link after the earlier entry below, but no named buyer participation or usable buyer transcript was verified. Keep LATAM, North America and Europe work separate.

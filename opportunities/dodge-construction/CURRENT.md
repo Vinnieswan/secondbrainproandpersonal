@@ -5,7 +5,7 @@
 
 - **Status:** active
 - **Outcome:** open
-- **Stage / forecast:** 2. Scope · Q1 2027 Best Case · $120K Net New ARR · CRM close 2027-03-23 (Salesforce read Dec 4); Vinnie agreed Dec 3 to close stale opps including Dodge (C-0011), not yet done at the Dec 4 read
+- **Stage / forecast:** 2. Scope · Q1 2027 Best Case · $120K Net New ARR · CRM close 2027-03-23, still open at the Dec 7 Salesforce read ([record](https://reducto.my.salesforce.com/lightning/r/Opportunity/006an00000xGpyxAAC/view)); Vinnie agreed Dec 3 to close stale opps including Dodge (C-0011), not done as of Dec 7
 - **Next step:** Vinnie decides whether to close Dodge in Salesforce or get a dated test start from Sujit and Satyavrat (C-0011) — due 2026-12-04
 - **Last customer touch:** 2026-10-23 — eval kickoff call, partial recording ([Gong transcript](transcripts/meetings/gong/7639354024900308988.md)); Nov 9 re-engagement email drafted, not seen sent
 - **We owe them:** help on the 30-drawing side-by-side against Landing AI; NDA and rule-sharing answer
@@ -61,3 +61,9 @@ Updated 1 Salesforce opportunity record(s) from available dated evidence, with u
 ## November 21 — paired evaluation scorecard (internal)
 
 [Proposed Dodge-vs-Landing-AI scorecard](deliverables/2026-11-21-paired-evaluation-scorecard.md) turns the existing test plan into comparable held-out auto-acceptance, wrong approvals and manual-review minutes. Keep vendor thresholds frozen and use the same error ceiling and answer key. No newer customer reply or scored result was found in the checked sources; no new outcome, outreach or CRM change.
+
+## December 7, 2026 — Backfill from internal Granola meetings (Oct 1–Nov 18)
+
+- Oct 22 POC prep: an async POC (share link plus credits) gives no visibility into what Dodge runs or why it fails. They implied their Databricks integration and file ordering were solved; the internal read was that they were not. The 95% bar came from Reducto. [not_mdv66ces0t6pp0](https://notes.granola.ai/d/not_mdv66ces0t6pp0)
+
+Source: internal meeting notes in `internal/meetings/`, captured in the Dec 7 backfill. These are internal readouts, not customer statements.

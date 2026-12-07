@@ -1,9 +1,9 @@
 ---
 title: "The platform fee is too high"
 type: objection
-updated: 2026-12-03
+updated: 2026-12-07
 confidence: repeated
-accounts: [servus-credit-union, truemedlis, benchmark-international, levy-law-firms]
+accounts: [servus-credit-union, truemedlis, benchmark-international, levy-law-firms, wiley]
 ---
 
 # "The platform fee is too high"
@@ -15,6 +15,7 @@ accounts: [servus-credit-union, truemedlis, benchmark-international, levy-law-fi
 - A buyer still experimenting, with a cheaper alternative, resisted the fee; a conditional close ("remove the fee and we sign") was used — [truemedlis, Oct 28](../../opportunities/truemedlis/CURRENT.md).
 - Fee resistance at low volume — [coaching: Benchmark](../../shared/call-coaching-and-feedback/CURRENT.md).
 - Initial pricing was "too high for redaction alone"; it closed once credits were shown to work across all endpoints — [levy-law-firms, Aug 31](../../opportunities/levy-law-firms/CURRENT.md).
+- Lost after list price for very high volume came up before any savings case was proven [wiley, lost Dec 4](../../opportunities/wiley/CURRENT.md).
 
 ## How to respond
 - Ask: is it the amount, the scope, or the value for the price?

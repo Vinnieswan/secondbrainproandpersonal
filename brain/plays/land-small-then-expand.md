@@ -17,12 +17,14 @@ accounts: [levy-law-firms, hexaware, wpp, ascent-funding, justworks, mercor, ins
 - Usage jumped after landing, which is an expansion signal; confirm its source first. The deployment model limits which products can be sold next — [justworks, Nov 17–Dec 3](../../opportunities/justworks/CURRENT.md).
 - Closed Won outcome: the hosted renewal was fully executed on Dec 3 and booked as Closed Won. A separate VPC on-prem expansion had already closed, and the customer pushed for its kickoff — [mercor, Dec 3–7](../../opportunities/mercor/CURRENT.md). The next questions are how VPC usage draws on the hosted pool and how to reach new teams.
 - A customer in production hit a seasonal usage spike that could use up its commitment early. That makes an early renewal conversation possible, as long as the customer confirms its own volume forecast — [instead, Oct 12–Nov 23](../../opportunities/instead/CURRENT.md).
+- Won a small first deal on simple, table-like documents with the API plus a workflow tailored to their files, hands-on test guidance and a dated signing push [ascent-funding, won Oct 21](../../opportunities/ascent-funding/CURRENT.md). A cheaper parse tier cuts both ways: an existing customer testing it can burn less of its commitment before renewal [instead, Nov 12](../../opportunities/instead/CURRENT.md), and leadership expects smaller, faster first deals after the launch [internal, 11-03](../../internal/meetings/2026-11-03-revenue-weekly-huddle.md).
 
 ## How to use it
 - Once the technical lead says requirements are met, propose the smallest deal that unlocks internal access, not the platform deal.
 - Write the expansion trigger into the first deal (for example, a second workflow after the first passes).
 - Watch committed usage against seasonality; a projected early run-out is a renewal opening, not just a usage report.
 - Check deployment-model compatibility (hosted, hybrid VPC, full VPC) before pitching the next product.
+- Before an existing customer moves volume to the cheaper tier, model the commitment burn at the new rate and agree how the renewal will be sized.
 
 ## Open questions
 - Typical time from land to first expansion? Not enough history yet.

@@ -4,7 +4,7 @@
 ## Snapshot — as of 2026-12-07
 
 - **Status:** closed
-- **Outcome:** lost 2026-12-04 — closed as stale (agreed with Dan Teller Dec 3): evaluation never started after Sathindu's planning-season pause, no buyer reply since Oct 27
+- **Outcome:** lost 2026-12-04 — closed as stale (agreed with Dan Teller Dec 3) after no buyer reply since Oct 27; underlying reason from Oct internal reviews: price before value was proven, single-threaded through a coach (no champion), no urgency
 - **Stage / forecast:** Closed Lost · $500K · close 2026-12-04 ([Dec 4 Salesforce readback](../../shared/salesforce-updates/updates/2026-12-04-forecast/salesforce-snapshot.json))
 - **Next step:** none dated — reopen only if Sathindu answers Vinnie's Dec 3 check-in; James may map a second research-content owner for a small equation-PDF test
 - **Last customer touch:** 2026-10-27 — Sathindu's email that evaluations had not started (planning season) ([Dec 2 review](sources/refresh/2026-12-02.json))
@@ -15,6 +15,12 @@
 - **Risks:** buyer's sub-cent per-document baseline vs ~1–1.5¢ at mini list; no savings case proven
 - **Newest source:** [Dec 4 Salesforce readback](../../shared/salesforce-updates/updates/2026-12-04-forecast/salesforce-snapshot.json)
 <!-- snapshot:end -->
+
+## December 7, 2026 — Backfill from internal Granola meetings (Oct 1–Nov 18)
+
+- Loss reason from the internal pipeline reviews: price came up before value was proven (~10M pages a month put list price near $700K a year), the deal was single-threaded through a contact who behaved as a coach rather than a champion, and there was no buyer urgency. [not_986g3ms41d1snx](https://notes.granola.ai/d/not_986g3ms41d1snx) · [not_wu8x1o4skpyxiy](https://notes.granola.ai/d/not_wu8x1o4skpyxiy) · [not_0l477ktj75gyw9](https://notes.granola.ai/d/not_0l477ktj75gyw9)
+
+Source: internal meeting notes in `internal/meetings/`, captured in the Dec 7 backfill. These are internal readouts, not customer statements.
 
 ## December 3, 2026 evening ET | Sathindu check-in sent
 

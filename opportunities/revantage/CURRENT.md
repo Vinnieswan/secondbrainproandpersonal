@@ -136,3 +136,10 @@ No newly verified customer progress. Edward's October 30 workload-delay reply re
 ## November 20, 2026 — Salesforce MEDPICC refresh verified
 
 Updated 1 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.
+
+## December 7, 2026 — Backfill from internal Granola meetings (Oct 1–Nov 18)
+
+- Oct 22–23 POC planning: Revantage wanted an unassisted trial. Their current process reaches about 90–91% with human review, so the business case is the cost of closing the gap from 90% to 100%. Deck feedback: the 95% target and the metrics came from Reducto, not Revantage; use their words. [not_8ir18kf1za7nb5](https://notes.granola.ai/d/not_8ir18kf1za7nb5) · [not_iry5eja63u8514](https://notes.granola.ai/d/not_iry5eja63u8514)
+- Oct 16 1:1 with Mel: Mel has an Ironclad connection; a separate ~$250K opportunity was discussed for Feb 2027 (unverified, internal). [not_wu8x1o4skpyxiy](https://notes.granola.ai/d/not_wu8x1o4skpyxiy)
+
+Source: internal meeting notes in `internal/meetings/`, captured in the Dec 7 backfill. These are internal readouts, not customer statements.

@@ -5,6 +5,7 @@ Seeded 2026-12-03 from the Nov 19 – Dec 3 backfill (items closed before tracki
 
 ## Closed after tracking began
 
+- **C-0067 · HMHN: send Lane Glenn the workshop follow-up** — closed 2026-12-07 · evidence: "HMHN<>Reducto Workshop and Next Steps" was sent to Lane (cc Ryan) on Nov 19 at 2:37 p.m. ET, Gmail message `1a1f550120c7e787`; no draft to Lane exists on Dec 7, so the Dec 3 "unsent draft" reading was wrong. Lane has not replied; the follow-up now lives in the Hackensack snapshot next step.
 - **C-0047 · Travelers: transfer the account back if it was mis-assigned** — closed 2026-12-07 · evidence: no transfer needed; on Dec 1 Adel Wu confirmed with Mel that Vinnie keeps the account ([Slack raw](../opportunities/travelers/sources/slack/2026-12-03-travelers-slack-search-raw.json), [dossier timeline](../opportunities/travelers/outputs/dossier/dossier.md)).
 - **C-0040 · Mercor: close-lost Vinnie's opportunity (Joe owns the renewal)** — closed 2026-12-07 · evidence: done by transfer instead of close-lost; on Nov 30, at Vinnie's request, Mercor | Expansion | Q1 2027 was reassigned to Joe Orlich and verified by readback, and nothing Mercor remains in Vinnie's Q4/Q1 forecast ([receipt](../opportunities/mercor/updates/2026-11-30-owner-transfer.json)).
 - **C-0017 · Servus: reply to Boyan's new deployment questions** — closed 2026-12-07 · evidence: sent Dec 4, 12:29 a.m. ET, Gmail `1a23f87b69d31870` ([source](../opportunities/servus-credit-union/sources/email/2026-12-04-seller-deployment-answers.md)); confirmed by Vinnie Dec 7.

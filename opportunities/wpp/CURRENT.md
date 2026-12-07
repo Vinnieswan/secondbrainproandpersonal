@@ -16,6 +16,12 @@
 - **Newest source:** [Dec 3 Hemant reply](https://mail.google.com/mail/u/0/#all/1a23c43a1a77416a) · [Dec 4 forecast](../../shared/salesforce-updates/updates/2026-12-04-forecast/forecast.md)
 <!-- snapshot:end -->
 
+## December 7, 2026 — Backfill from internal Granola meetings (Oct 1–Nov 18)
+
+- Azure Content Understanding, the incumbent, runs a GPT model underneath; committed Azure spend favors it. The ~$150K figure is based on about 10M invoices. [not_aagik531l5lb01](https://notes.granola.ai/d/not_aagik531l5lb01) · [not_jyextvtxinvene](https://notes.granola.ai/d/not_jyextvtxinvene)
+
+Source: internal meeting notes in `internal/meetings/`, captured in the Dec 7 backfill. These are internal readouts, not customer statements.
+
 ## December 3, 2026 — buyer offered Teams group chat
 
 [Hemant replied at 9:16 a.m. ET](https://mail.google.com/mail/u/0/#all/1a23c43a1a77416a) that WPP’s organization blocks external participants from the shared Teams channel; he plans to create a Teams group chat and invite everyone. This follows [Vinnie’s Dec 2 request](https://mail.google.com/mail/u/0/#all/1a237dbd0cd45d87) using his provisioned Microsoft account. Group chat creation, member access and file access remain unverified. Once invited, Ryan should verify access to the proposed France/UK invoices and UK schema, then obtain customer-corrected values, corresponding Azure outputs on the same inputs and a named reviewer. Keep commercial approval separate. No reply or access change was made.

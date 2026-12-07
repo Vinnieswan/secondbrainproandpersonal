@@ -4,7 +4,7 @@
 ## Snapshot — as of 2026-12-07
 
 - **Status:** active
-- **Outcome:** won 2026-10-21 — Ascent Funding Land ($26K) for loan-document extraction (transcripts first); reason not recorded
+- **Outcome:** won 2026-10-21 — Ascent Funding Land ($26K) for loan-document extraction (transcripts first); won on simple, table-like documents, API plus a tailored Atlas workflow, hands-on test guidance and a dated signing push
 - **Stage / forecast:** Closed Won (Q4 Closed, $26K) · now in implementation: buyer review of Extract configs and sample outputs · no open expansion opportunity verified
 - **Next step:** none dated — get Chris/Sid's review date and their edited schemas/field definitions on Josh's Dec 3 package (Ascent said "next week", nothing booked)
 - **Last customer touch:** 2026-12-03 — check-in with Garrett, Chris and Sid ([Granola notes](transcripts/meetings/2026-12-03-granola-check-in.md))
@@ -15,6 +15,12 @@
 - **Risks:** invoice still unpaid as of Dec 3; accuracy so far is seller-reported (LLM audit), not buyer-validated; most-recent-major rule unresolved for edge cases
 - **Newest source:** [Dec 3 log: review package sent](#december-3-2026-evening-et--ascent-review-package-sent-buyer-review-pending)
 <!-- snapshot:end -->
+
+## December 7, 2026 — Backfill from internal Granola meetings (Oct 1–Nov 18)
+
+- Why it won (internal reviews Oct 12–21): simple, table-like transcripts suited the product; the offer paired the API with an Atlas workflow tailored to their documents; Reducto gave hands-on test guidance; Mel pushed to sign by Oct 21. [not_wu8x1o4skpyxiy](https://notes.granola.ai/d/not_wu8x1o4skpyxiy) · [not_eubaxynv5iu1vr](https://notes.granola.ai/d/not_eubaxynv5iu1vr)
+
+Source: internal meeting notes in `internal/meetings/`, captured in the Dec 7 backfill. These are internal readouts, not customer statements.
 
 ## December 3, 2026 evening ET | Ascent review package sent; buyer review pending
 

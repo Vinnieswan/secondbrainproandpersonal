@@ -1,6 +1,6 @@
 # Accounts board
 
-Generated Mon Dec 7, 2026 3:13 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
+Generated Mon Dec 7, 2026 3:36 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
 
 **65 accounts:** active 19 · nurture 6 · paused 1 · closed 21 · stub 17 · program 1
 
@@ -36,7 +36,7 @@ Generated Mon Dec 7, 2026 3:13 PM ET by `scripts/snapshots.py board` from the sn
 | [blue-cross-blue-shield-north-carolina](opportunities/blue-cross-blue-shield-north-carolina/CURRENT.md) | 2. Scope (Salesforce Nov 20) · forecast category and amount… | Reconfirm with Steve around Dec 17–18, then run the pipeline review with the public-sampl… | 2026-12-22 | 2026-12-02 |
 | [ascent-funding](opportunities/ascent-funding/CURRENT.md) | Closed Won (Q4 Closed, $26K) · now in implementation: buyer… | none dated — get Chris/Sid's review date and their edited schemas/field definitions on Jo… | — | 2026-12-03 |
 | [equifax](opportunities/equifax/CURRENT.md) | not verified — no Equifax opportunity among Vinnie's Dec 4 … | none dated — Sundeep Mehrotra emails an intro to Lon Yoder; Ryan prepares how Reducto dif… | — | 2026-12-01 |
-| [hackensack-meridian-health](opportunities/hackensack-meridian-health/CURRENT.md) | 2. Scope · Q1 2027 Best Case · $50K Net New ARR · CRM close… | none dated — Vinnie (with Ryan) sends Lane the "Workshop and Next Steps" follow-up, draft… | — | 2026-11-19 |
+| [hackensack-meridian-health](opportunities/hackensack-meridian-health/CURRENT.md) | 2. Scope · Q1 2027 Best Case · $50K Net New ARR · CRM close… | none dated — Vinnie (with Ryan) bumps Lane on the Nov 19 workshop email, which has had no… | — | 2026-11-19 |
 | [intriq-ai](opportunities/intriq-ai/CURRENT.md) | Closed Won ("Intriq AI Land", Salesforce Nov 20) · no open … | none dated — get an explicit credit decision on the disputed $592.94 invoice from the bil… | — | 2026-11-13 |
 | [kroll](opportunities/kroll/CURRENT.md) | 2. Scope · Q1 2027 Pipeline (moved from Best Case Nov 30) ·… | none dated — Vinnie sends Veeral the Dec 2 follow-up (eval best practices, deployment opt… | — | 2026-12-01 |
 | [nextera-energy](opportunities/nextera-energy/CURRENT.md) | 1. Discovery · Q1 2027 Best Case · $50K Net New ARR · close… | none dated — Vinnie sends (or confirms sent) the Nov 23 reply to Sofie, which is in Gmail… | — | 2026-11-19 |
@@ -51,7 +51,7 @@ Generated Mon Dec 7, 2026 3:13 PM ET by `scripts/snapshots.py board` from the sn
 | [finstra](opportunities/finstra/CURRENT.md) | partnership exploration (Finastra refers partners into Loan… | none dated — confirm whether the NDA promised Aug 21 was ever sent, then re-engage Robert… | 2026-08-21 |
 | [justworks](opportunities/justworks/CURRENT.md) | existing customer (payroll-history ingestion) · renewal opp… | none dated — qualify the Nov 3–Dec 2 usage ramp (~60K pages) with Ryan/Billing, then deci… | 2026-11-03 |
 | [majesco](opportunities/majesco/CURRENT.md) | not verified — no Majesco opportunity seen in the Nov 20–De… | none dated — send Sheshmani the recap and set the technical meeting with Divya (both prom… | 2026-08-18 |
-| [tpg](opportunities/tpg/CURRENT.md) | TPG Land, 1. Discovery · was Q1 Best Case $100K, close 2027… | none dated — Vinnie picks a portfolio company (Smith + Howard, Lab 39 or G&A Partners) fo… | 2026-08-24 |
+| [tpg](opportunities/tpg/CURRENT.md) | TPG Land, 1. Discovery · Best Case $100K · CRM close 2027-0… | none dated — Vinnie picks a portfolio company (Smith + Howard, Lab 39 or G&A Partners) fo… | 2026-08-24 |
 
 ## Paused
 
@@ -65,14 +65,14 @@ Generated Mon Dec 7, 2026 3:13 PM ET by `scripts/snapshots.py board` from the sn
 |---|---|---|
 | [aecom](opportunities/aecom/CURRENT.md) | closed | lost 2026-10-29 — reason not recorded |
 | [alldata](opportunities/alldata/CURRENT.md) | closed | lost 2026-11-11 — reason not recorded in Salesforce; on the Oct 30 call the contact attended for personal learning only… |
-| [amtrust](opportunities/amtrust/CURRENT.md) | closed | lost 2026-12-04 — closed in the stale-opportunity cleanup agreed with Dan Teller (C-0011); no customer activity after t… |
-| [ascent-funding](opportunities/ascent-funding/CURRENT.md) | active | won 2026-10-21 — Ascent Funding Land ($26K) for loan-document extraction (transcripts first); reason not recorded |
+| [amtrust](opportunities/amtrust/CURRENT.md) | closed | lost 2026-12-04 — closed in the stale-opportunity cleanup agreed with Dan Teller (C-0011); after the Sep 23 discovery c… |
+| [ascent-funding](opportunities/ascent-funding/CURRENT.md) | active | won 2026-10-21 — Ascent Funding Land ($26K) for loan-document extraction (transcripts first); won on simple, table-like… |
 | [benchmark-international](opportunities/benchmark-international/CURRENT.md) | closed | lost 2026-09-02 — reason not recorded |
 | [careabout](opportunities/careabout/CURRENT.md) | closed | lost, close date not recorded — Salesforce CareAbout.com Land is Closed Lost (Nov 20 readback); reason not recorded |
 | [cast-and-crew](opportunities/cast-and-crew/CURRENT.md) | closed | lost 2026-10-12 — Salesforce castandcrew.com Closed Lost; reason not recorded |
 | [commenda](opportunities/commenda/CURRENT.md) | closed | lost 2026-07-22 — to Extend.ai: Commenda wanted schema-less extraction and we kept selling prompted schemas plus split;… |
 | [crunchafi](opportunities/crunchafi/CURRENT.md) | closed | lost 2026-09-09 — went dark: promised sample documents never arrived and 15+ outreach attempts went unanswered (Salesfo… |
-| [eq-collaborative](opportunities/eq-collaborative/CURRENT.md) | closed | lost 2026-12-04 — reason not recorded (closed in Salesforce during the stale-pipeline cleanup, C-0011; last customer wo… |
+| [eq-collaborative](opportunities/eq-collaborative/CURRENT.md) | closed | lost 2026-12-04 — deprioritized Oct 12 (never reached Most Likely, follow-up unanswered); closed in the stale-pipeline … |
 | [h-r-block](opportunities/h-r-block/CURRENT.md) | closed | lost 2026-09-02 — Bob Crawford paused for bandwidth on Sept 2 (said he wanted to come back); H&R Block Land is Closed L… |
 | [instead](opportunities/instead/CURRENT.md) | closed | won 2026-09-11 — reason not recorded (Salesforce amount $265K; Nov 23 usage note cites a $240K annual commitment, renew… |
 | [intriq-ai](opportunities/intriq-ai/CURRENT.md) | active | won 2026-08-11 — reason not recorded; Growth agreement signed Aug 10 ET via Juro, platform fee waived (Salesforce close… |
@@ -80,13 +80,13 @@ Generated Mon Dec 7, 2026 3:13 PM ET by `scripts/snapshots.py board` from the sn
 | [levy-law-firms](opportunities/levy-law-firms/CURRENT.md) | active | won 2026-09-02 — annual order ($25K platform + $23K usage commit) for PII redaction via Deep Extract, after POC on Levy… |
 | [mercor](opportunities/mercor/CURRENT.md) | active | won 2026-12-04 — $1.5M hosted renewal recommit (Chris and Kuai aligned combined usage at $1.5M, Nov 22); signed Dec 3 b… |
 | [questrade](opportunities/questrade/CURRENT.md) | closed | lost 2026-08-28 — reason not recorded |
-| [sensiba](opportunities/sensiba/CURRENT.md) | closed | lost 2026-11-30 — reason not recorded |
+| [sensiba](opportunities/sensiba/CURRENT.md) | closed | lost 2026-11-30 — the CPO (decision maker) was not looking at new tools; interest came from the CTO, who doesn't decide… |
 | [spincsci](opportunities/spincsci/CURRENT.md) | closed | lost 2026-11-30 — reason not recorded |
 | [stewart-title](opportunities/stewart-title/CURRENT.md) | closed | lost 2026-08-31 — reason not recorded |
 | [tn-kidney](opportunities/tn-kidney/CURRENT.md) | closed | lost 2026-09-11 — reason not recorded (two "tnkidney.com" records Closed Lost, Sep 2 $30K and Sep 11 $45K; seller note … |
 | [truemedlis](opportunities/truemedlis/CURRENT.md) | closed | won 2026-08-25 — reason not recorded (Aug 18 call: Bahir would sign if the $25K platform fee was removed or reduced; cl… |
 | [twitch](opportunities/twitch/CURRENT.md) | closed | lost 2026-11-19 — Nov 9 discovery was a no-show; Yao Xie unreachable (two email bounces) and not rescheduled |
-| [wiley](opportunities/wiley/CURRENT.md) | closed | lost 2026-12-04 — closed as stale (agreed with Dan Teller Dec 3): evaluation never started after Sathindu's planning-se… |
+| [wiley](opportunities/wiley/CURRENT.md) | closed | lost 2026-12-04 — closed as stale (agreed with Dan Teller Dec 3) after no buyer reply since Oct 27; underlying reason f… |
 | [zeomega](opportunities/zeomega/CURRENT.md) | closed | lost 2026-11-30 — reason not recorded; no reply to the Nov 10 restart-or-pause email and no buyer activity since the Se… |
 
 ## Programs

@@ -16,6 +16,15 @@
 - **Newest source:** [Adit's Dec 3 readout in Slack](https://reductoai.slack.com/archives/C0CNLGGAV0E/p1796315128166269)
 <!-- snapshot:end -->
 
+## December 7, 2026 — Backfill from internal Granola meetings (Oct 1–Nov 18)
+
+- White-label channel is Hexaware's intent; Santhosh would not discuss pricing. [not_m9r6l01nhq1fry](https://notes.granola.ai/d/not_m9r6l01nhq1fry)
+- Order form went through four redline rounds. [not_jyextvtxinvene](https://notes.granola.ai/d/not_jyextvtxinvene)
+- Accuracy root cause found Oct 21: about 91 rules sat in a single node. [not_0h94wihklh1e8s](https://notes.granola.ai/d/not_0h94wihklh1e8s)
+- Volume is about 100K documents a month (Vinnie's figure, unconfirmed by the customer). Jith controls pricing. Don't push for signature until they are 60–70% of the way to production. [not_98yfpl7wyw4lmr](https://notes.granola.ai/d/not_98yfpl7wyw4lmr) · [not_f00minjrtbml23](https://notes.granola.ai/d/not_f00minjrtbml23)
+
+Source: internal meeting notes in `internal/meetings/`, captured in the Dec 7 backfill. These are internal readouts, not customer statements.
+
 ## December 3, 2026 — Jith wants a scoped commercial start, per Adit
 
 [Adit reported](https://reductoai.slack.com/archives/C0CNLGGAV0E/p1796315128166269) that Jith wants a small initial paid purchase so other internal teams can get access and bring forward use cases. Commercial terms have been the reported barrier to broader access. [Vinnie said](https://reductoai.slack.com/archives/C0CNLGGAV0E/p1796315692160509) he would have his contact schedule a discussion for next week. No follow-up or booking found. Vinnie and Ryan showed free Mon Dec 7 8:30 a.m. ET or Tue Dec 8 9 a.m. ET (7:00/7:30 p.m. India); buyer availability unconfirmed. Get first teams, access owner, estimated usage, purchase process, approval owner and decision date before quoting. Salesforce remains Best Case Dec 16; no buyer-approved amount or close date. The banking ticket workflow remains separate.

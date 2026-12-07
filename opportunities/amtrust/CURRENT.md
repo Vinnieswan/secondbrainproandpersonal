@@ -4,7 +4,7 @@
 ## Snapshot — as of 2026-12-07
 
 - **Status:** closed
-- **Outcome:** lost 2026-12-04 — closed in the stale-opportunity cleanup agreed with Dan Teller (C-0011); no customer activity after the Sep 23 discovery call
+- **Outcome:** lost 2026-12-04 — closed in the stale-opportunity cleanup agreed with Dan Teller (C-0011); after the Sep 23 discovery call and an early-October phone call the buyer asked for time until end of October for internal review, then went quiet
 - **Stage / forecast:** AmTrust Financial Services, Closed Lost (Dec 4 Salesforce snapshot, $50K, close 2026-12-04) · not in forecast
 - **Next step:** none dated — none open; re-approach only through a named claims or underwriting workflow owner
 - **Last customer touch:** 2026-09-23 — discovery and demo with Neil Powers ([transcript](transcripts/meetings/gong/7483708757484328884.md))
@@ -47,3 +47,9 @@ The full transcript is the primary evidence. This historical import does not sup
 ## November 20, 2026 — Salesforce MEDPICC refresh verified
 
 Updated 1 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.
+
+## December 7, 2026 — Backfill from internal Granola meetings (Oct 1–Nov 18)
+
+- Oct 21 pipeline review: after an early-October phone call, the buyer said others were reviewing and asked for time until the end of October. Nothing followed. Read it as a timing and internal-review stall, not a product loss. [not_wn7iw3uxgjlogt](https://notes.granola.ai/d/not_wn7iw3uxgjlogt)
+
+Source: internal meeting notes in `internal/meetings/`, captured in the Dec 7 backfill. These are internal readouts, not customer statements.

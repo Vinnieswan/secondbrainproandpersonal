@@ -4,7 +4,7 @@
 ## Snapshot — as of 2026-12-07
 
 - **Status:** closed
-- **Outcome:** lost 2026-12-04 — reason not recorded (closed in Salesforce during the stale-pipeline cleanup, C-0011; last customer word Oct 30 was that EQ was still negotiating its next phase)
+- **Outcome:** lost 2026-12-04 — deprioritized Oct 12 (never reached Most Likely, follow-up unanswered); closed in the stale-pipeline cleanup (C-0011). Last customer word Oct 30: still negotiating its next phase
 - **Stage / forecast:** Closed Lost · Omitted · $250,000 (Salesforce, Dec 4 [snapshot](../../shared/salesforce-updates/updates/2026-12-04-forecast/salesforce-snapshot.json))
 - **Next step:** none dated — reopen only if Mai-Ling reaches out once EQ's next phase is funded
 - **Last customer touch:** 2026-10-30 — Mai-Ling Garcia's email reply, next phase still being negotiated ([thread](sources/email/2026-11-16-mai-ling-thread.json))
@@ -12,7 +12,7 @@
 - **They owe us:** reach-out when next-phase negotiation completes (no date)
 - **People:** Mai-Ling Garcia (primary contact) · Julia (attended Jul 1 call) · decision maker and technical owner not confirmed
 - **MEDDPICC gaps:** economic buyer, decision process, paper process, metrics; pilot scope, funding and timing never confirmed
-- **Risks:** n/a (closed); loss reason not captured for the brain
+- **Risks:** n/a (closed)
 - **Newest source:** [Dec 4 Salesforce forecast snapshot](../../shared/salesforce-updates/updates/2026-12-04-forecast/forecast.md)
 <!-- snapshot:end -->
 
@@ -65,3 +65,9 @@ The full transcript is the primary evidence. This historical import does not sup
 ## November 20, 2026 — Salesforce MEDPICC refresh verified
 
 Updated 1 Salesforce opportunity record(s) from available dated evidence, with unknowns explicitly identified; the fresh readback matched all planned field values. [Record-specific fields, sources and shared before/after audit](updates/2026-11-20-medpicc-sfdc-refresh.md). This receipt records CRM reconciliation, not new customer acceptance or a new buying commitment.
+
+## December 7, 2026 — Backfill from internal Granola meetings (Oct 1–Nov 18)
+
+- Oct 12 weekly forecast: EQ was deprioritized. It never reached Most Likely and the follow-up went unanswered. [not_986g3ms41d1snx](https://notes.granola.ai/d/not_986g3ms41d1snx)
+
+Source: internal meeting notes in `internal/meetings/`, captured in the Dec 7 backfill. These are internal readouts, not customer statements.

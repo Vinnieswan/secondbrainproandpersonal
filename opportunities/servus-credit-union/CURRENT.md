@@ -12,9 +12,15 @@
 - **They owe us:** Security Assessment outcome and any Security questions (C-0055); reply to the Dec 4 meeting proposals (Security Dec 7–8, Boyan after Dec 9)
 - **People:** Boyan (Treasury business sponsor, conditional advocate) · Cuong (technical evaluator, Databricks) · Gary Leung (security) · Richard Parnell (architect) · decision maker and signer not confirmed
 - **MEDDPICC gaps:** economic buyer, decision process, paper process, champion (conditional only), deployment requirements pending Security
-- **Risks:** Security may push to on-prem (price, timing, staffing); internal Azure build is a credible alternative; Dec 23 is a seller target, not a buyer commitment
+- **Risks:** Security may push to on-prem (price, timing, staffing); internal Azure build is a credible alternative; Dec 23 is a seller target, not a buyer commitment; competitor is Azure Copilot with Sonnet and our edge is slight, so it may become a price bake-off
 - **Newest source:** [Dec 7 key risks refresh](outputs/2026-12-07-key-risks-refresh.md)
 <!-- snapshot:end -->
+
+## December 7, 2026 — Backfill from internal Granola meetings (Oct 1–Nov 18)
+
+- Nov 9 and Nov 16: the competitor is Azure Copilot running Sonnet. Reducto has only a slight accuracy edge on these documents, so cost is likely to decide; risk of a price bake-off. Mohammed Shalwani is the champion. [not_1bjw6y1w7rciuw](https://notes.granola.ai/d/not_1bjw6y1w7rciuw) · [not_kqg3m4zrc30f5o](https://notes.granola.ai/d/not_kqg3m4zrc30f5o)
+
+Source: internal meeting notes in `internal/meetings/`, captured in the Dec 7 backfill. These are internal readouts, not customer statements.
 
 ## December 7, 2026 — CRM amount reconciled: $32,800, not $80,000
 
