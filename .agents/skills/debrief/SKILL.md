@@ -22,11 +22,13 @@ Goal: one command after a call leaves the repository fully current, with no manu
 2. **Dated log entry** at the top of the log in CURRENT.md (under the snapshot): what happened, decisions, numbers, risks, with a link to the transcript.
 3. **Snapshot:** rewrite it with `.agents/skills/account-snapshot/SKILL.md`. Last customer touch = this call. If the call ended without a dated next step, write "none dated — …" and point it out in your reply.
 4. **Brain:** if the call taught something that generalizes (a new objection, a play that worked or failed, a segment fact), follow the ingest step in `.agents/skills/brain-maintenance/SKILL.md`. Most calls add nothing.
-5. **Coaching:** score the call with section A of `.agents/skills/call-coaching/SKILL.md` if Vinnie led it and it's over 10 minutes.
+5. **Salesforce:** update the opportunity with `.agents/skills/salesforce-update/SKILL.md`: Next Step and MEDDPICC written and read back; stage, close date and amount changes asked in one line.
+6. **Coaching:** score the call with section A of `.agents/skills/call-coaching/SKILL.md` if Vinnie led it and it's over 10 minutes.
 
 ## 4. Report and offer the follow-up
 Reply in chat with:
 - three to five bullets on what changed (stage, next step, risks);
+- the Salesforce fields updated, and any stage, close-date or amount change waiting for a yes;
 - the commitments added or closed (IDs);
 - the coaching score and the one thing to do differently next time;
 - "Want the follow-up email?" If yes, run `.agents/skills/followup/SKILL.md`.
@@ -34,5 +36,5 @@ Reply in chat with:
 Then run `python3 scripts/snapshots.py board` and `python3 scripts/workspace_sync.py --message "Debrief <account>: <meeting date>"`.
 
 ## Rules
-- Never send email or Slack, and never change Salesforce; offer drafts only.
+- Never send email or Slack; offer drafts only. Salesforce changes follow `.agents/skills/salesforce-update/SKILL.md` only.
 - Never score or quote content recorded after someone asked for recording to stop.

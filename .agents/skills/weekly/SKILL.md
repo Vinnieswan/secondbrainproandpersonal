@@ -62,6 +62,6 @@ Two modes:
 `python3 scripts/workspace_sync.py --message "Weekly review <date>"` and confirm `synced`. Reply with the top 5, the number of decisions waiting, and the commit ID.
 
 ## Rules
-- Never send email or Slack, post anywhere, or change Salesforce. The Monday daily to-do links this review; that is the only place it surfaces.
+- Never send email or Slack, post anywhere, or change Salesforce. List proposed Salesforce stage, close-date and amount changes in the Decide list. The Monday daily to-do links this review; that is the only place it surfaces.
 - Corrections Vinnie gives during the review override the snapshot and the brain; record them with the date.
 - Don't capture compensation, HR, personnel or personal content.

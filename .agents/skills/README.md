@@ -6,6 +6,7 @@ These skills and supporting files travel with the private sales repository.
 | --- | --- |
 | [prep](prep/SKILL.md) | `/prep <account>`: one-page call prep with the next step to ask for |
 | [debrief](debrief/SKILL.md) | `/debrief <account>`: after a call, save transcript, commitments, snapshot, brain, coaching |
+| [salesforce-update](salesforce-update/SKILL.md) | Automatic Salesforce Next Step and MEDDPICC updates after customer contact, read back and logged; stage, close date and amount proposed for confirmation |
 | [followup](followup/SKILL.md) | `/followup <account>`: shortcut to the follow-up email skill |
 | [weekly](weekly/SKILL.md) | `/weekly`: Friday reset of commitments, snapshots, ACCOUNTS.md and the brain |
 | [forecast](forecast/SKILL.md) | `/forecast`: shortcut to the forecast skill, starting from the snapshots |
