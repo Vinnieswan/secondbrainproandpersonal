@@ -33,7 +33,7 @@ Evidence comes from the existing individual research ([Nov 12 research](../../ou
 
 ## Before sending
 
-- **Bob Crawford:** the Dec 1 plan was a low-pressure reconnect *after* tax season. His step-1 email is ready now, and the new hook references the September pause. Decide whether to send now, hold, or skip his task.
+- **Bob Crawford:** the Dec 1 plan was a low-pressure reconnect *after* tax season. His step-1 email is ready now, and the new hook references the September pause. **Decided Dec 7: Vinnie chose to leave it to send now.**
 - **Greeting names:** Kyle Donaldson's Salesforce FirstName is blank (LastName "Kyledonaldson"), so the template greeting may render wrong (his saved draft previously had a literal "Hi Kyle"). "John Rajan" is stored with first/last reversed; he goes by Rajan. Vin Kamat is stored as Vinayak.
 - **Dated hooks:** Kevin Kelley's "congrats on the new role" relies on an Aug 31, 2026 start. Maggie Griffith's and Aubrey Holden's congratulations rely on undated Finance Forward posts. Alison Flores's pain mentions 1099-DA forms, which brokers began issuing for tax year 2025.
 - Sequence steps 2–5 (calls and two Nooks AI emails, added Dec 7) do not use these fields.
