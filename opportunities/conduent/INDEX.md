@@ -54,3 +54,7 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 ## November 17, 2026 personalization rewrite
 
 - [All 50 finished emails, individual rationale and verified Salesforce/Nooks changes](outputs/2026-11-17-personalization-rewrite/README.md). All 150 values verified; all 50 existing prospects synced; current live rendered previews unverified.
+
+## December 7, 2026 persona field rewrite
+
+- [All 44 revised emails, review verdict and verified Salesforce/Nooks changes](outputs/2026-12-07-persona-field-rewrite/README.md). 44/44 Salesforce readback exact; 44 Nooks prospects synced; no sends.
