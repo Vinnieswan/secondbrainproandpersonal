@@ -1,6 +1,6 @@
 ---
 name: salesforce-update
-description: Keep Vinnie's Salesforce opportunities current after customer contact. Writes the Next Step and the eight MEDDPICC narrative fields automatically from evidence, reads every change back, and logs before/after values so any change can be undone. Stage, close date, amount, forecast category and closing a deal are proposed for Vinnie to confirm, never written on their own. Runs inside /debrief and the capture sweep; also use for "update Salesforce for X", "push this to SFDC", "log the next step in Salesforce".
+description: Keep Vinnie's Salesforce opportunities current after customer contact. Writes the Next Step and the eight MEDDPICC narrative fields automatically from evidence, reads every change back, and logs before/after values so any change can be undone. Also logs one completed call Task after each customer call. Stage, close date, amount, forecast category and closing a deal are proposed for Vinnie to confirm, never written on their own. Runs inside /debrief and the capture sweep; also use for "update Salesforce for X", "push this to SFDC", "log the next step in Salesforce".
 ---
 
 # Salesforce update
@@ -29,6 +29,8 @@ Only on opportunities **owned by Vinnie** (OwnerId `005fn000007yK7DAAU`) that ar
 | `Competition_Notes__c` | Competition Notes | |
 | `Competitors__c` | Competitor (multi-picklist) | Add an existing picklist value only; never remove one. |
 
+**Call-log Task.** After each customer call, create one completed Task on the opportunity: `WhatId` = the opp, `Subject` = `Call: <meeting title> MM/DD`, `Status` = Completed, `ActivityDate` = call date, `Description` = a short summary of call notes not already captured in Next Step or the MEDDPICC fields (same evidence and content rules as the narratives; line breaks allowed only if the connector accepts them). One Task per call; before creating, query for an existing Task on that opp with the same Subject and skip if found. Read it back and log the new Task Id in the auto-log. Vinnie approved this on 2026-12-07.
+
 Narrative rules:
 - One paragraph, no line breaks (the connector rejects them). Start with `As of MM/DD:`.
 - Keep supported content already in the field; refine or add, don't wipe. Where something is unknown, say so plainly ("Economic buyer not identified").
@@ -36,7 +38,7 @@ Narrative rules:
 - No pricing promises, no contact phone numbers or emails, nothing recorded after someone asked for recording to stop.
 
 ## What is proposed, never written alone
-`StageName`, `CloseDate`, `Amount`, `ForecastCategoryName`, the `Champion__c` / `Economic_Buyer__c` contact links, closing a deal Won or Lost, creating or deleting any record, and anything on an opportunity Vinnie doesn't own.
+`StageName`, `CloseDate`, `Amount`, `ForecastCategoryName`, the `Champion__c` / `Economic_Buyer__c` contact links, closing a deal Won or Lost, creating or deleting any other record (the call-log Task above is the one exception), and anything on an opportunity Vinnie doesn't own.
 
 For each, add one commitment to `commitments/open.md` (due in 2 days): `Salesforce: confirm <field> <old> → <new> on <opportunity>`, with the evidence link. In a live chat, ask in one line instead; Vinnie's "yes" in chat is the approval for that change only. Then write, read back and log it like the rest.
 
