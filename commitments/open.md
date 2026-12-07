@@ -71,6 +71,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [Gmail thread, Dec 3](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1883470946553529651) · [Ryan call brief](../opportunities/levy-law-firms/outputs/2026-12-03-ryan-call-brief.md)
 - **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** partial — package figures presented on the call; Parse credit decision still open (promised to Thomas)
 - **Dec 4 evidence:** Dec 4: 5M/$100K usage proposal presented; credit review still promised, not approved. January start and volume remain conditional. [Levy reconnect, Dec 4](../opportunities/levy-law-firms/transcripts/meetings/gong/3190208704851706963.md)
+- **Dec 7:** internal credit request drafted ([note](../opportunities/levy-law-firms/outputs/2026-12-07-internal-parse-credit-request.md)): Sep–Nov Parse credit against open invoices, November as the fallback. Not yet sent internally.
 
 ### C-0066 · MTM: hold the Friday check-in with Amanda McAtee and have her pipelines ready
 - **Owner:** Vinnie · **For:** Amanda McAtee (MTM) · **Due:** 2026-12-04 (Fri)
