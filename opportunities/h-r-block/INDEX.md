@@ -63,3 +63,7 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 - [Verified Salesforce/Nooks result and complete audit](deliverables/2026-11-17-atlas-personalization/README.md)
 
 - [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.
+
+## December 7, 2026 — Persona field rewrite
+
+- [Report, verification and cautions](deliverables/2026-12-07-persona-field-rewrite/README.md) · [All 46 revised emails](deliverables/2026-12-07-persona-field-rewrite/all-46-emails.md)

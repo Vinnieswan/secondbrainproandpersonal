@@ -1,5 +1,9 @@
 # H&R Block — workspace context
 
+## December 7, 2026 — Persona fields rewritten for the Nooks sequence
+
+Vinnie called the Nov 17 hooks "absolute trash" and asked for all three fields to be revised for the ~47 sequence contacts. Rewrote Dynamic Hook, Persona Pain and Persona Solution for the 46 active enrollees using the Marsh rules (true current hook, one easy question on named tax documents, two plain sentences on what Reducto reads and returns; no Atlas jargon). Salesforce readback 46/46 exact; Nooks sync 46 × created:false, 0 errors; nothing sent. Rob Horrobin was left unchanged: his Salesforce title now reads "Career Break", so he appears to have left H&R Block. Open before sending: Bob Crawford's email is ready now although the Dec 1 plan was to reconnect after tax season; Kyle Donaldson's blank first name and John Rajan's reversed name may break the greeting. [Report and all 46 emails](deliverables/2026-12-07-persona-field-rewrite/README.md).
+
 ## December 1, 2026 — Atlas outreach prep: Bob Crawford
 
 The [December 1 internal planning discussion](https://notes.granola.ai/d/not_oh1o64qq93qp20) includes H&R Block in the five-account year-end/early January campaign. [Bob paused on September 2](https://mail.google.com/mail/u/0/#all/1a06246210da6cd8) for bandwidth and expressed interest in returning. No restart is booked. The [prior recap](https://mail.google.com/mail/u/0/#all/19fb53e8e2d5be83) describes a consolidated structured payload via API/webhook, visibility into missing documents, and H&R Block ownership of tax rules and validation.

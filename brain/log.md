@@ -13,3 +13,4 @@ Recent entries: `grep "^## \[" brain/log.md | tail -10`
 ## [2026-12-07] ingest | Q4 leadership-asks review (hexaware, servus-credit-union, dhl) + Vinnie correction on stale send status | plays/executive-sponsorship-after-proof.md, me/how-i-work.md
 
 - 2026-12-07: lessons/abm-limits — added the merge-field hook rule after the Marsh persona copy was rejected (marsh deliverables/2026-12-07-persona-field-rewrite).
+- 2026-12-07: lessons/abm-limits — H&R Block persona copy rejected and rewritten under the same rule as Marsh; added greeting-name check (h-r-block deliverables/2026-12-07-persona-field-rewrite).
