@@ -1,4 +1,4 @@
-# next energy — workspace context
+# NextEra Energy — workspace context
 
 <!-- snapshot:start -->
 ## Snapshot — as of 2026-12-07

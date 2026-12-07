@@ -1,4 +1,4 @@
-# Finstra — workspace context
+# Finastra — workspace context
 
 <!-- snapshot:start -->
 ## Snapshot — as of 2026-12-07

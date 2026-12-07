@@ -1,6 +1,6 @@
 # Accounts board
 
-Generated Mon Dec 7, 2026 2:57 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
+Generated Mon Dec 7, 2026 3:13 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
 
 **65 accounts:** active 19 · nurture 6 · paused 1 · closed 21 · stub 17 · program 1
 
@@ -36,7 +36,7 @@ Generated Mon Dec 7, 2026 2:57 PM ET by `scripts/snapshots.py board` from the sn
 | [blue-cross-blue-shield-north-carolina](opportunities/blue-cross-blue-shield-north-carolina/CURRENT.md) | 2. Scope (Salesforce Nov 20) · forecast category and amount… | Reconfirm with Steve around Dec 17–18, then run the pipeline review with the public-sampl… | 2026-12-22 | 2026-12-02 |
 | [ascent-funding](opportunities/ascent-funding/CURRENT.md) | Closed Won (Q4 Closed, $26K) · now in implementation: buyer… | none dated — get Chris/Sid's review date and their edited schemas/field definitions on Jo… | — | 2026-12-03 |
 | [equifax](opportunities/equifax/CURRENT.md) | not verified — no Equifax opportunity among Vinnie's Dec 4 … | none dated — Sundeep Mehrotra emails an intro to Lon Yoder; Ryan prepares how Reducto dif… | — | 2026-12-01 |
-| [hackensack-meridian-health](opportunities/hackensack-meridian-health/CURRENT.md) | 2. Scope · Q1 2027 Best Case · $50K Net New ARR · CRM close… | none dated — Vinnie (with Ryan) sends Lane the "Workshop and Next Steps" follow-up, draft… | — | 2026-11-13 |
+| [hackensack-meridian-health](opportunities/hackensack-meridian-health/CURRENT.md) | 2. Scope · Q1 2027 Best Case · $50K Net New ARR · CRM close… | none dated — Vinnie (with Ryan) sends Lane the "Workshop and Next Steps" follow-up, draft… | — | 2026-11-19 |
 | [intriq-ai](opportunities/intriq-ai/CURRENT.md) | Closed Won ("Intriq AI Land", Salesforce Nov 20) · no open … | none dated — get an explicit credit decision on the disputed $592.94 invoice from the bil… | — | 2026-11-13 |
 | [kroll](opportunities/kroll/CURRENT.md) | 2. Scope · Q1 2027 Pipeline (moved from Best Case Nov 30) ·… | none dated — Vinnie sends Veeral the Dec 2 follow-up (eval best practices, deployment opt… | — | 2026-12-01 |
 | [nextera-energy](opportunities/nextera-energy/CURRENT.md) | 1. Discovery · Q1 2027 Best Case · $50K Net New ARR · close… | none dated — Vinnie sends (or confirms sent) the Nov 23 reply to Sofie, which is in Gmail… | — | 2026-11-19 |

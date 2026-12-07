@@ -1,4 +1,4 @@
-# EQ Colloborative — workspace context
+# EQ Collaborative — workspace context
 
 <!-- snapshot:start -->
 ## Snapshot — as of 2026-12-07

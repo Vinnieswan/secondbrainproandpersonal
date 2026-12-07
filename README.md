@@ -37,7 +37,7 @@ Local synchronization runs with `python3 scripts/workspace_sync.py`. It preserve
 | ARAG | [Open](opportunities/arag/INDEX.md) | 5 |
 | Ascent Funding | [Open](opportunities/ascent-funding/INDEX.md) | 8 |
 | Baylor University | [Open](opportunities/baylor-university/INDEX.md) | 0 |
-| benchmarck international | [Open](opportunities/benchmark-international/INDEX.md) | 1 |
+| Benchmark International | [Open](opportunities/benchmark-international/INDEX.md) | 1 |
 | Call Coaching and Feedback | [Open](shared/call-coaching-and-feedback/INDEX.md) | 4 |
 | careabout.com | [Open](opportunities/careabout/INDEX.md) | 1 |
 | Cast and Crew | [Open](opportunities/cast-and-crew/INDEX.md) | 1 |
@@ -50,9 +50,9 @@ Local synchronization runs with `python3 scripts/workspace_sync.py`. It preserve
 | DHL | [Open](opportunities/dhl/INDEX.md) | 21 |
 | Dodge Construction | [Open](opportunities/dodge-construction/INDEX.md) | 5 |
 | Elevance Health | [Open](opportunities/elevance-health/INDEX.md) | 1 |
-| EQ Colloborative | [Open](opportunities/eq-collaborative/INDEX.md) | 5 |
+| EQ Collaborative | [Open](opportunities/eq-collaborative/INDEX.md) | 5 |
 | Equifax (2026-07-01) | [Open](opportunities/equifax/INDEX.md) | 0 |
-| Finstra | [Open](opportunities/finstra/INDEX.md) | 1 |
+| Finastra | [Open](opportunities/finstra/INDEX.md) | 1 |
 | FM Global | [Open](opportunities/fm-global/INDEX.md) | 1 |
 | Guggenheim Partners (2026-07-07) | [Open](opportunities/guggenheim-partners/INDEX.md) | 0 |
 | H&R Block | [Open](opportunities/h-r-block/INDEX.md) | 19 |
@@ -69,7 +69,7 @@ Local synchronization runs with `python3 scripts/workspace_sync.py`. It preserve
 | Majesco (2026-06-23) | [Open](opportunities/majesco/INDEX.md) | 0 |
 | Marsh | [Open](opportunities/marsh/INDEX.md) | 2 |
 | Morningstar (2026-06-11) | [Open](opportunities/morningstar/INDEX.md) | 0 |
-| next energy | [Open](opportunities/nextera-energy/INDEX.md) | 4 |
+| NextEra Energy | [Open](opportunities/nextera-energy/INDEX.md) | 4 |
 | Oetker Group (2026-06-15) | [Open](opportunities/oetker-group/INDEX.md) | 0 |
 | Otto Group (2026-06-15) | [Open](opportunities/otto-group/INDEX.md) | 0 |
 | Questrade | [Open](opportunities/questrade/INDEX.md) | 0 |
@@ -82,7 +82,7 @@ Local synchronization runs with `python3 scripts/workspace_sync.py`. It preserve
 | Sensiba | [Open](opportunities/sensiba/INDEX.md) | 1 |
 | Servus Credit Union | [Open](opportunities/servus-credit-union/INDEX.md) | 12 |
 | Snapsheet (2026-06-23) | [Open](opportunities/snapsheet/INDEX.md) | 0 |
-| SpincSci | [Open](opportunities/spincsci/INDEX.md) | 0 |
+| SpinSci | [Open](opportunities/spincsci/INDEX.md) | 0 |
 | Stewart Title (2026-07-10) | [Open](opportunities/stewart-title/INDEX.md) | 0 |
 | Sycomp | [Open](opportunities/sycomp/INDEX.md) | 0 |
 | TN Kidney | [Open](opportunities/tn-kidney/INDEX.md) | 0 |

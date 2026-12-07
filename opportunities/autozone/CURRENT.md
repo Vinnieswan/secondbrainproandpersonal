@@ -12,7 +12,7 @@
 - **They owe us:** nothing
 - **People:** six parent contacts in the Oct 29 CRM snapshot · champion, decision maker and technical owner not confirmed
 - **MEDDPICC gaps:** all — parent workflow, owner, volume and pain never validated
-- **Risks:** the Oct 29 context below still calls ALLDATA "live"; superseded by the Nov 11 Closed Lost record
+- **Risks:** no parent-level pain or owner ever found; ALLDATA loss (Nov 11) weakens the parent angle. The Oct 29 "live" wording below is corrected in the Dec 7 entry
 - **Newest source:** [Dec 4 Salesforce forecast snapshot (ALLDATA row)](../../shared/salesforce-updates/updates/2026-12-04-forecast/salesforce-snapshot.json)
 <!-- snapshot:end -->
 
@@ -25,3 +25,7 @@ Parent enterprise context: automotive retail/distribution, FY2026 sales $20.3 bi
 Recommended parent hypothesis: supplier/procurement/finance document exceptions feeding existing cloud workflows. No actual queue, document volume, incumbent parser or ROI baseline validated.
 
 Keep [ALLDATA](../alldata/INDEX.md) as the running deal home. Ask whether parent security/procurement participates before involving parent contacts. Parent Gong lookup failed; broader engagement history remains incomplete.
+
+## December 7, 2026 — correction: ALLDATA is Closed Lost, not live
+
+The Oct 29 context above calls the ALLDATA opportunity "live". The Dec 4 Salesforce readback shows `ALLDATA | New Business | Q4 2026` (`006an00000z4FJtAAM`) as **Closed Lost**, $50,000, close date 2026-11-11 ([snapshot](../../shared/salesforce-updates/updates/2026-12-04-forecast/salesforce-snapshot.json)). Treat the Oct 29 wording as stale. There is still no AutoZone parent opportunity; any parent-level pursuit goes through James Gashi, who owns the parent account. Details of the ALLDATA loss live in [alldata](../alldata/CURRENT.md).

@@ -1,4 +1,4 @@
-# SpincSci — workspace context
+# SpinSci — workspace context
 
 <!-- snapshot:start -->
 ## Snapshot — as of 2026-12-07
@@ -45,3 +45,7 @@ Updated 1 Salesforce opportunity record(s) from available dated evidence, with u
 ## November 25, 2026 — open-opportunity MEDDPICC verified
 
 Updated 5 MEDDPICC narrative fields in Salesforce and verified them by read-back. [Field-level receipt and sources](updates/2026-11-25-open-medpicc-sfdc-refresh.md). Qualification gaps remain explicit; no new contract, buyer approval or technical acceptance is inferred.
+
+## December 7, 2026 — Closed Lost recorded (Salesforce, Nov 30)
+
+The Dec 4 Salesforce readback shows `spinsci.com` (`006an00000xGpyIAAS`) as **Closed Lost**, Omitted, $30,000, close date 2026-11-30, last activity 2026-10-07 ([snapshot](../../shared/salesforce-updates/updates/2026-12-04-forecast/salesforce-snapshot.json)). This supersedes the open-opportunity MEDDPICC in the Nov 25 entry above. No loss reason is recorded in Salesforce or in this folder; record it here if Vinnie supplies it.

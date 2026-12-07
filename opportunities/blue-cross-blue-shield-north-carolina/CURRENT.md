@@ -12,7 +12,7 @@
 - **They owe us:** acceptance of the Dec 22 invite (Steve and Ryan pending); architecture and business-vetting path
 - **People:** Steve Fernandes (IT Solution Delivery manager; primary contact, champion not confirmed) · decision maker not confirmed · Ryan Clymer (Reducto SE)
 - **MEDDPICC gaps:** economic buyer, metrics (no measured volume or review cost; 100K pages/month is a modeling assumption), decision process, paper process, champion
-- **Risks:** UiPath IXP incumbent and AWS Textract; cost is the main driver; no real PHI samples allowed; Steve has limited capacity and says progress depends on architecture, procurement and a differentiated business case
+- **Risks:** UiPath IXP incumbent and AWS Textract; cost is the main driver; no real PHI samples allowed; Steve has limited capacity and says progress depends on architecture, procurement and a differentiated business case; Salesforce has two account records for the same company (primary [001fn00000edzBvAAI](https://reducto.my.salesforce.com/001fn00000edzBvAAI) owned by James Gashi, and bcbsnc.com [001fn00000elqJXAAY](https://reducto.my.salesforce.com/001fn00000elqJXAAY) holding Steve and the meeting activity), so activity and forecast can split; merging is a CRM task, not done
 - **Newest source:** [Dec 3 dossier refresh](updates/dossier/2026-12-03T152600Z.md) · [Dec 2 reschedule email](sources/email/2026-12-02-pipeline-review-reschedule.md)
 <!-- snapshot:end -->
 

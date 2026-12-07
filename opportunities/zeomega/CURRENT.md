@@ -5,7 +5,7 @@
 
 - **Status:** closed
 - **Outcome:** lost 2026-11-30 — reason not recorded; no reply to the Nov 10 restart-or-pause email and no buyer activity since the Sep 8 call
-- **Stage / forecast:** Closed Lost · Omitted · $40K (Salesforce, Dec 4); the log below still shows 2. Scope as of Nov 25
+- **Stage / forecast:** Closed Lost · Omitted · $40K (Salesforce, Dec 4; recorded in the Dec 7 log entry)
 - **Next step:** none dated — reopen only if Nitin replies; then ask for the demo outcome, an implementation owner, a sponsor and a dated milestone
 - **Last customer touch:** 2026-09-08 — sync call with Nitin ([Gong transcript](transcripts/meetings/gong/7404775354762942614.md))
 - **We owe them:** nothing open (word-highlight retest plan prepared internally, not run)
@@ -67,3 +67,7 @@ If Nitin reopens the project, ask for the demo outcome, a named implementation o
 ## November 25, 2026 — open-opportunity MEDDPICC verified
 
 Updated 3 MEDDPICC narrative fields in Salesforce and verified them by read-back. [Field-level receipt and sources](updates/2026-11-25-open-medpicc-sfdc-refresh.md). Qualification gaps remain explicit; no new contract, buyer approval or technical acceptance is inferred.
+
+## December 7, 2026 — Closed Lost recorded (Salesforce, Nov 30)
+
+The Dec 4 Salesforce readback shows `zeomega.com` (`006an00000xHFYBAA4`) as **Closed Lost**, Omitted, $40,000, close date 2026-11-30, last activity 2026-11-30 ([snapshot](../../shared/salesforce-updates/updates/2026-12-04-forecast/salesforce-snapshot.json)). This supersedes the 2. Scope stage in the Nov 25 entry above. No loss reason is recorded in Salesforce or in this folder; the last buyer activity on file is the Sep 8 call, and the Nov 10 restart-or-pause email got no reply. Record the reason here if Vinnie supplies it.

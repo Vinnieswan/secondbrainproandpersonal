@@ -7,14 +7,18 @@
 - **Outcome:** open
 - **Stage / forecast:** 2. Scope · Q1 2027 Best Case · $50K Net New ARR · CRM close 2027-01-15 (Salesforce read Dec 4, record "hmhn.org")
 - **Next step:** none dated — Vinnie (with Ryan) sends Lane the "Workshop and Next Steps" follow-up, drafted Dec 3, not seen sent (C-0067), and asks for a dated review with Mike
-- **Last customer touch:** 2026-11-13 — reconnect call with Lane ([Gong transcript](transcripts/meetings/gong/91292603382450047.md)); the Dec 3 "Workshop" draft implies a later workshop, but no workshop record is in this folder (not verified)
-- **We owe them:** workshop follow-up email (C-0067, drafted, not seen sent); bounded end-product approach for visit roadmaps and amendment updates
+- **Last customer touch:** 2026-11-19 — Vinnie's workshop-request email to Lane, sent 2:37 p.m. ET ([Gmail](https://mail.google.com/mail/u/0/#all/1a1f550120c7e787)); last two-way contact was the Nov 13 reconnect call ([Gong transcript](transcripts/meetings/gong/91292603382450047.md)). No workshop has been held: none found in Gong, Granola or the calendar as of Dec 7
+- **We owe them:** the "Workshop and Next Steps" email proposing the workshop (C-0067, drafted Dec 3, not seen sent); bounded end-product approach for visit roadmaps and amendment updates
 - **They owe us:** representative protocol, nurse-edited roadmaps and paired amendment examples (requested Nov 19; receipt not verified)
 - **People:** Lane Glenn (champion; Applications Analyst, Epic Research IT) · Mike Postma (requester, Phase 1 research nurse) · economic buyer not confirmed · Rishi (Reducto FDE) and Ryan Clymer (Reducto SE)
 - **MEDDPICC gaps:** economic buyer and budget, metrics (no measured workload baseline), decision criteria, paper process (IT intake, AI/security review, steering, contracting)
 - **Risks:** HMH has no development capacity and needs an end product; amendment automation not yet built or validated; cost and new-vendor qualification hurdles; Lane described an 8+ week governance path from readiness (Nov 13), tight against the Jan 15 CRM close
-- **Newest source:** [C-0067 in commitments, Dec 3](../../commitments/open.md) · [Dec 4 forecast](../../shared/salesforce-updates/updates/2026-12-04-forecast/forecast.md)
+- **Newest source:** Dec 7 workshop check (log below) · [C-0067 in commitments, Dec 3](../../commitments/open.md) · [Dec 4 forecast](../../shared/salesforce-updates/updates/2026-12-04-forecast/forecast.md)
 <!-- snapshot:end -->
+
+## December 7, 2026 — no workshop on record yet
+
+Checked for a Hackensack workshop after the Nov 13 call: no Gong call (account search from Nov 14), no Granola meeting other than the Nov 17 internal sync ([note](https://notes.granola.ai/d/not_5s5dxuz0cnyre9)), and no calendar event. The workshop was requested in Vinnie's Nov 19 email ([Gmail](https://mail.google.com/mail/u/0/#all/1a1f550120c7e787)) and is the subject of the Dec 3 "Workshop and Next Steps" draft (C-0067); it has not taken place. Gmail was disconnected at this check, so a reply from Lane after Nov 21 could not be ruled out.
 
 ## November 19, 2026 — user confirms team support; revised Lane email
 

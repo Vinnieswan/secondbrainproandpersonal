@@ -85,12 +85,13 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [#vinnie-daily thread, Dec 4](https://reductoai.slack.com/archives/C0BDD08CXJS/p1796414526379429)
 - **Account:** internal · **Added:** 2026-12-04 · **Status:** open
 
-### C-0011 · Close stale opportunities before the Gong Most Likely update
+### C-0011 · Close stale opportunities (Dodge, Group 1001 left)
 - **Owner:** Vinnie · **For:** Dan Teller · **Due:** 2026-12-04 (Fri)
 - **What:** Close out Wiley, EQ Collaborative, Dodge, Group 1001, AmTrust, GW Inc (Vinnie agreed some should close).
 - **Note (Dec 3, 11:45 PM):** GW Inc is active again: Guy Burstein replied Dec 3 and a GW1<>Reducto sync is booked Tue Dec 8, 2:30 PM ET ([Gmail thread](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1877875317519177840)). Leave GW open unless Vinnie decides otherwise.
 - **Source:** [DM Dan, Dec 3](https://reductoai.slack.com/archives/D0CH1JT8ZEU/p1796310182878849) · #team-sales-enterprise, Dec 3
-- **Account:** internal · **Added:** 2026-12-03 · **Status:** open
+- **Dec 7 evidence:** Wiley, EQ Collaborative and AmTrust are Closed Lost as of Dec 4 ([Salesforce readback](../shared/salesforce-updates/updates/2026-12-04-forecast/salesforce-snapshot.json)). Dodge ($120K) and Group 1001 ($100K) were still open Best Case at that readback ([Dec 4 forecast](../shared/salesforce-updates/updates/2026-12-04-forecast/forecast.md)). GW stays open (sync Tue Dec 8). **Left:** decide Dodge and Group 1001.
+- **Account:** internal · **Added:** 2026-12-03 · **Status:** partial — 3 of 5 closed; Dodge and Group 1001 open
 
 ### C-0012 · Update Russell Investments close date in Salesforce
 - **Owner:** Vinnie · **For:** Jenny Ngo · **Due:** 2026-12-04 (Fri)
@@ -302,11 +303,6 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [#vibe-coding, Nov 19](https://reductoai.slack.com/archives/C08U6KF4AGM/p1795114088204169)
 - **Account:** [dhl](../opportunities/dhl/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
 
-### C-0040 · Mercor: close-lost Vinnie's opportunity (Joe owns the renewal)
-- **Owner:** Vinnie · **For:** Mel Goelz
-- **Source:** [Weekly Enterprise Forecast, Nov 23](https://notes.granola.ai/d/not_w3eyjrdgwcer8c)
-- **Account:** [mercor](../opportunities/mercor/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
-
 ### C-0041 · Mercor: set a deeper discovery call with Keya
 - **Owner:** Vinnie · **For:** Raunak, Keya Varia (Mercor)
 - **Source:** [Vinnie / Keya, Nov 20](https://notes.granola.ai/d/not_rrv6f0x2bpfmy3)
@@ -338,11 +334,6 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Owner:** Vinnie · **For:** Ryan Radford
 - **Source:** [#team-sales-enterprise, Nov 30](https://reductoai.slack.com/archives/C0CGF9M8S95/p1796066333716519)
 - **Account:** internal · **Added:** 2026-12-03 · **Status:** open
-
-### C-0047 · Travelers: transfer the account back if it was mis-assigned
-- **Owner:** Vinnie · **For:** Livia Han
-- **Source:** [DM Livia, Nov 24](https://reductoai.slack.com/archives/D0BP641TY4B/p1795546354824679)
-- **Account:** [travelers](../opportunities/travelers/CURRENT.md) · **Added:** 2026-12-03 · **Status:** waiting — Livia checking with Mel
 
 ### C-0048 · Engage with the Trust & Compliance Engineer job post on LinkedIn
 - **Owner:** Vinnie · **For:** Elliot Goldwater (all)

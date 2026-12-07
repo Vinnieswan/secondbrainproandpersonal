@@ -12,7 +12,7 @@
 - **They owe us:** Sri to pick a Dec 8–10 slot (C-0068)
 - **People:** Sri Kundur (Sr. Director, Enterprise Innovation, inbound interest) · champion, decision maker and technical owner not confirmed
 - **MEDDPICC gaps:** all — no meeting, pain, metrics or buyer confirmed yet
-- **Risks:** Sri silent since Nov 9; offered Dec 8 slots lapse today; internal ABM tab for Adel still not confirmed (C-0006); account ownership query open (C-0047)
+- **Risks:** Sri silent since Nov 9; offered Dec 8 slots lapse today; internal ABM tab for Adel still not confirmed (C-0006)
 - **Newest source:** [Dec 4 dossier refresh](updates/dossier/2026-12-04T143300Z.md)
 <!-- snapshot:end -->
 

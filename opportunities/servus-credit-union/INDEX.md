@@ -2,7 +2,7 @@
 
 - [December 7 key risks refresh](outputs/2026-12-07-key-risks-refresh.md) — eight ranked risks and the three highest-leverage moves before and after the Dec 9 Security Assessment.
 
-- [December 3 draft reply to Boyan's deployment questions](outputs/2026-12-03-boyan-deployment-questions-reply-draft.md) — unsent; on-prem, SaaS and Kubernetes answers based on [Sid's Slack replies](sources/slack/2026-12-03-sid-deployment-timeline-thread.md).
+- [December 3 draft reply to Boyan's deployment questions](outputs/2026-12-03-boyan-deployment-questions-reply-draft.md) — **sent Dec 4, 12:29 a.m. ET** ([sent copy](sources/email/2026-12-04-seller-deployment-answers.md)); on-prem, SaaS and Kubernetes answers based on [Sid's Slack replies](sources/slack/2026-12-03-sid-deployment-timeline-thread.md).
 
 - [December 2 softened direct email to Boyan](outputs/2026-12-02-boyan-softened-direct-email.md) — unsent; security-assessment support, timing and internal coordination.
 

@@ -16,6 +16,10 @@
 - **Newest source:** [Dec 7 key risks refresh](outputs/2026-12-07-key-risks-refresh.md)
 <!-- snapshot:end -->
 
+## December 7, 2026 — CRM amount reconciled: $32,800, not $80,000
+
+The Dec 4 Salesforce readback shows Servus Credit Union Land (`006an00000xGpyAAAS`) at **$32,800**, Best Case, 3. Technical & Business Validation, close 2026-12-23 ([snapshot](../../shared/salesforce-updates/updates/2026-12-04-forecast/salesforce-snapshot.json)). That equals the $25,000 platform fee plus $7,800 usage (390K pages at $0.02) in the [Nov 24 cost curve](outputs/2026-11-24-cost-curve/README.md). The $80,000 / Jan 15, 2027 figures in the Nov 2 and Nov 16 entries below, and the "does not reconcile" point in today's [risk refresh](outputs/2026-12-07-key-risks-refresh.md), are superseded. The pricing is still an internal assumption, not customer-accepted terms.
+
 ## December 7, 2026 — key risks refreshed
 
 [Refreshed risk list](outputs/2026-12-07-key-risks-refresh.md) updates the Nov 30 assessment with the Dec 2–4 evidence. Top risks: the Dec 9 Security Assessment may push toward on-prem, which changes price, timing and staffing; there is no verified line to Security before the verdict; the internal Azure build is still credible; the decision owner and signer are unknown; Dec 23 is a seller target; the schemas and Databricks flow are unfinished; and the CRM amount ($80K at the Nov 2 read) does not reconcile with the $25K + usage proposal. Gmail was disconnected, so no buyer reply after Dec 4 was checked. No outbound or CRM action.
