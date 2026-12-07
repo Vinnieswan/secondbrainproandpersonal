@@ -1,6 +1,10 @@
 # Mercor current context
 
 
+## December 7, 2026 refresh — renewal Closed Won in SFDC; on-prem kickoff set by Mercor
+
+[Refresh report](updates/dossier/2026-12-07T141000Z.md) · [Slack evidence](sources/slack/2026-12-04-onprem-kickoff-and-closed-won.md). A Dec 4 4:52 p.m. ET #sales-wins post shows Grace's hosted renewal Closed Won at $1.5M ARR, resolving the stage mismatch below (Salesforce not read directly; still not net new). Mercor's Drew Kringel pushed to start the $250K VPC on-prem deployment; Arth looped in Raunak (CTO, leading; Sid OOO this week) and Mercor proposed a Monday Dec 7 11–11:30 kickoff (time zone unstated). Mercor added Karteek Paladugu and asked for preferred-approach docs first. Raunak's proposed model: Reducto manages the deployment inside Mercor's infra with scoped credentials (e.g., a sub-AWS account). A Sales→CS handoff (AE Arth, CSM Joe) is open, with its review booked Dec 7 10:45 a.m. PT; it asks how VPC consumption ties to the hosted renewal pool. Kuai Yu may be the "Kwai" in the planning note (unverified).
+
 ## December 4, 2026 — internal account planning (Vinnie, Joe, Grace)
 
 [Meeting note](../../internal/meetings/2026-12-04-mercor-account-planning.md) · [Granola](https://notes.granola.ai/d/not_j1wasyx6mekz03). Post-renewal expansion plan: build use-case and team hypotheses (with Adit and Arth), validate with Chris, and multithread to Kwai (head of data acquisition engineering). Chirag Mahapatra (head of applied AI) is an influence contact via Adit. Joe will request a partnership meeting with Chris next week (Chris OOO); Vinnie plans an in-person sync with Arth in SF next week. R1 Mini plus router is the proposed cost-reduction angle. No hard usage caps exist; spike alerts are alert-only. These are internal hypotheses, not customer-confirmed facts.

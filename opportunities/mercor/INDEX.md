@@ -1,5 +1,6 @@
 # Mercor
 
+- [December 7 dossier refresh](updates/dossier/2026-12-07T141000Z.md) — renewal Closed Won in SFDC; on-prem kickoff set by Mercor; CS handoff open.
 - [December 3 dossier refresh](updates/dossier/2026-12-03T152600Z.md) — VPC paper confirmed in contract register; hosted Q-261123-A3UC still round 1 approved, unrouted. [Refresh state](sources/dossier-refresh-state.json).
 - [November 30 expansion owner transfer to Joe Orlich](updates/2026-11-30-owner-transfer.json) — verified OwnerId change and Vinnie's updated Q1 forecast.
 

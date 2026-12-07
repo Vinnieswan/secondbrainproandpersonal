@@ -1,6 +1,6 @@
 # Open commitments
 
-As of **Mon Dec 7, 2026, 7:50 AM ET** (AM capture sweep; quiet weekend, no new items) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 73 open · 31 closed in [done.md](done.md)
+As of **Mon Dec 7, 2026, 9:15 AM ET** (daily to-do run; 1 item added: C-0078) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 74 open · 31 closed in [done.md](done.md)
 Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ---
@@ -98,6 +98,12 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Account:** internal · **Added:** 2026-12-03 · **Status:** open
 
 ## 🟠 Due in the next 7 days (Dec 7 – Dec 13)
+
+### C-0078 · Mercor: ask whether a PO is coming for the hosted API order form, and send the post-setup email
+- **Owner:** Vinnie · **For:** Mark Terwilliger (Billing); Chris Setian (Mercor) · **Due:** 2026-12-08 (Tue, inferred: the $325K first quarterly invoice went out Dec 4)
+- **What:** Mark asked Vinnie to check with Mercor whether a PO is expected for the hosted API order form (a PO came through Ramp for the VPC form only). Deal Desk also marked account setup complete and said the customer follow-up email is Vinnie's. No reply from Vinnie seen in the thread.
+- **Source:** [#deal-desk Mercor thread, Dec 4 12:41 PM](https://reductoai.slack.com/archives/C0B8QJ7796D/p1795463736114549)
+- **Account:** [mercor](../opportunities/mercor/CURRENT.md) · **Added:** 2026-12-07 · **Status:** open
 
 ### C-0071 · Rockwell: reconvene with Martin Ramirez next week
 - **Owner:** Vinnie · **For:** Martin Ramirez (Rockwell Automation), James Gashi · **Due:** 2026-12-11 (Fri, "next week")
@@ -364,6 +370,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **What:** Vinnie re-engaged Sri on Dec 3 with Dec 8 (11 AM / 2 PM), Dec 9 (10:30 AM / 4 PM) and Dec 10 (10 AM) ET and invited redacted submission attachments for an r-1 run. No reply as of Dec 4, 9:33 a.m. ET. If silent, Vinnie decides on a bump or a path via Tyler Lauretti.
 - **Source:** [Gmail thread, Dec 3](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1881670940328907895) · [refresh report](../opportunities/travelers/updates/dossier/2026-12-04T143300Z.md)
 - **Account:** [travelers](../opportunities/travelers/CURRENT.md) · **Added:** 2026-12-04 · **Status:** waiting
+- **Dec 7 (daily to-do):** due today; Gmail was unavailable to this run, so a reply from Sri is unverified. First offered slot is Tue Dec 8, 11 AM, which runs right up to the Not Your Lawyer intro at 11:30.
 
 | ID | Who owes it | What | Due | Account | Source |
 |---|---|---|---|---|---|
