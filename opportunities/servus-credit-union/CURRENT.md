@@ -1,5 +1,9 @@
 # Servus Credit Union — workspace context
 
+## December 7, 2026 — correction: Boyan reply was sent December 4
+
+Vinnie sent the deployment answers to Boyan (cc Cuong, Ryan, Yichuan, Gary, Quamran, Richard) on December 4 at 12:29 a.m. ET, Gmail message `1a23f87b69d31870`; original text in [the sent-email source](sources/email/2026-12-04-seller-deployment-answers.md). The December 3–4 entries below that call it an unsent draft are superseded. The sent text gives 1–4 weeks for on-prem stand-up after approvals and access (Sid's estimate was 1–3), and proposes 30 minutes with Servus Security on Dec 7 or 8 and 20 minutes with Boyan after the Dec 9 assessment. No reply or booking verified; Gmail was disconnected at the Dec 7 check. Still open: the Hybrid VPC fee report-back to Mel and Dan (C-0001) and unconfirmed support items (runbook, named engineer, managed-cluster price).
+
 ## December 3, 2026 — reply to Boyan's deployment questions drafted
 
 [Unsent draft](outputs/2026-12-03-boyan-deployment-questions-reply-draft.md) answers Boyan's three Dec 2 questions from [Sid's complete Slack answers](sources/slack/2026-12-03-sid-deployment-timeline-thread.md). On-prem: 1–3 weeks to stand up once Servus has approvals and access, with approvals, Databricks integration and validation adding to the overall path. SaaS is fastest and limited mainly by integration; Hybrid VPC adds a short provisioning step. Kubernetes: hands-on setup support, with Servus owning maintenance unless it contracts Reducto separately. Not confirmed: a formal knowledge-transfer plan or runbook, a named engineer, or a price for managed cluster support. No send.

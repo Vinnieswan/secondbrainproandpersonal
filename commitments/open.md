@@ -136,13 +136,6 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [MTM Subscription Review, Dec 2](https://notes.granola.ai/d/not_5nys8hfth5bfkb)
 - **Account:** MTM (no folder yet) · **Added:** 2026-12-03 · **Status:** open
 
-### C-0017 · Servus: reply to Boyan's new deployment questions
-- **Owner:** Vinnie (with Ryan Clymer) · **For:** Boyan Marinov (Servus) · **Due:** 2026-12-09 (inferred: before the security assessment)
-- **What:** Reply drafted Dec 3, unsent.
-- **Source:** [Servus Presentation Review, Nov 24](https://notes.granola.ai/d/not_i6as1nii5xmk2h) · [account brief](../opportunities/servus-credit-union/CURRENT.md)
-- **Account:** [servus-credit-union](../opportunities/servus-credit-union/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — draft exists
-- **Note (2026-12-04 AM sweep):** the #vinnie-daily bot reports the reply was sent ([link](https://reductoai.slack.com/archives/C0BDD08CXJS/p1796388994155239)); not verified in Gmail this run. Close once the sent message is confirmed.
-
 ### C-0018 · DHL: align with Ryan on the success criteria and answer cost per transaction
 - **Owner:** Vinnie · **For:** Dan Teller, Mel; DHL technical owner · **Due:** 2026-12-09 (inferred: Europe review)
 - **What:** Sync with Ryan on the nine gates (P95 latency vs accuracy, with engineering) and answer the cost-per-transaction ask.

@@ -5,6 +5,7 @@ Seeded 2026-12-03 from the Nov 19 – Dec 3 backfill (items closed before tracki
 
 ## Closed after tracking began
 
+- **C-0017 · Servus: reply to Boyan's new deployment questions** — closed 2026-12-07 · evidence: sent Dec 4, 12:29 a.m. ET, Gmail `1a23f87b69d31870` ([source](../opportunities/servus-credit-union/sources/email/2026-12-04-seller-deployment-answers.md)); confirmed by Vinnie Dec 7.
 - **C-0007 · MTM: send the invite for the Dec 9 enterprise-contract follow-up** — closed 2026-12-03 · evidence: "MTM<>Reducto Enterprise Contract and Updated Pricing" is on the calendar for Wed Dec 9, 1:30 PM ET; Amanda Roth, Max Kostovetski and Jeff Took accepted (Gmail calendar replies, Dec 3).
 - **C-0013 · Levy: add Ryan Clymer to the Dec 4 call** — closed 2026-12-03 · evidence: Ryan accepted the Fri Dec 4, 2 PM invite (Gmail calendar reply, Dec 3). Joseph declined the same invite.
 

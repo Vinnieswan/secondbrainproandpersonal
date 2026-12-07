@@ -1,7 +1,7 @@
 ---
 title: How I work
 type: profile
-updated: 2026-12-03
+updated: 2026-12-07
 confidence: established
 accounts: []
 ---
@@ -63,3 +63,4 @@ Source: [coaching review](../../shared/call-coaching-and-feedback/CURRENT.md). S
 - Frameworks and conversation trees, not scripts.
 - Drafts, not sends: nothing goes to customers, Slack or the CRM without my say-so.
 - Cold copy leads with a concrete buyer problem.
+- **Zero tolerance for stale-status errors (correction, 2026-12-07).** Before saying something was or wasn't sent, booked or done, check the newest dated record (sent-email sources, latest forecast, sweep notes, live Gmail/Slack) and resolve conflicts first. A lagging brief once led to a sent Servus reply being called an unsent draft — evidence: [servus-credit-union, Dec 7](../../opportunities/servus-credit-union/CURRENT.md). The point of the help is not having to second-guess it.
