@@ -1,7 +1,7 @@
 # Fred De Letter research brief
 
 Claude chat `a56accfb-5f73-42fc-9add-e545b604acf2` (desktop `local_e0e80758-348c-4d5c-b5dd-c3f6eaa2180f`)
-Account: `plante-moran` (assigned by account folder it worked in) · Started 2026-12-07 16:27 EST · Last message 2026-12-07 16:34 EST
+Account: `plante-moran` (assigned by sidebar section) · Started 2026-12-07 16:27 EST · Last message 2026-12-07 16:34 EST
 
 **Coverage:** visible user messages and Claude replies only. Tool calls and their output, internal reasoning, system instructions, subagent work and injected reminders are left out; recognizable credentials are redacted, and colleagues' full names are replaced with their coaching codes. Files the chat created are in the account folder, not here.
 
