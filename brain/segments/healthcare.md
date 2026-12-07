@@ -1,9 +1,9 @@
 ---
 title: Healthcare (payers and providers)
 type: segment
-updated: 2026-12-03
+updated: 2026-12-07
 confidence: repeated
-accounts: [blue-cross-blue-shield-north-carolina, elevance-health, hackensack-meridian-health, zeomega, tn-kidney, spincsci, amerihealth]
+accounts: [blue-cross-blue-shield-north-carolina, elevance-health, hackensack-meridian-health, zeomega, tn-kidney, spincsci, amerihealth, healthfirst-nyc]
 ---
 
 # Healthcare (payers and providers)
@@ -15,7 +15,7 @@ accounts: [blue-cross-blue-shield-north-carolina, elevance-health, hackensack-me
 - **Incumbents:** UiPath IXP and Textract — [bcbs-nc](../../opportunities/blue-cross-blue-shield-north-carolina/CURRENT.md); Azure DI struggles with handwriting — [amerihealth](../../opportunities/amerihealth/CURRENT.md).
 - **Gates:** PHI cannot be shared — [bcbs-nc, Nov 19](../../opportunities/blue-cross-blue-shield-north-carolina/CURRENT.md); governance runs 8+ weeks (IT intake, AI and cyber review, steering) and IT has no development capacity — [hackensack, Nov 13](../../opportunities/hackensack-meridian-health/CURRENT.md).
 - **Cost driver:** split the packet and extract a few fields; don't pay to process a whole fax for one ID — [bcbs-nc](../../opportunities/blue-cross-blue-shield-north-carolina/CURRENT.md).
-- **Payer angle (hypothesis):** prior-auth evidence assembly, measured by first-pass completeness and time to review readiness — [elevance-health, Dec 1](../../opportunities/elevance-health/CURRENT.md).
+- **Payer angle (hypothesis):** prior-auth evidence assembly, measured by first-pass completeness and time to review readiness — [elevance-health, Dec 1](../../opportunities/elevance-health/CURRENT.md). Utilization-management case preparation and contract-to-payment checks, with clinicians keeping every decision. This is research only, with no conversation yet — [healthfirst-nyc, Oct 28](../../opportunities/healthfirst-nyc/CURRENT.md).
 
 ## How to use it
 - Lead with Split plus a few fields, and a cost model per useful output.

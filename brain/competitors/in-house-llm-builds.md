@@ -1,9 +1,9 @@
 ---
 title: In-house LLM builds
 type: competitor
-updated: 2026-12-03
+updated: 2026-12-07
 confidence: established
-accounts: [servus-credit-union, revantage, alldata, wiley, kroll, dhl, nextera-energy]
+accounts: [servus-credit-union, revantage, alldata, wiley, kroll, dhl, nextera-energy, plante-moran]
 ---
 
 # In-house LLM builds
@@ -17,6 +17,7 @@ accounts: [servus-credit-union, revantage, alldata, wiley, kroll, dhl, nextera-e
 - Sub-cent internal tools for research PDFs — [wiley, Dec 3](../../opportunities/wiley/CURRENT.md).
 - An Azure OpenAI flow for credit agreements — [kroll, Dec 1](../../opportunities/kroll/CURRENT.md).
 - Integrated vendors and internal agents in one division — [dhl, Nov 20](../../opportunities/dhl/CURRENT.md). About six months of in-house build as the alternative — [nextera-energy, Nov 9](../../opportunities/nextera-energy/CURRENT.md).
+- Frontier models on the buyer's own cloud inside their own harness, scored against expert ground truth — [plante-moran, Dec 3–4](../../opportunities/plante-moran/CURRENT.md). Their ground truth is a ready-made evaluation set; offer to run against it.
 
 ## How we compare
 - Accuracy is often at parity; the internal build's cost rises sharply once orchestration and retries are counted — [servus](../../opportunities/servus-credit-union/CURRENT.md).

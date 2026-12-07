@@ -1,8 +1,8 @@
 ---
 title: Never hand over test access without a booked readout
 type: play
-updated: 2026-12-03
-confidence: repeated
+updated: 2026-12-07
+confidence: established
 accounts: [revantage, wiley, intriq-ai, ascent-funding, dodge-construction]
 ---
 

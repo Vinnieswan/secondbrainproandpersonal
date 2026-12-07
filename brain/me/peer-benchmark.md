@@ -71,7 +71,7 @@ Each entry links to a scorecard. Open the Gong link inside it and jump to the ti
 ### Own the last five minutes (part of "take what's offered")
 Advance is my current focus.
 - **[P04, Frazier & Deeter, discovery](../../shared/call-coaching-and-feedback/scorecards/peers/2026-11-10-frazier-deeter-3027884434692757676.md):** at 34:52 the rep sends the invite to two more of the buyer's people while still on the call.
-- **[P07, Shushpuppy, discovery](../../shared/call-coaching-and-feedback/scorecards/peers/2026-12-02-shushpuppy-7088775033865421469.md):** at 17:55 a dated session with the SE is booked in the room, with the customer's homework set first.
+- **[P07, Shushpuppy, discovery](../../shared/call-coaching-and-feedback/scorecards/peers/2026-12-02-shushpuppy-7088775033865421469-p07.md):** at 17:55 a dated session with the SE is booked in the room, with the customer's homework set first.
 - **[P01, Kuro, evaluation](../../shared/call-coaching-and-feedback/scorecards/peers/2026-12-02-kuro-technology-8483936582022695851.md):** at 22:09 the rep lays out the decision timeline in one pass and gets a clean yes.
 - **[P02, Bonafi, evaluation](../../shared/call-coaching-and-feedback/scorecards/peers/2026-12-02-bonafi-5190886909518098976.md):** at 05:49 the rep ties the buyer's January start to Reducto's holiday shutdown, and the buyer takes on the dated close as their own goal.
 - **[L01, Optimamed, commercial](../../shared/call-coaching-and-feedback/scorecards/leader/2026-11-10-optimamed-7327715096502040422.md):** at 06:23 a start date is set that doesn't depend on the customer's open integration.

@@ -1,8 +1,8 @@
 ---
 title: Insurance (carriers and brokers)
 type: segment
-updated: 2026-12-03
-confidence: seen once
+updated: 2026-12-07
+confidence: repeated
 accounts: [travelers, marsh, fm-global, arag, amtrust, stewart-title]
 ---
 

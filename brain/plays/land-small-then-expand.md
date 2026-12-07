@@ -1,9 +1,9 @@
 ---
 title: Land small, then expand with deployments
 type: play
-updated: 2026-12-03
-confidence: repeated
-accounts: [levy-law-firms, hexaware, wpp, ascent-funding, justworks]
+updated: 2026-12-07
+confidence: established
+accounts: [levy-law-firms, hexaware, wpp, ascent-funding, justworks, mercor, instead]
 ---
 
 # Land small, then expand with deployments
@@ -15,10 +15,13 @@ accounts: [levy-law-firms, hexaware, wpp, ascent-funding, justworks]
 - After technical sign-off, the CTO asked for a small initial paid purchase so other teams could get access — [hexaware, Dec 1–2](../../opportunities/hexaware/CURRENT.md).
 - A paid pilot that grows with deployments, combining two business units — [wpp, Nov 17](../../opportunities/wpp/CURRENT.md). A one-year backlog deal with a multi-year option if it works — [ascent-funding, Oct 14](../../opportunities/ascent-funding/CURRENT.md).
 - Usage jumped after landing, which is an expansion signal; confirm its source first. The deployment model limits which products can be sold next — [justworks, Nov 17–Dec 3](../../opportunities/justworks/CURRENT.md).
+- Closed Won outcome: the hosted renewal was fully executed on Dec 3 and booked as Closed Won. A separate VPC on-prem expansion had already closed, and the customer pushed for its kickoff — [mercor, Dec 3–7](../../opportunities/mercor/CURRENT.md). The next questions are how VPC usage draws on the hosted pool and how to reach new teams.
+- A customer in production hit a seasonal usage spike that could use up its commitment early. That makes an early renewal conversation possible, as long as the customer confirms its own volume forecast — [instead, Oct 12–Nov 23](../../opportunities/instead/CURRENT.md).
 
 ## How to use it
 - Once the technical lead says requirements are met, propose the smallest deal that unlocks internal access, not the platform deal.
 - Write the expansion trigger into the first deal (for example, a second workflow after the first passes).
+- Watch committed usage against seasonality; a projected early run-out is a renewal opening, not just a usage report.
 - Check deployment-model compatibility (hosted, hybrid VPC, full VPC) before pitching the next product.
 
 ## Open questions

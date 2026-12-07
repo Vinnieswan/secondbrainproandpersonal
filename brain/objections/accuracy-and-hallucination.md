@@ -1,8 +1,8 @@
 ---
 title: Accuracy and hallucination concerns
 type: objection
-updated: 2026-12-03
-confidence: repeated
+updated: 2026-12-07
+confidence: established
 accounts: [dhl, nextera-energy, amerihealth, wpp, servus-credit-union]
 ---
 
