@@ -1,0 +1,80 @@
+{
+ "session_id": "df76e904-ede3-4b2a-8ee7-9ca2ea20f0f5",
+ "desktop_session_id": "local_25229a19-e22e-4d2b-b7ce-62b93a2b9c42",
+ "title": "SFDC dynamic hooks and personas review",
+ "account": "h-r-block",
+ "assigned_by": "sidebar section",
+ "source": "Claude chat log (~/.claude/projects)",
+ "source_host": "claude-desktop",
+ "started_at": "2026-12-07T16:05:23.077Z",
+ "last_message_at": "2026-12-07T17:23:25.651Z",
+ "exported_at": "2026-12-07T19:21:13+00:00",
+ "coverage": "visible user messages and Claude replies only. Tool calls and their output, internal reasoning, system instructions, subagent work and injected reminders are left out; recognizable credentials are redacted, and colleagues' full names are replaced with their coaching codes. Files the chat created are in the account folder, not here.",
+ "messages": [
+  {
+   "role": "user",
+   "at": "2026-12-07T16:05:23.077Z",
+   "text": "hello, the dynamic hooks for all of the contacts in SFDC are absolute trash. I also think that Dynamic hook and personal solution need some work. there are about 47 contacts that I added to a nooks sequence for H&R block\n\nCan you review each contact and revise each dynamic hook, persona pain, and personal solution in SFDC?"
+  },
+  {
+   "role": "claude",
+   "at": "2026-12-07T16:05:33.182Z",
+   "text": "There's a Marsh precedent from today doing the same job. Let me read it and the H&R Block context.\n\nI'm reading the account folder and the Marsh rewrite from earlier today (same job, same three fields), so H&R Block gets the same rules. Next I'll pull the live Salesforce values.\n\nNow the live Nooks sequence and current Salesforce values, in parallel.\n\nThe 47 match: 46 active plus Rob Horrobin (finished, and his Salesforce title now reads \"Career Break\", so he appears to have left). Checking the template and whether anything has sent.\n\nNothing has sent yet (0 delivered; all 47 sit on step 1, the manual email that uses these three fields). Now the per-contact research.\n\nI have the research for all 47. Now checking whether the live Salesforce values still match the Nov 17 copy (many records were touched Dec 3).\n\nAll 47 still hold the Nov 17 copy unchanged. Reading the current values in full so I can judge each one.\n\nWriting the new copy for all 46 active contacts now.\n\nAll 46 pass the checks (67–104 words per email, no em dashes, no \"Atlas\" jargon, two-sentence solutions). Writing to Salesforce now, only the three fields.\n\nAll 46 writes returned success. Reading back fresh from Salesforce to verify.\n\n46/46 exact match; names, titles and emails unchanged; no other H&R Block contact touched. Now syncing the 46 into Nooks so the drafts pick up the new copy.\n\nNooks: 46 updated, 0 created, 0 errors. Spot-checking that Nooks now holds the new text.\n\nNooks shows Bob's prospect updated at the sync time; its API doesn't expose the custom field text, so the rendered draft isn't verified (same limit as Marsh). Saving the record to the repo.\n\nNow the account brief, index, brain lesson and log, then sync.\n\nI rewrote all three fields in Salesforce for the 46 active contacts in the H&R Block | Atlas & Document Agents sequence. A fresh read-back from Salesforce matches all 46 exactly, and no other fields or contacts changed. Nooks updated the same 46 prospects with no errors. Nothing has been sent; all 47 enrollments are still on the first email.\n\n**What was wrong:** the old hooks summarized people's job scope or cited someone else's post (\"H&R Block's leadership announcement connected your product remit…\", \"Your profile explicitly calls out…\"). The questions were abstract, and every solution was the same \"Reducto Atlas can prepare a source-linked discrepancy list\" wording.\n\n**What I changed** (same rules as the Marsh rewrite this morning):\n- **Hook:** one short, true observation about their own talk, post, interview, launch or new role.\n- **Pain:** one easy question about time spent on documents they'd recognize: consolidated 1099s, K-1s, closing statements, invoices.\n- **Solution:** two plain sentences on what Reducto reads and returns (structured data with page citations), then why that matters for their job. No \"Atlas\" jargon and no savings numbers.\n\nFor example, Bob's question is now: *\"With filing season close, are mixed brokerage statements still the documents your Azure setup handles worst?\"* The emails run 67–104 words.\n\n**Things to know before these send:**\n- **Rob Horrobin:** I left his fields alone. His Salesforce title now reads \"Career Break\", so he appears to have left H&R Block. His enrollment is already finished.\n- **Greetings:** Kyle Donaldson has no first name in Salesforce, so \"Hi {first name}\" may come out wrong. John Rajan's first and last names are swapped (he goes by Rajan), and Vin Kamat is stored as Vinayak.\n- **Not checked in Nooks:** Nooks doesn't show the field text through its API, so I couldn't preview a rendered draft. Open one in Nooks before sending.\n\nFiles are in [all-46-emails.md](opportunities/h-r-block/deliverables/2026-12-07-persona-field-rewrite/all-46-emails.md), with each person's old copy collapsed underneath, and the [report](opportunities/h-r-block/deliverables/2026-12-07-persona-field-rewrite/README.md). Everything is saved and synced to GitHub (commit 28832c1a).\n\nOne decision for you: Bob Crawford's email is ready to send now, but the Dec 1 plan was to reconnect with him after tax season. Should I skip his task, or leave it to send?"
+  },
+  {
+   "role": "user",
+   "at": "2026-12-07T16:16:38.834Z",
+   "text": "Leave it to send"
+  },
+  {
+   "role": "claude",
+   "at": "2026-12-07T16:16:53.443Z",
+   "text": "Done. Bob's first email stays in the sequence and will go out with the other 45. I didn't change anything in Nooks or Salesforce. I recorded your decision in the H&R Block account notes and the rewrite report, replacing the Dec 1 plan to wait until after tax season, and synced it to GitHub (commit 8fc94d9d).\n\nOne reminder before you send: Kyle Donaldson's and John Rajan's greetings may come out wrong because of how their names are stored in Salesforce. Check their drafts first."
+  },
+  {
+   "role": "user",
+   "at": "2026-12-07T16:50:02.888Z",
+   "text": "what are the first 5 contacts I should reach out to this week?"
+  },
+  {
+   "role": "claude",
+   "at": "2026-12-07T16:50:23.921Z",
+   "text": "I'd start with these five. The first three already know Reducto, and the other two are the people most likely to back them up or own the decision.\n\n1. **Bob Crawford** (Technology Manager). He runs the team that pulls data out of client tax documents, and he told us brokerage statements are the hard part. He paused in September for bandwidth, not because he wasn't interested. One thing to sort out first: James is also supposed to call Bob with the peer reference (C-0060), and you still owe James Bob's background (C-0043). Agree with James who goes first so Bob doesn't hear from both of you at once.\n\n2. **Nicole Chang** (Director, AI Biz Ops). She ran the December 2025 evaluation: the NDA, the requirements and the sample documents. She's the quickest way to learn whether anyone now owns this and has time for it. If she says no, you'll know where the other 40 contacts stand.\n\n3. **Nathan Rigney** (Director of Product Management). He was in the earlier evaluation with Bob and Nicole. His May interview about home-sale tax paperwork gives you a current reason to write. A secondary profile also lists extracting data from images and PDFs among his products (still unconfirmed). He's the product owner who would feel the pain.\n\n4. **Vin Kamat** (Principal Architect). He's the architect behind AI Tax Assist and gave a public talk on building H&R Block's AI assistants. He's the technical person who can tell you whether Reducto fits next to their current setup or competes with it. He's useful whether Bob re-engages or not.\n\n5. **Chris Linderwell** (VP, Consumer Tax Products). His team owns Online, Tax Pro Review and AI Tax Assist, where uploads either flow through or land on a tax pro's desk for manual entry. He's the senior person here most likely to fund the work, and he's best reached once Bob or Nathan has shown interest.\n\n**Why this week:** filing season opens in late January, and from then until April H&R Block's people will be heads-down on tax season. If these don't turn into a conversation in December, the realistic next window is May.\n\n**One gap:** Mike Brown, the Data Engineering Director whom Bob named as his director in July, isn't in the sequence because we have no email for him. If Bob replies, ask him to bring Mike in."
+  },
+  {
+   "role": "user",
+   "at": "2026-12-07T16:54:10.908Z",
+   "text": "i hate nicoles email. see down below. make it tailored to her and the business and why she should want to reconnect. mention some updates about reducto and how other a16z intros have been fruitful \n\n<pasted_content id=\"e1b8\">\nHi Nicole,\n\nYou helped set up our evaluation with Nathan and Bob last December, from the NDA to the sample documents.\n\nA year on, is turning client documents into usable data still on the AI team's list for this season?\n\nReducto now checks a full client packet as well as single documents, flagging missing or conflicting forms and citing the page behind each figure. A restart could be much lighter than last time, starting from one document type.\n\nOpen to connecting for 15 minutes next week?\n\nBest,\nVinnie\n</pasted_content id=\"e1b8\">"
+  },
+  {
+   "role": "claude",
+   "at": "2026-12-07T16:55:36.808Z",
+   "text": "Salesforce read-back matches and Nooks updated with no errors. Saving to the repo.\n\nI rewrote Nicole's email and saved it to her Salesforce record. A fresh read-back matches, Nooks picked up the change with no errors, and nothing has been sent. Here's how it reads:\n\n> Hi Nicole,\n>\n> a16z first connected H&R Block and Reducto last fall, and you helped get the NDA done and brought Nathan and Bob in with sample documents.\n>\n> Since then, we built Bob's team a working draft-return workflow on mixed client packets in July, before their bandwidth ran out in September. With filing season close, is turning brokerage statements and K-1s into clean, reviewable data still on your list for 2027?\n>\n> A few things are new on our side. r-1 mini brings high-quality parsing to $1 per 1,000 pages, which matters at DIY volume, and our packet workflows now flag missing or conflicting forms and cite the page behind every figure. Other a16z introductions have moved quickly too: a global logistics company went from an a16z event intro to its own written proof-of-concept criteria in two months. With the NDA already in place, a restart could start small, with one document type and your success criteria.\n>\n> Open to connecting for 15 minutes next week?\n>\n> Best,\n> Vinnie\n\nAt 165 words it's longer than the others, which I think suits someone we already know.\n\nTwo things to check before it sends:\n- **The a16z example is DHL.** They came from the a16z Munich event on Sept 30 and sent their own proof-of-concept success criteria on Nov 30. I left the name out on purpose. The only other a16z intro I could find, Siemens, is paused, so the email says \"a global logistics company\" rather than claiming several wins. If you know of other a16z intros that worked out, I'll swap one in or add it.\n- **It mentions Bob's pause.** It says his team ran out of bandwidth in September. Nicole was part of that group so it should be fine, but cut that clause if you'd rather not raise it.\n\nThe change is saved to GitHub with the earlier version kept for reference (commit 67e051fd)."
+  },
+  {
+   "role": "user",
+   "at": "2026-12-07T17:16:34.597Z",
+   "text": "write it as if she knows who we are"
+  },
+  {
+   "role": "claude",
+   "at": "2026-12-07T17:17:16.926Z",
+   "text": "I rewrote it as a note to someone who already knows us: it no longer introduces Reducto or explains the a16z connection, and just picks up where things left off. It's saved to her Salesforce record and has synced to Nooks. Nothing has been sent.\n\n> Hi Nicole,\n>\n> Hope you've had a good year. It's been about twelve months since you got the NDA done and pulled Nathan and Bob together, so I wanted to pick the thread back up.\n>\n> We got a lot further with Bob's team over the summer, including a working draft-return workflow on mixed client packets, before things got busy on their side in September. Heading into filing season, is getting brokerage statements and K-1s into clean data still a priority for you?\n>\n> A couple of updates since we last spoke. r-1 mini brings our parsing to $1 per 1,000 pages, and our packet workflows now flag missing or conflicting forms with the page behind every figure. One of our other a16z intros, a global logistics company, went from first call to its own proof-of-concept criteria in two months. With the NDA already in place, we could start small with one document type.\n>\n> Open to connecting for 15 minutes next week?\n>\n> Best,\n> Vinnie\n\nThe a16z line now mentions one intro rather than \"intros have been moving quickly,\" because DHL is the only one on record that progressed. The previous version is kept in the repo for reference (commit c4a6c9a0)."
+  },
+  {
+   "role": "user",
+   "at": "2026-12-07T17:22:08.085Z",
+   "text": "put the updates in bullet points and then mention doc agents and what it does"
+  },
+  {
+   "role": "user",
+   "at": "2026-12-07T17:22:24.593Z",
+   "text": "also dont ask for a test but rather a time for us to pick up where we left off"
+  },
+  {
+   "role": "claude",
+   "at": "2026-12-07T17:22:27.989Z",
+   "text": "Will do. I'll swap the \"start small with one document type\" line for one about picking up where we left off, as soon as the bulleted version finishes saving.\n\nI made both changes and saved them to Salesforce and Nooks. Nothing has been sent.\n\n> Hi Nicole,\n>\n> Hope you've had a good year. It's been about twelve months since you got the NDA done and pulled Nathan and Bob together, so I wanted to pick the thread back up.\n>\n> We got a lot further with Bob's team over the summer, including a working draft-return workflow on mixed client packets, before things got busy on their side in September. Heading into filing season, is getting brokerage statements and K-1s into clean data still a priority for you?\n>\n> A few updates since we last spoke:\n> • Document Agents: they read a client's whole packet, compare figures across forms, flag what's missing or doesn't match, and write a summary with the page behind every number for a tax pro to review.\n> • r-1 mini: our parsing at $1 per 1,000 pages, which matters at DIY volume.\n> • a16z intros: a global logistics company went from first call to its own proof-of-concept criteria in two months.\n>\n> With the NDA already in place, it feels like a good time to pick up where we left off.\n>\n> Open to connecting for 15 minutes next week?\n>\n> Best,\n> Vinnie\n\nThe \"start small with one document type\" line is gone, so the email now only asks for time to reconnect.\n\nTwo things to check before it sends:\n- **Preview the draft in Nooks.** The bullets are line breaks inside a Salesforce field, and I couldn't confirm Nooks keeps them. If they come out as one run-on paragraph, tell me and I'll rework the layout.\n- **Document Agents may not be widely available yet.** Our internal notes from Nov 2 say they weren't. That's why the bullet describes what they do and doesn't say they've launched. If Nicole asks to try them, check with the product team before promising access.\n\nThe change is saved to GitHub (commit 08ac4167)."
+  }
+ ]
+}

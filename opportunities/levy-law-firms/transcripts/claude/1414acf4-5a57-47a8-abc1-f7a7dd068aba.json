@@ -1,0 +1,35 @@
+{
+ "session_id": "1414acf4-5a57-47a8-abc1-f7a7dd068aba",
+ "desktop_session_id": "local_ca72100d-104e-4917-b864-dc401d14eb1d",
+ "title": "Next steps from Thomas call",
+ "account": "levy-law-firms",
+ "assigned_by": "sidebar section",
+ "source": "Claude chat log (~/.claude/projects)",
+ "source_host": "claude-desktop",
+ "started_at": "2026-12-07T18:35:55.204Z",
+ "last_message_at": "2026-12-07T18:55:33.851Z",
+ "exported_at": "2026-12-07T19:21:13+00:00",
+ "coverage": "visible user messages and Claude replies only. Tool calls and their output, internal reasoning, system instructions, subagent work and injected reminders are left out; recognizable credentials are redacted, and colleagues' full names are replaced with their coaching codes. Files the chat created are in the account folder, not here.",
+ "messages": [
+  {
+   "role": "user",
+   "at": "2026-12-07T18:35:55.204Z",
+   "text": "what were next steps from our last call with Thomas?"
+  },
+  {
+   "role": "claude",
+   "at": "2026-12-07T18:36:25.408Z",
+   "text": "Your last call with Thomas was on Dec 4. I couldn't check your Gmail because the connection has dropped. I'll pull together what was agreed now.\n\nYour last call with Thomas Michael at Levy was **Friday, Dec 4**, with Ryan joining. The sources are the [Gong transcript](transcripts/meetings/gong/3190208704851706963.md) and the [Granola notes](https://notes.granola.ai/d/not_s101onccj5k9o2).\n\n**What you owe Thomas**\n1. **Follow-up email (C-0005):**\n   - The billing math: the portal counts physical pages, but the bill counts credits (2 per page for Agentic Parse, 4 per page for Extract).\n   - Ryan's enum normalization code example. Ryan sent it to you at 2:36 PM.\n   - The `/pipeline` → `/extract` explanation.\n2. **Credit review (C-0065):** you said you'd look into crediting the Parse charges he didn't need, about $2.4K for November plus September and October. Nothing was approved on the call.\n3. **Move his redaction pipeline to `/extract` (C-0031):** Ryan has already made a validated `/extract` request and a draft customer email. Send them with the follow-up. One catch: `/extract` doesn't return the separate Parse output. On the call Thomas said he doesn't need it.\n\n**What Thomas owes you**\n- **Thomas and Nabyl:** a forecast of how the Zendesk rollout will ramp and the volume for the next 12 months (C-0069). You offered 5M pages at $0.02 per page, which is $100K a year in usage plus the platform fee. Thomas wants it to start in January, his budget year, but won't commit until that forecast is done.\n\n**Status**\n- As of the last note, from Dec 4 afternoon, nothing had been seen sent to Thomas.\n- I couldn't confirm that because the Gmail connector needs reconnecting in connector settings. Check Sent before assuming the email hasn't gone out.\n- No later meetings with Thomas show up in Granola.\n\nShould I draft the follow-up to Thomas now, or leave it for later?"
+  },
+  {
+   "role": "user",
+   "at": "2026-12-07T18:54:36.107Z",
+   "text": "before drafting a followup, can you write me a note I can send internally to ask for some forgiveness on the fees that he owes us due to the mistep by calling pipeline versus extract"
+  },
+  {
+   "role": "claude",
+   "at": "2026-12-07T18:55:33.851Z",
+   "text": "Here's a note you can paste into Slack (I'd suggest the Deal Desk channel or whoever owns billing):\n\n---\n\n**Ask: credit Levy Law for the Parse charges caused by how we set up their redaction pipeline**\n\nHi team, I'd like approval to credit Levy Law (Thomas Michael) for the Parse charges they shouldn't have paid.\n\n**What happened**\n- Joseph built Levy's redaction workflow for them as a Studio `/pipeline`: Parse, then Deep Extract. Our Aug 12 setup also told them to call Parse and pass the job_id to Extract.\n- `/pipeline` charges for Parse separately ($0.03/page) on top of Deep Extract. Calling `/extract` directly includes parsing at $0.\n- Levy never needed the Parse output; redaction only uses the PII bounding boxes. Thomas confirmed this on our Dec 4 call.\n- In November that came to 80,985 pages of Parse, or **$2,429.55**. September and October were billed the same way.\n\n**Why it matters**\n- On the call, Thomas said \"you guys built that and set it up.\" He expected us to keep their setup on the right endpoints, so he sees this as our mistake, and I agree.\n- He's worried about a surprise bill as they build Reducto into production. Getting this right protects the account.\n- Expansion is live: we presented 5M pages/yr at $0.02 ($100K usage) for a January start. He'll commit once he and Nabyl forecast the Zendesk ramp. I don't want an open billing dispute to hold that up.\n- They currently have about $18.4K in open invoices (Sep–Nov). A credit against those would also help clear the payment backlog.\n\n**The ask**\n1. Credit all Parse charges for Sep–Nov, applied against Levy's open invoices. Can Billing pull the Sep and Oct Parse amounts? November is $2,429.55.\n2. If the full credit isn't possible, at least credit November.\n\n**What we're doing to stop it**\n- Ryan has a working `/extract` request to replace the pipeline, and it'll go to Thomas with my follow-up. Once Levy switches, the separate Parse charges stop.\n\nHappy to walk through the invoice math. Thanks!\n\n---\n\n**Before you send it:**\n- **September and October amounts:** I couldn't find these anywhere, so the note asks Billing to pull them.\n- **The ~$18.4K open balance:** this comes from a Dec 3 Slack thread, and some of it may have been paid since. The Gmail connector needs reconnecting, so I couldn't check.\n- **Billing approvers may object:** Levy was charged the contracted Parse rate, so this was a correct charge. That makes it a goodwill credit for how we set them up, not a billing error. If an approver raises it, that's the honest way to frame it.\n\nThe note is saved in [outputs/2026-12-07-internal-parse-credit-request.md](opportunities/levy-law-firms/outputs/2026-12-07-internal-parse-credit-request.md), with links to the evidence. I also added it to the account's CURRENT.md and to the credit item (C-0065) in your commitments list.\n\nShould I draft the follow-up to Thomas now, or wait until you hear back on the credit?"
+  }
+ ]
+}

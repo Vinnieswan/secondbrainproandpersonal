@@ -1,0 +1,35 @@
+{
+ "session_id": "3a61d913-2b25-435e-8673-b9f3858abb60",
+ "desktop_session_id": "local_249329dc-e3a2-4374-a181-456e42c4647a",
+ "title": "SFDC dynamic hooks and personas review",
+ "account": "elevance-health",
+ "assigned_by": "sidebar section",
+ "source": "Claude chat log (~/.claude/projects)",
+ "source_host": "claude-desktop",
+ "started_at": "2026-12-07T16:50:54.769Z",
+ "last_message_at": "2026-12-07T17:31:10.470Z",
+ "exported_at": "2026-12-07T19:21:13+00:00",
+ "coverage": "visible user messages and Claude replies only. Tool calls and their output, internal reasoning, system instructions, subagent work and injected reminders are left out; recognizable credentials are redacted, and colleagues' full names are replaced with their coaching codes. Files the chat created are in the account folder, not here.",
+ "messages": [
+  {
+   "role": "user",
+   "at": "2026-12-07T16:50:54.769Z",
+   "text": "hello, the dynamic hooks for all of the contacts in SFDC are absolute trash. I also think that Dynamic hook and personal solution need some work. there are about 6 contacts that I added to a nooks sequence for Elevance Health\n\nCan you review each contact and revise each dynamic hook, persona pain, and personal solution in SFDC?"
+  },
+  {
+   "role": "claude",
+   "at": "2026-12-07T16:52:12.437Z",
+   "text": "The Nooks assistant is pulling the Elevance sequence and each contact's current SFDC fields. Waiting on it now.\n\nNow pulling the live SFDC records directly and checking each person's public footprint.\n\nStill gathering: the Nooks assistant is pulling each contact's LinkedIn and call history so the new hooks are grounded in real facts. Current SFDC values are backed up.\n\nVerifying the writes landed by reading the fields back from SFDC.\n\nI rewrote the Dynamic Hook, Persona Pain and Persona Solution fields for all 6 Elevance contacts in SFDC, then read them back to confirm they saved. The sequence step is a manual email, so nothing was sent.\n\n**What was wrong with the old copy:** The hooks were loose paraphrases, and one claim (Reddi's \"PDFs for customer care\") couldn't be verified. Every Pain was a long abstract question. The Solutions were product jargon (\"preparation result it can trace to the documents\") with no proof behind them. In the new copy, each hook rests on something real the person did, each pain names their actual document problem, and each solution includes a relevant proof point. Anterior is a Reducto customer in prior auth with 99.24% extraction accuracy. I also mention that Reducto can run inside Elevance's own environment under a BAA (a HIPAA business associate agreement).\n\n| Contact | New hook is based on | Pain angle |\n|---|---|---|\n| **Reddi Gudla** | His re:Invent 2020 and 2022 talks on Elevance's document-processing platform | Older document-processing stacks stall on faxes, handwriting and benefit-plan tables |\n| **Bryce Ott** | His May 2026 post hiring engineers for the Enterprise AI Platform | On a shared platform, nobody owns document parsing; wrong answers come from parse errors, not the model |\n| **Raghvendra Tripathi** | His MetaGenAI paper on using GenAI to speed up data cataloguing | Facts pulled from documents reach the warehouse with no link back to the source page |\n| **Ashok Chennuru** | His June 2026 Becker's piece: prior auth delay is gathering the information, not the decision | Health OS covers connected providers; faxes and scanned charts are still a gap |\n| **Kiran Canchi** | His post listing payer AI use cases, including document indexing for auth requests | Indexing is easy; pulling clinical facts out accurately is where pipelines stall |\n| **Naga Vellala** | His PegaWorld 2024 interview (supporting about 35,000 agents, \"start small\") | Grievance and appeal cases are a stack of documents that agents still read by hand |\n\n**Things to look at before you send:**\n1. **Kiran Canchi:** On the Nov 16 call he said he doesn't lead this, that anything has to go through procurement, and that they were told not to talk to vendors. I softened his Solution to offer going through procurement. I'd still pull him from the sequence.\n2. **Bounced emails:** Naga's Nov 10 email and Ashok's Nov 12 follow-up both bounced. Check both addresses before sending.\n3. **Raghvendra's title is out of date in SFDC.** It says \"Solutions Engineer Advisor Sr\", but LinkedIn shows him as Senior Director of Engineering since July 2025.\n4. **Repeated angles:** Earlier emails from James and Jon already used \"Elevance uses Textract\" and \"85% accuracy enough?\", so I kept both out of the new copy.\n5. **One unconfirmed link:** Nooks couldn't confirm that the MetaGenAI paper's author is this same Raghvendra. A profile article does describe a principal enterprise architect at a large US health insurer winning a 2024 award for MetaGenAI, which matches his past role.\n\nThe old values are backed up, so I can roll back any contact or change the wording. Files are in your scratchpad:\n- Old values: `/private/tmp/claude-501/s/093668302433/scratchpad/elevance_backup_before.json`\n- New copy: `/private/tmp/claude-501/s/093668302433/scratchpad/elevance_new_copy.json`\n\nSources:\n- [AWS re:Invent 2022 deck](https://d1.awsstatic.com/events/Summits/reinvent2022/AIM204_Automate-insurance-document-processing-with-AI.pdf)\n- [AWS re:Invent 2020 deck](https://d1.awsstatic.com/events/reinvent/2020/Intelligent_document_processing_for_the_insurance_industry_AIM310.pdf)\n- [Becker's, Ashok Chennuru](https://www.beckerspayer.com/leadership/creating-faster-prior-authorization-pathways-through-better-information-sharing/)\n- [HCI on Health OS](https://www.hcinnovationgroup.com/population-health-management/payers-providers/article/55394410/elevance-health-sees-ai-as-key-to-coordination-between-payers-providers)\n- [MetaGenAI paper](https://ijisae.org/index.php/IJISAE/article/view/7321)\n- [Inverse profile of Tripathi](https://www.inverse.com/tech/the-architect-of-data-driven-healing-how-raghvendra-tripathi-is-rebuilding-healthcare-from-the-backend)\n- [PegaWorld 2024 keynote](https://www.pega.com/insights/resources/pegaworld-inspire-2024-don-schuerman-keynote-future-real-time-optimization)\n\nShould I pull Kiran Canchi out of the sequence, or keep him in?"
+  },
+  {
+   "role": "user",
+   "at": "2026-12-07T17:30:50.057Z",
+   "text": "Yes, pull Kiran"
+  },
+  {
+   "role": "claude",
+   "at": "2026-12-07T17:31:10.470Z",
+   "text": "Kiran is out of the \"Elevance Health | Reducto Atlas & Document Agents\" sequence. I marked his enrollment finished, which also cleared his pending email task, and checked afterwards that Nooks shows it as finished.\n\nHis contact record and the new copy in SFDC are unchanged. He's no longer in any active sequence, since his two older \"Healthcare SDR 'fy26\" enrollments already ended when that Nov 16 call connected.\n\nFour contacts are still active: Reddi, Bryce, Raghvendra and Ashok. Naga's enrollment had already finished with the email step skipped."
+  }
+ ]
+}

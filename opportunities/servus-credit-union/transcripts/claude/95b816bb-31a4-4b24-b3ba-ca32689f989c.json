@@ -1,0 +1,35 @@
+{
+ "session_id": "95b816bb-31a4-4b24-b3ba-ca32689f989c",
+ "desktop_session_id": "local_fd6820eb-d2f8-4ea4-be48-92d5dcbbd270",
+ "title": "Deal key risks",
+ "account": "servus-credit-union",
+ "assigned_by": "sidebar section",
+ "source": "Claude chat log (~/.claude/projects)",
+ "source_host": "claude-desktop",
+ "started_at": "2026-12-07T18:12:36.717Z",
+ "last_message_at": "2026-12-07T18:17:19.495Z",
+ "exported_at": "2026-12-07T19:21:13+00:00",
+ "coverage": "visible user messages and Claude replies only. Tool calls and their output, internal reasoning, system instructions, subagent work and injected reminders are left out; recognizable credentials are redacted, and colleagues' full names are replaced with their coaching codes. Files the chat created are in the account folder, not here.",
+ "messages": [
+  {
+   "role": "user",
+   "at": "2026-12-07T18:12:36.717Z",
+   "text": "what are the key risks to this deal?"
+  },
+  {
+   "role": "claude",
+   "at": "2026-12-07T18:12:52.789Z",
+   "text": "The session is filed under the Servus Credit Union sidebar group, so I'll treat this as the Servus deal.\n\nChecking Gmail for anything from Servus since the December 4 reply.\n\nI took \"this deal\" to be Servus Credit Union because this session sits in the Servus sidebar group. Here are the key risks, ranked, updated with Boyan's Dec 2 email and your Dec 4 reply.\n\n1. **The Dec 9 security review could change how we deploy, what we charge and when we ship.** Servus's Security team will recommend the setup. Our hosted options (SaaS or Hybrid VPC) are the easy path. Running it entirely on Servus's own servers adds infrastructure, staffing and cost hurdles on their side. Hybrid VPC can't keep processing in Canada and doesn't support Azure Private Link, and the $25K + $0.02/page price only covers SaaS and Hybrid. If Security insists on those requirements, we're re-scoping price and timing.\n2. **We have no confirmed contact with Security before they decide.** Your Dec 4 email asked for 30 minutes with them on Dec 7 or 8. I couldn't confirm a reply or a booking because Gmail is disconnected, and that window closes tomorrow.\n3. **Their in-house Azure option is still a real alternative.** Accuracy has been about the same for both. Boyan would back us if Azure needed around six months or couldn't handle their Databricks setup, but nobody has shown either. There's also no side-by-side comparison of remaining work, cost and dates.\n4. **Nobody knows who makes the final decision or signs.** Boyan doesn't know, and he said company priorities could override his recommendation. Cuong only knows it goes to Purchasing after the committee review. Salesforce had no economic buyer or champion when it was last read on Nov 2.\n5. **The close date will probably slip.** Dec 23 is the date you proposed, not one they agreed to, and the holidays are in the way. A third product evaluation was also mentioned. The Nov 25 review called this Q4 upside, not commit.\n6. **Their integration isn't production-ready.** Cuong's Databricks test was inconclusive. The financial-statement extraction schema is 50–70% done, and the credit-application schema still needs significant work.\n7. **The deal amount doesn't add up.** Salesforce showed $80K on Nov 2. The actual proposal is $25K plus usage, which comes to about $26K–$33K in year one. No terms are accepted in writing, and your report-back to Mel and Dan on the Hybrid VPC fee has been overdue since Nov 27.\n8. **Everything runs through two people.** The deal depends almost entirely on Boyan and Cuong. Muhammad's offer to open other parts of Servus depends on the Treasury POC succeeding.\n\n**What would reduce the most risk:**\n- Before Dec 9, get Security's questions or a call with them, and ask Gary which requirements are hard musts.\n- Right after Dec 9, use your 20 minutes with Boyan to name the decision-maker, the signer and the purchasing steps, each with a date.\n- Correct the Salesforce amount and close date before the next forecast call.\n\nI saved this to [2026-12-07-key-risks-refresh.md](opportunities/servus-credit-union/outputs/2026-12-07-key-risks-refresh.md), added a line to CURRENT.md and INDEX.md, and synced to GitHub (commit `d42852d`). Reconnect Gmail if you want me to check for replies since Dec 4.\n\nShould I draft a short note to Gary to get Security's questions before Dec 9, or leave it for now?"
+  },
+  {
+   "role": "user",
+   "at": "2026-12-07T18:17:07.340Z",
+   "text": "what did Boyan say about a december 9th deadline"
+  },
+  {
+   "role": "claude",
+   "at": "2026-12-07T18:17:19.495Z",
+   "text": "Boyan's December 2 email (4:48 PM ET, to you and Cuong, with Ryan, Yichuan, Gary, Quamran and Richard copied) said:\n\n- **What the date is:** Servus is \"aiming to finish\" its Security Assessment by December 9. That's a goal for finishing the review, not a decision or signing deadline.\n- **What the review decides:** it will recommend a deployment model. If it's SaaS or Hybrid VPC, he called the path \"fairly direct.\" If it's on-prem, Servus first has to confirm the infrastructure is viable and work out the build timeline and internal costs before it can commit.\n- **What on-prem would cost them:** he listed internal resourcing and costs, knowledge gaps (AKS is new to his team) and \"the $125K annual platform fee for on-prem.\"\n- **What happens before the date:** their Security team will send questions, mostly about what would make SaaS or Hybrid VPC acceptable.\n- **Where they stand:** his opening line was that they've \"narrowed down our focus on clearing the path for a Reducto implementation,\" starting with the assessment.\n\nSource: [the saved email](sources/email/2026-12-02-boyan-security-assessment-deployment-path.md) (Gmail message `1a238bb07b4c6645`).\n\nRereading it changes two points in the risk list I gave you:\n\n- **The Azure risk was overstated.** I said their in-house Azure option was still a real alternative. His email says they've narrowed to clearing the path for Reducto, so the bigger risk now is that Security picks on-prem and the deal stalls on Servus's internal hurdles, not that Azure wins.\n- **I left out the on-prem fee.** The $125K annual fee he cited is about 4× the SaaS/Hybrid proposal. If Security recommends on-prem, that fee becomes a budget problem on top of the staffing and timing ones.\n\nThe saved risk file still has the old wording. Should I correct it and re-sync, or leave it as is?"
+  }
+ ]
+}

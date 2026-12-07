@@ -36,6 +36,16 @@ When full chat history is available through the app's read-thread tool, export i
 
 Put deliverables in the account folder, not only in a chat's temporary directory. Store email evidence under `sources/email/`, meeting transcripts under `transcripts/meetings/`, and source registries in `sources/`. A summary never replaces the original evidence. Keep unsupported assertions and stale facts explicitly identified.
 
+## Claude chat export
+
+Since 2026-12-07, Claude desktop/Code chats are copied into the repository automatically by `scripts/export_claude_chats.py` (settings in `migration/claude-chat-export.json`).
+
+- **When:** a Stop hook in `.claude/settings.json` runs it after every reply in a chat started in this repo. The hourly sync task can also run it in bulk.
+- **Where:** `opportunities/<account>/transcripts/claude/<chat-id>.md` and `.json`, or `shared/<area>/transcripts/claude/`. Repo chats with no clear account go to `shared/workspace-chats/`. Every export is listed in `migration/transcript-index.json`.
+- **Account choice:** the chat's sidebar section (cached locally in `.sync/claude-session-sections.json`), then the account folders the chat worked in, then an unambiguous title alias. A chat that moves section is re-filed.
+- **What is kept:** only visible user and Claude messages. Tool calls and results, thinking, system text and scheduled-task runs are left out. Recognized secrets are redacted and roster names become codes.
+- **Opting out:** add a chat's id to `exclude_session_ids`, or a title pattern to `skip_title_patterns`. Chats outside the repo with no account match are never exported.
+
 ## Second brain (cross-account knowledge)
 
 `brain/` is the distilled layer across all accounts: plays that win, recurring objections, segments, competitors, lessons, and `brain/me/how-i-work.md`. Account folders say what is true about one customer; `brain/` says what those facts teach. Follow `.agents/skills/brain-maintenance/SKILL.md`, even if it is absent from the installed-skill catalog.

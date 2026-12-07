@@ -1,0 +1,45 @@
+{
+ "session_id": "b5f73175-ca24-4d45-acd9-91233501718d",
+ "desktop_session_id": "local_ffbde7e9-8f8d-475a-8a17-87ba356f9c61",
+ "title": "Clive Foley research and talk track",
+ "account": "marsh",
+ "assigned_by": "sidebar section",
+ "source": "Claude chat log (~/.claude/projects)",
+ "source_host": "claude-desktop",
+ "started_at": "2026-12-02T21:20:42.484Z",
+ "last_message_at": "2026-12-07T15:47:26.868Z",
+ "exported_at": "2026-12-07T19:21:13+00:00",
+ "coverage": "visible user messages and Claude replies only. Tool calls and their output, internal reasoning, system instructions, subagent work and injected reminders are left out; recognizable credentials are redacted, and colleagues' full names are replaced with their coaching codes. Files the chat created are in the account folder, not here.",
+ "messages": [
+  {
+   "role": "user",
+   "at": "2026-12-02T21:20:42.484Z",
+   "text": "i have a meeting with Clive Foley at Marsh. Do deep dive research on this guy and how he fits in the broader picture of Marsh. What does he care about? What are his key KPIs, how can he do better on those KPIs and how do those KPIs align to the companies core initiatives. \n\nthe output should be a full understanding of what this guy is all about and to help prepare my talk track with him so that he feels compelled to take another meeting. I am thinking Document Agents is the vest thing to present along with Reducto Atlas"
+  },
+  {
+   "role": "claude",
+   "at": "2026-12-02T21:21:26.187Z",
+   "text": "Checking your calendar, email and Gong for any history with Clive. Then I'll move on to the web research.\n\nThe Marsh research is in. Running two last checks: Clive's career background, and how our own repo describes Document Agents and Atlas, so the pitch matches what the products actually do today.\n\nNow saving it to the account history and syncing to GitHub.\n\nThe full brief is in [2026-12-02-clive-foley-meeting-prep.md](opportunities/marsh/deliverables/2026-12-02-clive-foley-meeting-prep.md). Here's the core of it.\n\n## Who he is\nClive is **Director of AI Engineering at Marsh McLennan Agency (MMA)**, based in Ireland. His team built MMA's in-house **coverage gap analysis platform**, a tool that reads clients' policies and shows producers where coverage is missing. It went into production around October.\n\nHe's an architecture-first engineer. He uses the LLM only to read the document, then runs everything else as fixed code, including a separate rule set per carrier. Two of his lines sum up his view: \"the model is not the architecture\" and \"knowing where not to use an LLM.\"\n\n**His pain, in his own words** ([post](https://www.linkedin.com/posts/clivefoley_one-of-the-most-expensive-parts-of-our-coverage-activity-7512794655621685248-Dugk)):\n- Finding the declarations, forms and endorsements across hundreds of pages is **\"our largest cost both in terms of dollars and time.\"**\n- They planned for policies of up to 300 pages, and 800-page policies are arriving.\n- The slowest runs take almost **10x the target time**. He wants the system \"boringly predictable.\"\n- He's **already testing a replacement model** (Jev, from TypeSafe AI). He said the swap should be a drop-in change.\n- **Quote Comparison** and **Umbrella & Excess** are next on his roadmap.\n\n## How he fits Marsh\n- **His product is his boss's agenda.** In April, MMA's COO Luke Solomou named his top AI priorities as coverage-gap analysis, quote comparison, contract review and data ingestion ([source](https://www.insurancebusinessmag.com/us/news/technology/marsh-mclennan-agency-tackles-fragmentation-with-data-platforms-and-targeted-ai-investment-571858.aspx)). Clive shipped #1 and is building #2. Luke measures success by sales velocity and new business per producer, across about 2,800 producers.\n- **Company priorities he feeds** ([Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/15/marsh-mclennan-mrsh-q3-2026-earnings-call-transcript/)):\n  - **Falling prices:** commercial insurance rates are down 5%, so growth has to come from producer productivity.\n  - **Thrive:** the savings target was raised to $600M by 2028.\n  - **Document ingestion at scale:** the shared-services unit already reports a 20% efficiency gain there.\n  - **Acquisitions:** MMA keeps buying small agencies, and each one brings new carriers and messy documents.\n- **Marsh prefers to build, not buy.** Marsh Risk's COO said they want their \"future firmly in our hands\" ([source](https://www.insurancebusinessmag.com/us/news/technology/inside-marshs-ai-build-one-million-prompts-a-week-and-agents-586696.aspx)). Position Reducto as one piece inside his system, not a replacement for it.\n\n## His KPIs (inferred, so confirm in discovery)\n1. Cost per policy analysis\n2. Processing time, especially the slowest runs\n3. Predictability of output\n4. Accuracy, and how long people spend checking results\n5. How fast new lines and carriers ship\n6. Producer adoption and sales velocity\n\nFor each one, the brief covers how he could improve it and which Reducto capability fits.\n\n## Recommended pitch\n- **Lead with Document Agents.** Pitch it as a direct swap for his classification step:\n  - **Split** finds the page ranges for each policy section.\n  - **Extract and Deep Extract** pull the fields, with a source citation for every value.\n  - Repeat his own words back to him: \"the classification layer should simply call a different model.\"\n- **Bring Atlas in second, for the business side.** Use cases: Quote Comparison, contract review, the step where people check results, and documents from newly acquired agencies. Pitch it as \"ship these without spending your engineering sprints.\"\n- **The close:** ask for a benchmark on 20–50 of his worst policies, including the 800-page ones. Run it side by side against his current setup and Jev, using his own cost, time and accuracy as the baseline.\n\nThe brief also has the 30-minute talk track word for word, eight discovery questions, a demo outline, objection handling and things to avoid.\n\n## What to check first\n- **\"Document Agents\" packaging:** our repo doesn't define what's in it. Confirm with product.\n- **Atlas limits:** it doesn't connect natively to Microsoft 365, and it keeps documents for review, unlike the API's 24-hour deletion.\n- **Deployment:** confirm private or VPC options with an SE. He'll likely ask, since Marsh hosts its own models.\n- **Two outreach sequences:** Clive is enrolled in Nooks twice. One is James Gashi's Insurance SDR '26. The other is our Marsh Mid Level sequence, which has an **unsent email waiting for him**.\n- **Gaps:** his full LinkedIn profile wouldn't load, so his career history is unverified. I found no calendar invite, email or Gong call for this meeting, so confirm the time and how it was booked.\n\nShould I pause Clive's unsent Marsh Mid Level email before the meeting, or leave it?"
+  },
+  {
+   "role": "user",
+   "at": "2026-12-02T21:33:35.805Z",
+   "text": "Yes, skip it"
+  },
+  {
+   "role": "claude",
+   "at": "2026-12-02T21:33:49.249Z",
+   "text": "One unsent task found, still ready and with nothing delivered. Skipping it now.\n\nI skipped Clive's unsent Marsh Mid Level email, and Nooks shows it as skipped. Nothing went out.\n\nThat didn't fully stop the outreach, though:\n\n- **He's still in the sequence.** Marsh Mid Level now has 12 steps, not the single email it had on Nov 17. Skipping the email moved Clive to step 2, a **call task due tomorrow, Dec 3**, with 10 more steps after it.\n- **He replied to you on LinkedIn.** The Insurance SDR '26 sequence ended on Nov 12 because Clive replied on LinkedIn. That reply is probably how this meeting got booked, so read that thread before the call. It also means James Gashi's enrollment is already finished, and you don't need to coordinate with him. I corrected that note in the brief.\n\nI saved a record of the change and updated the brief and the account notes. It's all synced to GitHub (commit a1ad753d).\n\nShould I take Clive out of the Marsh Mid Level sequence now, or leave him in?"
+  },
+  {
+   "role": "user",
+   "at": "2026-12-07T15:46:45.588Z",
+   "text": "Yes, finish it"
+  },
+  {
+   "role": "claude",
+   "at": "2026-12-07T15:46:58.267Z",
+   "text": "The enrollment is unchanged since Dec 2. Nothing was delivered, and the Dec 3 call task is still open and was never worked. Finishing the enrollment now.\n\nVerified. The enrollment is finished and Clive has no open tasks left. Recording it and syncing.\n\nI took Clive out of the Marsh Mid Level sequence. Nooks now shows that enrollment as finished, and he has no open tasks in any sequence.\n\nFirst I checked that nothing had changed since Dec 2. It hadn't: the call task due Dec 3 was never worked, and no emails were ever delivered to him from this sequence.\n\nI also updated the brief and the account notes, and saved a record of the change. It's all synced to GitHub (commit d531df32).\n\nBefore the meeting, read his Nov 12 LinkedIn reply. That's what ended the Insurance SDR '26 sequence, and it's probably how this meeting got booked."
+  }
+ ]
+}
