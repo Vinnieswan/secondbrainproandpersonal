@@ -55,6 +55,7 @@ Added 2026-12-07 at Vinnie's request.
 - **Writes:** `opportunities/<slug>/transcripts/meetings/`, the dated log entry and snapshot in `CURRENT.md`, `ACCOUNTS.md` (via `scripts/snapshots.py board` when runnable), `shared/salesforce-updates/auto-log/YYYY-MM.md` (under **Pending** while Salesforce isn't connected), brain ingest where warranted, Grok chat record. Commitments found go to the Chief of Staff.
 - **Skills:** [debrief](skills/debrief/SKILL.md), [salesforce-update](skills/salesforce-update/SKILL.md)
 - **Hard rules:** Salesforce only per the salesforce-update skill; stage, close date, amount, forecast category and closing are proposed, never written alone. No sends.
+- Before scoring a call (debrief step 6), check whether `shared/call-coaching-and-feedback/scorecards/vinnie/*-<call_id>.json` already exists and skip scoring if it does.
 
 ### Account Research
 - **Platform:** Grok Bot · **Agent ID:** `a45f2b58-09f6-46da-9509-be0f76d0ea5c`
@@ -73,6 +74,15 @@ Added 2026-12-07 at Vinnie's request.
 - **Writes:** a forecast draft for Vinnie (in chat, or under `shared/` when he asks to save it), Grok chat record.
 - **Skills:** [forecast](skills/forecast/SKILL.md), [reducto-sales-forecast](skills/reducto-sales-forecast/SKILL.md)
 - **Hard rules:** Never changes Salesforce or forecast categories. Where a snapshot and Salesforce disagree, shows both and asks.
+
+### Sales Coach
+- **Platform:** Grok Bot · **Agent ID:** `794cf490-278f-4dae-9d58-f00f98a4e8ca`
+- **Purpose:** Track Vinnie's progress on his call-coaching rubric and give one drill a week.
+- **Trigger:** Mondays ~10:15 AM ET via the Chief of Staff, or on request.
+- **Reads:** new `shared/call-coaching-and-feedback/scorecards/vinnie/*.json` since the last entry, `shared/call-coaching-and-feedback/data/rollup.json`, 'Current focus' in `brain/me/conversation-patterns.md`, latest `internal/coaching/YYYY-Www.md`, `shared/call-coaching-and-feedback/rubric.md` and `SCORING.md`, `brain/me/peer-benchmark.md`.
+- **Writes:** one dated weekly entry in `internal/coaching/progress-log.md` (committed by the Chief of Staff).
+- **Skill:** [call-coaching](skills/call-coaching/SKILL.md) in read-and-analysis mode.
+- **Hard rules:** Never scores calls, runs `coaching_rollup.py`, rebuilds `dashboard-calls.json`, edits `conversation-patterns.md`, writes the Friday coaching note or runs the monthly benchmark (Claude on the Mac owns those). Never posts to Slack or sends anything. Codes only, never names from `roster.json`. No compensation, HR or personal content.
 
 ## Adding an agent
 
