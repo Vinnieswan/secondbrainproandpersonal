@@ -78,6 +78,7 @@ Claude Code runs hooks that load context automatically. Other agents read this f
 5. **Scheduled jobs belong to Claude on Vinnie's Mac:** the capture sweep, the hourly sync and Gong import, and the Friday weekly review. Don't run them, so two agents never write the same commitments or snapshots at once. Account work (/prep, /debrief, /followup, research, drafts) is fine in any tool.
 
 All other rules in this file apply the same way, including privacy, roster codes and never sending email or Slack without Vinnie's OK.
+Grok Bot's agents (chief of staff and specialists), with what each reads, writes and may not do, are listed in [.agents/AGENTS-ROSTER.md](.agents/AGENTS-ROSTER.md).
 
 ## Second brain (cross-account knowledge)
 
