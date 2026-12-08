@@ -20,6 +20,10 @@ Vinnie reversed the earlier LEA-only decision: the landing page now carries the 
 - **Newest source:** Gmail recheck Dec 7 — sent message `1a253999c5756b0a`
 <!-- snapshot:end -->
 
+## December 8, 2026 — Salesforce Next Step
+
+Salesforce updated: NextStep (auto-log)
+
 ## December 7, 2026 — follow-up to Fred was sent at 10:01 PM ET
 
 Gmail recheck: "plante moran / reducto: peer examples and two agent demos" was sent to Fred at 10:01 PM ET on Dec 7 (`1a253999c5756b0a`). The earlier note that this follow-up was only a draft is superseded. Last two-way contact is still the Dec 3 call. The Dec 3 draft `1a23ddcd64ec3b87` is still unsent and was not deleted. EY owner sign-off is still not on record.

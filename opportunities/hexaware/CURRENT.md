@@ -16,6 +16,10 @@
 - **Newest source:** [Dec 9 commercial discussion prep](outputs/2026-12-09-prep-commercial-discussion.md)
 <!-- snapshot:end -->
 
+## December 8, 2026 — Salesforce Next Step
+
+Salesforce updated: NextStep (auto-log)
+
 ## December 8, 2026 — commercial prep; Ryan declined
 
 [Prep](outputs/2026-12-09-prep-commercial-discussion.md). [Chat record](transcripts/grok/2026-12-08-call-prep-commercial-discussion.md). Ryan Clymer (no roster code) declined the Dec 9 call at 8:28 AM ET, so technical cover is needed. Santhosh's surname is Viswanathan. The 20,000 pages a month (about 240,000 a year) for internal DocAI does not support the $100K opportunity, which was sized on earlier volume numbers. Nothing sent.

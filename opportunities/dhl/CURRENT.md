@@ -16,6 +16,10 @@
 - **Newest source:** Dec 7 use-case blurb sent to Arth at 10:15 PM ET; [MAP, not shared](https://docs.google.com/document/d/11ASErmUA0PVXk_Da-xxuYC1MMXhnH59AJlCUQ4CFQko/edit)
 <!-- snapshot:end -->
 
+## December 8, 2026 — Salesforce Next Step
+
+Salesforce updated: NextStep (auto-log) — Dhl | Global Forwarding | NZ & Fiji, Dhl | GSC Americas | Q1 2027
+
 ## December 7, 2026 — use-case blurb sent to Arth
 
 Arth asked in the Slack group DM for a use-case blurb. The reply was sent in that DM at 10:15 PM ET. Arth has no roster code. This does not change the Dec 9 customer agenda. The earlier "drafted, not sent" line is superseded.

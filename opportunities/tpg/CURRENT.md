@@ -16,6 +16,10 @@
 - **Newest source:** [Salesforce TPG Land, read Dec 7](https://reducto.my.salesforce.com/lightning/r/Opportunity/006an00000xHFhlAAG/view) · [Nov 20 Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md)
 <!-- snapshot:end -->
 
+## December 8, 2026 — Salesforce Next Step
+
+Salesforce updated: NextStep (auto-log)
+
 ## December 7, 2026 — Salesforce: TPG Land still open, close moved to June 2027
 
 Read-only SOQL on Dec 7: TPG Land (`006an00000xHFhlAAG`) is open, 1. Discovery, Best Case, $100,000, close date 2027-06-17, owner Vinnie, last modified 2026-11-30 ([record](https://reducto.my.salesforce.com/lightning/r/Opportunity/006an00000xHFhlAAG/view)). The Nov 20 read had a 2027-01-15 close; the move to Q2 explains why it is missing from the Dec 4 Q4/Q1 forecast snapshot. The CRM next step is still the Oct 19 plan: reactivate Allon and Brian on one portfolio-company use case, leading with Conservice utility bills if relevant. No CRM change made.
