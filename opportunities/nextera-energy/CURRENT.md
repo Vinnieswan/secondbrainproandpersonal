@@ -6,15 +6,19 @@
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** 1. Discovery · Q1 2027 Best Case · $50K Net New ARR · close 2027-03-10 ([Dec 4 Salesforce readback](../../shared/salesforce-updates/updates/2026-12-04-forecast/forecast.md))
-- **Next step:** none dated — Vinnie sends (or confirms sent) the Nov 23 reply to Sofie, which is in Gmail drafts and not seen sent, and presses for the PM/tech-lead intro (C-0057); her ~Dec 3 decision window has passed
+- **Next step:** none dated — wait on Sofie for manuals and the PM/tech-lead intro (C-0057). The Dec 2 reply was sent
 - **Last customer touch:** 2026-11-19 — testing and use-case call with Sofie Netteberg ([transcript](transcripts/meetings/gong/2004871025972231034.md))
-- **We owe them:** trial account and credit scope once the tech lead sets pilot volume; Nov 23 follow-up drafted, not seen sent
+- **We owe them:** trial account and credit scope once the tech lead sets pilot volume. The reply on "Re: NextEra <> Reducto AI" was sent Dec 2 at 1:15 PM ET (`1a237f87220656f3`). A Dec 7 Salesforce check did not find that email on the opportunity (likely a contact or domain mismatch). A later bump (`1a241243057bfa06`, Dec 4) is still a draft
 - **They owe us:** more representative wind-turbine manuals; intro to the wind-tech project PM and tech lead (C-0057)
 - **People:** Sofie Netteberg (connector, PM in product R&D) · Brian Sykes (investments, made the intro via Adit) · technical owner (wind-tech PM/eng manager) not confirmed · decision maker not confirmed
 - **MEDDPICC gaps:** economic buyer, champion, metrics, decision criteria, decision process, paper process
 - **Risks:** no customer reply since Nov 19 and the decision window passed; evaluator not yet introduced; keep separate from the older FPL/geotechnical work
-- **Newest source:** [Dec 4 forecast](../../shared/salesforce-updates/updates/2026-12-04-forecast/forecast.md)
+- **Newest source:** Gmail recheck Dec 7 — sent message `1a237f87220656f3`
 <!-- snapshot:end -->
+
+## December 7, 2026 — reply to Sofie was sent Dec 2
+
+Gmail recheck: "Re: NextEra <> Reducto AI" was sent to Sofie at 1:15 PM ET on Dec 2 (`1a237f87220656f3`). It is not an unsent draft. The Dec 7 Salesforce check did not find it logged on the opportunity; the likely cause is a contact or domain mismatch. This session did not re-query Salesforce. Last two-way contact is still the Nov 19 call.
 
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
 

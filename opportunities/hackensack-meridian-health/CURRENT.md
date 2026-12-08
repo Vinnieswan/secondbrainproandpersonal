@@ -6,15 +6,19 @@
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** 2. Scope · Q1 2027 Best Case · $50K Net New ARR · CRM close 2027-01-15 (Salesforce read Dec 4, record "hmhn.org")
-- **Next step:** none dated — Vinnie (with Ryan) bumps Lane on the Nov 19 workshop email, which has had no reply in 18 days, and asks for a dated working session and a review with Mike
-- **Last customer touch:** 2026-11-19 — Vinnie's workshop-request email to Lane, sent 2:37 p.m. ET ([Gmail](https://mail.google.com/mail/u/0/#all/1a1f550120c7e787)); last two-way contact was the Nov 13 reconnect call ([Gong transcript](transcripts/meetings/gong/91292603382450047.md)). No reply from Lane and no workshop held: none found in Gmail, Gong, Granola or the calendar as of Dec 7
+- **Next step:** none dated — Lane has not replied to the Dec 1 bump, and no workshop is booked
+- **Last customer touch:** 2026-12-01 — bump sent to Lane at 12:31 PM ET ([Gmail](https://mail.google.com/mail/u/0/#all/1a232a94fd47e949)); no reply. Last two-way contact remains the Nov 13 call ([Gong transcript](transcripts/meetings/gong/91292603382450047.md))
 - **We owe them:** a bounded end-product approach for visit roadmaps and amendment updates, to bring to the workshop once Lane books it
 - **They owe us:** representative protocol, nurse-edited roadmaps and paired amendment examples (requested Nov 19; receipt not verified)
 - **People:** Lane Glenn (champion; Applications Analyst, Epic Research IT) · Mike Postma (requester, Phase 1 research nurse) · economic buyer not confirmed · Rishi (Reducto FDE) and Ryan Clymer (Reducto SE)
 - **MEDDPICC gaps:** economic buyer and budget, metrics (no measured workload baseline), decision criteria, paper process (IT intake, AI/security review, steering, contracting)
 - **Risks:** HMH has no development capacity and needs an end product; amendment automation not yet built or validated; cost and new-vendor qualification hurdles; Lane described an 8+ week governance path from readiness (Nov 13), tight against the Jan 15 CRM close
-- **Newest source:** Dec 7 workshop and Gmail check (log below) · [C-0067 closed](../../commitments/done.md) · [Dec 4 forecast](../../shared/salesforce-updates/updates/2026-12-04-forecast/forecast.md)
+- **Newest source:** Gmail recheck Dec 7 — sent bump `1a232a94fd47e949`
 <!-- snapshot:end -->
+
+## December 7, 2026 — Dec 1 bump to Lane was sent
+
+Gmail recheck: "Re: HMHN<>Reducto Workshop and Next Steps" was sent to Lane at 12:31 PM ET on Dec 1 (`1a232a94fd47e949`). The "bump Lane" next step is dropped. Lane has not replied, and no workshop is booked. A later draft (`1a23bfdf24295e19`, Dec 3) is still unsent. The note below that the thread held only the Nov 19 message was incomplete.
 
 ## December 7, 2026 — no workshop on record yet
 

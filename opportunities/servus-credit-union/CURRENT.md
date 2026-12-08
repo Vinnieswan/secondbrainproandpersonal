@@ -6,15 +6,19 @@
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** 3. Technical & Business Validation · Q4 Best Case · $32,800 Net New ARR · CRM close 2026-12-23 (Salesforce, Dec 4)
-- **Next step:** Confirm whether Richard Parnell still needs security answers by 10:15 AM ET Tue Dec 8 (triage; conflicts with the Dec 4 send, C-0017 closed) — due 2026-12-08
-- **Last customer touch:** 2026-12-02 — Boyan's email reply targeting the Dec 9 Security Assessment ([source](sources/email/2026-12-02-boyan-security-assessment-deployment-path.md)); Vinnie's Dec 4 answers sent, no reply verified
-- **We owe them:** Dec 7 evening triage lists security answers to Richard Parnell due Tue Dec 8, 10:15 AM ET; that conflicts with the Dec 4 send (C-0017 closed) and was not rechecked in Gmail. If on-prem is chosen, runbook, named engineer and managed-cluster price are not confirmed
+- **Next step:** Ryan answers Richard Parnell's new Dec 7 security questions — due 2026-12-08
+- **Last customer touch:** 2026-12-07 — Richard Parnell's email with more security questions attached ([Gmail](https://mail.google.com/mail/u/0/#all/1a2523622d9376ed), 3:33 PM ET)
+- **We owe them:** answers to Richard's Dec 7 questions (Ryan is handling them). The Dec 4 deployment reply to Boyan was sent (C-0017 stays closed). If on-prem is chosen, runbook, named engineer and managed-cluster price are not confirmed
 - **They owe us:** Security Assessment outcome and any Security questions (C-0055); reply to the Dec 4 meeting proposals (Security Dec 7–8, Boyan after Dec 9)
 - **People:** Boyan (Treasury business sponsor, conditional advocate) · Cuong (technical evaluator, Databricks) · Gary Leung (security) · Richard Parnell (architect) · decision maker and signer not confirmed
 - **MEDDPICC gaps:** economic buyer, decision process, paper process, champion (conditional only), deployment requirements pending Security
 - **Risks:** Security may push to on-prem (price, timing, staffing); internal Azure build is a credible alternative; Dec 23 is a seller target, not a buyer commitment; competitor is Azure Copilot with Sonnet and our edge is slight, so it may become a price bake-off
-- **Newest source:** Dec 7 evening triage (security-answer deadline; not rechecked in Gmail); earlier: [Dec 7 key risks refresh](outputs/2026-12-07-key-risks-refresh.md)
+- **Newest source:** [Richard Parnell, Dec 7 3:33 PM ET](https://mail.google.com/mail/u/0/#all/1a2523622d9376ed)
 <!-- snapshot:end -->
+
+## December 7, 2026 — Richard Parnell sent more security questions
+
+Gmail recheck: Richard Parnell replied at 3:33 PM ET on Dec 7 (`1a2523622d9376ed`) with additional questions attached, some already answered below, and asked for the unanswered ones. Ryan is handling the answers. This resolves the triage conflict with C-0017: that item stays closed because the Dec 4 deployment reply to Boyan (`1a23f87b69d31870`) was sent. Richard's message is a new ask, not evidence the Dec 4 send failed.
 
 ## December 7, 2026 — triage: security answers due 10:15 AM Tuesday
 

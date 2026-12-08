@@ -7,14 +7,18 @@
 - **Outcome:** open
 - **Stage / forecast:** 3. Technical & Business Validation · Q1 2027 Best Case · $150K Net New ARR · CRM close 2027-01-15 (Salesforce read Dec 4)
 - **Next step:** Send the redrafted reply to Hemant (drafted, not sent) before the Tue Dec 8 1 PM huddle (C-0036) — due 2026-12-08
-- **Last customer touch:** 2026-12-04 — Hemant's message, which the unsent reply answers. The last message stored in this folder is still the [Dec 3 reply](https://mail.google.com/mail/u/0/#all/1a23c43a1a77416a).
+- **Last customer touch:** 2026-12-04 — Hemant's 8:53 AM ET reply: include NMS and India in the first comparison; sample invoices for NMS (US) uploaded ([Gmail](https://mail.google.com/mail/u/0/#all/1a2415548cb68900)). The Dec 3 Teams note is earlier ([Gmail](https://mail.google.com/mail/u/0/#all/1a23c43a1a77416a)).
 - **We owe them:** send the redrafted Hemant reply (not sent; replaces draft `1a252752ed51fd92`); commercial and data-residency answers (C-0036); Tom procurement follow-up still not seen sent
-- **They owe us:** market schemas, ~10 ground-truth invoices per market, same-invoice Azure outputs, eval checklist, group-chat access (C-0056); a rescheduled commercial checkpoint (Tom canceled Nov 24, no replacement seen)
+- **They owe us:** ground truth and the remaining market samples (NMS and India samples were uploaded Dec 4); eval checklist; group-chat access (C-0056); a commercial date (Tom canceled Nov 24, no replacement seen)
 - **People:** Tom Kelshaw (sponsor, corporate funding) · Matt (media funding, co-decision; signature authority not confirmed) · Lokesh Palaparthi (IDP product owner) · Hemant Singh (rollout PM) · Shubhodeep Mukherjee (technical, Azure)
 - **MEDDPICC gaps:** customer-validated metrics (no buyer answer key yet), decision process and signature authority, paper process (MSA execution, procurement, security review)
 - **Risks:** slipping as of the Dec 7 evening triage; no commercial checkpoint since Nov 24 cancellation; Tom has no commercial date before the Dec 11 code freeze; Tom out Dec 18–31; incumbent Azure Content Understanding at ~$0.04/page; Dec 7 Parse/citation default change can skew the paired comparison
 - **Newest source:** Dec 7 redraft to Hemant, not sent (replaces draft `1a252752ed51fd92`)
 <!-- snapshot:end -->
+
+## December 7, 2026 — Hemant's Dec 4 reply verified
+
+Gmail recheck: Hemant wrote at 8:53 AM ET on Dec 4 (`1a2415548cb68900`, "RE: WPP / Reducto technical walkthrough"). He wants NMS and India in the first comparison and has uploaded sample invoices for NMS (US). That is the last customer touch. The reply to him is still a draft (`1a253a751509da1b`), not sent.
 
 ## December 7, 2026 — Hemant reply redrafted, not sent
 

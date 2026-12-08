@@ -6,7 +6,7 @@
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** 2. Scope · Q1 2027 Best Case · $120K Net New ARR · CRM close 2027-03-23, still open at the Dec 7 Salesforce read ([record](https://reducto.my.salesforce.com/lightning/r/Opportunity/006an00000xGpyxAAC/view)); Vinnie agreed Dec 3 to close stale opps including Dodge (C-0011), not done as of Dec 7
-- **Next step:** Vinnie decides whether to close Dodge in Salesforce or get a dated test start from Sujit and Satyavrat (C-0011) — due 2026-12-04
+- **Next step:** Vinnie pushes once for a dated test start by Fri Dec 11, then close-lost if none comes (C-0011). No Salesforce stage change in this update — due 2026-12-11
 - **Last customer touch:** 2026-10-23 — eval kickoff call, partial recording ([Gong transcript](transcripts/meetings/gong/7639354024900308988.md)); Nov 9 re-engagement email drafted, not seen sent
 - **We owe them:** help on the 30-drawing side-by-side against Landing AI; NDA and rule-sharing answer
 - **They owe us:** API test start, scored results and ground truth; NDA and business rules (none received in this folder)
@@ -15,6 +15,10 @@
 - **Risks:** no customer contact since Oct 23; evaluation delayed by competing priorities (Nov 30 forecast note); Landing AI incumbent in two production systems; deferring migration is a credible alternative
 - **Newest source:** [Dec 4 forecast](../../shared/salesforce-updates/updates/2026-12-04-forecast/forecast.md) · [C-0011](../../commitments/open.md) · [Nov 21 paired scorecard](deliverables/2026-11-21-paired-evaluation-scorecard.md)
 <!-- snapshot:end -->
+
+## December 7, 2026 — one push, then close-lost
+
+Recommendation on C-0011: push once for a dated test start by Fri Dec 11. If none comes, close-lost. No Salesforce stage change in this update. Group 1001, which has no account folder, is recommended close-lost now (deprioritized Oct 29, five or more unanswered outreaches). That close is also not written in Salesforce.
 
 [Recovered cloud work and original deliverables](RECOVERED-WORK.md)
 

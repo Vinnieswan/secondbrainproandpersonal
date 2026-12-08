@@ -10,15 +10,19 @@ Vinnie reversed the earlier LEA-only decision: the landing page now carries the 
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** not verified — no Salesforce opportunity found (not in the Dec 4 Q4/Q1 snapshot; the dossier says none verified)
-- **Next step:** Vinnie sends the drafted Fred follow-up after switching to an expiring landing-page link and checking the allowlist line (C-0076, C-0027) — due 2026-12-09
+- **Next step:** none dated — Fred has the Dec 7 follow-up; waiting on sample docs and a follow-up date (C-0049)
 - **Last customer touch:** 2026-12-03 — discovery call with Fred De Letter ([Gong transcript](transcripts/meetings/gong/5538403571705691608.md))
-- **We owe them:** 4–5 peer tax-firm feedback items (C-0027, drafted, not sent; EY needs owner sign-off); landing page (C-0076, Devin's Dec 7 9:39 PM internal build, not sent); Dec 7 Gmail follow-up to Fred drafted, not sent (peer story, Touchless 1040 and Payroll Tax Tie-Out; the link in the draft is not yet the expiring share C-0076 requires); allowlist line in that draft still flagged for confirmation from Omar (no roster code; the 5:22 PM Slack message already calls the demos allowlisted); delete the old Dec 3 Gmail draft; Dec 3 recap email (Gmail draft, not seen sent)
+- **We owe them:** EY owner sign-off is still not on record. The follow-up "peer examples and two agent demos" was sent Dec 7 at 10:01 PM ET (`1a253999c5756b0a`). The older Dec 3 draft (`1a23ddcd64ec3b87`) is still in Gmail and was not deleted
 - **They owe us:** sample docs, intros to others in his org, confirmation of a Dec 9 or 10 follow-up (C-0049)
 - **People:** Fred De Letter (Head of Data, Analytics & AI; technical sponsor, champion not confirmed) · decision maker not confirmed · tax workflow owner and scorer not named
 - **MEDDPICC gaps:** identified pain (follow-up depends on the tax team finding friction), metrics, economic buyer, decision process, paper process
 - **Risks:** EY and Baker Tilly appear anonymized but recognizably on the landing page without reference clearance (EY owner sign-off not obtained); incumbent is frontier LLMs on Azure in Fred's own harness and he's satisfied with extraction; Fred asked for the note-taker to stop at 16:42, so nothing after that point may be quoted
-- **Newest source:** Dec 7 evening triage (Gmail follow-up draft not saved in this folder); [Omar's demos, Dec 7](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796682148381109); peer-proof decision ([file](outputs/2026-12-07-landing-peer-proof-anonymized.md))
+- **Newest source:** Gmail recheck Dec 7 — sent message `1a253999c5756b0a`
 <!-- snapshot:end -->
+
+## December 7, 2026 — follow-up to Fred was sent at 10:01 PM ET
+
+Gmail recheck: "plante moran / reducto: peer examples and two agent demos" was sent to Fred at 10:01 PM ET on Dec 7 (`1a253999c5756b0a`). The earlier note that this follow-up was only a draft is superseded. Last two-way contact is still the Dec 3 call. The Dec 3 draft `1a23ddcd64ec3b87` is still unsent and was not deleted. EY owner sign-off is still not on record.
 
 ## December 7, 2026 evening — follow-up to Fred drafted, not sent
 

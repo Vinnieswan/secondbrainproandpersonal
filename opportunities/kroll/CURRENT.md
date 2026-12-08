@@ -6,15 +6,19 @@
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** 2. Scope · Q1 2027 Pipeline (moved from Best Case Nov 30) · $50K · CRM close 2027-01-16
-- **Next step:** none dated — Vinnie sends Veeral the Dec 2 follow-up (eval best practices, deployment options, NDA request) (C-0028, C-0029)
+- **Next step:** none dated — resolve the NDA (C-0029). The Dec 2 eval email was sent (C-0028)
 - **Last customer touch:** 2026-12-01 — evaluation-scoping call with Veeral Shah, Vinnie and Ryan ([transcript](transcripts/meetings/gong/6993639069471713893.md))
-- **We owe them:** eval best practices and deployment options, Gmail draft saved Dec 2, not seen sent (C-0028); NDA resolution, Kroll's form preferred (C-0029); implementation-support options
+- **We owe them:** NDA resolution, Kroll's form preferred (C-0029); implementation-support options. The Dec 2 eval email was sent at 11:25 AM ET (`1a237933e56330f1`). A later check-in draft (`1a241247895e278b`, Dec 4) is still unsent
 - **They owe us:** intro to the technical stakeholder(s) to start the eval (C-0054); sample corpus and criteria (not confirmed)
 - **People:** Veeral Shah (leads AI transformation / value creation; sponsor) · technical owner not confirmed · decision maker not confirmed
 - **MEDDPICC gaps:** metrics (thresholds), economic buyer, decision criteria, decision process, paper process (NDA and procurement), champion not confirmed
-- **Risks:** limited Kroll engineering bandwidth; follow-up unsent since Dec 2; incumbent Azure OpenAI flow as comparison; transformation funding is not Reducto-specific budget
-- **Newest source:** [Dec 2 Gmail draft receipt](deliverables/2026-12-02-gmail-draft-receipt.md)
+- **Risks:** limited Kroll engineering bandwidth; incumbent Azure OpenAI flow as comparison; transformation funding is not Reducto-specific budget
+- **Newest source:** Gmail recheck Dec 7 — sent message `1a237933e56330f1`
 <!-- snapshot:end -->
+
+## December 7, 2026 — eval follow-up was sent Dec 2
+
+Gmail recheck: "Kroll / Reducto — evaluation next steps" was sent to Veeral at 11:25 AM ET on Dec 2 (`1a237933e56330f1`), not left as a draft. A separate Dec 4 check-in (`1a241247895e278b`) is still a draft. C-0028 is the sent Dec 2 email. The NDA (C-0029) is still open.
 
 ## December 1, 2026 — completed evaluation-scoping call
 

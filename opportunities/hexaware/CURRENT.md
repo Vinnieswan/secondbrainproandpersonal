@@ -16,6 +16,10 @@
 - **Newest source:** Vinnie, Dec 7: WhatsApp to Jith sent, call not scheduled; earlier: [Dec 7 forecast readout (internal)](https://notes.granola.ai/d/not_2el069zkuad6io)
 <!-- snapshot:end -->
 
+## December 7, 2026 — Salesforce Next Step written
+
+NextStep on Hexaware Land (`006an00000xGpyUAAS`) was written at 10:12 PM ET and the readback matched. New value: book the commercial call with Jith, WhatsApp sent Dec 7 with no time confirmed, follow up Dec 9, and send Santhosh the roadmap deck draft first. Logged in the December auto-log.
+
 ## December 7, 2026 — WhatsApp to Jith sent; call not scheduled
 
 Vinnie messaged Jith on WhatsApp on Dec 7 to book the commercials call. It is not scheduled yet. This confirms the send the forecast readout had only as Vinnie's report. No calendar hold was found in this update. (C-0021)
