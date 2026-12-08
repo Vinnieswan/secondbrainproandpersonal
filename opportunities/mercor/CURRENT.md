@@ -9,12 +9,17 @@
 - **Next step:** Vinnie asks Mercor whether a PO is coming for the hosted API order form and sends the post-setup email (C-0078) — due 2026-12-08; then Vinnie + Joe follow up with Chris on the platform track (C-0074) — due 2026-12-11
 - **Last customer touch:** 2026-12-07 — Vinnie sent Melissa the order form PDF in Slack Connect, 11:38 PM ET ([message](https://reductoai.slack.com/archives/C0CHFH2399S/p1796704737085719))
 - **We owe them:** PO question and post-setup email (C-0078); signed-form gaps, overage rate and Fremont address (C-0010, was due Dec 4); preferred-approach docs for Karteek (Raunak, not verified sent); deeper discovery call with Keya (C-0041)
-- **They owe us:** ~500 data samples and the data-acquisition channel (C-0059); PO status for the hosted form
+- **They owe us:** ~500 data samples and the data-acquisition channel (C-0059); PO status for the hosted form; their AWS account ID so Reducto can grant ECR access for the on-prem images (Dec 7, internal Slack)
 - **People:** Chris Setian (EM, Studio platform; renewal sponsor) · Kevin Shiau (CFO, signer) · Melissa Chin (procurement) · Kuai Yu (data acquisition eng lead, VPC buyer) · Drew Kringel (technical evaluator) · Keya Varia (data partnership)
 - **MEDDPICC gaps:** expansion economic buyer, use cases and metrics not mapped (C-0073). Dec 7 split: Arth owns the data-acquisition track (Kwai; PII today, anonymization next), Vinnie + Joe own the platform track (Chris, Satyan)
-- **Risks:** Parse R-1 rate mismatch ($4.25 in signed table vs $4 agreed) unresolved; VPC vs hosted consumption pool open; known detractor from the past runaway-usage incident; Dec 7 on-prem kickoff not verified held
-- **Newest source:** [Slack Connect, Dec 7 11:38 PM](https://reductoai.slack.com/archives/C0CHFH2399S/p1796704737085719) · [Mercor Handoff, Dec 7](../../internal/meetings/2026-12-07-mercor-handoff.md) · [Dec 7 refresh](updates/dossier/2026-12-07T141000Z.md)
+- **Risks:** Parse R-1 rate mismatch ($4.25 in signed table vs $4 agreed) unresolved; VPC vs hosted consumption pool open; known detractor from the past runaway-usage incident; Dec 7 on-prem kickoff not verified held; OCR v4 and Parse Pro are not yet available on-prem (API work under way) and the on-prem R-1 fallback design has no owner
+- **Newest source:** [Slack Connect, Dec 7 11:38 PM](https://reductoai.slack.com/archives/C0CHFH2399S/p1796704737085719) · [Mercor Handoff, Dec 7](../../internal/meetings/2026-12-07-mercor-handoff.md) · [Dec 8 refresh](updates/dossier/2026-12-08T150500Z.md)
 <!-- snapshot:end -->
+
+## December 8, 2026 — daily refresh: on-prem build progress
+
+[Refresh report](updates/dossier/2026-12-08T150500Z.md) · [evidence](sources/slack/2026-12-07-onprem-build-progress.md). Internal Slack on Dec 7 evening shows the $250K VPC build moving: R-1, OCR v4 and DeepSeek images are in Reducto's ECR with handoff guides, and a full on-prem cluster test passed on a Reducto AWS test account. Still open: Mercor's AWS account ID (needed to grant ECR access), API work to run OCR v4 and Parse Pro on-prem, and an owner for the on-prem R-1 fallback design. None of this is a customer message; whether the Dec 7 kickoff was held is still unverified. Separately, a DocuSign "Completed" notice for a Mercor order form (Gmail `1a253f17c0de1841`) arrived at 11:37 PM ET, one minute before Vinnie sent Melissa the same-named PDF, which supports the C-0089 closure; which form it is was not checked.
+
 
 ## December 8, 2026 AM — order form sent to Melissa (Slack)
 

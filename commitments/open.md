@@ -1,6 +1,6 @@
 # Open commitments
 
-As of **Tue Dec 8, 2026, 10:20 AM ET** (AM capture sweep; added C-0091–C-0092, closed C-0089) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 84 open · 33 closed in [done.md](done.md)
+As of **Tue Dec 8, 2026, 10:25 AM ET** (daily to-do; added C-0093. Earlier: AM capture sweep added C-0091–C-0092, closed C-0089) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 85 open · 33 closed in [done.md](done.md)
 Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ---
@@ -216,6 +216,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Dec 7 forecast:** CTO confirmed by WhatsApp Saturday he wants to discuss commercials this week; Vinnie messaged him for a Wednesday time (per Vinnie's readout; not seen confirmed). [Weekly Enterprise Forecast, Dec 7](https://notes.granola.ai/d/not_2el069zkuad6io)
 - **Dec 7 late:** Vinnie confirms the WhatsApp to Jith went out Dec 7. The call is not scheduled yet.
 - **Dec 8:** Santhosh confirmed Wed Dec 9, 9:00–9:30 AM ET. Vinnie sent "Reducto <> Hexaware Commercial Discussion" (Google Meet). Ryan Clymer (no roster code), Jith M and Santhosh are on the invite. [WhatsApp](../opportunities/hexaware/sources/whatsapp/2026-12-08-santhosh-commercial-slot.md)
+- **Dec 8, 10:25 AM (daily to-do):** Ryan Clymer **declined** the Dec 9 9:00 AM invite; Jith accepted, Santhosh has not responded. Confirm who covers the technical side (Abhi was offered a seat). [Event](https://www.google.com/calendar/event?eid=NXZsYmh2anQ2bm1jZDhrM2c1YTc5cmI1cmsgdmlubmllQHJlZHVjdG8uYWk&ctz=America/New_York)
 - **Dec 8 AM:** Vinnie told Abhi, Joseph and Ryan it is a real pricing call (Jith wants commercials after meeting Adit) and offered Abhi a seat. Pricing prep is C-0091. [Group DM, 9:02 AM](https://reductoai.slack.com/archives/C0CG19WUQAX/p1796738568376389)
 
 ### C-0022 · Hexaware: roadmap deck for the Jith meeting
@@ -258,6 +259,12 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 ---
 
 ## ⚪ No date stated
+
+### C-0093 · Regional Management: review and send the restart note to Prabhash
+- **Owner:** Vinnie · **For:** Prabhash Verma (Regional Management) · **Due:** none stated
+- **What:** No reply to the Dec 2 photo-test email. A fresh restart note to Prabhash was drafted in Gmail at 8:33 AM ET Dec 8 (unsent); an older Dec 4 draft to him also sits in Drafts — send one, delete the other. Snapshot has no dated next step.
+- **Source:** [Gmail draft thread](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1883500156154606491) · [#vinnie-daily, Dec 8 9:27 AM](https://reductoai.slack.com/archives/C0BDD08CXJS/p1796740056791729)
+- **Account:** [regional-management](../opportunities/regional-management/CURRENT.md) · **Added:** 2026-12-08 · **Status:** open — drafted, not sent
 
 ### C-0079 · Commenda: re-engage (they said they would give Reducto another try)
 - **Owner:** Vinnie (with James Gashi) · **For:** Elliot (Nov 9 forecast ask) · **Due:** none stated
