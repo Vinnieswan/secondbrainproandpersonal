@@ -88,6 +88,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **What:** A fine-grained GitHub personal access token was posted in plain text in the Devin dashboard thread at 3:19 PM. Revoke it, issue a new one, and give it to the deployment via a secret, not Slack. The token is not stored in this repository.
 - **Source:** [#vinnie-daily thread, Dec 4](https://reductoai.slack.com/archives/C0BDD08CXJS/p1796414526379429)
 - **Account:** internal · **Added:** 2026-12-04 · **Status:** open
+- **Dec 7 triage:** still outstanding. The token is not stored in this repository.
 
 ### C-0011 · Close stale opportunities (Dodge, Group 1001 left)
 - **Owner:** Vinnie · **For:** Dan Teller · **Due:** 2026-12-04 (Fri)
@@ -110,6 +111,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **What:** Melissa asked Joe for a copy of the executed $1.5M renewal contract; Joe told her he's getting a signed copy and asked Vinnie for it. Vinnie replied he'd get it to him. The signed DocuSign copy is in Gmail (Dec 3 completion).
 - **Source:** [DM Joe, Dec 7 5:37 PM](https://reductoai.slack.com/archives/D0CBAE5J04W/p1796683030971799) · [Vinnie's reply, 6:09 PM](https://reductoai.slack.com/archives/D0CBAE5J04W/p1796684952964299) · [Slack Connect thread](https://reductoai.slack.com/archives/C0CHFH2399S/p1796688606597909?thread_ts=1796679398.551209&cid=C0CHFH2399S)
 - **Account:** [mercor](../opportunities/mercor/CURRENT.md) · **Added:** 2026-12-07 · **Status:** open — not seen sent
+- **Dec 7 triage:** first action is to forward the DocuSign copy. Not seen sent.
 
 ### C-0074 · Mercor: follow up with Chris (platform) to schedule time this week
 - **Owner:** Joe Orlich + Vinnie · **For:** Chris Setian (Mercor) · **Due:** 2026-12-11 (Fri, "this week")
@@ -143,6 +145,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **What:** Mark asked Vinnie to check with Mercor whether a PO is expected for the hosted API order form (a PO came through Ramp for the VPC form only). Deal Desk also marked account setup complete and said the customer follow-up email is Vinnie's. No reply from Vinnie seen in the thread.
 - **Source:** [#deal-desk Mercor thread, Dec 4 12:41 PM](https://reductoai.slack.com/archives/C0B8QJ7796D/p1795463736114549)
 - **Account:** [mercor](../opportunities/mercor/CURRENT.md) · **Added:** 2026-12-07 · **Status:** open
+- **Dec 7 triage:** the PO question is still outstanding.
 
 ### C-0071 · Rockwell: reconvene with Martin Ramirez next week
 - **Owner:** Vinnie · **For:** Martin Ramirez (Rockwell Automation), James Gashi · **Due:** 2026-12-11 (Fri, "next week")
@@ -163,6 +166,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Note:** On the Dec 1 call the event was given as Jan 27 and the list "this week"; Livia's written Dec 3 follow-up says Jan 28 and Dec 9. Using the written version.
 - **Account:** internal · **Added:** 2026-12-03 · **Status:** open
 - **Dec 7 ABM All Hands:** nominations due Wed Dec 9; ~10 SVP+ contacts per ABM account; skip Wildcard gift recipients (they get a physical invite); enterprise accounts also eligible, New York first; Livia approves before invites go out; AEs send SVP invites and own follow-up. [ABM All Hands, Dec 7](https://notes.granola.ai/d/not_h7i59n65zt8ghj)
+- **Dec 7 triage:** still outstanding; due Wednesday.
 
 ### C-0016 · MTM: enterprise pricing proposal
 - **Owner:** Vinnie · **For:** Amanda Roth, Max Kostovetski, Jeff Took (MTM) · **Due:** 2026-12-09 (Wed)
@@ -175,12 +179,14 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **What:** Sync with Ryan on the nine gates (P95 latency vs accuracy, with engineering) and answer the cost-per-transaction ask.
 - **Source:** [Weekly Enterprise Forecast, Nov 30](https://notes.granola.ai/d/not_6opnhlcsm7evgw) · [DM Ryan, Nov 30](https://reductoai.slack.com/archives/D0C826PRVT8/p1796069094171109)
 - **Account:** [dhl](../opportunities/dhl/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
+- **Dec 7 evening:** MAP Google Doc drafted for the Dec 9 10:00–10:30 AM ET call, not shared with DHL. Slack prep to Ryan and Arth drafted, not sent. Before the call: fill milestone dates, decide whether an internal name stays on the test-data row, and share the MAP on the call. [Doc](https://docs.google.com/document/d/11ASErmUA0PVXk_Da-xxuYC1MMXhnH59AJlCUQ4CFQko/edit)
 
 ### C-0019 · Be in the NYC office for the December sales event
 - **Owner:** Vinnie · **For:** Elliot Goldwater (all) · **Due:** 2026-12-10 (Thu)
 - **What:** In office by 8:00–8:30 AM on both days, Dec 10–11. (The AI meeting notes said Dec 4–5; the transcript says next Thursday and Friday.) **Unverified:** Google Calendar shows a flight to San Francisco on Dec 9, an SF hotel, and the Dec 10 workshop/PG event holds; confirm the event location.
 - **Source:** [Revenue Weekly, Dec 1](https://notes.granola.ai/d/not_9hnk8rdctog84v)
 - **Account:** internal · **Added:** 2026-12-03 · **Status:** open
+- **Dec 7 triage:** still outstanding. The Dec 10 NYC office conflicts with the SF flight already noted above. Not resolved.
 
 ### C-0020 · Join Jason's intro call with the People Inc inbound
 - **Owner:** Vinnie · **For:** Jason Lillie · **Due:** 2026-12-10 (Thu, "next Thu/Fri")
@@ -275,6 +281,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Account:** [plante-moran](../opportunities/plante-moran/CURRENT.md) · **Added:** 2026-12-05 · **Status:** open — internal draft being revised, not sent
 - **Dec 7 PM:** Vinnie sent Devin five revisions (real messy tax docs, API/Atlas/Doc Agents interactive, Sol 6.1 / Sonnet 5.5 pricing comparison, Micro1 Deep Extract benchmark, approved peer text verbatim). Devin rebuilding the internal page. [thread](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796679333428359?thread_ts=1796422384.536959&cid=C08U6KF4AGM)
 - **Dec 7 evening:** Vinnie sent more revisions (5:17–9:37 PM): harder real-world financial statements, drop the "start with your own pages" section, Extract at 20¢/page, drop batch pricing and the OpenAI/Sonnet comparison, gridlines, volume-discount note, BCBS-style interactivity, peer section moved up, Plante Moran logo and summary. Devin's 9:39 PM build has these; still internal, not sent. Check the 20¢/page Extract figure against the pricing reference before it goes to Fred. Omar's two tax-prep agent demos (C-0050) can go with it. [thread](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796697564251739?thread_ts=1796422384.536959&cid=C08U6KF4AGM)
+- **Dec 7 triage:** a Gmail follow-up to Fred was drafted (what we heard / how we can help), not sent. It uses the peer story, links https://apps.reducto.ai/T93VZm0eBD_b64-gObhVtw, and mentions the Touchless 1040 and Payroll Tax Tie-Out agents. Still required before send: switch to an expiring link. The allowlist line is flagged for confirmation from Omar (no roster code). C-0050 already records that the 5:22 PM message called the demos allowlisted, so the flag does not replace that evidence. Also delete the old Dec 3 draft. Not sent, and nothing was deleted from this update.
 
 ### C-0077 · Reducto Office outreach: add tagged territory accounts to sprints
 - **Owner:** Vinnie · **For:** Jenny Ngo (sales subteam) · **Due:** none stated
@@ -306,6 +313,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [Thomas call, Nov 30](https://notes.granola.ai/d/not_ijbakwxuc57we6) · [#vibe-analytics, Dec 1](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1796149248951619?thread_ts=1796136255.054979&cid=C0ACZKZMPUH)
 - **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — payment unconfirmed
 - **Dec 7 PM:** Mark wants Levy pushed to pay right after the credit is applied and raised API deactivation (2+ months overdue). Vinnie replied they will pay and he will make sure of it. [#deal-desk](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796678039145529)
+- **Dec 7 triage:** still outstanding. The Dec 3 account note puts the open Sep–Nov invoices at about $18.4K.
 
 ### C-0031 · Levy: review the /pipeline usage that adds separate Parse charges
 - **Owner:** Vinnie + SE · **For:** Mark Terwilliger
@@ -343,6 +351,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **What:** Also answer the open commercial and data-residency questions (EU endpoint, retention, on-prem, rate limits, PAYG).
 - **Source:** DM Ryan, Nov 30 11:15 ET · [WPP eval kickoff, Nov 20](https://notes.granola.ai/d/not_le4nss1rwggdd8)
 - **Account:** [wpp](../opportunities/wpp/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
+- **Dec 7 triage:** slipping. The Hemant draft was never sent. Tom has no commercial date before the Dec 11 freeze. Do this before the Tue Dec 8 1 PM huddle. Not rechecked in Gmail.
 
 ### C-0037 · DHL: engage the Head of AI (via Adnan) on the paper process
 - **Owner:** Vinnie · **For:** Dan Teller, Mel
@@ -442,6 +451,8 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 | C-0087 | Samuel Rutka + support (for Mark Terwilliger) | Confirm Levy's Sep/Oct/Nov Parse amounts so Mark can decide the full credit | none | [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) | [#deal-desk, Dec 7](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796674370697859) |
 | C-0088 | Justworks team (LiRen Zhu et al.) | Reply with a time for a quick updates call this week (Vinnie asked Dec 7; Jason Lillie introduced as CSM) | Dec 11 | [justworks](../opportunities/justworks/CURRENT.md) | [Slack Connect, Dec 7](https://reductoai.slack.com/archives/C0CK22WE2EM/p1796677428220159) |
 | C-0090 | Arth Bohra | Loop Vinnie and Joe in when new Mercor data-team use cases or adoption openings come up (anonymization, more volume) | none | [mercor](../opportunities/mercor/CURRENT.md) | [Mercor Handoff, Dec 7](https://notes.granola.ai/d/not_hn2nm1fd9epozb) |
+
+**Dec 7 triage on C-0055:** security answers to Richard Parnell are listed as due Tue Dec 8, 10:15 AM ET. That conflicts with closed C-0017, which records the Dec 4 deployment answers as sent. Not rechecked in Gmail.
 
 ---
 
