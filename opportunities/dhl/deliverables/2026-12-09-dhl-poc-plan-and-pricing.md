@@ -9,10 +9,11 @@ Created 2026-12-08 at Vinnie's request, for the Wed Dec 9, 10:00–10:30 AM ET c
 1. **Title page.** DHL Supply Chain × Reducto: success criteria, mutual action plan and proposed pricing.
 2. **Nine gates, two weeks, one decision.** DHL's nine mandatory gates and a short two-week plan.
 3. **Two weeks to a signed order form.** The mutual action plan table, Dec 9 to Dec 23. Open DHL owners are shown in plum, to fill in live. Below it: who signs the technical win, who owns the budget, and how procurement onboards a vendor.
-4. **Proposed pricing.** Split $0.019 per page and Extract $0.020 per page (unit costs only). Underneath, one annual platform fee by deployment: SaaS $25,000, Hybrid VPC $50,000, On-Prem $250,000.
-5. **Every option includes the full platform.** Platform, parsing, extraction and scanning features from [reducto.ai/pricing](https://reducto.ai/pricing), read 2026-12-08.
-6. **Security, support and control.** Features in all three options (Growth plan) and the extras for Hybrid VPC and On-Prem (Enterprise plan). Volume discounts are left out, at Vinnie's request.
-7–8. **Appendix.** DHL's 16 draft criteria (Nov 30), split 8 per slide.
+4. **Proposed pricing.** Split $0.019 per page and Extract $0.020 per page (unit costs only). Underneath, one annual platform fee by deployment, each card listing what it includes in Vinnie's wording:
+   - **SaaS, $25,000:** Zero Data Retention Agreement; Business Associate Agreement; Premium Rate Limits and Priority Requests; Priority Slack/Teams and Email Support; EU/AU Data Residency Endpoints; Unlimited Studio Seats.
+   - **Hybrid VPC, $50,000** and **On-Prem, $250,000:** Everything in SaaS plus VPC and On-Prem Deployments; Role-Based Access Control; SSO and SAML Authentication.
+   The two separate "What's included" slides were removed on 2026-12-08 at Vinnie's request.
+5–6. **Appendix.** DHL's 16 draft criteria (Nov 30), split 8 per slide.
 
 ## Pricing provenance
 - Unit prices: set by Vinnie on 2026-12-08 (1.9 cents a page to split, 2 cents a page to extract). They replace the earlier Parse/Extract ladder figures.
