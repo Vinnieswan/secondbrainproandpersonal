@@ -6,15 +6,19 @@
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** DHL + Land (Supply Chain): Stage 3 Technical & Business Validation · Q4 Best Case · $100K · close 2026-12-15 per Dec 4 forecast; GF NZ & Fiji and GSC Americas are Stage 1, Omitted, $100K each
-- **Next step:** Europe Supply Chain testing-plan review with Filipe and Alexandre (Ryan, Arth): agree scorer, latency timer and cost per successfully processed document; Vinnie aligns with Ryan first (C-0018) — due 2026-12-09
+- **Next step:** Before the Dec 9 10:00–10:30 AM ET call, fill the MAP milestone dates, decide whether an internal name stays on the test-data row, and share the MAP with Filipe and Alexandre (C-0018) — due 2026-12-09
 - **Last customer touch:** 2026-12-01 — Filipe's email with European POD volume estimates ([email](https://mail.google.com/mail/u/0/#all/1a2326917943575e))
-- **We owe them:** cost-per-transaction answer and test plan against DHL's nine POC gates (C-0018); Todd's customs landing page (C-0039, not seen sent); Ivan GF leave-behind (drafted, not seen sent)
+- **We owe them:** cost-per-transaction answer and test plan against DHL's nine POC gates (C-0018); Mutual Action Plan drafted, not shared; Todd's customs landing page (C-0039, not seen sent); Ivan GF leave-behind (drafted, not seen sent)
 - **They owe us:** Packing List/Invoice page volumes; larger test batch from Antonella; scorer and ground truth; EU residency requirements for production
 - **People:** Filipe Franco (Continuous Improvement and Innovation Lead, DHL Supply Chain; technical owner, champion not confirmed) · Alexandre Toshio (DHL Supply Chain, role not confirmed) · economic buyer not confirmed (Head of AI via Adnan, C-0037)
 - **MEDDPICC gaps:** economic buyer, paper/procurement process, decision process and timeline, agreed success criteria (DHL-proposed gates not yet accepted)
 - **Risks:** Dec 15 close with no confirmed buyer or procurement path, and the January move is now tied to the Dec 9 review: Dan wants Q1 unless it shows a clear path (C-0003, due 2026-12-09); strict gates (zero fabricated critical values, P95 30s, EU residency); North America GF (Ivan) said no need and NA outreach is paused
-- **Newest source:** [Dec 7 forecast readout (internal)](https://notes.granola.ai/d/not_2el069zkuad6io); earlier: [Dec 3 log entry: North America comms paused](https://reductoai.slack.com/archives/D0BR0J27A4S/p1796310061243369)
+- **Newest source:** [Dec 7 MAP draft, not shared](https://docs.google.com/document/d/11ASErmUA0PVXk_Da-xxuYC1MMXhnH59AJlCUQ4CFQko/edit); earlier: [Dec 7 forecast readout (internal)](https://notes.granola.ai/d/not_2el069zkuad6io)
 <!-- snapshot:end -->
+
+## December 7, 2026 — MAP drafted for the Dec 9 call; not shared
+
+A Mutual Action Plan Google Doc was created for the Dec 9, 10:00–10:30 AM ET call with Filipe Franco and Alexandre Toshio. [Doc](https://docs.google.com/document/d/11ASErmUA0PVXk_Da-xxuYC1MMXhnH59AJlCUQ4CFQko/edit). Not shared with DHL. It covers a shared goal; Filipe's nine Nov 30 POC gates plus cost per document, all marked to confirm on Dec 9; eight milestones from criteria sign-off (Dec 9 proposed) to a decision, with the other dates TBD; and open questions on the sign-off owner, procurement and EU residency. Doc Agents are optional only if time permits. Call agenda: success criteria, timeline, and what is needed for the technical win to proceed. A Slack prep note to Ryan and Arth (group DM; neither has a roster code) with that agenda was drafted and not sent. Before the call: fill the proposed milestone dates, decide whether to remove an internal name from the test-data row, and share the MAP on the call. (C-0018)
 
 ## December 7, 2026 — Salesforce Next Step
 
