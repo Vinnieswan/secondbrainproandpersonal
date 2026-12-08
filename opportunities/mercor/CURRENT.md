@@ -1,20 +1,24 @@
 # Mercor current context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-07
+## Snapshot — as of 2026-12-08
 
 - **Status:** active
 - **Outcome:** won 2026-12-04 — $1.5M hosted renewal recommit (Chris and Kuai aligned combined usage at $1.5M, Nov 22); signed Dec 3 by CFO Kevin Shiau; Closed Won Dec 4 per #sales-wins (owner Grace Riley)
 - **Stage / forecast:** renewal Closed Won $1.5M ARR, not net new (Dec 3 readback showed −$276,297 Net New ARR) · $250K VPC order form executed Dec 2 · Q1 expansion opp owned by Joe Orlich since Nov 30 · nothing in Vinnie's Q4/Q1 forecast
-- **Next step:** Vinnie asks Mercor whether a PO is coming for the hosted API order form and sends the post-setup email (C-0078), and gets Joe the executed contract copy for Melissa (C-0089) — due 2026-12-08; then Vinnie + Joe follow up with Chris on the platform track (C-0074) — due 2026-12-11
-- **Last customer touch:** 2026-12-04 — Drew Kringel, Kuai Yu and Karteek Paladugu in Slack Connect on the on-prem kickoff ([evidence](sources/slack/2026-12-04-onprem-kickoff-and-closed-won.md))
-- **We owe them:** executed renewal contract copy to Melissa via Joe (C-0089); PO question and post-setup email (C-0078); signed-form gaps, overage rate and Fremont address (C-0010, was due Dec 4); preferred-approach docs for Karteek (Raunak, not verified sent); deeper discovery call with Keya (C-0041)
+- **Next step:** Vinnie asks Mercor whether a PO is coming for the hosted API order form and sends the post-setup email (C-0078) — due 2026-12-08; then Vinnie + Joe follow up with Chris on the platform track (C-0074) — due 2026-12-11
+- **Last customer touch:** 2026-12-07 — Vinnie sent Melissa the order form PDF in Slack Connect, 11:38 PM ET ([message](https://reductoai.slack.com/archives/C0CHFH2399S/p1796704737085719))
+- **We owe them:** PO question and post-setup email (C-0078); signed-form gaps, overage rate and Fremont address (C-0010, was due Dec 4); preferred-approach docs for Karteek (Raunak, not verified sent); deeper discovery call with Keya (C-0041)
 - **They owe us:** ~500 data samples and the data-acquisition channel (C-0059); PO status for the hosted form
 - **People:** Chris Setian (EM, Studio platform; renewal sponsor) · Kevin Shiau (CFO, signer) · Melissa Chin (procurement) · Kuai Yu (data acquisition eng lead, VPC buyer) · Drew Kringel (technical evaluator) · Keya Varia (data partnership)
 - **MEDDPICC gaps:** expansion economic buyer, use cases and metrics not mapped (C-0073). Dec 7 split: Arth owns the data-acquisition track (Kwai; PII today, anonymization next), Vinnie + Joe own the platform track (Chris, Satyan)
 - **Risks:** Parse R-1 rate mismatch ($4.25 in signed table vs $4 agreed) unresolved; VPC vs hosted consumption pool open; known detractor from the past runaway-usage incident; Dec 7 on-prem kickoff not verified held
-- **Newest source:** [Mercor Handoff, Dec 7](../../internal/meetings/2026-12-07-mercor-handoff.md) · [Dec 7 refresh](updates/dossier/2026-12-07T141000Z.md)
+- **Newest source:** [Slack Connect, Dec 7 11:38 PM](https://reductoai.slack.com/archives/C0CHFH2399S/p1796704737085719) · [Mercor Handoff, Dec 7](../../internal/meetings/2026-12-07-mercor-handoff.md) · [Dec 7 refresh](updates/dossier/2026-12-07T141000Z.md)
 <!-- snapshot:end -->
+
+## December 8, 2026 AM — order form sent to Melissa (Slack)
+
+- Vinnie posted "Mercor.io Corporation - Reducto Order Form.pdf" to Melissa in the Slack Connect group DM on Dec 7, 11:38 PM ET. C-0089 closed (file not opened; executed status inferred from the name). [message](https://reductoai.slack.com/archives/C0CHFH2399S/p1796704737085719)
 
 
 ## December 7, 2026 evening — internal handoff: two tracks; Melissa asks for the executed contract

@@ -20,6 +20,10 @@ Vinnie reversed the earlier LEA-only decision: the landing page now carries the 
 - **Newest source:** Gmail recheck Dec 7 — sent message `1a253999c5756b0a`
 <!-- snapshot:end -->
 
+## December 8, 2026 AM — external landing-page link (Slack)
+
+- Devin created an email-gated external link (@plantemoran.com, expires Jan 6, 2027) at 9:50 PM Dec 7. Visits aren't logged. Whether the link was in the 10:01 PM email to Fred is not verified. [thread](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796422384536959)
+
 ## December 8, 2026 — Salesforce Next Step
 
 Salesforce updated: NextStep (auto-log)

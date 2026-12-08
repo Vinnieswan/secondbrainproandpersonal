@@ -16,6 +16,12 @@
 - **Newest source:** [Dec 9 commercial discussion prep](outputs/2026-12-09-prep-commercial-discussion.md)
 <!-- snapshot:end -->
 
+## December 8, 2026 AM — internal pricing prep for the Dec 9 call (Slack)
+
+- Vinnie offered Abhi a seat on the Dec 9 call; it is a commercials call. Santhosh's figure was written as "20,000 docs monthly" by Vinnie; the snapshot and Devin use 20,000 pages a month. Confirm the unit. [Group DM](https://reductoai.slack.com/archives/C0CG19WUQAX/p1796738568376389)
+- Abhi's structure: Atlas platform fee + endpoint pricing at standard rates + agent add-on. Competitor named: Azure Content Understanding.
+- Devin (prod, read-only): every recognized document goes to 12 Sonnet rule agents. Median packet ~$32.68 at list ($29.83 Reducto usage, mostly Deep Split; $2.85 agent model cost). No runs since Nov 26. At 20K pages/month ≈ $1,070 usage at list. Suggested agent add-on $15–20 per 1K pages. Internal estimates, not a quote. [thread](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796739027639799) → C-0091
+
 ## December 8, 2026 — Salesforce Next Step
 
 Salesforce updated: NextStep (auto-log)

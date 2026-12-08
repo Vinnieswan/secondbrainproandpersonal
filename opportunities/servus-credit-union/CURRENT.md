@@ -16,6 +16,10 @@
 - **Newest source:** Salesforce-logged inbound from Boyan Marinov, Dec 7, 3:38 PM ET, "Re: Reducto + Servus: mapping architecture…"
 <!-- snapshot:end -->
 
+## December 8, 2026 AM — security questionnaire nearly complete (Slack)
+
+- Devin filled the remaining Jingsong/Raunak items in the .docx; only IS-04 (pen-test scope) is pending for Jingsong, and the shared Google Doc lacks Devin's answers. Hybrid VPC supports BYO Bedrock/Vertex, not BYO Azure OpenAI. Ambar cleared Vinnie and Ryan to finalize. [thread](https://reductoai.slack.com/archives/C0CLQ3UG4RX/p1796707838998609?thread_ts=1796675880.428279&cid=C0CLQ3UG4RX) → C-0092
+
 ## December 8, 2026 — Boyan's reply is the latest touch
 
 Salesforce logged an inbound from Boyan Marinov at 3:38 PM ET on Dec 7, subject "Re: Reducto + Servus: mapping architecture…". That is five minutes after Richard Parnell's 3:33 PM ET email, so it is the last customer touch. The body was not copied here. Richard's questions, and Ryan handling the answers, still stand.
