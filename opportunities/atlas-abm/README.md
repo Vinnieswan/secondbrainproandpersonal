@@ -13,3 +13,7 @@ This folder groups Vinnie's Atlas ABM accounts. It is an index only: each accoun
 | DHL | [Open](../dhl/INDEX.md) | [CURRENT](../dhl/CURRENT.md) |
 
 To add or remove an account, update this table and the `programs` field of that account in `migration/accounts.json`.
+
+## Prospecting seed
+
+[data/2026-12-08-accounts.json](data/2026-12-08-accounts.json) is the Dec 8 seed for the internal prospecting app at https://reducto-atlas-prospecting.reducto.workers.dev (built by Devin). It covers Conduent, Elevance Health, H&R Block and FM Global. No emails or phone numbers. The research notes live in each account's `research/2026-12-08-atlas-abm.md`.

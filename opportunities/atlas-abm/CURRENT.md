@@ -1,7 +1,7 @@
 # Atlas ABM — program context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-07
+## Snapshot — as of 2026-12-08
 
 - **Status:** program
 - **Outcome:** open
@@ -13,8 +13,12 @@
 - **People:** Mel (sets ABM cadence and minimums) · Adel Wu (ABM workbook and gifting) · James Gashi (prospecting support) · Livia Han (Jan 28 keynote invites)
 - **MEDDPICC gaps:** not applicable at program level
 - **Risks:** weekly touch minimums are inspected every Monday; Travelers workbook tab still not confirmed
-- **Newest source:** [README account list, Dec 4](README.md); [commitments ledger](../../commitments/open.md)
+- **Newest source:** [Dec 8 prospecting seed](data/2026-12-08-accounts.json)
 <!-- snapshot:end -->
+
+## December 8, 2026 — prospecting seed filed
+
+[data/2026-12-08-accounts.json](data/2026-12-08-accounts.json) seeds the internal prospecting app at https://reducto-atlas-prospecting.reducto.workers.dev (built by Devin). It holds the four Dec 8 research accounts (Conduent, Elevance Health, H&R Block, FM Global): snapshots, hypotheses, and 294 people with a leading hypothesis, a tailored message, KPIs and org links. No emails or phone numbers. Account facts stay in each account folder. Nothing was sent.
 
 ## December 7, 2026 — CURRENT.md created
 
