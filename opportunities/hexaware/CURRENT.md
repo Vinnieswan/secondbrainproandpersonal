@@ -16,6 +16,13 @@
 - **Newest source:** [Dec 9 commercial discussion prep](outputs/2026-12-09-prep-commercial-discussion.md)
 <!-- snapshot:end -->
 
+## December 8, 2026 PM — Atlas pricing method (Mike, Devin, Ibrahim)
+
+- Mike Cataffo (10:20 AM): DH Pace was priced as platform fee (agent cost bundled in) + endpoint charges per 1K pages; no charge for aggregate/lookup; agent estimate rounded up, little markup. Explain the method in the approval. [note](../../internal/meetings/2026-12-08-atlas-pricing-mike-cataffo.md)
+- Devin (#vibe-coding): recent Atlas API runs used only Deep Split (4¢) and Extract (2¢); Deep Extract not used (only in the Oct builder POC). Edit is 6¢ when called; aggregate has no charge. Agent cost is ours, ~$0.0102/page blended ($2.85 per mortgage packet). At 20,000 pages/month with a $25K annual platform fee: **$3,366.49/month ($40,397.92/yr) with agents at cost**, $3,407.33 with a 20% agent markup. List prices, estimates, not a quote. Abhi: "the math checks out"; Atlas v2 could cut agent cost by passing per-document files. [thread](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796739027639799)
+- Vinnie asked Ibrahim in #deal-desk (3:49 PM) whether to mark up agent cost or cover it in the platform fee, and what the standard is. No reply as of 4:45 PM. [message](https://reductoai.slack.com/archives/C0B8QJ7796D) → C-0091
+
+
 ## December 8, 2026 AM — internal pricing prep for the Dec 9 call (Slack)
 
 - Vinnie offered Abhi a seat on the Dec 9 call; it is a commercials call. Santhosh's figure was written as "20,000 docs monthly" by Vinnie; the snapshot and Devin use 20,000 pages a month. Confirm the unit. [Group DM](https://reductoai.slack.com/archives/C0CG19WUQAX/p1796738568376389)

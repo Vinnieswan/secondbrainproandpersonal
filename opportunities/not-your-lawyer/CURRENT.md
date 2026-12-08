@@ -1,20 +1,25 @@
 # Not Your Lawyer — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-08
+## Snapshot — as of 2026-12-08 (PM capture)
 
 - **Status:** active
 - **Outcome:** won 2026-08-03 — Startup Program Growth, $12.5K; renewal still open
-- **Stage / forecast:** Closed Won New Business 2026-08-03, $12.5K · open renewal "Not Your Lawyer | Renewal | Q3 2027", 1. Discovery, $12.5K, close 2027-08-03, Omitted. No Office SDK opportunity
-- **Next step:** Vinnie holds the Office SDK intro with Simon, 2:00–2:30 PM ET — due 2026-12-08
-- **Last customer touch:** 2026-08-17 — last email the prep cites (not stored in this folder)
-- **We owe them:** nothing in commitments/open.md. Possible C-0080 (referral answer for a startup-program Simon) is not verified as Simon Chowdhury
-- **They owe us:** nothing recorded
-- **People:** Simon Chowdhury (signer; legal and commercial) · Sam (developer) · Jibraan Siddiqi (role not verified) · decision maker for a new product not confirmed. RSVPs reset to needs action after the move to 2:00 PM
-- **MEDDPICC gaps:** expansion economic buyer, paper process, current usage, who signs off on a new product
-- **Risks:** written deletion, no-training and retention terms before any SDK promise; Sep 16 usage was 0 pages in 30 days and is stale; Ishita is not on the Dec 8 invite
-- **Newest source:** [Dec 8 Office SDK intro prep, 2:00 PM](outputs/2026-12-08-prep-office-sdk-intro.md)
+- **Stage / forecast:** Closed Won New Business 2026-08-03, $12.5K · open renewal "Not Your Lawyer | Renewal | Q3 2027", 1. Discovery, $12.5K, close 2027-08-03, Omitted. No Office SDK opportunity yet
+- **Next step:** Vinnie sends Simon the Office SDK pricing sheet and a copy of the existing agreement (promised by end of day), and emails Sam the call notes — due 2026-12-08
+- **Last customer touch:** 2026-12-08 — Office SDK intro call with Simon, Sam and Jibraan ([note](transcripts/meetings/granola/2026-12-08-office-sdk-intro.md))
+- **We owe them:** Office SDK pricing sheet + agreement copy (C-0096); call notes to Sam (C-0097); connect a shared Slack channel once Simon sends details (C-0098); Ryan's optimization ideas from comparable legal-tech customers (C-0099)
+- **They owe us:** Slack details (Simon); audit of which API features they use (Sam) (C-0098, C-0099)
+- **People:** Simon Chowdhury (business side; signed the existing agreement) · Sam (developer; wants notes for the documents page) · Jibraan Siddiqi (software development, joined October with an ownership role) · Ryan Clymer (Reducto SE)
+- **MEDDPICC gaps:** budget for Office SDK, decision process and date, volumes (they have processed little so far), who signs an add-on
+- **Risks:** pre-launch: Neon Postgres outage delayed MVP ~3 weeks and a GCP migration is pending, so usage stays low; Vinnie told them the existing BAA and ZDR cover backend models, which needs written confirmation; redaction (two copies) is not a productized endpoint; Ishita was not on the call (standing Office SDK rule)
+- **Newest source:** [Office SDK intro, Dec 8 2:00 PM](transcripts/meetings/granola/2026-12-08-office-sdk-intro.md)
 <!-- snapshot:end -->
+
+## December 8, 2026 — Office SDK intro held
+
+[Meeting note](transcripts/meetings/granola/2026-12-08-office-sdk-intro.md). Simon introduced Jibraan (software development, ownership role). Launch was delayed ~3 weeks by a Neon Postgres outage; GCP migration pending; little volume processed. Parse, extract and classify/tag are ~90% of their need; demand-letter revisions (2–3 rounds with insurers, up to a week each) are the Office SDK fit. Redaction interest (two copies) for keeping closed-case data. Vinnie said the existing agreement's BAA and ZDR cover the backend models (verify in writing). Owed: pricing sheet + agreement copy to Simon by EOD (C-0096), notes to Sam (C-0097), shared Slack (C-0098); Sam audits API usage and Ryan shares legal-tech ideas (C-0099). Salesforce updated on the renewal opp (only open opp): NextStep and all eight MEDDPICC narratives; call Task 00Tan00001isR6bEAE (auto-log). Not proposed yet: an Office SDK expansion opportunity, until pricing is shared.
+
 
 ## December 8, 2026 — Office SDK intro moved to 2:00 PM
 

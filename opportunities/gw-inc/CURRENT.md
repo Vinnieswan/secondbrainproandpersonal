@@ -1,20 +1,25 @@
 # GW Inc — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-08
+## Snapshot — as of 2026-12-08 (PM capture)
 
-- **Status:** stub
+- **Status:** active
 - **Outcome:** open
-- **Stage / forecast:** GW Inc - Land · $25,000 · 2. Scope · Pipeline · close 2027-05-13 (Salesforce read Dec 8)
-- **Next step:** Vinnie builds a slide deck in Claude from the v4c positioning, then holds the GW1 sync with Guy Burstein — due 2026-12-08
-- **Last customer touch:** 2026-12-04 — Guy accepted the Dec 8 invite (Gmail; thread not stored here). On 2026-12-03 he said he would look at the schema
-- **We owe them:** lead with Extract v4c (about Deep Extract quality at about half the price). Confirm the exact v4c rate before putting a number in writing. Master Deed book/page handling is still open, waiting on their preference
-- **They owe us:** feedback on the revised schema sent Nov 9 (followed up Nov 11 and Nov 19), and their Master Deed book/page preference
-- **People:** Guy Burstein (quality detail; sent the schema and edge-case files Oct 1; accepted) · Aram Moghaddassi (economics; Nov 25 MEDDPICC lists him as economic buyer; optional, no RSVP) · champion not confirmed · who signs not confirmed
-- **MEDDPICC gaps:** champion, paper process, who signs an annual commitment
-- **Risks:** price is the stated objection (Sep 30). Position v4c as roughly half of Deep Extract, and confirm the rate before a written number. Reducto's per-page cost is static and scales linearly; Opus token cost varies with document length and retries. Compare cost per accepted record. No more free credits without a booked readout
-- **Newest source:** [v4c vs Opus positioning, Dec 8 11:49 AM ET](updates/2026-12-08-v4c-vs-opus-positioning.md)
+- **Stage / forecast:** GW Inc - Land · $25,000 · 2. Scope · Pipeline · close 2027-05-13 (Salesforce read Dec 8; not changed)
+- **Next step:** Vinnie sends Guy an internal pricing answer (he needs under 1 cent/page) or a targeted offer for their harder PDFs, and proposes a head-to-head eval — due 2026-12-09 (morning, as promised on the call)
+- **Last customer touch:** 2026-12-08 — GW1<>Reducto Sync with Guy Burstein ([note](transcripts/meetings/granola/2026-12-08-gw1-reducto-sync.md))
+- **We owe them:** pricing answer by Dec 9 morning; head-to-head eval plan on the harder PDFs (C-0095)
+- **They owe us:** the harder-PDF subset for the eval (not yet asked for explicitly); Master Deed preference is moot unless the eval restarts
+- **People:** Guy Burstein (technical owner; set the sub-1-cent bar) · Aram Moghaddassi (economics; invited, silent on the recording) · Ryan Clymer (Reducto SE, joined) · who signs not confirmed
+- **MEDDPICC gaps:** economic buyer and signer, paper process, which documents form the "harder" subset and their accuracy baseline
+- **Risks:** price gap is large: in-house model costs about $0.36 per 1,000 pages (about 0.036 cents/page) vs v4c at about 2 cents list; even 1 cent is "too far apart". Only a harder-document subset is winnable. Archana (pricing) says v4c discounts are customer-dependent during testing and asked for the prospect's volumes and price needs. No price in writing until approved
+- **Newest source:** [GW1 sync, Dec 8 2:30 PM](transcripts/meetings/granola/2026-12-08-gw1-reducto-sync.md)
 <!-- snapshot:end -->
+
+## December 8, 2026 — GW1 sync: GW runs its own open-weights model; sub-1-cent bar
+
+[Meeting note](transcripts/meetings/granola/2026-12-08-gw1-reducto-sync.md). Guy didn't rerun the revised schemas; GW moved to a fine-tuned open-weights model at about $0.36 per 1,000 pages because Reducto's per-page cost was too high. Volume about 1M pages/year go-forward; latency not a concern. Vinnie positioned Extract v4c (~2 cents/page, near Deep Extract accuracy, slower today) and mentioned possible volume discounts; no price committed. Guy needs under 1 cent/page to consider switching, and would pay a premium only on a subset of harder PDFs. Next: Vinnie replies on pricing by Dec 9 morning, then a head-to-head eval on the harder documents (C-0095). Earlier the same day Vinnie asked Archana at what volume v4c could be discounted; she said it is customer- and workload-dependent during testing and asked for the prospect's volume and price needs ([thread](https://reductoai.slack.com/archives/C0CJ8A0FVTR/p1796748599765099)). Status moved from stub to active. Salesforce updated: NextStep, Customer_Problem__c, Success_Measures__c, Buyer_Requirements__c, Decision_Process__c, Economic_Buyer_Notes__c, Competition_Notes__c; call Task 00Tan00001itqLxEAI (auto-log). No proposals: stage and close date left as is pending the pricing answer.
+
 
 ## December 8, 2026 — v4c positioning for the 2:30 PM GW1 sync
 

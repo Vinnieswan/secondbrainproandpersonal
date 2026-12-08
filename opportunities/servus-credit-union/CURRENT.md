@@ -16,6 +16,11 @@
 - **Newest source:** Salesforce-logged inbound from Boyan Marinov, Dec 7, 3:38 PM ET, "Re: Reducto + Servus: mapping architecture…"
 <!-- snapshot:end -->
 
+## December 8, 2026 PM — security questionnaire complete internally
+
+Jingsong answered IS-04 (independent pen test May 2026 by Atredis Partners; scope included data separation and customer isolation). Devin's .docx in the thread now has all 20/20 answers, including Ryan's corrections (no static egress IPs for the storage firewall, US and EU residency only, org-scoped API keys, log retention split 12 hours / 30 days, ARN removed). TrustMeBot's later post still lists pending items and the shared Google Doc may be stale: use Devin's latest .docx. Not yet sent to Servus. [thread](https://reductoai.slack.com/archives/C0CLQ3UG4RX/p1796675880428279) (C-0092)
+
+
 ## December 8, 2026 AM — security questionnaire nearly complete (Slack)
 
 - Devin filled the remaining Jingsong/Raunak items in the .docx; only IS-04 (pen-test scope) is pending for Jingsong, and the shared Google Doc lacks Devin's answers. Hybrid VPC supports BYO Bedrock/Vertex, not BYO Azure OpenAI. Ambar cleared Vinnie and Ryan to finalize. [thread](https://reductoai.slack.com/archives/C0CLQ3UG4RX/p1796707838998609?thread_ts=1796675880.428279&cid=C0CLQ3UG4RX) → C-0092
