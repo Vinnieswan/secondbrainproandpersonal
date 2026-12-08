@@ -1,6 +1,6 @@
 # Accounts board
 
-Generated Tue Dec 8, 2026 1:05 AM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
+Generated Tue Dec 8, 2026 8:32 AM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
 
 **69 accounts:** active 21 · nurture 6 · paused 1 · closed 21 · stub 19 · program 1
 
@@ -30,9 +30,9 @@ Generated Tue Dec 8, 2026 1:05 AM ET by `scripts/snapshots.py board` from the sn
 | [servus-credit-union](opportunities/servus-credit-union/CURRENT.md) | 3. Technical & Business Validation · Q4 Best Case · $32,800… | Ryan answers Richard Parnell's new Dec 7 security questions | 2026-12-08 | 2026-12-07 |
 | [wpp](opportunities/wpp/CURRENT.md) | 3. Technical & Business Validation · Q1 2027 Best Case · $1… | Send the redrafted reply to Hemant (drafted, not sent) before the Tue Dec 8 1 PM huddle (… | 2026-12-08 | 2026-12-04 |
 | [dhl](opportunities/dhl/CURRENT.md) | DHL + Land (Supply Chain): Stage 3 Technical & Business Val… | Before the Dec 9 10:00–10:30 AM ET call, fill the MAP milestone dates, decide whether an … | 2026-12-09 | 2026-12-01 |
+| [hexaware](opportunities/hexaware/CURRENT.md) | Stage 3 Technical & Business Validation · Q4 Best Case · $1… | Hold the booked commercial discussion Wed Dec 9, 9:00–9:30 AM ET; bring the roadmap deck … | 2026-12-09 | 2026-12-08 |
 | [mtm](opportunities/mtm/CURRENT.md) | not Vinnie's opportunity — Salesforce "MTM / Renewal / Q4 2… | Vinnie brings a sourced Enterprise price to the Wed Dec 9 1:30–2:00 PM ET pricing call (C… | 2026-12-09 | 2026-12-02 |
 | [dodge-construction](opportunities/dodge-construction/CURRENT.md) | 2. Scope · Q1 2027 Best Case · $120K Net New ARR · CRM clos… | Vinnie pushes once for a dated test start by Fri Dec 11, then close-lost if none comes (C… | 2026-12-11 | 2026-10-23 |
-| [hexaware](opportunities/hexaware/CURRENT.md) | Stage 3 Technical & Business Validation · Q4 Best Case · $1… | Vinnie gets the commercial call with Jith booked — WhatsApp sent Dec 7, not scheduled yet… | 2026-12-11 | 2026-12-02 |
 | [marsh](opportunities/marsh/CURRENT.md) | prospecting · first discovery/demo with Clive Foley (MMA) b… | Vinnie meets Arth to prepare doc-agent use cases and rehearse the policy demo for the Dec… | 2026-12-11 | 2026-11-12 |
 | [revantage](opportunities/revantage/CURRENT.md) | 2. Scope · Q1 2027 Best Case · $85K net-new ARR · CRM close… | If Edward is still silent by Fri Dec 11, close-lost and move to a BDR cadence (C-0023) | 2026-12-11 | 2026-10-30 |
 | [blue-cross-blue-shield-north-carolina](opportunities/blue-cross-blue-shield-north-carolina/CURRENT.md) | 2. Scope (Salesforce Nov 20) · forecast category and amount… | Reconfirm with Steve around Dec 17–18, then run the pipeline review with the public-sampl… | 2026-12-22 | 2026-12-02 |

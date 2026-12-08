@@ -1,20 +1,24 @@
 # Hexaware — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-07
+## Snapshot — as of 2026-12-08
 
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** Stage 3 Technical & Business Validation · Q4 Best Case · $100K · CRM close 2026-12-16 (Salesforce, Dec 4); amount and date not confirmed by the buyer
-- **Next step:** Vinnie gets the commercial call with Jith booked — WhatsApp sent Dec 7, not scheduled yet (C-0021); ask whether the trial-agreement terms can roll into a formal agreement (C-0085) — due 2026-12-11
-- **Last customer touch:** 2026-12-02 — Adit met Jith at re:Invent; Jith wants a small paid start ([Adit's Dec 3 readout](https://reductoai.slack.com/archives/C0CNLGGAV0E/p1796315128166269)). Vinnie's last call: 2026-11-30 testing review ([transcript](transcripts/meetings/granola/2026-11-30-testing-review-full.md))
-- **We owe them:** roadmap deck for the Jith call, draft to Santhosh first (C-0022, partial); volume and usage questions for a price range (C-0034); Atlas EU data-residency answers (C-0053, Ishita); Nov 30 recap email drafted, not seen sent
-- **They owe us:** Jith call booked and monthly/peak page volume from Santhosh (C-0051)
-- **People:** Jith (CTO, owns the commercial decision) · Santhosh Vaidhyanadhan (technical evaluation lead; says current requirements are met) · Harshit (hands-on evaluator) · finance/procurement owner not confirmed
-- **MEDDPICC gaps:** metrics (page volume), paper process, buyer-approved amount and decision date, procurement owner
+- **Next step:** Hold the booked commercial discussion Wed Dec 9, 9:00–9:30 AM ET; bring the roadmap deck (C-0022) and use 20,000 pages/month as a sizing input only (C-0021) — due 2026-12-09
+- **Last customer touch:** 2026-12-08 — Santhosh confirmed Wed 9:00 AM ET and gave an internal DocAI volume estimate on WhatsApp ([note](sources/whatsapp/2026-12-08-santhosh-commercial-slot.md))
+- **We owe them:** roadmap deck for the call, draft to Santhosh first (C-0022, partial); volume and usage questions for a price range still open beyond this estimate (C-0034); Atlas EU data-residency answers (C-0053); Nov 30 recap email drafted, not seen sent
+- **They owe us:** peak or all-in page volume is still open (C-0051). Internal DocAI year one is estimated at about 20,000 pages a month
+- **People:** Jith (CTO, owns the commercial decision; invite lists Jith M) · Santhosh Vaidhyanadhan (WhatsApp display name Santosh Viswanathan; technical evaluation lead) · Harshit (hands-on evaluator) · finance/procurement owner not confirmed
+- **MEDDPICC gaps:** metrics (20,000 pages/month is an internal year-one estimate, about 240,000 pages/year, not an agreed volume), paper process, buyer-approved amount and decision date, procurement owner
 - **Risks:** Dec 16 CRM close not confirmed by the buyer; Santhosh called Dec 23 difficult and a mid-January slip is explicit; evaluation credits on hold (C-0052), so any further test needs a live balance check
-- **Newest source:** Vinnie, Dec 7: WhatsApp to Jith sent, call not scheduled; earlier: [Dec 7 forecast readout (internal)](https://notes.granola.ai/d/not_2el069zkuad6io)
+- **Newest source:** [Dec 8 WhatsApp with Santhosh](sources/whatsapp/2026-12-08-santhosh-commercial-slot.md)
 <!-- snapshot:end -->
+
+## December 8, 2026 — commercial slot confirmed; internal volume estimate
+
+[WhatsApp note](sources/whatsapp/2026-12-08-santhosh-commercial-slot.md). Santhosh confirmed Wednesday at 9:00 AM ET and asked Vinnie to set the meeting. Vinnie sent "Reducto <> Hexaware Commercial Discussion" for Wed Dec 9, 9:00–9:30 AM ET (Google Meet). Attendees: Vinnie, Ryan Clymer (no roster code), Jith M, and Santhosh. Santhosh's estimate is 20,000 pages a month for internal Hexaware DocAI in year one, about 240,000 pages a year. That is a sizing input for the commercial terms, not an accepted volume. (C-0021, C-0051)
 
 ## December 7, 2026 — Salesforce Next Step written
 
