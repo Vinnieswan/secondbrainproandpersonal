@@ -1,7 +1,7 @@
 # Conduent — preserved account context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-07
+## Snapshot — as of 2026-12-08
 
 - **Status:** stub
 - **Outcome:** open
@@ -10,11 +10,15 @@
 - **Last customer touch:** none recorded — no customer call, meeting or reply in the folder (Gong archive: 0 matches)
 - **We owe them:** nothing
 - **They owe us:** nothing
-- **People:** not confirmed — Sarra Kell and Susan Dockett were the strongest reported billing candidates (roles unverified); no champion, decision maker or technical owner
+- **People:** not confirmed — Sarra Kell and Susan Dockett remain the strongest reported billing candidates (roles unverified). Dec 8 research names CEO Harsha V. Agadi and CITO Narayanan Sundaresan as context, not as a champion or buyer
 - **MEDDPICC gaps:** all; no confirmed pain, buyer, budget or timeline
-- **Risks:** H6 contract-to-billing hypothesis unvalidated; six targets unenrolled (five lack verified emails, Jitender Bhatia blocked by an existing enrollment)
-- **Newest source:** [Dec 7 persona field rewrite](outputs/2026-12-07-persona-field-rewrite/README.md)
+- **Risks:** H6 contract-to-billing hypothesis still unvalidated. Dec 8 public research makes a reusable parsing layer for the AI CoE the lead hypothesis (EOB reuse across other document families). Six targets remain unenrolled
+- **Newest source:** [Dec 8 Atlas ABM research](research/2026-12-08-atlas-abm.md)
 <!-- snapshot:end -->
+
+## December 8, 2026 — Atlas ABM research filed
+
+[Research note](research/2026-12-08-atlas-abm.md). Nothing sent and nothing written to Salesforce. New against the Dec 7 snapshot: Q3 2026 stood up an enterprise AI Center of Excellence and named unstructured document processing; Investor Day (Sept 30) described GenAI on about 60% of ~1.2M EOBs a year and reuse for purchase orders, property-damage forms and mortgage documents. The lead hypothesis moves from H6 billing alone to that reusable layer. CEO and CITO names were already in older research. Contact messages and the 62-person list stay in the Atlas seed, not here.
 
 ## December 7, 2026 — persona fields rewritten for the 44 enrolled contacts
 
