@@ -7,6 +7,7 @@ Existing Reducto customer (since Dec 2025) expanding from ambulance claims into 
 - [Account brief: history, workloads, people, MEDDPICC, risks](account-brief.md)
 
 ## Deliverables
+- [Dec 9 call prep: recap of Dec 2 + what to present (Deal Desk dry runs)](outputs/2026-12-09-prep-enterprise-pricing-call.md)
 - [Dec 9 Enterprise pricing proposal — DRAFT, not approved](outputs/2026-12-09-pricing-proposal-draft.md)
 
 ## Evidence

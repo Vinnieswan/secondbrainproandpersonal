@@ -1,5 +1,7 @@
 # MTM: Enterprise pricing proposal, first draft (C-0016)
 
+> **Superseded Dec 8 evening** by the [call prep with Deal Desk dry runs](2026-12-09-prep-enterprise-pricing-call.md): $40,194 is today's fee ($31,500) + commit ($8,694), not an uplift; the credit rate is $0.02; Enterprise at list is $58,694.
+
 **Call:** Wed Dec 9, 1:30–2:00 PM ET (12:30 PM CT). Amanda Roth, Max Kostovetski, Jeff Took (procurement), with Grace and Shahaf from Reducto.
 **Status:** DRAFT, not approved and not sent. Sources are repo only (main, pulled Dec 8, 2:40 PM ET): `opportunities/mtm/CURRENT.md`, C-0016 in `commitments/open.md`, the Dec 2 note at `internal/meetings/unmapped/2026-12-02-mtm-subscription-review.md`, the Dec 2 scorecard, `internal/slack/2026-12-08.md`, the brain plays/objections, and `reducto-account-pov/references/reducto-knowledge.md`.
 **Tags:** [NEEDS APPROVAL] means the price needs sign-off. The repo names Deal Desk / Grace as the source for the Enterprise price. [NO SOURCE] means the repo has nothing behind the number, so it's my assumption.

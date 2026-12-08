@@ -14,7 +14,7 @@ Medical Transportation Management (MTM Inc / "MTM Health", Lake Saint Louis, MO;
 | 2026-10-11 | "MTM \| Renewal \| Q4 2026" opened: **owner Grace Riley, $40,194, close 2026-12-31, stage 1. Discovery, forecast Omitted**, no Next Step | Salesforce `006an00000wfbaZAAQ` |
 | 2026-12-02 | MTM says it has outgrown Growth on controls, not usage (Max [04:30], [22:09]); asks for an Enterprise proposal with 12-month committed usage. Amanda Roth expects November volume to hold "at least" for 12 months ([25:06]). MTM gave no budget figure | [Dec 2 notes](transcripts/meetings/granola/2026-12-02-mtm-reducto-subscription-review.md) · [Gong transcript](transcripts/meetings/gong/4762306512862267989.md) |
 
-Reading of the numbers (inference, not confirmed): $40,194 is about 30% above the $31K minimum Joseph cited in August, so it may already include an Enterprise uplift. Usage at list rates is only ~$2K–$3K a year ([pricing draft §3](outputs/2026-12-09-pricing-proposal-draft.md)), so the price is almost all platform fee. Jeff Took (procurement) will see that gap. Ask Grace which number is today's contract before the call.
+**Sourced Dec 8 (Deal Desk, signed paper):** today = $31,500 platform fee + $8,694 annual minimum = $40,194, i.e. the Salesforce renewal amount is a flat renewal. Term Jan 1–Dec 31, 2026, auto-renews; signer Heather Pekar. Enterprise at list = $58,694 ([prep](outputs/2026-12-09-prep-enterprise-pricing-call.md)). Usage at list rates is only ~$2K–$3K a year ([pricing draft §3](outputs/2026-12-09-pricing-proposal-draft.md)), so the price is almost all platform fee. Jeff Took (procurement) will see that gap. Ask Grace which number is today's contract before the call.
 
 ## Workloads (four teams)
 | Team | Use case | Status | Volume | Owner at MTM |
