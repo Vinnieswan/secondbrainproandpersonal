@@ -81,7 +81,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Owner:** Vinnie · **For:** Amanda McAtee (MTM) · **Due:** 2026-12-04 (Fri)
 - **What:** Vinnie wrote Dec 2 asking to chat Friday with updates and pipelines ready; Amanda said yes. No calendar invite found for Dec 4 — send one or set a time.
 - **Source:** [Gmail thread, Dec 2](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1873908860309286446)
-- **Account:** MTM (no folder yet) · **Added:** 2026-12-03 · **Status:** open — no invite on calendar; no MTM meeting in Granola as of 4:40 PM Dec 4
+- **Account:** [mtm](../opportunities/mtm/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — no invite on calendar; no MTM meeting in Granola as of 4:40 PM Dec 4
 
 ### C-0075 · Rotate the GitHub token pasted in #vinnie-daily
 - **Owner:** Vinnie · **For:** self (security) · **Due:** 2026-12-04 (Fri)
@@ -95,7 +95,8 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **What:** Close out Wiley, EQ Collaborative, Dodge, Group 1001, AmTrust, GW Inc (Vinnie agreed some should close).
 - **Note (Dec 3, 11:45 PM):** GW Inc is active again: Guy Burstein replied Dec 3 and a GW1<>Reducto sync is booked Tue Dec 8, 2:30 PM ET ([Gmail thread](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1877875317519177840)). Leave GW open unless Vinnie decides otherwise.
 - **Source:** [DM Dan, Dec 3](https://reductoai.slack.com/archives/D0CH1JT8ZEU/p1796310182878849) · #team-sales-enterprise, Dec 3
-- **Dec 7 evidence:** Wiley, EQ Collaborative and AmTrust are Closed Lost as of Dec 4 ([Salesforce readback](../shared/salesforce-updates/updates/2026-12-04-forecast/salesforce-snapshot.json)). Dodge ($120K) and Group 1001 ($100K) were still open Best Case at that readback ([Dec 4 forecast](../shared/salesforce-updates/updates/2026-12-04-forecast/forecast.md)). GW stays open (sync Tue Dec 8). **Left:** decide Dodge and Group 1001.
+- **Dec 7 evidence:** Wiley, EQ Collaborative and AmTrust are Closed Lost as of Dec 4 ([Salesforce readback](../shared/salesforce-updates/updates/2026-12-04-forecast/salesforce-snapshot.json)). Dodge ($120K) and Group 1001 ($100K) were still open Best Case at that readback ([Dec 4 forecast](../shared/salesforce-updates/updates/2026-12-04-forecast/forecast.md)). GW stays open (sync Tue Dec 8).
+- **Dec 7 recommendation:** Group 1001 close-lost (deprioritized Oct 29, five or more unanswered outreaches). Dodge: one push for a dated test start by Fri Dec 11, then close-lost. No Salesforce stage changes in this update.
 - **Account:** internal · **Added:** 2026-12-03 · **Status:** partial — 3 of 5 closed; Dodge and Group 1001 open
 
 ### C-0012 · Update Russell Investments close date in Salesforce
@@ -146,12 +147,14 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [#deal-desk Mercor thread, Dec 4 12:41 PM](https://reductoai.slack.com/archives/C0B8QJ7796D/p1795463736114549)
 - **Account:** [mercor](../opportunities/mercor/CURRENT.md) · **Added:** 2026-12-07 · **Status:** open
 - **Dec 7 triage:** the PO question is still outstanding.
+- **Dec 7 late:** a PO question to Melissa Chin is drafted and not sent. The repo's first quarterly invoice is $325K; 25% of the $1.5M terms is $375K. Mark needs to reconcile the two figures before this is treated as settled.
 
 ### C-0071 · Rockwell: reconvene with Martin Ramirez next week
 - **Owner:** Vinnie · **For:** Martin Ramirez (Rockwell Automation), James Gashi · **Due:** 2026-12-11 (Fri, "next week")
 - **What:** Follow-up after he reviews the compliance/technical materials; go deep on the no-training accuracy claim and FedRAMP/VPC. The Dec 4 call was cut short.
 - **Source:** [Rockwell <> Reducto, Dec 4](https://notes.granola.ai/d/not_7mejvmdi81t5ub) · [note](../internal/meetings/unmapped/2026-12-04-rockwell-automation-follow-up.md)
-- **Account:** Rockwell Automation (no folder; unmapped) · **Added:** 2026-12-04 · **Status:** open
+- **Account:** [rockwell](../opportunities/rockwell/CURRENT.md) · **Added:** 2026-12-04 · **Status:** open
+- **Dec 7:** reconvene by Fri Dec 11. Overview draft `1a242ffcec5aa1a0` is still unsent.
 
 ### C-0072 · Mercor: in-person sync with Arth in SF next week
 - **Owner:** Vinnie · **For:** Joe Orlich, Arth Bohra · **Due:** 2026-12-11 (Fri, during the SF holiday-party trip)
@@ -172,7 +175,8 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Owner:** Vinnie · **For:** Amanda Roth, Max Kostovetski, Jeff Took (MTM) · **Due:** 2026-12-09 (Wed)
 - **What:** Enterprise features plus 12-month committed-usage proposal for the Dec 9 follow-up.
 - **Source:** [MTM Subscription Review, Dec 2](https://notes.granola.ai/d/not_5nys8hfth5bfkb)
-- **Account:** MTM (no folder yet) · **Added:** 2026-12-03 · **Status:** open
+- **Account:** [mtm](../opportunities/mtm/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
+- **Dec 7:** Wed Dec 9, 1:30–2:00 PM ET pricing call with Amanda Roth, Max Kostovetski, Jeff Took (procurement), Grace and Shahaf. Usage: 5,064 pages in Oct, 6,966 in Nov, 16,520 year to date, 53% Extract / 44% Parse. BAA signed. Asks: SSO/Entra ID, RBAC, cost centers, budgets, audit. Enterprise price is not sourced (Deal Desk / Grace). Dec 2 recap draft to Jeff Took is unsent. Salesforce opp "MTM | Renewal | Q4 2026" is Grace's, $40,194.
 
 ### C-0018 · DHL: align with Ryan on the success criteria and answer cost per transaction
 - **Owner:** Vinnie · **For:** Dan Teller, Mel; DHL technical owner · **Due:** 2026-12-09 (inferred: Europe review)
@@ -180,7 +184,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [Weekly Enterprise Forecast, Nov 30](https://notes.granola.ai/d/not_6opnhlcsm7evgw) · [DM Ryan, Nov 30](https://reductoai.slack.com/archives/D0C826PRVT8/p1796069094171109)
 - **Account:** [dhl](../opportunities/dhl/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
 - **Dec 7 evening:** MAP Google Doc drafted for the Dec 9 10:00–10:30 AM ET call, not shared with DHL. Slack prep to Ryan and Arth drafted, not sent. Before the call: fill milestone dates, decide whether an internal name stays on the test-data row, and share the MAP on the call. [Doc](https://docs.google.com/document/d/11ASErmUA0PVXk_Da-xxuYC1MMXhnH59AJlCUQ4CFQko/edit)
-- **Dec 7 late:** Arth asked in the Slack group DM for a use-case blurb. Reply drafted, not sent.
+- **Dec 7, 10:15 PM ET:** the use-case blurb was sent in the Slack group DM. The earlier "drafted, not sent" line is superseded.
 
 ### C-0019 · Be in the NYC office for the December sales event
 - **Owner:** Vinnie · **For:** Elliot Goldwater (all) · **Due:** 2026-12-10 (Thu)
@@ -188,6 +192,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [Revenue Weekly, Dec 1](https://notes.granola.ai/d/not_9hnk8rdctog84v)
 - **Account:** internal · **Added:** 2026-12-03 · **Status:** open
 - **Dec 7 triage:** still outstanding. The Dec 10 NYC office conflicts with the SF flight already noted above. Not resolved.
+- **Dec 7 late:** the calendar holds for Dec 10–11 are all SF / Pacific Time. Raise the NYC vs SF conflict at the Wed 11:30 AM 1:1.
 
 ### C-0020 · Join Jason's intro call with the People Inc inbound
 - **Owner:** Vinnie · **For:** Jason Lillie · **Due:** 2026-12-10 (Thu, "next Thu/Fri")
@@ -269,7 +274,8 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Owner:** Vinnie · **For:** Martin Ramirez (Rockwell Automation) · **Due:** none stated (before the C-0071 follow-up next week)
 - **What:** FedRAMP status, level and timeline if not certified; the VPC deployment option in specifics; evidence for the no-training accuracy claim. Trust Center (trust.reducto.ai) may help; new SOC 2 report expected January.
 - **Source:** [Rockwell <> Reducto, Dec 4](https://notes.granola.ai/d/not_7mejvmdi81t5ub)
-- **Account:** Rockwell Automation (no folder; unmapped) · **Added:** 2026-12-04 · **Status:** open
+- **Account:** [rockwell](../opportunities/rockwell/CURRENT.md) · **Added:** 2026-12-04 · **Status:** open
+- **Dec 7:** proposed reconvene date is Fri Dec 11. The Dec 4 overview is still Gmail draft `1a242ffcec5aa1a0`. Before sending, the FedRAMP line has to say plainly that Reducto is not certified, and the "cost with one language" line needs checking.
 
 ### C-0073 · Mercor: build use-case and team hypotheses to validate with Chris
 - **Owner:** unassigned in the notes (Vinnie and Joe) · **For:** Joe Orlich, Grace Riley · **Due:** none stated
@@ -284,7 +290,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Account:** [plante-moran](../opportunities/plante-moran/CURRENT.md) · **Added:** 2026-12-05 · **Status:** open — internal draft being revised, not sent
 - **Dec 7 PM:** Vinnie sent Devin five revisions (real messy tax docs, API/Atlas/Doc Agents interactive, Sol 6.1 / Sonnet 5.5 pricing comparison, Micro1 Deep Extract benchmark, approved peer text verbatim). Devin rebuilding the internal page. [thread](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796679333428359?thread_ts=1796422384.536959&cid=C08U6KF4AGM)
 - **Dec 7 evening:** Vinnie sent more revisions (5:17–9:37 PM): harder real-world financial statements, drop the "start with your own pages" section, Extract at 20¢/page, drop batch pricing and the OpenAI/Sonnet comparison, gridlines, volume-discount note, BCBS-style interactivity, peer section moved up, Plante Moran logo and summary. Devin's 9:39 PM build has these; still internal, not sent. Check the 20¢/page Extract figure against the pricing reference before it goes to Fred. Omar's two tax-prep agent demos (C-0050) can go with it. [thread](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796697564251739?thread_ts=1796422384.536959&cid=C08U6KF4AGM)
-- **Dec 7 triage:** a Gmail follow-up to Fred was drafted (what we heard / how we can help), not sent. It uses the peer story, links https://apps.reducto.ai/T93VZm0eBD_b64-gObhVtw, and mentions the Touchless 1040 and Payroll Tax Tie-Out agents. Still required before send: switch to an expiring link. The allowlist line is flagged for confirmation from Omar (no roster code). C-0050 already records that the 5:22 PM message called the demos allowlisted, so the flag does not replace that evidence. Also delete the old Dec 3 draft. Not sent, and nothing was deleted from this update.
+- **Dec 7, 10:01 PM ET:** "plante moran / reducto: peer examples and two agent demos" was sent to Fred (`1a253999c5756b0a`). The earlier "drafted, not sent" line is superseded. The Dec 3 draft `1a23ddcd64ec3b87` is still in Gmail and was not deleted. EY owner sign-off is still not on record.
 
 ### C-0077 · Reducto Office outreach: add tagged territory accounts to sprints
 - **Owner:** Vinnie · **For:** Jenny Ngo (sales subteam) · **Due:** none stated
@@ -296,13 +302,13 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Owner:** Vinnie · **For:** Fred De Letter (Plante Moran)
 - **What:** Concrete lift and friction points from peer tax/accounting firms, with a yes/no question for his tax team. Drafted; needs sign-off from the peer account's owner before naming anyone.
 - **Source:** [Plante Moran call, Dec 3](https://notes.granola.ai/d/not_jkxpuja6q6qa6z) · [#vibe-coding, Dec 3](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796344947550169?thread_ts=1796344947.550169&cid=C08U6KF4AGM) · [draft](../opportunities/plante-moran/outputs/2026-12-03-tax-peer-brief-for-fred.md)
-- **Account:** [plante-moran](../opportunities/plante-moran/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — drafted, not sent
+- **Account:** [plante-moran](../opportunities/plante-moran/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — peer follow-up sent Dec 7, 10:01 PM ET (`1a253999c5756b0a`). EY sign-off still not on record.
 
 ### C-0028 · Kroll: send eval best practices and deployment options
 - **Owner:** Vinnie · **For:** Veeral Shah (Kroll)
-- **What:** Eval best-practices doc plus on-prem / cloud / container options. Gmail draft exists, unsent.
+- **What:** Eval best-practices doc plus on-prem / cloud / container options. Sent Dec 2 at 11:25 AM ET (`1a237933e56330f1`). A later check-in draft (`1a241247895e278b`, Dec 4) is still unsent.
 - **Source:** [Kroll eval discussion, Dec 1](https://notes.granola.ai/d/not_owyda6x4inycp5)
-- **Account:** [kroll](../opportunities/kroll/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — draft exists
+- **Account:** [kroll](../opportunities/kroll/CURRENT.md) · **Added:** 2026-12-03 · **Status:** sent Dec 2 — NDA still open as C-0029
 
 ### C-0029 · Kroll: resolve the NDA
 - **Owner:** Vinnie · **For:** Veeral Shah
@@ -316,7 +322,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [Thomas call, Nov 30](https://notes.granola.ai/d/not_ijbakwxuc57we6) · [#vibe-analytics, Dec 1](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1796149248951619?thread_ts=1796136255.054979&cid=C0ACZKZMPUH)
 - **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — payment unconfirmed
 - **Dec 7 PM:** Mark wants Levy pushed to pay right after the credit is applied and raised API deactivation (2+ months overdue). Vinnie replied they will pay and he will make sure of it. [#deal-desk](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796678039145529)
-- **Dec 7 triage:** still outstanding. The Dec 3 account note puts the open Sep–Nov invoices at about $18.4K.
+- **Dec 7 late:** hold the nudge until the credit amount is confirmed (C-0087). Invoice B0NVJ9VC-0003 is $7,795.28 and due Jan 1, 2027. The ~$18.4K overdue figure is unverified.
 
 ### C-0031 · Levy: review the /pipeline usage that adds separate Parse charges
 - **Owner:** Vinnie + SE · **For:** Mark Terwilliger
@@ -329,7 +335,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Owner:** Vinnie · **For:** Amanda Roth (MTM), Grace Riley
 - **What:** Shared channel with MTM IT and Reducto's Microsoft admins (5-step Entra setup).
 - **Source:** [MTM review, Dec 2](https://notes.granola.ai/d/not_5nys8hfth5bfkb) · [DM Grace, Dec 2](https://reductoai.slack.com/archives/D0BD8A10M7S/p1796239556664799)
-- **Account:** MTM (no folder yet) · **Added:** 2026-12-03 · **Status:** open
+- **Account:** [mtm](../opportunities/mtm/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
 
 ### C-0033 · EXL: send recap, capabilities deck, insurance use case and cost structure
 - **Owner:** Vinnie · **For:** Aditya Raj (EXL)
@@ -456,7 +462,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 | C-0088 | Justworks team (LiRen Zhu et al.) | Reply with a time for a quick updates call this week (Vinnie asked Dec 7; Jason Lillie introduced as CSM) | Dec 11 | [justworks](../opportunities/justworks/CURRENT.md) | [Slack Connect, Dec 7](https://reductoai.slack.com/archives/C0CK22WE2EM/p1796677428220159) |
 | C-0090 | Arth Bohra | Loop Vinnie and Joe in when new Mercor data-team use cases or adoption openings come up (anonymization, more volume) | none | [mercor](../opportunities/mercor/CURRENT.md) | [Mercor Handoff, Dec 7](https://notes.granola.ai/d/not_hn2nm1fd9epozb) |
 
-**Dec 7 triage on C-0055:** security answers to Richard Parnell are listed as due Tue Dec 8, 10:15 AM ET. That conflicts with closed C-0017, which records the Dec 4 deployment answers as sent. Not rechecked in Gmail.
+**Dec 7 Gmail recheck on C-0055:** Richard Parnell replied Dec 7 at 3:33 PM ET (`1a2523622d9376ed`) with more security questions. Ryan is handling the answers. C-0017 stays closed: the Dec 4 reply to Boyan was sent. The 10:15 AM triage conflict is resolved.
 
 ---
 
