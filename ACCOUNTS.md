@@ -1,6 +1,6 @@
 # Accounts board
 
-Generated Mon Dec 7, 2026 10:21 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
+Generated Tue Dec 8, 2026 1:05 AM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
 
 **69 accounts:** active 21 · nurture 6 · paused 1 · closed 21 · stub 19 · program 1
 
@@ -17,13 +17,14 @@ Generated Mon Dec 7, 2026 10:21 PM ET by `scripts/snapshots.py board` from the s
 - [plante-moran](opportunities/plante-moran/CURRENT.md): active with no dated next step
 - [regional-management](opportunities/regional-management/CURRENT.md): active with no dated next step
 - [revantage](opportunities/revantage/CURRENT.md): active but last customer touch 2026-10-30 (>30 days): nurture?
+- [travelers](opportunities/travelers/CURRENT.md): next step overdue (due 2026-12-07)
 
 ## Active
 
 | Account | Stage / forecast | Next step | Due | Last touch |
 |---|---|---|---|---|
 | [levy-law-firms](opportunities/levy-law-firms/CURRENT.md) | existing customer (contract 2026-09-02 to 2027-09-01) · exp… | Vinnie sends Thomas the follow-up: page/credit math, Ryan's enum example, validated /extr… | **2026-12-01 overdue** | 2026-12-04 |
-| [travelers](opportunities/travelers/CURRENT.md) | not verified — no Salesforce opportunity verified (account … | Vinnie checks for Sri's slot pick and, if silent, bumps with fresh slots or asks Tyler La… | 2026-12-07 | 2026-11-09 |
+| [travelers](opportunities/travelers/CURRENT.md) | not verified — no Salesforce opportunity verified (account … | Vinnie checks for Sri's slot pick and, if silent, bumps with fresh slots or asks Tyler La… | **2026-12-07 overdue** | 2026-11-09 |
 | [mercor](opportunities/mercor/CURRENT.md) | renewal Closed Won $1.5M ARR, not net new (Dec 3 readback s… | Vinnie asks Mercor whether a PO is coming for the hosted API order form and sends the pos… | 2026-12-08 | 2026-12-04 |
 | [rockwell](opportunities/rockwell/CURRENT.md) | Stage 0 Meeting Set · Omitted · $100K placeholder · close 2… | Vinnie sends Martin the compliance and technical overview after the FedRAMP line says Red… | 2026-12-08 | 2026-12-04 |
 | [servus-credit-union](opportunities/servus-credit-union/CURRENT.md) | 3. Technical & Business Validation · Q4 Best Case · $32,800… | Ryan answers Richard Parnell's new Dec 7 security questions | 2026-12-08 | 2026-12-07 |
