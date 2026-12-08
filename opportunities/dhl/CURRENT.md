@@ -18,7 +18,7 @@
 
 ## December 8, 2026 — POC plan and pricing deck for Dec 9; not shared
 
-A [three-slide Reducto Office deck](deliverables/2026-12-09-dhl-poc-plan-and-pricing.md) was built at Vinnie's request. It covers the nine gates, a two-week MAP (Dec 9 → signature Dec 23, all dates proposed) with DHL owners left blank to fill in live, and the 16-criterion appendix. Proposed pricing: Parse $0.009/page and Extract $0.016/page (Quote Builder dry-run ladder rates, Growth/Hosted), plus one annual platform fee: SaaS $25K, Hybrid VPC $50K, On-Prem $125K. Open: On-Prem $125K is below the Deal Desk floor of $350K, Enterprise-tier Parse is $0.0108 on the ladder, and Split ($0.019 ladder) isn't shown. Nothing quoted to DHL yet.
+A [three-slide Reducto Office deck](deliverables/2026-12-09-dhl-poc-plan-and-pricing.md) was built at Vinnie's request. It covers the nine gates, a two-week MAP (Dec 9 → signature Dec 23, all dates proposed) with DHL owners left blank to fill in live, and the 16-criterion appendix. Proposed pricing: Parse $0.009/page and Extract $0.016/page (Quote Builder dry-run ladder rates, Growth/Hosted), plus one annual platform fee: SaaS $25K, Hybrid VPC $50K, On-Prem $125K. Vinnie chose to keep On-Prem at $125K on the slide even though the Deal Desk floor is $350K, so it needs Deal Desk approval before any order form. Also open: Enterprise-tier Parse is $0.0108 on the ladder, and Split ($0.019 ladder) isn't shown. Nothing quoted to DHL yet.
 
 ## December 8, 2026 — Dec 9 testing-plan prep; recommend telling L03 Q1
 

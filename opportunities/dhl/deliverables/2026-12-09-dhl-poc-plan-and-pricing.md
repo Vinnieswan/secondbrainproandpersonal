@@ -15,7 +15,7 @@ Created 2026-12-08 at Vinnie's request, for the Wed Dec 9, 10:00–10:30 AM ET c
 - Parse costs **$0.009/page** and Extract **$0.016/page**. These are Deal Desk `preview_quote` ladder rates (dry run, nothing saved) on the Growth tier and Hosted API, at 1.268M pages on each product. They are at the ladder rate, so they need level 1 approval.
 - On the Enterprise tier (needed for Hybrid VPC / On-Prem), the ladder Parse-R rate is $0.0108/page. Extract stays $0.016. Holding $0.009 for Parse on those deployments would need approval.
 - Split is on the ladder at $0.019/page and is not on the slide. Vinnie asked for Parse and Extract unit costs only.
-- Platform fees as Vinnie set them: SaaS $25,000, Hybrid VPC $50,000, On-Prem $125,000. The Deal Desk lists the On-Prem fee floor as $350,000 and Virtual Private Cloud as $125,000, so On-Prem at $125K needs Deal Desk approval or a relabel to VPC.
+- Platform fees as Vinnie set them: SaaS $25,000, Hybrid VPC $50,000, On-Prem $125,000. The Deal Desk lists the On-Prem fee floor as $350,000 and Virtual Private Cloud as $125,000, so On-Prem at $125K needs Deal Desk approval or a relabel to VPC. **Decision (Vinnie, 2026-12-08): keep On-Prem at $125K on the slide.** It still needs Deal Desk approval before it goes on an order form.
 - The pricing reference page wasn't connected (NOTION_PRICING_TOKEN), so the figures come from the Quote Builder only.
 
 ## Plan dates (all proposed, none agreed with DHL)
