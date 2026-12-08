@@ -16,6 +16,10 @@
 - **Newest source:** [Dec 9 POC plan and pricing deck](deliverables/2026-12-09-dhl-poc-plan-and-pricing.md)
 <!-- snapshot:end -->
 
+## December 8, 2026 — On-Prem platform fee on the deck raised to $250K
+
+At Vinnie's request, the pricing slide's On-Prem annual platform fee changed from $125,000 to $250,000. That is still below the Deal Desk floor of $350K, so it needs approval before any order form. SaaS ($25K) and Hybrid VPC ($50K) are unchanged. Not shared with DHL.
+
 ## December 8, 2026 — Deck rebuilt in Claude Slides; pricing now Split + Extract
 
 At Vinnie's request, the Dec 9 deck was rebuilt as a [Claude Slides deck](https://claude.ai/artifact/Daa7zfZ3Tj2LThuDGHfdt4) in the Reducto Design System ([notes](deliverables/2026-12-09-dhl-poc-plan-and-pricing.md)). It has a title page, a gates-and-plan slide, an editable MAP table, a separate pricing slide and a two-slide appendix. Pricing is now unit costs for Split ($0.019/page) and Extract ($0.020/page) only, per Vinnie, with the three platform fee options underneath. This supersedes the Reducto Office deck and its Parse/Extract figures in the entry below. The old exported .pptx was removed from the folder; it stays in git history. Not shared with DHL.

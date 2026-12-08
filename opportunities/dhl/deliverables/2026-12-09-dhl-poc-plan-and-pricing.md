@@ -9,12 +9,12 @@ Created 2026-12-08 at Vinnie's request, for the Wed Dec 9, 10:00–10:30 AM ET c
 1. **Title page.** DHL Supply Chain × Reducto: success criteria, mutual action plan and proposed pricing.
 2. **Nine gates, two weeks, one decision.** DHL's nine mandatory gates and a short two-week plan.
 3. **Two weeks to a signed order form.** The mutual action plan table, Dec 9 to Dec 23. Open DHL owners are shown in plum, to fill in live. Below it: who signs the technical win, who owns the budget, and how procurement onboards a vendor.
-4. **Proposed pricing.** Split $0.019 per page and Extract $0.020 per page (unit costs only). Underneath, one annual platform fee by deployment: SaaS $25,000, Hybrid VPC $50,000, On-Prem $125,000.
+4. **Proposed pricing.** Split $0.019 per page and Extract $0.020 per page (unit costs only). Underneath, one annual platform fee by deployment: SaaS $25,000, Hybrid VPC $50,000, On-Prem $250,000.
 5–6. **Appendix.** DHL's 16 draft criteria (Nov 30), split 8 per slide.
 
 ## Pricing provenance
 - Unit prices: set by Vinnie on 2026-12-08 (1.9 cents a page to split, 2 cents a page to extract). They replace the earlier Parse/Extract ladder figures.
-- Platform fees: set by Vinnie. On-Prem stays at $125K by his decision of 2026-12-08, although the Deal Desk floor is $350K, so it needs Deal Desk approval before it goes on an order form.
+- Platform fees: set by Vinnie. On-Prem was $125K, then raised to $250K at his request on 2026-12-08. That is still below the Deal Desk floor of $350K, so it needs Deal Desk approval before it goes on an order form.
 - Volume basis: 1,268,000 pages a year (105,667 a month), Split + Extract, from [Filipe, Dec 1](https://mail.google.com/mail/u/0/#all/1a2326917943575e).
 - Not yet checked: the rates against the Quote Builder ladder (the Split ladder rate seen on Dec 8 was $0.019 on Growth; Extract was $0.016, so $0.020 is above the ladder).
 
