@@ -6,15 +6,22 @@
 - **Status:** active
 - **Outcome:** won 2026-12-04 — $1.5M hosted renewal recommit (Chris and Kuai aligned combined usage at $1.5M, Nov 22); signed Dec 3 by CFO Kevin Shiau; Closed Won Dec 4 per #sales-wins (owner Grace Riley)
 - **Stage / forecast:** renewal Closed Won $1.5M ARR, not net new (Dec 3 readback showed −$276,297 Net New ARR) · $250K VPC order form executed Dec 2 · Q1 expansion opp owned by Joe Orlich since Nov 30 · nothing in Vinnie's Q4/Q1 forecast
-- **Next step:** Vinnie asks Mercor whether a PO is coming for the hosted API order form and sends the post-setup email (C-0078) — due 2026-12-08
+- **Next step:** Vinnie asks Mercor whether a PO is coming for the hosted API order form and sends the post-setup email (C-0078), and gets Joe the executed contract copy for Melissa (C-0089) — due 2026-12-08; then Vinnie + Joe follow up with Chris on the platform track (C-0074) — due 2026-12-11
 - **Last customer touch:** 2026-12-04 — Drew Kringel, Kuai Yu and Karteek Paladugu in Slack Connect on the on-prem kickoff ([evidence](sources/slack/2026-12-04-onprem-kickoff-and-closed-won.md))
-- **We owe them:** PO question and post-setup email (C-0078); signed-form gaps, overage rate and Fremont address (C-0010, was due Dec 4); preferred-approach docs for Karteek (Raunak, not verified sent); deeper discovery call with Keya (C-0041)
+- **We owe them:** executed renewal contract copy to Melissa via Joe (C-0089); PO question and post-setup email (C-0078); signed-form gaps, overage rate and Fremont address (C-0010, was due Dec 4); preferred-approach docs for Karteek (Raunak, not verified sent); deeper discovery call with Keya (C-0041)
 - **They owe us:** ~500 data samples and the data-acquisition channel (C-0059); PO status for the hosted form
 - **People:** Chris Setian (EM, Studio platform; renewal sponsor) · Kevin Shiau (CFO, signer) · Melissa Chin (procurement) · Kuai Yu (data acquisition eng lead, VPC buyer) · Drew Kringel (technical evaluator) · Keya Varia (data partnership)
-- **MEDDPICC gaps:** expansion economic buyer, use cases and metrics not mapped (C-0073)
+- **MEDDPICC gaps:** expansion economic buyer, use cases and metrics not mapped (C-0073). Dec 7 split: Arth owns the data-acquisition track (Kwai; PII today, anonymization next), Vinnie + Joe own the platform track (Chris, Satyan)
 - **Risks:** Parse R-1 rate mismatch ($4.25 in signed table vs $4 agreed) unresolved; VPC vs hosted consumption pool open; known detractor from the past runaway-usage incident; Dec 7 on-prem kickoff not verified held
-- **Newest source:** [Dec 7 refresh](updates/dossier/2026-12-07T141000Z.md)
+- **Newest source:** [Mercor Handoff, Dec 7](../../internal/meetings/2026-12-07-mercor-handoff.md) · [Dec 7 refresh](updates/dossier/2026-12-07T141000Z.md)
 <!-- snapshot:end -->
+
+
+## December 7, 2026 evening — internal handoff: two tracks; Melissa asks for the executed contract
+
+[Meeting note](../../internal/meetings/2026-12-07-mercor-handoff.md) · [Granola](https://notes.granola.ai/d/not_hn2nm1fd9epozb). Erin, Joe, Arth and Vinnie split Mercor growth into two tracks. Arth keeps the data-acquisition team (Kwai, main technical buyer): today PII recognition only, with more volume and document anonymization as the growth paths; eng may visit Mercor in person this week after the VPC deployment. Vinnie and Joe take the platform track with Chris (Satyan also named) and will follow up this week (C-0074). Arth loops them in on new data-team openings (C-0090). Internal plan, not customer-confirmed.
+
+In Slack Connect, Melissa Chin asked Joe for a copy of the executed contract; Joe said he's getting a signed copy ([thread](https://reductoai.slack.com/archives/C0CHFH2399S/p1796688606597909?thread_ts=1796679398.551209&cid=C0CHFH2399S)) and asked Vinnie for it, and Vinnie said he'd get it to him ([DM](https://reductoai.slack.com/archives/D0CBAE5J04W/p1796684952964299)). Not seen sent (C-0089). Also in #internal-mercor, Jean asked for custom ocr-v4 and r-1 images for Mercor's Baseten deployment. Source: daily capture 9:30 PM sweep.
 
 
 ## December 7, 2026 refresh — renewal Closed Won in SFDC; on-prem kickoff set by Mercor

@@ -1,8 +1,8 @@
 # Accounts board
 
-Generated Mon Dec 7, 2026 4:42 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
+Generated Mon Dec 7, 2026 9:41 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
 
-**65 accounts:** active 19 · nurture 6 · paused 1 · closed 21 · stub 17 · program 1
+**67 accounts:** active 19 · nurture 6 · paused 1 · closed 21 · stub 19 · program 1
 
 ## Needs attention
 
@@ -95,5 +95,5 @@ Generated Mon Dec 7, 2026 4:42 PM ET by `scripts/snapshots.py board` from the sn
 
 ## Stubs (no customer evidence yet)
 
-[autozone](opportunities/autozone/CURRENT.md), [baylor-university](opportunities/baylor-university/CURRENT.md), [cerberus-capital-management](opportunities/cerberus-capital-management/CURRENT.md), [conduent](opportunities/conduent/CURRENT.md), [conservice](opportunities/conservice/CURRENT.md), [d-e-shaw](opportunities/d-e-shaw/CURRENT.md), [elevance-health](opportunities/elevance-health/CURRENT.md), [fm-global](opportunities/fm-global/CURRENT.md), [guggenheim-partners](opportunities/guggenheim-partners/CURRENT.md), [healthfirst-nyc](opportunities/healthfirst-nyc/CURRENT.md), [jeppesen-foreflight](opportunities/jeppesen-foreflight/CURRENT.md), [morningstar](opportunities/morningstar/CURRENT.md), [oetker-group](opportunities/oetker-group/CURRENT.md), [otto-group](opportunities/otto-group/CURRENT.md), [rakuten-and-chime](opportunities/rakuten-and-chime/CURRENT.md), [snapsheet](opportunities/snapsheet/CURRENT.md), [sycomp](opportunities/sycomp/CURRENT.md)
+[autozone](opportunities/autozone/CURRENT.md), [baylor-university](opportunities/baylor-university/CURRENT.md), [cerberus-capital-management](opportunities/cerberus-capital-management/CURRENT.md), [conduent](opportunities/conduent/CURRENT.md), [conservice](opportunities/conservice/CURRENT.md), [d-e-shaw](opportunities/d-e-shaw/CURRENT.md), [elevance-health](opportunities/elevance-health/CURRENT.md), [fm-global](opportunities/fm-global/CURRENT.md), [guggenheim-partners](opportunities/guggenheim-partners/CURRENT.md), [gw-inc](opportunities/gw-inc/CURRENT.md), [healthfirst-nyc](opportunities/healthfirst-nyc/CURRENT.md), [jeppesen-foreflight](opportunities/jeppesen-foreflight/CURRENT.md), [morningstar](opportunities/morningstar/CURRENT.md), [not-your-lawyer](opportunities/not-your-lawyer/CURRENT.md), [oetker-group](opportunities/oetker-group/CURRENT.md), [otto-group](opportunities/otto-group/CURRENT.md), [rakuten-and-chime](opportunities/rakuten-and-chime/CURRENT.md), [snapsheet](opportunities/snapsheet/CURRENT.md), [sycomp](opportunities/sycomp/CURRENT.md)
 

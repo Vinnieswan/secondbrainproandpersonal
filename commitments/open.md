@@ -1,6 +1,6 @@
 # Open commitments
 
-As of **Mon Dec 7, 2026, 4:45 PM ET** (PM capture sweep; added C-0085–C-0088, closed C-0014) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 81 open · 32 closed in [done.md](done.md)
+As of **Mon Dec 7, 2026, 9:45 PM ET** (9:30 PM capture sweep; added C-0089–C-0090, promoted C-0074 to a joint item) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 83 open · 32 closed in [done.md](done.md)
 Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ---
@@ -104,6 +104,18 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Account:** internal · **Added:** 2026-12-03 · **Status:** open
 
 ## 🟠 Due in the next 7 days (Dec 7 – Dec 13)
+
+### C-0089 · Mercor: get Joe the executed contract copy for Melissa
+- **Owner:** Vinnie · **For:** Joe Orlich → Melissa Chin (Mercor procurement) · **Due:** 2026-12-08 (Tue, promised "hold on" Dec 7 evening)
+- **What:** Melissa asked Joe for a copy of the executed $1.5M renewal contract; Joe told her he's getting a signed copy and asked Vinnie for it. Vinnie replied he'd get it to him. The signed DocuSign copy is in Gmail (Dec 3 completion).
+- **Source:** [DM Joe, Dec 7 5:37 PM](https://reductoai.slack.com/archives/D0CBAE5J04W/p1796683030971799) · [Vinnie's reply, 6:09 PM](https://reductoai.slack.com/archives/D0CBAE5J04W/p1796684952964299) · [Slack Connect thread](https://reductoai.slack.com/archives/C0CHFH2399S/p1796688606597909?thread_ts=1796679398.551209&cid=C0CHFH2399S)
+- **Account:** [mercor](../opportunities/mercor/CURRENT.md) · **Added:** 2026-12-07 · **Status:** open — not seen sent
+
+### C-0074 · Mercor: follow up with Chris (platform) to schedule time this week
+- **Owner:** Joe Orlich + Vinnie · **For:** Chris Setian (Mercor) · **Due:** 2026-12-11 (Fri, "this week")
+- **What:** Platform track, separate from Arth's data-acquisition track: reach Chris (Satyan also named) to explore platform growth. Builds on the use-case hypotheses (C-0073). Was Joe's partnership-meeting request; the Dec 7 handoff made it joint.
+- **Source:** [Dec 4 planning](https://notes.granola.ai/d/not_j1wasyx6mekz03) · [Mercor Handoff, Dec 7](https://notes.granola.ai/d/not_hn2nm1fd9epozb) · [note](../internal/meetings/2026-12-07-mercor-handoff.md)
+- **Account:** [mercor](../opportunities/mercor/CURRENT.md) · **Added:** 2026-12-04 · **Status:** open
 
 ### C-0003 · DHL: move close date to January if no procurement clarity
 - **Owner:** Vinnie · **For:** Dan Teller, Mel · **Due:** 2026-12-09 (Wed, Dec 9 testing-plan review)
@@ -262,6 +274,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [Group DM Omar/Arth, Dec 4](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796432574848889) · [#vibe-coding Devin thread, Dec 4](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796423534822709?thread_ts=1796422384.536959&cid=C08U6KF4AGM)
 - **Account:** [plante-moran](../opportunities/plante-moran/CURRENT.md) · **Added:** 2026-12-05 · **Status:** open — internal draft being revised, not sent
 - **Dec 7 PM:** Vinnie sent Devin five revisions (real messy tax docs, API/Atlas/Doc Agents interactive, Sol 6.1 / Sonnet 5.5 pricing comparison, Micro1 Deep Extract benchmark, approved peer text verbatim). Devin rebuilding the internal page. [thread](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796679333428359?thread_ts=1796422384.536959&cid=C08U6KF4AGM)
+- **Dec 7 evening:** Vinnie sent more revisions (5:17–9:37 PM): harder real-world financial statements, drop the "start with your own pages" section, Extract at 20¢/page, drop batch pricing and the OpenAI/Sonnet comparison, gridlines, volume-discount note, BCBS-style interactivity, peer section moved up, Plante Moran logo and summary. Devin's 9:39 PM build has these; still internal, not sent. Check the 20¢/page Extract figure against the pricing reference before it goes to Fred. Omar's two tax-prep agent demos (C-0050) can go with it. [thread](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796697564251739?thread_ts=1796422384.536959&cid=C08U6KF4AGM)
 
 ### C-0077 · Reducto Office outreach: add tagged territory accounts to sprints
 - **Owner:** Vinnie · **For:** Jenny Ngo (sales subteam) · **Due:** none stated
@@ -410,9 +423,8 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 | ID | Who owes it | What | Due | Account | Source |
 |---|---|---|---|---|---|
-| C-0074 | Joe Orlich | Send Chris (Mercor) a partnership meeting request next week (Chris OOO) | Dec 11 | [mercor](../opportunities/mercor/CURRENT.md) | [Dec 4 planning](https://notes.granola.ai/d/not_j1wasyx6mekz03) |
 | C-0049 | Fred De Letter (Plante Moran) | Sample docs; connect Reducto with others in his org; confirm Dec 9 or 10 follow-up. Pipelines on his docs (Arth builds) are blocked on this | Dec 9–10 | [plante-moran](../opportunities/plante-moran/CURRENT.md) | [Dec 3 call](https://notes.granola.ai/d/not_jkxpuja6q6qa6z) |
-| C-0050 | Omar Alhait | Workflow limitations at other accounting firms, for Plante Moran | none | [plante-moran](../opportunities/plante-moran/CURRENT.md) | [Group DM, Dec 3](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796332895008119) · [Dec 4: Omar and Arth gathering tax-prep-agent examples](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796432509401979) · [Dec 7: Vinnie asked again](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796678407958169) |
+| C-0050 | Omar Alhait | Workflow limitations at other accounting firms, for Plante Moran | none | [plante-moran](../opportunities/plante-moran/CURRENT.md) | [Group DM, Dec 3](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796332895008119) · [Dec 4: Omar and Arth gathering tax-prep-agent examples](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796432509401979) · [Dec 7: Vinnie asked again](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796678407958169) · [Dec 7 5:22 PM: Omar delivered two allowlisted tax-prep agent demos (touchless 1040, payroll tie-out); limitations write-up not yet seen](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796682148381109) |
 | C-0051 | Santhosh (Hexaware) | Book the Jith call week of Dec 7; send monthly page volume | Dec 11 | [hexaware](../opportunities/hexaware/CURRENT.md) | [Nov 30 review](https://notes.granola.ai/d/not_q30mxfxmb1vmnp) |
 | C-0052 | Abhi Arya | Move Hexaware onto the v2 Atlas API (held: no credit top-up until deal is clearer) | Dec 3 | [hexaware](../opportunities/hexaware/CURRENT.md) | Group DM Abhi/Ryan, Nov 30 |
 | C-0053 | Ishita Arora | Atlas EU data-residency and compliance answers | none | [hexaware](../opportunities/hexaware/CURRENT.md) | [#atlas-gtm, Nov 19](https://reductoai.slack.com/archives/C0B4UNJ96KG/p1795105423300849) |
@@ -429,6 +441,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 | C-0064 | Livia Han | Summit registration page and Nooks invite sequence (due Dec 8 per ABM All Hands) | Dec 8 | internal | [Revenue Weekly, Dec 1](https://notes.granola.ai/d/not_9hnk8rdctog84v) |
 | C-0087 | Samuel Rutka + support (for Mark Terwilliger) | Confirm Levy's Sep/Oct/Nov Parse amounts so Mark can decide the full credit | none | [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) | [#deal-desk, Dec 7](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796674370697859) |
 | C-0088 | Justworks team (LiRen Zhu et al.) | Reply with a time for a quick updates call this week (Vinnie asked Dec 7; Jason Lillie introduced as CSM) | Dec 11 | [justworks](../opportunities/justworks/CURRENT.md) | [Slack Connect, Dec 7](https://reductoai.slack.com/archives/C0CK22WE2EM/p1796677428220159) |
+| C-0090 | Arth Bohra | Loop Vinnie and Joe in when new Mercor data-team use cases or adoption openings come up (anonymization, more volume) | none | [mercor](../opportunities/mercor/CURRENT.md) | [Mercor Handoff, Dec 7](https://notes.granola.ai/d/not_hn2nm1fd9epozb) |
 
 ---
 
