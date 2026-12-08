@@ -29,3 +29,7 @@ Recent entries: `grep "^## \[" brain/log.md | tail -10`
 - Outcomes filed: wiley (lost: price before value, single-threaded through a coach), sensiba (lost: decision maker not looking), amtrust and eq-collaborative (lost: stalled, no reply), ascent-funding (won: simple docs, tailored workflow, hands-on guidance, dated signing push).
 - New guidance: value story before the order form; coach vs champion and the contact's personal win; failure modes and a day 3–4 check-in for unassisted trials; buyer-worded POC metrics; ROI per business unit; confirm the incumbent's underlying model; cheaper parse tier and renewal sizing; Atlas POC qualification.
 - Evidence is internal meeting notes, which are seller-side readouts; confidence labels unchanged.
+
+## [2026-12-08] ingest | mtm account context build | plays/land-small-then-expand
+- New evidence: multi-team customer outgrew Growth on governance (SSO/RBAC/cost centers/audit) rather than usage; side-team pipeline stalled during the enterprise pricing talk. Guidance added: price the step-up on governance; track each team's ask as part of the deal.
+- Evidence: account brief built from Granola notes, Gong transcripts and email; deal outcome not yet known, confidence unchanged.

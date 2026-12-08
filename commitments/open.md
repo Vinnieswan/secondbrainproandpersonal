@@ -75,6 +75,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **What:** Vinnie wrote Dec 2 asking to chat Friday with updates and pipelines ready; Amanda said yes. No calendar invite found for Dec 4 — send one or set a time.
 - **Source:** [Gmail thread, Dec 2](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1873908860309286446)
 - **Account:** [mtm](../opportunities/mtm/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — no invite on calendar; no MTM meeting in Granola as of 4:40 PM Dec 4
+- **Dec 8:** still no meeting or pipeline. Full thread shows Amanda sent the field spec Oct 23 and followed up Nov 2, Nov 13 and Nov 30; Vinnie promised Oct 26–27, then Friday Dec 4. She is on Grace's Dec 8 product email and may join Wednesday's pricing call. [thread](../opportunities/mtm/sources/email/2026-08-18-mtm-connect-transit-amanda-mcatee.md)
 
 ### C-0075 · Rotate the GitHub token pasted in #vinnie-daily
 - **Owner:** Vinnie · **For:** self (security) · **Due:** 2026-12-04 (Fri)
@@ -156,6 +157,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Account:** [mtm](../opportunities/mtm/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
 - **Dec 7:** Wed Dec 9, 1:30–2:00 PM ET pricing call with Amanda Roth, Max Kostovetski, Jeff Took (procurement), Grace and Shahaf. Usage: 5,064 pages in Oct, 6,966 in Nov, 16,520 year to date, 53% Extract / 44% Parse. BAA signed. Asks: SSO/Entra ID, RBAC, cost centers, budgets, audit. Enterprise price is not sourced (Deal Desk / Grace). Dec 2 recap draft to Jeff Took is unsent. Salesforce opp "MTM | Renewal | Q4 2026" is Grace's, $40,194.
 - **Dec 8 AM:** Grace offered to sync before the next MTM call. [DM Grace, 9:38 AM](https://reductoai.slack.com/archives/D0BD8A10M7S/p1796740729244369)
+- **Dec 8 PM:** account context built ([brief](../opportunities/mtm/account-brief.md)). Joseph's Aug 17 internal read put the current annual minimum at ~$31K (AI summary, confirm with Grace); renewal opp is $40,194. Dec 2 recap draft confirmed still unsent.
 
 ### C-0018 · DHL: align with Ryan on the success criteria and answer cost per transaction
 - **Owner:** Vinnie · **For:** Dan Teller, Mel; DHL technical owner · **Due:** 2026-12-09 (inferred: Europe review)
@@ -313,6 +315,12 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — discussed with Joseph Dec 2; for the Dec 4 call
 - **Dec 4 evidence:** Dec 4: inspect deployed pipeline and assist migration to /extract; Thomas says standalone Parse output is unnecessary. Migration not verified. [Levy reconnect, Dec 4](../opportunities/levy-law-firms/transcripts/meetings/gong/3190208704851706963.md)
 - **Dec 4 PM:** the SE (via Devin) delivered a validated /extract request JSON and a draft customer email ([Devin DM, 2:32 PM](https://reductoai.slack.com/archives/D0BMPDETSN9/p1796412773268169)). Next: Vinnie sends it to Thomas (can go with the C-0005 email). Caveat: /extract returns no `result.parse`.
+
+### C-0094 · MTM: hand the driver's-license pipeline to Steve Preston and scope background checks
+- **Owner:** Vinnie · **For:** Sean McNeilly, Steve Preston (MTM credentialing) · **Due:** none stated
+- **What:** Oct 27 next steps: share the 50-state driver's-license pipeline and API access with Steve Preston (dev lead); get MTM's background-check approval matrix to scope Workflows. Joseph told Sean on Nov 5 to sign up in Studio (credits bill to MTM's account). No evidence the pipeline was handed over.
+- **Source:** [Credentialing touchbase, Oct 27](https://notes.granola.ai/d/not_d8sow59yj717vj) · [API keys thread](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1880324482679330784)
+- **Account:** [mtm](../opportunities/mtm/CURRENT.md) · **Added:** 2026-12-08 · **Status:** open — status unknown; confirm before the Dec 9 call
 
 ### C-0032 · MTM: set up the shared Teams channel
 - **Owner:** Vinnie · **For:** Amanda Roth (MTM), Grace Riley

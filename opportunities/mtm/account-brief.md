@@ -9,10 +9,10 @@ Medical Transportation Management (MTM Inc / "MTM Health", Lake Saint Louis, MO;
 | When | What | Evidence |
 |---|---|---|
 | 2025-12-04 | "MTM Inc" Closed Won (New Business), owner Adit Abraham; amount recorded as $0 in Salesforce | Salesforce `006an00000xGu9dAAQ` |
-| 2026-06-11 | Platform follow-up call with Henry (Chief of Staff) on MTM Link handwritten forms | [Gong 6333819774021462906](transcripts/meetings/gong/) |
+| 2026-06-11 | Platform follow-up call with Henry (Chief of Staff) on MTM Link handwritten forms | [Gong 6333819774021462906](transcripts/meetings/gong/6333819774021462906.md) |
 | 2026-08-17 | Joseph's internal read: lifetime invoiced ~$33K; **annual minimum / platform fee $31K**; older plan at 2¢ per credit; usage far below the minimum | [Granola, internal](transcripts/meetings/granola/2026-08-17-vinnie-joseph-sync-on-mtm.md) — AI summary, confirm with Grace |
 | 2026-10-11 | "MTM \| Renewal \| Q4 2026" opened: **owner Grace Riley, $40,194, close 2026-12-31, stage 1. Discovery, forecast Omitted**, no Next Step | Salesforce `006an00000wfbaZAAQ` |
-| 2026-12-02 | MTM says it has outgrown Growth on controls, not usage; asks for an Enterprise proposal with 12-month committed usage | [Dec 2 notes](transcripts/meetings/granola/2026-12-02-mtm-reducto-subscription-review.md) |
+| 2026-12-02 | MTM says it has outgrown Growth on controls, not usage (Max [04:30], [22:09]); asks for an Enterprise proposal with 12-month committed usage. Amanda Roth expects November volume to hold "at least" for 12 months ([25:06]). MTM gave no budget figure | [Dec 2 notes](transcripts/meetings/granola/2026-12-02-mtm-reducto-subscription-review.md) · [Gong transcript](transcripts/meetings/gong/4762306512862267989.md) |
 
 Reading of the numbers (inference, not confirmed): $40,194 is about 30% above the $31K minimum Joseph cited in August, so it may already include an Enterprise uplift. Usage at list rates is only ~$2K–$3K a year ([pricing draft §3](outputs/2026-12-09-pricing-proposal-draft.md)), so the price is almost all platform fee. Jeff Took (procurement) will see that gap. Ask Grace which number is today's contract before the call.
 
@@ -33,7 +33,7 @@ Credentialing alone (2,000–3,000 DLs plus as many background checks a month) c
 |---|---|---|
 | Amanda Roth | Director, Product Management (claims & billing); primary internal Reducto contact | Champion candidate. Introduced the transit team; got security approval for Teams (via Patrick Higgins) |
 | Max Kostovetski | Senior architect; cloud infrastructure and vendor contracts | Technical evaluator; raised that MTM outgrew Growth on controls, not usage |
-| Jeff Took | Director, Procurement | Initiated the subscription review via Henry (Nov 19); missed Dec 2 (OOO); auto-reply only to the Dec 9 invite |
+| Jeff Took | Director, Procurement (email signature) | Max: "he's in charge of our procurement and contracts" and must be included ([04:07]). Initiated the subscription review via Henry (Nov 19); missed Dec 2 (OOO); auto-reply only to the Dec 9 invite |
 | K. Germano | unknown (accepted Dec 9 invite) | New name — ask role on the call |
 | Amanda McAtee | Transit product lead (MobilityDirect) | Has chased Reducto 4 times since Oct 23 — at risk of souring |
 | Aaron Ammon | Software architect (transit; referred credentialing) | Technical influencer across teams |
