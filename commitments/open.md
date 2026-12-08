@@ -61,13 +61,6 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ---
 
-### C-0010 · Mercor: fix gaps in the signed order form
-- **Owner:** Vinnie (with Grace Riley, Deal Desk) · **For:** Chris Setian (Mercor), Grace · **Due:** 2026-12-04 (Fri, renewal date)
-- **What:** The signed form is missing the agreed overage rate and the new Fremont address (asked Nov 24), and Grace's "expiration without renewal" wording. Decide with Grace whether an amendment or side letter is needed.
-- **Source:** [Mercor group DM, Nov 24](https://reductoai.slack.com/archives/C0CHFH2399S/p1795563476887769) · [#deal-desk, Nov 23](https://reductoai.slack.com/archives/C0B8QJ7796D/p1795463503827749) · [signed Dec 3](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796347764584239)
-- **Account:** [mercor](../opportunities/mercor/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
-- **Dec 7:** Chris Setian asked whether the $1.5M contract is finalized; Joe confirmed the countersigned order form was received. The overage-rate, address and expiration-wording gaps were not raised in the thread. [group DM](https://reductoai.slack.com/archives/C0CHFH2399S/p1796674979305379)
-
 ### C-0065 · Levy: decide the November Parse credit and 4M/5M package figures before the 2 PM call
 - **Owner:** Vinnie (with Billing) · **For:** Thomas Michael (Levy); Ryan Clymer (covering the call) · **Due:** 2026-12-04 (Fri, before 2 PM)
 - **What:** Thomas's Dec 3 reply (unread in Gmail) reconciles the portal count and asks for the Studio pipeline fix and a credit back for the separate Parse calls (~$2.4K in November). The call brief tells Ryan to get credit and pricing figures from Vinnie first.
@@ -119,12 +112,6 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [#ask-customer-trust thread, Dec 7–8](https://reductoai.slack.com/archives/C0CLQ3UG4RX/p1796707838998609?thread_ts=1796675880.428279&cid=C0CLQ3UG4RX)
 - **Account:** [servus-credit-union](../opportunities/servus-credit-union/CURRENT.md) · **Added:** 2026-12-08 · **Status:** open
 
-### C-0074 · Mercor: follow up with Chris (platform) to schedule time this week
-- **Owner:** Joe Orlich + Vinnie · **For:** Chris Setian (Mercor) · **Due:** 2026-12-11 (Fri, "this week")
-- **What:** Platform track, separate from Arth's data-acquisition track: reach Chris (Satyan also named) to explore platform growth. Builds on the use-case hypotheses (C-0073). Was Joe's partnership-meeting request; the Dec 7 handoff made it joint.
-- **Source:** [Dec 4 planning](https://notes.granola.ai/d/not_j1wasyx6mekz03) · [Mercor Handoff, Dec 7](https://notes.granola.ai/d/not_hn2nm1fd9epozb) · [note](../internal/meetings/2026-12-07-mercor-handoff.md)
-- **Account:** [mercor](../opportunities/mercor/CURRENT.md) · **Added:** 2026-12-04 · **Status:** open
-
 ### C-0003 · DHL: move close date to January if no procurement clarity
 - **Owner:** Vinnie · **For:** Dan Teller, Mel · **Due:** 2026-12-09 (Wed, Dec 9 testing-plan review)
 - **What:** Promised to push DHL to January if procurement wasn't clear by Dec 1. Still Q4 Best Case as of Nov 30.
@@ -146,26 +133,12 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Account:** [dhl](../opportunities/dhl/CURRENT.md) · **Added:** 2026-12-07 (Oct–Nov backfill) · **Status:** open
 
 
-### C-0078 · Mercor: ask whether a PO is coming for the hosted API order form, and send the post-setup email
-- **Owner:** Vinnie · **For:** Mark Terwilliger (Billing); Chris Setian (Mercor) · **Due:** 2026-12-08 (Tue, inferred: the $325K first quarterly invoice went out Dec 4)
-- **What:** Mark asked Vinnie to check with Mercor whether a PO is expected for the hosted API order form (a PO came through Ramp for the VPC form only). Deal Desk also marked account setup complete and said the customer follow-up email is Vinnie's. No reply from Vinnie seen in the thread.
-- **Source:** [#deal-desk Mercor thread, Dec 4 12:41 PM](https://reductoai.slack.com/archives/C0B8QJ7796D/p1795463736114549)
-- **Account:** [mercor](../opportunities/mercor/CURRENT.md) · **Added:** 2026-12-07 · **Status:** open
-- **Dec 7 triage:** the PO question is still outstanding.
-- **Dec 7 late:** a PO question to Melissa Chin is drafted and not sent. The repo's first quarterly invoice is $325K; 25% of the $1.5M terms is $375K. Mark needs to reconcile the two figures before this is treated as settled.
-
 ### C-0071 · Rockwell: reconvene with Martin Ramirez next week
 - **Owner:** Vinnie · **For:** Martin Ramirez (Rockwell Automation), James Gashi · **Due:** 2026-12-11 (Fri, "next week")
 - **What:** Follow-up after he reviews the compliance/technical materials; go deep on the no-training accuracy claim and FedRAMP/VPC. The Dec 4 call was cut short.
 - **Source:** [Rockwell <> Reducto, Dec 4](https://notes.granola.ai/d/not_7mejvmdi81t5ub) · [note](../internal/meetings/unmapped/2026-12-04-rockwell-automation-follow-up.md)
 - **Account:** [rockwell](../opportunities/rockwell/CURRENT.md) · **Added:** 2026-12-04 · **Status:** open
 - **Dec 7:** reconvene by Fri Dec 11. Overview draft `1a242ffcec5aa1a0` is still unsent.
-
-### C-0072 · Mercor: in-person sync with Arth in SF next week
-- **Owner:** Vinnie · **For:** Joe Orlich, Arth Bohra · **Due:** 2026-12-11 (Fri, during the SF holiday-party trip)
-- **What:** Meet Arth (back Dec 5) on Mercor use cases and expansion; possibly tease R1 Mini and router.
-- **Source:** [Mercor Account Planning, Dec 4](https://notes.granola.ai/d/not_j1wasyx6mekz03) · [note](../internal/meetings/2026-12-04-mercor-account-planning.md)
-- **Account:** [mercor](../opportunities/mercor/CURRENT.md) · **Added:** 2026-12-04 · **Status:** open
 
 ### C-0015 · Keynote invitee list for the Jan 28 New York event
 - **Owner:** Vinnie · **For:** Livia Han · **Due:** 2026-12-09 (Wed)
@@ -292,12 +265,6 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Account:** [rockwell](../opportunities/rockwell/CURRENT.md) · **Added:** 2026-12-04 · **Status:** open
 - **Dec 7:** proposed reconvene date is Fri Dec 11. The Dec 4 overview is still Gmail draft `1a242ffcec5aa1a0`. Before sending, the FedRAMP line has to say plainly that Reducto is not certified, and the "cost with one language" line needs checking.
 
-### C-0073 · Mercor: build use-case and team hypotheses to validate with Chris
-- **Owner:** unassigned in the notes (Vinnie and Joe) · **For:** Joe Orlich, Grace Riley · **Due:** none stated
-- **What:** LLM-inferred research on Mercor teams and use cases, with input from Adit and Arth; produce likely teams and titles (e.g. Kwai, head of data acquisition engineering) to suggest to Chris.
-- **Source:** [Mercor Account Planning, Dec 4](https://notes.granola.ai/d/not_j1wasyx6mekz03)
-- **Account:** [mercor](../opportunities/mercor/CURRENT.md) · **Added:** 2026-12-04 · **Status:** open — owner unclear
-
 ### C-0076 · Plante Moran: review Devin's landing page and send it to Fred
 - **Owner:** Vinnie · **For:** Fred De Letter (Plante Moran) · **Due:** none stated (before the Dec 9–10 follow-up, C-0049)
 - **What:** Vinnie told Omar and Arth he is sending Fred a landing page with accounting-firm examples, their challenges and how Reducto helped. Devin's internal draft is live at apps.reducto.ai/internal/plante-moran. Before sending: review claims, add the calendar link to the CTA, decide on landing-inputs.json, switch to an expiring external share link. Related to C-0027 (peer tax-firm items) and C-0050 (Omar's examples).
@@ -397,11 +364,6 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [#vibe-coding, Nov 19](https://reductoai.slack.com/archives/C08U6KF4AGM/p1795114088204169)
 - **Account:** [dhl](../opportunities/dhl/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
 
-### C-0041 · Mercor: set a deeper discovery call with Keya
-- **Owner:** Vinnie · **For:** Raunak, Keya Varia (Mercor)
-- **Source:** [Vinnie / Keya, Nov 20](https://notes.granola.ai/d/not_rrv6f0x2bpfmy3)
-- **Account:** [mercor](../opportunities/mercor/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
-
 ### C-0042 · Send James ABM account messaging and easy openers
 - **Owner:** Vinnie · **For:** James Gashi
 - **What:** Messaging for Conduent, Elevance Health, Marsh, H&R Block, DHL; openers for Bridgewater and Wiley.
@@ -470,7 +432,6 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 | C-0056 | WPP (Lokesh, Hemant, Suresh) | Market schemas (FR, NL, ES, UK); ~10 ground-truth invoices per market; outward Teams channel; eval checklist. Code freeze Dec 11 | Dec 11 | [wpp](../opportunities/wpp/CURRENT.md) | [Nov 20 kickoff](https://notes.granola.ai/d/not_le4nss1rwggdd8) |
 | C-0057 | Sofie Netteberg (NextEra) | More wind-tech manuals; intro to project PM and tech lead (trial account blocked on this). Decision window ~Dec 3 has passed | none | [nextera-energy](../opportunities/nextera-energy/CURRENT.md) | [Nov 19 call](https://notes.granola.ai/d/not_w69bei33n1se0i) |
 | C-0058 | Ascent (Garrett, Sid) + Josh Rosenblum | Invoice recipient switch to accounting, then payment; schema review and revised fields; Josh to simplify schemas first | none | [ascent-funding](../opportunities/ascent-funding/CURRENT.md) | [Dec 3 check-in](https://notes.granola.ai/d/not_432h3julf337ou) |
-| C-0059 | Mercor (Keya) + Henry Plagemann | ~500 data samples; data-acquisition channel; Slack Connect invite to Raunak; status of the separate VPC order form | none | [mercor](../opportunities/mercor/CURRENT.md) | [Nov 19 call](https://notes.granola.ai/d/not_prfd4jxo2opmsr) · #internal-mercor Nov 20 |
 | C-0060 | James Gashi | Pull ~80 prospects across the ABM accounts; call Bob Crawford (H&R Block) with the peer reference | none | internal / [h-r-block](../opportunities/h-r-block/CURRENT.md) | [Dec 1 1:1](https://notes.granola.ai/d/not_oh1o64qq93qp20) |
 | C-0061 | Aditya Raj (EXL) | Sample Excel after client-data check | Nov 27 | EXL | [Nov 20 call](https://notes.granola.ai/d/not_uvajs6pyaxfuwo) |
 | C-0062 | Sid Pagariya | Talk tracks steering the Azure/AKS customer away from on-prem | none | internal | [Group DM, Dec 2](https://reductoai.slack.com/archives/C0CP0DRSEBT/p1796249545229559) |
@@ -478,8 +439,6 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 | C-0064 | Livia Han | Summit registration page and Nooks invite sequence (due Dec 8 per ABM All Hands) | Dec 8 | internal | [Revenue Weekly, Dec 1](https://notes.granola.ai/d/not_9hnk8rdctog84v) |
 | C-0087 | Samuel Rutka + support (for Mark Terwilliger) | Confirm Levy's Sep/Oct/Nov Parse amounts so Mark can decide the full credit | none | [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) | [#deal-desk, Dec 7](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796674370697859) |
 | C-0088 | Justworks team (LiRen Zhu et al.) | Reply with a time for a quick updates call this week (Vinnie asked Dec 7; Jason Lillie introduced as CSM) | Dec 11 | [justworks](../opportunities/justworks/CURRENT.md) | [Slack Connect, Dec 7](https://reductoai.slack.com/archives/C0CK22WE2EM/p1796677428220159) |
-| C-0090 | Arth Bohra | Loop Vinnie and Joe in when new Mercor data-team use cases or adoption openings come up (anonymization, more volume) | none | [mercor](../opportunities/mercor/CURRENT.md) | [Mercor Handoff, Dec 7](https://notes.granola.ai/d/not_hn2nm1fd9epozb) |
-
 **Dec 7 Gmail recheck on C-0055:** Richard Parnell replied Dec 7 at 3:33 PM ET (`1a2523622d9376ed`) with more security questions. Ryan is handling the answers. C-0017 stays closed: the Dec 4 reply to Boyan was sent. The 10:15 AM triage conflict is resolved.
 
 ---

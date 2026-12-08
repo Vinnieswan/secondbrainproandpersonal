@@ -6,15 +6,19 @@
 - **Status:** active
 - **Outcome:** won 2026-12-04 — $1.5M hosted renewal recommit (Chris and Kuai aligned combined usage at $1.5M, Nov 22); signed Dec 3 by CFO Kevin Shiau; Closed Won Dec 4 per #sales-wins (owner Grace Riley)
 - **Stage / forecast:** renewal Closed Won $1.5M ARR, not net new (Dec 3 readback showed −$276,297 Net New ARR) · $250K VPC order form executed Dec 2 · Q1 expansion opp owned by Joe Orlich since Nov 30 · nothing in Vinnie's Q4/Q1 forecast
-- **Next step:** Vinnie asks Mercor whether a PO is coming for the hosted API order form and sends the post-setup email (C-0078) — due 2026-12-08; then Vinnie + Joe follow up with Chris on the platform track (C-0074) — due 2026-12-11
+- **Next step:** none dated — Vinnie confirmed Dec 8, 10:42 AM ET that the open Mercor items are done
 - **Last customer touch:** 2026-12-07 — Vinnie sent Melissa the order form PDF in Slack Connect, 11:38 PM ET ([message](https://reductoai.slack.com/archives/C0CHFH2399S/p1796704737085719))
-- **We owe them:** PO question and post-setup email (C-0078); signed-form gaps, overage rate and Fremont address (C-0010, was due Dec 4); preferred-approach docs for Karteek (Raunak, not verified sent); deeper discovery call with Keya (C-0041)
-- **They owe us:** ~500 data samples and the data-acquisition channel (C-0059); PO status for the hosted form; their AWS account ID so Reducto can grant ECR access for the on-prem images (Dec 7, internal Slack)
+- **We owe them:** nothing on the tracked list. Vinnie confirmed Dec 8, 10:42 AM ET that the open Mercor items are done, including the signed copy to Melissa
+- **They owe us:** nothing on the tracked list (C-0059 closed on the same confirmation). Their AWS account ID for ECR access is still unnamed in the Dec 8 refresh and is not a reminder item
 - **People:** Chris Setian (EM, Studio platform; renewal sponsor) · Kevin Shiau (CFO, signer) · Melissa Chin (procurement) · Kuai Yu (data acquisition eng lead, VPC buyer) · Drew Kringel (technical evaluator) · Keya Varia (data partnership)
-- **MEDDPICC gaps:** expansion economic buyer, use cases and metrics not mapped (C-0073). Dec 7 split: Arth owns the data-acquisition track (Kwai; PII today, anonymization next), Vinnie + Joe own the platform track (Chris, Satyan)
+- **MEDDPICC gaps:** expansion economic buyer, use cases and metrics not mapped. Dec 7 split: Arth owns the data-acquisition track (Kwai; PII today, anonymization next), Vinnie + Joe own the platform track (Chris, Satyan). Those follow-ups are not open reminders
 - **Risks:** Parse R-1 rate mismatch ($4.25 in signed table vs $4 agreed) unresolved; VPC vs hosted consumption pool open; known detractor from the past runaway-usage incident; Dec 7 on-prem kickoff not verified held; OCR v4 and Parse Pro are not yet available on-prem (API work under way) and the on-prem R-1 fallback design has no owner
-- **Newest source:** [Slack Connect, Dec 7 11:38 PM](https://reductoai.slack.com/archives/C0CHFH2399S/p1796704737085719) · [Mercor Handoff, Dec 7](../../internal/meetings/2026-12-07-mercor-handoff.md) · [Dec 8 refresh](updates/dossier/2026-12-08T150500Z.md)
+- **Newest source:** Vinnie confirmed in chat, Dec 8 10:42 AM ET
 <!-- snapshot:end -->
+
+## December 8, 2026 — Vinnie closed the open Mercor reminders
+
+Vinnie confirmed in chat at 10:42 AM ET that he already sent Melissa the signed renewal copy and that all open Mercor items are done. Closed on that confirmation: C-0089, C-0078, C-0074, C-0073, C-0072, C-0059, C-0041, C-0010 and C-0090. He asked not to be reminded about them.
 
 ## December 8, 2026 — daily refresh: on-prem build progress
 
