@@ -1,7 +1,7 @@
 # H&R Block — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-07
+## Snapshot — as of 2026-12-08
 
 - **Status:** closed
 - **Outcome:** lost 2026-09-02 — Bob Crawford paused for bandwidth on Sept 2 (said he wanted to come back); H&R Block Land is Closed Lost in Salesforce
@@ -12,9 +12,13 @@
 - **They owe us:** nothing open
 - **People:** Bob Crawford (Technology Manager, Document Processing; historical champion candidate) · Mike Brown (director, named Jul 30; meeting not verified) · decision maker not confirmed
 - **MEDDPICC gaps:** economic buyer, champion, metrics, decision criteria, decision process, paper process
-- **Risks:** Bob's email goes before tax season ends (Dec 1 plan was to wait); Kyle Donaldson's blank first name and John Rajan's reversed name may break greetings; Rob Horrobin appears to have left
-- **Newest source:** [Dec 7 persona field rewrite](deliverables/2026-12-07-persona-field-rewrite/README.md)
+- **Risks:** Bob's email goes before tax season ends (Dec 1 plan was to wait); Investor Day on Dec 3 named Eliminate Data Entry and more than 20% fewer variable labor hours (~$100M) by FY2029, the same job Bob evaluated, which does not reopen the Closed Lost opportunity; Kyle Donaldson's blank first name and John Rajan's reversed name may break greetings; Rob Horrobin appears to have left
+- **Newest source:** [Dec 8 Atlas ABM research](research/2026-12-08-atlas-abm.md)
 <!-- snapshot:end -->
+
+## December 8, 2026 — Atlas ABM research filed
+
+[Research note](research/2026-12-08-atlas-abm.md). Nothing sent. New against this snapshot: the Dec 3 Investor Day set FY2029 targets and named Eliminate Data Entry (agentic AI for information gathering and document readiness), aiming at more than 20% fewer variable labor hours, about $100M, by FY2029. That matches the draft-return job Bob Crawford paused on Sept 2. It does not create an open opportunity. Older research already expected a December Investor Day but did not have the date or the labor-hour target. The 69-person list stays in the Atlas seed.
 
 ## December 7, 2026 — Persona fields rewritten for the Nooks sequence
 
