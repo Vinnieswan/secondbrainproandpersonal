@@ -3,6 +3,8 @@
 Created 2026-12-08 at Vinnie's request, for the Wed Dec 9, 10:00–10:30 AM ET call with Filipe Franco. **Draft. Not shared with DHL.**
 
 - **Current deck (Claude Slides, Reducto Design System):** https://claude.ai/artifact/Daa7zfZ3Tj2LThuDGHfdt4. It's private to Vinnie until he shares it. Open it to edit the mutual action plan table live on the call. It downloads as PPTX or PDF.
+- **Full deck at a glance:** [all six slides in one image](2026-12-09-dhl-deck-all-slides.png) and [PDF](2026-12-09-dhl-poc-plan-and-pricing.pdf), printed locally from the deck files on 2026-12-08 (table styling is a little plainer than in Claude Slides).
+- **Deck source:** [slides, CSS and index](2026-12-09-dhl-deck-source/), copied from the live Claude Slides deck on 2026-12-08 (pricing slide without the "What it covers" column). Fonts and the design system tokens are not copied; they come from the Reducto Design System.
 - **Superseded:** the earlier Reducto Office version (office.reducto.ai file f19a01cb…) and its exported .pptx, which priced Parse and Extract. Don't use them.
 
 ## Slides
