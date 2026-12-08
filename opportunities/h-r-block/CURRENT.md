@@ -6,15 +6,19 @@
 - **Status:** closed
 - **Outcome:** lost 2026-09-02 — Bob Crawford paused for bandwidth on Sept 2 (said he wanted to come back); H&R Block Land is Closed Lost in Salesforce
 - **Stage / forecast:** Closed Lost (H&R Block Land, close 2026-09-02, Nov 20 readback) · no open opportunity · ABM re-engagement in progress
-- **Next step:** none dated — Bob's step-1 Nooks email is set to send now (Vinnie, Dec 7), not seen sent; Vinnie still owes James the Bob Crawford context (C-0043)
+- **Next step:** none dated — Bob Crawford's step-1 email still has not been seen sent (C-0043 still owed). Five other step-1 emails went out Dec 7, 12:29–12:34 PM ET
 - **Last customer touch:** 2026-09-02 — Bob Crawford's pause email ([Gmail](https://mail.google.com/mail/u/0/#all/1a06246210da6cd8)); last call 2026-07-30 ([transcript](transcripts/meetings/gong/1812761287263813682.md))
 - **We owe them:** nothing open (Jul 30 security review and Mike Brown call not verified)
 - **They owe us:** nothing open
 - **People:** Bob Crawford (Technology Manager, Document Processing; historical champion candidate) · Mike Brown (director, named Jul 30; meeting not verified) · decision maker not confirmed
 - **MEDDPICC gaps:** economic buyer, champion, metrics, decision criteria, decision process, paper process
 - **Risks:** Bob's email goes before tax season ends (Dec 1 plan was to wait); Investor Day on Dec 3 named Eliminate Data Entry and more than 20% fewer variable labor hours (~$100M) by FY2029, the same job Bob evaluated, which does not reopen the Closed Lost opportunity; Kyle Donaldson's blank first name and John Rajan's reversed name may break greetings; Rob Horrobin appears to have left
-- **Newest source:** [Dec 8 Atlas ABM research](research/2026-12-08-atlas-abm.md)
+- **Newest source:** Salesforce email Tasks, Dec 7, 12:29–12:34 PM ET (5 step-1 sends)
 <!-- snapshot:end -->
+
+## December 8, 2026 — five step-1 emails sent; Bob's is still unsent
+
+Salesforce logged five step-1 emails sent Dec 7, 12:29–12:34 PM ET: Nicole Chang ("Reducto<>H&R Block Reconnect"), Nathan Rigney, Nathan Hyde, Kevin Kelley and Vinayak Kamat. Bob Crawford's step-1 email has still not been seen sent. The bodies were not copied here. This does not reopen the Closed Lost opportunity.
 
 ## December 8, 2026 — Atlas ABM research filed
 

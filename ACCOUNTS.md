@@ -1,12 +1,13 @@
 # Accounts board
 
-Generated Tue Dec 8, 2026 8:40 AM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
+Generated Tue Dec 8, 2026 9:35 AM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
 
 **69 accounts:** active 22 · nurture 6 · paused 1 · closed 21 · stub 18 · program 1
 
 ## Needs attention
 
 - [ascent-funding](opportunities/ascent-funding/CURRENT.md): active with no dated next step
+- [blue-cross-blue-shield-north-carolina](opportunities/blue-cross-blue-shield-north-carolina/CURRENT.md): stale: log has 2026-12-08 entry after snapshot as of 2026-12-07
 - [dodge-construction](opportunities/dodge-construction/CURRENT.md): active but last customer touch 2026-10-23 (>30 days): nurture?
 - [equifax](opportunities/equifax/CURRENT.md): active with no dated next step
 - [hackensack-meridian-health](opportunities/hackensack-meridian-health/CURRENT.md): active with no dated next step
@@ -15,9 +16,12 @@ Generated Tue Dec 8, 2026 8:40 AM ET by `scripts/snapshots.py board` from the sn
 - [levy-law-firms](opportunities/levy-law-firms/CURRENT.md): next step overdue (due 2026-12-01)
 - [nextera-energy](opportunities/nextera-energy/CURRENT.md): active with no dated next step
 - [not-your-lawyer](opportunities/not-your-lawyer/CURRENT.md): active but last customer touch 2026-08-17 (>30 days): nurture?
+- [plante-moran](opportunities/plante-moran/CURRENT.md): stale: log has 2026-12-08 entry after snapshot as of 2026-12-07
 - [plante-moran](opportunities/plante-moran/CURRENT.md): active with no dated next step
+- [regional-management](opportunities/regional-management/CURRENT.md): stale: log has 2026-12-08 entry after snapshot as of 2026-12-07
 - [regional-management](opportunities/regional-management/CURRENT.md): active with no dated next step
 - [revantage](opportunities/revantage/CURRENT.md): active but last customer touch 2026-10-30 (>30 days): nurture?
+- [tpg](opportunities/tpg/CURRENT.md): stale: log has 2026-12-08 entry after snapshot as of 2026-12-07
 - [travelers](opportunities/travelers/CURRENT.md): next step overdue (due 2026-12-07)
 
 ## Active

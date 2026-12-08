@@ -1,7 +1,7 @@
 # DHL — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-07
+## Snapshot — as of 2026-12-08
 
 - **Status:** active
 - **Outcome:** open
@@ -15,6 +15,10 @@
 - **Risks:** Dec 15 close with no confirmed buyer or procurement path, and the January move is now tied to the Dec 9 review: Dan wants Q1 unless it shows a clear path (C-0003, due 2026-12-09); strict gates (zero fabricated critical values, P95 30s, EU residency); North America GF (Ivan) said no need and NA outreach is paused
 - **Newest source:** Dec 7 use-case blurb sent to Arth at 10:15 PM ET; [MAP, not shared](https://docs.google.com/document/d/11ASErmUA0PVXk_Da-xxuYC1MMXhnH59AJlCUQ4CFQko/edit)
 <!-- snapshot:end -->
+
+## December 8, 2026 — DHL EAF meeting is a different opportunity
+
+"DHL EAF <> Reducto" is booked Wed Dec 16, 9:00–9:30 AM ET. James Gashi organized it with Pramod Bagalwadi, about customs documents, and Vinnie attends as product expert. Pramod's recorded remit is Value Added Services in Middle East and Africa, not the Supply Chain Land deal (Filipe, Dec 9), not GF NZ and Fiji, and not GSC Americas. The snapshot next step is unchanged.
 
 ## December 8, 2026 — Salesforce Next Step
 

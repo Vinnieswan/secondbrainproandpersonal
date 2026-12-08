@@ -6,15 +6,19 @@
 - **Status:** stub
 - **Outcome:** open
 - **Stage / forecast:** not verified — no Salesforce opportunity seen; Atlas ABM prospecting only
-- **Next step:** none dated — check the Nooks-rendered draft, then start step-1 sends in "Conduent - Atlas & Document Agents" (44 enrolled, 0 delivered)
+- **Next step:** 5 step-1 emails sent Dec 7 (12:35–12:44 PM ET: Vincent Olmo, Santhosh Panchapakesan Subramanian, Susan Dockett, Alex Hawkins, Tarun Khatri); watching for replies.
 - **Last customer touch:** none recorded — no customer call, meeting or reply in the folder (Gong archive: 0 matches)
 - **We owe them:** nothing
 - **They owe us:** nothing
 - **People:** not confirmed — Sarra Kell and Susan Dockett remain the strongest reported billing candidates (roles unverified). Dec 8 research names CEO Harsha V. Agadi and CITO Narayanan Sundaresan as context, not as a champion or buyer
 - **MEDDPICC gaps:** all; no confirmed pain, buyer, budget or timeline
 - **Risks:** H6 contract-to-billing hypothesis still unvalidated. Dec 8 public research makes a reusable parsing layer for the AI CoE the lead hypothesis (EOB reuse across other document families). Six targets remain unenrolled
-- **Newest source:** [Dec 8 Atlas ABM research](research/2026-12-08-atlas-abm.md)
+- **Newest source:** Salesforce email Tasks, Dec 7, 12:35–12:44 PM ET (5 step-1 sends)
 <!-- snapshot:end -->
+
+## December 8, 2026 — five step-1 emails sent
+
+Salesforce logged five step-1 emails sent Dec 7, 12:35–12:44 PM ET, to Vincent Olmo, Santhosh Panchapakesan Subramanian, Susan Dockett, Alex Hawkins and Tarun Khatri. No replies are recorded. The bodies were not copied here.
 
 ## December 8, 2026 — Atlas ABM research filed
 

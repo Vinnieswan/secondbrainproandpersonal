@@ -5,16 +5,20 @@
 
 - **Status:** stub
 - **Outcome:** open
-- **Stage / forecast:** no Salesforce opportunity verified · Atlas ABM prospecting (Nooks sequence, five manual email drafts, unsent)
-- **Next step:** none dated — Vinnie reviews the six rewritten Nooks emails and the bounced addresses before sending. Kiran Canchi is do-not-contact
+- **Stage / forecast:** no Salesforce opportunity verified · Atlas ABM prospecting (4 of 6 rewritten Nooks emails sent Dec 7; 2 and the bounced addresses still to review)
+- **Next step:** 4 of the 6 rewritten Nooks emails were sent Dec 7, 12:47–12:52 PM ET (Raghvendra Tripathi, Reddi Gudla, Ashok Chennuru, Bryce Ott). The remaining 2 and the bounced addresses still need review. Kiran Canchi is do-not-contact
 - **Last customer touch:** 2026-11-16 — Nooks call with Kiran Canchi: not his area, procurement only, told not to talk to vendors (per the [Dec 7 chat](transcripts/claude/3a61d913-2b25-435e-8673-b9f3858abb60.md))
 - **We owe them:** nothing
 - **They owe us:** nothing
 - **People:** no champion or buyer · Kiran Canchi is do-not-contact · Vinnie confirmed on Dec 8 this is his account (Salesforce account name Anthem). The Salesforce owner field may still show Jon Gantvoort and may be out of date · prospects include Reddi Gudla, Bryce Ott, Ashok Chennuru and Marla Wilson; none qualified
 - **MEDDPICC gaps:** all: no opportunity yet
 - **Risks:** Health OS is an in-house build, so the open gap is the non-connected fax/PDF tail; bounced emails for Naga Vellala and Ashok Chennuru; Rajeev Ranjan still in another owner's sequence
-- **Newest source:** [Dec 8 Atlas ABM research](research/2026-12-08-atlas-abm.md)
+- **Newest source:** Salesforce email Tasks, Dec 7, 12:47–12:52 PM ET (4 Nooks sends)
 <!-- snapshot:end -->
+
+## December 8, 2026 — four Nooks emails sent
+
+Salesforce logged four of the six rewritten Nooks emails, sent Dec 7, 12:47–12:52 PM ET, to Raghvendra Tripathi, Reddi Gudla, Ashok Chennuru and Bryce Ott. The other two and the bounced addresses still need review. Kiran Canchi stays do-not-contact. The bodies were not copied here.
 
 ## December 8, 2026 — Atlas ABM research filed; Kiran is do-not-contact
 

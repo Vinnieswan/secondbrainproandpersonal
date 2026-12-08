@@ -1,7 +1,7 @@
 # Marsh — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-07
+## Snapshot — as of 2026-12-08
 
 - **Status:** active
 - **Outcome:** open
@@ -12,9 +12,13 @@
 - **They owe us:** Clive's acceptance of the Dec 15 invite (pending as of Dec 3)
 - **People:** Clive Foley (Director of AI Engineering, MMA; first contact) · champion not confirmed · decision maker not confirmed · technical owner not confirmed
 - **MEDDPICC gaps:** all: metrics, economic buyer, decision criteria and process, paper process, confirmed pain, champion; competition seen only in public posts (testing TypeSafe System One)
-- **Risks:** single thread into a large enterprise; MMA builds in-house and is already testing a cheaper classification model; 42 Marsh Mid Level emails ready but unsent
-- **Newest source:** [Dec 7 persona field rewrite](deliverables/2026-12-07-persona-field-rewrite/README.md)
+- **Risks:** single thread into a large enterprise; MMA builds in-house and is already testing a cheaper classification model; six Marsh Mid Level step-1 emails went out Dec 7, and the rest of that ready set was not part of this check. Sam Attwood is out until late January; his auto-reply points to Janice Dawkins
+- **Newest source:** Salesforce email Tasks, Dec 7, 11:40–11:52 AM ET (6 step-1 sends)
 <!-- snapshot:end -->
+
+## December 8, 2026 — six step-1 emails sent
+
+Salesforce logged six step-1 emails sent Dec 7, 11:40–11:52 AM ET: Luis Ticas, Meredith Cheong, Yusuf Supriyanto, Sowmya Yelamanchili, Rodrigo Prado Sepúlveda and Samuel Attwood. Meredith Cheong and Yusuf Supriyanto were out of office until Dec 8. Sam Attwood is on leave until late January, and his auto-reply suggests Janice Dawkins. The bodies were not copied here. The Dec 15 Clive Foley meeting is unchanged.
 
 ## December 7, 2026 — Persona fields rewritten for all 49 sequence contacts
 
