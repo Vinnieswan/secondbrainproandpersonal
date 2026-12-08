@@ -1,6 +1,6 @@
 # Accounts board
 
-Generated Mon Dec 7, 2026 9:41 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
+Generated Mon Dec 7, 2026 10:12 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
 
 **67 accounts:** active 19 · nurture 6 · paused 1 · closed 21 · stub 19 · program 1
 
@@ -26,13 +26,13 @@ Generated Mon Dec 7, 2026 9:41 PM ET by `scripts/snapshots.py board` from the sn
 | [dodge-construction](opportunities/dodge-construction/CURRENT.md) | 2. Scope · Q1 2027 Best Case · $120K Net New ARR · CRM clos… | Vinnie decides whether to close Dodge in Salesforce or get a dated test start from Sujit … | **2026-12-04 overdue** | 2026-10-23 |
 | [travelers](opportunities/travelers/CURRENT.md) | not verified — no Salesforce opportunity verified (account … | Vinnie checks for Sri's slot pick and, if silent, bumps with fresh slots or asks Tyler La… | 2026-12-07 | 2026-11-09 |
 | [mercor](opportunities/mercor/CURRENT.md) | renewal Closed Won $1.5M ARR, not net new (Dec 3 readback s… | Vinnie asks Mercor whether a PO is coming for the hosted API order form and sends the pos… | 2026-12-08 | 2026-12-04 |
-| [dhl](opportunities/dhl/CURRENT.md) | DHL + Land (Supply Chain): Stage 3 Technical & Business Val… | Europe Supply Chain testing-plan review with Filipe and Alexandre (Ryan, Arth): agree sco… | 2026-12-09 | 2026-12-01 |
-| [plante-moran](opportunities/plante-moran/CURRENT.md) | not verified — no Salesforce opportunity found (not in the … | Vinnie sends Fred the peer tax-firm items (C-0027) and the landing page (C-0076) before t… | 2026-12-09 | 2026-12-03 |
-| [servus-credit-union](opportunities/servus-credit-union/CURRENT.md) | 3. Technical & Business Validation · Q4 Best Case · $32,800… | Servus finishes its Security Assessment (C-0055); Vinnie then holds the proposed 20-min d… | 2026-12-09 | 2026-12-02 |
+| [servus-credit-union](opportunities/servus-credit-union/CURRENT.md) | 3. Technical & Business Validation · Q4 Best Case · $32,800… | Confirm whether Richard Parnell still needs security answers by 10:15 AM ET Tue Dec 8 (tr… | 2026-12-08 | 2026-12-02 |
+| [wpp](opportunities/wpp/CURRENT.md) | 3. Technical & Business Validation · Q1 2027 Best Case · $1… | Send the unsent Hemant draft before the Tue Dec 8 1 PM huddle; Tom still has no commercia… | 2026-12-08 | 2026-12-03 |
+| [dhl](opportunities/dhl/CURRENT.md) | DHL + Land (Supply Chain): Stage 3 Technical & Business Val… | Before the Dec 9 10:00–10:30 AM ET call, fill the MAP milestone dates, decide whether an … | 2026-12-09 | 2026-12-01 |
+| [plante-moran](opportunities/plante-moran/CURRENT.md) | not verified — no Salesforce opportunity found (not in the … | Vinnie sends the drafted Fred follow-up after switching to an expiring landing-page link … | 2026-12-09 | 2026-12-03 |
 | [hexaware](opportunities/hexaware/CURRENT.md) | Stage 3 Technical & Business Validation · Q4 Best Case · $1… | Vinnie gets the commercial call with Jith booked — messaged him Dec 7 for a Wednesday tim… | 2026-12-11 | 2026-12-02 |
 | [marsh](opportunities/marsh/CURRENT.md) | prospecting · first discovery/demo with Clive Foley (MMA) b… | Vinnie meets Arth to prepare doc-agent use cases and rehearse the policy demo for the Dec… | 2026-12-11 | 2026-11-12 |
 | [revantage](opportunities/revantage/CURRENT.md) | 2. Scope · Q1 2027 Best Case · $85K net-new ARR · CRM close… | Vinnie close-lost the opportunity and move Revantage to BDR cadence if Edward is still si… | 2026-12-11 | 2026-10-30 |
-| [wpp](opportunities/wpp/CURRENT.md) | 3. Technical & Business Validation · Q1 2027 Best Case · $1… | Get into Hemant's Teams group chat; Ryan verifies the France/UK invoices and UK schema, t… | 2026-12-11 | 2026-12-03 |
 | [blue-cross-blue-shield-north-carolina](opportunities/blue-cross-blue-shield-north-carolina/CURRENT.md) | 2. Scope (Salesforce Nov 20) · forecast category and amount… | Reconfirm with Steve around Dec 17–18, then run the pipeline review with the public-sampl… | 2026-12-22 | 2026-12-02 |
 | [ascent-funding](opportunities/ascent-funding/CURRENT.md) | Closed Won (Q4 Closed, $26K) · now in implementation: buyer… | none dated — get Chris/Sid's review date and their edited schemas/field definitions on Jo… | — | 2026-12-03 |
 | [equifax](opportunities/equifax/CURRENT.md) | not verified — no Equifax opportunity among Vinnie's Dec 4 … | none dated — Sundeep Mehrotra emails an intro to Lon Yoder; Ryan prepares how Reducto dif… | — | 2026-12-01 |
