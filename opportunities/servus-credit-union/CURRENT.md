@@ -6,15 +6,19 @@
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** 3. Technical & Business Validation · Q4 Best Case · $32,800 Net New ARR · CRM close 2026-12-23 (Salesforce, Dec 4)
-- **Next step:** Servus finishes its Security Assessment (C-0055); Vinnie then holds the proposed 20-min debrief with Boyan on deployment model, approver and Purchasing steps — due 2026-12-09
+- **Next step:** Confirm whether Richard Parnell still needs security answers by 10:15 AM ET Tue Dec 8 (triage; conflicts with the Dec 4 send, C-0017 closed) — due 2026-12-08
 - **Last customer touch:** 2026-12-02 — Boyan's email reply targeting the Dec 9 Security Assessment ([source](sources/email/2026-12-02-boyan-security-assessment-deployment-path.md)); Vinnie's Dec 4 answers sent, no reply verified
-- **We owe them:** nothing open to the customer verified; if on-prem is chosen, runbook, named engineer and managed-cluster price are not confirmed
+- **We owe them:** Dec 7 evening triage lists security answers to Richard Parnell due Tue Dec 8, 10:15 AM ET; that conflicts with the Dec 4 send (C-0017 closed) and was not rechecked in Gmail. If on-prem is chosen, runbook, named engineer and managed-cluster price are not confirmed
 - **They owe us:** Security Assessment outcome and any Security questions (C-0055); reply to the Dec 4 meeting proposals (Security Dec 7–8, Boyan after Dec 9)
 - **People:** Boyan (Treasury business sponsor, conditional advocate) · Cuong (technical evaluator, Databricks) · Gary Leung (security) · Richard Parnell (architect) · decision maker and signer not confirmed
 - **MEDDPICC gaps:** economic buyer, decision process, paper process, champion (conditional only), deployment requirements pending Security
 - **Risks:** Security may push to on-prem (price, timing, staffing); internal Azure build is a credible alternative; Dec 23 is a seller target, not a buyer commitment; competitor is Azure Copilot with Sonnet and our edge is slight, so it may become a price bake-off
-- **Newest source:** [Dec 7 key risks refresh](outputs/2026-12-07-key-risks-refresh.md)
+- **Newest source:** Dec 7 evening triage (security-answer deadline; not rechecked in Gmail); earlier: [Dec 7 key risks refresh](outputs/2026-12-07-key-risks-refresh.md)
 <!-- snapshot:end -->
+
+## December 7, 2026 — triage: security answers due 10:15 AM Tuesday
+
+Dec 7 evening triage lists security answers to Richard Parnell as due Tue Dec 8, 10:15 AM ET. This conflicts with the snapshot's "Dec 4 answers sent" line and with closed C-0017, whose evidence is the Dec 4 Gmail send `1a23f87b69d31870`. Gmail was not rechecked this pass, so the Dec 4 send is not undone.
 
 ## December 7, 2026 — Backfill from internal Granola meetings (Oct 1–Nov 18)
 
