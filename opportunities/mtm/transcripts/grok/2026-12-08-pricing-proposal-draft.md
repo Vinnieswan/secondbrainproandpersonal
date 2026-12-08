@@ -1,0 +1,21 @@
+# Grok (Call Prep): MTM pricing proposal draft, Dec 8, 2026, ~2:55 PM ET
+
+- **Asked by:** Chief of Staff (C-0016), for the Wed Dec 9, 1:30 PM ET MTM call.
+- **Read (main, read-only):**
+  - opportunities/mtm/CURRENT.md (only file in the folder)
+  - C-0016 in commitments/open.md
+  - internal/meetings/unmapped/2026-12-02-mtm-subscription-review.md
+  - the Dec 2 MTM scorecard
+  - internal/slack/2026-12-08.md
+  - brain/index.md, plays/land-small-then-expand.md and objections/platform-fee-too-high.md
+  - .agents/skills/reducto-account-pov/references/reducto-knowledge.md
+- **Wrote:** outputs/2026-12-09-pricing-proposal-draft.md (local only, /workspace/mtm-prep).
+- **Result:**
+  - Structure: platform fee plus a 12-month cross-endpoint credit pool.
+  - Usage at list: about $1.7K–$2.9K a year.
+  - Year-1 working figure: $40,194, matching the Salesforce renewal amount on Grace's opp. [NEEDS APPROVAL: Deal Desk / Grace]
+- **Gaps:**
+  - Platform fee, credit rates and discount are unsourced.
+  - No transit or credentialing volumes.
+  - Economic buyer and paper process unknown.
+- **Nothing sent.** Salesforce, commitments and capture-state were not touched.

@@ -1,6 +1,6 @@
 # Accounts board
 
-Generated Tue Dec 8, 2026 11:52 AM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
+Generated Tue Dec 8, 2026 2:39 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
 
 **69 accounts:** active 22 · nurture 6 · paused 1 · closed 21 · stub 18 · program 1
 
