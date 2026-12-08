@@ -16,6 +16,10 @@
 - **Newest source:** [Dec 9 POC plan and pricing deck](deliverables/2026-12-09-dhl-poc-plan-and-pricing.md)
 <!-- snapshot:end -->
 
+## December 8, 2026 — Feature slides added to the Dec 9 deck
+
+At Vinnie's request, two "What's included" slides were added after pricing. They use the plan features on [reducto.ai/pricing](https://reducto.ai/pricing) as read on 2026-12-08, with volume discounts left out. Slide 1: core platform, parsing, extraction and scanning features, the same for every option. Slide 2: Growth-plan features shared by all three options, and the Enterprise extras for Hybrid VPC and On-Prem. The slide says SaaS is on the Growth plan, from the Deal Desk ($25K is the Growth fee). Watch: per the pricing page, role-based access control and SSO, which DHL's governance criterion #14 needs, are Enterprise-only. So SaaS on Growth may not meet that criterion. Not shared with DHL.
+
 ## December 8, 2026 — On-Prem platform fee on the deck raised to $250K
 
 At Vinnie's request, the pricing slide's On-Prem annual platform fee changed from $125,000 to $250,000. That is still below the Deal Desk floor of $350K, so it needs approval before any order form. SaaS ($25K) and Hybrid VPC ($50K) are unchanged. Not shared with DHL.
