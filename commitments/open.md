@@ -1,6 +1,6 @@
 # Open commitments
 
-As of **Mon Dec 7, 2026, 9:45 PM ET** (9:30 PM capture sweep; added C-0089–C-0090, promoted C-0074 to a joint item) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 83 open · 32 closed in [done.md](done.md)
+As of **Tue Dec 8, 2026, 10:20 AM ET** (AM capture sweep; added C-0091–C-0092, closed C-0089) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 84 open · 33 closed in [done.md](done.md)
 Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ---
@@ -107,12 +107,17 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ## 🟠 Due in the next 7 days (Dec 7 – Dec 13)
 
-### C-0089 · Mercor: get Joe the executed contract copy for Melissa
-- **Owner:** Vinnie · **For:** Joe Orlich → Melissa Chin (Mercor procurement) · **Due:** 2026-12-08 (Tue, promised "hold on" Dec 7 evening)
-- **What:** Melissa asked Joe for a copy of the executed $1.5M renewal contract; Joe told her he's getting a signed copy and asked Vinnie for it. Vinnie replied he'd get it to him. The signed DocuSign copy is in Gmail (Dec 3 completion).
-- **Source:** [DM Joe, Dec 7 5:37 PM](https://reductoai.slack.com/archives/D0CBAE5J04W/p1796683030971799) · [Vinnie's reply, 6:09 PM](https://reductoai.slack.com/archives/D0CBAE5J04W/p1796684952964299) · [Slack Connect thread](https://reductoai.slack.com/archives/C0CHFH2399S/p1796688606597909?thread_ts=1796679398.551209&cid=C0CHFH2399S)
-- **Account:** [mercor](../opportunities/mercor/CURRENT.md) · **Added:** 2026-12-07 · **Status:** open — not seen sent
-- **Dec 7 triage:** first action is to forward the DocuSign copy. Not seen sent.
+### C-0091 · Hexaware: Atlas pricing for the Dec 9 commercial call
+- **Owner:** Vinnie (with Abhi) · **For:** Jith, Santhosh (Hexaware) · **Due:** 2026-12-09 (Wed, 9:00 AM ET call)
+- **What:** Bring a price for Hexaware's internal Atlas use case. Abhi's structure: Atlas platform fee (he believes ~$15–25K, not confirmed) + endpoint usage at standard API rates + an agent add-on. Devin (from prod runs): a mortgage packet costs ~$32.68 at list ($29.83 Reducto usage, mostly Deep Split; $2.85 agent model cost, not billed); at 20K pages/month ≈ $1,070 usage at list (~$770 with regular Split); suggested agent add-on $15–20 per 1K pages (model cost ~$5.54/1K). Vinnie wrote "20,000 docs monthly"; Devin and the snapshot use 20K pages: confirm the unit with Santhosh. Not a quote; check against Deal Desk `pricing_reference`.
+- **Source:** [Group DM Abhi/Joseph/Ryan, Dec 8 9:02 AM](https://reductoai.slack.com/archives/C0CG19WUQAX/p1796738568376389) · [#vibe-coding Devin thread, Dec 8](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796739027639799)
+- **Account:** [hexaware](../opportunities/hexaware/CURRENT.md) · **Added:** 2026-12-08 · **Status:** open
+
+### C-0092 · Servus: finish and return the security questionnaire
+- **Owner:** Vinnie, Ryan Clymer · **For:** Servus security (Gary Leung, Richard Parnell) · **Due:** 2026-12-09 (Wed, inferred: Security Assessment Dec 9)
+- **What:** TrustMeBot and Devin filled all 20 questions (SaaS and Hybrid VPC answers). Ambar said Vinnie and Ryan can finalize with Devin. Left: IS-04 (whether the Atredis Apr–May 2026 pen test covered GPU, Hybrid VPC and cross-tenant isolation) for Jingsong; Devin's 13 answers are only in the .docx, not the shared Google Doc. Hybrid VPC supports BYO Bedrock/Vertex, not BYO Azure OpenAI. SOC 2 Type 2 needs a signed NDA; full pen-test reports are not shared. Review before sending.
+- **Source:** [#ask-customer-trust thread, Dec 7–8](https://reductoai.slack.com/archives/C0CLQ3UG4RX/p1796707838998609?thread_ts=1796675880.428279&cid=C0CLQ3UG4RX)
+- **Account:** [servus-credit-union](../opportunities/servus-credit-union/CURRENT.md) · **Added:** 2026-12-08 · **Status:** open
 
 ### C-0074 · Mercor: follow up with Chris (platform) to schedule time this week
 - **Owner:** Joe Orlich + Vinnie · **For:** Chris Setian (Mercor) · **Due:** 2026-12-11 (Fri, "this week")
@@ -177,6 +182,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [MTM Subscription Review, Dec 2](https://notes.granola.ai/d/not_5nys8hfth5bfkb)
 - **Account:** [mtm](../opportunities/mtm/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
 - **Dec 7:** Wed Dec 9, 1:30–2:00 PM ET pricing call with Amanda Roth, Max Kostovetski, Jeff Took (procurement), Grace and Shahaf. Usage: 5,064 pages in Oct, 6,966 in Nov, 16,520 year to date, 53% Extract / 44% Parse. BAA signed. Asks: SSO/Entra ID, RBAC, cost centers, budgets, audit. Enterprise price is not sourced (Deal Desk / Grace). Dec 2 recap draft to Jeff Took is unsent. Salesforce opp "MTM | Renewal | Q4 2026" is Grace's, $40,194.
+- **Dec 8 AM:** Grace offered to sync before the next MTM call. [DM Grace, 9:38 AM](https://reductoai.slack.com/archives/D0BD8A10M7S/p1796740729244369)
 
 ### C-0018 · DHL: align with Ryan on the success criteria and answer cost per transaction
 - **Owner:** Vinnie · **For:** Dan Teller, Mel; DHL technical owner · **Due:** 2026-12-09 (inferred: Europe review)
@@ -210,6 +216,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Dec 7 forecast:** CTO confirmed by WhatsApp Saturday he wants to discuss commercials this week; Vinnie messaged him for a Wednesday time (per Vinnie's readout; not seen confirmed). [Weekly Enterprise Forecast, Dec 7](https://notes.granola.ai/d/not_2el069zkuad6io)
 - **Dec 7 late:** Vinnie confirms the WhatsApp to Jith went out Dec 7. The call is not scheduled yet.
 - **Dec 8:** Santhosh confirmed Wed Dec 9, 9:00–9:30 AM ET. Vinnie sent "Reducto <> Hexaware Commercial Discussion" (Google Meet). Ryan Clymer (no roster code), Jith M and Santhosh are on the invite. [WhatsApp](../opportunities/hexaware/sources/whatsapp/2026-12-08-santhosh-commercial-slot.md)
+- **Dec 8 AM:** Vinnie told Abhi, Joseph and Ryan it is a real pricing call (Jith wants commercials after meeting Adit) and offered Abhi a seat. Pricing prep is C-0091. [Group DM, 9:02 AM](https://reductoai.slack.com/archives/C0CG19WUQAX/p1796738568376389)
 
 ### C-0022 · Hexaware: roadmap deck for the Jith meeting
 - **Owner:** Vinnie · **For:** Santhosh, Jith (Hexaware) · **Due:** 2026-12-11 (before the Jith call)
@@ -292,6 +299,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Dec 7 PM:** Vinnie sent Devin five revisions (real messy tax docs, API/Atlas/Doc Agents interactive, Sol 6.1 / Sonnet 5.5 pricing comparison, Micro1 Deep Extract benchmark, approved peer text verbatim). Devin rebuilding the internal page. [thread](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796679333428359?thread_ts=1796422384.536959&cid=C08U6KF4AGM)
 - **Dec 7 evening:** Vinnie sent more revisions (5:17–9:37 PM): harder real-world financial statements, drop the "start with your own pages" section, Extract at 20¢/page, drop batch pricing and the OpenAI/Sonnet comparison, gridlines, volume-discount note, BCBS-style interactivity, peer section moved up, Plante Moran logo and summary. Devin's 9:39 PM build has these; still internal, not sent. Check the 20¢/page Extract figure against the pricing reference before it goes to Fred. Omar's two tax-prep agent demos (C-0050) can go with it. [thread](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796697564251739?thread_ts=1796422384.536959&cid=C08U6KF4AGM)
 - **Dec 7, 10:01 PM ET:** "plante moran / reducto: peer examples and two agent demos" was sent to Fred (`1a253999c5756b0a`). The earlier "drafted, not sent" line is superseded. The Dec 3 draft `1a23ddcd64ec3b87` is still in Gmail and was not deleted. EY owner sign-off is still not on record.
+- **Dec 7, 9:50 PM:** Devin made an external share link (no Studio login; @plantemoran.com email gate; expires Jan 6, 2027, revocable). Visits aren't logged; Devin offered to add logging (not answered). Whether the link went in the 10:01 PM email to Fred is not verified. Devin also saved the layout as an org-wide skill `prospect-landing-page-bcbs`. [thread](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796422384536959)
 
 ### C-0077 · Reducto Office outreach: add tagged territory accounts to sprints
 - **Owner:** Vinnie · **For:** Jenny Ngo (sales subteam) · **Due:** none stated
@@ -337,6 +345,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **What:** Shared channel with MTM IT and Reducto's Microsoft admins (5-step Entra setup).
 - **Source:** [MTM review, Dec 2](https://notes.granola.ai/d/not_5nys8hfth5bfkb) · [DM Grace, Dec 2](https://reductoai.slack.com/archives/D0BD8A10M7S/p1796239556664799)
 - **Account:** [mtm](../opportunities/mtm/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
+- **Dec 8 AM:** Grace asked whether the MTM Teams channel is set up and offered to do it today if not. No reply seen. [DM Grace, 9:38 AM](https://reductoai.slack.com/archives/D0BD8A10M7S/p1796740729244369)
 
 ### C-0033 · EXL: send recap, capabilities deck, insurance use case and cost structure
 - **Owner:** Vinnie · **For:** Aditya Raj (EXL)
@@ -363,6 +372,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Account:** [wpp](../opportunities/wpp/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
 - **Dec 7 triage:** slipping. The Hemant draft was never sent. Tom has no commercial date before the Dec 11 freeze. Do this before the Tue Dec 8 1 PM huddle. Not rechecked in Gmail.
 - **Dec 8:** the Dec 7 reply to Hemant went out at 11:32 PM ET. It is no longer a draft. Hemant emailed at 7:07 AM ET on Dec 8, and a new reply to that message is drafted and not sent.
+- **Dec 7, 11:19 PM:** Vinnie can't open the Teams chat Hemant (WPP) started (error from the email link); asked Devin in #microsoft-accounts (Dec 7, 11:19–11:21 PM) whether his Microsoft login is the cause. Blocks the Teams-channel route.
 
 ### C-0037 · DHL: engage the Head of AI (via Adnan) on the paper process
 - **Owner:** Vinnie · **For:** Dan Teller, Mel
