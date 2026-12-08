@@ -1,7 +1,7 @@
 # FM Global — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-07
+## Snapshot — as of 2026-12-08
 
 - **Status:** stub
 - **Outcome:** open (prospecting only; no Salesforce opportunity verified in this folder)
@@ -10,11 +10,15 @@
 - **Last customer touch:** none recorded (Gong archive shows 0 matched calls as of Nov 10)
 - **We owe them:** nothing owed
 - **They owe us:** nothing owed
-- **People:** Jeevan Pendli (reported Staff VP of AI; proposed technical evaluator, title not directly verified) · champion, decision maker and claims-process owner not confirmed
+- **People:** Jeevan Pendli (reported Staff VP of AI; title not directly verified) · Jeremy Gallant (SVP Claims, public) · champion, decision maker and claims-process owner not confirmed
 - **MEDDPICC gaps:** all (no discovery yet)
-- **Risks:** 5 of 50 contacts blocked in Nooks; Suman Acharya enrolled with a non-FM address; outreach copy never sent
-- **Newest source:** [Nov 17 reusable Atlas ABM prompt](deliverables/2026-11-17-reusable-atlas-abm-prompt.md) · [Nov 17 person-specific copy](deliverables/2026-11-17-person-specific-solutions/README.md)
+- **Risks:** FM already runs its own Azure submission agents and is extending them to claims, so Reducto is a parsing component, not a replacement; 5 of 50 contacts blocked in Nooks; outreach copy never sent
+- **Newest source:** [Dec 8 Atlas ABM research](research/2026-12-08-atlas-abm.md)
 <!-- snapshot:end -->
+
+## December 8, 2026 — Atlas ABM research filed
+
+[Research note](research/2026-12-08-atlas-abm.md). Nothing sent. Gallant and fast-track claims were already in older research. New against this snapshot: the Feb 2 2026 Claims Journal account (automate statutory filing, started with OCR, implementation into 2027; fast-track under $150K cut cycle time from about 180 days to about 90) and the Nimble Gravity case study (six agents, 300+ fields, "extending to claims and impairment"). Tara Long is named SVP and CIO in public FM material. The 67-person list stays in the Atlas seed.
 
 [Recovered cloud work and original deliverables](RECOVERED-WORK.md)
 
