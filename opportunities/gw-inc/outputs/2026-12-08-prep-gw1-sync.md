@@ -19,6 +19,7 @@ Refreshed Tue Dec 8, 8:35 AM ET (Grok, Call Prep). Internal only. Salesforce **G
 - No new-model price is confirmed for their Extract workflow. Nothing from Ryan in Gmail or Slack as of 8:30 AM. Say: "I'll bring the exact number for your setup to the readout."
 
 **Watch-outs**
+- **v4c positioning:** lead with Extract v4c (about Deep Extract quality at about half the price); Reducto's per-page cost is static and scales linearly, while Opus token cost varies with document length and retries; compare cost per accepted record; confirm the exact v4c rate before putting a number in writing. [note](../updates/2026-12-08-v4c-vs-opus-positioning.md)
 - Price is the objection: ~$0.02/page on Extract, Opus comparable, half a cent a "no-brainer" (Aram, Sep 30). Compare cost per accepted record, not per page. [play](../../../brain/plays/price-per-accepted-document.md)
 - No free credits: we gave 10K→15K documents and 30K credits in Sep–Oct for nothing. More testing only in exchange for a booked readout. [play](../../../brain/plays/booked-readout-before-test-access.md)
 - Gaps: champion, paper process, signer. Aram is listed as economic buyer (Nov 25 MEDDPICC).
