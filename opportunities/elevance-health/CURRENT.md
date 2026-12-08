@@ -1,20 +1,24 @@
 # Elevance Health — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-07
+## Snapshot — as of 2026-12-08
 
 - **Status:** stub
 - **Outcome:** open
 - **Stage / forecast:** no Salesforce opportunity verified · Atlas ABM prospecting (Nooks sequence, five manual email drafts, unsent)
-- **Next step:** none dated — Vinnie reviews the six rewritten Nooks emails, checks the bounced addresses and decides on Kiran Canchi before sending
+- **Next step:** none dated — Vinnie reviews the six rewritten Nooks emails and the bounced addresses before sending. Kiran Canchi is do-not-contact
 - **Last customer touch:** 2026-11-16 — Nooks call with Kiran Canchi: not his area, procurement only, told not to talk to vendors (per the [Dec 7 chat](transcripts/claude/3a61d913-2b25-435e-8673-b9f3858abb60.md))
 - **We owe them:** nothing
 - **They owe us:** nothing
-- **People:** no champion or buyer · prospects include Reddi Gudla, Bryce Ott, Ashok Chennuru and Marla Wilson (VP Provider Data Solutions); none qualified
+- **People:** no champion or buyer · Kiran Canchi is do-not-contact · Salesforce account owner is Jon Gantvoort (SDR; no roster code; Salesforce account name Anthem); coordinate before outreach · prospects include Reddi Gudla, Bryce Ott, Ashok Chennuru and Marla Wilson; none qualified
 - **MEDDPICC gaps:** all: no opportunity yet
-- **Risks:** bounced emails for Naga Vellala and Ashok Chennuru; earlier no-interest replies (Ashok Nandepu, Dang Vo); Rajeev Ranjan still in another owner's sequence
-- **Newest source:** [Dec 7 SFDC hooks review chat](transcripts/claude/3a61d913-2b25-435e-8673-b9f3858abb60.md)
+- **Risks:** another owner's Salesforce account, so coordinate before outreach; Health OS is an in-house build, so the open gap is the non-connected fax/PDF tail; bounced emails for Naga Vellala and Ashok Chennuru; Rajeev Ranjan still in another owner's sequence
+- **Newest source:** [Dec 8 Atlas ABM research](research/2026-12-08-atlas-abm.md)
 <!-- snapshot:end -->
+
+## December 8, 2026 — Atlas ABM research filed; Kiran is do-not-contact
+
+[Research note](research/2026-12-08-atlas-abm.md). Nothing sent. The Nov 16 call was already in the folder; this note makes Kiran Canchi do-not-contact rather than "decide before sending." The Salesforce account is owned by Jon Gantvoort (SDR, no roster code; account name Anthem). Coordinate before any outreach. New public points: Health OS (June 23 2026) cut insufficient-information prior-auth denials 61% where providers are connected; the remaining gap is fax/PDF from non-connected providers. Brian E Harvey's Dec 3 reply, already in Salesforce, points at shared horizontals rather than his team. The 96-person list stays in the Atlas seed.
 
 ## December 1, 2026 — Atlas messaging hypothesis
 
