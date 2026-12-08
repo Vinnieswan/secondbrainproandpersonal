@@ -6,15 +6,19 @@
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** Stage 3 Technical & Business Validation · Q4 Best Case · $100K · CRM close 2026-12-16 (Salesforce, Dec 4); amount and date not confirmed by the buyer
-- **Next step:** Hold the booked commercial discussion Wed Dec 9, 9:00–9:30 AM ET; bring the roadmap deck (C-0022) and use 20,000 pages/month as a sizing input only (C-0021) — due 2026-12-09
+- **Next step:** Hold the booked commercial discussion Wed Dec 9, 9:00–9:30 AM ET, and confirm technical cover because Ryan Clymer (no roster code) declined; bring the roadmap deck (C-0022) — due 2026-12-09
 - **Last customer touch:** 2026-12-08 — Santhosh confirmed Wed 9:00 AM ET and gave an internal DocAI volume estimate on WhatsApp ([note](sources/whatsapp/2026-12-08-santhosh-commercial-slot.md))
 - **We owe them:** roadmap deck for the call, draft to Santhosh first (C-0022, partial); volume and usage questions for a price range still open beyond this estimate (C-0034); Atlas EU data-residency answers (C-0053); Nov 30 recap email drafted, not seen sent
 - **They owe us:** peak or all-in page volume is still open (C-0051). Internal DocAI year one is estimated at about 20,000 pages a month
-- **People:** Jith (CTO, owns the commercial decision; invite lists Jith M) · Santhosh Vaidhyanadhan (WhatsApp display name Santosh Viswanathan; technical evaluation lead) · Harshit (hands-on evaluator) · finance/procurement owner not confirmed
-- **MEDDPICC gaps:** metrics (20,000 pages/month is an internal year-one estimate, about 240,000 pages/year, not an agreed volume), paper process, buyer-approved amount and decision date, procurement owner
-- **Risks:** Dec 16 CRM close not confirmed by the buyer; Santhosh called Dec 23 difficult and a mid-January slip is explicit; evaluation credits on hold (C-0052), so any further test needs a live balance check
-- **Newest source:** [Dec 8 WhatsApp with Santhosh](sources/whatsapp/2026-12-08-santhosh-commercial-slot.md)
+- **People:** Jith (CTO, owns the commercial decision; invite lists Jith M) · Santhosh Viswanathan (technical evaluation lead; earlier notes used Vaidhyanadhan) · Harshit (hands-on evaluator) · finance/procurement owner not confirmed
+- **MEDDPICC gaps:** metrics (20,000 pages/month, about 240,000 pages/year, is an internal year-one estimate, not the volume the $100K opp was sized on), paper process, buyer-approved amount and decision date, procurement owner
+- **Risks:** volume gap: 20K pages/month is about 240K/year, against the $100K opportunity sized on earlier volume numbers; Ryan Clymer (no roster code) declined the Dec 9 call, so technical cover is needed; Dec 16 close is not confirmed by the buyer; Santhosh called Dec 23 difficult; evaluation credits on hold (C-0052)
+- **Newest source:** [Dec 9 commercial discussion prep](outputs/2026-12-09-prep-commercial-discussion.md)
 <!-- snapshot:end -->
+
+## December 8, 2026 — commercial prep; Ryan declined
+
+[Prep](outputs/2026-12-09-prep-commercial-discussion.md). [Chat record](transcripts/grok/2026-12-08-call-prep-commercial-discussion.md). Ryan Clymer (no roster code) declined the Dec 9 call at 8:28 AM ET, so technical cover is needed. Santhosh's surname is Viswanathan. The 20,000 pages a month (about 240,000 a year) for internal DocAI does not support the $100K opportunity, which was sized on earlier volume numbers. Nothing sent.
 
 ## December 8, 2026 — commercial slot confirmed; internal volume estimate
 

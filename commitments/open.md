@@ -362,7 +362,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** DM Ryan, Nov 30 11:15 ET · [WPP eval kickoff, Nov 20](https://notes.granola.ai/d/not_le4nss1rwggdd8)
 - **Account:** [wpp](../opportunities/wpp/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
 - **Dec 7 triage:** slipping. The Hemant draft was never sent. Tom has no commercial date before the Dec 11 freeze. Do this before the Tue Dec 8 1 PM huddle. Not rechecked in Gmail.
-- **Dec 7 late:** reply to Hemant's Dec 4 message is redrafted and not sent. It copies Tom Kelshaw, Ryan, Lokesh and Shubhodeep, asks Hemant for the Excel ETA, and offers Tom Tue Dec 8 12:00, Wed Dec 9 10:45 and Thu Dec 10 11:00 ET before the freeze. It replaces draft `1a252752ed51fd92`. Not sent.
+- **Dec 8:** the Dec 7 reply to Hemant went out at 11:32 PM ET. It is no longer a draft. Hemant emailed at 7:07 AM ET on Dec 8, and a new reply to that message is drafted and not sent.
 
 ### C-0037 · DHL: engage the Head of AI (via Adnan) on the paper process
 - **Owner:** Vinnie · **For:** Dan Teller, Mel

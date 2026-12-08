@@ -1,20 +1,24 @@
 # WPP — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-07
+## Snapshot — as of 2026-12-08
 
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** 3. Technical & Business Validation · Q1 2027 Best Case · $150K Net New ARR · CRM close 2027-01-15 (Salesforce read Dec 4)
-- **Next step:** Send the redrafted reply to Hemant (drafted, not sent) before the Tue Dec 8 1 PM huddle (C-0036) — due 2026-12-08
-- **Last customer touch:** 2026-12-04 — Hemant's 8:53 AM ET reply: include NMS and India in the first comparison; sample invoices for NMS (US) uploaded ([Gmail](https://mail.google.com/mail/u/0/#all/1a2415548cb68900)). The Dec 3 Teams note is earlier ([Gmail](https://mail.google.com/mail/u/0/#all/1a23c43a1a77416a)).
-- **We owe them:** send the redrafted Hemant reply (not sent; replaces draft `1a252752ed51fd92`); commercial and data-residency answers (C-0036); Tom procurement follow-up still not seen sent
+- **Next step:** Send the new reply to Hemant's Dec 8 7:07 AM ET email (drafted, not sent) (C-0036) — due 2026-12-08
+- **Last customer touch:** 2026-12-08 — Hemant's 7:07 AM ET email. Vinnie's reply to the Dec 4 message went out Dec 7 at 11:32 PM ET
+- **We owe them:** the new reply to the Dec 8 email, drafted and not sent (C-0036); commercial and data-residency answers; Tom procurement follow-up still not seen sent
 - **They owe us:** ground truth and the remaining market samples (NMS and India samples were uploaded Dec 4); eval checklist; group-chat access (C-0056); a commercial date (Tom canceled Nov 24, no replacement seen)
 - **People:** Tom Kelshaw (sponsor, corporate funding) · Matt (media funding, co-decision; signature authority not confirmed) · Lokesh Palaparthi (IDP product owner) · Hemant Singh (rollout PM) · Shubhodeep Mukherjee (technical, Azure)
 - **MEDDPICC gaps:** customer-validated metrics (no buyer answer key yet), decision process and signature authority, paper process (MSA execution, procurement, security review)
 - **Risks:** slipping as of the Dec 7 evening triage; no commercial checkpoint since Nov 24 cancellation; Tom has no commercial date before the Dec 11 code freeze; Tom out Dec 18–31; incumbent Azure Content Understanding at ~$0.04/page; Dec 7 Parse/citation default change can skew the paired comparison
-- **Newest source:** Dec 7 redraft to Hemant, not sent (replaces draft `1a252752ed51fd92`)
+- **Newest source:** Dec 8: Dec 7 reply sent at 11:32 PM ET; a new reply to Hemant's 7:07 AM ET email is drafted
 <!-- snapshot:end -->
+
+## December 8, 2026 — Dec 7 reply was sent; a new reply is drafted
+
+Vinnie's Dec 7 reply to Hemant went out at 11:32 PM ET. It is no longer a draft. Hemant emailed at 7:07 AM ET on Dec 8, and a new reply to that message is drafted and not sent. (C-0036)
 
 ## December 7, 2026 — Hemant's Dec 4 reply verified
 

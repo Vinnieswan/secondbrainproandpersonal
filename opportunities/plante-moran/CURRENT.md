@@ -9,7 +9,7 @@ Vinnie reversed the earlier LEA-only decision: the landing page now carries the 
 
 - **Status:** active
 - **Outcome:** open
-- **Stage / forecast:** not verified — no Salesforce opportunity found (not in the Dec 4 Q4/Q1 snapshot; the dossier says none verified)
+- **Stage / forecast:** open Vinnie-owned opportunity "Plante Moran | New Business | Q1 2027" (`006an000011BPRrAAO`). Stage, amount and forecast category were not in this update. The Dec 4 Q4/Q1 snapshot and the dossier had said none verified
 - **Next step:** none dated — Fred has the Dec 7 follow-up; waiting on sample docs and a follow-up date (C-0049)
 - **Last customer touch:** 2026-12-03 — discovery call with Fred De Letter ([Gong transcript](transcripts/meetings/gong/5538403571705691608.md))
 - **We owe them:** EY owner sign-off is still not on record. The follow-up "peer examples and two agent demos" was sent Dec 7 at 10:01 PM ET (`1a253999c5756b0a`). The older Dec 3 draft (`1a23ddcd64ec3b87`) is still in Gmail and was not deleted
