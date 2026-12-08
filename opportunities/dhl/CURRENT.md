@@ -6,15 +6,19 @@
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** DHL + Land (Supply Chain): Stage 3 Technical & Business Validation · Q4 Best Case · $100K · close 2026-12-15 per Dec 4 forecast; GF NZ & Fiji and GSC Americas are Stage 1, Omitted, $100K each
-- **Next step:** Before the Dec 9 10:00–10:30 AM ET call, fill the MAP milestone dates, decide whether an internal name stays on the test-data row, and share the MAP with Filipe and Alexandre (C-0018) — due 2026-12-09
+- **Next step:** On the Dec 9 10:00–10:30 AM ET call, present the [POC plan and pricing deck](deliverables/2026-12-09-dhl-poc-plan-and-pricing.md), fill the MAP owners live with Filipe, and book the Dec 17 readout before hanging up (C-0018) — due 2026-12-09
 - **Last customer touch:** 2026-12-01 — Filipe's email with European POD volume estimates ([email](https://mail.google.com/mail/u/0/#all/1a2326917943575e))
-- **We owe them:** cost-per-transaction answer and test plan against DHL's nine POC gates (C-0018); Mutual Action Plan drafted, not shared; Todd's customs landing page (C-0039, not seen sent); Ivan GF leave-behind (drafted, not seen sent)
+- **We owe them:** cost-per-transaction answer and test plan against DHL's nine POC gates (C-0018); Mutual Action Plan and proposed pricing (Parse $0.009/page, Extract $0.016/page, platform fee by deployment) in a draft deck, not shared; Todd's customs landing page (C-0039, not seen sent); Ivan GF leave-behind (drafted, not seen sent)
 - **They owe us:** Packing List/Invoice page volumes; larger test batch from Antonella; scorer and ground truth; EU residency requirements for production
 - **People:** Filipe Franco (Continuous Improvement and Innovation Lead, DHL Supply Chain; technical owner, champion not confirmed) · Alexandre Toshio (DHL Supply Chain, role not confirmed) · economic buyer not confirmed (Head of AI via Adnan, C-0037)
 - **MEDDPICC gaps:** economic buyer, paper/procurement process, decision process and timeline, agreed success criteria (DHL-proposed gates not yet accepted)
 - **Risks:** Dec 15 close with no confirmed buyer or procurement path. The Dec 9 prep recommends telling L03 Q1 after the call unless Filipe confirms a named signer, a signature before Dec 23 before the POC finishes, and a contracting path measured in days (C-0003, due 2026-12-09). Strict gates (zero fabricated critical values, P95 30s, EU residency). North America GF (Ivan) said no need and NA outreach is paused
-- **Newest source:** [Dec 9 testing-plan prep](outputs/2026-12-09-prep-testing-plan-criteria.md)
+- **Newest source:** [Dec 9 POC plan and pricing deck](deliverables/2026-12-09-dhl-poc-plan-and-pricing.md)
 <!-- snapshot:end -->
+
+## December 8, 2026 — POC plan and pricing deck for Dec 9; not shared
+
+A [three-slide Reducto Office deck](deliverables/2026-12-09-dhl-poc-plan-and-pricing.md) was built at Vinnie's request. It covers the nine gates, a two-week MAP (Dec 9 → signature Dec 23, all dates proposed) with DHL owners left blank to fill in live, and the 16-criterion appendix. Proposed pricing: Parse $0.009/page and Extract $0.016/page (Quote Builder dry-run ladder rates, Growth/Hosted), plus one annual platform fee: SaaS $25K, Hybrid VPC $50K, On-Prem $125K. Open: On-Prem $125K is below the Deal Desk floor of $350K, Enterprise-tier Parse is $0.0108 on the ladder, and Split ($0.019 ladder) isn't shown. Nothing quoted to DHL yet.
 
 ## December 8, 2026 — Dec 9 testing-plan prep; recommend telling L03 Q1
 

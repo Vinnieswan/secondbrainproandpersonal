@@ -5,16 +5,28 @@
 
 - **Status:** active
 - **Outcome:** open
-- **Stage / forecast:** not Vinnie's opportunity — Salesforce "MTM | Renewal | Q4 2026" is Grace's, $40,194. Not re-staged here
+- **Stage / forecast:** expansion of an existing customer (won 2025-12-04). Salesforce "MTM | Renewal | Q4 2026" is Grace's: $40,194, close 2026-12-31, 1. Discovery, forecast Omitted. Not re-staged here
 - **Next step:** Vinnie brings a sourced Enterprise price to the Wed Dec 9 1:30–2:00 PM ET pricing call (C-0016) — due 2026-12-09
-- **Last customer touch:** 2026-12-02 — subscription review ([Granola](https://notes.granola.ai/d/not_5nys8hfth5bfkb))
-- **We owe them:** an Enterprise price, still unapproved. [Draft](outputs/2026-12-09-pricing-proposal-draft.md) uses Grace's $40,194 Salesforce amount as a working figure and marks the platform fee, credit rates and discount as unsourced. The Dec 2 recap to Jeff Took is still an unsent draft
-- **They owe us:** nothing dated beyond the Wednesday call
-- **People:** Amanda Roth · Max Kostovetski · Jeff Took (procurement) · Grace and Shahaf (Reducto) · economic buyer not confirmed
-- **MEDDPICC gaps:** sourced Enterprise price, economic buyer, paper process
-- **Risks:** the price is still unapproved before the Wednesday call
-- **Newest source:** [Dec 9 pricing proposal draft, unapproved](outputs/2026-12-09-pricing-proposal-draft.md)
+- **Last customer touch:** 2026-12-08 — Grace's December product-update email to 7 MTM contacts ([digest](sources/email/2026-12-08-mtm-email-digest.md)); last call 2026-12-02 ([notes](transcripts/meetings/granola/2026-12-02-mtm-reducto-subscription-review.md))
+- **We owe them:** an Enterprise price, still unapproved ([draft](outputs/2026-12-09-pricing-proposal-draft.md)); the Dec 2 recap to Jeff Took (unsent draft, checked Dec 8); the transit/MobilityDirect pipeline for Amanda McAtee, waiting since her Oct 23 field spec (C-0066, the Dec 4 check-in never happened); the shared Teams channel (C-0032); the driver's-license pipeline hand-off to Steve Preston (not evidenced, C-0094)
+- **They owe us:** nothing dated beyond the Wednesday call. Jeff Took has only auto-replied to the Dec 9 invite
+- **People:** Amanda Roth (Dir. Product Mgmt, claims & billing; likely champion) · Max Kostovetski (sr architect) · Jeff Took (Dir. Procurement) · K. Germano (role unknown, accepted Dec 9) · Amanda McAtee + Aaron Ammon (transit) · Sean McNeilly + Steve Preston (credentialing) · Grace Riley (CSM, opp owner) and Shahaf (Reducto) · economic buyer not confirmed
+- **MEDDPICC gaps:** economic buyer, paper process, sourced Enterprise price, quantified pain ($ of manual keying), volumes for transit and credentialing
+- **Risks:** unapproved price the day before the call; transit thread dropped (Amanda McAtee chased 4 times) while she is on the account's email list; usage (~$2–3K/yr at list) far below the ~$31K minimum Joseph cited in August, which procurement may challenge; renewal ownership split with Grace
+- **Newest source:** [account brief, Dec 8](account-brief.md) · [Dec 8 product-update email](sources/email/2026-12-08-mtm-email-digest.md)
 <!-- snapshot:end -->
+
+
+## December 8, 2026 — account context built; MTM sidebar section created
+
+Vinnie asked for an MTM sidebar section and full account context. Created the "MTM" section in the Claude sidebar and registered `mtm` in `migration/accounts.json` and the chat-export aliases so chats and Gong calls file here. Pulled 5 Granola meetings, the Gong call archive, 6 customer email threads and Salesforce into [account-brief.md](account-brief.md), [transcripts/meetings/](transcripts/meetings/) and [sources/email/](sources/email/).
+
+New facts that change the picture:
+- MTM has **four** document workloads: live ambulance claims (Amanda Roth), transit/MobilityDirect (Amanda McAtee, Aaron Ammon), credentialing in MTM Link (Sean McNeilly, Steve Preston; 2,000–3,000 driver's licenses/month plus background checks), and a June MTM Link handwritten-forms thread. [Oct 27 notes](transcripts/meetings/granola/2026-10-27-reducto-credentialing-touchbase.md)
+- **Transit is stalled on Reducto's side.** Amanda McAtee sent the field spec Oct 23; Vinnie promised the pipeline by Oct 26–27, apologized Nov 13, then offered Friday Dec 4. No meeting or pipeline since; she followed up Nov 2, Nov 13, Nov 30. [thread](sources/email/2026-08-18-mtm-connect-transit-amanda-mcatee.md) (C-0066)
+- Joseph's Aug 17 internal read: lifetime invoiced ~$33K, annual minimum $31K, older plan at 2¢/credit — an AI summary, to confirm with Grace. Grace's renewal opp is $40,194. [notes](transcripts/meetings/granola/2026-08-17-vinnie-joseph-sync-on-mtm.md)
+- The Dec 2 recap to Jeff Took is confirmed still unsent (Gmail drafts, Dec 8). Grace sent MTM the December product update the same day.
+- Salesforce: original win 2025-12-04 (Adit, $0 recorded); renewal opp has no Next Step and forecast Omitted.
 
 ## December 8, 2026 — pricing proposal drafted; price still unapproved
 
