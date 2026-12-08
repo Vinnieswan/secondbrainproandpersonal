@@ -12,9 +12,13 @@
 - **They owe us:** Packing List/Invoice page volumes; larger test batch from Antonella; scorer and ground truth; EU residency requirements for production
 - **People:** Filipe Franco (Continuous Improvement and Innovation Lead, DHL Supply Chain; technical owner, champion not confirmed) · Alexandre Toshio (DHL Supply Chain, role not confirmed) · economic buyer not confirmed (Head of AI via Adnan, C-0037)
 - **MEDDPICC gaps:** economic buyer, paper/procurement process, decision process and timeline, agreed success criteria (DHL-proposed gates not yet accepted)
-- **Risks:** Dec 15 close with no confirmed buyer or procurement path, and the January move is now tied to the Dec 9 review: Dan wants Q1 unless it shows a clear path (C-0003, due 2026-12-09); strict gates (zero fabricated critical values, P95 30s, EU residency); North America GF (Ivan) said no need and NA outreach is paused
-- **Newest source:** Dec 7 use-case blurb sent to Arth at 10:15 PM ET; [MAP, not shared](https://docs.google.com/document/d/11ASErmUA0PVXk_Da-xxuYC1MMXhnH59AJlCUQ4CFQko/edit)
+- **Risks:** Dec 15 close with no confirmed buyer or procurement path. The Dec 9 prep recommends telling L03 Q1 after the call unless Filipe confirms a named signer, a signature before Dec 23 before the POC finishes, and a contracting path measured in days (C-0003, due 2026-12-09). Strict gates (zero fabricated critical values, P95 30s, EU residency). North America GF (Ivan) said no need and NA outreach is paused
+- **Newest source:** [Dec 9 testing-plan prep](outputs/2026-12-09-prep-testing-plan-criteria.md)
 <!-- snapshot:end -->
+
+## December 8, 2026 — Dec 9 testing-plan prep; recommend telling L03 Q1
+
+[Prep](outputs/2026-12-09-prep-testing-plan-criteria.md) for the Wed Dec 9, 10:00–10:30 AM ET call. Draft only; nothing sent. Recommendation: tell L03 Q1 after the call, unless Filipe confirms a named signer with budget, a signature before Dec 23 before the POC finishes, and a contracting path measured in days. C-0003 and C-0018 are open in `commitments/open.md`; the prep transcript thought they were missing. [Chat record](transcripts/grok/2026-12-08-call-prep-testing-plan-criteria.md).
 
 ## December 8, 2026 — DHL EAF meeting is a different opportunity
 
