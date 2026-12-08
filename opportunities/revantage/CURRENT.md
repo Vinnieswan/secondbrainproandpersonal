@@ -6,15 +6,19 @@
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** 2. Scope · Q1 2027 Best Case · $85K net-new ARR · CRM close 2027-03-23 (Dec 4 Salesforce snapshot)
-- **Next step:** Vinnie close-lost the opportunity and move Revantage to BDR cadence if Edward is still silent (C-0023) — due 2026-12-11
-- **Last customer touch:** 2026-10-30 — Edward's email reply that he is deluged with work and will return to the PoC later ([log entry citing the Salesforce activity](#november-2-2026--salesforce-refreshed-after-edwards-workload-delay-reply))
-- **We owe them:** nothing open; testing support and a Ryan results review offered (Nov 16 and Nov 19 follow-ups sent, no reply)
-- **They owe us:** restart of the utility-bill PoC, results and a timing/reporting milestone (no date given)
+- **Next step:** If Edward is still silent by Fri Dec 11, close-lost and move to a BDR cadence (C-0023) — due 2026-12-11
+- **Last customer touch:** 2026-10-30 — Edward's email reply that he is deluged with work and will return to the PoC later ([log entry citing the Salesforce activity](#november-2-2026--salesforce-refreshed-after-edwards-workload-delay-reply)). The Dec 7 send has no reply.
+- **We owe them:** delete the unsent Nov 18 draft `1a1eebf597a89355` (not deleted here). The Dec 7 follow-up was sent.
+- **They owe us:** a 20-minute January slot or a pause until the new year. If still silent by Fri Dec 11, close-lost (C-0023). PoC results remain unconfirmed.
 - **People:** Edward Wiener (principal engineer, AI engineering; evaluation contact) · Karan Singh (data team) · Jack Power (product manager) · champion and decision maker not confirmed
 - **MEDDPICC gaps:** metrics (accepted scorecard), economic buyer, decision criteria, decision process, paper process, champion
 - **Risks:** silent since Oct 30 with no confirmed testing; still carried in Q1 Best Case despite no customer evidence since October
-- **Newest source:** [Nov 20 forecast evidence](updates/2026-11-20-forecast-evidence.md)
+- **Newest source:** Dec 7 sent follow-up (1:1 reply, 10:13 PM ET, subject "Re: Reducto<>Revantage Evaluation Kickoff and Next Steps"); no Gmail link stored
 <!-- snapshot:end -->
+
+## December 7, 2026 — follow-up sent to Edward
+
+Vinnie sent a 1:1 reply at 10:13 PM ET on "Re: Reducto<>Revantage Evaluation Kickoff and Next Steps". It asks Edward Wiener to pick a 20-minute January slot to restart the utility-bill PoC, or to pause until the new year. Last customer touch is still 2026-10-30, Edward's reply. No answer to this send. If he is still silent by Fri Dec 11, close-lost and move to a BDR cadence (C-0023). The older unsent Nov 18 draft `1a1eebf597a89355` should be deleted. It was not deleted here.
 
 ## November 2, 2026 — Salesforce refreshed after Edward's workload-delay reply
 

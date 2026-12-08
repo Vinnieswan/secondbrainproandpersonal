@@ -180,6 +180,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [Weekly Enterprise Forecast, Nov 30](https://notes.granola.ai/d/not_6opnhlcsm7evgw) · [DM Ryan, Nov 30](https://reductoai.slack.com/archives/D0C826PRVT8/p1796069094171109)
 - **Account:** [dhl](../opportunities/dhl/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
 - **Dec 7 evening:** MAP Google Doc drafted for the Dec 9 10:00–10:30 AM ET call, not shared with DHL. Slack prep to Ryan and Arth drafted, not sent. Before the call: fill milestone dates, decide whether an internal name stays on the test-data row, and share the MAP on the call. [Doc](https://docs.google.com/document/d/11ASErmUA0PVXk_Da-xxuYC1MMXhnH59AJlCUQ4CFQko/edit)
+- **Dec 7 late:** Arth asked in the Slack group DM for a use-case blurb. Reply drafted, not sent.
 
 ### C-0019 · Be in the NYC office for the December sales event
 - **Owner:** Vinnie · **For:** Elliot Goldwater (all) · **Due:** 2026-12-10 (Thu)
@@ -202,6 +203,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Oct 7 backfill note:** Mel asked for a Hexaware mutual action plan (timeline, post-POC needs, decision committee, CTO presentation); none was found. Bring it to the Jith call. [Vinnie / Mel 1:1, Oct 7](https://notes.granola.ai/d/not_jyextvtxinvene)
 - **Account:** [hexaware](../opportunities/hexaware/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
 - **Dec 7 forecast:** CTO confirmed by WhatsApp Saturday he wants to discuss commercials this week; Vinnie messaged him for a Wednesday time (per Vinnie's readout; not seen confirmed). [Weekly Enterprise Forecast, Dec 7](https://notes.granola.ai/d/not_2el069zkuad6io)
+- **Dec 7 late:** Vinnie confirms the WhatsApp to Jith went out Dec 7. The call is not scheduled yet.
 
 ### C-0022 · Hexaware: roadmap deck for the Jith meeting
 - **Owner:** Vinnie · **For:** Santhosh, Jith (Hexaware) · **Due:** 2026-12-11 (before the Jith call)
@@ -212,7 +214,8 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 ### C-0023 · Revantage: close-lost and move to BDR cadence if still silent
 - **Owner:** Vinnie · **For:** Dan Teller · **Due:** 2026-12-11 (about 6 weeks from Oct 30)
 - **Source:** [#team-sales-enterprise thread, Dec 3](https://reductoai.slack.com/archives/C0CGF9M8S95/p1796336158553119?thread_ts=1796309808.734609&cid=C0CGF9M8S95)
-- **Account:** [revantage](../opportunities/revantage/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
+- **Account:** [revantage](../opportunities/revantage/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — follow-up sent; waiting on Edward through Dec 11
+- **Dec 7, 10:13 PM ET:** Vinnie sent the 1:1 reply on "Re: Reducto<>Revantage Evaluation Kickoff and Next Steps". It asks Edward to pick a 20-minute January slot to restart the utility-bill PoC, or to pause until the new year. Last customer touch is still Oct 30. If he is still silent by Fri Dec 11, close-lost and move to a BDR cadence. Delete the unsent Nov 18 draft `1a1eebf597a89355`. Not deleted here.
 
 ### C-0024 · Marsh: meet Arth with doc-agent use cases before the Dec 15 first meeting
 - **Owner:** Vinnie · **For:** Arth Bohra · **Due:** 2026-12-11 (Fri, "next week")
@@ -352,6 +355,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** DM Ryan, Nov 30 11:15 ET · [WPP eval kickoff, Nov 20](https://notes.granola.ai/d/not_le4nss1rwggdd8)
 - **Account:** [wpp](../opportunities/wpp/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
 - **Dec 7 triage:** slipping. The Hemant draft was never sent. Tom has no commercial date before the Dec 11 freeze. Do this before the Tue Dec 8 1 PM huddle. Not rechecked in Gmail.
+- **Dec 7 late:** reply to Hemant's Dec 4 message is redrafted and not sent. It copies Tom Kelshaw, Ryan, Lokesh and Shubhodeep, asks Hemant for the Excel ETA, and offers Tom Tue Dec 8 12:00, Wed Dec 9 10:45 and Thu Dec 10 11:00 ET before the freeze. It replaces draft `1a252752ed51fd92`. Not sent.
 
 ### C-0037 · DHL: engage the Head of AI (via Adnan) on the paper process
 - **Owner:** Vinnie · **For:** Dan Teller, Mel

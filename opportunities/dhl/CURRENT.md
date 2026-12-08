@@ -13,8 +13,12 @@
 - **People:** Filipe Franco (Continuous Improvement and Innovation Lead, DHL Supply Chain; technical owner, champion not confirmed) · Alexandre Toshio (DHL Supply Chain, role not confirmed) · economic buyer not confirmed (Head of AI via Adnan, C-0037)
 - **MEDDPICC gaps:** economic buyer, paper/procurement process, decision process and timeline, agreed success criteria (DHL-proposed gates not yet accepted)
 - **Risks:** Dec 15 close with no confirmed buyer or procurement path, and the January move is now tied to the Dec 9 review: Dan wants Q1 unless it shows a clear path (C-0003, due 2026-12-09); strict gates (zero fabricated critical values, P95 30s, EU residency); North America GF (Ivan) said no need and NA outreach is paused
-- **Newest source:** [Dec 7 MAP draft, not shared](https://docs.google.com/document/d/11ASErmUA0PVXk_Da-xxuYC1MMXhnH59AJlCUQ4CFQko/edit); earlier: [Dec 7 forecast readout (internal)](https://notes.granola.ai/d/not_2el069zkuad6io)
+- **Newest source:** Dec 7 use-case blurb for Arth, drafted and not sent; [MAP, not shared](https://docs.google.com/document/d/11ASErmUA0PVXk_Da-xxuYC1MMXhnH59AJlCUQ4CFQko/edit)
 <!-- snapshot:end -->
+
+## December 7, 2026 — use-case blurb for Arth drafted, not sent
+
+Arth asked in the Slack group DM for a use-case blurb. A reply is drafted and not sent. Arth has no roster code. This does not change the Dec 9 customer agenda.
 
 ## December 7, 2026 — MAP drafted for the Dec 9 call; not shared
 

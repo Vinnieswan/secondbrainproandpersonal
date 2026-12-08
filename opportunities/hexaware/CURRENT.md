@@ -6,15 +6,19 @@
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** Stage 3 Technical & Business Validation · Q4 Best Case · $100K · CRM close 2026-12-16 (Salesforce, Dec 4); amount and date not confirmed by the buyer
-- **Next step:** Vinnie gets the commercial call with Jith booked — messaged him Dec 7 for a Wednesday time, per forecast readout (C-0021); ask whether the trial-agreement terms can roll into a formal agreement (C-0085) — due 2026-12-11
+- **Next step:** Vinnie gets the commercial call with Jith booked — WhatsApp sent Dec 7, not scheduled yet (C-0021); ask whether the trial-agreement terms can roll into a formal agreement (C-0085) — due 2026-12-11
 - **Last customer touch:** 2026-12-02 — Adit met Jith at re:Invent; Jith wants a small paid start ([Adit's Dec 3 readout](https://reductoai.slack.com/archives/C0CNLGGAV0E/p1796315128166269)). Vinnie's last call: 2026-11-30 testing review ([transcript](transcripts/meetings/granola/2026-11-30-testing-review-full.md))
 - **We owe them:** roadmap deck for the Jith call, draft to Santhosh first (C-0022, partial); volume and usage questions for a price range (C-0034); Atlas EU data-residency answers (C-0053, Ishita); Nov 30 recap email drafted, not seen sent
 - **They owe us:** Jith call booked and monthly/peak page volume from Santhosh (C-0051)
 - **People:** Jith (CTO, owns the commercial decision) · Santhosh Vaidhyanadhan (technical evaluation lead; says current requirements are met) · Harshit (hands-on evaluator) · finance/procurement owner not confirmed
 - **MEDDPICC gaps:** metrics (page volume), paper process, buyer-approved amount and decision date, procurement owner
 - **Risks:** Dec 16 CRM close not confirmed by the buyer; Santhosh called Dec 23 difficult and a mid-January slip is explicit; evaluation credits on hold (C-0052), so any further test needs a live balance check
-- **Newest source:** [Dec 7 forecast readout (internal)](https://notes.granola.ai/d/not_2el069zkuad6io); earlier: [Adit's Dec 3 readout in Slack](https://reductoai.slack.com/archives/C0CNLGGAV0E/p1796315128166269)
+- **Newest source:** Vinnie, Dec 7: WhatsApp to Jith sent, call not scheduled; earlier: [Dec 7 forecast readout (internal)](https://notes.granola.ai/d/not_2el069zkuad6io)
 <!-- snapshot:end -->
+
+## December 7, 2026 — WhatsApp to Jith sent; call not scheduled
+
+Vinnie messaged Jith on WhatsApp on Dec 7 to book the commercials call. It is not scheduled yet. This confirms the send the forecast readout had only as Vinnie's report. No calendar hold was found in this update. (C-0021)
 
 ## December 7, 2026 — forecast readout: stays Best Case; trial terms question
 Per internal review ([Weekly Enterprise Forecast](https://notes.granola.ai/d/not_2el069zkuad6io), [note](../../internal/meetings/2026-12-07-weekly-enterprise-sales-forecast.md)): Hexaware stays $100K Best Case. Vinnie reported the CTO confirmed by WhatsApp on Saturday that he wants to discuss commercials this week, and that Vinnie messaged him for a Wednesday time; no meeting confirmed in the evidence yet. No SLIP steps started; the trial agreement went through redlines. Mel asked Vinnie to ask the trial-agreement contact whether those terms can roll into a formal agreement (C-0085). No Salesforce write (internal meeting only).
