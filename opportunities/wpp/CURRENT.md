@@ -6,15 +6,19 @@
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** 3. Technical & Business Validation · Q1 2027 Best Case · $150K Net New ARR · CRM close 2027-01-15 (Salesforce read Dec 4)
-- **Next step:** Get into Hemant's Teams group chat; Ryan verifies the France/UK invoices and UK schema, then obtains customer-corrected values and same-invoice Azure outputs (C-0056) — due 2026-12-11
+- **Next step:** Send the unsent Hemant draft before the Tue Dec 8 1 PM huddle; Tom still has no commercial date before the Dec 11 freeze (C-0036) — due 2026-12-08
 - **Last customer touch:** 2026-12-03 — Hemant email reply offering a Teams group chat ([Gmail](https://mail.google.com/mail/u/0/#all/1a23c43a1a77416a))
 - **We owe them:** answers on commercial and data-residency questions (EU endpoint, retention, on-prem, rate limits, PAYG) (C-0036); procurement follow-up to Tom drafted, not seen sent
 - **They owe us:** market schemas, ~10 ground-truth invoices per market, same-invoice Azure outputs, eval checklist, group-chat access (C-0056); a rescheduled commercial checkpoint (Tom canceled Nov 24, no replacement seen)
 - **People:** Tom Kelshaw (sponsor, corporate funding) · Matt (media funding, co-decision; signature authority not confirmed) · Lokesh Palaparthi (IDP product owner) · Hemant Singh (rollout PM) · Shubhodeep Mukherjee (technical, Azure)
 - **MEDDPICC gaps:** customer-validated metrics (no buyer answer key yet), decision process and signature authority, paper process (MSA execution, procurement, security review)
-- **Risks:** no commercial checkpoint since Nov 24 cancellation; Tom out Dec 18–31; Dec 11 code freeze; incumbent Azure Content Understanding at ~$0.04/page; Dec 7 Parse/citation default change can skew the paired comparison
-- **Newest source:** [Dec 3 Hemant reply](https://mail.google.com/mail/u/0/#all/1a23c43a1a77416a) · [Dec 4 forecast](../../shared/salesforce-updates/updates/2026-12-04-forecast/forecast.md)
+- **Risks:** slipping as of the Dec 7 evening triage; no commercial checkpoint since Nov 24 cancellation; Tom has no commercial date before the Dec 11 code freeze; Tom out Dec 18–31; incumbent Azure Content Understanding at ~$0.04/page; Dec 7 Parse/citation default change can skew the paired comparison
+- **Newest source:** Dec 7 evening triage (Hemant draft never sent; not rechecked in Gmail); earlier: [Dec 3 Hemant reply](https://mail.google.com/mail/u/0/#all/1a23c43a1a77416a)
 <!-- snapshot:end -->
+
+## December 7, 2026 — triage: slipping; Hemant draft not sent
+
+Dec 7 evening triage: WPP is slipping. The Hemant draft was never sent. Tom has no commercial date before the Dec 11 code freeze. It has to go out before the Tue Dec 8 1 PM huddle. This is triage, not a new customer message, and Gmail was not rechecked. The Tom procurement draft was already "not seen sent" in the snapshot; this note does not treat that draft and the Hemant draft as the same email.
 
 ## December 7, 2026 — Backfill from internal Granola meetings (Oct 1–Nov 18)
 
