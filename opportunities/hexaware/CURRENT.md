@@ -6,15 +6,19 @@
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** Stage 3 Technical & Business Validation · Q4 Best Case · $100K · CRM close 2026-12-16 (Salesforce, Dec 4); amount and date not confirmed by the buyer
-- **Next step:** Hold the booked commercial discussion Wed Dec 9, 9:00–9:30 AM ET, and walk the year-1 shape on the one-pager (about $42,750). After the call, confirm the $20 per 1,000 pages agent line can be a plain page rate (C-0091) — due 2026-12-09
+- **Next step:** Hold the booked commercial discussion Wed Dec 9, 9:00–9:30 AM ET, and present the six-slide [commercial deck](deliverables/2026-12-09-hexaware-commercial-deck.md) (year 1 about $42,750), filling owners and dates live. After the call, confirm the $20 per 1,000 pages agent line can be a plain page rate (C-0091) — due 2026-12-09
 - **Last customer touch:** 2026-12-08 — Santhosh confirmed Wed 9:00 AM ET and gave an internal DocAI volume estimate on WhatsApp ([note](sources/whatsapp/2026-12-08-santhosh-commercial-slot.md))
 - **We owe them:** roadmap deck for the call, draft to Santhosh first (C-0022, partial); volume and usage questions for a price range still open beyond this estimate (C-0034); Atlas EU data-residency answers (C-0053); Nov 30 recap email drafted, not seen sent
 - **They owe us:** peak or all-in page volume is still open (C-0051). Internal DocAI year one is estimated at about 20,000 pages a month
 - **People:** Jith (CTO, owns the commercial decision; invite lists Jith M) · Santhosh Viswanathan (technical evaluation lead; earlier notes used Vaidhyanadhan) · Harshit (hands-on evaluator) · finance/procurement owner not confirmed
 - **MEDDPICC gaps:** metrics (20,000 pages/month, about 240,000 pages/year, is an internal year-one estimate, not the volume the $100K opp was sized on), paper process, buyer-approved amount and decision date, procurement owner
 - **Risks:** volume gap: 20K pages/month is about 240K/year, against the $100K opportunity sized on earlier volume numbers; Ryan Clymer (no roster code) declined the Dec 9 call, so technical cover is needed; Dec 16 close is not confirmed by the buyer; Santhosh called Dec 23 difficult; evaluation credits on hold (C-0052)
-- **Newest source:** [Dec 9 pricing one-pager, 50% margin](outputs/2026-12-09-pricing-one-pager.md)
+- **Newest source:** [Dec 9 commercial deck](deliverables/2026-12-09-hexaware-commercial-deck.md), built from the [pricing one-pager](outputs/2026-12-09-pricing-one-pager.md)
 <!-- snapshot:end -->
+
+## December 8, 2026 night — commercial deck for the Dec 9 call; not shared
+
+At Vinnie's request, a six-slide [Claude Slides deck](https://claude.ai/artifact/9NerEVfGC5EfXbHYkqn6Uh) in the Reducto Design System, styled like the DHL Dec 9 deck with a different colour scheme per slide ([notes](deliverables/2026-12-09-hexaware-commercial-deck.md), [all slides](deliverables/2026-12-09-hexaware-commercial-deck-all-slides.png), [PDF](deliverables/2026-12-09-hexaware-commercial-deck.pdf), [source](deliverables/2026-12-09-hexaware-commercial-deck-source/)). Slides: title; what we heard (repo facts only, with blanks for peak volume and next teams); Deep Split → Extract → agent step; year-1 pricing led by the about $42,750 total; partnership path (internal land now, client engagements priced separately at partner scale); next steps with owner and date blanks. No cost, margin or markup on the slides or in speaker notes. Private to Vinnie; not shared with Hexaware. (C-0091)
 
 ## December 8, 2026 evening — 50% agent margin for the Dec 9 call
 
