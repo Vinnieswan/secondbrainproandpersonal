@@ -16,6 +16,10 @@
 - **Newest source:** [Dec 9 commercial deck](deliverables/2026-12-09-hexaware-commercial-deck.md), built from the [pricing one-pager](outputs/2026-12-09-pricing-one-pager.md)
 <!-- snapshot:end -->
 
+## December 8, 2026 night — slide 4b trimmed to per-page prices; not shared
+
+At Vinnie's request, slide 4b no longer shows document processing, Deep Split or Extract, and the per-1,000-pages column is gone. It now shows per page and year 1 only: agent processing $0.020 ($4,800), usage subtotal $0.074 ($17,747.52), platform fee $25,000, all-in $0.178 ($42,747.52). The usage subtotal still includes document processing, which has no row of its own now. [Notes](deliverables/2026-12-09-hexaware-commercial-deck.md). Not shared with Hexaware.
+
 ## December 8, 2026 night — unit price breakdown added to the deck (slide 4b); not shared
 
 At Vinnie's request, a new slide after pricing breaks year 1 into unit prices at 20,000 pages a month (240,000 a year): document processing $53.95 per 1,000 ($0.054 a page, $12,947.52), with Deep Split $40 and Extract $20 per 1,000 at list shown as sub-rows; agent processing $20.00 per 1,000 ($4,800); usage subtotal $73.95 per 1,000 ($17,747.52); platform fee $25,000 flat; all-in $178.11 per 1,000 ($42,747.52). Slide 4's totals are unchanged. Separate year-1 amounts for Deep Split and Extract are not in the one-pager, so none were shown. No cost, margin or markup. [Notes](deliverables/2026-12-09-hexaware-commercial-deck.md). Not shared with Hexaware. (C-0091)
