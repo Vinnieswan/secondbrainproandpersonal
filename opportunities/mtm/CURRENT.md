@@ -5,16 +5,20 @@
 
 - **Status:** active
 - **Outcome:** open
-- **Stage / forecast:** expansion of an existing customer (won 2025-12-04). Salesforce "MTM | Renewal | Q4 2026" is Grace's: $40,194, close 2026-12-31, 1. Discovery, forecast Omitted (read 2026-12-09 2:25 PM ET). Not re-staged here
-- **Next step:** Vinnie sends the Enterprise quote, deck and rate card to MTM; MTM replies early week of Dec 14 — due 2026-12-09 (send not yet seen; see Dec 9 log)
+- **Stage / forecast:** expansion of an existing customer (won 2025-12-04). Salesforce "MTM | Renewal | Q4 2026" is the CSM's: $40,194, close 2026-12-31, 1. Discovery, forecast Omitted (read 2026-12-09 2:25 PM ET). Not re-staged here
+- **Next step:** CSM owns the renewal; Vinnie not tracking — due 2026-12-15 (C-0107; CSM follows up)
 - **Last customer touch:** 2026-12-09 — "Enterprise Contract and Updated Pricing" call ([transcript](transcripts/meetings/granola/2026-12-09-mtm-reducto-enterprise-contract-and-updated-pricing.md)); earlier call 2026-12-02 ([notes](transcripts/meetings/granola/2026-12-02-mtm-reducto-subscription-review.md))
-- **We owe them:** the quote shown on screen plus the rate card (C-0016); the Dec 2 recap to Jeff Took (unsent draft, checked Dec 8); the transit/MobilityDirect pipeline for Amanda McAtee, waiting since her Oct 23 field spec (C-0066); the shared Teams channel (C-0032); the driver's-license pipeline hand-off to Steve Preston (not evidenced, C-0094). The Enterprise price still needs Deal Desk: the Dec 8 dry run was level-1 approval and not yet submitted
-- **They owe us:** an internal discussion and a response on Enterprise, expected early week of Dec 14 (Katie Germano, Jeff Took, Amanda Roth, Max Kostovetski; no named owner)
+- **We owe them:** handed to the CSM 2026-12-09 (C-0106 quote and rate card, C-0109 Deal Desk, C-0108 quiet-account check, C-0016 proposal and the unsent Dec 2 recap, C-0066 transit pipeline, C-0094 driver's-license pipeline, C-0032 Teams channel). Vinnie not tracking
+- **They owe us:** an internal discussion and a response on Enterprise, expected 2026-12-15 (C-0107; Katie Germano, Jeff Took, Amanda Roth, Max Kostovetski; no named owner). CSM follows up
 - **People:** Amanda Roth (Dir. Product Mgmt, claims & billing; likely champion, unconfirmed) · Max Kostovetski (sr architect; wants Enterprise controls, security sooner) · Jeff Took (Dir. Procurement) · Katie Germano (Amanda's manager, first call Dec 9; approver not confirmed) · Amanda McAtee + Aaron Ammon (transit) · Sean McNeilly + Steve Preston (credentialing) · Grace Riley (CSM, opp owner) and Shahaf (Reducto) · economic buyer not confirmed
 - **MEDDPICC gaps:** economic buyer and amendment signer (2026 paper signed by Heather Pekar), champion unconfirmed, pain not quantified, VPC/security review scope, volumes for transit and credentialing
-- **Risks:** MTM says it spent only about $2,500 on usage on top of the $31,500 fee (our own Dec 8 billing read was $393.70 in the contract year; the two are not reconciled) and the commit is $8,694; Enterprise is +$18,500 a year for SSO and RBAC with no stated pain or deadline; today's $31,500 Growth fee is above the $25,000 Growth list; term ends Dec 31 and auto-renews at Growth if MTM does not move; renewal ownership split with Grace; Salesforce on this opp is blank and not updated (owned by Grace)
+- **Risks:** MTM says it spent only about $2,500 on usage on top of the $31,500 fee (our own Dec 8 billing read was $393.70 in the contract year; the two are not reconciled) and the commit is $8,694; Enterprise is +$18,500 a year for SSO and RBAC with no stated pain or deadline; today's $31,500 Growth fee is above the $25,000 Growth list; term ends Dec 31 and auto-renews at Growth if MTM does not move; Vinnie deprioritized 2026-12-09; CSM owns the renewal; Vinnie not tracking. Salesforce on this opp is blank and not updated (owned by the CSM)
 - **Newest source:** [Dec 9 call transcript](transcripts/meetings/granola/2026-12-09-mtm-reducto-enterprise-contract-and-updated-pricing.md) · [Dec 9 call prep with Deal Desk dry runs](outputs/2026-12-09-prep-enterprise-pricing-call.md) · [account brief, Dec 8](account-brief.md)
 <!-- snapshot:end -->
+
+## December 9, 2026 — Vinnie deprioritized MTM
+
+Vinnie deprioritized 2026-12-09; CSM owns renewal; Vinnie not tracking.
 
 ## December 9, 2026 (1:30 PM ET call) — Enterprise contract and updated pricing
 
