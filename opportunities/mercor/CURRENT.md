@@ -1,20 +1,24 @@
 # Mercor current context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-08
+## Snapshot — as of 2026-12-09
 
 - **Status:** active
 - **Outcome:** won 2026-12-04 — $1.5M hosted renewal recommit (Chris and Kuai aligned combined usage at $1.5M, Nov 22); signed Dec 3 by CFO Kevin Shiau; Closed Won Dec 4 per #sales-wins (owner Grace Riley)
 - **Stage / forecast:** renewal Closed Won $1.5M ARR, not net new (Dec 3 readback showed −$276,297 Net New ARR) · $250K VPC order form executed Dec 2 · Q1 expansion opp owned by Joe Orlich since Nov 30 · nothing in Vinnie's Q4/Q1 forecast
-- **Next step:** none dated — Vinnie confirmed Dec 8, 10:42 AM ET that the open Mercor items are done
+- **Next step:** none dated for Vinnie (he confirmed Dec 8, 10:42 AM ET that the open Mercor items are done). Engineering proposed an on-prem onsite at Mercor on Thu Dec 10 or Fri Dec 11 (PT); not confirmed with Mercor (internal Slack, Dec 8)
 - **Last customer touch:** 2026-12-07 — Vinnie sent Melissa the order form PDF in Slack Connect, 11:38 PM ET ([message](https://reductoai.slack.com/archives/C0CHFH2399S/p1796704737085719))
 - **We owe them:** nothing on the tracked list. Vinnie confirmed Dec 8, 10:42 AM ET that the open Mercor items are done, including the signed copy to Melissa
 - **They owe us:** nothing on the tracked list (C-0059 closed on the same confirmation). Their AWS account ID for ECR access is still unnamed in the Dec 8 refresh and is not a reminder item
-- **People:** Chris Setian (EM, Studio platform; renewal sponsor) · Kevin Shiau (CFO, signer) · Melissa Chin (procurement) · Kuai Yu (data acquisition eng lead, VPC buyer) · Drew Kringel (technical evaluator) · Keya Varia (data partnership)
+- **People:** Joe Orlich is the new Reducto CSM (Grace, Dec 8) · Chris Setian (EM, Studio platform; renewal sponsor) · Kevin Shiau (CFO, signer) · Melissa Chin (procurement) · Kuai Yu (data acquisition eng lead, VPC buyer) · Drew Kringel (technical evaluator) · Keya Varia (data partnership)
 - **MEDDPICC gaps:** expansion economic buyer, use cases and metrics not mapped. Dec 7 split: Arth owns the data-acquisition track (Kwai; PII today, anonymization next), Vinnie + Joe own the platform track (Chris, Satyan). Those follow-ups are not open reminders
-- **Risks:** Parse R-1 rate mismatch ($4.25 in signed table vs $4 agreed) unresolved; VPC vs hosted consumption pool open; known detractor from the past runaway-usage incident; Dec 7 on-prem kickoff not verified held; OCR v4 and Parse Pro are not yet available on-prem (API work under way) and the on-prem R-1 fallback design has no owner
-- **Newest source:** Vinnie confirmed in chat, Dec 8 10:42 AM ET
+- **Risks:** Parse R-1 rate mismatch ($4.25 in signed table vs $4 agreed) unresolved; VPC vs hosted consumption pool open; known detractor from the past runaway-usage incident; Dec 7 on-prem kickoff not verified held; OCR v4 and Parse Pro are not yet available on-prem (API work under way) and the on-prem R-1 fallback design has no owner; the in-house-only API path (no Luna Decisions/GCV) and Atlas on-prem are not ready, and the Mercor OCR image runs without TensorRT (about 4 vs 10 processes per GPU, bot answer), so v1 scope should be set before the onsite
+- **Newest source:** internal Slack, Dec 8 9:17 PM ET ([evidence](sources/slack/2026-12-08-onprem-package-and-onsite.md))
 <!-- snapshot:end -->
+
+## December 9, 2026 — daily refresh: onsite proposed, on-prem gaps flagged
+
+[Refresh report](updates/dossier/2026-12-09T141500Z.md) · [evidence](sources/slack/2026-12-08-onprem-package-and-onsite.md). Internal Slack on Dec 8: engineering found Thu Dec 10 / Fri Dec 11 (PT) windows for an onsite at Mercor and is sending Mercor's infra contact the package first; Prometheus is being stripped because Mercor uses Datadog; a Mercor-tagged OCR v4 1129b image was pushed. Flagged gaps: no in-house-only API path yet (Luna Decisions/GCV), Atlas not ready on-prem, and the OCR image runs without TensorRT (bot answer: about 4 processes per GPU vs about 10 in prod). Grace named Joe the new CSM; Drew Kringel created a self-serve account. Onsite not confirmed with Mercor; nothing for Vinnie to send.
 
 ## December 8, 2026 — Vinnie closed the open Mercor reminders
 

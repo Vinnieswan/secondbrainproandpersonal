@@ -1,5 +1,6 @@
 # Mercor
 
+- [December 9 dossier refresh](updates/dossier/2026-12-09T141500Z.md) — onsite proposed Dec 10–11; in-house-only API path, Atlas on-prem and TensorRT gaps flagged.
 - [December 8 dossier refresh](updates/dossier/2026-12-08T150500Z.md) — on-prem images built, cluster test passed; Mercor AWS account ID still needed.
 - [December 7 dossier refresh](updates/dossier/2026-12-07T141000Z.md) — renewal Closed Won in SFDC; on-prem kickoff set by Mercor; CS handoff open.
 - [December 3 dossier refresh](updates/dossier/2026-12-03T152600Z.md) — VPC paper confirmed in contract register; hosted Q-261123-A3UC still round 1 approved, unrouted. [Refresh state](sources/dossier-refresh-state.json).
