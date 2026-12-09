@@ -1,0 +1,27 @@
+<section id="workflow" class="t-pine">
+<p class="eyebrow">What Reducto does in the workflow</p>
+<h2 class="title">How Reducto runs each mortgage packet</h2>
+<p class="io"><b>In:</b> a mortgage loan package from DocAI, sent through the Atlas API</p>
+<div class="flow">
+<div class="card stage">
+<p class="n">Step 1</p>
+<h3 class="h">Deep Split</h3>
+<p class="d">Splits each packet into its documents and labels each one by type, such as the appraisal.</p>
+</div>
+<div class="arrow"><x-shape kind="arrow-right" style="background:#34845f"></x-shape></div>
+<div class="card stage">
+<p class="n">Step 2</p>
+<h3 class="h">Extract</h3>
+<p class="d">Pulls the fields each document type needs, with a citation to the source page for every value.</p>
+</div>
+<div class="arrow"><x-shape kind="arrow-right" style="background:#34845f"></x-shape></div>
+<div class="card stage agent">
+<p class="n">Step 3</p>
+<h3 class="h">Agent step</h3>
+<p class="d">Checks each packet against your business rules, marks each rule pass, fail or needs review, and routes the packet.</p>
+</div>
+</div>
+<p class="io"><b>Out:</b> values, rule results and source pages back in DocAI, ready for review and ground-truth comparison</p>
+<div class="foot"><img src="/_blob/747d02d1446de8e715d398f82bfae5ea" alt="Reducto logo"><p class="note">Confidential · Prepared for Hexaware</p><div class="pg"></div></div>
+<aside>End to end in one Atlas workflow. Deep Split and Extract are the document processing line on the next slide; the agent step is the agent processing line. Keep it commercial: park deep technical questions for a follow-up session with the technical team.</aside>
+</section>
