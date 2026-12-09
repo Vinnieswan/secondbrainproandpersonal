@@ -1,20 +1,24 @@
 # Servus Credit Union — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-08
+## Snapshot — as of 2026-12-09
 
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** 3. Technical & Business Validation · Q4 Best Case · $32,800 Net New ARR · CRM close 2026-12-23 (Salesforce, Dec 4)
-- **Next step:** Ryan answers Richard Parnell's new Dec 7 security questions — due 2026-12-08
-- **Last customer touch:** 2026-12-07 — Boyan Marinov's inbound "Re: Reducto + Servus: mapping architecture…" at 3:38 PM ET (Salesforce). Richard Parnell's questions at 3:33 PM ET are five minutes earlier ([Gmail](https://mail.google.com/mail/u/0/#all/1a2523622d9376ed))
-- **We owe them:** answers to Richard's Dec 7 questions (Ryan is handling them). The Dec 4 deployment reply to Boyan was sent (C-0017 stays closed). If on-prem is chosen, runbook, named engineer and managed-cluster price are not confirmed
+- **Next step:** Wait for Richard and Security to review the questionnaire, then book the security discussion (C-0055) — due 2026-12-23
+- **Last customer touch:** 2026-12-08 — Vinnie sent the completed security questionnaire to Richard Parnell, 3:55 PM ET ([Gmail 1a25770cfd1f69f6](https://mail.google.com/mail/u/0/#all/1a25770cfd1f69f6))
+- **We owe them:** If on-prem is chosen, runbook, named engineer and managed-cluster price are not confirmed. The Dec 4 deployment reply to Boyan was sent (C-0017 stays closed). The questionnaire return is closed (C-0092)
 - **They owe us:** Security Assessment outcome and any Security questions (C-0055); reply to the Dec 4 meeting proposals (Security Dec 7–8, Boyan after Dec 9)
 - **People:** Boyan (Treasury business sponsor, conditional advocate) · Cuong (technical evaluator, Databricks) · Gary Leung (security) · Richard Parnell (architect) · decision maker and signer not confirmed
 - **MEDDPICC gaps:** economic buyer, decision process, paper process, champion (conditional only), deployment requirements pending Security
 - **Risks:** Security may push to on-prem (price, timing, staffing); internal Azure build is a credible alternative; Dec 23 is a seller target, not a buyer commitment; competitor is Azure Copilot with Sonnet and our edge is slight, so it may become a price bake-off
-- **Newest source:** Salesforce-logged inbound from Boyan Marinov, Dec 7, 3:38 PM ET, "Re: Reducto + Servus: mapping architecture…"
+- **Newest source:** [Dec 8 sent email, Gmail 1a25770cfd1f69f6](https://mail.google.com/mail/u/0/#all/1a25770cfd1f69f6), thread "Re: Reducto + Servus: mapping architecture, ground truth and next steps"
 <!-- snapshot:end -->
+
+## December 8, 2026 — questionnaire sent to Richard
+
+The "Not yet sent to Servus" line in the Dec 8 PM entry below is wrong. Vinnie sent the completed security questionnaire to Richard Parnell at 3:55 PM ET on Dec 8, Gmail `1a25770cfd1f69f6`, thread "Re: Reducto + Servus: mapping architecture, ground truth and next steps". C-0092 is closed. Next is to wait for Richard and Security to review it, then book the security discussion (C-0055).
 
 ## December 8, 2026 PM — security questionnaire complete internally
 
