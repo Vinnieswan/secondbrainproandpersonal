@@ -16,6 +16,10 @@
 - **Newest source:** [Dec 9 call transcript](transcripts/meetings/granola/2026-12-09-mtm-reducto-enterprise-contract-and-updated-pricing.md) · [Dec 9 call prep with Deal Desk dry runs](outputs/2026-12-09-prep-enterprise-pricing-call.md) · [account brief, Dec 8](account-brief.md)
 <!-- snapshot:end -->
 
+## December 9, 2026 (after the call) — Debrief with Grace and handoff
+
+[Debrief note](../../internal/meetings/2026-12-09-mtm-small-account-pricing-grace.md) ([Granola](https://notes.granola.ai/d/not_mky5ealkb4x169), 5 minutes; account inferred from timing and figures). Vinnie and Grace agreed to let MTM come back rather than push; SSO/RBAC alone doesn't justify Enterprise, shifting the fee into usage was rejected; if MTM returns, advocate through Deal Desk at renewal. Grace takes over once MTM responds. In DM Grace asked Vinnie to send the materials and info from the call first; Vinnie said he'd send a note from the airport ([DM](https://reductoai.slack.com/archives/D0BD8A10M7S/p1796842583336769)). Not seen sent.
+
 ## December 9, 2026 — Vinnie deprioritized MTM
 
 Vinnie deprioritized 2026-12-09; CSM owns renewal; Vinnie not tracking.

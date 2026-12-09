@@ -16,6 +16,10 @@
 - **Newest source:** [Dec 8 sent email, Gmail 1a25770cfd1f69f6](https://mail.google.com/mail/u/0/#all/1a25770cfd1f69f6), thread "Re: Reducto + Servus: mapping architecture, ground truth and next steps"
 <!-- snapshot:end -->
 
+## December 9, 2026 — Internal: Mel 1:1 on Servus
+
+[Vinnie/Mel 1:1 note](../../internal/meetings/2026-12-09-vinnie-mel-1-1.md) ([Granola](https://notes.granola.ai/d/not_qsr833nqxlf677)). Internal view, not customer evidence: technical eval won vs Azure Copilot and Sonnet 5.5; the security review decides on-prem vs Hybrid VPC and its answer is expected by Fri Dec 11; ~$32K today, expansion (mortgage underwriting, auto financing) is the prize. Stays Q4 Best Case. Mel asked Vinnie to plan an on-site visit in Alberta with Daniel to meet the broader org and reduce dependence on Muhammad (C-0120).
+
 ## December 8, 2026 — questionnaire sent to Richard
 
 The "Not yet sent to Servus" line in the Dec 8 PM entry below is wrong. Vinnie sent the completed security questionnaire to Richard Parnell at 3:55 PM ET on Dec 8, Gmail `1a25770cfd1f69f6`, thread "Re: Reducto + Servus: mapping architecture, ground truth and next steps". C-0092 is closed. Next is to wait for Richard and Security to review it, then book the security discussion (C-0055).

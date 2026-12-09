@@ -16,6 +16,10 @@
 - **Newest source:** [Dec 9 call transcript](transcripts/meetings/granola/2026-12-09-testing-plan-and-criteria.md) · [Gong recording transcript](transcripts/meetings/gong/5971975637738515567.md)
 <!-- snapshot:end -->
 
+## December 9, 2026 — Internal read after the testing-plan call
+
+Ryan and Arth (group DM during the call) framed DHL as a small, simple land leading to a larger agents story, and expect RFP-threshold process and slow movement ([thread](https://reductoai.slack.com/archives/C0CB86YMGBF/p1796829562674149)). Vinnie to Ryan afterwards: "a great Q1 opp" ([DM](https://reductoai.slack.com/archives/D0C826PRVT8/p1796830498590229)). In the 1:1 Mel said not to count on a December close given the European holiday shutdown ([note](../../internal/meetings/2026-12-09-vinnie-mel-1-1.md)).
+
 ## December 9, 2026 — DHL<>Reducto Testing Plan and Criteria (call with Filipe and Alexandre)
 
 Full transcript: [Granola, Dec 9](transcripts/meetings/granola/2026-12-09-testing-plan-and-criteria.md). Vinnie, Ryan and Arth for Reducto; Filipe and Alexandre for DHL. 10:00 AM ET, about 32 minutes.

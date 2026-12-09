@@ -16,6 +16,10 @@
 - **Newest source:** [Nov 23 renewal-note context](updates/2026-11-23-tax-season-renewal-note.md) · [Nov 23 draft](deliverables/2026-11-23-michael-tax-season-renewal-note.md)
 <!-- snapshot:end -->
 
+## December 9, 2026 — Early-renewal check with the CSM
+
+Vinnie asked Grace Riley in DM whether Michael Bergman ever booked time with her, suggesting an early renewal ahead of tax season ([DM, 5:23 PM ET](https://reductoai.slack.com/archives/D0BD8A10M7S/p1796855035445789)). Awaiting Grace's reply (C-0121). The Nov 23 renewal note to Michael is still not seen sent.
+
 This index was assembled on 2026-10-28. It locates preserved work; it does not assert a newly verified deal status.
 
 ## Recent conversations
