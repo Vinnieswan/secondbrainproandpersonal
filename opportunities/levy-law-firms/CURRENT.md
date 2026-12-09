@@ -1,20 +1,24 @@
 # LevyLaw Firms — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-08
+## Snapshot — as of 2026-12-09
 
 - **Status:** active
 - **Outcome:** won 2026-09-02 — annual order ($25K platform + $23K usage commit) for PII redaction via Deep Extract, after POC on Levy's own documents; expansion now open
 - **Stage / forecast:** existing customer (contract 2026-09-02 to 2027-09-01) · expansion: 5M pages at $0.02 ($100K usage) presented Dec 4, not accepted · not in the Dec 4 Q4/Q1 forecast
-- **Next step:** Vinnie sends Thomas the follow-up: page/credit math, Ryan's enum example, validated /extract request (C-0005, C-0031) — due 2026-12-01
-- **Last customer touch:** 2026-12-04 — reconnect call with Thomas and Ryan ([transcript](transcripts/meetings/gong/3190208704851706963.md))
-- **We owe them:** follow-up email with the validated /extract request, drafted, not seen sent (C-0005, C-0031) — now urgent: the /pipeline is still billing Parse ($376.61 in Dec so far); Parse credit: Samuel Rutka posted reviewed Sep–Nov totals to Mark Dec 8, decision with Mark, nothing confirmed to Thomas (C-0065)
-- **They owe us:** rollout and 12-month consumption forecast before any 5M commitment (C-0069); switch from /pipeline to /extract; payment after the credit is confirmed (C-0030). The ~$18.4K overdue figure is unverified. Invoice B0NVJ9VC-0003 is $7,795.28 and due 2027-01-01
+- **Next step:** none dated — Vinnie sends Thomas the exact Parse credit figure once Billing finalizes it (C-0065)
+- **Last customer touch:** 2026-12-04 — reconnect call with Thomas and Ryan ([transcript](transcripts/meetings/gong/3190208704851706963.md)); outbound follow-up sent 2026-12-09, no reply yet ([email](sources/email/2026-12-09-thomas-followup-sent.md))
+- **We owe them:** exact Parse credit figure (C-0065); field-level normalization / Ryan's enum example, 4–5M pricing in writing, and the invoice page/credit breakdown (C-0005). The /extract request went out 2026-12-09 (C-0031 closed)
+- **They owe us:** rollout and 12-month consumption forecast before any 5M commitment (C-0069; Vinnie offered Mon Dec 14 or Wed Dec 16, 11 AM ET); switch from /pipeline to /extract; pay remaining invoices this month after the credit is applied (C-0030). Invoice B0NVJ9VC-0003 is $7,795.28 and due 2027-01-01. The ~$18.4K overdue figure is unverified
 - **People:** Thomas Michael (President; champion and economic buyer) · Nabyl Bennouri (Rosewood Advisors, implementation partner) · technical owner on Levy side not confirmed beyond Thomas
 - **MEDDPICC gaps:** expansion metrics (annual volume unconfirmed), expansion paper process, Deal Desk approval of 4M/5M pricing
-- **Risks:** Parse overbilling continues until Levy switches to /extract (Dec charges accruing); open credit decision; unpaid invoices and possible API cutoff; volume tied to unbuilt Zendesk rollout
-- **Newest source:** [Dec 8 #deal-desk, Samuel Rutka: totals posted; /pipeline still charging](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796775232120079?thread_ts=1796674370.697859&cid=C0B8QJ7796D)
+- **Risks:** Parse overbilling continues until Levy switches to /extract (Dec charges were still accruing as of Dec 8); credit approved in principle and told to Thomas, amount not final; unpaid invoices and possible API cutoff; volume tied to unbuilt Zendesk rollout
+- **Newest source:** [Dec 9 follow-up to Thomas, 11:49 AM ET](sources/email/2026-12-09-thomas-followup-sent.md)
 <!-- snapshot:end -->
+
+## December 9, 2026 — follow-up sent to Thomas
+
+Vinnie sent "LevyLaw<>Reducto Followup" to Thomas Michael at 11:49 AM ET (cc Erica Penrod and Ryan Clymer), Gmail `1a25bb5f974583da` ([source](sources/email/2026-12-09-thomas-followup-sent.md)). He told Thomas the extra Parse credit is approved and that Billing is still finalizing the amount, which he will send. The email attaches `levylaw_extract_request.json` and explains the switch off /pipeline (C-0031 closed). It does not include Ryan's enum example, the 4–5M pricing options, or the page/credit breakdown, so C-0005 stays open, and the credit amount stays open on C-0065. He asked Thomas to pay the remaining invoices this month once the credit is applied (C-0030 still open) and asked again for the Zendesk volume forecast, offering Monday Dec 14 or Wednesday Dec 16 at 11 AM ET (C-0069 still waiting). No reply as of retrieval.
 
 ## December 8, 2026 evening — Parse totals posted; /pipeline still billing
 

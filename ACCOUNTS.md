@@ -1,6 +1,6 @@
 # Accounts board
 
-Generated Wed Dec 9, 2026 2:32 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
+Generated Wed Dec 9, 2026 2:38 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
 
 **69 accounts:** active 23 · nurture 6 · paused 1 · closed 21 · stub 17 · program 1
 
@@ -14,7 +14,7 @@ Generated Wed Dec 9, 2026 2:32 PM ET by `scripts/snapshots.py board` from the sn
 - [hexaware](opportunities/hexaware/CURRENT.md): stale: log has 2026-12-09 entry after snapshot as of 2026-12-08
 - [intriq-ai](opportunities/intriq-ai/CURRENT.md): active with no dated next step
 - [kroll](opportunities/kroll/CURRENT.md): active with no dated next step
-- [levy-law-firms](opportunities/levy-law-firms/CURRENT.md): next step overdue (due 2026-12-01)
+- [levy-law-firms](opportunities/levy-law-firms/CURRENT.md): active with no dated next step
 - [mercor](opportunities/mercor/CURRENT.md): active with no dated next step
 - [nextera-energy](opportunities/nextera-energy/CURRENT.md): active with no dated next step
 - [not-your-lawyer](opportunities/not-your-lawyer/CURRENT.md): next step overdue (due 2026-12-08)
@@ -32,7 +32,6 @@ Generated Wed Dec 9, 2026 2:32 PM ET by `scripts/snapshots.py board` from the sn
 
 | Account | Stage / forecast | Next step | Due | Last touch |
 |---|---|---|---|---|
-| [levy-law-firms](opportunities/levy-law-firms/CURRENT.md) | existing customer (contract 2026-09-02 to 2027-09-01) · exp… | Vinnie sends Thomas the follow-up: page/credit math, Ryan's enum example, validated /extr… | **2026-12-01 overdue** | 2026-12-04 |
 | [travelers](opportunities/travelers/CURRENT.md) | not verified — no Salesforce opportunity verified (account … | Vinnie checks for Sri's slot pick and, if silent, bumps with fresh slots or asks Tyler La… | **2026-12-07 overdue** | 2026-11-09 |
 | [not-your-lawyer](opportunities/not-your-lawyer/CURRENT.md) | Closed Won New Business 2026-08-03, $12.5K · open renewal "… | Vinnie sends Simon the Office SDK pricing sheet and a copy of the existing agreement (pro… | **2026-12-08 overdue** | 2026-12-08 |
 | [rockwell](opportunities/rockwell/CURRENT.md) | Stage 0 Meeting Set · Omitted · $100K placeholder · close 2… | Vinnie sends Martin the compliance and technical overview after the FedRAMP line says Red… | **2026-12-08 overdue** | 2026-12-04 |
@@ -51,6 +50,7 @@ Generated Wed Dec 9, 2026 2:32 PM ET by `scripts/snapshots.py board` from the sn
 | [hackensack-meridian-health](opportunities/hackensack-meridian-health/CURRENT.md) | 2. Scope · Q1 2027 Best Case · $50K Net New ARR · CRM close… | none dated — Lane has not replied to the Dec 1 bump, and no workshop is booked | — | 2026-12-01 |
 | [intriq-ai](opportunities/intriq-ai/CURRENT.md) | Closed Won ("Intriq AI Land", Salesforce Nov 20) · no open … | none dated — get an explicit credit decision on the disputed $592.94 invoice from the bil… | — | 2026-11-13 |
 | [kroll](opportunities/kroll/CURRENT.md) | 2. Scope · Q1 2027 Pipeline (moved from Best Case Nov 30) ·… | none dated — resolve the NDA (C-0029). The Dec 2 eval email was sent (C-0028) | — | 2026-12-01 |
+| [levy-law-firms](opportunities/levy-law-firms/CURRENT.md) | existing customer (contract 2026-09-02 to 2027-09-01) · exp… | none dated — Vinnie sends Thomas the exact Parse credit figure once Billing finalizes it … | — | 2026-12-04 |
 | [mercor](opportunities/mercor/CURRENT.md) | renewal Closed Won $1.5M ARR, not net new (Dec 3 readback s… | none dated for Vinnie (he confirmed Dec 8, 10:42 AM ET that the open Mercor items are don… | — | 2026-12-07 |
 | [nextera-energy](opportunities/nextera-energy/CURRENT.md) | 1. Discovery · Q1 2027 Best Case · $50K Net New ARR · close… | none dated — wait on Sofie for manuals and the PM/tech-lead intro (C-0057). The Dec 2 rep… | — | 2026-11-19 |
 | [plante-moran](opportunities/plante-moran/CURRENT.md) | open Vinnie-owned opportunity "Plante Moran / New Business … | none dated — Fred has the Dec 7 follow-up; waiting on sample docs and a follow-up date (C… | — | 2026-12-03 |

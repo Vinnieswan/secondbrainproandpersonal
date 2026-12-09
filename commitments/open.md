@@ -1,6 +1,6 @@
 # Open commitments
 
-As of **Wed Dec 9, 2026, 2:35 PM ET** (Chief of Staff, MTM Dec 9 call: added C-0106–C-0109; C-0016 sourced-price part done. Earlier: AM sweep: no new items; C-0096 and C-0097 moved to Overdue. Earlier: PM capture sweep added C-0095–C-0100; daily to-do closed C-0092; notes added to C-0095, C-0036, C-0011, C-0009. Earlier: PM capture sweep added C-0095–C-0100. Earlier: daily to-do added C-0093; AM sweep added C-0091–C-0092, closed C-0089) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 94 open · 34 closed in [done.md](done.md)
+As of **Wed Dec 9, 2026, 2:40 PM ET** (Levy follow-up to Thomas: closed C-0031. Earlier: Chief of Staff, MTM Dec 9 call: added C-0106–C-0109; C-0016 sourced-price part done. Earlier: AM sweep: no new items; C-0096 and C-0097 moved to Overdue. Earlier: PM capture sweep added C-0095–C-0100; daily to-do closed C-0092; notes added to C-0095, C-0036, C-0011, C-0009. Earlier: PM capture sweep added C-0095–C-0100. Earlier: daily to-do added C-0093; AM sweep added C-0091–C-0092, closed C-0089) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 93 open · 35 closed in [done.md](done.md)
 Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ---
@@ -50,10 +50,11 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Owner:** Vinnie · **For:** Thomas Michael (Levy) · **Due:** 2026-12-01 (Tue)
 - **What:** Field-level normalization approach (checked with Joseph), pricing options for 4–5M pages/yr (batch extract, cheaper model, early renewal, redaction API), invoice breakdown, and /pipeline vs /extract explanation.
 - **Source:** [Thomas: API usage call, Nov 30](https://notes.granola.ai/d/not_ijbakwxuc57we6) · [#sales-eng-asks, Nov 30](https://reductoai.slack.com/archives/C09UM59D9DY/p1796075447235119?thread_ts=1796075447.235119&cid=C09UM59D9DY) · [draft in #vibe-coding](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796246845121849)
-- **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — drafted, not seen sent; Dec 4 call is the chance to close it
+- **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** partial — follow-up sent 2026-12-09; normalization, 4–5M pricing, and the invoice breakdown still not sent
 - **Dec 4 evidence:** Dec 4 renewed follow-up: send page/credit math and include Ryan’s enum code example; delivery not established. [Levy reconnect, Dec 4](../opportunities/levy-law-firms/transcripts/meetings/gong/3190208704851706963.md)
 - **Dec 4 PM:** Ryan sent Vinnie the enum example for this email ([DM, 2:36 PM](https://reductoai.slack.com/archives/D0C826PRVT8/p1796412972607939)). Still not seen sent to Thomas.
 - **Dec 7:** full draft ready ([draft](../opportunities/levy-law-firms/outputs/2026-12-07-thomas-followup-draft.md)), written assuming the Parse credit is approved; credit amount is a placeholder. Not sent.
+- **Dec 9, 11:49 AM ET:** sent 2026-12-09 11:49 ET, incl. credit approval. That email also attaches the /extract request. Still not in it: field-level normalization / Ryan's enum example, 4–5M pricing options, and the invoice page/credit breakdown. Stays open. [source](../opportunities/levy-law-firms/sources/email/2026-12-09-thomas-followup-sent.md)
 
 ### C-0006 · Travelers: add the Atlas ABM tab and gifting contacts to Adel's sheet
 - **Owner:** Vinnie · **For:** Adel Wu · **Due:** 2026-12-02 (Wed)
@@ -80,11 +81,12 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Owner:** Vinnie (with Billing) · **For:** Thomas Michael (Levy); Ryan Clymer (covering the call) · **Due:** 2026-12-04 (Fri, before 2 PM)
 - **What:** Thomas's Dec 3 reply (unread in Gmail) reconciles the portal count and asks for the Studio pipeline fix and a credit back for the separate Parse calls (~$2.4K in November). The call brief tells Ryan to get credit and pricing figures from Vinnie first.
 - **Source:** [Gmail thread, Dec 3](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1883470946553529651) · [Ryan call brief](../opportunities/levy-law-firms/outputs/2026-12-03-ryan-call-brief.md)
-- **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** partial — sent to Billing, principle approved; amounts pending
+- **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** partial — approval told to Thomas 2026-12-09; amount still being finalized; 4M/5M figures not sent
 - **Dec 4 evidence:** Dec 4: 5M/$100K usage proposal presented; credit review still promised, not approved. January start and volume remain conditional. [Levy reconnect, Dec 4](../opportunities/levy-law-firms/transcripts/meetings/gong/3190208704851706963.md)
 - **Dec 7:** internal credit request drafted ([note](../opportunities/levy-law-firms/outputs/2026-12-07-internal-parse-credit-request.md)): Sep–Nov Parse credit against open invoices, November as the fallback. Not yet sent internally.
 - **Dec 7 PM:** request sent in [#deal-desk](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796674370697859) (3:12 PM). Mark approved the principle; Samuel Rutka/support to confirm Sep/Oct/Nov amounts before the full credit is committed (C-0087). Nothing confirmed to Thomas yet.
 - **Dec 8, 7:13 PM:** Samuel Rutka posted the reviewed monthly Parse totals for Mark (checked in Snowflake; 100% of Levy usage is the /pipeline setup) — C-0087 closed. Credit decision now sits with Mark; nothing confirmed to Thomas. [#deal-desk](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796775232120079?thread_ts=1796674370.697859&cid=C0B8QJ7796D)
+- **Dec 9, 11:49 AM ET:** sent 2026-12-09 11:49 ET, incl. credit approval. Vinnie told Thomas the extra Parse credit is approved and that Billing is still finalizing the amount, which he will send. 4M/5M package figures were not in the email. Stays open. [source](../opportunities/levy-law-firms/sources/email/2026-12-09-thomas-followup-sent.md)
 
 ### C-0066 · MTM: hold the Friday check-in with Amanda McAtee and have her pipelines ready
 - **Owner:** Vinnie · **For:** Amanda McAtee (MTM) · **Due:** 2026-12-04 (Fri)
@@ -399,14 +401,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — payment unconfirmed
 - **Dec 7 PM:** Mark wants Levy pushed to pay right after the credit is applied and raised API deactivation (2+ months overdue). Vinnie replied they will pay and he will make sure of it. [#deal-desk](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796678039145529)
 - **Dec 7 late:** hold the nudge until the credit amount is confirmed (C-0087). Invoice B0NVJ9VC-0003 is $7,795.28 and due Jan 1, 2027. The ~$18.4K overdue figure is unverified.
-
-### C-0031 · Levy: review the /pipeline usage that adds separate Parse charges
-- **Owner:** Vinnie + SE · **For:** Mark Terwilliger
-- **Source:** [#vibe-analytics, Dec 1](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1796136255054979)
-- **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — discussed with Joseph Dec 2; for the Dec 4 call
-- **Dec 4 evidence:** Dec 4: inspect deployed pipeline and assist migration to /extract; Thomas says standalone Parse output is unnecessary. Migration not verified. [Levy reconnect, Dec 4](../opportunities/levy-law-firms/transcripts/meetings/gong/3190208704851706963.md)
-- **Dec 4 PM:** the SE (via Devin) delivered a validated /extract request JSON and a draft customer email ([Devin DM, 2:32 PM](https://reductoai.slack.com/archives/D0BMPDETSN9/p1796412773268169)). Next: Vinnie sends it to Thomas (can go with the C-0005 email). Caveat: /extract returns no `result.parse`.
-- **Dec 8, 7:13 PM:** Samuel Rutka: the /pipeline is still running and has charged **$376.61 in December so far**; Levy needs to switch to /extract ASAP. Sending Thomas the /extract request (with C-0005) is now urgent. [#deal-desk](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796775232120079?thread_ts=1796674370.697859&cid=C0B8QJ7796D)
+- **Dec 9, 11:49 AM ET:** Vinnie asked Thomas to pay the remaining open invoices this month once the credit is applied. Payment still unconfirmed. [source](../opportunities/levy-law-firms/sources/email/2026-12-09-thomas-followup-sent.md)
 
 ### C-0094 · MTM: hand the driver's-license pipeline to Steve Preston and scope background checks
 - **Owner:** Vinnie · **For:** Sean McNeilly, Steve Preston (MTM credentialing) · **Due:** none stated
@@ -519,6 +514,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **What:** Estimate pipeline rollout and the next 12 months of consumption before deciding on the proposed 5M-page commitment and January start (33:36–34:23; 36:09).
 - **Source:** [Levy reconnect, Dec 4](../opportunities/levy-law-firms/transcripts/meetings/gong/3190208704851706963.md)
 - **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-04 · **Status:** waiting
+- **Dec 9, 11:49 AM ET:** Vinnie asked again for the Zendesk volume forecast and offered Mon Dec 14 or Wed Dec 16 at 11 AM ET. No reply yet. [source](../opportunities/levy-law-firms/sources/email/2026-12-09-thomas-followup-sent.md)
 
 ### C-0068 · Travelers: Sri Kundur to pick an r-1 slot (Dec 8–10)
 - **Owner:** Sri Kundur (Travelers) · **For:** Vinnie · **Due:** 2026-12-07 (Mon, before the first offered slot)
