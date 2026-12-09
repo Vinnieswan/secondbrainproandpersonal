@@ -1,6 +1,6 @@
 # Open commitments
 
-As of **Wed Dec 9, 2026, 3:07 PM ET** (MTM: C-0066, C-0106, C-0109, C-0016, C-0108, C-0094 and C-0032 reassigned from Vinnie to the CSM; C-0107 unchanged, CSM follows up. Earlier: GW: C-0095 snoozed to 2026-12-14. Earlier: Hexaware commercial call and NextEra trial: added C-0110–C-0118; C-0021 done. Earlier: Levy follow-up to Thomas: closed C-0031. Earlier: Chief of Staff, MTM Dec 9 call: added C-0106–C-0109; C-0016 sourced-price part done. Earlier: AM sweep: no new items; C-0096 and C-0097 moved to Overdue. Earlier: PM capture sweep added C-0095–C-0100; daily to-do closed C-0092; notes added to C-0095, C-0036, C-0011, C-0009. Earlier: PM capture sweep added C-0095–C-0100. Earlier: daily to-do added C-0093; AM sweep added C-0091–C-0092, closed C-0089) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 101 open · 36 closed in [done.md](done.md)
+As of **Wed Dec 9, 2026, 5:22 PM ET** (Hexaware Salesforce: closed C-0112 and C-0113. Earlier: MTM: C-0066, C-0106, C-0109, C-0016, C-0108, C-0094 and C-0032 reassigned from Vinnie to the CSM; C-0107 unchanged, CSM follows up. Earlier: GW: C-0095 snoozed to 2026-12-14. Earlier: Hexaware commercial call and NextEra trial: added C-0110–C-0118; C-0021 done. Earlier: Levy follow-up to Thomas: closed C-0031. Earlier: Chief of Staff, MTM Dec 9 call: added C-0106–C-0109; C-0016 sourced-price part done. Earlier: AM sweep: no new items; C-0096 and C-0097 moved to Overdue. Earlier: PM capture sweep added C-0095–C-0100; daily to-do closed C-0092; notes added to C-0095, C-0036, C-0011, C-0009. Earlier: PM capture sweep added C-0095–C-0100. Earlier: daily to-do added C-0093; AM sweep added C-0091–C-0092, closed C-0089) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 99 open · 38 closed in [done.md](done.md)
 Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ---
@@ -132,19 +132,6 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **What:** Vinnie offered trial access for Sofie and Alex this week in his Dec 9, 12:56 PM ET email and proposed a 15-minute setup Fri 12/11 at 10:00 AM PT. Sofie has not replied, so the slot is unconfirmed. Still need the intro to the project PM and tech lead (customer owes it, C-0057). A later 1:15 PM ET draft asking for the chatbot product and engineering leads and public manuals was not sent.
 - **Source:** Gmail thread "Re: NextEra <> Reducto AI" (sent Dec 9, 12:56 PM ET) · [auto-log entry](../shared/salesforce-updates/auto-log/2026-12.md)
 - **Account:** [nextera-energy](../opportunities/nextera-energy/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open — offered, not yet confirmed by the customer
-
-### C-0112 · Salesforce: confirm CloseDate 2026-12-16 → 2027-01-15 on Hexaware Land
-- **Owner:** Vinnie · **For:** Vinnie (approval) · **Due:** 2026-12-11 (2 days)
-- **What:** Jith: "January for sure, not before that" (Q4 budgets locked, no forward-looking PO, Unstructured contract expires Jan 27). Jith gave no specific January date; Jan 15 comes from the Vinnie/Mel 1:1 ("per internal review"). Dec 16 is no longer supported. A "yes" from Vinnie is the approval for this change only; then write, read back and log it.
-- **Source:** [transcript](../opportunities/hexaware/transcripts/meetings/granola/2026-12-09-commercial-discussion.md) · [auto-log proposals](../shared/salesforce-updates/auto-log/2026-12.md)
-- **Account:** [hexaware](../opportunities/hexaware/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open
-
-### C-0113 · Salesforce: confirm Amount $100,000 → $42,750 on Hexaware Land
-- **Owner:** Vinnie · **For:** Vinnie (approval) · **Due:** 2026-12-11 (2 days)
-- **What:** $42,750 is the year-1 figure shown on the call at about 20,000 pages a month ($25,000 platform fee + $12,950 document processing + $4,800 agent processing). It is a presented price, not an agreed one; it falls if the extract rate is cut, and Jith's range is 10K–30K pages a month. Consider confirming after the leadership check on the extract rate.
-- **Source:** [transcript](../opportunities/hexaware/transcripts/meetings/granola/2026-12-09-commercial-discussion.md) · [auto-log proposals](../shared/salesforce-updates/auto-log/2026-12.md)
-- **Account:** [hexaware](../opportunities/hexaware/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open
-- **Forecast category (no new item):** hold Best Case. A Commit view is "per internal review" only (Mel's note); Jith said the extract price is the open blocker, so the customer does not support it.
 
 ### C-0114 · Salesforce: confirm StageName 2. Scope → Closed Lost on Dodge Construction if no dated API test start by 12/11
 - **Owner:** Vinnie · **For:** Dan Teller · **Due:** 2026-12-11 (Fri)
