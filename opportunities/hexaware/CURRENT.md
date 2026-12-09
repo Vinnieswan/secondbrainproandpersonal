@@ -16,6 +16,10 @@
 - **Newest source:** [Dec 9 commercial deck](deliverables/2026-12-09-hexaware-commercial-deck.md), built from the [pricing one-pager](outputs/2026-12-09-pricing-one-pager.md)
 <!-- snapshot:end -->
 
+## December 8, 2026 night — deck moved to one colour scheme; not shared
+
+At Vinnie's request, every slide now uses the cover's scheme: light grey page, white cards, plum accents and plum panels. The slate, pine, dark navy, rust and honey slide themes are gone, and slide 4's footer now carries the logo like the rest. No content changed. [Notes](deliverables/2026-12-09-hexaware-commercial-deck.md). Not shared with Hexaware.
+
 ## December 8, 2026 night — slide 4b now unit prices only; not shared
 
 Vinnie clarified what he wanted on slide 4b: a separate unit price for each endpoint, plus the agent processing fee and the platform fee, with no year-1 column. It now shows Deep Split $0.040 per page, Extract $0.020 per page (both at list), agent processing $0.020 per page and a $25,000 a year platform fee. This replaces the trimmed version logged below. [Notes](deliverables/2026-12-09-hexaware-commercial-deck.md). Not shared with Hexaware.
