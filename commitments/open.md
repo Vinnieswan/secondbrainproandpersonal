@@ -1,6 +1,6 @@
 # Open commitments
 
-As of **Wed Dec 9, 2026, 2:40 PM ET** (Levy follow-up to Thomas: closed C-0031. Earlier: Chief of Staff, MTM Dec 9 call: added C-0106–C-0109; C-0016 sourced-price part done. Earlier: AM sweep: no new items; C-0096 and C-0097 moved to Overdue. Earlier: PM capture sweep added C-0095–C-0100; daily to-do closed C-0092; notes added to C-0095, C-0036, C-0011, C-0009. Earlier: PM capture sweep added C-0095–C-0100. Earlier: daily to-do added C-0093; AM sweep added C-0091–C-0092, closed C-0089) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 93 open · 35 closed in [done.md](done.md)
+As of **Wed Dec 9, 2026, 3:00 PM ET** (Hexaware commercial call and NextEra trial: added C-0110–C-0118; C-0021 done. Earlier: Levy follow-up to Thomas: closed C-0031. Earlier: Chief of Staff, MTM Dec 9 call: added C-0106–C-0109; C-0016 sourced-price part done. Earlier: AM sweep: no new items; C-0096 and C-0097 moved to Overdue. Earlier: PM capture sweep added C-0095–C-0100; daily to-do closed C-0092; notes added to C-0095, C-0036, C-0011, C-0009. Earlier: PM capture sweep added C-0095–C-0100. Earlier: daily to-do added C-0093; AM sweep added C-0091–C-0092, closed C-0089) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 101 open · 36 closed in [done.md](done.md)
 Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ---
@@ -120,6 +120,49 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ## 🟠 Due in the next 7 days (Dec 9 – Dec 15)
 
+### C-0110 · Hexaware: take the weighted-average tier usage to leadership for a revised extract rate, then reply to Jith
+- **Owner:** Vinnie · **For:** Jith, Santhosh (Hexaware) · **Due:** 2026-12-11 (Fri, inferred: the day after Santhosh's data is due; Vinnie promised no date or number)
+- **What:** After Santhosh sends the weighted average of Hexaware's Unstructured tier usage (about 1¢ text, 1.5¢ rich text, 3¢ VLM a page, extraction and rules included, no platform fee), bring it to leadership for a revised extract rate and reply to Jith. Vinnie said on the call he would "see what I can do for the extraction piece". No rate or discount was offered. Jith will not spend more than he does on Unstructured today; the platform fee may not move. Any discount goes through Deal Desk.
+- **Source:** [Hexaware commercial discussion, Dec 9](https://notes.granola.ai/d/not_on2cld80njfdpu) · [transcript](../opportunities/hexaware/transcripts/meetings/granola/2026-12-09-commercial-discussion.md)
+- **Account:** [hexaware](../opportunities/hexaware/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open
+
+### C-0111 · NextEra: enable trial access for Sofie and Alex and confirm the 15-minute setup
+- **Owner:** Vinnie (Ryan assists) · **For:** Sofie Netteberg and Alex (NextEra) · **Due:** 2026-12-11 (Fri, "this week" per the Dec 9 email)
+- **What:** Vinnie offered trial access for Sofie and Alex this week in his Dec 9, 12:56 PM ET email and proposed a 15-minute setup Fri 12/11 at 10:00 AM PT. Sofie has not replied, so the slot is unconfirmed. Still need the intro to the project PM and tech lead (customer owes it, C-0057). A later 1:15 PM ET draft asking for the chatbot product and engineering leads and public manuals was not sent.
+- **Source:** Gmail thread "Re: NextEra <> Reducto AI" (sent Dec 9, 12:56 PM ET) · [auto-log entry](../shared/salesforce-updates/auto-log/2026-12.md)
+- **Account:** [nextera-energy](../opportunities/nextera-energy/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open — offered, not yet confirmed by the customer
+
+### C-0112 · Salesforce: confirm CloseDate 2026-12-16 → 2027-01-15 on Hexaware Land
+- **Owner:** Vinnie · **For:** Vinnie (approval) · **Due:** 2026-12-11 (2 days)
+- **What:** Jith: "January for sure, not before that" (Q4 budgets locked, no forward-looking PO, Unstructured contract expires Jan 27). Jith gave no specific January date; Jan 15 comes from the Vinnie/Mel 1:1 ("per internal review"). Dec 16 is no longer supported. A "yes" from Vinnie is the approval for this change only; then write, read back and log it.
+- **Source:** [transcript](../opportunities/hexaware/transcripts/meetings/granola/2026-12-09-commercial-discussion.md) · [auto-log proposals](../shared/salesforce-updates/auto-log/2026-12.md)
+- **Account:** [hexaware](../opportunities/hexaware/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open
+
+### C-0113 · Salesforce: confirm Amount $100,000 → $42,750 on Hexaware Land
+- **Owner:** Vinnie · **For:** Vinnie (approval) · **Due:** 2026-12-11 (2 days)
+- **What:** $42,750 is the year-1 figure shown on the call at about 20,000 pages a month ($25,000 platform fee + $12,950 document processing + $4,800 agent processing). It is a presented price, not an agreed one; it falls if the extract rate is cut, and Jith's range is 10K–30K pages a month. Consider confirming after the leadership check on the extract rate.
+- **Source:** [transcript](../opportunities/hexaware/transcripts/meetings/granola/2026-12-09-commercial-discussion.md) · [auto-log proposals](../shared/salesforce-updates/auto-log/2026-12.md)
+- **Account:** [hexaware](../opportunities/hexaware/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open
+- **Forecast category (no new item):** hold Best Case. A Commit view is "per internal review" only (Mel's note); Jith said the extract price is the open blocker, so the customer does not support it.
+
+### C-0114 · Salesforce: confirm StageName 2. Scope → Closed Lost on Dodge Construction if no dated API test start by 12/11
+- **Owner:** Vinnie · **For:** Dan Teller · **Due:** 2026-12-11 (Fri)
+- **What:** Conditional: only if Satyavrat and Sujit give no dated test start after the one push (C-0011; draft ready, unsent as of 12/09). No customer reply since Oct 22. Next Step was updated in Salesforce on 12/09 to this plan. Stage left unchanged. CloseDate 2027-03-23 and Amount unchanged.
+- **Source:** [auto-log, Dodge entry](../shared/salesforce-updates/auto-log/2026-12.md) · C-0011
+- **Account:** [dodge-construction](../opportunities/dodge-construction/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open — conditional
+
+### C-0115 · Salesforce: confirm StageName 2. Scope → Closed Lost on Revantage if Edward is still silent on 12/11
+- **Owner:** Vinnie · **For:** Dan Teller · **Due:** 2026-12-11 (Fri)
+- **What:** Conditional: only if Edward has not answered the Dec 7 note (January restart slot or pause); then close-lost and move to a BDR cadence (C-0023). Last customer touch Oct 30. Next Step was updated in Salesforce on 12/09 to this plan. Stage left unchanged.
+- **Source:** [auto-log, Revantage entry](../shared/salesforce-updates/auto-log/2026-12.md) · C-0023
+- **Account:** [revantage](../opportunities/revantage/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open — conditional
+
+### C-0116 · Salesforce: confirm StageName 2. Scope → Closed Lost on Group 1001 + Land if no reply by 12/11 (on hold until Thursday 12/10)
+- **Owner:** Vinnie · **For:** Dan Teller · **Due:** 2026-12-11 (Fri)
+- **What:** Conditional: Zach Austin has not replied since the Oct 29 "deprioritized" email; five chasers (Nov 11, 17, 19, 23, Dec 2); Dec 4 draft not sent (C-0011). Next Step is **not written**: the proposed text ("12/11: Send Zach one last check-in … if none, propose close-lost (C-0011) — Vinnie") is in the auto-log, to be written after Thursday 12/10 once Vinnie confirms. The "hold until Thursday" was not found in the repo; it comes from the Chief of Staff's handoff. CloseDate 2027-02-12 and Amount $100,000 unchanged.
+- **Source:** [auto-log, Group 1001 entry](../shared/salesforce-updates/auto-log/2026-12.md) · C-0011
+- **Account:** internal (no opportunities/ folder) · **Added:** 2026-12-09 · **Status:** open — conditional, on hold
+
 ### C-0106 · MTM: send the Enterprise quote and rate card
 - **Owner:** Vinnie · **For:** Katie Germano, Jeff Took, Amanda Roth, Max Kostovetski (MTM) · **Due:** 2026-12-09 (Wed)
 - **What:** Send the quote shown on the Dec 9 call (Growth $40,194 vs Enterprise $58,694, commit unchanged) plus the rate card. Katie asked for it; Vinnie agreed on the call. Confirm the Deal Desk level-1 approval first (C-0109).
@@ -164,6 +207,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Account:** [hexaware](../opportunities/hexaware/CURRENT.md) · **Added:** 2026-12-08 · **Status:** open
 - **Dec 8 PM:** Mike Cataffo's DH Pace method: platform fee with agent cost bundled in + endpoint charges per 1K pages; no aggregate/lookup charge; round the agent estimate up; little markup; explain the method in the approval ([note](../internal/meetings/2026-12-08-atlas-pricing-mike-cataffo.md)). Devin: recent API runs used only Deep Split (4¢) and Extract (2¢); at 20K pages/month + $25K annual platform fee = $3,366.49/month ($40,397.92/yr) with agents at cost (~$0.0102/page), $3,407.33 with a 20% markup; list, not a quote. Abhi: math checks out. Vinnie asked Ibrahim in #deal-desk at 3:49 PM whether to mark up agent cost. [thread](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796739027639799) · [#deal-desk](https://reductoai.slack.com/archives/C0B8QJ7796D)
 - **Dec 8 decision:** Vinnie set the agent margin at 50%. Ibrahim (Deal Desk, no roster code) said agent usage is about 50–60% margin, flexible by deal, and he is not sure agent billing is built. Call recommendation: agent processing at $20 per 1,000 pages. After the call, confirm that rate can go on the order form as a plain page rate. [one-pager](../opportunities/hexaware/outputs/2026-12-09-pricing-one-pager.md)
+- **Dec 9 call:** pricing was presented as $0.04 deep split, $0.02 extract, $0.02 agent processing a page and a $25,000 platform fee. Jith did not contest the agent line (no benchmark). The after-call check, that the $20 per 1,000 pages agent line can go on the order form as a plain page rate, is still open with Deal Desk. [transcript](../opportunities/hexaware/transcripts/meetings/granola/2026-12-09-commercial-discussion.md)
 
 
 ### C-0003 · DHL: move close date to January if no procurement clarity
@@ -178,7 +222,8 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Owner:** Vinnie · **For:** Mel Goelz · **Due:** 2026-12-11 (Fri, inferred: before the commercials call this week)
 - **What:** Use the texting relationship with the Hexaware trial-agreement contact to ask whether the redlined trial terms can carry into the formal agreement. Don't assume it works on Reducto's side alone (check with Deal Desk).
 - **Source:** [Weekly Enterprise Forecast, Dec 7](https://notes.granola.ai/d/not_2el069zkuad6io) · [note](../internal/meetings/2026-12-07-weekly-enterprise-sales-forecast.md)
-- **Account:** [hexaware](../opportunities/hexaware/CURRENT.md) · **Added:** 2026-12-07 · **Status:** open
+- **Account:** [hexaware](../opportunities/hexaware/CURRENT.md) · **Added:** 2026-12-07 · **Status:** open — customer answered on the Dec 9 call; Deal Desk confirmation still open
+- **Dec 9 call:** Jith said onboarding is done, the signed trial agreement acts as the parent MSA, and only the new commercial contract is needed. Confirming that on Reducto's side with Deal Desk is still open. [transcript](../opportunities/hexaware/transcripts/meetings/granola/2026-12-09-commercial-discussion.md)
 
 
 ### C-0081 · DHL: map the contact's personal win before the Dec 9 review
@@ -242,20 +287,6 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Owner:** Vinnie · **For:** Jason Lillie · **Due:** 2026-12-10 (Thu, "next Thu/Fri")
 - **Source:** Group DM Dan/Jason, Dec 3
 - **Account:** internal · **Added:** 2026-12-03 · **Status:** waiting — Jason to add Vinnie
-
----
-
-### C-0021 · Hexaware: schedule the commercials call with Jith (small starter contract)
-- **Owner:** Vinnie · **For:** Adit, Dan, Mel · **Due:** 2026-12-11 (Fri, "next week")
-- **What:** Contact the Hexaware POC to book the CTO commercials call; explore the Carlyle angle; keeps the Dec 23 close alive.
-- **Source:** [Group DM Adit/Cherrica, Dec 3](https://reductoai.slack.com/archives/C0CNLGGAV0E/p1796315692160509) · [Weekly Enterprise Forecast, Nov 30](https://notes.granola.ai/d/not_6opnhlcsm7evgw) · [Hexaware review, Nov 30](https://notes.granola.ai/d/not_q30mxfxmb1vmnp)
-- **Oct 7 backfill note:** Mel asked for a Hexaware mutual action plan (timeline, post-POC needs, decision committee, CTO presentation); none was found. Bring it to the Jith call. [Vinnie / Mel 1:1, Oct 7](https://notes.granola.ai/d/not_jyextvtxinvene)
-- **Account:** [hexaware](../opportunities/hexaware/CURRENT.md) · **Added:** 2026-12-03 · **Status:** booked — Wed Dec 9, 9:00–9:30 AM ET
-- **Dec 7 forecast:** CTO confirmed by WhatsApp Saturday he wants to discuss commercials this week; Vinnie messaged him for a Wednesday time (per Vinnie's readout; not seen confirmed). [Weekly Enterprise Forecast, Dec 7](https://notes.granola.ai/d/not_2el069zkuad6io)
-- **Dec 7 late:** Vinnie confirms the WhatsApp to Jith went out Dec 7. The call is not scheduled yet.
-- **Dec 8:** Santhosh confirmed Wed Dec 9, 9:00–9:30 AM ET. Vinnie sent "Reducto <> Hexaware Commercial Discussion" (Google Meet). Ryan Clymer (no roster code), Jith M and Santhosh are on the invite. [WhatsApp](../opportunities/hexaware/sources/whatsapp/2026-12-08-santhosh-commercial-slot.md)
-- **Dec 8, 10:25 AM (daily to-do):** Ryan Clymer **declined** the Dec 9 9:00 AM invite; Jith accepted, Santhosh has not responded. Confirm who covers the technical side (Abhi was offered a seat). [Event](https://www.google.com/calendar/event?eid=NXZsYmh2anQ2bm1jZDhrM2c1YTc5cmI1cmsgdmlubmllQHJlZHVjdG8uYWk&ctz=America/New_York)
-- **Dec 8 AM:** Vinnie told Abhi, Joseph and Ryan it is a real pricing call (Jith wants commercials after meeting Adit) and offered Abhi a seat. Pricing prep is C-0091. [Group DM, 9:02 AM](https://reductoai.slack.com/archives/C0CG19WUQAX/p1796738568376389)
 
 ### C-0022 · Hexaware: roadmap deck for the Jith meeting
 - **Owner:** Vinnie · **For:** Santhosh, Jith (Hexaware) · **Due:** 2026-12-11 (before the Jith call)
@@ -425,7 +456,8 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 ### C-0034 · Hexaware: send volume and usage questions for a price range
 - **Owner:** Vinnie · **For:** Santhosh Vaidhyanadhan (Hexaware)
 - **Source:** [Hexaware review, Nov 30](https://notes.granola.ai/d/not_q30mxfxmb1vmnp)
-- **Account:** [hexaware](../opportunities/hexaware/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
+- **Account:** [hexaware](../opportunities/hexaware/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — partly answered on the Dec 9 call
+- **Dec 9:** partly answered by the volume statement (about 20,000 pages a month on average, range 10K–30K, internal POCs only). The tier-mix request is now C-0117. [transcript](../opportunities/hexaware/transcripts/meetings/granola/2026-12-09-commercial-discussion.md)
 
 ### C-0035 · Ascent: send eval best practices
 - **Owner:** Vinnie (speaker not verified) · **For:** Sid (Ascent)
@@ -525,9 +557,11 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 | ID | Who owes it | What | Due | Account | Source |
 |---|---|---|---|---|---|
+| C-0117 | Santhosh (Hexaware) | Weighted average of Hexaware's Unstructured tier usage from recent runs (Jith asked Santhosh; Vinnie asked for it "sometime later tomorrow") | Dec 10 (EOD) | [hexaware](../opportunities/hexaware/CURRENT.md) | [Dec 9 call](https://notes.granola.ai/d/not_on2cld80njfdpu) · [transcript](../opportunities/hexaware/transcripts/meetings/granola/2026-12-09-commercial-discussion.md) |
+| C-0118 | Santhosh (Hexaware) | Flag January client engagements where Reducto could fit (POC or client deployment) and refer Reducto while discussing them. Santhosh agreed ("I will look for referring the Reducto") | none | [hexaware](../opportunities/hexaware/CURRENT.md) | [Dec 9 call](https://notes.granola.ai/d/not_on2cld80njfdpu) · [transcript](../opportunities/hexaware/transcripts/meetings/granola/2026-12-09-commercial-discussion.md) |
 | C-0049 | Fred De Letter (Plante Moran) | Sample docs; connect Reducto with others in his org; confirm Dec 9 or 10 follow-up. Pipelines on his docs (Arth builds) are blocked on this | Dec 9–10 | [plante-moran](../opportunities/plante-moran/CURRENT.md) | [Dec 3 call](https://notes.granola.ai/d/not_jkxpuja6q6qa6z) |
 | C-0050 | Omar Alhait | Workflow limitations at other accounting firms, for Plante Moran | none | [plante-moran](../opportunities/plante-moran/CURRENT.md) | [Group DM, Dec 3](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796332895008119) · [Dec 4: Omar and Arth gathering tax-prep-agent examples](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796432509401979) · [Dec 7: Vinnie asked again](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796678407958169) · [Dec 7 5:22 PM: Omar delivered two allowlisted tax-prep agent demos (touchless 1040, payroll tie-out); limitations write-up not yet seen](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796682148381109) |
-| C-0051 | Santhosh (Hexaware) | Jith call is booked for Dec 9, 9:00 AM ET. Internal DocAI year one estimated at 20,000 pages/month (~240,000/year); peak or all-in volume still open | Dec 11 | [hexaware](../opportunities/hexaware/CURRENT.md) | [Nov 30 review](https://notes.granola.ai/d/not_q30mxfxmb1vmnp) · [Dec 8 WhatsApp](../opportunities/hexaware/sources/whatsapp/2026-12-08-santhosh-commercial-slot.md) |
+| C-0051 | Santhosh (Hexaware) | Dec 9 call partly answered: about 20,000 pages a month on average, range 10K–30K, internal POCs only. Peak or all-in volume still open. The Jith call is done (was booked Dec 9, 9:00 AM ET) | Dec 11 | [hexaware](../opportunities/hexaware/CURRENT.md) | [Nov 30 review](https://notes.granola.ai/d/not_q30mxfxmb1vmnp) · [Dec 8 WhatsApp](../opportunities/hexaware/sources/whatsapp/2026-12-08-santhosh-commercial-slot.md) · [Dec 9 call](../opportunities/hexaware/transcripts/meetings/granola/2026-12-09-commercial-discussion.md) |
 | C-0052 | Abhi Arya | Move Hexaware onto the v2 Atlas API (held: no credit top-up until deal is clearer) | Dec 3 | [hexaware](../opportunities/hexaware/CURRENT.md) | Group DM Abhi/Ryan, Nov 30 |
 | C-0053 | Ishita Arora | Atlas EU data-residency and compliance answers | none | [hexaware](../opportunities/hexaware/CURRENT.md) | [#atlas-gtm, Nov 19](https://reductoai.slack.com/archives/C0B4UNJ96KG/p1795105423300849) |
 | C-0054 | Veeral Shah (Kroll) | Intro to the technical stakeholder to start the eval | none | [kroll](../opportunities/kroll/CURRENT.md) | [Dec 1 call](https://notes.granola.ai/d/not_owyda6x4inycp5) |
