@@ -6,7 +6,7 @@
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** Stage 3 Technical & Business Validation · Q4 Best Case · $100K · CRM close 2026-12-16 (Salesforce, Dec 4); amount and date not confirmed by the buyer
-- **Next step:** Hold the booked commercial discussion Wed Dec 9, 9:00–9:30 AM ET, and present the six-slide [commercial deck](deliverables/2026-12-09-hexaware-commercial-deck.md) (year 1 about $42,750), filling owners and dates live. After the call, confirm the $20 per 1,000 pages agent line can be a plain page rate (C-0091) — due 2026-12-09
+- **Next step:** Hold the booked commercial discussion Wed Dec 9, 9:00–9:30 AM ET, and present the [commercial deck](deliverables/2026-12-09-hexaware-commercial-deck.md) (year 1 about $42,750), filling owners and dates live. After the call, confirm the $20 per 1,000 pages agent line can be a plain page rate (C-0091) — due 2026-12-09
 - **Last customer touch:** 2026-12-08 — Santhosh confirmed Wed 9:00 AM ET and gave an internal DocAI volume estimate on WhatsApp ([note](sources/whatsapp/2026-12-08-santhosh-commercial-slot.md))
 - **We owe them:** roadmap deck for the call, draft to Santhosh first (C-0022, partial); volume and usage questions for a price range still open beyond this estimate (C-0034); Atlas EU data-residency answers (C-0053); Nov 30 recap email drafted, not seen sent
 - **They owe us:** peak or all-in page volume is still open (C-0051). Internal DocAI year one is estimated at about 20,000 pages a month
@@ -15,6 +15,10 @@
 - **Risks:** volume gap: 20K pages/month is about 240K/year, against the $100K opportunity sized on earlier volume numbers; Ryan Clymer (no roster code) declined the Dec 9 call, so technical cover is needed; Dec 16 close is not confirmed by the buyer; Santhosh called Dec 23 difficult; evaluation credits on hold (C-0052)
 - **Newest source:** [Dec 9 commercial deck](deliverables/2026-12-09-hexaware-commercial-deck.md), built from the [pricing one-pager](outputs/2026-12-09-pricing-one-pager.md)
 <!-- snapshot:end -->
+
+## December 8, 2026 night — unit price breakdown added to the deck (slide 4b); not shared
+
+At Vinnie's request, a new slide after pricing breaks year 1 into unit prices at 20,000 pages a month (240,000 a year): document processing $53.95 per 1,000 ($0.054 a page, $12,947.52), with Deep Split $40 and Extract $20 per 1,000 at list shown as sub-rows; agent processing $20.00 per 1,000 ($4,800); usage subtotal $73.95 per 1,000 ($17,747.52); platform fee $25,000 flat; all-in $178.11 per 1,000 ($42,747.52). Slide 4's totals are unchanged. Separate year-1 amounts for Deep Split and Extract are not in the one-pager, so none were shown. No cost, margin or markup. [Notes](deliverables/2026-12-09-hexaware-commercial-deck.md). Not shared with Hexaware. (C-0091)
 
 ## December 8, 2026 night — commercial deck for the Dec 9 call; not shared
 
