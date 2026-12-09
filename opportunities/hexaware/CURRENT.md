@@ -16,6 +16,10 @@
 - **Newest source:** [Dec 9 commercial deck](deliverables/2026-12-09-hexaware-commercial-deck.md), built from the [pricing one-pager](outputs/2026-12-09-pricing-one-pager.md)
 <!-- snapshot:end -->
 
+## December 8, 2026 night — unit prices moved ahead of the year-1 total; not shared
+
+At Vinnie's request the unit-price slide is now slide 4 and the year-1 total ($42,750) is slide 5. The unit-price speaker note now leads into the total instead of saying "only if Jith asks". Not shared with Hexaware.
+
 ## December 8, 2026 night — slide 4 prices stated as firm; not shared
 
 At Vinnie's request, "about" is gone from slide 4: he says the price is firm at 20,000 pages a month. The slide now reads $42,750 for year 1 ($25,000 platform fee, $12,950 document processing, $4,800 agent processing), and the monthly figure is $3,562.50, which is $42,750 divided by 12 (it was shown as about $3,560). The footnote now reads "Priced at 20,000 pages a month" instead of "An estimate". The exact unrounded usage figure is $42,747.52 ($12,947.52 document processing); the slide uses the rounded $42,750. Not shared with Hexaware.
