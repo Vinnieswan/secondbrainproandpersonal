@@ -16,6 +16,10 @@
 - **Newest source:** [Dec 9 commercial deck](deliverables/2026-12-09-hexaware-commercial-deck.md), built from the [pricing one-pager](outputs/2026-12-09-pricing-one-pager.md)
 <!-- snapshot:end -->
 
+## December 9, 2026 morning — deck copied to Google Slides; not shared
+
+At Vinnie's request the 7-slide deck is now also an editable Google Slides file in his Drive: [Reducto × Hexaware — Commercial proposal (Dec 9, 2026)](https://docs.google.com/presentation/d/1V17o1HcjeD_KHlL11_vduosvlo7LEelbJm0H37yL58s/edit). It matches the current deck: unit prices on slide 4, the $42,750 year-1 total on slide 5, the grey-and-plum scheme, and the speaker notes. It uses Inter and Source Serif 4 because Google Slides doesn't have the Reducto fonts. Private to Vinnie; not shared with Hexaware. How it was built: [google-slides/README.md](deliverables/2026-12-09-hexaware-commercial-deck-source/google-slides/README.md).
+
 ## December 8, 2026 night — unit prices moved ahead of the year-1 total; not shared
 
 At Vinnie's request the unit-price slide is now slide 4 and the year-1 total ($42,750) is slide 5. The unit-price speaker note now leads into the total instead of saying "only if Jith asks". Not shared with Hexaware.
