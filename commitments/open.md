@@ -1,6 +1,6 @@
 # Open commitments
 
-As of **Wed Dec 9, 2026, 5:30 PM ET** (PM sweep: added C-0119–C-0121 from the Mel 1:1 and Slack; notes on C-0001, C-0003, C-0045, C-0086, C-0100, C-0106, C-0111, C-0112. Earlier: MTM: C-0066, C-0106, C-0109, C-0016, C-0108, C-0094 and C-0032 reassigned from Vinnie to the CSM; C-0107 unchanged, CSM follows up. Earlier: GW: C-0095 snoozed to 2026-12-14. Earlier: Hexaware commercial call and NextEra trial: added C-0110–C-0118; C-0021 done. Earlier: Levy follow-up to Thomas: closed C-0031. Earlier: Chief of Staff, MTM Dec 9 call: added C-0106–C-0109; C-0016 sourced-price part done. Earlier: AM sweep: no new items; C-0096 and C-0097 moved to Overdue. Earlier: PM capture sweep added C-0095–C-0100; daily to-do closed C-0092; notes added to C-0095, C-0036, C-0011, C-0009. Earlier: PM capture sweep added C-0095–C-0100. Earlier: daily to-do added C-0093; AM sweep added C-0091–C-0092, closed C-0089) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 104 open · 36 closed in [done.md](done.md)
+As of **Wed Dec 9, 2026, 5:35 PM ET** (PM sweep: added C-0119–C-0121 from the Mel 1:1 and Slack; notes on C-0001, C-0003, C-0045, C-0086, C-0100, C-0106, C-0111. Earlier: Hexaware Salesforce: closed C-0112 and C-0113. Earlier: MTM: C-0066, C-0106, C-0109, C-0016, C-0108, C-0094 and C-0032 reassigned from Vinnie to the CSM; C-0107 unchanged, CSM follows up. Earlier: GW: C-0095 snoozed to 2026-12-14. Earlier: Hexaware commercial call and NextEra trial: added C-0110–C-0118; C-0021 done. Earlier: Levy follow-up to Thomas: closed C-0031. Earlier: Chief of Staff, MTM Dec 9 call: added C-0106–C-0109; C-0016 sourced-price part done. Earlier: AM sweep: no new items; C-0096 and C-0097 moved to Overdue. Earlier: PM capture sweep added C-0095–C-0100; daily to-do closed C-0092; notes added to C-0095, C-0036, C-0011, C-0009. Earlier: PM capture sweep added C-0095–C-0100. Earlier: daily to-do added C-0093; AM sweep added C-0091–C-0092, closed C-0089) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 102 open · 38 closed in [done.md](done.md)
 Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ---
@@ -133,6 +133,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **What:** Decided in the 1:1: Hexaware moves to Q1 Commit, close Jan 15, but still try to pull it into Q4 (MSA already in place). Get a clear Q4-or-Q1 answer from Hexaware and report it.
 - **Source:** [Vinnie/Mel 1:1, Dec 9](https://notes.granola.ai/d/not_qsr833nqxlf677) · [note](../internal/meetings/2026-12-09-vinnie-mel-1-1.md)
 - **Account:** [hexaware](../opportunities/hexaware/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open
+- **Note:** CloseDate 2027-01-15 and Amount were written in Salesforce on Vinnie's OK (C-0112/C-0113 closed); forecast category still unchanged.
 
 ### C-0111 · NextEra: enable trial access for Sofie and Alex and confirm the 15-minute setup
 - **Owner:** Vinnie (Ryan assists) · **For:** Sofie Netteberg and Alex (NextEra) · **Due:** 2026-12-11 (Fri, "this week" per the Dec 9 email)
@@ -140,20 +141,6 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** Gmail thread "Re: NextEra <> Reducto AI" (sent Dec 9, 12:56 PM ET) · [auto-log entry](../shared/salesforce-updates/auto-log/2026-12.md)
 - **Account:** [nextera-energy](../opportunities/nextera-energy/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open — offered, not yet confirmed by the customer
 - **Dec 9 PM sweep:** Vinnie told Ryan he emailed Sofie today (no reply to the earlier note) and is considering giving Ryan trial access so he can get an intro to the right person. [DM](https://reductoai.slack.com/archives/D0C826PRVT8/p1796843112730139)
-
-### C-0112 · Salesforce: confirm CloseDate 2026-12-16 → 2027-01-15 on Hexaware Land
-- **Owner:** Vinnie · **For:** Vinnie (approval) · **Due:** 2026-12-11 (2 days)
-- **What:** Jith: "January for sure, not before that" (Q4 budgets locked, no forward-looking PO, Unstructured contract expires Jan 27). Jith gave no specific January date; Jan 15 comes from the Vinnie/Mel 1:1 ("per internal review"). Dec 16 is no longer supported. A "yes" from Vinnie is the approval for this change only; then write, read back and log it.
-- **Source:** [transcript](../opportunities/hexaware/transcripts/meetings/granola/2026-12-09-commercial-discussion.md) · [auto-log proposals](../shared/salesforce-updates/auto-log/2026-12.md)
-- **Account:** [hexaware](../opportunities/hexaware/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open
-- **Dec 9 PM sweep:** Mel agreed in the 1:1 to move Hexaware to Q1 Commit with close 2027-01-15, while still trying to pull it forward; firm Q4-vs-Q1 answer owed by Fri (C-0119). Still a proposal; not written to Salesforce. [Vinnie/Mel 1:1, Dec 9](https://notes.granola.ai/d/not_qsr833nqxlf677) · [note](../internal/meetings/2026-12-09-vinnie-mel-1-1.md)
-
-### C-0113 · Salesforce: confirm Amount $100,000 → $42,750 on Hexaware Land
-- **Owner:** Vinnie · **For:** Vinnie (approval) · **Due:** 2026-12-11 (2 days)
-- **What:** $42,750 is the year-1 figure shown on the call at about 20,000 pages a month ($25,000 platform fee + $12,950 document processing + $4,800 agent processing). It is a presented price, not an agreed one; it falls if the extract rate is cut, and Jith's range is 10K–30K pages a month. Consider confirming after the leadership check on the extract rate.
-- **Source:** [transcript](../opportunities/hexaware/transcripts/meetings/granola/2026-12-09-commercial-discussion.md) · [auto-log proposals](../shared/salesforce-updates/auto-log/2026-12.md)
-- **Account:** [hexaware](../opportunities/hexaware/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open
-- **Forecast category (no new item):** hold Best Case. A Commit view is "per internal review" only (Mel's note); Jith said the extract price is the open blocker, so the customer does not support it.
 
 ### C-0114 · Salesforce: confirm StageName 2. Scope → Closed Lost on Dodge Construction if no dated API test start by 12/11
 - **Owner:** Vinnie · **For:** Dan Teller · **Due:** 2026-12-11 (Fri)

@@ -5,7 +5,7 @@
 
 - **Status:** active
 - **Outcome:** open
-- **Stage / forecast:** Stage 3 Technical & Business Validation · Q4 Best Case · $100K · CRM close 2026-12-16 (Salesforce, unchanged; buyer said January, not before). Proposed, pending Vinnie, not written: CloseDate 2027-01-15 (C-0112), Amount $42,750 (C-0113; the year-1 figure shown on the call; it falls if the extract rate drops), forecast hold Best Case, stage unchanged
+- **Stage / forecast:** Stage 3 Technical & Business Validation · Q1 Best Case · $42,750 · CRM close 2027-01-15. CloseDate 2027-01-15 and Amount $42,750 were written to Salesforce on 2026-12-09 with Vinnie's OK (readback matched). Forecast stays at Best Case because the $42,750 price was presented, not agreed.
 - **Next step:** Santhosh sends the weighted-average Unstructured tier usage (asked for Dec 10, C-0117); Vinnie takes it to leadership for a revised extract rate, then replies to Jith (C-0110) — due 2026-12-10. Also confirm with Deal Desk that the $20 per 1,000 pages agent line can be a plain page rate (C-0091)
 - **Last customer touch:** 2026-12-09 — commercial discussion with Jith and Santhosh ([transcript](transcripts/meetings/granola/2026-12-09-commercial-discussion.md))
 - **We owe them:** revised extract-rate answer after the leadership check (C-0110; no number or date promised); roadmap deck, draft to Santhosh first (C-0022, partial); Atlas EU data-residency answers (C-0053); Nov 30 recap email drafted, not seen sent
