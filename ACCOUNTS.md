@@ -1,6 +1,6 @@
 # Accounts board
 
-Generated Wed Dec 9, 2026 11:26 AM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
+Generated Wed Dec 9, 2026 2:32 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
 
 **69 accounts:** active 23 · nurture 6 · paused 1 · closed 21 · stub 17 · program 1
 
@@ -39,7 +39,7 @@ Generated Wed Dec 9, 2026 11:26 AM ET by `scripts/snapshots.py board` from the s
 | [wpp](opportunities/wpp/CURRENT.md) | 3. Technical & Business Validation · Q1 2027 Best Case · $1… | Send the new reply to Hemant's Dec 8 7:07 AM ET email (drafted, not sent) (C-0036) | **2026-12-08 overdue** | 2026-12-08 |
 | [gw-inc](opportunities/gw-inc/CURRENT.md) | GW Inc - Land · $25,000 · 2. Scope · Pipeline · close 2027-… | Vinnie sends Guy an internal pricing answer (he needs under 1 cent/page) or a targeted of… | 2026-12-09 | 2026-12-08 |
 | [hexaware](opportunities/hexaware/CURRENT.md) | Stage 3 Technical & Business Validation · Q4 Best Case · $1… | Hold the booked commercial discussion Wed Dec 9, 9:00–9:30 AM ET, and present the commerc… | 2026-12-09 | 2026-12-08 |
-| [mtm](opportunities/mtm/CURRENT.md) | expansion of an existing customer (won 2025-12-04). Salesfo… | Vinnie brings a sourced Enterprise price to the Wed Dec 9 1:30–2:00 PM ET pricing call (C… | 2026-12-09 | 2026-12-08 |
+| [mtm](opportunities/mtm/CURRENT.md) | expansion of an existing customer (won 2025-12-04). Salesfo… | Vinnie sends the Enterprise quote, deck and rate card to MTM; MTM replies early week of D… | 2026-12-09 | 2026-12-09 |
 | [dhl](opportunities/dhl/CURRENT.md) | DHL + Land (Supply Chain): Stage 3 Technical & Business Val… | Vinnie sends Filipe the deck and SLA/support documentation and sets up the Teams channel … | 2026-12-10 | 2026-12-09 |
 | [dodge-construction](opportunities/dodge-construction/CURRENT.md) | 2. Scope · Q1 2027 Best Case · $120K Net New ARR · CRM clos… | Vinnie pushes once for a dated test start by Fri Dec 11, then close-lost if none comes (C… | 2026-12-11 | 2026-10-23 |
 | [marsh](opportunities/marsh/CURRENT.md) | prospecting · first discovery/demo with Clive Foley (MMA) b… | Vinnie meets Arth to prepare doc-agent use cases and rehearse the policy demo for the Dec… | 2026-12-11 | 2026-11-12 |
