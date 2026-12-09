@@ -16,6 +16,10 @@
 - **Newest source:** [Dec 9 POC plan and pricing deck](deliverables/2026-12-09-dhl-poc-plan-and-pricing.md)
 <!-- snapshot:end -->
 
+## December 8, 2026 — Original success criteria docx saved
+
+At Vinnie's request, Filipe's Nov 30 "Reducto Success Criteria - POC.docx" is now in the repo: [original](sources/email/2026-11-30-reducto-success-criteria-poc.docx) and [full text with provenance](sources/email/2026-11-30-reducto-success-criteria-poc.md). Rechecked against the deck: the "POC gates" section lists nine mandatory pass/fail conditions "regardless of the overall score", matching slide 2. The 16 capabilities feed an overall score that the document does not define; ask Filipe on Dec 9 how it is scored. Critical capabilities #1 (parsing) and #10 (evaluation and regression) count toward that score, not the gates.
+
 ## December 8, 2026 — MAP and pricing slide revised for the Dec 9 call
 
 At Vinnie's request ([deck notes](deliverables/2026-12-09-dhl-poc-plan-and-pricing.md)). MAP: a shared-goal line to fill in live ("European POD processing live in EU production by ____ because ____"); a security, DPA and EU data-residency review row (date open, DHL Security + Reducto); a Dec 17 budget-owner row (DHL: ____); the Dec 17 readout now reads pass / fail against all 9 success gates; the bigger test batch is owned by Antonella (via Filipe); the Dec 21–23 paper and signature rows are replaced by one target-signature row whose date DHL sets. The two-week plan on slide 2 now ends with the same TBD signature. Pricing: the Hybrid VPC card says "VPC Deployments only"; the BAA line was removed from the SaaS card. On-Prem stays $250K. Not shared with DHL.

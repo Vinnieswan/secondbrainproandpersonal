@@ -33,3 +33,6 @@ Recent entries: `grep "^## \[" brain/log.md | tail -10`
 ## [2026-12-08] ingest | mtm account context build | plays/land-small-then-expand
 - New evidence: multi-team customer outgrew Growth on governance (SSO/RBAC/cost centers/audit) rather than usage; side-team pipeline stalled during the enterprise pricing talk. Guidance added: price the step-up on governance; track each team's ask as part of the deal.
 - Evidence: account brief built from Granola notes, Gong transcripts and email; deal outcome not yet known, confidence unchanged.
+
+## [2026-12-08] ingest | dhl | plays/buyer-owned-evaluation
+- New evidence: DHL's original criteria docx separates nine mandatory pass/fail gates from 16 scored capabilities with an undefined overall score; two Critical capabilities are scored only. Guidance added: split gates from scored items and ask how the score is calculated. Confidence unchanged (established).

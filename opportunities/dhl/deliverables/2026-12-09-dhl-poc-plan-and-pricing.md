@@ -29,6 +29,8 @@ Created 2026-12-08 at Vinnie's request, for the Wed Dec 9, 10:00–10:30 AM ET c
    The two separate "What's included" slides were removed on 2026-12-08 at Vinnie's request.
 5–6. **Appendix.** DHL's 16 draft criteria (Nov 30), split 8 per slide.
 
+Source for slide 2 and the appendix: Filipe's Nov 30 "Reducto Success Criteria - POC.docx" ([original](../sources/email/2026-11-30-reducto-success-criteria-poc.docx), [full text](../sources/email/2026-11-30-reducto-success-criteria-poc.md)). Its "POC gates" section lists the nine mandatory pass/fail conditions "regardless of the overall score"; the 16 capabilities feed an overall score the document doesn't define. Critical capabilities #1 (parsing) and #10 (evaluation and regression) are not among the gates.
+
 ## Pricing provenance
 - Unit prices: set by Vinnie on 2026-12-08 (1.9 cents a page to split, 2 cents a page to extract). They replace the earlier Parse/Extract ladder figures.
 - Platform fees: set by Vinnie. On-Prem was $125K, then raised to $250K at his request on 2026-12-08. That is still below the Deal Desk floor of $350K, so it needs Deal Desk approval before it goes on an order form.
