@@ -16,6 +16,10 @@
 - **Newest source:** [Dec 9 commercial deck](deliverables/2026-12-09-hexaware-commercial-deck.md), built from the [pricing one-pager](outputs/2026-12-09-pricing-one-pager.md)
 <!-- snapshot:end -->
 
+## December 8, 2026 night — slide 4b now unit prices only; not shared
+
+Vinnie clarified what he wanted on slide 4b: a separate unit price for each endpoint, plus the agent processing fee and the platform fee, with no year-1 column. It now shows Deep Split $0.040 per page, Extract $0.020 per page (both at list), agent processing $0.020 per page and a $25,000 a year platform fee. This replaces the trimmed version logged below. [Notes](deliverables/2026-12-09-hexaware-commercial-deck.md). Not shared with Hexaware.
+
 ## December 8, 2026 night — slide 4b trimmed to per-page prices; not shared
 
 At Vinnie's request, slide 4b no longer shows document processing, Deep Split or Extract, and the per-1,000-pages column is gone. It now shows per page and year 1 only: agent processing $0.020 ($4,800), usage subtotal $0.074 ($17,747.52), platform fee $25,000, all-in $0.178 ($42,747.52). The usage subtotal still includes document processing, which has no row of its own now. [Notes](deliverables/2026-12-09-hexaware-commercial-deck.md). Not shared with Hexaware.
