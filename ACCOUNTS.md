@@ -1,6 +1,6 @@
 # Accounts board
 
-Generated Tue Dec 8, 2026 10:48 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
+Generated Wed Dec 9, 2026 8:58 AM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
 
 **69 accounts:** active 23 · nurture 6 · paused 1 · closed 21 · stub 17 · program 1
 
@@ -16,13 +16,17 @@ Generated Tue Dec 8, 2026 10:48 PM ET by `scripts/snapshots.py board` from the s
 - [levy-law-firms](opportunities/levy-law-firms/CURRENT.md): next step overdue (due 2026-12-01)
 - [mercor](opportunities/mercor/CURRENT.md): active with no dated next step
 - [nextera-energy](opportunities/nextera-energy/CURRENT.md): active with no dated next step
+- [not-your-lawyer](opportunities/not-your-lawyer/CURRENT.md): next step overdue (due 2026-12-08)
 - [plante-moran](opportunities/plante-moran/CURRENT.md): stale: log has 2026-12-08 entry after snapshot as of 2026-12-07
 - [plante-moran](opportunities/plante-moran/CURRENT.md): active with no dated next step
 - [regional-management](opportunities/regional-management/CURRENT.md): stale: log has 2026-12-08 entry after snapshot as of 2026-12-07
 - [regional-management](opportunities/regional-management/CURRENT.md): active with no dated next step
 - [revantage](opportunities/revantage/CURRENT.md): active but last customer touch 2026-10-30 (>30 days): nurture?
+- [rockwell](opportunities/rockwell/CURRENT.md): next step overdue (due 2026-12-08)
+- [servus-credit-union](opportunities/servus-credit-union/CURRENT.md): next step overdue (due 2026-12-08)
 - [tpg](opportunities/tpg/CURRENT.md): stale: log has 2026-12-08 entry after snapshot as of 2026-12-07
 - [travelers](opportunities/travelers/CURRENT.md): next step overdue (due 2026-12-07)
+- [wpp](opportunities/wpp/CURRENT.md): next step overdue (due 2026-12-08)
 
 ## Active
 
@@ -30,10 +34,10 @@ Generated Tue Dec 8, 2026 10:48 PM ET by `scripts/snapshots.py board` from the s
 |---|---|---|---|---|
 | [levy-law-firms](opportunities/levy-law-firms/CURRENT.md) | existing customer (contract 2026-09-02 to 2027-09-01) · exp… | Vinnie sends Thomas the follow-up: page/credit math, Ryan's enum example, validated /extr… | **2026-12-01 overdue** | 2026-12-04 |
 | [travelers](opportunities/travelers/CURRENT.md) | not verified — no Salesforce opportunity verified (account … | Vinnie checks for Sri's slot pick and, if silent, bumps with fresh slots or asks Tyler La… | **2026-12-07 overdue** | 2026-11-09 |
-| [not-your-lawyer](opportunities/not-your-lawyer/CURRENT.md) | Closed Won New Business 2026-08-03, $12.5K · open renewal "… | Vinnie sends Simon the Office SDK pricing sheet and a copy of the existing agreement (pro… | 2026-12-08 | 2026-12-08 |
-| [rockwell](opportunities/rockwell/CURRENT.md) | Stage 0 Meeting Set · Omitted · $100K placeholder · close 2… | Vinnie sends Martin the compliance and technical overview after the FedRAMP line says Red… | 2026-12-08 | 2026-12-04 |
-| [servus-credit-union](opportunities/servus-credit-union/CURRENT.md) | 3. Technical & Business Validation · Q4 Best Case · $32,800… | Ryan answers Richard Parnell's new Dec 7 security questions | 2026-12-08 | 2026-12-07 |
-| [wpp](opportunities/wpp/CURRENT.md) | 3. Technical & Business Validation · Q1 2027 Best Case · $1… | Send the new reply to Hemant's Dec 8 7:07 AM ET email (drafted, not sent) (C-0036) | 2026-12-08 | 2026-12-08 |
+| [not-your-lawyer](opportunities/not-your-lawyer/CURRENT.md) | Closed Won New Business 2026-08-03, $12.5K · open renewal "… | Vinnie sends Simon the Office SDK pricing sheet and a copy of the existing agreement (pro… | **2026-12-08 overdue** | 2026-12-08 |
+| [rockwell](opportunities/rockwell/CURRENT.md) | Stage 0 Meeting Set · Omitted · $100K placeholder · close 2… | Vinnie sends Martin the compliance and technical overview after the FedRAMP line says Red… | **2026-12-08 overdue** | 2026-12-04 |
+| [servus-credit-union](opportunities/servus-credit-union/CURRENT.md) | 3. Technical & Business Validation · Q4 Best Case · $32,800… | Ryan answers Richard Parnell's new Dec 7 security questions | **2026-12-08 overdue** | 2026-12-07 |
+| [wpp](opportunities/wpp/CURRENT.md) | 3. Technical & Business Validation · Q1 2027 Best Case · $1… | Send the new reply to Hemant's Dec 8 7:07 AM ET email (drafted, not sent) (C-0036) | **2026-12-08 overdue** | 2026-12-08 |
 | [dhl](opportunities/dhl/CURRENT.md) | DHL + Land (Supply Chain): Stage 3 Technical & Business Val… | On the Dec 9 10:00–10:30 AM ET call, present the POC plan and pricing deck, fill the MAP … | 2026-12-09 | 2026-12-01 |
 | [gw-inc](opportunities/gw-inc/CURRENT.md) | GW Inc - Land · $25,000 · 2. Scope · Pipeline · close 2027-… | Vinnie sends Guy an internal pricing answer (he needs under 1 cent/page) or a targeted of… | 2026-12-09 | 2026-12-08 |
 | [hexaware](opportunities/hexaware/CURRENT.md) | Stage 3 Technical & Business Validation · Q4 Best Case · $1… | Hold the booked commercial discussion Wed Dec 9, 9:00–9:30 AM ET, and present the commerc… | 2026-12-09 | 2026-12-08 |

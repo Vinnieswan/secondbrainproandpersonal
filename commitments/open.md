@@ -1,11 +1,25 @@
 # Open commitments
 
-As of **Tue Dec 8, 2026, 4:50 PM ET** (PM capture sweep added C-0095–C-0100. Earlier: daily to-do added C-0093; AM sweep added C-0091–C-0092, closed C-0089) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 91 open · 33 closed in [done.md](done.md)
+As of **Wed Dec 9, 2026, 9:05 AM ET** (AM sweep: no new items; C-0096 and C-0097 moved to Overdue. Earlier: PM capture sweep added C-0095–C-0100; daily to-do closed C-0092; notes added to C-0095, C-0036, C-0011, C-0009. Earlier: PM capture sweep added C-0095–C-0100. Earlier: daily to-do added C-0093; AM sweep added C-0091–C-0092, closed C-0089) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 90 open · 34 closed in [done.md](done.md)
 Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ---
 
 ## 🔴 Overdue
+
+### C-0096 · Not Your Lawyer: send Simon the Office SDK pricing sheet and the existing agreement
+- **Owner:** Vinnie · **For:** Simon Chowdhury (Not Your Lawyer) · **Due:** 2026-12-08 (Tue, end of day)
+- **What:** Office SDK pricing (PAYGO $0.10/session; annual from $50K for 1M sessions at $0.05 per the Dec 8 Revenue Weekly) plus a copy of the signed Startup Program agreement, for Simon's accounting. Confirm in writing that the BAA and ZDR cover the backend models, as said on the call. Loop in Ishita (standing Office SDK rule).
+- **Source:** [Office SDK intro, Dec 8](https://notes.granola.ai/d/not_3yijy1els7n3hv) · [note](../opportunities/not-your-lawyer/transcripts/meetings/granola/2026-12-08-office-sdk-intro.md)
+- **Account:** [not-your-lawyer](../opportunities/not-your-lawyer/CURRENT.md) · **Added:** 2026-12-08 · **Status:** open
+- **Dec 9 AM:** no email to Not Your Lawyer in Sent as of 9:00 AM ET (Gmail checked); now overdue.
+
+### C-0097 · Not Your Lawyer: email the call notes to Sam
+- **Owner:** Vinnie · **For:** Sam (Not Your Lawyer) · **Due:** 2026-12-08 (Tue, asked at the end of the call)
+- **What:** Send the Dec 8 meeting notes to Sam's Not Your Lawyer address; he needs them to implement the documents page. Can go in the same email as C-0096.
+- **Source:** [Office SDK intro, Dec 8](https://notes.granola.ai/d/not_3yijy1els7n3hv)
+- **Account:** [not-your-lawyer](../opportunities/not-your-lawyer/CURRENT.md) · **Added:** 2026-12-08 · **Status:** open
+- **Dec 9 AM:** no email to Not Your Lawyer in Sent as of 9:00 AM ET (Gmail checked); now overdue.
 
 ### C-0083 · R1 Mini win-back on deals lost on price (team ask)
 - **Owner:** Vinnie (all AEs) · **For:** Elliot / Revenue team · **Due:** 2026-11-05 (Thu)
@@ -59,6 +73,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** #general, Nov 20 14:08 ET · [#general, Dec 4](https://reductoai.slack.com/archives/C061322NXUJ) (Ava: holiday seating assigned from Navan bookings; book flights ASAP if missing) · [#general, Dec 4 5:43 PM](https://reductoai.slack.com/archives/C061322NXUJ) (Cherrica: RSVP list, including +1s, closes Thu Dec 10)
 - **Account:** internal · **Added:** 2026-12-03 · **Status:** open — unknown if done; RSVP closes 2026-12-10
 
+- **Dec 9:** RSVP list closes tomorrow (Thu Dec 10). Flight now shows UA 1844 EWR→SFO at 4:30 PM ET today (changed from UA 794 at 3:00 PM).
 ---
 
 ### C-0065 · Levy: decide the November Parse credit and 4M/5M package figures before the 2 PM call
@@ -94,25 +109,14 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Dec 7 recommendation:** Group 1001 close-lost (deprioritized Oct 29, five or more unanswered outreaches). Dodge: one push for a dated test start by Fri Dec 11, then close-lost. No Salesforce stage changes in this update.
 - **Account:** internal · **Added:** 2026-12-03 · **Status:** partial — 3 of 5 closed; Dodge and Group 1001 open
 
+- **Dec 9 (daily to-do):** a Dodge push to Satyavrat Bondre (cc Sujit Kumar, Ryan) was drafted at 9:25 PM ET Dec 8 and is not sent. [Gmail thread](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1879081488099506485)
 ### C-0012 · Update Russell Investments close date in Salesforce
 - **Owner:** Vinnie · **For:** Jenny Ngo · **Due:** 2026-12-04 (Fri)
 - **What:** Close date still shows 2026-09-10.
 - **Source:** [DM Jenny, Nov 30](https://reductoai.slack.com/archives/D0C9FQZ2SB1/p1796058000287639)
 - **Account:** internal · **Added:** 2026-12-03 · **Status:** open
 
-## 🟠 Due in the next 7 days (Dec 7 – Dec 13)
-
-### C-0096 · Not Your Lawyer: send Simon the Office SDK pricing sheet and the existing agreement
-- **Owner:** Vinnie · **For:** Simon Chowdhury (Not Your Lawyer) · **Due:** 2026-12-08 (Tue, end of day)
-- **What:** Office SDK pricing (PAYGO $0.10/session; annual from $50K for 1M sessions at $0.05 per the Dec 8 Revenue Weekly) plus a copy of the signed Startup Program agreement, for Simon's accounting. Confirm in writing that the BAA and ZDR cover the backend models, as said on the call. Loop in Ishita (standing Office SDK rule).
-- **Source:** [Office SDK intro, Dec 8](https://notes.granola.ai/d/not_3yijy1els7n3hv) · [note](../opportunities/not-your-lawyer/transcripts/meetings/granola/2026-12-08-office-sdk-intro.md)
-- **Account:** [not-your-lawyer](../opportunities/not-your-lawyer/CURRENT.md) · **Added:** 2026-12-08 · **Status:** open
-
-### C-0097 · Not Your Lawyer: email the call notes to Sam
-- **Owner:** Vinnie · **For:** Sam (Not Your Lawyer) · **Due:** 2026-12-08 (Tue, asked at the end of the call)
-- **What:** Send the Dec 8 meeting notes to Sam's Not Your Lawyer address; he needs them to implement the documents page. Can go in the same email as C-0096.
-- **Source:** [Office SDK intro, Dec 8](https://notes.granola.ai/d/not_3yijy1els7n3hv)
-- **Account:** [not-your-lawyer](../opportunities/not-your-lawyer/CURRENT.md) · **Added:** 2026-12-08 · **Status:** open
+## 🟠 Due in the next 7 days (Dec 9 – Dec 15)
 
 ### C-0095 · GW: pricing answer to Guy and a head-to-head eval on the harder PDFs
 - **Owner:** Vinnie (Ryan for the eval) · **For:** Guy Burstein, Aram Moghaddassi (GW) · **Due:** 2026-12-09 (Wed morning; "later today, latest tomorrow morning")
@@ -120,6 +124,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [GW1 sync, Dec 8](https://notes.granola.ai/d/not_88b0hr57jgfuqp) · [note](../opportunities/gw-inc/transcripts/meetings/granola/2026-12-08-gw1-reducto-sync.md) · [Archana thread](https://reductoai.slack.com/archives/C0CJ8A0FVTR/p1796748599765099)
 - **Account:** [gw-inc](../opportunities/gw-inc/CURRENT.md) · **Added:** 2026-12-08 · **Status:** open
 
+- **Dec 9, 9:05 AM (daily to-do):** a reply to Guy (cc Aram) was drafted in Gmail at 9:26 PM ET Dec 8 and is **not sent**; it was promised by this morning. Check the price line is approved before sending. [Gmail thread](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1877875317519177840)
 ### C-0100 · PG Event to Remember: load 50 contacts and join the Thursday blitz
 - **Owner:** Vinnie · **For:** Elliot Goldwater, Jenny, Daniel Makela · **Due:** 2026-12-10 (Thu, before 2:00 PM PT)
 - **What:** Add 50 ABM-account contacts to the enterprise blitz sequence (a prospect can't be in two sequences; use a one-off urgent call task instead) with your SDR partner, then call 2:00–3:30 PM PT. Targets: 50 dials per AE, 15 connects, 2 meetings booked.
@@ -134,12 +139,6 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Dec 8 PM:** Mike Cataffo's DH Pace method: platform fee with agent cost bundled in + endpoint charges per 1K pages; no aggregate/lookup charge; round the agent estimate up; little markup; explain the method in the approval ([note](../internal/meetings/2026-12-08-atlas-pricing-mike-cataffo.md)). Devin: recent API runs used only Deep Split (4¢) and Extract (2¢); at 20K pages/month + $25K annual platform fee = $3,366.49/month ($40,397.92/yr) with agents at cost (~$0.0102/page), $3,407.33 with a 20% markup; list, not a quote. Abhi: math checks out. Vinnie asked Ibrahim in #deal-desk at 3:49 PM whether to mark up agent cost. [thread](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796739027639799) · [#deal-desk](https://reductoai.slack.com/archives/C0B8QJ7796D)
 - **Dec 8 decision:** Vinnie set the agent margin at 50%. Ibrahim (Deal Desk, no roster code) said agent usage is about 50–60% margin, flexible by deal, and he is not sure agent billing is built. Call recommendation: agent processing at $20 per 1,000 pages. After the call, confirm that rate can go on the order form as a plain page rate. [one-pager](../opportunities/hexaware/outputs/2026-12-09-pricing-one-pager.md)
 
-### C-0092 · Servus: finish and return the security questionnaire
-- **Owner:** Vinnie, Ryan Clymer · **For:** Servus security (Gary Leung, Richard Parnell) · **Due:** 2026-12-09 (Wed, inferred: Security Assessment Dec 9)
-- **What:** TrustMeBot and Devin filled all 20 questions (SaaS and Hybrid VPC answers). Ambar said Vinnie and Ryan can finalize with Devin. Left: IS-04 (whether the Atredis Apr–May 2026 pen test covered GPU, Hybrid VPC and cross-tenant isolation) for Jingsong; Devin's 13 answers are only in the .docx, not the shared Google Doc. Hybrid VPC supports BYO Bedrock/Vertex, not BYO Azure OpenAI. SOC 2 Type 2 needs a signed NDA; full pen-test reports are not shared. Review before sending.
-- **Source:** [#ask-customer-trust thread, Dec 7–8](https://reductoai.slack.com/archives/C0CLQ3UG4RX/p1796707838998609?thread_ts=1796675880.428279&cid=C0CLQ3UG4RX)
-- **Account:** [servus-credit-union](../opportunities/servus-credit-union/CURRENT.md) · **Added:** 2026-12-08 · **Status:** open
-- **Dec 8 PM:** IS-04 answered by Jingsong (Atredis pen test May 2026; scope included data separation and customer isolation). Devin's latest .docx has all 20/20 answers with Ryan's corrections. TrustMeBot's later post and the Google Doc may still show pending items: send from Devin's .docx. Remaining: final review and send to Servus. [thread](https://reductoai.slack.com/archives/C0CLQ3UG4RX/p1796675880428279)
 
 ### C-0003 · DHL: move close date to January if no procurement clarity
 - **Owner:** Vinnie · **For:** Dan Teller, Mel · **Due:** 2026-12-09 (Wed, Dec 9 testing-plan review)
@@ -191,6 +190,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Dec 8, 4:32 PM:** Devin traced the $31,500 fee to the signed order form: $35,000 Growth list less 10% (minimum also 10% off, 10 SE hours waived), paid via AWS Marketplace; no record of why the 10% was given (Adit or Mark would know). Grace emailed MTM a product update at 10:47 AM. [thread](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1796765527386419?thread_ts=1796237222.427849&cid=C0ACZKZMPUH)
 - **Dec 8, 4:50–5:00 PM:** Devin run rates (at $0.02/credit): 7-day $2,139/yr, 30-day $1,743/yr, 90-day $1,029/yr; contract-year usage so far $393.70 = ~4.5% of the $8,694 commit. Vinnie's read: for the renewal, keep the current commit with the Enterprise fee attached. [thread](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1796237222427849)
 - **Dec 8, 10:15 PM:** six-slide deck built in Claude Slides (Reducto Design System): Growth renewal $40,194 vs Enterprise $58,694, same commit and $0.02/credit; feature comparison; Dec 2 asks with cost centers, budgets, audit and provisioning marked Confirming. Private, not yet sent to Grace. [deck](https://claude.ai/artifact/YYVNqsrg4qz7dwiauThzvh)
+- **Dec 8, 10:59 PM:** Vinnie sent Grace the deck and where he landed: Growth renewal $40,194 or Enterprise $58,694 (+$18.5K, level-1 approval), commit kept flat. The deck owed to Grace is delivered; agreeing presenter and features with her before 1:30 PM is still open. [DM Grace, Dec 8 10:59 PM](https://reductoai.slack.com/archives/D0BD8A10M7S)
 
 ### C-0018 · DHL: align with Ryan on the success criteria and answer cost per transaction
 - **Owner:** Vinnie · **For:** Dan Teller, Mel; DHL technical owner · **Due:** 2026-12-09 (inferred: Europe review)
@@ -199,6 +199,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Account:** [dhl](../opportunities/dhl/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
 - **Dec 7 evening:** MAP Google Doc drafted for the Dec 9 10:00–10:30 AM ET call, not shared with DHL. Slack prep to Ryan and Arth drafted, not sent. Before the call: fill milestone dates, decide whether an internal name stays on the test-data row, and share the MAP on the call. [Doc](https://docs.google.com/document/d/11ASErmUA0PVXk_Da-xxuYC1MMXhnH59AJlCUQ4CFQko/edit)
 - **Dec 7, 10:15 PM ET:** the use-case blurb was sent in the Slack group DM. The earlier "drafted, not sent" line is superseded.
+- **Dec 8, 10:04 PM:** Vinnie shared the Dec 9 DHL POC plan and pricing deck (Claude Slides) with Ryan in DM; no reply yet. [DM Ryan](https://reductoai.slack.com/archives/D0C826PRVT8) · [deck](https://claude.ai/artifact/Daa7zfZ3Tj2LThuDGHfdt4)
 
 ### C-0019 · Be in the NYC office for the December sales event
 - **Owner:** Vinnie · **For:** Elliot Goldwater (all) · **Due:** 2026-12-10 (Thu)
@@ -402,6 +403,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Dec 8:** the Dec 7 reply to Hemant went out at 11:32 PM ET. It is no longer a draft. Hemant emailed at 7:07 AM ET on Dec 8, and a new reply to that message is drafted and not sent.
 - **Dec 7, 11:19 PM:** Vinnie can't open the Teams chat Hemant (WPP) started (error from the email link); asked Devin in #microsoft-accounts (Dec 7, 11:19–11:21 PM) whether his Microsoft login is the cause. Blocks the Teams-channel route.
 
+- **Dec 9 (daily to-do):** the reply to Hemant's Dec 8 7:07 AM email (drafted Dec 8, 12:58 PM ET) is still unsent. Hemant said in Teams on Dec 8 that WPP's files were not uploaded yet and would be that day (upload not verified). Code freeze Thu Dec 11. [Gmail thread](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1882138446356128093)
 ### C-0037 · DHL: engage the Head of AI (via Adnan) on the paper process
 - **Owner:** Vinnie · **For:** Dan Teller, Mel
 - **Source:** [Weekly Enterprise Forecast, Nov 23](https://notes.granola.ai/d/not_w3eyjrdgwcer8c)
