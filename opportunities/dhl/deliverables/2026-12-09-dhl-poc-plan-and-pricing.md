@@ -9,8 +9,19 @@ Created 2026-12-08 at Vinnie's request, for the Wed Dec 9, 10:00–10:30 AM ET c
 
 ## Slides
 1. **Title page.** DHL Supply Chain × Reducto: success criteria, mutual action plan and proposed pricing.
-2. **Nine gates, two weeks, one decision.** DHL's nine mandatory gates and a short two-week plan.
-3. **Two weeks to a signed order form.** The mutual action plan table, Dec 9 to Dec 23. Open DHL owners are shown in plum, to fill in live. Below it: who signs the technical win, who owns the budget, and how procurement onboards a vendor.
+2. **Nine gates, two weeks, one decision.** DHL's nine mandatory gates and a short two-week plan, ending in a target signature whose date DHL sets.
+3. **Two weeks to a signed order form.** Above the table, the shared goal to fill in live: "Shared goal: European POD processing live in EU production by ____ because ____." Then the mutual action plan, Dec 9 to Dec 18 plus a target signature. Open items (owners and dates) are shown in plum, for DHL to fill in on the call. Rows:
+   - Wed Dec 9: Agree gates, scorer, ground truth, P95 timer · Filipe + Vinnie · Gates accepted in writing
+   - Thu Dec 10: Send written test plan mapped to each gate · Reducto: Vinnie, Ryan · DHL confirms it covers every gate
+   - Fri Dec 11: Deliver test batch, ground truth, page mix · DHL: Antonella (via Filipe) · Dev set and blind holdout received
+   - Fri Dec 11: Share EU residency and security requirements · DHL: ____ · Requirements and reviewer named
+   - ____: Security, DPA and EU data-residency review · DHL Security + Reducto · Review complete, DPA agreed
+   - Dec 14–16: Run the test: dev set, then blind holdout · Reducto: Ryan · Per-attempt log shared
+   - Thu Dec 17: Results readout · DHL + Reducto · Pass / fail against all 9 success gates; cost per document
+   - Thu Dec 17: Budget owner confirmed · DHL: ____ · Budget owner joins the Dec 17 readout or confirms budget in writing
+   - Fri Dec 18: Technical win decision; deployment chosen · DHL: ____ · Written go / no-go
+   - ____ (DHL sets the date): Target signature · DHL signer: ____ · Signed order form
+   Below it: who signs the technical win, who owns the budget, and how procurement onboards a vendor.
 4. **Proposed pricing.** Split $0.019 per page and Extract $0.020 per page (unit costs only). No product descriptions ("What it covers" column removed at Vinnie's request, 2026-12-08). Underneath, one annual platform fee by deployment, each card listing what it includes in Vinnie's wording:
    - **SaaS, $25,000:** Zero Data Retention Agreement; Business Associate Agreement; Premium Rate Limits and Priority Requests; Priority Slack/Teams and Email Support; EU/AU Data Residency Endpoints; Unlimited Studio Seats.
    - **Hybrid VPC, $50,000** and **On-Prem, $250,000:** Everything in SaaS plus VPC and On-Prem Deployments; Role-Based Access Control; SSO and SAML Authentication.
@@ -24,4 +35,4 @@ Created 2026-12-08 at Vinnie's request, for the Wed Dec 9, 10:00–10:30 AM ET c
 - Not yet checked: the rates against the Quote Builder ladder (the Split ladder rate seen on Dec 8 was $0.019 on Growth; Extract was $0.016, so $0.020 is above the ladder).
 
 ## Plan dates (all proposed, none agreed with DHL)
-Dec 9 gates agreed · Dec 10 test plan · Dec 11 test data and security requirements · Dec 14–16 test run · Dec 17 readout · Dec 18 technical win and choice of deployment · Dec 21–22 paper and vendor onboarding · Dec 23 signature.
+Dec 9 gates agreed · Dec 10 test plan · Dec 11 test data (Antonella, via Filipe) and security requirements · security, DPA and EU data-residency review (date open) · Dec 14–16 test run · Dec 17 readout (pass / fail on all 9 gates) and budget owner confirmed · Dec 18 technical win and choice of deployment · target signature (DHL sets the date). The Dec 21–22 paper and Dec 23 signature rows were replaced on 2026-12-08 by the single target-signature row.
