@@ -5,6 +5,7 @@ Seeded 2026-12-03 from the Nov 19 – Dec 3 backfill (items closed before tracki
 
 ## Closed after tracking began
 
+- **C-0087 · Levy: Samuel Rutka confirms the Sep/Oct/Nov Parse amounts for Mark** — closed 2026-12-08 · evidence: Samuel posted the reviewed monthly totals (Snowflake-checked) to Mark in #deal-desk at 7:13 PM ET ([message](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796775232120079?thread_ts=1796674370.697859&cid=C0B8QJ7796D)). The credit decision itself stays open under C-0065.
 - **C-0090 · Mercor: Arth loops Vinnie and Joe in on new data-team use cases** — closed 2026-12-08 · evidence: Vinnie confirmed in chat, Dec 8 10:42 AM ET, that all open Mercor items are done.
 - **C-0078 · Mercor: ask whether a PO is coming for the hosted API order form, and send the post-setup email** — closed 2026-12-08 · evidence: Vinnie confirmed in chat, Dec 8 10:42 AM ET, that all open Mercor items are done.
 - **C-0074 · Mercor: follow up with Chris (platform) to schedule time this week** — closed 2026-12-08 · evidence: Vinnie confirmed in chat, Dec 8 10:42 AM ET, that all open Mercor items are done.

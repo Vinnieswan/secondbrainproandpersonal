@@ -1,20 +1,24 @@
 # LevyLaw Firms — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-07
+## Snapshot — as of 2026-12-08
 
 - **Status:** active
 - **Outcome:** won 2026-09-02 — annual order ($25K platform + $23K usage commit) for PII redaction via Deep Extract, after POC on Levy's own documents; expansion now open
 - **Stage / forecast:** existing customer (contract 2026-09-02 to 2027-09-01) · expansion: 5M pages at $0.02 ($100K usage) presented Dec 4, not accepted · not in the Dec 4 Q4/Q1 forecast
 - **Next step:** Vinnie sends Thomas the follow-up: page/credit math, Ryan's enum example, validated /extract request (C-0005, C-0031) — due 2026-12-01
 - **Last customer touch:** 2026-12-04 — reconnect call with Thomas and Ryan ([transcript](transcripts/meetings/gong/3190208704851706963.md))
-- **We owe them:** follow-up email, drafted, not seen sent (C-0005); Parse credit request sent to Billing Dec 7, principle approved by Mark, amounts pending Samuel Rutka (C-0065, C-0087); nothing confirmed to Thomas yet; /extract migration help (C-0031)
-- **They owe us:** rollout and 12-month consumption forecast before any 5M commitment (C-0069); payment after the credit amount is confirmed (C-0030, C-0087). The ~$18.4K overdue figure is unverified. Invoice B0NVJ9VC-0003 is $7,795.28 and due 2027-01-01
+- **We owe them:** follow-up email with the validated /extract request, drafted, not seen sent (C-0005, C-0031) — now urgent: the /pipeline is still billing Parse ($376.61 in Dec so far); Parse credit: Samuel Rutka posted reviewed Sep–Nov totals to Mark Dec 8, decision with Mark, nothing confirmed to Thomas (C-0065)
+- **They owe us:** rollout and 12-month consumption forecast before any 5M commitment (C-0069); switch from /pipeline to /extract; payment after the credit is confirmed (C-0030). The ~$18.4K overdue figure is unverified. Invoice B0NVJ9VC-0003 is $7,795.28 and due 2027-01-01
 - **People:** Thomas Michael (President; champion and economic buyer) · Nabyl Bennouri (Rosewood Advisors, implementation partner) · technical owner on Levy side not confirmed beyond Thomas
 - **MEDDPICC gaps:** expansion metrics (annual volume unconfirmed), expansion paper process, Deal Desk approval of 4M/5M pricing
-- **Risks:** open Parse-overbilling credit dispute; unpaid invoices and possible API cutoff; volume tied to unbuilt Zendesk rollout
-- **Newest source:** [Dec 7 #deal-desk credit thread, Mark's approval in principle](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796674370697859)
+- **Risks:** Parse overbilling continues until Levy switches to /extract (Dec charges accruing); open credit decision; unpaid invoices and possible API cutoff; volume tied to unbuilt Zendesk rollout
+- **Newest source:** [Dec 8 #deal-desk, Samuel Rutka: totals posted; /pipeline still charging](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796775232120079?thread_ts=1796674370.697859&cid=C0B8QJ7796D)
 <!-- snapshot:end -->
+
+## December 8, 2026 evening — Parse totals posted; /pipeline still billing
+
+Samuel Rutka posted the reviewed Sep–Nov Parse totals to Mark in #deal-desk (7:13 PM ET), checked in Snowflake: 100% of Levy's usage is the /pipeline setup. He flagged that the pipeline is still running: $376.61 charged in December so far, and Levy needs to switch off /pipeline ASAP. Credit decision now with Mark. [message](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796775232120079?thread_ts=1796674370.697859&cid=C0B8QJ7796D) (C-0065, C-0031; C-0087 closed)
 
 ## December 7, 2026 — hold the payment nudge
 

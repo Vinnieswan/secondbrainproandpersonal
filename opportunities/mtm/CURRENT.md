@@ -16,6 +16,10 @@
 - **Newest source:** [Dec 9 call prep with Deal Desk dry runs](outputs/2026-12-09-prep-enterprise-pricing-call.md) · [account brief, Dec 8](account-brief.md) · [Dec 8 product-update email](sources/email/2026-12-08-mtm-email-digest.md)
 <!-- snapshot:end -->
 
+## December 8, 2026 evening — usage run rate vs commit (Devin)
+
+Devin, from Snowflake billing events matched to Metronome, at MTM's $0.02/credit: 7-day run rate $2,139/yr (~144K pages/yr), 30-day $1,743/yr, 90-day $1,029/yr — usage is ramping (~2× the 90-day pace) but far under the $8,694 annual minimum. Contract-year usage (Feb 11–Dec 8) is $393.70, ~4.5% of the commit. Vinnie's read for the renewal: keep the current commit with the Enterprise fee attached. [thread](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1796237222427849) (C-0016)
+
 ## December 8, 2026 PM — origin of the $31,500 fee (Devin)
 
 Devin, from the signed Order Form in Salesforce: $31,500 is the old $35,000 Growth platform fee less 10%; the Hosted API minimum was also cut 10% ($9,660 → $8,694) and 10 SE hours waived. MTM needed Growth for the BAA, ZDR, priority support and 15 seats. Signed Feb 10–11, 2026 (Heather Pekar; Mark Terwilliger); run originally by Adit with Myles Hook after a July 2025 trial. Per a June 22 email in Salesforce, the fee was paid through AWS Marketplace. No record explains the 10% discount; Adit or Mark would know. [thread](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1796765527386419?thread_ts=1796237222.427849&cid=C0ACZKZMPUH). Grace said she emailed MTM a product update at 10:47 AM. (C-0016)

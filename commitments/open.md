@@ -69,6 +69,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Dec 4 evidence:** Dec 4: 5M/$100K usage proposal presented; credit review still promised, not approved. January start and volume remain conditional. [Levy reconnect, Dec 4](../opportunities/levy-law-firms/transcripts/meetings/gong/3190208704851706963.md)
 - **Dec 7:** internal credit request drafted ([note](../opportunities/levy-law-firms/outputs/2026-12-07-internal-parse-credit-request.md)): Sep–Nov Parse credit against open invoices, November as the fallback. Not yet sent internally.
 - **Dec 7 PM:** request sent in [#deal-desk](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796674370697859) (3:12 PM). Mark approved the principle; Samuel Rutka/support to confirm Sep/Oct/Nov amounts before the full credit is committed (C-0087). Nothing confirmed to Thomas yet.
+- **Dec 8, 7:13 PM:** Samuel Rutka posted the reviewed monthly Parse totals for Mark (checked in Snowflake; 100% of Levy usage is the /pipeline setup) — C-0087 closed. Credit decision now sits with Mark; nothing confirmed to Thomas. [#deal-desk](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796775232120079?thread_ts=1796674370.697859&cid=C0B8QJ7796D)
 
 ### C-0066 · MTM: hold the Friday check-in with Amanda McAtee and have her pipelines ready
 - **Owner:** Vinnie · **For:** Amanda McAtee (MTM) · **Due:** 2026-12-04 (Fri)
@@ -188,6 +189,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Dec 8 eve:** priced in Deal Desk (dry run, not submitted): Enterprise $50,000 fee + $8,694 commit = $58,694 vs $40,194 today; level-1 approval. Agree presenter and features with Grace before 1:30. [prep](../opportunities/mtm/outputs/2026-12-09-prep-enterprise-pricing-call.md). Also owed to Grace: the deck promised Dec 8 10:19 AM.
 - **Dec 8 PM:** account context built ([brief](../opportunities/mtm/account-brief.md)). Joseph's Aug 17 internal read put the current annual minimum at ~$31K (AI summary, confirm with Grace); renewal opp is $40,194. Dec 2 recap draft confirmed still unsent.
 - **Dec 8, 4:32 PM:** Devin traced the $31,500 fee to the signed order form: $35,000 Growth list less 10% (minimum also 10% off, 10 SE hours waived), paid via AWS Marketplace; no record of why the 10% was given (Adit or Mark would know). Grace emailed MTM a product update at 10:47 AM. [thread](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1796765527386419?thread_ts=1796237222.427849&cid=C0ACZKZMPUH)
+- **Dec 8, 4:50–5:00 PM:** Devin run rates (at $0.02/credit): 7-day $2,139/yr, 30-day $1,743/yr, 90-day $1,029/yr; contract-year usage so far $393.70 = ~4.5% of the $8,694 commit. Vinnie's read: for the renewal, keep the current commit with the Enterprise fee attached. [thread](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1796237222427849)
 
 ### C-0018 · DHL: align with Ryan on the success criteria and answer cost per transaction
 - **Owner:** Vinnie · **For:** Dan Teller, Mel; DHL technical owner · **Due:** 2026-12-09 (inferred: Europe review)
@@ -264,6 +266,12 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 ---
 
 ## ⚪ No date stated
+
+### C-0101 · Give Jenny feedback on the Salesforce fit score (team ask)
+- **Owner:** Vinnie · **For:** Jenny (team ask in #team-sales-internal) · **Due:** none stated
+- **What:** Jenny asked the team whether they use the fit score today, how, and whether it helps prioritization. Reply with a line or two.
+- **Source:** [#team-sales-internal, Dec 8 6:29 PM](https://reductoai.slack.com/archives/C0B2A12EJUR)
+- **Account:** internal · **Added:** 2026-12-08 · **Status:** open
 
 ### C-0098 · Not Your Lawyer: connect the shared Slack channel
 - **Owner:** Vinnie (after Simon sends Slack details) · **For:** Simon Chowdhury · **Due:** none stated
@@ -351,6 +359,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — discussed with Joseph Dec 2; for the Dec 4 call
 - **Dec 4 evidence:** Dec 4: inspect deployed pipeline and assist migration to /extract; Thomas says standalone Parse output is unnecessary. Migration not verified. [Levy reconnect, Dec 4](../opportunities/levy-law-firms/transcripts/meetings/gong/3190208704851706963.md)
 - **Dec 4 PM:** the SE (via Devin) delivered a validated /extract request JSON and a draft customer email ([Devin DM, 2:32 PM](https://reductoai.slack.com/archives/D0BMPDETSN9/p1796412773268169)). Next: Vinnie sends it to Thomas (can go with the C-0005 email). Caveat: /extract returns no `result.parse`.
+- **Dec 8, 7:13 PM:** Samuel Rutka: the /pipeline is still running and has charged **$376.61 in December so far**; Levy needs to switch to /extract ASAP. Sending Thomas the /extract request (with C-0005) is now urgent. [#deal-desk](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796775232120079?thread_ts=1796674370.697859&cid=C0B8QJ7796D)
 
 ### C-0094 · MTM: hand the driver's-license pipeline to Steve Preston and scope background checks
 - **Owner:** Vinnie · **For:** Sean McNeilly, Steve Preston (MTM credentialing) · **Due:** none stated
@@ -481,7 +490,6 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 | C-0062 | Sid Pagariya | Talk tracks steering the Azure/AKS customer away from on-prem | none | internal | [Group DM, Dec 2](https://reductoai.slack.com/archives/C0CP0DRSEBT/p1796249545229559) |
 | C-0063 | Dan Teller; Cole Malinauskas | Atlas pricing and implementation clarity at the in-person (Dec 11); Cole's account-mapping skill shared (Dec 4) | Dec 4 / Dec 11 | internal | [Nov 30 forecast](https://notes.granola.ai/d/not_6opnhlcsm7evgw) |
 | C-0064 | Livia Han | Summit registration page and Nooks invite sequence (due Dec 8 per ABM All Hands) | Dec 8 | internal | [Revenue Weekly, Dec 1](https://notes.granola.ai/d/not_9hnk8rdctog84v) |
-| C-0087 | Samuel Rutka + support (for Mark Terwilliger) | Confirm Levy's Sep/Oct/Nov Parse amounts so Mark can decide the full credit | none | [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) | [#deal-desk, Dec 7](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796674370697859) |
 | C-0088 | Justworks team (LiRen Zhu et al.) | Reply with a time for a quick updates call this week (Vinnie asked Dec 7; Jason Lillie introduced as CSM) | Dec 11 | [justworks](../opportunities/justworks/CURRENT.md) | [Slack Connect, Dec 7](https://reductoai.slack.com/archives/C0CK22WE2EM/p1796677428220159) |
 | C-0099 | Sam (Not Your Lawyer); Ryan Clymer | Sam audits which Reducto API features they use vs what is available and follows up; Ryan shares optimization ideas from comparable legal-tech customers (Simon's ask) | none | [not-your-lawyer](../opportunities/not-your-lawyer/CURRENT.md) | [Office SDK intro, Dec 8](https://notes.granola.ai/d/not_3yijy1els7n3hv) |
 **Dec 7 Gmail recheck on C-0055:** Richard Parnell replied Dec 7 at 3:33 PM ET (`1a2523622d9376ed`) with more security questions. Ryan is handling the answers. C-0017 stays closed: the Dec 4 reply to Boyan was sent. The 10:15 AM triage conflict is resolved.
