@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "requested_at": "2026-10-28",
-  "updated_at": "2026-12-09T01:06:40.584404+00:00",
+  "updated_at": "2026-12-09T16:27:49.282Z",
   "status": "complete-accessible-verified-archive-with-gaps",
   "server_name": "gong_reducto_mcp",
   "server_url": "https://calls.reducto.ai/mcp",
@@ -242,10 +242,11 @@
     },
     "dhl": {
       "path": "opportunities/dhl",
-      "status": "pending-source-transcript",
+      "status": "imported-available-archive",
       "discovery_complete": true,
-      "matched_calls": 9,
+      "matched_calls": 10,
       "imported_call_ids": [
+        "5971975637738515567",
         "371763455396960734",
         "9154717036725235003",
         "4724601423656866180",
@@ -259,14 +260,6 @@
       "source_account_ids": [
         "001an00001EWNA0AAP",
         "001fn00000ee4M9AAI"
-      ],
-      "pending_transcript_calls": [
-        {
-          "id": "2373976150189434661",
-          "slug": "dhl",
-          "synced_at": 1796239944287,
-          "reason": "Full transcript returned no transcript; zero source chunks"
-        }
       ]
     },
     "amerihealth": {
@@ -788,7 +781,7 @@
     }
   },
   "backfill_scope": "Verified matches in the custom archive snapshot only; inaccessible/unidentified records remain explicit gaps.",
-  "total_transcripts_preserved": 106,
+  "total_transcripts_preserved": 107,
   "initial_backfill_new_calls": 71,
   "discovery": {
     "snapshot_at": "2026-12-02T03:39:36.182Z",
@@ -874,10 +867,9 @@
   },
   "ongoing_collection_status": "current-with-pending-transcript",
   "latest_collection_attempt": {
-    "checked_at": "2026-12-09T01:06:40.584404+00:00",
-    "status": "success-no-new-calls",
-    "detail": "Incremental discovery since synced_at 1796767202346 (1h overlap) returned 5 calls, all previously reviewed and held unmapped (Kyocera, Baker Tilly, MineSignal, Datasite/Blueflame, Ascent Developer Solutions). No calls synced after the checkpoint. DHL 2373976150189434661, Twitch 1340184002411262234 and Ascent 7103911371883030276 still have zero source transcript chunks. No transcripts imported.",
-    "resume_after_synced_at": 1796767202346
+    "status": "success-new-transcript",
+    "checked_at": "2026-12-09T16:27:49.282Z",
+    "detail": "Preserved Dec 9 DHL testing-plan full available transcript: 16 contiguous chunks; existing transcript and identity gaps retained."
   },
   "mtm_import": {
     "imported_at": "2026-12-08T21:14:46.542Z",

@@ -239,3 +239,33 @@ Gong-indexed next steps (historical; completion unverified):
 
 - Adit will send a "leave behind" summary of the meeting to Ivan. — source seconds [2331.006103515625]
 - Adit and the Reducto team will maintain contact with Ivan to discuss potential future use cases as they arise. — source seconds [2264.115966796875, 2320.946044921875]
+
+<!-- gong-archive-revision:3f9ff56bfe21183907fc28df4b1b440bb2b0dbd65a7860fa8c39e56682963737 -->
+# DHL — historical Gong source context
+
+Imported 2026-12-09T16:27:49.282Z. These are Gong-generated summaries, not newly verified deal status. Later customer evidence takes precedence. Seller product/pricing claims are historical statements, not validated commitments. Follow the full transcripts for speaker attribution and timestamps. An action mentioned on a call is not evidence it was completed.
+
+## 2026-12-09T07:01:08-08:00 — DHL<>Reducto Testing Plan and Criteria
+
+[Full available transcript](../transcripts/meetings/gong/5971975637738515567.md) · [Original Gong call](https://us02-20917.app.gong.io/call?id=5971975637738515567)
+
+Gong-generated summary: Ryan, Vinnie and Arth from Reducto, along with Alexandre and Filipe from Dhl, discussed the success criteria and testing timeline for a proof of concept focused on proof of delivery documents. Filipe confirmed a preference for a SaaS deployment model and agreed to establish a Microsoft Teams channel to coordinate testing efforts with Alexandre, aiming for a decision by early January.
+
+- POC Criteria: Vinnie and Ryan reviewed the nine mandatory gates defined by Filipe for the Proof of Concept, which are intended to serve as differentiators against current solutions.
+- Use Case Prioritization: Filipe confirmed that the evaluation will prioritize Proof of Delivery (POD) documents due to their dynamic nature, though other document types like invoices and packing lists may be considered later.
+- Competitive Comparison: Filipe stated that the POC will be compared against IXP, noting that he does not want to involve ABBYY Vantage in this specific evaluation.
+- Testing Scope: The testing will cover various European languages, including English, Spanish, French, and Italian, with Alexandre managing the document processing.
+- Project Timeline: Filipe plans to coordinate with Alexandre to begin testing next week, with a goal to reach a "win decision" by early January.
+- Onboarding Process: Filipe explained that full vendor onboarding at DHL is a complex, multi-month process involving IT services, procurement, and infosec, which will likely extend beyond January.
+- Pricing Structure: Vinnie outlined a pricing model consisting of a $25,000 annual platform fee for SaaS, plus usage fees of approximately two cents per page for splitting and an additional two cents per page for extraction.
+- Deployment Preference: Filipe indicated a preference for a SaaS deployment model over on-premise or hybrid options to simplify the onboarding and support process.
+- Communication Channels: Ryan proposed establishing a Teams channel to facilitate asynchronous communication and support for Filipe and Alexandre during the testing phase.
+- Next Steps: Filipe will coordinate with Alexandre to move forward with the testing, while Vinnie will provide the presentation and assist with any necessary supporting materials.
+
+Gong-indexed next steps (historical; completion unverified):
+
+- Filipe and Alexandre will coordinate to begin testing next week and continue through the holiday season to reach a technical win decision by early January. — source seconds [1042.0899658203125, 1098.3299560546875, 1891.5999755859375]
+- Vinnie and Ryan will set up a Teams channel to facilitate asynchronous communication and support for Filipe and Alexandre during the testing phase. — source seconds [982.8599853515625, 1854.1099853515625]
+- Vinnie will send the slide presentation and documentation regarding SLAs and support details to Filipe. — source seconds [1806.449951171875, 1882.2900390625]
+- Filipe will consult with infrastructure/service management and internal stakeholders, including Christine and Christoph, to determine the vendor onboarding process and workload requirements. — source seconds [1268.6600341796875, 1509.1700439453125]
+- Filipe will provide the larger sample of data to Alexandre to facilitate the testing process. — source seconds [567.3900146484375]

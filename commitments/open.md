@@ -147,6 +147,8 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Account:** [dhl](../opportunities/dhl/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — due firmed: Dan wants Q1 unless the Dec 9 review shows a clear path
 - **Dec 7 forecast:** Dan: move DHL to Q1 unless Wednesday's review confirms a December path; Vinnie owes a firm Q4 answer by Wed Dec 9. [Weekly Enterprise Forecast, Dec 7](https://notes.granola.ai/d/not_2el069zkuad6io) · [note](../internal/meetings/2026-12-07-weekly-enterprise-sales-forecast.md)
 
+- **Dec 9 buyer evidence:** Technical decision targeted for early January; infosec completion by end January not expected. Forecast update completion remains unverified. [Transcript](../opportunities/dhl/transcripts/meetings/gong/5971975637738515567.md), 17:22–25:57.
+
 ### C-0085 · Hexaware: ask whether the trial-agreement terms can roll into a formal agreement
 - **Owner:** Vinnie · **For:** Mel Goelz · **Due:** 2026-12-11 (Fri, inferred: before the commercials call this week)
 - **What:** Use the texting relationship with the Hexaware trial-agreement contact to ask whether the redlined trial terms can carry into the formal agreement. Don't assume it works on Reducto's side alone (check with Deal Desk).
@@ -200,6 +202,8 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Dec 7 evening:** MAP Google Doc drafted for the Dec 9 10:00–10:30 AM ET call, not shared with DHL. Slack prep to Ryan and Arth drafted, not sent. Before the call: fill milestone dates, decide whether an internal name stays on the test-data row, and share the MAP on the call. [Doc](https://docs.google.com/document/d/11ASErmUA0PVXk_Da-xxuYC1MMXhnH59AJlCUQ4CFQko/edit)
 - **Dec 7, 10:15 PM ET:** the use-case blurb was sent in the Slack group DM. The earlier "drafted, not sent" line is superseded.
 - **Dec 8, 10:04 PM:** Vinnie shared the Dec 9 DHL POC plan and pricing deck (Claude Slides) with Ryan in DM; no reply yet. [DM Ryan](https://reductoai.slack.com/archives/D0C826PRVT8) · [deck](https://claude.ai/artifact/Daa7zfZ3Tj2LThuDGHfdt4)
+
+- **Dec 9 call evidence:** Split/extract unit economics discussed, but blended consumption awaits testing; early-January technical decision preferred. Vinnie still owes presentation and SLA/support details; Teams setup proposed, not verified. [Full transcript](../opportunities/dhl/transcripts/meetings/gong/5971975637738515567.md), 25:57–31:31.
 
 ### C-0019 · Be in the NYC office for the December sales event
 - **Owner:** Vinnie · **For:** Elliot Goldwater (all) · **Due:** 2026-12-10 (Thu)

@@ -1,6 +1,6 @@
 # Accounts board
 
-Generated Wed Dec 9, 2026 9:39 AM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
+Generated Wed Dec 9, 2026 11:28 AM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
 
 **69 accounts:** active 23 · nurture 6 · paused 1 · closed 21 · stub 17 · program 1
 
@@ -8,6 +8,7 @@ Generated Wed Dec 9, 2026 9:39 AM ET by `scripts/snapshots.py board` from the sn
 
 - [ascent-funding](opportunities/ascent-funding/CURRENT.md): active with no dated next step
 - [blue-cross-blue-shield-north-carolina](opportunities/blue-cross-blue-shield-north-carolina/CURRENT.md): stale: log has 2026-12-08 entry after snapshot as of 2026-12-07
+- [dhl](opportunities/dhl/CURRENT.md): active with no dated next step
 - [dodge-construction](opportunities/dodge-construction/CURRENT.md): active but last customer touch 2026-10-23 (>30 days): nurture?
 - [equifax](opportunities/equifax/CURRENT.md): active with no dated next step
 - [hackensack-meridian-health](opportunities/hackensack-meridian-health/CURRENT.md): active with no dated next step
@@ -37,7 +38,6 @@ Generated Wed Dec 9, 2026 9:39 AM ET by `scripts/snapshots.py board` from the sn
 | [not-your-lawyer](opportunities/not-your-lawyer/CURRENT.md) | Closed Won New Business 2026-08-03, $12.5K · open renewal "… | Vinnie sends Simon the Office SDK pricing sheet and a copy of the existing agreement (pro… | **2026-12-08 overdue** | 2026-12-08 |
 | [rockwell](opportunities/rockwell/CURRENT.md) | Stage 0 Meeting Set · Omitted · $100K placeholder · close 2… | Vinnie sends Martin the compliance and technical overview after the FedRAMP line says Red… | **2026-12-08 overdue** | 2026-12-04 |
 | [wpp](opportunities/wpp/CURRENT.md) | 3. Technical & Business Validation · Q1 2027 Best Case · $1… | Send the new reply to Hemant's Dec 8 7:07 AM ET email (drafted, not sent) (C-0036) | **2026-12-08 overdue** | 2026-12-08 |
-| [dhl](opportunities/dhl/CURRENT.md) | DHL + Land (Supply Chain): Stage 3 Technical & Business Val… | On the Dec 9 10:00–10:30 AM ET call, present the POC plan and pricing deck, fill the MAP … | 2026-12-09 | 2026-12-01 |
 | [gw-inc](opportunities/gw-inc/CURRENT.md) | GW Inc - Land · $25,000 · 2. Scope · Pipeline · close 2027-… | Vinnie sends Guy an internal pricing answer (he needs under 1 cent/page) or a targeted of… | 2026-12-09 | 2026-12-08 |
 | [hexaware](opportunities/hexaware/CURRENT.md) | Stage 3 Technical & Business Validation · Q4 Best Case · $1… | Hold the booked commercial discussion Wed Dec 9, 9:00–9:30 AM ET, and present the commerc… | 2026-12-09 | 2026-12-08 |
 | [mtm](opportunities/mtm/CURRENT.md) | expansion of an existing customer (won 2025-12-04). Salesfo… | Vinnie brings a sourced Enterprise price to the Wed Dec 9 1:30–2:00 PM ET pricing call (C… | 2026-12-09 | 2026-12-08 |
@@ -47,6 +47,7 @@ Generated Wed Dec 9, 2026 9:39 AM ET by `scripts/snapshots.py board` from the sn
 | [blue-cross-blue-shield-north-carolina](opportunities/blue-cross-blue-shield-north-carolina/CURRENT.md) | 2. Scope (Salesforce Nov 20) · forecast category and amount… | Reconfirm with Steve around Dec 17–18, then run the pipeline review with the public-sampl… | 2026-12-22 | 2026-12-02 |
 | [servus-credit-union](opportunities/servus-credit-union/CURRENT.md) | 3. Technical & Business Validation · Q4 Best Case · $32,800… | Wait for Richard and Security to review the questionnaire, then book the security discuss… | 2026-12-23 | 2026-12-08 |
 | [ascent-funding](opportunities/ascent-funding/CURRENT.md) | Closed Won (Q4 Closed, $26K) · now in implementation: buyer… | none dated — get Chris/Sid's review date and their edited schemas/field definitions on Jo… | — | 2026-12-03 |
+| [dhl](opportunities/dhl/CURRENT.md) | DHL + Land (Supply Chain): Stage 3 Technical & Business Val… | none dated — Vinnie sends the presentation and SLA/support details and coordinates a Team… | — | 2026-12-09 |
 | [equifax](opportunities/equifax/CURRENT.md) | not verified — no Equifax opportunity among Vinnie's Dec 4 … | none dated — Sundeep Mehrotra emails an intro to Lon Yoder; Ryan prepares how Reducto dif… | — | 2026-12-01 |
 | [hackensack-meridian-health](opportunities/hackensack-meridian-health/CURRENT.md) | 2. Scope · Q1 2027 Best Case · $50K Net New ARR · CRM close… | none dated — Lane has not replied to the Dec 1 bump, and no workshop is booked | — | 2026-12-01 |
 | [intriq-ai](opportunities/intriq-ai/CURRENT.md) | Closed Won ("Intriq AI Land", Salesforce Nov 20) · no open … | none dated — get an explicit credit decision on the disputed $592.94 invoice from the bil… | — | 2026-11-13 |

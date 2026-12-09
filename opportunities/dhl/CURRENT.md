@@ -1,20 +1,31 @@
 # DHL — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-08
+## Snapshot — as of 2026-12-09
 
 - **Status:** active
 - **Outcome:** open
-- **Stage / forecast:** DHL + Land (Supply Chain): Stage 3 Technical & Business Validation · Q4 Best Case · $100K · close 2026-12-15 per Dec 4 forecast; GF NZ & Fiji and GSC Americas are Stage 1, Omitted, $100K each
-- **Next step:** On the Dec 9 10:00–10:30 AM ET call, present the [POC plan and pricing deck](deliverables/2026-12-09-dhl-poc-plan-and-pricing.md), fill the MAP owners live with Filipe, and book the Dec 17 readout before hanging up (C-0018) — due 2026-12-09
-- **Last customer touch:** 2026-12-01 — Filipe's email with European POD volume estimates ([email](https://mail.google.com/mail/u/0/#all/1a2326917943575e))
-- **We owe them:** cost-per-transaction answer and test plan against DHL's nine POC gates (C-0018); Mutual Action Plan and proposed pricing (Split $0.019/page, Extract $0.020/page, platform fee by deployment) in a draft Claude Slides deck, not shared; Todd's customs landing page (C-0039, not seen sent); Ivan GF leave-behind (drafted, not seen sent)
-- **They owe us:** Packing List/Invoice page volumes; larger test batch from Antonella; scorer and ground truth; EU residency requirements for production
+- **Stage / forecast:** DHL + Land (Supply Chain): Stage 3 Technical & Business Validation · Q4 Best Case · $100K · close 2026-12-15 per Dec 4 forecast (not reverified; Dec 9 buyer timeline conflicts); GF NZ & Fiji and GSC Americas are Stage 1, Omitted, $100K each
+- **Next step:** none dated — Vinnie sends the presentation and SLA/support details and coordinates a Teams channel; Filipe coordinates testing with Alexandre next week (week of Dec 14), targeting a technical decision in early January
+- **Last customer touch:** 2026-12-09 — Supply Chain testing-plan call with Filipe and Alexandre ([full transcript](transcripts/meetings/gong/5971975637738515567.md))
+- **We owe them:** presentation and SLA/support details; Teams setup with Ryan; consumption estimate after testing establishes extraction share (C-0018). Sending/setup not verified. Todd customs landing page (C-0039) and Ivan GF leave-behind remain unverified
+- **They owe us:** Filipe/Alexandre testing coordination and usable European POD samples; extraction share; Filipe to clarify IT onboarding timing with infrastructure/service management and align workload with internal stakeholders
 - **People:** Filipe Franco (Continuous Improvement and Innovation Lead, DHL Supply Chain; technical owner, champion not confirmed) · Alexandre Toshio (DHL Supply Chain, role not confirmed) · economic buyer not confirmed (Head of AI via Adnan, C-0037)
-- **MEDDPICC gaps:** economic buyer, paper/procurement process, decision process and timeline, agreed success criteria (DHL-proposed gates not yet accepted)
-- **Risks:** Dec 15 close with no confirmed buyer or procurement path. The Dec 9 prep recommends telling L03 Q1 after the call unless Filipe confirms a named signer, a signature before Dec 23 before the POC finishes, and a contracting path measured in days (C-0003, due 2026-12-09). Strict gates (zero fabricated critical values, P95 30s, EU residency). North America GF (Ivan) said no need and NA outreach is paused
-- **Newest source:** [Dec 9 POC plan and pricing deck](deliverables/2026-12-09-dhl-poc-plan-and-pricing.md)
+- **MEDDPICC gaps:** economic buyer and approved budget; quantitative scoring/ground truth; confirmed onboarding completion date. Value analysis precedes internal alignment, procurement and infosec; no signed purchase commitment
+- **Risks:** Early January technical decision is not a signature date. Filipe said end-January infosec completion is not expected; IT onboarding can take months and its actual timing remains unconfirmed (23:07–25:57). Existing Q4 forecast needs owner review (C-0003); no CRM fields changed. Poor sample quality and IXP comparison remain risks; GF NA outreach remains paused
+- **Newest source:** [Dec 9 Supply Chain testing-plan full available transcript](transcripts/meetings/gong/5971975637738515567.md)
 <!-- snapshot:end -->
+
+## December 9, 2026 — Supply Chain testing plan: early-January technical decision, onboarding later
+
+[Full available Gong transcript](transcripts/meetings/gong/5971975637738515567.md) · [source](https://us02-20917.app.gong.io/call?id=5971975637738515567). All 16 contiguous archive chunks preserved, 25,610 characters, with speakers and timestamps. This does not establish that the recording contains the entire meeting.
+
+Filipe prioritized European POD splitting and the POD number (08:28–12:52), with poor/irrelevant samples still slowing testing. He plans to compare against IXP, not ABBYY Vantage (13:34–15:31). He wants to coordinate testing next week and aim for an early-January technical win decision (17:22–18:18); the proposed December readout was not confirmed. The transcript's seller reference to February at 16:53 is retained verbatim and is not treated as an agreed date.
+
+Filipe performs value analysis before internal stakeholder alignment, procurement and infosec. He said end-January infosec completion is not expected and cited IT onboarding that can take six months, while explicitly needing to learn the actual process/timing (19:39–25:57). This is not a six-month committed schedule or a confirmed January signature. Existing forecast fields have not been changed.
+
+Vinnie presented split at slightly under $0.02/page, extraction at $0.02/page, and $25K annual SaaS platform fee. Filipe preferred SaaS for onboarding/support reasons. Extraction share and total consumption remain to be established; pricing discussion is not accepted ACV (25:57–29:38). Vinnie owes the presentation and SLA/support details; Ryan/Vinnie proposed Teams and Filipe prefers it, with whitelisting still pending (30:06–31:31). No send or setup completion is established.
+
 
 ## December 8, 2026 — Original success criteria docx saved
 
@@ -803,3 +814,14 @@ Updated 1 MEDDPICC narrative fields in Salesforce and verified them by read-back
 Filipe supplied proposed criteria, requested commercial/dependency and transaction-cost discussion, and reports Antonella can provide more samples. [Draft reply and evidence](updates/2026-11-30-filipe-evaluation-reply.md) asks for a date this week to align testing/evaluation and commercials. No criteria/terms accepted or meeting booked; attachment not reviewed. Draft only; no email sent. Sync blocked by existing merge conflicts.
 
 November 30 reply revision: asks Filipe for expected monthly page volumes for POD and Packing List/Invoice to inform the transaction-cost discussion. No volumes or prices established; draft only.
+
+<!-- gong-archive-revision:3f9ff56bfe21183907fc28df4b1b440bb2b0dbd65a7860fa8c39e56682963737 -->
+## December 9, 2026 — Gong archive evidence added
+
+Preserved 10 verified matching call transcripts, dated 2026-08-31 through 2026-12-09. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [DHL<>Reducto Testing Plan and Criteria](transcripts/meetings/gong/5971975637738515567.md), provider date 2026-12-09T07:01:08-08:00.
+
+Gong-generated historical summary: Ryan, Vinnie and Arth from Reducto, along with Alexandre and Filipe from Dhl, discussed the success criteria and testing timeline for a proof of concept focused on proof of delivery documents. Filipe confirmed a preference for a SaaS deployment model and agreed to establish a Microsoft Teams channel to coordinate testing efforts with Alexandre, aiming for a decision by early January.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.

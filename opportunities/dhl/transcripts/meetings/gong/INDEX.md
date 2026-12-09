@@ -1,11 +1,12 @@
 # DHL — Gong call archive
 
-Checked 2026-11-20T20:29:23.369492+00:00. 9 verified matching calls. Full text is stored in this private repository.
+Checked 2026-12-09T16:27:49.282Z. 10 verified matching calls. Full text is stored in this private repository.
 
 No verified match is not proof no calls exist. Unlinked records with insufficient identity and calls absent from the source archive cannot be assigned.
 
 | Provider date | Call | Coverage |
 | --- | --- | --- |
+| 2026-12-09 | [DHL<>Reducto Testing Plan and Criteria](5971975637738515567.md) | Complete available archive text |
 | 2026-11-20 | [DHL <> Reducto \| Cutting Manual Review Time](371763455396960734.md) | Complete available archive text |
 | 2026-11-18 | [DHL GSC \| Reducto - Cutting Manual Review](9154717036725235003.md) | Complete available archive text |
 | 2026-11-17 | [DHL NZ & Fiji <> Reducto \| Cutting Manual Review](4724601423656866180.md) | Complete available archive text |
