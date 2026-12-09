@@ -13,7 +13,7 @@
 - **People:** Filipe Franco (Continuous Improvement and Innovation Lead, DHL Supply Chain; technical owner and champion in progress, promoted Reducto only internally so far) · Alexandre Toshio (DHL; runs testing, works through the holidays) · Christine and Christoph (Filipe's escalation stakeholders; authority not stated) · economic buyer not identified
 - **MEDDPICC gaps:** economic buyer, legal/signer/paper path (InfoSec and IT onboarding about 6 months), agreed written success criteria, dated signature path
 - **Risks:** IT Services onboarding about 6 months and InfoSec not done by end of January; Filipe's onboarding workload; poor-quality test documents; UiPath IXP classification public preview week of Dec 14 makes an apples-to-apples comparison possible; technical win expected early January, not Dec 18
-- **Newest source:** [Dec 9 call transcript](transcripts/meetings/granola/2026-12-09-testing-plan-and-criteria.md)
+- **Newest source:** [Dec 9 call transcript](transcripts/meetings/granola/2026-12-09-testing-plan-and-criteria.md) · [Gong recording transcript](transcripts/meetings/gong/5971975637738515567.md)
 <!-- snapshot:end -->
 
 ## December 9, 2026 — DHL<>Reducto Testing Plan and Criteria (call with Filipe and Alexandre)
@@ -27,6 +27,16 @@ Full transcript: [Granola, Dec 9](transcripts/meetings/granola/2026-12-09-testin
 - **Next steps:** Vinnie sends the deck and SLA/support documentation; Teams channel once DHL whitelists Reducto. Not set on the call: a readout date, written gates, a signer, or a close date.
 - **Not supported by the transcript** (Chief of Staff summary items left out or labelled): Hybrid $50K figure; the "about $53–54K a year" total (an internal estimate from the 10–15% extraction example, not said on the call); "Q2 realistic" (inferred); sending written gates and an early-January readout invite.
 - Salesforce updated: Next Step, Customer_Problem__c, Success_Measures__c, Economic_Buyer_Notes__c, Buyer_Requirements__c, Decision_Process__c, Paper_Process__c, Champion_Notes__c, Competition_Notes__c, and call Task 00Tan00001j7NilEAE (auto-log). Amount and Close Date were not written by this debrief; Salesforce showed $49,092 and 2027-02-12 after a change at 11:21 AM ET by Vinnie's login (per Chief of Staff, Vinnie's view: Q1 close, amount from the land deal).
+
+### Same call, Gong recording (imported by the hourly Gong sync)
+
+[Full available Gong transcript](transcripts/meetings/gong/5971975637738515567.md) · [source](https://us02-20917.app.gong.io/call?id=5971975637738515567). All 16 contiguous archive chunks preserved, 25,610 characters, with speakers and timestamps. This does not establish that the recording contains the entire meeting.
+
+Filipe prioritized European POD splitting and the POD number (08:28–12:52), with poor/irrelevant samples still slowing testing. He plans to compare against IXP, not ABBYY Vantage (13:34–15:31). He wants to coordinate testing next week and aim for an early-January technical win decision (17:22–18:18); the proposed December readout was not confirmed. The transcript's seller reference to February at 16:53 is retained verbatim and is not treated as an agreed date.
+
+Filipe performs value analysis before internal stakeholder alignment, procurement and infosec. He said end-January infosec completion is not expected and cited IT onboarding that can take six months, while explicitly needing to learn the actual process/timing (19:39–25:57). This is not a six-month committed schedule or a confirmed January signature. Existing forecast fields have not been changed.
+
+Vinnie presented split at slightly under $0.02/page, extraction at $0.02/page, and $25K annual SaaS platform fee. Filipe preferred SaaS for onboarding/support reasons. Extraction share and total consumption remain to be established; pricing discussion is not accepted ACV (25:57–29:38). Vinnie owes the presentation and SLA/support details; Ryan/Vinnie proposed Teams and Filipe prefers it, with whitelisting still pending (30:06–31:31). No send or setup completion is established.
 
 
 ## December 8, 2026 — Original success criteria docx saved
@@ -816,3 +826,14 @@ Updated 1 MEDDPICC narrative fields in Salesforce and verified them by read-back
 Filipe supplied proposed criteria, requested commercial/dependency and transaction-cost discussion, and reports Antonella can provide more samples. [Draft reply and evidence](updates/2026-11-30-filipe-evaluation-reply.md) asks for a date this week to align testing/evaluation and commercials. No criteria/terms accepted or meeting booked; attachment not reviewed. Draft only; no email sent. Sync blocked by existing merge conflicts.
 
 November 30 reply revision: asks Filipe for expected monthly page volumes for POD and Packing List/Invoice to inform the transaction-cost discussion. No volumes or prices established; draft only.
+
+<!-- gong-archive-revision:3f9ff56bfe21183907fc28df4b1b440bb2b0dbd65a7860fa8c39e56682963737 -->
+## December 9, 2026 — Gong archive evidence added
+
+Preserved 10 verified matching call transcripts, dated 2026-08-31 through 2026-12-09. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [DHL<>Reducto Testing Plan and Criteria](transcripts/meetings/gong/5971975637738515567.md), provider date 2026-12-09T07:01:08-08:00.
+
+Gong-generated historical summary: Ryan, Vinnie and Arth from Reducto, along with Alexandre and Filipe from Dhl, discussed the success criteria and testing timeline for a proof of concept focused on proof of delivery documents. Filipe confirmed a preference for a SaaS deployment model and agreed to establish a Microsoft Teams channel to coordinate testing efforts with Alexandre, aiming for a decision by early January.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
