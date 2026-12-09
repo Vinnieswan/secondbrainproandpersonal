@@ -1,7 +1,7 @@
 # Dodge Construction — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-07
+## Snapshot — as of 2026-12-09
 
 - **Status:** active
 - **Outcome:** open
@@ -13,8 +13,12 @@
 - **People:** Satyavrat Bondre and Sujit Kumar (technical evaluators, possible champions; cannot commit budget) · CTO and SVP (joint decision makers, names not confirmed)
 - **MEDDPICC gaps:** economic buyer (names, budget), metrics (review time and switching cost unquantified), decision process and timeline, paper process, champion
 - **Risks:** no customer contact since Oct 23; evaluation delayed by competing priorities (Nov 30 forecast note); Landing AI incumbent in two production systems; deferring migration is a credible alternative
-- **Newest source:** [Dec 4 forecast](../../shared/salesforce-updates/updates/2026-12-04-forecast/forecast.md) · [C-0011](../../commitments/open.md) · [Nov 21 paired scorecard](deliverables/2026-11-21-paired-evaluation-scorecard.md)
+- **Newest source:** [Dec 9 auto-log](../../shared/salesforce-updates/auto-log/2026-12.md) · [C-0011](../../commitments/open.md) · [C-0114](../../commitments/open.md)
 <!-- snapshot:end -->
+
+## December 9, 2026 — Salesforce Next Step
+
+Salesforce updated: NextStep (auto-log). Now reads 12/11: one push for a dated API test start, close-lost per C-0011 if none. The push drafted Dec 8 is still unsent.
 
 ## December 7, 2026 — one push, then close-lost
 

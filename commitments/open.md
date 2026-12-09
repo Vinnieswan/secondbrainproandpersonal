@@ -1,6 +1,6 @@
 # Open commitments
 
-As of **Wed Dec 9, 2026, 9:05 AM ET** (AM sweep: no new items; C-0096 and C-0097 moved to Overdue. Earlier: PM capture sweep added C-0095–C-0100; daily to-do closed C-0092; notes added to C-0095, C-0036, C-0011, C-0009. Earlier: PM capture sweep added C-0095–C-0100. Earlier: daily to-do added C-0093; AM sweep added C-0091–C-0092, closed C-0089) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 90 open · 34 closed in [done.md](done.md)
+As of **Wed Dec 9, 2026, 3:07 PM ET** (MTM: C-0066, C-0106, C-0109, C-0016, C-0108, C-0094 and C-0032 reassigned from Vinnie to the CSM; C-0107 unchanged, CSM follows up. Earlier: GW: C-0095 snoozed to 2026-12-14. Earlier: Hexaware commercial call and NextEra trial: added C-0110–C-0118; C-0021 done. Earlier: Levy follow-up to Thomas: closed C-0031. Earlier: Chief of Staff, MTM Dec 9 call: added C-0106–C-0109; C-0016 sourced-price part done. Earlier: AM sweep: no new items; C-0096 and C-0097 moved to Overdue. Earlier: PM capture sweep added C-0095–C-0100; daily to-do closed C-0092; notes added to C-0095, C-0036, C-0011, C-0009. Earlier: PM capture sweep added C-0095–C-0100. Earlier: daily to-do added C-0093; AM sweep added C-0091–C-0092, closed C-0089) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 101 open · 36 closed in [done.md](done.md)
 Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ---
@@ -50,10 +50,11 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Owner:** Vinnie · **For:** Thomas Michael (Levy) · **Due:** 2026-12-01 (Tue)
 - **What:** Field-level normalization approach (checked with Joseph), pricing options for 4–5M pages/yr (batch extract, cheaper model, early renewal, redaction API), invoice breakdown, and /pipeline vs /extract explanation.
 - **Source:** [Thomas: API usage call, Nov 30](https://notes.granola.ai/d/not_ijbakwxuc57we6) · [#sales-eng-asks, Nov 30](https://reductoai.slack.com/archives/C09UM59D9DY/p1796075447235119?thread_ts=1796075447.235119&cid=C09UM59D9DY) · [draft in #vibe-coding](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796246845121849)
-- **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — drafted, not seen sent; Dec 4 call is the chance to close it
+- **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** partial — follow-up sent 2026-12-09; normalization, 4–5M pricing, and the invoice breakdown still not sent
 - **Dec 4 evidence:** Dec 4 renewed follow-up: send page/credit math and include Ryan’s enum code example; delivery not established. [Levy reconnect, Dec 4](../opportunities/levy-law-firms/transcripts/meetings/gong/3190208704851706963.md)
 - **Dec 4 PM:** Ryan sent Vinnie the enum example for this email ([DM, 2:36 PM](https://reductoai.slack.com/archives/D0C826PRVT8/p1796412972607939)). Still not seen sent to Thomas.
 - **Dec 7:** full draft ready ([draft](../opportunities/levy-law-firms/outputs/2026-12-07-thomas-followup-draft.md)), written assuming the Parse credit is approved; credit amount is a placeholder. Not sent.
+- **Dec 9, 11:49 AM ET:** sent 2026-12-09 11:49 ET, incl. credit approval. That email also attaches the /extract request. Still not in it: field-level normalization / Ryan's enum example, 4–5M pricing options, and the invoice page/credit breakdown. Stays open. [source](../opportunities/levy-law-firms/sources/email/2026-12-09-thomas-followup-sent.md)
 
 ### C-0006 · Travelers: add the Atlas ABM tab and gifting contacts to Adel's sheet
 - **Owner:** Vinnie · **For:** Adel Wu · **Due:** 2026-12-02 (Wed)
@@ -80,18 +81,20 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Owner:** Vinnie (with Billing) · **For:** Thomas Michael (Levy); Ryan Clymer (covering the call) · **Due:** 2026-12-04 (Fri, before 2 PM)
 - **What:** Thomas's Dec 3 reply (unread in Gmail) reconciles the portal count and asks for the Studio pipeline fix and a credit back for the separate Parse calls (~$2.4K in November). The call brief tells Ryan to get credit and pricing figures from Vinnie first.
 - **Source:** [Gmail thread, Dec 3](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1883470946553529651) · [Ryan call brief](../opportunities/levy-law-firms/outputs/2026-12-03-ryan-call-brief.md)
-- **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** partial — sent to Billing, principle approved; amounts pending
+- **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** partial — approval told to Thomas 2026-12-09; amount still being finalized; 4M/5M figures not sent
 - **Dec 4 evidence:** Dec 4: 5M/$100K usage proposal presented; credit review still promised, not approved. January start and volume remain conditional. [Levy reconnect, Dec 4](../opportunities/levy-law-firms/transcripts/meetings/gong/3190208704851706963.md)
 - **Dec 7:** internal credit request drafted ([note](../opportunities/levy-law-firms/outputs/2026-12-07-internal-parse-credit-request.md)): Sep–Nov Parse credit against open invoices, November as the fallback. Not yet sent internally.
 - **Dec 7 PM:** request sent in [#deal-desk](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796674370697859) (3:12 PM). Mark approved the principle; Samuel Rutka/support to confirm Sep/Oct/Nov amounts before the full credit is committed (C-0087). Nothing confirmed to Thomas yet.
 - **Dec 8, 7:13 PM:** Samuel Rutka posted the reviewed monthly Parse totals for Mark (checked in Snowflake; 100% of Levy usage is the /pipeline setup) — C-0087 closed. Credit decision now sits with Mark; nothing confirmed to Thomas. [#deal-desk](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796775232120079?thread_ts=1796674370.697859&cid=C0B8QJ7796D)
+- **Dec 9, 11:49 AM ET:** sent 2026-12-09 11:49 ET, incl. credit approval. Vinnie told Thomas the extra Parse credit is approved and that Billing is still finalizing the amount, which he will send. 4M/5M package figures were not in the email. Stays open. [source](../opportunities/levy-law-firms/sources/email/2026-12-09-thomas-followup-sent.md)
 
 ### C-0066 · MTM: hold the Friday check-in with Amanda McAtee and have her pipelines ready
-- **Owner:** Vinnie · **For:** Amanda McAtee (MTM) · **Due:** 2026-12-04 (Fri)
+- **Owner:** CSM (renewal opp owner) · **For:** Amanda McAtee (MTM) · **Due:** 2026-12-04 (Fri)
 - **What:** Vinnie wrote Dec 2 asking to chat Friday with updates and pipelines ready; Amanda said yes. No calendar invite found for Dec 4 — send one or set a time.
 - **Source:** [Gmail thread, Dec 2](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1873908860309286446)
 - **Account:** [mtm](../opportunities/mtm/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — no invite on calendar; no MTM meeting in Granola as of 4:40 PM Dec 4
 - **Dec 8:** still no meeting or pipeline. Full thread shows Amanda sent the field spec Oct 23 and followed up Nov 2, Nov 13 and Nov 30; Vinnie promised Oct 26–27, then Friday Dec 4. She is on Grace's Dec 8 product email and may join Wednesday's pricing call. [thread](../opportunities/mtm/sources/email/2026-08-18-mtm-connect-transit-amanda-mcatee.md)
+- **Dec 9:** Reassigned from Vinnie to the CSM (renewal opp owner). Handed to CSM per Vinnie 2026-12-09. Vinnie deprioritized MTM and is not tracking.
 
 ### C-0075 · Rotate the GitHub token pasted in #vinnie-daily
 - **Owner:** Vinnie · **For:** self (security) · **Due:** 2026-12-04 (Fri)
@@ -118,13 +121,83 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ## 🟠 Due in the next 7 days (Dec 9 – Dec 15)
 
+### C-0110 · Hexaware: take the weighted-average tier usage to leadership for a revised extract rate, then reply to Jith
+- **Owner:** Vinnie · **For:** Jith, Santhosh (Hexaware) · **Due:** 2026-12-11 (Fri, inferred: the day after Santhosh's data is due; Vinnie promised no date or number)
+- **What:** After Santhosh sends the weighted average of Hexaware's Unstructured tier usage (about 1¢ text, 1.5¢ rich text, 3¢ VLM a page, extraction and rules included, no platform fee), bring it to leadership for a revised extract rate and reply to Jith. Vinnie said on the call he would "see what I can do for the extraction piece". No rate or discount was offered. Jith will not spend more than he does on Unstructured today; the platform fee may not move. Any discount goes through Deal Desk.
+- **Source:** [Hexaware commercial discussion, Dec 9](https://notes.granola.ai/d/not_on2cld80njfdpu) · [transcript](../opportunities/hexaware/transcripts/meetings/granola/2026-12-09-commercial-discussion.md)
+- **Account:** [hexaware](../opportunities/hexaware/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open
+
+### C-0111 · NextEra: enable trial access for Sofie and Alex and confirm the 15-minute setup
+- **Owner:** Vinnie (Ryan assists) · **For:** Sofie Netteberg and Alex (NextEra) · **Due:** 2026-12-11 (Fri, "this week" per the Dec 9 email)
+- **What:** Vinnie offered trial access for Sofie and Alex this week in his Dec 9, 12:56 PM ET email and proposed a 15-minute setup Fri 12/11 at 10:00 AM PT. Sofie has not replied, so the slot is unconfirmed. Still need the intro to the project PM and tech lead (customer owes it, C-0057). A later 1:15 PM ET draft asking for the chatbot product and engineering leads and public manuals was not sent.
+- **Source:** Gmail thread "Re: NextEra <> Reducto AI" (sent Dec 9, 12:56 PM ET) · [auto-log entry](../shared/salesforce-updates/auto-log/2026-12.md)
+- **Account:** [nextera-energy](../opportunities/nextera-energy/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open — offered, not yet confirmed by the customer
+
+### C-0112 · Salesforce: confirm CloseDate 2026-12-16 → 2027-01-15 on Hexaware Land
+- **Owner:** Vinnie · **For:** Vinnie (approval) · **Due:** 2026-12-11 (2 days)
+- **What:** Jith: "January for sure, not before that" (Q4 budgets locked, no forward-looking PO, Unstructured contract expires Jan 27). Jith gave no specific January date; Jan 15 comes from the Vinnie/Mel 1:1 ("per internal review"). Dec 16 is no longer supported. A "yes" from Vinnie is the approval for this change only; then write, read back and log it.
+- **Source:** [transcript](../opportunities/hexaware/transcripts/meetings/granola/2026-12-09-commercial-discussion.md) · [auto-log proposals](../shared/salesforce-updates/auto-log/2026-12.md)
+- **Account:** [hexaware](../opportunities/hexaware/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open
+
+### C-0113 · Salesforce: confirm Amount $100,000 → $42,750 on Hexaware Land
+- **Owner:** Vinnie · **For:** Vinnie (approval) · **Due:** 2026-12-11 (2 days)
+- **What:** $42,750 is the year-1 figure shown on the call at about 20,000 pages a month ($25,000 platform fee + $12,950 document processing + $4,800 agent processing). It is a presented price, not an agreed one; it falls if the extract rate is cut, and Jith's range is 10K–30K pages a month. Consider confirming after the leadership check on the extract rate.
+- **Source:** [transcript](../opportunities/hexaware/transcripts/meetings/granola/2026-12-09-commercial-discussion.md) · [auto-log proposals](../shared/salesforce-updates/auto-log/2026-12.md)
+- **Account:** [hexaware](../opportunities/hexaware/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open
+- **Forecast category (no new item):** hold Best Case. A Commit view is "per internal review" only (Mel's note); Jith said the extract price is the open blocker, so the customer does not support it.
+
+### C-0114 · Salesforce: confirm StageName 2. Scope → Closed Lost on Dodge Construction if no dated API test start by 12/11
+- **Owner:** Vinnie · **For:** Dan Teller · **Due:** 2026-12-11 (Fri)
+- **What:** Conditional: only if Satyavrat and Sujit give no dated test start after the one push (C-0011; draft ready, unsent as of 12/09). No customer reply since Oct 22. Next Step was updated in Salesforce on 12/09 to this plan. Stage left unchanged. CloseDate 2027-03-23 and Amount unchanged.
+- **Source:** [auto-log, Dodge entry](../shared/salesforce-updates/auto-log/2026-12.md) · C-0011
+- **Account:** [dodge-construction](../opportunities/dodge-construction/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open — conditional
+
+### C-0115 · Salesforce: confirm StageName 2. Scope → Closed Lost on Revantage if Edward is still silent on 12/11
+- **Owner:** Vinnie · **For:** Dan Teller · **Due:** 2026-12-11 (Fri)
+- **What:** Conditional: only if Edward has not answered the Dec 7 note (January restart slot or pause); then close-lost and move to a BDR cadence (C-0023). Last customer touch Oct 30. Next Step was updated in Salesforce on 12/09 to this plan. Stage left unchanged.
+- **Source:** [auto-log, Revantage entry](../shared/salesforce-updates/auto-log/2026-12.md) · C-0023
+- **Account:** [revantage](../opportunities/revantage/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open — conditional
+
+### C-0116 · Salesforce: confirm StageName 2. Scope → Closed Lost on Group 1001 + Land if no reply by 12/11 (on hold until Thursday 12/10)
+- **Owner:** Vinnie · **For:** Dan Teller · **Due:** 2026-12-11 (Fri)
+- **What:** Conditional: Zach Austin has not replied since the Oct 29 "deprioritized" email; five chasers (Nov 11, 17, 19, 23, Dec 2); Dec 4 draft not sent (C-0011). Next Step is **not written**: the proposed text ("12/11: Send Zach one last check-in … if none, propose close-lost (C-0011) — Vinnie") is in the auto-log, to be written after Thursday 12/10 once Vinnie confirms. The "hold until Thursday" was not found in the repo; it comes from the Chief of Staff's handoff. CloseDate 2027-02-12 and Amount $100,000 unchanged.
+- **Source:** [auto-log, Group 1001 entry](../shared/salesforce-updates/auto-log/2026-12.md) · C-0011
+- **Account:** internal (no opportunities/ folder) · **Added:** 2026-12-09 · **Status:** open — conditional, on hold
+
+### C-0106 · MTM: send the Enterprise quote and rate card
+- **Owner:** CSM (renewal opp owner) · **For:** Katie Germano, Jeff Took, Amanda Roth, Max Kostovetski (MTM) · **Due:** 2026-12-09 (Wed)
+- **What:** Send the quote shown on the Dec 9 call (Growth $40,194 vs Enterprise $58,694, commit unchanged) plus the rate card. Katie asked for it; Vinnie agreed on the call. Confirm the Deal Desk level-1 approval first (C-0109).
+- **Source:** [MTM Enterprise Contract and Updated Pricing, Dec 9](https://notes.granola.ai/d/not_qc8g40ius54vgc) · [Dec 9 call transcript](../opportunities/mtm/transcripts/meetings/granola/2026-12-09-mtm-reducto-enterprise-contract-and-updated-pricing.md)
+- **Account:** [mtm](../opportunities/mtm/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open — not in Sent as of 2:35 PM ET Dec 9 (Gmail checked)
+- **Dec 9:** Reassigned from Vinnie to the CSM (renewal opp owner). Handed to CSM per Vinnie 2026-12-09. Vinnie deprioritized MTM and is not tracking.
+
+### C-0109 · MTM: confirm Deal Desk level-1 approval for the Enterprise fee before the quote goes out
+- **Owner:** CSM (renewal opp owner) · **For:** Deal Desk / Grace Riley · **Due:** 2026-12-09 (Wed, before C-0106 is sent)
+- **What:** The Dec 8 Deal Desk dry run priced Enterprise at $50,000 + $8,694 = $58,694 with level-1 approval required, and it was not submitted. Get the approval (or confirm it isn't needed) before the quote goes to MTM.
+- **Source:** [Dec 9 call prep with Deal Desk dry runs](../opportunities/mtm/outputs/2026-12-09-prep-enterprise-pricing-call.md) · [Dec 9 call transcript](../opportunities/mtm/transcripts/meetings/granola/2026-12-09-mtm-reducto-enterprise-contract-and-updated-pricing.md)
+- **Account:** [mtm](../opportunities/mtm/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open — no submission seen
+- **Dec 9:** Reassigned from Vinnie to the CSM (renewal opp owner). Handed to CSM per Vinnie 2026-12-09. Vinnie deprioritized MTM and is not tracking.
+
+### C-0102 · DHL: send Filipe the deck
+- **Owner:** Vinnie · **For:** Filipe Franco (DHL Supply Chain) · **Due:** 2026-12-10 (Thu)
+- **What:** Send the POC plan and pricing deck Vinnie said he would send on the Dec 9 call. It was not sent on the call.
+- **Source:** [DHL<>Reducto Testing Plan and Criteria, Dec 9](https://notes.granola.ai/d/not_2fvgpe2fkhxhxj) · [transcript](../opportunities/dhl/transcripts/meetings/granola/2026-12-09-testing-plan-and-criteria.md)
+- **Account:** [dhl](../opportunities/dhl/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open
+
+### C-0103 · DHL: send the SLA and support documentation
+- **Owner:** Vinnie · **For:** Filipe Franco (DHL Supply Chain) · **Due:** 2026-12-10 (Thu)
+- **What:** Filipe asked for SLA and support details and Vinnie said he would send them.
+- **Source:** [DHL<>Reducto Testing Plan and Criteria, Dec 9](https://notes.granola.ai/d/not_2fvgpe2fkhxhxj) · [transcript](../opportunities/dhl/transcripts/meetings/granola/2026-12-09-testing-plan-and-criteria.md)
+- **Account:** [dhl](../opportunities/dhl/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open
+
 ### C-0095 · GW: pricing answer to Guy and a head-to-head eval on the harder PDFs
-- **Owner:** Vinnie (Ryan for the eval) · **For:** Guy Burstein, Aram Moghaddassi (GW) · **Due:** 2026-12-09 (Wed morning; "later today, latest tomorrow morning")
+- **Owner:** Vinnie (Ryan for the eval) · **For:** Guy Burstein, Aram Moghaddassi (GW) · **Due:** 2026-12-14 (Mon)
 - **What:** Guy needs under 1 cent/page to consider switching (in-house model: ~$0.36 per 1,000 pages; ~1M pages/yr). Check internally what v4c could cost at this volume (Archana asked for the prospect's volumes and price needs: reply to her), then send Guy either a sub-1-cent option or a targeted offer for the harder-PDF subset, and propose a head-to-head eval on those documents. No price in writing until approved.
 - **Source:** [GW1 sync, Dec 8](https://notes.granola.ai/d/not_88b0hr57jgfuqp) · [note](../opportunities/gw-inc/transcripts/meetings/granola/2026-12-08-gw1-reducto-sync.md) · [Archana thread](https://reductoai.slack.com/archives/C0CJ8A0FVTR/p1796748599765099)
 - **Account:** [gw-inc](../opportunities/gw-inc/CURRENT.md) · **Added:** 2026-12-08 · **Status:** open
 
 - **Dec 9, 9:05 AM (daily to-do):** a reply to Guy (cc Aram) was drafted in Gmail at 9:26 PM ET Dec 8 and is **not sent**; it was promised by this morning. Check the price line is approved before sending. [Gmail thread](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1877875317519177840)
+- **Note:** Snoozed by Vinnie 2026-12-09; revisit 2026-12-14.
 ### C-0100 · PG Event to Remember: load 50 contacts and join the Thursday blitz
 - **Owner:** Vinnie · **For:** Elliot Goldwater, Jenny, Daniel Makela · **Due:** 2026-12-10 (Thu, before 2:00 PM PT)
 - **What:** Add 50 ABM-account contacts to the enterprise blitz sequence (a prospect can't be in two sequences; use a one-off urgent call task instead) with your SDR partner, then call 2:00–3:30 PM PT. Targets: 50 dials per AE, 15 connects, 2 meetings booked.
@@ -138,6 +211,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Account:** [hexaware](../opportunities/hexaware/CURRENT.md) · **Added:** 2026-12-08 · **Status:** open
 - **Dec 8 PM:** Mike Cataffo's DH Pace method: platform fee with agent cost bundled in + endpoint charges per 1K pages; no aggregate/lookup charge; round the agent estimate up; little markup; explain the method in the approval ([note](../internal/meetings/2026-12-08-atlas-pricing-mike-cataffo.md)). Devin: recent API runs used only Deep Split (4¢) and Extract (2¢); at 20K pages/month + $25K annual platform fee = $3,366.49/month ($40,397.92/yr) with agents at cost (~$0.0102/page), $3,407.33 with a 20% markup; list, not a quote. Abhi: math checks out. Vinnie asked Ibrahim in #deal-desk at 3:49 PM whether to mark up agent cost. [thread](https://reductoai.slack.com/archives/C08U6KF4AGM/p1796739027639799) · [#deal-desk](https://reductoai.slack.com/archives/C0B8QJ7796D)
 - **Dec 8 decision:** Vinnie set the agent margin at 50%. Ibrahim (Deal Desk, no roster code) said agent usage is about 50–60% margin, flexible by deal, and he is not sure agent billing is built. Call recommendation: agent processing at $20 per 1,000 pages. After the call, confirm that rate can go on the order form as a plain page rate. [one-pager](../opportunities/hexaware/outputs/2026-12-09-pricing-one-pager.md)
+- **Dec 9 call:** pricing was presented as $0.04 deep split, $0.02 extract, $0.02 agent processing a page and a $25,000 platform fee. Jith did not contest the agent line (no benchmark). The after-call check, that the $20 per 1,000 pages agent line can go on the order form as a plain page rate, is still open with Deal Desk. [transcript](../opportunities/hexaware/transcripts/meetings/granola/2026-12-09-commercial-discussion.md)
 
 
 ### C-0003 · DHL: move close date to January if no procurement clarity
@@ -146,6 +220,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [Weekly Enterprise Forecast, Nov 23](https://notes.granola.ai/d/not_w3eyjrdgwcer8c)
 - **Account:** [dhl](../opportunities/dhl/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — due firmed: Dan wants Q1 unless the Dec 9 review shows a clear path
 - **Dec 7 forecast:** Dan: move DHL to Q1 unless Wednesday's review confirms a December path; Vinnie owes a firm Q4 answer by Wed Dec 9. [Weekly Enterprise Forecast, Dec 7](https://notes.granola.ai/d/not_2el069zkuad6io) · [note](../internal/meetings/2026-12-07-weekly-enterprise-sales-forecast.md)
+- **Dec 9:** left open. The call supports a Q1 path (Filipe wants a technical decision in early January; Salesforce close was moved to 2027-02-12 by Vinnie's login at 11:21 AM ET), and the transcript does not show the answer was given to L03. [transcript](../opportunities/dhl/transcripts/meetings/granola/2026-12-09-testing-plan-and-criteria.md)
 
 - **Dec 9 buyer evidence:** Technical decision targeted for early January; infosec completion by end January not expected. Forecast update completion remains unverified. [Transcript](../opportunities/dhl/transcripts/meetings/gong/5971975637738515567.md), 17:22–25:57.
 
@@ -153,7 +228,8 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Owner:** Vinnie · **For:** Mel Goelz · **Due:** 2026-12-11 (Fri, inferred: before the commercials call this week)
 - **What:** Use the texting relationship with the Hexaware trial-agreement contact to ask whether the redlined trial terms can carry into the formal agreement. Don't assume it works on Reducto's side alone (check with Deal Desk).
 - **Source:** [Weekly Enterprise Forecast, Dec 7](https://notes.granola.ai/d/not_2el069zkuad6io) · [note](../internal/meetings/2026-12-07-weekly-enterprise-sales-forecast.md)
-- **Account:** [hexaware](../opportunities/hexaware/CURRENT.md) · **Added:** 2026-12-07 · **Status:** open
+- **Account:** [hexaware](../opportunities/hexaware/CURRENT.md) · **Added:** 2026-12-07 · **Status:** open — customer answered on the Dec 9 call; Deal Desk confirmation still open
+- **Dec 9 call:** Jith said onboarding is done, the signed trial agreement acts as the parent MSA, and only the new commercial contract is needed. Confirming that on Reducto's side with Deal Desk is still open. [transcript](../opportunities/hexaware/transcripts/meetings/granola/2026-12-09-commercial-discussion.md)
 
 
 ### C-0081 · DHL: map the contact's personal win before the Dec 9 review
@@ -181,10 +257,10 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Dec 8:** Livia reminder: guest request sheet due end of day Wed Dec 9. [#atlas-abm-enterprise, 12:23 PM](https://reductoai.slack.com/archives/C0C7E0AKA6B/p1796750628988649)
 
 ### C-0016 · MTM: enterprise pricing proposal
-- **Owner:** Vinnie · **For:** Amanda Roth, Max Kostovetski, Jeff Took (MTM) · **Due:** 2026-12-09 (Wed)
+- **Owner:** CSM (renewal opp owner) · **For:** Amanda Roth, Max Kostovetski, Jeff Took (MTM) · **Due:** 2026-12-09 (Wed)
 - **What:** Enterprise features plus 12-month committed-usage proposal for the Dec 9 follow-up.
 - **Source:** [MTM Subscription Review, Dec 2](https://notes.granola.ai/d/not_5nys8hfth5bfkb)
-- **Account:** [mtm](../opportunities/mtm/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
+- **Account:** [mtm](../opportunities/mtm/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — "bring a sourced Enterprise price to the Dec 9 call" part done Dec 9; quote send tracked in C-0106
 - **Dec 7:** Wed Dec 9, 1:30–2:00 PM ET pricing call with Amanda Roth, Max Kostovetski, Jeff Took (procurement), Grace and Shahaf. Usage: 5,064 pages in Oct, 6,966 in Nov, 16,520 year to date, 53% Extract / 44% Parse. BAA signed. Asks: SSO/Entra ID, RBAC, cost centers, budgets, audit. Enterprise price is not sourced (Deal Desk / Grace). Dec 2 recap draft to Jeff Took is unsent. Salesforce opp "MTM | Renewal | Q4 2026" is Grace's, $40,194.
 - **Dec 8 AM:** Grace offered to sync before the next MTM call. [DM Grace, 9:38 AM](https://reductoai.slack.com/archives/D0BD8A10M7S/p1796740729244369)
 - **Dec 8 eve:** priced in Deal Desk (dry run, not submitted): Enterprise $50,000 fee + $8,694 commit = $58,694 vs $40,194 today; level-1 approval. Agree presenter and features with Grace before 1:30. [prep](../opportunities/mtm/outputs/2026-12-09-prep-enterprise-pricing-call.md). Also owed to Grace: the deck promised Dec 8 10:19 AM.
@@ -193,6 +269,8 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Dec 8, 4:50–5:00 PM:** Devin run rates (at $0.02/credit): 7-day $2,139/yr, 30-day $1,743/yr, 90-day $1,029/yr; contract-year usage so far $393.70 = ~4.5% of the $8,694 commit. Vinnie's read: for the renewal, keep the current commit with the Enterprise fee attached. [thread](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1796237222427849)
 - **Dec 8, 10:15 PM:** six-slide deck built in Claude Slides (Reducto Design System): Growth renewal $40,194 vs Enterprise $58,694, same commit and $0.02/credit; feature comparison; Dec 2 asks with cost centers, budgets, audit and provisioning marked Confirming. Private, not yet sent to Grace. [deck](https://claude.ai/artifact/YYVNqsrg4qz7dwiauThzvh)
 - **Dec 8, 10:59 PM:** Vinnie sent Grace the deck and where he landed: Growth renewal $40,194 or Enterprise $58,694 (+$18.5K, level-1 approval), commit kept flat. The deck owed to Grace is delivered; agreeing presenter and features with her before 1:30 PM is still open. [DM Grace, Dec 8 10:59 PM](https://reductoai.slack.com/archives/D0BD8A10M7S)
+- **Dec 9, 1:30 PM call:** done — the sourced Enterprise price was brought to the call and shown (Growth $40,194 vs Enterprise $58,694, from the Dec 8 Deal Desk dry run). [Dec 9 call transcript](../opportunities/mtm/transcripts/meetings/granola/2026-12-09-mtm-reducto-enterprise-contract-and-updated-pricing.md). Still open under C-0016: sending the quote and rate card (now C-0106), with Deal Desk level-1 approval first (C-0109).
+- **Dec 9:** Reassigned from Vinnie to the CSM (renewal opp owner). Handed to CSM per Vinnie 2026-12-09. Vinnie deprioritized MTM and is not tracking.
 
 ### C-0018 · DHL: align with Ryan on the success criteria and answer cost per transaction
 - **Owner:** Vinnie · **For:** Dan Teller, Mel; DHL technical owner · **Due:** 2026-12-09 (inferred: Europe review)
@@ -202,6 +280,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Dec 7 evening:** MAP Google Doc drafted for the Dec 9 10:00–10:30 AM ET call, not shared with DHL. Slack prep to Ryan and Arth drafted, not sent. Before the call: fill milestone dates, decide whether an internal name stays on the test-data row, and share the MAP on the call. [Doc](https://docs.google.com/document/d/11ASErmUA0PVXk_Da-xxuYC1MMXhnH59AJlCUQ4CFQko/edit)
 - **Dec 7, 10:15 PM ET:** the use-case blurb was sent in the Slack group DM. The earlier "drafted, not sent" line is superseded.
 - **Dec 8, 10:04 PM:** Vinnie shared the Dec 9 DHL POC plan and pricing deck (Claude Slides) with Ryan in DM; no reply yet. [DM Ryan](https://reductoai.slack.com/archives/D0C826PRVT8) · [deck](https://claude.ai/artifact/Daa7zfZ3Tj2LThuDGHfdt4)
+- **Dec 9:** Filipe wants a technical decision in early January, and no readout date was set. The cost-per-transaction answer waits on the extraction rate from testing (C-0105). [transcript](../opportunities/dhl/transcripts/meetings/granola/2026-12-09-testing-plan-and-criteria.md)
 
 - **Dec 9 call evidence:** Split/extract unit economics discussed, but blended consumption awaits testing; early-January technical decision preferred. Vinnie still owes presentation and SLA/support details; Teams setup proposed, not verified. [Full transcript](../opportunities/dhl/transcripts/meetings/gong/5971975637738515567.md), 25:57–31:31.
 
@@ -217,20 +296,6 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Owner:** Vinnie · **For:** Jason Lillie · **Due:** 2026-12-10 (Thu, "next Thu/Fri")
 - **Source:** Group DM Dan/Jason, Dec 3
 - **Account:** internal · **Added:** 2026-12-03 · **Status:** waiting — Jason to add Vinnie
-
----
-
-### C-0021 · Hexaware: schedule the commercials call with Jith (small starter contract)
-- **Owner:** Vinnie · **For:** Adit, Dan, Mel · **Due:** 2026-12-11 (Fri, "next week")
-- **What:** Contact the Hexaware POC to book the CTO commercials call; explore the Carlyle angle; keeps the Dec 23 close alive.
-- **Source:** [Group DM Adit/Cherrica, Dec 3](https://reductoai.slack.com/archives/C0CNLGGAV0E/p1796315692160509) · [Weekly Enterprise Forecast, Nov 30](https://notes.granola.ai/d/not_6opnhlcsm7evgw) · [Hexaware review, Nov 30](https://notes.granola.ai/d/not_q30mxfxmb1vmnp)
-- **Oct 7 backfill note:** Mel asked for a Hexaware mutual action plan (timeline, post-POC needs, decision committee, CTO presentation); none was found. Bring it to the Jith call. [Vinnie / Mel 1:1, Oct 7](https://notes.granola.ai/d/not_jyextvtxinvene)
-- **Account:** [hexaware](../opportunities/hexaware/CURRENT.md) · **Added:** 2026-12-03 · **Status:** booked — Wed Dec 9, 9:00–9:30 AM ET
-- **Dec 7 forecast:** CTO confirmed by WhatsApp Saturday he wants to discuss commercials this week; Vinnie messaged him for a Wednesday time (per Vinnie's readout; not seen confirmed). [Weekly Enterprise Forecast, Dec 7](https://notes.granola.ai/d/not_2el069zkuad6io)
-- **Dec 7 late:** Vinnie confirms the WhatsApp to Jith went out Dec 7. The call is not scheduled yet.
-- **Dec 8:** Santhosh confirmed Wed Dec 9, 9:00–9:30 AM ET. Vinnie sent "Reducto <> Hexaware Commercial Discussion" (Google Meet). Ryan Clymer (no roster code), Jith M and Santhosh are on the invite. [WhatsApp](../opportunities/hexaware/sources/whatsapp/2026-12-08-santhosh-commercial-slot.md)
-- **Dec 8, 10:25 AM (daily to-do):** Ryan Clymer **declined** the Dec 9 9:00 AM invite; Jith accepted, Santhosh has not responded. Confirm who covers the technical side (Abhi was offered a seat). [Event](https://www.google.com/calendar/event?eid=NXZsYmh2anQ2bm1jZDhrM2c1YTc5cmI1cmsgdmlubmllQHJlZHVjdG8uYWk&ctz=America/New_York)
-- **Dec 8 AM:** Vinnie told Abhi, Joseph and Ryan it is a real pricing call (Jith wants commercials after meeting Adit) and offered Abhi a seat. Pricing prep is C-0091. [Group DM, 9:02 AM](https://reductoai.slack.com/archives/C0CG19WUQAX/p1796738568376389)
 
 ### C-0022 · Hexaware: roadmap deck for the Jith meeting
 - **Owner:** Vinnie · **For:** Santhosh, Jith (Hexaware) · **Due:** 2026-12-11 (before the Jith call)
@@ -250,6 +315,19 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Account:** [marsh](../opportunities/marsh/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — not scheduled
 
 ## 🟡 Later
+
+### C-0108 · MTM: ping Grace if MTM hasn't replied on Enterprise
+- **Owner:** CSM (renewal opp owner) · **For:** Grace Riley · **Due:** 2026-12-16 (Wed)
+- **What:** If MTM hasn't responded on Enterprise (C-0107) by Dec 16, ping Grace so the account doesn't go quiet before the Dec 31 term end (auto-renews at Growth). Per the internal review right after the call, Grace takes over once MTM responds.
+- **Source:** [Dec 9 call transcript](../opportunities/mtm/transcripts/meetings/granola/2026-12-09-mtm-reducto-enterprise-contract-and-updated-pricing.md)
+- **Account:** [mtm](../opportunities/mtm/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open
+- **Dec 9:** Reassigned from Vinnie to the CSM (renewal opp owner). Handed to CSM per Vinnie 2026-12-09. The quiet-account check is the CSM's; Vinnie is not tracking.
+
+### C-0105 · DHL: build a 12-month cost projection after testing
+- **Owner:** Vinnie · **For:** Filipe Franco (DHL Supply Chain) · **Due:** 2026-12-18 (Fri, around then; after testing shows the extraction rate)
+- **What:** Build the 12-month cost projection once testing shows the share of pages that need extraction. Vinnie said he could then give a clear number. Not available on the Dec 9 call.
+- **Source:** [DHL<>Reducto Testing Plan and Criteria, Dec 9](https://notes.granola.ai/d/not_2fvgpe2fkhxhxj) · [transcript](../opportunities/dhl/transcripts/meetings/granola/2026-12-09-testing-plan-and-criteria.md)
+- **Account:** [dhl](../opportunities/dhl/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open
 
 ### C-0086 · ABM: 25+ touches and 5+ new contacts per account before next Monday
 - **Owner:** Vinnie (all AEs) · **For:** Mel Goelz, Livia Han · **Due:** 2026-12-14 (Mon, ABM All Hands)
@@ -272,6 +350,12 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 ---
 
 ## ⚪ No date stated
+
+### C-0104 · DHL: set up a Teams channel once DHL whitelists Reducto
+- **Owner:** Vinnie · **For:** Filipe Franco (DHL Supply Chain) · **Due:** none stated
+- **What:** Set up the Teams channel after DHL whitelists Reducto. Filipe said he had already asked for the whitelist. No date was set.
+- **Source:** [DHL<>Reducto Testing Plan and Criteria, Dec 9](https://notes.granola.ai/d/not_2fvgpe2fkhxhxj) · [transcript](../opportunities/dhl/transcripts/meetings/granola/2026-12-09-testing-plan-and-criteria.md)
+- **Account:** [dhl](../opportunities/dhl/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open
 
 ### C-0101 · Give Jenny feedback on the Salesforce fit score (team ask)
 - **Owner:** Vinnie · **For:** Jenny (team ask in #team-sales-internal) · **Due:** none stated
@@ -358,27 +442,22 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — payment unconfirmed
 - **Dec 7 PM:** Mark wants Levy pushed to pay right after the credit is applied and raised API deactivation (2+ months overdue). Vinnie replied they will pay and he will make sure of it. [#deal-desk](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796678039145529)
 - **Dec 7 late:** hold the nudge until the credit amount is confirmed (C-0087). Invoice B0NVJ9VC-0003 is $7,795.28 and due Jan 1, 2027. The ~$18.4K overdue figure is unverified.
-
-### C-0031 · Levy: review the /pipeline usage that adds separate Parse charges
-- **Owner:** Vinnie + SE · **For:** Mark Terwilliger
-- **Source:** [#vibe-analytics, Dec 1](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1796136255054979)
-- **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — discussed with Joseph Dec 2; for the Dec 4 call
-- **Dec 4 evidence:** Dec 4: inspect deployed pipeline and assist migration to /extract; Thomas says standalone Parse output is unnecessary. Migration not verified. [Levy reconnect, Dec 4](../opportunities/levy-law-firms/transcripts/meetings/gong/3190208704851706963.md)
-- **Dec 4 PM:** the SE (via Devin) delivered a validated /extract request JSON and a draft customer email ([Devin DM, 2:32 PM](https://reductoai.slack.com/archives/D0BMPDETSN9/p1796412773268169)). Next: Vinnie sends it to Thomas (can go with the C-0005 email). Caveat: /extract returns no `result.parse`.
-- **Dec 8, 7:13 PM:** Samuel Rutka: the /pipeline is still running and has charged **$376.61 in December so far**; Levy needs to switch to /extract ASAP. Sending Thomas the /extract request (with C-0005) is now urgent. [#deal-desk](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796775232120079?thread_ts=1796674370.697859&cid=C0B8QJ7796D)
+- **Dec 9, 11:49 AM ET:** Vinnie asked Thomas to pay the remaining open invoices this month once the credit is applied. Payment still unconfirmed. [source](../opportunities/levy-law-firms/sources/email/2026-12-09-thomas-followup-sent.md)
 
 ### C-0094 · MTM: hand the driver's-license pipeline to Steve Preston and scope background checks
-- **Owner:** Vinnie · **For:** Sean McNeilly, Steve Preston (MTM credentialing) · **Due:** none stated
+- **Owner:** CSM (renewal opp owner) · **For:** Sean McNeilly, Steve Preston (MTM credentialing) · **Due:** none stated
 - **What:** Oct 27 next steps: share the 50-state driver's-license pipeline and API access with Steve Preston (dev lead); get MTM's background-check approval matrix to scope Workflows. Joseph told Sean on Nov 5 to sign up in Studio (credits bill to MTM's account). No evidence the pipeline was handed over.
 - **Source:** [Credentialing touchbase, Oct 27](https://notes.granola.ai/d/not_d8sow59yj717vj) · [API keys thread](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1880324482679330784)
 - **Account:** [mtm](../opportunities/mtm/CURRENT.md) · **Added:** 2026-12-08 · **Status:** open — status unknown; confirm before the Dec 9 call
+- **Dec 9:** Reassigned from Vinnie to the CSM (renewal opp owner). Handed to CSM per Vinnie 2026-12-09. Vinnie deprioritized MTM and is not tracking.
 
 ### C-0032 · MTM: set up the shared Teams channel
-- **Owner:** Vinnie · **For:** Amanda Roth (MTM), Grace Riley
+- **Owner:** CSM (renewal opp owner) · **For:** Amanda Roth (MTM), Grace Riley
 - **What:** Shared channel with MTM IT and Reducto's Microsoft admins (5-step Entra setup).
 - **Source:** [MTM review, Dec 2](https://notes.granola.ai/d/not_5nys8hfth5bfkb) · [DM Grace, Dec 2](https://reductoai.slack.com/archives/D0BD8A10M7S/p1796239556664799)
 - **Account:** [mtm](../opportunities/mtm/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
 - **Dec 8 AM:** Grace asked whether the MTM Teams channel is set up and offered to do it today if not. No reply seen. [DM Grace, 9:38 AM](https://reductoai.slack.com/archives/D0BD8A10M7S/p1796740729244369)
+- **Dec 9:** Reassigned from Vinnie to the CSM (renewal opp owner). Handed to CSM per Vinnie 2026-12-09. Vinnie deprioritized MTM and is not tracking.
 
 ### C-0033 · EXL: send recap, capabilities deck, insurance use case and cost structure
 - **Owner:** Vinnie · **For:** Aditya Raj (EXL)
@@ -389,7 +468,8 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 ### C-0034 · Hexaware: send volume and usage questions for a price range
 - **Owner:** Vinnie · **For:** Santhosh Vaidhyanadhan (Hexaware)
 - **Source:** [Hexaware review, Nov 30](https://notes.granola.ai/d/not_q30mxfxmb1vmnp)
-- **Account:** [hexaware](../opportunities/hexaware/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
+- **Account:** [hexaware](../opportunities/hexaware/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — partly answered on the Dec 9 call
+- **Dec 9:** partly answered by the volume statement (about 20,000 pages a month on average, range 10K–30K, internal POCs only). The tier-mix request is now C-0117. [transcript](../opportunities/hexaware/transcripts/meetings/granola/2026-12-09-commercial-discussion.md)
 
 ### C-0035 · Ascent: send eval best practices
 - **Owner:** Vinnie (speaker not verified) · **For:** Sid (Ascent)
@@ -460,6 +540,13 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ## 🔵 Waiting on others
 
+### C-0107 · MTM: reply on Enterprise after their internal discussion
+- **Owner:** MTM (Katie Germano, Jeff Took, Amanda Roth, Max Kostovetski; no named owner) · **For:** Vinnie, Grace Riley · **Due:** 2026-12-15 (Tue, "early next week")
+- **What:** MTM holds an internal discussion (Katie's first look) and responds on whether to move to Enterprise. Jeff said only the order form would change.
+- **Source:** [MTM Enterprise Contract and Updated Pricing, Dec 9](https://notes.granola.ai/d/not_qc8g40ius54vgc) · [Dec 9 call transcript](../opportunities/mtm/transcripts/meetings/granola/2026-12-09-mtm-reducto-enterprise-contract-and-updated-pricing.md)
+- **Account:** [mtm](../opportunities/mtm/CURRENT.md) · **Added:** 2026-12-09 · **Status:** waiting
+- **Dec 9:** Left as the customer owes it. CSM follows up. Vinnie deprioritized 2026-12-09 and is not tracking.
+
 ### C-0080 · HealthSmart: Simon's intro to Miguel Gamboa (new lead)
 - **Owner:** Simon (startup-program customer) · **For:** Vinnie · **Due:** 2026-10-21 (stated)
 - **What:** Simon offered to call Miguel Gamboa (HealthSmart, LA/Orange County IPA; needs HIPAA-compliant redacted extraction) and email an intro copying Vinnie. Gmail on Dec 7 shows only Vinnie's own note with Miguel's name, no intro. Vinnie in turn owes Simon an answer on a referral incentive from the head of go-to-market.
@@ -472,6 +559,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **What:** Estimate pipeline rollout and the next 12 months of consumption before deciding on the proposed 5M-page commitment and January start (33:36–34:23; 36:09).
 - **Source:** [Levy reconnect, Dec 4](../opportunities/levy-law-firms/transcripts/meetings/gong/3190208704851706963.md)
 - **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-04 · **Status:** waiting
+- **Dec 9, 11:49 AM ET:** Vinnie asked again for the Zendesk volume forecast and offered Mon Dec 14 or Wed Dec 16 at 11 AM ET. No reply yet. [source](../opportunities/levy-law-firms/sources/email/2026-12-09-thomas-followup-sent.md)
 
 ### C-0068 · Travelers: Sri Kundur to pick an r-1 slot (Dec 8–10)
 - **Owner:** Sri Kundur (Travelers) · **For:** Vinnie · **Due:** 2026-12-07 (Mon, before the first offered slot)
@@ -482,9 +570,11 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 | ID | Who owes it | What | Due | Account | Source |
 |---|---|---|---|---|---|
+| C-0117 | Santhosh (Hexaware) | Weighted average of Hexaware's Unstructured tier usage from recent runs (Jith asked Santhosh; Vinnie asked for it "sometime later tomorrow") | Dec 10 (EOD) | [hexaware](../opportunities/hexaware/CURRENT.md) | [Dec 9 call](https://notes.granola.ai/d/not_on2cld80njfdpu) · [transcript](../opportunities/hexaware/transcripts/meetings/granola/2026-12-09-commercial-discussion.md) |
+| C-0118 | Santhosh (Hexaware) | Flag January client engagements where Reducto could fit (POC or client deployment) and refer Reducto while discussing them. Santhosh agreed ("I will look for referring the Reducto") | none | [hexaware](../opportunities/hexaware/CURRENT.md) | [Dec 9 call](https://notes.granola.ai/d/not_on2cld80njfdpu) · [transcript](../opportunities/hexaware/transcripts/meetings/granola/2026-12-09-commercial-discussion.md) |
 | C-0049 | Fred De Letter (Plante Moran) | Sample docs; connect Reducto with others in his org; confirm Dec 9 or 10 follow-up. Pipelines on his docs (Arth builds) are blocked on this | Dec 9–10 | [plante-moran](../opportunities/plante-moran/CURRENT.md) | [Dec 3 call](https://notes.granola.ai/d/not_jkxpuja6q6qa6z) |
 | C-0050 | Omar Alhait | Workflow limitations at other accounting firms, for Plante Moran | none | [plante-moran](../opportunities/plante-moran/CURRENT.md) | [Group DM, Dec 3](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796332895008119) · [Dec 4: Omar and Arth gathering tax-prep-agent examples](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796432509401979) · [Dec 7: Vinnie asked again](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796678407958169) · [Dec 7 5:22 PM: Omar delivered two allowlisted tax-prep agent demos (touchless 1040, payroll tie-out); limitations write-up not yet seen](https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796682148381109) |
-| C-0051 | Santhosh (Hexaware) | Jith call is booked for Dec 9, 9:00 AM ET. Internal DocAI year one estimated at 20,000 pages/month (~240,000/year); peak or all-in volume still open | Dec 11 | [hexaware](../opportunities/hexaware/CURRENT.md) | [Nov 30 review](https://notes.granola.ai/d/not_q30mxfxmb1vmnp) · [Dec 8 WhatsApp](../opportunities/hexaware/sources/whatsapp/2026-12-08-santhosh-commercial-slot.md) |
+| C-0051 | Santhosh (Hexaware) | Dec 9 call partly answered: about 20,000 pages a month on average, range 10K–30K, internal POCs only. Peak or all-in volume still open. The Jith call is done (was booked Dec 9, 9:00 AM ET) | Dec 11 | [hexaware](../opportunities/hexaware/CURRENT.md) | [Nov 30 review](https://notes.granola.ai/d/not_q30mxfxmb1vmnp) · [Dec 8 WhatsApp](../opportunities/hexaware/sources/whatsapp/2026-12-08-santhosh-commercial-slot.md) · [Dec 9 call](../opportunities/hexaware/transcripts/meetings/granola/2026-12-09-commercial-discussion.md) |
 | C-0052 | Abhi Arya | Move Hexaware onto the v2 Atlas API (held: no credit top-up until deal is clearer) | Dec 3 | [hexaware](../opportunities/hexaware/CURRENT.md) | Group DM Abhi/Ryan, Nov 30 |
 | C-0053 | Ishita Arora | Atlas EU data-residency and compliance answers | none | [hexaware](../opportunities/hexaware/CURRENT.md) | [#atlas-gtm, Nov 19](https://reductoai.slack.com/archives/C0B4UNJ96KG/p1795105423300849) |
 | C-0054 | Veeral Shah (Kroll) | Intro to the technical stakeholder to start the eval | none | [kroll](../opportunities/kroll/CURRENT.md) | [Dec 1 call](https://notes.granola.ai/d/not_owyda6x4inycp5) |

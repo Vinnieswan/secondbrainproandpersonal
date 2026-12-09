@@ -1,20 +1,24 @@
 # Kroll (2026-07-07) — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-07
+## Snapshot — as of 2026-12-09
 
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** 2. Scope · Q1 2027 Pipeline (moved from Best Case Nov 30) · $50K · CRM close 2027-01-16
-- **Next step:** none dated — resolve the NDA (C-0029). The Dec 2 eval email was sent (C-0028)
+- **Next step:** Check in with Veeral for the technical-stakeholder intro and settle the NDA path (C-0029). The Dec 4 check-in is still an unsent draft; Dec 11 is a placeholder — due 2026-12-11
 - **Last customer touch:** 2026-12-01 — evaluation-scoping call with Veeral Shah, Vinnie and Ryan ([transcript](transcripts/meetings/gong/6993639069471713893.md))
 - **We owe them:** NDA resolution, Kroll's form preferred (C-0029); implementation-support options. The Dec 2 eval email was sent at 11:25 AM ET (`1a237933e56330f1`). A later check-in draft (`1a241247895e278b`, Dec 4) is still unsent
 - **They owe us:** intro to the technical stakeholder(s) to start the eval (C-0054); sample corpus and criteria (not confirmed)
 - **People:** Veeral Shah (leads AI transformation / value creation; sponsor) · technical owner not confirmed · decision maker not confirmed
 - **MEDDPICC gaps:** metrics (thresholds), economic buyer, decision criteria, decision process, paper process (NDA and procurement), champion not confirmed
 - **Risks:** limited Kroll engineering bandwidth; incumbent Azure OpenAI flow as comparison; transformation funding is not Reducto-specific budget
-- **Newest source:** Gmail recheck Dec 7 — sent message `1a237933e56330f1`
+- **Newest source:** [Dec 9 auto-log](../../shared/salesforce-updates/auto-log/2026-12.md) · Gmail recheck Dec 7 — sent message `1a237933e56330f1`
 <!-- snapshot:end -->
+
+## December 9, 2026 — Salesforce Next Step
+
+Salesforce updated: NextStep (auto-log). Now reads 12/11: check in with Veeral for the technical-stakeholder intro and settle the NDA path. The 12/11 date is a placeholder pick; the Dec 4 check-in is still an unsent draft.
 
 ## December 7, 2026 — eval follow-up was sent Dec 2
 

@@ -1,20 +1,26 @@
 # NextEra Energy — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-07
+## Snapshot — as of 2026-12-09
 
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** 1. Discovery · Q1 2027 Best Case · $50K Net New ARR · close 2027-03-10 ([Dec 4 Salesforce readback](../../shared/salesforce-updates/updates/2026-12-04-forecast/forecast.md))
-- **Next step:** none dated — wait on Sofie for manuals and the PM/tech-lead intro (C-0057). The Dec 2 reply was sent
+- **Next step:** Enable trial access for Sofie and Alex and confirm the 15-minute setup proposed for Fri Dec 11, 10:00 AM PT (offered Dec 9, not confirmed, C-0111) — due 2026-12-11
 - **Last customer touch:** 2026-11-19 — testing and use-case call with Sofie Netteberg ([transcript](transcripts/meetings/gong/2004871025972231034.md))
-- **We owe them:** trial account and credit scope once the tech lead sets pilot volume. The reply on "Re: NextEra <> Reducto AI" was sent Dec 2 at 1:15 PM ET (`1a237f87220656f3`). A Dec 7 Salesforce check did not find that email on the opportunity (likely a contact or domain mismatch). A later bump (`1a241243057bfa06`, Dec 4) is still a draft
+- **We owe them:** trial access for Sofie and Alex, offered Dec 9 and not yet enabled (C-0111); credit scope once the tech lead sets pilot volume. The Dec 2 reply was sent (`1a237f87220656f3`). A later 1:15 PM ET draft on Dec 9 was not sent. A Dec 4 bump (`1a241243057bfa06`) is still a draft
 - **They owe us:** more representative wind-turbine manuals; intro to the wind-tech project PM and tech lead (C-0057)
 - **People:** Sofie Netteberg (connector, PM in product R&D) · Brian Sykes (investments, made the intro via Adit) · technical owner (wind-tech PM/eng manager) not confirmed · decision maker not confirmed
 - **MEDDPICC gaps:** economic buyer, champion, metrics, decision criteria, decision process, paper process
 - **Risks:** no customer reply since Nov 19 and the decision window passed; evaluator not yet introduced; keep separate from the older FPL/geotechnical work
-- **Newest source:** Gmail recheck Dec 7 — sent message `1a237f87220656f3`
+- **Newest source:** [Dec 9 auto-log](../../shared/salesforce-updates/auto-log/2026-12.md) · Gmail sent Dec 9, 12:56 PM ET on "Re: NextEra <> Reducto AI"
 <!-- snapshot:end -->
+
+## December 9, 2026 — trial access offered to Sofie; Salesforce Next Step
+
+Gmail verified: Vinnie sent Sofie a reply at 12:56 PM ET offering trial access for her and Alex this week with Ryan's help, asking for an intro to the technical side, and proposing a 15-minute setup Fri Dec 11 at 10:00 AM PT. No reply yet. A later 1:15 PM ET draft with a different ask was not sent. Trial access itself is not yet enabled.
+
+Salesforce updated: NextStep (auto-log).
 
 ## December 7, 2026 — reply to Sofie was sent Dec 2
 

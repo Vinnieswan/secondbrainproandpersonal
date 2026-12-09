@@ -1,20 +1,32 @@
 # Hexaware — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-08
+## Snapshot — as of 2026-12-09
 
 - **Status:** active
 - **Outcome:** open
-- **Stage / forecast:** Stage 3 Technical & Business Validation · Q4 Best Case · $100K · CRM close 2026-12-16 (Salesforce, Dec 4); amount and date not confirmed by the buyer
-- **Next step:** Hold the booked commercial discussion Wed Dec 9, 9:00–9:30 AM ET, and present the [commercial deck](deliverables/2026-12-09-hexaware-commercial-deck.md) (year 1 $42,750), filling owners and dates live. After the call, confirm the $20 per 1,000 pages agent line can be a plain page rate (C-0091) — due 2026-12-09
-- **Last customer touch:** 2026-12-08 — Santhosh confirmed Wed 9:00 AM ET and gave an internal DocAI volume estimate on WhatsApp ([note](sources/whatsapp/2026-12-08-santhosh-commercial-slot.md))
-- **We owe them:** roadmap deck for the call, draft to Santhosh first (C-0022, partial); volume and usage questions for a price range still open beyond this estimate (C-0034); Atlas EU data-residency answers (C-0053); Nov 30 recap email drafted, not seen sent
-- **They owe us:** peak or all-in page volume is still open (C-0051). Internal DocAI year one is estimated at about 20,000 pages a month
-- **People:** Jith (CTO, owns the commercial decision; invite lists Jith M) · Santhosh Viswanathan (technical evaluation lead; earlier notes used Vaidhyanadhan) · Harshit (hands-on evaluator) · finance/procurement owner not confirmed
-- **MEDDPICC gaps:** metrics (20,000 pages/month, about 240,000 pages/year, is an internal year-one estimate, not the volume the $100K opp was sized on), paper process, buyer-approved amount and decision date, procurement owner
-- **Risks:** volume gap: 20K pages/month is about 240K/year, against the $100K opportunity sized on earlier volume numbers; Ryan Clymer (no roster code) declined the Dec 9 call, so technical cover is needed; Dec 16 close is not confirmed by the buyer; Santhosh called Dec 23 difficult; evaluation credits on hold (C-0052)
-- **Newest source:** [Dec 9 commercial deck](deliverables/2026-12-09-hexaware-commercial-deck.md), built from the [pricing one-pager](outputs/2026-12-09-pricing-one-pager.md)
+- **Stage / forecast:** Stage 3 Technical & Business Validation · Q4 Best Case · $100K · CRM close 2026-12-16 (Salesforce, unchanged; buyer said January, not before). Proposed, pending Vinnie, not written: CloseDate 2027-01-15 (C-0112), Amount $42,750 (C-0113; the year-1 figure shown on the call; it falls if the extract rate drops), forecast hold Best Case, stage unchanged
+- **Next step:** Santhosh sends the weighted-average Unstructured tier usage (asked for Dec 10, C-0117); Vinnie takes it to leadership for a revised extract rate, then replies to Jith (C-0110) — due 2026-12-10. Also confirm with Deal Desk that the $20 per 1,000 pages agent line can be a plain page rate (C-0091)
+- **Last customer touch:** 2026-12-09 — commercial discussion with Jith and Santhosh ([transcript](transcripts/meetings/granola/2026-12-09-commercial-discussion.md))
+- **We owe them:** revised extract-rate answer after the leadership check (C-0110; no number or date promised); roadmap deck, draft to Santhosh first (C-0022, partial); Atlas EU data-residency answers (C-0053); Nov 30 recap email drafted, not seen sent
+- **They owe us:** weighted average of their Unstructured tier usage (Santhosh, C-0117); January client engagements where Reducto could fit (Santhosh, no date, C-0118); purchase board date and approver
+- **People:** Jith M (SVP per Granola, CTO in earlier notes; the commercial voice, takes spend to a purchase board) · Santhosh Viswanathan (technical evaluation lead; will send the usage data) · Harshit (hands-on evaluator, not on this call) · budget owner and purchase board members not confirmed
+- **MEDDPICC gaps:** economic buyer and budget owner, purchase board members and date, signer, agreed extract rate, a buyer-confirmed close date in January
+- **Risks:** price gap: Jith cannot spend more than he does on Unstructured (about 1, 1.5 and 3 cents a page, no platform fee) and called the current price "not close"; January only, not Q4, and the Jan 15 date is from internal review, not from Jith; 10K–30K pages a month is a small, internal-POC volume, so an extract discount is hard to justify; Vinnie ran the call without Ryan Clymer (declined); Unstructured contract expiry on Jan 27 gives a natural deadline
+- **Newest source:** [Dec 9 commercial discussion transcript](transcripts/meetings/granola/2026-12-09-commercial-discussion.md)
 <!-- snapshot:end -->
+
+## December 9, 2026 — Commercial discussion with Jith and Santhosh; Salesforce updated
+
+The 9:00 AM ET call ([Granola](https://notes.granola.ai/d/not_on2cld80njfdpu) · [transcript](transcripts/meetings/granola/2026-12-09-commercial-discussion.md)) did not close the gap on price. Vinnie presented the commercial deck at about 20,000 pages a month (Jith: average, 10K–30K, for client POCs and MVPs, credits to be consumed over a period Hexaware chooses). Jith cannot spend more than the current Unstructured cost (about $0.01, $0.015 and $0.03 a page, extraction and rules included, no platform fee) and said the current price is not close; the extract rate is the sticking point, and he did not contest the agent-processing fee because there is no benchmark. Vinnie said extract is a flat per-page rate, that volumes do not justify a discount on their own, and that the platform fee may be hard to move; he asked for a blended tier mix and said he would see what he can do on extraction. No rate or discount was offered.
+
+Timing: Jith ruled out this year (Q4 budgets locked, EBITDA submitted, no forward-looking POs) and said "January for sure, not before that"; the Unstructured contract expires Jan 27. Purchases go through a purchase board. Onboarding is done, Reducto is an approved vendor and the trial agreement acts as the parent MSA, so only the new commercial contract is needed. Jith: "Let's just try to close this amicably" with Reducto as primary document-extraction vendor in 2027.
+
+Commitments: Santhosh sends the weighted-average tier usage (asked for Dec 10) and looks for January client engagements to refer Reducto; Vinnie takes the data to leadership for a revised extract rate and replies to Jith. Not discussed: the roadmap deck, Atlas EU residency, the agent line as a plain page rate (C-0091).
+
+Close date, amount and forecast: proposals only, pending Vinnie: CloseDate 2026-12-16 → 2027-01-15 (Jith gave only "January"; 1/15 is per internal review, [Vinnie/Mel 1:1](https://notes.granola.ai/d/not_qsr833nqxlf677)), Amount $100,000 → $42,750, forecast stays Best Case (a Commit view is per internal review only; Jith did not support it).
+
+Salesforce updated: NextStep (2:40 PM ET) and Customer_Problem__c, Success_Measures__c, Economic_Buyer_Notes__c, Buyer_Requirements__c, Decision_Process__c, Paper_Process__c, Champion_Notes__c, Competition_Notes__c (2:45 PM ET); completed call Task 00Tan00001jD8ALEA0 (auto-log).
 
 ## December 9, 2026 morning — deck copied to Google Slides; not shared
 

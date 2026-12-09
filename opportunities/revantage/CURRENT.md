@@ -1,7 +1,7 @@
 # Revantage — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-07
+## Snapshot — as of 2026-12-09
 
 - **Status:** active
 - **Outcome:** open
@@ -13,8 +13,12 @@
 - **People:** Edward Wiener (principal engineer, AI engineering; evaluation contact) · Karan Singh (data team) · Jack Power (product manager) · champion and decision maker not confirmed
 - **MEDDPICC gaps:** metrics (accepted scorecard), economic buyer, decision criteria, decision process, paper process, champion
 - **Risks:** silent since Oct 30 with no confirmed testing; still carried in Q1 Best Case despite no customer evidence since October
-- **Newest source:** Dec 7 sent follow-up (1:1 reply, 10:13 PM ET, subject "Re: Reducto<>Revantage Evaluation Kickoff and Next Steps"); no Gmail link stored
+- **Newest source:** [Dec 9 auto-log](../../shared/salesforce-updates/auto-log/2026-12.md) · [C-0023](../../commitments/open.md) · [C-0115](../../commitments/open.md)
 <!-- snapshot:end -->
+
+## December 9, 2026 — Salesforce Next Step
+
+Salesforce updated: NextStep (auto-log). Now reads 12/11: if Edward has not answered the Dec 7 note, close-lost and move to BDR cadence (C-0023). No reply in Gmail as of 2:40 PM ET.
 
 ## December 7, 2026 — follow-up sent to Edward
 

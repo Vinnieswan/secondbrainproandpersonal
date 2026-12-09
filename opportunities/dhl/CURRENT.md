@@ -5,18 +5,30 @@
 
 - **Status:** active
 - **Outcome:** open
-- **Stage / forecast:** DHL + Land (Supply Chain): Stage 3 Technical & Business Validation · Q4 Best Case · $100K · close 2026-12-15 per Dec 4 forecast (not reverified; Dec 9 buyer timeline conflicts); GF NZ & Fiji and GSC Americas are Stage 1, Omitted, $100K each
-- **Next step:** none dated — Vinnie sends the presentation and SLA/support details and coordinates a Teams channel; Filipe coordinates testing with Alexandre next week (week of Dec 14), targeting a technical decision in early January
-- **Last customer touch:** 2026-12-09 — Supply Chain testing-plan call with Filipe and Alexandre ([full transcript](transcripts/meetings/gong/5971975637738515567.md))
-- **We owe them:** presentation and SLA/support details; Teams setup with Ryan; consumption estimate after testing establishes extraction share (C-0018). Sending/setup not verified. Todd customs landing page (C-0039) and Ivan GF leave-behind remain unverified
-- **They owe us:** Filipe/Alexandre testing coordination and usable European POD samples; extraction share; Filipe to clarify IT onboarding timing with infrastructure/service management and align workload with internal stakeholders
-- **People:** Filipe Franco (Continuous Improvement and Innovation Lead, DHL Supply Chain; technical owner, champion not confirmed) · Alexandre Toshio (DHL Supply Chain, role not confirmed) · economic buyer not confirmed (Head of AI via Adnan, C-0037)
-- **MEDDPICC gaps:** economic buyer and approved budget; quantitative scoring/ground truth; confirmed onboarding completion date. Value analysis precedes internal alignment, procurement and infosec; no signed purchase commitment
-- **Risks:** Early January technical decision is not a signature date. Filipe said end-January infosec completion is not expected; IT onboarding can take months and its actual timing remains unconfirmed (23:07–25:57). Existing Q4 forecast needs owner review (C-0003); no CRM fields changed. Poor sample quality and IXP comparison remain risks; GF NA outreach remains paused
-- **Newest source:** [Dec 9 Supply Chain testing-plan full available transcript](transcripts/meetings/gong/5971975637738515567.md)
+- **Stage / forecast:** DHL + Land (Supply Chain): Stage 3 Technical & Business Validation · Best Case · Salesforce read at about 11:25 AM ET Dec 9 shows $49,092 and close 2027-02-12 (changed at 11:21 AM ET Dec 9 from $100K / 2026-12-15 by Vinnie's Salesforce login, not by this debrief; stage and forecast category unchanged); GF NZ & Fiji and GSC Americas are Stage 1, Omitted, $100K each
+- **Next step:** Vinnie sends Filipe the deck and SLA/support documentation and sets up the Teams channel once DHL whitelists Reducto; DHL testing starts the week of Dec 14; no readout date set — due 2026-12-10
+- **Last customer touch:** 2026-12-09 — DHL<>Reducto Testing Plan and Criteria with Filipe and Alexandre ([transcript](transcripts/meetings/granola/2026-12-09-testing-plan-and-criteria.md))
+- **We owe them:** the deck (C-0102) and SLA/support documentation (C-0103), both due 2026-12-10; a Teams channel once DHL whitelists Reducto (C-0104); a 12-month cost projection after testing shows the extraction rate (C-0105, around 2026-12-18); the readout is still unbooked (C-0018)
+- **They owe us:** larger test batch (Filipe sent a sample to Alexandre); Teams whitelisting of Reducto; Filipe's onboarding timeline from his infrastructure call; value-added analysis; written agreement on gates and scoring (not confirmed)
+- **People:** Filipe Franco (Continuous Improvement and Innovation Lead, DHL Supply Chain; technical owner and champion in progress, promoted Reducto only internally so far) · Alexandre Toshio (DHL; runs testing, works through the holidays) · Christine and Christoph (Filipe's escalation stakeholders; authority not stated) · economic buyer not identified
+- **MEDDPICC gaps:** economic buyer, legal/signer/paper path (InfoSec and IT onboarding about 6 months), agreed written success criteria, dated signature path
+- **Risks:** IT Services onboarding about 6 months and InfoSec not done by end of January; Filipe's onboarding workload; poor-quality test documents; UiPath IXP classification public preview week of Dec 14 makes an apples-to-apples comparison possible; technical win expected early January, not Dec 18
+- **Newest source:** [Dec 9 call transcript](transcripts/meetings/granola/2026-12-09-testing-plan-and-criteria.md) · [Gong recording transcript](transcripts/meetings/gong/5971975637738515567.md)
 <!-- snapshot:end -->
 
-## December 9, 2026 — Supply Chain testing plan: early-January technical decision, onboarding later
+## December 9, 2026 — DHL<>Reducto Testing Plan and Criteria (call with Filipe and Alexandre)
+
+Full transcript: [Granola, Dec 9](transcripts/meetings/granola/2026-12-09-testing-plan-and-criteria.md). Vinnie, Ryan and Arth for Reducto; Filipe and Alexandre for DHL. 10:00 AM ET, about 32 minutes.
+
+- **Gates and test:** Filipe's nine mandatory gates were reviewed; he built them to find differentiators versus DHL's current vendors. About 98% is accuracy on outcomes, not confidence; 30 seconds is inbound warehouse throughput. POD split is the differentiator; the only critical field is the POD number; delivery notes, packing lists and invoices are secondary. All European languages. Volume basis about 1.268M pages a year. No written agreement on the gates or scoring was confirmed.
+- **Problem and competition:** IXP cannot classify or split for this use case today; UiPath told Filipe classification goes to public preview the week of Dec 14. Filipe compares against IXP only (ABBYY Vantage excluded). Test documents are often irrelevant or poor and collection runs through one DHL person.
+- **Timeline and process:** testing can start the week of Dec 14 (Alexandre coordinates, works through the holidays). Filipe prefers a technical win decision in early January; Dec 18 is too short notice. After that: Filipe's value-added analysis, Christine and Christoph, procurement, InfoSec (CISO, data compliance and privacy, product owner). IT Services handles vendor onboarding, typically about 6 months; InfoSec will not finish by end of January. Procurement is simpler and multi-vendor is fine.
+- **Pricing:** structure walked through (platform fee by deployment plus per-page split and extraction, blended rate TBD after testing). Filipe prefers SaaS and ruled out on-prem; hybrid not preferred. No terms agreed. Filipe asked about consulting and onboarding fees and was told they are part of the service; he asked for SLA and support details.
+- **Next steps:** Vinnie sends the deck and SLA/support documentation; Teams channel once DHL whitelists Reducto. Not set on the call: a readout date, written gates, a signer, or a close date.
+- **Not supported by the transcript** (Chief of Staff summary items left out or labelled): Hybrid $50K figure; the "about $53–54K a year" total (an internal estimate from the 10–15% extraction example, not said on the call); "Q2 realistic" (inferred); sending written gates and an early-January readout invite.
+- Salesforce updated: Next Step, Customer_Problem__c, Success_Measures__c, Economic_Buyer_Notes__c, Buyer_Requirements__c, Decision_Process__c, Paper_Process__c, Champion_Notes__c, Competition_Notes__c, and call Task 00Tan00001j7NilEAE (auto-log). Amount and Close Date were not written by this debrief; Salesforce showed $49,092 and 2027-02-12 after a change at 11:21 AM ET by Vinnie's login (per Chief of Staff, Vinnie's view: Q1 close, amount from the land deal).
+
+### Same call, Gong recording (imported by the hourly Gong sync)
 
 [Full available Gong transcript](transcripts/meetings/gong/5971975637738515567.md) · [source](https://us02-20917.app.gong.io/call?id=5971975637738515567). All 16 contiguous archive chunks preserved, 25,610 characters, with speakers and timestamps. This does not establish that the recording contains the entire meeting.
 
