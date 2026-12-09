@@ -118,6 +118,18 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ## 🟠 Due in the next 7 days (Dec 9 – Dec 15)
 
+### C-0102 · DHL: send Filipe the deck
+- **Owner:** Vinnie · **For:** Filipe Franco (DHL Supply Chain) · **Due:** 2026-12-10 (Thu)
+- **What:** Send the POC plan and pricing deck Vinnie said he would send on the Dec 9 call. It was not sent on the call.
+- **Source:** [DHL<>Reducto Testing Plan and Criteria, Dec 9](https://notes.granola.ai/d/not_2fvgpe2fkhxhxj) · [transcript](../opportunities/dhl/transcripts/meetings/granola/2026-12-09-testing-plan-and-criteria.md)
+- **Account:** [dhl](../opportunities/dhl/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open
+
+### C-0103 · DHL: send the SLA and support documentation
+- **Owner:** Vinnie · **For:** Filipe Franco (DHL Supply Chain) · **Due:** 2026-12-10 (Thu)
+- **What:** Filipe asked for SLA and support details and Vinnie said he would send them.
+- **Source:** [DHL<>Reducto Testing Plan and Criteria, Dec 9](https://notes.granola.ai/d/not_2fvgpe2fkhxhxj) · [transcript](../opportunities/dhl/transcripts/meetings/granola/2026-12-09-testing-plan-and-criteria.md)
+- **Account:** [dhl](../opportunities/dhl/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open
+
 ### C-0095 · GW: pricing answer to Guy and a head-to-head eval on the harder PDFs
 - **Owner:** Vinnie (Ryan for the eval) · **For:** Guy Burstein, Aram Moghaddassi (GW) · **Due:** 2026-12-09 (Wed morning; "later today, latest tomorrow morning")
 - **What:** Guy needs under 1 cent/page to consider switching (in-house model: ~$0.36 per 1,000 pages; ~1M pages/yr). Check internally what v4c could cost at this volume (Archana asked for the prospect's volumes and price needs: reply to her), then send Guy either a sub-1-cent option or a targeted offer for the harder-PDF subset, and propose a head-to-head eval on those documents. No price in writing until approved.
@@ -146,6 +158,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [Weekly Enterprise Forecast, Nov 23](https://notes.granola.ai/d/not_w3eyjrdgwcer8c)
 - **Account:** [dhl](../opportunities/dhl/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — due firmed: Dan wants Q1 unless the Dec 9 review shows a clear path
 - **Dec 7 forecast:** Dan: move DHL to Q1 unless Wednesday's review confirms a December path; Vinnie owes a firm Q4 answer by Wed Dec 9. [Weekly Enterprise Forecast, Dec 7](https://notes.granola.ai/d/not_2el069zkuad6io) · [note](../internal/meetings/2026-12-07-weekly-enterprise-sales-forecast.md)
+- **Dec 9:** left open. The call supports a Q1 path (Filipe wants a technical decision in early January; Salesforce close was moved to 2027-02-12 by Vinnie's login at 11:21 AM ET), and the transcript does not show the answer was given to L03. [transcript](../opportunities/dhl/transcripts/meetings/granola/2026-12-09-testing-plan-and-criteria.md)
 
 ### C-0085 · Hexaware: ask whether the trial-agreement terms can roll into a formal agreement
 - **Owner:** Vinnie · **For:** Mel Goelz · **Due:** 2026-12-11 (Fri, inferred: before the commercials call this week)
@@ -200,6 +213,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Dec 7 evening:** MAP Google Doc drafted for the Dec 9 10:00–10:30 AM ET call, not shared with DHL. Slack prep to Ryan and Arth drafted, not sent. Before the call: fill milestone dates, decide whether an internal name stays on the test-data row, and share the MAP on the call. [Doc](https://docs.google.com/document/d/11ASErmUA0PVXk_Da-xxuYC1MMXhnH59AJlCUQ4CFQko/edit)
 - **Dec 7, 10:15 PM ET:** the use-case blurb was sent in the Slack group DM. The earlier "drafted, not sent" line is superseded.
 - **Dec 8, 10:04 PM:** Vinnie shared the Dec 9 DHL POC plan and pricing deck (Claude Slides) with Ryan in DM; no reply yet. [DM Ryan](https://reductoai.slack.com/archives/D0C826PRVT8) · [deck](https://claude.ai/artifact/Daa7zfZ3Tj2LThuDGHfdt4)
+- **Dec 9:** Filipe wants a technical decision in early January, and no readout date was set. The cost-per-transaction answer waits on the extraction rate from testing (C-0105). [transcript](../opportunities/dhl/transcripts/meetings/granola/2026-12-09-testing-plan-and-criteria.md)
 
 ### C-0019 · Be in the NYC office for the December sales event
 - **Owner:** Vinnie · **For:** Elliot Goldwater (all) · **Due:** 2026-12-10 (Thu)
@@ -247,6 +261,12 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ## 🟡 Later
 
+### C-0105 · DHL: build a 12-month cost projection after testing
+- **Owner:** Vinnie · **For:** Filipe Franco (DHL Supply Chain) · **Due:** 2026-12-18 (Fri, around then; after testing shows the extraction rate)
+- **What:** Build the 12-month cost projection once testing shows the share of pages that need extraction. Vinnie said he could then give a clear number. Not available on the Dec 9 call.
+- **Source:** [DHL<>Reducto Testing Plan and Criteria, Dec 9](https://notes.granola.ai/d/not_2fvgpe2fkhxhxj) · [transcript](../opportunities/dhl/transcripts/meetings/granola/2026-12-09-testing-plan-and-criteria.md)
+- **Account:** [dhl](../opportunities/dhl/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open
+
 ### C-0086 · ABM: 25+ touches and 5+ new contacts per account before next Monday
 - **Owner:** Vinnie (all AEs) · **For:** Mel Goelz, Livia Han · **Due:** 2026-12-14 (Mon, ABM All Hands)
 - **What:** Raise touches on every ABM account; "soft pass period is over". Vinnie's own emails this morning weren't showing on the ABM dashboard (last engagement not updating); Livia is following up on reporting gaps, so check the dashboard reflects the work.
@@ -268,6 +288,12 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 ---
 
 ## ⚪ No date stated
+
+### C-0104 · DHL: set up a Teams channel once DHL whitelists Reducto
+- **Owner:** Vinnie · **For:** Filipe Franco (DHL Supply Chain) · **Due:** none stated
+- **What:** Set up the Teams channel after DHL whitelists Reducto. Filipe said he had already asked for the whitelist. No date was set.
+- **Source:** [DHL<>Reducto Testing Plan and Criteria, Dec 9](https://notes.granola.ai/d/not_2fvgpe2fkhxhxj) · [transcript](../opportunities/dhl/transcripts/meetings/granola/2026-12-09-testing-plan-and-criteria.md)
+- **Account:** [dhl](../opportunities/dhl/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open
 
 ### C-0101 · Give Jenny feedback on the Salesforce fit score (team ask)
 - **Owner:** Vinnie · **For:** Jenny (team ask in #team-sales-internal) · **Due:** none stated
