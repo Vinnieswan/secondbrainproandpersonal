@@ -1,6 +1,6 @@
 # Open commitments
 
-As of **Wed Dec 9, 2026, 3:00 PM ET** (Hexaware commercial call and NextEra trial: added C-0110–C-0118; C-0021 done. Earlier: Levy follow-up to Thomas: closed C-0031. Earlier: Chief of Staff, MTM Dec 9 call: added C-0106–C-0109; C-0016 sourced-price part done. Earlier: AM sweep: no new items; C-0096 and C-0097 moved to Overdue. Earlier: PM capture sweep added C-0095–C-0100; daily to-do closed C-0092; notes added to C-0095, C-0036, C-0011, C-0009. Earlier: PM capture sweep added C-0095–C-0100. Earlier: daily to-do added C-0093; AM sweep added C-0091–C-0092, closed C-0089) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 101 open · 36 closed in [done.md](done.md)
+As of **Wed Dec 9, 2026, 3:05 PM ET** (GW: C-0095 snoozed to 2026-12-14. Earlier: Hexaware commercial call and NextEra trial: added C-0110–C-0118; C-0021 done. Earlier: Levy follow-up to Thomas: closed C-0031. Earlier: Chief of Staff, MTM Dec 9 call: added C-0106–C-0109; C-0016 sourced-price part done. Earlier: AM sweep: no new items; C-0096 and C-0097 moved to Overdue. Earlier: PM capture sweep added C-0095–C-0100; daily to-do closed C-0092; notes added to C-0095, C-0036, C-0011, C-0009. Earlier: PM capture sweep added C-0095–C-0100. Earlier: daily to-do added C-0093; AM sweep added C-0091–C-0092, closed C-0089) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 101 open · 36 closed in [done.md](done.md)
 Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ---
@@ -188,12 +188,13 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Account:** [dhl](../opportunities/dhl/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open
 
 ### C-0095 · GW: pricing answer to Guy and a head-to-head eval on the harder PDFs
-- **Owner:** Vinnie (Ryan for the eval) · **For:** Guy Burstein, Aram Moghaddassi (GW) · **Due:** 2026-12-09 (Wed morning; "later today, latest tomorrow morning")
+- **Owner:** Vinnie (Ryan for the eval) · **For:** Guy Burstein, Aram Moghaddassi (GW) · **Due:** 2026-12-14 (Mon)
 - **What:** Guy needs under 1 cent/page to consider switching (in-house model: ~$0.36 per 1,000 pages; ~1M pages/yr). Check internally what v4c could cost at this volume (Archana asked for the prospect's volumes and price needs: reply to her), then send Guy either a sub-1-cent option or a targeted offer for the harder-PDF subset, and propose a head-to-head eval on those documents. No price in writing until approved.
 - **Source:** [GW1 sync, Dec 8](https://notes.granola.ai/d/not_88b0hr57jgfuqp) · [note](../opportunities/gw-inc/transcripts/meetings/granola/2026-12-08-gw1-reducto-sync.md) · [Archana thread](https://reductoai.slack.com/archives/C0CJ8A0FVTR/p1796748599765099)
 - **Account:** [gw-inc](../opportunities/gw-inc/CURRENT.md) · **Added:** 2026-12-08 · **Status:** open
 
 - **Dec 9, 9:05 AM (daily to-do):** a reply to Guy (cc Aram) was drafted in Gmail at 9:26 PM ET Dec 8 and is **not sent**; it was promised by this morning. Check the price line is approved before sending. [Gmail thread](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1877875317519177840)
+- **Note:** Snoozed by Vinnie 2026-12-09; revisit 2026-12-14.
 ### C-0100 · PG Event to Remember: load 50 contacts and join the Thursday blitz
 - **Owner:** Vinnie · **For:** Elliot Goldwater, Jenny, Daniel Makela · **Due:** 2026-12-10 (Thu, before 2:00 PM PT)
 - **What:** Add 50 ABM-account contacts to the enterprise blitz sequence (a prospect can't be in two sequences; use a one-off urgent call task instead) with your SDR partner, then call 2:00–3:30 PM PT. Targets: 50 dials per AE, 15 connects, 2 meetings booked.

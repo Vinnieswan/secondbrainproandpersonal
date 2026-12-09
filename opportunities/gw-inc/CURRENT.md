@@ -1,20 +1,24 @@
 # GW Inc — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-08 (PM capture)
+## Snapshot — as of 2026-12-09
 
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** GW Inc - Land · $25,000 · 2. Scope · Pipeline · close 2027-05-13 (Salesforce read Dec 8; not changed)
-- **Next step:** Vinnie sends Guy an internal pricing answer (he needs under 1 cent/page) or a targeted offer for their harder PDFs, and proposes a head-to-head eval — due 2026-12-09 (morning, as promised on the call)
+- **Next step:** Snoozed by Vinnie 2026-12-09; revisit 2026-12-14 — due 2026-12-14
 - **Last customer touch:** 2026-12-08 — GW1<>Reducto Sync with Guy Burstein ([note](transcripts/meetings/granola/2026-12-08-gw1-reducto-sync.md))
-- **We owe them:** pricing answer by Dec 9 morning; head-to-head eval plan on the harder PDFs (C-0095)
+- **We owe them:** pricing answer and a head-to-head eval plan on the harder PDFs (C-0095), snoozed to 2026-12-14. The reply to Guy is drafted and not sent
 - **They owe us:** the harder-PDF subset for the eval (not yet asked for explicitly); Master Deed preference is moot unless the eval restarts
 - **People:** Guy Burstein (technical owner; set the sub-1-cent bar) · Aram Moghaddassi (economics; invited, silent on the recording) · Ryan Clymer (Reducto SE, joined) · who signs not confirmed
 - **MEDDPICC gaps:** economic buyer and signer, paper process, which documents form the "harder" subset and their accuracy baseline
 - **Risks:** price gap is large: in-house model costs about $0.36 per 1,000 pages (about 0.036 cents/page) vs v4c at about 2 cents list; even 1 cent is "too far apart". Only a harder-document subset is winnable. Archana (pricing) says v4c discounts are customer-dependent during testing and asked for the prospect's volumes and price needs. No price in writing until approved
 - **Newest source:** [GW1 sync, Dec 8 2:30 PM](transcripts/meetings/granola/2026-12-08-gw1-reducto-sync.md)
 <!-- snapshot:end -->
+
+## December 9, 2026 — Vinnie snoozed GW until Monday Dec 14
+
+Snoozed by Vinnie 2026-12-09; revisit 2026-12-14. Dropped from reminders until then. C-0095 due date moved to 2026-12-14. The reply to Guy stays a draft, not sent.
 
 ## December 8, 2026 — GW1 sync: GW runs its own open-weights model; sub-1-cent bar
 
