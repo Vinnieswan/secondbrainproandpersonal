@@ -23,8 +23,9 @@ Created 2026-12-08 at Vinnie's request, for the Wed Dec 9, 10:00–10:30 AM ET c
    - ____ (DHL sets the date): Target signature · DHL signer: ____ · Signed order form
    Below it: who signs the technical win, who owns the budget, and how procurement onboards a vendor.
 4. **Proposed pricing.** Split $0.019 per page and Extract $0.020 per page (unit costs only). No product descriptions ("What it covers" column removed at Vinnie's request, 2026-12-08). Underneath, one annual platform fee by deployment, each card listing what it includes in Vinnie's wording:
-   - **SaaS, $25,000:** Zero Data Retention Agreement; Business Associate Agreement; Premium Rate Limits and Priority Requests; Priority Slack/Teams and Email Support; EU/AU Data Residency Endpoints; Unlimited Studio Seats.
-   - **Hybrid VPC, $50,000** and **On-Prem, $250,000:** Everything in SaaS plus VPC and On-Prem Deployments; Role-Based Access Control; SSO and SAML Authentication.
+   - **SaaS, $25,000:** Zero Data Retention Agreement; Premium Rate Limits and Priority Requests; Priority Slack/Teams and Email Support; EU/AU Data Residency Endpoints; Unlimited Studio Seats.
+   - **Hybrid VPC, $50,000:** Everything in SaaS plus VPC Deployments only; Role-Based Access Control; SSO and SAML Authentication.
+   - **On-Prem, $250,000:** Everything in SaaS plus VPC and On-Prem Deployments; Role-Based Access Control; SSO and SAML Authentication.
    The two separate "What's included" slides were removed on 2026-12-08 at Vinnie's request.
 5–6. **Appendix.** DHL's 16 draft criteria (Nov 30), split 8 per slide.
 
