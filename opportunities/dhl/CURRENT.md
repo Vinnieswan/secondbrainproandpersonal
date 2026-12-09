@@ -16,6 +16,10 @@
 - **Newest source:** [Dec 9 POC plan and pricing deck](deliverables/2026-12-09-dhl-poc-plan-and-pricing.md)
 <!-- snapshot:end -->
 
+## December 8, 2026 — MAP and pricing slide revised for the Dec 9 call
+
+At Vinnie's request ([deck notes](deliverables/2026-12-09-dhl-poc-plan-and-pricing.md)). MAP: a shared-goal line to fill in live ("European POD processing live in EU production by ____ because ____"); a security, DPA and EU data-residency review row (date open, DHL Security + Reducto); a Dec 17 budget-owner row (DHL: ____); the Dec 17 readout now reads pass / fail against all 9 success gates; the bigger test batch is owned by Antonella (via Filipe); the Dec 21–23 paper and signature rows are replaced by one target-signature row whose date DHL sets. The two-week plan on slide 2 now ends with the same TBD signature. Pricing: the Hybrid VPC card says "VPC Deployments only"; the BAA line was removed from the SaaS card. On-Prem stays $250K. Not shared with DHL.
+
 ## December 8, 2026 — Feature lists moved onto the pricing slide
 
 At Vinnie's request, the two "What's included" slides were removed. Each platform fee card on the pricing slide now lists what it includes, in his wording. SaaS ($25K): Zero Data Retention Agreement, Business Associate Agreement, Premium Rate Limits and Priority Requests, Priority Slack/Teams and Email Support, EU/AU Data Residency Endpoints, Unlimited Studio Seats. Hybrid VPC ($50K) and On-Prem ($250K): everything in SaaS plus VPC and On-Prem Deployments, Role-Based Access Control, SSO and SAML Authentication. The deck is now six slides. The governance watch from the entry below still applies: RBAC and SSO are shown only on the Hybrid VPC and On-Prem cards. Not shared with DHL.
