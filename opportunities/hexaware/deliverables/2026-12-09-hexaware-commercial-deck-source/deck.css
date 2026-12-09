@@ -98,86 +98,80 @@ section {
 }
 .cover .side .d { font-size: 24px; line-height: 1.4; color: var(--plum-200); margin: 12px 0 0; }
 
-/* Theme: slate (what we heard) */
-.t-slate { background: var(--slate-50); }
-.t-slate .eyebrow { color: var(--slate-700); }
+/* All content slides share the cover's scheme: grey-50 page, white cards,
+   plum-800 accents, and plum panels with plum-50 / plum-200 / plum-300 text. */
+
+/* What we heard */
 .stats { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 24px; margin-top: 48px; }
-.stat { padding: 24px 28px; border-top: 6px solid var(--slate-700); }
+.stat { padding: 24px 28px; border-top: 6px solid var(--brand); }
 .stat .v {
   font-family: var(--sans-medium); font-weight: 400; font-size: 40px; line-height: 1.15;
-  color: var(--slate-800); margin: 0;
+  color: var(--brand); margin: 0;
 }
 .stat .t { font-size: 24px; line-height: 1.3; color: var(--fg-primary); margin: 8px 0 0; }
 .heard-cols { display: flex; gap: 32px; margin-top: 32px; }
 .heard-col { flex: 1; padding: 28px 32px; }
 .heard-col .h {
   font-family: var(--sans-medium); font-weight: 400; font-size: 30px; line-height: 1.2;
-  color: var(--slate-800); margin: 0 0 12px;
+  color: var(--brand); margin: 0 0 12px;
 }
 .heard-col .flist { margin: 0; padding-left: 30px; font-size: 24px; line-height: 1.45; color: var(--fg-primary); }
 
-/* Theme: pine (workflow) */
-.t-pine { background: var(--pine-50); }
-.t-pine .eyebrow { color: var(--pine-700); }
+/* Workflow */
 .io {
   margin-top: 40px; padding: 18px 28px; border-radius: 10px; background: var(--surface);
-  border: 1px solid var(--pine-200); font-size: 24px; line-height: 1.3; color: var(--pine-800);
+  border: 1px solid var(--border-subtle); font-size: 24px; line-height: 1.3; color: var(--fg-primary);
 }
-.io b { font-family: var(--sans-medium); font-weight: 400; color: var(--pine-700); }
+.io b { font-family: var(--sans-medium); font-weight: 400; color: var(--brand); }
 .flow { display: flex; align-items: stretch; gap: 0; margin-top: 24px; }
-.stage { width: 496px; padding: 32px; border-top: 6px solid var(--pine-600); }
-.stage .n { font-size: 24px; line-height: 1.2; color: var(--pine-700); margin: 0; }
+.stage { width: 496px; padding: 32px; border-top: 6px solid var(--brand); }
+.stage .n { font-size: 24px; line-height: 1.2; color: var(--brand); margin: 0; }
 .stage .h {
   font-family: var(--sans-medium); font-weight: 400; font-size: 40px; line-height: 1.15;
   color: var(--fg); margin: 8px 0 0;
 }
 .stage .d { font-size: 24px; line-height: 1.4; color: var(--grey-600); margin: 16px 0 0; }
-.stage.agent { background: var(--pine-800); border-color: var(--pine-800); border-top-color: var(--honey-300); }
-.stage.agent .n { color: var(--honey-300); }
-.stage.agent .h { color: var(--pine-50); }
-.stage.agent .d { color: var(--pine-200); }
+.stage.agent { background: var(--brand); border-color: var(--brand); border-top-color: var(--plum-300); }
+.stage.agent .n { color: var(--plum-300); }
+.stage.agent .h { color: var(--plum-50); }
+.stage.agent .d { color: var(--plum-200); }
 .arrow { width: 88px; display: flex; align-items: center; justify-content: center; }
 .arrow x-shape { width: 40px; height: 32px; }
 
-/* Theme: night (pricing statement) */
-.t-night { background: var(--slate-900); color: var(--slate-50); }
-.t-night .eyebrow { color: var(--honey-300); }
-.t-night .foot .note, .t-night .foot .pg { color: var(--slate-300); }
+/* Pricing statement */
 .price-wrap { display: flex; gap: 96px; margin-top: 40px; flex: 1; }
 .total { width: 640px; display: flex; flex-direction: column; }
-.total .lbl { font-size: 30px; line-height: 1.3; color: var(--slate-200); margin: 0; }
+.total .lbl { font-size: 30px; line-height: 1.3; color: var(--fg-secondary); margin: 0; }
 .total .num {
   font-family: var(--serif); font-weight: 400; font-size: 160px; line-height: 1;
-  letter-spacing: -0.01em; color: var(--surface); margin: 16px 0 0;
+  letter-spacing: -0.01em; color: var(--fg); margin: 16px 0 0;
 }
-.total .per { font-size: 40px; line-height: 1.2; color: var(--honey-300); margin: 20px 0 0; }
-.total .scale { font-size: 30px; line-height: 1.35; color: var(--slate-200); margin: 40px 0 0; }
+.total .per { font-size: 40px; line-height: 1.2; color: var(--brand); margin: 20px 0 0; }
+.total .scale { font-size: 30px; line-height: 1.35; color: var(--grey-600); margin: 40px 0 0; }
 .lines { width: 928px; display: flex; flex-direction: column; }
 .line {
   display: flex; justify-content: space-between; align-items: baseline; gap: 32px;
-  padding: 24px 0; border-top: 1px solid var(--slate-700);
+  padding: 24px 0; border-top: 1px solid var(--border);
 }
 .line .l {
   font-family: var(--sans-medium); font-weight: 400; font-size: 30px; line-height: 1.2;
-  color: var(--slate-50); margin: 0;
+  color: var(--fg); margin: 0;
 }
-.line .s { font-size: 24px; line-height: 1.3; color: var(--slate-300); margin: 6px 0 0; }
+.line .s { font-size: 24px; line-height: 1.3; color: var(--fg-secondary); margin: 6px 0 0; }
 .line .a {
   font-family: var(--sans-medium); font-weight: 400; font-size: 40px; line-height: 1.15;
-  color: var(--surface); margin: 0; white-space: nowrap;
+  color: var(--fg); margin: 0; white-space: nowrap;
 }
-.line.sum { border-top: 2px solid var(--honey-300); }
-.line.sum .l, .line.sum .a { color: var(--honey-300); }
-.t-night .fine { font-size: 24px; line-height: 1.35; color: var(--slate-300); margin: 16px 0 0; }
+.line.sum { border-top: 2px solid var(--brand); }
+.line.sum .l, .line.sum .a { color: var(--brand); }
+.fine { font-size: 24px; line-height: 1.35; color: var(--fg-secondary); margin: 16px 0 0; }
 
-/* Theme: rust (partnership) */
-.t-rust { background: var(--rust-50); }
-.t-rust .eyebrow { color: var(--rust-800); }
+/* Partnership */
 .path { display: flex; align-items: stretch; margin-top: 48px; }
 .phase { width: 760px; padding: 36px 40px; }
 .phase .tag {
   display: inline-block; font-family: var(--sans-medium); font-weight: 400; font-size: 24px;
-  line-height: 1.2; color: var(--rust-800); background: var(--rust-50); border-radius: 999px;
+  line-height: 1.2; color: var(--brand); background: var(--plum-50); border-radius: 999px;
   padding: 8px 20px; margin: 0;
 }
 .phase .h {
@@ -185,16 +179,16 @@ section {
   color: var(--fg); margin: 20px 0 0;
 }
 .phase .flist { margin: 20px 0 0; padding-left: 30px; font-size: 24px; line-height: 1.5; color: var(--fg-primary); }
-.phase.next { background: var(--rust-800); border-color: var(--rust-800); }
-.phase.next .tag { background: var(--rust-200); color: var(--rust-800); }
-.phase.next .h { color: var(--rust-50); }
-.phase.next .flist { color: var(--rust-50); }
+.phase.next { background: var(--brand); border-color: var(--brand); }
+.phase.next .tag { background: var(--plum-200); color: var(--brand); }
+.phase.next .h { color: var(--plum-50); }
+.phase.next .flist { color: var(--plum-50); }
+.phase.next .blank { color: var(--plum-200); }
 .path .arrow { width: 144px; }
 .path .arrow x-shape { width: 56px; height: 40px; }
-.t-rust .src { margin-top: 32px; }
+.src { margin-top: 32px; }
 
-/* Theme: plum light (next steps) */
-.t-plum { background: var(--plum-50); }
+/* Next steps */
 .steps-t { margin-top: 48px; width: 1664px; font-family: var(--sans); font-size: 30px; color: var(--fg-primary); }
 .steps-t tr { background: var(--surface); }
 .steps-t tr.head { background: var(--brand); color: var(--plum-50); }
@@ -204,17 +198,9 @@ section {
   font-size: 30px; line-height: 1.3; color: var(--plum-50);
 }
 .ask .blank { color: var(--plum-200); }
-.t-night .title { color: #fbfbf8; }
 
-/* Theme: honey tint (unit prices) */
-.t-honey { background: #f1ede2; }
-.t-honey .eyebrow { color: #835f16; }
+/* Unit prices */
 .units { margin-top: 32px; width: 1664px; font-family: var(--sans); font-size: 28px; color: var(--fg-primary); }
 .units tr { background: var(--surface); }
-.units tr.head { background: var(--slate-900); color: #fbfbf8; }
-.units tr.sub { background: #fafafa; font-size: 24px; color: var(--grey-600); }
-.units tr.sub td:first-child { padding-left: 64px; }
-.units tr.subtotal { background: var(--grey-100); font-family: var(--sans-medium); }
-.units tr.allin { background: var(--slate-900); color: #fbfbf8; font-family: var(--sans-medium); }
-.units tr.allin td:last-child { color: var(--honey-300); }
+.units tr.head { background: var(--brand); color: var(--plum-50); }
 .units-note { margin-top: 20px; }
