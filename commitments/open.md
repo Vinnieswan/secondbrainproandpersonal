@@ -1,6 +1,6 @@
 # Open commitments
 
-As of **Wed Dec 9, 2026, 9:05 AM ET** (AM sweep: no new items; C-0096 and C-0097 moved to Overdue. Earlier: PM capture sweep added C-0095–C-0100; daily to-do closed C-0092; notes added to C-0095, C-0036, C-0011, C-0009. Earlier: PM capture sweep added C-0095–C-0100. Earlier: daily to-do added C-0093; AM sweep added C-0091–C-0092, closed C-0089) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 90 open · 34 closed in [done.md](done.md)
+As of **Wed Dec 9, 2026, 2:35 PM ET** (Chief of Staff, MTM Dec 9 call: added C-0106–C-0109; C-0016 sourced-price part done. Earlier: AM sweep: no new items; C-0096 and C-0097 moved to Overdue. Earlier: PM capture sweep added C-0095–C-0100; daily to-do closed C-0092; notes added to C-0095, C-0036, C-0011, C-0009. Earlier: PM capture sweep added C-0095–C-0100. Earlier: daily to-do added C-0093; AM sweep added C-0091–C-0092, closed C-0089) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 94 open · 34 closed in [done.md](done.md)
 Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ---
@@ -118,6 +118,18 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ## 🟠 Due in the next 7 days (Dec 9 – Dec 15)
 
+### C-0106 · MTM: send the Enterprise quote and rate card
+- **Owner:** Vinnie · **For:** Katie Germano, Jeff Took, Amanda Roth, Max Kostovetski (MTM) · **Due:** 2026-12-09 (Wed)
+- **What:** Send the quote shown on the Dec 9 call (Growth $40,194 vs Enterprise $58,694, commit unchanged) plus the rate card. Katie asked for it; Vinnie agreed on the call. Confirm the Deal Desk level-1 approval first (C-0109).
+- **Source:** [MTM Enterprise Contract and Updated Pricing, Dec 9](https://notes.granola.ai/d/not_qc8g40ius54vgc) · [Dec 9 call transcript](../opportunities/mtm/transcripts/meetings/granola/2026-12-09-mtm-reducto-enterprise-contract-and-updated-pricing.md)
+- **Account:** [mtm](../opportunities/mtm/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open — not in Sent as of 2:35 PM ET Dec 9 (Gmail checked)
+
+### C-0109 · MTM: confirm Deal Desk level-1 approval for the Enterprise fee before the quote goes out
+- **Owner:** Vinnie · **For:** Deal Desk / Grace Riley · **Due:** 2026-12-09 (Wed, before C-0106 is sent)
+- **What:** The Dec 8 Deal Desk dry run priced Enterprise at $50,000 + $8,694 = $58,694 with level-1 approval required, and it was not submitted. Get the approval (or confirm it isn't needed) before the quote goes to MTM.
+- **Source:** [Dec 9 call prep with Deal Desk dry runs](../opportunities/mtm/outputs/2026-12-09-prep-enterprise-pricing-call.md) · [Dec 9 call transcript](../opportunities/mtm/transcripts/meetings/granola/2026-12-09-mtm-reducto-enterprise-contract-and-updated-pricing.md)
+- **Account:** [mtm](../opportunities/mtm/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open — no submission seen
+
 ### C-0102 · DHL: send Filipe the deck
 - **Owner:** Vinnie · **For:** Filipe Franco (DHL Supply Chain) · **Due:** 2026-12-10 (Thu)
 - **What:** Send the POC plan and pricing deck Vinnie said he would send on the Dec 9 call. It was not sent on the call.
@@ -195,7 +207,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Owner:** Vinnie · **For:** Amanda Roth, Max Kostovetski, Jeff Took (MTM) · **Due:** 2026-12-09 (Wed)
 - **What:** Enterprise features plus 12-month committed-usage proposal for the Dec 9 follow-up.
 - **Source:** [MTM Subscription Review, Dec 2](https://notes.granola.ai/d/not_5nys8hfth5bfkb)
-- **Account:** [mtm](../opportunities/mtm/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
+- **Account:** [mtm](../opportunities/mtm/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — "bring a sourced Enterprise price to the Dec 9 call" part done Dec 9; quote send tracked in C-0106
 - **Dec 7:** Wed Dec 9, 1:30–2:00 PM ET pricing call with Amanda Roth, Max Kostovetski, Jeff Took (procurement), Grace and Shahaf. Usage: 5,064 pages in Oct, 6,966 in Nov, 16,520 year to date, 53% Extract / 44% Parse. BAA signed. Asks: SSO/Entra ID, RBAC, cost centers, budgets, audit. Enterprise price is not sourced (Deal Desk / Grace). Dec 2 recap draft to Jeff Took is unsent. Salesforce opp "MTM | Renewal | Q4 2026" is Grace's, $40,194.
 - **Dec 8 AM:** Grace offered to sync before the next MTM call. [DM Grace, 9:38 AM](https://reductoai.slack.com/archives/D0BD8A10M7S/p1796740729244369)
 - **Dec 8 eve:** priced in Deal Desk (dry run, not submitted): Enterprise $50,000 fee + $8,694 commit = $58,694 vs $40,194 today; level-1 approval. Agree presenter and features with Grace before 1:30. [prep](../opportunities/mtm/outputs/2026-12-09-prep-enterprise-pricing-call.md). Also owed to Grace: the deck promised Dec 8 10:19 AM.
@@ -204,6 +216,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Dec 8, 4:50–5:00 PM:** Devin run rates (at $0.02/credit): 7-day $2,139/yr, 30-day $1,743/yr, 90-day $1,029/yr; contract-year usage so far $393.70 = ~4.5% of the $8,694 commit. Vinnie's read: for the renewal, keep the current commit with the Enterprise fee attached. [thread](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1796237222427849)
 - **Dec 8, 10:15 PM:** six-slide deck built in Claude Slides (Reducto Design System): Growth renewal $40,194 vs Enterprise $58,694, same commit and $0.02/credit; feature comparison; Dec 2 asks with cost centers, budgets, audit and provisioning marked Confirming. Private, not yet sent to Grace. [deck](https://claude.ai/artifact/YYVNqsrg4qz7dwiauThzvh)
 - **Dec 8, 10:59 PM:** Vinnie sent Grace the deck and where he landed: Growth renewal $40,194 or Enterprise $58,694 (+$18.5K, level-1 approval), commit kept flat. The deck owed to Grace is delivered; agreeing presenter and features with her before 1:30 PM is still open. [DM Grace, Dec 8 10:59 PM](https://reductoai.slack.com/archives/D0BD8A10M7S)
+- **Dec 9, 1:30 PM call:** done — the sourced Enterprise price was brought to the call and shown (Growth $40,194 vs Enterprise $58,694, from the Dec 8 Deal Desk dry run). [Dec 9 call transcript](../opportunities/mtm/transcripts/meetings/granola/2026-12-09-mtm-reducto-enterprise-contract-and-updated-pricing.md). Still open under C-0016: sending the quote and rate card (now C-0106), with Deal Desk level-1 approval first (C-0109).
 
 ### C-0018 · DHL: align with Ryan on the success criteria and answer cost per transaction
 - **Owner:** Vinnie · **For:** Dan Teller, Mel; DHL technical owner · **Due:** 2026-12-09 (inferred: Europe review)
@@ -260,6 +273,12 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Account:** [marsh](../opportunities/marsh/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — not scheduled
 
 ## 🟡 Later
+
+### C-0108 · MTM: ping Grace if MTM hasn't replied on Enterprise
+- **Owner:** Vinnie · **For:** Grace Riley · **Due:** 2026-12-16 (Wed)
+- **What:** If MTM hasn't responded on Enterprise (C-0107) by Dec 16, ping Grace so the account doesn't go quiet before the Dec 31 term end (auto-renews at Growth). Per the internal review right after the call, Grace takes over once MTM responds.
+- **Source:** [Dec 9 call transcript](../opportunities/mtm/transcripts/meetings/granola/2026-12-09-mtm-reducto-enterprise-contract-and-updated-pricing.md)
+- **Account:** [mtm](../opportunities/mtm/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open
 
 ### C-0105 · DHL: build a 12-month cost projection after testing
 - **Owner:** Vinnie · **For:** Filipe Franco (DHL Supply Chain) · **Due:** 2026-12-18 (Fri, around then; after testing shows the extraction rate)
@@ -481,6 +500,12 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 ---
 
 ## 🔵 Waiting on others
+
+### C-0107 · MTM: reply on Enterprise after their internal discussion
+- **Owner:** MTM (Katie Germano, Jeff Took, Amanda Roth, Max Kostovetski; no named owner) · **For:** Vinnie, Grace Riley · **Due:** 2026-12-15 (Tue, "early next week")
+- **What:** MTM holds an internal discussion (Katie's first look) and responds on whether to move to Enterprise. Jeff said only the order form would change.
+- **Source:** [MTM Enterprise Contract and Updated Pricing, Dec 9](https://notes.granola.ai/d/not_qc8g40ius54vgc) · [Dec 9 call transcript](../opportunities/mtm/transcripts/meetings/granola/2026-12-09-mtm-reducto-enterprise-contract-and-updated-pricing.md)
+- **Account:** [mtm](../opportunities/mtm/CURRENT.md) · **Added:** 2026-12-09 · **Status:** waiting
 
 ### C-0080 · HealthSmart: Simon's intro to Miguel Gamboa (new lead)
 - **Owner:** Simon (startup-program customer) · **For:** Vinnie · **Due:** 2026-10-21 (stated)
