@@ -20,3 +20,5 @@ Existing Reducto customer (since Dec 2025) expanding from ambulance claims into 
 ## Systems
 - Salesforce: renewal opp `006an00000wfbaZAAQ` (Grace Riley, $40,194, close 2026-12-31) · original win `006an00000xGu9dAAQ` (Adit, 2025-12-04)
 - Granola folder: Customer calls · Gong account: "MTM"
+
+- [Gong call archive and coverage](transcripts/meetings/gong/INDEX.md)

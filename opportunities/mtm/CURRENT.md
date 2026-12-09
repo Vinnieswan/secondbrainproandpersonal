@@ -26,7 +26,7 @@ Vinnie deprioritized 2026-12-09; CSM owns renewal; Vinnie not tracking.
 
 ## December 9, 2026 (1:30 PM ET call) — Enterprise contract and updated pricing
 
-[Transcript](transcripts/meetings/granola/2026-12-09-mtm-reducto-enterprise-contract-and-updated-pricing.md) (full Granola transcript). Vinnie and Grace Riley with Max Kostovetski, Amanda Roth, Jeff Took and Katie Germano (Amanda's manager, first time on a call).
+[Transcript](transcripts/meetings/granola/2026-12-09-mtm-reducto-enterprise-contract-and-updated-pricing.md) (full Granola transcript) · [Gong transcript](transcripts/meetings/gong/747538550128968472.md) (full, imported 2026-12-09 evening; consistent with the facts below, nothing new). Vinnie and Grace Riley with Max Kostovetski, Amanda Roth, Jeff Took and Katie Germano (Amanda's manager, first time on a call).
 - **Pricing shown (Vinnie):** Growth today is $31,500 platform fee plus $8,694 commitment at $0.02 per credit ($40,194); Enterprise is $58,694, an $18,500 yearly difference, commitment unchanged. MTM asked whether Enterprise's $50K is a cap; Vinnie said no, platform fee is fixed and usage above the commitment is pay-as-you-go. A credit equals a page; rates are per endpoint (Extract $0.02, Parse $0.01, Split $0.02 per page) and apply to QA, UAT and production. Enterprise adds SSO, role-based access control, unlimited Studio seats and a dedicated Teams support channel; hybrid VPC could be supported later (not offered today).
 - **Customer (MTM):** an MTM attendee said they have spent only about $2,500 on usage on top of the $31,500 fee (our Dec 8 billing read was $393.70 for the contract year; not reconciled). SSO and RBAC confirmed as what matters. Max: no set timeline, sooner is better for security, and the security team would want to look at VPC. Katie wants an internal conversation, since this was her first look. Jeff: MSA, SLA, DPA and BAA are in place, so only the order form changes, "very minimal". Katie asked for the quote shown on screen; Vinnie agreed to send it and the rate card. MTM expects to respond early next week.
 - **Not said on the call:** an economic buyer, approver or signer; a specific pain beyond wanting SSO and RBAC as use spreads; any competitor; a deadline.
@@ -74,3 +74,14 @@ New facts that change the picture:
 ## December 7, 2026 — folder opened for the Wednesday pricing call
 
 No MTM folder existed. Wednesday Dec 9, 1:30–2:00 PM ET, with Amanda Roth, Max Kostovetski, Jeff Took (procurement), Grace and Shahaf. Usage given for that prep: 5,064 pages in October, 6,966 in November, 16,520 year to date, 53% Extract / 44% Parse. BAA is signed. Asks on the call: SSO/Entra ID, RBAC, cost centers, budgets and audit. The Enterprise price is not sourced. The Dec 2 recap draft to Jeff Took is unsent. (C-0016)
+
+<!-- gong-archive-revision:b5d0e89938b2da448022b526df05a5f3d601ec5e00b30e2d2bc47e2298da12dd -->
+## December 9, 2026 — Gong archive evidence added
+
+Preserved 5 verified matching call transcripts, dated 2026-06-11 through 2026-12-09. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [MTM<>Reducto Enterprise Contract and Updated Pricing](transcripts/meetings/gong/747538550128968472.md), provider date 2026-12-09T10:30:35-08:00.
+
+Gong-generated historical summary: Grace and Vinnie from Reducto, along with Jeffrey, Katie and Max from MTM, discussed transitioning MTM to an enterprise plan featuring SSO and RBAC. Vinnie proposed an updated order form increasing the annual platform fee to $50,000, and the parties agreed to follow up early next week after the MTM team conducts an internal review of the proposal and rate card details.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.

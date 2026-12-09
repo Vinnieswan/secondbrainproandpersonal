@@ -1,7 +1,6 @@
-# Travelers — Gong calls
+# Travelers — Gong call archive
 
-No Gong calls saved yet. The hourly workspace + Gong sync matches calls to this account through `migration/accounts.json`.
+Checked 2026-12-09T23:16:47.320Z. 0 verified matching calls. Full text is stored in this private repository.
 
-## Coverage check — December 3, 2026
+No verified match is not proof no calls exist. Unlinked records with insufficient identity and calls absent from the source archive cannot be assigned.
 
-A read-only query of the Reducto Gong archive (`calls.reducto.ai`) on Dec 3, 2026 found **0 Travelers calls**: no matching account, call title or travelers.com participant, and no calls with Sri Kundur, Tyler Lauretti, Alfonso Graceffa, Joseph Menezes or Brian Budris. A full-text match for "Travelers" in a WNS Global Services call (`6309051361141432009`, Nov 25) is an unrelated demo label, not Travelers engagement. Query results: [../../../sources/gong/2026-12-03-gong-sweep.json](../../../sources/gong/2026-12-03-gong-sweep.json).

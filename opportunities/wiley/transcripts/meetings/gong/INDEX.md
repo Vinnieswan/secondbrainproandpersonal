@@ -1,6 +1,6 @@
 # Wiley — Gong call archive
 
-Checked 2026-11-10T17:45:23.320252+00:00. 2 verified matching calls. Full text is stored in this private repository.
+Checked 2026-12-09T23:16:47.320Z. 2 verified matching calls. Full text is stored in this private repository.
 
 No verified match is not proof no calls exist. Unlinked records with insufficient identity and calls absent from the source archive cannot be assigned.
 

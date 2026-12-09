@@ -97,3 +97,30 @@ Gong-indexed next steps (historical; completion unverified):
 - Henry will coordinate with Joseph to schedule additional time with Amanda to address coding and modifier issues. — source seconds [295.760009765625]
 - Amanda, Julian, and Katie will discuss internally whether to move forward with the Reducto workflows product. — source seconds [1659.699951171875, 1682.9200439453125]
 - Henry will schedule a follow-up demo session with Vivens if requested. — source seconds [540.1099853515625]
+
+<!-- gong-archive-revision:b5d0e89938b2da448022b526df05a5f3d601ec5e00b30e2d2bc47e2298da12dd -->
+# MTM — historical Gong source context
+
+Imported 2026-12-09T23:16:47.320Z. These are Gong-generated summaries, not newly verified deal status. Later customer evidence takes precedence. Seller product/pricing claims are historical statements, not validated commitments. Follow the full transcripts for speaker attribution and timestamps. An action mentioned on a call is not evidence it was completed.
+
+## 2026-12-09T10:30:35-08:00 — MTM<>Reducto Enterprise Contract and Updated Pricing
+
+[Full available transcript](../transcripts/meetings/gong/747538550128968472.md) · [Original Gong call](https://us02-20917.app.gong.io/call?id=747538550128968472)
+
+Gong-generated summary: Grace and Vinnie from Reducto, along with Jeffrey, Katie and Max from MTM, discussed transitioning MTM to an enterprise plan featuring SSO and RBAC. Vinnie proposed an updated order form increasing the annual platform fee to $50,000, and the parties agreed to follow up early next week after the MTM team conducts an internal review of the proposal and rate card details.
+
+- Meeting Agenda: Vinnie introduced the Enterprise plan for Reducto, highlighting the importance of SSO and RBAC for MTM's expanding use cases.
+- Enterprise Features: The Enterprise plan includes SSO, role-based access control, unlimited studio seats, a dedicated support team via Teams, and potential support for hybrid VPC.
+- Pricing Structure: Vinnie outlined a shift from the current growth plan to an enterprise plan, which involves an $18,500 annual increase in the platform fee while maintaining the current usage commitment.
+- Usage Model: Vinnie clarified that the usage model is based on a rate card per endpoint, where one credit is equivalent to one page, and costs apply across all environments including QA, UAT, and production.
+- Pay-as-you-go: Max confirmed that even with the enterprise commitment, MTM can still exceed the usage limit on a pay-as-you-go basis, similar to the current growth plan.
+- Current Spend: Max noted that MTM's current spend on the growth plan consists of a $31,500 annual platform fee plus $2,500 in actual usage.
+- Internal Review: Katie requested an internal conversation to discuss the proposed enterprise features before providing a decision to the Reducto team.
+- Implementation Timeline: Max indicated there is no specific timeline for the enterprise transition, though he noted that security improvements are a priority and the team is interested in the VPC option.
+- Contractual Status: Jeffrey confirmed that since the MSA, SLA, DPA, and BAA are already in place, moving to the enterprise plan would only require an update to the order form.
+- Next Steps: Vinnie agreed to send the quote and additional details to the MTM team, with a follow-up expected early next week.
+
+Gong-indexed next steps (historical; completion unverified):
+
+- Vinnie will send the enterprise plan quote, rate card details, and relevant supporting information to the MTM team. — source seconds [584.3359985351562, 827.0059814453125, 924.7559814453125]
+- Katie, Max, and Jeffrey will hold an internal discussion regarding the enterprise plan and provide feedback to Vinnie early next week. — source seconds [811.1859741210938, 911.676025390625]

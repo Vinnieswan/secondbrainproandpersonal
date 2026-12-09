@@ -1,6 +1,6 @@
-# next energy — Gong call archive
+# NextEra Energy — Gong call archive
 
-Checked 2026-11-19T23:59:05.975610+00:00. 4 verified matching calls. Full text is stored in this private repository.
+Checked 2026-12-09T23:16:47.320Z. 4 verified matching calls. Full text is stored in this private repository.
 
 No verified match is not proof no calls exist. Unlinked records with insufficient identity and calls absent from the source archive cannot be assigned.
 
