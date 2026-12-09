@@ -7,8 +7,8 @@
  "source": "Claude chat log (~/.claude/projects)",
  "source_host": "claude-desktop",
  "started_at": "2026-12-08T21:10:23.485Z",
- "last_message_at": "2026-12-09T02:26:45.611Z",
- "exported_at": "2026-12-09T02:26:45+00:00",
+ "last_message_at": "2026-12-09T02:28:51.736Z",
+ "exported_at": "2026-12-09T02:28:52+00:00",
  "coverage": "visible user messages and Claude replies only. Tool calls and their output, internal reasoning, system instructions, subagent work and injected reminders are left out; recognizable credentials are redacted, and colleagues' full names are replaced with their coaching codes. Files the chat created are in the account folder, not here.",
  "messages": [
   {
@@ -165,6 +165,21 @@
    "role": "user",
    "at": "2026-12-09T02:26:45.611Z",
    "text": "and yes put the doc in my second brain please\n\n<widget_context_hint>Interactive widgets in this conversation: mcp__reducto-office__open_editor. To read a widget's current state, call mcp__ccd_session__read_widget_context with the widget's tool_name.</widget_context_hint>"
+  },
+  {
+   "role": "claude",
+   "at": "2026-12-09T02:27:17.745Z",
+   "text": "Saving the docx and a full-text copy to DHL's sources now. Next I'll link it from the DHL notes and add the lesson to `brain/`.\n\nFilipe's success criteria doc is now in your GitHub repo, and I've added the lesson from it to `brain/`. Everything is confirmed on GitHub (commit c5423483).\n\n**The doc** is in DHL's sources folder:\n- [2026-11-30-reducto-success-criteria-poc.docx](opportunities/dhl/sources/email/2026-11-30-reducto-success-criteria-poc.docx): the original file.\n- [2026-11-30-reducto-success-criteria-poc.md](opportunities/dhl/sources/email/2026-11-30-reducto-success-criteria-poc.md): the full text with a source note (Filipe's Nov 30 email, the date I saved it, a file fingerprint). I checked that every line of the original is in it.\n\nI put the doc itself in DHL's folder rather than `brain/`. The repo's rules keep customer documents out of `brain/` and have `brain/` pages link to them instead.\n\n**In `brain/`:** I updated the \"buyer-owned evaluation\" play ([buyer-owned-evaluation.md](brain/plays/buyer-owned-evaluation.md)) and added an entry to `brain/log.md`. The play links to the saved doc as evidence and now says:\n- **What happened:** buyer criteria docs can have two tiers. One is a short list of pass/fail gates that apply \"regardless of the overall score\". The other is a longer scored table, and Filipe's doc never says how that score is worked out.\n- **Lesson:** separate the gates from the scored items early. Ask how the score is calculated and what score passes, so the readout doesn't report only the gates.\n\n**DHL notes:** the deck notes and the DHL log now link to the original. The log also records the question for tomorrow: how DHL scores the 16 capabilities."
+  },
+  {
+   "role": "user",
+   "at": "2026-12-09T02:28:44.549Z",
+   "text": "also can you share the deck with Ryan Clymer? how would we do that?\n\n<widget_context_hint>Interactive widgets in this conversation: mcp__reducto-office__open_editor. To read a widget's current state, call mcp__ccd_session__read_widget_context with the widget's tool_name.</widget_context_hint>"
+  },
+  {
+   "role": "claude",
+   "at": "2026-12-09T02:28:51.736Z",
+   "text": "I can't share it for you: my tools can't change who can see the deck. You can do it yourself in under a minute:\n\n1. Open the deck: https://claude.ai/artifact/Daa7zfZ3Tj2LThuDGHfdt4\n2. Click **Share** in the top right.\n3. Add Ryan by name or his Reducto email. Or choose your organization, if you want anyone at Reducto to be able to open it.\n4. Send him the same link. Until you share it, the link won't open for anyone but you.\n\nThings to know before you share:\n- **Ryan will see your speaker notes.** That includes the pricing guidance on slide 4 about not quoting a cost per transaction. That's fine internally; just know it's there.\n- **On-Prem $250K is below the Deal Desk floor ($350K).** He'll see that number as proposed pricing.\n- **Present from your screen.** You're the one typing into the mutual action plan live, so he only needs to view it.\n\nIf you'd rather not change who can see the deck, I can send him the PDF (`opportunities/dhl/deliverables/2026-12-09-dhl-poc-plan-and-pricing.pdf`) on Slack or by email. That needs your OK, and it won't include your speaker notes."
   }
  ]
 }
