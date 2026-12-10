@@ -29,9 +29,21 @@ Marsh Risk and Guy Carpenter together also earned about $0.4B of interest on cli
 
 ## 2. How they make money
 
-Per the FY2025 10-K, Marsh Risk and Guy Carpenter earn **commissions and fees**. Commissions are usually a share of the premium the client pays; fees are often negotiated in advance by risk and service. Mercer earns **client fees**, **commissions** on health-insurance placements, and **asset- and member-based fees**. Marsh Management Consulting earns **client fees**. Marsh Risk also gets **other compensation from insurers**, for example for consulting, analytics and admin services.
+**Brokerage 101.** An insurance broker works for the buyer, a company that needs insurance. It packages up the client's risks, shops them to insurers (also called "carriers"), negotiates price and terms, and gets the policy issued ("placed"). The broker is mostly paid a **commission**, a percentage of the premium the client pays the insurer, and sometimes a **flat fee** from the client instead. So when premiums go up, Marsh earns more without doing more work, and when they fall it earns less for the same work. **Guy Carpenter** does the same job one level up: it brokers **reinsurance**, which is insurance that insurance companies buy for themselves. **Mercer** advises employers on employee benefits such as health plans, on retirement plans and on investments.
 
-The 10-K names the revenue drivers: **premium rates, how much risk clients retain, insured values, and new and lost business.** Marsh controls only the last one directly.
+**How each business gets paid** (from the FY2025 10-K, in plain words; dollar examples are illustrative, not Marsh figures):
+- **Marsh Risk:** mostly commissions from insurers, plus fees agreed with clients up front. *Example:* a 10% commission on a $1M property premium = $100K. Insurers also pay Marsh **"other compensation"** on top of commissions, for data, analytics and admin work Marsh does for them.
+- **Guy Carpenter:** commissions and fees on the reinsurance it places. It's the same model, but the client is an insurance company.
+- **Mercer:** **client fees** for advice; **commissions** from health insurers when it places an employer's health plan; **asset-based fees**, a percentage of the retirement or investment money it manages (*example:* 0.5% of a $100M pension fund = $500K a year); and **member-based fees**, a charge per employee covered.
+- **Marsh Management Consulting (Oliver Wyman):** client fees for consulting projects, like any consulting firm.
+
+**What moves revenue up or down.** The 10-K lists four drivers:
+- **Premium rates:** what insurers charge. The market sets them, not Marsh.
+- **How much risk clients keep:** when a client takes a bigger deductible or self-insures, it buys less insurance, so the premium and Marsh's commission shrink.
+- **Insured values:** the dollar value of what's covered, such as buildings and payroll. When those rise, premiums rise.
+- **New and lost business:** winning clients and keeping them at renewal.
+
+**Why it matters:** Marsh can't control the first three. What it does control is winning clients, keeping them at renewal and serving them cheaply, and that is where Doc Agents help. Faster, cleaner submissions win business (use case 2), accurate quote and policy comparisons keep renewals (1, 3), and less manual reading lowers the cost to serve every account (4–7).
 
 ## 3. The pressure right now
 
