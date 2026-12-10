@@ -16,6 +16,10 @@
 - **Newest source:** Salesforce email Tasks, Dec 7, 11:40–11:52 AM ET (6 step-1 sends)
 <!-- snapshot:end -->
 
+## December 10, 2026 — Doc Agents brief for Arth expanded
+
+Expanded the [Doc Agents use-case brief](deliverables/2026-12-10-doc-agents-use-cases.md) for Arth (C-0024 prep): added a short summary, the soft-market pressure on commissions (Q3 2026 rates down 5%, property down 10%), a make-more-money lever table, cost base (compensation about 58% of FY2025 revenue, secondary source), a use-case table with owner, incumbent overlap and agent steps, and a proposed path with Clive. No Reducto run or buyer validation behind the use cases. The Arth session itself is not recorded here.
+
 ## December 8, 2026 — six step-1 emails sent
 
 Salesforce logged six step-1 emails sent Dec 7, 11:40–11:52 AM ET: Luis Ticas, Meredith Cheong, Yusuf Supriyanto, Sowmya Yelamanchili, Rodrigo Prado Sepúlveda and Samuel Attwood. Meredith Cheong and Yusuf Supriyanto were out of office until Dec 8. Sam Attwood is on leave until late January, and his auto-reply suggests Janice Dawkins. The bodies were not copied here. The Dec 15 Clive Foley meeting is unchanged.
