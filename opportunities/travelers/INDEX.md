@@ -5,6 +5,7 @@ Canonical private opportunity folder for The Travelers Companies, Inc. (traveler
 ## Start here
 
 - [Current context](CURRENT.md)
+- [Cold-call script, Dec 10, 2026](deliverables/2026-12-10-cold-call-script.md)
 - [Baseline dossier (Markdown)](outputs/dossier/dossier.md) · [HTML](outputs/dossier/dossier.html) · [Landing inputs](outputs/dossier/landing-inputs.json) — initial research, Dec 3, 2026
 - [Draft: Sri Kundur r-1 re-engagement, Dec 3 (Gmail draft, not sent)](outputs/drafts/2026-12-03-sri-kundur-reengagement.md)
 - [Dossier refresh state](sources/dossier-refresh-state.json)
