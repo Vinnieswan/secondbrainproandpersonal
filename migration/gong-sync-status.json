@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "requested_at": "2026-10-28",
-  "updated_at": "2026-12-10T00:17:05.953Z",
+  "updated_at": "2026-12-10T01:30:38.087Z",
   "status": "complete-accessible-verified-archive-with-gaps",
   "server_name": "gong_reducto_mcp",
   "server_url": "https://calls.reducto.ai/mcp",
@@ -12,12 +12,9 @@
   "connection_evidence": {
     "active_chat_tools_available": true,
     "successful_source_reads": true,
-    "verified_at": "2026-12-10T00:17:05.953Z",
+    "verified_at": "2026-12-10T01:30:38.087Z",
     "tools_used": [
-      "list_calls",
-      "sql",
-      "get_call",
-      "get_transcript"
+      "sql"
     ]
   },
   "next_action": "Discover new or changed calls using provider synced_at, recheck new account mappings, retry unresolved identity gaps when evidence changes; stage full captures and run import_gong_captures.py then workspace_sync.py.",
@@ -861,16 +858,16 @@
   ],
   "ongoing_collection": {
     "status": "current-with-pending-transcript-and-identity-gaps",
-    "checked_at": "2026-12-10T00:17:05.953Z",
+    "checked_at": "2026-12-10T01:30:38.087Z",
     "connection_recovered": true,
-    "last_successful_incremental_synced_at": 1796858543722,
+    "last_successful_incremental_synced_at": 1796861840854,
     "detail": "Preserved the December 3 Plante Moran full available transcript (22 contiguous source chunks). Leader Bank has no mapped opportunity. DHL and Twitch still have no source transcript chunks. Existing unresolved identity gaps remain."
   },
   "ongoing_collection_status": "current-with-pending-transcript",
   "latest_collection_attempt": {
     "status": "success-no-new-mapped-calls",
-    "checked_at": "2026-12-10T00:17:05.953Z",
-    "detail": "Incremental check from synced_at 1796855630169 (1h overlap): 4 calls, 2316 archive calls. No new calls for mapped accounts. Held unmapped (no account in migration/accounts.json): Copper Digital 2351845290822624339, Leader Bank on-site workshop 9214121388444247546; PRO-spectus and Profound already held. DHL 2373976150189434661 and Twitch 1340184002411262234 still have zero source chunks."
+    "checked_at": "2026-12-10T01:30:38.087Z",
+    "detail": "Incremental check from synced_at 1796858543722 (1h overlap): 4 calls, 2317 archive calls. One new call: AMCA 'Chat with Reducto' 8430286900141322329 (2026-12-09, 18 chunks), held because no AMCA account exists in migration/accounts.json. Profound, Copper Digital and Leader Bank already held. DHL 2373976150189434661 and Twitch 1340184002411262234 still have zero source chunks."
   },
   "mtm_import": {
     "imported_at": "2026-12-08T21:14:46.542Z",
