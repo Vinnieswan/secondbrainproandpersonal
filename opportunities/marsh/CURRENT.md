@@ -18,7 +18,7 @@
 
 ## December 10, 2026 — Doc Agents brief for Arth expanded
 
-Expanded the [Doc Agents use-case brief](deliverables/2026-12-10-doc-agents-use-cases.md) for Arth (C-0024 prep): added a short summary, the soft-market pressure on commissions (Q3 2026 rates down 5%, property down 10%), a make-more-money lever table, cost base (compensation about 58% of FY2025 revenue, secondary source), a use-case table with owner, incumbent overlap and agent steps, and a proposed path with Clive. No Reducto run or buyer validation behind the use cases. The Arth session itself is not recorded here.
+Expanded the [Doc Agents use-case brief](deliverables/2026-12-10-doc-agents-use-cases.md) for Arth (C-0024 prep): added a short summary, the soft-market pressure on commissions (Q3 2026 rates down 5%, property down 10%), a make-more-money lever table, cost base (compensation about 58% of FY2025 revenue, secondary source), a use-case table with owner, incumbent overlap and agent steps, and a proposed path with Clive. No Reducto run or buyer validation behind the use cases. The Arth session itself is not recorded here. Same brief also saved as a [Google Doc](https://docs.google.com/document/d/1zO2UmnMUqj17mpRIUipRK6cycSsStQnkSZss71vkZ0w/edit) in Vinnie's Drive (not shared).
 
 ## December 8, 2026 — six step-1 emails sent
 
