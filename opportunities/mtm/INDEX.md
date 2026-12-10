@@ -5,6 +5,7 @@ Existing Reducto customer (since Dec 2025) expanding from ambulance claims into 
 ## Current context
 - [Snapshot and dated log](CURRENT.md)
 - [Account brief: history, workloads, people, MEDDPICC, risks](account-brief.md)
+- [December 10 dossier refresh](updates/dossier/2026-12-10T040500Z.md) — first refresh; Dec 11 transit Connect still on Vinnie's calendar. [Refresh state](sources/dossier-refresh-state.json)
 
 ## Deliverables
 - [Dec 9 renewal deck: Growth vs Enterprise (Claude Slides, Reducto Design System)](https://claude.ai/artifact/YYVNqsrg4qz7dwiauThzvh) · [source](outputs/2026-12-09-mtm-renewal-deck-source/)

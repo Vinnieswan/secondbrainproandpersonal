@@ -1,5 +1,7 @@
 # Servus Credit Union
 
+- [December 10 dossier refresh](updates/dossier/2026-12-10T040500Z.md) — Richard Parnell requested Trust Center access Dec 9 (approval pending, C-0122). [Dossier](outputs/dossier/dossier.md) · [refresh state](sources/dossier-refresh-state.json)
+
 - [December 7 key risks refresh](outputs/2026-12-07-key-risks-refresh.md) — eight ranked risks and the three highest-leverage moves before and after the Dec 9 Security Assessment.
 
 - [December 3 draft reply to Boyan's deployment questions](outputs/2026-12-03-boyan-deployment-questions-reply-draft.md) — **sent Dec 4, 12:29 a.m. ET** ([sent copy](sources/email/2026-12-04-seller-deployment-answers.md)); on-prem, SaaS and Kubernetes answers based on [Sid's Slack replies](sources/slack/2026-12-03-sid-deployment-timeline-thread.md).

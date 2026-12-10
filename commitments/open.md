@@ -1,6 +1,6 @@
 # Open commitments
 
-As of **Wed Dec 9, 2026, 5:35 PM ET** (PM sweep: added C-0119–C-0121 from the Mel 1:1 and Slack; notes on C-0001, C-0003, C-0045, C-0086, C-0100, C-0106, C-0111. Earlier: Hexaware Salesforce: closed C-0112 and C-0113. Earlier: MTM: C-0066, C-0106, C-0109, C-0016, C-0108, C-0094 and C-0032 reassigned from Vinnie to the CSM; C-0107 unchanged, CSM follows up. Earlier: GW: C-0095 snoozed to 2026-12-14. Earlier: Hexaware commercial call and NextEra trial: added C-0110–C-0118; C-0021 done. Earlier: Levy follow-up to Thomas: closed C-0031. Earlier: Chief of Staff, MTM Dec 9 call: added C-0106–C-0109; C-0016 sourced-price part done. Earlier: AM sweep: no new items; C-0096 and C-0097 moved to Overdue. Earlier: PM capture sweep added C-0095–C-0100; daily to-do closed C-0092; notes added to C-0095, C-0036, C-0011, C-0009. Earlier: PM capture sweep added C-0095–C-0100. Earlier: daily to-do added C-0093; AM sweep added C-0091–C-0092, closed C-0089) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 102 open · 38 closed in [done.md](done.md)
+As of **Thu Dec 10, 2026, 12:05 AM ET** (daily dossiers: added C-0122 Servus Trust Center; note on C-0066. Earlier: PM sweep: added C-0119–C-0121 from the Mel 1:1 and Slack; notes on C-0001, C-0003, C-0045, C-0086, C-0100, C-0106, C-0111. Earlier: Hexaware Salesforce: closed C-0112 and C-0113. Earlier: MTM: C-0066, C-0106, C-0109, C-0016, C-0108, C-0094 and C-0032 reassigned from Vinnie to the CSM; C-0107 unchanged, CSM follows up. Earlier: GW: C-0095 snoozed to 2026-12-14. Earlier: Hexaware commercial call and NextEra trial: added C-0110–C-0118; C-0021 done. Earlier: Levy follow-up to Thomas: closed C-0031. Earlier: Chief of Staff, MTM Dec 9 call: added C-0106–C-0109; C-0016 sourced-price part done. Earlier: AM sweep: no new items; C-0096 and C-0097 moved to Overdue. Earlier: PM capture sweep added C-0095–C-0100; daily to-do closed C-0092; notes added to C-0095, C-0036, C-0011, C-0009. Earlier: PM capture sweep added C-0095–C-0100. Earlier: daily to-do added C-0093; AM sweep added C-0091–C-0092, closed C-0089) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 102 open · 38 closed in [done.md](done.md)
 Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ---
@@ -96,6 +96,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Account:** [mtm](../opportunities/mtm/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open — no invite on calendar; no MTM meeting in Granola as of 4:40 PM Dec 4
 - **Dec 8:** still no meeting or pipeline. Full thread shows Amanda sent the field spec Oct 23 and followed up Nov 2, Nov 13 and Nov 30; Vinnie promised Oct 26–27, then Friday Dec 4. She is on Grace's Dec 8 product email and may join Wednesday's pricing call. [thread](../opportunities/mtm/sources/email/2026-08-18-mtm-connect-transit-amanda-mcatee.md)
 - **Dec 9:** Reassigned from Vinnie to the CSM (renewal opp owner). Handed to CSM per Vinnie 2026-12-09. Vinnie deprioritized MTM and is not tracking.
+- **Dec 10 (dossier refresh):** Vinnie's own invite "MTM <> Reducto Connect", Fri Dec 11 12:30 PM ET, with Amanda McAtee and Aaron Ammon is still on his calendar (created Dec 8; MTM not accepted). Decide: hold with Grace, hand over, or reschedule. [evidence](../opportunities/mtm/sources/calendar/2026-12-11-mtm-reducto-connect.md)
 
 ### C-0075 · Rotate the GitHub token pasted in #vinnie-daily
 - **Owner:** Vinnie · **For:** self (security) · **Due:** 2026-12-04 (Fri)
@@ -349,6 +350,12 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 ---
 
 ## ⚪ No date stated
+
+### C-0122 · Servus: approve Richard Parnell's Trust Center access request
+- **Owner:** Vinnie (or any Vanta admin) · **For:** Richard Parnell (Servus security architect) · **Due:** 2026-12-10
+- **What:** Richard asked Vanta for full Trust Center access Dec 9, 5:48 PM ET ("I'm a prospective customer"). Devin's triage recommends Approve. Approve in Vanta, then let Richard know. Security's on-prem vs Hybrid VPC answer is expected by Fri Dec 11.
+- **Source:** [Vanta email, Gmail 1a25cfe96a710aff](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1884140620544543487) · [#trust-center](https://reductoai.slack.com/archives/C0B3ANFMU1L/p1796856549470539?thread_ts=1796856518.059299&cid=C0B3ANFMU1L)
+- **Account:** [servus-credit-union](../opportunities/servus-credit-union/CURRENT.md) · **Added:** 2026-12-10 · **Status:** open
 
 ### C-0120 · Servus: plan an on-site visit in Alberta with Daniel
 - **Owner:** Vinnie · **For:** Mel · **Due:** none stated

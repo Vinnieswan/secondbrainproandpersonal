@@ -1,0 +1,14 @@
+# Mercor — internal Slack, Dec 9, 2026 (excerpts and summary)
+
+Retrieved 2026-12-10 04:05 UTC by the daily dossier refresh (Slack search `Mercor` after 2026-12-08, all channel types, 20 newest hits; plus `#internal-mercor` thread read). Internal Reducto messages only; no customer message in this window. Summaries, not full text.
+
+| Time (ET) | Channel | Who | What |
+|---|---|---|---|
+| Dec 9, 1:46 PM | #team-fde-infra | Lijie Zhou → Margaret (bot) | Asked to block **Fri Dec 11, 10:00 AM–3:00 PM PT** for Raunak, Erica, Lijie, Joe and Alex for a "Mercor office visit". Bot confirmed the hold at 1:49 PM. [link](https://reductoai.slack.com/archives/C0BUM954E8L) |
+| Dec 9, 2:35 PM | #team-fde-infra | Lijie Zhou | Preinstaller package already sent; Mercor is testing it in their AWS account inside a dedicated Reducto VPC. Asked for a deployment checklist in the Scale/EIQ format. |
+| Dec 9, 6:48–7:22 PM | #team-fde-infra | Margaret (bot) | Created "Reducto <> Mercor Deployment Checklist" (Drive) and opened PR `reductoai-collab/mercor-onprem-infra#1` (terraform + values for Streaq, Parse Pro, OCR v4, DeepSeek, gVisor; Mercor values left as placeholders). Circleback has no storage/networking details for Mercor; the Dec 7 technical call transcript is not shared. |
+| Dec 9, 2:45 PM | #team-mle | Raubot (for Raunak) | Mercor offered Reducto ~500 raw handwritten pages (non-European/Asian scripts), training-licensable, at ~$0.75/page; three samples shared for the ML team to judge. |
+| Dec 9, ~3:00–6:00 PM | #internal-mercor | Devin, Arth, Alex Quach, Erica Hsu | Benchmark on 7 labelled Mercor pages. Construction sheets: on-prem (DeepSeek + OCR v4) F1@0.5 0.810–0.972 vs hosted Terra+GCV 0.910–0.995; most of the drop is DeepSeek vs Terra, OCR v4 adds a coverage drop. On-prem was faster (198–381 s vs 573–977 s hosted on a shared endpoint). Erica reran on-prem with watermarks/figure words and the decision model; results uploaded 10:57 PM. |
+| Dec 9, 10:13 PM | #internal-mercor | Mark Terwilliger (finance/ops) | On the $250K VPC order form: billed quarterly. Page 1 says no minimum commitment for VPC usage; additional term #7 says VPC usage counts toward the commit of a later order form (the $1.5M hosted commit). Asked whether pooling was intended, the expected VPC vs hosted volume, and when VPC usage will flow into Metronome. Tracking one commit across two Metronome contracts (Growth and Enterprise) is hard today. [link](https://reductoai.slack.com/archives/C0C6FRF1G4B/p1796872413220659) |
+| Dec 9, 10:27 PM | #internal-mercor (thread) | Henry Plagemann | "First bullet is intended" (pooling is intended). |
+| Dec 9, 10:55 PM | #internal-mercor (thread) | Henry Plagemann | Lion's share is hosted (~$1.4M "I want to say"); Grace or Arth should know the split. Go-live date: not sure. |

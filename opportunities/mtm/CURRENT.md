@@ -1,12 +1,12 @@
 # MTM — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-09
+## Snapshot — as of 2026-12-10
 
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** expansion of an existing customer (won 2025-12-04). Salesforce "MTM | Renewal | Q4 2026" is the CSM's: $40,194, close 2026-12-31, 1. Discovery, forecast Omitted (read 2026-12-09 2:25 PM ET). Not re-staged here
-- **Next step:** CSM owns the renewal; Vinnie not tracking — due 2026-12-15 (C-0107; CSM follows up)
+- **Next step:** CSM owns the renewal; Vinnie not tracking — due 2026-12-15 (C-0107; CSM follows up). Open decision: Vinnie's own Fri Dec 11, 12:30 PM ET "MTM <> Reducto Connect" with the transit team (Amanda McAtee, Aaron Ammon) is still on his calendar; MTM has not accepted ([evidence](sources/calendar/2026-12-11-mtm-reducto-connect.md))
 - **Last customer touch:** 2026-12-09 — "Enterprise Contract and Updated Pricing" call ([transcript](transcripts/meetings/granola/2026-12-09-mtm-reducto-enterprise-contract-and-updated-pricing.md)); earlier call 2026-12-02 ([notes](transcripts/meetings/granola/2026-12-02-mtm-reducto-subscription-review.md))
 - **We owe them:** handed to the CSM 2026-12-09 (C-0106 quote and rate card, C-0109 Deal Desk, C-0108 quiet-account check, C-0016 proposal and the unsent Dec 2 recap, C-0066 transit pipeline, C-0094 driver's-license pipeline, C-0032 Teams channel). Vinnie not tracking
 - **They owe us:** an internal discussion and a response on Enterprise, expected 2026-12-15 (C-0107; Katie Germano, Jeff Took, Amanda Roth, Max Kostovetski; no named owner). CSM follows up
@@ -15,6 +15,11 @@
 - **Risks:** MTM says it spent only about $2,500 on usage on top of the $31,500 fee (our own Dec 8 billing read was $393.70 in the contract year; the two are not reconciled) and the commit is $8,694; Enterprise is +$18,500 a year for SSO and RBAC with no stated pain or deadline; today's $31,500 Growth fee is above the $25,000 Growth list; term ends Dec 31 and auto-renews at Growth if MTM does not move; Vinnie deprioritized 2026-12-09; CSM owns the renewal; Vinnie not tracking. Salesforce on this opp is blank and not updated (owned by the CSM)
 - **Newest source:** [Dec 9 call transcript](transcripts/meetings/granola/2026-12-09-mtm-reducto-enterprise-contract-and-updated-pricing.md) · [Dec 9 call prep with Deal Desk dry runs](outputs/2026-12-09-prep-enterprise-pricing-call.md) · [account brief, Dec 8](account-brief.md)
 <!-- snapshot:end -->
+
+## December 10, 2026 — first daily dossier refresh
+
+[Refresh report](updates/dossier/2026-12-10T040500Z.md). The Dec 8 [account brief](account-brief.md) is now the refresh baseline. One open item: the Fri Dec 11, 12:30 PM ET transit "Connect" (created by Vinnie Dec 8, attendees Amanda McAtee and Aaron Ammon, not yet accepted) is still on Vinnie's calendar after C-0066 moved to the CSM. Hold it with Grace, hand it over, or reschedule. Also, Dec 9: MTM IT allow-listed microsoftapps.reducto.ai; Grace sent the remaining Entra steps and asked for the tenant ID (C-0032, CSM).
+
 
 ## December 9, 2026 (after the call) — Debrief with Grace and handoff
 

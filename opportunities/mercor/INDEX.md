@@ -1,5 +1,6 @@
 # Mercor
 
+- [December 10 dossier refresh](updates/dossier/2026-12-10T040500Z.md) — onsite held Fri Dec 11 PT; VPC usage pooling toward the $1.5M commit confirmed intended; on-prem benchmark trails hosted on construction sheets.
 - [December 9 dossier refresh](updates/dossier/2026-12-09T141500Z.md) — onsite proposed Dec 10–11; in-house-only API path, Atlas on-prem and TensorRT gaps flagged.
 - [December 8 dossier refresh](updates/dossier/2026-12-08T150500Z.md) — on-prem images built, cluster test passed; Mercor AWS account ID still needed.
 - [December 7 dossier refresh](updates/dossier/2026-12-07T141000Z.md) — renewal Closed Won in SFDC; on-prem kickoff set by Mercor; CS handoff open.

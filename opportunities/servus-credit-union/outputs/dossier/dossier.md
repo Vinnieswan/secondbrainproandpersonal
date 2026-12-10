@@ -1,6 +1,6 @@
 # Servus Credit Union Reducto Account Dossier
 
-**Prepared November 2, 2026 · Internal account planning · Official domain: [servus.ca](https://servus.ca/)**
+**Prepared November 2, 2026 · Updated December 10, 2026 (deal-state note in §0 only) · Internal account planning · Official domain: [servus.ca](https://servus.ca/)**
 
 Servus offers a broad expansion opportunity, but the strongest starting point is already defined: turn borrower financial statements and credit applications into cited, standardized data for Treasury and credit-risk work. Prove that foundation against Azure Document Intelligence, then expand into repeatable Atlas workflows and document agents that investigate exceptions and draft work for review.
 
@@ -11,6 +11,8 @@ This dossier covers Servus's customer businesses, disclosed subsidiaries, partne
 **Navigate:** [Deal state](#0-deal-state) · [Business lines](#2-business-and-revenue-lines) · [Atlas versus agents](#4-where-to-anchor-reductos-value) · [Document priorities](#5-document-sources-and-priorities) · [Buying committee](#8-buying-committee-and-workflow-owners) · [Business case](#9-reducto-business-case) · [Sources](#10-sources-and-coverage)
 
 ## 0. Deal state
+
+> **Latest deal state, December 10, 2026.** The table below is the November 2 read and is superseded for stage, amount and close: Salesforce on Dec 4 showed 3. Technical & Business Validation, Q4 Best Case, $32,800 Net New ARR, close Dec 23 ([CURRENT.md snapshot](../../CURRENT.md)). Security review is active: Vinnie returned the completed questionnaire Dec 8, and on Dec 9 Richard Parnell (security architect) requested full access to Reducto's Trust Center, not yet approved ([evidence](../../sources/email/2026-12-09-vanta-trust-center-request.md), [refresh report](../../updates/dossier/2026-12-10T040500Z.md)). Internal view: the on-prem vs Hybrid VPC answer is expected by Fri Dec 11.
 
 ### Current opportunity
 
