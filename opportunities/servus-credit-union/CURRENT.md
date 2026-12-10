@@ -6,7 +6,7 @@
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** 3. Technical & Business Validation · Q4 Best Case · $32,800 Net New ARR · CRM close 2026-12-23 (Salesforce, Dec 4)
-- **Next step:** Wait for Richard and Security to review the questionnaire, then book the security discussion (C-0055) — due 2026-12-23
+- **Next step:** Vinnie reviews and sends the 1:1 check-in to Boyan (drafted Dec 10, unsent, in Gmail Drafts) asking for 20 min on Dec 14 or 15: assessment result, decider/signer and Purchasing steps, and whether Dec 23 holds. Meanwhile Richard and Security review the questionnaire; then book the security discussion (C-0055), due 2026-12-23
 - **Last customer touch:** 2026-12-08 — Vinnie sent the completed security questionnaire to Richard Parnell, 3:55 PM ET ([Gmail 1a25770cfd1f69f6](https://mail.google.com/mail/u/0/#all/1a25770cfd1f69f6))
 - **We owe them:** approve Richard Parnell's Reducto Trust Center access request in Vanta (requested Dec 9, 5:48 PM ET; not yet approved; C-0122). If on-prem is chosen, runbook, named engineer and managed-cluster price are not confirmed. The Dec 4 deployment reply to Boyan was sent (C-0017 stays closed). The questionnaire return is closed (C-0092)
 - **They owe us:** Security Assessment outcome and any Security questions (C-0055); reply to the Dec 4 meeting proposals (Security Dec 7–8, Boyan after Dec 9)
@@ -15,6 +15,10 @@
 - **Risks:** Security may push to on-prem (price, timing, staffing); internal Azure build is a credible alternative; Dec 23 is a seller target, not a buyer commitment; competitor is Azure Copilot with Sonnet and our edge is slight, so it may become a price bake-off
 - **Newest source:** [Vanta Trust Center request, Dec 9](sources/email/2026-12-09-vanta-trust-center-request.md) · [Dec 8 sent email, Gmail 1a25770cfd1f69f6](https://mail.google.com/mail/u/0/#all/1a25770cfd1f69f6), thread "Re: Reducto + Servus: mapping architecture, ground truth and next steps"
 <!-- snapshot:end -->
+
+## December 10, 2026 — 1:1 check-in to Boyan drafted (unsent)
+
+Vinnie decided to go to Boyan one-on-one now that the assessment's Dec 9 target has passed. Drafted a short note to Boyan only (no cc), asking for 20 minutes on Mon Dec 14 or Tue Dec 15 to hear where the assessment landed, whether Security needs anything else, and what happens between a positive result and a signature; it keeps the platform-fee advocacy line. [Draft](outputs/2026-12-10-boyan-1-1-check-in-email.md), saved to Gmail Drafts (message `1a261901e2a6d19b`). Not sent. Gmail showed no Servus reply after the Dec 8 questionnaire send at this check; Richard's Trust Center request (C-0122) had no approval seen in Slack.
 
 ## December 9, 2026 (evening) — Richard requested Trust Center access
 
