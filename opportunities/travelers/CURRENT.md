@@ -16,6 +16,10 @@
 - **Newest source:** Gmail sent 2026-12-10 (message 1a25fa1cc38b185c)
 <!-- snapshot:end -->
 
+## December 10, 2026 (midday) | Depalma overlap raised with James
+
+- At 10:56 AM ET Vinnie DMed James Gashi in Slack: their Atlas PG Day email lists don't overlap except Mark Depalma, whom Vinnie already emailed and who is still in James's sequence. Vinnie suggested they both try him by phone today. James's reply is not seen. The internal coordination risk is now raised with James but not resolved (daily dossier check, no other changes).
+
 ## December 10, 2026 | Atlas PG Day sequence sent; Sri bump still unsent
 
 - **Outbound:** the "document review" Atlas PG Day sequence was sent to 17 Travelers contacts. Gmail Date headers span Dec 9, 8:44–9:09 PM PT (Trish Carpenter through Joe DiMaria) and Dec 10, 3:01–3:06 AM PT (Bob Kreuzer through Manish Kumar). Recipients: Manish Kumar, Brennan Sullivan, Sofía Liberatoscioli, Joseph Asaro, Joseph Menezes, Bob Kreuzer, Joe DiMaria, Pete Williams, Jennifer Lynch, Amy Nericcio, Brian Budris, Michelle Flaim, Alfonso Graceffa, Troy Tice, Diane Corcoran, Mark Depalma, Trish Carpenter. Newest sent message checked: `1a25fa1cc38b185c` (Manish Kumar, 3:06 AM PT). Each of the 17 has a completed Salesforce task, subject `[Nooks] [Email Out] [Atlas PG Day ] - document review`, on the Travelers account. No replies from @travelers.com after Dec 8.
