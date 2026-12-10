@@ -45,13 +45,14 @@ Sources: Marsh Q4 2025 news release (Jan 29, 2026); FY2025 Form 10-K, filed Feb 
 - **Why it's hard:** Policies run to hundreds of pages. Every carrier uses its own forms and wording, and endorsements change the base form on pages far from the declarations.
 - **Human review:** The broker confirms every material difference and judges what it means for the client. Coverage interpretation stays with experts.
 - **Documents:** Quotes, proposals, policy forms and endorsements, declarations pages, binders.
-- **Fit:** This is Clive's Quote Comparison roadmap and the Dec 15 demo story. Start here.
+- **Fit:** Commissions follow premium, so winning and keeping renewals is how Marsh grows. A faster, clearer side-by-side of carrier quotes means quicker answers for clients and more time for producers to sell and cross-sell. (Clive's Quote Comparison roadmap; Dec 15 demo. Start here.)
 
 ### 2. Submission and placement package intake
 - **What:** Turn the packet a broker sends to market into clean structured data, flag what is missing or inconsistent, and cite the source page.
 - **Why it's hard:** Packages arrive as mixed PDFs, scans and spreadsheets. Property schedules have thousands of rows, and addresses, values and dates disagree between documents.
 - **Human review:** A broker approves values, exposure data and the final package before it goes to underwriters.
 - **Documents:** Statements of values (SOVs), loss runs from many carriers, ACORD applications, engineering and valuation reports, prior policies.
+- **Fit:** Better and faster submissions to carriers win better terms and more placed premium. Data ingestion is also one of the shared services that Business & Client Services (BCS) is building under Thrive.
 - **Watch out:** WorkBench and Insurants sit close to this. Ask which checks still happen by hand.
 
 ### 3. Binder and policy issuance checks
@@ -59,34 +60,35 @@ Sources: Marsh Q4 2025 news release (Jan 29, 2026); FY2025 Form 10-K, filed Feb 
 - **Why it's hard:** Issued policies arrive weeks later and drift from the quote in small ways that are easy to miss across 100+ pages.
 - **Human review:** A technician decides which differences are errors and negotiates fixes with the carrier.
 - **Documents:** Binder, quote or proposal, issued policy, endorsements, invoice.
-- **Fit:** It targets the placement errors the 10-K flags as a core claim risk. It reuses the same comparison engine as use case 1.
+- **Fit:** E&O claims over placing insurance are a core risk in Marsh's 10-K, and a missed difference between quote and policy is exactly that kind of error. Automating the check also frees technician time, which is the Thrive lever. It reuses the use case 1 engine.
 
 ### 4. Certificates of insurance (COIs)
 - **What:** Check a certificate against the policy and the contract's insurance requirements. In the other direction, read incoming vendor COIs and flag gaps.
 - **Why it's hard:** There is high volume and little standardization. Contract requirements are buried in legal text, and many certificates are scans.
 - **Human review:** A person approves exceptions and anything that changes coverage terms.
 - **Documents:** ACORD 25 and other certificates, contracts and lease insurance clauses, policies and endorsements.
+- **Fit:** COIs are high-volume, repeatable servicing work, the kind Marsh is moving to shared services and lower-cost locations under Thrive. A wrong certificate is also E&O exposure.
 
 ### 5. Claims advocacy packages
 - **What:** Match the claim cost schedule to supporting evidence, line by line, and flag gaps and mismatches before it goes to the insurer.
 - **Why it's hard:** The evidence is thousands of pages of invoices, work orders, time sheets and revised estimates, with credits and duplicates.
 - **Human review:** A claims specialist decides what is supportable and what to present. Anything sent to the insurer is signed off.
 - **Documents:** Proof of loss and cost schedules, invoices, work orders, time sheets, adjuster estimates and reports, policy.
-- **Fit:** The repo's lead Atlas hypothesis (FACS and claims operations teams).
+- **Fit:** Claims advocacy is a client service that supports renewals, and the evidence work is expert-heavy. Cleaner, cited packages save specialist time and lower the risk of an error reaching the insurer. (FACS and claims operations teams.)
 
 ### 6. Reinsurance slips, treaties and bordereaux (Guy Carpenter)
 - **What:** Extract terms from slips and treaty wordings, compare them with the placement, and normalize cedent bordereaux and statements.
 - **Why it's hard:** Wordings are bespoke. Bordereaux arrive in many layouts and need cleaning before they can be analyzed.
 - **Human review:** Brokers and actuaries confirm terms, and reconcile exceptions and accounting.
 - **Documents:** Slips, treaty wordings and endorsements, premium and claims bordereaux, cedent submissions.
-- **Fit:** An open question for this account. There's less research on it, so use it as a discovery topic.
+- **Fit:** Guy Carpenter's $2.5B in FY2025 revenue comes from commissions and fees on reinsurance placements. Faster, cleaner treaty terms and bordereaux help it place business and cut analyst cleanup time. (Ask in discovery: less research so far.)
 
 ### 7. Benefits plan documents (Mercer)
 - **What:** Extract and compare plan terms across carriers and years, and check renewal rates and plan changes against the previous plan.
 - **Why it's hard:** Carrier contracts and summary plan descriptions are long, formats differ, and small plan changes have big employee impact.
 - **Human review:** A benefits consultant validates comparisons and advises the client. Compliance reviews anything filed or sent to employees.
 - **Documents:** Carrier contracts and renewals, plan documents and summary plan descriptions, RFP responses, census files.
-- **Fit:** Mercer is a separate buyer and workflow. Treat it as a later expansion.
+- **Fit:** Mercer's $6.2B in FY2025 revenue includes health commissions and client fees, so faster, accurate renewal comparisons help it keep clients and lower consultant hours per renewal. (Separate buyer from Marsh Risk: a later expansion.)
 
 ## 4. Questions for the call
 
