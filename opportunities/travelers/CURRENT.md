@@ -1,20 +1,27 @@
 # Travelers — current context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-07
+## Snapshot — as of 2026-12-10
 
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** not verified — no Salesforce opportunity verified (account owned by Vinnie); not in forecast
-- **Next step:** Vinnie checks for Sri's slot pick and, if silent, bumps with fresh slots or asks Tyler Lauretti for an intro (C-0068) — due 2026-12-07
-- **Last customer touch:** 2026-11-09 — Sri Kundur's inbound email asking about r-1 ([thread](sources/email/1a1d09c02e7ad477.md)); Vinnie's Dec 3 re-engagement sent, no reply seen as of Dec 4
-- **We owe them:** nothing open; r-1 test on redacted submission attachments offered if Sri engages
-- **They owe us:** Sri to pick a Dec 8–10 slot (C-0068)
+- **Next step:** Vinnie sends the Sri Kundur re-engagement bump (C-0068); a draft is saved in Gmail Drafts as of Dec 10 and has not been sent — due 2026-12-07 (past due). C-0068 stays open
+- **Last customer touch:** 2026-11-09 — Sri Kundur inbound ([thread](sources/email/1a1d09c02e7ad477.md)). Outbound: 'document review' Atlas PG Day sequence sent to 17 Travelers contacts Dec 9 8:44–9:09 PM PT and Dec 10 3:01–3:06 AM PT (Manish Kumar, Brennan Sullivan, Sofía Liberatoscioli, Joseph Asaro, Joseph Menezes, Bob Kreuzer, Joe DiMaria, Pete Williams, Jennifer Lynch, Amy Nericcio, Brian Budris, Michelle Flaim, Alfonso Graceffa, Troy Tice, Diane Corcoran, Mark Depalma, Trish Carpenter). All logged in Salesforce, no replies yet.
+- **We owe them:** send the Sri Kundur bump; draft saved in Gmail Drafts, not sent (C-0068). r-1 test on redacted submission attachments still offered if Sri engages
+- **They owe us:** Sri to reply and pick a slot (C-0068, stays open)
 - **People:** Sri Kundur (Sr. Director, Enterprise Innovation, inbound interest) · champion, decision maker and technical owner not confirmed
 - **MEDDPICC gaps:** all — no meeting, pain, metrics or buyer confirmed yet
-- **Risks:** Sri silent since Nov 9; offered Dec 8 slots lapse today; internal ABM tab for Adel still not confirmed (C-0006)
-- **Newest source:** [Dec 4 dossier refresh](updates/dossier/2026-12-04T143300Z.md)
+- **Risks:** Sri silent since Nov 9; C-0068 bump is past due; internal ABM tab for Adel still not confirmed (C-0006); Mark Depalma is also in James Gashi's sequence 30bab617
+- **Newest source:** Gmail sent 2026-12-10 (message 1a25fa1cc38b185c)
 <!-- snapshot:end -->
+
+## December 10, 2026 | Atlas PG Day sequence sent; Sri bump still unsent
+
+- **Outbound:** the "document review" Atlas PG Day sequence was sent to 17 Travelers contacts. Gmail Date headers span Dec 9, 8:44–9:09 PM PT (Trish Carpenter through Joe DiMaria) and Dec 10, 3:01–3:06 AM PT (Bob Kreuzer through Manish Kumar). Recipients: Manish Kumar, Brennan Sullivan, Sofía Liberatoscioli, Joseph Asaro, Joseph Menezes, Bob Kreuzer, Joe DiMaria, Pete Williams, Jennifer Lynch, Amy Nericcio, Brian Budris, Michelle Flaim, Alfonso Graceffa, Troy Tice, Diane Corcoran, Mark Depalma, Trish Carpenter. Newest sent message checked: `1a25fa1cc38b185c` (Manish Kumar, 3:06 AM PT). Each of the 17 has a completed Salesforce task, subject `[Nooks] [Email Out] [Atlas PG Day ] - document review`, on the Travelers account. No replies from @travelers.com after Dec 8.
+- **Sri Kundur (C-0068):** the bump is past due (due 2026-12-07). A re-engagement draft is saved in Vinnie's Gmail Drafts as of Dec 10 (message `1a25fff001ab8a87` on the Nov 9 thread) and has not been sent. C-0068 stays open.
+- **Coordination:** Mark Depalma is also in James Gashi's sequence `30bab617`, so there may be a coordination overlap. The Dec 9 email to Mark already went out.
+- **Salesforce:** no open Travelers opportunity, so Next Step was not written.
 
 ## December 4, 2026 | Sri re-engagement was sent (correction)
 
