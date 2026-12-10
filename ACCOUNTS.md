@@ -1,6 +1,6 @@
 # Accounts board
 
-Generated Wed Dec 9, 2026 11:08 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
+Generated Wed Dec 9, 2026 11:11 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
 
 **69 accounts:** active 23 · nurture 6 · paused 1 · closed 21 · stub 17 · program 1
 
@@ -85,7 +85,7 @@ Generated Wed Dec 9, 2026 11:08 PM ET by `scripts/snapshots.py board` from the s
 | [crunchafi](opportunities/crunchafi/CURRENT.md) | closed | lost 2026-09-09 — went dark: promised sample documents never arrived and 15+ outreach attempts went unanswered (Salesfo… |
 | [eq-collaborative](opportunities/eq-collaborative/CURRENT.md) | closed | lost 2026-12-04 — deprioritized Oct 12 (never reached Most Likely, follow-up unanswered); closed in the stale-pipeline … |
 | [h-r-block](opportunities/h-r-block/CURRENT.md) | closed | lost 2026-09-02 — Bob Crawford paused for bandwidth on Sept 2 (said he wanted to come back); H&R Block Land is Closed L… |
-| [instead](opportunities/instead/CURRENT.md) | closed | won 2026-09-11 — reason not recorded (Salesforce amount $265K; Nov 23 usage note cites a $240K annual commitment, renew… |
+| [instead](opportunities/instead/CURRENT.md) | closed | won 2026-09-11 — reason not recorded (Salesforce amount $265K; contract per Devin: $240K usage commit + $25K Growth pla… |
 | [intriq-ai](opportunities/intriq-ai/CURRENT.md) | active | won 2026-08-11 — reason not recorded; Growth agreement signed Aug 10 ET via Juro, platform fee waived (Salesforce close… |
 | [jane-street](opportunities/jane-street/CURRENT.md) | closed | lost 2026-09-10 — reason not recorded in Salesforce; the July calls show build vs buy unresolved, no mandate or POC tim… |
 | [levy-law-firms](opportunities/levy-law-firms/CURRENT.md) | active | won 2026-09-02 — annual order ($25K platform + $23K usage commit) for PII redaction via Deep Extract, after POC on Levy… |

@@ -1,20 +1,28 @@
 # Instead — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-07
+## Snapshot — as of 2026-12-09
 
 - **Status:** closed
-- **Outcome:** won 2026-09-11 — reason not recorded (Salesforce amount $265K; Nov 23 usage note cites a $240K annual commitment, renewal in September)
+- **Outcome:** won 2026-09-11 — reason not recorded (Salesforce amount $265K; contract per Devin: $240K usage commit + $25K Growth platform fee, Sep 11 2026 – Sep 11 2027)
 - **Stage / forecast:** Closed Won ("instead.com", Salesforce read Nov 20, close date 2026-09-11) · no open expansion or renewal opportunity verified
-- **Next step:** none dated — Vinnie sends Michael the tax-season early-renewal note (drafted Nov 23, not seen sent) and asks for January–April 2027 volume expectations
-- **Last customer touch:** 2026-10-12 — Annotated Parse follow-up call with Michael and Ashwin ([Gong transcript](transcripts/meetings/gong/1222352567107009603.md))
+- **Next step:** Thu 2026-12-10 — call with Michael and Ashwin (Grace, Joseph, Vinnie): tax-season volume estimates, autorouter performance, concurrency, and what Enterprise adds (C-0123). Grace proposed she leads commercials unless there is expansion potential.
+- **Last customer touch:** 2026-10-12 — Annotated Parse follow-up call with Michael and Ashwin ([Gong transcript](transcripts/meetings/gong/1222352567107009603.md)); Dec 10 call scheduled, not yet held
 - **We owe them:** better tooling for usage visibility, rate limits and concurrency (committed Oct 12; delivery not verified)
-- **They owe us:** nothing owed
-- **People:** Michael Bergman (primary customer contact; decision role not confirmed) · Ashwin (technical, role not confirmed)
-- **MEDDPICC gaps:** for an early renewal: expected tax-season volume, economic buyer, renewal timing
-- **Risks:** internal estimate has the commitment used up around May 2027 at current pace (~7.15M credits, ~30% used by Nov 22), before the September renewal; seasonality unconfirmed by the customer; Instead was testing R1 Mini as of Nov 12, which could lower consumption
-- **Newest source:** [Nov 23 renewal-note context](updates/2026-11-23-tax-season-renewal-note.md) · [Nov 23 draft](deliverables/2026-11-23-michael-tax-season-renewal-note.md)
+- **They owe us:** tax-season (Jan–Apr 2027) volume estimates (to ask on Dec 10)
+- **People:** Michael Bergman (primary customer contact; decision role not confirmed) · Ashwin (technical, role not confirmed) · Grace Riley (CSM) · Joseph (SE)
+- **MEDDPICC gaps:** expected tax-season volume, economic buyer, renewal timing, whether concurrency limits hurt them
+- **Risks:** moved production to the autorouter Dec 8 (~97–98% of pages on r-1 mini, ~67% fewer credits per page); Devin estimates they now under-use the $240K commit by ~$78–88K at December's pace, a contraction risk at the Sep 2027 renewal. December run rate ~110K pages/day vs ~120K in October (Hex). 7.2% of Dec 9 autorouter pages overflowed to r-1 at the 1,000-page r-1 mini concurrency cap.
+- **Newest source:** [#internal-instead, Dec 9](https://reductoai.slack.com/archives/C0C2LK3AEJ2/p1796871771071749) · [#vibe-analytics autorouter thread, Dec 9](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1796860490230869)
 <!-- snapshot:end -->
+
+## December 9, 2026 (evening) — Autorouter usage and Dec 10 call
+
+- Grace asked Devin how Instead uses the autorouter. Instead cut production over to `r-1 mini` with `auto_route: true` on Dec 8 (5:21 PM PT). Dec 9: 97.35% of autorouter pages stayed on r-1 mini, 2.65% routed to r-1 for quality; 246 jobs (7.2% of pages) overflowed whole to r-1 at the 1,000-page r-1 mini concurrency cap during US daytime peaks. Latency in line with the r-1 baseline, no 5xx errors. Credits per page 0.228 vs 0.687 on r-1. [thread](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1796860490230869)
+- Concurrency options (Devin, from the pricing source of truth): Growth caps them at 1,000 concurrent pages on r-1 mini and 2,000 on r-1; Enterprise ($50K platform fee vs $25K) raises that to 2,000 / 4,000 and allows custom caps; or stay on Growth and let overflow spill to r-1; or use the batch queue for non-urgent bursts (20% discount).
+- Commit math (Devin, internal estimate): $82.7K of the $240K commit used (34.5%). At December's pace on r-1 mini they would use $152–162K for the year, leaving $78–88K unused; break-even needs 2.0–2.3x December's volume. Upsell angle: pull more workflows or endpoints (/extract, /split) into the commit; Enterprise only if throughput matters.
+- Hex: December run rate ~109.9K pages/day (Dec 1–9) vs ~119.5K in October (3.71M pages; ~148K/day counting only the 25 active days). [thread](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1796860534186039) Vinnie's read to Grace: at the daily run rate they would process ~65% more pages than they subscribed to (stated before the r-1 mini cost impact was known).
+- Grace said Michael had not booked time; Vinnie gave her outreach wording (parse citations, Q1 tax volume, the autorouter) ([DM](https://reductoai.slack.com/archives/D0BD8A10M7S)). A call with Michael and Ashwin is now set for Thu Dec 10; they want to cover autorouter performance and metrics too. Grace: hear him out, get tax-season estimates, explain what the Enterprise platform fee gets him; she may lead commercials and hand to Vinnie only if there is expansion. Joseph asked Devin for concurrency, page-size and escalation stats to prepare. [#internal-instead](https://reductoai.slack.com/archives/C0C2LK3AEJ2/p1796871771071749) → C-0123; C-0121 closed.
 
 ## December 9, 2026 — Early-renewal check with the CSM
 

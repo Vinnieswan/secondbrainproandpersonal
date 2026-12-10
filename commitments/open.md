@@ -1,6 +1,6 @@
 # Open commitments
 
-As of **Thu Dec 10, 2026, 12:05 AM ET** (daily dossiers: added C-0122 Servus Trust Center; note on C-0066. Earlier: PM sweep: added C-0119–C-0121 from the Mel 1:1 and Slack; notes on C-0001, C-0003, C-0045, C-0086, C-0100, C-0106, C-0111. Earlier: Hexaware Salesforce: closed C-0112 and C-0113. Earlier: MTM: C-0066, C-0106, C-0109, C-0016, C-0108, C-0094 and C-0032 reassigned from Vinnie to the CSM; C-0107 unchanged, CSM follows up. Earlier: GW: C-0095 snoozed to 2026-12-14. Earlier: Hexaware commercial call and NextEra trial: added C-0110–C-0118; C-0021 done. Earlier: Levy follow-up to Thomas: closed C-0031. Earlier: Chief of Staff, MTM Dec 9 call: added C-0106–C-0109; C-0016 sourced-price part done. Earlier: AM sweep: no new items; C-0096 and C-0097 moved to Overdue. Earlier: PM capture sweep added C-0095–C-0100; daily to-do closed C-0092; notes added to C-0095, C-0036, C-0011, C-0009. Earlier: PM capture sweep added C-0095–C-0100. Earlier: daily to-do added C-0093; AM sweep added C-0091–C-0092, closed C-0089) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 102 open · 38 closed in [done.md](done.md)
+As of **Wed Dec 9, 2026, 11:20 PM ET** (9:30 PM capture sweep: added C-0123 Instead Dec 10 call; closed C-0121; notes on C-0015 and C-0096. Earlier: daily dossiers: added C-0122 Servus Trust Center; note on C-0066. Earlier: PM sweep: added C-0119–C-0121 from the Mel 1:1 and Slack; notes on C-0001, C-0003, C-0045, C-0086, C-0100, C-0106, C-0111. Earlier: Hexaware Salesforce: closed C-0112 and C-0113. Earlier: MTM: C-0066, C-0106, C-0109, C-0016, C-0108, C-0094 and C-0032 reassigned from Vinnie to the CSM; C-0107 unchanged, CSM follows up. Earlier: GW: C-0095 snoozed to 2026-12-14. Earlier: Hexaware commercial call and NextEra trial: added C-0110–C-0118; C-0021 done. Earlier: Levy follow-up to Thomas: closed C-0031. Earlier: Chief of Staff, MTM Dec 9 call: added C-0106–C-0109; C-0016 sourced-price part done. Earlier: AM sweep: no new items; C-0096 and C-0097 moved to Overdue. Earlier: PM capture sweep added C-0095–C-0100; daily to-do closed C-0092; notes added to C-0095, C-0036, C-0011, C-0009. Earlier: PM capture sweep added C-0095–C-0100. Earlier: daily to-do added C-0093; AM sweep added C-0091–C-0092, closed C-0089) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 102 open · 39 closed in [done.md](done.md)
 Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ---
@@ -13,6 +13,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [Office SDK intro, Dec 8](https://notes.granola.ai/d/not_3yijy1els7n3hv) · [note](../opportunities/not-your-lawyer/transcripts/meetings/granola/2026-12-08-office-sdk-intro.md)
 - **Account:** [not-your-lawyer](../opportunities/not-your-lawyer/CURRENT.md) · **Added:** 2026-12-08 · **Status:** open
 - **Dec 9 AM:** no email to Not Your Lawyer in Sent as of 9:00 AM ET (Gmail checked); now overdue.
+- **Dec 9 PM:** the written BAA/ZDR confirmation is now available: TrustMeBot said the SDKs call the Reducto API, so SDK jobs get the same BAA and zero-data-retention coverage. Caveats: results saved with `persist_results: true`, Studio and Workflows data are exempt from ZDR, and the SDK must use an API key from the org the BAA covers ([#ask-customer-trust, 9:27 PM](https://reductoai.slack.com/archives/C0CLQ3UG4RX/p1796869619493149?thread_ts=1796869619.493149&cid=C0CLQ3UG4RX)). This answers the Python/JS/Go SDK; confirm it also applies to the Office SDK before quoting it to Simon. Email still not seen sent.
 
 ### C-0097 · Not Your Lawyer: email the call notes to Sam
 - **Owner:** Vinnie · **For:** Sam (Not Your Lawyer) · **Due:** 2026-12-08 (Tue, asked at the end of the call)
@@ -122,6 +123,13 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Account:** internal · **Added:** 2026-12-03 · **Status:** open
 
 ## 🟠 Due in the next 7 days (Dec 9 – Dec 15)
+
+### C-0123 · Instead: Dec 10 call with Michael and Ashwin (tax season, autorouter, Enterprise)
+- **Owner:** Vinnie with Grace Riley (CSM) and Joseph · **For:** Michael Bergman, Ashwin (Instead) · **Due:** 2026-12-10 (Thu)
+- **What:** Join the call. Get Michael's tax-season (Jan–Apr 2027) volume estimates, hear what he is looking for, and explain what the Enterprise platform fee adds (r-1 mini concurrency 1,000 → 2,000 pages, custom caps). Joseph covers concurrency and throttling. Decide with Grace who leads commercials: she proposed she leads and hands to Vinnie only if there is expansion potential.
+- **Context:** Instead moved production to the autorouter on Dec 8; ~97–98% of pages stay on r-1 mini and 7.2% overflowed to r-1 at the concurrency cap. Devin's estimate: at December's pace they now under-burn the $240K commit by ~$78–88K, so the play is commit utilization and renewal defense, not overage.
+- **Source:** [#internal-instead, Dec 9 10:02 PM](https://reductoai.slack.com/archives/C0C2LK3AEJ2/p1796871771071749) · [#vibe-analytics autorouter thread](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1796860490230869)
+- **Account:** [instead](../opportunities/instead/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open
 
 ### C-0110 · Hexaware: take the weighted-average tier usage to leadership for a revised extract rate, then reply to Jith
 - **Owner:** Vinnie · **For:** Jith, Santhosh (Hexaware) · **Due:** 2026-12-11 (Fri, inferred: the day after Santhosh's data is due; Vinnie promised no date or number)
@@ -255,6 +263,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Dec 7 ABM All Hands:** nominations due Wed Dec 9; ~10 SVP+ contacts per ABM account; skip Wildcard gift recipients (they get a physical invite); enterprise accounts also eligible, New York first; Livia approves before invites go out; AEs send SVP invites and own follow-up. [ABM All Hands, Dec 7](https://notes.granola.ai/d/not_h7i59n65zt8ghj)
 - **Dec 7 triage:** still outstanding; due Wednesday.
 - **Dec 8:** Livia reminder: guest request sheet due end of day Wed Dec 9. [#atlas-abm-enterprise, 12:23 PM](https://reductoai.slack.com/archives/C0C7E0AKA6B/p1796750628988649)
+- **Dec 9 PM:** Livia extended the deadline to midnight tonight; Dan asked AEs to prioritize it. Vinnie replied he was working on it ([6:51 PM](https://reductoai.slack.com/archives/C0C7E0AKA6B/p1796860289503419?thread_ts=1796860115.238489&cid=C0C7E0AKA6B)) and had Devin enrich the 191 contacts on his tab of the guest-list sheet (LinkedIn, email, mobile, location; 115 Salesforce contacts created, 30 updated) ([#enrichment-requests, 8:39 PM](https://reductoai.slack.com/archives/C0BU4KV1FUP/p1796866758387979)). In DM, Livia said the list should be SVP and above, operators and AI leaders only: no VPs, no "Heads", no CTOs and likely not CEOs; she named four titles to drop (SVP Technology Americas, Chief Technology Officer, Chief AML Officer, Chief Product & Technology Officer). Vinnie said he would take another pass, from the plane ([DM Livia, 8:48–9:07 PM](https://reductoai.slack.com/archives/D0BP641TY4B/p1796867338317059)). Adit also warned AEs to check their entries follow the guidelines ([7:42 PM](https://reductoai.slack.com/archives/C0C7E0AKA6B)). Left open: the revised list is not yet confirmed.
 
 ### C-0016 · MTM: enterprise pricing proposal
 - **Owner:** CSM (renewal opp owner) · **For:** Amanda Roth, Max Kostovetski, Jeff Took (MTM) · **Due:** 2026-12-09 (Wed)
@@ -552,12 +561,6 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 ---
 
 ## 🔵 Waiting on others
-
-### C-0121 · Instead: Grace to say whether Michael Bergman booked time (early renewal)
-- **Owner:** Grace Riley · **For:** Vinnie · **Due:** none stated
-- **What:** Vinnie asked Grace whether Michael Bergman (Instead) ever booked time with her, suggesting he consider an early renewal before tax season. Awaiting Grace's reply.
-- **Source:** [DM Grace, Dec 9 5:23 PM](https://reductoai.slack.com/archives/D0BD8A10M7S/p1796855035445789)
-- **Account:** [instead](../opportunities/instead/CURRENT.md) · **Added:** 2026-12-09 · **Status:** waiting
 
 ### C-0107 · MTM: reply on Enterprise after their internal discussion
 - **Owner:** MTM (Katie Germano, Jeff Took, Amanda Roth, Max Kostovetski; no named owner) · **For:** Vinnie, Grace Riley · **Due:** 2026-12-15 (Tue, "early next week")

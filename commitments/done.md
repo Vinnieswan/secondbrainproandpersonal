@@ -5,6 +5,7 @@ Seeded 2026-12-03 from the Nov 19 – Dec 3 backfill (items closed before tracki
 
 ## Closed after tracking began
 
+- **C-0121 · Instead: Grace to say whether Michael Bergman booked time (early renewal)** — closed 2026-12-09 · Grace replied he never did and she would nudge him ([DM Grace, 6:53 PM](https://reductoai.slack.com/archives/D0BD8A10M7S)); a call with Michael and Ashwin is now set for Thu Dec 10 ([#internal-instead, 10:02 PM](https://reductoai.slack.com/archives/C0C2LK3AEJ2/p1796871771071749)). Follow-on work is C-0123.
 - **C-0112 · Salesforce: confirm CloseDate 2026-12-16 → 2027-01-15 on Hexaware Land** — done 2026-12-09 · Salesforce updated by Debrief + Salesforce with Vinnie's OK, readback matched. [auto-log](../shared/salesforce-updates/auto-log/2026-12.md)
 - **C-0113 · Salesforce: confirm Amount $100,000 → $42,750 on Hexaware Land** — done 2026-12-09 · Salesforce updated by Debrief + Salesforce with Vinnie's OK, readback matched. [auto-log](../shared/salesforce-updates/auto-log/2026-12.md)
 - **C-0021 · Hexaware: schedule the commercials call with Jith (small starter contract)** — closed 2026-12-09 · the call was held Wed Dec 9, 9:00–9:30 AM ET (Granola recording 18 minutes; Jith and Santhosh on; Vinnie ran it without Ryan Clymer, who declined). Evidence: [transcript](../opportunities/hexaware/transcripts/meetings/granola/2026-12-09-commercial-discussion.md) · [Granola](https://notes.granola.ai/d/not_on2cld80njfdpu).
