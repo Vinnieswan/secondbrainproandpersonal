@@ -1,6 +1,6 @@
 # Open commitments
 
-As of **Thu Dec 10, 2026, 10:40 AM ET** (AM sweep: no new meetings or commitments; order unchanged. Earlier: late 9:30 PM sweep: no new meetings or Slack items; re-sorted for Dec 10, 7 Dec 9 items moved to Overdue, C-0086 moved to Due in 7 days. Earlier: 9:30 PM capture sweep: 9:30 PM capture sweep: added C-0123 Instead Dec 10 call; closed C-0121; notes on C-0015 and C-0096. Earlier: daily dossiers: added C-0122 Servus Trust Center; note on C-0066. Earlier: PM sweep: added C-0119–C-0121 from the Mel 1:1 and Slack; notes on C-0001, C-0003, C-0045, C-0086, C-0100, C-0106, C-0111. Earlier: Hexaware Salesforce: closed C-0112 and C-0113. Earlier: MTM: C-0066, C-0106, C-0109, C-0016, C-0108, C-0094 and C-0032 reassigned from Vinnie to the CSM; C-0107 unchanged, CSM follows up. Earlier: GW: C-0095 snoozed to 2026-12-14. Earlier: Hexaware commercial call and NextEra trial: added C-0110–C-0118; C-0021 done. Earlier: Levy follow-up to Thomas: closed C-0031. Earlier: Chief of Staff, MTM Dec 9 call: added C-0106–C-0109; C-0016 sourced-price part done. Earlier: AM sweep: no new items; C-0096 and C-0097 moved to Overdue. Earlier: PM capture sweep added C-0095–C-0100; daily to-do closed C-0092; notes added to C-0095, C-0036, C-0011, C-0009. Earlier: PM capture sweep added C-0095–C-0100. Earlier: daily to-do added C-0093; AM sweep added C-0091–C-0092, closed C-0089) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 102 open · 39 closed in [done.md](done.md)
+As of **Thu Dec 10, 2026, 11:20 AM ET** (daily to-do: added C-0124 Levy credit confirmation for Mark and C-0125 DHL POD pipeline re-share. Earlier: AM sweep: no new meetings or commitments; order unchanged. Earlier: late 9:30 PM sweep: no new meetings or Slack items; re-sorted for Dec 10, 7 Dec 9 items moved to Overdue, C-0086 moved to Due in 7 days. Earlier: 9:30 PM capture sweep: 9:30 PM capture sweep: added C-0123 Instead Dec 10 call; closed C-0121; notes on C-0015 and C-0096. Earlier: daily dossiers: added C-0122 Servus Trust Center; note on C-0066. Earlier: PM sweep: added C-0119–C-0121 from the Mel 1:1 and Slack; notes on C-0001, C-0003, C-0045, C-0086, C-0100, C-0106, C-0111. Earlier: Hexaware Salesforce: closed C-0112 and C-0113. Earlier: MTM: C-0066, C-0106, C-0109, C-0016, C-0108, C-0094 and C-0032 reassigned from Vinnie to the CSM; C-0107 unchanged, CSM follows up. Earlier: GW: C-0095 snoozed to 2026-12-14. Earlier: Hexaware commercial call and NextEra trial: added C-0110–C-0118; C-0021 done. Earlier: Levy follow-up to Thomas: closed C-0031. Earlier: Chief of Staff, MTM Dec 9 call: added C-0106–C-0109; C-0016 sourced-price part done. Earlier: AM sweep: no new items; C-0096 and C-0097 moved to Overdue. Earlier: PM capture sweep added C-0095–C-0100; daily to-do closed C-0092; notes added to C-0095, C-0036, C-0011, C-0009. Earlier: PM capture sweep added C-0095–C-0100. Earlier: daily to-do added C-0093; AM sweep added C-0091–C-0092, closed C-0089) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 104 open · 39 closed in [done.md](done.md)
 Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ---
@@ -253,6 +253,12 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [auto-log, Group 1001 entry](../shared/salesforce-updates/auto-log/2026-12.md) · C-0011
 - **Account:** internal (no opportunities/ folder) · **Added:** 2026-12-09 · **Status:** open — conditional, on hold
 
+### C-0125 · DHL: re-share the POD pipeline with Alexandre
+- **Owner:** Ryan Clymer (Vinnie to make sure it happens) · **For:** Alexandre Toshio (DHL Supply Chain) · **Due:** 2026-12-10 (Thu)
+- **What:** Alexandre asked Ryan this morning to share the POD pipeline again (he deleted his copy) so he can process the new test batch. Testing is the critical path for C-0105 and the January close.
+- **Source:** [Gmail, "Recording access" thread, Dec 10 9:35 AM ET](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1881755569228067949)
+- **Account:** [dhl](../opportunities/dhl/CURRENT.md) · **Added:** 2026-12-10 · **Status:** open
+
 ### C-0102 · DHL: send Filipe the deck
 - **Owner:** Vinnie · **For:** Filipe Franco (DHL Supply Chain) · **Due:** 2026-12-10 (Thu)
 - **What:** Send the POC plan and pricing deck Vinnie said he would send on the Dec 9 call. It was not sent on the call.
@@ -362,6 +368,12 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 ---
 
 ## ⚪ No date stated
+
+### C-0124 · Levy: confirm to Mark that the /pipeline extra-Parse charging is fully turned off
+- **Owner:** Vinnie · **For:** Mark Terwilliger (Billing) · **Due:** none stated (blocks the Levy credit, C-0065)
+- **What:** Mark will credit Levy the full Parse amount once Vinnie confirms the pipeline charging extra Parse is fully off, so the credit isn't repeated. Needs Levy to be on /extract (sent Dec 9) and usage to show no new Parse calls. No reply from Vinnie in the thread yet.
+- **Source:** [#deal-desk, Dec 9 5:29 PM ET](https://reductoai.slack.com/archives/C0B8QJ7796D/p1796674370697859)
+- **Account:** [levy-law-firms](../opportunities/levy-law-firms/CURRENT.md) · **Added:** 2026-12-10 · **Status:** open
 
 ### C-0122 · Servus: approve Richard Parnell's Trust Center access request
 - **Owner:** Vinnie (or any Vanta admin) · **For:** Richard Parnell (Servus security architect) · **Due:** 2026-12-10
