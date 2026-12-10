@@ -369,6 +369,12 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ## ⚪ No date stated
 
+### C-0126 · Travelers: send Manish Kumar more information before the first meeting
+- **Owner:** Vinnie · **For:** Manish Kumar (Travelers) · **Due:** none stated (before the meeting; date not recorded)
+- **What:** Vinnie booked a meeting with Manish via cold call on Dec 10 and is telling him in the invite that more information will follow. Send it before the meeting.
+- **Source:** Vinnie in chat, Dec 10 · [Travelers log](../opportunities/travelers/CURRENT.md)
+- **Account:** [travelers](../opportunities/travelers/CURRENT.md) · **Added:** 2026-12-10 · **Status:** open
+
 ### C-0124 · Levy: confirm to Mark that the /pipeline extra-Parse charging is fully turned off
 - **Owner:** Vinnie · **For:** Mark Terwilliger (Billing) · **Due:** none stated (blocks the Levy credit, C-0065)
 - **What:** Mark will credit Levy the full Parse amount once Vinnie confirms the pipeline charging extra Parse is fully off, so the credit isn't repeated. Needs Levy to be on /extract (sent Dec 9) and usage to show no new Parse calls. No reply from Vinnie in the thread yet.

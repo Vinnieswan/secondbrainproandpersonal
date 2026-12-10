@@ -6,15 +6,20 @@
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** not verified — no Salesforce opportunity verified (account owned by Vinnie); not in forecast
-- **Next step:** Vinnie sends the Sri Kundur re-engagement bump (C-0068); a draft is saved in Gmail Drafts as of Dec 10 and has not been sent — due 2026-12-07 (past due). C-0068 stays open
-- **Last customer touch:** 2026-11-09 — Sri Kundur inbound ([thread](sources/email/1a1d09c02e7ad477.md)). Outbound: 'document review' Atlas PG Day sequence sent to 17 Travelers contacts Dec 9 8:44–9:09 PM PT and Dec 10 3:01–3:06 AM PT (Manish Kumar, Brennan Sullivan, Sofía Liberatoscioli, Joseph Asaro, Joseph Menezes, Bob Kreuzer, Joe DiMaria, Pete Williams, Jennifer Lynch, Amy Nericcio, Brian Budris, Michelle Flaim, Alfonso Graceffa, Troy Tice, Diane Corcoran, Mark Depalma, Trish Carpenter). All logged in Salesforce, no replies yet.
-- **We owe them:** send the Sri Kundur bump; draft saved in Gmail Drafts, not sent (C-0068). r-1 test on redacted submission attachments still offered if Sri engages
+- **Next step:** first meeting with Manish Kumar, booked by Vinnie from a cold call on Dec 10 (meeting date not recorded yet). Before it, Vinnie sends Manish more information (C-0126). Separately, the Sri Kundur bump (C-0068) is still unsent and past due (2026-12-07)
+- **Last customer touch:** 2026-12-10 — Vinnie cold-called Manish Kumar and booked a meeting (Vinnie's report; no call record checked). Before that: 2026-11-09 — Sri Kundur inbound ([thread](sources/email/1a1d09c02e7ad477.md)). Outbound: 'document review' Atlas PG Day sequence sent to 17 Travelers contacts Dec 9 8:44–9:09 PM PT and Dec 10 3:01–3:06 AM PT (Manish Kumar, Brennan Sullivan, Sofía Liberatoscioli, Joseph Asaro, Joseph Menezes, Bob Kreuzer, Joe DiMaria, Pete Williams, Jennifer Lynch, Amy Nericcio, Brian Budris, Michelle Flaim, Alfonso Graceffa, Troy Tice, Diane Corcoran, Mark Depalma, Trish Carpenter). All logged in Salesforce, no replies yet.
+- **We owe them:** Manish: a short Reducto blurb in the invite and more information before the meeting (C-0126). Sri: send the bump; draft saved in Gmail Drafts, not sent (C-0068). r-1 test on redacted submission attachments still offered if Sri engages
 - **They owe us:** Sri to reply and pick a slot (C-0068, stays open)
-- **People:** Sri Kundur (Sr. Director, Enterprise Innovation, inbound interest) · champion, decision maker and technical owner not confirmed
-- **MEDDPICC gaps:** all — no meeting, pain, metrics or buyer confirmed yet
+- **People:** Manish Kumar (Director Architecture, Data & Analytics; meeting booked Dec 10) · Sri Kundur (Sr. Director, Enterprise Innovation, inbound interest) · champion, decision maker and technical owner not confirmed
+- **MEDDPICC gaps:** all — first meeting booked (Manish), but no pain, metrics or buyer confirmed yet
 - **Risks:** Sri silent since Nov 9; C-0068 bump is past due; internal ABM tab for Adel still not confirmed (C-0006); Mark Depalma is also in James Gashi's sequence 30bab617
-- **Newest source:** Gmail sent 2026-12-10 (message 1a25fa1cc38b185c)
+- **Newest source:** Vinnie in chat, 2026-12-10 (Manish meeting booked via cold call)
 <!-- snapshot:end -->
+
+## December 10, 2026 (afternoon) | Manish Kumar meeting booked from a cold call
+
+- Vinnie reported in chat that he booked a meeting with Manish Kumar (Director Architecture, Data & Analytics) via cold call. Manish had also received the "document review" Atlas PG Day email at 3:06 AM PT that morning (`1a25fa1cc38b185c`). Meeting date and time were not given and no call record was checked.
+- Drafted a short Reducto blurb for the calendar invite that tells Manish more information is coming (C-0126). The invite itself is Vinnie's to send.
 
 ## December 10, 2026 (midday) | Depalma overlap raised with James
 

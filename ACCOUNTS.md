@@ -1,6 +1,6 @@
 # Accounts board
 
-Generated Thu Dec 10, 2026 3:06 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
+Generated Thu Dec 10, 2026 5:30 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
 
 **69 accounts:** active 24 · nurture 6 · paused 1 · closed 20 · stub 17 · program 1
 
@@ -14,6 +14,7 @@ Generated Thu Dec 10, 2026 3:06 PM ET by `scripts/snapshots.py board` from the s
 - [instead](opportunities/instead/CURRENT.md): active but last customer touch 2026-10-12 (>30 days): nurture?
 - [intriq-ai](opportunities/intriq-ai/CURRENT.md): active with no dated next step
 - [levy-law-firms](opportunities/levy-law-firms/CURRENT.md): active with no dated next step
+- [marsh](opportunities/marsh/CURRENT.md): stale: log has 2026-12-10 entry after snapshot as of 2026-12-08
 - [mercor](opportunities/mercor/CURRENT.md): active with no dated next step
 - [not-your-lawyer](opportunities/not-your-lawyer/CURRENT.md): next step overdue (due 2026-12-08)
 - [plante-moran](opportunities/plante-moran/CURRENT.md): stale: log has 2026-12-08 entry after snapshot as of 2026-12-07
@@ -23,15 +24,13 @@ Generated Thu Dec 10, 2026 3:06 PM ET by `scripts/snapshots.py board` from the s
 - [revantage](opportunities/revantage/CURRENT.md): active but last customer touch 2026-10-30 (>30 days): nurture?
 - [rockwell](opportunities/rockwell/CURRENT.md): next step overdue (due 2026-12-08)
 - [tpg](opportunities/tpg/CURRENT.md): stale: log has 2026-12-08 entry after snapshot as of 2026-12-07
-- [travelers](opportunities/travelers/CURRENT.md): next step overdue (due 2026-12-07)
-- [travelers](opportunities/travelers/CURRENT.md): active but last customer touch 2026-11-09 (>30 days): nurture?
+- [travelers](opportunities/travelers/CURRENT.md): active with no dated next step
 - [wpp](opportunities/wpp/CURRENT.md): next step overdue (due 2026-12-08)
 
 ## Active
 
 | Account | Stage / forecast | Next step | Due | Last touch |
 |---|---|---|---|---|
-| [travelers](opportunities/travelers/CURRENT.md) | not verified — no Salesforce opportunity verified (account … | Vinnie sends the Sri Kundur re-engagement bump (C-0068); a draft is saved in Gmail Drafts… | **2026-12-07 overdue** | 2026-11-09 |
 | [not-your-lawyer](opportunities/not-your-lawyer/CURRENT.md) | Closed Won New Business 2026-08-03, $12.5K · open renewal "… | Vinnie sends Simon the Office SDK pricing sheet and a copy of the existing agreement (pro… | **2026-12-08 overdue** | 2026-12-08 |
 | [rockwell](opportunities/rockwell/CURRENT.md) | Stage 0 Meeting Set · Omitted · $100K placeholder · close 2… | Vinnie sends Martin the compliance and technical overview after the FedRAMP line says Red… | **2026-12-08 overdue** | 2026-12-04 |
 | [wpp](opportunities/wpp/CURRENT.md) | 3. Technical & Business Validation · Q1 2027 Best Case · $1… | Send the new reply to Hemant's Dec 8 7:07 AM ET email (drafted, not sent) (C-0036) | **2026-12-08 overdue** | 2026-12-08 |
@@ -55,6 +54,7 @@ Generated Thu Dec 10, 2026 3:06 PM ET by `scripts/snapshots.py board` from the s
 | [mercor](opportunities/mercor/CURRENT.md) | renewal Closed Won $1.5M ARR, not net new (Dec 3 readback s… | none dated for Vinnie (he confirmed Dec 8, 10:42 AM ET that the open Mercor items are don… | — | 2026-12-07 |
 | [plante-moran](opportunities/plante-moran/CURRENT.md) | open Vinnie-owned opportunity "Plante Moran / New Business … | none dated — Fred has the Dec 7 follow-up; waiting on sample docs and a follow-up date (C… | — | 2026-12-03 |
 | [regional-management](opportunities/regional-management/CURRENT.md) | Stage 2 Scope · Q1 2027 Best Case · $100K · CRM close 2027-… | none dated — get Prabhash's reply to the Dec 2 photo-test email (photos, quick call with … | — | 2026-11-26 |
+| [travelers](opportunities/travelers/CURRENT.md) | not verified — no Salesforce opportunity verified (account … | first meeting with Manish Kumar, booked by Vinnie from a cold call on Dec 10 (meeting dat… | — | 2026-12-10 |
 
 ## Nurture
 
