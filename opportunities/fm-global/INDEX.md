@@ -27,6 +27,8 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 
 [Project mappings and source folders](../../migration/PROJECTS.md)
 
+- [Call script, Dec 10, 2026](deliverables/2026-12-10-call-script.md)
+
 - [50 individually researched FM contacts for Atlas and document agents (2026-11-11)](deliverables/2026-11-11-contact-hunt/README.md)
 
 - [50-contact outreach stack rank with individual reasons (2026-11-12)](deliverables/2026-11-12-outreach-priority/README.md)
