@@ -1,20 +1,27 @@
 # Instead — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-09
+## Snapshot — as of 2026-12-10
 
-- **Status:** closed
-- **Outcome:** won 2026-09-11 — reason not recorded (Salesforce amount $265K; contract per Devin: $240K usage commit + $25K Growth platform fee, Sep 11 2026 – Sep 11 2027)
-- **Stage / forecast:** Closed Won ("instead.com", Salesforce read Nov 20, close date 2026-09-11) · no open expansion or renewal opportunity verified
-- **Next step:** Thu 2026-12-10 — call with Michael and Ashwin (Grace, Joseph, Vinnie): tax-season volume estimates, autorouter performance, concurrency, and what Enterprise adds (C-0123). Grace proposed she leads commercials unless there is expansion potential.
+- **Status:** active
+- **Outcome:** won 2026-09-11 — reason not recorded (Salesforce amount $265K; contract per Devin: $240K usage commit + $25K Growth platform fee, Sep 11 2026 – Sep 11 2027); renewal still open
+- **Stage / forecast:** Open renewal "Instead | Renewal | Q3 2027" · $265K · 1. Discovery · close 2027-09-11 · owner Grace Riley (SFDC verified 2026-12-10; forecast category not verified). Original "instead.com" Closed Won 2026-09-11.
+- **Next step:** Instead call Thu 2026-12-10 at 3:00 PM PT, Grace leading commercials — due 2026-12-10 (C-0123)
 - **Last customer touch:** 2026-10-12 — Annotated Parse follow-up call with Michael and Ashwin ([Gong transcript](transcripts/meetings/gong/1222352567107009603.md)); Dec 10 call scheduled, not yet held
 - **We owe them:** better tooling for usage visibility, rate limits and concurrency (committed Oct 12; delivery not verified)
 - **They owe us:** tax-season (Jan–Apr 2027) volume estimates (to ask on Dec 10)
-- **People:** Michael Bergman (primary customer contact; decision role not confirmed) · Ashwin (technical, role not confirmed) · Grace Riley (CSM) · Joseph (SE)
-- **MEDDPICC gaps:** expected tax-season volume, economic buyer, renewal timing, whether concurrency limits hurt them
-- **Risks:** moved production to the autorouter Dec 8 (~97–98% of pages on r-1 mini, ~67% fewer credits per page); Devin estimates they now under-use the $240K commit by ~$78–88K at December's pace, a contraction risk at the Sep 2027 renewal. December run rate ~110K pages/day vs ~120K in October (Hex). 7.2% of Dec 9 autorouter pages overflowed to r-1 at the 1,000-page r-1 mini concurrency cap.
-- **Newest source:** [#internal-instead, Dec 9](https://reductoai.slack.com/archives/C0C2LK3AEJ2/p1796871771071749) · [#vibe-analytics autorouter thread, Dec 9](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1796860490230869)
+- **People:** Michael Bergman (primary customer contact; decision role not confirmed) · Ashwin (technical, role not confirmed) · Grace Riley (CSM; owns the renewal) · Joseph (SE)
+- **MEDDPICC gaps:** expected tax-season volume, economic buyer, whether the concurrency cap hurts them at peak
+- **Risks:** Dec 8–9: 89.1% of pages stayed on r-1 mini, and 64% of r-1 routing was the 1,000-page mini cap being full, not quality (Devin, #internal-instead, Dec 9). Projected use about $152–162K of the $240K commit, so roughly $78–88K unused (#vibe-analytics, Dec 9) — contraction risk at the Sep 2027 renewal. The Nov 23 renewal-note math (~$340K a year) is stale; that note is retired.
+- **Newest source:** [Dec 10 call prep](outputs/2026-12-10-prep-reducto-instead.md)
 <!-- snapshot:end -->
+
+## December 10, 2026 — Renewal opp verified; call prep
+
+- Salesforce read (Dec 10) confirms an open renewal Vinnie does not own: "Instead | Renewal | Q3 2027", $265K, 1. Discovery, close 2027-09-11, owner Grace Riley. Forecast category was not in this read. The Dec 9 line "no open expansion or renewal opportunity verified" is superseded. No Salesforce write: this is pre-call prep on Grace's opportunity, so there is no auto-log entry.
+- Cap cause, Dec 8–9 (Devin, [#internal-instead, Dec 9](https://reductoai.slack.com/archives/C0C2LK3AEJ2/p1796871771071749)): 89.1% of pages stayed on r-1 mini, and 64% of r-1 routing was because the 1,000-page mini cap was full, not quality. Projected use is about $152–162K of the $240K commit, so roughly $78–88K would go unused ([#vibe-analytics, Dec 9](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1796860490230869)). The Dec 9 log's 97.35% figure is Dec 9 only; use the Dec 8–9 mix above.
+- The Nov 23 renewal note to Michael was never sent. Its math (about $340K a year, May 2027 exhaustion) predates the Dec 8 autorouter cutover and is stale. Retired; do not send. [Draft](deliverables/2026-11-23-michael-tax-season-renewal-note.md) · [context](updates/2026-11-23-tax-season-renewal-note.md)
+- Next step: Instead call Dec 10 at 3:00 PM PT. Grace leads commercials. [Prep](outputs/2026-12-10-prep-reducto-instead.md) · [session record](transcripts/grok/2026-12-10-call-prep-reducto-instead.md) → C-0123.
 
 ## December 9, 2026 (evening) — Autorouter usage and Dec 10 call
 

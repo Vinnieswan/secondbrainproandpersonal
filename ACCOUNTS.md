@@ -1,8 +1,8 @@
 # Accounts board
 
-Generated Wed Dec 9, 2026 11:11 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
+Generated Thu Dec 10, 2026 9:35 AM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
 
-**69 accounts:** active 23 · nurture 6 · paused 1 · closed 21 · stub 17 · program 1
+**69 accounts:** active 24 · nurture 6 · paused 1 · closed 20 · stub 17 · program 1
 
 ## Needs attention
 
@@ -11,6 +11,7 @@ Generated Wed Dec 9, 2026 11:11 PM ET by `scripts/snapshots.py board` from the s
 - [dodge-construction](opportunities/dodge-construction/CURRENT.md): active but last customer touch 2026-10-23 (>30 days): nurture?
 - [equifax](opportunities/equifax/CURRENT.md): active with no dated next step
 - [hackensack-meridian-health](opportunities/hackensack-meridian-health/CURRENT.md): active with no dated next step
+- [instead](opportunities/instead/CURRENT.md): active but last customer touch 2026-10-12 (>30 days): nurture?
 - [intriq-ai](opportunities/intriq-ai/CURRENT.md): active with no dated next step
 - [levy-law-firms](opportunities/levy-law-firms/CURRENT.md): active with no dated next step
 - [mercor](opportunities/mercor/CURRENT.md): active with no dated next step
@@ -23,6 +24,7 @@ Generated Wed Dec 9, 2026 11:11 PM ET by `scripts/snapshots.py board` from the s
 - [rockwell](opportunities/rockwell/CURRENT.md): next step overdue (due 2026-12-08)
 - [tpg](opportunities/tpg/CURRENT.md): stale: log has 2026-12-08 entry after snapshot as of 2026-12-07
 - [travelers](opportunities/travelers/CURRENT.md): next step overdue (due 2026-12-07)
+- [travelers](opportunities/travelers/CURRENT.md): active but last customer touch 2026-11-09 (>30 days): nurture?
 - [wpp](opportunities/wpp/CURRENT.md): next step overdue (due 2026-12-08)
 
 ## Active
@@ -35,6 +37,7 @@ Generated Wed Dec 9, 2026 11:11 PM ET by `scripts/snapshots.py board` from the s
 | [wpp](opportunities/wpp/CURRENT.md) | 3. Technical & Business Validation · Q1 2027 Best Case · $1… | Send the new reply to Hemant's Dec 8 7:07 AM ET email (drafted, not sent) (C-0036) | **2026-12-08 overdue** | 2026-12-08 |
 | [dhl](opportunities/dhl/CURRENT.md) | DHL + Land (Supply Chain): Stage 3 Technical & Business Val… | Vinnie sends Filipe the deck and SLA/support documentation and sets up the Teams channel … | 2026-12-10 | 2026-12-09 |
 | [hexaware](opportunities/hexaware/CURRENT.md) | Stage 3 Technical & Business Validation · Q1 Best Case · $4… | Santhosh sends the weighted-average Unstructured tier usage (asked for Dec 10, C-0117); V… | 2026-12-10 | 2026-12-09 |
+| [instead](opportunities/instead/CURRENT.md) | Open renewal "Instead / Renewal / Q3 2027" · $265K · 1. Dis… | Instead call Thu 2026-12-10 at 3:00 PM PT, Grace leading commercials | 2026-12-10 | 2026-10-12 |
 | [dodge-construction](opportunities/dodge-construction/CURRENT.md) | 2. Scope · Q1 2027 Best Case · $120K Net New ARR · CRM clos… | Vinnie pushes once for a dated test start by Fri Dec 11, then close-lost if none comes (C… | 2026-12-11 | 2026-10-23 |
 | [kroll](opportunities/kroll/CURRENT.md) | 2. Scope · Q1 2027 Pipeline (moved from Best Case Nov 30) ·… | Check in with Veeral for the technical-stakeholder intro and settle the NDA path (C-0029)… | 2026-12-11 | 2026-12-01 |
 | [marsh](opportunities/marsh/CURRENT.md) | prospecting · first discovery/demo with Clive Foley (MMA) b… | Vinnie meets Arth to prepare doc-agent use cases and rehearse the policy demo for the Dec… | 2026-12-11 | 2026-11-12 |
@@ -85,7 +88,7 @@ Generated Wed Dec 9, 2026 11:11 PM ET by `scripts/snapshots.py board` from the s
 | [crunchafi](opportunities/crunchafi/CURRENT.md) | closed | lost 2026-09-09 — went dark: promised sample documents never arrived and 15+ outreach attempts went unanswered (Salesfo… |
 | [eq-collaborative](opportunities/eq-collaborative/CURRENT.md) | closed | lost 2026-12-04 — deprioritized Oct 12 (never reached Most Likely, follow-up unanswered); closed in the stale-pipeline … |
 | [h-r-block](opportunities/h-r-block/CURRENT.md) | closed | lost 2026-09-02 — Bob Crawford paused for bandwidth on Sept 2 (said he wanted to come back); H&R Block Land is Closed L… |
-| [instead](opportunities/instead/CURRENT.md) | closed | won 2026-09-11 — reason not recorded (Salesforce amount $265K; contract per Devin: $240K usage commit + $25K Growth pla… |
+| [instead](opportunities/instead/CURRENT.md) | active | won 2026-09-11 — reason not recorded (Salesforce amount $265K; contract per Devin: $240K usage commit + $25K Growth pla… |
 | [intriq-ai](opportunities/intriq-ai/CURRENT.md) | active | won 2026-08-11 — reason not recorded; Growth agreement signed Aug 10 ET via Juro, platform fee waived (Salesforce close… |
 | [jane-street](opportunities/jane-street/CURRENT.md) | closed | lost 2026-09-10 — reason not recorded in Salesforce; the July calls show build vs buy unresolved, no mandate or POC tim… |
 | [levy-law-firms](opportunities/levy-law-firms/CURRENT.md) | active | won 2026-09-02 — annual order ($25K platform + $23K usage commit) for PII redaction via Deep Extract, after POC on Levy… |

@@ -25,6 +25,8 @@ Keep meeting transcripts and email evidence dated and attributed. A conversation
 
 - [November 20 verified Salesforce MEDPICC refresh](updates/2026-11-20-medpicc-sfdc-refresh.md) — source-linked qualification, explicit gaps and field readback.
 
-- [November 23 tax-season renewal note](deliverables/2026-11-23-michael-tax-season-renewal-note.md) — unsent draft; [context](updates/2026-11-23-tax-season-renewal-note.md) and [Slack evidence](sources/slack/2026-11-23-usage-thread.md).
+- [December 10 call prep](outputs/2026-12-10-prep-reducto-instead.md) — Instead call Dec 10, 3:00 PM PT; Grace leads commercials. [Session record](transcripts/grok/2026-12-10-call-prep-reducto-instead.md).
+
+- [November 23 tax-season renewal note](deliverables/2026-11-23-michael-tax-season-renewal-note.md) — retired 2026-12-10 (unsent; ~$340K math is stale after the Dec 8 autorouter cutover). [Context](updates/2026-11-23-tax-season-renewal-note.md) and [Slack evidence](sources/slack/2026-11-23-usage-thread.md).
 
 - [November 23 Michael early-renewal draft and usage-based revision](transcripts/codex/01a20a4a-8eaa-73b3-b427-d01bb73a9aee.md) — source-chat evidence and explicit assumptions; no new buyer commitment.

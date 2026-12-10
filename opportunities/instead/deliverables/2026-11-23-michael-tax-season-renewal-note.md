@@ -1,6 +1,8 @@
 # Draft note to Michael — data-supported revision
 
-Status: Draft only; not sent. Revised November 23, 2026.
+**Retired 2026-12-10. Do not send.** The ~$340K annualized figure and the May 2027 exhaustion estimate predate the Dec 8 autorouter cutover. Dec 8–9 usage projects about $152–162K of the $240K commit, with roughly $78–88K unused. [Dec 10 prep](../outputs/2026-12-10-prep-reducto-instead.md).
+
+Status: Retired. Was a draft only and was not sent. Revised November 23, 2026.
 
 Hey Michael — I’ve been reviewing your Reducto usage and wanted to compare notes ahead of tax season.
 

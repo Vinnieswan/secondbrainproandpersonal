@@ -208,11 +208,12 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 ## 🟠 Due in the next 7 days (Dec 10 – Dec 16)
 
 ### C-0123 · Instead: Dec 10 call with Michael and Ashwin (tax season, autorouter, Enterprise)
-- **Owner:** Vinnie with Grace Riley (CSM) and Joseph · **For:** Michael Bergman, Ashwin (Instead) · **Due:** 2026-12-10 (Thu)
-- **What:** Join the call. Get Michael's tax-season (Jan–Apr 2027) volume estimates, hear what he is looking for, and explain what the Enterprise platform fee adds (r-1 mini concurrency 1,000 → 2,000 pages, custom caps). Joseph covers concurrency and throttling. Decide with Grace who leads commercials: she proposed she leads and hands to Vinnie only if there is expansion potential.
-- **Context:** Instead moved production to the autorouter on Dec 8; ~97–98% of pages stay on r-1 mini and 7.2% overflowed to r-1 at the concurrency cap. Devin's estimate: at December's pace they now under-burn the $240K commit by ~$78–88K, so the play is commit utilization and renewal defense, not overage.
-- **Source:** [#internal-instead, Dec 9 10:02 PM](https://reductoai.slack.com/archives/C0C2LK3AEJ2/p1796871771071749) · [#vibe-analytics autorouter thread](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1796860490230869)
+- **Owner:** Grace Riley leads commercials; Vinnie and Joseph on the call · **For:** Michael Bergman, Ashwin (Instead) · **Due:** 2026-12-10 (Thu, 3:00 PM PT)
+- **What:** Instead call Thu Dec 10, 3:00–3:30 PM PT. Grace leads commercials. Get Michael's tax-season volume estimates, hear what he is looking for, and explain Enterprise only if peak throughput matters (r-1 mini concurrency 1,000 → 2,000 pages, custom caps). Joseph covers concurrency and throttling. Vinnie steps in on commercials only if the forecast is at least 2x the December run rate or a new workflow opens (prep recommendation; confirm with Grace before 3:00 PM).
+- **Context:** Instead moved production to the autorouter on Dec 8. Dec 8–9: 89.1% of pages stayed on r-1 mini, and 64% of r-1 routing was the 1,000-page mini cap being full, not quality. Projected use about $152–162K of the $240K commit, so roughly $78–88K unused. Play is commit utilization and renewal defense, not overage. SFDC renewal "Instead | Renewal | Q3 2027" ($265K, Discovery, close 2027-09-11) is Grace's.
+- **Source:** [#internal-instead, Dec 9 10:02 PM](https://reductoai.slack.com/archives/C0C2LK3AEJ2/p1796871771071749) · [#vibe-analytics autorouter thread](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1796860490230869) · [prep](../opportunities/instead/outputs/2026-12-10-prep-reducto-instead.md)
 - **Account:** [instead](../opportunities/instead/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open
+- **Dec 10:** Call time is 3:00 PM PT. Grace leads commercials. Nov 23 renewal note retired (stale ~$340K math); do not send it.
 
 ### C-0110 · Hexaware: take the weighted-average tier usage to leadership for a revised extract rate, then reply to Jith
 - **Owner:** Vinnie · **For:** Jith, Santhosh (Hexaware) · **Due:** 2026-12-11 (Fri, inferred: the day after Santhosh's data is due; Vinnie promised no date or number)
