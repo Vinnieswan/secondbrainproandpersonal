@@ -7,6 +7,7 @@ This opportunity is part of the private Reducto sales workspace.
 ## Current context
 
 - [Current context and recent conversations](CURRENT.md)
+- [Call script, Dec 10, 2026](deliverables/2026-12-10-call-script.md)
 
 The current context now includes the last recovered account state, workflow decisions, stakeholder work and coverage gaps. Account facts retain their original October 2026 dates.
 
