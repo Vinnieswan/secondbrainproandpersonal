@@ -20,7 +20,7 @@
 
 - **Outbound:** the "document review" Atlas PG Day sequence was sent to 17 Travelers contacts. Gmail Date headers span Dec 9, 8:44–9:09 PM PT (Trish Carpenter through Joe DiMaria) and Dec 10, 3:01–3:06 AM PT (Bob Kreuzer through Manish Kumar). Recipients: Manish Kumar, Brennan Sullivan, Sofía Liberatoscioli, Joseph Asaro, Joseph Menezes, Bob Kreuzer, Joe DiMaria, Pete Williams, Jennifer Lynch, Amy Nericcio, Brian Budris, Michelle Flaim, Alfonso Graceffa, Troy Tice, Diane Corcoran, Mark Depalma, Trish Carpenter. Newest sent message checked: `1a25fa1cc38b185c` (Manish Kumar, 3:06 AM PT). Each of the 17 has a completed Salesforce task, subject `[Nooks] [Email Out] [Atlas PG Day ] - document review`, on the Travelers account. No replies from @travelers.com after Dec 8.
 - **Sri Kundur (C-0068):** the bump is past due (due 2026-12-07). A re-engagement draft is saved in Vinnie's Gmail Drafts as of Dec 10 (message `1a25fff001ab8a87` on the Nov 9 thread) and has not been sent. C-0068 stays open.
-- **Coordination:** Mark Depalma is also in James Gashi's sequence `30bab617`, so there may be a coordination overlap. The Dec 9 email to Mark already went out.
+- **Coordination:** Mark Depalma is also in James Gashi's sequence `30bab617`, so there may be a coordination overlap. The Dec 9 email to Mark already went out. James also logged 18 completed `[Nooks] [Email Out] [Atlas PG Day ] - document review` tasks on this account dated Dec 10 (including Mojgan Lefebvre and Rich Ives). Those sends are not in Vinnie's Sent mail. Vinnie's own logged tasks for this sequence are the 17 above.
 - **Salesforce:** no open Travelers opportunity, so Next Step was not written.
 
 ## December 4, 2026 | Sri re-engagement was sent (correction)
