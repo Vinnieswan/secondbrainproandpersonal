@@ -1,5 +1,7 @@
 # Marsh
 
+- [December 10 Doc Agents use-case brief](deliverables/2026-12-10-doc-agents-use-cases.md)
+
 - [December 7 persona field rewrite: 49 revised hook/pain/solution emails, verified in Salesforce and synced to Nooks](deliverables/2026-12-07-persona-field-rewrite/README.md) (supersedes the November 17 values)
 
 - [December 15 Clive Foley demo rehearsal: policy intake and public specimen answer key](outputs/2026-12-15-clive-foley-demo-prep.md)
