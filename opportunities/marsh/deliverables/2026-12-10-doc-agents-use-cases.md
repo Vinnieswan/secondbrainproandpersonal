@@ -15,9 +15,22 @@ Prepared Dec 10, 2026 for Vinnie's 1:00 PM PT prep session on Marsh. Internal. T
 
 Marsh Risk and Guy Carpenter together also earned about $0.4B of interest on client premium funds they hold.
 
-**Why this matters for us:** commissions track premium, so growth depends on handling more placements and clients per person. A main legal risk is errors and omissions in placing coverage: the 10-K says claims against Marsh principally allege such errors in professional services, including insurance placement. That is why accuracy and a human check matter in every case below.
+### How they make money, and save it
 
-Sources: Marsh Q4 2025 news release (Jan 29, 2026) and FY2025 Form 10-K, filed Feb 2026 (segment note and revenue recognition). SEC: [segment revenue](https://www.sec.gov/Archives/edgar/data/62709/000006270926000022/R106.htm), [10-K](https://www.sec.gov/Archives/edgar/data/62709/000006270926000022/mrsh-20251231.htm). The release reports fiduciary interest separately; the segment note folds it into the two segments.
+**How they get paid.** Per the FY2025 10-K, Marsh Risk and Guy Carpenter earn **commissions and fees**. Commissions are usually a share of the premium the client pays, and fees are often negotiated in advance by risk and service. Mercer earns **client fees**, **commissions** on health-insurance placements, and **asset- and member-based fees**. Marsh Management Consulting earns **client fees**. Marsh Risk also gets **other compensation from insurers**, for example for consulting, analytics and admin services.
+
+**What they have to do to make money** (10-K revenue drivers: premium rates, client risk retention, insured values, and new and lost business):
+- **Win new clients and place more premium.** Faster, cleaner submissions get better carrier terms. → Use cases 1 and 2.
+- **Keep renewals.** Show each client a clear, accurate comparison of quotes and coverage every year. → Use cases 1 and 3.
+- **Cross-sell.** Coverage gaps open new lines, which is the job of Clive's MMA platform. → Use case 1.
+- **Grow through acquisitions.** MMA keeps buying agencies (130+ acquisitions, per repo research), and each one brings new carrier forms to absorb. → Use cases 1 and 2.
+
+**What they have to do to save money:**
+- **Run the Thrive program.** Marsh raised Thrive's savings target to **$600M** from $400M, with about **$750M** of costs and most actions done by the end of 2028. So far the savings come from simplifying the organization, "right-shoring" work to lower-cost locations, and Business & Client Services (BCS) shared services for client onboarding and data ingestion (Q3 2026 call, Oct 15, 2026; Q3 10-Q). → Use cases 2, 4 and 6.
+- **Cut manual document work for brokers and analysts.** The CEO said Marsh is harvesting attrition in the mid and back office through automation. → All use cases.
+- **Lower E&O exposure.** The 10-K says claims against Marsh principally allege errors and omissions in professional services, including placing insurance. → Use cases 3, 4 and 5.
+
+Sources: Marsh Q4 2025 news release (Jan 29, 2026); FY2025 Form 10-K, filed Feb 2026 (segment note, revenue recognition, contingencies); [Q3 2026 call](https://www.fool.com/earnings/call-transcripts/2026/10/15/marsh-mclennan-mrsh-q3-2026-earnings-call-transcript/) and [Q3 2026 10-Q restructuring note](https://www.sec.gov/Archives/edgar/data/62709/000006270926000258/R22.htm). SEC: [segment revenue](https://www.sec.gov/Archives/edgar/data/62709/000006270926000022/R106.htm), [10-K](https://www.sec.gov/Archives/edgar/data/62709/000006270926000022/mrsh-20251231.htm). The release reports fiduciary interest separately; the segment note folds it into the two segments.
 
 ## 2. What we already know (from the repo)
 
@@ -84,5 +97,5 @@ Sources: Marsh Q4 2025 news release (Jan 29, 2026) and FY2025 Form 10-K, filed F
 
 ## Caveats
 
-- Revenue figures come from the Q4 2025 release and FY2025 10-K, verified Dec 10, 2026. Other Marsh facts are from the repo, as of the dates in each linked file. Newer Q3 2026 results are not in the table above.
+- Revenue figures come from the Q4 2025 release and FY2025 10-K, verified Dec 10, 2026. Other Marsh facts are from the repo, as of the dates in each linked file. The revenue table uses FY2025 figures. Thrive figures are from Q3 2026.
 - No Reducto run, benchmark or customer data backs the use cases. Confirm Doc Agents capabilities with the SE before promising any of them.
