@@ -20,6 +20,10 @@ Vinnie reversed the earlier LEA-only decision: the landing page now carries the 
 - **Newest source:** Gmail recheck Dec 11. No reply from Fred to `1a253999c5756b0a` (sent Dec 7)
 <!-- snapshot:end -->
 
+## December 11, 2026 | Org map built (list view)
+
+At Vinnie's request, built [the Plante Moran org map](outputs/2026-12-11-org-map.md): Management team first (Jason Drake plus nine Group Managing Partners, read from the firm's People page and bios), then functional executives, then the tax, assurance, technology/AI, data and consulting branches with the Dec 3 contacts under them. New: Laura Claeys (Group Managing Partner, Firm Administration; bio says she oversees technology, HR and internal accounting), Kate Barnes (CFO), and the Jul 2026 practice leaders. Correction: the firm lists Bryan Welsh as Group Managing Partner, Assurance, not Director of Assurance. Reporting lines for Fred, the CIO and the AI team are still inferences. No customer contact made.
+
 ## December 11, 2026 PM | No answer on the call; follow-up email drafted (not sent)
 
 Vinnie called Fred and got no answer. A reply on the Dec 7 thread is in Gmail Drafts (`1a266c75c51b92c0`), [copy](sources/email/2026-12-11-draft-1a266c75c51b92c0.md). It leads with an anonymized Big Four firm finalizing an agreement to run Reducto in its own Azure tenant for tax, and asks for 90 minutes on Wed Dec 16 with Fred and the tax owner, with Jan 5 or 6 as the fallback. Vinnie cut the line about being in Detroit. Support: #deal-desk on Dec 3 and Dec 9 shows the firm in final contracting with items still open. "Ahead of this tax season" is inferred, not sourced. EY owner sign-off for any mention is still not on record. **Not sent.**
