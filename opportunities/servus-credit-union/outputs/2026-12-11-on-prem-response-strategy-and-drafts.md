@@ -46,19 +46,21 @@ Before anyone repeats a figure, settle with Mel or Deal Desk how on-prem pricing
 
 ## Draft 1: reply to Boyan (in thread "quick 1/1 tomorrow?")
 
-**To:** Boyan Marinov · **Reply to:** `1a26575ecb6edb1b`
+**To:** Boyan Marinov · **Reply to:** `1a26575ecb6edb1b` · revised Dec 11, 2:28 PM ET at Vinnie's request: confident on-prem line, merged the Security-call and plan paragraphs, added the Azure Copilot/Sonnet question
 
 Hi Boyan,
 
 Thanks for the straight answer, and enjoy the time off.
 
-On-prem is a bigger lift than we'd hoped, but it's workable, and we'd like to make it as light as possible for your team. While you're out, I'll reach out to Richard and Gary to set up 30 minutes with Jingsong, who leads our engineering team. The goal is to understand what drove the recommendation so we can scope on-prem properly. I'll copy you and Cuong.
+On-prem isn't difficult once approvals are in place, and we've set it up for a number of customers. The open questions are the ones you raised: what your team would need to run it, and what it costs.
 
-That way, when you and Rajat sit down, you'll have a concrete plan in front of you: what the Kubernetes footprint looks like, how much of the setup and day-to-day running we can take on, and what it costs.
+To answer those well, we need to understand what drove Security's recommendation. While you're out, I'll set up 30 minutes with Richard, Gary and Jingsong, who leads our engineering team, and copy you and Cuong. What we learn there lets us bring you and Rajat a concrete plan: the Kubernetes footprint, how much of the setup and day-to-day running we can take on, and the cost.
+
+One thing I'm curious about: the Azure Copilot option runs on Sonnet, Anthropic's model, and as I understand it that wouldn't be deployed on-prem. How is Security looking at that setup? Knowing what makes it acceptable would help us see whether a similar setup could work for Reducto.
 
 On budget: once Reducto is running inside Servus, the same deployment can support other lending and operations work without another build, so it isn't a treasury-only cost. Happy to help frame that for Rajat, or join that conversation if it's useful.
 
-Nothing needed from you before you're back.
+No rush on any of this before you're back.
 
 Thanks,
 Vinnie

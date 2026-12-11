@@ -22,6 +22,8 @@ At Vinnie's request, assessed his plan for answering Security's on-prem verdict 
 
 Later the same day, at Vinnie's request, both notes were saved as Gmail drafts and confirmed by read-back (DRAFT label): the reply to Boyan in thread `1a261fbade77b44c` (draft `r-1797070214131197798`, message `1a26690acfa1628a`, to Boyan.Marinov@servus.ca) and a new email to Muhammad (draft `r1163857094096466917`, message `1a26690afd656762`, to Muhammad.Shalwani@servus.ca, subject "servus + reducto: quick update and a visit"). The Muhammad draft still has the placeholder "[Daniel, title]" to fill in. Not sent.
 
+Revised the Boyan draft at Vinnie's request (same draft ID, now message `1a26693cb5c82628`, read back). It now says on-prem isn't difficult once approvals are in place and Reducto has set it up for a number of customers (Vinnie's statement, not checked here). It also asks how Security views the Azure Copilot option running Sonnet without on-prem. Not sent.
+
 ## December 11, 2026 — Lending volume estimate added to the dossier
 
 At Vinnie's request, added "Estimated yearly lending volume" to the [dossier](outputs/dossier/dossier.md) §2. Servus publishes balances, not loan counts, so these are Reducto estimates from Q3 FY2026 balances and assumed loan sizes: about 25–45K new loans a year, and 60–90K credit decisions counting mortgage renewals and commercial annual reviews. Boyan's 5–10K financial statements a year is one slice of that. Unconfirmed by Servus; ask for application volumes and pages per file before using it in a business case. Deal state unchanged.
