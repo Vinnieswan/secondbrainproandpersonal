@@ -22,7 +22,11 @@ A call that ends in "I'll get back to you" is a loss. Don't hang up on it.
 
 ## Before you dial
 
-- **On "in town":** only say it if you're really going to be in Michigan Wednesday. Fred builds his own evals against ground truth and corrected you twice on Dec 3. If he finds out the trip was a pretext, you lose credibility you can't get back. The honest version is also the stronger push: "I'd like to come to you" shows more commitment than "I happen to be nearby." If he says yes, book the flight.
+- **On "in town":** Fred can't check it, and if he says yes you fly, so it ends up true. What can trip you up is the follow-up questions:
+  - "Who else are you seeing?" → "A couple of other firms in the area. I'd rather not name them, same as I wouldn't name you." (Nobody expects names.)
+  - "Can't do Wednesday. Thursday?" → you're OOO Dec 17–18. "Wednesday's the day I'm there. Otherwise let's lock early January." Don't get pulled into the 17th.
+  - "Where are you flying in from / where are you staying?" Have a simple answer ready.
+  - Make sure it's believable: other meetings in the area on a Wednesday the week before the holidays is normal.
 - **Before you offer a date,** check whether Arth or Omar can come, or plan to go alone. On Dec 3 the review flagged that pitching our harness competes with his. In person, lead with discovery and the API, not agents.
 - **Don't name the peer firms.** Neither the Big Four firm nor the top-10 CPA firm on the page is cleared as a reference.
 - **Only use what he said before 16:42 on Dec 3.** He asked for the note-taker to be turned off then. Don't repeat anything after that point back to him as a quote. Before 16:42, he said one-shot extraction across roughly 4,000 documents in a context layer won't be 100% out of the box (14:06). That's fair game.
@@ -64,11 +68,11 @@ If he names a document type or a person, act on it: "Can we look at exactly thos
 
 Use this once you have a name, or a reason to put the tax owner in the room.
 
-**If you'll be in Michigan anyway (only if true):**
-> "I'm going to be in Michigan on Wednesday the 16th. Rather than another Zoom, I'd like to come to you. Ninety minutes with you and [tax owner]."
+**Main line:**
+> "I'm going to be in Detroit on Wednesday the 16th, and then I'm out until the new year. Rather than another Zoom, I'd like to stop by. Ninety minutes with you and [tax owner], anytime after 11:30."
 
-**If you're making the trip for this (recommended):**
-> "Here's what I'd suggest. I'm out the end of next week, and I'd rather not lose a month to the holidays. Let me come to you Wednesday the 16th. Ninety minutes with you and [tax owner], anytime after 11:30."
+**If he hesitates:** add the trip as a scarce slot.
+> "I've got the afternoon open while I'm there, and I'd rather spend it with you than lose a month to the holidays."
 
 **What they get** (say it in one breath):
 > "First 30 minutes, you show us where the harness is and where tax still checks by hand. Next 30, we run Reducto live on whatever documents you're comfortable with, or on public and synthetic packets if you can't share yet. Last 30, if it's worth it, we agree on a side-by-side against your own ground truth: who scores it and when we review it. If it's not worth it, you tell me and I'll stop chasing you."

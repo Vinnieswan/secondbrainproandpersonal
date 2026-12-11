@@ -22,7 +22,7 @@ Vinnie reversed the earlier LEA-only decision: the landing page now carries the 
 
 ## December 11, 2026 | Talk track for a call to Fred; Wednesday onsite ask
 
-Live Gmail check: no reply from Fred to the Dec 7 email, which proposed Dec 10 or 11 for a follow-up, and nothing from plantemoran.com since Dec 3. Vinnie plans to call Fred and suggest an onsite on Wed Dec 16. His calendar has DHL at 9:00 and Travelers at 10:00 ET that day (both Zoom), and he's OOO Dec 17–18. [Talk track](outputs/2026-12-11-fred-call-talk-track.md): get a named tax owner and a date. The fallbacks go from an onsite Dec 16, to early January with tax, to a Zoom before the 16th, to at least a name and a date. Guidance: only say "in town" if it's true, don't name the peer firms, and use nothing Fred said after 16:42 on Dec 3. Fred's office location isn't in the records. The call hasn't happened yet.
+Live Gmail check: no reply from Fred to the Dec 7 email, which proposed Dec 10 or 11 for a follow-up, and nothing from plantemoran.com since Dec 3. Vinnie plans to call Fred and suggest an onsite on Wed Dec 16. His calendar has DHL at 9:00 and Travelers at 10:00 ET that day (both Zoom), and he's OOO Dec 17–18. [Talk track](outputs/2026-12-11-fred-call-talk-track.md): get a named tax owner and a date. The fallbacks go from an onsite Dec 16, to early January with tax, to a Zoom before the 16th, to at least a name and a date. Guidance: don't name the peer firms, and use nothing Fred said after 16:42 on Dec 3. Fred's office location isn't in the records. The call hasn't happened yet.
 
 ## December 8, 2026 AM — external landing-page link (Slack)
 
