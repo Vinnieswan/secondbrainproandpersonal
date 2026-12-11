@@ -16,6 +16,12 @@
 - **Newest source:** [Dec 9 call transcript](transcripts/meetings/granola/2026-12-09-testing-plan-and-criteria.md) · [Gong recording transcript](transcripts/meetings/gong/5971975637738515567.md)
 <!-- snapshot:end -->
 
+## December 11, 2026 — Todd (GF NZ & Fiji) re-engagement email drafted; not sent
+
+At Vinnie's request, drafted a [follow-up to Todd](deliverables/2026-12-11-todd-reengage-followup.md) to get him back on a call. Gmail shows the Nov 19 walkthrough email was **sent** (2:57 PM ET, James Cc), with no reply from Todd as of Dec 11. The Nov 19 entry below says "saved in Gmail drafts"; the send supersedes it.
+
+Link problem: on Dec 11 the Nov 19 link redirected to apps.reducto.ai/external/dhl-dgf-nz/ and returned 404 signed out, and Arth's share.reducto.ai/dhl-customs-clearance/ page needs a Cloudflare Access sign-in. Todd may never have been able to open the walkthrough. The draft leads with a fixed link, which must be produced and tested before sending (C-0039). It offers a test on Todd's own clearances in place of the customs reference he asked for (none is verified), and proposes Dec 15 or Dec 16 at 3:30 PM ET. Not sent, no Gmail draft, no CRM change.
+
 ## December 9, 2026 — Internal read after the testing-plan call
 
 Ryan and Arth (group DM during the call) framed DHL as a small, simple land leading to a larger agents story, and expect RFP-threshold process and slow movement ([thread](https://reductoai.slack.com/archives/C0CB86YMGBF/p1796829562674149)). Vinnie to Ryan afterwards: "a great Q1 opp" ([DM](https://reductoai.slack.com/archives/D0C826PRVT8/p1796830498590229)). In the 1:1 Mel said not to count on a December close given the European holiday shutdown ([note](../../internal/meetings/2026-12-09-vinnie-mel-1-1.md)).

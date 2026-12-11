@@ -533,6 +533,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Owner:** Vinnie · **For:** Todd (DHL GF NZ)
 - **Source:** [#vibe-coding, Nov 19](https://reductoai.slack.com/archives/C08U6KF4AGM/p1795114088204169)
 - **Account:** [dhl](../opportunities/dhl/CURRENT.md) · **Added:** 2026-12-03 · **Status:** open
+- **Update 2026-12-11:** the Nov 19 link Todd received returns 404 signed out, and share.reducto.ai/dhl-customs-clearance/ needs a sign-in. A re-engagement email is drafted ([draft](../opportunities/dhl/deliverables/2026-12-11-todd-reengage-followup.md)) and waits on a link Todd can open.
 
 ### C-0042 · Send James ABM account messaging and easy openers
 - **Owner:** Vinnie · **For:** James Gashi
