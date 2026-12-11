@@ -10,15 +10,19 @@ Vinnie reversed the earlier LEA-only decision: the landing page now carries the 
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** open Vinnie-owned opportunity "Plante Moran | New Business | Q1 2027" (`006an000011BPRrAAO`). Stage, amount and forecast category were not in this update. The Dec 4 Q4/Q1 snapshot and the dossier had said none verified
-- **Next step:** none dated — Fred has the Dec 7 follow-up; waiting on sample docs and a follow-up date (C-0049)
+- **Next step:** Vinnie calls Fred (planned after Dec 11) to get a named tax owner and push for an onsite Wed Dec 16. The Dec 7 email (asking for Dec 10/11) has no reply ([talk track](outputs/2026-12-11-fred-call-talk-track.md); C-0049)
 - **Last customer touch:** 2026-12-03 — discovery call with Fred De Letter ([Gong transcript](transcripts/meetings/gong/5538403571705691608.md))
 - **We owe them:** EY owner sign-off is still not on record. The follow-up "peer examples and two agent demos" was sent Dec 7 at 10:01 PM ET (`1a253999c5756b0a`). The older Dec 3 draft (`1a23ddcd64ec3b87`) is still in Gmail and was not deleted
 - **They owe us:** sample docs, intros to others in his org, confirmation of a Dec 9 or 10 follow-up (C-0049)
 - **People:** Fred De Letter (Head of Data, Analytics & AI; technical sponsor, champion not confirmed) · decision maker not confirmed · tax workflow owner and scorer not named
 - **MEDDPICC gaps:** identified pain (follow-up depends on the tax team finding friction), metrics, economic buyer, decision process, paper process
 - **Risks:** EY and Baker Tilly appear anonymized but recognizably on the landing page without reference clearance (EY owner sign-off not obtained); incumbent is frontier LLMs on Azure in Fred's own harness and he's satisfied with extraction; Fred asked for the note-taker to stop at 16:42, so nothing after that point may be quoted
-- **Newest source:** Gmail recheck Dec 7 — sent message `1a253999c5756b0a`
+- **Newest source:** Gmail recheck Dec 11. No reply from Fred to `1a253999c5756b0a` (sent Dec 7)
 <!-- snapshot:end -->
+
+## December 11, 2026 | Talk track for a call to Fred; Wednesday onsite ask
+
+Live Gmail check: no reply from Fred to the Dec 7 email, which proposed Dec 10 or 11 for a follow-up, and nothing from plantemoran.com since Dec 3. Vinnie plans to call Fred and suggest an onsite on Wed Dec 16. His calendar has DHL at 9:00 and Travelers at 10:00 ET that day (both Zoom), and he's OOO Dec 17–18. [Talk track](outputs/2026-12-11-fred-call-talk-track.md): get a named tax owner and a date. The fallbacks go from an onsite Dec 16, to early January with tax, to a Zoom before the 16th, to at least a name and a date. Guidance: only say "in town" if it's true, don't name the peer firms, and use nothing Fred said after 16:42 on Dec 3. Fred's office location isn't in the records. The call hasn't happened yet.
 
 ## December 8, 2026 AM — external landing-page link (Slack)
 

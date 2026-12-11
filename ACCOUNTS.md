@@ -1,6 +1,6 @@
 # Accounts board
 
-Generated Fri Dec 11, 2026 2:55 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
+Generated Fri Dec 11, 2026 3:02 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
 
 **69 accounts:** active 24 · nurture 6 · paused 1 · closed 20 · stub 17 · program 1
 
@@ -18,7 +18,7 @@ Generated Fri Dec 11, 2026 2:55 PM ET by `scripts/snapshots.py board` from the s
 - [levy-law-firms](opportunities/levy-law-firms/CURRENT.md): active with no dated next step
 - [mercor](opportunities/mercor/CURRENT.md): active with no dated next step
 - [not-your-lawyer](opportunities/not-your-lawyer/CURRENT.md): next step overdue (due 2026-12-08)
-- [plante-moran](opportunities/plante-moran/CURRENT.md): stale: log has 2026-12-08 entry after snapshot as of 2026-12-07
+- [plante-moran](opportunities/plante-moran/CURRENT.md): stale: log has 2026-12-11 entry after snapshot as of 2026-12-07
 - [plante-moran](opportunities/plante-moran/CURRENT.md): active with no dated next step
 - [regional-management](opportunities/regional-management/CURRENT.md): stale: log has 2026-12-08 entry after snapshot as of 2026-12-07
 - [regional-management](opportunities/regional-management/CURRENT.md): active with no dated next step
@@ -52,7 +52,7 @@ Generated Fri Dec 11, 2026 2:55 PM ET by `scripts/snapshots.py board` from the s
 | [intriq-ai](opportunities/intriq-ai/CURRENT.md) | Closed Won ("Intriq AI Land", Salesforce Nov 20) · no open … | none dated — get an explicit credit decision on the disputed $592.94 invoice from the bil… | — | 2026-11-13 |
 | [levy-law-firms](opportunities/levy-law-firms/CURRENT.md) | existing customer (contract 2026-09-02 to 2027-09-01) · exp… | none dated — Vinnie sends Thomas the exact Parse credit figure once Billing finalizes it … | — | 2026-12-04 |
 | [mercor](opportunities/mercor/CURRENT.md) | renewal Closed Won $1.5M ARR, not net new (Dec 3 readback s… | none dated for Vinnie (he confirmed Dec 8, 10:42 AM ET that the open Mercor items are don… | — | 2026-12-07 |
-| [plante-moran](opportunities/plante-moran/CURRENT.md) | open Vinnie-owned opportunity "Plante Moran / New Business … | none dated — Fred has the Dec 7 follow-up; waiting on sample docs and a follow-up date (C… | — | 2026-12-03 |
+| [plante-moran](opportunities/plante-moran/CURRENT.md) | open Vinnie-owned opportunity "Plante Moran / New Business … | Vinnie calls Fred (planned after Dec 11) to get a named tax owner and push for an onsite … | — | 2026-12-03 |
 | [regional-management](opportunities/regional-management/CURRENT.md) | Stage 2 Scope · Q1 2027 Best Case · $100K · CRM close 2027-… | none dated — get Prabhash's reply to the Dec 2 photo-test email (photos, quick call with … | — | 2026-11-26 |
 | [travelers](opportunities/travelers/CURRENT.md) | not verified — no Salesforce opportunity verified (account … | first meeting with Manish Kumar, "Travelers<>Reducto Connect", **Wed Dec 16, 10:00–10:30 … | — | 2026-12-10 |
 
