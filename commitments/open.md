@@ -1,6 +1,6 @@
 # Open commitments
 
-As of **Fri Dec 11, 2026, 11:55 AM ET** (AM sweep: added C-0132–C-0133 (WPP Check Values review, Teams correction to Hemant); notes on C-0036, C-0045, C-0056; re-sorted for Dec 11, C-0019, C-0020, C-0102, C-0103, C-0122, C-0125 moved to Overdue. Earlier: PM sweep: daily to-do: added C-0132–C-0136 (Elevance gift creative, NYL BAA/ZDR correction, Servus on-prem wait, WPP check values, Stage 0 cleanup); closed C-0009, C-0096, C-0097, C-0102, C-0103, C-0125, C-0128 on Sent mail, calendar and thread evidence; notes on C-0001, C-0036, C-0126. Earlier: PM sweep: PM sweep: added C-0127–C-0131 (Marsh pre-call sync and Ryan invite, DHL SharePoint re-share, FM Global Jaap, blitz opp); closed C-0024, C-0100, C-0123; notes on C-0096, C-0103, C-0036. Earlier: daily to-do: added C-0124 Levy credit confirmation for Mark and C-0125 DHL POD pipeline re-share. Earlier: AM sweep: no new meetings or commitments; order unchanged. Earlier: late 9:30 PM sweep: no new meetings or Slack items; re-sorted for Dec 10, 7 Dec 9 items moved to Overdue, C-0086 moved to Due in 7 days. Earlier: 9:30 PM capture sweep: 9:30 PM capture sweep: added C-0123 Instead Dec 10 call; closed C-0121; notes on C-0015 and C-0096. Earlier: daily dossiers: added C-0122 Servus Trust Center; note on C-0066. Earlier: PM sweep: added C-0119–C-0121 from the Mel 1:1 and Slack; notes on C-0001, C-0003, C-0045, C-0086, C-0100, C-0106, C-0111. Earlier: Hexaware Salesforce: closed C-0112 and C-0113. Earlier: MTM: C-0066, C-0106, C-0109, C-0016, C-0108, C-0094 and C-0032 reassigned from Vinnie to the CSM; C-0107 unchanged, CSM follows up. Earlier: GW: C-0095 snoozed to 2026-12-14. Earlier: Hexaware commercial call and NextEra trial: added C-0110–C-0118; C-0021 done. Earlier: Levy follow-up to Thomas: closed C-0031. Earlier: Chief of Staff, MTM Dec 9 call: added C-0106–C-0109; C-0016 sourced-price part done. Earlier: AM sweep: no new items; C-0096 and C-0097 moved to Overdue. Earlier: PM capture sweep added C-0095–C-0100; daily to-do closed C-0092; notes added to C-0095, C-0036, C-0011, C-0009. Earlier: PM capture sweep added C-0095–C-0100. Earlier: daily to-do added C-0093; AM sweep added C-0091–C-0092, closed C-0089) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 84 open (count re-derived from item headings) · 49 closed in [done.md](done.md)
+As of **Fri Dec 11, 2026, 11:55 AM ET** (AM capture sweep: no new items (Ryan's WPP DM and Devin's Stage 0 alert are already C-0135 and C-0136; duplicate WPP items removed); C-0135 moved to Due in 7 days; notes on C-0036, C-0045, C-0056; re-sorted for Dec 11, C-0019, C-0020 and C-0122 moved to Overdue. Earlier: daily to-do: added C-0132–C-0136 (Elevance gift creative, NYL BAA/ZDR correction, Servus on-prem wait, WPP check values, Stage 0 cleanup); closed C-0009, C-0096, C-0097, C-0102, C-0103, C-0125, C-0128 on Sent mail, calendar and thread evidence; notes on C-0001, C-0036, C-0126. Earlier: PM sweep: PM sweep: added C-0127–C-0131 (Marsh pre-call sync and Ryan invite, DHL SharePoint re-share, FM Global Jaap, blitz opp); closed C-0024, C-0100, C-0123; notes on C-0096, C-0103, C-0036. Earlier: daily to-do: added C-0124 Levy credit confirmation for Mark and C-0125 DHL POD pipeline re-share. Earlier: AM sweep: no new meetings or commitments; order unchanged. Earlier: late 9:30 PM sweep: no new meetings or Slack items; re-sorted for Dec 10, 7 Dec 9 items moved to Overdue, C-0086 moved to Due in 7 days. Earlier: 9:30 PM capture sweep: 9:30 PM capture sweep: added C-0123 Instead Dec 10 call; closed C-0121; notes on C-0015 and C-0096. Earlier: daily dossiers: added C-0122 Servus Trust Center; note on C-0066. Earlier: PM sweep: added C-0119–C-0121 from the Mel 1:1 and Slack; notes on C-0001, C-0003, C-0045, C-0086, C-0100, C-0106, C-0111. Earlier: Hexaware Salesforce: closed C-0112 and C-0113. Earlier: MTM: C-0066, C-0106, C-0109, C-0016, C-0108, C-0094 and C-0032 reassigned from Vinnie to the CSM; C-0107 unchanged, CSM follows up. Earlier: GW: C-0095 snoozed to 2026-12-14. Earlier: Hexaware commercial call and NextEra trial: added C-0110–C-0118; C-0021 done. Earlier: Levy follow-up to Thomas: closed C-0031. Earlier: Chief of Staff, MTM Dec 9 call: added C-0106–C-0109; C-0016 sourced-price part done. Earlier: AM sweep: no new items; C-0096 and C-0097 moved to Overdue. Earlier: PM capture sweep added C-0095–C-0100; daily to-do closed C-0092; notes added to C-0095, C-0036, C-0011, C-0009. Earlier: PM capture sweep added C-0095–C-0100. Earlier: daily to-do added C-0093; AM sweep added C-0091–C-0092, closed C-0089) · seeded from a backfill of Granola and Slack, Nov 19 – Dec 3 · 84 open (count re-derived from item headings) · 49 closed in [done.md](done.md)
 Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ---
@@ -200,16 +200,10 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 
 ## 🟠 Due in the next 7 days (Dec 11 – Dec 17)
 
-### C-0132 · WPP: review Ryan's "Check Values" section before it goes live
-- **Owner:** Vinnie (with Ryan Clymer) · **For:** Ryan Clymer · **Due:** 2026-12-11 (Fri, "tomorrow morning" in Ryan's Dec 10, 8:23 PM ET DM)
-- **What:** Ryan ran the NMS and UK samples that arrived Dec 10 and built a "Check Values" section on the existing results in the Viewer. It is not live; he is holding it for the Nordic export and Vinnie's review.
-- **Source:** [DM Ryan, Dec 10, 8:23 PM ET](https://reductoai.slack.com/archives/D0C826PRVT8/p1796952225772479)
-- **Account:** [wpp](../opportunities/wpp/CURRENT.md) · **Added:** 2026-12-11 · **Status:** open
-
-### C-0133 · WPP: correct the Teams message to Hemant (Nordic export, not NMS)
-- **Owner:** Vinnie · **For:** Hemant Singh (WPP) · **Due:** none stated (suggested by Ryan Dec 10, 8:25 PM ET; do it with C-0132)
-- **What:** Vinnie's Dec 10 Teams message asked for the NMS export; NMS and UK are already in. Ryan suggested a short correction: the outstanding file is the Nordic export. Ryan's suggested wording is in the DM. Not seen sent.
-- **Source:** [DM Ryan, Dec 10, 8:25 PM ET](https://reductoai.slack.com/archives/D0C826PRVT8/p1796952313346849)
+### C-0135 · WPP: review Ryan's "Check Values" results and send Hemant the Teams correction (Nordic, not NMS)
+- **Owner:** Vinnie (with Ryan Clymer) · **For:** Ryan Clymer; Hemant Singh (WPP) · **Due:** 2026-12-11 (Fri, "tomorrow morning" per Ryan)
+- **What:** NMS and UK files arrived Dec 10 and Ryan has run them; Nordic is still due. Review the unpublished "Check Values" section with Ryan, and post the one-line Teams correction Ryan suggested (you meant the Nordic export). Your Dec 10 reply draft to Hemant is still unsent.
+- **Source:** [DM Ryan Clymer, Dec 10 8:23–8:25 PM ET](https://reductoai.slack.com/archives/D0C826PRVT8) · [draft](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1882138446356128093)
 - **Account:** [wpp](../opportunities/wpp/CURRENT.md) · **Added:** 2026-12-11 · **Status:** open
 
 ### C-0131 · PG blitz: create the Salesforce opportunity for the meeting you booked
@@ -339,12 +333,6 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **What:** The Dec 10 email to Simon still read "[CONFIRM: BAA and zero data retention cover the Office SDK]". TrustMeBot's Dec 9 answer covers the API SDKs (same BAA and ZDR coverage; exempt: `persist_results: true`, Studio and Workflows data; the key must come from the BAA org) ([#ask-customer-trust](https://reductoai.slack.com/archives/C0CLQ3UG4RX/p1796869619493149?thread_ts=1796869619.493149&cid=C0CLQ3UG4RX)). Confirm it also applies to the Office SDK, then send a short correction in the same thread; cc Ishita per the Office SDK standing rule.
 - **Source:** [Sent email, Dec 10 7:20 PM ET](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1872794734649604338)
 - **Account:** [not-your-lawyer](../opportunities/not-your-lawyer/CURRENT.md) · **Added:** 2026-12-11 · **Status:** open
-
-### C-0135 · WPP: review Ryan's "Check Values" results and send Hemant the Teams correction (Nordic, not NMS)
-- **Owner:** Vinnie (with Ryan Clymer) · **For:** Ryan Clymer; Hemant Singh (WPP) · **Due:** 2026-12-11 (Fri, "tomorrow morning" per Ryan)
-- **What:** NMS and UK files arrived Dec 10 and Ryan has run them; Nordic is still due. Review the unpublished "Check Values" section with Ryan, and post the one-line Teams correction Ryan suggested (you meant the Nordic export). Your Dec 10 reply draft to Hemant is still unsent.
-- **Source:** [DM Ryan Clymer, Dec 10 8:23–8:25 PM ET](https://reductoai.slack.com/archives/D0C826PRVT8) · [draft](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1882138446356128093)
-- **Account:** [wpp](../opportunities/wpp/CURRENT.md) · **Added:** 2026-12-11 · **Status:** open
 
 ### C-0136 · Salesforce: clean up overdue Stage 0 opportunities (Plante Moran, Rockwell)
 - **Owner:** Vinnie · **For:** Devin (Salesforce hygiene alert) · **Due:** none stated
@@ -527,7 +515,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Dec 9 (daily to-do):** the reply to Hemant's Dec 8 7:07 AM email (drafted Dec 8, 12:58 PM ET) is still unsent. Hemant said in Teams on Dec 8 that WPP's files were not uploaded yet and would be that day (upload not verified). Code freeze Thu Dec 11. [Gmail thread](https://mail.google.com/mail/?authuser=vinnie@reducto.ai#all/thread-f:1882138446356128093)
 - **Dec 10, 12:23 PM PT:** signed into Teams as the microsoftapps identity, Vinnie is still not in the WPP chat group. Devin: the WPP chat and DHL SharePoint links are tied to the vinnie@reducto.ai identity; the Reducto tenant cannot take reducto.ai without a tenant-wide DNS change (Abhi flagged risk to Google email). Best option is asking the customer to re-invite the microsoftapps address ([#microsoft-accounts](https://reductoai.slack.com/archives/C0BTBN25ZHA)).
 - **Note (2026-12-11 daily to-do):** Ryan's Dec 10 evening DM: NMS and UK files are in and run, Nordic still due; review and Teams correction tracked in C-0135.
-- **Dec 11 AM sweep:** Ryan (DM, Dec 10, 8:23 PM ET): NMS and UK exports arrived Dec 10 and are run; Nordic is still due. Vinnie's Dec 10 Teams message to Hemant needs a correction (C-0133). Ryan's results review is C-0132. [DM Ryan](https://reductoai.slack.com/archives/D0C826PRVT8/p1796952225772479)
+- **Dec 11 AM sweep:** Ryan (DM, Dec 10, 8:23 PM ET): NMS and UK exports arrived Dec 10 and are run; Nordic is still due. Vinnie's Dec 10 Teams message to Hemant needs a correction; both are C-0135. [DM Ryan](https://reductoai.slack.com/archives/D0C826PRVT8/p1796952225772479)
 
 ### C-0037 · DHL: engage the Head of AI (via Adnan) on the paper process
 - **Owner:** Vinnie · **For:** Dan Teller, Mel
@@ -567,7 +555,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** DM James, Nov 20 16:43 ET
 - **Account:** internal · **Added:** 2026-12-03 · **Status:** open
 - **Dec 9 PM sweep:** Devin flagged two overdue Stage 0s: Plante Moran (first meeting Dec 3) and Rockwell Automation (Dec 4) need to advance, re-date or reschedule. [Devin DM](https://reductoai.slack.com/archives/D0BMPDETSN9/p1796832851381389)
-- **Dec 11, 11:14 AM ET:** Devin flagged Plante Moran (first meeting Dec 3) and Rockwell Automation (Dec 4) again as overdue Stage 0s. [Devin DM](https://reductoai.slack.com/archives/D0BMPDETSN9/p1797005668989589)
+- **Dec 11, 11:14 AM ET:** Devin flagged Plante Moran (first meeting Dec 3) and Rockwell Automation (Dec 4) again as overdue Stage 0s; tracked as C-0136. [Devin DM](https://reductoai.slack.com/archives/D0BMPDETSN9/p1797005668989589)
 
 ### C-0046 · Tell Ryan Radford which Atlas content and videos you send prospects
 - **Owner:** Vinnie · **For:** Ryan Radford
