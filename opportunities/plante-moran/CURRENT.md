@@ -5,12 +5,12 @@
 
 Vinnie reversed the earlier LEA-only decision: the landing page now carries the five peer examples Fred asked for, fully anonymized, with the Big Four firm (EY) and the top-10 CPA firm (Baker Tilly) first and no stage. Approved text: [landing peer proof](outputs/2026-12-07-landing-peer-proof-anonymized.md). Contract values, telemetry, Salesforce fields, Gong timestamps and the runners-up are removed. Neither EY nor Baker Tilly is cleared as a reference, and the Dec 4 note says EY needs owner sign-off even when anonymized; not yet obtained. Nothing sent to Fred or Devin.
 
-## Snapshot — as of 2026-12-07
+## Snapshot — as of 2026-12-11
 
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** open Vinnie-owned opportunity "Plante Moran | New Business | Q1 2027" (`006an000011BPRrAAO`). Stage, amount and forecast category were not in this update. The Dec 4 Q4/Q1 snapshot and the dossier had said none verified
-- **Next step:** Vinnie calls Fred (planned after Dec 11) to get a named tax owner and push for an onsite Wed Dec 16. The Dec 7 email (asking for Dec 10/11) has no reply ([talk track](outputs/2026-12-11-fred-call-talk-track.md); C-0049)
+- **Next step:** Vinnie calls Fred (by Mon Dec 14) to get a named tax owner and push for an onsite Wed Dec 16. The Dec 7 email (asking for Dec 10/11) has no reply ([talk track](outputs/2026-12-11-fred-call-talk-track.md); C-0049)
 - **Last customer touch:** 2026-12-03 — discovery call with Fred De Letter ([Gong transcript](transcripts/meetings/gong/5538403571705691608.md))
 - **We owe them:** EY owner sign-off is still not on record. The follow-up "peer examples and two agent demos" was sent Dec 7 at 10:01 PM ET (`1a253999c5756b0a`). The older Dec 3 draft (`1a23ddcd64ec3b87`) is still in Gmail and was not deleted
 - **They owe us:** sample docs, intros to others in his org, confirmation of a Dec 9 or 10 follow-up (C-0049)
