@@ -16,6 +16,10 @@
 - **Newest source:** [Boyan's reply, Dec 11](sources/email/2026-12-11-boyan-security-recommends-on-prem.md) · [refresh report](updates/dossier/2026-12-11T170700Z.md)
 <!-- snapshot:end -->
 
+## December 11, 2026 — on-prem response strategy and two drafts (unsent)
+
+At Vinnie's request, assessed his plan for answering Security's on-prem verdict and drafted a reply to Boyan and a new note to Muhammad: [strategy and drafts](outputs/2026-12-11-on-prem-response-strategy-and-drafts.md). The plan scored 7/10, with three fixes. First, approve Richard's Trust Center request (C-0122) before asking him for a call. Second, expect Hybrid to fail: our own Nov 25 answers confirmed no Canada-only processing, no Private Link and no SIEM export. So the call with Richard, Gary and Jingsong should find which requirements were mandatory, then offer an on-prem option where Reducto carries the Kubernetes operations. Third, keep the "small next to the value across use cases" argument for Muhammad and Rajat, not Boyan, because $125K on-prem is about four times the $32.8K deal. Gmail rechecked at about 1 PM ET: no newer Servus message. Nothing sent; no Gmail drafts; CRM unchanged.
+
 ## December 11, 2026 — Lending volume estimate added to the dossier
 
 At Vinnie's request, added "Estimated yearly lending volume" to the [dossier](outputs/dossier/dossier.md) §2. Servus publishes balances, not loan counts, so these are Reducto estimates from Q3 FY2026 balances and assumed loan sizes: about 25–45K new loans a year, and 60–90K credit decisions counting mortgage renewals and commercial annual reviews. Boyan's 5–10K financial statements a year is one slice of that. Unconfirmed by Servus; ask for application volumes and pages per file before using it in a business case. Deal state unchanged.
