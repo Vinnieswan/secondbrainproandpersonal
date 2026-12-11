@@ -16,6 +16,10 @@
 - **Newest source:** Gmail recheck Dec 7 — sent bump `1a232a94fd47e949`
 <!-- snapshot:end -->
 
+## December 11, 2026 — draft follow-up to Lane with Harvard Medical School proof
+
+Drafted (not sent) a reply in the Nov 19 thread pointing Lane to the Zitnik Lab (Harvard Medical School) case study ([blog](https://reducto.ai/blog/zitnik-lab-guidelinekg), [X video](https://x.com/reductoai/status/2128913417839038764)): same core document challenge as her protocols (tables, footnotes, flowcharts, no room for error, tracking what changes), and a renewed ask for a working session. [Draft and framing notes](deliverables/2026-12-11-lane-followup-harvard-proof.md). Gmail thread re-read Dec 11: still no reply from Lane after the Nov 19 email and Dec 1 bump. The lab's use is an evaluation on selected material with plans to expand, per the blog; the email does not claim production scale or an identical use case. Snapshot unchanged until the email is sent.
+
 ## December 7, 2026 — Dec 1 bump to Lane was sent
 
 Gmail recheck: "Re: HMHN<>Reducto Workshop and Next Steps" was sent to Lane at 12:31 PM ET on Dec 1 (`1a232a94fd47e949`). The "bump Lane" next step is dropped. Lane has not replied, and no workshop is booked. A later draft (`1a23bfdf24295e19`, Dec 3) is still unsent. The note below that the thread held only the Nov 19 message was incomplete.
