@@ -46,21 +46,19 @@ Before anyone repeats a figure, settle with Mel or Deal Desk how on-prem pricing
 
 ## Draft 1: reply to Boyan (in thread "quick 1/1 tomorrow?")
 
-**To:** Boyan Marinov · **Reply to:** `1a26575ecb6edb1b` · revised Dec 11, 2:28 PM ET at Vinnie's request: confident on-prem line, merged the Security-call and plan paragraphs, added the Azure Copilot/Sonnet question
+**To:** Boyan Marinov · **Reply to:** `1a26575ecb6edb1b` · revised again Dec 11 at Vinnie's request: introduces Jingsong Wang properly (Boyan hasn't met him) and tightens the note
 
 Hi Boyan,
 
-Thanks for the straight answer, and enjoy the time off.
+Thanks for letting me know, and enjoy the time off.
 
-On-prem isn't difficult once approvals are in place, and we've set it up for a number of customers. The open questions are the ones you raised: what your team would need to run it, and what it costs.
+On-prem isn't difficult once approvals are in place, and we've set it up for a number of customers. The real questions are the ones you raised: what your team needs to run it, and what it costs.
 
-To answer those well, we need to understand what drove Security's recommendation. While you're out, I'll set up 30 minutes with Richard, Gary and Jingsong, who leads our engineering team, and copy you and Cuong. What we learn there lets us bring you and Rajat a concrete plan: the Kubernetes footprint, how much of the setup and day-to-day running we can take on, and the cost.
+To answer those properly, I'd like to bring in Jingsong Wang, our Head of Engineering. His team would stand up your deployment and support it after go-live, and he answered part of Richard's security questionnaire last week. While you're out, I'll set up 30 minutes for him with Richard and Gary to understand what drove the recommendation, and I'll copy you and Cuong. When you're back, you and Rajat will have a concrete plan: the Kubernetes footprint, how much of the setup and day-to-day running we take on, and the cost.
 
-One thing I'm curious about: the Azure Copilot option runs on Sonnet, Anthropic's model, and as I understand it that wouldn't be deployed on-prem. How is Security looking at that setup? Knowing what makes it acceptable would help us see whether a similar setup could work for Reducto.
+One question when you have a moment: the Azure Copilot option runs on Anthropic's Sonnet, which as I understand it isn't deployed on-prem. How is Security looking at that setup? Knowing what makes it acceptable would tell us whether a similar setup could work for Reducto.
 
-On budget: once Reducto is running inside Servus, the same deployment can support other lending and operations work without another build, so it isn't a treasury-only cost. Happy to help frame that for Rajat, or join that conversation if it's useful.
-
-No rush on any of this before you're back.
+On budget: once Reducto runs inside Servus, the same deployment can support lending and other teams without another build, so it isn't a treasury-only cost. Happy to help frame that for Rajat.
 
 Thanks,
 Vinnie

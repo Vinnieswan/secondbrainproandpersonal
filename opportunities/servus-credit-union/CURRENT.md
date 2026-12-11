@@ -26,6 +26,8 @@ Revised the Boyan draft at Vinnie's request (same draft ID, now message `1a26693
 
 Revised the Muhammad draft at Vinnie's request (same draft ID, now message `1a2669524fb7576a`, read back). The on-site goals now draw on the [Nov 3 1:1](transcripts/meetings/gong/6469135871897944105.md): hold the leadership session he proposed, with Rajat's treasury result as the opener; meet Kathleen Hurtubise, Robert Christiansen, Thomas Hatch and Dave Mukherjee; pick the next use case (Stride equipment leasing, wire applications, card back office); and frame it as a partnership. It now says "Alberta", not Edmonton, and offers early January in case he's already out for December, which he said in November he planned to be. Not sent.
 
+Revised the Boyan draft again (same draft ID, now message `1a26695d9faacb4b`, read back). It now introduces Jingsong Wang as Head of Engineering, since Boyan hasn't met him: his team would stand up and support the deployment (Vinnie to confirm), and he answered part of Richard's questionnaire (IS-04, Dec 8). The note is also shorter. Not sent.
+
 ## December 11, 2026 — Lending volume estimate added to the dossier
 
 At Vinnie's request, added "Estimated yearly lending volume" to the [dossier](outputs/dossier/dossier.md) §2. Servus publishes balances, not loan counts, so these are Reducto estimates from Q3 FY2026 balances and assumed loan sizes: about 25–45K new loans a year, and 60–90K credit decisions counting mortgage renewals and commercial annual reviews. Boyan's 5–10K financial statements a year is one slice of that. Unconfirmed by Servus; ask for application volumes and pages per file before using it in a business case. Deal state unchanged.
