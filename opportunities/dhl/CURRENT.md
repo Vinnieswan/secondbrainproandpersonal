@@ -1,12 +1,12 @@
 # DHL — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-09
+## Snapshot — as of 2026-12-11
 
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** DHL + Land (Supply Chain): Stage 3 Technical & Business Validation · Best Case · Salesforce read at about 11:25 AM ET Dec 9 shows $49,092 and close 2027-02-12 (changed at 11:21 AM ET Dec 9 from $100K / 2026-12-15 by Vinnie's Salesforce login, not by this debrief; stage and forecast category unchanged); GF NZ & Fiji and GSC Americas are Stage 1, Omitted, $100K each
-- **Next step:** Vinnie sends Filipe the deck and SLA/support documentation and sets up the Teams channel once DHL whitelists Reducto; DHL testing starts the week of Dec 14; no readout date set — due 2026-12-10
+- **Next step:** DHL testing starts the week of Dec 14; Vinnie sets up the Teams channel once DHL whitelists Reducto (C-0104) and joins the DHL EAF call with Pramod, Wed 2026-12-16 9:00 AM ET (James) — due 2026-12-16
 - **Last customer touch:** 2026-12-09 — DHL<>Reducto Testing Plan and Criteria with Filipe and Alexandre ([transcript](transcripts/meetings/granola/2026-12-09-testing-plan-and-criteria.md))
 - **We owe them:** the deck (C-0102) and SLA/support documentation (C-0103), both due 2026-12-10; a Teams channel once DHL whitelists Reducto (C-0104); a 12-month cost projection after testing shows the extraction rate (C-0105, around 2026-12-18); the readout is still unbooked (C-0018)
 - **They owe us:** larger test batch (Filipe sent a sample to Alexandre); Teams whitelisting of Reducto; Filipe's onboarding timeline from his infrastructure call; value-added analysis; written agreement on gates and scoring (not confirmed)
@@ -15,6 +15,10 @@
 - **Risks:** IT Services onboarding about 6 months and InfoSec not done by end of January; Filipe's onboarding workload; poor-quality test documents; UiPath IXP classification public preview week of Dec 14 makes an apples-to-apples comparison possible; technical win expected early January, not Dec 18
 - **Newest source:** [Dec 9 call transcript](transcripts/meetings/granola/2026-12-09-testing-plan-and-criteria.md) · [Gong recording transcript](transcripts/meetings/gong/5971975637738515567.md)
 <!-- snapshot:end -->
+
+## December 11, 2026 — weekly review: Dec 10 deliverables sent
+
+The daily to-do for Dec 11 records the deck and SLA/support documents sent to Filipe on Dec 10 at 4:22 PM ET (C-0102, C-0103 closed), and Gmail Sent shows a "Recording access" email to Filipe (cc Alexandre). The Dec 9 review outcome (Q4 vs January, success criteria, cost per transaction) is still not recorded as given to the team (C-0003, C-0018, C-0081).
 
 ## December 11, 2026 — Todd (GF NZ & Fiji) re-engagement email drafted; not sent
 

@@ -1,9 +1,9 @@
 # Revantage — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-09
+## Snapshot — as of 2026-12-11
 
-- **Status:** active
+- **Status:** nurture
 - **Outcome:** open
 - **Stage / forecast:** 2. Scope · Q1 2027 Best Case · $85K net-new ARR · CRM close 2027-03-23 (Dec 4 Salesforce snapshot)
 - **Next step:** If Edward is still silent by Fri Dec 11, close-lost and move to a BDR cadence (C-0023) — due 2026-12-11

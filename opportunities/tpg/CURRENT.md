@@ -1,7 +1,7 @@
 # TPG current opportunity context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-07
+## Snapshot — as of 2026-12-11
 
 - **Status:** nurture
 - **Outcome:** open

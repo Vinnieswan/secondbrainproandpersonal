@@ -6,7 +6,7 @@
 - **Status:** active
 - **Outcome:** won 2026-12-04 — $1.5M hosted renewal recommit (Chris and Kuai aligned combined usage at $1.5M, Nov 22); signed Dec 3 by CFO Kevin Shiau; Closed Won Dec 4 per #sales-wins (owner Grace Riley)
 - **Stage / forecast:** renewal Closed Won $1.5M ARR, not net new (Dec 3 readback showed −$276,297 Net New ARR) · $250K VPC order form executed Dec 2 · Q1 expansion opp owned by Joe Orlich since Nov 30 · nothing in Vinnie's Q4/Q1 forecast
-- **Next step:** none dated for Vinnie (he confirmed Dec 8, 10:42 AM ET that the open Mercor items are done). Engineering holds **Fri Dec 11, 10 AM–3 PM PT** for the on-prem onsite at Mercor (Raunak, Erica, Lijie, Joe, Alex; Vinnie not on it); Mercor's acceptance not seen (internal Slack, Dec 9)
+- **Next step:** Engineering holds the on-prem onsite at Mercor (Vinnie not on it; Mercor acceptance not seen) — due 2026-12-11; nothing open for Vinnie
 - **Last customer touch:** 2026-12-07 — Vinnie sent Melissa the order form PDF in Slack Connect, 11:38 PM ET ([message](https://reductoai.slack.com/archives/C0CHFH2399S/p1796704737085719))
 - **We owe them:** nothing on the tracked list. Vinnie confirmed Dec 8, 10:42 AM ET that the open Mercor items are done, including the signed copy to Melissa
 - **They owe us:** nothing on the tracked list (C-0059 closed on the same confirmation). Their AWS account ID for ECR access is still unnamed in the Dec 8 refresh and is not a reminder item

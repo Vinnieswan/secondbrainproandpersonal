@@ -1,20 +1,24 @@
 # Hackensack Meridian Health — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-07
+## Snapshot — as of 2026-12-11
 
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** 2. Scope · Q1 2027 Best Case · $50K Net New ARR · CRM close 2027-01-15 (Salesforce read Dec 4, record "hmhn.org")
-- **Next step:** none dated — Lane has not replied to the Dec 1 bump, and no workshop is booked
+- **Next step:** none dated — Lane to answer the Dec 11 email and book the 60-minute working session proposed for the week of Dec 14
 - **Last customer touch:** 2026-12-01 — bump sent to Lane at 12:31 PM ET ([Gmail](https://mail.google.com/mail/u/0/#all/1a232a94fd47e949)); no reply. Last two-way contact remains the Nov 13 call ([Gong transcript](transcripts/meetings/gong/91292603382450047.md))
 - **We owe them:** a bounded end-product approach for visit roadmaps and amendment updates, to bring to the workshop once Lane books it
 - **They owe us:** representative protocol, nurse-edited roadmaps and paired amendment examples (requested Nov 19; receipt not verified)
 - **People:** Lane Glenn (champion; Applications Analyst, Epic Research IT) · Mike Postma (requester, Phase 1 research nurse) · economic buyer not confirmed · Rishi (Reducto FDE) and Ryan Clymer (Reducto SE)
 - **MEDDPICC gaps:** economic buyer and budget, metrics (no measured workload baseline), decision criteria, paper process (IT intake, AI/security review, steering, contracting)
 - **Risks:** HMH has no development capacity and needs an end product; amendment automation not yet built or validated; cost and new-vendor qualification hurdles; Lane described an 8+ week governance path from readiness (Nov 13), tight against the Jan 15 CRM close
-- **Newest source:** Gmail recheck Dec 7 — sent bump `1a232a94fd47e949`
+- **Newest source:** Gmail Sent Dec 11, 3:59 PM ET — Zitnik Lab proof email to Lane (cc Ryan Clymer)
 <!-- snapshot:end -->
+
+## December 11, 2026 — weekly review: Zitnik Lab email to Lane was sent
+
+Gmail Sent shows the Harvard Zitnik Lab reply went to Lane in the Nov 19 thread on Dec 11 at 3:59 PM ET (cc Ryan Clymer), asking for 60 minutes next week with engineering. It supersedes the "drafted, not sent" entry above. Last two-way contact is still the Nov 13 call; no reply yet.
 
 ## December 11, 2026 — draft follow-up to Lane with Harvard Medical School proof
 

@@ -1,7 +1,7 @@
 # Blue Cross Blue Shield North Carolina current context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-07
+## Snapshot — as of 2026-12-11
 
 - **Status:** active
 - **Outcome:** open (an older Oct 26 "BCBS North Carolina" record is Closed Lost; the Q1 2027 New Business opportunity is open)

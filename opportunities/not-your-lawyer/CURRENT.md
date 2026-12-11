@@ -1,12 +1,12 @@
 # Not Your Lawyer — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-08 (PM capture)
+## Snapshot — as of 2026-12-11 (PM capture)
 
 - **Status:** active
 - **Outcome:** won 2026-08-03 — Startup Program Growth, $12.5K; renewal still open
 - **Stage / forecast:** Closed Won New Business 2026-08-03, $12.5K · open renewal "Not Your Lawyer | Renewal | Q3 2027", 1. Discovery, $12.5K, close 2027-08-03, Omitted. No Office SDK opportunity yet
-- **Next step:** Vinnie sends Simon the Office SDK pricing sheet and a copy of the existing agreement (promised by end of day), and emails Sam the call notes — due 2026-12-08
+- **Next step:** Vinnie sends Simon a two-line correction in the same thread, cc Ishita: confirm BAA and zero data retention cover the Office SDK (the Dec 10 email went out with a literal "[CONFIRM…]" line; C-0133) — due 2026-12-11
 - **Last customer touch:** 2026-12-08 — Office SDK intro call with Simon, Sam and Jibraan ([note](transcripts/meetings/granola/2026-12-08-office-sdk-intro.md))
 - **We owe them:** Office SDK pricing sheet + agreement copy (C-0096); call notes to Sam (C-0097); connect a shared Slack channel once Simon sends details (C-0098); Ryan's optimization ideas from comparable legal-tech customers (C-0099)
 - **They owe us:** Slack details (Simon); audit of which API features they use (Sam) (C-0098, C-0099)
@@ -15,6 +15,10 @@
 - **Risks:** pre-launch: Neon Postgres outage delayed MVP ~3 weeks and a GCP migration is pending, so usage stays low; Vinnie told them the existing BAA and ZDR cover backend models, which needs written confirmation; redaction (two copies) is not a productized endpoint; Ishita was not on the call (standing Office SDK rule)
 - **Newest source:** [Office SDK intro, Dec 8 2:00 PM](transcripts/meetings/granola/2026-12-08-office-sdk-intro.md)
 <!-- snapshot:end -->
+
+## December 11, 2026 — weekly review: Dec 10 email to Simon was sent, with an open placeholder
+
+Gmail Sent shows the notes, Office SDK pricing and the signed agreement PDF went to Simon (cc Sam, Jibraan, Ryan) on Dec 10 at about 7:20 PM ET, which closes the Dec 8 next step. The body still contains the line "[CONFIRM: BAA and zero data retention cover the Office SDK]" (C-0133). Shared Slack channel still waits on Simon's workspace details (C-0098).
 
 ## December 8, 2026 — Office SDK intro held
 

@@ -1,9 +1,9 @@
 # Dodge Construction — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-09
+## Snapshot — as of 2026-12-11
 
-- **Status:** active
+- **Status:** nurture
 - **Outcome:** open
 - **Stage / forecast:** 2. Scope · Q1 2027 Best Case · $120K Net New ARR · CRM close 2027-03-23, still open at the Dec 7 Salesforce read ([record](https://reducto.my.salesforce.com/lightning/r/Opportunity/006an00000xGpyxAAC/view)); Vinnie agreed Dec 3 to close stale opps including Dodge (C-0011), not done as of Dec 7
 - **Next step:** Vinnie pushes once for a dated test start by Fri Dec 11, then close-lost if none comes (C-0011). No Salesforce stage change in this update — due 2026-12-11

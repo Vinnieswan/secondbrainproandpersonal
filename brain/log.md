@@ -36,3 +36,5 @@ Recent entries: `grep "^## \[" brain/log.md | tail -10`
 
 ## [2026-12-08] ingest | dhl | plays/buyer-owned-evaluation
 - New evidence: DHL's original criteria docx separates nine mandatory pass/fail gates from 16 scored capabilities with an undefined overall score; two Critical capabilities are scored only. Guidance added: split gates from scored items and ask how the score is calculated. Confidence unchanged (established).
+
+## [2026-12-11] ingest | weekly review: placeholder left in a sent customer email | lessons/dont-commit-unapproved-claims.md. No outcomes this week (no deal flipped to won or lost). Lint: not run this week, last full lint 2026-12-07.

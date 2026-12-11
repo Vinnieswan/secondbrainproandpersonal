@@ -1,12 +1,12 @@
 # Rockwell Automation — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-07
+## Snapshot — as of 2026-12-11
 
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** Stage 0 Meeting Set · Omitted · $100K placeholder · close 2026-12-28 (Salesforce "Rockwell Automation | New Business | Q4 2026", `006an00000zGGbzAAG`). No stage change in this update
-- **Next step:** Vinnie sends Martin the compliance and technical overview after the FedRAMP line says Reducto is not certified and the one-language cost line is checked (C-0070); reconvene by Fri Dec 11 (C-0071) — due 2026-12-08
+- **Next step:** Vinnie sends Martin the compliance and technical overview (drafts of Dec 8 and Dec 10 are unsent per Gmail Sent as of Dec 11) and reconvenes (C-0070, C-0071) — due 2026-12-11
 - **Last customer touch:** 2026-12-04 — call with Martin Ramirez, cut short ([Granola](https://notes.granola.ai/d/not_7mejvmdi81t5ub))
 - **We owe them:** the overview. Gmail draft `1a242ffcec5aa1a0` is unsent. Before sending: say plainly that Reducto is not FedRAMP certified, and check the "cost with one language" line
 - **They owe us:** a reconvene after he reviews the overview (C-0071)

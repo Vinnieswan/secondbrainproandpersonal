@@ -25,3 +25,4 @@ accounts: [hexaware, levy-law-firms, hackensack-meridian-health, plante-moran, t
 
 ## Open questions
 - None filed.
+- 2026-12-11: a customer email went out (Not Your Lawyer, Dec 10) with the unapproved claim still a literal "[CONFIRM: BAA and zero data retention cover the Office SDK]" placeholder. Search a draft for bracketed placeholders before sending; an unconfirmed claim stays out of the email, not marked inside it. Evidence: [Not Your Lawyer log](../../opportunities/not-your-lawyer/CURRENT.md), C-0133.

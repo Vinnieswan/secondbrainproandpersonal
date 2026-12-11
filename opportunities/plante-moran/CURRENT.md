@@ -10,15 +10,19 @@ Vinnie reversed the earlier LEA-only decision: the landing page now carries the 
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** open Vinnie-owned opportunity "Plante Moran | New Business | Q1 2027" (`006an000011BPRrAAO`). Stage, amount and forecast category were not in this update. The Dec 4 Q4/Q1 snapshot and the dossier had said none verified
-- **Next step:** Dec 11 call went unanswered. Send the drafted follow-up (`1a266c75c51b92c0`; Big Four proof, 90 minutes Wed Dec 16 or Jan 5/6) by Mon Dec 14, after EY owner OK. The Dec 7 email has no reply ([talk track](outputs/2026-12-11-fred-call-talk-track.md); C-0049)
+- **Next step:** Fred replies to the Dec 11 follow-up (reconnect next week); if no reply, Vinnie bumps — due 2026-12-16 (C-0049). Date comes from the unsent draft proposal; confirm
 - **Last customer touch:** 2026-12-03 — discovery call with Fred De Letter ([Gong transcript](transcripts/meetings/gong/5538403571705691608.md))
 - **We owe them:** EY owner sign-off is still not on record. The follow-up "peer examples and two agent demos" was sent Dec 7 at 10:01 PM ET (`1a253999c5756b0a`). The older Dec 3 draft (`1a23ddcd64ec3b87`) is still in Gmail and was not deleted
 - **They owe us:** sample docs, intros to others in his org, confirmation of a Dec 9 or 10 follow-up (C-0049)
 - **People:** Fred De Letter (Head of Data, Analytics & AI; technical sponsor, champion not confirmed) · decision maker not confirmed · tax workflow owner and scorer not named
 - **MEDDPICC gaps:** identified pain (follow-up depends on the tax team finding friction), metrics, economic buyer, decision process, paper process
 - **Risks:** EY and Baker Tilly appear anonymized but recognizably on the landing page without reference clearance (EY owner sign-off not obtained); incumbent is frontier LLMs on Azure in Fred's own harness and he's satisfied with extraction; Fred asked for the note-taker to stop at 16:42, so nothing after that point may be quoted
-- **Newest source:** Gmail recheck Dec 11. No reply from Fred to `1a253999c5756b0a` (sent Dec 7)
+- **Newest source:** Gmail Sent Dec 11, 4:40 PM ET — follow-up to Fred after the unanswered call
 <!-- snapshot:end -->
+
+## December 11, 2026 — weekly review: follow-up to Fred was sent
+
+Gmail Sent shows the follow-up (Big Four tax-team proof, asks to reconnect next week) went to Fred at about 4:40 PM ET Dec 11, after the unanswered call. This supersedes "drafted, not sent". Whether the EY-owner OK the draft required was obtained is not recorded.
 
 ## December 11, 2026 | Org map built (list view)
 

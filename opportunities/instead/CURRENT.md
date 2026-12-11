@@ -1,12 +1,12 @@
 # Instead — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-10
+## Snapshot — as of 2026-12-11
 
 - **Status:** active
 - **Outcome:** won 2026-09-11 — reason not recorded (Salesforce amount $265K; contract per Devin: $240K usage commit + $25K Growth platform fee, Sep 11 2026 – Sep 11 2027); renewal still open
 - **Stage / forecast:** Open renewal "Instead | Renewal | Q3 2027" · $265K · 1. Discovery · close 2027-09-11 · owner Grace Riley (SFDC verified 2026-12-10; forecast category not verified). Original "instead.com" Closed Won 2026-09-11.
-- **Next step:** Grace follows up with Michael early week of 2026-12-14 on queuing, capacity and priority/on-demand pricing after talking to engineering; she will also post tax-season capacity questions in the shared channel and set a monthly call ([Gong, Dec 10](transcripts/meetings/gong/5301785588687446795.md), 14:41, 33:12)
+- **Next step:** Grace follows up with Michael on queuing, capacity and priority/on-demand pricing after talking to engineering, posts tax-season capacity questions in the shared channel and sets a monthly call — due 2026-12-14
 - **Last customer touch:** 2026-12-10 — Grace and Joseph with Michael Bergman and Ashwin Kumar ([Gong transcript](transcripts/meetings/gong/5301785588687446795.md)); Vinnie not on the participant list
 - **We owe them:** engineering answer on an r-1 mini queue instead of overflow to r-1 (Joseph); custom capacity / priority-pricing options and SLA (Grace); intro to Adele Wu (marketing) for a case study; meeting summary and monthly invite (Grace). Oct 12 usage-visibility tooling: delivery still not verified.
 - **They owe us:** rough tax-season volume estimates; examples where r-1 beats r-1 mini; Ashwin's stats on extra citation blocks under the autorouter

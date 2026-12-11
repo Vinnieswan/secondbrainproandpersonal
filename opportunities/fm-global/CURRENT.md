@@ -1,7 +1,7 @@
 # FM Global — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-08
+## Snapshot — as of 2026-12-11
 
 - **Status:** stub
 - **Outcome:** open (prospecting only; no Salesforce opportunity verified in this folder)

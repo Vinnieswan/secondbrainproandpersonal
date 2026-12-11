@@ -6,7 +6,7 @@
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** not verified — no Salesforce opportunity verified (account owned by Vinnie); not in forecast
-- **Next step:** first meeting with Manish Kumar, "Travelers<>Reducto Connect", **Wed Dec 16, 10:00–10:30 AM ET** (Manish tentative, Ryan Clymer accepted). Before it, by Tue Dec 15, Vinnie sends Manish more information (C-0126). Separately, the Sri Kundur bump (C-0068) is still unsent and past due (2026-12-07)
+- **Next step:** first meeting with Manish Kumar, "Travelers<>Reducto Connect", Wed 2026-12-16 10:00 AM ET (Manish tentative, Ryan Clymer accepted); Vinnie sends Manish more information first (C-0126) — due 2026-12-15
 - **Last customer touch:** 2026-12-10 — Vinnie cold-called Manish Kumar and booked a meeting (Vinnie's report; no call record checked). Before that: 2026-11-09 — Sri Kundur inbound ([thread](sources/email/1a1d09c02e7ad477.md)). Outbound: 'document review' Atlas PG Day sequence sent to 17 Travelers contacts Dec 9 8:44–9:09 PM PT and Dec 10 3:01–3:06 AM PT (Manish Kumar, Brennan Sullivan, Sofía Liberatoscioli, Joseph Asaro, Joseph Menezes, Bob Kreuzer, Joe DiMaria, Pete Williams, Jennifer Lynch, Amy Nericcio, Brian Budris, Michelle Flaim, Alfonso Graceffa, Troy Tice, Diane Corcoran, Mark Depalma, Trish Carpenter). All logged in Salesforce, no replies yet.
 - **We owe them:** Manish: a short Reducto blurb in the invite and more information before the meeting (C-0126). Sri: send the bump; draft saved in Gmail Drafts, not sent (C-0068). r-1 test on redacted submission attachments still offered if Sri engages
 - **They owe us:** Sri to reply and pick a slot (C-0068, stays open)
