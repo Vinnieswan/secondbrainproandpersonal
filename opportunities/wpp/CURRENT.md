@@ -6,15 +6,21 @@
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** 3. Technical & Business Validation · Q1 2027 Best Case · $150K Net New ARR · CRM close 2027-01-15 (Salesforce read Dec 4; not re-verified)
-- **Next step:** Review Ryan's unpublished "Check Values" results with him and post the Teams correction to Hemant (the outstanding file is the Nordic export, not NMS) (C-0135) — due 2026-12-11
+- **Next step:** none dated — Nordic export still outstanding (Hemant). Check Values review and the Hemant update were marked done 2:19 PM PT
 - **Last customer touch:** 2026-12-10 — WPP delivered the NMS and UK exports; Vinnie messaged Hemant in the WPP Teams chat the same day (per [Ryan's DM, Dec 10 8:23 PM ET](https://reductoai.slack.com/archives/D0C826PRVT8/p1796952225772479); Teams message not seen directly)
-- **We owe them:** the Teams correction (C-0135, not seen sent); the Dec 10 email reply to Hemant is drafted, not sent (C-0036); data-residency, retention, on-prem, rate-limit and first-pass pricing answers (none seen sent); Tom procurement follow-up not seen sent
+- **We owe them:** Check Values review and Hemant update marked done by Vinnie at 2:19 PM PT (C-0135 closed; the Teams message was not re-read here). The Dec 10 email reply to Hemant is still drafted, not seen sent (C-0036); data-residency, retention, on-prem, rate-limit and first-pass pricing answers (none seen sent); Tom procurement follow-up not seen sent
 - **They owe us:** the Nordic export; customer-confirmed correct values (answer key) for the paired comparison; Suresh's eval checklist (owed since Nov 20); a commercial date from Tom (Nov 24 call canceled, none since) (C-0056)
 - **People:** Tom Kelshaw (sponsor, corporate funding) · Matt (media funding, co-decision; signature authority not confirmed) · Lokesh Palaparthi (IDP product owner) · Hemant Singh (rollout PM) · Shubhodeep Mukherjee (technical, Azure)
 - **MEDDPICC gaps:** customer-validated metrics (no buyer answer key yet), decision process and signature authority, paper process (MSA execution, procurement, security review), champion unproven
 - **Risks:** no commercial checkpoint since Nov 24; Tom out Dec 18–31; incumbent Azure Content Understanding at ~$0.04/page; scoring method not agreed ([Dec 10 gap review](deliverables/2026-12-10-opp-gap-review.md)); Dec 7 Parse/citation default change can skew the paired comparison
-- **Newest source:** [DM Ryan Clymer, Dec 10, 8:23 PM ET](https://reductoai.slack.com/archives/D0C826PRVT8/p1796952225772479)
+- **Newest source:** Vinnie, Dec 11, 2:19 PM PT (log below) · [DM Ryan Clymer, Dec 10, 8:23 PM ET](https://reductoai.slack.com/archives/D0C826PRVT8/p1796952225772479)
 <!-- snapshot:end -->
+
+## December 11, 2026, 2:19 PM PT — Check Values review and Hemant update marked done
+
+Vinnie marked today's Check Values review and the Hemant update done. C-0135 closed on that. The Teams message was not re-read in this update, so this is his confirmation, not a separate read of the chat. The Nordic export is still outstanding.
+
+Salesforce updated: NextStep (auto-log).
 
 ## December 11, 2026 — NMS and UK exports in; Nordic still due (capture sweep)
 

@@ -1,6 +1,6 @@
 # Accounts board
 
-Generated Fri Dec 11, 2026 4:11 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
+Generated Fri Dec 11, 2026 5:22 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
 
 **69 accounts:** active 22 · nurture 8 · paused 1 · closed 20 · stub 17 · program 1
 
@@ -11,7 +11,9 @@ Generated Fri Dec 11, 2026 4:11 PM ET by `scripts/snapshots.py board` from the s
 - [hackensack-meridian-health](opportunities/hackensack-meridian-health/CURRENT.md): active with no dated next step
 - [intriq-ai](opportunities/intriq-ai/CURRENT.md): active with no dated next step
 - [levy-law-firms](opportunities/levy-law-firms/CURRENT.md): active with no dated next step
+- [nextera-energy](opportunities/nextera-energy/CURRENT.md): active with no dated next step
 - [regional-management](opportunities/regional-management/CURRENT.md): active with no dated next step
+- [wpp](opportunities/wpp/CURRENT.md): active with no dated next step
 
 ## Active
 
@@ -19,10 +21,9 @@ Generated Fri Dec 11, 2026 4:11 PM ET by `scripts/snapshots.py board` from the s
 |---|---|---|---|---|
 | [kroll](opportunities/kroll/CURRENT.md) | 2. Scope · Q1 2027 Pipeline (moved from Best Case Nov 30) ·… | Check in with Veeral for the technical-stakeholder intro and settle the NDA path (C-0029)… | 2026-12-11 | 2026-12-01 |
 | [mercor](opportunities/mercor/CURRENT.md) | renewal Closed Won $1.5M ARR, not net new (Dec 3 readback s… | Engineering holds the on-prem onsite at Mercor (Vinnie not on it; Mercor acceptance not s… | 2026-12-11 | 2026-12-07 |
-| [nextera-energy](opportunities/nextera-energy/CURRENT.md) | 1. Discovery · Q1 2027 Best Case · $50K Net New ARR · close… | Enable trial access for Sofie and Alex and confirm the 15-minute setup proposed for Fri D… | 2026-12-11 | 2026-11-19 |
 | [not-your-lawyer](opportunities/not-your-lawyer/CURRENT.md) | Closed Won New Business 2026-08-03, $12.5K · open renewal "… | Vinnie sends Simon a two-line correction in the same thread, cc Ishita: confirm BAA and z… | 2026-12-11 | 2026-12-08 |
 | [rockwell](opportunities/rockwell/CURRENT.md) | Stage 0 Meeting Set · Omitted · $100K placeholder · close 2… | Vinnie sends Martin the compliance and technical overview (drafts of Dec 8 and Dec 10 are… | 2026-12-11 | 2026-12-04 |
-| [wpp](opportunities/wpp/CURRENT.md) | 3. Technical & Business Validation · Q1 2027 Best Case · $1… | Review Ryan's unpublished "Check Values" results with him and post the Teams correction t… | 2026-12-11 | 2026-12-10 |
+| [servus-credit-union](opportunities/servus-credit-union/CURRENT.md) | 3. Technical & Business Validation · Q4 Best Case · $32,800… | Tell Mel and Dan that Security chose full on-prem and the Dec 23 close is out (C-0001) | 2026-12-11 | 2026-12-11 |
 | [gw-inc](opportunities/gw-inc/CURRENT.md) | GW Inc - Land · $25,000 · 2. Scope · Pipeline · close 2027-… | Snoozed by Vinnie 2026-12-09; revisit 2026-12-14 | 2026-12-14 | 2026-12-08 |
 | [hexaware](opportunities/hexaware/CURRENT.md) | Stage 3 Technical & Business Validation · Q1 Best Case · $4… | Santhosh replies to the Dec 11 WhatsApp with the Unstructured tier mix and engineer-days … | 2026-12-14 | 2026-12-11 |
 | [instead](opportunities/instead/CURRENT.md) | Open renewal "Instead / Renewal / Q3 2027" · $265K · 1. Dis… | Grace follows up with Michael on queuing, capacity and priority/on-demand pricing after t… | 2026-12-14 | 2026-12-10 |
@@ -31,14 +32,15 @@ Generated Fri Dec 11, 2026 4:11 PM ET by `scripts/snapshots.py board` from the s
 | [travelers](opportunities/travelers/CURRENT.md) | not verified — no Salesforce opportunity verified (account … | first meeting with Manish Kumar, "Travelers<>Reducto Connect", Wed 2026-12-16 10:00 AM ET… | 2026-12-15 | 2026-12-10 |
 | [dhl](opportunities/dhl/CURRENT.md) | DHL + Land (Supply Chain): Stage 3 Technical & Business Val… | DHL testing starts the week of Dec 14; Vinnie sets up the Teams channel once DHL whitelis… | 2026-12-16 | 2026-12-09 |
 | [plante-moran](opportunities/plante-moran/CURRENT.md) | open Vinnie-owned opportunity "Plante Moran / New Business … | Fred replies to the Dec 11 follow-up (reconnect next week); if no reply, Vinnie bumps | 2026-12-16 | 2026-12-03 |
-| [servus-credit-union](opportunities/servus-credit-union/CURRENT.md) | 3. Technical & Business Validation · Q4 Best Case · $32,800… | wait for Boyan to check budget and Kubernetes resourcing for full on-prem and consult Raj… | 2026-12-18 | 2026-12-11 |
 | [blue-cross-blue-shield-north-carolina](opportunities/blue-cross-blue-shield-north-carolina/CURRENT.md) | 2. Scope (Salesforce Nov 20) · forecast category and amount… | Reconfirm with Steve around Dec 17–18, then run the pipeline review with the public-sampl… | 2026-12-22 | 2026-12-02 |
 | [ascent-funding](opportunities/ascent-funding/CURRENT.md) | Closed Won (Q4 Closed, $26K) · now in implementation: buyer… | none dated — get Chris/Sid's review date and their edited schemas/field definitions on Jo… | — | 2026-12-03 |
 | [equifax](opportunities/equifax/CURRENT.md) | not verified — no Equifax opportunity among Vinnie's Dec 4 … | none dated — Sundeep Mehrotra emails an intro to Lon Yoder; Ryan prepares how Reducto dif… | — | 2026-12-01 |
 | [hackensack-meridian-health](opportunities/hackensack-meridian-health/CURRENT.md) | 2. Scope · Q1 2027 Best Case · $50K Net New ARR · CRM close… | none dated — Lane to answer the Dec 11 email and book the 60-minute working session propo… | — | 2026-12-01 |
 | [intriq-ai](opportunities/intriq-ai/CURRENT.md) | Closed Won ("Intriq AI Land", Salesforce Nov 20) · no open … | none dated — get an explicit credit decision on the disputed $592.94 invoice from the bil… | — | 2026-11-13 |
 | [levy-law-firms](opportunities/levy-law-firms/CURRENT.md) | existing customer (contract 2026-09-02 to 2027-09-01) · exp… | none dated — Vinnie sends Thomas the exact Parse credit figure once Billing finalizes it … | — | 2026-12-04 |
+| [nextera-energy](opportunities/nextera-energy/CURRENT.md) | 1. Discovery · Q1 2027 Best Case · $50K Net New ARR · close… | none dated — Sofie didn't answer the Dec 11 call; trial not provisioned. Wait for a reply… | — | 2026-11-19 |
 | [regional-management](opportunities/regional-management/CURRENT.md) | Stage 2 Scope · Q1 2027 Best Case · $100K · CRM close 2027-… | none dated — get Prabhash's reply to the Dec 2 photo-test email (photos, quick call with … | — | 2026-11-26 |
+| [wpp](opportunities/wpp/CURRENT.md) | 3. Technical & Business Validation · Q1 2027 Best Case · $1… | none dated — Nordic export still outstanding (Hemant). Check Values review and the Hemant… | — | 2026-12-10 |
 
 ## Nurture
 

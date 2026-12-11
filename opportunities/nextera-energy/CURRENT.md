@@ -1,20 +1,26 @@
 # NextEra Energy — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-09
+## Snapshot — as of 2026-12-11
 
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** 1. Discovery · Q1 2027 Best Case · $50K Net New ARR · close 2027-03-10 ([Dec 4 Salesforce readback](../../shared/salesforce-updates/updates/2026-12-04-forecast/forecast.md))
-- **Next step:** Enable trial access for Sofie and Alex and confirm the 15-minute setup proposed for Fri Dec 11, 10:00 AM PT (offered Dec 9, not confirmed, C-0111) — due 2026-12-11
-- **Last customer touch:** 2026-11-19 — testing and use-case call with Sofie Netteberg ([transcript](transcripts/meetings/gong/2004871025972231034.md))
-- **We owe them:** trial access for Sofie and Alex, offered Dec 9 and not yet enabled (C-0111); credit scope once the tech lead sets pilot volume. The Dec 2 reply was sent (`1a237f87220656f3`). A later 1:15 PM ET draft on Dec 9 was not sent. A Dec 4 bump (`1a241243057bfa06`) is still a draft
+- **Next step:** none dated — Sofie didn't answer the Dec 11 call; trial not provisioned. Wait for a reply before enabling access
+- **Last customer touch:** 2026-11-19 — testing and use-case call with Sofie Netteberg ([transcript](transcripts/meetings/gong/2004871025972231034.md)). The Dec 11 call was no answer, so it is not a two-way touch
+- **We owe them:** nothing on the trial. Vinnie decided not to provision it after the no-answer call (C-0111 closed). Credit scope still waits on the tech lead setting pilot volume. The Dec 2 reply was sent (`1a237f87220656f3`). A later 1:15 PM ET draft on Dec 9 was not sent. A Dec 4 bump (`1a241243057bfa06`) is still a draft
 - **They owe us:** more representative wind-turbine manuals; intro to the wind-tech project PM and tech lead (C-0057)
 - **People:** Sofie Netteberg (connector, PM in product R&D) · Brian Sykes (investments, made the intro via Adit) · technical owner (wind-tech PM/eng manager) not confirmed · decision maker not confirmed
 - **MEDDPICC gaps:** economic buyer, champion, metrics, decision criteria, decision process, paper process
-- **Risks:** no customer reply since Nov 19 and the decision window passed; evaluator not yet introduced; keep separate from the older FPL/geotechnical work
-- **Newest source:** [Dec 9 auto-log](../../shared/salesforce-updates/auto-log/2026-12.md) · Gmail sent Dec 9, 12:56 PM ET on "Re: NextEra <> Reducto AI"
+- **Risks:** no customer reply since Nov 19; Sofie didn't answer the Dec 11 call; evaluator not yet introduced; keep separate from the older FPL/geotechnical work
+- **Newest source:** Vinnie, Dec 11, 2:19 PM PT (log below)
 <!-- snapshot:end -->
+
+## December 11, 2026, 2:19 PM PT — called Sofie, no answer; trial not provisioned
+
+Vinnie called Sofie. No response. He decided not to provision a trial. C-0111 closed on that decision. The call was not a two-way conversation, so the last two-way touch stays the Nov 19 call.
+
+Salesforce updated: NextStep (auto-log).
 
 ## December 9, 2026 — trial access offered to Sofie; Salesforce Next Step
 

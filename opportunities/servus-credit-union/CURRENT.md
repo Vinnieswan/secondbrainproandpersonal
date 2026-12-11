@@ -6,15 +6,21 @@
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** 3. Technical & Business Validation · Q4 Best Case · $32,800 Net New ARR · CRM close 2026-12-23 (Salesforce, Dec 4). Dec 23 is now unlikely: Security chose full on-prem and the sponsor is out until Dec 21. Stage, close date and forecast not changed here; for Vinnie to decide
-- **Next step:** wait for Boyan to check budget and Kubernetes resourcing for full on-prem and consult Rajat (Boyan out Dec 11 and all week of Dec 14; C-0134, inferred due 2026-12-18). Meanwhile have the on-prem answer ready: runbook, named engineer, managed-cluster price and timeline. Report the on-prem result to Mel and Dan (C-0001)
+- **Next step:** Tell Mel and Dan that Security chose full on-prem and the Dec 23 close is out (C-0001) — due 2026-12-11. Boyan reply confirmed done. Then wait for Boyan's budget and Kubernetes check after he consults Rajat (out until Dec 21; C-0134, inferred due 2026-12-18)
 - **Last customer touch:** 2026-12-11 — Boyan replied that Security recommended full on-prem on Dec 10, 9:15 AM ET ([evidence](sources/email/2026-12-11-boyan-security-recommends-on-prem.md)), answering Vinnie's 1:1 check-in sent Dec 10, 5:03 PM ET
-- **We owe them:** an on-prem path they can staff: runbook, named engineer, managed-cluster price (none confirmed). Approve Richard Parnell's Trust Center access request in Vanta (requested Dec 9; C-0122, not seen approved)
+- **We owe them:** the Mel and Dan update (C-0001). Boyan reply confirmed done by Vinnie at 2:19 PM PT (Gmail not re-read here). Approve Richard Parnell's Trust Center access request in Vanta (requested Dec 9; C-0122, not seen approved)
 - **They owe us:** Boyan's budget/resourcing check and next steps after consulting Rajat (C-0134); any remaining Security questions (C-0055)
 - **People:** Boyan Marinov (Director Capital and Balance Sheet Management, Treasury; business sponsor, conditional advocate; out until Dec 21) · Rajat (out Dec 11, back Dec 14; role not confirmed here) · Cuong (technical evaluator, Databricks) · Gary Leung (security) · Richard Parnell (architect) · decision maker and signer not confirmed
 - **MEDDPICC gaps:** economic buyer, decision process, paper process, champion (conditional only), budget for on-prem
 - **Risks:** the on-prem risk has happened: Security recommended full on-prem (Dec 10), Boyan was hoping otherwise and says Servus IT is new to Kubernetes, so budget, staffing and timing are now open; Dec 23 close is very unlikely with the sponsor out until Dec 21; internal Azure build is a credible alternative; competitor is Azure Copilot with Sonnet and our edge is slight, so it may become a price bake-off
-- **Newest source:** [Boyan's reply, Dec 11](sources/email/2026-12-11-boyan-security-recommends-on-prem.md) · [refresh report](updates/dossier/2026-12-11T170700Z.md)
+- **Newest source:** Vinnie, Dec 11, 2:19 PM PT (log below) · [Boyan's reply, Dec 11](sources/email/2026-12-11-boyan-security-recommends-on-prem.md)
 <!-- snapshot:end -->
+
+## December 11, 2026, 2:19 PM PT — Boyan reply done; Mel and Dan update still open
+
+Vinnie confirmed the reply to Boyan is done. Gmail was not re-read in this update, so the sent text was not checked here. He is still updating Mel and Dan that Security chose full on-prem and the Dec 23 close is out (C-0001).
+
+Salesforce updated: NextStep (auto-log).
 
 ## December 11, 2026 — on-prem response strategy and two drafts (unsent)
 
