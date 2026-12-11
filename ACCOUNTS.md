@@ -1,6 +1,6 @@
 # Accounts board
 
-Generated Thu Dec 10, 2026 7:48 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
+Generated Fri Dec 11, 2026 11:46 AM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
 
 **69 accounts:** active 24 · nurture 6 · paused 1 · closed 20 · stub 17 · program 1
 
@@ -8,9 +8,11 @@ Generated Thu Dec 10, 2026 7:48 PM ET by `scripts/snapshots.py board` from the s
 
 - [ascent-funding](opportunities/ascent-funding/CURRENT.md): active with no dated next step
 - [blue-cross-blue-shield-north-carolina](opportunities/blue-cross-blue-shield-north-carolina/CURRENT.md): stale: log has 2026-12-08 entry after snapshot as of 2026-12-07
+- [dhl](opportunities/dhl/CURRENT.md): next step overdue (due 2026-12-10)
 - [dodge-construction](opportunities/dodge-construction/CURRENT.md): active but last customer touch 2026-10-23 (>30 days): nurture?
 - [equifax](opportunities/equifax/CURRENT.md): active with no dated next step
 - [hackensack-meridian-health](opportunities/hackensack-meridian-health/CURRENT.md): active with no dated next step
+- [hexaware](opportunities/hexaware/CURRENT.md): next step overdue (due 2026-12-10)
 - [instead](opportunities/instead/CURRENT.md): active with no dated next step
 - [intriq-ai](opportunities/intriq-ai/CURRENT.md): active with no dated next step
 - [levy-law-firms](opportunities/levy-law-firms/CURRENT.md): active with no dated next step
@@ -24,7 +26,6 @@ Generated Thu Dec 10, 2026 7:48 PM ET by `scripts/snapshots.py board` from the s
 - [rockwell](opportunities/rockwell/CURRENT.md): next step overdue (due 2026-12-08)
 - [tpg](opportunities/tpg/CURRENT.md): stale: log has 2026-12-08 entry after snapshot as of 2026-12-07
 - [travelers](opportunities/travelers/CURRENT.md): active with no dated next step
-- [wpp](opportunities/wpp/CURRENT.md): next step overdue (due 2026-12-08)
 
 ## Active
 
@@ -32,13 +33,13 @@ Generated Thu Dec 10, 2026 7:48 PM ET by `scripts/snapshots.py board` from the s
 |---|---|---|---|---|
 | [not-your-lawyer](opportunities/not-your-lawyer/CURRENT.md) | Closed Won New Business 2026-08-03, $12.5K · open renewal "… | Vinnie sends Simon the Office SDK pricing sheet and a copy of the existing agreement (pro… | **2026-12-08 overdue** | 2026-12-08 |
 | [rockwell](opportunities/rockwell/CURRENT.md) | Stage 0 Meeting Set · Omitted · $100K placeholder · close 2… | Vinnie sends Martin the compliance and technical overview after the FedRAMP line says Red… | **2026-12-08 overdue** | 2026-12-04 |
-| [wpp](opportunities/wpp/CURRENT.md) | 3. Technical & Business Validation · Q1 2027 Best Case · $1… | Send the new reply to Hemant's Dec 8 7:07 AM ET email (drafted, not sent) (C-0036) | **2026-12-08 overdue** | 2026-12-08 |
-| [dhl](opportunities/dhl/CURRENT.md) | DHL + Land (Supply Chain): Stage 3 Technical & Business Val… | Vinnie sends Filipe the deck and SLA/support documentation and sets up the Teams channel … | 2026-12-10 | 2026-12-09 |
-| [hexaware](opportunities/hexaware/CURRENT.md) | Stage 3 Technical & Business Validation · Q1 Best Case · $4… | Santhosh sends the weighted-average Unstructured tier usage (asked for Dec 10, C-0117); V… | 2026-12-10 | 2026-12-09 |
+| [dhl](opportunities/dhl/CURRENT.md) | DHL + Land (Supply Chain): Stage 3 Technical & Business Val… | Vinnie sends Filipe the deck and SLA/support documentation and sets up the Teams channel … | **2026-12-10 overdue** | 2026-12-09 |
+| [hexaware](opportunities/hexaware/CURRENT.md) | Stage 3 Technical & Business Validation · Q1 Best Case · $4… | Santhosh sends the weighted-average Unstructured tier usage (asked for Dec 10, C-0117); V… | **2026-12-10 overdue** | 2026-12-09 |
 | [dodge-construction](opportunities/dodge-construction/CURRENT.md) | 2. Scope · Q1 2027 Best Case · $120K Net New ARR · CRM clos… | Vinnie pushes once for a dated test start by Fri Dec 11, then close-lost if none comes (C… | 2026-12-11 | 2026-10-23 |
 | [kroll](opportunities/kroll/CURRENT.md) | 2. Scope · Q1 2027 Pipeline (moved from Best Case Nov 30) ·… | Check in with Veeral for the technical-stakeholder intro and settle the NDA path (C-0029)… | 2026-12-11 | 2026-12-01 |
 | [nextera-energy](opportunities/nextera-energy/CURRENT.md) | 1. Discovery · Q1 2027 Best Case · $50K Net New ARR · close… | Enable trial access for Sofie and Alex and confirm the 15-minute setup proposed for Fri D… | 2026-12-11 | 2026-11-19 |
 | [revantage](opportunities/revantage/CURRENT.md) | 2. Scope · Q1 2027 Best Case · $85K net-new ARR · CRM close… | If Edward is still silent by Fri Dec 11, close-lost and move to a BDR cadence (C-0023) | 2026-12-11 | 2026-10-30 |
+| [wpp](opportunities/wpp/CURRENT.md) | 3. Technical & Business Validation · Q1 2027 Best Case · $1… | Review Ryan's unpublished "Check Values" results with him and post the Teams correction t… | 2026-12-11 | 2026-12-10 |
 | [gw-inc](opportunities/gw-inc/CURRENT.md) | GW Inc - Land · $25,000 · 2. Scope · Pipeline · close 2027-… | Snoozed by Vinnie 2026-12-09; revisit 2026-12-14 | 2026-12-14 | 2026-12-08 |
 | [marsh](opportunities/marsh/CURRENT.md) | prospecting · first discovery/demo with Clive Foley (MMA) b… | hold a 20–30 min internal pre-call sync and add Ryan Clymer to the Dec 15 call (C-0127, C… | 2026-12-14 | 2026-11-12 |
 | [mtm](opportunities/mtm/CURRENT.md) | expansion of an existing customer (won 2025-12-04). Salesfo… | CSM owns the renewal; Vinnie not tracking | 2026-12-15 | 2026-12-09 |

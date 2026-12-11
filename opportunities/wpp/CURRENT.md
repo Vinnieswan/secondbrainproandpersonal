@@ -1,20 +1,24 @@
 # WPP — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-08
+## Snapshot — as of 2026-12-11
 
 - **Status:** active
 - **Outcome:** open
-- **Stage / forecast:** 3. Technical & Business Validation · Q1 2027 Best Case · $150K Net New ARR · CRM close 2027-01-15 (Salesforce read Dec 4)
-- **Next step:** Send the new reply to Hemant's Dec 8 7:07 AM ET email (drafted, not sent) (C-0036) — due 2026-12-08
-- **Last customer touch:** 2026-12-08 — Hemant's 7:07 AM ET email. Vinnie's reply to the Dec 4 message went out Dec 7 at 11:32 PM ET
-- **We owe them:** the new reply to the Dec 8 email, drafted and not sent (C-0036); commercial and data-residency answers; Tom procurement follow-up still not seen sent
-- **They owe us:** ground truth and the remaining market samples (NMS and India samples were uploaded Dec 4); eval checklist; group-chat access (C-0056); a commercial date (Tom canceled Nov 24, no replacement seen)
+- **Stage / forecast:** 3. Technical & Business Validation · Q1 2027 Best Case · $150K Net New ARR · CRM close 2027-01-15 (Salesforce read Dec 4; not re-verified)
+- **Next step:** Review Ryan's unpublished "Check Values" results with him and post the Teams correction to Hemant (the outstanding file is the Nordic export, not NMS) (C-0135) — due 2026-12-11
+- **Last customer touch:** 2026-12-10 — WPP delivered the NMS and UK exports; Vinnie messaged Hemant in the WPP Teams chat the same day (per [Ryan's DM, Dec 10 8:23 PM ET](https://reductoai.slack.com/archives/D0C826PRVT8/p1796952225772479); Teams message not seen directly)
+- **We owe them:** the Teams correction (C-0135, not seen sent); the Dec 10 email reply to Hemant is drafted, not sent (C-0036); data-residency, retention, on-prem, rate-limit and first-pass pricing answers (none seen sent); Tom procurement follow-up not seen sent
+- **They owe us:** the Nordic export; customer-confirmed correct values (answer key) for the paired comparison; Suresh's eval checklist (owed since Nov 20); a commercial date from Tom (Nov 24 call canceled, none since) (C-0056)
 - **People:** Tom Kelshaw (sponsor, corporate funding) · Matt (media funding, co-decision; signature authority not confirmed) · Lokesh Palaparthi (IDP product owner) · Hemant Singh (rollout PM) · Shubhodeep Mukherjee (technical, Azure)
-- **MEDDPICC gaps:** customer-validated metrics (no buyer answer key yet), decision process and signature authority, paper process (MSA execution, procurement, security review)
-- **Risks:** slipping as of the Dec 7 evening triage; no commercial checkpoint since Nov 24 cancellation; Tom has no commercial date before the Dec 11 code freeze; Tom out Dec 18–31; incumbent Azure Content Understanding at ~$0.04/page; Dec 7 Parse/citation default change can skew the paired comparison
-- **Newest source:** Dec 8: Dec 7 reply sent at 11:32 PM ET; a new reply to Hemant's 7:07 AM ET email is drafted
+- **MEDDPICC gaps:** customer-validated metrics (no buyer answer key yet), decision process and signature authority, paper process (MSA execution, procurement, security review), champion unproven
+- **Risks:** no commercial checkpoint since Nov 24; Tom out Dec 18–31; incumbent Azure Content Understanding at ~$0.04/page; scoring method not agreed ([Dec 10 gap review](deliverables/2026-12-10-opp-gap-review.md)); Dec 7 Parse/citation default change can skew the paired comparison
+- **Newest source:** [DM Ryan Clymer, Dec 10, 8:23 PM ET](https://reductoai.slack.com/archives/D0C826PRVT8/p1796952225772479)
 <!-- snapshot:end -->
+
+## December 11, 2026 — NMS and UK exports in; Nordic still due (capture sweep)
+
+Ryan (DM, [Dec 10, 8:23 PM ET](https://reductoai.slack.com/archives/D0C826PRVT8/p1796952225772479)): the NMS and UK files arrived Dec 10 and he has run them; the Nordic export is still due. He built a "Check Values" section on the existing results in the Viewer and is holding it, unpublished, for the Nordic file and Vinnie's review, suggested for Dec 11 morning. Vinnie's Dec 10 Teams message to Hemant asked for the NMS export; Ryan suggested a one-line correction that the outstanding file is the Nordic export. Correction not seen sent (C-0135). The Teams message itself was not read; this is from Ryan's DM.
 
 ## December 8, 2026 — Salesforce Next Step
 
