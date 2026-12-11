@@ -1,209 +1,220 @@
 {
-  "schema_version": 1,
-  "account_slug": "plante-moran",
-  "company_domain": "plantemoran.com",
-  "dossier_path": "outputs/dossier/dossier.md",
-  "baseline_created_at": "2026-12-03T20:45:00Z",
-  "baseline_note": "Initial-mode full rebuild 2026-12-03 replaced the Nov 23 deep dossier as baseline (prior version preserved at outputs/2026-11-23-deep-account-dossier.md).",
-  "last_attempt_at": "2026-12-10T17:28:00Z",
-  "last_complete_check_at": null,
-  "scope": "both",
-  "sources": {
-    "company-news": {
-      "query_scope": "Newsroom, insights, careers (151 postings), trade press, peers since 2026-09-04",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "status": "checked",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "coverage": "Standard web search Dec 2026; nothing new",
-      "failure_fingerprint": null
-    },
-    "gmail": {
-      "query_scope": "Plante Moran / Fred threads",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "status": "checked",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "coverage": "after:2026/12/06 combined account keyword/domain query (6 threads total across accounts)",
-      "failure_fingerprint": null
-    },
-    "google-calendar": {
-      "query_scope": "Plante Moran events",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "status": "checked",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "coverage": "list_events Dec 6–24 filtered by account names/domains",
-      "failure_fingerprint": null
-    },
-    "slack": {
-      "query_scope": "'plante' Dec 1-3",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "status": "checked",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "coverage": "Keyword search after 2026-12-06, all channel types",
-      "failure_fingerprint": null
-    },
-    "gong": {
-      "query_scope": "Account Plante / participant plantemoran",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "status": "checked",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "coverage": "Repository Gong imports (0 new transcripts since prior run) and Gmail Gong notifications.",
-      "failure_fingerprint": null
-    },
-    "granola": {
-      "query_scope": "Plante Moran meetings since 2026-11-01",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "status": "checked",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "coverage": "search_meetings from 2026-12-06 (16 notes) + upcoming list",
-      "failure_fingerprint": null
-    },
-    "circleback": {
-      "query_scope": "SearchMeetings 'Plante Moran'",
-      "last_attempt_at": "2026-12-03T15:26:00Z",
-      "last_successful_through": "2026-12-03T15:26:00Z",
-      "status": "checked",
-      "window_start": "2026-11-21T00:00:00Z",
-      "window_end": "2026-12-03T15:26:00Z",
-      "resume_cursor": null,
-      "coverage": "0 meetings.",
-      "failure_fingerprint": null
-    },
-    "attio": {
-      "query_scope": "Company record search",
-      "last_attempt_at": "2026-12-03T15:26:00Z",
-      "last_successful_through": "2026-12-03T15:26:00Z",
-      "status": "checked",
-      "window_start": "2026-11-21T00:00:00Z",
-      "window_end": "2026-12-03T15:26:00Z",
-      "resume_cursor": null,
-      "coverage": "Company record found; interactions through 2026-12-01; no deal-level review.",
-      "failure_fingerprint": null
-    },
-    "nooks": {
-      "query_scope": "Plante Moran prospects",
-      "last_attempt_at": "2026-12-03T20:45:00Z",
-      "last_successful_through": "2026-12-03T20:45:00Z",
-      "status": "checked",
-      "window_start": "2026-09-04T00:00:00Z",
-      "window_end": "2026-12-03T20:45:00Z",
-      "resume_cursor": null,
-      "coverage": "9 prospects; owner field not exposed.",
-      "failure_fingerprint": null
-    },
-    "session-history": {
-      "query_scope": "Claude/Codex/ChatGPT history",
-      "last_attempt_at": "2026-12-03T15:26:00Z",
-      "last_successful_through": null,
-      "status": "not_requested",
-      "window_start": "2026-11-21T00:00:00Z",
-      "window_end": "2026-12-03T15:26:00Z",
-      "resume_cursor": null,
-      "coverage": "Not checked in unattended slice.",
-      "failure_fingerprint": null
-    },
-    "salesforce": {
-      "query_scope": "Opportunity and contact ownership",
-      "last_attempt_at": "2026-12-03T20:45:00Z",
-      "last_successful_through": null,
-      "status": "unavailable",
-      "window_start": "2026-09-04T00:00:00Z",
-      "window_end": "2026-12-03T20:45:00Z",
-      "resume_cursor": null,
-      "coverage": "reducto-atforce connector not authorized.",
-      "failure_fingerprint": "salesforce-connector-unauthorized"
-    },
-    "chatgpt-history": {
-      "query_scope": "Account conversations",
-      "last_attempt_at": "2026-12-03T20:45:00Z",
-      "last_successful_through": null,
-      "status": "unavailable",
-      "window_start": "2026-09-04T00:00:00Z",
-      "window_end": "2026-12-03T20:45:00Z",
-      "resume_cursor": null,
-      "coverage": "Not accessible from this Claude session.",
-      "failure_fingerprint": "chatgpt-history-unavailable"
-    },
-    "claude-sessions": {
-      "query_scope": "Search 'Plante Moran'",
-      "last_attempt_at": "2026-12-03T20:45:00Z",
-      "last_successful_through": "2026-12-03T20:45:00Z",
-      "status": "checked",
-      "window_start": "2026-09-04T00:00:00Z",
-      "window_end": "2026-12-03T20:45:00Z",
-      "resume_cursor": null,
-      "coverage": "4 sessions; no new customer facts.",
-      "failure_fingerprint": null
-    },
-    "contacts": {
-      "query_scope": "Deepline/Apollo two-track discovery, ZeroBounce",
-      "last_attempt_at": "2026-12-03T20:45:00Z",
-      "last_successful_through": "2026-12-03T20:45:00Z",
-      "status": "checked",
-      "window_start": "2026-09-04T00:00:00Z",
-      "window_end": "2026-12-03T20:45:00Z",
-      "resume_cursor": null,
-      "coverage": "See sources/contacts/2026-12-03/.",
-      "failure_fingerprint": null
-    }
+ "schema_version": 1,
+ "account_slug": "plante-moran",
+ "company_domain": "plantemoran.com",
+ "dossier_path": "outputs/dossier/dossier.md",
+ "baseline_created_at": "2026-12-03T20:45:00Z",
+ "baseline_note": "Initial-mode full rebuild 2026-12-03 replaced the Nov 23 deep dossier as baseline (prior version preserved at outputs/2026-11-23-deep-account-dossier.md).",
+ "last_attempt_at": "2026-12-11T17:10:00Z",
+ "last_complete_check_at": null,
+ "scope": "both",
+ "sources": {
+  "company-news": {
+   "query_scope": "Newsroom, insights, careers (151 postings), trade press, peers since 2026-09-04",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "status": "checked",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "coverage": "Standard web search Dec 11; nothing dated after the prior run",
+   "failure_fingerprint": null
   },
-  "seen_evidence": [
-    {
-      "provider": "gmail",
-      "id_or_url": "1a23347d6889dded",
-      "content_hash": null,
-      "event_date": "2026-12-01",
-      "first_seen_at": "2026-12-03T15:26:00Z",
-      "evidence_path": "sources/email/1a23347d6889dded.md"
-    },
-    {
-      "provider": "slack",
-      "id_or_url": "https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796155870020569",
-      "content_hash": null,
-      "event_date": "2026-12-01",
-      "first_seen_at": "2026-12-03T15:26:00Z",
-      "evidence_path": "sources/slack/2026-12-01-internal-doc-agent-prep.md"
-    },
-    {
-      "provider": "slack",
-      "id_or_url": "https://reductoai.slack.com/archives/D0BLVRJJTE0/p1796153273341299",
-      "content_hash": null,
-      "event_date": "2026-12-01",
-      "first_seen_at": "2026-12-03T15:26:00Z",
-      "evidence_path": "sources/slack/2026-12-01-internal-doc-agent-prep.md"
-    }
-  ],
-  "last_run": {
-    "run_id": "2026-12-10T172800Z",
-    "mode": "refresh",
-    "status": "no_material_change",
-    "material_change_count": 0,
-    "report_path": null,
-    "notification_fingerprint": null,
-    "note": "Daily 12:28 PM ET check of Gmail, Calendar, Slack, Granola, repo Gong imports and company news since the 11:05 PM ET Dec 9 run (48h overlap): nothing material. Sources outside this run keep prior boundaries."
+  "gmail": {
+   "query_scope": "Plante Moran / Fred threads",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "status": "checked",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "coverage": "after:2026/12/08 combined account keyword/domain query (41 threads across accounts); relevant threads read",
+   "failure_fingerprint": null
   },
-  "history": [
-    {
-      "at": "2026-12-04T05:10:00Z",
-      "mode": "post-call fold-in",
-      "note": "Dec 3 call outcome folded into Section 0, 1, 4, 7, 9, 10 and landing-inputs."
-    }
-  ]
+  "google-calendar": {
+   "query_scope": "Plante Moran events",
+   "last_attempt_at": "2026-12-10T17:28:00Z",
+   "last_successful_through": "2026-12-10T17:28:00Z",
+   "status": "checked",
+   "window_start": "2026-12-08T04:05:00Z",
+   "window_end": "2026-12-10T17:28:00Z",
+   "resume_cursor": null,
+   "coverage": "list_events Dec 6–24 filtered by account names/domains",
+   "failure_fingerprint": null
+  },
+  "slack": {
+   "query_scope": "'plante' Dec 1-3",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "status": "checked",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "coverage": "Per-account keyword search after 2026-12-08, all channel types",
+   "failure_fingerprint": null
+  },
+  "gong": {
+   "query_scope": "Account Plante / participant plantemoran",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "status": "checked",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "coverage": "Repository Gong imports since prior run (1 new transcript, other account)",
+   "failure_fingerprint": null
+  },
+  "granola": {
+   "query_scope": "Plante Moran meetings since 2026-11-01",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "status": "checked",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "coverage": "search_meetings Dec 9–11 plus upcoming",
+   "failure_fingerprint": null
+  },
+  "circleback": {
+   "query_scope": "SearchMeetings 'Plante Moran'",
+   "last_attempt_at": "2026-12-03T15:26:00Z",
+   "last_successful_through": "2026-12-03T15:26:00Z",
+   "status": "checked",
+   "window_start": "2026-11-21T00:00:00Z",
+   "window_end": "2026-12-03T15:26:00Z",
+   "resume_cursor": null,
+   "coverage": "0 meetings.",
+   "failure_fingerprint": null
+  },
+  "attio": {
+   "query_scope": "Company record search",
+   "last_attempt_at": "2026-12-03T15:26:00Z",
+   "last_successful_through": "2026-12-03T15:26:00Z",
+   "status": "checked",
+   "window_start": "2026-11-21T00:00:00Z",
+   "window_end": "2026-12-03T15:26:00Z",
+   "resume_cursor": null,
+   "coverage": "Company record found; interactions through 2026-12-01; no deal-level review.",
+   "failure_fingerprint": null
+  },
+  "nooks": {
+   "query_scope": "Plante Moran prospects",
+   "last_attempt_at": "2026-12-03T20:45:00Z",
+   "last_successful_through": "2026-12-03T20:45:00Z",
+   "status": "checked",
+   "window_start": "2026-09-04T00:00:00Z",
+   "window_end": "2026-12-03T20:45:00Z",
+   "resume_cursor": null,
+   "coverage": "9 prospects; owner field not exposed.",
+   "failure_fingerprint": null
+  },
+  "session-history": {
+   "query_scope": "Claude/Codex/ChatGPT history",
+   "last_attempt_at": "2026-12-03T15:26:00Z",
+   "last_successful_through": null,
+   "status": "not_requested",
+   "window_start": "2026-11-21T00:00:00Z",
+   "window_end": "2026-12-03T15:26:00Z",
+   "resume_cursor": null,
+   "coverage": "Not checked in unattended slice.",
+   "failure_fingerprint": null
+  },
+  "salesforce": {
+   "query_scope": "Opportunity and contact ownership",
+   "last_attempt_at": "2026-12-03T20:45:00Z",
+   "last_successful_through": null,
+   "status": "unavailable",
+   "window_start": "2026-09-04T00:00:00Z",
+   "window_end": "2026-12-03T20:45:00Z",
+   "resume_cursor": null,
+   "coverage": "reducto-atforce connector not authorized.",
+   "failure_fingerprint": "salesforce-connector-unauthorized"
+  },
+  "chatgpt-history": {
+   "query_scope": "Account conversations",
+   "last_attempt_at": "2026-12-03T20:45:00Z",
+   "last_successful_through": null,
+   "status": "unavailable",
+   "window_start": "2026-09-04T00:00:00Z",
+   "window_end": "2026-12-03T20:45:00Z",
+   "resume_cursor": null,
+   "coverage": "Not accessible from this Claude session.",
+   "failure_fingerprint": "chatgpt-history-unavailable"
+  },
+  "claude-sessions": {
+   "query_scope": "Search 'Plante Moran'",
+   "last_attempt_at": "2026-12-03T20:45:00Z",
+   "last_successful_through": "2026-12-03T20:45:00Z",
+   "status": "checked",
+   "window_start": "2026-09-04T00:00:00Z",
+   "window_end": "2026-12-03T20:45:00Z",
+   "resume_cursor": null,
+   "coverage": "4 sessions; no new customer facts.",
+   "failure_fingerprint": null
+  },
+  "contacts": {
+   "query_scope": "Deepline/Apollo two-track discovery, ZeroBounce",
+   "last_attempt_at": "2026-12-03T20:45:00Z",
+   "last_successful_through": "2026-12-03T20:45:00Z",
+   "status": "checked",
+   "window_start": "2026-09-04T00:00:00Z",
+   "window_end": "2026-12-03T20:45:00Z",
+   "resume_cursor": null,
+   "coverage": "See sources/contacts/2026-12-03/.",
+   "failure_fingerprint": null
+  },
+  "calendar": {
+   "query_scope": "list_events Dec 8–24 filtered by account names/domains",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "status": "checked",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "coverage": "list_events Dec 8–24 filtered by account names/domains",
+   "failure_fingerprint": null
+  }
+ },
+ "seen_evidence": [
+  {
+   "provider": "gmail",
+   "id_or_url": "1a23347d6889dded",
+   "content_hash": null,
+   "event_date": "2026-12-01",
+   "first_seen_at": "2026-12-03T15:26:00Z",
+   "evidence_path": "sources/email/1a23347d6889dded.md"
+  },
+  {
+   "provider": "slack",
+   "id_or_url": "https://reductoai.slack.com/archives/C0CN2DSHH8X/p1796155870020569",
+   "content_hash": null,
+   "event_date": "2026-12-01",
+   "first_seen_at": "2026-12-03T15:26:00Z",
+   "evidence_path": "sources/slack/2026-12-01-internal-doc-agent-prep.md"
+  },
+  {
+   "provider": "slack",
+   "id_or_url": "https://reductoai.slack.com/archives/D0BLVRJJTE0/p1796153273341299",
+   "content_hash": null,
+   "event_date": "2026-12-01",
+   "first_seen_at": "2026-12-03T15:26:00Z",
+   "evidence_path": "sources/slack/2026-12-01-internal-doc-agent-prep.md"
+  }
+ ],
+ "last_run": {
+  "run_id": "2026-12-11T170700Z",
+  "mode": "refresh",
+  "status": "no_material_change",
+  "material_change_count": 0,
+  "report_path": null,
+  "notification_fingerprint": null,
+  "note": "Salesforce, Circleback, Attio, Nooks, AI chat history and enrichment not checked this run; their boundaries are unchanged."
+ },
+ "history": [
+  {
+   "at": "2026-12-04T05:10:00Z",
+   "mode": "post-call fold-in",
+   "note": "Dec 3 call outcome folded into Section 0, 1, 4, 7, 9, 10 and landing-inputs."
+  }
+ ]
 }

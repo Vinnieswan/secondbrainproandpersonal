@@ -1,278 +1,289 @@
 {
-  "schema_version": 1,
-  "account_slug": "travelers",
-  "company_domain": "travelers.com",
-  "dossier_path": "outputs/dossier/dossier.md",
-  "baseline_created_at": "2026-12-03T16:12:00Z",
-  "last_attempt_at": "2026-12-10T17:28:00Z",
-  "last_complete_check_at": null,
-  "scope": "both",
-  "sources": {
-    "company-news": {
-      "query_scope": "Web search + Travelers newsroom/Q3 2026 coverage for announcements since 2026-09-04",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "status": "checked",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "coverage": "Standard web search Dec 2026; nothing new",
-      "failure_fingerprint": null
-    },
-    "gmail": {
-      "query_scope": "travelers.com / Travelers / Kundur / Lauretti / Graceffa / Squadron / from:travelers.com",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "status": "checked",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "coverage": "after:2026/12/06 combined account keyword/domain query (6 threads total across accounts)",
-      "failure_fingerprint": null
-    },
-    "google-calendar": {
-      "query_scope": "Events matching Travelers, Kundur, Squadron",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "status": "checked",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "coverage": "list_events Dec 6–24 filtered by account names/domains",
-      "failure_fingerprint": null
-    },
-    "slack": {
-      "query_scope": "Public/private/DM search 'Travelers', 'Alfonso'; Influ2 alert threads",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "status": "checked",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "coverage": "Keyword search after 2026-12-06, all channel types",
-      "failure_fingerprint": null
-    },
-    "gong": {
-      "query_scope": "Reducto Gong archive: account/title/participant/full-text 'Travelers' and named contacts",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "status": "checked",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "coverage": "Repository Gong imports (0 new transcripts since prior run) and Gmail Gong notifications.",
-      "failure_fingerprint": null
-    },
-    "granola": {
-      "query_scope": "search_meetings 'Travelers insurance'",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "status": "checked",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "coverage": "search_meetings from 2026-12-06 (16 notes) + upcoming list",
-      "failure_fingerprint": null
-    },
-    "circleback": {
-      "query_scope": "SearchMeetings 'Travelers' since 2026-08-01",
-      "last_attempt_at": "2026-12-03T16:12:00Z",
-      "last_successful_through": "2026-12-03T16:12:00Z",
-      "status": "checked",
-      "window_start": "2026-08-01T00:00:00Z",
-      "window_end": "2026-12-03T16:12:00Z",
-      "resume_cursor": null,
-      "coverage": "Nov 11 SDR live call session (Alfonso voicemail) only.",
-      "failure_fingerprint": null
-    },
-    "nooks": {
-      "query_scope": "Account 2e0bc9fb…, prospects + sequence states, calls, dialer transcripts",
-      "last_attempt_at": "2026-12-03T16:12:00Z",
-      "last_successful_through": "2026-12-03T16:12:00Z",
-      "status": "checked",
-      "window_start": "2026-08-01T00:00:00Z",
-      "window_end": "2026-12-03T16:12:00Z",
-      "resume_cursor": null,
-      "coverage": "~80 prospects; 0 replies/clicks in 9e4b36b1; 19 calls (Nov 10-11); 5 transcripts preserved.",
-      "failure_fingerprint": null
-    },
-    "salesforce": {
-      "query_scope": "Direct Salesforce read",
-      "last_attempt_at": "2026-12-03T16:12:00Z",
-      "last_successful_through": null,
-      "status": "unavailable",
-      "window_start": "2026-08-01T00:00:00Z",
-      "window_end": "2026-12-03T16:12:00Z",
-      "resume_cursor": null,
-      "coverage": "No Salesforce tool in session; account owner via Devin Slack bot; contact IDs via Nooks sync.",
-      "failure_fingerprint": "unavailable"
-    },
-    "attio": {
-      "query_scope": "Retired CRM",
-      "last_attempt_at": null,
-      "last_successful_through": null,
-      "status": "not_requested",
-      "window_start": null,
-      "window_end": null,
-      "resume_cursor": null,
-      "coverage": "Attio retired since 2026-10-15; not queried.",
-      "failure_fingerprint": null
-    },
-    "session-history": {
-      "query_scope": "Claude session transcripts 'Travelers' (archived included)",
-      "last_attempt_at": "2026-12-03T16:12:00Z",
-      "last_successful_through": "2026-12-03T16:12:00Z",
-      "status": "checked",
-      "window_start": "2026-08-01T00:00:00Z",
-      "window_end": "2026-12-03T16:12:00Z",
-      "resume_cursor": null,
-      "coverage": "0 matches. Codex/ChatGPT histories not readable (see codex-chatgpt-history).",
-      "failure_fingerprint": null
-    },
-    "codex-chatgpt-history": {
-      "query_scope": "Codex thread 01a1852b-c478-7f10-9e53-feedcb45e4e6; ChatGPT projects",
-      "last_attempt_at": "2026-12-03T16:12:00Z",
-      "last_successful_through": null,
-      "status": "unavailable",
-      "window_start": "2026-08-01T00:00:00Z",
-      "window_end": "2026-12-03T16:12:00Z",
-      "resume_cursor": null,
-      "coverage": "Not accessible from this session.",
-      "failure_fingerprint": "unavailable"
-    },
-    "enrichment": {
-      "query_scope": "Clay search-contacts travelers.com (2 role queries)",
-      "last_attempt_at": "2026-12-03T16:12:00Z",
-      "last_successful_through": "2026-12-03T16:12:00Z",
-      "status": "partial",
-      "window_start": "2026-08-01T00:00:00Z",
-      "window_end": "2026-12-03T16:12:00Z",
-      "resume_cursor": null,
-      "coverage": "13 people returned; no paid reveals; Deepline connected but not run; Apollo not used.",
-      "failure_fingerprint": null
-    }
+ "schema_version": 1,
+ "account_slug": "travelers",
+ "company_domain": "travelers.com",
+ "dossier_path": "outputs/dossier/dossier.md",
+ "baseline_created_at": "2026-12-03T16:12:00Z",
+ "last_attempt_at": "2026-12-11T17:10:00Z",
+ "last_complete_check_at": null,
+ "scope": "both",
+ "sources": {
+  "company-news": {
+   "query_scope": "Web search + Travelers newsroom/Q3 2026 coverage for announcements since 2026-09-04",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "status": "checked",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "coverage": "Standard web search Dec 11; nothing dated after the prior run",
+   "failure_fingerprint": null
   },
-  "seen_evidence": [
-    {
-      "provider": "gmail",
-      "id_or_url": "1a1d09c02e7ad477",
-      "content_hash": null,
-      "event_date": "2026-11-12",
-      "first_seen_at": "2026-12-03T16:12:00Z",
-      "evidence_path": "sources/email/1a1d09c02e7ad477.md"
-    },
-    {
-      "provider": "gmail",
-      "id_or_url": "1a184237c1e81e30",
-      "content_hash": null,
-      "event_date": "2026-10-28",
-      "first_seen_at": "2026-12-03T16:12:00Z",
-      "evidence_path": "sources/email/1a184237c1e81e30.md"
-    },
-    {
-      "provider": "gmail",
-      "id_or_url": "1a1878aa1763c4aa",
-      "content_hash": null,
-      "event_date": "2026-10-29",
-      "first_seen_at": "2026-12-03T16:12:00Z",
-      "evidence_path": "sources/email/1a1878aa1763c4aa.md"
-    },
-    {
-      "provider": "gmail",
-      "id_or_url": "1a1cc172923559b6",
-      "content_hash": null,
-      "event_date": "2026-11-11",
-      "first_seen_at": "2026-12-03T16:12:00Z",
-      "evidence_path": "sources/email/1a1cc172923559b6-travelers-excerpt.md"
-    },
-    {
-      "provider": "slack",
-      "id_or_url": "https://reductoai.slack.com/archives/D0BP641TY4B/p1795546290901959",
-      "content_hash": null,
-      "event_date": "2026-11-24",
-      "first_seen_at": "2026-12-03T16:12:00Z",
-      "evidence_path": "sources/slack/2026-12-03-travelers-slack-search-raw.json"
-    },
-    {
-      "provider": "slack",
-      "id_or_url": "https://reductoai.slack.com/archives/C0C7E0AKA6B/p1796092161350799",
-      "content_hash": null,
-      "event_date": "2026-11-30",
-      "first_seen_at": "2026-12-03T16:12:00Z",
-      "evidence_path": "sources/slack/2026-12-03-travelers-slack-search-raw.json"
-    },
-    {
-      "provider": "slack",
-      "id_or_url": "https://reductoai.slack.com/archives/D0BB7Q6V153/p1796152301241479",
-      "content_hash": null,
-      "event_date": "2026-12-01",
-      "first_seen_at": "2026-12-03T16:12:00Z",
-      "evidence_path": "sources/slack/2026-12-03-travelers-slack-search-raw.json"
-    },
-    {
-      "provider": "slack",
-      "id_or_url": "https://reductoai.slack.com/archives/C0BG49N2JLF/p1794133543269589",
-      "content_hash": null,
-      "event_date": "2026-11-08",
-      "first_seen_at": "2026-12-03T16:12:00Z",
-      "evidence_path": "sources/slack/2026-12-03-travelers-slack-search-raw.json"
-    },
-    {
-      "provider": "slack",
-      "id_or_url": "https://reductoai.slack.com/archives/C0BG49N2JLF/p1796048364977629",
-      "content_hash": null,
-      "event_date": "2026-11-30",
-      "first_seen_at": "2026-12-03T16:12:00Z",
-      "evidence_path": "sources/slack/2026-12-03-travelers-slack-search-raw.json"
-    },
-    {
-      "provider": "nooks",
-      "id_or_url": "dialer:397de40a-d0d4-4553-9add-a4ec2874e35c",
-      "content_hash": null,
-      "event_date": "2026-11-11",
-      "first_seen_at": "2026-12-03T16:12:00Z",
-      "evidence_path": "sources/nooks/2026-12-03-dialer-transcripts.md"
-    },
-    {
-      "provider": "nooks",
-      "id_or_url": "dialer:dcc8abfd-d86d-4b9b-8df1-5ee550c4980b",
-      "content_hash": null,
-      "event_date": "2026-11-10",
-      "first_seen_at": "2026-12-03T16:12:00Z",
-      "evidence_path": "sources/nooks/2026-12-03-dialer-transcripts.md"
-    },
-    {
-      "provider": "circleback",
-      "id_or_url": "IDEvoD4aafSyYLHpgHGCV",
-      "content_hash": null,
-      "event_date": "2026-11-11",
-      "first_seen_at": "2026-12-03T16:12:00Z",
-      "evidence_path": "sources/email/1a1cc172923559b6-travelers-excerpt.md"
-    },
-    {
-      "provider": "company-news",
-      "id_or_url": "https://www.insurancebusinessmag.com/us/news/breaking-news/travelers-q3-2026-record-investment-income-masks-cooling-commercial-pricing-593915.aspx",
-      "content_hash": null,
-      "event_date": "2026-10-16",
-      "first_seen_at": "2026-12-03T16:12:00Z",
-      "evidence_path": "sources/web/2026-12-03-web-research.json"
-    },
-    {
-      "provider": "gmail",
-      "id_or_url": "1a23cb5e91ee83a2",
-      "content_hash": null,
-      "event_date": "2026-12-03",
-      "first_seen_at": "2026-12-04T14:33:00Z",
-      "evidence_path": "sources/email/2026-12-03-sri-reengagement-sent.json"
-    }
-  ],
-  "last_run": {
-    "run_id": "2026-12-10T172800Z",
-    "mode": "refresh",
-    "status": "no_material_change",
-    "material_change_count": 0,
-    "report_path": null,
-    "notification_fingerprint": null,
-    "note": "Daily 12:28 PM ET check of Gmail, Calendar, Slack, Granola, repo Gong imports and company news since the 11:05 PM ET Dec 9 run (48h overlap): nothing material. Sources outside this run keep prior boundaries. Travelers: Vinnie's Dec 10 DM to James Gashi on the Mark Depalma overlap logged in CURRENT.md."
+  "gmail": {
+   "query_scope": "travelers.com / Travelers / Kundur / Lauretti / Graceffa / Squadron / from:travelers.com",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "status": "checked",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "coverage": "after:2026/12/08 combined account keyword/domain query (41 threads across accounts); relevant threads read",
+   "failure_fingerprint": null
+  },
+  "google-calendar": {
+   "query_scope": "Events matching Travelers, Kundur, Squadron",
+   "last_attempt_at": "2026-12-10T17:28:00Z",
+   "last_successful_through": "2026-12-10T17:28:00Z",
+   "status": "checked",
+   "window_start": "2026-12-08T04:05:00Z",
+   "window_end": "2026-12-10T17:28:00Z",
+   "resume_cursor": null,
+   "coverage": "list_events Dec 6–24 filtered by account names/domains",
+   "failure_fingerprint": null
+  },
+  "slack": {
+   "query_scope": "Public/private/DM search 'Travelers', 'Alfonso'; Influ2 alert threads",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "status": "checked",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "coverage": "Per-account keyword search after 2026-12-08, all channel types",
+   "failure_fingerprint": null
+  },
+  "gong": {
+   "query_scope": "Reducto Gong archive: account/title/participant/full-text 'Travelers' and named contacts",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "status": "checked",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "coverage": "Repository Gong imports since prior run (1 new transcript, other account)",
+   "failure_fingerprint": null
+  },
+  "granola": {
+   "query_scope": "search_meetings 'Travelers insurance'",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "status": "checked",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "coverage": "search_meetings Dec 9–11 plus upcoming",
+   "failure_fingerprint": null
+  },
+  "circleback": {
+   "query_scope": "SearchMeetings 'Travelers' since 2026-08-01",
+   "last_attempt_at": "2026-12-03T16:12:00Z",
+   "last_successful_through": "2026-12-03T16:12:00Z",
+   "status": "checked",
+   "window_start": "2026-08-01T00:00:00Z",
+   "window_end": "2026-12-03T16:12:00Z",
+   "resume_cursor": null,
+   "coverage": "Nov 11 SDR live call session (Alfonso voicemail) only.",
+   "failure_fingerprint": null
+  },
+  "nooks": {
+   "query_scope": "Account 2e0bc9fb…, prospects + sequence states, calls, dialer transcripts",
+   "last_attempt_at": "2026-12-03T16:12:00Z",
+   "last_successful_through": "2026-12-03T16:12:00Z",
+   "status": "checked",
+   "window_start": "2026-08-01T00:00:00Z",
+   "window_end": "2026-12-03T16:12:00Z",
+   "resume_cursor": null,
+   "coverage": "~80 prospects; 0 replies/clicks in 9e4b36b1; 19 calls (Nov 10-11); 5 transcripts preserved.",
+   "failure_fingerprint": null
+  },
+  "salesforce": {
+   "query_scope": "Direct Salesforce read",
+   "last_attempt_at": "2026-12-03T16:12:00Z",
+   "last_successful_through": null,
+   "status": "unavailable",
+   "window_start": "2026-08-01T00:00:00Z",
+   "window_end": "2026-12-03T16:12:00Z",
+   "resume_cursor": null,
+   "coverage": "No Salesforce tool in session; account owner via Devin Slack bot; contact IDs via Nooks sync.",
+   "failure_fingerprint": "unavailable"
+  },
+  "attio": {
+   "query_scope": "Retired CRM",
+   "last_attempt_at": null,
+   "last_successful_through": null,
+   "status": "not_requested",
+   "window_start": null,
+   "window_end": null,
+   "resume_cursor": null,
+   "coverage": "Attio retired since 2026-10-15; not queried.",
+   "failure_fingerprint": null
+  },
+  "session-history": {
+   "query_scope": "Claude session transcripts 'Travelers' (archived included)",
+   "last_attempt_at": "2026-12-03T16:12:00Z",
+   "last_successful_through": "2026-12-03T16:12:00Z",
+   "status": "checked",
+   "window_start": "2026-08-01T00:00:00Z",
+   "window_end": "2026-12-03T16:12:00Z",
+   "resume_cursor": null,
+   "coverage": "0 matches. Codex/ChatGPT histories not readable (see codex-chatgpt-history).",
+   "failure_fingerprint": null
+  },
+  "codex-chatgpt-history": {
+   "query_scope": "Codex thread 01a1852b-c478-7f10-9e53-feedcb45e4e6; ChatGPT projects",
+   "last_attempt_at": "2026-12-03T16:12:00Z",
+   "last_successful_through": null,
+   "status": "unavailable",
+   "window_start": "2026-08-01T00:00:00Z",
+   "window_end": "2026-12-03T16:12:00Z",
+   "resume_cursor": null,
+   "coverage": "Not accessible from this session.",
+   "failure_fingerprint": "unavailable"
+  },
+  "enrichment": {
+   "query_scope": "Clay search-contacts travelers.com (2 role queries)",
+   "last_attempt_at": "2026-12-03T16:12:00Z",
+   "last_successful_through": "2026-12-03T16:12:00Z",
+   "status": "partial",
+   "window_start": "2026-08-01T00:00:00Z",
+   "window_end": "2026-12-03T16:12:00Z",
+   "resume_cursor": null,
+   "coverage": "13 people returned; no paid reveals; Deepline connected but not run; Apollo not used.",
+   "failure_fingerprint": null
+  },
+  "calendar": {
+   "query_scope": "list_events Dec 8–24 filtered by account names/domains",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "status": "checked",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "coverage": "list_events Dec 8–24 filtered by account names/domains",
+   "failure_fingerprint": null
   }
+ },
+ "seen_evidence": [
+  {
+   "provider": "gmail",
+   "id_or_url": "1a1d09c02e7ad477",
+   "content_hash": null,
+   "event_date": "2026-11-12",
+   "first_seen_at": "2026-12-03T16:12:00Z",
+   "evidence_path": "sources/email/1a1d09c02e7ad477.md"
+  },
+  {
+   "provider": "gmail",
+   "id_or_url": "1a184237c1e81e30",
+   "content_hash": null,
+   "event_date": "2026-10-28",
+   "first_seen_at": "2026-12-03T16:12:00Z",
+   "evidence_path": "sources/email/1a184237c1e81e30.md"
+  },
+  {
+   "provider": "gmail",
+   "id_or_url": "1a1878aa1763c4aa",
+   "content_hash": null,
+   "event_date": "2026-10-29",
+   "first_seen_at": "2026-12-03T16:12:00Z",
+   "evidence_path": "sources/email/1a1878aa1763c4aa.md"
+  },
+  {
+   "provider": "gmail",
+   "id_or_url": "1a1cc172923559b6",
+   "content_hash": null,
+   "event_date": "2026-11-11",
+   "first_seen_at": "2026-12-03T16:12:00Z",
+   "evidence_path": "sources/email/1a1cc172923559b6-travelers-excerpt.md"
+  },
+  {
+   "provider": "slack",
+   "id_or_url": "https://reductoai.slack.com/archives/D0BP641TY4B/p1795546290901959",
+   "content_hash": null,
+   "event_date": "2026-11-24",
+   "first_seen_at": "2026-12-03T16:12:00Z",
+   "evidence_path": "sources/slack/2026-12-03-travelers-slack-search-raw.json"
+  },
+  {
+   "provider": "slack",
+   "id_or_url": "https://reductoai.slack.com/archives/C0C7E0AKA6B/p1796092161350799",
+   "content_hash": null,
+   "event_date": "2026-11-30",
+   "first_seen_at": "2026-12-03T16:12:00Z",
+   "evidence_path": "sources/slack/2026-12-03-travelers-slack-search-raw.json"
+  },
+  {
+   "provider": "slack",
+   "id_or_url": "https://reductoai.slack.com/archives/D0BB7Q6V153/p1796152301241479",
+   "content_hash": null,
+   "event_date": "2026-12-01",
+   "first_seen_at": "2026-12-03T16:12:00Z",
+   "evidence_path": "sources/slack/2026-12-03-travelers-slack-search-raw.json"
+  },
+  {
+   "provider": "slack",
+   "id_or_url": "https://reductoai.slack.com/archives/C0BG49N2JLF/p1794133543269589",
+   "content_hash": null,
+   "event_date": "2026-11-08",
+   "first_seen_at": "2026-12-03T16:12:00Z",
+   "evidence_path": "sources/slack/2026-12-03-travelers-slack-search-raw.json"
+  },
+  {
+   "provider": "slack",
+   "id_or_url": "https://reductoai.slack.com/archives/C0BG49N2JLF/p1796048364977629",
+   "content_hash": null,
+   "event_date": "2026-11-30",
+   "first_seen_at": "2026-12-03T16:12:00Z",
+   "evidence_path": "sources/slack/2026-12-03-travelers-slack-search-raw.json"
+  },
+  {
+   "provider": "nooks",
+   "id_or_url": "dialer:397de40a-d0d4-4553-9add-a4ec2874e35c",
+   "content_hash": null,
+   "event_date": "2026-11-11",
+   "first_seen_at": "2026-12-03T16:12:00Z",
+   "evidence_path": "sources/nooks/2026-12-03-dialer-transcripts.md"
+  },
+  {
+   "provider": "nooks",
+   "id_or_url": "dialer:dcc8abfd-d86d-4b9b-8df1-5ee550c4980b",
+   "content_hash": null,
+   "event_date": "2026-11-10",
+   "first_seen_at": "2026-12-03T16:12:00Z",
+   "evidence_path": "sources/nooks/2026-12-03-dialer-transcripts.md"
+  },
+  {
+   "provider": "circleback",
+   "id_or_url": "IDEvoD4aafSyYLHpgHGCV",
+   "content_hash": null,
+   "event_date": "2026-11-11",
+   "first_seen_at": "2026-12-03T16:12:00Z",
+   "evidence_path": "sources/email/1a1cc172923559b6-travelers-excerpt.md"
+  },
+  {
+   "provider": "company-news",
+   "id_or_url": "https://www.insurancebusinessmag.com/us/news/breaking-news/travelers-q3-2026-record-investment-income-masks-cooling-commercial-pricing-593915.aspx",
+   "content_hash": null,
+   "event_date": "2026-10-16",
+   "first_seen_at": "2026-12-03T16:12:00Z",
+   "evidence_path": "sources/web/2026-12-03-web-research.json"
+  },
+  {
+   "provider": "gmail",
+   "id_or_url": "1a23cb5e91ee83a2",
+   "content_hash": null,
+   "event_date": "2026-12-03",
+   "first_seen_at": "2026-12-04T14:33:00Z",
+   "evidence_path": "sources/email/2026-12-03-sri-reengagement-sent.json"
+  }
+ ],
+ "last_run": {
+  "run_id": "2026-12-11T170700Z",
+  "mode": "refresh",
+  "status": "updated",
+  "material_change_count": 1,
+  "report_path": "updates/dossier/2026-12-11T170700Z.md",
+  "notification_fingerprint": null,
+  "note": "Salesforce, Circleback, Attio, Nooks, AI chat history and enrichment not checked this run; their boundaries are unchanged."
+ }
 }

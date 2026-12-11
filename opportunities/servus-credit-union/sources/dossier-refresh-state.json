@@ -1,371 +1,379 @@
 {
-  "schema_version": 1,
-  "account_slug": "servus-credit-union",
-  "company_domain": "servus.ca",
-  "dossier_path": "outputs/dossier/dossier.md",
-  "baseline_created_at": "2026-11-03T03:30:22Z",
-  "last_attempt_at": "2026-12-10T17:28:00Z",
-  "last_complete_check_at": "2026-12-04T13:57:00Z",
-  "scope": "both",
-  "sources": {
-    "company-news": {
-      "query_scope": "Targeted first-party newsroom/product/financial sources; August 4–November 2",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "status": "checked",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "coverage": "Standard web search Dec 2026; nothing new",
-      "failure_fingerprint": null
-    },
-    "salesforce": {
-      "query_scope": "Known account/opportunity and bounded contact/owner queries",
-      "last_attempt_at": "2026-11-03T03:30:22Z",
-      "last_successful_through": "2026-11-03T03:30:22Z",
-      "status": "checked",
-      "window_start": null,
-      "window_end": "2026-11-03T03:30:22Z",
-      "resume_cursor": null,
-      "coverage": "Known account/opportunity and bounded contact/owner queries",
-      "failure_fingerprint": null
-    },
-    "gmail": {
-      "query_scope": "Servus/Boyan/Rajat/Muhammad Gmail overlap after November 4",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "status": "checked",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "coverage": "after:2026/12/06 combined account keyword/domain query (6 threads total across accounts)",
-      "failure_fingerprint": null
-    },
-    "calendar": {
-      "query_scope": "Muhammad, primary calendar, November 2–6",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "status": "checked",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "coverage": "list_events Dec 6–24 filtered by account names/domains",
-      "failure_fingerprint": null
-    },
-    "slack": {
-      "query_scope": "Ten newest hits October 28–November 3; not exhausted",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "status": "checked",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "coverage": "Keyword search after 2026-12-06, all channel types",
-      "failure_fingerprint": null
-    },
-    "gong": {
-      "query_scope": "Three saved full available exports reused; no fresh full archive scan",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "status": "checked",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "coverage": "Repository Gong imports (0 new transcripts since prior run) and Gmail Gong notifications.",
-      "failure_fingerprint": null
-    },
-    "codex": {
-      "query_scope": "Existing exports plus current in-progress turn; visible items only",
-      "last_attempt_at": "2026-11-03T03:30:22Z",
-      "last_successful_through": null,
-      "status": "partial",
-      "window_start": null,
-      "window_end": "2026-11-03T03:30:22Z",
-      "resume_cursor": null,
-      "coverage": "Existing exports plus current in-progress turn; visible items only",
-      "failure_fingerprint": null
-    },
-    "chatgpt": {
-      "query_scope": "Existing saved evidence only",
-      "last_attempt_at": "2026-11-03T03:30:22Z",
-      "last_successful_through": null,
-      "status": "partial",
-      "window_start": null,
-      "window_end": "2026-11-03T03:30:22Z",
-      "resume_cursor": null,
-      "coverage": "Existing saved evidence only",
-      "failure_fingerprint": null
-    },
-    "claude": {
-      "query_scope": "No live connector/history access",
-      "last_attempt_at": "2026-11-03T03:30:22Z",
-      "last_successful_through": null,
-      "status": "unavailable",
-      "window_start": null,
-      "window_end": "2026-11-03T03:30:22Z",
-      "resume_cursor": null,
-      "coverage": "No live connector/history access",
-      "failure_fingerprint": "claude-unavailable"
-    },
-    "customer-sheet": {
-      "query_scope": "Current Drive text and three selected canonical rows",
-      "last_attempt_at": "2026-11-03T03:30:22Z",
-      "last_successful_through": "2026-11-03T03:30:22Z",
-      "status": "checked",
-      "window_start": null,
-      "window_end": "2026-11-03T03:30:22Z",
-      "resume_cursor": null,
-      "coverage": "Current Drive text and three selected canonical rows",
-      "failure_fingerprint": null
-    },
-    "contact-discovery": {
-      "query_scope": "One Clay leadership search with API/Atlas roles; three profiles; no more results indicated",
-      "last_attempt_at": "2026-11-03T03:30:22Z",
-      "last_successful_through": "2026-11-03T03:30:22Z",
-      "status": "checked",
-      "window_start": null,
-      "window_end": "2026-11-03T03:30:22Z",
-      "resume_cursor": null,
-      "coverage": "One Clay leadership search with API/Atlas roles; three profiles; no more results indicated",
-      "failure_fingerprint": null
-    },
-    "deepline": {
-      "query_scope": "No callable tools discovered",
-      "last_attempt_at": "2026-11-03T03:30:22Z",
-      "last_successful_through": null,
-      "status": "unavailable",
-      "window_start": null,
-      "window_end": "2026-11-03T03:30:22Z",
-      "resume_cursor": null,
-      "coverage": "No callable tools discovered",
-      "failure_fingerprint": "deepline-unavailable"
-    },
-    "apollo": {
-      "query_scope": "No new paid enrichment in this task",
-      "last_attempt_at": "2026-11-03T03:30:22Z",
-      "last_successful_through": null,
-      "status": "not_requested",
-      "window_start": null,
-      "window_end": "2026-11-03T03:30:22Z",
-      "resume_cursor": null,
-      "coverage": "No new paid enrichment in this task",
-      "failure_fingerprint": null
-    },
-    "product-docs": {
-      "query_scope": "Current overview/Extract; user-supplied Atlas/agent model",
-      "last_attempt_at": "2026-11-03T03:30:22Z",
-      "last_successful_through": "2026-11-03T03:30:22Z",
-      "status": "checked",
-      "window_start": null,
-      "window_end": "2026-11-03T03:30:22Z",
-      "resume_cursor": null,
-      "coverage": "Current overview/Extract; user-supplied Atlas/agent model",
-      "failure_fingerprint": null
-    },
-    "circleback": {
-      "query_scope": "Servus testing-results meeting, November 23",
-      "last_attempt_at": "2026-11-25T14:05:00Z",
-      "last_successful_through": "2026-11-25T14:05:00Z",
-      "status": "checked",
-      "window_start": "2026-11-22T13:59:17Z",
-      "window_end": "2026-11-25T14:05:00Z",
-      "resume_cursor": null,
-      "coverage": "The November 24 presentation-review record was found, but its available transcript contains only the opening exchange; it cannot support an outcome summary.",
-      "failure_fingerprint": "circleback-presentation-review-transcript-incomplete"
-    },
-    "zoom": {
-      "query_scope": "Servus Credit Union<>Reducto Presentation Review, November 24",
-      "last_attempt_at": "2026-11-26T13:58:00Z",
-      "last_successful_through": "2026-11-25T14:05:00Z",
-      "status": "partial",
-      "window_start": "2026-11-23T14:59:17Z",
-      "window_end": "2026-11-26T13:58:00Z",
-      "resume_cursor": null,
-      "coverage": "November 24 presentation review is confirmed; its transcript/recording content remains inaccessible in cloud Zoom. No outcome inferred.",
-      "failure_fingerprint": "zoom-presentation-review-transcript-unavailable"
-    },
-    "granola": {
-      "query_scope": "search_meetings from 2026-12-06 (16 notes) + upcoming list",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "status": "checked",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "coverage": "search_meetings from 2026-12-06 (16 notes) + upcoming list",
-      "failure_fingerprint": null
-    }
+ "schema_version": 1,
+ "account_slug": "servus-credit-union",
+ "company_domain": "servus.ca",
+ "dossier_path": "outputs/dossier/dossier.md",
+ "baseline_created_at": "2026-11-03T03:30:22Z",
+ "last_attempt_at": "2026-12-11T17:10:00Z",
+ "last_complete_check_at": "2026-12-04T13:57:00Z",
+ "scope": "both",
+ "sources": {
+  "company-news": {
+   "query_scope": "Targeted first-party newsroom/product/financial sources; August 4–November 2",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "status": "checked",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "coverage": "Standard web search Dec 11; nothing dated after the prior run",
+   "failure_fingerprint": null
   },
-  "seen_evidence": [
-    {
-      "provider": "Salesforce",
-      "id_or_url": "006an00000xGpyAAAS",
-      "content_hash": null,
-      "event_date": "2026-11-02",
-      "first_seen_at": "2026-11-03T03:30:22Z",
-      "evidence_path": "sources/salesforce/2026-11-02-dossier-live-read.json"
-    },
-    {
-      "provider": "Gmail",
-      "id_or_url": "1a18f545b060494b",
-      "content_hash": null,
-      "event_date": "2026-10-30",
-      "first_seen_at": "2026-11-03T03:30:22Z",
-      "evidence_path": "sources/email/2026-10-30-ryan-configuration-reply.json"
-    },
-    {
-      "provider": "Gmail",
-      "id_or_url": "1a1a736dbefc5371",
-      "content_hash": null,
-      "event_date": "2026-11-04",
-      "first_seen_at": "2026-11-06T14:00:26Z",
-      "evidence_path": "sources/email/2026-11-04-boyan-ground-truth-and-schema.md"
-    },
-    {
-      "provider": "Gmail",
-      "id_or_url": "1a1ef419c08e5040",
-      "content_hash": null,
-      "event_date": "2026-11-18",
-      "first_seen_at": "2026-11-20T14:05:01Z",
-      "evidence_path": "sources/email/2026-11-18-boyan-phase-2-financial-statements.md"
-    },
-    {
-      "provider": "Gmail",
-      "id_or_url": "1a1fb3328222c4a5",
-      "content_hash": null,
-      "event_date": "2026-11-20",
-      "first_seen_at": "2026-11-21T14:04:06Z",
-      "evidence_path": "sources/email/2026-11-20-boyan-internal-results-and-key-files.md"
-    },
-    {
-      "provider": "Gmail",
-      "id_or_url": "1a1fee72b9170799",
-      "content_hash": null,
-      "event_date": "2026-11-21",
-      "first_seen_at": "2026-11-22T14:01:01Z",
-      "evidence_path": "sources/email/2026-11-21-boyan-testing-results-sync-accepted.md"
-    },
-    {
-      "provider": "Gmail",
-      "id_or_url": "1a2043d7c740b570",
-      "content_hash": null,
-      "event_date": "2026-11-22",
-      "first_seen_at": "2026-11-23T13:59:17Z",
-      "evidence_path": "sources/email/2026-11-22-quamran-testing-results-sync-accepted.md"
-    },
-    {
-      "provider": "Gmail",
-      "id_or_url": "1a20a893ca81128a",
-      "content_hash": null,
-      "event_date": "2026-11-23",
-      "first_seen_at": "2026-11-24T14:07:00Z",
-      "evidence_path": "sources/email/2026-11-23-testing-results-and-presentation-review.md"
-    },
-    {
-      "provider": "Gmail",
-      "id_or_url": "1a20a98bb049a449",
-      "content_hash": null,
-      "event_date": "2026-11-23",
-      "first_seen_at": "2026-11-24T14:07:00Z",
-      "evidence_path": "sources/email/2026-11-23-testing-results-and-presentation-review.md"
-    },
-    {
-      "provider": "Gmail",
-      "id_or_url": "1a20dbb87fd358a0",
-      "content_hash": null,
-      "event_date": "2026-11-24",
-      "first_seen_at": "2026-11-24T14:07:00Z",
-      "evidence_path": "sources/email/2026-11-23-testing-results-and-presentation-review.md"
-    },
-    {
-      "provider": "Gmail",
-      "id_or_url": "1a20b48d0435b455",
-      "content_hash": null,
-      "event_date": "2026-11-24",
-      "first_seen_at": "2026-11-24T14:07:00Z",
-      "evidence_path": "sources/email/2026-11-23-testing-results-and-presentation-review.md"
-    },
-    {
-      "provider": "Circleback",
-      "id_or_url": "5yqulFSB01621UEVWJQ9Q",
-      "content_hash": null,
-      "event_date": "2026-11-23",
-      "first_seen_at": "2026-11-24T14:07:00Z",
-      "evidence_path": "transcripts/meetings/gong/4619916970314337916.md"
-    },
-    {
-      "provider": "Gmail",
-      "id_or_url": "1a20f8654b99fa03",
-      "content_hash": null,
-      "event_date": "2026-11-24",
-      "first_seen_at": "2026-11-25T14:05:00Z",
-      "evidence_path": "sources/email/2026-11-24-gary-security-architecture-questions.md"
-    },
-    {
-      "provider": "Gmail",
-      "id_or_url": "1a20f975c0708898",
-      "content_hash": null,
-      "event_date": "2026-11-24",
-      "first_seen_at": "2026-11-25T14:05:00Z",
-      "evidence_path": "sources/email/2026-11-24-gary-security-architecture-questions.md"
-    },
-    {
-      "provider": "Zoom",
-      "id_or_url": "C100D623-0517-4467-B3C3-9D42C5C65906",
-      "content_hash": null,
-      "event_date": "2026-11-24",
-      "first_seen_at": "2026-11-25T14:05:00Z",
-      "evidence_path": "sources/email/2026-11-24-gary-security-architecture-questions.md"
-    },
-    {
-      "provider": "Gmail",
-      "id_or_url": "1a2137db9715554f",
-      "content_hash": null,
-      "event_date": "2026-11-25",
-      "first_seen_at": "2026-11-26T13:58:00Z",
-      "evidence_path": "sources/email/2026-11-25-sent-deck-and-security-response.md"
-    },
-    {
-      "provider": "Gmail",
-      "id_or_url": "1a21ffafc45f6d4b",
-      "content_hash": null,
-      "event_date": "2026-11-27",
-      "first_seen_at": "2026-11-28T13:59:00Z",
-      "evidence_path": "sources/email/2026-11-27-boyan-security-assessment-next-step.md"
-    },
-    {
-      "provider": "Gmail",
-      "id_or_url": "1a22d70903562126",
-      "content_hash": null,
-      "event_date": "2026-11-30",
-      "first_seen_at": "2026-12-01T14:05:00Z",
-      "evidence_path": "sources/email/2026-11-30-cuong-deployment-documentation-access.md"
-    },
-    {
-      "provider": "Gmail",
-      "id_or_url": "1a238bb07b4c6645",
-      "content_hash": null,
-      "event_date": "2026-12-02",
-      "first_seen_at": "2026-12-03T13:58:00Z",
-      "evidence_path": "sources/email/2026-12-02-boyan-security-assessment-deployment-path.md"
-    },
-    {
-      "provider": "Gmail",
-      "id_or_url": "1a23f87b69d31870",
-      "content_hash": null,
-      "event_date": "2026-12-04",
-      "first_seen_at": "2026-12-04T13:57:00Z",
-      "evidence_path": "sources/email/2026-12-04-seller-deployment-answers.md"
-    }
-  ],
-  "last_run": {
-    "run_id": "2026-12-10T172800Z",
-    "mode": "refresh",
-    "status": "no_material_change",
-    "material_change_count": 0,
-    "report_path": null,
-    "notification_fingerprint": null,
-    "note": "Daily 12:28 PM ET check of Gmail, Calendar, Slack, Granola, repo Gong imports and company news since the 11:05 PM ET Dec 9 run (48h overlap): nothing material. Sources outside this run keep prior boundaries."
+  "salesforce": {
+   "query_scope": "Known account/opportunity and bounded contact/owner queries",
+   "last_attempt_at": "2026-11-03T03:30:22Z",
+   "last_successful_through": "2026-11-03T03:30:22Z",
+   "status": "checked",
+   "window_start": null,
+   "window_end": "2026-11-03T03:30:22Z",
+   "resume_cursor": null,
+   "coverage": "Known account/opportunity and bounded contact/owner queries",
+   "failure_fingerprint": null
   },
-  "notes": "The requested dossier is complete. Source status remains partial because live all-platform chat/Slack/Gong completeness was not established. This state does not create or modify a schedule."
+  "gmail": {
+   "query_scope": "Servus/Boyan/Rajat/Muhammad Gmail overlap after November 4",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "status": "checked",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "coverage": "after:2026/12/08 combined account keyword/domain query (41 threads across accounts); relevant threads read",
+   "failure_fingerprint": null
+  },
+  "calendar": {
+   "query_scope": "Muhammad, primary calendar, November 2–6",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "status": "checked",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "coverage": "list_events Dec 8–24 filtered by account names/domains",
+   "failure_fingerprint": null
+  },
+  "slack": {
+   "query_scope": "Ten newest hits October 28–November 3; not exhausted",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "status": "checked",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "coverage": "Per-account keyword search after 2026-12-08, all channel types",
+   "failure_fingerprint": null
+  },
+  "gong": {
+   "query_scope": "Three saved full available exports reused; no fresh full archive scan",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "status": "checked",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "coverage": "Repository Gong imports since prior run (1 new transcript, other account)",
+   "failure_fingerprint": null
+  },
+  "codex": {
+   "query_scope": "Existing exports plus current in-progress turn; visible items only",
+   "last_attempt_at": "2026-11-03T03:30:22Z",
+   "last_successful_through": null,
+   "status": "partial",
+   "window_start": null,
+   "window_end": "2026-11-03T03:30:22Z",
+   "resume_cursor": null,
+   "coverage": "Existing exports plus current in-progress turn; visible items only",
+   "failure_fingerprint": null
+  },
+  "chatgpt": {
+   "query_scope": "Existing saved evidence only",
+   "last_attempt_at": "2026-11-03T03:30:22Z",
+   "last_successful_through": null,
+   "status": "partial",
+   "window_start": null,
+   "window_end": "2026-11-03T03:30:22Z",
+   "resume_cursor": null,
+   "coverage": "Existing saved evidence only",
+   "failure_fingerprint": null
+  },
+  "claude": {
+   "query_scope": "No live connector/history access",
+   "last_attempt_at": "2026-11-03T03:30:22Z",
+   "last_successful_through": null,
+   "status": "unavailable",
+   "window_start": null,
+   "window_end": "2026-11-03T03:30:22Z",
+   "resume_cursor": null,
+   "coverage": "No live connector/history access",
+   "failure_fingerprint": "claude-unavailable"
+  },
+  "customer-sheet": {
+   "query_scope": "Current Drive text and three selected canonical rows",
+   "last_attempt_at": "2026-11-03T03:30:22Z",
+   "last_successful_through": "2026-11-03T03:30:22Z",
+   "status": "checked",
+   "window_start": null,
+   "window_end": "2026-11-03T03:30:22Z",
+   "resume_cursor": null,
+   "coverage": "Current Drive text and three selected canonical rows",
+   "failure_fingerprint": null
+  },
+  "contact-discovery": {
+   "query_scope": "One Clay leadership search with API/Atlas roles; three profiles; no more results indicated",
+   "last_attempt_at": "2026-11-03T03:30:22Z",
+   "last_successful_through": "2026-11-03T03:30:22Z",
+   "status": "checked",
+   "window_start": null,
+   "window_end": "2026-11-03T03:30:22Z",
+   "resume_cursor": null,
+   "coverage": "One Clay leadership search with API/Atlas roles; three profiles; no more results indicated",
+   "failure_fingerprint": null
+  },
+  "deepline": {
+   "query_scope": "No callable tools discovered",
+   "last_attempt_at": "2026-11-03T03:30:22Z",
+   "last_successful_through": null,
+   "status": "unavailable",
+   "window_start": null,
+   "window_end": "2026-11-03T03:30:22Z",
+   "resume_cursor": null,
+   "coverage": "No callable tools discovered",
+   "failure_fingerprint": "deepline-unavailable"
+  },
+  "apollo": {
+   "query_scope": "No new paid enrichment in this task",
+   "last_attempt_at": "2026-11-03T03:30:22Z",
+   "last_successful_through": null,
+   "status": "not_requested",
+   "window_start": null,
+   "window_end": "2026-11-03T03:30:22Z",
+   "resume_cursor": null,
+   "coverage": "No new paid enrichment in this task",
+   "failure_fingerprint": null
+  },
+  "product-docs": {
+   "query_scope": "Current overview/Extract; user-supplied Atlas/agent model",
+   "last_attempt_at": "2026-11-03T03:30:22Z",
+   "last_successful_through": "2026-11-03T03:30:22Z",
+   "status": "checked",
+   "window_start": null,
+   "window_end": "2026-11-03T03:30:22Z",
+   "resume_cursor": null,
+   "coverage": "Current overview/Extract; user-supplied Atlas/agent model",
+   "failure_fingerprint": null
+  },
+  "circleback": {
+   "query_scope": "Servus testing-results meeting, November 23",
+   "last_attempt_at": "2026-11-25T14:05:00Z",
+   "last_successful_through": "2026-11-25T14:05:00Z",
+   "status": "checked",
+   "window_start": "2026-11-22T13:59:17Z",
+   "window_end": "2026-11-25T14:05:00Z",
+   "resume_cursor": null,
+   "coverage": "The November 24 presentation-review record was found, but its available transcript contains only the opening exchange; it cannot support an outcome summary.",
+   "failure_fingerprint": "circleback-presentation-review-transcript-incomplete"
+  },
+  "zoom": {
+   "query_scope": "Servus Credit Union<>Reducto Presentation Review, November 24",
+   "last_attempt_at": "2026-11-26T13:58:00Z",
+   "last_successful_through": "2026-11-25T14:05:00Z",
+   "status": "partial",
+   "window_start": "2026-11-23T14:59:17Z",
+   "window_end": "2026-11-26T13:58:00Z",
+   "resume_cursor": null,
+   "coverage": "November 24 presentation review is confirmed; its transcript/recording content remains inaccessible in cloud Zoom. No outcome inferred.",
+   "failure_fingerprint": "zoom-presentation-review-transcript-unavailable"
+  },
+  "granola": {
+   "query_scope": "search_meetings from 2026-12-06 (16 notes) + upcoming list",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "status": "checked",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "coverage": "search_meetings Dec 9–11 plus upcoming",
+   "failure_fingerprint": null
+  }
+ },
+ "seen_evidence": [
+  {
+   "provider": "Salesforce",
+   "id_or_url": "006an00000xGpyAAAS",
+   "content_hash": null,
+   "event_date": "2026-11-02",
+   "first_seen_at": "2026-11-03T03:30:22Z",
+   "evidence_path": "sources/salesforce/2026-11-02-dossier-live-read.json"
+  },
+  {
+   "provider": "Gmail",
+   "id_or_url": "1a18f545b060494b",
+   "content_hash": null,
+   "event_date": "2026-10-30",
+   "first_seen_at": "2026-11-03T03:30:22Z",
+   "evidence_path": "sources/email/2026-10-30-ryan-configuration-reply.json"
+  },
+  {
+   "provider": "Gmail",
+   "id_or_url": "1a1a736dbefc5371",
+   "content_hash": null,
+   "event_date": "2026-11-04",
+   "first_seen_at": "2026-11-06T14:00:26Z",
+   "evidence_path": "sources/email/2026-11-04-boyan-ground-truth-and-schema.md"
+  },
+  {
+   "provider": "Gmail",
+   "id_or_url": "1a1ef419c08e5040",
+   "content_hash": null,
+   "event_date": "2026-11-18",
+   "first_seen_at": "2026-11-20T14:05:01Z",
+   "evidence_path": "sources/email/2026-11-18-boyan-phase-2-financial-statements.md"
+  },
+  {
+   "provider": "Gmail",
+   "id_or_url": "1a1fb3328222c4a5",
+   "content_hash": null,
+   "event_date": "2026-11-20",
+   "first_seen_at": "2026-11-21T14:04:06Z",
+   "evidence_path": "sources/email/2026-11-20-boyan-internal-results-and-key-files.md"
+  },
+  {
+   "provider": "Gmail",
+   "id_or_url": "1a1fee72b9170799",
+   "content_hash": null,
+   "event_date": "2026-11-21",
+   "first_seen_at": "2026-11-22T14:01:01Z",
+   "evidence_path": "sources/email/2026-11-21-boyan-testing-results-sync-accepted.md"
+  },
+  {
+   "provider": "Gmail",
+   "id_or_url": "1a2043d7c740b570",
+   "content_hash": null,
+   "event_date": "2026-11-22",
+   "first_seen_at": "2026-11-23T13:59:17Z",
+   "evidence_path": "sources/email/2026-11-22-quamran-testing-results-sync-accepted.md"
+  },
+  {
+   "provider": "Gmail",
+   "id_or_url": "1a20a893ca81128a",
+   "content_hash": null,
+   "event_date": "2026-11-23",
+   "first_seen_at": "2026-11-24T14:07:00Z",
+   "evidence_path": "sources/email/2026-11-23-testing-results-and-presentation-review.md"
+  },
+  {
+   "provider": "Gmail",
+   "id_or_url": "1a20a98bb049a449",
+   "content_hash": null,
+   "event_date": "2026-11-23",
+   "first_seen_at": "2026-11-24T14:07:00Z",
+   "evidence_path": "sources/email/2026-11-23-testing-results-and-presentation-review.md"
+  },
+  {
+   "provider": "Gmail",
+   "id_or_url": "1a20dbb87fd358a0",
+   "content_hash": null,
+   "event_date": "2026-11-24",
+   "first_seen_at": "2026-11-24T14:07:00Z",
+   "evidence_path": "sources/email/2026-11-23-testing-results-and-presentation-review.md"
+  },
+  {
+   "provider": "Gmail",
+   "id_or_url": "1a20b48d0435b455",
+   "content_hash": null,
+   "event_date": "2026-11-24",
+   "first_seen_at": "2026-11-24T14:07:00Z",
+   "evidence_path": "sources/email/2026-11-23-testing-results-and-presentation-review.md"
+  },
+  {
+   "provider": "Circleback",
+   "id_or_url": "5yqulFSB01621UEVWJQ9Q",
+   "content_hash": null,
+   "event_date": "2026-11-23",
+   "first_seen_at": "2026-11-24T14:07:00Z",
+   "evidence_path": "transcripts/meetings/gong/4619916970314337916.md"
+  },
+  {
+   "provider": "Gmail",
+   "id_or_url": "1a20f8654b99fa03",
+   "content_hash": null,
+   "event_date": "2026-11-24",
+   "first_seen_at": "2026-11-25T14:05:00Z",
+   "evidence_path": "sources/email/2026-11-24-gary-security-architecture-questions.md"
+  },
+  {
+   "provider": "Gmail",
+   "id_or_url": "1a20f975c0708898",
+   "content_hash": null,
+   "event_date": "2026-11-24",
+   "first_seen_at": "2026-11-25T14:05:00Z",
+   "evidence_path": "sources/email/2026-11-24-gary-security-architecture-questions.md"
+  },
+  {
+   "provider": "Zoom",
+   "id_or_url": "C100D623-0517-4467-B3C3-9D42C5C65906",
+   "content_hash": null,
+   "event_date": "2026-11-24",
+   "first_seen_at": "2026-11-25T14:05:00Z",
+   "evidence_path": "sources/email/2026-11-24-gary-security-architecture-questions.md"
+  },
+  {
+   "provider": "Gmail",
+   "id_or_url": "1a2137db9715554f",
+   "content_hash": null,
+   "event_date": "2026-11-25",
+   "first_seen_at": "2026-11-26T13:58:00Z",
+   "evidence_path": "sources/email/2026-11-25-sent-deck-and-security-response.md"
+  },
+  {
+   "provider": "Gmail",
+   "id_or_url": "1a21ffafc45f6d4b",
+   "content_hash": null,
+   "event_date": "2026-11-27",
+   "first_seen_at": "2026-11-28T13:59:00Z",
+   "evidence_path": "sources/email/2026-11-27-boyan-security-assessment-next-step.md"
+  },
+  {
+   "provider": "Gmail",
+   "id_or_url": "1a22d70903562126",
+   "content_hash": null,
+   "event_date": "2026-11-30",
+   "first_seen_at": "2026-12-01T14:05:00Z",
+   "evidence_path": "sources/email/2026-11-30-cuong-deployment-documentation-access.md"
+  },
+  {
+   "provider": "Gmail",
+   "id_or_url": "1a238bb07b4c6645",
+   "content_hash": null,
+   "event_date": "2026-12-02",
+   "first_seen_at": "2026-12-03T13:58:00Z",
+   "evidence_path": "sources/email/2026-12-02-boyan-security-assessment-deployment-path.md"
+  },
+  {
+   "provider": "Gmail",
+   "id_or_url": "1a23f87b69d31870",
+   "content_hash": null,
+   "event_date": "2026-12-04",
+   "first_seen_at": "2026-12-04T13:57:00Z",
+   "evidence_path": "sources/email/2026-12-04-seller-deployment-answers.md"
+  },
+  {
+   "provider": "gmail",
+   "id_or_url": "1a26575ecb6edb1b",
+   "content_hash": null,
+   "event_date": "2026-12-11",
+   "first_seen_at": "2026-12-11T17:10:00Z",
+   "evidence_path": "sources/email/2026-12-11-boyan-security-recommends-on-prem.md"
+  }
+ ],
+ "last_run": {
+  "run_id": "2026-12-11T170700Z",
+  "mode": "refresh",
+  "status": "updated",
+  "material_change_count": 1,
+  "report_path": "updates/dossier/2026-12-11T170700Z.md",
+  "notification_fingerprint": null,
+  "note": "Salesforce, Circleback, Attio, Nooks, AI chat history and enrichment not checked this run; their boundaries are unchanged."
+ },
+ "notes": "The requested dossier is complete. Source status remains partial because live all-platform chat/Slack/Gong completeness was not established. This state does not create or modify a schedule."
 }

@@ -1,7 +1,7 @@
 # Mercor current context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-10
+## Snapshot — as of 2026-12-11
 
 - **Status:** active
 - **Outcome:** won 2026-12-04 — $1.5M hosted renewal recommit (Chris and Kuai aligned combined usage at $1.5M, Nov 22); signed Dec 3 by CFO Kevin Shiau; Closed Won Dec 4 per #sales-wins (owner Grace Riley)
@@ -13,8 +13,13 @@
 - **People:** Joe Orlich is the new Reducto CSM (Grace, Dec 8) · Chris Setian (EM, Studio platform; renewal sponsor) · Kevin Shiau (CFO, signer) · Melissa Chin (procurement) · Kuai Yu (data acquisition eng lead, VPC buyer) · Drew Kringel (technical evaluator) · Keya Varia (data partnership)
 - **MEDDPICC gaps:** expansion economic buyer, use cases and metrics not mapped. Dec 7 split: Arth owns the data-acquisition track (Kwai; PII today, anonymization next), Vinnie + Joe own the platform track (Chris, Satyan). Those follow-ups are not open reminders
 - **Risks:** Parse R-1 rate mismatch ($4.25 in signed table vs $4 agreed) unresolved; VPC usage pooling toward the $1.5M commit is intended (Henry, Dec 9) but finance flags page 1 says "no minimum" and two Metronome contracts make tracking hard; known detractor from the past runaway-usage incident; Dec 7 on-prem kickoff not verified held; on-prem trails hosted on construction sheets (e.g. 0.810 vs 0.927 F1@0.5 on one sheet, mostly DeepSeek vs Terra; Dec 9 benchmark); OCR v4 and Parse Pro are not yet available on-prem (API work under way) and the on-prem R-1 fallback design has no owner; the in-house-only API path (no Luna Decisions/GCV) and Atlas on-prem are not ready, and the Mercor OCR image runs without TensorRT (about 4 vs 10 processes per GPU, bot answer), so v1 scope should be set before the onsite
-- **Newest source:** internal Slack, Dec 9 10:55 PM ET ([evidence](sources/slack/2026-12-09-onsite-finance-benchmark.md))
+- **Newest source:** internal Slack #internal-mercor / #team-fde-infra, Dec 10 (H100-only onsite plan; [refresh report](updates/dossier/2026-12-11T170700Z.md)) · earlier: [Dec 9 evidence](sources/slack/2026-12-09-onsite-finance-benchmark.md)
 <!-- snapshot:end -->
+
+## December 11, 2026 — on-prem onsite plan (internal)
+
+[Refresh report](updates/dossier/2026-12-11T170700Z.md). Internal Slack, Dec 10 (Vinnie not on the onsite): Mercor's Applied Compute gives Reducto **H100s only**, so engineering rebuilt R-1, OCR v4 and the decider images for H100 FP8 and pushed them to ECR. Alex Quach's plan for the Dec 11 onsite is "get something working": use Mercor's own OpenAI-compatible DeepSeek and Luna through their LLM gateway instead of the Perplexity decider, and ship cost-optimized versions later. Lijie shared a "Reducto <> Mercor On-Prem Questions Answered" doc; Margaret flagged two items before it goes to Mercor: exact image digests (Q6) and legal confirmation of the third-party GPU hosting addendum (Q7, licensing). This partly settles the v1-scope risk in the snapshot; the licensing language is a new open item for the CSM/engineering side, not a Vinnie commitment.
+
 
 ## December 10, 2026 — daily refresh: onsite Fri Dec 11, commit pooling confirmed, on-prem benchmark
 

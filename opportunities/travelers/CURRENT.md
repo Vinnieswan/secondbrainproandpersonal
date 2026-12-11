@@ -1,20 +1,25 @@
 # Travelers — current context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-10
+## Snapshot — as of 2026-12-11
 
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** not verified — no Salesforce opportunity verified (account owned by Vinnie); not in forecast
-- **Next step:** first meeting with Manish Kumar, booked by Vinnie from a cold call on Dec 10 (meeting date not recorded yet). Before it, Vinnie sends Manish more information (C-0126). Separately, the Sri Kundur bump (C-0068) is still unsent and past due (2026-12-07)
+- **Next step:** first meeting with Manish Kumar, "Travelers<>Reducto Connect", **Wed Dec 16, 10:00–10:30 AM ET** (Manish tentative, Ryan Clymer accepted). Before it, by Tue Dec 15, Vinnie sends Manish more information (C-0126). Separately, the Sri Kundur bump (C-0068) is still unsent and past due (2026-12-07)
 - **Last customer touch:** 2026-12-10 — Vinnie cold-called Manish Kumar and booked a meeting (Vinnie's report; no call record checked). Before that: 2026-11-09 — Sri Kundur inbound ([thread](sources/email/1a1d09c02e7ad477.md)). Outbound: 'document review' Atlas PG Day sequence sent to 17 Travelers contacts Dec 9 8:44–9:09 PM PT and Dec 10 3:01–3:06 AM PT (Manish Kumar, Brennan Sullivan, Sofía Liberatoscioli, Joseph Asaro, Joseph Menezes, Bob Kreuzer, Joe DiMaria, Pete Williams, Jennifer Lynch, Amy Nericcio, Brian Budris, Michelle Flaim, Alfonso Graceffa, Troy Tice, Diane Corcoran, Mark Depalma, Trish Carpenter). All logged in Salesforce, no replies yet.
 - **We owe them:** Manish: a short Reducto blurb in the invite and more information before the meeting (C-0126). Sri: send the bump; draft saved in Gmail Drafts, not sent (C-0068). r-1 test on redacted submission attachments still offered if Sri engages
 - **They owe us:** Sri to reply and pick a slot (C-0068, stays open)
 - **People:** Manish Kumar (Director Architecture, Data & Analytics; meeting booked Dec 10) · Sri Kundur (Sr. Director, Enterprise Innovation, inbound interest) · champion, decision maker and technical owner not confirmed
 - **MEDDPICC gaps:** all — first meeting booked (Manish), but no pain, metrics or buyer confirmed yet
 - **Risks:** Sri silent since Nov 9; C-0068 bump is past due; internal ABM tab for Adel still not confirmed (C-0006); Mark Depalma is also in James Gashi's sequence 30bab617
-- **Newest source:** Vinnie in chat, 2026-12-10 (Manish meeting booked via cold call)
+- **Newest source:** Google Calendar event and Manish's RSVP notifications, Dec 11 2:49–2:50 AM ET ([refresh report](updates/dossier/2026-12-11T170700Z.md))
 <!-- snapshot:end -->
+
+## December 11, 2026 — Manish meeting on the calendar
+
+[Refresh report](updates/dossier/2026-12-11T170700Z.md). The cold-call meeting is "Travelers<>Reducto Connect", Wed Dec 16, 7:00–7:30 AM PT (10:00 AM ET), organized by Vinnie. Manish Kumar's RSVP changed several times between 2:49 and 2:50 AM ET on Dec 11 (tentative, declined, accepted); the calendar now shows him as **tentative**. Ryan Clymer accepted. No reply yet from the 17 "document review" sequence recipients (Gmail after Dec 8). No Travelers company news since the July TravelersLLM announcement.
+
 
 ## December 10, 2026 (afternoon) | Manish Kumar meeting booked from a cold call
 

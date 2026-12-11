@@ -1,369 +1,369 @@
 {
-  "schema_version": 1,
-  "account_slug": "regional-management",
-  "company_domain": "regionalmanagement.com",
-  "dossier_path": "outputs/dossier/dossier.md",
-  "baseline_created_at": "2026-10-30T03:02:54Z",
-  "last_attempt_at": "2026-12-10T17:28:00Z",
-  "last_complete_check_at": "2026-11-14T14:06:07.030Z",
-  "scope": "both",
-  "sources": {
-    "company-news": {
-      "status": "checked",
-      "query_scope": "Web search: RM press releases, 8-Ks, securitizations, leadership",
-      "coverage": "Standard web search Dec 2026; nothing new",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "failure_fingerprint": null
-    },
-    "salesforce": {
-      "status": "checked",
-      "query_scope": "Verified account and linked opportunity/contact/activity history",
-      "coverage": "One account, one opportunity, one Contact, six logged completed emails.",
-      "last_attempt_at": "2026-10-30T03:02:54Z",
-      "last_successful_through": "2026-10-30T03:02:54Z",
-      "window_start": "2026-07-01T00:00:00Z",
-      "window_end": "2026-10-30T03:02:54Z",
-      "resume_cursor": null,
-      "failure_fingerprint": null
-    },
-    "gmail": {
-      "status": "checked",
-      "query_scope": "regionalmanagement.com / Regional Management / Prabhash after overlap",
-      "coverage": "after:2026/12/06 combined account keyword/domain query (6 threads total across accounts)",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "failure_fingerprint": null
-    },
-    "calendar": {
-      "status": "checked",
-      "query_scope": "regionalmanagement.com attendee events Oct 29–Dec 31",
-      "coverage": "list_events Dec 6–24 filtered by account names/domains",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "failure_fingerprint": null
-    },
-    "slack": {
-      "status": "checked",
-      "query_scope": "Company/contact/NDA keywords, public+private",
-      "coverage": "Keyword search after 2026-12-06, all channel types",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "failure_fingerprint": null
-    },
-    "granola": {
-      "status": "checked",
-      "query_scope": "Regional Management/Prabhash meetings from Nov 12",
-      "coverage": "search_meetings from 2026-12-06 (16 notes) + upcoming list",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "failure_fingerprint": null
-    },
-    "gong": {
-      "status": "checked",
-      "query_scope": "Gong MCP archive (b7521d0a) list_calls + search_calls from Nov 12",
-      "coverage": "Repository Gong imports (0 new transcripts since prior run) and Gmail Gong notifications.",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "failure_fingerprint": null
-    },
-    "claude-history": {
-      "status": "partial",
-      "query_scope": "Available repository exports",
-      "coverage": "No dedicated prior account match; live history unavailable.",
-      "last_attempt_at": "2026-10-30T03:02:54Z",
-      "last_successful_through": null,
-      "window_start": "2026-07-01T00:00:00Z",
-      "window_end": "2026-10-30T03:02:54Z",
-      "resume_cursor": null,
-      "failure_fingerprint": null
-    },
-    "codex-history": {
-      "status": "partial",
-      "query_scope": "Available repository exports and recent 50 nonpinned app chats",
-      "coverage": "Bounded listing; visible current-session record saved.",
-      "last_attempt_at": "2026-10-30T03:02:54Z",
-      "last_successful_through": null,
-      "window_start": "2026-07-01T00:00:00Z",
-      "window_end": "2026-10-30T03:02:54Z",
-      "resume_cursor": null,
-      "failure_fingerprint": null
-    },
-    "chatgpt-history": {
-      "status": "partial",
-      "query_scope": "Available app listing and repository exports",
-      "coverage": "No dedicated account match; not exhaustive.",
-      "last_attempt_at": "2026-10-30T03:02:54Z",
-      "last_successful_through": null,
-      "window_start": "2026-07-01T00:00:00Z",
-      "window_end": "2026-10-30T03:02:54Z",
-      "resume_cursor": null,
-      "failure_fingerprint": null
-    },
-    "customer-sheet": {
-      "status": "checked",
-      "query_scope": "Live Customer Analysis sheet",
-      "coverage": "Relevant Greenlite/Bretton and Basis rows preserved.",
-      "last_attempt_at": "2026-10-30T03:02:54Z",
-      "last_successful_through": "2026-10-30T03:02:54Z",
-      "window_start": "2026-07-01T00:00:00Z",
-      "window_end": "2026-10-30T03:02:54Z",
-      "resume_cursor": null,
-      "failure_fingerprint": null
-    },
-    "reducto-docs": {
-      "status": "unavailable",
-      "query_scope": "Official API overview and targeted document-agent query",
-      "coverage": "Web tool failed; prior documented API claims reused.",
-      "last_attempt_at": "2026-10-30T17:53:45Z",
-      "last_successful_through": "2026-10-30T03:20:27Z",
-      "window_start": "2026-10-28T00:00:00-04:00",
-      "window_end": "2026-10-30T17:53:45Z",
-      "resume_cursor": null,
-      "failure_fingerprint": "web-empty-error"
-    },
-    "deepline": {
-      "status": "unavailable",
-      "query_scope": "Tool discovery",
-      "coverage": "No exposed provider tools.",
-      "last_attempt_at": "2026-11-14T14:06:07.030Z",
-      "last_successful_through": null,
-      "window_start": "2026-10-30T17:53:45Z",
-      "window_end": "2026-11-14T14:06:07.030Z",
-      "resume_cursor": null,
-      "failure_fingerprint": "provider-tools-unavailable"
-    },
-    "clay": {
-      "status": "checked",
-      "query_scope": "Current-employer API/product, Atlas/business and technical title queries, 25-person cap per query",
-      "coverage": "40 distinct profiles over four pages; all task contexts inspected. Technical cap reached; discovery bounded, no paid reveal.",
-      "last_attempt_at": "2026-10-30T03:29:02Z",
-      "last_successful_through": "2026-10-30T03:20:27Z",
-      "window_start": "2026-10-30T03:20:27Z",
-      "window_end": "2026-10-30T03:20:27Z",
-      "resume_cursor": null,
-      "failure_fingerprint": null
-    },
-    "apollo": {
-      "status": "not_requested",
-      "query_scope": "Tool discovery",
-      "coverage": "Available but unused. Paid contact matching/reveals unnecessary and not requested; public identities plus Clay sufficient for shortlist.",
-      "last_attempt_at": "2026-10-30T03:29:02Z",
-      "last_successful_through": null,
-      "window_start": "2026-07-01T00:00:00Z",
-      "window_end": "2026-10-30T03:02:54Z",
-      "resume_cursor": null,
-      "failure_fingerprint": null
-    },
-    "salesforce-opportunity-contacts": {
-      "status": "checked",
-      "query_scope": "Exact opportunity and account Contacts",
-      "coverage": "One opportunity, one Contact; qualification fields remain blank; no writes.",
-      "last_attempt_at": "2026-10-30T17:53:45Z",
-      "last_successful_through": "2026-10-30T17:53:45Z",
-      "window_start": "2026-10-28T00:00:00-04:00",
-      "window_end": "2026-10-30T17:53:45Z",
-      "resume_cursor": null,
-      "failure_fingerprint": null
-    },
-    "slack-public-overlap": {
-      "status": "checked",
-      "query_scope": "Exact company name after October 28; bots included",
-      "coverage": "Zero results, exhausted; private baseline not refreshed.",
-      "last_attempt_at": "2026-10-30T17:53:45Z",
-      "last_successful_through": "2026-10-30T17:53:45Z",
-      "window_start": "2026-10-28T00:00:00-04:00",
-      "window_end": "2026-10-30T17:53:45Z",
-      "resume_cursor": null,
-      "failure_fingerprint": null
-    },
-    "granola-updated-notes": {
-      "status": "checked",
-      "query_scope": "Regional Management/Prabhash/domain notes updated after overlap boundary",
-      "coverage": "Zero metadata/notes matches, exhausted; transcript text not searched.",
-      "last_attempt_at": "2026-10-30T03:29:02Z",
-      "last_successful_through": "2026-10-30T03:20:27Z",
-      "window_start": "2026-10-28T03:02:54Z",
-      "window_end": "2026-10-30T03:20:27Z",
-      "resume_cursor": null,
-      "failure_fingerprint": null
-    },
-    "gong-summary-overlap": {
-      "status": "checked",
-      "query_scope": "Verified account 001fn00000ee6wLAAQ, overlapping activity window",
-      "coverage": "Zero source calls/emails; not a transcript archive search.",
-      "last_attempt_at": "2026-10-30T03:29:02Z",
-      "last_successful_through": "2026-10-30T03:20:27Z",
-      "window_start": "2026-10-28T03:02:54Z",
-      "window_end": "2026-10-30T03:20:27Z",
-      "resume_cursor": null,
-      "failure_fingerprint": null
-    },
-    "atlas-guide": {
-      "status": "checked",
-      "query_scope": "Known canonical product guide",
-      "coverage": "Live page unchangedOctober 21; Agent node limited release; no tenant test.",
-      "last_attempt_at": "2026-10-30T17:53:45Z",
-      "last_successful_through": "2026-10-30T17:53:45Z",
-      "window_start": "2026-10-28T00:00:00-04:00",
-      "window_end": "2026-10-30T17:53:45Z",
-      "resume_cursor": null,
-      "failure_fingerprint": null
-    },
-    "atlas-roadmap": {
-      "status": "partial",
-      "query_scope": "Known roadmap page",
-      "coverage": "Deleted/blank, last edited October 28; broader embedded surface remains unverified.",
-      "last_attempt_at": "2026-10-30T03:29:02Z",
-      "last_successful_through": null,
-      "window_start": "2026-10-30T03:20:27Z",
-      "window_end": "2026-10-30T03:29:02Z",
-      "resume_cursor": null,
-      "failure_fingerprint": "deleted-blank-page-2026-10-28"
-    },
-    "codex-current-thread": {
-      "status": "partial",
-      "query_scope": "Six returned turns of verified account thread, including current request",
-      "coverage": "App pagination exhausted; current user request captured, ongoing response tail incomplete.",
-      "last_attempt_at": "2026-10-30T17:53:45Z",
-      "last_successful_through": null,
-      "window_start": "2026-10-28T00:00:00-04:00",
-      "window_end": "2026-10-30T17:53:45Z",
-      "resume_cursor": null,
-      "failure_fingerprint": "current-turn-in-progress"
-    },
-    "gong-repository-transcript": {
-      "status": "checked",
-      "query_scope": "Verified call 2371253645130633764 already archived",
-      "coverage": "No new files in transcripts/meetings/gong since Nov 3 (INDEX lists 2 calls).",
-      "last_attempt_at": "2026-12-07T14:10:00Z",
-      "window_start": "2026-12-02T14:33:00Z",
-      "window_end": "2026-12-07T14:10:00Z",
-      "resume_cursor": null,
-      "failure_fingerprint": null,
-      "last_successful_through": "2026-12-07T14:10:00Z"
-    },
-    "circleback": {
-      "resume_cursor": null,
-      "status": "partial",
-      "coverage": "SearchMeetings domain regionalmanagement.com from Nov 12: zero. SearchEmails failed: no email connected to Circleback.",
-      "last_attempt_at": "2026-12-03T15:26:00Z",
-      "window_start": "2026-11-12T00:00:00Z",
-      "window_end": "2026-12-03T15:26:00Z",
-      "query_scope": "Domain meetings and emails from Nov 12",
-      "last_successful_through": null,
-      "failure_fingerprint": "circleback-email-not-connected"
-    },
-    "attio": {
-      "resume_cursor": null,
-      "status": "checked",
-      "coverage": "Company record regionalmanagement.com: last interaction 2026-12-02 21:14 UTC (email), last calendar Nov 3. Corroborates sent email; no newer activity.",
-      "last_attempt_at": "2026-12-03T15:26:00Z",
-      "window_start": "2026-11-12T00:00:00Z",
-      "window_end": "2026-12-03T15:26:00Z",
-      "query_scope": "Company search by domain (snapshot)",
-      "last_successful_through": "2026-12-03T15:26:00Z",
-      "failure_fingerprint": null
-    },
-    "nooks": {
-      "resume_cursor": null,
-      "status": "checked",
-      "coverage": "Prospect Prabhash (Salesforce 003fn00000G0TPEAA3) found; listCalls since Nov 12 returned none. Pre-Thanksgiving and Dec 2 calls are not logged in Nooks.",
-      "last_attempt_at": "2026-12-03T15:26:00Z",
-      "window_start": "2026-11-12T00:00:00Z",
-      "window_end": "2026-12-03T15:26:00Z",
-      "query_scope": "Prospect lookup and calls since Nov 12",
-      "last_successful_through": "2026-12-03T15:26:00Z",
-      "failure_fingerprint": null
-    }
+ "schema_version": 1,
+ "account_slug": "regional-management",
+ "company_domain": "regionalmanagement.com",
+ "dossier_path": "outputs/dossier/dossier.md",
+ "baseline_created_at": "2026-10-30T03:02:54Z",
+ "last_attempt_at": "2026-12-11T17:10:00Z",
+ "last_complete_check_at": "2026-11-14T14:06:07.030Z",
+ "scope": "both",
+ "sources": {
+  "company-news": {
+   "status": "checked",
+   "query_scope": "Web search: RM press releases, 8-Ks, securitizations, leadership",
+   "coverage": "Standard web search Dec 11; nothing dated after the prior run",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "failure_fingerprint": null
   },
-  "seen_evidence": [
-    {
-      "provider": "google_calendar",
-      "id_or_url": "https://www.google.com/calendar/event?eid=bXYwZ281b2ZrcDIzbXVkdTU1MThjazl1dnMgdmlubmllQHJlZHVjdG8uYWk",
-      "content_hash": null,
-      "event_date": "2026-10-30",
-      "first_seen_at": "2026-10-30T03:02:54Z",
-      "evidence_path": "sources/calendar/2026-10-30-discovery.json"
-    },
-    {
-      "provider": "salesforce",
-      "id_or_url": "https://reducto.my.salesforce.com/006an00000zI5PVAA0",
-      "content_hash": null,
-      "event_date": "2026-10-29",
-      "first_seen_at": "2026-10-30T03:02:54Z",
-      "evidence_path": "sources/salesforce/2026-10-29-records.json"
-    },
-    {
-      "provider": "gong-repository",
-      "id_or_url": "https://us02-20917.app.gong.io/call?id=2371253645130633764",
-      "event_date": "2026-10-30",
-      "first_seen_at": "2026-10-30T17:53:45Z",
-      "evidence_path": "transcripts/meetings/gong/2371253645130633764.json"
-    },
-    {
-      "provider": "granola",
-      "id_or_url": "https://notes.granola.ai/d/12d2b2c5-4217-45b5-b179-90900fd993fb",
-      "event_date": "2026-10-30",
-      "first_seen_at": "2026-10-30T17:53:45Z",
-      "evidence_path": "transcripts/meetings/granola/12d2b2c5-4217-45b5-b179-90900fd993fb.json"
-    },
-    {
-      "provider": "gmail",
-      "id_or_url": "1a2389c1bda51b93",
-      "content_hash": null,
-      "event_date": "2026-12-02",
-      "first_seen_at": "2026-12-03T15:26:00Z",
-      "evidence_path": "sources/email/2026-12-02-sent-photo-test.md"
-    },
-    {
-      "provider": "slack",
-      "id_or_url": "#enrichment-requests 2026-11-16 13:57 ET (Devin)",
-      "content_hash": null,
-      "event_date": "2026-11-16",
-      "first_seen_at": "2026-12-03T15:26:00Z",
-      "evidence_path": "sources/slack/2026-11-16-enrichment-dnc-flag.md"
-    }
-  ],
-  "last_run": {
-    "run_id": "2026-12-10T172800Z",
-    "mode": "refresh",
-    "status": "no_material_change",
-    "material_change_count": 0,
-    "report_path": null,
-    "notification_fingerprint": null,
-    "note": "Daily 12:28 PM ET check of Gmail, Calendar, Slack, Granola, repo Gong imports and company news since the 11:05 PM ET Dec 9 run (48h overlap): nothing material. Sources outside this run keep prior boundaries."
+  "salesforce": {
+   "status": "checked",
+   "query_scope": "Verified account and linked opportunity/contact/activity history",
+   "coverage": "One account, one opportunity, one Contact, six logged completed emails.",
+   "last_attempt_at": "2026-10-30T03:02:54Z",
+   "last_successful_through": "2026-10-30T03:02:54Z",
+   "window_start": "2026-07-01T00:00:00Z",
+   "window_end": "2026-10-30T03:02:54Z",
+   "resume_cursor": null,
+   "failure_fingerprint": null
   },
-  "scheduling": {
-    "created": false,
-    "note": "Running account record requested; no new cadence requested."
+  "gmail": {
+   "status": "checked",
+   "query_scope": "regionalmanagement.com / Regional Management / Prabhash after overlap",
+   "coverage": "after:2026/12/08 combined account keyword/domain query (41 threads across accounts); relevant threads read",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "failure_fingerprint": null
   },
-  "unchanged_baseline_sources_reused": [
-    "Public company/API research after failed refresh",
-    "Customer analogues",
-    "Prior40-profile contact discovery",
-    "Broader CRM account/activity history",
-    "Earlier private Slack coverage",
-    "Original calendar form/email pair",
-    "Historical Claude/ChatGPT exports"
-  ],
-  "checkpoint_note": "December 3 refresh: Dec 2 photo-test email confirmed sent (corrects 'not sent'); pre-Thanksgiving photo-test ask added to dossier; Nov 16 DNC flag on mobile. No reply, NDA, samples or meetings. Circleback email unavailable; Salesforce not directly queried."
+  "calendar": {
+   "status": "checked",
+   "query_scope": "regionalmanagement.com attendee events Oct 29–Dec 31",
+   "coverage": "list_events Dec 8–24 filtered by account names/domains",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "failure_fingerprint": null
+  },
+  "slack": {
+   "status": "checked",
+   "query_scope": "Company/contact/NDA keywords, public+private",
+   "coverage": "Per-account keyword search after 2026-12-08, all channel types",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "failure_fingerprint": null
+  },
+  "granola": {
+   "status": "checked",
+   "query_scope": "Regional Management/Prabhash meetings from Nov 12",
+   "coverage": "search_meetings Dec 9–11 plus upcoming",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "failure_fingerprint": null
+  },
+  "gong": {
+   "status": "checked",
+   "query_scope": "Gong MCP archive (b7521d0a) list_calls + search_calls from Nov 12",
+   "coverage": "Repository Gong imports since prior run (1 new transcript, other account)",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "failure_fingerprint": null
+  },
+  "claude-history": {
+   "status": "partial",
+   "query_scope": "Available repository exports",
+   "coverage": "No dedicated prior account match; live history unavailable.",
+   "last_attempt_at": "2026-10-30T03:02:54Z",
+   "last_successful_through": null,
+   "window_start": "2026-07-01T00:00:00Z",
+   "window_end": "2026-10-30T03:02:54Z",
+   "resume_cursor": null,
+   "failure_fingerprint": null
+  },
+  "codex-history": {
+   "status": "partial",
+   "query_scope": "Available repository exports and recent 50 nonpinned app chats",
+   "coverage": "Bounded listing; visible current-session record saved.",
+   "last_attempt_at": "2026-10-30T03:02:54Z",
+   "last_successful_through": null,
+   "window_start": "2026-07-01T00:00:00Z",
+   "window_end": "2026-10-30T03:02:54Z",
+   "resume_cursor": null,
+   "failure_fingerprint": null
+  },
+  "chatgpt-history": {
+   "status": "partial",
+   "query_scope": "Available app listing and repository exports",
+   "coverage": "No dedicated account match; not exhaustive.",
+   "last_attempt_at": "2026-10-30T03:02:54Z",
+   "last_successful_through": null,
+   "window_start": "2026-07-01T00:00:00Z",
+   "window_end": "2026-10-30T03:02:54Z",
+   "resume_cursor": null,
+   "failure_fingerprint": null
+  },
+  "customer-sheet": {
+   "status": "checked",
+   "query_scope": "Live Customer Analysis sheet",
+   "coverage": "Relevant Greenlite/Bretton and Basis rows preserved.",
+   "last_attempt_at": "2026-10-30T03:02:54Z",
+   "last_successful_through": "2026-10-30T03:02:54Z",
+   "window_start": "2026-07-01T00:00:00Z",
+   "window_end": "2026-10-30T03:02:54Z",
+   "resume_cursor": null,
+   "failure_fingerprint": null
+  },
+  "reducto-docs": {
+   "status": "unavailable",
+   "query_scope": "Official API overview and targeted document-agent query",
+   "coverage": "Web tool failed; prior documented API claims reused.",
+   "last_attempt_at": "2026-10-30T17:53:45Z",
+   "last_successful_through": "2026-10-30T03:20:27Z",
+   "window_start": "2026-10-28T00:00:00-04:00",
+   "window_end": "2026-10-30T17:53:45Z",
+   "resume_cursor": null,
+   "failure_fingerprint": "web-empty-error"
+  },
+  "deepline": {
+   "status": "unavailable",
+   "query_scope": "Tool discovery",
+   "coverage": "No exposed provider tools.",
+   "last_attempt_at": "2026-11-14T14:06:07.030Z",
+   "last_successful_through": null,
+   "window_start": "2026-10-30T17:53:45Z",
+   "window_end": "2026-11-14T14:06:07.030Z",
+   "resume_cursor": null,
+   "failure_fingerprint": "provider-tools-unavailable"
+  },
+  "clay": {
+   "status": "checked",
+   "query_scope": "Current-employer API/product, Atlas/business and technical title queries, 25-person cap per query",
+   "coverage": "40 distinct profiles over four pages; all task contexts inspected. Technical cap reached; discovery bounded, no paid reveal.",
+   "last_attempt_at": "2026-10-30T03:29:02Z",
+   "last_successful_through": "2026-10-30T03:20:27Z",
+   "window_start": "2026-10-30T03:20:27Z",
+   "window_end": "2026-10-30T03:20:27Z",
+   "resume_cursor": null,
+   "failure_fingerprint": null
+  },
+  "apollo": {
+   "status": "not_requested",
+   "query_scope": "Tool discovery",
+   "coverage": "Available but unused. Paid contact matching/reveals unnecessary and not requested; public identities plus Clay sufficient for shortlist.",
+   "last_attempt_at": "2026-10-30T03:29:02Z",
+   "last_successful_through": null,
+   "window_start": "2026-07-01T00:00:00Z",
+   "window_end": "2026-10-30T03:02:54Z",
+   "resume_cursor": null,
+   "failure_fingerprint": null
+  },
+  "salesforce-opportunity-contacts": {
+   "status": "checked",
+   "query_scope": "Exact opportunity and account Contacts",
+   "coverage": "One opportunity, one Contact; qualification fields remain blank; no writes.",
+   "last_attempt_at": "2026-10-30T17:53:45Z",
+   "last_successful_through": "2026-10-30T17:53:45Z",
+   "window_start": "2026-10-28T00:00:00-04:00",
+   "window_end": "2026-10-30T17:53:45Z",
+   "resume_cursor": null,
+   "failure_fingerprint": null
+  },
+  "slack-public-overlap": {
+   "status": "checked",
+   "query_scope": "Exact company name after October 28; bots included",
+   "coverage": "Zero results, exhausted; private baseline not refreshed.",
+   "last_attempt_at": "2026-10-30T17:53:45Z",
+   "last_successful_through": "2026-10-30T17:53:45Z",
+   "window_start": "2026-10-28T00:00:00-04:00",
+   "window_end": "2026-10-30T17:53:45Z",
+   "resume_cursor": null,
+   "failure_fingerprint": null
+  },
+  "granola-updated-notes": {
+   "status": "checked",
+   "query_scope": "Regional Management/Prabhash/domain notes updated after overlap boundary",
+   "coverage": "Zero metadata/notes matches, exhausted; transcript text not searched.",
+   "last_attempt_at": "2026-10-30T03:29:02Z",
+   "last_successful_through": "2026-10-30T03:20:27Z",
+   "window_start": "2026-10-28T03:02:54Z",
+   "window_end": "2026-10-30T03:20:27Z",
+   "resume_cursor": null,
+   "failure_fingerprint": null
+  },
+  "gong-summary-overlap": {
+   "status": "checked",
+   "query_scope": "Verified account 001fn00000ee6wLAAQ, overlapping activity window",
+   "coverage": "Zero source calls/emails; not a transcript archive search.",
+   "last_attempt_at": "2026-10-30T03:29:02Z",
+   "last_successful_through": "2026-10-30T03:20:27Z",
+   "window_start": "2026-10-28T03:02:54Z",
+   "window_end": "2026-10-30T03:20:27Z",
+   "resume_cursor": null,
+   "failure_fingerprint": null
+  },
+  "atlas-guide": {
+   "status": "checked",
+   "query_scope": "Known canonical product guide",
+   "coverage": "Live page unchangedOctober 21; Agent node limited release; no tenant test.",
+   "last_attempt_at": "2026-10-30T17:53:45Z",
+   "last_successful_through": "2026-10-30T17:53:45Z",
+   "window_start": "2026-10-28T00:00:00-04:00",
+   "window_end": "2026-10-30T17:53:45Z",
+   "resume_cursor": null,
+   "failure_fingerprint": null
+  },
+  "atlas-roadmap": {
+   "status": "partial",
+   "query_scope": "Known roadmap page",
+   "coverage": "Deleted/blank, last edited October 28; broader embedded surface remains unverified.",
+   "last_attempt_at": "2026-10-30T03:29:02Z",
+   "last_successful_through": null,
+   "window_start": "2026-10-30T03:20:27Z",
+   "window_end": "2026-10-30T03:29:02Z",
+   "resume_cursor": null,
+   "failure_fingerprint": "deleted-blank-page-2026-10-28"
+  },
+  "codex-current-thread": {
+   "status": "partial",
+   "query_scope": "Six returned turns of verified account thread, including current request",
+   "coverage": "App pagination exhausted; current user request captured, ongoing response tail incomplete.",
+   "last_attempt_at": "2026-10-30T17:53:45Z",
+   "last_successful_through": null,
+   "window_start": "2026-10-28T00:00:00-04:00",
+   "window_end": "2026-10-30T17:53:45Z",
+   "resume_cursor": null,
+   "failure_fingerprint": "current-turn-in-progress"
+  },
+  "gong-repository-transcript": {
+   "status": "checked",
+   "query_scope": "Verified call 2371253645130633764 already archived",
+   "coverage": "No new files in transcripts/meetings/gong since Nov 3 (INDEX lists 2 calls).",
+   "last_attempt_at": "2026-12-07T14:10:00Z",
+   "window_start": "2026-12-02T14:33:00Z",
+   "window_end": "2026-12-07T14:10:00Z",
+   "resume_cursor": null,
+   "failure_fingerprint": null,
+   "last_successful_through": "2026-12-07T14:10:00Z"
+  },
+  "circleback": {
+   "resume_cursor": null,
+   "status": "partial",
+   "coverage": "SearchMeetings domain regionalmanagement.com from Nov 12: zero. SearchEmails failed: no email connected to Circleback.",
+   "last_attempt_at": "2026-12-03T15:26:00Z",
+   "window_start": "2026-11-12T00:00:00Z",
+   "window_end": "2026-12-03T15:26:00Z",
+   "query_scope": "Domain meetings and emails from Nov 12",
+   "last_successful_through": null,
+   "failure_fingerprint": "circleback-email-not-connected"
+  },
+  "attio": {
+   "resume_cursor": null,
+   "status": "checked",
+   "coverage": "Company record regionalmanagement.com: last interaction 2026-12-02 21:14 UTC (email), last calendar Nov 3. Corroborates sent email; no newer activity.",
+   "last_attempt_at": "2026-12-03T15:26:00Z",
+   "window_start": "2026-11-12T00:00:00Z",
+   "window_end": "2026-12-03T15:26:00Z",
+   "query_scope": "Company search by domain (snapshot)",
+   "last_successful_through": "2026-12-03T15:26:00Z",
+   "failure_fingerprint": null
+  },
+  "nooks": {
+   "resume_cursor": null,
+   "status": "checked",
+   "coverage": "Prospect Prabhash (Salesforce 003fn00000G0TPEAA3) found; listCalls since Nov 12 returned none. Pre-Thanksgiving and Dec 2 calls are not logged in Nooks.",
+   "last_attempt_at": "2026-12-03T15:26:00Z",
+   "window_start": "2026-11-12T00:00:00Z",
+   "window_end": "2026-12-03T15:26:00Z",
+   "query_scope": "Prospect lookup and calls since Nov 12",
+   "last_successful_through": "2026-12-03T15:26:00Z",
+   "failure_fingerprint": null
+  }
+ },
+ "seen_evidence": [
+  {
+   "provider": "google_calendar",
+   "id_or_url": "https://www.google.com/calendar/event?eid=bXYwZ281b2ZrcDIzbXVkdTU1MThjazl1dnMgdmlubmllQHJlZHVjdG8uYWk",
+   "content_hash": null,
+   "event_date": "2026-10-30",
+   "first_seen_at": "2026-10-30T03:02:54Z",
+   "evidence_path": "sources/calendar/2026-10-30-discovery.json"
+  },
+  {
+   "provider": "salesforce",
+   "id_or_url": "https://reducto.my.salesforce.com/006an00000zI5PVAA0",
+   "content_hash": null,
+   "event_date": "2026-10-29",
+   "first_seen_at": "2026-10-30T03:02:54Z",
+   "evidence_path": "sources/salesforce/2026-10-29-records.json"
+  },
+  {
+   "provider": "gong-repository",
+   "id_or_url": "https://us02-20917.app.gong.io/call?id=2371253645130633764",
+   "event_date": "2026-10-30",
+   "first_seen_at": "2026-10-30T17:53:45Z",
+   "evidence_path": "transcripts/meetings/gong/2371253645130633764.json"
+  },
+  {
+   "provider": "granola",
+   "id_or_url": "https://notes.granola.ai/d/12d2b2c5-4217-45b5-b179-90900fd993fb",
+   "event_date": "2026-10-30",
+   "first_seen_at": "2026-10-30T17:53:45Z",
+   "evidence_path": "transcripts/meetings/granola/12d2b2c5-4217-45b5-b179-90900fd993fb.json"
+  },
+  {
+   "provider": "gmail",
+   "id_or_url": "1a2389c1bda51b93",
+   "content_hash": null,
+   "event_date": "2026-12-02",
+   "first_seen_at": "2026-12-03T15:26:00Z",
+   "evidence_path": "sources/email/2026-12-02-sent-photo-test.md"
+  },
+  {
+   "provider": "slack",
+   "id_or_url": "#enrichment-requests 2026-11-16 13:57 ET (Devin)",
+   "content_hash": null,
+   "event_date": "2026-11-16",
+   "first_seen_at": "2026-12-03T15:26:00Z",
+   "evidence_path": "sources/slack/2026-11-16-enrichment-dnc-flag.md"
+  }
+ ],
+ "last_run": {
+  "run_id": "2026-12-11T170700Z",
+  "mode": "refresh",
+  "status": "no_material_change",
+  "material_change_count": 0,
+  "report_path": null,
+  "notification_fingerprint": null,
+  "note": "Salesforce, Circleback, Attio, Nooks, AI chat history and enrichment not checked this run; their boundaries are unchanged."
+ },
+ "scheduling": {
+  "created": false,
+  "note": "Running account record requested; no new cadence requested."
+ },
+ "unchanged_baseline_sources_reused": [
+  "Public company/API research after failed refresh",
+  "Customer analogues",
+  "Prior40-profile contact discovery",
+  "Broader CRM account/activity history",
+  "Earlier private Slack coverage",
+  "Original calendar form/email pair",
+  "Historical Claude/ChatGPT exports"
+ ],
+ "checkpoint_note": "December 3 refresh: Dec 2 photo-test email confirmed sent (corrects 'not sent'); pre-Thanksgiving photo-test ask added to dossier; Nov 16 DNC flag on mobile. No reply, NDA, samples or meetings. Circleback email unavailable; Salesforce not directly queried."
 }

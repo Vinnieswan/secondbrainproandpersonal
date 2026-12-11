@@ -1,436 +1,436 @@
 {
-  "schema_version": 1,
-  "account_slug": "alldata",
-  "company_domain": "alldata.com",
-  "dossier_path": "outputs/dossier/dossier.md",
-  "baseline_created_at": "2026-10-30T03:04:29Z",
-  "last_attempt_at": "2026-12-10T17:28:00Z",
-  "last_complete_check_at": "2026-11-15T14:01:08.024Z",
-  "scope": "both",
-  "sources": {
-    "company-news": {
-      "status": "checked",
-      "query_scope": "Official ALLDATA news overlap",
-      "coverage": "Standard web search Dec 2026; nothing new",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "failure_fingerprint": null
-    },
-    "earnings-announcements": {
-      "query_scope": "Latest identified parent FY2026 release and selected September 22 call passages; no standalone ALLDATA call located.",
-      "last_attempt_at": "2026-10-30T03:04:29Z",
-      "last_successful_through": "2026-10-30T03:04:29Z",
-      "status": "checked",
-      "window_start": "2026-07-31",
-      "window_end": "2026-10-30T03:04:29Z",
-      "resume_cursor": null,
-      "coverage": "Latest identified parent FY2026 release and selected September 22 call passages; no standalone ALLDATA call located.",
-      "failure_fingerprint": null
-    },
-    "salesforce": {
-      "query_scope": "Both accounts and all returned contact/opportunity/owner results, metadata-grounded queries.",
-      "last_attempt_at": "2026-12-03T15:26:00Z",
-      "last_successful_through": "2026-11-20T21:15:51Z",
-      "status": "checked",
-      "window_start": "2026-10-28T03:04:29Z",
-      "window_end": "2026-12-03T15:26:00Z",
-      "resume_cursor": null,
-      "coverage": "No Salesforce connector in this run; used repository-preserved Nov 20 SFDC snapshot (shared MEDPICC audit) showing Closed Lost, close date Nov 11. Boundary advanced only to the Nov 20 read.",
-      "failure_fingerprint": null
-    },
-    "gmail": {
-      "status": "checked",
-      "query_scope": "ALLDATA/domain/Ramakrishna overlap after October 30",
-      "coverage": "after:2026/12/06 combined account keyword/domain query (6 threads total across accounts)",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "failure_fingerprint": null
-    },
-    "calendar": {
-      "query_scope": "Exact ALLDATA event read after broad name search missed title without company name.",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "status": "checked",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "coverage": "list_events Dec 6–24 filtered by account names/domains",
-      "failure_fingerprint": null
-    },
-    "slack": {
-      "query_scope": "ALLDATA and AutoZone lexical searches, exhausted returned results; irrelevant AllData storage matches excluded.",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "status": "checked",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "coverage": "Keyword search after 2026-12-06, all channel types",
-      "failure_fingerprint": null
-    },
-    "gong": {
-      "status": "checked",
-      "query_scope": "CRM opportunity 006an00000z4FJtAAM overlap",
-      "coverage": "Repository Gong imports (0 new transcripts since prior run) and Gmail Gong notifications.",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "failure_fingerprint": null
-    },
-    "gong-full-transcripts": {
-      "query_scope": "Custom full-transcript MCP tools not exposed; no completeness checkpoint.",
-      "last_attempt_at": "2026-12-07T14:10:00Z",
-      "last_successful_through": "2026-12-07T14:10:00Z",
-      "status": "checked",
-      "window_start": "2026-12-02T14:33:00Z",
-      "window_end": "2026-12-07T14:10:00Z",
-      "resume_cursor": null,
-      "coverage": "Repository transcripts/meetings/gong reviewed; no new files since Nov 10 archive check. Live archive confirms no new calls.",
-      "failure_fingerprint": null
-    },
-    "granola": {
-      "query_scope": "Company keyword note searches Jan 1–Oct 30 returned zero; transcript-only mentions outside search scope.",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "status": "checked",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "coverage": "search_meetings from 2026-12-06 (16 notes) + upcoming list",
-      "failure_fingerprint": null
-    },
-    "claude-history": {
-      "query_scope": "Available authorized repository exports searched; no ALLDATA-specific Claude record found. No complete live Claude history search.",
-      "last_attempt_at": "2026-10-30T03:04:29Z",
-      "last_successful_through": null,
-      "status": "partial",
-      "window_start": null,
-      "window_end": "2026-10-30T03:04:29Z",
-      "resume_cursor": null,
-      "coverage": "Available authorized repository exports searched; no ALLDATA-specific Claude record found. No complete live Claude history search.",
-      "failure_fingerprint": "claude-history-partial"
-    },
-    "codex-history": {
-      "query_scope": "Recent app listing and authorized repository exports reviewed; prior preparation reused. Not a global exhaustive search.",
-      "last_attempt_at": "2026-10-30T03:04:29Z",
-      "last_successful_through": null,
-      "status": "partial",
-      "window_start": null,
-      "window_end": "2026-10-30T03:04:29Z",
-      "resume_cursor": null,
-      "coverage": "Recent app listing and authorized repository exports reviewed; prior preparation reused. Not a global exhaustive search.",
-      "failure_fingerprint": "codex-history-partial"
-    },
-    "chatgpt-history": {
-      "query_scope": "Authorized saved preparation export reviewed and deduplicated from Codex view; complete global history not available.",
-      "last_attempt_at": "2026-10-30T03:04:29Z",
-      "last_successful_through": null,
-      "status": "partial",
-      "window_start": null,
-      "window_end": "2026-10-30T03:04:29Z",
-      "resume_cursor": null,
-      "coverage": "Authorized saved preparation export reviewed and deduplicated from Codex view; complete global history not available.",
-      "failure_fingerprint": "chatgpt-history-partial"
-    },
-    "customer-sheet": {
-      "query_scope": "Live retrieval of dated internal Dec 2025 snapshot, modified Feb 23 2026; selected analogues retained.",
-      "last_attempt_at": "2026-10-30T03:04:29Z",
-      "last_successful_through": "2026-10-30T03:04:29Z",
-      "status": "checked",
-      "window_start": null,
-      "window_end": "2026-10-30T03:04:29Z",
-      "resume_cursor": null,
-      "coverage": "Live retrieval of dated internal Dec 2025 snapshot, modified Feb 23 2026; selected analogues retained.",
-      "failure_fingerprint": null
-    },
-    "reducto-docs": {
-      "query_scope": "Current overview retrieved; no performance guarantee inferred.",
-      "last_attempt_at": "2026-10-30T03:04:29Z",
-      "last_successful_through": "2026-10-30T03:04:29Z",
-      "status": "checked",
-      "window_start": null,
-      "window_end": "2026-10-30T03:04:29Z",
-      "resume_cursor": null,
-      "coverage": "Current overview retrieved; no performance guarantee inferred.",
-      "failure_fingerprint": null
-    },
-    "clay": {
-      "query_scope": "Identity lookup and context read succeeded for three ALLDATA people; deeper enrichment attempts failed INVALID_ARGUMENT.",
-      "last_attempt_at": "2026-10-30T03:04:29Z",
-      "last_successful_through": null,
-      "status": "partial",
-      "window_start": null,
-      "window_end": "2026-10-30T03:04:29Z",
-      "resume_cursor": null,
-      "coverage": "Identity lookup and context read succeeded for three ALLDATA people; deeper enrichment attempts failed INVALID_ARGUMENT.",
-      "failure_fingerprint": "clay-partial"
-    },
-    "apollo": {
-      "query_scope": "Existing CRM contact details plus Clay/public identity sources made duplicate matching unnecessary.",
-      "last_attempt_at": "2026-10-30T03:04:29Z",
-      "last_successful_through": null,
-      "status": "available-not-needed",
-      "window_start": null,
-      "window_end": "2026-10-30T03:04:29Z",
-      "resume_cursor": null,
-      "coverage": "Existing CRM contact details plus Clay/public identity sources made duplicate matching unnecessary.",
-      "failure_fingerprint": null
-    },
-    "deepline": {
-      "status": "unavailable",
-      "query_scope": "Tool discovery",
-      "coverage": "No exposed provider tools.",
-      "last_attempt_at": "2026-11-15T14:01:08.024Z",
-      "last_successful_through": null,
-      "window_start": "2026-10-30T03:04:29Z",
-      "window_end": "2026-11-15T14:01:08.024Z",
-      "resume_cursor": null,
-      "failure_fingerprint": "deepline-unavailable"
-    },
-    "circleback": {
-      "query_scope": "Meetings: none with alldata.com/autozone.com attendees since Oct 28. Emails: unavailable (email not connected to Circleback).",
-      "resume_cursor": null,
-      "last_attempt_at": "2026-12-03T15:26:00Z",
-      "status": "partial",
-      "window_start": "2026-10-28T00:00:00Z",
-      "window_end": "2026-12-03T15:26:00Z",
-      "coverage": "Meetings: none with alldata.com/autozone.com attendees since Oct 28. Emails: unavailable (email not connected to Circleback).",
-      "failure_fingerprint": "circleback-email-not-connected"
-    },
-    "attio": {
-      "query_scope": "Company search: ALLDATA last email interaction Nov 6; AutoZone last email interaction Nov 17 (not visible in Vinnie Gmail; likely another teammate mailbox, unverified).",
-      "resume_cursor": null,
-      "last_attempt_at": "2026-12-03T15:26:00Z",
-      "status": "checked",
-      "window_start": "2026-10-28T00:00:00Z",
-      "window_end": "2026-12-03T15:26:00Z",
-      "coverage": "Company search: ALLDATA last email interaction Nov 6; AutoZone last email interaction Nov 17 (not visible in Vinnie Gmail; likely another teammate mailbox, unverified).",
-      "last_successful_through": "2026-12-03T15:26:00Z",
-      "failure_fingerprint": null
-    },
-    "nooks": {
-      "query_scope": "listAccounts by domain: records updated Nov 19 (fit-description metadata only); calls/emails not enumerated.",
-      "resume_cursor": null,
-      "last_attempt_at": "2026-12-03T15:26:00Z",
-      "status": "checked",
-      "window_start": "2026-10-28T00:00:00Z",
-      "window_end": "2026-12-03T15:26:00Z",
-      "coverage": "listAccounts by domain: records updated Nov 19 (fit-description metadata only); calls/emails not enumerated.",
-      "last_successful_through": "2026-12-03T15:26:00Z",
-      "failure_fingerprint": null
-    }
+ "schema_version": 1,
+ "account_slug": "alldata",
+ "company_domain": "alldata.com",
+ "dossier_path": "outputs/dossier/dossier.md",
+ "baseline_created_at": "2026-10-30T03:04:29Z",
+ "last_attempt_at": "2026-12-11T17:10:00Z",
+ "last_complete_check_at": "2026-11-15T14:01:08.024Z",
+ "scope": "both",
+ "sources": {
+  "company-news": {
+   "status": "checked",
+   "query_scope": "Official ALLDATA news overlap",
+   "coverage": "Standard web search Dec 11; nothing dated after the prior run",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "failure_fingerprint": null
   },
-  "seen_evidence": [
-    {
-      "provider": "web",
-      "id_or_url": "https://www.alldata.com/us/en/aboutus",
-      "content_hash": null,
-      "event_date": null,
-      "first_seen_at": "2026-10-30T03:04:29Z",
-      "evidence_path": "sources/registry.json"
-    },
-    {
-      "provider": "web",
-      "id_or_url": "https://www.alldata.com/ca/en/leadership",
-      "content_hash": null,
-      "event_date": null,
-      "first_seen_at": "2026-10-30T03:04:29Z",
-      "evidence_path": "sources/registry.json"
-    },
-    {
-      "provider": "web",
-      "id_or_url": "https://www.alldata.com/us/en/PR/diagnostic-intlelligence-launch",
-      "content_hash": null,
-      "event_date": "2026-09-29",
-      "first_seen_at": "2026-10-30T03:04:29Z",
-      "evidence_path": "sources/registry.json"
-    },
-    {
-      "provider": "web",
-      "id_or_url": "https://www.alldata.com/mx/en/PR/ALLDATA-strengthens-oem-collision-repair-planning",
-      "content_hash": null,
-      "event_date": "2026-10-21",
-      "first_seen_at": "2026-10-30T03:04:29Z",
-      "evidence_path": "sources/registry.json"
-    },
-    {
-      "provider": "web",
-      "id_or_url": "https://www.alldata.com/us/en/PR/sema-2026-alldata",
-      "content_hash": null,
-      "event_date": "2026-10-27",
-      "first_seen_at": "2026-10-30T03:04:29Z",
-      "evidence_path": "sources/registry.json"
-    },
-    {
-      "provider": "web",
-      "id_or_url": "https://www.alldata.com/eu/en/partner-program",
-      "content_hash": null,
-      "event_date": null,
-      "first_seen_at": "2026-10-30T03:04:29Z",
-      "evidence_path": "sources/registry.json"
-    },
-    {
-      "provider": "web",
-      "id_or_url": "https://investors.autozone.com/news-releases/news-release-details/autozone-4th-quarter-total-company-same-store-sales-increase-15",
-      "content_hash": null,
-      "event_date": "2026-09-22",
-      "first_seen_at": "2026-10-30T03:04:29Z",
-      "evidence_path": "sources/registry.json"
-    },
-    {
-      "provider": "web",
-      "id_or_url": "https://investors.autozone.com/node/29456/html",
-      "content_hash": null,
-      "event_date": "2026-10-26",
-      "first_seen_at": "2026-10-30T03:04:29Z",
-      "evidence_path": "sources/registry.json"
-    },
-    {
-      "provider": "web",
-      "id_or_url": "https://investors.autozone.com/static-files/1022074d-823f-40f8-a53f-b101ac4150eb",
-      "content_hash": null,
-      "event_date": "2026-10-27",
-      "first_seen_at": "2026-10-30T03:04:29Z",
-      "evidence_path": "sources/registry.json"
-    },
-    {
-      "provider": "web",
-      "id_or_url": "https://investors.autozone.com/news-releases/news-release-details/autozone-chief-financial-officer-jamere-jackson-depart-november",
-      "content_hash": null,
-      "event_date": "2026-10-26",
-      "first_seen_at": "2026-10-30T03:04:29Z",
-      "evidence_path": "sources/registry.json"
-    },
-    {
-      "provider": "web",
-      "id_or_url": "https://www.googlecloudpresscorner.com/2026-04-22-AutoZone-Completes-Three-Year-Cloud-Migration-with-Google-Cloud",
-      "content_hash": null,
-      "event_date": "2026-04-22",
-      "first_seen_at": "2026-10-30T03:04:29Z",
-      "evidence_path": "sources/registry.json"
-    },
-    {
-      "provider": "web",
-      "id_or_url": "https://about.autozone.com/about-autozone/vendor-info",
-      "content_hash": null,
-      "event_date": null,
-      "first_seen_at": "2026-10-30T03:04:29Z",
-      "evidence_path": "sources/registry.json"
-    },
-    {
-      "provider": "web",
-      "id_or_url": "https://www.marketbeat.com/earnings/reports/2026-9-22-autozone-inc-stock/",
-      "content_hash": null,
-      "event_date": "2026-09-22",
-      "first_seen_at": "2026-10-30T03:04:29Z",
-      "evidence_path": "sources/registry.json"
-    },
-    {
-      "provider": "web",
-      "id_or_url": "https://docs.reducto.ai/overview",
-      "content_hash": null,
-      "event_date": null,
-      "first_seen_at": "2026-10-30T03:04:29Z",
-      "evidence_path": "sources/registry.json"
-    },
-    {
-      "provider": "web",
-      "id_or_url": "https://docs.google.com/spreadsheets/d/1bjMuf_xCi4sFBL_T1aTYECqlYCsX93arnh8-dHOVbWM/edit",
-      "content_hash": null,
-      "event_date": "2026-02-23",
-      "first_seen_at": "2026-10-30T03:04:29Z",
-      "evidence_path": "sources/registry.json"
-    },
-    {
-      "provider": "web",
-      "id_or_url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11020670-0001.pdf",
-      "content_hash": null,
-      "event_date": "2025-06-25",
-      "first_seen_at": "2026-10-30T03:04:29Z",
-      "evidence_path": "sources/registry.json"
-    },
-    {
-      "provider": "internal",
-      "id_or_url": "https://reducto.lightning.force.com/lightning/r/Opportunity/006an00000z4FJtAAM/view",
-      "content_hash": null,
-      "event_date": null,
-      "first_seen_at": "2026-10-30T03:04:29Z",
-      "evidence_path": "sources/registry.json"
-    },
-    {
-      "provider": "internal",
-      "id_or_url": "https://www.google.com/calendar/event?eid=M2lhcmFlM2FtYmQ4dGg1aW5sajJlNXRpaGMgdmlubmllQHJlZHVjdG8uYWk",
-      "content_hash": null,
-      "event_date": "2026-10-30",
-      "first_seen_at": "2026-10-30T03:04:29Z",
-      "evidence_path": "sources/registry.json"
-    },
-    {
-      "provider": "internal",
-      "id_or_url": "https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a183a7c1e3ecb12",
-      "content_hash": null,
-      "event_date": "2026-10-28",
-      "first_seen_at": "2026-10-30T03:04:29Z",
-      "evidence_path": "sources/registry.json"
-    },
-    {
-      "provider": "internal",
-      "id_or_url": "https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a1875fc94d2ba18",
-      "content_hash": null,
-      "event_date": "2026-10-29",
-      "first_seen_at": "2026-10-30T03:04:29Z",
-      "evidence_path": "sources/registry.json"
-    },
-    {
-      "provider": "internal",
-      "id_or_url": "https://reductoai.slack.com/archives/C0BDD08CXJS/p1793273561632659",
-      "content_hash": null,
-      "event_date": "2026-10-29",
-      "first_seen_at": "2026-10-30T03:04:29Z",
-      "evidence_path": "sources/registry.json"
-    },
-    {
-      "provider": "salesforce",
-      "id_or_url": "006an00000z4FJtAAM",
-      "content_hash": null,
-      "event_date": "2026-11-11",
-      "first_seen_at": "2026-12-03T15:26:00Z",
-      "evidence_path": "sources/crm/2026-11-20-salesforce-closed-lost.json"
-    },
-    {
-      "provider": "gmail",
-      "id_or_url": "1a1fa55a0fc9c569",
-      "content_hash": null,
-      "event_date": "2026-11-20",
-      "first_seen_at": "2026-12-03T15:26:00Z",
-      "evidence_path": "sources/email/1a1fa55a0fc9c569-alldata-excerpt.md"
-    },
-    {
-      "provider": "web",
-      "id_or_url": "https://www.bodyshopbusiness.com/autel-partners-with-alldata-to-connect-maxisys-diagnostics-with-oem-repair-information/",
-      "content_hash": null,
-      "event_date": "2026-11-01",
-      "first_seen_at": "2026-12-03T15:26:00Z",
-      "evidence_path": "sources/company-news/2026-11-01-autel-alldata-integration.md"
-    }
-  ],
-  "last_run": {
-    "run_id": "2026-12-10T172800Z",
-    "mode": "refresh",
-    "status": "no_material_change",
-    "material_change_count": 0,
-    "report_path": null,
-    "notification_fingerprint": null,
-    "note": "Daily 12:28 PM ET check of Gmail, Calendar, Slack, Granola, repo Gong imports and company news since the 11:05 PM ET Dec 9 run (48h overlap): nothing material. Sources outside this run keep prior boundaries."
+  "earnings-announcements": {
+   "query_scope": "Latest identified parent FY2026 release and selected September 22 call passages; no standalone ALLDATA call located.",
+   "last_attempt_at": "2026-10-30T03:04:29Z",
+   "last_successful_through": "2026-10-30T03:04:29Z",
+   "status": "checked",
+   "window_start": "2026-07-31",
+   "window_end": "2026-10-30T03:04:29Z",
+   "resume_cursor": null,
+   "coverage": "Latest identified parent FY2026 release and selected September 22 call passages; no standalone ALLDATA call located.",
+   "failure_fingerprint": null
   },
-  "schedule": null,
-  "checkpoint_note": "December 3 refresh: Salesforce Closed Lost (Nov 11) reflected in dossier/CURRENT; Autel integration noted as low relevance. No customer activity since Oct 30. Circleback email unavailable; Salesforce not live-queried."
+  "salesforce": {
+   "query_scope": "Both accounts and all returned contact/opportunity/owner results, metadata-grounded queries.",
+   "last_attempt_at": "2026-12-03T15:26:00Z",
+   "last_successful_through": "2026-11-20T21:15:51Z",
+   "status": "checked",
+   "window_start": "2026-10-28T03:04:29Z",
+   "window_end": "2026-12-03T15:26:00Z",
+   "resume_cursor": null,
+   "coverage": "No Salesforce connector in this run; used repository-preserved Nov 20 SFDC snapshot (shared MEDPICC audit) showing Closed Lost, close date Nov 11. Boundary advanced only to the Nov 20 read.",
+   "failure_fingerprint": null
+  },
+  "gmail": {
+   "status": "checked",
+   "query_scope": "ALLDATA/domain/Ramakrishna overlap after October 30",
+   "coverage": "after:2026/12/08 combined account keyword/domain query (41 threads across accounts); relevant threads read",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "failure_fingerprint": null
+  },
+  "calendar": {
+   "query_scope": "Exact ALLDATA event read after broad name search missed title without company name.",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "status": "checked",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "coverage": "list_events Dec 8–24 filtered by account names/domains",
+   "failure_fingerprint": null
+  },
+  "slack": {
+   "query_scope": "ALLDATA and AutoZone lexical searches, exhausted returned results; irrelevant AllData storage matches excluded.",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "status": "checked",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "coverage": "Per-account keyword search after 2026-12-08, all channel types",
+   "failure_fingerprint": null
+  },
+  "gong": {
+   "status": "checked",
+   "query_scope": "CRM opportunity 006an00000z4FJtAAM overlap",
+   "coverage": "Repository Gong imports since prior run (1 new transcript, other account)",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "failure_fingerprint": null
+  },
+  "gong-full-transcripts": {
+   "query_scope": "Custom full-transcript MCP tools not exposed; no completeness checkpoint.",
+   "last_attempt_at": "2026-12-07T14:10:00Z",
+   "last_successful_through": "2026-12-07T14:10:00Z",
+   "status": "checked",
+   "window_start": "2026-12-02T14:33:00Z",
+   "window_end": "2026-12-07T14:10:00Z",
+   "resume_cursor": null,
+   "coverage": "Repository transcripts/meetings/gong reviewed; no new files since Nov 10 archive check. Live archive confirms no new calls.",
+   "failure_fingerprint": null
+  },
+  "granola": {
+   "query_scope": "Company keyword note searches Jan 1–Oct 30 returned zero; transcript-only mentions outside search scope.",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "status": "checked",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "coverage": "search_meetings Dec 9–11 plus upcoming",
+   "failure_fingerprint": null
+  },
+  "claude-history": {
+   "query_scope": "Available authorized repository exports searched; no ALLDATA-specific Claude record found. No complete live Claude history search.",
+   "last_attempt_at": "2026-10-30T03:04:29Z",
+   "last_successful_through": null,
+   "status": "partial",
+   "window_start": null,
+   "window_end": "2026-10-30T03:04:29Z",
+   "resume_cursor": null,
+   "coverage": "Available authorized repository exports searched; no ALLDATA-specific Claude record found. No complete live Claude history search.",
+   "failure_fingerprint": "claude-history-partial"
+  },
+  "codex-history": {
+   "query_scope": "Recent app listing and authorized repository exports reviewed; prior preparation reused. Not a global exhaustive search.",
+   "last_attempt_at": "2026-10-30T03:04:29Z",
+   "last_successful_through": null,
+   "status": "partial",
+   "window_start": null,
+   "window_end": "2026-10-30T03:04:29Z",
+   "resume_cursor": null,
+   "coverage": "Recent app listing and authorized repository exports reviewed; prior preparation reused. Not a global exhaustive search.",
+   "failure_fingerprint": "codex-history-partial"
+  },
+  "chatgpt-history": {
+   "query_scope": "Authorized saved preparation export reviewed and deduplicated from Codex view; complete global history not available.",
+   "last_attempt_at": "2026-10-30T03:04:29Z",
+   "last_successful_through": null,
+   "status": "partial",
+   "window_start": null,
+   "window_end": "2026-10-30T03:04:29Z",
+   "resume_cursor": null,
+   "coverage": "Authorized saved preparation export reviewed and deduplicated from Codex view; complete global history not available.",
+   "failure_fingerprint": "chatgpt-history-partial"
+  },
+  "customer-sheet": {
+   "query_scope": "Live retrieval of dated internal Dec 2025 snapshot, modified Feb 23 2026; selected analogues retained.",
+   "last_attempt_at": "2026-10-30T03:04:29Z",
+   "last_successful_through": "2026-10-30T03:04:29Z",
+   "status": "checked",
+   "window_start": null,
+   "window_end": "2026-10-30T03:04:29Z",
+   "resume_cursor": null,
+   "coverage": "Live retrieval of dated internal Dec 2025 snapshot, modified Feb 23 2026; selected analogues retained.",
+   "failure_fingerprint": null
+  },
+  "reducto-docs": {
+   "query_scope": "Current overview retrieved; no performance guarantee inferred.",
+   "last_attempt_at": "2026-10-30T03:04:29Z",
+   "last_successful_through": "2026-10-30T03:04:29Z",
+   "status": "checked",
+   "window_start": null,
+   "window_end": "2026-10-30T03:04:29Z",
+   "resume_cursor": null,
+   "coverage": "Current overview retrieved; no performance guarantee inferred.",
+   "failure_fingerprint": null
+  },
+  "clay": {
+   "query_scope": "Identity lookup and context read succeeded for three ALLDATA people; deeper enrichment attempts failed INVALID_ARGUMENT.",
+   "last_attempt_at": "2026-10-30T03:04:29Z",
+   "last_successful_through": null,
+   "status": "partial",
+   "window_start": null,
+   "window_end": "2026-10-30T03:04:29Z",
+   "resume_cursor": null,
+   "coverage": "Identity lookup and context read succeeded for three ALLDATA people; deeper enrichment attempts failed INVALID_ARGUMENT.",
+   "failure_fingerprint": "clay-partial"
+  },
+  "apollo": {
+   "query_scope": "Existing CRM contact details plus Clay/public identity sources made duplicate matching unnecessary.",
+   "last_attempt_at": "2026-10-30T03:04:29Z",
+   "last_successful_through": null,
+   "status": "available-not-needed",
+   "window_start": null,
+   "window_end": "2026-10-30T03:04:29Z",
+   "resume_cursor": null,
+   "coverage": "Existing CRM contact details plus Clay/public identity sources made duplicate matching unnecessary.",
+   "failure_fingerprint": null
+  },
+  "deepline": {
+   "status": "unavailable",
+   "query_scope": "Tool discovery",
+   "coverage": "No exposed provider tools.",
+   "last_attempt_at": "2026-11-15T14:01:08.024Z",
+   "last_successful_through": null,
+   "window_start": "2026-10-30T03:04:29Z",
+   "window_end": "2026-11-15T14:01:08.024Z",
+   "resume_cursor": null,
+   "failure_fingerprint": "deepline-unavailable"
+  },
+  "circleback": {
+   "query_scope": "Meetings: none with alldata.com/autozone.com attendees since Oct 28. Emails: unavailable (email not connected to Circleback).",
+   "resume_cursor": null,
+   "last_attempt_at": "2026-12-03T15:26:00Z",
+   "status": "partial",
+   "window_start": "2026-10-28T00:00:00Z",
+   "window_end": "2026-12-03T15:26:00Z",
+   "coverage": "Meetings: none with alldata.com/autozone.com attendees since Oct 28. Emails: unavailable (email not connected to Circleback).",
+   "failure_fingerprint": "circleback-email-not-connected"
+  },
+  "attio": {
+   "query_scope": "Company search: ALLDATA last email interaction Nov 6; AutoZone last email interaction Nov 17 (not visible in Vinnie Gmail; likely another teammate mailbox, unverified).",
+   "resume_cursor": null,
+   "last_attempt_at": "2026-12-03T15:26:00Z",
+   "status": "checked",
+   "window_start": "2026-10-28T00:00:00Z",
+   "window_end": "2026-12-03T15:26:00Z",
+   "coverage": "Company search: ALLDATA last email interaction Nov 6; AutoZone last email interaction Nov 17 (not visible in Vinnie Gmail; likely another teammate mailbox, unverified).",
+   "last_successful_through": "2026-12-03T15:26:00Z",
+   "failure_fingerprint": null
+  },
+  "nooks": {
+   "query_scope": "listAccounts by domain: records updated Nov 19 (fit-description metadata only); calls/emails not enumerated.",
+   "resume_cursor": null,
+   "last_attempt_at": "2026-12-03T15:26:00Z",
+   "status": "checked",
+   "window_start": "2026-10-28T00:00:00Z",
+   "window_end": "2026-12-03T15:26:00Z",
+   "coverage": "listAccounts by domain: records updated Nov 19 (fit-description metadata only); calls/emails not enumerated.",
+   "last_successful_through": "2026-12-03T15:26:00Z",
+   "failure_fingerprint": null
+  }
+ },
+ "seen_evidence": [
+  {
+   "provider": "web",
+   "id_or_url": "https://www.alldata.com/us/en/aboutus",
+   "content_hash": null,
+   "event_date": null,
+   "first_seen_at": "2026-10-30T03:04:29Z",
+   "evidence_path": "sources/registry.json"
+  },
+  {
+   "provider": "web",
+   "id_or_url": "https://www.alldata.com/ca/en/leadership",
+   "content_hash": null,
+   "event_date": null,
+   "first_seen_at": "2026-10-30T03:04:29Z",
+   "evidence_path": "sources/registry.json"
+  },
+  {
+   "provider": "web",
+   "id_or_url": "https://www.alldata.com/us/en/PR/diagnostic-intlelligence-launch",
+   "content_hash": null,
+   "event_date": "2026-09-29",
+   "first_seen_at": "2026-10-30T03:04:29Z",
+   "evidence_path": "sources/registry.json"
+  },
+  {
+   "provider": "web",
+   "id_or_url": "https://www.alldata.com/mx/en/PR/ALLDATA-strengthens-oem-collision-repair-planning",
+   "content_hash": null,
+   "event_date": "2026-10-21",
+   "first_seen_at": "2026-10-30T03:04:29Z",
+   "evidence_path": "sources/registry.json"
+  },
+  {
+   "provider": "web",
+   "id_or_url": "https://www.alldata.com/us/en/PR/sema-2026-alldata",
+   "content_hash": null,
+   "event_date": "2026-10-27",
+   "first_seen_at": "2026-10-30T03:04:29Z",
+   "evidence_path": "sources/registry.json"
+  },
+  {
+   "provider": "web",
+   "id_or_url": "https://www.alldata.com/eu/en/partner-program",
+   "content_hash": null,
+   "event_date": null,
+   "first_seen_at": "2026-10-30T03:04:29Z",
+   "evidence_path": "sources/registry.json"
+  },
+  {
+   "provider": "web",
+   "id_or_url": "https://investors.autozone.com/news-releases/news-release-details/autozone-4th-quarter-total-company-same-store-sales-increase-15",
+   "content_hash": null,
+   "event_date": "2026-09-22",
+   "first_seen_at": "2026-10-30T03:04:29Z",
+   "evidence_path": "sources/registry.json"
+  },
+  {
+   "provider": "web",
+   "id_or_url": "https://investors.autozone.com/node/29456/html",
+   "content_hash": null,
+   "event_date": "2026-10-26",
+   "first_seen_at": "2026-10-30T03:04:29Z",
+   "evidence_path": "sources/registry.json"
+  },
+  {
+   "provider": "web",
+   "id_or_url": "https://investors.autozone.com/static-files/1022074d-823f-40f8-a53f-b101ac4150eb",
+   "content_hash": null,
+   "event_date": "2026-10-27",
+   "first_seen_at": "2026-10-30T03:04:29Z",
+   "evidence_path": "sources/registry.json"
+  },
+  {
+   "provider": "web",
+   "id_or_url": "https://investors.autozone.com/news-releases/news-release-details/autozone-chief-financial-officer-jamere-jackson-depart-november",
+   "content_hash": null,
+   "event_date": "2026-10-26",
+   "first_seen_at": "2026-10-30T03:04:29Z",
+   "evidence_path": "sources/registry.json"
+  },
+  {
+   "provider": "web",
+   "id_or_url": "https://www.googlecloudpresscorner.com/2026-04-22-AutoZone-Completes-Three-Year-Cloud-Migration-with-Google-Cloud",
+   "content_hash": null,
+   "event_date": "2026-04-22",
+   "first_seen_at": "2026-10-30T03:04:29Z",
+   "evidence_path": "sources/registry.json"
+  },
+  {
+   "provider": "web",
+   "id_or_url": "https://about.autozone.com/about-autozone/vendor-info",
+   "content_hash": null,
+   "event_date": null,
+   "first_seen_at": "2026-10-30T03:04:29Z",
+   "evidence_path": "sources/registry.json"
+  },
+  {
+   "provider": "web",
+   "id_or_url": "https://www.marketbeat.com/earnings/reports/2026-9-22-autozone-inc-stock/",
+   "content_hash": null,
+   "event_date": "2026-09-22",
+   "first_seen_at": "2026-10-30T03:04:29Z",
+   "evidence_path": "sources/registry.json"
+  },
+  {
+   "provider": "web",
+   "id_or_url": "https://docs.reducto.ai/overview",
+   "content_hash": null,
+   "event_date": null,
+   "first_seen_at": "2026-10-30T03:04:29Z",
+   "evidence_path": "sources/registry.json"
+  },
+  {
+   "provider": "web",
+   "id_or_url": "https://docs.google.com/spreadsheets/d/1bjMuf_xCi4sFBL_T1aTYECqlYCsX93arnh8-dHOVbWM/edit",
+   "content_hash": null,
+   "event_date": "2026-02-23",
+   "first_seen_at": "2026-10-30T03:04:29Z",
+   "evidence_path": "sources/registry.json"
+  },
+  {
+   "provider": "web",
+   "id_or_url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11020670-0001.pdf",
+   "content_hash": null,
+   "event_date": "2025-06-25",
+   "first_seen_at": "2026-10-30T03:04:29Z",
+   "evidence_path": "sources/registry.json"
+  },
+  {
+   "provider": "internal",
+   "id_or_url": "https://reducto.lightning.force.com/lightning/r/Opportunity/006an00000z4FJtAAM/view",
+   "content_hash": null,
+   "event_date": null,
+   "first_seen_at": "2026-10-30T03:04:29Z",
+   "evidence_path": "sources/registry.json"
+  },
+  {
+   "provider": "internal",
+   "id_or_url": "https://www.google.com/calendar/event?eid=M2lhcmFlM2FtYmQ4dGg1aW5sajJlNXRpaGMgdmlubmllQHJlZHVjdG8uYWk",
+   "content_hash": null,
+   "event_date": "2026-10-30",
+   "first_seen_at": "2026-10-30T03:04:29Z",
+   "evidence_path": "sources/registry.json"
+  },
+  {
+   "provider": "internal",
+   "id_or_url": "https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a183a7c1e3ecb12",
+   "content_hash": null,
+   "event_date": "2026-10-28",
+   "first_seen_at": "2026-10-30T03:04:29Z",
+   "evidence_path": "sources/registry.json"
+  },
+  {
+   "provider": "internal",
+   "id_or_url": "https://mail.google.com/mail/u/?authuser=vinnie%40reducto.ai#all/1a1875fc94d2ba18",
+   "content_hash": null,
+   "event_date": "2026-10-29",
+   "first_seen_at": "2026-10-30T03:04:29Z",
+   "evidence_path": "sources/registry.json"
+  },
+  {
+   "provider": "internal",
+   "id_or_url": "https://reductoai.slack.com/archives/C0BDD08CXJS/p1793273561632659",
+   "content_hash": null,
+   "event_date": "2026-10-29",
+   "first_seen_at": "2026-10-30T03:04:29Z",
+   "evidence_path": "sources/registry.json"
+  },
+  {
+   "provider": "salesforce",
+   "id_or_url": "006an00000z4FJtAAM",
+   "content_hash": null,
+   "event_date": "2026-11-11",
+   "first_seen_at": "2026-12-03T15:26:00Z",
+   "evidence_path": "sources/crm/2026-11-20-salesforce-closed-lost.json"
+  },
+  {
+   "provider": "gmail",
+   "id_or_url": "1a1fa55a0fc9c569",
+   "content_hash": null,
+   "event_date": "2026-11-20",
+   "first_seen_at": "2026-12-03T15:26:00Z",
+   "evidence_path": "sources/email/1a1fa55a0fc9c569-alldata-excerpt.md"
+  },
+  {
+   "provider": "web",
+   "id_or_url": "https://www.bodyshopbusiness.com/autel-partners-with-alldata-to-connect-maxisys-diagnostics-with-oem-repair-information/",
+   "content_hash": null,
+   "event_date": "2026-11-01",
+   "first_seen_at": "2026-12-03T15:26:00Z",
+   "evidence_path": "sources/company-news/2026-11-01-autel-alldata-integration.md"
+  }
+ ],
+ "last_run": {
+  "run_id": "2026-12-11T170700Z",
+  "mode": "refresh",
+  "status": "no_material_change",
+  "material_change_count": 0,
+  "report_path": null,
+  "notification_fingerprint": null,
+  "note": "Salesforce, Circleback, Attio, Nooks, AI chat history and enrichment not checked this run; their boundaries are unchanged."
+ },
+ "schedule": null,
+ "checkpoint_note": "December 3 refresh: Salesforce Closed Lost (Nov 11) reflected in dossier/CURRENT; Autel integration noted as low relevance. No customer activity since Oct 30. Circleback email unavailable; Salesforce not live-queried."
 }

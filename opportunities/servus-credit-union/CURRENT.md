@@ -1,20 +1,25 @@
 # Servus Credit Union — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-10
+## Snapshot — as of 2026-12-11
 
 - **Status:** active
 - **Outcome:** open
-- **Stage / forecast:** 3. Technical & Business Validation · Q4 Best Case · $32,800 Net New ARR · CRM close 2026-12-23 (Salesforce, Dec 4)
-- **Next step:** Vinnie reviews and sends the 1:1 check-in to Boyan (drafted Dec 10, unsent, in Gmail Drafts) asking for 20 min on Dec 14 or 15: assessment result, decider/signer and Purchasing steps, and whether Dec 23 holds. Meanwhile Richard and Security review the questionnaire; then book the security discussion (C-0055), due 2026-12-23
-- **Last customer touch:** 2026-12-08 — Vinnie sent the completed security questionnaire to Richard Parnell, 3:55 PM ET ([Gmail 1a25770cfd1f69f6](https://mail.google.com/mail/u/0/#all/1a25770cfd1f69f6))
-- **We owe them:** approve Richard Parnell's Reducto Trust Center access request in Vanta (requested Dec 9, 5:48 PM ET; not yet approved; C-0122). If on-prem is chosen, runbook, named engineer and managed-cluster price are not confirmed. The Dec 4 deployment reply to Boyan was sent (C-0017 stays closed). The questionnaire return is closed (C-0092)
-- **They owe us:** Security Assessment outcome and any Security questions (C-0055); reply to the Dec 4 meeting proposals (Security Dec 7–8, Boyan after Dec 9)
-- **People:** Boyan (Treasury business sponsor, conditional advocate) · Cuong (technical evaluator, Databricks) · Gary Leung (security) · Richard Parnell (architect) · decision maker and signer not confirmed
-- **MEDDPICC gaps:** economic buyer, decision process, paper process, champion (conditional only), deployment requirements pending Security
-- **Risks:** Security may push to on-prem (price, timing, staffing); internal Azure build is a credible alternative; Dec 23 is a seller target, not a buyer commitment; competitor is Azure Copilot with Sonnet and our edge is slight, so it may become a price bake-off
-- **Newest source:** [Vanta Trust Center request, Dec 9](sources/email/2026-12-09-vanta-trust-center-request.md) · [Dec 8 sent email, Gmail 1a25770cfd1f69f6](https://mail.google.com/mail/u/0/#all/1a25770cfd1f69f6), thread "Re: Reducto + Servus: mapping architecture, ground truth and next steps"
+- **Stage / forecast:** 3. Technical & Business Validation · Q4 Best Case · $32,800 Net New ARR · CRM close 2026-12-23 (Salesforce, Dec 4). Dec 23 is now unlikely: Security chose full on-prem and the sponsor is out until Dec 21. Stage, close date and forecast not changed here; for Vinnie to decide
+- **Next step:** wait for Boyan to check budget and Kubernetes resourcing for full on-prem and consult Rajat (Boyan out Dec 11 and all week of Dec 14; C-0134, inferred due 2026-12-18). Meanwhile have the on-prem answer ready: runbook, named engineer, managed-cluster price and timeline. Report the on-prem result to Mel and Dan (C-0001)
+- **Last customer touch:** 2026-12-11 — Boyan replied that Security recommended full on-prem on Dec 10, 9:15 AM ET ([evidence](sources/email/2026-12-11-boyan-security-recommends-on-prem.md)), answering Vinnie's 1:1 check-in sent Dec 10, 5:03 PM ET
+- **We owe them:** an on-prem path they can staff: runbook, named engineer, managed-cluster price (none confirmed). Approve Richard Parnell's Trust Center access request in Vanta (requested Dec 9; C-0122, not seen approved)
+- **They owe us:** Boyan's budget/resourcing check and next steps after consulting Rajat (C-0134); any remaining Security questions (C-0055)
+- **People:** Boyan Marinov (Director Capital and Balance Sheet Management, Treasury; business sponsor, conditional advocate; out until Dec 21) · Rajat (out Dec 11, back Dec 14; role not confirmed here) · Cuong (technical evaluator, Databricks) · Gary Leung (security) · Richard Parnell (architect) · decision maker and signer not confirmed
+- **MEDDPICC gaps:** economic buyer, decision process, paper process, champion (conditional only), budget for on-prem
+- **Risks:** the on-prem risk has happened: Security recommended full on-prem (Dec 10), Boyan was hoping otherwise and says Servus IT is new to Kubernetes, so budget, staffing and timing are now open; Dec 23 close is very unlikely with the sponsor out until Dec 21; internal Azure build is a credible alternative; competitor is Azure Copilot with Sonnet and our edge is slight, so it may become a price bake-off
+- **Newest source:** [Boyan's reply, Dec 11](sources/email/2026-12-11-boyan-security-recommends-on-prem.md) · [refresh report](updates/dossier/2026-12-11T170700Z.md)
 <!-- snapshot:end -->
+
+## December 11, 2026 — Security recommended full on-prem
+
+[Refresh report](updates/dossier/2026-12-11T170700Z.md) · [evidence](sources/email/2026-12-11-boyan-security-recommends-on-prem.md). Correction to the Dec 10 entry below: the 1:1 check-in was sent, not left in Drafts. Vinnie sent it to Boyan on Dec 10 at 5:03 PM ET (a 4:49 PM copy to an older address was blocked) and asked for 20 minutes on Dec 11 or Mon Dec 14. Boyan replied Dec 11, 9:15 AM ET: Security recommended **full on-prem** on Dec 10, which he said was not what he hoped for. He needs to check the budget and internal resourcing, noting Servus IT is new to Kubernetes. He is out today and all next week; Rajat is out today and back Monday; Boyan will consult Rajat next week. No meeting was agreed. This answers the Hybrid VPC question in C-0001 (on-prem, not Hybrid VPC) and makes the Dec 23 close unlikely. CRM stage, close date and forecast were not changed.
+
 
 ## December 10, 2026 — 1:1 check-in to Boyan drafted (unsent)
 

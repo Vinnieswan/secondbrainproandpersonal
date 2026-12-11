@@ -1,5 +1,6 @@
 # Servus Credit Union
 
+- [December 11 dossier refresh](updates/dossier/2026-12-11T170700Z.md) — Security recommended full on-prem (Dec 10); Boyan out until ~Dec 21.
 - [December 10 dossier refresh](updates/dossier/2026-12-10T040500Z.md) — Richard Parnell requested Trust Center access Dec 9 (approval pending, C-0122). [Dossier](outputs/dossier/dossier.md) · [refresh state](sources/dossier-refresh-state.json)
 
 - [December 7 key risks refresh](outputs/2026-12-07-key-risks-refresh.md) — eight ranked risks and the three highest-leverage moves before and after the Dec 9 Security Assessment.

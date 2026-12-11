@@ -1,296 +1,307 @@
 {
-  "schema_version": 1,
-  "account_slug": "blue-cross-blue-shield-north-carolina",
-  "company_domain": "bluecrossnc.com",
-  "dossier_path": "outputs/dossier/dossier.md",
-  "baseline_created_at": "2026-11-03T17:01:30.256019+00:00",
-  "last_attempt_at": "2026-12-10T17:28:00Z",
-  "last_complete_check_at": "2026-11-18T13:58:54.583Z",
-  "scope": "both",
-  "sources": {
-    "salesforce": {
-      "query_scope": "Both known Account IDs and Steve WhoId; Task CreatedDate >=2026-07-06,100 row cap; Event StartDateTime >=2026-07-06,50 cap; active/lost opportunities by exact ID",
-      "last_attempt_at": "2026-11-03T16:53:41Z",
-      "last_successful_through": "2026-11-03T16:53:41Z",
-      "status": "checked",
-      "window_start": "2026-07-06",
-      "window_end": "2026-11-03",
-      "resume_cursor": null,
-      "coverage": "9 tasks,2 events,active/lost opportunity fields retrieved; done=true for collections Some tasks were imported October20 with older ActivityDate/CompletedDateTime; actual communication dates retained. No account mutation. Dec 3 run: not reread (no Salesforce connector used); Nov 20 and Nov 25 field refreshes are recorded in updates/.",
-      "failure_fingerprint": null
-    },
-    "gmail": {
-      "status": "checked",
-      "query_scope": "(bcbsnc OR bluecrossnc OR \"Blue Cross NC\" OR \"Steve Fernandes\") after 2026/11/16; Steve and Ryan addresses after 2026/11/20",
-      "coverage": "after:2026/12/06 combined account keyword/domain query (6 threads total across accounts)",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "failure_fingerprint": null
-    },
-    "slack-public": {
-      "query_scope": "after:2026-07-05 before:2026-11-05; variants bcbsnc; \"Blue Cross\"; \"Blue Cross\" AND Carolina; \"Steve Fernandes\"",
-      "last_attempt_at": "2026-12-03T15:26:00Z",
-      "last_successful_through": "2026-12-03T15:26:00Z",
-      "status": "checked",
-      "window_start": "2026-11-01T00:00:00Z",
-      "window_end": "2026-12-03T15:26:00Z",
-      "resume_cursor": null,
-      "coverage": "Superseded by the public+private search recorded under slack.",
-      "failure_fingerprint": null
-    },
-    "granola": {
-      "query_scope": "search_meetings Blue Cross NC BCBS Steve Fernandes from 2026-11-16",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "status": "checked",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "coverage": "search_meetings from 2026-12-06 (16 notes) + upcoming list",
-      "failure_fingerprint": null
-    },
-    "circleback": {
-      "query_scope": "SearchMeetings domain bcbsnc.com from 2026-11-16",
-      "last_attempt_at": "2026-12-03T15:26:00Z",
-      "last_successful_through": "2026-12-03T15:26:00Z",
-      "status": "checked",
-      "window_start": "2026-11-01T16:53:41Z",
-      "window_end": "2026-12-03T15:26:00Z",
-      "resume_cursor": null,
-      "coverage": "Domain bcbsnc.com filter: 1 meeting (Nov 19, yQASATrrVUHfZ8RqoHwje), notes consistent with Gong. Default connection only.",
-      "failure_fingerprint": null
-    },
-    "gong-standard": {
-      "query_scope": "Both known CRM Account IDs;2026-07-06T00:00Z to2026-11-04T00:00Z;includeSources=true",
-      "last_attempt_at": "2026-11-03T16:53:41Z",
-      "last_successful_through": "2026-11-03T16:53:41Z",
-      "status": "checked",
-      "window_start": "2026-07-06",
-      "window_end": "2026-11-03",
-      "resume_cursor": null,
-      "coverage": "0calls0emails/NO_ACTIVITY_FOUND for both accountIDs Synthesized insight endpoint only; not raw transcript source; no account-wide completeness claim beyond these queried IDs/window",
-      "failure_fingerprint": null
-    },
-    "gong-custom-full-transcript-archive": {
-      "query_scope": "search_calls \"Blue Cross North Carolina\" from 2026-11-16",
-      "last_attempt_at": "2026-12-07T14:10:00Z",
-      "last_successful_through": "2026-12-07T14:10:00Z",
-      "status": "checked",
-      "window_start": "2026-12-02T14:33:00Z",
-      "window_end": "2026-12-07T14:10:00Z",
-      "resume_cursor": null,
-      "coverage": "Archive search_calls from 2026-11-16: only BCBS NC call is 3673016840248745460 (Nov 19), already preserved in transcripts/meetings/gong/.",
-      "failure_fingerprint": null
-    },
-    "nooks-metadata-and-email": {
-      "query_scope": "listCalls by Steve prospect ID",
-      "last_attempt_at": "2026-12-03T15:26:00Z",
-      "last_successful_through": "2026-12-03T15:26:00Z",
-      "status": "checked",
-      "window_start": "2026-11-01T00:00:00Z",
-      "window_end": "2026-12-03T15:26:00Z",
-      "resume_cursor": null,
-      "coverage": "listCalls for prospect bff3b830-4a53-43e8-b8c6-b7db47ae4ea3 from Nov 1: none (last call Oct 26).",
-      "failure_fingerprint": null
-    },
-    "nooks-transcript": {
-      "query_scope": "getCallTranscript and searchCalls for matchedUUID36af71e1-fc06-490f-a383-af631926406d",
-      "last_attempt_at": "2026-11-03T16:53:41Z",
-      "last_successful_through": null,
-      "status": "unavailable",
-      "window_start": "2026-07-06",
-      "window_end": "2026-11-03",
-      "resume_cursor": null,
-      "coverage": "MetadatahasTranscript=true but advertised tools failed backend 'Tool getCallTranscript not found' and analogous searchCalls failure; no transcript text retrieved ",
-      "failure_fingerprint": "nooks-transcript-partial-or-unavailable"
-    },
-    "company-news": {
-      "query_scope": "WebSearch for Blue Cross NC news and announcements, Nov-Dec 2026",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "status": "checked",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "coverage": "Standard web search Dec 2026; nothing new",
-      "failure_fingerprint": null
-    },
-    "customer-sheet": {
-      "query_scope": "Live readable workbook projection,49canonical rows; internal only.",
-      "last_attempt_at": "2026-11-03T17:01:30.256019+00:00",
-      "last_successful_through": "2026-11-03T17:01:30.256019+00:00",
-      "status": "checked",
-      "window_start": null,
-      "window_end": "2026-11-03",
-      "resume_cursor": null,
-      "coverage": "Live readable workbook projection,49canonical rows; internal only.",
-      "failure_fingerprint": null
-    },
-    "product-docs": {
-      "query_scope": "Current API docs retrieved; public Atlas documentation unavailable; internal described example preserved.",
-      "last_attempt_at": "2026-11-03T17:01:30.256019+00:00",
-      "last_successful_through": null,
-      "status": "partial",
-      "window_start": null,
-      "window_end": "2026-11-03",
-      "resume_cursor": null,
-      "coverage": "Current API docs retrieved; public Atlas documentation unavailable; internal described example preserved.",
-      "failure_fingerprint": "product-docs-partial"
-    },
-    "clay": {
-      "query_scope": "Four targeted searches,36rows/35providerIDs;7retained contacts; no new paid enrichment.",
-      "last_attempt_at": "2026-11-03T17:01:30.256019+00:00",
-      "last_successful_through": "2026-11-03T17:01:30.256019+00:00",
-      "status": "checked",
-      "window_start": null,
-      "window_end": "2026-11-03",
-      "resume_cursor": null,
-      "coverage": "Four targeted searches,36rows/35providerIDs;7retained contacts; no new paid enrichment.",
-      "failure_fingerprint": null
-    },
-    "deepline": {
-      "status": "unavailable",
-      "query_scope": "Tool discovery",
-      "coverage": "No exposed provider tools.",
-      "last_attempt_at": "2026-11-18T13:58:54.583Z",
-      "last_successful_through": null,
-      "window_start": "2026-11-16T00:00:00Z",
-      "window_end": "2026-11-18T13:58:54.583Z",
-      "resume_cursor": null,
-      "failure_fingerprint": "deepline-unavailable"
-    },
-    "apollo": {
-      "query_scope": "Advertised saved-contact search failed at backend; no successful checkpoint.",
-      "last_attempt_at": "2026-11-03T17:01:30.256019+00:00",
-      "last_successful_through": null,
-      "status": "unavailable",
-      "window_start": null,
-      "window_end": "2026-11-03",
-      "resume_cursor": null,
-      "coverage": "Advertised saved-contact search failed at backend; no successful checkpoint.",
-      "failure_fingerprint": "apollo-unavailable"
-    },
-    "codex-history": {
-      "query_scope": "Existing canonical export and supplemental visible session record; latest full read stalled.",
-      "last_attempt_at": "2026-11-03T17:01:30.256019+00:00",
-      "last_successful_through": null,
-      "status": "partial",
-      "window_start": null,
-      "window_end": "2026-11-03",
-      "resume_cursor": null,
-      "coverage": "Existing canonical export and supplemental visible session record; latest full read stalled.",
-      "failure_fingerprint": "codex-history-partial"
-    },
-    "claude-history": {
-      "query_scope": "Available saved export search only; live history unavailable; see history-coverage.json.",
-      "last_attempt_at": "2026-11-03T17:01:30.256019+00:00",
-      "last_successful_through": null,
-      "status": "partial",
-      "window_start": null,
-      "window_end": "2026-11-03",
-      "resume_cursor": null,
-      "coverage": "Available saved export search only; live history unavailable; see history-coverage.json.",
-      "failure_fingerprint": "claude-history-partial"
-    },
-    "chatgpt-history": {
-      "query_scope": "Available saved exports/app listing scope only; see history-coverage.json.",
-      "last_attempt_at": "2026-11-03T17:01:30.256019+00:00",
-      "last_successful_through": null,
-      "status": "partial",
-      "window_start": null,
-      "window_end": "2026-11-03",
-      "resume_cursor": null,
-      "coverage": "Available saved exports/app listing scope only; see history-coverage.json.",
-      "failure_fingerprint": "chatgpt-history-partial"
-    },
-    "gong": {
-      "status": "checked",
-      "query_scope": "CRM deal 006an00000ygx4NAAQ overlap",
-      "coverage": "Repository Gong imports (0 new transcripts since prior run) and Gmail Gong notifications.",
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "last_successful_through": "2026-12-10T17:28:00Z",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "resume_cursor": null,
-      "failure_fingerprint": null
-    },
-    "google-calendar": {
-      "resume_cursor": null,
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "status": "checked",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "coverage": "list_events Dec 6–24 filtered by account names/domains",
-      "failure_fingerprint": null,
-      "query_scope": "search_events: Blue Cross NC Reducto; BCBS North Carolina Pipeline Review",
-      "last_successful_through": "2026-12-10T17:28:00Z"
-    },
-    "slack": {
-      "resume_cursor": null,
-      "last_attempt_at": "2026-12-10T17:28:00Z",
-      "status": "checked",
-      "window_start": "2026-12-08T04:05:00Z",
-      "window_end": "2026-12-10T17:28:00Z",
-      "coverage": "Keyword search after 2026-12-06, all channel types",
-      "failure_fingerprint": null,
-      "query_scope": "\"Blue Cross\" after:2026-11-01, public and private channels, DMs",
-      "last_successful_through": "2026-12-10T17:28:00Z"
-    },
-    "attio": {
-      "resume_cursor": null,
-      "last_attempt_at": "2026-12-03T15:26:00Z",
-      "status": "checked",
-      "window_start": "2026-11-16T00:00:00Z",
-      "window_end": "2026-12-03T15:26:00Z",
-      "coverage": "Company record 208ef43b-8d87-4c55-b5d9-a2d00ba15c99: last interaction Dec 2, next Dec 22. Consistent; no CRM notes read.",
-      "failure_fingerprint": null,
-      "query_scope": "search-records companies bcbsnc.com",
-      "last_successful_through": "2026-12-03T15:26:00Z"
-    }
+ "schema_version": 1,
+ "account_slug": "blue-cross-blue-shield-north-carolina",
+ "company_domain": "bluecrossnc.com",
+ "dossier_path": "outputs/dossier/dossier.md",
+ "baseline_created_at": "2026-11-03T17:01:30.256019+00:00",
+ "last_attempt_at": "2026-12-11T17:10:00Z",
+ "last_complete_check_at": "2026-11-18T13:58:54.583Z",
+ "scope": "both",
+ "sources": {
+  "salesforce": {
+   "query_scope": "Both known Account IDs and Steve WhoId; Task CreatedDate >=2026-07-06,100 row cap; Event StartDateTime >=2026-07-06,50 cap; active/lost opportunities by exact ID",
+   "last_attempt_at": "2026-11-03T16:53:41Z",
+   "last_successful_through": "2026-11-03T16:53:41Z",
+   "status": "checked",
+   "window_start": "2026-07-06",
+   "window_end": "2026-11-03",
+   "resume_cursor": null,
+   "coverage": "9 tasks,2 events,active/lost opportunity fields retrieved; done=true for collections Some tasks were imported October20 with older ActivityDate/CompletedDateTime; actual communication dates retained. No account mutation. Dec 3 run: not reread (no Salesforce connector used); Nov 20 and Nov 25 field refreshes are recorded in updates/.",
+   "failure_fingerprint": null
   },
-  "seen_evidence": [
-    {
-      "provider": "registries",
-      "id_or_url": "sources/research/custom-rebuild/research-evidence.json",
-      "content_hash": null,
-      "event_date": "2026-11-03",
-      "first_seen_at": "2026-11-03T17:01:30.256019+00:00",
-      "evidence_path": "sources/research/custom-rebuild/research-evidence.json"
-    },
-    {
-      "provider": "granola",
-      "id_or_url": "173bc7d3-8685-4038-8f9f-bd5670593f18",
-      "event_date": "2026-11-03",
-      "first_seen_at": "2026-11-04T02:30:50.970009+00:00",
-      "evidence_path": "transcripts/meetings/granola/2026-11-03-steve-fernandes.json"
-    },
-    {
-      "provider": "gong",
-      "id_or_url": "3673016840248745460",
-      "content_hash": null,
-      "event_date": "2026-11-19",
-      "first_seen_at": "2026-12-03T15:26:00Z",
-      "evidence_path": "transcripts/meetings/gong/3673016840248745460.md"
-    },
-    {
-      "provider": "gmail",
-      "id_or_url": "1a23851dee54d976",
-      "content_hash": null,
-      "event_date": "2026-12-02",
-      "first_seen_at": "2026-12-03T15:26:00Z",
-      "evidence_path": "sources/email/2026-12-02-pipeline-review-reschedule.md"
-    }
-  ],
-  "last_run": {
-    "run_id": "2026-12-10T172800Z",
-    "mode": "refresh",
-    "status": "no_material_change",
-    "material_change_count": 0,
-    "report_path": null,
-    "notification_fingerprint": null,
-    "note": "Daily 12:28 PM ET check of Gmail, Calendar, Slack, Granola, repo Gong imports and company news since the 11:05 PM ET Dec 9 run (48h overlap): nothing material. Sources outside this run keep prior boundaries."
+  "gmail": {
+   "status": "checked",
+   "query_scope": "(bcbsnc OR bluecrossnc OR \"Blue Cross NC\" OR \"Steve Fernandes\") after 2026/11/16; Steve and Ryan addresses after 2026/11/20",
+   "coverage": "after:2026/12/08 combined account keyword/domain query (41 threads across accounts); relevant threads read",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "failure_fingerprint": null
+  },
+  "slack-public": {
+   "query_scope": "after:2026-07-05 before:2026-11-05; variants bcbsnc; \"Blue Cross\"; \"Blue Cross\" AND Carolina; \"Steve Fernandes\"",
+   "last_attempt_at": "2026-12-03T15:26:00Z",
+   "last_successful_through": "2026-12-03T15:26:00Z",
+   "status": "checked",
+   "window_start": "2026-11-01T00:00:00Z",
+   "window_end": "2026-12-03T15:26:00Z",
+   "resume_cursor": null,
+   "coverage": "Superseded by the public+private search recorded under slack.",
+   "failure_fingerprint": null
+  },
+  "granola": {
+   "query_scope": "search_meetings Blue Cross NC BCBS Steve Fernandes from 2026-11-16",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "status": "checked",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "coverage": "search_meetings Dec 9–11 plus upcoming",
+   "failure_fingerprint": null
+  },
+  "circleback": {
+   "query_scope": "SearchMeetings domain bcbsnc.com from 2026-11-16",
+   "last_attempt_at": "2026-12-03T15:26:00Z",
+   "last_successful_through": "2026-12-03T15:26:00Z",
+   "status": "checked",
+   "window_start": "2026-11-01T16:53:41Z",
+   "window_end": "2026-12-03T15:26:00Z",
+   "resume_cursor": null,
+   "coverage": "Domain bcbsnc.com filter: 1 meeting (Nov 19, yQASATrrVUHfZ8RqoHwje), notes consistent with Gong. Default connection only.",
+   "failure_fingerprint": null
+  },
+  "gong-standard": {
+   "query_scope": "Both known CRM Account IDs;2026-07-06T00:00Z to2026-11-04T00:00Z;includeSources=true",
+   "last_attempt_at": "2026-11-03T16:53:41Z",
+   "last_successful_through": "2026-11-03T16:53:41Z",
+   "status": "checked",
+   "window_start": "2026-07-06",
+   "window_end": "2026-11-03",
+   "resume_cursor": null,
+   "coverage": "0calls0emails/NO_ACTIVITY_FOUND for both accountIDs Synthesized insight endpoint only; not raw transcript source; no account-wide completeness claim beyond these queried IDs/window",
+   "failure_fingerprint": null
+  },
+  "gong-custom-full-transcript-archive": {
+   "query_scope": "search_calls \"Blue Cross North Carolina\" from 2026-11-16",
+   "last_attempt_at": "2026-12-07T14:10:00Z",
+   "last_successful_through": "2026-12-07T14:10:00Z",
+   "status": "checked",
+   "window_start": "2026-12-02T14:33:00Z",
+   "window_end": "2026-12-07T14:10:00Z",
+   "resume_cursor": null,
+   "coverage": "Archive search_calls from 2026-11-16: only BCBS NC call is 3673016840248745460 (Nov 19), already preserved in transcripts/meetings/gong/.",
+   "failure_fingerprint": null
+  },
+  "nooks-metadata-and-email": {
+   "query_scope": "listCalls by Steve prospect ID",
+   "last_attempt_at": "2026-12-03T15:26:00Z",
+   "last_successful_through": "2026-12-03T15:26:00Z",
+   "status": "checked",
+   "window_start": "2026-11-01T00:00:00Z",
+   "window_end": "2026-12-03T15:26:00Z",
+   "resume_cursor": null,
+   "coverage": "listCalls for prospect bff3b830-4a53-43e8-b8c6-b7db47ae4ea3 from Nov 1: none (last call Oct 26).",
+   "failure_fingerprint": null
+  },
+  "nooks-transcript": {
+   "query_scope": "getCallTranscript and searchCalls for matchedUUID36af71e1-fc06-490f-a383-af631926406d",
+   "last_attempt_at": "2026-11-03T16:53:41Z",
+   "last_successful_through": null,
+   "status": "unavailable",
+   "window_start": "2026-07-06",
+   "window_end": "2026-11-03",
+   "resume_cursor": null,
+   "coverage": "MetadatahasTranscript=true but advertised tools failed backend 'Tool getCallTranscript not found' and analogous searchCalls failure; no transcript text retrieved ",
+   "failure_fingerprint": "nooks-transcript-partial-or-unavailable"
+  },
+  "company-news": {
+   "query_scope": "WebSearch for Blue Cross NC news and announcements, Nov-Dec 2026",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "status": "checked",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "coverage": "Standard web search Dec 11; nothing dated after the prior run",
+   "failure_fingerprint": null
+  },
+  "customer-sheet": {
+   "query_scope": "Live readable workbook projection,49canonical rows; internal only.",
+   "last_attempt_at": "2026-11-03T17:01:30.256019+00:00",
+   "last_successful_through": "2026-11-03T17:01:30.256019+00:00",
+   "status": "checked",
+   "window_start": null,
+   "window_end": "2026-11-03",
+   "resume_cursor": null,
+   "coverage": "Live readable workbook projection,49canonical rows; internal only.",
+   "failure_fingerprint": null
+  },
+  "product-docs": {
+   "query_scope": "Current API docs retrieved; public Atlas documentation unavailable; internal described example preserved.",
+   "last_attempt_at": "2026-11-03T17:01:30.256019+00:00",
+   "last_successful_through": null,
+   "status": "partial",
+   "window_start": null,
+   "window_end": "2026-11-03",
+   "resume_cursor": null,
+   "coverage": "Current API docs retrieved; public Atlas documentation unavailable; internal described example preserved.",
+   "failure_fingerprint": "product-docs-partial"
+  },
+  "clay": {
+   "query_scope": "Four targeted searches,36rows/35providerIDs;7retained contacts; no new paid enrichment.",
+   "last_attempt_at": "2026-11-03T17:01:30.256019+00:00",
+   "last_successful_through": "2026-11-03T17:01:30.256019+00:00",
+   "status": "checked",
+   "window_start": null,
+   "window_end": "2026-11-03",
+   "resume_cursor": null,
+   "coverage": "Four targeted searches,36rows/35providerIDs;7retained contacts; no new paid enrichment.",
+   "failure_fingerprint": null
+  },
+  "deepline": {
+   "status": "unavailable",
+   "query_scope": "Tool discovery",
+   "coverage": "No exposed provider tools.",
+   "last_attempt_at": "2026-11-18T13:58:54.583Z",
+   "last_successful_through": null,
+   "window_start": "2026-11-16T00:00:00Z",
+   "window_end": "2026-11-18T13:58:54.583Z",
+   "resume_cursor": null,
+   "failure_fingerprint": "deepline-unavailable"
+  },
+  "apollo": {
+   "query_scope": "Advertised saved-contact search failed at backend; no successful checkpoint.",
+   "last_attempt_at": "2026-11-03T17:01:30.256019+00:00",
+   "last_successful_through": null,
+   "status": "unavailable",
+   "window_start": null,
+   "window_end": "2026-11-03",
+   "resume_cursor": null,
+   "coverage": "Advertised saved-contact search failed at backend; no successful checkpoint.",
+   "failure_fingerprint": "apollo-unavailable"
+  },
+  "codex-history": {
+   "query_scope": "Existing canonical export and supplemental visible session record; latest full read stalled.",
+   "last_attempt_at": "2026-11-03T17:01:30.256019+00:00",
+   "last_successful_through": null,
+   "status": "partial",
+   "window_start": null,
+   "window_end": "2026-11-03",
+   "resume_cursor": null,
+   "coverage": "Existing canonical export and supplemental visible session record; latest full read stalled.",
+   "failure_fingerprint": "codex-history-partial"
+  },
+  "claude-history": {
+   "query_scope": "Available saved export search only; live history unavailable; see history-coverage.json.",
+   "last_attempt_at": "2026-11-03T17:01:30.256019+00:00",
+   "last_successful_through": null,
+   "status": "partial",
+   "window_start": null,
+   "window_end": "2026-11-03",
+   "resume_cursor": null,
+   "coverage": "Available saved export search only; live history unavailable; see history-coverage.json.",
+   "failure_fingerprint": "claude-history-partial"
+  },
+  "chatgpt-history": {
+   "query_scope": "Available saved exports/app listing scope only; see history-coverage.json.",
+   "last_attempt_at": "2026-11-03T17:01:30.256019+00:00",
+   "last_successful_through": null,
+   "status": "partial",
+   "window_start": null,
+   "window_end": "2026-11-03",
+   "resume_cursor": null,
+   "coverage": "Available saved exports/app listing scope only; see history-coverage.json.",
+   "failure_fingerprint": "chatgpt-history-partial"
+  },
+  "gong": {
+   "status": "checked",
+   "query_scope": "CRM deal 006an00000ygx4NAAQ overlap",
+   "coverage": "Repository Gong imports since prior run (1 new transcript, other account)",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "failure_fingerprint": null
+  },
+  "google-calendar": {
+   "resume_cursor": null,
+   "last_attempt_at": "2026-12-10T17:28:00Z",
+   "status": "checked",
+   "window_start": "2026-12-08T04:05:00Z",
+   "window_end": "2026-12-10T17:28:00Z",
+   "coverage": "list_events Dec 6–24 filtered by account names/domains",
+   "failure_fingerprint": null,
+   "query_scope": "search_events: Blue Cross NC Reducto; BCBS North Carolina Pipeline Review",
+   "last_successful_through": "2026-12-10T17:28:00Z"
+  },
+  "slack": {
+   "resume_cursor": null,
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "status": "checked",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "coverage": "Per-account keyword search after 2026-12-08, all channel types",
+   "failure_fingerprint": null,
+   "query_scope": "\"Blue Cross\" after:2026-11-01, public and private channels, DMs",
+   "last_successful_through": "2026-12-11T17:10:00Z"
+  },
+  "attio": {
+   "resume_cursor": null,
+   "last_attempt_at": "2026-12-03T15:26:00Z",
+   "status": "checked",
+   "window_start": "2026-11-16T00:00:00Z",
+   "window_end": "2026-12-03T15:26:00Z",
+   "coverage": "Company record 208ef43b-8d87-4c55-b5d9-a2d00ba15c99: last interaction Dec 2, next Dec 22. Consistent; no CRM notes read.",
+   "failure_fingerprint": null,
+   "query_scope": "search-records companies bcbsnc.com",
+   "last_successful_through": "2026-12-03T15:26:00Z"
+  },
+  "calendar": {
+   "query_scope": "list_events Dec 8–24 filtered by account names/domains",
+   "last_attempt_at": "2026-12-11T17:10:00Z",
+   "last_successful_through": "2026-12-11T17:10:00Z",
+   "status": "checked",
+   "window_start": "2026-12-08T17:28:00Z",
+   "window_end": "2026-12-11T17:10:00Z",
+   "resume_cursor": null,
+   "coverage": "list_events Dec 8–24 filtered by account names/domains",
+   "failure_fingerprint": null
   }
+ },
+ "seen_evidence": [
+  {
+   "provider": "registries",
+   "id_or_url": "sources/research/custom-rebuild/research-evidence.json",
+   "content_hash": null,
+   "event_date": "2026-11-03",
+   "first_seen_at": "2026-11-03T17:01:30.256019+00:00",
+   "evidence_path": "sources/research/custom-rebuild/research-evidence.json"
+  },
+  {
+   "provider": "granola",
+   "id_or_url": "173bc7d3-8685-4038-8f9f-bd5670593f18",
+   "event_date": "2026-11-03",
+   "first_seen_at": "2026-11-04T02:30:50.970009+00:00",
+   "evidence_path": "transcripts/meetings/granola/2026-11-03-steve-fernandes.json"
+  },
+  {
+   "provider": "gong",
+   "id_or_url": "3673016840248745460",
+   "content_hash": null,
+   "event_date": "2026-11-19",
+   "first_seen_at": "2026-12-03T15:26:00Z",
+   "evidence_path": "transcripts/meetings/gong/3673016840248745460.md"
+  },
+  {
+   "provider": "gmail",
+   "id_or_url": "1a23851dee54d976",
+   "content_hash": null,
+   "event_date": "2026-12-02",
+   "first_seen_at": "2026-12-03T15:26:00Z",
+   "evidence_path": "sources/email/2026-12-02-pipeline-review-reschedule.md"
+  }
+ ],
+ "last_run": {
+  "run_id": "2026-12-11T170700Z",
+  "mode": "refresh",
+  "status": "no_material_change",
+  "material_change_count": 0,
+  "report_path": null,
+  "notification_fingerprint": null,
+  "note": "Salesforce, Circleback, Attio, Nooks, AI chat history and enrichment not checked this run; their boundaries are unchanged."
+ }
 }
