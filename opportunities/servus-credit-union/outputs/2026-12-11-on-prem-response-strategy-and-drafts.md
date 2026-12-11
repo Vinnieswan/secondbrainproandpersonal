@@ -69,7 +69,7 @@ Vinnie
 
 ## Draft 2: Muhammad (new email)
 
-**To:** Muhammad Shalwani · **Subject:** servus + reducto: quick update and a visit
+**To:** Muhammad Shalwani · **Subject:** servus + reducto: quick update and a visit · revised Dec 11 at Vinnie's request with on-site goals drawn from the [Nov 3 Vinnie/Muhammad 1:1](../transcripts/meetings/gong/6469135871897944105.md) ([Granola](https://notes.granola.ai/d/not_xb0ksnovvx6utu))
 
 Hi Muhammad,
 
@@ -77,13 +77,17 @@ A quick update on the treasury project, and a request.
 
 **Where things stand.** Boyan's team has narrowed its focus to a Reducto implementation, and Security finished its assessment this week, recommending a full on-prem deployment. Boyan and Rajat are now working through the budget and Kubernetes resourcing, and we're setting up time with Security to scope it properly.
 
-**How we see it.** On-prem is a bigger first step than one treasury use case would normally need. It's also a platform decision. Once Reducto runs inside Servus, the same deployment can serve loan underwriting, auto financing, and the other document-heavy workflows you raised, like wire applications, without another build. Seen that way, the on-prem investment is small next to what it unlocks.
+**How we see it.** On-prem is a bigger first step than one treasury use case would normally need. It's also a platform decision. Once Reducto runs inside Servus, the same deployment can serve the other business lines without another build. That fits what you described in November: one partner solving the shared document problem once, instead of each team tackling it separately. Seen that way, the on-prem investment is small next to what it unlocks.
 
 **The ask.**
-- Do you have 30 minutes next week to talk about the partnership from here?
-- In January, we'd like to visit Edmonton with [Daniel, title] to meet you and anyone you think should be in the room, Rajat included. We'd walk through what on-prem actually involves, so it's a known quantity rather than a hurdle.
+- Do you have 30 minutes next week to talk about the partnership from here? If you're already out for December, early January works too.
+- In January, we'd like to come to Alberta with [Daniel, title] and hold the leadership session we talked about, with Rajat's treasury result as the starting point. What we'd hope to accomplish:
+  - Walk Rajat and IT through what on-prem actually involves, so it's a known quantity rather than a hurdle.
+  - Meet Kathleen, Robert, Thomas and Dave, and map where the same platform fits their teams.
+  - Pick the next use case together: Stride equipment leasing, wire applications (the 70% that come back today), or card back-office processing.
+  - Agree what a broader partnership looks like, and who needs to be part of that decision.
 
-Does the week of Jan 11 or Jan 18 work?
+Would the week of Jan 11 or Jan 18 work? Happy to send a short agenda ahead of time.
 
 Thanks,
 Vinnie
