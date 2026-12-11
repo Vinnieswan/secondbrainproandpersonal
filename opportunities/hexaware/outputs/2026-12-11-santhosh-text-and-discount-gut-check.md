@@ -1,6 +1,6 @@
 # Hexaware: text to Santhosh and discount gut check (internal)
 
-Prepared Fri Dec 11, 2026 in a Claude chat at Vinnie's request. **The text is an unsent draft.** The pricing section is internal only. Never share it with Hexaware, and never say the platform fee is flexible.
+Prepared Fri Dec 11, 2026 in a Claude chat at Vinnie's request. **Text: Vinnie confirmed in chat on Dec 11 that he sent it to Santhosh. The sent wording wasn't seen and may differ from the draft below.** The pricing section is internal only. Never share it with Hexaware, and never say the platform fee is flexible.
 
 Sources: [Dec 9 commercial call transcript](../transcripts/meetings/granola/2026-12-09-commercial-discussion.md) · [Dec 9 Vinnie/Mel 1:1](https://notes.granola.ai/d/not_qsr833nqxlf677) · [pricing one-pager](2026-12-09-pricing-one-pager.md) · C-0091 (Devin's Dec 8 usage math) · [scorecard](../../../shared/call-coaching-and-feedback/scorecards/vinnie/2026-12-09-hexaware-commercial-not_on2cld80njfdpu.md)
 

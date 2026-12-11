@@ -1,26 +1,27 @@
 # Hexaware — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-09
+## Snapshot — as of 2026-12-11
 
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** Stage 3 Technical & Business Validation · Q1 Best Case · $42,750 · CRM close 2027-01-15. CloseDate 2027-01-15 and Amount $42,750 were written to Salesforce on 2026-12-09 with Vinnie's OK (readback matched). Forecast stays at Best Case because the $42,750 price was presented, not agreed.
-- **Next step:** Santhosh sends the weighted-average Unstructured tier usage (asked for Dec 10, C-0117); Vinnie takes it to leadership for a revised extract rate, then replies to Jith (C-0110) — due 2026-12-10. Also confirm with Deal Desk that the $20 per 1,000 pages agent line can be a plain page rate (C-0091)
-- **Last customer touch:** 2026-12-09 — commercial discussion with Jith and Santhosh ([transcript](transcripts/meetings/granola/2026-12-09-commercial-discussion.md))
+- **Next step:** Santhosh replies to the Dec 11 WhatsApp with the Unstructured tier mix and engineer-days of tuning per POC, or takes the 15-minute Monday (Dec 14) slot Vinnie offered (C-0117); Vinnie then takes it to leadership for a revised number and replies to Jith (C-0110) — due 2026-12-14. Also confirm with Deal Desk that the $20 per 1,000 pages agent line can be a plain page rate (C-0091)
+- **Last customer touch:** 2026-12-11 — WhatsApp text from Vinnie to Santhosh, confirmed sent by Vinnie in chat ([record](sources/whatsapp/2026-12-11-santhosh-tier-mix-nudge.md)); last call 2026-12-09, commercial discussion ([transcript](transcripts/meetings/granola/2026-12-09-commercial-discussion.md))
 - **We owe them:** revised extract-rate answer after the leadership check (C-0110; no number or date promised); roadmap deck, draft to Santhosh first (C-0022, partial); Atlas EU data-residency answers (C-0053); Nov 30 recap email drafted, not seen sent
-- **They owe us:** weighted average of their Unstructured tier usage (Santhosh, C-0117); January client engagements where Reducto could fit (Santhosh, no date, C-0118); purchase board date and approver
+- **They owe us:** weighted average of their Unstructured tier usage plus engineer-days of Unstructured tuning per POC (Santhosh, C-0117; re-asked by text Dec 11); January client engagements where Reducto could fit (Santhosh, no date, C-0118); purchase board date and approver
 - **People:** Jith M (SVP per Granola, CTO in earlier notes; the commercial voice, takes spend to a purchase board) · Santhosh Viswanathan (technical evaluation lead; will send the usage data) · Harshit (hands-on evaluator, not on this call) · budget owner and purchase board members not confirmed
 - **MEDDPICC gaps:** economic buyer and budget owner, purchase board members and date, signer, agreed extract rate, a buyer-confirmed close date in January
 - **Risks:** price gap: Jith cannot spend more than he does on Unstructured (about 1, 1.5 and 3 cents a page, no platform fee) and called the current price "not close"; January only, not Q4, and the Jan 15 date is from internal review, not from Jith; 10K–30K pages a month is a small, internal-POC volume, so an extract discount is hard to justify; Vinnie ran the call without Ryan Clymer (declined); Unstructured contract expiry on Jan 27 gives a natural deadline
-- **Newest source:** [Dec 9 commercial discussion transcript](transcripts/meetings/granola/2026-12-09-commercial-discussion.md)
+- **Newest source:** [Dec 11 WhatsApp to Santhosh](sources/whatsapp/2026-12-11-santhosh-tier-mix-nudge.md) · [Dec 9 commercial discussion transcript](transcripts/meetings/granola/2026-12-09-commercial-discussion.md)
 <!-- snapshot:end -->
 
-## December 11, 2026 — call scored; text to Santhosh drafted; discount gut check (not sent)
+## December 11, 2026 — call scored; text to Santhosh sent; discount gut check (internal)
 - Santhosh's Unstructured tier mix (C-0117, due Dec 10) hadn't arrived in Gmail as of today. WhatsApp wasn't checked; Claude can't see it.
 - The Dec 9 call scored 2.50/5 (5.0/10). The miss: Jith named tuning effort as what he wants to optimize, and it was never quantified. [scorecard](../../shared/call-coaching-and-feedback/scorecards/vinnie/2026-12-09-hexaware-commercial-not_on2cld80njfdpu.md)
-- Drafted a WhatsApp text to Santhosh asking for the tier mix and engineer-days of Unstructured tuning per POC, plus 15 minutes Monday. Unsent. [draft and gut check](outputs/2026-12-11-santhosh-text-and-discount-gut-check.md)
+- Drafted a WhatsApp text to Santhosh asking for the tier mix and engineer-days of Unstructured tuning per POC, plus 15 minutes Monday. Vinnie confirmed in chat that he sent it (the sent wording wasn't seen). [draft and gut check](outputs/2026-12-11-santhosh-text-and-discount-gut-check.md)
 - Internal gut check: Hexaware likely pays Unstructured about $3–7K a year at 240K pages, against the $42,750 quote. Approach: protect the per-page rates, concede the fixed fee as a credit pool, and trade each give. The floor is not yet confirmed with Deal Desk.
+- Salesforce updated: NextStep (auto-log).
 
 ## December 9, 2026 — Commercial discussion with Jith and Santhosh; Salesforce updated
 
