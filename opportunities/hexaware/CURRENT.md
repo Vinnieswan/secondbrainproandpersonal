@@ -16,6 +16,12 @@
 - **Newest source:** [Dec 9 commercial discussion transcript](transcripts/meetings/granola/2026-12-09-commercial-discussion.md)
 <!-- snapshot:end -->
 
+## December 11, 2026 — call scored; text to Santhosh drafted; discount gut check (not sent)
+- Santhosh's Unstructured tier mix (C-0117, due Dec 10) hadn't arrived in Gmail as of today. WhatsApp wasn't checked; Claude can't see it.
+- The Dec 9 call scored 2.50/5 (5.0/10). The miss: Jith named tuning effort as what he wants to optimize, and it was never quantified. [scorecard](../../shared/call-coaching-and-feedback/scorecards/vinnie/2026-12-09-hexaware-commercial-not_on2cld80njfdpu.md)
+- Drafted a WhatsApp text to Santhosh asking for the tier mix and engineer-days of Unstructured tuning per POC, plus 15 minutes Monday. Unsent. [draft and gut check](outputs/2026-12-11-santhosh-text-and-discount-gut-check.md)
+- Internal gut check: Hexaware likely pays Unstructured about $3–7K a year at 240K pages, against the $42,750 quote. Approach: protect the per-page rates, concede the fixed fee as a credit pool, and trade each give. The floor is not yet confirmed with Deal Desk.
+
 ## December 9, 2026 — Commercial discussion with Jith and Santhosh; Salesforce updated
 
 The 9:00 AM ET call ([Granola](https://notes.granola.ai/d/not_on2cld80njfdpu) · [transcript](transcripts/meetings/granola/2026-12-09-commercial-discussion.md)) did not close the gap on price. Vinnie presented the commercial deck at about 20,000 pages a month (Jith: average, 10K–30K, for client POCs and MVPs, credits to be consumed over a period Hexaware chooses). Jith cannot spend more than the current Unstructured cost (about $0.01, $0.015 and $0.03 a page, extraction and rules included, no platform fee) and said the current price is not close; the extract rate is the sticking point, and he did not contest the agent-processing fee because there is no benchmark. Vinnie said extract is a flat per-page rate, that volumes do not justify a discount on their own, and that the platform fee may be hard to move; he asked for a blended tier mix and said he would see what he can do on extraction. No rate or discount was offered.
