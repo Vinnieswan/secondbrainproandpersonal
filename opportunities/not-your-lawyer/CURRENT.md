@@ -6,15 +6,21 @@
 - **Status:** active
 - **Outcome:** won 2026-08-03 — Startup Program Growth, $12.5K; renewal still open
 - **Stage / forecast:** Closed Won New Business 2026-08-03, $12.5K · open renewal "Not Your Lawyer | Renewal | Q3 2027", 1. Discovery, $12.5K, close 2027-08-03, Omitted. No Office SDK opportunity yet
-- **Next step:** Vinnie sends Simon a two-line correction in the same thread, cc Ishita: confirm BAA and zero data retention cover the Office SDK (the Dec 10 email went out with a literal "[CONFIRM…]" line; C-0133) — due 2026-12-11
+- **Next step:** none dated — shared Slack still waits on Simon's workspace details (C-0098). The BAA/Ishita correction was dropped 3:27 PM PT (C-0133 closed; nothing needed with Ishita)
 - **Last customer touch:** 2026-12-08 — Office SDK intro call with Simon, Sam and Jibraan ([note](transcripts/meetings/granola/2026-12-08-office-sdk-intro.md))
 - **We owe them:** Office SDK pricing sheet + agreement copy (C-0096); call notes to Sam (C-0097); connect a shared Slack channel once Simon sends details (C-0098); Ryan's optimization ideas from comparable legal-tech customers (C-0099)
 - **They owe us:** Slack details (Simon); audit of which API features they use (Sam) (C-0098, C-0099)
 - **People:** Simon Chowdhury (business side; signed the existing agreement) · Sam (developer; wants notes for the documents page) · Jibraan Siddiqi (software development, joined October with an ownership role) · Ryan Clymer (Reducto SE)
 - **MEDDPICC gaps:** budget for Office SDK, decision process and date, volumes (they have processed little so far), who signs an add-on
 - **Risks:** pre-launch: Neon Postgres outage delayed MVP ~3 weeks and a GCP migration is pending, so usage stays low; Vinnie told them the existing BAA and ZDR cover backend models, which needs written confirmation; redaction (two copies) is not a productized endpoint; Ishita was not on the call (standing Office SDK rule)
-- **Newest source:** [Office SDK intro, Dec 8 2:00 PM](transcripts/meetings/granola/2026-12-08-office-sdk-intro.md)
+- **Newest source:** Vinnie, Dec 11, 3:27 PM PT (log below)
 <!-- snapshot:end -->
+
+## December 11, 2026, 3:27 PM PT — Ishita follow-up dropped
+
+Vinnie confirmed nothing needed with Ishita. The BAA / zero-retention correction in the Simon thread is dropped. C-0133 closed as not needed. Shared Slack still waits on Simon (C-0098).
+
+Salesforce updated: NextStep (auto-log).
 
 ## December 11, 2026 — weekly review: Dec 10 email to Simon was sent, with an open placeholder
 

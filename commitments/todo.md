@@ -1,20 +1,18 @@
 # Vinnie's Running To-Do List
 
 Live master list covering every bucket: open deals, prospecting follow-ups, unsent drafts, and admin.
-Last updated: Friday, Dec 11, 2026, 2:19 PM PT
+Last updated: Friday, Dec 11, 2026, 3:27 PM PT
 
 Page: https://cursor.com/canvas/store-f39e195f-26dd-4101-b3a1-9adc7a5ded5f/052f90bb-862d-43e7-94b5-67baa7cba674
 
 ## Do this next
-1. **Not Your Lawyer** - Confirm the BAA / zero-retention placeholder, then reply to Simon in-thread cc Ishita.
-2. **Update Mel & Dan** - Servus moved to full on-prem (Dec 23 close is out); Hexaware lands in Q1.
-3. **Rockwell** - Verify the FedRAMP line ("not certified") in the Dec 10 draft to Martin and send with next-week times.
+1. **Update Mel & Dan** - Servus moved to full on-prem (Dec 23 close is out); Hexaware lands in Q1.
+2. **Rockwell** - Vinnie is sending the email to Martin now. Verify the FedRAMP line ("not certified") in the Dec 10 draft and send with next-week times.
 
 ## Open Opps & Live Deals
-1. **Not Your Lawyer** (URGENT) - Last night's email to Simon left in `[CONFIRM: BAA and zero data retention cover the Office SDK]`; confirm and reply in-thread cc Ishita.
-2. **Update Mel & Dan** (today) - Servus moved to full on-prem (Dec 23 close date is out; Boyan OOO next week) and Hexaware lands in Q1.
-3. **Rockwell** (today - reconvene day) - Verify FedRAMP line ("not certified") in Dec 10 draft to Martin, send with next-week times, delete Dec 8 duplicate.
-4. **Dodge / Revantage / Group 1001** (decision today) - No replies; decide Close-Lost for Revantage & Group 1001; send Dodge push or close-lost.
+1. **Update Mel & Dan** (today) - Servus moved to full on-prem (Dec 23 close date is out; Boyan OOO next week) and Hexaware lands in Q1.
+2. **Rockwell** (sending now) - Vinnie is sending the email to Martin now. Verify FedRAMP line ("not certified") in Dec 10 draft, send with next-week times, delete Dec 8 duplicate.
+3. **Dodge / Revantage / Group 1001** (decision today) - No replies; decide Close-Lost for Revantage & Group 1001; send Dodge push or close-lost.
 
 ## Prospecting Follow-ups
 1. **Lalit Tanwar (FM Global)** - Cold-called; agreed to a meeting (Wed Jan 6, 12:00 PM ET invite out); call-specific follow-up draft ready in chat (one tap).
@@ -29,6 +27,7 @@ Page: https://cursor.com/canvas/store-f39e195f-26dd-4101-b3a1-9adc7a5ded5f/052f9
 3. **Ashok Chennuru gift creative** - Confirm status for Livia.
 
 ## Done Today (Fri Dec 11)
+- [x] Not Your Lawyer: Vinnie confirmed nothing needed with Ishita; dropped (3:27 PM PT).
 - [x] Servus: Boyan reply done; Vinnie updating Mel & Dan (2:19 PM PT).
 - [x] WPP: Check Values review and Hemant update done (2:19 PM PT).
 - [x] NextEra: called Sofie, no response — dropped trial (2:19 PM PT).

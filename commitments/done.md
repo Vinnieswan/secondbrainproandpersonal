@@ -5,6 +5,7 @@ Seeded 2026-12-03 from the Nov 19 – Dec 3 backfill (items closed before tracki
 
 ## Closed after tracking began
 
+- **C-0133 · Not Your Lawyer: send Simon the written BAA/ZDR answer for the Office SDK (and add Ishita)** — not needed. Vinnie confirmed nothing needed with Ishita; dropped 3:27 PM PT. [Not Your Lawyer log](../opportunities/not-your-lawyer/CURRENT.md)
 - **C-0111 · NextEra: enable trial access for Sofie and Alex and confirm the 15-minute setup** — closed 2026-12-11, 2:19 PM PT · Vinnie called Sofie, got no answer, and decided not to provision the trial. [NextEra log](../opportunities/nextera-energy/CURRENT.md)
 - **C-0135 · WPP: review Ryan's "Check Values" results and send Hemant the Teams correction (Nordic, not NMS)** — closed 2026-12-11, 2:19 PM PT · Vinnie marked the Check Values review and the Hemant update done. The Teams message was not re-read here. Nordic export still outstanding. [WPP log](../opportunities/wpp/CURRENT.md)
 - **C-0076 · Plante Moran: review Devin's landing page and send it to Fred** — sent 2026-12-07 7:01 PM ET · Vinnie emailed Fred the interactive page plus two agent demos; the Dec 11 follow-up quotes the original in the same thread (Gmail Sent, `1a25391efd9e584b` / `1a266d5e9b9e101e`). Closed in the Dec 11 weekly review.
