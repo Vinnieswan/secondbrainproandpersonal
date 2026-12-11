@@ -1,6 +1,6 @@
 # Servus Credit Union Reducto Account Dossier
 
-**Prepared November 2, 2026 · Updated December 11, 2026 (deal-state note in §0 only) · Internal account planning · Official domain: [servus.ca](https://servus.ca/)**
+**Prepared November 2, 2026 · Updated December 11, 2026 (deal-state note in §0; lending volume estimate in §2) · Internal account planning · Official domain: [servus.ca](https://servus.ca/)**
 
 Servus offers a broad expansion opportunity, but the strongest starting point is already defined: turn borrower financial statements and credit applications into cited, standardized data for Treasury and credit-risk work. Prove that foundation against Azure Document Intelligence, then expand into repeatable Atlas workflows and document agents that investigate exceptions and draft work for review.
 
@@ -76,6 +76,21 @@ The Q3 statements show gross loans and leases of approximately $27.313 billion: 
 The FY2025 consolidation note identifies wholly owned Servus Wealth Strategies, Servus Registries, Stride Capital, and Servus Halal; an 81% interest in Alberta Central; and a debit Mastercard joint arrangement with Everlink. Alberta Central is a separate regulated entity with restrictions on Servus's access to its assets. [FY2025 statements, printed pages 12 and 68](https://servus.ca/media/jakbelds/cons_financialstatements_final-signed_2510.pdf).
 
 Lending generally earns financing income; deposits fund lending and support fee relationships. Wealth, insurance distribution, registry work, and institutional services have fee or other-income mechanisms, but their individual economics are not separately quantified here. Partner commissions, revenue shares, and exact segment profitability require Servus confirmation.
+
+### Estimated yearly lending volume (added December 11, 2026)
+
+**These counts are Reducto estimates, not Servus figures.** Servus does not publish loan origination counts. The estimates below divide the published Q3 FY2026 loan balances above by assumed average loan sizes and assumed yearly turnover. Assumed sizes could be off by a factor of 2, so confirm real application volumes and pages per file with Servus before using them in a business case.
+
+Published context: 600,000+ members and branches in 80+ communities ([FY2025 MD&A](https://servus.ca/media/2wyfuk0r/2025_11-mda-report.pdf)). Loans and leases grew about $1.2B in FY2025, but that figure comes from a [secondary summary](https://briefglance.com/articles/servus-hits-40b-milestone-amid-albertas-economic-rebound) and is not checked against the audited statements; see also the [FY2025 results release](https://servus.ca/newsroom/2026/servus-surpasses-40-billion-in-assets-under-management-in-fiscal-2025). Net growth understates new lending because payoffs and amortization are replaced too. No current employee count was found; the last public figure (about 2,200, 2018) predates the connectFirst merger.
+
+| Portfolio (gross balance) | Assumptions | Est. loans outstanding | Est. new loans per year | Est. renewals and annual reviews per year |
+|---|---|---|---|---|
+| Residential mortgages ($13.6B) | Average balance about $275K, average new loan about $350K, 12–18% of book newly originated each year, mostly 5-year terms | about 50K | 5–7K | about 10K renewals |
+| Commercial, agriculture and Stride leases ($12.0B) | Mix of large agricultural and commercial loans and small equipment leases; 20–25% of book originated each year | 20–30K | 4–8K | 15–25K annual reviews that need financial statements |
+| Consumer, including dealer auto ($1.7B) | Average about $25K; loans turn over in 3–5 years | about 70K | 15–30K | small |
+| **Total** | | | **about 25–45K** | **60–90K credit decisions counting renewals and reviews** |
+
+Cross-check: Boyan's stated Treasury volumes are a 50–75K document backfill and an estimated 5–10K financial statements a year ([MEDDPICC refresh](../../updates/2026-11-02-medpicc-refresh.md)). That is one slice of the commercial annual-review flow above, which suggests mortgage underwriting, commercial reviews and dealer auto financing together carry roughly 10–20 times the document volume of the current scope. Questions to confirm with Servus: yearly applications by product, renewals that need full re-underwriting, and average pages per file.
 
 ### Coverage map
 
