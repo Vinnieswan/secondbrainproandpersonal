@@ -1,6 +1,6 @@
 # Servus Credit Union Reducto Account Dossier
 
-**Prepared November 2, 2026 · Updated December 11, 2026 (deal-state note in §0; lending volume estimate in §2) · Internal account planning · Official domain: [servus.ca](https://servus.ca/)**
+**Prepared November 2, 2026 · Updated December 11, 2026 (deal-state note in §0; lending volume and page estimates in §2) · Internal account planning · Official domain: [servus.ca](https://servus.ca/)**
 
 Servus offers a broad expansion opportunity, but the strongest starting point is already defined: turn borrower financial statements and credit applications into cited, standardized data for Treasury and credit-risk work. Prove that foundation against Azure Document Intelligence, then expand into repeatable Atlas workflows and document agents that investigate exceptions and draft work for review.
 
@@ -90,7 +90,26 @@ Published context: 600,000+ members and branches in 80+ communities ([FY2025 MD&
 | Consumer, including dealer auto ($1.7B) | Average about $25K; loans turn over in 3–5 years | about 70K | 15–30K | small |
 | **Total** | | | **about 25–45K** | **60–90K credit decisions counting renewals and reviews** |
 
-Cross-check: Boyan's stated Treasury volumes are a 50–75K document backfill and an estimated 5–10K financial statements a year ([MEDDPICC refresh](../../updates/2026-11-02-medpicc-refresh.md)). That is one slice of the commercial annual-review flow above, which suggests mortgage underwriting, commercial reviews and dealer auto financing together carry roughly 10–20 times the document volume of the current scope. Questions to confirm with Servus: yearly applications by product, renewals that need full re-underwriting, and average pages per file.
+Cross-check: Boyan's stated Treasury volumes are a 50–75K document backfill and an estimated 5–10K financial statements a year ([MEDDPICC refresh](../../updates/2026-11-02-medpicc-refresh.md)). That is one slice of the commercial annual-review flow above. By pages, all lending use cases together come to roughly 40 times the current scope (see the page estimate below; an earlier version of this section said 10–20 times by document count, which understated it because loan files are much longer than single statements). Questions to confirm with Servus: yearly applications by product, renewals that need full re-underwriting, and average pages per file.
+
+### Estimated pages per loan and yearly page volume (added December 11, 2026)
+
+**Reducto estimates, not Servus figures.** Pages per file come from typical Canadian loan file contents. The one Servus measurement is the Phase 2 financial statements: 8 statements, 192 pages (5, 7, 7, 8, 9, 31, 36 and 89 pages; about 24 on average, median about 8.5). The current proposal assumes 10 pages per financial statement and 20 per credit application, about 90K pages a year ongoing and 300K in the backfill.
+
+| Use case | Typical file contents | Pages per file | Files a year | Pages a year |
+|---|---|---|---|---|
+| New mortgage | Application, credit report, income documents (T4s, pay stubs, NOAs; T1 returns if self-employed), 90 days of bank statements, purchase agreement, appraisal, insurer documents, commitment letter, lawyer and title package | 100–200 | 5–7K | 0.5–1.4M |
+| Mortgage renewal | Renewal agreement, sometimes updated income | 10–20 | about 10K | 0.1–0.2M |
+| New commercial or agriculture loan | Credit application, 3 years of statements, T2 returns, guarantor net worth and T1s, appraisal, rent roll and leases, projections, security documents (GSA, collateral mortgage, guarantees); commercial real estate with an environmental report reaches 300–600 | 150–400 | 2–4K | 0.3–1.6M |
+| Equipment lease (Stride) | Application, invoice, lease agreement, PPSA registration, insurance, sometimes statements | 20–50 | 2–4K | 0.04–0.2M |
+| Commercial annual review | New statements, covenant certificate, review write-up, interim statements, receivables aging, borrowing base, insurance | 40–80 | 15–25K | 0.6–2.0M |
+| Consumer and dealer auto | Application, credit report, bill of sale, sales contract, proof of income, ID, insurance | 15–35 | 15–30K | 0.2–1.0M |
+| **Total** | | **about 55–70 per decision** | **about 50–80K** | **about 2–6M (midpoint 3.5M)** |
+
+- **Compared with today:** the 3.5M midpoint is about 40 times the 90K pages a year in the current Treasury scope.
+- **Rough commercial size, not a quote:** under the current proposal's structure ($25K base plus $20 per 1,000 pages), 2–6M pages is about $65K–$145K a year, about $95K at the midpoint. Volume discounts and parse-only pages would change this.
+- **Largest sources:** commercial annual reviews and new mortgages, about 60% of the midpoint. Commercial reviews extend directly from what Boyan is testing now.
+- **Least certain:** commercial real estate file sizes, how many renewals are fully re-underwritten, and which documents (for example credit reports) already arrive as structured data. Ask Servus for pages per file by product.
 
 ### Coverage map
 
