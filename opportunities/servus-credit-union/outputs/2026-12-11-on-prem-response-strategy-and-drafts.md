@@ -46,7 +46,7 @@ Before anyone repeats a figure, settle with Mel or Deal Desk how on-prem pricing
 
 ## Draft 1: reply to Boyan (in thread "quick 1/1 tomorrow?")
 
-**To:** Boyan Marinov · **Reply to:** `1a26575ecb6edb1b` · revised again Dec 11 at Vinnie's request: introduces Jingsong Wang properly (Boyan hasn't met him) and tightens the note
+**To:** Boyan Marinov · **Reply to:** `1a26575ecb6edb1b` · revised again Dec 11 at Vinnie's request: introduces Jingsong Wang properly (Boyan hasn't met him) and tightens the note. **Not yet in Gmail:** the draft open in Gmail saved over this update; re-apply it once that window is closed.
 
 Hi Boyan,
 
