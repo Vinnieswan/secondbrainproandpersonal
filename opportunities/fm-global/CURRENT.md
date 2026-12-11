@@ -16,6 +16,10 @@
 - **Newest source:** [Dec 8 Atlas ABM research](research/2026-12-08-atlas-abm.md)
 <!-- snapshot:end -->
 
+## December 10, 2026 — self-reminder to follow up with Jaap
+
+During the PG blitz Vinnie left himself a Slack note at 2:59 PM PT to follow up with Jaap at FM, and at 3:16 PM PT "main thing all fm tenants" ([self-DM](https://reductoai.slack.com/archives/D0B8YESURQA/p1796943564045149)). Who Jaap is, and whether this came from a blitz call, is not recorded here. Tracked as C-0130.
+
 ## December 8, 2026 — Atlas ABM research filed
 
 [Research note](research/2026-12-08-atlas-abm.md). Nothing sent. Gallant and fast-track claims were already in older research. New against this snapshot: the Feb 2 2026 Claims Journal account (automate statutory filing, started with OCR, implementation into 2027; fast-track under $150K cut cycle time from about 180 days to about 90) and the Nimble Gravity case study (six agents, 300+ fields, "extending to claims and impairment"). Tara Long is named SVP and CIO in public FM material. The 67-person list stays in the Atlas seed.

@@ -16,6 +16,10 @@
 - **Newest source:** [Dec 10 Gong transcript](transcripts/meetings/gong/5301785588687446795.md)
 <!-- snapshot:end -->
 
+## December 10, 2026 — Grace's post-call notes (Slack)
+
+Grace's rundown in [#internal-instead, 3:53 PM PT](https://reductoai.slack.com/archives/C0C2LK3AEJ2): autorouter shows 40–60% cost reduction with a small accuracy hit; they are 35% through the $240K commit at 25% of term and expect to burn it all; free self-serve onboarding launches in January and audit expansion is planned. Tax season: 50–100x peaks (up to 150x) in the two weeks before April 15; they prefer queuing on r-1 mini (5–30 min delay OK) over escalating to r-1, and pushed back on a flat +$25K platform fee for 2x capacity. Yes to a case study (Grace intros Adel). Grace to Vinnie at 4:12 PM PT: Michael is comfortable with the headroom and would rather pay a platform fee for bespoke peak options than shift committed spend ([thread](https://reductoai.slack.com/archives/C0C2LK3AEJ2)). Grace also asked Deal Desk (Ibrahim, Elliot) at 2:26 PM PT whether $25K of commit could move to the platform fee for Enterprise at flat $265K TCV ([#deal-desk](https://reductoai.slack.com/archives/C0B8QJ7796D)). Grace owns the follow-up.
+
 ## December 10, 2026 — Call with Michael and Ashwin (Gong)
 
 Grace (CSM) and Joseph (SE) met Michael Bergman and Ashwin Kumar, 3:01 PM PT, 34 min. [Full transcript](transcripts/meetings/gong/5301785588687446795.md). Customer statements below unless marked.

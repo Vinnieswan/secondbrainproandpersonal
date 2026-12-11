@@ -1,20 +1,24 @@
 # Marsh — workspace context
 
 <!-- snapshot:start -->
-## Snapshot — as of 2026-12-08
+## Snapshot — as of 2026-12-10
 
 - **Status:** active
 - **Outcome:** open
-- **Stage / forecast:** prospecting · first discovery/demo with Clive Foley (MMA) booked Dec 15, 11 AM ET · no Salesforce opportunity verified · not in the Dec 4 forecast
-- **Next step:** Vinnie meets Arth to prepare doc-agent use cases and rehearse the policy demo for the Dec 15 call (C-0024) — due 2026-12-11
+- **Stage / forecast:** prospecting · first discovery/demo with Clive Foley (MMA) booked Tue Dec 15, 11 AM ET (8 AM PT) · no Salesforce opportunity verified · not in the Dec 4 forecast
+- **Next step:** hold a 20–30 min internal pre-call sync and add Ryan Clymer to the Dec 15 call (C-0127, C-0128) — due 2026-12-14; then run discovery-first on Dec 15 with a pre-built doc-agent UI artifact, not a live agent run
 - **Last customer touch:** 2026-11-12 — Clive Foley LinkedIn reply to the Insurance SDR '26 sequence, on or before this date ([Nooks finding in the log](#december-2-follow-up--clives-mid-level-email-skipped)); Dec 15 invite acceptance pending as of Dec 3
-- **We owe them:** Dec 15 discovery and demo (policy classification / endorsement location); James to confirm invite details
+- **We owe them:** Dec 15 discovery and demo (policy quote comparison / claims advocacy packages, rulebook-driven extraction with source page and rule per value); James to confirm invite details
 - **They owe us:** Clive's acceptance of the Dec 15 invite (pending as of Dec 3)
-- **People:** Clive Foley (Director of AI Engineering, MMA; first contact) · champion not confirmed · decision maker not confirmed · technical owner not confirmed
+- **People:** Clive Foley (Director of AI Engineering, MMA; first contact) · champion not confirmed · decision maker not confirmed · technical owner not confirmed · internal: Arth Bohra (doc agents), Ryan Clymer (discovery)
 - **MEDDPICC gaps:** all: metrics, economic buyer, decision criteria and process, paper process, confirmed pain, champion; competition seen only in public posts (testing TypeSafe System One)
 - **Risks:** single thread into a large enterprise; MMA builds in-house and is already testing a cheaper classification model; six Marsh Mid Level step-1 emails went out Dec 7, and the rest of that ready set was not part of this check. Sam Attwood is out until late January; his auto-reply points to Janice Dawkins
-- **Newest source:** Salesforce email Tasks, Dec 7, 11:40–11:52 AM ET (6 step-1 sends)
+- **Newest source:** [Arth prep meeting, Dec 10](../../internal/meetings/2026-12-10-marsh-doc-agents-arth.md) (Granola `not_u6aiip89l6o7ly`)
 <!-- snapshot:end -->
+
+## December 10, 2026 — Doc-agent prep with Arth (C-0024 done)
+
+Vinnie and Arth met at 1:45 PM PT ([Granola](https://notes.granola.ai/d/not_u6aiip89l6o7ly) · [note](../../internal/meetings/2026-12-10-marsh-doc-agents-arth.md)). Decisions: discovery first on Dec 15 (let Clive state his pain in his own words), then map to use cases; no live agent run, show a pre-built UI with each value's source page and the rulebook rule behind it. Top use cases: policy quote comparison and claims advocacy packages. Ryan Clymer to be added to lead discovery; a 20–30 min internal sync before the call. Vinnie posted the updated use-case doc (Google Doc + markdown) to Arth and Ryan at 3:45 PM PT ([group DM](https://reductoai.slack.com/archives/C0CB86YMGBF/p1796946320399379)).
 
 ## December 10, 2026 — Doc Agents brief for Arth expanded
 
