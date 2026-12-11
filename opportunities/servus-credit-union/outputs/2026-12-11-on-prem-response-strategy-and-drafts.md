@@ -1,6 +1,6 @@
 # Servus: response to Security's on-prem recommendation (Dec 11, 2026)
 
-Drafts for Vinnie's review. Nothing has been sent or saved to Gmail.
+Drafts for Vinnie's review. Both are saved as Gmail drafts (Boyan: `r-1797070214131197798` in thread `1a261fbade77b44c`; Muhammad: `r1163857094096466917`). Not sent.
 
 **Trigger:** [Boyan's email, Dec 11, 9:15 AM ET](../sources/email/2026-12-11-boyan-security-recommends-on-prem.md). On Dec 10 Security recommended full on-prem. Boyan now has to check budget and Kubernetes resourcing. He is out today and all next week. Rajat is back Mon Dec 14, and Boyan will talk to him next week.
 
