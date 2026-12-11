@@ -10,7 +10,7 @@ Vinnie reversed the earlier LEA-only decision: the landing page now carries the 
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** open Vinnie-owned opportunity "Plante Moran | New Business | Q1 2027" (`006an000011BPRrAAO`). Stage, amount and forecast category were not in this update. The Dec 4 Q4/Q1 snapshot and the dossier had said none verified
-- **Next step:** Vinnie calls Fred (by Mon Dec 14) to get a named tax owner and push for an onsite Wed Dec 16. The Dec 7 email (asking for Dec 10/11) has no reply ([talk track](outputs/2026-12-11-fred-call-talk-track.md); C-0049)
+- **Next step:** Dec 11 call went unanswered. Send the drafted follow-up (`1a266c5c27520bf3`; Big Four proof, Detroit onsite Wed Dec 16 or Jan 5/6) by Mon Dec 14, after EY owner OK. The Dec 7 email has no reply ([talk track](outputs/2026-12-11-fred-call-talk-track.md); C-0049)
 - **Last customer touch:** 2026-12-03 — discovery call with Fred De Letter ([Gong transcript](transcripts/meetings/gong/5538403571705691608.md))
 - **We owe them:** EY owner sign-off is still not on record. The follow-up "peer examples and two agent demos" was sent Dec 7 at 10:01 PM ET (`1a253999c5756b0a`). The older Dec 3 draft (`1a23ddcd64ec3b87`) is still in Gmail and was not deleted
 - **They owe us:** sample docs, intros to others in his org, confirmation of a Dec 9 or 10 follow-up (C-0049)
@@ -19,6 +19,10 @@ Vinnie reversed the earlier LEA-only decision: the landing page now carries the 
 - **Risks:** EY and Baker Tilly appear anonymized but recognizably on the landing page without reference clearance (EY owner sign-off not obtained); incumbent is frontier LLMs on Azure in Fred's own harness and he's satisfied with extraction; Fred asked for the note-taker to stop at 16:42, so nothing after that point may be quoted
 - **Newest source:** Gmail recheck Dec 11. No reply from Fred to `1a253999c5756b0a` (sent Dec 7)
 <!-- snapshot:end -->
+
+## December 11, 2026 PM | No answer on the call; follow-up email drafted (not sent)
+
+Vinnie called Fred and got no answer. A reply on the Dec 7 thread is in Gmail Drafts (`1a266c5c27520bf3`), [copy](sources/email/2026-12-11-draft-1a266c5c27520bf3.md). It leads with an anonymized Big Four firm finalizing an agreement to run Reducto in its own Azure tenant for tax, and asks for a Detroit onsite on Wed Dec 16, with Jan 5 or 6 as the fallback. Support: #deal-desk on Dec 3 and Dec 9 shows the firm in final contracting with items still open. "Ahead of this tax season" is inferred, not sourced. EY owner sign-off for any mention is still not on record. **Not sent.**
 
 ## December 11, 2026 | Talk track for a call to Fred; Wednesday onsite ask
 
