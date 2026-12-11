@@ -18,6 +18,8 @@ A few updates since we spoke:
 
 On your numbers, the prize is the roughly €80K Manila cost, plus up to 5,625 broker hours a year if checking gets to 30 seconds.
 
+It also fits where DHL is heading. On the Q3 call in November, the Group tied AI to growing without adding resources at the same rate (Smart for Growth), kept the Fit for Growth focus on cost, and set Global Forwarding the goal of turning more gross profit into operating profit. Taking rekeying out of customs entry and cutting broker checks from minutes to seconds puts that into practice in one country: more clearances from the same team, at a lower cost per entry.
+
 Could we take 20 minutes before New Zealand breaks for the holidays, ideally with whoever is running the iCAP and Australian trials? Tuesday Dec 15 or Wednesday Dec 16 at 3:30 PM ET works for me (9:30 AM Wednesday or Thursday your time). I'd also like to hear how the Australian trial is going.
 
 Thanks,
@@ -33,4 +35,5 @@ Vinnie
 - **NDA for DGF NZ is not confirmed.** If Todd sends real clearances, check whether DHL's existing NDA covers Global Forwarding NZ first.
 - **Data residency** comes from the reducto.ai/pricing plan features read on Dec 8 (EU/AU endpoints). Australia is not New Zealand; don't promise NZ hosting.
 - **Times:** Dec 15 and Dec 16, 3:30–4:00 PM ET were free on Vinnie's calendar on Dec 11. 3:30 PM ET = 9:30 AM NZDT the next day.
+- **Strategy paragraph (added Dec 11 at Vinnie's request)** paraphrases DHL's Nov 5, 2026 Q3 earnings material, summarized in [latest earnings initiatives](2026-11-20-latest-earnings-key-initiatives.md): Smart for Growth and AI productivity ([CFO presentation p. 5](https://reporting-hub.group.dhl.com/ecomaXL/files/DHL-Group-Q3-2026-Earnings-Presentation.pdf#page=5)); Fit for Growth cost discipline and DGF gross-profit conversion (partial third-party call transcript). These are Group and division priorities, not Todd's verified KPIs. No quotation marks, because the call transcript is partial and third-party.
 - **Figures** are Todd's own estimates from the Nov 17 call (€80K Manila cost; 75,000 clearances; 5 min → 30 s releases 5,625 hours). They are capacity, not validated savings.
