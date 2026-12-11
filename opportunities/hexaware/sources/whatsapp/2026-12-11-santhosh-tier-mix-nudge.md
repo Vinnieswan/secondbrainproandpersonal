@@ -1,11 +1,12 @@
 # WhatsApp: Vinnie to Santhosh, Dec 11, 2026 (sent)
 
 - **Provider:** WhatsApp (not readable by Claude)
-- **Event time:** 2026-12-11, afternoon ET (exact time unknown)
-- **Recorded:** 2026-12-11, from Vinnie's confirmation in a Claude chat: "okay sent him the messge"
-- **Coverage:** the sent message wasn't seen. Below is the draft Vinnie was given just before he confirmed. The sent wording may differ.
+- **Event time:** 2026-12-11, ~11:54 AM PT
+- **Recorded:** 2026-12-11. Vinnie confirmed the send in chat and supplied this as the message that went out.
+- **Coverage:** exact sent text, as given. Status: sent. Waiting on Santhosh's reply. Offered 15 minutes Monday, Dec 14, if easier to talk.
+- **Earlier note:** a prior record said the sent wording had not been seen and kept the draft. This is that same text, now confirmed as what was sent.
 
-## Draft as given
+## Message sent
 
 > Hi Santhosh, hope the week's been good. I'm working on the extraction number for Jith and want to make the strongest case internally. Two quick things would help:
 > 1. Roughly how your Unstructured pages split across fast / rich text / VLM on recent runs
