@@ -1,6 +1,6 @@
 # Accounts board
 
-Generated Fri Dec 11, 2026 12:10 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
+Generated Fri Dec 11, 2026 1:09 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
 
 **69 accounts:** active 24 · nurture 6 · paused 1 · closed 20 · stub 17 · program 1
 
@@ -42,7 +42,7 @@ Generated Fri Dec 11, 2026 12:10 PM ET by `scripts/snapshots.py board` from the 
 | [wpp](opportunities/wpp/CURRENT.md) | 3. Technical & Business Validation · Q1 2027 Best Case · $1… | Review Ryan's unpublished "Check Values" results with him and post the Teams correction t… | 2026-12-11 | 2026-12-10 |
 | [gw-inc](opportunities/gw-inc/CURRENT.md) | GW Inc - Land · $25,000 · 2. Scope · Pipeline · close 2027-… | Snoozed by Vinnie 2026-12-09; revisit 2026-12-14 | 2026-12-14 | 2026-12-08 |
 | [marsh](opportunities/marsh/CURRENT.md) | prospecting · first discovery/demo with Clive Foley (MMA) b… | hold a 20–30 min internal pre-call sync and add Ryan Clymer to the Dec 15 call (C-0127, C… | 2026-12-14 | 2026-11-12 |
-| [mtm](opportunities/mtm/CURRENT.md) | expansion of an existing customer (won 2025-12-04). Salesfo… | CSM owns the renewal; Vinnie not tracking | 2026-12-15 | 2026-12-09 |
+| [mtm](opportunities/mtm/CURRENT.md) | expansion of an existing customer (won 2025-12-04). Salesfo… | Renewal: CSM owns it; Vinnie not tracking — MTM's Enterprise response due 2026-12-15 (C-0… | 2026-12-15 | 2026-12-11 |
 | [servus-credit-union](opportunities/servus-credit-union/CURRENT.md) | 3. Technical & Business Validation · Q4 Best Case · $32,800… | wait for Boyan to check budget and Kubernetes resourcing for full on-prem and consult Raj… | 2026-12-18 | 2026-12-11 |
 | [blue-cross-blue-shield-north-carolina](opportunities/blue-cross-blue-shield-north-carolina/CURRENT.md) | 2. Scope (Salesforce Nov 20) · forecast category and amount… | Reconfirm with Steve around Dec 17–18, then run the pipeline review with the public-sampl… | 2026-12-22 | 2026-12-02 |
 | [ascent-funding](opportunities/ascent-funding/CURRENT.md) | Closed Won (Q4 Closed, $26K) · now in implementation: buyer… | none dated — get Chris/Sid's review date and their edited schemas/field definitions on Jo… | — | 2026-12-03 |

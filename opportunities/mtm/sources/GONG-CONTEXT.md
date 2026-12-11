@@ -124,3 +124,31 @@ Gong-indexed next steps (historical; completion unverified):
 
 - Vinnie will send the enterprise plan quote, rate card details, and relevant supporting information to the MTM team. — source seconds [584.3359985351562, 827.0059814453125, 924.7559814453125]
 - Katie, Max, and Jeffrey will hold an internal discussion regarding the enterprise plan and provide feedback to Vinnie early next week. — source seconds [811.1859741210938, 911.676025390625]
+
+<!-- gong-archive-revision:4683622a2848fc010b9d06d66eae54b28771d0de4febc1190713de13a2c013ae -->
+# MTM — historical Gong source context
+
+Imported 2026-12-11T18:08:21.264Z. These are Gong-generated summaries, not newly verified deal status. Later customer evidence takes precedence. Seller product/pricing claims are historical statements, not validated commitments. Follow the full transcripts for speaker attribution and timestamps. An action mentioned on a call is not evidence it was completed.
+
+## 2026-12-11T09:29:50-08:00 — MTM <> Reducto Connect
+
+[Full available transcript](../transcripts/meetings/gong/3552135990722174108.md) · [Original Gong call](https://us02-20917.app.gong.io/call?id=3552135990722174108)
+
+Gong-generated summary: Vinnie from Reducto, along with Amanda and Aaron from MTM, discussed scaling their document extraction process to accommodate 11 agencies. Vinnie recommended implementing a classification endpoint to improve efficiency, and he committed to delivering the current build for testing by the afternoon. The parties agreed to utilize a Microsoft Teams channel to facilitate ongoing support and future schema development.
+
+- Project Delay: Vinnie apologized for the delay in responding to Amanda regarding the enterprise plan upgrade and the form extraction requirements.
+- Use Case Scope: Amanda confirmed the use case involves extracting specific fields from forms submitted by various agencies, with more than three agencies expected to be involved.
+- Scalability Advice: Vinnie advised implementing a classify or split endpoint to route documents to agency-specific schemas, noting that a single large schema would not be scalable as the number of agencies grows.
+- Demonstration Results: Vinnie demonstrated a schema that successfully extracts required fields from forms for Access Services, RIPTA, and MTS.
+- Complex Data Handling: Vinnie highlighted the model's ability to handle complex data, such as identifying specific checkbox selections within a table structure.
+- Model Intelligence: Vinnie explained that the model can infer intended data points even when wording varies, such as recognizing "DOB," "date of birth," or "birth date" as the same field.
+- Document Flexibility: Amanda noted that the solution addresses their previous blocker regarding documents arriving in different page orders, as the model focuses on matching questions to answers.
+- Communication Plan: Vinnie and the team will utilize a Teams channel to communicate asynchronously and assist with adding additional organizations to the system.
+- Testing Strategy: Aaron suggested that they can test the machine learning wrapper on their end to see if it maps fields correctly, even if they do not immediately add all 11 agencies.
+- Next Steps: Vinnie committed to having someone review the schema and sending it to Amanda by the afternoon.
+
+Gong-indexed next steps (historical; completion unverified):
+
+- Vinnie will review the schema for the three agencies and send it to Amanda and Aaron by the afternoon today. — source seconds [602.6640014648438]
+- Vinnie will set up a Teams channel with Amanda Rose to facilitate async communication and project updates. — source seconds [497.3240051269531, 602.6640014648438]
+- Amanda will gather the specific requirements for the remaining eight agencies. — source seconds [257.6340026855469]

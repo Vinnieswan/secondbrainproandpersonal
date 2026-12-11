@@ -6,15 +6,24 @@
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** expansion of an existing customer (won 2025-12-04). Salesforce "MTM | Renewal | Q4 2026" is the CSM's: $40,194, close 2026-12-31, 1. Discovery, forecast Omitted (read 2026-12-09 2:25 PM ET). Not re-staged here
-- **Next step:** CSM owns the renewal; Vinnie not tracking — due 2026-12-15 (C-0107; CSM follows up). Vinnie's own Fri Dec 11, 12:30 PM ET "MTM <> Reducto Connect" with the transit team is on: Amanda McAtee accepted (Dec 11), Aaron Ammon has not replied. Amanda sent per-org application-form requirements for the transit pipeline, which Vinnie was checking against the schema on Dec 11 (Slack) ([evidence](sources/calendar/2026-12-11-mtm-reducto-connect.md))
-- **Last customer touch:** 2026-12-09 — "Enterprise Contract and Updated Pricing" call ([transcript](transcripts/meetings/granola/2026-12-09-mtm-reducto-enterprise-contract-and-updated-pricing.md)); earlier call 2026-12-02 ([notes](transcripts/meetings/granola/2026-12-02-mtm-reducto-subscription-review.md))
+- **Next step:** Renewal: CSM owns it; Vinnie not tracking — MTM's Enterprise response due 2026-12-15 (C-0107; CSM follows up). Transit: on the Dec 11 call Vinnie said he would send the reviewed three-agency (Access, RIPTA, MTS) schema to Amanda McAtee and Aaron Ammon by the afternoon of 2026-12-11 and keep them posted in the Teams channel; not yet seen sent ([Gong transcript](transcripts/meetings/gong/3552135990722174108.md))
+- **Last customer touch:** 2026-12-11 — "MTM <> Reducto Connect" transit call with Amanda McAtee and Aaron Ammon ([Gong transcript](transcripts/meetings/gong/3552135990722174108.md)); before that 2026-12-09 "Enterprise Contract and Updated Pricing" call ([transcript](transcripts/meetings/granola/2026-12-09-mtm-reducto-enterprise-contract-and-updated-pricing.md))
 - **We owe them:** handed to the CSM 2026-12-09 (C-0106 quote and rate card, C-0109 Deal Desk, C-0108 quiet-account check, C-0016 proposal and the unsent Dec 2 recap, C-0066 transit pipeline, C-0094 driver's-license pipeline, C-0032 Teams channel). Vinnie not tracking
-- **They owe us:** an internal discussion and a response on Enterprise, expected 2026-12-15 (C-0107; Katie Germano, Jeff Took, Amanda Roth, Max Kostovetski; no named owner). CSM follows up
+- **They owe us:** an internal discussion and a response on Enterprise, expected 2026-12-15 (C-0107; Katie Germano, Jeff Took, Amanda Roth, Max Kostovetski; no named owner). CSM follows up. Transit: Amanda McAtee to gather form requirements for the other agencies (MTM works with 11), no date
 - **People:** Amanda Roth (Dir. Product Mgmt, claims & billing; likely champion, unconfirmed) · Max Kostovetski (sr architect; wants Enterprise controls, security sooner) · Jeff Took (Dir. Procurement) · Katie Germano (Amanda's manager, first call Dec 9; approver not confirmed) · Amanda McAtee + Aaron Ammon (transit) · Sean McNeilly + Steve Preston (credentialing) · Grace Riley (CSM, opp owner) and Shahaf (Reducto) · economic buyer not confirmed
 - **MEDDPICC gaps:** economic buyer and amendment signer (2026 paper signed by Heather Pekar), champion unconfirmed, pain not quantified, VPC/security review scope, volumes for transit and credentialing
 - **Risks:** MTM says it spent only about $2,500 on usage on top of the $31,500 fee (our own Dec 8 billing read was $393.70 in the contract year; the two are not reconciled) and the commit is $8,694; Enterprise is +$18,500 a year for SSO and RBAC with no stated pain or deadline; today's $31,500 Growth fee is above the $25,000 Growth list; term ends Dec 31 and auto-renews at Growth if MTM does not move; Vinnie deprioritized 2026-12-09; CSM owns the renewal; Vinnie not tracking. Salesforce on this opp is blank and not updated (owned by the CSM)
-- **Newest source:** [Dec 9 call transcript](transcripts/meetings/granola/2026-12-09-mtm-reducto-enterprise-contract-and-updated-pricing.md) · [Dec 9 call prep with Deal Desk dry runs](outputs/2026-12-09-prep-enterprise-pricing-call.md) · [account brief, Dec 8](account-brief.md)
+- **Newest source:** [Dec 11 transit call, Gong transcript](transcripts/meetings/gong/3552135990722174108.md) · [Dec 9 call transcript](transcripts/meetings/granola/2026-12-09-mtm-reducto-enterprise-contract-and-updated-pricing.md) · [Dec 9 call prep with Deal Desk dry runs](outputs/2026-12-09-prep-enterprise-pricing-call.md) · [account brief, Dec 8](account-brief.md)
 <!-- snapshot:end -->
+
+## December 11, 2026 (12:30 PM ET call) — transit Connect held
+
+[Gong transcript](transcripts/meetings/gong/3552135990722174108.md) (full, imported by the Gong sync at 1:08 PM ET; 11 minutes). Vinnie with Amanda McAtee and Aaron Ammon (MTM transit).
+- **Use case:** forms filled out for transit agencies, each with agency-specific questions on top of common fields (name, address, date of birth). MTM works with 11 agencies; more than three will use it, number at launch unknown. The earlier blocker was multi-page applications arriving out of order; question-and-answer extraction mapped into Mobility Direct solves it, per Amanda.
+- **Shown:** one schema covering Access Services, RIPTA and MTS forms, including a RIPTA four-by-two checkbox table built as an array. Vinnie recommended adding a classify or split step that routes each form to an agency-specific schema before scaling past three agencies.
+- **Agreed:** Vinnie to have the schema reviewed once more and send it by the afternoon, then continue in the Teams channel. Amanda can get the other agencies' requirements. Aaron said adding every agency is not required; MTM can test field mapping on its side. Amanda still has Reducto credentials.
+- Vinnie opened by apologizing for the delay and mentioned the Enterprise conversations with procurement; nothing new on the renewal.
+- Not established: who on the Reducto side sends the schema (the transit pipeline item C-0066 is assigned to the CSM), volumes, a timeline.
 
 ## December 11, 2026 — transit Connect accepted
 
@@ -93,5 +102,16 @@ Preserved 5 verified matching call transcripts, dated 2026-06-11 through 2026-12
 Newly preserved or updated source: [MTM<>Reducto Enterprise Contract and Updated Pricing](transcripts/meetings/gong/747538550128968472.md), provider date 2026-12-09T10:30:35-08:00.
 
 Gong-generated historical summary: Grace and Vinnie from Reducto, along with Jeffrey, Katie and Max from MTM, discussed transitioning MTM to an enterprise plan featuring SSO and RBAC. Vinnie proposed an updated order form increasing the annual platform fee to $50,000, and the parties agreed to follow up early next week after the MTM team conducts an internal review of the proposal and rate card details.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.
+
+<!-- gong-archive-revision:4683622a2848fc010b9d06d66eae54b28771d0de4febc1190713de13a2c013ae -->
+## December 11, 2026 — Gong archive evidence added
+
+Preserved 6 verified matching call transcripts, dated 2026-06-11 through 2026-12-11. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [MTM <> Reducto Connect](transcripts/meetings/gong/3552135990722174108.md), provider date 2026-12-11T09:29:50-08:00.
+
+Gong-generated historical summary: Vinnie from Reducto, along with Amanda and Aaron from MTM, discussed scaling their document extraction process to accommodate 11 agencies. Vinnie recommended implementing a classification endpoint to improve efficiency, and he committed to delivering the current build for testing by the afternoon. The parties agreed to utilize a Microsoft Teams channel to facilitate ongoing support and future schema development.
 
 The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.

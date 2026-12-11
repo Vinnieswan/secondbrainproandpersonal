@@ -1,20 +1,22 @@
 {
   "schema_version": 2,
   "requested_at": "2026-10-28",
-  "updated_at": "2026-12-11T17:05:08.355608+00:00",
+  "updated_at": "2026-12-11T18:08:21.264Z",
   "status": "complete-accessible-verified-archive-with-gaps",
   "server_name": "gong_reducto_mcp",
   "server_url": "https://calls.reducto.ai/mcp",
   "source_mode": "read-only",
   "destination": "private-github",
   "backfill_complete": true,
-  "new_transcripts_imported": 0,
+  "new_transcripts_imported": 1,
   "connection_evidence": {
     "active_chat_tools_available": true,
     "successful_source_reads": true,
-    "verified_at": "2026-12-11T17:05:08.355608+00:00",
+    "verified_at": "2026-12-11T18:08:21.264Z",
     "tools_used": [
-      "sql"
+      "sql",
+      "get_call",
+      "get_transcript"
     ]
   },
   "next_action": "Discover new or changed calls using provider synced_at, recheck new account mappings, retry unresolved identity gaps when evidence changes; stage full captures and run import_gong_captures.py then workspace_sync.py.",
@@ -745,8 +747,9 @@
       "path": "opportunities/mtm",
       "status": "imported-available-archive",
       "discovery_complete": true,
-      "matched_calls": 5,
+      "matched_calls": 6,
       "imported_call_ids": [
+        "3552135990722174108",
         "747538550128968472",
         "4762306512862267989",
         "4815980637251243454",
@@ -778,14 +781,14 @@
     }
   },
   "backfill_scope": "Verified matches in the custom archive snapshot only; inaccessible/unidentified records remain explicit gaps.",
-  "total_transcripts_preserved": 109,
+  "total_transcripts_preserved": 110,
   "initial_backfill_new_calls": 71,
   "discovery": {
-    "snapshot_at": "2026-12-11T00:05:25.817Z",
-    "archive_call_count": 1828,
+    "snapshot_at": "2026-12-11T18:08:21.264Z",
+    "archive_call_count": 1829,
     "archive_linked_account_count": 751,
     "archive_first_call": "2025-03-06T09:30:02-08:00",
-    "archive_latest_call": "2026-12-10T15:01:19-08:00",
+    "archive_latest_call": "2026-12-11T09:29:50-08:00",
     "account_page_sizes": [
       500,
       251

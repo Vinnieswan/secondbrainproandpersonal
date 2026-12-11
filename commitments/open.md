@@ -74,6 +74,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Dec 8:** still no meeting or pipeline. Full thread shows Amanda sent the field spec Oct 23 and followed up Nov 2, Nov 13 and Nov 30; Vinnie promised Oct 26–27, then Friday Dec 4. She is on Grace's Dec 8 product email and may join Wednesday's pricing call. [thread](../opportunities/mtm/sources/email/2026-08-18-mtm-connect-transit-amanda-mcatee.md)
 - **Dec 9:** Reassigned from Vinnie to the CSM (renewal opp owner). Handed to CSM per Vinnie 2026-12-09. Vinnie deprioritized MTM and is not tracking.
 - **Dec 10 (dossier refresh):** Vinnie's own invite "MTM <> Reducto Connect", Fri Dec 11 12:30 PM ET, with Amanda McAtee and Aaron Ammon is still on his calendar (created Dec 8; MTM not accepted). Decide: hold with Grace, hand over, or reschedule. [evidence](../opportunities/mtm/sources/calendar/2026-12-11-mtm-reducto-connect.md)
+- **Dec 11 (Gong sync):** Vinnie held the call himself with Amanda McAtee and Aaron Ammon, showed the three-agency schema, and said he would have it reviewed and send it to them by the afternoon of Dec 11, then continue in the Teams channel. Amanda to gather the other agencies' requirements. Not yet seen sent; owner still listed as the CSM, so confirm who sends it. [Gong transcript](../opportunities/mtm/transcripts/meetings/gong/3552135990722174108.md)
 
 ### C-0075 · Rotate the GitHub token pasted in #vinnie-daily
 - **Owner:** Vinnie · **For:** self (security) · **Due:** 2026-12-04 (Fri)
