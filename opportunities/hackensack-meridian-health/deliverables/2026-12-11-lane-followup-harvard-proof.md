@@ -1,6 +1,6 @@
 # December 11, 2026 — Lane follow-up with Harvard Medical School proof
 
-Status: DRAFT for Vinnie to send. Not sent, no Gmail draft created, nothing booked.
+Status: DRAFT for Vinnie to send. Saved as unsent Gmail reply draft r3102073154499335973 on Dec 11 (read back); not sent, nothing booked.
 
 Reply in the existing thread "HMHN<>Reducto Workshop and Next Steps" (Gmail thread 1a1f54f2dd609a76), to Lane (lane.glenn@hmhn.org), cc Ryan. Lane has not replied to the Nov 19 email or the Dec 1 bump (Gmail thread read Dec 11; no newer message from Lane found).
 
