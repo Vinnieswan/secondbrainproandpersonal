@@ -5,7 +5,7 @@ Seeded 2026-12-03 from all 65 account briefs and the shared coaching material. L
 
 ## Me
 - [How I work](me/how-i-work.md) — role, selling style, coaching scores and growth areas, frameworks, email/forecast/CRM formats, how I want help.
-- [How I run sales conversations](me/conversation-patterns.md) — 84 calls (Jun–Dec) scored by the Coach's rubric; gaps: no dated next step on discovery, long discovery monologues, little insight, deferring when the CEO joins; strength: synthesis; current focus habit. [established]
+- [How I run sales conversations](me/conversation-patterns.md) — 84 calls (Jun–Dec) scored by the Coach's rubric; gaps: no dated next step on discovery, long discovery monologues, little insight, deferring when the CEO joins; strength: synthesis; stalled-vs-advanced tag rates (a dated step alone doesn't save a deal); current focus habit. [established]
 - [Peer benchmark](me/peer-benchmark.md) — me vs 11 enterprise AEs (74 calls) and the sales leader on the same rubric and talk metrics; calls worth listening to, grouped by habit. [repeated]
 - [Me and the CEO](me/ceo-comparison.md) — same main-rubric score, opposite shape; founder lens (narrative, credibility, altitude, candor, vision to deal, presence); joint calls; what to copy and what not to. Private. [repeated]
 
@@ -51,3 +51,4 @@ Seeded 2026-12-03 from all 65 account briefs and the shared coaching material. L
 - [Discovery before demo, one question at a time](lessons/discovery-before-demo.md) — top coaching theme. [repeated]
 - [Treat paper and metering with the same rigor as the eval](lessons/commercial-paper-and-metering-rigor.md) — amendments reset approvals. [repeated]
 - [Verify AI call summaries against the transcript](lessons/verify-ai-call-summaries.md) — summaries overstate commitments. [repeated]
+- [Record the reason on every loss](lessons/record-the-loss-reason.md) — about half of lost deals have none, so the brain can't learn from them. [repeated]

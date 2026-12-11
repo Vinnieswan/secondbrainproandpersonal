@@ -1,9 +1,9 @@
 ---
 title: How I run sales conversations — patterns and focus
 type: profile
-updated: 2026-12-04
+updated: 2026-12-11
 confidence: established
-accounts: [dhl-global-forwarding, servus-credit-union, hexaware, wpp, wiley, amtrust, regional-management, bcbs-nc, exl-service, sensiba, aecom, russell-investments, revantage, justworks, hackensack-meridian-health, mtm]
+accounts: [dhl-global-forwarding, servus-credit-union, hexaware, wpp, wiley, amtrust, regional-management, bcbs-nc, exl-service, sensiba, aecom, russell-investments, revantage, justworks, hackensack-meridian-health, mtm, zeomega, dodge-construction]
 ---
 
 # How I run sales conversations
@@ -166,6 +166,18 @@ The sample is small, so read these as directions rather than proof.
 | Problem & root cause | 2.29 | 2.66 |
 
 - **What doesn't explain it:** current-state depth is the same in both groups (3.00).
+- **Tag rates, stalled (7 calls) against advanced (30 calls):**
+
+  | Tag | Stalled | Advanced |
+  |---|---|---|
+  | No why-now found | 100% | 57% |
+  | Single-threaded | 71% | 33% |
+  | Vague next step | 86% | 50% |
+  | Dated next step | 14% | 47% |
+  | Customer owns an action | 29% | 73% |
+  | Success criteria agreed | 0% | 17% |
+
+- **Added Dec 11:** a dated next step is not enough. The Oct 8 Wiley and Sep 8 ZeOmega calls scored 4 on Advance and both deals still stalled, because the contact had no power or capacity to follow through. Advance gets the meeting; power and urgency keep the deal. Detail: [why deals stall](../../internal/coaching/2026-12-11-why-deals-stall.md).
 - **The lesson:** a good conversation doesn't move a deal. Power, urgency and a dated next step do. This matches [qualify power early](../lessons/qualify-power-early.md) and [run the technical and commercial tracks in parallel](../plays/run-technical-and-commercial-in-parallel.md).
 
 ## Current focus

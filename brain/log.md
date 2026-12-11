@@ -38,3 +38,10 @@ Recent entries: `grep "^## \[" brain/log.md | tail -10`
 - New evidence: DHL's original criteria docx separates nine mandatory pass/fail gates from 16 scored capabilities with an undefined overall score; two Critical capabilities are scored only. Guidance added: split gates from scored items and ask how the score is calculated. Confidence unchanged (established).
 
 ## [2026-12-11] ingest | weekly review: placeholder left in a sent customer email | lessons/dont-commit-unapproved-claims.md. No outcomes this week (no deal flipped to won or lost). Lint: not run this week, last full lint 2026-12-07.
+
+## [2026-12-11] ingest | stall deep dive across my calls and account snapshots | plays/run-technical-and-commercial-in-parallel, lessons/qualify-power-early, objections/security-residency-and-deployment, plays/price-per-accepted-document, plays/safe-test-before-nda, me/conversation-patterns, lessons/record-the-loss-reason (new), index.md
+- Asked by Vinnie on Dec 11. Source: [internal/coaching/2026-12-11-why-deals-stall.md](../internal/coaching/2026-12-11-why-deals-stall.md), built from the Dec 4 rollup, scorecards for stalled accounts, about 35 account snapshots and raw transcripts for AmTrust, Sensiba and Hackensack.
+- New evidence: stalled-vs-advanced tag rates; dated next steps (Wiley, ZeOmega) didn't save deals without power; Best Case deals with no buyer milestone (Revantage, Dodge, Regional); late security and governance gates (Servus on-prem Dec 10, DHL, Hackensack); per-page price fights against cheap baselines (GW, Hexaware, Wiley, Servus); buyer-owed documents with no fallback (Crunchafi, AECOM, AmTrust).
+- New page: record-the-loss-reason (about half of lost deals have no reason).
+- Resolved: the Servus open question on which deployment tier wins (security chose full on-prem Dec 10); outcome of the deal still open.
+- Caveats: 7 stalled calls across 5 accounts; scorecards are model-scored; calls after Dec 2 are not scored. Confidence labels unchanged except the new page (repeated).
