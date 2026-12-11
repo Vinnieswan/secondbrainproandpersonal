@@ -6,15 +6,26 @@
 - **Status:** active
 - **Outcome:** won 2026-09-11 — reason not recorded (Salesforce amount $265K; contract per Devin: $240K usage commit + $25K Growth platform fee, Sep 11 2026 – Sep 11 2027); renewal still open
 - **Stage / forecast:** Open renewal "Instead | Renewal | Q3 2027" · $265K · 1. Discovery · close 2027-09-11 · owner Grace Riley (SFDC verified 2026-12-10; forecast category not verified). Original "instead.com" Closed Won 2026-09-11.
-- **Next step:** Instead call Thu 2026-12-10 at 3:00 PM PT, Grace leading commercials — due 2026-12-10 (C-0123)
-- **Last customer touch:** 2026-10-12 — Annotated Parse follow-up call with Michael and Ashwin ([Gong transcript](transcripts/meetings/gong/1222352567107009603.md)); Dec 10 call scheduled, not yet held
-- **We owe them:** better tooling for usage visibility, rate limits and concurrency (committed Oct 12; delivery not verified)
-- **They owe us:** tax-season (Jan–Apr 2027) volume estimates (to ask on Dec 10)
-- **People:** Michael Bergman (primary customer contact; decision role not confirmed) · Ashwin (technical, role not confirmed) · Grace Riley (CSM; owns the renewal) · Joseph (SE)
-- **MEDDPICC gaps:** expected tax-season volume, economic buyer, whether the concurrency cap hurts them at peak
-- **Risks:** Dec 8–9: 89.1% of pages stayed on r-1 mini, and 64% of r-1 routing was the 1,000-page mini cap being full, not quality (Devin, #internal-instead, Dec 9). Projected use about $152–162K of the $240K commit, so roughly $78–88K unused (#vibe-analytics, Dec 9) — contraction risk at the Sep 2027 renewal. The Nov 23 renewal-note math (~$340K a year) is stale; that note is retired.
-- **Newest source:** [Dec 10 call prep](outputs/2026-12-10-prep-reducto-instead.md)
+- **Next step:** Grace follows up with Michael early week of 2026-12-14 on queuing, capacity and priority/on-demand pricing after talking to engineering; she will also post tax-season capacity questions in the shared channel and set a monthly call ([Gong, Dec 10](transcripts/meetings/gong/5301785588687446795.md), 14:41, 33:12)
+- **Last customer touch:** 2026-12-10 — Grace and Joseph with Michael Bergman and Ashwin Kumar ([Gong transcript](transcripts/meetings/gong/5301785588687446795.md)); Vinnie not on the participant list
+- **We owe them:** engineering answer on an r-1 mini queue instead of overflow to r-1 (Joseph); custom capacity / priority-pricing options and SLA (Grace); intro to Adele Wu (marketing) for a case study; meeting summary and monthly invite (Grace). Oct 12 usage-visibility tooling: delivery still not verified.
+- **They owe us:** rough tax-season volume estimates; examples where r-1 beats r-1 mini; Ashwin's stats on extra citation blocks under the autorouter
+- **People:** Michael Bergman (primary customer contact; decision role not confirmed) · Ashwin Kumar (engineer, ran the autorouter evals) · Grace Riley (CSM; owns the renewal) · Joseph Hartono (SE)
+- **MEDDPICC gaps:** tax-season volume in numbers, economic buyer, how they would pay for burst capacity (platform-fee step vs per-page priority)
+- **Risks:** Commit pacing: Grace told Michael $83K of $240K used (35% at 25% of term); Michael expects to use all of it, citing new firms, expansion within firms, a 50–100x peak in the two weeks before Apr 15, and self-serve onboarding in January ([Gong](transcripts/meetings/gong/5301785588687446795.md), 10:52–17:43). Internal Dec 9 projection ($152–162K at December's pace) assumed no tax-season bump. Michael questioned doubling the platform fee for double concurrency as a one-off step; he prefers queuing for parsing and is open to paying per page for priority.
+- **Newest source:** [Dec 10 Gong transcript](transcripts/meetings/gong/5301785588687446795.md)
 <!-- snapshot:end -->
+
+## December 10, 2026 — Call with Michael and Ashwin (Gong)
+
+Grace (CSM) and Joseph (SE) met Michael Bergman and Ashwin Kumar, 3:01 PM PT, 34 min. [Full transcript](transcripts/meetings/gong/5301785588687446795.md). Customer statements below unless marked.
+
+- **Autorouter:** Michael said Instead's own router and Reducto's routed almost identically; r-1 mini saved 40–60% for a small accuracy hit, and r-1 is still needed for some documents (02:53). Parse citations are "the most loved" feature (18:22).
+- **Concurrency:** Joseph (seller) said about 70% of mini-to-r-1 routing is the r-1 mini cap, not quality (05:20). Michael prefers an r-1 mini queue over auto-escalation and wants mini and r-1 capacity balanced to usage (08:04–09:12). Joseph is taking the queue request to engineering.
+- **Commercials:** Grace quoted Enterprise at $50K vs their $25K fee for 2,000 mini pages (09:39). Michael asked what happens beyond that and raised burst capacity or a per-page priority fee with an SLA, anywhere from 5 to 30 minutes (28:37–32:33). Grace will bring a custom option back.
+- **Tax season:** peak 50–100x current volume in the two weeks before Apr 15; workflows run 1–2 hours, so a few minutes of parse queueing is fine, hours is not; self-serve onboarding opens in January (11:36–17:43). He expects to use the full commit (15:59).
+- **Feedback owed:** Ashwin will send stats showing the autorouter returns more citation blocks, raising their downstream Luna cost (under 5% of total, per Michael) (26:56–28:12). No downstream split/classify need today; audit work starts in about a month (21:47).
+- **Next:** monthly call agreed; Michael open to a co-marketing case study on accuracy and cost, intro to Adele Wu (25:08). Grace follows up early next week. C-0123 updated.
 
 ## December 10, 2026 — Renewal opp verified; call prep
 
@@ -75,3 +86,14 @@ November 23 draft revision: added the dated usage baseline, spike, commitment co
 - Nov 12 sync with Dan: Instead is testing R1 Mini. That could lower consumption against the commitment and change the renewal conversation. [not_63qdplux2blrh2](https://notes.granola.ai/d/not_63qdplux2blrh2)
 
 Source: internal meeting notes in `internal/meetings/`, captured in the Dec 7 backfill. These are internal readouts, not customer statements.
+
+<!-- gong-archive-revision:19717a37f7ffdc16193f6971b7b13db16efce690419f0df916f616629a50a044 -->
+## December 10, 2026 — Gong archive evidence added
+
+Preserved 6 verified matching call transcripts, dated 2026-08-06 through 2026-12-10. [Call index and coverage](transcripts/meetings/gong/INDEX.md) · [Dated source context and next steps](sources/GONG-CONTEXT.md).
+
+Newly preserved or updated source: [Reducto <> Instead](transcripts/meetings/gong/5301785588687446795.md), provider date 2026-12-10T15:01:19-08:00.
+
+Gong-generated historical summary: Joseph and Grace from Reducto, along with Michael and Ashwin from Instead, discussed optimizing concurrency and auto-router performance ahead of tax season. The parties agreed to explore custom capacity solutions and queuing strategies to manage increased volume, and Michael confirmed interest in a co-marketing case study. Grace committed to consulting her engineering team on these proposals and following up early the following week.
+
+The full transcript is the primary evidence. This historical import does not supersede later emails or updates above, verify seller claims, or establish completion of proposed next steps.

@@ -116,3 +116,34 @@ Gong-indexed next steps (historical; completion unverified):
 - Joseph will build a mini app to demonstrate citation and bounding box extraction, prepare the necessary configurations, and present these to Michael during a follow-up meeting scheduled for Tuesday or Wednesday. — source seconds [1485.0799560546875, 1510.6199951171875, 1878.530029296875, 1945.5799560546875]
 - Michael will schedule the next follow-up meeting on the calendar. — source seconds [1959.0799560546875]
 
+<!-- gong-archive-revision:19717a37f7ffdc16193f6971b7b13db16efce690419f0df916f616629a50a044 -->
+# Instead — historical Gong source context
+
+Imported 2026-12-11T00:05:25.817Z. These are Gong-generated summaries, not newly verified deal status. Later customer evidence takes precedence. Seller product/pricing claims are historical statements, not validated commitments. Follow the full transcripts for speaker attribution and timestamps. An action mentioned on a call is not evidence it was completed.
+
+## 2026-12-10T15:01:19-08:00 — Reducto <> Instead
+
+[Full available transcript](../transcripts/meetings/gong/5301785588687446795.md) · [Original Gong call](https://us02-20917.app.gong.io/call?id=5301785588687446795)
+
+Gong-generated summary: Joseph and Grace from Reducto, along with Michael and Ashwin from Instead, discussed optimizing concurrency and auto-router performance ahead of tax season. The parties agreed to explore custom capacity solutions and queuing strategies to manage increased volume, and Michael confirmed interest in a co-marketing case study. Grace committed to consulting her engineering team on these proposals and following up early the following week.
+
+- Model Roadmap: Grace explained that R1 remains the primary focus for the pipeline, while R1 Mini is intended for specific document sets. Michael reported that R1 Mini has provided a 40 to 60 percent cost reduction with only a minor impact on accuracy.
+- Concurrency and Routing: Joseph noted that 70 percent of traffic currently routes from R1 Mini to R1 due to concurrency limits rather than quality. Michael expressed a preference for queuing documents rather than automatically escalating them to R1.
+- Tax Season Projections: Michael anticipates a 50 to 100 times increase in volume during the two weeks leading up to the tax filing deadline. Grace noted that Instead has consumed 35 percent of their commitment with 25 percent of the term elapsed.
+- Parse Citations Feedback: Michael described Parse Citations as a highly valued feature. Ashwin reported that the auto router returns more blocks than expected, which increases costs for the Luna model, and agreed to provide statistics for investigation.
+- Downstream Processing: Grace inquired about potential needs for downstream document tasks like splitting or classifying. Michael indicated that while they do not currently have specific requirements, they may have needs in the future as they expand into audit.
+- Meeting Cadence: Grace proposed moving to a monthly meeting schedule to keep Instead updated on new developments and to track progress. Michael agreed to this frequency.
+- Co-marketing Opportunities: Grace invited Instead to participate in a case study focused on accuracy and cost optimization. Michael expressed interest and agreed to connect with the marketing team.
+- Capacity Solutions: Michael expressed openness to paying additional fees for priority processing or on-demand capacity to manage high volume during tax season. Grace agreed to take these options back to the team for consideration.
+- Engineering Planning: Grace will consult with the engineering team regarding capacity planning and potential solutions for concurrency limits. Michael agreed to provide rough estimates to assist with this planning.
+- Follow-up: Grace committed to following up early next week after discussing the discussed topics with the engineering team.
+
+Gong-indexed next steps (historical; completion unverified):
+
+- Michael and Ashwin will provide examples of R1 model mistakes and statistics regarding citation blocks and cost increases. — source seconds [275.1940002441406, 1206.823974609375, 1616.0040283203125, 1692.2840576171875]
+- Michael will provide rough estimates for anticipated tax season volume to assist with capacity planning. — source seconds [881.7039794921875]
+- Joseph will consult with the engineering team to explore adjusting concurrency limits and queuing for R1 Mini. — source seconds [570.2540283203125]
+- Grace will post capacity planning questions in the channel for the Instead team to review. — source seconds [881.7039794921875, 978.3040161132812]
+- Grace will introduce Michael to Adele Wu from the marketing team to initiate a co-marketing case study. — source seconds [1508.0340576171875]
+- Grace will consult with the Reducto team regarding potential priority/on-demand capacity and SLA options for tax season. — source seconds [1901.364013671875]
+- Grace will send a summary of the meeting and follow up early next week with feedback after consulting with the engineering team. — source seconds [1992.1240234375]

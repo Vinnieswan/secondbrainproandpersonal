@@ -214,6 +214,7 @@ Format and rules: [README.md](README.md). Sections are re-sorted every sweep.
 - **Source:** [#internal-instead, Dec 9 10:02 PM](https://reductoai.slack.com/archives/C0C2LK3AEJ2/p1796871771071749) · [#vibe-analytics autorouter thread](https://reductoai.slack.com/archives/C0ACZKZMPUH/p1796860490230869) · [prep](../opportunities/instead/outputs/2026-12-10-prep-reducto-instead.md)
 - **Account:** [instead](../opportunities/instead/CURRENT.md) · **Added:** 2026-12-09 · **Status:** open
 - **Dec 10:** Call time is 3:00 PM PT. Grace leads commercials. Nov 23 renewal note retired (stale ~$340K math); do not send it.
+- **Dec 10 (Gong import):** Call held 3:01 PM PT with Grace and Joseph; Vinnie not on the Gong participant list. Michael expects to use the full commit; wants an r-1 mini queue and asked about per-page priority capacity. Grace follows up early next week. [Transcript](../opportunities/instead/transcripts/meetings/gong/5301785588687446795.md) · ready to close on this evidence.
 
 ### C-0110 · Hexaware: take the weighted-average tier usage to leadership for a revised extract rate, then reply to Jith
 - **Owner:** Vinnie · **For:** Jith, Santhosh (Hexaware) · **Due:** 2026-12-11 (Fri, inferred: the day after Santhosh's data is due; Vinnie promised no date or number)
