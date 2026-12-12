@@ -1,7 +1,7 @@
 # Vinnie's Running To-Do List
 
 Live master list covering every bucket: open deals, prospecting follow-ups, unsent drafts, and admin.
-Last updated: Friday, Dec 11, 2026, 3:27 PM PT
+Last updated: Friday, Dec 11, 2026, 4:50 PM PT
 
 Page: https://cursor.com/canvas/store-f39e195f-26dd-4101-b3a1-9adc7a5ded5f/052f90bb-862d-43e7-94b5-67baa7cba674
 
@@ -23,10 +23,10 @@ Page: https://cursor.com/canvas/store-f39e195f-26dd-4101-b3a1-9adc7a5ded5f/052f9
 
 ## Admin & Internal
 1. **PG blitz opp and Gong** - Create PG blitz opp and update Gong.
-2. **Stage 0 cleanup** - Update first-meeting dates / advance Plante Moran and Rockwell (flagged by Devin).
-3. **Ashok Chennuru gift creative** - Confirm status for Livia.
+2. **Ashok Chennuru gift creative** - Confirm status for Livia.
 
 ## Done Today (Fri Dec 11)
+- [x] Stage 0 cleanup: moved Rockwell Automation and Plante Moran to 1. Discovery in SFDC (4:50 PM PT).
 - [x] Not Your Lawyer: Vinnie confirmed nothing needed with Ishita; dropped (3:27 PM PT).
 - [x] Servus: Boyan reply done; Vinnie updating Mel & Dan (2:19 PM PT).
 - [x] WPP: Check Values review and Hemant update done (2:19 PM PT).
