@@ -5,6 +5,7 @@ Seeded 2026-12-03 from the Nov 19 – Dec 3 backfill (items closed before tracki
 
 ## Closed after tracking began
 
+- **C-0140 · Marsh: research Clive Foley's LinkedIn to map what he doesn't want to own** — added and closed 2026-12-11, 3:22 PM PT · Vinnie posted Clive's LinkedIn article and screenshots of his recent posts and James's outreach to Arth and Ryan, with the view to tread lightly and gut-check how much of the pain he wants to own ([group DM](https://reductoai.slack.com/archives/C0CB86YMGBF/p1797031134369519)). [Marsh pitch prep](../internal/meetings/2026-12-11-marsh-clive-foley-pitch-prep.md)
 - **C-0133 · Not Your Lawyer: send Simon the written BAA/ZDR answer for the Office SDK (and add Ishita)** — not needed. Vinnie confirmed nothing needed with Ishita; dropped 3:27 PM PT. [Not Your Lawyer log](../opportunities/not-your-lawyer/CURRENT.md)
 - **C-0111 · NextEra: enable trial access for Sofie and Alex and confirm the 15-minute setup** — closed 2026-12-11, 2:19 PM PT · Vinnie called Sofie, got no answer, and decided not to provision the trial. [NextEra log](../opportunities/nextera-energy/CURRENT.md)
 - **C-0135 · WPP: review Ryan's "Check Values" results and send Hemant the Teams correction (Nordic, not NMS)** — closed 2026-12-11, 2:19 PM PT · Vinnie marked the Check Values review and the Hemant update done. The Teams message was not re-read here. Nordic export still outstanding. [WPP log](../opportunities/wpp/CURRENT.md)

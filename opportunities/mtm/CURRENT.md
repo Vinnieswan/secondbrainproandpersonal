@@ -18,6 +18,8 @@
 
 ## December 11, 2026 (12:30 PM ET call) — transit Connect held
 
+_Granola notes also saved: [note](transcripts/meetings/granola/2026-12-11-mtm-reducto-connect.md). As of 5:45 PM PT no sent schema email to MTM is found in Gmail; tracked as C-0137 (Vinnie)._
+
 [Gong transcript](transcripts/meetings/gong/3552135990722174108.md) (full, imported by the Gong sync at 1:08 PM ET; 11 minutes). Vinnie with Amanda McAtee and Aaron Ammon (MTM transit).
 - **Use case:** forms filled out for transit agencies, each with agency-specific questions on top of common fields (name, address, date of birth). MTM works with 11 agencies; more than three will use it, number at launch unknown. The earlier blocker was multi-page applications arriving out of order; question-and-answer extraction mapped into Mobility Direct solves it, per Amanda.
 - **Shown:** one schema covering Access Services, RIPTA and MTS forms, including a RIPTA four-by-two checkbox table built as an array. Vinnie recommended adding a classify or split step that routes each form to an agency-specific schema before scaling past three agencies.

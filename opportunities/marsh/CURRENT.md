@@ -6,15 +6,19 @@
 - **Status:** active
 - **Outcome:** open
 - **Stage / forecast:** prospecting · first discovery/demo with Clive Foley (MMA) booked Tue Dec 15, 11 AM ET (8 AM PT) · no Salesforce opportunity verified · not in the Dec 4 forecast
-- **Next step:** hold a 20–30 min internal pre-call sync and add Ryan Clymer to the Dec 15 call (C-0127, C-0128) — due 2026-12-14; then run discovery-first on Dec 15 with a pre-built doc-agent UI artifact, not a live agent run
+- **Next step:** build the custom deck (C-0138); hold a 20–30 min internal pre-call sync and add Ryan Clymer to the Dec 15 call (C-0127, C-0128) — due 2026-12-14; then run discovery-first on Dec 15 with a pre-built doc-agent UI artifact, not a live agent run
 - **Last customer touch:** 2026-11-12 — Clive Foley LinkedIn reply to the Insurance SDR '26 sequence, on or before this date ([Nooks finding in the log](#december-2-follow-up--clives-mid-level-email-skipped)); Dec 15 invite acceptance pending as of Dec 3
 - **We owe them:** Dec 15 discovery and demo (policy quote comparison / claims advocacy packages, rulebook-driven extraction with source page and rule per value); James to confirm invite details
 - **They owe us:** Clive's acceptance of the Dec 15 invite (pending as of Dec 3)
 - **People:** Clive Foley (Director of AI Engineering, MMA; first contact) · champion not confirmed · decision maker not confirmed · technical owner not confirmed · internal: Arth Bohra (doc agents), Ryan Clymer (discovery)
 - **MEDDPICC gaps:** all: metrics, economic buyer, decision criteria and process, paper process, confirmed pain, champion; competition seen only in public posts (testing TypeSafe System One)
 - **Risks:** single thread into a large enterprise; MMA builds in-house and is already testing a cheaper classification model; six Marsh Mid Level step-1 emails went out Dec 7, and the rest of that ready set was not part of this check. Sam Attwood is out until late January; his auto-reply points to Janice Dawkins
-- **Newest source:** [Arth prep meeting, Dec 10](../../internal/meetings/2026-12-10-marsh-doc-agents-arth.md) (Granola `not_u6aiip89l6o7ly`)
+- **Newest source:** [Pitch prep, Dec 11](../../internal/meetings/2026-12-11-marsh-clive-foley-pitch-prep.md) (Granola `not_1n785dyxs1acqq`) · [Arth prep meeting, Dec 10](../../internal/meetings/2026-12-10-marsh-doc-agents-arth.md)
 <!-- snapshot:end -->
+
+## December 11, 2026 — pitch prep and Clive research
+
+[Internal prep note](../../internal/meetings/2026-12-11-marsh-clive-foley-pitch-prep.md) ([Granola](https://notes.granola.ai/d/not_1n785dyxs1acqq), 13 minutes, internal). Advice: run it as a workflows conversation, not parse-and-extract (the Markel deal was pigeonholed that way); ask "how much of this pain do you want to own?"; speak in packets; cite JLL and the clinical-trial footnote analogy; avoid "primitives". Open question: what Clive does not want to solve himself. Vinnie then posted Clive's LinkedIn article and post screenshots to Arth and Ryan (3:18–3:22 PM PT, [group DM](https://reductoai.slack.com/archives/C0CB86YMGBF/p1797031134369519)), saying to tread lightly and gut-check how much of the pain he wants to own. New items: C-0138 custom deck, C-0139 share the Claude skill. Unverified from the prep chat: the notes say IT and COO stakeholders join Tuesday; no invite evidence here.
 
 ## December 10, 2026 — Doc-agent prep with Arth (C-0024 done)
 

@@ -1,6 +1,6 @@
 # Accounts board
 
-Generated Fri Dec 11, 2026 6:29 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
+Generated Fri Dec 11, 2026 8:43 PM ET by `scripts/snapshots.py board` from the snapshot at the top of each account's CURRENT.md. Don't edit this file; fix the snapshot instead ([how](.agents/skills/account-snapshot/SKILL.md)).
 
 **69 accounts:** active 22 · nurture 8 · paused 1 · closed 20 · stub 17 · program 1
 
@@ -11,6 +11,7 @@ Generated Fri Dec 11, 2026 6:29 PM ET by `scripts/snapshots.py board` from the s
 - [hackensack-meridian-health](opportunities/hackensack-meridian-health/CURRENT.md): active with no dated next step
 - [intriq-ai](opportunities/intriq-ai/CURRENT.md): active with no dated next step
 - [levy-law-firms](opportunities/levy-law-firms/CURRENT.md): active with no dated next step
+- [marsh](opportunities/marsh/CURRENT.md): stale: log has 2026-12-11 entry after snapshot as of 2026-12-10
 - [nextera-energy](opportunities/nextera-energy/CURRENT.md): active with no dated next step
 - [not-your-lawyer](opportunities/not-your-lawyer/CURRENT.md): active with no dated next step
 - [regional-management](opportunities/regional-management/CURRENT.md): active with no dated next step
@@ -27,7 +28,7 @@ Generated Fri Dec 11, 2026 6:29 PM ET by `scripts/snapshots.py board` from the s
 | [gw-inc](opportunities/gw-inc/CURRENT.md) | GW Inc - Land · $25,000 · 2. Scope · Pipeline · close 2027-… | Snoozed by Vinnie 2026-12-09; revisit 2026-12-14 | 2026-12-14 | 2026-12-08 |
 | [hexaware](opportunities/hexaware/CURRENT.md) | Stage 3 Technical & Business Validation · Q1 Best Case · $4… | Santhosh replies to the Dec 11 WhatsApp with the Unstructured tier mix and engineer-days … | 2026-12-14 | 2026-12-11 |
 | [instead](opportunities/instead/CURRENT.md) | Open renewal "Instead / Renewal / Q3 2027" · $265K · 1. Dis… | Grace follows up with Michael on queuing, capacity and priority/on-demand pricing after t… | 2026-12-14 | 2026-12-10 |
-| [marsh](opportunities/marsh/CURRENT.md) | prospecting · first discovery/demo with Clive Foley (MMA) b… | hold a 20–30 min internal pre-call sync and add Ryan Clymer to the Dec 15 call (C-0127, C… | 2026-12-14 | 2026-11-12 |
+| [marsh](opportunities/marsh/CURRENT.md) | prospecting · first discovery/demo with Clive Foley (MMA) b… | build the custom deck (C-0138); hold a 20–30 min internal pre-call sync and add Ryan Clym… | 2026-12-14 | 2026-11-12 |
 | [mtm](opportunities/mtm/CURRENT.md) | expansion of an existing customer (won 2025-12-04). Salesfo… | Renewal: CSM owns it; Vinnie not tracking — MTM's Enterprise response due 2026-12-15 (C-0… | 2026-12-15 | 2026-12-11 |
 | [travelers](opportunities/travelers/CURRENT.md) | not verified — no Salesforce opportunity verified (account … | first meeting with Manish Kumar, "Travelers<>Reducto Connect", Wed 2026-12-16 10:00 AM ET… | 2026-12-15 | 2026-12-10 |
 | [dhl](opportunities/dhl/CURRENT.md) | DHL + Land (Supply Chain): Stage 3 Technical & Business Val… | DHL testing starts the week of Dec 14; Vinnie sets up the Teams channel once DHL whitelis… | 2026-12-16 | 2026-12-09 |
